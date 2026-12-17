@@ -46,10 +46,10 @@ Yeah. Okay. So I'm calling because I've had contact with extraterrestrials.
 Oh.
 
 [00:23:30] Caller 1 (Dave):  
-Yes. It started when I was a very small child, and I always used to tell my mom the little people were in my room. The
+Yes. It started when I was a very small child, and I always used to tell my mom the little people were in my room.
 
 [00:23:38] Art Bell:  
-Little people.
+The little people?
 
 [00:23:39] Caller 1 (Dave):  
 Yeah. Well, the beings. Yeah. I mean, I was young. I was about four or five when it started.
@@ -142,13 +142,13 @@ Whatever it is, hey, from the kingdom of Nye to the Isles of PI, coast to coast 
 I'm pretty well, sir. That's that's long, but usable.
 
 [00:28:19] Caller 3:  
-Well, you can plagiarize any of that. It wouldn't be plagiarism because I'm giving it to you, and the whole world just heard it. So there you go. All right. I wanted to ask you a couple questions about your cats. First, Abydos, is Abydos a tribute to Abbey.
+Well, you can plagiarize any of that. It wouldn't be plagiarism because I'm giving it to you, and the whole world just heard it. So there you go. All right. I wanted to ask you a couple questions about your cats. First, Abydos, is Abydos a tribute to Abbey?
 
 [00:28:35] Art Bell:  
-Oh, absolutely, sure. Abydos as in two. Two, and also
+Oh, absolutely, sure. Abydos as in two. Two.
 
 [00:28:39] Caller 3:  
-Abydos as in Egypt.
+And also Abydos as in Egypt?
 
 [00:28:42] Art Bell:  
 Oh well, no, Abydos as in tribute to Abbey.
@@ -264,17 +264,11 @@ Hello, James.
 [00:38:02] Caller 7 (James):  
 Greetings to everybody around the world. I love everybody, and I like to talk about how if you've ever thought about Star Wars, if you've ever seen Star Wars Episode Three, actually the whole story of the of the of the way the Emperor Palpatine came to power. And do you see any correlation with that, with maybe a secret message that Lord George Lucas might have, saying that maybe we, as human beings, are going down the same road with giving all the powers to George Bush, not just him. Of course, he's just a. I think reading David Icke's book is what I'm in the middle of right now. So I'm on that road right now. So,
 
-[00:38:46] Art Bell:  
-What do you think of
-
-[00:38:47] Caller 7 (James):  
-David Icke as well
-
-[00:38:49] Unknown Speaker 1:  
-As
+[00:38:46] Caller 7 (James):  
+What do you think of David Icke as well as the Star Wars?
 
 [00:38:49] Art Bell:  
-The? Well, okay, let's. Yeah, let me give you the the first response first, if I can, and that is that no, I don't think there's a secret message in in Mr. Lucas's work. I think that George Lucas does an absolutely classic job of portraying good and evil. You know that that's what the great stories in America and in the world, and America makes the best stories in all the world. Of course, our Hollywood is superb at what it does, but but it's a classic good and evil story, right? Star Wars is absolutely classic in that regard. And I suppose some of you might make political connections. See if we have time for a call. Wildcard line, you're on the air. Hello.
+Well, okay, let's. Yeah, let me give you the the first response first, if I can, and that is that no, I don't think there's a secret message in in Mr. Lucas's work. I think that George Lucas does an absolutely classic job of portraying good and evil. You know that that's what the great stories in America and in the world, and America makes the best stories in all the world. Of course, our Hollywood is superb at what it does, but but it's a classic good and evil story, right? Star Wars is absolutely classic in that regard. And I suppose some of you might make political connections. See if we have time for a call. Wildcard line, you're on the air. Hello.
 
 [00:39:34] Caller 8 (Ron):  
 How you doing, Art?
@@ -362,19 +356,19 @@ All right. Do you have it? Is that sort of an article of faith with you, or do y
 Well, I I trust Hoagland on a lot of that, and I and I say it's more of a belief than proof, because there is so much heating up going on.
 
 [00:47:58] Art Bell:  
-All right. I'm normally you know very much on your side of the argument, and I've certainly read story after story after story. Scientists believe this, or did previously believe this, and now have found the following to be true. And inevitably, it's a story about global heating or pollution or you know dead areas of the ocean or God knows what. It's been awful lately. But I'm going to give you. I want you to just sit back and listen to this. It's kind of the other side of the story, and I want you to respond to it, Michael. Here it is, Art. In response to your Saturday, July 22nd, talk in the first hour about global weather changes and how the Earth is its warmest in 400 years. Chew on this for a minute. The generally accepted age for the Earth and the rest of the solar system is about 4.5 billion. four point five five billion years, plus or minus about one percent. With that perspective, this means that four hundred years is equivalent to 0.000000099% of its total current lifespan. There are two point six five billion seconds in a seventy-five year old lifespan. That's interesting. Two point six five billion seconds. So some simple math equates this four hundred year span to about two hundred and sixty-two point five seconds, or about four point five minutes of an average American's lifespan. Can you imagine complaining that it's the hottest it's been in the last four point five minutes. An analogy: you just got hired for a job, and four four four and a half minutes after you got there, someone says, "Hey, you've started the untimely demise of the company." I apologize, Art, but this kind of thinking really needs to be revisited and put in the perspective of scientific reality. In other words, he's saying if you look at the entire lifespan of our globe, when we say it's the hottest it's been in the last whatever, we're talking about four and a half minutes of the Earth's time.
+All right. I'm normally you know very much on your side of the argument, and I've certainly read story after story after story. Scientists believe this, or did previously believe this, and now have found the following to be true. And inevitably, it's a story about global heating or pollution or you know dead areas of the ocean or God knows what. It's been awful lately. But I'm going to give you. I want you to just sit back and listen to this. It's kind of the other side of the story, and I want you to respond to it, Michael. Here it is. "Art, in response to your Saturday, July 22nd, talk in the first hour about global weather changes and how the Earth is its warmest in 400 years, chew on this for a minute. The generally accepted age for the Earth and the rest of the solar system is about 4.5 billion... 4.55 billion years, plus or minus about 1%. With that perspective, this means that 400 years is equivalent to 0.000000099% of its total current lifespan. There are 2.65 billion seconds in a 75-year-old lifespan." That's interesting. 2.65 billion seconds. "So some simple math equates this 400-year span to about 262.5 seconds, or about 4.5 minutes of an average American's lifespan. Can you imagine complaining that it's the hottest it's been in the last 4.5 minutes? An analogy: you just got hired for a job, and four four four and a half minutes after you got there, someone says, 'Hey, you've started the untimely demise of the company.' I apologize, Art, but this kind of thinking really needs to be revisited and put in the perspective of scientific reality." In other words, he's saying if you look at the entire lifespan of our globe, when we say it's the hottest it's been in the last whatever, we're talking about four and a half minutes of the Earth's time.
 
-[00:50:03] Unknown Speaker 2:  
+[00:50:03] Unknown Speaker 1:  
 Mm-hmm.
 
 [00:50:04] Micheal Sunanda:  
 Yeah. Well, I hear those kinds of arguments. That was a little bit more detailed, and I call it scientists.
 
-[00:50:11] Unknown Speaker 3:  
-Scientists. Scientists.
+[00:50:11] Art Bell:  
+Scientists?
 
 [00:50:13] Micheal Sunanda:  
-Yeah. And what it is is taking things and dividing and dividing and dividing and dividing, so that one is basically has written is ignored. That argument there is all based on the abstract divisions of time, ignoring the patterns of nature, the literal, the trees, the wind, the undersea volcanoes, all these patterns we're going to talk about tonight that are in nature, that are not precisely measured, and some are, are ignored by that kind of argument. Now the person probably lives indoors in an air-conditioned room and gets to think about those things, and they're free to do that. It's America, you know, or anywhere on earth. You can you can think about these things and rationalize that we are stupid because we believe in global warming or peak oil or climate crisis. Well, he's probably separated from nature, maybe goes on vacation and goes camping or something into the.
+Scientists. Yeah. And what it is is taking things and dividing and dividing and dividing and dividing, so that one is basically has written is ignored. That argument there is all based on the abstract divisions of time, ignoring the patterns of nature, the literal, the trees, the wind, the undersea volcanoes, all these patterns we're going to talk about tonight that are in nature, that are not precisely measured, and some are, are ignored by that kind of argument. Now the person probably lives indoors in an air-conditioned room and gets to think about those things, and they're free to do that. It's America, you know, or anywhere on earth. You can you can think about these things and rationalize that we are stupid because we believe in global warming or peak oil or climate crisis. Well, he's probably separated from nature, maybe goes on vacation and goes camping or something into the.
 
 [00:51:03] Art Bell:  
 Well, those are some pretty liberal presumptions. I I don't know any of that to be true. I mean, what he says mathematically certainly is correct. It's roughly equivalent to saying, look how hot it's been in the last four and a half minutes compared to the entire. Now, now I'll give you this: we've only been measuring since what the late eighteen hundreds or something, so it is a relatively short period of time. Nevertheless, if we look the last few decades, my God, it's been going berserk. It's been hotter and hotter and hotter. There's no question about it. But it is a very short span of time, in a literal sense, that we're measuring, right?
@@ -513,10 +507,10 @@ Oh, there's no question about it, Michael. But I thought you were suggesting tha
 One more thing. One more thing. The food. The food supply. The food supply is absolutely critical to a military group, you know, that are fighting and the logistics, the local people. So
 
 [01:10:14] Art Bell:  
-Yeah, logistics. But I'm not clear. No, I'm talking about
+Yeah, logistics. But I'm not clear about that.
 
 [01:10:17] Micheal Sunanda:  
-The local people, the food supplies of the local people themselves, as well as the military who have to feed themselves.
+No, I'm talking about the local people, the food supplies of the local people themselves, as well as the military who have to feed themselves.
 
 [01:10:24] Art Bell:  
 Okay, but let me back up again. You seemed to be suggesting when you made the original statement that weather, other than logistically and for battlefield planning, that weather actually has an effect on war or is a causative factor for war.
@@ -594,7 +588,7 @@ Well, I think it's absolutely both, and it's just a matter of where you know the
 All right, let's move a little into the metaphysical. What are the natural patterns of our Earth climate in the Gaia theory of cycles?
 
 [01:18:34] Micheal Sunanda:  
-Okay, the the Gaia theory started in the seventies when ecology went holistic, and ecology went from the farm to the whole world. to the whole atmosphere. But NASA has been tracking that since the fifties. So Gaia was was not totally new to NASA, but they won't really talk about it. So when we're talking about the the atmosphere, the layers of the atmosphere, and in the fifties they started tracking the stratosphere, the troposphere, the ionosphere, those different layers. So when we're talking about weather and the sky, it isn't just the sky or even here; it's the layers everywhere. And if you look, if you go to the mountains or the sea or the desert or the valleys or the the prairies, the atmospheric functions differently because of the layers are different in the different terrains, and then the ocean are pumping off a tremendous amount of of moisture going into the sky. Like when I used to go traveling, and I'm glad I'm not traveling anymore with the the stress of the burning oil and everything. Is that there's a tremendous amount of cloud cover out in the oceans, and you travel a lot, you see thousands of miles of clouds. It's astounding.
+Okay, the the Gaia theory started in the seventies when ecology went holistic, and ecology went from the farm to the whole world, to the whole atmosphere. But NASA has been tracking that since the fifties. So Gaia was was not totally new to NASA, but they won't really talk about it. So when we're talking about the the atmosphere, the layers of the atmosphere, and in the fifties they started tracking the stratosphere, the troposphere, the ionosphere, those different layers. So when we're talking about weather and the sky, it isn't just the sky or even here; it's the layers everywhere. And if you look, if you go to the mountains or the sea or the desert or the valleys or the the prairies, the atmospheric functions differently because of the layers are different in the different terrains, and then the ocean are pumping off a tremendous amount of of moisture going into the sky. Like when I used to go traveling, and I'm glad I'm not traveling anymore with the the stress of the burning oil and everything. Is that there's a tremendous amount of cloud cover out in the oceans, and you travel a lot, you see thousands of miles of clouds. It's astounding.
 
 [01:19:51] Art Bell:  
 No question about it. There are indeed, Michael.
@@ -636,7 +630,7 @@ New Orleans, for example.
 Well, yeah, New York, places in in California. I mean, just there's millions. What they even said, hundreds of millions of people that would be would have to migrate or die if they were if it were raised twenty feet, but because it is variable where you live, even on the shore. Now here's another one: volcanoes. If you live on the downhill, downwind side of a volcano, that's going to be very bad. But if
 
 [01:25:05] Art Bell:  
-So, you're saying volcanoes are going to become very active.
+So, you're saying volcanoes are going to become very active?
 
 [01:25:08] Micheal Sunanda:  
 Yeah, but I'm just saying if you live on the downwind side, see it all depends.
@@ -657,7 +651,7 @@ Well, I mentioned the fertility and the water supply, and the water supplies are
 You're quite right.
 
 [01:26:23] Micheal Sunanda:  
-They have been dropping. So, because we've been having this, and this relates to peak oil, because we've been having dropping water tables and more energies putting into pumping irrigation water. But if there is a cut off of electricity or oil, or you know the peak oil thing and the crash or the shortages, and they can't pump water, do you realize how devastating that would be? To
+They have been dropping. So, because we've been having this, and this relates to peak oil, because we've been having dropping water tables and more energies putting into pumping irrigation water. But if there is a cut off of electricity or oil, or you know the peak oil thing and the crash or the shortages, and they can't pump water, do you realize how devastating that would be to irrigation?
 
 [01:26:48] Art Bell:  
 Yes, I do. And let's let's go ahead and stick with peak oil for a moment. So you're saying, with regard to a catastrophic occurrence in some parts of the country, the answer or the world, the answer is going to be yes, and in other parts no. So I guess you do get away with a yes and a no there. With regard to peak oil, first of all, is it real? Have we reached or are we near peak oil?
@@ -711,10 +705,10 @@ Okay. I'm not saying that the oil wells are refilling. I'm looking at the possib
 Well, I might agree with you on that on that point. I think that the oil industry is no doubt. I mean, they're a profit motivated industry, obviously, so they take advantage of what's a you know even if it's just a perceived shortage, Michael. They're going to take advantage of that and charge us more. There's no question about that. I have no doubt about that in my mind. It's just this peak oil thing, and whether we really are pumping the second harder to get half of the oil out of the ground, or whether there is virtually a limitless supply-that's a pretty big difference there.
 
 [01:33:49] Micheal Sunanda:  
-Well, yeah, and I like your drama the way you present that because the limitless supply. Okay, go to The Long Emergency, Kunstler's, and I thank you for putting in a plaster. It was a brilliant show that you did on that. He has a brilliant argument, and I look at as an energy supply system of the suburbs. The suburbs are sucking energy, maybe twice as much as the cities per space, you know, per acre, per person, and this has to do with a carbon footprint. And the carbon footprint now is being measured per household, per person, boils, boils, fever, barrels of oil per year or per day, and the same. And then another measurement is acres of land per person per day or per year. Well, there's
+Well, yeah, and I like your drama the way you present that because the limitless supply. Okay, go to The Long Emergency, Kunstler's, and I thank you for putting in a plaster. It was a brilliant show that you did on that. He has a brilliant argument, and I look at as an energy supply system of the suburbs. The suburbs are sucking energy, maybe twice as much as the cities per space, you know, per acre, per person, and this has to do with a carbon footprint. And the carbon footprint now is being measured per household, per person, boils, boils, fever, barrels of oil per year or per day, and the same. And then another measurement is acres of land per person per day or per year.
 
 [01:34:38] Art Bell:  
-An obvious reason for that. I mean, if you're in the suburbs, then you are not easily supportable with all the various services, electricity, whether it be natural gas or what, whatever energy source you're using, has to be brought to you as opposed to your being in a city and it just being available to you as it is many others in a in a close knit area. So it's very easily delivered, very easily distributed, more efficiently distributed. So yeah, all of that makes sense.
+Well, there's an obvious reason for that. I mean, if you're in the suburbs, then you are not easily supportable with all the various services, electricity, whether it be natural gas or what, whatever energy source you're using, has to be brought to you as opposed to your being in a city and it just being available to you as it is many others in a in a close knit area. So it's very easily delivered, very easily distributed, more efficiently distributed. So yeah, all of that makes sense.
 
 [01:35:08] Micheal Sunanda:  
 Yeah, and we're spoiled tremendously. I was a kid. I was raised on the the sugar tit. I was you know, raised to eat sugar and all the junk that was being imported on a tremendous. We were, we like the we won the World War Two. We oh, everything is coming. We've got anything we want. We can pig out. We can have plastic. We can have TV, radio, new technologies coming in every year. We're in, we're in utopia, driving utopian paradise of technology. There is an end to this. It's this one century bubble, and it takes a really long, a lot of study and and questioning one's value system, and that's why a lot of people they would just rather argue and say, oh, it doesn't matter, and then they just ignore it. It's very easy to do that, and that it's.
@@ -782,10 +776,10 @@ Thank you, sir. And the reason I'm calling is I heard Michael say that you live 
 All right, the most livable areas, Mike. We've already described the coasts as not particularly livable. What would be good?
 
 [01:44:49] Micheal Sunanda:  
-Well, in in permaculture, we look at the fertility of the soil, so that would mean valleys with soil, valleys with good water, and if you live, you need to look at your watershed and see if it's sustainable. That and sustainable meaning not just five years or ten years in the future, but a minimum of twenty to a hundred years. And that's what sustainable is. Our vision of the future has become shrunk down to five or ten years of of future. So it's okay. Then the weather. Then where does the weather come from? Is it chaotic? What is the hundred year extremes in the area where you are? Now, in the last cataclysms, there was 750 BC, 1500 BC, and 10,000 BC, and those are documented, extremely documented. The high fertile valleys, and I say not extremely high, but but you know, in some places in the Andes and in the Himalayas and in the Alps and and places where people have been living in these high fertile valleys for many centuries, the same way, the same permaculture sustainable life. Well, I don't expect suburbs to become permaculture sustainable, but if you want to if you want to survive, then you learn how to grow food and you go to a place where the ground is fertile and you can you can share with your neighbors. So this may mean if there is a crash, and I don't know if there's going to be a crash because it's been predicted now, you know, on and off for the for thirty years, that the people who are cooperating, who are simple or natural, are living in in balance with their bioregion are the ones that are going to enjoy the changes that are coming. Not just it's a complete reversal of attitude about
+Well, in in permaculture, we look at the fertility of the soil, so that would mean valleys with soil, valleys with good water, and if you live, you need to look at your watershed and see if it's sustainable. That and sustainable meaning not just five years or ten years in the future, but a minimum of twenty to a hundred years. And that's what sustainable is. Our vision of the future has become shrunk down to five or ten years of of future. So it's okay. Then the weather. Then where does the weather come from? Is it chaotic? What is the hundred year extremes in the area where you are? Now, in the last cataclysms, there was 750 BC, 1500 BC, and 10,000 BC, and those are documented, extremely documented. The high fertile valleys, and I say not extremely high, but but you know, in some places in the Andes and in the Himalayas and in the Alps and and places where people have been living in these high fertile valleys for many centuries, the same way, the same permaculture sustainable life. Well, I don't expect suburbs to become permaculture sustainable, but if you want to if you want to survive, then you learn how to grow food and you go to a place where the ground is fertile and you can you can share with your neighbors. So this may mean if there is a crash, and I don't know if there's going to be a crash because it's been predicted now, you know, on and off for the for thirty years, that the people who are cooperating, who are simple or natural, are living in in balance with their bioregion are the ones that are going to enjoy the changes that are coming. Not just it's a complete reversal of attitude about nature.
 
 [01:46:28] Art Bell:  
-Nature. Okay, all right, all right. East of the Rockies, you're now on the air with Micheal Sunanda.
+Okay, all right, all right. East of the Rockies, you're now on the air with Micheal Sunanda.
 
 [01:46:34] Caller 10:  
 Hi, is that me?
@@ -839,7 +833,7 @@ Yeah, that's that's kind of what I get from from listening to you, Michael. It s
 Well, I yes, but I didn't really get into Coast until Y2K came on, and I was thankful for Y2K because it brought sustainability and recycling and energy. You know, it was a little movement like we're seeing the beginning of again now. Back to the land, and it was the biggest back to land movement since the seventies. The Y2K thing. So I haven't really been into coast to coast in just in the last six years.
 
 [01:51:29] Art Bell:  
-You okay? Well, you did mention quite a number of guests that we've had on here
+You okay? Well, you did mention quite a number of guests that we've had on here.
 
 [01:51:32] Micheal Sunanda:  
 Because I like I like them and I trust them somewhat. But I've been doing that for twenty twenty years, twenty five years before I met Coast to Coast.
@@ -884,25 +878,25 @@ Yes, and I'm very thankful for that question. In Eugene, Oregon, and Portland, a
 Let's let's talk about the domes for just a moment. I'm hearing something in the background there. What is it about the domes that that specifically makes them so efficient, Michael?
 
 [01:54:43] Micheal Sunanda:  
-Well, they're based on a sphere of triangles, and it goes back to the platonic solids. And Da Vinci also was did a few things with the designs of platonic solids. The the strong the triangles the strongest structure in the universe. You could argue that a sphere, like a a real sphere, is very strong. But nature doesn't make many many real spheres. Nature makes more egg-shaped things and tetrahedrons. If you look at tetrahedrons, which is your basic three-sided pyramid, not a four-sided pyramid, a three-sided pyramid with a base, it is by far the the strongest structure. And if you look at a building that's square, they're not inherently strong. They have to put triangles in the corners to make them strong. So your corners of the buildings are are buttressed by triangles and tetrahedrons, and the the dome itself is like a bubble, that's very rigid, but yet will somehow flex when the wind or earthquakes hit it. And that's why the military got it in the 50s and have been using it. And the hippies have been using these structures. They're pretty much against building codes in the cities. There are a few cities actually. They they did bring the domes up to code in Eugene and a few cities where they were very aware. But the people have to be aware and willing to analyze what is efficiency and what
+Well, they're based on a sphere of triangles, and it goes back to the platonic solids. And Da Vinci also was did a few things with the designs of platonic solids. The the strong the triangles the strongest structure in the universe. You could argue that a sphere, like a a real sphere, is very strong. But nature doesn't make many many real spheres. Nature makes more egg-shaped things and tetrahedrons. If you look at tetrahedrons, which is your basic three-sided pyramid, not a four-sided pyramid, a three-sided pyramid with a base, it is by far the the strongest structure. And if you look at a building that's square, they're not inherently strong. They have to put triangles in the corners to make them strong. So your corners of the buildings are are buttressed by triangles and tetrahedrons, and the the dome itself is like a bubble, that's very rigid, but yet will somehow flex when the wind or earthquakes hit it. And that's why the military got it in the 50s and have been using it. And the hippies have been using these structures. They're pretty much against building codes in the cities. There are a few cities actually. They they did bring the domes up to code in Eugene and a few cities where they were very aware. But the people have to be aware and willing to analyze what is efficiency and what is...
 
 [01:56:08] Art Bell:  
-Is. Okay. Are there advantages to them, Michael, that go beyond action? You know, physical strength. Not that that's a minor matter; it's a big matter. But anything that goes beyond that,
+Okay. Are there advantages to them, Michael, that go beyond action? You know, physical strength. Not that that's a minor matter; it's a big matter. But anything that goes beyond that?
 
 [01:56:18] Micheal Sunanda:  
-Well, the use of indoor spaces around as a round thing is more like a collective thing. It's a sharing together of of our cooperative energy in a in a space. You can divide a dome inside. It depends on how big the dome is. They sell domes. I've built them. They sell but small ones. They sell them from twelve feet in diameter to seventy five to one hundred feet in diameter, and the bigger ones usually have rooms inside of them. But you can hang things from them. You can do all kinds of creative things inside them. They're much more flexible than these square buildings. Usually, when square buildings are put up, they're wasting. They're wasting a tremendous amount. The building codes built in waste. so does the sanitation department. People would say, "Well, you're a revolutionary." Well, if you just analyze the efficiency, let alone the spiritual bankruptcy of building everything in squares, nature doesn't make squares. Fuller Fuller brought this out. He finally exposed the square mentality. The matrix is
+Well, the use of indoor spaces around as a round thing is more like a collective thing. It's a sharing together of of our cooperative energy in a in a space. You can divide a dome inside. It depends on how big the dome is. They sell domes. I've built them. They sell but small ones. They sell them from 12 feet in diameter to 75 to 100 feet in diameter, and the bigger ones usually have rooms inside of them. But you can hang things from them. You can do all kinds of creative things inside them. They're much more flexible than these square buildings. Usually, when square buildings are put up, they're wasting. They're wasting a tremendous amount. The building codes built in waste. So does the sanitation department. People would say, "Well, you're a revolutionary." Well, if you just analyze the efficiency, let alone the spiritual bankruptcy of building everything in squares, nature doesn't make squares. Fuller Fuller brought this out. He finally exposed the square mentality. The matrix is square.
 
 [01:57:20] Art Bell:  
-Square. Square mentality. All right, east of the Rockies, you're on the air with Micheal Sunanda. Hi.
+Square mentality. All right, east of the Rockies, you're on the air with Micheal Sunanda. Hi.
 
 [01:57:27] Caller 14 (Shara):  
 Hi, this is Shara. I'm from Minneapolis, and I just wanted. Nice to talk to you. Nice to hear your voice again.
 
-[01:57:35] Unknown Speaker 4:  
-All
+[01:57:35] Unknown Speaker 2:  
+All right.
 
 [01:57:35] Caller 14 (Shara):  
-Right, and good to hear you, Michael. Have you ever heard of the book Black Gold Stranglehold?
+And good to hear you, Michael. Have you ever heard of the book Black Gold Stranglehold?
 
 [01:57:43] Micheal Sunanda:  
 Yes, I've. I've heard of it, and it's probably more bad news about this than I really want to go into. I've been more focusing on learning teaching permaculture and then and bicycling and so on. Then, and I I would guess that it's a expose of the horrible things that the oil industry and the military have been doing.
@@ -920,7 +914,7 @@ There's nothing too horrible for us to go into, Michael. What what is it suggest
 Here's one of the big lies of of the oil industry. They said in the 50s when the when the Green Revolution was cranking out oil based poisons into farms, and it still is That carbon production, carbon dioxide in the air, and and burning fuels and so on is good for growing things. Well, that was a very short-term laboratory, not natural research data that they got. So when you get research data, you really need to look at the source of who's taking the data. Is there anything natural about the system, or are they creating the system and then measuring it to prove their point? So the point is that carbon dioxide in excess can help plants grow, but only in very limited conditions. And then you have to measure the toxin. Well, you don't have to, but I mean, I would rather look at how pure something is than some laboratory to try to prove lab research to try to prove a point that it's good to consume that stuff and burn it up, and that was okay. It's just a matter of looking at all the information that you have and then deciding, rather than going into it with a belief that it's good or bad. I I think nature is better than than petrochemicals myself. I feel
 
 [01:59:36] Art Bell:  
-Well. I I guess I I would have to agree with that. However, our economy is sustained presently by petrochemicals, and since we did not really begin to you know do anything about that in the seventies, at least nothing that was sustained, Michael. We're going to have to continue to get our hands on petrochemicals until a real Viable economic alternative comes along. I'm sure you would agree with that.
+Well. I I guess I I would have to agree with that. However, our economy is sustained presently by petrochemicals, and since we did not really begin to you know do anything about that in the seventies, at least nothing that was sustained, Michael. We're going to have to continue to get our hands on petrochemicals until a real viable economic alternative comes along. I'm sure you would agree with that.
 
 [02:00:03] Micheal Sunanda:  
 Well, yes and no. People can move to the country and go into permaculture, and there's not many people are going to do that. Maybe one percent would be a lot, but there is there is movements for that, and there's a lot of cooperatives. If you go on the web and you look up climate crisis solutions or the climate crisis coalition, and all these different names, peak oil, and so on, there are local movements in most of the cities in the in the U S. And some extremely, mostly where there's young, idealistic people who are aware and are still learning, because most the adults are happy consuming and they quit learning.
@@ -929,7 +923,7 @@ Well, yes and no. People can move to the country and go into permaculture, and t
 Okay, Michael, we're going to have to break it off at this point. I want to thank you for being on the program and bringing us your point of view about all of this, so you take care, my friend. You don't have a book to plug, so we won't do that. But I'm sure you will eventually. And
 
 [02:00:53] Micheal Sunanda:  
-Well, I do have one thing that you might want to look at
+Well, I do have one thing that you might want to look at.
 
 [02:00:56] Art Bell:  
 Very quickly.
@@ -1029,7 +1023,7 @@ I that might be a very good question. I always also thought that the prices were
 Right exactly and
 
 [02:10:48] Art Bell:  
-Yeah, and then the next one would come along, and they'd raise the price or lower it depending on what the cost was. Right,
+Yeah, and then the next one would come along, and they'd raise the price or lower it depending on what the cost was. Right?
 
 [02:10:53] Caller 18:  
 Exactly. And it seemed like after nine eleven, that the people that purchased the stations over the last time fifteen years just seemed to increase the prices over any little political whim that comes along. And I kind of wonder if that's not what's going on, who's changing the prices on the signs.
@@ -1068,10 +1062,10 @@ It's a it's a Catholic apparition site. The Virgin Mary appeared there from 1961
 I see. Okay, so you you know this is going to occur. We certainly will watch for it and see if it does occur. I've read a great deal about these miracles, and of course Fatima as well. And believe me, I don't dismiss them at all. In fact, actually, I can't go so far as to say I have faith that they are real. I'll say I hope they are real. East of the Rockies, you're on the air. Hello.
 
 [02:14:35] Caller 20 (Michael):  
-Good afternoon, Art. Hi. You're coming in pristine, as if you're still in the high desert from the Kingdom of Nye. It's a
+Good afternoon, Art. Hi. You're coming in pristine, as if you're still in the high desert from the Kingdom of Nye.
 
 [02:14:43] Art Bell:  
-Isn't isn't technology absolutely amazing?
+It's a pleasure. Isn't isn't technology absolutely amazing?
 
 [02:14:46] Caller 20 (Michael):  
 I've got to tell you something. You could be right next door. That's how that's how pure you sound. Good. I only wanted to speak about Michael, your your guest, a little bit. Sure. We we've had some shows on Coast, and you know, thank God for Premier and Coast. Not a criticism, but there are a lot of guests that come on that that seem to to want us to go back to the to the earth and and to plant and to do a lot of things that would wipe out pharmaceuticals. Which you know, I have high blood pressure and I take Plavix, and a lot of. I had a stent put in my heart last July, sure. And a lot of things that really, if we didn't have them, I wouldn't be talking to you right now. And it just seems as if there's a movement here to bring us towards a Marxist system. And I know you're a libertarian. I'm a libertarian, and it troubles me when indirectly guests like that sort of want to take down the system that we have. Although we have flaws, you know, Art, we've always had flaws in our in our political systems. But there are people who just like to disassemble all of this and marches back to the eighth century, you know. And
@@ -1083,7 +1077,7 @@ Well, Michael, I'm not one of those people.
 Oh, I know that, Art, and that's why I felt comfortable talking to you about it because we get a lot of them on and a lot of people. You know, it sounds good, but you know, let's not drive cars anymore. Let's let let's not burn energy. You know, turn off your air conditioner, you know, and it sounds so good, but a lot of people don't realize that some of these people really just want to march us back into the dark ages. And
 
 [02:16:42] Art Bell:  
-Well, I'm in sympathy. I'm certainly in sympathy. Thank you with with you, Michael, with regard to the fact that you might not even be here right now if it were not for the pharmaceuticals. I think we can find more efficient ways to burn the energy that we do have, and ways to create more efficient energy to use for the future. And we're sadly lacking. Should have been doing that many, many years ago. But with regard to pharmaceuticals, you're absolutely right. I mean, we march forward, we save lives, we find new ways to have people deal with. medicines that, and and to obtain medicines that save lives. And no, I I'm in no hurry to suddenly go backwards. West of the Rockies, You're on the air. Hi.
+Well, I'm in sympathy. I'm certainly in sympathy. Thank you with with you, Michael, with regard to the fact that you might not even be here right now if it were not for the pharmaceuticals. I think we can find more efficient ways to burn the energy that we do have, and ways to create more efficient energy to use for the future. And we're sadly lacking. Should have been doing that many, many years ago. But with regard to pharmaceuticals, you're absolutely right. I mean, we march forward, we save lives, we find new ways to have people deal with. medicines that, and and to obtain medicines that save lives. And no, I I'm in no hurry to suddenly go backwards. West of the Rockies, you're on the air. Hi.
 
 [02:17:28] Caller 21:  
 Hi, Art.
@@ -1168,7 +1162,7 @@ Thank you.
 [02:24:20] Caller 23:  
 I was just wondering about your amateur radio endeavors.
 
-[02:24:25] Unknown Speaker 5:  
+[02:24:25] Art Bell:  
 Huh.
 
 [02:24:25] Caller 23:  
@@ -1205,13 +1199,13 @@ All right, thanks, buddy. We'll look for you on on twenty meters. It is indeed p
 Yes, good morning, Art. This is Axel calling from Reno, Nevada, and I listen to you locally on 780 KOH. But right now, I'm listening to you on my XM satellite radio, and I wanted to let you know kind of a weird occurrence. Earlier this year, we had you know how things come in threes, and you were talking about celebrity deaths. There was Don Knotts, Darren McGavin, and Dennis Weaver. They all died within like a week or two week time period. Not only that, but they all died alphabetically. And the third one that died, Dennis Weaver, made an early nineteen seventies movie called Duel. It was directed by Steven Spielberg. And if you watch that movie and listen to the first ten minutes of it, I would swear that that's your voice that he's listening to on the radio.
 
 [02:26:47] Art Bell:  
-It could be
+It could be.
 
 [02:26:47] Caller 24 (Axel):  
 If you get a chance, but it's a specific caller that was calling in. So you would be the caller calling into the talk show and discussing some personal situation.
 
 [02:26:56] Art Bell:  
-Oh, that that reminds me, I'm I've. been in a number of movies, sir. Actually, it surprised me. I sat down and watched a couple of movies, and I can't recall the titles right now. But they had my program running in the background nearly all the way through the movie. And about halfway through the movie, I looked at my wife and I said, "Hey, isn't that my show?" Yes, it is. I'm also in a new video game called Prey, and I've had a million emails about that. Indeed, that's my voice in a new video game called Prey.
+Oh, that that reminds me, I'm... I've been in a number of movies, sir. Actually, it surprised me. I sat down and watched a couple of movies, and I can't recall the titles right now. But they had my program running in the background nearly all the way through the movie. And about halfway through the movie, I looked at my wife and I said, "Hey, isn't that my show?" Yes, it is. I'm also in a new video game called Prey, and I've had a million emails about that. Indeed, that's my voice in a new video game called Prey.
 
 [02:27:30] Caller 24 (Axel):  
 I remember seeing you on a television series called, I believe it was called Dark Skies. Or
@@ -1361,4 +1355,4 @@ No, what was it? What is your best guess? What what was it?
 I believe it was somebody on the other side.
 
 [02:39:23] Art Bell:  
-Somebody on the other side. Well, it could have been. There's no way to know. Listen, thank you very much for the call. We're woefully short on time here. We're obviously going to have to do many more open lines. It really feels good. It's been a long, long time since I've just sat down and done I don't know four hours in a row of open lines. So we'll plan that very soon. Listen, I want to thank you all for being here. I want to thank you all for listening to me from the other side of the world. Remember, you can email me. I'm Art Bell at `aol.com`. That's Art Bell, A-R-T-B-E-W-L at `aol.com`, or Art Bell at `mindspring.com`. That's Art Art Bell at `mindspring.com`. So, from Manila, the Philippines, the land of more than seven thousand one hundred islands, where the rain is slowly falling, I'll see you tomorrow night. Good night, all.
+Somebody on the other side? Well, it could have been. There's no way to know. Listen, thank you very much for the call. We're woefully short on time here. We're obviously going to have to do many more open lines. It really feels good. It's been a long, long time since I've just sat down and done I don't know four hours in a row of open lines. So we'll plan that very soon. Listen, I want to thank you all for being here. I want to thank you all for listening to me from the other side of the world. Remember, you can email me. I'm Art Bell at `aol.com`. That's Art Bell, A-R-T-B-E-L-L at `aol.com`, or Art Bell at `mindspring.com`. That's Art Art Bell at `mindspring.com`. So, from Manila, the Philippines, the land of more than seven thousand one hundred islands, where the rain is slowly falling, I'll see you tomorrow night. Good night, all.
