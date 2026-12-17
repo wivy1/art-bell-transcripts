@@ -2543,4 +2543,7 @@ And good night.
 Good night.
 
 [02:51:01] Art Bell:  
-He's really something every time. He's really something. Well, that's the cutting edge of what's being done out there right now, and that's also the end of it for me. See you in a couple of weeks. It's been great. I'm Art Bell, and from the high desert, as usual, here's Crystal. Good night.
+He's really something every time. He's really something.
+
+[02:51:08] Art Bell:  
+Well, that's the cutting edge of what's being done out there right now, and that's also the end of it for me. See you in a couple of weeks. It's been great. I'm Art Bell, and from the high desert, as usual, here's Crystal. Good night.
