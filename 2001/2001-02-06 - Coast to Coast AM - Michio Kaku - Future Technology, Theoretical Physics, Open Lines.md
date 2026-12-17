@@ -5,37 +5,37 @@
 **Topics:** Future Technology, Theoretical Physics, Open Lines  
 
 [00:00:25] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening or good morning wherever you may be across this great land of ours, stretching now from the island of Guam out across the date line in the west, eastward to the U.S. Virgin Islands, all points in between, north all the way to the pole, south into South America and more or less worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Good morning. Second day back. Great to be here. New affiliates joining tonight. St. Louis, you've been waiting for this, I know. How about KFTK? That's KFTK in St. Louis, Missouri, 97.1 megahertz FM, 100,000 watts. So it ought to be heard from here to Kalamazoo. Certainly, you should have no problem with it in St. Louis. That's KFTK 97.1, 100,000 watts. That's a big electrical bill, I'll tell you. WJBO in Baton Rouge, Louisiana. 1150 on the dial. Welcome, WQBC in Vicksburg, Mississippi. Welcome, and WRFC in Athens, Georgia. Welcome, all brand new and with us tonight on top of the I don't know what it was forty one that we did last night. So welcome in everybody. On the second hour tonight, one of our nation's premier physicists, theoretical physicist Dr. Michio Kaku. He's a real heavyweight. You're going to enjoy that. In the meantime, we'll just sort of fiddle around a little bit. I'm getting in the order of three or four thousand emails a day. So I'm trying to make it through the emails. I'm trying. I'll do the best I can. No promises. But a lot of them said the following: Art, the fifth hour is missing from your first show. Is this going to be temporary or what? I can only listen during the day, and it kills me to miss the final hour. The new fifth hour. Well, there were certain messages encoded in the fifth hour that we couldn't repeat. That would be one explanation. The real explanation is that you know the timers were only set to record the first four hours because somebody along the line forgot. The program is now a five-hour show, so we have sent messages. How long they will take to sink in, I don't know. Maybe we'll get lucky tonight. Looking around the world a little bit, with security officers keeping news media at bay, the former vice president Al Gore delivered a lecture at Columbia. He said it was off the record and just teaching, and don't ask any political kind of questions. Ariel Sharon, the tough-talking former general dubbed the bulldozer. The bulldozer-that's a name to have. Has won handily in Israel. We'll see what happens. President Bush is telling the nation's four largest airlines workers today that they should avoid strikes 'cause if they don't settle differences, well, he's keeping all options open. I'm not sure what that means. Who else would fly the planes? Happy birthday, Ronald Reagan, 90. And he's had a pretty tough way to go. There is some worrisome health news on a couple of points here. We have possibly the first case of brace yourself, Ebola, in the northern hemisphere. Health officials are working to determine if a woman who traveled from Africa, and is now being hospitalized in Canada, Is suffering from Ebola hemorrhagic fever, in what would be the first known case in North America. Health Canada, the nation's health department, confirmed laboratory in Winnipeg had received blood samples from the woman. The hospital where she's being treated is being, is testing now for viral hemorrhagic fevers, including Ebola, a severe, often fatal disease. Actually, Ebola generally, if you catch it, you can count to ten. You've got about ten days to live, and then you die. I received a fax today from Dr. Lorraine Day, and this is kind of worrisome. Says all the nice things at the beginning. Great to have you back at the helm, so forth and so on. But here's what she says. She's talking about appearing as a guest, and probably will have her. But listen to this. She said, "Art, there's another big cover-up going on, and that's the mad cow epidemic and its related forms in pigs, sheep, chicken, and so forth, which will, she says, now get this, make AIDS seem like a day at the beach. Yes, an epidemic that is sweeping around the world. Her words, and will cause unprecedented death and devastation. It's in this country right now, even though the authorities are denying it, as they always do. Now more than ever, people need to understand there is a way to avoid this dreaded, fatal disease. But it's not just in the food chain; it's in gelatin capsules, in fillers, in processed foods, cosmetics, and in gelatin as a binder in supplemental pills. That's some rough stuff, if true. From Lorraine Day, and so I think I'll get hold of Dr. Day, and we'll find out what she's talking about. Yikes! An Australian. This is from `Newsmax.com`. An Australian inventor has come up with a gun that can fire 180 rounds in a hundredth of a second, or, if you wish, an impossible million rounds a minute, so fast that a bullet enters the barrel before the preceding one has even left the muzzle. Swindle, this one gets in the hands of gang members, huh? Incredibly, storekeeper James Michael O'Dwyer's gun has no moving parts, and operates entirely on electrical impulses. Great, we need this gun. Despite the fact that O'Dwyer's invention has vast and even dizzying implications, in as, for example, an awesome military weapon, or a street sweeper, I just added. When he approached the Australian defense officials in 1994 with the idea, they turned a deaf ear. And when he showed the gun to former U.S. Special Forces Chief Wayne Downing, the general said O'Dwyer was certifiably crazy. No longer true now. The general is now a member of the board of directors of, get this, Metal Storm Limited. O'Dwyer's new company is calling it Metal Storm Limited. Well, that'd be a metal storm, all right, wouldn't it? 180 rounds in a hundredth of a second, or an impossible 1 million rounds a minute. Now that's just got to have applications. You know, that's got to have applications. Probably not ones that you want to know about. It's amazing the charges are set off when electrical contacts spark them in precisely timed electronic sequence, much the way an inkjet printer sprays ink. So yeah, we sure want to see this one in the hands of some street people. Holy mackerel! And I'm sure you've heard about this. This news broke oh I don't know a week or two ago, but it sure is interesting. Moscow, an airport in southern Siberia, was shut down for an hour and a half last Friday, when an unidentified flying object was detected hovering above its runway, all according to the Interfax news agency, the crew of an Ilyushin 76 cargo aircraft refused to take off, claiming they saw a luminescent object hovering above the runway of the Siberia's Barnaul airport. Local aviation company director Ivan Komarov was quoted as saying the crew of yet another cargo plane, a plane refusing to use the runway for the same reason, landed their jet at another airport. The UFO finally took off and vanished from the airport 90 minutes later. Well, somebody out there ought to have some really good pictures, wouldn't you think? We'll be right back. Still looking for new little replacements for this, but this one is not bad. All right, listen. Ginger. I've got an interesting piece of information here on Ginger, and I'm not saying that this is Ginger, but it might be. This person claims to be very close. In fact, part of the investment group behind Ginger. You never know about that. But this person, anonymously, of course, says It stands for inductance transportation vehicle, a neat mobile little gadget that may eliminate the need for cars in the future. Ah, an air car maybe. He goes on. However, if there are a large number of vehicles operating in the same area, it does require magnetic tracks to be installed to prevent the possibility of, get this, collisions or magnetic interference with other ITs. In other words, if you're zipping along in your IT and another IT zips along, and your two magnetic fields become entangled, your IT or the other guy's IT, or both ITs, could plunge. Well, you get the picture. The breakthrough technology, it goes on, that runs the IT is Ginger. Ginger, the geomagnetic inductance neutralizing gasoline engine replacement. This clean, quiet, inexpensive engine will be the real money maker. Whether it becomes popular or not, it could be used extensively in defense, shipping, and many other industries. This should answer a few of the questions about Ginger slash IT. Although it will probably generate many more, they should all be answered next year when DK makes the official announcement. Regards, he signs it anonymously as Ginger Guy. But you know that sounds pretty good, doesn't it? Do you think that's it? I have no idea. Now, there is a good friend of mine here in Pahrump, Nevada, named Paul Bowman. In fact, really, what I ought to do is give you his email address after I do this. He's got the cutest little daughter, and her name is Maggie. Maggie defines cute, but think she's about a three-year-old now, and she literally does define cute, and she made a few liners for me, you know, Ross Mitchell, like Ross Mitchell, only not quite exactly like Ross Mitchell. I mean, Maggie's only three, so she made a few liners, and I thought I would try them out on you and see what you think. And by the way, I think if you go to the website right now, we've got a link to Maggie's photograph. I put Maggie's photograph up there. Oh, I don't know, last spring, and I thought you might enjoy the voice of Maggie. She tried really hard, and some of it is a riot. But here's Maggie
+From the high desert and the great American Southwest, I bid you all good evening or good morning wherever you may be across this great land of ours, stretching now from the island of Guam out across the date line in the west, eastward to the U.S. Virgin Islands, all points in between, north all the way to the pole, south into South America and more or less worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Good morning. Second day back. Great to be here. New affiliates joining tonight. St. Louis, you've been waiting for this, I know. How about KFTK? That's KFTK in St. Louis, Missouri, 97.1 megahertz FM, 100,000 watts. So it ought to be heard from here to Kalamazoo. Certainly, you should have no problem with it in St. Louis. That's KFTK 97.1, 100,000 watts. That's a big electrical bill, I'll tell you. WJBO in Baton Rouge, Louisiana. 1150 on the dial. Welcome, WQBC in Vicksburg, Mississippi. Welcome, and WRFC in Athens, Georgia. Welcome, all brand new and with us tonight on top of the I don't know what it was forty one that we did last night. So welcome in everybody. On the second hour tonight, one of our nation's premier physicists, theoretical physicist Dr. Michio Kaku. He's a real heavyweight. You're going to enjoy that. In the meantime, we'll just sort of fiddle around a little bit. I'm getting in the order of 3,000 or 4,000 emails a day. So I'm trying to make it through the emails. I'm trying. I'll do the best I can. No promises. But a lot of them said the following: Art, the fifth hour is missing from your first show. Is this going to be temporary or what? I can only listen during the day, and it kills me to miss the final hour. The new fifth hour. Well, there were certain messages encoded in the fifth hour that we couldn't repeat. That would be one explanation. The real explanation is that you know the timers were only set to record the first four hours because somebody along the line forgot. The program is now a five-hour show, so we have sent messages. How long they will take to sink in, I don't know. Maybe we'll get lucky tonight. Looking around the world a little bit, with security officers keeping news media at bay, the former vice president Al Gore delivered a lecture at Columbia. He said it was off the record and just teaching, and don't ask any political kind of questions. Ariel Sharon, the tough-talking former general dubbed the bulldozer. The bulldozer-that's a name to have. Has won handily in Israel. We'll see what happens. President Bush is telling the nation's four largest airlines workers today that they should avoid strikes 'cause if they don't settle differences, well, he's keeping all options open. I'm not sure what that means. Who else would fly the planes? Happy birthday, Ronald Reagan, 90. And he's had a pretty tough way to go. There is some worrisome health news on a couple of points here. We have possibly the first case of brace yourself, Ebola, in the northern hemisphere. Health officials are working to determine if a woman who traveled from Africa, and is now being hospitalized in Canada, Is suffering from Ebola hemorrhagic fever, in what would be the first known case in North America. Health Canada, the nation's health department, confirmed laboratory in Winnipeg had received blood samples from the woman. The hospital where she's being treated is being, is testing now for viral hemorrhagic fevers, including Ebola, a severe, often fatal disease. Actually, Ebola generally, if you catch it, you can count to ten. You've got about ten days to live, and then you die. I received a fax today from Dr. Lorraine Day, and this is kind of worrisome. Says all the nice things at the beginning. Great to have you back at the helm, so forth and so on. But here's what she says. She's talking about appearing as a guest, and probably will have her. But listen to this. She said, "Art, there's another big cover-up going on, and that's the mad cow epidemic and its related forms in pigs, sheep, chicken, and so forth, which will, she says, now get this, make AIDS seem like a day at the beach. Yes, an epidemic that is sweeping around the world. Her words, and will cause unprecedented death and devastation. It's in this country right now, even though the authorities are denying it, as they always do. Now more than ever, people need to understand there is a way to avoid this dreaded, fatal disease. But it's not just in the food chain; it's in gelatin capsules, in fillers, in processed foods, cosmetics, and in gelatin as a binder in supplemental pills." That's some rough stuff, if true. From Lorraine Day, and so I think I'll get hold of Dr. Day, and we'll find out what she's talking about. Yikes! An Australian. This is from `newsmax.com`. An Australian inventor has come up with a gun that can fire 180 rounds in a hundredth of a second, or, if you wish, an impossible million rounds a minute, so fast that a bullet enters the barrel before the preceding one has even left the muzzle. Swindle, this one gets in the hands of gang members, huh? Incredibly, storekeeper James Michael O'Dwyer's gun has no moving parts, and operates entirely on electrical impulses. Great, we need this gun. Despite the fact that O'Dwyer's invention has vast and even dizzying implications, in as, for example, an awesome military weapon, or a street sweeper, I just added. When he approached the Australian defense officials in 1994 with the idea, they turned a deaf ear. And when he showed the gun to former U.S. Special Forces Chief Wayne Downing, the general said O'Dwyer was certifiably crazy. No longer true now. The general is now a member of the board of directors of, get this, Metal Storm Limited. O'Dwyer's new company is calling it Metal Storm Limited. Well, that'd be a metal storm, all right, wouldn't it? 180 rounds in a hundredth of a second, or an impossible 1 million rounds a minute. Now that's just got to have applications. You know, that's got to have applications. Probably not ones that you want to know about. It's amazing the charges are set off when electrical contacts spark them in precisely timed electronic sequence, much the way an inkjet printer sprays ink. So yeah, we sure want to see this one in the hands of some street people. Holy mackerel! And I'm sure you've heard about this. This news broke oh I don't know a week or two ago, but it sure is interesting. Moscow, an airport in southern Siberia, was shut down for an hour and a half last Friday, when an unidentified flying object was detected hovering above its runway, all according to the Interfax news agency, the crew of an Ilyushin 76 cargo aircraft refused to take off, claiming they saw a luminescent object hovering above the runway of the Siberia's Barnaul airport. Local aviation company director Ivan Komarov was quoted as saying the crew of yet another cargo plane, a plane refusing to use the runway for the same reason, landed their jet at another airport. The UFO finally took off and vanished from the airport 90 minutes later. Well, somebody out there ought to have some really good pictures, wouldn't you think? We'll be right back. Still looking for new little replacements for this, but this one is not bad. All right, listen. Ginger. I've got an interesting piece of information here on Ginger, and I'm not saying that this is Ginger, but it might be. This person claims to be very close. In fact, part of the investment group behind Ginger. You never know about that. But this person, anonymously, of course, says It stands for inductance transportation vehicle, a neat mobile little gadget that may eliminate the need for cars in the future. Ah, an air car maybe. He goes on. However, if there are a large number of vehicles operating in the same area, it does require magnetic tracks to be installed to prevent the possibility of, get this, collisions or magnetic interference with other ITs. In other words, if you're zipping along in your IT and another IT zips along, and your two magnetic fields become entangled, your IT or the other guy's IT, or both ITs, could plunge. Well, you get the picture. The breakthrough technology, it goes on, that runs the IT is Ginger. Ginger, the geomagnetic inductance neutralizing gasoline engine replacement. This clean, quiet, inexpensive engine will be the real money maker. Whether it becomes popular or not, it could be used extensively in defense, shipping, and many other industries. This should answer a few of the questions about Ginger slash IT. Although it will probably generate many more, they should all be answered next year when DK makes the official announcement. Regards, he signs it anonymously as Ginger Guy. But you know that sounds pretty good, doesn't it? Do you think that's it? I have no idea. Now, there is a good friend of mine here in Pahrump, Nevada, named Paul Bowman. In fact, really, what I ought to do is give you his email address after I do this. He's got the cutest little daughter, and her name is Maggie. Maggie defines cute, but I think she's about a three-year-old now, and she literally does define cute, and she made a few liners for me, you know, Ross Mitchell, like Ross Mitchell, only not quite exactly like Ross Mitchell. I mean, Maggie's only three, so she made a few liners, and I thought I would try them out on you and see what you think. And by the way, I think if you go to the website right now, we've got a link to Maggie's photograph. I put Maggie's photograph up there. Oh, I don't know, last spring, and I thought you might enjoy the voice of Maggie. She tried really hard, and some of it is a riot. But here's Maggie.
 
-[00:13:12] Maggie:  
+[00:13:12] Maggie (recording):  
 From the Kingdom of Nye. This is Coast to Coast AM with Art Bell.
 
 [00:13:20] Art Bell:  
-That was attempt the number one. Here's number two. This
+That was attempt number one. Here's number two.
 
-[00:13:24] Maggie:  
-Is Maggie from the Kingdom of Nye. This is Coast to Coast AM with Art Bell.
+[00:13:24] Maggie (recording):  
+This is Maggie from the Kingdom of Nye. This is Coast to Coast AM with Art Bell.
 
 [00:13:33] Art Bell:  
-I particularly like the "This is Maggie." Here's another
+I particularly like the "This is Maggie." Here's another.
 
-[00:13:38] Maggie:  
+[00:13:38] Maggie (recording):  
 From the Kingdom of Nye. This is Maggie with Art Bell.
 
 [00:13:45] Art Bell:  
-And now I think this one coming up is my favorite. It's kind of like. She does it and then she runs out of things to say. So finally, in the very end, she says, "This is Maggie," which she has down quite well. But listen carefully. Listen carefully to this one, very carefully.
+And now I think this one coming up is my favorite. It's kind of like she does it and then she runs out of things to say. So finally, in the very end, she says, "This is Maggie," which she has down quite well. But listen carefully. Listen carefully to this one, very carefully.
 
-[00:14:05] Maggie:  
+[00:14:05] Maggie (recording):  
 Kingdom of Nye from the Kingdom of Nye, Coast to Coast. This is Coast to Coast AM with Art Bell, from the desert of the sea. This is Art Bell.
 
 [00:14:22] Art Bell:  
 Desert of the sea.
 
-[00:14:23] Maggie:  
+[00:14:23] Maggie (recording):  
 And then come. This is Maggie.
 
 [00:14:28] Art Bell:  
-Ha ha ha ha ha ha ha ha! From the desert of the sea. I like that. I've got to remember that line. Pass it on to Ross to do. From the desert of the sea. Ha ha ha ha ha ha ha! There's something that I'm going to ask Dr. Kaku about. You think should I give out Paul's address? Yeah, he can always get another one. If you have comments on Paul's little girl Maggie, just cut her in a button. You can reach him at Paul. That's P-A-U-L, `paul@2330.com`. Ha ha ha! Doing you big favor here, Paul. That's Paul, P-A-U-L, at 2330, 2-3-3-0, dot com. Ha ha ha! Good luck, Paul. A group of astronomers has come up with a plan they claim will save life on Earth from an early demise. That's serious. Their deadline is about three and one half billion years in the future. At that time, the scientists say, our sun, get this, will be 40% brighter than it is today. Now that's very bad, and the Earth they go on will be much too hot to sustain life, too hot. Now you got to bear in mind that where I am here near Death Valley, we go to, oh, I don't know, 110, 113, 115 degrees sometimes in the summer. If you were add 40% to that, we'd be toast, big time. They say even looking just a billion years down the road, the increased brightness of the sun would cause a quote moist greenhouse effect, which will have a catastrophic impact on the planet. However, say they, what if we could move the Earth farther away from the sun, before it gets too hot. So researchers at NASA and Fred Adams of the University of Michigan say the idea of changing the Earth's orbit is almost alarmingly feasible. But how would we do it? Scientists' theory is outlined in a paper entitled "Astronomical Engineering: A Strategy for Modifying Planetary Orbit." The paper has been accepted for publication in the Journal of Astrophysics and Space Science, so it's very serious. The researchers' theory is a twist on the gravity assist technique used to send spacecraft to the outer planets. They say that by shooting a large object like an asteroid about 62 miles across past the Earth, the planet could gradually be pulled away from the Sun, and they would change our orbit. Now that's pretty neat stuff, huh? All right. Well, listen. I'm going to take some calls in the balance of this hour, and whatever you would like to say is fair game. But again, I remind you, as yesterday, while I don't like goodbyes, I don't like hellos. So I very much appreciate all the I've got thousands of hellos. I mean, so many in my email, I can't possibly deal with them. And while I would appreciate you saying hi and welcome back and all that. Just assume that I've heard you say it mentally, because I have thousands of you, millions. So thank you, and let us take some phone calls. West of the Rockies, you are on the air. Hello.
+Ha ha ha ha ha ha ha ha! From the desert of the sea. I like that. I've got to remember that line. Pass it on to Ross to do. From the desert of the sea. Ha ha ha ha ha ha ha! There's something that I'm going to ask Dr. Kaku about. You think should I give out Paul's address? Yeah, he can always get another one. If you have comments on Paul's little girl Maggie, just cuter than a button. You can reach him at Paul. That's P-A-U-L, `paul@2330.com`. Ha ha ha! Doing you big favor here, Paul. That's Paul, P-A-U-L, at 2330, 2-3-3-0, dot com. Ha ha ha! Good luck, Paul. A group of astronomers has come up with a plan they claim will save life on Earth from an early demise. That's serious. Their deadline is about 3.5 billion years in the future. At that time, the scientists say, our sun, get this, will be 40% brighter than it is today. Now that's very bad, and the Earth they go on will be much too hot to sustain life, too hot. Now you got to bear in mind that where I am here near Death Valley, we go to, oh, I don't know, 110, 113, 115 degrees sometimes in the summer. If you were add 40% to that, we'd be toast, big time. They say even looking just a billion years down the road, the increased brightness of the sun would cause a quote moist greenhouse effect, which will have a catastrophic impact on the planet. However, say they, what if we could move the Earth farther away from the sun, before it gets too hot. So researchers at NASA and Fred Adams of the University of Michigan say the idea of changing the Earth's orbit is almost alarmingly feasible. But how would we do it? Scientists' theory is outlined in a paper entitled "Astronomical Engineering: A Strategy for Modifying Planetary Orbit." The paper has been accepted for publication in the Journal of Astrophysics and Space Science, so it's very serious. The researchers' theory is a twist on the gravity assist technique used to send spacecraft to the outer planets. They say that by shooting a large object like an asteroid about 62 miles across past the Earth, the planet could gradually be pulled away from the Sun, and they would change our orbit. Now that's pretty neat stuff, huh? All right. Well, listen. I'm going to take some calls in the balance of this hour, and whatever you would like to say is fair game. But again, I remind you, as yesterday, while I don't like goodbyes, I don't like hellos. So I very much appreciate all the I've got thousands of hellos. I mean, so many in my email, I can't possibly deal with them. And while I would appreciate you saying hi and welcome back and all that. Just assume that I've heard you say it mentally, because I have thousands of you, millions. So thank you, and let us take some phone calls. West of the Rockies, you are on the air. Hello.
 
 [00:18:12] Caller 1 (Reba):  
 Hi, this is Reba calling from Colville. I'm on KCVL radio. That's the station I'm listening to.
@@ -86,7 +86,7 @@ Yes, more or less, when she was on the air with Mike Siegel.
 I see.
 
 [00:19:47] Caller 1 (Reba):  
-And she handed around more or less that yes, she was always hoping that you would call her and have an interview.
+And she hinted around more or less that yes, she was always hoping that you would call her and have an interview.
 
 [00:19:54] Art Bell:  
 Well, maybe I will. Hey, you know who I'm going to have on at the end of the month? Who's agreed to be on with me?
@@ -122,15 +122,15 @@ Well, that you know, it's something she's been doing this for a long time, and s
 All right, done deal. I'll see what I can do. Thank you very much for the call. Take care.
 
 [00:20:43] Caller 1 (Reba):  
-Bye
+Bye.
 
 [00:20:44] Art Bell:  
-Bye. Bye bye. All right, headed toward the bottom of the hour. Can you imagine that they actually want to move Earth or out of its present? Or I wonder how far they would have to move Earth to get away from the heat? Forty percent brighter. So would we have to be 40% farther away from the sun? That's a question for Dr. Kaku. That's not exactly like going and getting a U-Haul. I'm Art Bell and this is Coast to Coast AM. Stay right where you are.
+Bye. Bye bye. All right, headed toward the bottom of the hour. Can you imagine that they actually want to move Earth or out of its present? Or I wonder how far they would have to move Earth to get away from the heat? 40% brighter. So would we have to be 40% farther away from the sun? That's a question for Dr. Kaku. That's not exactly like going and getting a U-Haul. I'm Art Bell and this is Coast to Coast AM. Stay right where you are.
 
 [00:21:34] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
-[00:23:10] Maggie:  
+[00:23:10] Maggie (recording):  
 Kingdom of Nye from the Kingdom of Nye, Coast to Coast, this is Coast to Coast AM with Art, with Art Bell from the desert of the sea. This is Art Bell, and the. This is Maggie.
 
 [00:23:32] Art Bell:  
@@ -143,7 +143,7 @@ I'm in Bonne Terre, Missouri.
 All right, welcome.
 
 [00:25:23] Caller 2:  
-How you doing?
+How are you doing?
 
 [00:25:24] Art Bell:  
 I'm all right.
@@ -203,7 +203,7 @@ Yeah.
 Yeah, they sure got it wrong somehow. I mean, how could they get it that wrong?
 
 [00:26:25] Caller 2:  
-How they? Ah, I think the Catholic Church probably suppresses quite a bit of it.
+How did they? Ah, I think the Catholic Church probably suppresses quite a bit of it.
 
 [00:26:30] Art Bell:  
 Ah, the Catholic Church.
@@ -251,7 +251,7 @@ I know. Okay. Well, I'll talk to you later.
 All right. Take care. Yeah, sure. I have that one. Of course, I do. East of the Rockies, you're on the air. Hello.
 
 [00:27:35] Caller 4 (Tiberius):  
-Hello. Hey, Art Bell. How you doing?
+Hello. Hey, Art Bell. How are you doing?
 
 [00:27:37] Art Bell:  
 I'm doing okay. Speak up, good and loud.
@@ -332,10 +332,10 @@ Not a lot. No, a lot is many, many, many. I've seen two.
 Two. Okay. All right. Let's just say like from that point of time that you saw the UFO that somewhere along in that time before you saw it, maybe somebody else like in the neighborhood or in that region, probably.
 
 [00:30:02] Art Bell:  
-Oh, in my neighborhood. All right, thank you very much. In my neighborhood, lots of people see UFOs. And could I have been abducted? Yes. Could my wife and I have been abducted? Yes. We could have been. I could be an entirely different person, you know, where it counts. Now, there's no real way to tell, I suppose. Hypnosis, I guess, regression. I don't know. But these words that you're hearing right now may not be Art Bell's. They may be, you know, almost Art Bell's. First time caller line, you're on the air. Hello.
+Oh, in my neighborhood. All right, thank you very much. In my neighborhood, lots of people see UFOs. And could I have been abducted? Yes. Could my wife and I have been abducted? Yes. We could have been. I could be an entirely different person, you know, where it counts. Now, there's no real way to tell, I suppose. Hypnosis, I guess, regression. I don't know. But these words that you're hearing right now may not be Art Bell's. They may be, you know, almost Art Bell's. First-time caller line, you're on the air. Hello.
 
 [00:30:41] Caller 5:  
-Hey, Mr. Bell, how you doing?
+Hey, Mr. Bell, how are you doing?
 
 [00:30:42] Art Bell:  
 Hey, all right.
@@ -536,7 +536,7 @@ Ah, there you are.
 But the thing that really struck me, and it kind of correlated with the, you know, the high energy sun solar radiation in the Van Allen belts, and how we actually protected the astronauts outside the Van Allen belts, and during that time when we had high solar radiation, and that was a real question in my mind.
 
 [00:36:56] Art Bell:  
-We had a very interesting discussion on ham radio the other night, and this, of course, is nothing but a conspiracy theory, but it's kind of worth thinking about. You know, when you fly in an airliner at thirty, forty thousand feet, if there is a solar flare, you get a fair amount of radiation. If it's a big flare, you get quite a bit of radiation. Actually, I wonder if we could get a pilot talking about that. But when you fly the Concorde, and you're up at sixty thousand plus feet, you get a lot of radiation, and we were sort of mulling over the other day. They, of course, had the Concorde crash, and I still, to this very day, don't understand why they grounded the whole fleet of Concordes. We were talking about this on ham radio. I mean, there is an airplane that has never had an accident, never, never, never, all these years, until it has one accident, and it's we believe because of something it picked up junk on the runway. Would that really be a reason to ground an entire fleet of aircraft? Not really. Now there may be more to it. We'll find out, and maybe there is a reason. But if that's the reason, it's not good enough. And so we started speculating about well, why might they ground the Concorde fleet? Well, we're at solar maximum or just past it-one of the two. But it's really hot up there right now, and we thought, well, maybe it's just a reason. Maybe the real reason they're not so unhappy that the Concorde's down is because we are at solar maximum, and there is an awful lot of radiation that occurs at that altitude. Just a conspiracy theory, but we kind of thought about it. Okay, on the international line, you're on the air.
+We had a very interesting discussion on ham radio the other night, and this, of course, is nothing but a conspiracy theory, but it's kind of worth thinking about. You know, when you fly in an airliner at 30,000, 40,000 feet, if there is a solar flare, you get a fair amount of radiation. If it's a big flare, you get quite a bit of radiation. Actually, I wonder if we could get a pilot talking about that. But when you fly the Concorde, and you're up at 60,000 plus feet, you get a lot of radiation, and we were sort of mulling over the other day. They, of course, had the Concorde crash, and I still, to this very day, don't understand why they grounded the whole fleet of Concordes. We were talking about this on ham radio. I mean, there is an airplane that has never had an accident, never, never, never, all these years, until it has one accident, and it's we believe because of something it picked up junk on the runway. Would that really be a reason to ground an entire fleet of aircraft? Not really. Now there may be more to it. We'll find out, and maybe there is a reason. But if that's the reason, it's not good enough. And so we started speculating about well, why might they ground the Concorde fleet? Well, we're at solar maximum or just past it-one of the two. But it's really hot up there right now, and we thought, well, maybe it's just a reason. Maybe the real reason they're not so unhappy that the Concorde's down is because we are at solar maximum, and there is an awful lot of radiation that occurs at that altitude. Just a conspiracy theory, but we kind of thought about it. Okay, on the international line, you're on the air.
 
 [00:38:44] Caller 8 (Ross):  
 Hi, welcome back, Art. It's Ross from down under.
@@ -581,10 +581,10 @@ Yes, apparently it's going. It went to air last night or the night before in the
 Oh no! Is it? We're down into I think week three almost here. Coming up on week three, but it was done there in your Australian outback. Are you far from that?
 
 [00:40:45] Caller 8 (Ross):  
-Well, probably about two thousand miles.
+Well, probably about 2,000 miles.
 
 [00:40:47] Art Bell:  
-Two thousand miles. That really looks like a an interesting, beautiful, dangerous area.
+2,000 miles. That really looks like a an interesting, beautiful, dangerous area.
 
 [00:40:53] Caller 8 (Ross):  
 Well, 90% of Australia is really like that.
@@ -602,7 +602,7 @@ Well, I am. We don't have a lot of crocodiles here, for example.
 Well, up north, when you get to more to the tropics, it becomes sort of like a savanna. Very hot. When it's hot, you just you can hardly breathe, and then you become crocodile bait, I suppose.
 
 [00:41:28] Art Bell:  
-I think I'll be. Well, I guess that that old that old thing of Crocodile Dundee and so forth is fairly accurate. There really are people like that there, huh?
+I think I'll be. Well, I guess that old thing of Crocodile Dundee and so forth is fairly accurate. There really are people like that there, huh?
 
 [00:41:38] Caller 8 (Ross):  
 The crocodiles up there was enough to frighten the Japanese army away during the Second World War.
@@ -629,7 +629,7 @@ Bye.
 You take care. And I thought this has got to be a very good piece of bumper, a very appropriate piece of bumper music on my second day back. I'm Art Bell. This is Coast to Coast AM.
 
 [00:43:45] Ross Mitchell:  
-Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:44:21] Art Bell:  
 Good evening, fellow travelers in the dark-not of the dark, but in the dark. I'm Art Bell, and this is Coast to Coast AM. Coming up in a moment is Dr. Michio Kaku. Isn't this a pretty song? This, of course, is Loreena McKennitt. Dr. Kaku is to physics what Carl Sagan was to astronomy. He is a professor of theoretical physics at City College of New York. He is co-founder of string field theory. He's a heavyweight. He's the author of the critically acclaimed and best-selling *Hyperspace*, as well as *Beyond Einstein* with Jennifer Thompson, *Quantum Field Theory: A Modern Introduction*, and *Introduction to Superstrings*. He hosts his own hour-long weekly radio science program that is nationally syndicated. At least I think he still does that. We'll ask him. And oh, I've got to ask him about his website too. So, coming up in a moment, Dr. Michio Kaku. It'll be quite a night. We will use Fast Blast tonight, and I'll try and get to as many calls with Dr. Kaku as I can. So, seat yourself and prepare. Well, all right, here we go, Dr. Michio Kaku from New York City, welcome back! Gosh, it's great to have you back, Doctor Kaku.
@@ -641,13 +641,13 @@ And Art, it's great to have you back on the airwaves again.
 Thank you. Before we even begin, there is something new or old or something different about your website.
 
 [00:46:00] Michio Kaku:  
-That's right. I have a new website set up by my friend Michael Phillips. It's `www.mkaku.org`. That's `m-k-a-k-u.org`. So it's a new website. It's revised every few months, and I think it's a fantastic website designed by my friend Michael Phillips. It's `m-k-a-k-u.org`.
+That's right. I have a new website set up by my friend Michael Phillips. It's `www.mkaku.org`. That's M-K-A-K-U dot org. So it's a new website. It's revised every few months, and I think it's a fantastic website designed by my friend Michael Phillips. It's M-K-A-K-U dot org.
 
 [00:46:21] Art Bell:  
 All right, wonderful. My webmaster is putting up a link then as we speak. All right. Well, gosh, where even to begin, Doctor? What makes somebody like yourself even want to be a physicist? I mean, if you go back, a lot of parents will probably want to hear this. If you go back to your early life, what was it that sent you in the direction that you went?
 
 [00:46:44] Michio Kaku:  
-Well, you know, I think when a kid is about ten, eleven, twelve, before they hit thirteen, that's when they're ripe to really have their eyes open to the wonders of physics and cosmology and science. By the time they hit thirteen, fourteen, puberty kicks in. The hormones kick in, right?
+Well, you know, I think when a kid is about 10, 11, 12, before they hit 13, that's when they're ripe to really have their eyes open to the wonders of physics and cosmology and science. By the time they hit 13, 14, puberty kicks in. The hormones kick in, right?
 
 [00:47:01] Art Bell:  
 Oh yes,
@@ -659,7 +659,7 @@ And you start to worry about girls and dating and your appearance and stuff like
 That's right.
 
 [00:47:06] Michio Kaku:  
-But I think when you get kids that are young, and at that point they really begin to wonder where did the sun come from, where did the oceans come from, where did they come from? That's the time to hit them, and that's what hit me when I was ten and eleven years old. And around that time, everyone was talking about the fact that Einstein had just died. Everyone was talking about the fact that the greatest scientist of our age had died, with his greatest work unfinished.
+But I think when you get kids that are young, and at that point they really begin to wonder where did the sun come from, where did the oceans come from, where did they come from? That's the time to hit them, and that's what hit me when I was 10 and 11 years old. And around that time, everyone was talking about the fact that Einstein had just died. Everyone was talking about the fact that the greatest scientist of our age had died, with his greatest work unfinished.
 
 [00:47:33] Art Bell:  
 Yes.
@@ -671,7 +671,7 @@ Greatest work, his unified field theory was unfinished. Everyone was talking abo
 The theory of everything, it's called, right?
 
 [00:47:44] Michio Kaku:  
-The theory of everything, right? And then people forgot about it because it was such a grand quest. He was so far ahead of his time that it would take another forty years before people begin to retrace the steps laid out by Einstein back in the forties and fifties.
+The theory of everything, right? And then people forgot about it because it was such a grand quest. He was so far ahead of his time that it would take another 40 years before people begin to retrace the steps laid out by Einstein back in the forties and fifties.
 
 [00:48:00] Art Bell:  
 Have any idea what separated Einstein from the rest of us? Any idea at all?
@@ -725,13 +725,13 @@ In a vacuum, the speed of light is always the same. Einstein has the last laugh.
 So the New York Times article headline was really full of it.
 
 [00:51:06] Michio Kaku:  
-That's right. However, this is very interesting for what is called quantum computers. One day we may be able to replace silicon with light beams, and if we can then stop a light beam by having it absorbed by a gas molecule, then we can use it to compute. You see, and so this may usher in something called the post-silicon era, an era twenty, thirty years down the line when silicon power is exhausted and silicon Valley becomes a rust belt. And so when Silicon Valley becomes a rust belt, we're going to have to go to the next generation beyond silicon, and that's where we may be able to use optical computers and quantum computers.
+That's right. However, this is very interesting for what is called quantum computers. One day we may be able to replace silicon with light beams, and if we can then stop a light beam by having it absorbed by a gas molecule, then we can use it to compute. You see, and so this may usher in something called the post-silicon era, an era 20, 30 years down the line when silicon power is exhausted and silicon Valley becomes a rust belt. And so when Silicon Valley becomes a rust belt, we're going to have to go to the next generation beyond silicon, and that's where we may be able to use optical computers and quantum computers.
 
 [00:51:46] Art Bell:  
 How far? Do you have any idea how far they're going to be able to go with silicon? In other words, about every what is it? Six, eighteen months they double. They double the speed, right?
 
 [00:51:57] Michio Kaku:  
-That's right. But Moore's law will collapse in about twenty years. I wrote an article for Time magazine about two months ago about this. In twenty years' time, we're going to see Silicon Valley turned into a rust belt, and you may see Bill Gates selling pencils and on the unemployment line down there. You may see a lot of Silicon Valley moguls bankrupt when we exhaust the power of silicon and we no longer have the doubling time of eighteen months. At that point, we have to go to a new generation of computers, like quantum computers, optical computers, there's a whole generation of computers based on molecules, like DNA, for example.
+That's right. But Moore's law will collapse in about 20 years. I wrote an article for Time magazine about two months ago about this. In 20 years' time, we're going to see Silicon Valley turned into a rust belt, and you may see Bill Gates selling pencils and on the unemployment line down there. You may see a lot of Silicon Valley moguls bankrupt when we exhaust the power of silicon and we no longer have the doubling time of 18 months. At that point, we have to go to a new generation of computers, like quantum computers, optical computers, there's a whole generation of computers based on molecules, like DNA, for example.
 
 [00:52:37] Art Bell:  
 Well, I can assure you that Bill Gates did not get to where he is not knowing when to sell stock, so he'll be all right.
@@ -740,7 +740,7 @@ Well, I can assure you that Bill Gates did not get to where he is not knowing wh
 I think so.
 
 [00:52:44] Art Bell:  
-But, in- you, we can really go another twenty years doing this.
+But, in- you, we can really go another 20 years doing this.
 
 [00:52:49] Michio Kaku:  
 Yeah, I think in fifteen years we're going to be gradually hitting the limit because the layers of silicon, these layers of silicon that we pile on top of each other, will be about five atoms across. Right now, the thinnest layer in a Pentium chip is about twenty atoms across.
@@ -761,7 +761,7 @@ It could be a maybe, right? And so when these electrons go through these layers 
 So would we, at that point, begin to get unreliable computing?
 
 [00:53:45] Michio Kaku:  
-That's right. At that point, your Christmas tree presents under the Christmas tree are not going to be twice as powerful as they were in the previous Christmas. People are going to get bored realizing that computers have flattened out in terms of power. That their toys this year are identical to the toys the previous.
+That's right. At that point, your Christmas tree presents under the Christmas tree are not going to be twice as powerful as they were in the previous Christmas. People are going to get bored realizing that computers have flattened out in terms of power. That their toys this year are identical to the toys the previous year.
 
 [00:54:02] Art Bell:  
 Well, I'm already fed up with having to buy computers every so often. Anyway, I'm really tired of it, and a lot of Americans, I think, are. I mean, they just go ahead so fast that there's no way you can keep up. And they have this commercial on TV with a guy driving home with a new T5, and the guy's just pasting up the sign for the T6.
@@ -779,7 +779,7 @@ Even your toilet will be smart and monitor all your bodily fluids.
 I don't know if I don't know if I want a smart toilet.
 
 [00:54:52] Michio Kaku:  
-But anyway, in my book, *Visions*, which became a bestseller partly because of my being on your show, I think my book *Visions* takes us twenty, thirty, forty years into the future when computers become essentially the size of dust particles, and when we have computers.
+But anyway, in my book, *Visions*, which became a bestseller partly because of my being on your show, I think my book *Visions* takes us 20, 30, 40 years into the future when computers become essentially the size of dust particles, and when we have computers.
 
 [00:55:10] Art Bell:  
 Dust particles?
@@ -860,7 +860,7 @@ Well, it's going to have to come with voice command technology because I've seen
 That's right. You're going to have to talk to it, and that's coming. You know, within about five years' time, the computer power will be sufficient to analyze human speech in a reasonable way. Right now, it's pretty clunky, but in five years' time, they'll get the bugs out, and we'll simply, you know, communicate or wave our hands and fingers in three-dimensional space, like a conductor, and be able to communicate with electronic devices.
 
 [01:00:05] Art Bell:  
-Well, I have now. I have wireless internet. I have satellite internet. I have all these wonderful broadband services available to me, even out here in rural Pahrump. So I know all of this is coming, but I'm not certain that it's- I'm not convinced it's a good thing.
+Well, I have now. I have wireless internet. I have satellite internet. I have all these wonderful broadband services available to me, even out here in rural Pahrump. So I know all of this is coming, but I'm not certain that it's a good- I'm not convinced it's a good thing.
 
 [01:00:22] Michio Kaku:  
 Well, I think it's going to be a good thing if it means that information will gradually weaken dictatorships. Dictatorships and authoritarian regimes rely upon control of information to keep their subjects unhappy and ignorant of what's happening around the world,
@@ -899,13 +899,13 @@ Right, and then blockers. I think we will have a big market for blockers in a fe
 That's right.
 
 [01:02:55] Michio Kaku:  
-However, a new generation of software will be created that will begin to block this, and we physicists are already working on this. We physicists have created something called quantum cryptography. With a laser beam, we can now make laser beams that are foolproof, that are untamper. You can't tamper with them. Anytime you tamper with this laser beam, you change the polarization of the beam, and by the Heisenberg uncertainty principle, you then know that someone's listening in on your conversation. So we physicists can already make a laser beam which is a hundred percent foolproof. Therefore, why don't the military and the CIA and the banks use this? Because we have two dummies at the either end called human beings who have big mouths, and that's the weak link in the whole chain. Humans are the weak link.
+However, a new generation of software will be created that will begin to block this, and we physicists are already working on this. We physicists have created something called quantum cryptography. With a laser beam, we can now make laser beams that are foolproof, that are untamper. You can't tamper with them. Anytime you tamper with this laser beam, you change the polarization of the beam, and by the Heisenberg uncertainty principle, you then know that someone's listening in on your conversation. So we physicists can already make a laser beam which is 100% foolproof. Therefore, why don't the military and the CIA and the banks use this? Because we have two dummies at the either end called human beings who have big mouths, and that's the weak link in the whole chain. Humans are the weak link.
 
 [01:03:42] Art Bell:  
 All right, doctor, hold it right there. We're at the bottom of the hour. You're listening to Dr. Michio Kaku, who is one of our nation's greatest theoretical physicists. How does the future sound to you? Imagine your toilet commenting on your diet. Perhaps when you know the silicon's gone, the new computers will even develop a sense of humor. A place where you don't want to hear it. I'm Art Bell. This is Coast to Coast AM.
 
 [01:05:34] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:06:11] Art Bell:  
 My guest is Dr. Michio Kaku, and he's one of our nation's greatest theoretical physicists. It's a great night to get in a question. I'm going to be weaving Fast Blast questions on screen, Fast Blast questions in, as well as telephone calls through the night. So, if you have one, get on the website and ask it. We'll get back to Dr. Kaku in a moment. Once again, back to New York City and Dr. Michio Kaku. Welcome back, Doctor.
@@ -959,7 +959,7 @@ Things are getting colder, and things are getting farther apart as the universe 
 All right, then that conflicts with what I've got here from CNN today. A group of astronomers. The headline is "Astronomers Hatch Plan to Move Earth's Orbit from Warming Sun." They're saying that in about three and a half billion years, our sun will be 40% brighter than it is today, and that the only way we could live is to move the Earth farther away from the sun.
 
 [01:13:25] Michio Kaku:  
-That's a definite possibility. The sun will exhaust its nuclear fuel totally in five billion years? Our sun is middle-aged; is halfway through its life cycle. Our sun is about four and a half billion years of age right now, about the age of the Earth. Also, however, in another five billion years, it'll completely exhaust its energy and become a red giant. And when our sun expands into a red giant, it's going to get very hot. As mentioned in that article, the sky will be on fire. You look up in the sky; the sky will be on fire. The oceans will boil, and the mountains will melt. And at that point, we should think about leaving the Earth, even before that happens. So, in three and a half billion years, either we leave the Earth, or we move the Earth itself.
+That's a definite possibility. The sun will exhaust its nuclear fuel totally in five billion years? Our sun is middle-aged; is halfway through its life cycle. Our sun is about 4.5 billion years of age right now, about the age of the Earth. Also, however, in another five billion years, it'll completely exhaust its energy and become a red giant. And when our sun expands into a red giant, it's going to get very hot. As mentioned in that article, the sky will be on fire. You look up in the sky; the sky will be on fire. The oceans will boil, and the mountains will melt. And at that point, we should think about leaving the Earth, even before that happens. So, in three and a half billion years, either we leave the Earth, or we move the Earth itself.
 
 [01:14:12] Art Bell:  
 They say even in a billion years, it might not be habitable.
@@ -1013,19 +1013,19 @@ Well, in terms of energy, we're barely on the scale. If you take a thermometer a
 That's kind of depressing.
 
 [01:16:09] Michio Kaku:  
-Now a Type Two civilization has exhausted the power of a planet, and they essentially can control the power of a star. The Federation of Planets in Star Trek is a beginning emerging Type Two civilization. They can just begin to ignite single stars. A mature Type Two civilization can play with stars, and then a Type Three civilization is galactic, truly galactic. They control the power of the black hole at the center of the Milky Way galaxy, for example, and they have many, many star systems around galaxy that's been colonized. Each level is separated from the previous level by ten billion times. You can compute numerically the energy scale at which each civilization exists. Now we grow at about three percent a year in terms of our energy consumption on the Earth. About three percent a year. At that rate, we will hit Type One in about a hundred years. And you can see it all around you. The internet is nothing but a Type One telephone system. That's all the internet is.
+Now a Type Two civilization has exhausted the power of a planet, and they essentially can control the power of a star. The Federation of Planets in Star Trek is a beginning emerging Type Two civilization. They can just begin to ignite single stars. A mature Type Two civilization can play with stars, and then a Type Three civilization is galactic, truly galactic. They control the power of the black hole at the center of the Milky Way galaxy, for example, and they have many, many star systems around galaxy that's been colonized. Each level is separated from the previous level by ten billion times. You can compute numerically the energy scale at which each civilization exists. Now we grow at about 3% a year in terms of our energy consumption on the Earth. About 3% a year. At that rate, we will hit Type One in about 100 years. And you can see it all around you. The internet is nothing but a Type One telephone system. That's all the internet is.
 
 [01:17:12] Art Bell:  
 Are we moving in a linear fashion toward Type One, or are we accelerating exponentially?
 
 [01:17:18] Michio Kaku:  
-We're going exponentially to Type One. At a three percent increase in our gross energy consumption, we will hit Type One in about a hundred years.
+We're going exponentially to Type One. At a 3% increase in our gross energy consumption, we will hit Type One in about 100 years.
 
 [01:17:27] Art Bell:  
 Now that's kind of neat.
 
 [01:17:28] Michio Kaku:  
-In a hundred years, you already see it. There's a planetary language emerging called English. There's a planetary culture emerging called Hollywood and MTV.
+In 100 years, you already see it. There's a planetary language emerging called English. There's a planetary culture emerging called Hollywood and MTV.
 
 [01:17:38] Art Bell:  
 Is that really what's going to take us to Type One?
@@ -1043,7 +1043,7 @@ Well, it's inevitable. I think the French have resisted the internet with all th
 They've resisted English. Do you know what they think of English? Not much.
 
 [01:18:26] Michio Kaku:  
-But I think it's coming, and it's coming very rapidly. That in about a hundred years, gradually, we're going to have a planetary culture with a planetary language. The European Union, for example, all these countries in Europe have been killing each other and slaughtering each other for the last, you know, 500 years.
+But I think it's coming, and it's coming very rapidly. That in about 100 years, gradually, we're going to have a planetary culture with a planetary language. The European Union, for example, all these countries in Europe have been killing each other and slaughtering each other for the last, you know, 500 years.
 
 [01:18:43] Art Bell:  
 That's right.
@@ -1055,10 +1055,10 @@ And now they're banding together. They have to because the economies of the worl
 So clearly, then, the timeline is okay. In other words, they're talking about a billion years before we're uninhabitable. If you're talking about the sun's blooming into a red giant, we've got plenty of time to become a Type Two or even better before that happens.
 
 [01:19:21] Michio Kaku:  
-Right, assuming we don't self-destruct. In just about a hundred years, we'll be Type One. In a few thousand years, we'll be Type Two, and then there's some debate about this. In perhaps a hundred thousand to a million years, we'll be Type Three, which is just a twinkling of an eye when you think about the galaxy.
+Right, assuming we don't self-destruct. In just about 100 years, we'll be Type One. In a few thousand years, we'll be Type Two, and then there's some debate about this. In perhaps 100,000 to a million years, we'll be Type Three, which is just a twinkling of an eye when you think about the galaxy.
 
 [01:19:41] Art Bell:  
-What's the difference between a type three civilization and God?
+What's the difference between a Type Three civilization and God?
 
 [01:19:47] Michio Kaku:  
 Well, if you watch Star Trek, there could be Type Four. Type Four is beyond galactic. Type Three civilization would be the Borg, for example, a civilization that eats up smaller civilizations that are Type Two. They eat Type Two civilizations for breakfast. But a Type Four would be the Q. They would have the power of space time itself.
@@ -1079,7 +1079,7 @@ Yeah, I think you hit the nail on the head. When we scan outer space and we don'
 Worrisome. Yes.
 
 [01:21:36] Michio Kaku:  
-Very worrisome. So the laws of probability are such that perhaps in outer space there are dead planets with irradiated atmospheres, planets with atmospheres too hot because of a greenhouse effect to carry life, and so in outer space there could have been many attempts to make the transition from Type Zero to Type One, and that's the most dangerous of all transitions. You see, a Type Two civilization is immortal. Nothing known to science can destroy Type Two: meteors, comets, supernovas. Nothing can destroy Type Two
+Very worrisome. So the laws of probability are such that perhaps in outer space there are dead planets with irradiated atmospheres, planets with atmospheres too hot because of a greenhouse effect to carry life, and so in outer space there could have been many attempts to make the transition from Type Zero to Type One, and that's the most dangerous of all transitions. You see, a Type Two civilization is immortal. Nothing known to science can destroy Type Two: meteors, comets, supernovas. Nothing can destroy Type Two.
 
 [01:22:08] Art Bell:  
 Except to Type Three.
@@ -1103,16 +1103,16 @@ Well, gee, I don't know. I mean, if you take be brutally honest here,
 Brutally honest,
 
 [01:22:34] Michio Kaku:  
-I give it ten, twenty percent.
+I give it 10, 20%.
 
 [01:22:37] Art Bell:  
-Ten or twenty.
+10 or 20.
 
 [01:22:38] Michio Kaku:  
-We'll make it intact, and we could make it with a lot of scars. But I think ten, twenty percent chance that we'll make it intact, with all our arms and legs intact.
+We'll make it intact, and we could make it with a lot of scars. But I think 10, 20% chance that we'll make it intact, with all our arms and legs intact.
 
 [01:22:49] Art Bell:  
-So there's an eighty or ninety percent chance that what?
+So there's an 80 or 90% chance that what?
 
 [01:22:53] Michio Kaku:  
 That either we won't make it, or we'll make it crippled.
@@ -1151,7 +1151,7 @@ Make the transition to Type One.
 All right. We'll talk more about that in a moment. Dr. Michio Kaku from New York City, one of America, one of the world's greatest theoretical physicists, would be my guest at the moment. I'm Art Bell, and from the High Desert, this is Coast to Coast AM.
 
 [01:25:17] Ross Mitchell:  
-Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or call the Wild Card line at 1-775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or call the wildcard line at 1-775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:26:10] Art Bell:  
 It is indeed, and my guest is Dr. Michio Kaku, one of our nation's greatest theoretical physicists. It's a real honor to have him here. We're talking about all kinds of things at the moment. I guess, in a way, defense, the Star Wars program. I'm kind of interested to get his take on it. And another thing we're going to cover is dark matter. And by the way, we're going to start taking Fast Blast questions and telephone calls this hour because I know you want to get to Dr. Kaku. I don't blame you. So do I. I really love sax. It's a Type Zero kind of thing, but I'm really into it. Doctor, welcome back. We were talking about SDI. That's right. And I guess they are, to some degree, proceeding with SDI, even though they sort of weren't supposed to. There's two really good arguments. One is that we do really do need a good defense, and these other countries are developing missiles that can reach our country, and if we can stop them, that would seem to be a good thing. But I understand the other side of the question too. So, understanding the need for defense in America, in our Type Zero-ness, how do you think this one through?
@@ -1235,7 +1235,7 @@ Yes, and that's what I'm afraid of. I mean, whenever I gaze at the stars at nigh
 Professor. Is it possible that there are no aliens? That there is no other life? I mean, that has to be at least on the table, right?
 
 [01:34:43] Michio Kaku:  
-Well, there is a book called *Rare Earth*, which argues that. I've interviewed the authors of that book, and I hit them with a blistering set of critical questions, and they sort of melted. I thought when I hit them with this, the galaxy, just our own Milky Way galaxy, our backyard, has about 100 billion stars, half of which, we now believe have planets. Now, think about that for a moment. We're talking about 50 billion stars with planets, and maybe like 10 planets per solar system like our system. So already you're talking about an unimaginable number of planets inside our galaxy, and to assume that none of them have intelligent life, I think is silly. It was just announced last week that by looking at interstellar gas, scientists have seen the beginnings of cell membranes, not just proteins and amino acids, but the beginnings of cell membranes in gas nebulas, not in space. So we now believe that the components of life, amino acids, and perhaps proteins and cell membranes, are easier to produce in outer space than we previously thought. So I think it is arrogance to think that we're the only ones.
+Well, there is a book called *Rare Earth*, which argues that. I've interviewed the authors of that book, and I hit them with a blistering set of critical questions, and they sort of melted. I thought when I hit them with this, the galaxy, just our own Milky Way galaxy, our backyard, has about 100 billion stars, half of which, we now believe have planets. Now, think about that for a moment. We're talking about 50 billion stars with planets, and maybe like 10 planets per solar system like our system. So already you're talking about an unimaginable number of planets inside our galaxy, and to assume that none of them have intelligent life, I think is silly. It was just announced last week that by looking at interstellar gas, scientists have seen the beginnings of cell membranes, not just proteins and amino acids, but the beginnings of cell membranes in gas nebulas, not in outer space. So we now believe that the components of life, amino acids, and perhaps proteins and cell membranes, are easier to produce in outer space than we previously thought. So I think it is arrogance to think that we're the only ones.
 
 [01:36:00] Art Bell:  
 Is it at all curious that there has been, as of yet, no contact, or is it no surprise to you?
@@ -1349,13 +1349,13 @@ However, if you really are Type Four, you are masters of space and time. You can
 So a Type Four could get to another bubble.
 
 [01:44:26] Michio Kaku:  
-That's right. That's the hope that intelligent life does not have to die when the universe dies. That a Type Four, being masters of space time, just like Type Three, is a master of a galaxy. Right. A Type Four is a master of space itself, and they would essentially create a small bubble and, like a life raft, leave our bubble, which is too cold to have any kind of intelligent life, to find a warmer universe out there. And we think there is what is called the multiverse, the megaverse, a multiverse of bubbles out there, and we may be forced, as a Type Four, to find a warmer universe out there-a universe which can, you know, be our new home, basically. And this, of course, is speculation. You know, we're not talking trillions of years into the future, but a trillion years is an awful long time to reach Type Four status.
+That's right. That's the hope that intelligent life does not have to die when the universe dies. That a Type Four, being masters of space time, just like Type Three, is a master of a galaxy. Right. A Type Four is a master of space itself, and they would essentially create a small bubble and, like a life raft, leave our bubble, which is too cold to have any kind of intelligent life, to find a warmer universe out there. And we think there is what is called the multiverse, the megaverse, a multiverse of bubbles out there, and we may be forced, as a Type Four, to find a warmer universe out there-a universe which can, you know, be our new home, basically. And this, of course, is speculation. You know, we're now talking trillions of years into the future, but a trillion years is an awful long time to reach Type Four status.
 
 [01:45:16] Art Bell:  
 It sure is.
 
 [01:45:18] Michio Kaku:  
-It only takes, like I said, perhaps a hundred thousand to a million years to reach Type Three.
+It only takes, like I said, perhaps 100,000 to a million years to reach Type Three.
 
 [01:45:24] Art Bell:  
 That's incredible. To even contemplate that-that's amazing. And I-I'm still having trouble with-it-it's not really. If it's something, then it's not nothing.
@@ -1379,7 +1379,7 @@ That's right.
 All right, doctor. Hold on. We're at the bottom of the hour. We will open up the Fast Blast coming out of this break. I'm Art Bell.
 
 [01:47:05] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:48:06] Art Bell:  
 All right, the phone lines are open, and so are the Fast Blast questions. This one not necessarily immediately relevant, but Stephen in Rockport, Texas, asks: "Hey Art, if they'd scanned the players at the Super Bowl, would they have had enough players left to play the game?" Well, it's a rough game. It's a Type Zero game, but I still like it. All right, back again to Dr. Michio Kaku. And, Doctor, a lot of people on this Fast Blast thing we have here are asking if you have any idea what IT or Ginger might be. There's, you know, there's a million people wondering about that right now. Actually, millions.
@@ -1397,7 +1397,7 @@ Personally, I think that the hype is so great now that it can't possibly live up
 Let me read you very quickly one speculation about what it is. Somebody who claims they know. They say, quote, it stands for inductance transport vehicle, a neat mobile little gadget that may eliminate the need for cars in the future. However, if there are a large number of vehicles operating in the same area, does require magnetic tracks to be installed to prevent the possibility of collisions or magnetic interference with other ITs. The breakthrough technology that runs IT is Ginger, the geomagnetic inductance neutralizing gasoline engine replacement. This clean, quiet, inexpensive engine will be the real money maker. Whether the IT becomes popular or not, it could be used extensively in defense, shipping, and many other industries.
 
 [01:50:28] Michio Kaku:  
-Well, if it uses magnetism, it has to have enormous quantities of current. Anyone who's taken high school physics knows you need a dry cell battery to get a little bit of magnetism in your electromagnet. You need a lot of energy, a lot of battery power, in order to get magnetism that would allow you to float, magnetism that allow you to sense other vehicles, and that's one of the problems with the electric car. The weak point of the electric car is the battery. That's why you know Toyota and Honda are going for the hybrid that use part gasoline, part electric batteries. I tend to doubt that it's purely magnetic, simply because of the power consumption. The power consumption would be enormous to have magnetic fields sufficient to give you levitation, sensing, any of the things that are mentioned in that speculation.
+Well, if it uses magnetism, it has to have enormous quantities of current. Anyone who's taken high school physics knows you need a dry cell battery to get a little bit of magnetism in your electromagnet. You need a lot of energy, a lot of battery power, in order to get magnetism that would allow you to float, magnetism that would allow you to sense other vehicles, and that's one of the problems with the electric car. The weak point of the electric car is the battery. That's why you know Toyota and Honda are going for the hybrid that use part gasoline, part electric batteries. I tend to doubt that it's purely magnetic, simply because of the power consumption. The power consumption would be enormous to have magnetic fields sufficient to give you levitation, sensing, any of the things that are mentioned in that speculation.
 
 [01:51:14] Art Bell:  
 All right, all right. Well, let's take a few phone calls as well. Wildcard line, you're on the air with Dr. Michio Kaku. Good morning.
@@ -1418,7 +1418,7 @@ Prepare yourself when a question comes like this. You know it's coming. Finger i
 I'm listening to you, and I think you're kind of giving old Homo sapiens maybe a little bit of a slam. I think that we're capable of more, and I think that you're being a little pessimistic about our options for the future and the directions that we'll head in. We want to live. We want to survive. I think before anything, and I don't think we'll go too far along a path that lets mad politicians run things anymore to the and religious leaders to the detriment of the rest of us. I think most of us are past that, and it's a matter of politics realizing that it's dead and to quit kicking and such that will free us.
 
 [01:52:34] Art Bell:  
-All right. Pessimistic, Doctor, or realistic?
+All right. Are you pessimistic, Doctor, or realistic?
 
 [01:52:38] Michio Kaku:  
 Well, I think that the projections I give are more realistic. If you take a look at what happened before World War One or World War Two, today we say, "How could civilization have tolerated all these dictatorships, all this war mongering, all this war machine building? It was obvious there was going to be war. Why didn't they do anything? We're intelligent creatures."
@@ -1478,7 +1478,7 @@ Do you rule out the possibility of genetic tampering at some point?
 Well, it's possible. I mean, we now know enough about the human genome to think that alien creatures in outer space may also have figured that out too, in which case genetic engineering may be possible. What I liked about *2001* is the fact that they placed this higher civilization on the moon, and that, of course, is the ideal place to put up a listening post if there was a passing Type Three civilization.
 
 [01:57:27] Art Bell:  
-Oh, you know, therein is a very good point. We went to the moon a long time ago now. In terms of, if you think of a hundred years to Type One, our trip to the moon was a long time ago, and we have not yet been back. Why not?
+Oh, you know, therein is a very good point. We went to the moon a long time ago now. In terms of, if you think of 100 years to Type One, our trip to the moon was a long time ago, and we have not yet been back. Why not?
 
 [01:57:44] Michio Kaku:  
 Well, because of politics, of course. But you see, the movie *2001* talks about the transition between Type Zero and Type One.
@@ -1499,7 +1499,7 @@ That's right. That's why the movie became super mystical. It's actually the most
 I wonder if that footage exists somewhere.
 
 [01:58:50] Michio Kaku:  
-It must exist someplace. In fact, a few of my friends were the people actually interviewed in the first five minutes of the film, and they were going through this whole process of explaining how the most accurate rendition of an encounter with an alien species would go this way. And if you think about it, yeah, if you're a passing Type Three civilization, the moon is the ideal place to leave a listening post because there's no erosion, there's no weather, there's no flooding on the moon. There's no atmosphere on the moon, and you can scan the Earth for millions of years with an outpost on the moon. And a Type One civilization is interesting. They're not interested in Type Zeroes. Type Zeroes are dime a dozen out there, probably. They're interested in Type One, and so they essentially let the Type One civilization come to them. It's sort of like a rite of passage, like a bar mitzvah puberty rite. You have to be Type One to have an operating moon base. Once you're Type One, you can have an operating moon base and make contact with a Type Three.
+It must exist someplace. In fact, a few of my friends were the people actually interviewed in the first five minutes of the film, and they were going through this whole process of explaining how the most accurate rendition of an encounter with an alien species would go this way. And if you think about it, yeah, if you're a passing Type Three civilization, the moon is the ideal place to leave a listening post because there's no erosion, there's no weather, there's no flooding on the moon. There's no atmosphere on the moon, and you can scan the Earth for millions of years with an outpost on the moon. And a Type One civilization is interesting. They're not interested in Type Zeroes. Type Zeroes are dime a dozen out there, probably. They're interested in Type One, and so they essentially let the Type One civilization come to them. It's sort of like a rite of passage, like a bar mitzvah or a puberty rite. You have to be Type One to have an operating moon base. Once you're Type One, you can have an operating moon base and make contact with a Type Three.
 
 [01:59:52] Art Bell:  
 All right, onward east of the Rockies. You're on the air with Dr. Michio Kaku. Hi.
@@ -1550,7 +1550,7 @@ Then it's not the mass itself of Earth.
 The mass of the Earth creates the bending of space.
 
 [02:02:02] Art Bell:  
-Creates the bending, but is not the primary. Okay.
+Creates the bending of space, but is not the primary. Okay.
 
 [02:02:05] Michio Kaku:  
 The bending of space then pushes you down on the chair. So the reason why you're sitting on your chair is because the space is pushing you down, and what's causing that is the Earth. So there's no force. There's no force of gravity. It's an illusion.
@@ -1589,19 +1589,19 @@ Hello, Mr. Kaku. I have a question. I'd like to use your education and your brai
 All right.
 
 [02:04:32] Michio Kaku:  
-Well, that's an interesting question. If you believe in what is called Drake's equation, and I understand that Frank Drake has been on this radio program, then you come to the conclusion that about ten thousand planets in the galaxy harbor intelligent beings just like us. About ten thousand, and then you know the density of the galaxy. You can calculate, therefore, that the nearest star system that should have intelligent life is not that far away-just a few hundred light years-and that's the stars you see at night. The stars you see at night are about fifty to three hundred light years away. Therefore, among the stars you see at night, perhaps one of them has intelligent beings on them. Okay, my attitude is that they're probably so advanced that they don't use radio television the way we use it, and they've gone far beyond that. And therefore, we're looking at the wrong frequencies. They may use all frequencies. They may use a different frequency. So it's no accident that even if there are ten thousand intelligent planets beings in the galaxy, even if they're only a hundred to three hundred light years away, for me, it's no accident that we haven't picked up any radiation from them.
+Well, that's an interesting question. If you believe in what is called Drake's equation, and I understand that Frank Drake has been on this radio program, then you come to the conclusion that about 10,000 planets in the galaxy harbor intelligent beings just like us. About 10,000, and then you know the density of the galaxy. You can calculate, therefore, that the nearest star system that should have intelligent life is not that far away-just a few hundred light years-and that's the stars you see at night. The stars you see at night are about 50 to 300 light years away. Therefore, among the stars you see at night, perhaps one of them has intelligent beings on them. Okay, my attitude is that they're probably so advanced that they don't use radio television the way we use it, and they've gone far beyond that. And therefore, we're looking at the wrong frequencies. They may use all frequencies. They may use a different frequency. So it's no accident that even if there are 10,000 intelligent planets beings in the galaxy, even if they're only 100 to 300 light years away, for me, it's no accident that we haven't picked up any radiation from them.
 
 [02:05:50] Art Bell:  
 Professor, as you mentioned, we now use radio and television. We're using it at the moment. How long do you think we will continue to do so? I.e., when do we go to the next phase?
 
 [02:06:03] Michio Kaku:  
-Well, I think we'll use it for quite a while because it's very cheap. Okay. However, once we start to have colonies in outer space, we may start to use laser beams. Laser beams are more economical because you don't scatter the radiation in all directions, right? You have a narrow beam. For example, on the moon, you could conceivably build a moon base that would then shoot a very directed pulse of radiation toward a colony of colonists on Mars. And if you were a being on a passing asteroid, you'd never pick up the emissions. You would never see anything at all because it's a laser beam pulsing from the moon to Mars, giving us communication with a colony on Mars. So here's a simple example of the way in which you may not want to use radio. Radio is very cheap; that's why we use it. Okay, but it's also very wasteful because all the radiation goes scattering in all directions. We might, we may want to use, you know, stimulated emission lasers rather than using radio. But who knows? You know, we're talking about a civilization like a Type One, a hundred years in advance. A Type Two is already a few thousand years in advance of ours, and so their energy supplies and demands are enormous, and they may simply use a different frequency.
+Well, I think we'll use it for quite a while because it's very cheap. Okay. However, once we start to have colonies in outer space, we may start to use laser beams. Laser beams are more economical because you don't scatter the radiation in all directions, right? You have a narrow beam. For example, on the moon, you could conceivably build a moon base that would then shoot a very directed pulse of radiation toward a colony of colonists on Mars. And if you were a being on a passing asteroid, you'd never pick up the emissions. You would never see anything at all because it's a laser beam pulsing from the moon to Mars, giving us communication with a colony on Mars. So here's a simple example of the way in which you may not want to use radio. Radio is very cheap; that's why we use it. Okay, but it's also very wasteful because all the radiation goes scattering in all directions. We might, we may want to use, you know, stimulated emission lasers rather than using radio. But who knows? You know, we're talking about a civilization like a Type One, 100 years in advance. A Type Two is already a few thousand years in advance of ours, and so their energy supplies and demands are enormous, and they may simply use a different frequency.
 
 [02:07:16] Art Bell:  
 They may. All right, Doctor, hold it right there. We'll be right back. I'm Art Bell.
 
 [02:08:41] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295, and to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:09:18] Art Bell:  
 That's right, and the phone lines are open as is the ability for you to ask a question on the Fast Blast, unscreened Fast Blast questions by going to the website. Explore the website, as a matter of fact, take a look at the new webcam and comment on that for me. I've got a brand new capture card that I'm proud of, and we're sending a larger image out. In fact, there's a whole ton of new stuff on the website right now. Take a look and tell me what you think. Tell Keith what you think. We're, you know, it's a work in progress. Anyway, Dr. Michio Kaku is here. He's my guest. We're talking physics. He is one of our nation's greatest theoretical physicists. Two physicists, really. I guess, kind of a guy that can explain things so that most of us can grasp them. I'm still not altogether sure about gravity and the push, but we'll work on that one. For the rest of it, I'm pretty clear. All right, back to New York City and Dr. Michio Kaku. Doctor, welcome back. Let's talk about dimensions for a moment.
@@ -1610,10 +1610,10 @@ That's right, and the phone lines are open as is the ability for you to ask a qu
 Sure.
 
 [02:10:27] Art Bell:  
-There are- dimensions do we imagine or know there are now?
+There are- how many dimensions do we imagine or know there are now?
 
 [02:10:34] Michio Kaku:  
-Well, of course we know there are four dimensions: three dimensions of space, one dimension of time. But the rage of physics is that we live in a ten, perhaps eleven dimensional universe, that there are perhaps six unseen dimensions that hover around us that we can't see because we're too primitive and we don't have enough energy to access these higher dimensions.
+Well, of course we know there are four dimensions: three dimensions of space, one dimension of time. But the rage of physics is that we live in a ten, perhaps eleven-dimensional universe, that there are perhaps six unseen dimensions that hover around us that we can't see because we're too primitive and we don't have enough energy to access these higher dimensions.
 
 [02:10:58] Art Bell:  
 Why do we believe that?
@@ -1673,19 +1673,19 @@ Nothing, hyperspatial nothing, right?
 We do have to talk a little bit about the possibility of creation at that point, don't we? In other words, creation is equally possible with anything else you can imagine.
 
 [02:17:35] Michio Kaku:  
-That's right. There could be genesis happening all the time, even as we speak. Universes might be being created, and every time we see a black hole, and we've documented now 38. That's the latest tally now. 38 black holes in outer space. They may actually be gateways to a baby universe out there. In fact, that's what that was the title of Stephen Hawking's latest book, *Black Holes and Baby Universes*. So this is being considered very carefully by physicists. That this could be a model for creation itself, that our universe may have budded, or our universe may have simply popped into existence out of nothing, because it doesn't take much energy to create a universe.
+That's right. There could be genesis happening all the time, even as we speak. Universes might be being created, and every time we see a black hole, and we've documented now 38. That's the latest tally now. 38 black holes in outer space. They may actually be gateways to a baby universe out there. In fact, that was the title of Stephen Hawking's latest book, *Black Holes and Baby Universes*. So this is being considered very carefully by physicists. That this could be a model for creation itself, that our universe may have budded, or our universe may have simply popped into existence out of nothing, because it doesn't take much energy to create a universe.
 
 [02:18:14] Art Bell:  
 So then another dimension could be very close to us.
 
 [02:18:21] Michio Kaku:  
-That's right, and that's what's causing an enormous amount of articles in the New York Times, Time Magazine, Newsweek Magazine. There could be another universe, perhaps a millimeter away from our universe. Now remember the novel *The Invisible Man*.
+That's right, and that's what's causing an enormous amount of articles in the New York Times, Time Magazine, Newsweek Magazine. There could be another universe, perhaps a millimeter away from our universe. Now remember the novel *The Invisible Man*?
 
 [02:18:36] Art Bell:  
 Yes.
 
 [02:18:37] Michio Kaku:  
-If you read H. G. Wells' novel, how did the man become invisible? Well, he was blown into the fourth dimension, hyperspace, and he hovered about an inch off our universe. Now think about it: if you're hovering an inch off our universe, you're invisible. Light would go right underneath you. You could look down and see our universe, but people in our universe couldn't see you. And so that's why he was invisible. Well, the novel, *The Invisible Man*.
+If you read H. G. Wells' novel, how did the man become invisible? Well, he was blown into the fourth dimension, hyperspace, and he hovered about an inch off our universe. Now think about it: if you're hovering an inch off our universe, you're invisible. Light would go right underneath you. You could look down and see our universe, but people in our universe couldn't see you. And so that's why he was invisible in the novel, *The Invisible Man*.
 
 [02:19:04] Art Bell:  
 Would there be, conceivably, another universe as populated as this one, and very much like or very much different from this one?
@@ -1703,13 +1703,13 @@ But some of the people at MIT are seriously proposing this as a model for dark m
 Gotcha. But I'm wondering what's the greatest likelihood if we were to pop into it? Would we be lonely, looking back at this and invisible, or would we be in a completely alternate place?
 
 [02:20:09] Michio Kaku:  
-Well, we would be in a completely alternate place. It's not clear what the laws of physics would be. Currently, we think that the meta laws of physics, the laws of all these bubbles, is something called superstring theory, the theory of ten-dimensional hyperspace. So we think that the meta theory that governs all these bubbles is string theory. However, there are many solutions of string theory, millions of them, each one perhaps corresponding to one of these bubbles. Now, in these other bubbles, they may look quite different from ours. They may have protons that decay very rapidly, so there's no DNA. However, maybe there's a universe that is just one quantum event different from our universe. Maybe a cosmic ray went through Hitler's mother, and Hitler was never born because of one cosmic ray that caused a miscarriage in Hitler's mother. Universe is only one quantum event different from our universe, except they never had World War II.
+Well, we would be in a completely alternate place. It's not clear what the laws of physics would be. Currently, we think that the meta laws of physics, the laws of all these bubbles, is something called superstring theory, the theory of ten-dimensional hyperspace. So we think that the meta theory that governs all these bubbles is string theory. However, there are many solutions of string theory, millions of them, each one perhaps corresponding to one of these bubbles. Now, in these other bubbles, they may look quite different from ours. They may have protons that decay very rapidly, so there's no DNA. However, maybe there's a universe that is just one quantum event different from our universe. Maybe a cosmic ray went through Hitler's mother, and Hitler was never born because of one cosmic ray that caused a miscarriage in Hitler's mother. That universe is only one quantum event different from our universe, except they never had World War II.
 
 [02:21:06] Art Bell:  
 And so it developed an entirely different track, similar situation, but different track.
 
 [02:21:12] Michio Kaku:  
-That's right. And in fact, if you watch the first installment of *Sliders*, where they entertain this possibility, a young boy reads a book to get the idea for sliding. That's my book, *Hyperspace*. So *Hyperspace* essentially became spawn of a TV series.
+That's right. And in fact, if you watch the first installment of *Sliders*, where they entertain this possibility, a young boy reads a book to get the idea for sliding. That's my book, *Hyperspace*. So *Hyperspace* essentially became the spawn of a TV series.
 
 [02:21:30] Art Bell:  
 Were you informed of that ahead of the beginning of the series, or
@@ -1718,7 +1718,7 @@ Were you informed of that ahead of the beginning of the series, or
 No, no, no, afterwards.
 
 [02:21:36] Art Bell:  
-Afterwards. All right, first time caller line. You're on the air with Dr. Michio Kaku. Hello.
+Afterwards. All right, first-time caller line. You're on the air with Dr. Michio Kaku. Hello.
 
 [02:21:40] Caller 12 (Julie):  
 Hi.
@@ -1757,7 +1757,7 @@ Yeah, but I mean, are they still researching into that?
 All right. Well, in other words, she's asking, Doctor, why we're not doing more positive science with regard to our own Earth. It's a really good question. You know, you talked about the Delaware-size icebergs breaking off and so forth.
 
 [02:23:04] Michio Kaku:  
-Well, science simply observes, and it's up to the people and politicians to do something about it. And we scientists are sort of like you know canaries in the mine shaft. We sense presence of gas and we alert people, and that's why scientists now are alerting people that the South Pole is gradually beginning to break up much faster than previously thought. The polar ice cap of the North Pole is fifty percent thinner than it was just forty years ago.
+Well, science simply observes, and it's up to the people and politicians to do something about it. And we scientists are sort of like you know canaries in the mine shaft. We sense presence of gas and we alert people, and that's why scientists now are alerting people that the South Pole is gradually beginning to break up much faster than previously thought. The polar ice cap of the North Pole is 50% thinner than it was just 40 years ago.
 
 [02:23:34] Art Bell:  
 Oh, that's exactly what she was saying. Scientists may be the canaries, but sometimes they also might be the dynamite in the hole.
@@ -1769,7 +1769,7 @@ Ah, yeah, possibly. However, we as citizens now, we as citizens have to take res
 Well, we don't deal so much with things on a global scale, do we? In other words, we have the UN, but it's not particularly effective, nor does it direct politically where the monies are spent and what's done. So there's nothing really being done on a global scale, is there yet?
 
 [02:24:36] Michio Kaku:  
-That's right, and you know the United States has the potential because it's the only remaining superpower on the earth, but unfortunately, it is sort of like dragging its feet on the question of global warming, and there's a reason for that. Global warming is created by carbon dioxide, and the United States produces 25% of the world's carbon dioxide, and that translates into jobs. And so, a lot of politicians are hesitant to rein in oil and fossil fuels and stuff like that because it'll throw oil workers out of jobs, and plus Exxon and those oil companies will have decreased profits. So, you know, politicians are very wary about doing anything about the 25% of the world's carbon dioxide that is produced right here in the United States, which is very unfortunate. And that's why small nations, like you know, nations in the Pacific, are screaming mad at us because in a few more decades they're not going to be around anymore. Sea levels will rise to the point. In fact, they're rising already. Levels will rise to the point where island nations are completely inundated. Large parts of Bangladesh may be literally wiped off the face of the earth if sea levels rise. New Orleans is below sea level for the most part.
+That's right, and you know the United States has the potential because it's the only remaining superpower on the earth, but unfortunately, it is sort of like dragging its feet on the question of global warming, and there's a reason for that. Global warming is created by carbon dioxide, and the United States produces 25% of the world's carbon dioxide, and that translates into jobs. And so, a lot of politicians are hesitant to rein in oil and fossil fuels and stuff like that because it'll throw oil workers out of jobs, and plus Exxon and those oil companies will have decreased profits. So, you know, politicians are very wary about doing anything about the 25% of the world's carbon dioxide that is produced right here in the United States, which is very unfortunate. And that's why small nations, like you know, nations in the Pacific, are screaming mad at us because in a few more decades they're not going to be around anymore. Sea levels will rise to the point. In fact, they're rising already. Sea levels will rise to the point where island nations are completely inundated. Large parts of Bangladesh may be literally wiped off the face of the earth if sea levels rise. New Orleans is below sea level for the most part.
 
 [02:25:42] Art Bell:  
 Oh yes.
@@ -1787,7 +1787,7 @@ Slowly, I think the public has to then translate that into legislation to begin 
 How long do we have?
 
 [02:26:37] Michio Kaku:  
-Well, I think global warming now is accelerating much faster than previously thought. Five years ago, people made projections that were still oh, fifty years away from any problem. Five years later, who would have thought that we would see a fifty percent decrease in the polar ice cap region of the North Pole? I mean, who would have thought that we're now talking about a timescale for the breakup of large chunks of Antarctica, I never thought I'd see that in my lifetime. And already on the web, scientists are beginning to do calculations now as to the rate of disintegration of the South Pole. This is incredible.
+Well, I think global warming now is accelerating much faster than previously thought. Five years ago, people made projections that were still oh, fifty years away from any problem. Five years later, who would have thought that we would see a 50% decrease in the polar ice cap region of the North Pole? I mean, who would have thought that we're now talking about a timescale for the breakup of large chunks of Antarctica, I never thought I'd see that in my lifetime. And already on the web, scientists are beginning to do calculations now as to the rate of disintegration of the South Pole. This is incredible.
 
 [02:27:12] Art Bell:  
 So then our science progresses exponentially, but the degradation of our planet is also exponential. I wonder which one arrives first: the problem or the solution?
@@ -1811,7 +1811,7 @@ That's right.
 But unfortunately, that's how it's going to happen. Ten years of kind of sitting around. All right, I think I've got it. Stay right there, Doctor. We'll be right back. Bottom of the hour. Doctor Michio Kaku, the author of *Visions*, is my guest, and we'll try and get some contact information on the air when we get back, in case you want to send him an email or however it is you communicate in this day and age. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:29:53] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or call the wildcard line at 1-775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or call the wildcard line at 1-775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:30:28] Art Bell:  
 It is indeed. That's me. My guest is Dr. Michio Kaku. Professor Kaku is the author of *Visions* and so many more. If you'd like to read more about Dr. Kaku and what's available to read, you can go to my website. We've got a link up there to his brand new website, and we'll see what other information we can get from him in a moment. Contact information. Stay right where you are. I don't know. It's almost Hawaii Five-O-ish, isn't it? That sound, but it's all right. Once again, Dr. Kaku, Doctor, obviously you have a website. Is there a way people can contact you by email?
@@ -1829,7 +1829,7 @@ And my email address is `mkaku@aol.com`.
 That's easy.
 
 [02:31:28] Michio Kaku:  
-Very easy.
+That's very easy.
 
 [02:31:29] Art Bell:  
 `mkaku@aol.com`, actually.
@@ -1853,7 +1853,7 @@ Well, believe it or not, the problem in Europe and Japan is underpopulation. In 
 But on a global scale.
 
 [02:32:37] Michio Kaku:  
-But on a global scale, even in areas like India and Pakistan, the birth rate is no longer 12 or eight children per family; it's dropping down to three or four children per family. And once it hits 2.1 children per family, then you have a steady state situation. So we are going to see a population explosion mainly in, for example, India, Pakistan, China is beginning to rein in its population, and a population implosion in Europe and Japan. In fact, in Japan, it's a national pastime to calculate when the last Japanese will walk the face of the Earth, because the population is dropping so fast now in Japan. Now, in America, our native-born population, its population rate, is also below replenishment level. However, because of immigration, we're at about 2.2 children per family. So, the United States will have a healthy economy into the 21st century because young people want to work and they want to do things, and we're going to have lots of young people in the United States. However, in other areas of the world, like India, we're going to have massive poverty. We're going to have lots of people with very strained resources, and it doesn't look very good for areas like that. But China, on the other hand, you know, because of forced restriction on the number of children you can have, is has restrained its population explosion. So I think we're going to see population unevenly explode in the future. But just remember that not all of them can become middle class. Not all of them are going to have two cars in the garage, access to Kentucky Fried Chicken, and as much beef as they want, and air conditioning. That would strain the Earth's resources, which means we have to be much more frugal in the way we use energy on this planet. We have to be much more careful of waste. We can't afford to have, you know, six billion middle class people throwing away diapers and throwing away all their used goods because where are we going to put all that garbage?
+But on a global scale, even in areas like India and Pakistan, the birth rate is no longer 12 or 8 children per family; it's dropping down to 3 or 4 children per family. And once it hits 2.1 children per family, then you have a steady state situation. So we are going to see a population explosion mainly in, for example, India, Pakistan, China is beginning to rein in its population, and a population implosion in Europe and Japan. In fact, in Japan, it's a national pastime to calculate when the last Japanese will walk the face of the Earth, because the population is dropping so fast now in Japan. Now, in America, our native-born population, its population rate, is also below replenishment level. However, because of immigration, we're at about 2.2 children per family. So, the United States will have a healthy economy into the 21st century because young people want to work and they want to do things, and we're going to have lots of young people in the United States. However, in other areas of the world, like India, we're going to have massive poverty. We're going to have lots of people with very strained resources, and it doesn't look very good for areas like that. But China, on the other hand, you know, because of forced restriction on the number of children you can have, is has restrained its population explosion. So I think we're going to see population unevenly explode in the future. But just remember that not all of them can become middle class. Not all of them are going to have two cars in the garage, access to Kentucky Fried Chicken, and as much beef as they want, and air conditioning. That would strain the Earth's resources, which means we have to be much more frugal in the way we use energy on this planet. We have to be much more careful of waste. We can't afford to have, you know, six billion middle class people throwing away diapers and throwing away all their used goods because where are we going to put all that garbage?
 
 [02:34:46] Art Bell:  
 Well, yes, but take my attitude for example. I live near Death Valley. My attitude is, let them have fans. I need air conditioning, and that's going to be pursued pretty much across the globe, isn't it?
@@ -1871,7 +1871,7 @@ Okay, the best projection, and in my book, *Visions*, I always interview the bes
 You're right.
 
 [02:35:56] Michio Kaku:  
-People in the third world literally give birth to their pension plan because there is no pension plan in many poor countries, that's why they have kids. But once you become middle class, then you want to have one and a half children, and that's what happened to Japan. That's what happened, of course, in Europe in the last century, and that's what's happening to China now as they become more and more middle class. And as the world becomes middle class, they're going to want to have one and a half children, not twelve, ten children. And that means that by the year 2100, as we approach a Type One civilization, assuming we make it to Type One status unscratched, then the population of the world will gradually stabilize to around 11 billion. And the big question is, can we tolerate that many people?
+People in the third world literally give birth to their pension plan because there is no pension plan in many poor countries, that's why they have kids. But once you become middle class, then you want to have one and a half children, and that's what happened to Japan. That's what happened, of course, in Europe in the last century, and that's what's happening to China now as they become more and more middle class. And as the world becomes middle class, they're going to want to have one and a half children, not 12, 10 children. And that means that by the year 2100, as we approach a Type One civilization, assuming we make it to Type One status unscratched, then the population of the world will gradually stabilize to around 11 billion. And the big question is, can we tolerate that many people?
 
 [02:36:39] Art Bell:  
 Is that supportable? Well, with the ice chunks breaking off, with the ice thinning, with the ozone problems and all the rest of it. What's the answer to that?
@@ -1889,13 +1889,13 @@ We want to make sure that productive lives are not wasted as we head toward a Ty
 All right, Jonathan Vincino asks: Could the God of the Bible be an interdimensional person?
 
 [02:37:59] Michio Kaku:  
-Well, that has provoked much speculation over the last one hundred years. A hundred years ago, when mathematicians talked about the fourth dimension, theologians jumped on it because by that time people had telescopes and we realized there was no heaven up there. You know, they didn't see a throne room. They didn't see, you know, Charlton Heston up there in outer space. You couldn't see them with a telescope. And so many people begin to disbelieve the concept of heaven. And so many theologians said, "Well, if heaven doesn't exist in the third dimension, in outer space, maybe heaven's in the fourth dimension, or maybe in hyperspace." Now, if you are in hyperspace looking down on our world, you do have the power of a god. You have the power to walk through walls. You have the power to see through enclosed safes and enclosed containers. You have the ability to reach the people's guts and perform surgery without cutting their skin. You can open up packages without breaking open the wrapping, you have the power of a god. You can disappear, reappear at will, which of course is commonplace when we look down on ants. When we look on, look down on ants on a two-dimensional plane, we're like gods to them. We can scan their entire universe. We can appear, disappear like magic by putting our finger down in their world. And so, in principle, if you are a hyper being looking down on our puny universe, you would have the god of the Bible. Now, I'm not saying that there is a god of the Bible. I'm just saying that in principle, the miracles that we sometimes attribute to supernatural beings and whatever are compatible with the powers of a super being. However, my point is that the energy necessary to do that is the Planck energy, and that's the energy of a Type Three civilization.
+Well, that has provoked much speculation over the last 100 years. A hundred years ago, when mathematicians talked about the fourth dimension, theologians jumped on it because by that time people had telescopes and we realized there was no heaven up there. You know, they didn't see a throne room. They didn't see, you know, Charlton Heston up there in outer space. You couldn't see them with a telescope. And so many people begin to disbelieve the concept of heaven. And so many theologians said, "Well, if heaven doesn't exist in the third dimension, in outer space, maybe heaven's in the fourth dimension, or maybe in hyperspace." Now, if you are in hyperspace looking down on our world, you do have the power of a god. You have the power to walk through walls. You have the power to see through enclosed safes and enclosed containers. You have the ability to reach the people's guts and perform surgery without cutting their skin. You can open up packages without breaking open the wrapping, you have the power of a god. You can disappear, reappear at will, which of course is commonplace when we look down on ants. When we look on, look down on ants on a two-dimensional plane, we're like gods to them. We can scan their entire universe. We can appear, disappear like magic by putting our finger down in their world. And so, in principle, if you are a hyper being looking down on our puny universe, you would have the god of the Bible. Now, I'm not saying that there is a god of the Bible. I'm just saying that in principle, the miracles that we sometimes attribute to supernatural beings and whatever are compatible with the powers of a super being. However, my point is that the energy necessary to do that is the Planck energy, and that's the energy of a Type Three civilization.
 
 [02:39:48] Art Bell:  
 In your mind, and this is a hard question, which you can reject if you wish. How likely is the God of the Bible?
 
 [02:39:56] Michio Kaku:  
-Well, it's hard to say. You know, Einstein thought there were two kinds of gods. One was the God of intervention. You know, the God of prayer, the personal God that parted the water, the God that turned, you know, fed the people fish and with bread. Ah, the God of Isaac, Moses, and Jacob. And then there was the God of harmony, the God of Leibniz, the God of Spinoza. And Einstein leaned toward the second God, the God of harmony, that he believed the universe was so gorgeous, beautiful, so simple. I mean, who could believe that all the equations of the universe could be summarized in just a handful of equations you can put on a sheet of paper? That there must be a God, but not the God of intervention, not a personal God that answers prayers and gives you a bicycle if you pray for a bicycle, but a God of harmony, the God of the Big Bang, the God of the cosmic expansion. That's the God he believed in, and I think most scientists feel more comfortable with the God of Leibniz, Spinoza, and Einstein than with a personal God that interjects him or herself into human affairs and smites the Philistines.
+Well, it's hard to say. You know, Einstein thought there were two kinds of gods. One was the God of intervention. You know, the God of prayer, the personal God that parted the water, the God that turned, you know, fed the people with fish and with bread. Ah, the God of Isaac, Moses, and Jacob. And then there was the God of harmony, the God of Leibniz, the God of Spinoza. And Einstein leaned toward the second God, the God of harmony, that he believed the universe was so gorgeous, beautiful, so simple. I mean, who could believe that all the equations of the universe could be summarized in just a handful of equations you can put on a sheet of paper? That there must be a God, but not the God of intervention, not a personal God that answers prayers and gives you a bicycle if you pray for a bicycle, but a God of harmony, the God of the Big Bang, the God of the cosmic expansion. That's the God he believed in, and I think most scientists feel more comfortable with the God of Leibniz, Spinoza, and Einstein than with a personal God that interjects him or herself into human affairs and smites the Philistines.
 
 [02:41:05] Art Bell:  
 And you know, I have some experience, not so much with God because I'm kind of a- I don't know what I am, but have seen some studies and I have some personal experience to indicate that prayer seems to work. You want to venture there at all?
@@ -1943,7 +1943,7 @@ Yeah. Hi, Mr. Bell. How are you?
 Just fine.
 
 [02:43:48] Caller 13:  
-And doctor, great to talk to you. Listen, I wanted to ask you: Did you see the movie *Mission to Mars*?
+And doctor, it's great to talk to you. Listen, I wanted to ask you: Did you see the movie *Mission to Mars*?
 
 [02:43:55] Michio Kaku:  
 I did. The movie, yes.
@@ -1964,7 +1964,7 @@ Well, I'm not familiar with that.
 Well, no, that's kind of a bit of a different road. But there are a lot of people who indeed believe that we are Martians, or that Earth was seeded from Mars. And
 
 [02:45:18] Michio Kaku:  
-Right, and there is some scientific reason for believing that Earth was created four and a half billion years ago, and then for a billion years there was the Age of Meteors. Tremendous meteors hit the Earth, and the oceans probably boiled off many times during that Age of Meteors. When the Age of Meteors ended three and a half billion years ago, the Earth finally formed its modern form with oceans, and then DNA got off the ground almost immediately, and some people have a hard time believing that life could start almost immediately after the age of meteors ended, because it takes you know maybe a billion years to get DNA off the ground, and it happened almost instantly on a geologic time frame. So some people like Fred Hoyle would like to believe that it came from outside rather than on the Earth. My own particular point of view is different. My own particular point of view is that the most ancient DNA is on the bottom of volcano vents on the bottom of the ocean. The most ancient DNA is found near boiling water conditions. Now during the age of meteors, the oceans probably boiled off many times, so DNA might have gotten started during the age of meteors because DNA can survive boiling water or near boiling water conditions, because that's where the most ancient DNA is on the planet Earth, near volcano vents on the bottom of the ocean.
+Right, and there is some scientific reason for believing that Earth was created 4.5 billion years ago, and then for a billion years there was the Age of Meteors. Tremendous meteors hit the Earth, and the oceans probably boiled off many times during that Age of Meteors. When the Age of Meteors ended three and a half billion years ago, the Earth finally formed its modern form with oceans, and then DNA got off the ground almost immediately, and some people have a hard time believing that life could start almost immediately after the age of meteors ended, because it takes you know maybe a billion years to get DNA off the ground, and it happened almost instantly on a geologic time frame. So some people like Fred Hoyle would like to believe that it came from outside rather than on the Earth. My own particular point of view is different. My own particular point of view is that the most ancient DNA is on the bottom of volcano vents on the bottom of the ocean. The most ancient DNA is found near boiling water conditions. Now during the age of meteors, the oceans probably boiled off many times, so DNA might have gotten started during the age of meteors because DNA can survive boiling water or near boiling water conditions, because that's where the most ancient DNA is on the planet Earth, near volcano vents on the bottom of the ocean.
 
 [02:46:39] Art Bell:  
 So then, there. By the way, there are new pictures. Michael Malin's put new pictures, taking new pictures of Mars' face on Mars. We, I think, we've got them on the website. If people want to take a look, they seem to show the more, even more distinct possibility that what we're seeing there is a face, harkening back to the movie for a moment. If we did come from Mars, then a face is not so illogical, is it?
@@ -2075,7 +2075,7 @@ Yes, yes.
 And Mary Shelley wrote the novel *Frankenstein* as a reminder of all troubles that industrialization caused in England at the turn of the century. And of course, science today is much more powerful than it was in the early 1800s. So I think that we have to realize that scientists do think popular culture is exaggerated. However, I think we also have to realize that scientists themselves can be very myopic and very silly and conservative to the point that they reject viable theories that shake the foundations of science.
 
 [02:58:01] Art Bell:  
-Well, there's a lot of that going on. All right, first time caller line, you're on the air with Dr. Kaku. Hi.
+Well, there's a lot of that going on. All right, first-time caller line, you're on the air with Dr. Kaku. Hi.
 
 [02:58:06] Caller 15:  
 Yes, Dr. Kaku.
@@ -2162,7 +2162,7 @@ Thank you.
 I was wondering if you know anything about Michael Talbot's book, *The Holographic Universe*, and if so, would it be possible to kind of converge like superstring theory with the holographic universe and thinking that?
 
 [03:04:38] Michio Kaku:  
-Yeah, well, I'm not familiar with that. Actually, holographic? Say, however, you know, you could, I guess, view this bubble holographic in the sense that if the universe exists in ten dimensional hyperspace, this bubble is only a four dimensional bubble, our three dimensions plus one of time, which is sort of like a slice of ten dimensions. But I'm not familiar with that theory, so I can't really say.
+Yeah, well, I'm not familiar with that. Actually, holographic? Say, however, you know, you could, I guess, view this bubble holographic in the sense that if the universe exists in ten-dimensional hyperspace, this bubble is only a four-dimensional bubble, our three dimensions plus one of time, which is sort of like a slice of ten dimensions. But I'm not familiar with that theory, so I can't really say.
 
 [03:05:06] Caller 17:  
 Well, the basics of the theory is that the universe is analogous to the operations of a hologram, right? You're familiar with holograms? You're not familiar.
@@ -2183,7 +2183,7 @@ Oh, you did?
 Yeah.
 
 [03:05:25] Caller 17:  
-Well, you know how, like, if you cut the plate in half, it still will produce the full three dimensional hologram.
+Well, you know how, like, if you cut the plate in half, it still will produce the full three-dimensional hologram.
 
 [03:05:32] Michio Kaku:  
 That's right. A piece of a hologram we can reproduce the whole thing.
@@ -2216,7 +2216,7 @@ At the final scene of the movie, when you talk about the megaverse, we realize t
 Yes, so it's entirely-it's really entirely plausible.
 
 [03:06:28] Michio Kaku:  
-It's conceivable. The Q in Star Trek, for example, they're-they're not beings that are like Buddhist in temperament; they're mischievous. In fact, they're downright ornery. So it's conceivable that if you have a Type Four civilization that plays with universes and creates them in a laboratory, that they may create some for fun. I mean, after all, take a look at a bunch of children playing with ants. I mean, it's merciless how children play with ants. With a magnifying lens, they try to burn up the ants.
+It's conceivable. The Q in Star Trek, for example, they're not beings that are like Buddhist in temperament; they're mischievous. In fact, they're downright ornery. So it's conceivable that if you have a Type Four civilization that plays with universes and creates them in a laboratory, that they may create some for fun. I mean, after all, take a look at a bunch of children playing with ants. I mean, it's merciless how children play with ants. With a magnifying lens, they try to burn up the ants.
 
 [03:07:02] Art Bell:  
 But could we really attain that level, almost godlike level, of scientific capability without progressing socially one inch? Because that's Q. I mean, if anything, Q regressed.
@@ -2258,7 +2258,7 @@ I cried when I saw the equation for the electron, the relativistic equation, and
 Oh, we can only hope. All right, Doctor, hold on. We are yet at the bottom of another hour, and have one more segment to go. From the high desert, where the winds blew like the devil today. Oh, we had about 50-mile-an-hour winds earlier today. I'm Art Bell. This is Coast to Coast AM.
 
 [03:11:09] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [03:11:42] Art Bell:  
 That sort of says it, sings it, doesn't it? That thing about the world and about God and about observing what's around you. Good morning, everybody. I'm Art Bell. This is Coast to Coast AM with Dr. Michio Kaku from New York City, a theoretical physicist. We'll be right back. All right. Once again, Dr. Michio Kaku from New York City. Dr. Kaku, welcome back.
@@ -2342,7 +2342,7 @@ This is Quato from Oklahoma City.
 Oklahoma City. All right, go right ahead,
 
 [03:20:10] Caller 19 (Quato):  
-Dr. Kaku. Yes. I emailed you about a year ago. We're talking about E equals MC squared, and I said opposed creation, opposed to destruction. That E divided by C squared would equal M, and it's in my view that we are a negative one society because the way we've used our technologicals, you know, so-called advances, and we could actually create matter, which could be another problem in and of itself. But my question is this: What if we substitute? I read an article. Let's see, they take in this the point of the Big Bang theory, 10 to the 43rd second, approximately right, Scientific American. And what if we substitute that as the speed of our perception, as opposed to a point in time in space, and we look at it as an infinite in an infinite world because time and space only exist in a three dimensional linear time space. Thinking creatures like ourselves, and then we put that as a speed of perception. Doesn't that put us on the event horizon of, say, heaven?
+Dr. Kaku. Yes. I emailed you about a year ago. We're talking about E equals MC squared, and I said opposed creation, opposed to destruction. That E divided by C squared would equal M, and it's in my view that we are a negative one society because the way we've used our technologicals, you know, so-called advances, and we could actually create matter, which could be another problem in and of itself. But my question is this: What if we substitute? I read an article. Let's see, they take in this the point of the Big Bang theory, 10 to the 43rd second, approximately right, Scientific American. And what if we substitute that as the speed of our perception, as opposed to a point in time in space, and we look at it as an infinite in an infinite world because time and space only exist in a three-dimensional linear time space. Thinking creatures like ourselves, and then we put that as a speed of perception. Doesn't that put us on the event horizon of, say, heaven?
 
 [03:21:17] Michio Kaku:  
 Well, I can barely hear what you're saying, but the speed of perception happens to be roughly the speed at which neurons fire in our brain, and the speed of neurons firing in our nervous system is actually quite slow. You're talking about a few, I think, a few hundred miles an hour. Electricity goes very very quickly, of course, but our nervous system is chemical, and it fires because there's a certain ion balance with potassium and what have you. And our nervous system is actually quite slow. We think it's fast because, of course, we are in it. But our nervous system is actually quite slow compared to electronics. Electronics, of course, goes much faster than thought. So the Big Bang, as you correctly pointed out, took place on a scale much smaller than microseconds. And so that's much faster than human perception. We're talking about an incredibly brief period of time in which the universe suddenly expanded.
@@ -2486,7 +2486,7 @@ That's good advice for everybody, and we are just about totally out of time. So,
 `mkaku.org`. `www.mkaku.org`.
 
 [03:30:59] Art Bell:  
-And your email address is mkaku at AOL dot com.
+And your email address is `mkaku@aol.com`.
 
 [03:31:06] Michio Kaku:  
 Right.
