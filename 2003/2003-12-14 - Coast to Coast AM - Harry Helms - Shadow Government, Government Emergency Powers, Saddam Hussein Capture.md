@@ -1073,7 +1073,7 @@ Oh yes, broadband over power lines.
 Broadband over power lines. Now there is this scheme, folks. It's really interesting. To turn all of the power lines in America, I mean all of the power lines in America, into delivery systems for the internet, so that we could deliver broadband to every home in the United States. Isn't that right, Harry?
 
 [01:03:15] Harry Helms:  
-Along with generating a bit of radio interference in the process.
+Along with generating a good bit of radio interference in the process.
 
 [01:03:20] Art Bell:  
 Yes, well I was going to get to that part right after the break, and that's what we're going to do. We're at the break point. Harry Helms is my guest. He knows about radio, and we will address the BPL broadband over the power lines issue in a moment, and then, a boom ba indeed. We'll talk about shadow government.
@@ -1940,7 +1940,7 @@ Yeah. Okay. Let me talk to Harry.
 You are here.
 
 [02:16:29] Caller 27 (Michael):  
-You Okay. Yeah, my name is Michael from Indio, California.
+Here you are. Okay. Yeah, my name is Michael from Indio, California.
 
 [02:16:33] Harry Helms:  
 Yeah.
