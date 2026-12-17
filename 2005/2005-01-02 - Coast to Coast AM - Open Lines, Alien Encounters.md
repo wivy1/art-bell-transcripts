@@ -1088,7 +1088,7 @@ What is? I'm sorry. What did? Give me your first name again, please.
 Roy.
 
 [01:13:09] Art Bell:  
-Roy. I'm okay. Thank you, Roy.
+Roy. Okay, thank you, Roy.
 
 [01:13:11] Caller 10 (Roy):  
 I also knew Kenneth Arnold.
