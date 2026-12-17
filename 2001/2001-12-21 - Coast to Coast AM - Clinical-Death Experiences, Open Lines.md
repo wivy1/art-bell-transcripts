@@ -2071,7 +2071,7 @@ Totally detached. Totally.
 Can you remember your feelings?
 
 [03:17:47] Caller 23 (Dale):  
-Yes, yes, I remember. It was the most. You know, I've heard people talk about. You know, I'm a dreamer, and I've had a lot of different experiences, and I was a terminal cancer patient 12 years ago, and I've had a lot of experiences, but this one-I've heard people talk about the light and the tunnels and the music. Well, there was light, but it wasn't. It was as if you are a part of the light. It wasn't separate. It was as if you are part of the light, and it was the most beautiful light that I've ever, ever seen. And there was music, and the music was just-it was so clear, and it was so beautiful. And I've never been able to put this into words until I read a book by Betty Eadie, " Into the Light."
+Yes, yes, I remember. It was the most. You know, I've heard people talk about. You know, I'm a dreamer, and I've had a lot of different experiences, and I was a terminal cancer patient 12 years ago, and I've had a lot of experiences, but this one-I've heard people talk about the light and the tunnels and the music. Well, there was light, but it wasn't. It was as if you are a part of the light. It wasn't separate. It was as if you are part of the light, and it was the most beautiful light that I've ever, ever seen. And there was music, and the music was just-it was so clear, and it was so beautiful. And I've never been able to put this into words until I read a book by Betty Eadie, "Into the Light."
 
 [03:18:38] Art Bell:  
 Of course, yes.

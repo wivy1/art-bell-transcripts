@@ -179,7 +179,7 @@ As they get elderly.
 Yes, dementia.
 
 [00:11:45] Caller 2 (Chris):  
-So my grandmother comes down, finds him awake in the middle of the night, and he's looking out the front window, and he's telling my grandmother, he's saying, "You know what? I think I'm going to die." And she's, " No, no." Well, he's looking outside. He's saying, "I see them digging my grave right now out in the front window."
+So my grandmother comes down, finds him awake in the middle of the night, and he's looking out the front window, and he's telling my grandmother, he's saying, "You know what? I think I'm going to die." And she's, "No, no." Well, he's looking outside. He's saying, "I see them digging my grave right now out in the front window."
 
 [00:12:04] Art Bell:  
 Oh,

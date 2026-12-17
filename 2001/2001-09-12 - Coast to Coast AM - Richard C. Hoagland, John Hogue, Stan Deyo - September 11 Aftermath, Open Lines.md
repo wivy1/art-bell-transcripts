@@ -858,7 +858,7 @@ Hello, Art.
 John Hogue. John, have you been getting copies of this?
 
 [01:23:20] John Hogue:  
-My website, like yours, has been slammed, starting from five o'clock this morning, from Britain, the Daily Mirror in London, to people from Singapore, India, everywhere, asking me, " Is this prophecy that's going around about the city of York, etc.? Is it real?" Is this really what Nostradamus said? And the answer to that is absolute fraud.
+My website, like yours, has been slammed, starting from five o'clock this morning, from Britain, the Daily Mirror in London, to people from Singapore, India, everywhere, asking me, "Is this prophecy that's going around about the city of York, etc.? Is it real?" Is this really what Nostradamus said? And the answer to that is absolute fraud.
 
 [01:23:44] Art Bell:  
 That's what I thought.

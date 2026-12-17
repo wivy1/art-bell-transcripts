@@ -431,7 +431,7 @@ No, wait, wait, answer that. If you
 First thing I thought of,
 
 [00:37:26] Art Bell:  
-Hold it, hold it, hold it. You just said you saw him levitate, and you said it without question. And I asked you, " Are you sure you had a view of both feet?" Now, if that isn't magic, what is it?
+Hold it, hold it, hold it. You just said you saw him levitate, and you said it without question. And I asked you, "Are you sure you had a view of both feet?" Now, if that isn't magic, what is it?
 
 [00:37:38] Caller 6 (Barb):  
 And the first thing I thought of was air.

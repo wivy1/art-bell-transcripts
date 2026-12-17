@@ -44,7 +44,7 @@ We feel guilty.
 No,
 
 [00:06:03] Caller 1:  
-The thought I had was a really scary thought that there's maybe someone out there that's just wanting us to get into it with somebody else, just so we both bomb the hell out of each other, and it may not even be what we think it is. It may be someone else saying, " Hey, just let them go at it."
+The thought I had was a really scary thought that there's maybe someone out there that's just wanting us to get into it with somebody else, just so we both bomb the hell out of each other, and it may not even be what we think it is. It may be someone else saying, "Hey, just let them go at it."
 
 [00:06:23] Art Bell:  
 Well, they're beginning now. They're beginning now, sir, to develop an awful lot of very serious evidence about who did this. I mean, many, many suspects. Even now, I hear at the top of this hour, a material witness just arrested. They really are beginning to know conclusively who did this. Do you doubt that?
