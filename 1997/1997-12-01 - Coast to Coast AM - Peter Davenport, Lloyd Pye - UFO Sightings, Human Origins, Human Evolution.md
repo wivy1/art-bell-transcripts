@@ -697,7 +697,7 @@ All life, all life? Human life we can talk about later. We were now we're talkin
 [01:07:00] Art Bell:  
 Hold it, hold it right there. We're at the bottom of the hour, so we'll get back with Lloyd Pye and our four and one half billion year trip to where it all began in a moment. This is
 
-[01:07:29] Ross Mitchell:  
+[01:07:29] Ross Mitchell (recording):  
 Art Bell is taking your calls on the Wildcard Line at area code 702-727-1295. That's 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:08:10] Art Bell:  
@@ -811,7 +811,7 @@ No recovery yet. No. Yeah. Now, at around two million years ago, and these are v
 [01:28:15] Art Bell:  
 All right, here's a good place to break it off, and we will resume after the top of the hour. So take a rest. Lloyd Pye is my guest, and he's telling us, I think, how we got here, or he's going to try to. He's told us so far how-
 
-[01:29:05] Ross Mitchell:  
+[01:29:05] Ross Mitchell (recording):  
 To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [01:29:23] Art Bell:  
@@ -1054,7 +1054,7 @@ Our understanding was Rick was the one that was handling the equipment. He was t
 [02:11:43] ABC News Anchor:  
 The company says Richard Bliss is no spy. His stepmother says she's been doing a lot of praying for the Russians to turn him loose so he can come home. A third teenage girl has now died from wounds suffered at Heath High School in West Paducah, Kentucky, yesterday when a 14-year-old freshman boy opened fire with a handgun on students taking part in an impromptu pre-school prayer. The boys in custody, sheriff's deputies say, he still hasn't told them why he brought a stolen gun into the school and opened fire on the prayer group. One more witness, and the prosecution's expected to rest its case in Denver today. And the trial of the second Oklahoma City bombing suspect, Terry Nichols. You're listening to ABC News.
 
-[02:13:18] Ross Mitchell:  
+[02:13:18] Ross Mitchell (recording):  
 To talk with Art Bell from East of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. Now, here again is Art Bell.
 
 [02:13:32] Art Bell:  
@@ -1312,7 +1312,7 @@ Yes, you're right. That's why I say I have no idea what the cosmic contract says
 [02:32:23] Art Bell:  
 Some days. Welcome us with open arms. Some days, Lloyd, I believe that. But if you read today's news, fourteen-year-olds shooting up other fourteen-year-olds at prayer meetings, then I see that long alien finger reaching for the button. All right, Lloyd, hold on. We're at the bottom of the hour. We'll be right back. My guest is Lloyd Pye, and we are talking about our beginnings. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:33:44] Ross Mitchell:  
+[02:33:44] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers dial Art at area code 702-727-1222. 702-727-1222. Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:34:35] Art Bell:  
