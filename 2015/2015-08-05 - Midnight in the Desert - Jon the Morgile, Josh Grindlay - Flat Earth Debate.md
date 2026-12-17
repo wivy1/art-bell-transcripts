@@ -33,7 +33,7 @@ Sure.
 [00:07:56] Art Bell:  
 Okay, good. Hold it right there. This should be interesting. And again, Doctor Grindlay, I really thank you for being here, way below your pay grade, to address this. In my opinion, but you may get a pretty good argument. This is Midnight.
 
-[00:09:19] Ross Mitchell:  
+[00:09:19] Ross Mitchell (recording):  
 The clock strikes 12, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:09:35] Art Bell:  
