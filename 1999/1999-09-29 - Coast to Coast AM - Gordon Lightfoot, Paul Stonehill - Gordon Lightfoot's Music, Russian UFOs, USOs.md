@@ -146,7 +146,7 @@ Well, I did. I got quite a bit of stuff recorded. I got some management happenin
 Oh, I love that song. Early Morning Rain. No kidding.
 
 [00:14:03] Gordon Lightfoot:  
-Yeah.
+Yeah. Oh, yeah.
 
 [00:14:05] Art Bell:  
 That's a great song.
@@ -302,10 +302,10 @@ Huh? Do you ever wonder, Gordon, where it comes from?
 It, you know, I all I know is I wrote the first one at seventeen in grade twelve in high school, and I kept writing them from that point on. I was a singer. I was wise enough to realize that if I wrote my own songs, I'd be in much better shape all around, and I seem to have the capability of doing it. So I
 
 [00:25:50] Art Bell:  
-You do, but I mean, do but again,
+You do, but I mean, you did it.
 
 [00:25:53] Gordon Lightfoot:  
-Diligently for about ten years before anything really took place.
+But again, diligently for about ten years before anything really took place.
 
 [00:25:59] Art Bell:  
 Still, in all though, here you are today, top of the heap, and so when I say, you ever wonder where it comes from? I mean, the talent, the inherent ability, the God's gift, whatever it is you call it. You ever wonder?
