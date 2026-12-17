@@ -413,7 +413,7 @@ Another way to look at it is we, with that worldview, sharing the stage, we woul
 All right. Getting in the game, Doctor. How can people help you get in the game? We only have a few seconds here.
 
 [00:52:09] Heather Anne Harder:  
-Well, certainly checking our website and becoming a volunteer. We need a lot of citizens to help with this campaign in ballot access across this country and getting the information out. They can call our toll free number one eight hundred six zero three seven nine eight six.
+Well, certainly checking our website and becoming a volunteer. We need a lot of citizens to help with this campaign in ballot access across this country and getting the information out. They can call our toll free number 1-800-603-7986.
 
 [00:52:25] Art Bell:  
 Give that again.
