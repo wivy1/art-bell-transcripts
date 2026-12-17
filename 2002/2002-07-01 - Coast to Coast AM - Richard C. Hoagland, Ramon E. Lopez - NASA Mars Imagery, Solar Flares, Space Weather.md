@@ -1610,7 +1610,7 @@ Back to Earth. Yes,
 But I don't know of any U.S. project that looked at just reflecting light back.
 
 [02:15:16] Art Bell:  
-What do you think of that idea? I read a book called Solar Sunstroke, and I've never been real happy with the idea since. In other words, if the microwave beam should begin wandering, as in the satellite begins to wander a little bit, you could begin cooking things along the ground.
+What do you think of that idea? I read a book called Sunstroke, and I've never been real happy with the idea since. In other words, if the microwave beam should begin wandering, as in the satellite begins to wander a little bit, you could begin cooking things along the ground.
 
 [02:15:34] Ramon E. Lopez:  
 The idea was to keep the power densities in the center of the beam to be about the same as what leaks out of your microwave oven. So,
