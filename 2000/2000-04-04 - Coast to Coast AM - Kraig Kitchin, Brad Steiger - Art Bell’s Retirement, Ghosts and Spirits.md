@@ -367,7 +367,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [00:31:41] Art Bell:  
 It certainly is. Boy, they can build that out. Hey, good morning, everybody. In the first hour, you heard from the premier of... CEO... Premiere, the premier. Yeah, that's it, the premier. The premier, the CEO of Premiere Radio Networks, Kraig Kitchin, and we'll see to it that that hour is repeated. If you missed it, when we go into the repeat hour at three a.m. Pacific time, coming up here in a moment, the grandfather of the paranormal. I don't think that's an understatement. He's grandfather anyway, but he's certainly the grandfather of the paranormal. His name is Brad Steiger. He's been a friend for years and years. He's coming up shortly. I just once again want to note the sad, sad passing of Terence McKenna. Terence McKenna has passed away, and he went apparently in his sleep. And it's sad. You know, a great man, a man who was my friend and I know known to many of you, is gone. And so yet another one is gone. Terence McKenna. Coming up in a moment, Brad Steiger. And by the way, tonight we may, because all of you have, when I've done Ghost to Ghost, there have been so many good stories. We'll cover the new book that Brad has, and some aspects of the paranormal. But I think at some point, I'm going to open the phone lines for ghost stories from you, with the virtual expert on this kind of thing in the world, as far as I am concerned, Brad Steiger. And so we may tell some ghost stories tonight and get Brad's reaction, because they have been nothing short of fabulous when you've told them. So if you have one, prepare it. We will get to that point, I think, tonight. Would be fun.
 
-[00:33:44] Ross Mitchell:  
+[00:33:44] Ross Mitchell (recording):  
 Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [00:33:52] Art Bell:  
@@ -571,7 +571,7 @@ Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. 
 [00:50:23] Art Bell:  
 And of course the grandfather of the paranormal. Brad Steiger is here, who once in a place where there had been violent murders decided to challenge an entity, and for his trouble he was lifted from the ground. Something that gives me the chills just thinking about it. We'll be right back. Stay right where you are.
 
-[00:50:51] Ross Mitchell:  
+[00:50:51] Ross Mitchell (recording):  
 Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [00:51:00] Art Bell:  
@@ -745,7 +745,7 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 [01:09:54] Art Bell:  
 And with Brad Steiger, and maybe sort of a portion of Ghost to Ghost AM, we're soliciting from you the stories that you have told so many times on Ghost to Ghost, maybe even some repeats of those, and then the opinion of an expert. We've got that, Brad Steiger. His brand new book deals with this kind of thing. It's called Shadow World. You'll find it on `amazon.com`. It's just now available, and then eventually, of course, at bookstores across America. But Shadow World, you should definitely check out. The man who's lived in it for so many years, Brad Steiger is here, and we're about to launch into a series of your stories. I'm Art Bell. Stay right where you are.
 
-[01:10:48] Ross Mitchell:  
+[01:10:48] Ross Mitchell (recording):  
 Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:10:56] Art Bell:  
@@ -1075,7 +1075,7 @@ To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-61
 [01:28:38] Art Bell:  
 Well, when you hear it from the lips of those who have experienced it all of a sudden seems very, very real, and it is the Shadow World, right here, right now. That's the name of Brad Steiger's latest book, Shadow World. You can get it on `amazon.com` or probably in bookstores coming up shortly. It's a exactly what we're talking about this morning. Morning. So if you get the opportunity, pick it up. If you have a computer, you can do that right now. If not, why wait for the bookstore? It'll be there shortly.
 
-[01:29:15] Ross Mitchell:  
+[01:29:15] Ross Mitchell (recording):  
 More Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:29:21] Art Bell:  
@@ -1396,7 +1396,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 [01:48:15] Art Bell:  
 Good morning. We're here. Brad Steiger's here. We're talking about yes, things that go bump in the night, huh? The new book by Brad Steiger is called Shadow World. You can catch it at `amazon.com`.
 
-[01:48:29] Ross Mitchell:  
+[01:48:29] Ross Mitchell (recording):  
 Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:48:45] Art Bell:  
@@ -1786,7 +1786,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 [02:07:56] Art Bell:  
 Mother and child reunion is only a motion away. You know, it is said that that means nothing more than a person who write who wrote this song, Mr. Simon, who had chicken and some eggs on a plate. It. Nothing more complicated than that. The mother and child reunion, that close. Think about it.
 
-[02:08:30] Ross Mitchell:  
+[02:08:30] Ross Mitchell (recording):  
 Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [02:08:38] Art Bell:  
@@ -2029,7 +2029,7 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 [02:27:13] Art Bell:  
 Ah, there's never going to be another hour. Good morning, everybody. Brad Steiger is here, kind of the grandfather of the paranormal, and we're letting you tell stories this morning, and then just sort of commenting on them, maybe material for yet another book. So many, so prolific. Brad Steiger now, 149 books. 149 books. The latest of which is Shadow World, available now on, of course, `amazon.com`, or even you may find in your local bookstore already. Anyway, it's worth checking.
 
-[02:28:02] Ross Mitchell:  
+[02:28:02] Ross Mitchell (recording):  
 Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [02:28:10] Art Bell:  
@@ -2263,7 +2263,7 @@ Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rock
 [02:46:11] Art Bell:  
 Good morning, everybody. Brad Steiger is here and he's got a brand new book. It's called Shadow World. You'll find it on `amazon.com` or in your favorite bookstore. It's all about all the things we've been talking about tonight. Now I blew my way right through that break, and you didn't get to hear the end of that story. It's coming up in a moment.
 
-[02:46:41] Ross Mitchell:  
+[02:46:41] Ross Mitchell (recording):  
 Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [02:46:49] Art Bell:  
