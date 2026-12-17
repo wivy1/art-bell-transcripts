@@ -5,11 +5,11 @@
 **Topics:** Deathbed Visions, Eco-Challenge  
 
 [00:00:21] Art Bell:  
-From the high desert and the Great American Southwest, good evening and or good morning wherever you may be across this great land of ours, from Guam way out across the date line in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. This is Coast to Coast AM, and I'm Art Bell. Good morning, everybody. Well, anybody out there know what Eco-Challenge is. Did you happen to see it? I certainly recommended. You'll recall that you watch it. Anyway, in a moment, we have an extreme team to speak with you, which made it all the way through the Eco-Challenge. Tell you all about it in a moment. Actually, that's really a good way to come into this segment, and it's good for all segments. I'm slowly deciding. Anybody out there know what Eco-Challenge is?
+From the High Desert and the Great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours, from Guam way out across the date line in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. This is Coast to Coast AM, and I'm Art Bell. Good morning, everybody. Well, anybody out there know what Eco-Challenge is? Did you happen to see it? I certainly recommended, you'll recall, that you watch it. Anyway, in a moment, we have an extreme team to speak with you, which made it all the way through the Eco-Challenge. Tell you all about it in a moment. Actually, that's really a good way to come into this segment, and it's good for all segments. I'm slowly deciding. Anybody out there know what Eco-Challenge is?
 
 In 1992, Mark Burnett of Survivor fame created Eco-Challenge way back in '92. Based the idea on the New Zealand-based multi-sport and European endurance races, popular during the early '80s, he lengthened the race, removed assistance crews, added a strong environmental message. Sabah 2000 is the seventh Eco-Challenge, Borneo, which is what we're going to talk about tonight. Redefined adventure as 76 four-person teams from 26 different countries set out on what I call non-stop torture. They call it non-stop expedition race, racing through the wild and exotic islands of the Borneo area. Teams travel day and night, no sleep, little sleep, grueling 320-mile race. They faced a host of physical challenges from paddling outrigger canoes to maneuvering mountain bikes along ancient headhunter trails, oh wonderful! Swimming down swollen jungle rivers, trekking through dense leech-infested jungles, climbing and rappelling down a 300-foot cliff, the longest rappel in Eco-Challenge history, and navigating the unforgiving lowlands and deep bat-infested caves. Oh yeah, the cave! Teams must have at least one member of the opposite sex and must cross the finish line together. If a team loses a member to illness, injury, fatigue, or disagreement, they are disqualified.
 
-And we are honored tonight to have the majority of one of those teams with us. I hope they are Playboy Extreme team members, Danelle Folta. No, I know this sounds wild. Why would they have? How could you possibly have on this kind of thing? Playboy centerfolds. Danelle Folta was captain of Playboy Extreme team. And let me see. She was. There's so much to say about all of them in so little time. Miss April, 1995. All of them are athletes. There's Kalin Olson. And Kalin was a Playboy playmate in 1997. Miss August, I believe. Jennifer LaVoie, and she was really something. They really portrayed her in a very interesting way on television. Jennifer was Miss August Playboy Playmate in 1993. I have never had such three on my lines before. I hope all of this works. Now check my website, and you will see a picture of these gals. In fact, the whole team, and there are links to. I think Jennifer has a website. You'll be able to see Jennifer. Remember, a little bit of it is adult oriented, but what we're going to talk about right now is what they did and why they did it. Gals, are you all there?
+And we are honored tonight to have the majority of one of those teams with us. I hope. They are Playboy Extreme Team members, Danelle Folta. Now, I know this sounds wild. Why would they have- How could you possibly have on this kind of thing, Playboy centerfolds? Danelle Folta was captain of Playboy Extreme Team. And let me see. She was. There's so much to say about all of them in so little time. Miss April, 1995. All of them are athletes. There's Kalin Olson. And Kalin was a Playboy Playmate in 1997. Miss August, I believe. Jennifer LaVoie, and she was really something. They really portrayed her in a very interesting way on television. Jennifer was Miss August Playboy Playmate in 1993. I have never had such three on my lines before. I hope all of this works. Now check my website, and you will see a picture of these gals. In fact, the whole team, and there are links to. I think Jennifer has a website. You'll be able to see Jennifer. Remember, a little bit of it is adult-oriented, but what we're going to talk about right now is what they did and why they did it. Gals, are you all there?
 
 [00:04:27] Jennifer LaVoie:  
 I'm here.
@@ -63,7 +63,7 @@ Yeah, well, I shed enough for her.
 All right. I there's so many things I want to ask about. I almost don't know where to begin. I guess number one, what kept you all from quitting? You probably all have your own answers for that, I would imagine.
 
 [00:06:39] Jennifer LaVoie:  
-Yeah. This is Jennifer. I think they even captured it during the show where I said I did. I did not want to quit. I didn't want to be the one, you know, to go to sleep at night knowing that, you know, I caused our team to not be able to finish the Eco-Challenge because, you know, I see these girls a lot, and I didn't want to have to see their faces and be like, have them look at me like, thanks, you know, we could have finished the Eco-Challenge had it been for you. I
+Yeah. This is Jennifer. I think they even captured it during the show where I said I did. I did not want to quit. I didn't want to be the one, you know, to go to sleep at night knowing that, you know, I caused our team to not be able to finish the Eco-Challenge because, you know, I see these girls a lot, and I didn't want to have to see their faces and be like, have them look at me like, thanks, you know, we could have finished the Eco-Challenge had it been for you. I-
 
 [00:07:07] Art Bell:  
 I think that drove a lot of teams, huh?
@@ -75,7 +75,7 @@ Yes, sure. I mean, who wants to be the, you know, who wants to be the quitter? I
 You both have the same answer. Yeah,
 
 [00:07:18] Kalin Olson:  
-I didn't want to disappoint my team. I mean, if anything, I kept going because I wanted to show them that I could keep going too. And we probably just all-all of us. We had to. We went into the race. We all felt the same. We-we raced together. We know each other inside and out. So that helped, you know, a lot during the race when one of us was having a problem or we were down and we weren't feeling well. You know, instead of getting angry, we tried to be understanding. And
+I didn't want to disappoint my team. I mean, if anything, I kept going because I wanted to show them that I could keep going too. And we probably just all of us. We had to. We went into the race. We all felt the same. We raced together. We know each other inside and out. So that helped, you know, a lot during the race when one of us was having a problem or we were down and we weren't feeling well. You know, instead of getting angry, we tried to be understanding. And-
 
 [00:07:49] Art Bell:  
 Is this Kalin? Is this Kalin?
@@ -84,10 +84,10 @@ Is this Kalin? Is this Kalin?
 Yes.
 
 [00:07:51] Art Bell:  
-Okay, stay good and close to your phone, Kalin. For yeah,
+Okay, stay good and close to your phone, Kalin, for me.
 
 [00:07:54] Kalin Olson:  
-I can barely hear you.
+Yeah, I can barely hear you.
 
 [00:07:55] Art Bell:  
 Yep, you got to kind of yell at us, Kalin.
@@ -117,7 +117,19 @@ Okay, hold on. We've got a little bit of something going on here, so let me try 
 Yes.
 
 [00:08:36] Art Bell:  
-Oh, I've got one of you on. I knew I was going to have to. Who is this? Kalin. Kalin. All right. I think that. Well, that did it. Now we've lost them all. I knew this was going to happen because we had one on a cell phone, and I knew that that we were going to lose her. We had lost her once during the setup, and so what we're going to have to do is survive with just one of them. I think. Let's try and get them both back on the line one at a time. They're calling. Yes, I know it's late. Where we're calling. Hello. Hi, Jennifer.
+Oh, I've got one of you on. I knew I was going to have trouble. Who is this?
+
+[00:08:42] Kalin Olson:  
+Kalin.
+
+[00:08:43] Art Bell:  
+Kalin! All right. I think that. Well, that did it. Now we've lost them all. I knew this was going to happen because we had one on a cell phone, and I knew that we were going to lose her. We had lost her once during the setup, and so what we're going to have to do is survive with just one of them. I think. Let's try and get them both back on the line one at a time. They're calling. Yes, I know it's late where we're calling.
+
+[00:09:13] Jennifer LaVoie:  
+Hello?
+
+[00:09:13] Art Bell:  
+Hi, Jennifer.
 
 [00:09:14] Jennifer LaVoie:  
 Hi, I'm here again.
@@ -150,7 +162,7 @@ I will never forget that.
 And you were going up a rope to get to the top of the cave, right? And you sort of I guess everything ran out.
 
 [00:10:21] Jennifer LaVoie:  
-Oh yeah, I just had no energy, love. And you could see me mumbling, "I'm so tired," and I couldn't get my jumar out, and I was just having it. And it was so hot. Nobody can understand unless you're in there. It is like 105 degrees in there with 100% humidity, and it smells like I mean, it's bat guano. So it smells like a sewer. And you can't drink from your water because your body is just full with the bat stuff. Just sticks to your skin. It was horrible.
+Oh yeah, I just had no energy left. And you could see me mumbling, "I'm so tired," and I couldn't get my Jumar out, and I was just having it. And it was so hot. Nobody can understand unless you're in there. It is like 105 degrees in there with 100% humidity, and it smells like I mean, it's bat guano. So it smells like a sewer. And you can't drink from your water because your body is just full with the bat stuff. Just sticks to your skin. It was horrible.
 
 [00:10:55] Art Bell:  
 Yeah. In other words, you had to before you even started up the rope, you had to walk through the bat poop, right?
@@ -180,10 +192,10 @@ Okay. So yeah, you have to walk through the bat guano before you know. Then you 
 Boy, you know, I don't even know how anybody finished the race. To be honest with you, anybody at all. I looked at it and said I said a lot of things that I can't repeat here. But there's no way that I would ever do that. Why did you all even consider doing this in the first place. I just can't imagine it.
 
 [00:12:03] Jennifer LaVoie:  
-This is Jenny again. It was for me. It was a great opportunity. I think it was a great opportunity for all of us. We've been you know doing adventure races for three years now, and okay, so we went right from, you know, we jumped in headfirst. I mean, we went from doing four to five hour adventure races to doing the Eco-Challenge. I think we had planned on doing at least a 24-hour race before doing the Eco, but it just didn't happen that way. And I mean, this was our opportunity to do the you know the world championship Eco-Challenge. It was a great year for us, and we did
+This is Jenny again. It was for me. It was a great opportunity. I think it was a great opportunity for all of us. We've been, you know, doing adventure races for three years now, and okay, so we went right from, you know, we jumped in headfirst. I mean, we went from doing 4- to 5-hour adventure races to doing the Eco-Challenge. I think we had planned on doing at least a 24-hour race before doing the Eco, but it just didn't happen that way. And I mean, this was our opportunity to do the, you know, the world championship Eco-Challenge. It was a great year for us, and we did it.
 
 [00:12:38] Art Bell:  
-It. You made it all the way through. It is absolutely amazing to me that you made it through, or as I said, that anybody at all did. Can you? What would you say was the worst moment, both of you, for you individually? The absolute worst moment.
+You made it all the way through. It is absolutely amazing to me that you made it through, or as I said, that anybody at all did. Can you? What would you say was the worst moment, both of you, for you individually? The absolute worst moment.
 
 [00:12:57] Jennifer LaVoie:  
 I think you saw my worst moment.
@@ -204,10 +216,10 @@ I mean, everybody was shocked at how difficult that whole climbing part was. So 
 Kalin.
 
 [00:13:57] Kalin Olson:  
-Well, I guess you know when we hadn't slept for so long, and it probably hit us all about this around the same time because we had been awake for so many days, and you just you're exhausted, and you just don't want to. We, you know, you're short tempered, and like Jenny said, we just the trek turned into I don't know how many hours to get up that mountain. We had two peaks to climb, and then you know the 300 foot rappel, and then we got poured on in a jungle. We didn't even think we were going to make it to the PC because it was raining so hard, and all of a sudden there were like rivers where there weren't rivers before. And
+Well, I guess you know when we hadn't slept for so long, and it probably hit us all about this around the same time because we had been awake for so many days, and you just you're exhausted, and you just don't want to. We, you know, you're short-tempered, and like Jenny said, we just the trek turned into I don't know how many hours it took us to get up that mountain. We had two peaks to climb, and then you know the 300-foot rappel, and then we got poured on in a jungle. We didn't even think we were going to make it to the PC because it was raining so hard, and all of a sudden there were like rivers where there weren't rivers before. And-
 
 [00:14:35] Art Bell:  
-PC, we should explain to everybody as what passport control.
+PC, we should explain to everybody as what? Passport control?
 
 [00:14:38] Kalin Olson:  
 Passport control, yeah.
@@ -246,7 +258,7 @@ Yeah, I we had problem with leeches. I mean, I've never had a leech before, and 
 You did while you found it in the middle of the night or something.
 
 [00:16:36] Kalin Olson:  
-Yeah, I was actually we were on our bikes and there was one on my leg, and I just had one at the time, and it just scared me to death. I didn't know what to do. Get it off! Get it off! Yeah, and then you know a couple days later we're in the jungle and there are hundreds and thousands on every leaf, falling out of trees, and you just pretty much you just get used to seeing them crawling all over you, and but I don't think you ever really get used to it. It's yeah, it's probably the most. That was the best thing I've ever had.
+Yeah, I was actually we were on our bikes and there was one on my leg, and I just had one at the time, and it just scared me to death. I didn't know what to do. Get it off! Get it off! Yeah, and then you know a couple days later we're in the jungle and there are hundreds and thousands of them on every leaf, falling out of trees, and you just pretty much you just get used to seeing them crawling all over you, and but I don't think you ever really get used to it. It's yeah, it's probably the most. That was the best thing I've ever had.
 
 [00:17:12] Art Bell:  
 Was really. Is this something that somebody talked you guys, you girls, into, or did you actually sit down together and say we could do this? I mean, how did this happen?
@@ -273,10 +285,10 @@ Had you seen tapes of any of the previous Eco-Challenges before you made your de
 Yeah, I did. I actually watched it like two years ago. We were training with our trainer Blaine Reeves, and he's done I think three or four Eco-Challenges, and we sat down and I literally watched all of them. I mean, I couldn't get my eyes away from the TV, and I looked at him and I looked at Danelle and I said, "Don't ever ask me to do that race. I would never do that." And that was like two or three years ago. I sat there going, "These people are crazy."
 
 [00:18:57] Art Bell:  
-You know, there's not a million dollar prize at the end. In fact, you've got to pay to enter, right?
+You know, there's not a $1 million prize at the end. In fact, you've got to pay to enter, right?
 
 [00:19:02] Jennifer LaVoie:  
-Oh, sure. It's so expensive to go in. I mean, I think it cost us about $60,000.
+Oh, sure. It's so expensive to go in. I mean, I think it cost us about $60,000 to enter the race.
 
 [00:19:07] Art Bell:  
 Oh.
@@ -318,10 +330,10 @@ Love of the torture.
 But I mean, that's just not kind of torture. That's the real thing. That's really torture. That's going beyond what a human being, the point where they can go and then somehow mustering it up inside and continuing on. Girls, hold on for a moment. We're at the bottom of the hour. And then of course there's the issue of why would Playboy centerfolds choose to do this? Grizzled guys with you know big guns, yeah maybe. But these girls, huh? Why?
 
 [00:21:55] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:29] Art Bell:  
-It is, and we are talking with Eco-Challenge team, or at least a part of the team, Playboy Extreme, which did an incredible thing. They finished the Eco-Challenge, and just finishing the Eco-Challenge, I would have said. In fact, I know for me would be an impossibility. For most of us, an impossibility. There may be one more opportunity if you haven't seen it on the USA television network to see it. In fact, I think right now they're doing a two hour a recap of the whole thing, and that will occur again later in the month. I think on the 16th. I'm not sure. At any rate, we'll get back to the girls in a moment. All right, well I've got a couple of Playboy gals here actually. Kalin Olson, Miss August Playboy Playmate '97, Jennifer LaVoie, who was Miss August Playboy Playmate in 1993. Also, by the way, on our website we've got links to the well, we've got a photo of the Extreme Team, so you can see all of them up there. We've got Jennifer's website up there, slightly adult material, bear that in mind, and you can go read about Eco-Challenge. All of that on my website if you go to tonight's guest info, you'll see it all right there. Gals, welcome back.
+It is, and we are talking with Eco-Challenge team, or at least a part of the team, Playboy Extreme, which did an incredible thing. They finished the Eco-Challenge, and just finishing the Eco-Challenge, I would have said. In fact, I know for me would be an impossibility. For most of us, an impossibility. There may be one more opportunity if you haven't seen it on the USA television network to see it. In fact, I think right now they're doing a two-hour recap of the whole thing, and that will occur again later in the month. I think on the 16th. I'm not sure. At any rate, we'll get back to the girls in a moment. All right, well I've got a couple of Playboy gals here actually. Kalin Olson, Miss August Playboy Playmate '97, Jennifer LaVoie, who was Miss August Playboy Playmate in 1993. Also, by the way, on our website we've got links to the well, we've got a photo of the Extreme Team, so you can see all of them up there. We've got Jennifer's website up there, slightly adult material, bear that in mind, and you can go read about Eco-Challenge. All of that on my website if you go to tonight's guest info, you'll see it all right there. Gals, welcome back.
 
 [00:23:54] Jennifer LaVoie:  
 Hello.
@@ -330,7 +342,7 @@ Hello.
 Oh, good, you're both still there. Hallelujah. We lost Danelle Folta, unfortunately, to cell phone hell, I just disconnected. All right, you know, when every all the teams were gathering, I think I have a pretty good question. These were a lot of them. Some were amateurs, but most were world class athletes, and even the amateurs were really built up, ready. Amateurs been working for a long time. They must have like looked over at you getting your boat ready and gone. Cool, playmates. That's really nice. But in this race, give me a break. You know, there must have been a lot of that, right?
 
 [00:24:34] Jennifer LaVoie:  
-Yeah, that that started way before that we were in our boats.
+Yeah, that started way before that we were in our boats.
 
 [00:24:37] Kalin Olson:  
 Yeah, people knew we were coming before the race even. Before we even got to Borneo, so they were all over the website.
@@ -348,10 +360,10 @@ Well, they would probably say with you, but we both know it. We both know. We bo
 You know what's funny though? Those same people that were laughing when we crossed the finish line, they were like, "We're so proud of you."
 
 [00:25:19] Art Bell:  
-Ah ha. So
+Aha.
 
 [00:25:20] Jennifer LaVoie:  
-I think they knew as of like maybe the second day that hey, you know, wow, they heard about our bike incident and they were like, wow, these girls are really in this race.
+So I think they knew as of like maybe the second day that hey, you know, wow, they heard about our bike incident and they were like, wow, these girls are really in this race to finish.
 
 [00:25:31] Art Bell:  
 So we'll get to the bike. But take me back to the boat. I, you know, I thought honestly when I was watching that was the end of you all when that boat got a hole in it. I thought maybe that's it. They're out. Huh? Already? Huh? Ha ha ha.
@@ -378,13 +390,13 @@ And did that patch hold up for the rest of the whole thing?
 It did. We did a great job. It did. Yeah, with putty and wood.
 
 [00:26:57] Art Bell:  
-Yeah,
+Yeah.
 
 [00:26:58] Kalin Olson:  
 It worked, and we did some other repairs once we got to the mainland and stuff. Yeah, we had to constantly repair that boat. It was a disaster. It was not the most, you know, it was not the best boat. The outriggers had snapped in half. We had to tie them with string and branches and whatever we could find.
 
 [00:27:17] Art Bell:  
-Mark Burnett was saying that after everybody managed to get up out of the bat poop and then climb, which was horrible, I know for you, but then once you've done that and you get up to the top and you climb a little further and you see how far you have to go, that that I guess was Jen's probably worst moment
+Mark Burnett was saying that after everybody managed to get up out of the bat poop and then climb, which was horrible, I know for you, but then once you've done that and you get up to the top and you climb a little further and you see how far you have to go, that I guess was Jen's probably worst moment-
 
 [00:27:36] Jennifer LaVoie:  
 Because I was so mad.
@@ -525,7 +537,13 @@ Kalin, you went right.
 I think I went first. I sat there for a few minutes and just thinking. It was, and that's scary. Initial jump, but once I did it, you know, your it your smile comes across your face. It's actually kind of fun.
 
 [00:32:55] Jennifer LaVoie:  
-Art, do you remember when you saw the French girl? Sure. Yeah. That was me. I was like, I mean, that wasn't literally me, but that was me. I did the same thing. I was up too high, and I was. Oh, I stepped it down.
+Art, do you remember when you saw the French girl?
+
+[00:32:57] Art Bell:  
+Sure.
+
+[00:32:58] Jennifer LaVoie:  
+Yeah, that was me. I was like, I mean, that wasn't literally me, but that was me. I did the same thing. I was up too high, and I was. Oh, I stepped it down.
 
 [00:33:05] Art Bell:  
 Yeah, she had to step down to the lower rock before she went.
@@ -552,7 +570,7 @@ Yeah, I would imagine.
 You know, I am amazed. I have to say this, but I'm amazed that somebody didn't die.
 
 [00:33:55] Art Bell:  
-Yes,
+Yes.
 
 [00:33:55] Jennifer LaVoie:  
 Oh my. I mean, the river swim alone. It's just like, oh my god, you could have easily gone under and smashed your head on a rock. It just amazes me. Or even the climbing part. I was so afraid. Kalin had taken off. We had got. We had like snapped at each other, and Kalin took off, and we couldn't find her. And I'm like, I just kept thinking she fell. I was so nervous that she had, because there were these open holes, and I mean, you're talking, you know, 5,000 feet down, and I'm thinking, oh my god, you know, we're never going to find Kalin. She's definitely must have fallen. So it's freaky. There's a lot of it's dangerous. It's definitely dangerous.
@@ -561,7 +579,7 @@ Oh my. I mean, the river swim alone. It's just like, oh my god, you could have e
 Who selected Owen West to be the only male part of your team? How did that happen?
 
 [00:34:40] Kalin Olson:  
-We actually we met his brother at a at one of our promotions. We were playing volleyball, and his brother had walked up to tell our captain and said, "You guys should race with my brother Owen. He's done the Eco-Challenge. He's finished as high as second. He's finished five." And when the opportunity came up, she remembered this guy. She talked to him, and sure enough, Mark Burnett. They knew exactly who he was, and they said that is a great guy to race with. And she called him, or they called him, and said, "Hey, Playboy wants you to race on their team." And he originally wasn't going to race at all, his wife pretty much made the decision for him. You're going.
+We actually we met his brother at one of our promotions. We were playing volleyball, and his brother had walked up to tell our captain and said, "You guys should race with my brother Owen. He's done the Eco-Challenge. He's finished as high as second. He's finished fifth." And when the opportunity came up, she remembered this guy. She talked to him, and sure enough, Mark Burnett. They knew exactly who he was, and they said that is a great guy to race with. And she called him, or they called him, and said, "Hey, Playboy wants you to race on their team." And he originally wasn't going to race at all, his wife pretty much made the decision for him. "You're going."
 
 [00:35:18] Art Bell:  
 I take obviously then Playboy sponsored you all into the race, right?
@@ -633,16 +651,22 @@ Wait, you have to hear this funny little story.
 That would be demoralizing.
 
 [00:37:43] Jennifer LaVoie:  
-Exactly. We were actually almost at that last peak before the rappel, and there was two guys on the ground, and we started walking up, and we were getting excited because we knew that the top was you know nearing us, and the guy looked at you know looked at his sick teammate, and he's like, get up, get up, that's the effing Playboy bunnies, you're passing us. So it's kind of funny, and you know what? And our guy teammate said, don't worry, but don't worry, pal, you're not the only team we passed. So it does definitely demoralizes men. And I'm getting a lot of bad feedback. I'm like really surprised on the `USANetwork.com`. They have a message board in the Eco-Challenge section.
+Exactly. We were actually almost at that last peak before the rappel, and there was two guys on the ground, and we started walking up, and we were getting excited because we knew that the top was you know nearing us, and the guy looked at you know looked at his sick teammate, and he's like, "Get up, get up! That's the effing Playboy Bunnies. They're passing us." So it's kind of funny, and you know what? And our guy teammate said, "Don't worry, but don't worry, pal, you're not the only team we passed." So it does definitely demoralizes men. And I'm getting a lot of bad feedback. I'm like really surprised on the `usanetwork.com`. They have a message board in the Eco-Challenge section.
 
 [00:38:28] Art Bell:  
 Oh, message board people are really mean.
 
 [00:38:30] Jennifer LaVoie:  
-Oh my God, I'm like so upset about it that these guys are like saying that you know we really didn't finish and that you know they helped us and we basically were flown in helicopters and pulled with our boats and
+Oh my God, I'm like so upset about it that these guys are like saying that you know we really didn't finish and that you know they helped us and we basically were flown in helicopters and pulled with our boats and-
 
 [00:38:43] Art Bell:  
-What? You want to straighten any of that out? I mean, were you flown around in helicopters? Absolutely not. Did limousines take you from passport control to passport control?
+What? You want to straighten any of that out? I mean, were you flown around in helicopters?
+
+[00:38:48] Jennifer LaVoie:  
+Absolutely not.
+
+[00:38:50] Art Bell:  
+Did limousines take you from passport control to passport control?
 
 [00:38:54] Jennifer LaVoie:  
 Oh, absolutely. Yeah. You know, it just it made I'm just like amazed at the comments and just the stupidity of people, but you know what? I think I've had about almost probably almost 500 emails ever since the show aired, and people are so awesome. I mean, they're so proud of us, and you know what? It's all that matters is what we think. You know, we know that we finished the race, and we're proud of ourselves, and hey, man, we're going to do it again.
@@ -651,7 +675,7 @@ Oh, absolutely. Yeah. You know, it just it made I'm just like amazed at the comm
 What was, you are-
 
 [00:39:21] Jennifer LaVoie:  
-Absolutely
+Absolutely.
 
 [00:39:21] Art Bell:  
 That was going to be one of my last questions. Oops. No, that's fine. We're getting short on time anyway. Would you really do that again?
@@ -696,7 +720,7 @@ I'm just guessing.
 I'm so excited! I mean, that's that would just be another awesome. We're not into the cold. I mean, I can deal with cold because I'm from New Hampshire, but Danelle, I definitely hates the cold weather. And I'm sure.
 
 [00:40:06] Art Bell:  
-Well, yeah, but if they send you to Eastern Africa, that is really really dangerous. I was there. The Big Five are there. I mean, you can be in the middle of sort of shrub brush, and you can have elephants all the way around you, and there's nowhere to run.
+Well, yeah, but if they send you to Eastern Africa, that is really, really dangerous. I was there. The Big Five are there. I mean, you can be in the middle of sort of shrub brush, and you can have elephants all the way around you, and there's nowhere to run.
 
 [00:40:20] Jennifer LaVoie:  
 Oh my God! Well, they had elephants in California too on our bike trail.
@@ -711,36 +735,36 @@ That was pretty freaky.
 What were your impressions of Mark Burnett. He seems such a sweetheart on the regular Survivor, you know. But even on Eco-Challenge, he seems like a nice guy. But my God, the torture he directs!
 
 [00:40:40] Jennifer LaVoie:  
-I think he's a great guy. You know, he gets a bad rap sometimes, but he's a great guy. He's a smart, you know. I mean, God, he's a great marketer. And he loves the sport. I mean, you know, that guy greeted every single winning team that crossed the finish line. So no matter what time of day, what time of night,
+I think he's a great guy. You know, he gets a bad rap sometimes, but he's a great guy. He's a smart, you know. I mean, God, he's a great marketer. And he loves the sport. I mean, you know, that guy greeted every single winning team that crossed the finish line. So no matter what time of day, what time of night you went through.
 
 [00:41:00] Art Bell:  
 So even all the way through the race, girls, you always had sweet thoughts about Mark Burnett every mile you went, right?
 
 [00:41:08] Jennifer LaVoie:  
-Well, yeah. I mean, he was funny. He was so. I mean, he wanted us more than anything cross that finish line, and I heard from one of the like top five teams that they had gotten to PC 17, and they were so excited because they were in the lead, and they're like, yeah, you know, Mark, you know, cool, we're winning, and he goes, yeah, but did you hear that the Playboy Extreme team, you know, made it to PC, you know, 13 or something like that, and they were like, who cares, you know, we're winning. So I just thought that was really funny.
+Well, yeah. I mean, he was funny. He was so. I mean, he wanted us more than anything cross that finish line, and I heard from one of the like top five teams that they had gotten to PC 17, and they were so excited because they were in the lead, and they're like, yeah, you know, Mark, you know, cool, we're winning, and he goes, yeah, but did you hear that the Playboy Extreme Team, you know, made it to PC, you know, 13 or something like that, and they were like, who cares, you know, we're winning. So I just thought that was really funny.
 
 [00:41:40] Art Bell:  
 That is funny.
 
 [00:41:41] Jennifer LaVoie:  
-He's supportive, and so so.
+He's supportive, and so-
 
 [00:41:43] Art Bell:  
-Never a moment did you have a bad word to say about Mark, even at Leech time, even at Chasm time, even at that moment in the cave. Never did you think.
+So never a moment did you have a bad word to say about Mark, even at Leech time, even at Chasm time, even at that moment in the cave. Never did you think.
 
 [00:41:54] Jennifer LaVoie:  
 No, you never really think to you know blame him for anything. But now that you mention it, the mud hill, Jenny, the mud hill that we had to pull our bikes up. Oh yeah, I literally was wearing it. Mark,
 
 [00:42:08] Art Bell:  
-I knew it. I knew it. I knew it. Well, listen, three at first, and now two, boy, Playboy playmates. I've never had them on the phone.
+I knew it. I knew it. I knew it. Well, listen, three at first, and now two, boy, Playboy Playmates. I've never had them on the phone.
 
 [00:43:19] Ross Mitchell:  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:43:52] Art Bell:  
-Do you have any idea what a deathbed vision is? Well, me either. Not exactly. I know what an NDE is, but a deathbed vision. Carla Wills-Brandon, Doctor Brandon. No, she is a doctor, and we'll get to her and what deathbed visions are all about in a moment. Just a couple of things to think about in the news that I just have to touch on. By the way, we just got what an extreme pleasure it was to interview members of the Playboy Extreme Eco-Challenge team in the last hour. Absolutely amazing. I mean, just I don't know whether you saw Eco-Challenge. I recommend it to my audience that you see it. But nothing but respect for them. Playmates, yes. Beautiful playmates, yes. In fact, yes. We've got photographs on my website. If you'll go to program tonight's guest info, you'll see the Playboy Extreme team and you'll see Jennifer LaVoie's site up there as well. That's worth a visit, guys. Anyway, that they did that was beyond all belief for me. In a moment, deathbed visions. Right now, just a couple of items. One from CNN. Let me read a little bit of this. While giving a boost to Mars exploration, thank you very much. The proposed 2002 budget for NASA would scrap a mission to Pluto, tighten the reins on the International Space Station, and cut programs that monitor world climate changes. And I thought, boy, that's interesting. They're cutting the funds for solar and alternative energy development, slashing them, and now they're going to cut the program that monitors world climate change. Does anybody out there see a pattern? Now the U.S. is still trying to get its plane and people, people and plane, I guess, should be in that order, back from China, and it's beginning to get pretty serious. We've had a powerful X-class solar flare, as you know, we had that last night during the program, which triggered radio blackouts and a minor radiation storm, but it also hurled a coronal mass ejection toward Earth. So, today's CME joins another CME already en route to our planet. Now, that's pretty interesting. Forecasters estimate now a 25 percent chance, at least, of severe geomagnetic activity at middle latitudes. That would be me when the CMEs arrive late Wednesday or Thursday. So, in other words, one coronal mass ejection is now joining another, and they're coming right at Mother Earth. Now, these are not as bad, thankfully, as the horrible one, the big one, the monster that missed us, but they have joined like the perfect storm into the perfect CME, and it should be here late Wednesday or Thursday. Skywatchers should be ready for the aurora after sunset on Wednesday tomorrow night. So any time after sunset, keep your eyes peeled. And there's just one more item that I've got to get out to you, and that is. Last night, toward the end of the program, oh my God, did we have some remarkable calls? And I'm going to follow up on it. I promise you, I'm getting zillions of email, and I'm looking for more. We had a call from a man who said that he remembered his memory. Well, first of all, we were talking about time. Let me set it up that way. We were talking about time and the nature of time and time travel and so forth and so on. And the possibility that time travelers could manipulate time. I think you've all seen that-that you could go back in time and change something, and then that would change everything that had ever been. Well, think about this, folks. Suppose somebody had changed something in the past. We would all of a sudden, boom, like that, we'd have new memories, and the old memories would be gone. Only maybe they wouldn't be entirely gone, and that's where it got really interesting. A fellow called up and basically said that you know he remembers from being in high school that he read a book, a history book, saying that Nelson Mandela had been killed, that he didn't get out as we all know and go on to freedom and running South Africa, that instead he was killed in a different timeline. And then I started getting emails like crazy. Here's someone else, Art. Talk about creepy. I also remember reading in the newspaper about Mandela's death in prison. Wonder what all this means, and on and on and on and on. So let's consider that for a second. What if time is being manipulated, kind of like in the movie Frequency? Well, we wouldn't know it exactly, or would we? We might know a little bit about it. We might be our memories might be a little confused about some events. And so, trust me, as I am following up on the shadow people with a guest on the subject Thursday, I will find a guest on the phenomena that we're talking about right now that I don't fully understand, but another one uncovered on this program that I guarantee you, I guarantee you, we're going to follow up on. Be right back.
+Do you have any idea what a deathbed vision is? Well, me either. Not exactly. I know what an NDE is, but a deathbed vision. Carla Wills-Brandon, Doctor Brandon. No, she is a doctor, and we'll get to her and what deathbed visions are all about in a moment. Just a couple of things to think about in the news that I just have to touch on. By the way, we just got what an extreme pleasure it was to interview members of the Playboy Extreme Eco-Challenge team in the last hour. Absolutely amazing. I mean, just I don't know whether you saw Eco-Challenge. I recommend it to my audience that you see it. But nothing but respect for them. Playmates, yes. Beautiful playmates, yes. In fact, yes. We've got photographs on my website. If you'll go to program tonight's guest info, you'll see the Playboy Extreme Team and you'll see Jennifer LaVoie's site up there as well. That's worth a visit, guys. Anyway, that they did that was beyond all belief for me. In a moment, deathbed visions. Right now, just a couple of items. One from CNN. Let me read a little bit of this. While giving a boost to Mars exploration, thank you very much. The proposed 2002 budget for NASA would scrap a mission to Pluto, tighten the reins on the International Space Station, and cut programs that monitor world climate changes. And I thought, boy, that's interesting. They're cutting the funds for solar and alternative energy development, slashing them, and now they're going to cut the program that monitors world climate change. Does anybody out there see a pattern? Now the U.S. is still trying to get its plane and people, people and plane, I guess, should be in that order, back from China, and it's beginning to get pretty serious. We've had a powerful X-class solar flare, as you know, we had that last night during the program, which triggered radio blackouts and a minor radiation storm, but it also hurled a coronal mass ejection toward Earth. So, today's CME joins another CME already en route to our planet. Now, that's pretty interesting. Forecasters estimate now a 25% chance, at least, of severe geomagnetic activity at middle latitudes. That would be me when the CMEs arrive late Wednesday or Thursday. So, in other words, one coronal mass ejection is now joining another, and they're coming right at Mother Earth. Now, these are not as bad, thankfully, as the horrible one, the big one, the monster that missed us, but they have joined like the perfect storm into the perfect CME, and it should be here late Wednesday or Thursday. Skywatchers should be ready for the aurora after sunset on Wednesday tomorrow night. So any time after sunset, keep your eyes peeled. And there's just one more item that I've got to get out to you, and that is. Last night, toward the end of the program, oh my God, did we have some remarkable calls? And I'm going to follow up on it. I promise you, I'm getting zillions of email, and I'm looking for more. We had a call from a man who said that he remembered his memory. Well, first of all, we were talking about time. Let me set it up that way. We were talking about time and the nature of time and time travel and so forth and so on. And the possibility that time travelers could manipulate time. I think you've all seen that-that you could go back in time and change something, and then that would change everything that had ever been. Well, think about this, folks. Suppose somebody had changed something in the past. We would all of a sudden, boom, like that, we'd have new memories, and the old memories would be gone. Only maybe they wouldn't be entirely gone, and that's where it got really interesting. A fellow called up and basically said that you know he remembers from being in high school that he read a book, a history book, saying that Nelson Mandela had been killed, that he didn't get out as we all know and go on to freedom and running South Africa, that instead he was killed in a different timeline. And then I started getting emails like crazy. Here's someone else, Art. Talk about creepy. I also remember reading in the newspaper about Mandela's death in prison. Wonder what all this means, and on and on and on and on. So let's consider that for a second. What if time is being manipulated, kind of like in the movie Frequency? Well, we wouldn't know it exactly, or would we? We might know a little bit about it. We might be our memories might be a little confused about some events. And so, trust me, as I am following up on the shadow people with a guest on the subject Thursday, I will find a guest on the phenomena that we're talking about right now that I don't fully understand, but another one uncovered on this program that I guarantee you, I guarantee you, we're going to follow up on. Be right back.
 
-All right, I guess we're back sooner than we thought we were going to be, so we can do this a different way. This has been a night of some technical nightmare. I'll tell you right now, we'll do it a little differently. What we'll do is we'll do our commercial first, and then we'll do the rest of it. All right, a deathbed vision. Here comes Carla Wills-Brandon, M.A., Ph.D., author of eight published books on spiritual development, the departing visions of the dying, self-esteem, sexual trauma, addiction, alternative health and recovery. That's a lot of writing. She's appeared on a number of TV programs like Politically Incorrect, Geraldo Rivera, Montel Williams, Sally Jessy Raphael, The Howard Stern Show. And has lectured across the United States and the United Kingdom. As Carla Brandon continues to work, Howard Stern continues to work as a licensed marriage and family therapist in private practice with her husband of 25 years, Michael Brandon, who's also a doctor. The Brandons have two children, and we'll name off all her books later. Howard Stern. How you doing?
+All right, I guess we're back sooner than we thought we were going to be, so we can do this a different way. This has been a night of some technical nightmare. I'll tell you right now, we'll do it a little differently. What we'll do is we'll do our commercial first, and then we'll do the rest of it. All right, a deathbed vision. Here comes Carla Wills-Brandon, M.A., Ph.D., author of eight published books on spiritual development, the departing visions of the dying, self-esteem, sexual trauma, addiction, alternative health and recovery. That's a lot of writing. She's appeared on a number of TV programs like Politically Incorrect, Geraldo Rivera, Montel Williams, Sally Jessy Raphael, The Howard Stern Show. And has lectured across the United States and the United Kingdom. As Carla Brandon continues to work- Howard Stern? Continues to work as a licensed marriage and family therapist in private practice with her husband of 25 years, Michael Brandon, who's also a doctor. The Brandons have two children, and we'll name off all her books later. Howard Stern? How you doing?
 
 [00:51:49] Carla Wills-Brandon:  
 Oh, oh, that brings back fond memories.
@@ -761,7 +785,7 @@ No, and all he did was flummit me. Well, I tried to explain to him what a deathb
 I guess then Howard already had the answer to the question about love or sex, so he just didn't bother to.
 
 [00:52:25] Carla Wills-Brandon:  
-I was prepared. I was prepared for his rudeness, and I just let it roll right off my back. Unexpected, what he did ask, but
+I was prepared. I was prepared for his rudeness, and I just let it roll right off my back. Unexpected, what he did ask, but-
 
 [00:52:36] Art Bell:  
 Yeah, you know, actually, though off air, Howard's a good guy.
@@ -773,7 +797,7 @@ Is he really? That's nice to hear.
 It's good for you to know, so you don't suffer with all the wrongs.
 
 [00:52:46] Carla Wills-Brandon:  
-Well, I will tell you something. I he figured out that he wasn't going to rattle me, and eventually he just said, " Well, you seem like a nice woman. Thank you so much.
+Well, I will tell you something. I he figured out that he wasn't going to rattle me, and eventually he just said, "Well, you seem like a nice woman. Thank you so much."
 
 [00:52:58] Art Bell:  
 Really?
@@ -818,7 +842,7 @@ I knew it.
 He did talk about some things that I won't share.
 
 [00:53:42] Art Bell:  
-Yeah, don't share that with me. Yeah. All right. Off here, also. I'm off here. I'm very interested. Oh, by the way, just before we go on, you had comments on the Playboy Extreme team. Listening to them in the first hour, I guess you heard them, huh?
+Yeah, don't share that with me. Yeah. All right. Off here, also. I'm off here. I'm very interested. Oh, by the way, just before we go on, you had comments on the Playboy Extreme Team. Listening to them in the first hour, I guess you heard them, huh?
 
 [00:53:57] Carla Wills-Brandon:  
 If I had even attempted to do something like that, I would have had a deathbed vision. I'm stunned because I went to the website and I looked at these girls, and they're pretty and they're slight and they're, and to hear them talk about what they did, I was absolutely stunned.
@@ -833,7 +857,7 @@ I'm totally amazed.
 All right, well, let's talk a little bit about deathbed visions. Is it an acronym for NDEs, or is a deathbed vision a separate item?
 
 [00:54:41] Carla Wills-Brandon:  
-It's a totally separate item. Uh huh. Raymond Moody talks a lot about deathbed visions, and I saw that you're going to have Dannion on tomorrow night, and he'll talk about, I mean, a near death experience.
+It's a totally separate item. Uh huh. Raymond Moody talks a lot about deathbed visions, and I saw that you're going to have Dannion on tomorrow night, and he'll talk about, I mean, a near-death experience.
 
 [00:54:55] Art Bell:  
 No, Dannion's not on tomorrow night.
@@ -845,13 +869,13 @@ Oh, he isn't.
 No, he's on. Let's see, today's Wednesday. Tomorrow's no, today's Tuesday.
 
 [00:55:02] Carla Wills-Brandon:  
-Oh,
+Oh.
 
 [00:55:02] Art Bell:  
 I'm so long. He's on. It's next week. Dannion's on.
 
 [00:55:04] Carla Wills-Brandon:  
-Oh, okay. Well, he'll talk about his near death experience, and a near death experience is where somebody comes to the point of death, and they have an experience which involves going through a tunnel, meeting up with deceased relatives, seeing a bright light, but they don't cross that boundary. They come back to tell us.
+Oh, okay. Well, he'll talk about his near-death experience, and a near-death experience is where somebody comes to the point of death, and they have an experience which involves going through a tunnel, meeting up with deceased relatives, seeing a bright light, but they don't cross that boundary. They come back to tell us.
 
 [00:55:26] Art Bell:  
 Do you think that an NDE only qualifies if the person lost all of their life signs, you know, no breathing, no heartbeat, whatever, technically, really dead.
@@ -893,7 +917,7 @@ That's true.
 Okay, and so that's what happened, and then you have the experience of sitting there and watching somebody actually talk to their dead relative.
 
 [00:58:22] Carla Wills-Brandon:  
-Oh, it's fascinating! It's absolutely fascinating. Now, a lot of people when they pass, they're unconscious, so a person has to be conscious when they have this experience, but there have been accounts, and I've gotten lots of emails regarding this, where someone is in a coma, or somebody is unconscious, and then they do have that rally at the end, and they will be talking about having visited with their mother who passed on, or their deceased partner, or a child, or somebody. But yes, it's I can't tell you how many emails I've gotten. It's consistent, account after account after account, and there aren't a lot of books out there on this topic. But interestingly, in the '60s, there was a huge body of research that was done by a couple of researchers, and what they did is they took a look at people who were passing in America and people who were passing in India, and they interviewed doctors and nurses. And what they asked them to do was to document any unusual activity that happened at the moment of these passing.
+Oh, it's fascinating! It's absolutely fascinating. Now, a lot of people when they pass, they're unconscious, so a person has to be conscious when they have this experience, but there have been accounts, and I've gotten lots of emails regarding this, where someone is in a coma, or somebody is unconscious, and then they do have that rally at the end, and they will be talking about having visited with their mother who passed on, or their deceased partner, or a child, or somebody. But yes, it's I can't tell you how many emails I've gotten. It's consistent, account after account after account, and there aren't a lot of books out there on this topic. But interestingly, in the '60s, there was a huge body of research that was done by a couple of researchers, and what they did is they took a look at people who were passing in America and people who were passing in India, and they interviewed doctors and nurses. And what they asked them to do was to document any unusual activity that happened at the moment of these passings.
 
 [00:59:32] Art Bell:  
 Right.
@@ -905,7 +929,7 @@ And what these nurses and doctors reported to these researchers were these visio
 I had a less dramatic occurrence. I knew my dad was sick. He had cancer, and it was throughout him at this point. And I had already been told I had to come back and visit. I had airline reservations to go the next day, and they said he was quite animated and okay. But the phone rang, and I told my wife my dad's passed away. I knew it was my dad who had passed away. Now, that's close in, and it was already much on my mind because I was about to get on an airplane anyway. But I knew it when that phone rang. I knew it, and I actually felt it a little bit beforehand. I felt something. I know I felt something, and I was on edge, and I was like waiting for the call. And when it came, I said, "That's it," and it was.
 
 [01:01:56] Carla Wills-Brandon:  
-That's a very very common form of a deathbed vision, where there is this intuitive knowing that a loved one has passed. My husband and I were in Taos, New Mexico. We were doing some strange woo woo thing up there. I can't you know fire walking or something, and we had I had a sense that something was really wrong with his uncle, and I just felt agitated and irritated and really uncomfortable. And the next morning, we received a phone call that his uncle had passed. But that's an incredibly common type of experience for an awful lot of people. Not unusual at all.
+That's a very, very common form of a deathbed vision, where there is this intuitive knowing that a loved one has passed. My husband and I were in Taos, New Mexico. We were doing some strange woo woo thing up there. I can't you know fire walking or something, and we had I had a sense that something was really wrong with his uncle, and I just felt agitated and irritated and really uncomfortable. And the next morning, we received a phone call that his uncle had passed. But that's an incredibly common type of experience for an awful lot of people. Not unusual at all.
 
 [01:02:32] Art Bell:  
 Okay, well, that's is that passed off as some kind of telepathy? Do you think, or is it something from the collective consciousness? You know, kind of like a oh I don't know some kind of sharp message that suddenly passes for those that can receive it, those that are close. I what is it?
@@ -920,10 +944,10 @@ Yes, I oh I know about that, but they will on this program.
 Oh good, I can't wait.
 
 [01:03:10] Art Bell:  
-All right, doctor, hold on, stay right there. My guest is a very interesting woman indeed. She is Carla Wills-Brandon, doctor. I'm Art Bell. We're talking about deathbed visions, and there's a lot to talk about. Leave me, so keep it parked right where you've got it. It's going to be quite a night. Already has been, actually.
+All right, doctor, hold on, stay right there. My guest is a very interesting woman indeed. She is Carla Wills-Brandon, doctor. I'm Art Bell. We're talking about deathbed visions, and there's a lot to talk about, believe me, so keep it parked right where you've got it. It's going to be quite a night. Already has been, actually.
 
 [01:04:29] Ross Mitchell:  
-Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:05:13] Art Bell:  
 Certainly, as my guest is Dr. Carla Wills-Brandon. We're talking about deathbed visions. Really interesting subject. Not the same as NDEs. Very distinctly different. We'll get right back to her. By the way, I understand that we are having flare activity. That is to say, we're having a geomagnetic storm right now. So, if you're having trouble receiving us at a distance, that's why. The sun's doing it, folks. We'll be right back. All right, back now to our guest, Dr. Carla Wills-Brandon. Dr. Brandon, welcome back.
@@ -944,7 +968,13 @@ Way down here where I am. Where are you?
 I'm in Galveston.
 
 [01:06:07] Art Bell:  
-You may have it down there. You did last time. I think it got down there last time. Yes. So wait and see. These are just amazing times. Anyway, listen. Aside, and this is an important question for me. Are you listening to the program? Do you listen every now and then?
+You may have it down there. You did last time. I think it got down there last time. Yes.
+
+[01:06:12] Carla Wills-Brandon:  
+Let's wait and see.
+
+[01:06:13] Art Bell:  
+These are just amazing times. Anyway, listen. Aside, and this is an important question for me. Are you listening to the program? Do you listen every now and then?
 
 [01:06:24] Carla Wills-Brandon:  
 Yes, I do.
@@ -971,13 +1001,13 @@ Interestingly, a lot of times individuals will share that they see either celest
 Sure.
 
 [01:07:59] Carla Wills-Brandon:  
-That might seem a little bit odd, but the main reason why I decided to go ahead and sit down and put together the book that I put together on this was because my three-year-old son had a deathbed vision. Oh. My father-in-law was passing. He was a hardcore atheist. Hung on till the last breath, he finally did pass in my husband's arms. But about two weeks before he passed, my three-year-old started talking about seeing somebody named Thomas. And we'd be driving in the car, and I we live on an island, so I have to go to the mainland to shop a lot. And he would start talking about Thomas and let Thomas drive, and Thomas just sort of became a part of the family. At first, I thought, well, the stress of the family and the stress of the passing of Pop-that's what's going on with my son. Well, I was sitting with a rabbi friend of mine, and I said, you know, have you ever heard of the term Thomas? And he took out his pen. He's a real historian, and he wrote it out. And first, he wrote it out in Hebrew, and then he translated it into Aramaic. And he said, " Well, one interpretation of that word. Now, that's a very archaic word. I don't know where you're hearing that because it's not commonly used." He said, " One interpretation of that is angel of death." And every hair on the back of my neck stood up."
+That might seem a little bit odd, but the main reason why I decided to go ahead and sit down and put together the book that I put together on this was because my three-year-old son had a deathbed vision. Oh. My father-in-law was passing. He was a hardcore atheist. Hung on till the last breath, he finally did pass in my husband's arms. But about two weeks before he passed, my three-year-old started talking about seeing somebody named Damus. And we'd be driving in the car, and I we live on an island, so I have to go to the mainland to shop a lot. And he would start talking about Damus and let Damus drive, and Damus just sort of became a part of the family. At first, I thought, well, the stress of the family and the stress of the passing of Pop, that's what's going on with my son. Well, I was sitting with a rabbi friend of mine, and I said, you know, have you ever heard of the term Damus? And he took out his pen. He's a real historian, and he wrote it out. And first, he wrote it out in Hebrew, and then he translated it into Aramaic. And he said, "Well, one interpretation of that word. Now, that's a very archaic word. I don't know where you're hearing that because it's not commonly used." He said, "One interpretation of that is angel of death." And every hair on the back of my neck stood up.
 
 [01:09:22] Art Bell:  
 Sure.
 
 [01:09:23] Carla Wills-Brandon:  
-Now, after my father-in-law passed, you know, we didn't hear any more about Damas. But lots and lots of people have reported visitations from angels, from deceased relatives, from celestial beings. From I received one today, an interesting one today, where a woman said that that her father was seeing somebody in a overcoat and a top hat. So for some reason, people who are getting ready to pass are being visited, and these visitors come with a specific purpose, and the purpose is to ease the passage of death.
+Now, after my father-in-law passed, you know, we didn't hear any more about Damus. But lots and lots of people have reported visitations from angels, from deceased relatives, from celestial beings. From I received one today, an interesting one today, where a woman said that her father was seeing somebody in a overcoat and a top hat. So for some reason, people who are getting ready to pass are being visited, and these visitors come with a specific purpose, and the purpose is to ease the passage of death.
 
 [01:10:03] Art Bell:  
 Which makes the next question for me very important, and for a lot of the audience too, and that is that the critics say that look, you're dying. Your brain, as a reflex mechanism to protect itself, begins releasing all kinds of things. I suppose dopamine, other things that will ease the transition to death. It's part of the life cycle, and that our brain does that, and then if that's not enough, then there's the medication part of it. People a lot of times are, well, frankly, pretty doped up toward the end to prevent the pain. So let's address both of those. Why do you think those are not the most logical answer to this whole thing?
@@ -1001,16 +1031,22 @@ But that's a for a when one is in a hallucination.
 Yes,
 
 [01:12:49] Carla Wills-Brandon:  
-That reality is very very real for them.
+That reality is very, very real for them.
 
 [01:12:52] Art Bell:  
-Of course it is, as real as the one I'm in right now. Is what I'm telling you. So exactly. So then, if it's that real when you're hallucinating, how do we know, deathbed visions are not hallucinations? After all, our brain remembers these people that have passed, or does do we occasionally see people that that we don't remember that our brain could not possibly be recalling from its own banks?
+Of course it is, as real as the one I'm in right now is what I'm telling you. So-
+
+[01:12:55] Carla Wills-Brandon:  
+Exactly.
+
+[01:12:56] Art Bell:  
+So then, if it's that real when you're hallucinating, how do we know deathbed visions are not hallucinations? After all, our brain remembers these people that have passed, or does- do we occasionally see people that we don't remember that our brain could not possibly be recalling from its own banks?
 
 [01:13:20] Carla Wills-Brandon:  
-Well, here's another example. This is one of my.
+Well, here's another example. This is one of my favorite-
 
 [01:13:23] Art Bell:  
-See that's how you'll get me.
+See, that's how you'll get me.
 
 [01:13:25] Carla Wills-Brandon:  
 This is one of my favorite. Oh, I have lots, lots, lots. But a woman shared with me that her father was in a nursing home and he was getting ready to pass. Now she had two siblings. One of the siblings accompanied her on a regular basis to visit the father. The other one was rarely around, so it wasn't unusual for him to not show up at his father's bedside. Well, as her father's passing neared, the one sibling who was rarely around was murdered. The other two remaining siblings decided not to share this information with their father because they had decided he was having such a rough time.
@@ -1082,7 +1118,7 @@ Oh.
 Right before he was assassinated, he had a dream, and it's a very interesting dream. He had in this dream he was walking around the White House, and there was a lot of crying and a lot of weeping, and he went up to somebody and he said, "Why is everybody so upset?" And the person in the dreams that looked at him and said, "Don't you know somebody has assassinated the president?" So the historically, there are lots of accounts of deathbed visions. Billy Graham's grandmother, I think it was, as her death drew near, she had a vision of her deceased husband. And when he was alive, he had lost part of his leg in a war, but in the vision, his leg he was whole and complete. And that was the comment that she made. She said, "Oh my goodness, there's my Ben, and he's whole and complete." So, you know, these visions have been with us for a while. It's just that nobody's talking about them because I really do think that we're afraid to talk openly about.
 
 [01:20:02] Art Bell:  
-Okay, let's see if this is in the same category. This may sound stupid to you, certainly compared to what you're talking about, but we have cats. My wife and I have three cats. One of them, named Abby, we got on the night we got married in the chapel. We got married in Las Vegas. We found this cat. That was ten years ago. Brought it home. Did fine for ten years. I never in my life had a dream about a cat. I have never dreamt about a cat. I woke up one morning and I was crying. You know, your cats are like your kids, right? I woke up crying and said, "Hun, I dreamed that Shadow." I said Shadow was dead, died. And two days later, Abby's liver failed, and we took him into emergency. Was in there for three weeks. He had a cat in the. I mean, they were having to breathe for him down there and everything, and he eventually regained health. He's healthy again, amazingly. His liver turned back on. His liver had turned off completely, and he was thin and yellow and dying. And I had never had a dream about a cat, but here I have a dream about one of our cats dying two days before it just about happens. And I, you know, so what is that? Is that my mind? Am I looking ahead at some event? Is my cat warning me of something about to happen? Is there just some cosmic general message that's sent out like the spam email or something? You know, cat in trouble. My God, what was it? What happened? It's somehow intertwined with all this. I don't know how.
+Okay, let's see if this is in the same category. This may sound stupid to you, certainly compared to what you're talking about, but we have cats. My wife and I have three cats. One of them, named Abby, we got on the night we got married in the chapel. We got married in Las Vegas. We found this cat. That was ten years ago. Brought it home. Did fine for ten years. I never in my life had a dream about a cat. I have never dreamt about a cat. I woke up one morning and I was crying. You know, your cats are like your kids, right? I woke up crying and said, "Hun, I dreamed that Shadow." I said Shadow was dead, died. And two days later, Abby's liver failed, and we took him into emergency. Was in there for three weeks. He had a cat NDE. I mean, they were having to breathe for him down there and everything, and he eventually regained health. He's healthy again, amazingly. His liver turned back on. His liver had turned off completely, and he was thin and yellow and dying. And I had never had a dream about a cat, but here I have a dream about one of our cats dying two days before it just about happens. And I, you know, so what is that? Is that my mind? Am I looking ahead at some event? Is my cat warning me of something about to happen? Is there just some cosmic general message that's sent out like the spam email or something? You know, cat in trouble. My God, what was it? What happened? It's somehow intertwined with all this. I don't know how.
 
 [01:21:51] Carla Wills-Brandon:  
 It is because I also received an account from a woman who shared with me that her dog was at the vet and she was at home and she was reading the newspaper and the dog was going in for a routine checkup and she looked up at the clock for some unknown reason and then looked back down and was reading the paper and she felt a brush up against her leg and she reached down. She thought that her pup was down there and she was going to pet him. And then she realized, oh, he's not here. He's at the vet. And about an hour later, she received a phone call and she was informed that her pup had passed. Her pup had passed at the exact time that she had looked at the clock on the wall. So, you know, I'm not real sure.
@@ -1097,7 +1133,7 @@ We're touching the unknown here.
 We sure are. Because would this be the dying person sending out some kind of message? Would it be the living person with such a close connection simply plucking a message from the ether, a general kind of message that you know someone you love is close or has died? Or you're right. We're in the unknown.
 
 [01:23:00] Carla Wills-Brandon:  
-Well, there's a connection here. Something is going on. So often, I'll receive email from people who will share with me that they were sitting next to the bed of a loved one who was passing, and all of a sudden, they had a sense that there was a presence in the room. One woman shared that she had just this really strong sense that her father was her deceased father was in the room, and I think her mother was passing. And she turned and looked in the doorway, and she saw her father standing there, and he looked whole and healthy, and he had been gone for two decades. So yeah, somehow we're connected. Somehow those who have been here before us may be reaching out to us. I don't know, but something is going on, and my purpose is to sort of be a catalyst to get people to start talking about this. Also, do you know how sad it is to receive emails from people who say things such as, " Dear Carla, my wife passed 50 years ago. At the moment of her passing, after being very ill for three months, she sat up in bed and called out to her own mother with her arms outstretched, with a smile on her face for the first time in months. It was absolutely beautiful. It brought me such comfort. It helped her transition. And I haven't shared this with anybody in 50 years. I get emails like that all of the time.
+Well, there's a connection here. Something is going on. So often, I'll receive email from people who will share with me that they were sitting next to the bed of a loved one who was passing, and all of a sudden, they had a sense that there was a presence in the room. One woman shared that she had just this really strong sense that her father was her deceased father was in the room, and I think her mother was passing. And she turned and looked in the doorway, and she saw her father standing there, and he looked whole and healthy, and he had been gone for two decades. So yeah, somehow we're connected. Somehow those who have been here before us may be reaching out to us. I don't know, but something is going on, and my purpose is to sort of be a catalyst to get people to start talking about this. Also, do you know how sad it is to receive emails from people who say things such as, "Dear Carla, my wife passed 50 years ago. At the moment of her passing, after being very ill for three months, she sat up in bed and called out to her own mother with her arms outstretched, with a smile on her face for the first time in months. It was absolutely beautiful. It brought me such comfort. It helped her transition. And I haven't shared this with anybody in 50 years." I get emails like that all of the time.
 
 [01:24:35] Art Bell:  
 So do I.
@@ -1106,10 +1142,10 @@ So do I.
 It's heartbreaking. Oh, I'm sure you do too.
 
 [01:24:38] Art Bell:  
-So do I. The only, hold on, we're at the top of the. The only really heartbreaking thing about all of this is if it's not true, if it's true
+So do I. The only, hold on, we're at the top of the hour. The only really heartbreaking thing about all of this is if it's not true, if it's true-
 
 [01:25:27] Ross Mitchell:  
-Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:05] Art Bell:  
 It is so weird doing a show under these conditions. We are having major to severe geomagnetic storm conditions right now, and a lot of you are probably getting fading and disruptions of your radio signals, and all kinds of things are going on. As a combined, the perfect CME, I have decided to call it, is headed toward us from two recent biggies that erupted on the sun. These are strange times. Listen, I forgot to welcome WDAK in Columbus, Georgia. Welcome to the network. They're 540 on the dial in Columbus, Georgia, and we're sure glad to have you along. Should have welcomed you in the first hour, but I got all wrapped up with the playmates. Sure, even you all can understand. Hope you can anyway. These really are strange conditions, folks. Strange things going on the radio and off the radio and all around us. It's the nature of the time we live in, I guess. My guest will be back in a moment. We're discussing deathbed visions with Dr. Carla Wills-Brandon. Stay right there.
@@ -1135,7 +1171,7 @@ Really strong storms. It looks like it's right down the middle of the states. So
 I guess so. All right. There's something called the DBV stare, deathbed vision stare. I can only guess that means that when somebody's having these visions, they get sort of a far off look in their eye, a kind of a blank stare from our point of view, I suppose. But I'm just guessing. What is it?
 
 [01:29:16] Carla Wills-Brandon:  
-Well, the deathbed stare is something that I have witnessed time and time again with people who are passing. And what tends to happen, it usually happens with people who are unable to communicate for some reason, verbal ability is lost. And what tends to happen is they seem to be tracking something. I mean, they're really, really looking at something. For people who experience the deathbed stare who are communicative, what they will oftentimes do is they will be looking at something, and a family member or medical person will say something to them, and they will turn and they will talk. A lot of the accounts that I have received have been accounts where the person who's getting ready to pass is very lucid, very here with it, not on a lot of medication, but then they sort of gently return to looking at whatever it is they're looking at. Sometimes they'll even say, " Don't you see them standing in the corner?" or " Look at them, they're all around my bed. You can't see them, but there's just this intense gaze towards a part of the room, a real, just a real directed sort of look. I got an account today where a woman was sharing that I guess her dad was talking to somebody in the hospital, and that he would talk to, he would gaze at the corner of the room and nod his head several times as if in conversation, and appear to be answering some questions. And then he would turn to her and carry on a little conversation with her, and then suddenly turn back to the corner of the room and continue the conversation with whomever was in the room with him. So this is another consistency that I've picked up in looking at these.
+Well, the deathbed stare is something that I have witnessed time and time again with people who are passing. And what tends to happen, it usually happens with people who are unable to communicate for some reason, verbal ability is lost. And what tends to happen is they seem to be tracking something. I mean, they're really, really looking at something. For people who experience the deathbed stare who are communicative, what they will oftentimes do is they will be looking at something, and a family member or medical person will say something to them, and they will turn and they will talk. A lot of the accounts that I have received have been accounts where the person who's getting ready to pass is very lucid, very here with it, not on a lot of medication, but then they sort of gently return to looking at whatever it is they're looking at. Sometimes they'll even say, "Don't you see them standing in the corner?" or "Look at them, they're all around my bed." You can't see them, but there's just this intense gaze towards a part of the room, a real, just a real directed sort of look. I got an account today where a woman was sharing that I guess her dad was talking to somebody in the hospital, and that he would talk to, he would gaze at the corner of the room and nod his head several times as if in conversation, and appear to be answering some questions. And then he would turn to her and carry on a little conversation with her, and then suddenly turn back to the corner of the room and continue the conversation with whomever was in the room with him. So this is another consistency that I've picked up in looking at these.
 
 [01:31:07] Art Bell:  
 Sounds just like Mr. Black, huh?
@@ -1252,7 +1288,7 @@ Do you recall offhand whether the second one confirmed the first one or?
 The second one confirmed the first one.
 
 [01:37:39] Art Bell:  
-It did.
+It did?
 
 [01:37:40] Carla Wills-Brandon:  
 Yes. Interesting, huh?
@@ -1312,10 +1348,16 @@ Oh, believe me, you just answered the question.
 Yes, sad, isn't it?
 
 [01:40:30] Art Bell:  
-Yeah, very sad. That's really sad. So, so because some of these people might be agnostic or worse, they don't care to document their visions of anything that documents after death because well, because it doesn't confirm what our church doctrine says.
+Yeah.
+
+[01:40:32] Carla Wills-Brandon:  
+Very sad.
+
+[01:40:33] Art Bell:  
+That's really sad. So because some of these people might be agnostic or worse, they don't care to document their visions of anything that documents after death because well, because it doesn't confirm what our church doctrine says.
 
 [01:40:49] Carla Wills-Brandon:  
-Exactly. I talked to a minister's wife and she said, you know, I think it's really really sad that so many people in our religious dominates denomination don't feel safe talking about this. That came from the lips of the wife of a Baptist minister. And also, rabbi friends of mine have shared how this sort of thing is not quote politically correct to discuss. So within the clergy itself, this isn't a comfortable topic.
+Exactly. I talked to a minister's wife and she said, you know, I think it's really, really sad that so many people in our religious denomination don't feel safe talking about this. That came from the lips of the wife of a Baptist minister. And also, rabbi friends of mine have shared how this sort of thing is not quote politically correct to discuss. So within the clergy itself, this isn't a comfortable topic.
 
 [01:41:27] Art Bell:  
 No, that's it. I'm not sending off for my brother Bell certificate. You know, that astounds me. But maybe I guess it shouldn't. It really shouldn't. After all, we've been killing in his name for a long time now, and we still do it.
@@ -1339,13 +1381,13 @@ Have you ever considered that science for scientists is their religion, and peop
 Yeah, but for me, scientists, good ones, sitting up there in front of I don't know a congressional committee and on Dan Rather at night saying, look, at the moment of death, three quarters of an ounce is lost. Science cannot tell us why. We have no idea why, but it does indicate, give credence to the thought that there is something that leaves the body at the instant of death. That's really important. Hold on, we're at the bottom of the hour, doctor, and we'll be right back. I'm Art Bell. This is Coast to Coast AM.
 
 [01:45:36] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:46:08] Art Bell:  
 Good morning from the High Desert. We'll get back to my guest in a moment. I'm getting reports that NOAA has issued tornado warnings or watches for parts of Iowa, Kansas, Missouri, Nebraska, Oklahoma, and Texas. And if you look at the Weather Channel weather map right now, you'll see the hail line and the tornado warning line crosses about a third of the nation. Now this is springtime, and it's time that these kinds of things happen. But I can't remember a time when I've seen it across as large an area as this. And listen to me, you watch out. As the day wears on today, and we get solar heating, it's going to obviously get much worse in those areas and areas just to the east as the you know system moves east. If that's what it's doing, I think it is. So you keep your head down today, y'all. Here. Well, all right. Let me do the book plug here because my guests never do, or a lot of the good ones forget. So if you want to get a copy of One Last Hug Before I Go: The Mystery and Meaning of Deathbed Visions, and I bet you do. There's two ways to do it. One, you can go to my website under tonight's guest information. Easy to get to, and you'll have a link to `amazon.com`, where you can usually get a deal. God, I hope they stay in business. They discount so well. That's one way, and the other way is HCI Publishing, and their number, an 800 number. Doctor, is it good? 24 hours a day?
 
 [01:47:44] Carla Wills-Brandon:  
-I think it's only good. They're on the East Coast, and I think it's something like nine to five. Nine to five.
+I think it's only good. They're on the East Coast, and I think it's something like 9 to 5. 9 to 5.
 
 [01:47:52] Art Bell:  
 All right, it's 800-851-9100. That's 800-851-9100. Is it a paperback or hardback?
@@ -1357,7 +1399,7 @@ It's a paperback.
 Paperback. How much?
 
 [01:48:05] Carla Wills-Brandon:  
-Oh, it runs like between `Amazon.com`. Good deal there. I think it's like ten dollars and something. A little bit more with the publisher.
+Oh, it runs like between `amazon.com`. Good deal there. I think it's like $10 and something. A little bit more with the publisher.
 
 [01:48:14] Art Bell:  
 Yeah. Yeah. Okay. All right. So either way, some people don't have computers. Seems like the advantaged people today have computers and they get the discounts, and everybody else has to call a toll free number and pay more. Anyway, it's probably not that much more. So.
@@ -1378,7 +1420,7 @@ A lot of the people on these message boards have no life.
 No, I agree.
 
 [01:49:33] Art Bell:  
-No, I've really decided that. I mean, legitimate skepticism is one thing, but they go way, way beyond that. The people who are on boards, the good ones, they know exactly what I'm talking about. So, don't let that don't let it even faze you.
+No, I've really decided that. I mean, legitimate skepticism is one thing, but they go way, way beyond that. The people who are on boards, the good ones, they know exactly what I'm talking about. So, don't let that- don't let it even faze you.
 
 [01:49:50] Carla Wills-Brandon:  
 Well, I don't even read it anymore because what I noticed was that they were putting personalities before principles.
@@ -1393,7 +1435,13 @@ Isn't that something?
 Yeah, yeah, it's the nature of people. Listen, the church collectively wants us to believe in hell as well as heaven, and I'm wondering if there's anything at all in deathbed visions that would tend to validate hell.
 
 [01:50:40] Carla Wills-Brandon:  
-I have had absolutely none of that. None of that. None of that. None. It's a consistent message. I mean, in some of the visions, now I will validate that some people, when they're getting ready to pass, what they will do is they will have they'll slip into unconsciousness, or they'll have a dream, and they'll have visions of what it's like on the other side. And usual descriptions are beautiful, wonderful. I can't wait to go. I'm so happy. I'm no longer scared. I just I haven't picked up on any of the notions of hell, not at all.
+I have had absolutely none of that.
+
+[01:50:43] Art Bell:  
+None of that?
+
+[01:50:45] Carla Wills-Brandon:  
+None of that. None. It's a consistent message. I mean, in some of the visions, now I will validate that some people, when they're getting ready to pass, what they will do is they will have they'll slip into unconsciousness, or they'll have a dream, and they'll have visions of what it's like on the other side. And usual descriptions are beautiful, wonderful. I can't wait to go. I'm so happy. I'm no longer scared. I just I haven't picked up on any of the notions of hell, not at all.
 
 [01:51:21] Art Bell:  
 But I mean, even the worst serial killer you can imagine in his last dying seconds, then you think is going to say, "Whoa, mom, dad, cousin Bruce," you know, and so forth and so on.
@@ -1426,7 +1474,7 @@ Has there been any experimentation with aura photography at the moment of death?
 Oh yes, right here in my hot little hand.
 
 [01:53:59] Art Bell:  
-Really,
+Really?
 
 [01:54:00] Carla Wills-Brandon:  
 Light After Life, yes.
@@ -1489,7 +1537,7 @@ No.
 We can research the mating habits of butterflies in Borneo, but we can't get the funding to find out whether we're going to have a life after death.
 
 [01:57:05] Carla Wills-Brandon:  
-And I think that the only way it's going to change is when more and more of those individuals who do have a scientific background do get brave and come forward and share their experiences. I have a physician friend who's very well known in my neck of the woods, and she was finally one of the people who was willing. Her and her partner, they were willing to give me some input on my book with regard to how medical professionals should address somebody who reports to them a deathbed vision. And she pulled me aside and she said, " I've never really shared this with anybody, but my grandmother was passing, and the entire family we were all around her bedside, and we were all talking and catching up and gossiping. And my grandmother was laying there, and she was being very, very quiet, just sort of listening. And then suddenly, I noticed that she was gazing into the corner of the room, and she just kept gazing. And after a while, she sat up in bed, and she said, " Why on earth is he here?" And everybody in the room got very, very quiet.
+And I think that the only way it's going to change is when more and more of those individuals who do have a scientific background do get brave and come forward and share their experiences. I have a physician friend who's very well known in my neck of the woods, and she was finally one of the people who was willing. Her and her partner, they were willing to give me some input on my book with regard to how medical professionals should address somebody who reports to them a deathbed vision. And she pulled me aside and she said, "I've never really shared this with anybody, but my grandmother was passing, and the entire family we were all around her bedside, and we were all talking and catching up and gossiping. And my grandmother was laying there, and she was being very, very quiet, just sort of listening. And then suddenly, I noticed that she was gazing into the corner of the room, and she just kept gazing. And after a while, she sat up in bed, and she said, 'Why on earth is he here?' And everybody in the room got very, very quiet."
 
 [01:58:13] Art Bell:  
 Well, sure.
@@ -1501,16 +1549,16 @@ And my friend said, "Who are you talking about?" And she said, "Your grandfather
 Right.
 
 [01:59:05] Carla Wills-Brandon:  
-He sends me an email. I never would have expected this from him in a million years. And he says, "I have something to share with you. I haven't told anybody." He says, "My father just passed. Have you ever seen or heard of anything like this?" At the moment of his passing, after being sick for so long, he sat up in bed with a big smile on his face, with his arms outreached, and that's how he passed. So I really do believe that it's just going to take more people coming forward with their experiences and not being so fearful of being ridiculed. Because the
+He sends me an email. I never would have expected this from him in a million years. And he says, "I have something to share with you. I haven't told anybody." He says, "My father just passed. Have you ever seen or heard of anything like this?" At the moment of his passing, after being sick for so long, he sat up in bed with a big smile on his face, with his arms outreached, and that's how he passed. So I really do believe that it's just going to take more people coming forward with their experiences and not being so fearful of being ridiculed.
 
 [01:59:45] Art Bell:  
-Ridicule, there is a lot of ridicule, and if you're in a hospital room with a dying relative, and they begin talking to others who are apparently not there, I guess if you're a relative, you're going to think They're raving. They're having delusions. They're having hallucinations. They're whatever. And then if you talk to the doctor about it, that most doctors are going to just confirm that for you and say, yes, it's part of the process. They're having hallucinations, right?
+Because the ridicule, there is a lot of ridicule, and if you're in a hospital room with a dying relative, and they begin talking to others who are apparently not there, I guess if you're a relative, you're going to think, "They're raving. They're having delusions. They're having hallucinations. They're whatever." And then if you talk to the doctor about it, that most doctors are going to just confirm that for you and say, yes, it's part of the process. They're having hallucinations, right?
 
 [02:00:16] Carla Wills-Brandon:  
 And you know what's interesting is that the families who have had the easiest time with a relative transitioning have been those family members who have had a real supportive medical person share with them, this is not that unusual. I've heard of this before. And so what I try to pass on to the medical community is, look, even if you don't believe in this, now is not the time to debate this with the family member, send them or refer them to somebody who has some information about deathbed visions. Somebody who can talk to them knowledgeably about this. If this is something very uncomfortable for you, leave it alone. It's so interesting. When my father-in-law was passing, we had this physician who my father-in-law. He was ready to go. I mean, he was a surgeon himself. He was. He had seen the Holocaust. He'd gone back and rescued relatives from the camps. He'd come to this country and built a successful business for himself and raised a family and worked until he was 83. And you know, when his time came, he was ready. But the people who were working with him, the medical people that were working with him didn't treat him with a whole lot of respect. First of all, when they talked about his condition, they didn't talk to him; they talked about him. We also had talked about no resuscitation, and on the verge of passing, this one very death phobic, very cute, nice physician, but just terrified of death himself, gave an order for a blood transfusion. And actually, our family was very-we were-we know how to do death pretty well. I mean, we're real okay with it, and we finally had to just escort him out of the room.
 
 [02:02:14] Art Bell:  
-Really,
+Really?
 
 [02:02:14] Carla Wills-Brandon:  
 But in a lot of situations, family members will, they won't do such things. They'll take direction and they'll think that, well, here's a person who's in a position of power and authority, so we're going to do what he says.
@@ -1528,10 +1576,16 @@ Really?
 No, that's not uncommon at all. And I've received several emails verbatim where somebody is passing. They've had a deathbed vision. They're very ready to go, and all of a sudden they're being resuscitated, and they're very upset and they're very angry about it. And the medical community does not listen. The medical community sees itself as failing when somebody dies, and so for them, keeping someone alive at all costs, they see that as being in the best interest of the people they are serving. In reality, I see that as serving them, not so much the people they are trying to assist.
 
 [02:03:50] Art Bell:  
-Yeah, I was going to say it's not necessarily. Probably over half the time, it's not necessarily in the best interest of the patient, is it? No, to have heroic measures used and to bring somebody back for a little more barely living, just huffing and puffing, and not having any kind of quality of life at all.
+Yeah, I was going to say it's not necessarily. Probably over half the time, it's not necessarily in the best interest of the patient, is it?
+
+[02:03:58] Carla Wills-Brandon:  
+No.
+
+[02:03:58] Art Bell:  
+To have heroic measures used and to bring somebody back for a little more barely living, just huffing and puffing, and not having any kind of quality of life at all.
 
 [02:04:11] Carla Wills-Brandon:  
-No, and actually, family members can. A lot of times, family members who are really, really, really fearful of losing a loved one, if that sort of situation is going on, the person will hang on. Another author had reported this wonderful account, and this account it goes something like this. There was, I think it was Melvin Morse or one of the near death researchers. Right. He shared this researcher shared an experience where there was a young child who was passing, and the family was sitting around and praying and praying and praying for this child not to pass.
+No, and actually, family members can. A lot of times, family members who are really, really, really fearful of losing a loved one, if that sort of situation is going on, the person will hang on. Another author had reported this wonderful account, and this account it goes something like this. There was, I think it was Melvin Morse or one of the near-death researchers. Right. He shared this researcher shared an experience where there was a young child who was passing, and the family was sitting around and praying and praying and praying for this child not to pass.
 
 [02:04:50] Art Bell:  
 Sure.
@@ -1552,19 +1606,19 @@ Oh, that's an incredible story. All right, if it's all right with you, when we c
 That's absolutely wonderful.
 
 [02:05:34] Art Bell:  
-Be very interesting to see what's out there after all of this. All right, stay right where you are, my guest.
+It'd be very interesting to see what's out there after all of this. All right, stay right where you are, my guest.
 
 [02:05:58] Ross Mitchell:  
-To reach Art Bell in the Kingdom of Nye From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
+To reach Art Bell in the Kingdom of Nye From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:07:15] Art Bell:  
-Oh, that's absolutely my favorite line. Good morning, everybody. My guest is Dr. Carla Wills-Brandon, and we're talking not about NDEs, though there's a relationship. We're talking about deathbed and we're going to the phones in a moment. Stay right there. And yes, I'm getting a lot of messages on the fast blast. Yes, I mentioned it, so it did happen today. TV Guide came to see me, and we spent oh boy, I'll tell you, we spent about four hours with TV Guide, and they took about six rolls of film, and they wrote a story, and I have no idea when the story is going to run in TV Guide. I assume they'll let me know, and when they do, I will let you know. If I had to guess, I bet not till summer, because the sweeps, the TV sweeps, are going on right now, and so why would they put a radio guy in TV Guide while the sweeps are going on. Probably not, huh? So, my guess is I will be in TV Guide, which I thought would be kind of cool. I hardly ever do interviews, as you know. And the webcam photo I took up there, I took after I just after I finished the interview, late afternoon with TV Guide. So I'm leaving that webcam photo up there, and that's how I will look in TV Guide, I guess. I mean, we took photos everywhere. It was incredible. Huh? Those photographers. You know, you would think you could take one photograph and all publications could use it, but no. They all have to have their own, and they all want no less than six rolls of film. It's incredible. And so's my guest right now, Dr. Carla Wills-Brandon, and we're about to go to the phones.
+Oh, that's absolutely my favorite line. Good morning, everybody. My guest is Dr. Carla Wills-Brandon, and we're talking not about NDEs, though there's a relationship. We're talking about deathbed visions, and we're going to the phones in a moment. Stay right there. And yes, I'm getting a lot of messages on the Fast Blast. Yes, I mentioned it, so it did happen today. TV Guide came to see me, and we spent oh boy, I'll tell you, we spent about four hours with TV Guide, and they took about six rolls of film, and they wrote a story, and I have no idea when the story is going to run in TV Guide. I assume they'll let me know, and when they do, I will let you know. If I had to guess, I bet not till summer, because the sweeps, the TV sweeps, are going on right now, and so why would they put a radio guy in TV Guide while the sweeps are going on. Probably not, huh? So, my guess is I will be in TV Guide, which I thought would be kind of cool. I hardly ever do interviews, as you know. And the webcam photo I took up there, I took after I just after I finished the interview, late afternoon with TV Guide. So I'm leaving that webcam photo up there, and that's how I will look in TV Guide, I guess. I mean, we took photos everywhere. It was incredible. Huh? Those photographers. You know, you would think you could take one photograph and all publications could use it, but no. They all have to have their own, and they all want no less than six rolls of film. It's incredible. And so's my guest right now, Dr. Carla Wills-Brandon, and we're about to go to the phones.
 
 [02:09:01] Carla Wills-Brandon:  
 I'm trying to keep a straight face.
 
 [02:09:03] Art Bell:  
-You are
+You are?
 
 [02:09:04] Carla Wills-Brandon:  
 Six rolls of film.
@@ -1573,7 +1627,13 @@ Six rolls of film.
 Oh yeah, and listen, that's some of them do more. Time magazine came out, they took more than that. They all there's a certain ego involved. We would never use a photograph taken by some other publication, no matter how great. New York Times doesn't matter. L.A. Times doesn't matter. They don't want it. They want their own. That's all right. That's the way it is, I guess.
 
 [02:09:30] Carla Wills-Brandon:  
-No, I did find what we were looking for, by the way, real quick. Please. Okay, the first study was made in 1907 by Harvard psychologist Dr. William McDougall.
+No, I did find what we were looking for, by the way, real quick.
+
+[02:09:36] Art Bell:  
+Please.
+
+[02:09:36] Carla Wills-Brandon:  
+Okay, the first study was made in 1907 by Harvard psychologist Dr. William McDougall.
 
 [02:09:42] Art Bell:  
 Right.
@@ -1582,7 +1642,7 @@ Right.
 And he's the first. Now, recently, a doctor in England and another in West Germany have made the same observations. So, I can backtrack if somebody is really, really interested. I can backtrack and get the specifics on that. But yes, there are people who independently are taking a look at this.
 
 [02:10:05] Art Bell:  
-That's astounding that there would be now three real, a controlled test on of a loss of weight at the instant of death, and that would not be mainstream big news. And yet, we report on the smallest, insignificant, but salacious things that go on in any given day. That's amazing to me.
+That's astounding that there would be now three real, a controlled test done of a loss of weight at the instant of death, and that would not be mainstream big news. And yet, we report on the smallest, insignificant, but salacious things that go on in any given day. That's amazing to me.
 
 [02:10:26] Carla Wills-Brandon:  
 Yeah, I think so too. And then don't forget my friend in Russia. I mean, he's doing a whole separate deal there.
@@ -1597,10 +1657,10 @@ At this point, I really haven't encountered any deathbed visions with individual
 All right. Then there's one last thing. Then we'll go to phones, and it's simple and not so simple. You're a listener to the program. If you've been a listener a long, long time, you remember Matthew Alper. Does that name ring a bell?
 
 [02:11:15] Carla Wills-Brandon:  
-No, not at this, not right now.
+No, not at this- not right now. Ah, info, info.
 
 [02:11:18] Art Bell:  
-Ah, info, info. Okay, here it comes. He wrote a book called The God Part of the Brain. Now, the premise of his book is simple: it's that man's greatest fear is death.
+Okay, here it comes. He wrote a book called The God Part of the Brain. Now, the premise of his book is simple: it's that man's greatest fear is death.
 
 [02:11:31] Carla Wills-Brandon:  
 Yes, yes, yes, yes, yes, yes, yes.
@@ -1624,7 +1684,7 @@ Why?
 Because in a lot of cultures, when a person turns forty, they begin contemplating their death and making preparations for their death, and looking into spiritual matters, and it's seen as a part of their growth process. In certain primitive cultures, when a person is at the moment of death. That's when they are seen as being their most psychic. They have one foot in the afterlife and one foot on this side.
 
 [02:12:55] Art Bell:  
-I agree. All right, listen. I promise phones here. They come. First time caller line. You're on the air with Doctor Carla Wills-Brandon. Hi.
+I agree. All right, listen. I promise phones here. They come. First-time caller line. You're on the air with Doctor Carla Wills-Brandon. Hi.
 
 [02:13:02] Caller 1:  
 Hi, Art. I just agree with the doctor, and I am a medical doctor.
@@ -1672,16 +1732,16 @@ No, I'm a doctor of psychiatry. No, there was no way.
 And so, and no, and so then, doctor, what conclusions did it cause you to come to yourself?
 
 [02:14:35] Caller 1:  
-In my own mind,
+In my own mind?
 
 [02:14:36] Art Bell:  
 Yes.
 
 [02:14:36] Caller 1:  
-Now these are my personal thoughts. I'm giving you
+Now these are my personal thoughts. I'm giving you-
 
 [02:14:39] Art Bell:  
-That's fine,
+That's fine.
 
 [02:14:40] Caller 1:  
 And they are very simple. Is that what makes us think that when we expire, that's where it ends? This hole in the ground, so to speak, for lack of better terminology, there has to be something. I mean, we have spirit, and that has to go someplace in our passing, and so therefore I agree with that these visions people have of relatives or not are real exist. Oh, definitely because I mean I know it from my own personal experience. My mother passed away. It will be 20 years this past July, and my mother made me a promise before she passed away, and she said that promise was a very simple one. I would always be looked after. Now I took it to be financially, of course, but what she meant was any time I've been in trouble, she's been there. I've seen her.
@@ -1738,7 +1798,7 @@ Okay. I had I guess an after death communication.
 Oh.
 
 [02:17:51] Caller 3:  
-I was in. I live in Seabrook, Texas, and I was in San Antonio at the time with my mother, who was in the hospital, and she was really ill, and I couldn't leave. And my stepsister died a couple of days before, so we obviously couldn't go to the funeral. I was real upset about that. So I was very close to her. And I was staying at the hospital, round the clock with my mother. And I had a little cot at the end of her bed. And I was laying on the cot. This was like eleven o'clock at night. And all of a sudden, the door opened to the room, and the light flooded in. And my sister walked in, and I sat up on the side of the cot, and I said, "What are you doing here?" And she said, "I just came to tell you everything's all right, baby." And I said, "But you died." And she said, "Everything's just fine. Don't worry." And my mother raised up at that time and said, "Who are you talking to?" And I said, "She." And she's standing right here. And then I looked and she wasn't there. And I was awake. You know, I was wide awake. I wasn't dreaming. Nothing like that. And it just-it was so startling.
+I was in. I live in Seabrook, Texas, and I was in San Antonio at the time with my mother, who was in the hospital, and she was really ill, and I couldn't leave. And my stepsister died a couple of days before, so we obviously couldn't go to the funeral. I was real upset about that. So I was very close to her. And I was staying at the hospital, round the clock with my mother. And I had a little cot at the end of her bed. And I was laying on the cot. This was like 11 o'clock at night. And all of a sudden, the door opened to the room, and the light flooded in. And my sister walked in, and I sat up on the side of the cot, and I said, "What are you doing here?" And she said, "I just came to tell you everything's all right, baby." And I said, "But you died." And she said, "Everything's just fine. Don't worry." And my mother raised up at that time and said, "Who are you talking to?" And I said, "She." And she's standing right here. And then I looked and she wasn't there. And I was awake. You know, I was wide awake. I wasn't dreaming. Nothing like that. And it just-it was so startling.
 
 [02:19:05] Art Bell:  
 Doctor.
@@ -1750,7 +1810,7 @@ That's a very common after death communication where suddenly a loved one is vis
 No, it wasn't like a ghost or anything.
 
 [02:19:22] Carla Wills-Brandon:  
-And it's not like a ghost. No, they're solid. And usually the message is, " I'm okay. It's going to be okay. Sometimes in an after-death communication, a deceased relative will come to share. I'm here to take your mother, or I'm here to take your father. But oftentimes, it's just to let the surviving loved ones know, hey, it's okay, I'm all right.
+And it's not like a ghost. No, they're solid. And usually the message is, "I'm okay. It's going to be okay." Sometimes in an after-death communication, a deceased relative will come to share, "I'm here to take your mother," or "I'm here to take your father." But oftentimes, it's just to let the surviving loved ones know, "Hey, it's okay, I'm all right."
 
 [02:19:50] Caller 3:  
 Well, my mother's still living, and she's 87 now, and she never believed that. She said, "Oh, that's you thought that up in your mind. You were sleeping something."
@@ -1768,13 +1828,13 @@ As she came to comfort you?
 And not like a ghost, but solid, huh?
 
 [02:20:09] Caller 3:  
-No, just a real person. Her standing there, and she didn't look like she did when I looked healthier, better. You know,
+No, just a real person. Her standing there, and she didn't look like she did when I left. She looked healthier, better. You know,
 
 [02:20:17] Art Bell:  
 Like yeah. There is another thing that is repetitively reported, right, Doctor?
 
 [02:20:21] Carla Wills-Brandon:  
-Yes, typically in these and after death communications, and also in deathbed visions. If the deceased before passing had just been very very ill, like my father-in-law, when they visit, they look healthy. A lot of times, they are younger. They look energetic, happy, full of life, positive. It's typically a very positive experience.
+Yes, typically in these and after death communications, and also in deathbed visions. If the deceased before passing had just been very, very ill, like my father-in-law, when they visit, they look healthy. A lot of times, they are younger. They look energetic, happy, full of life, positive. It's typically a very positive experience.
 
 [02:20:46] Caller 3:  
 It was.
@@ -1792,10 +1852,16 @@ Yes.
 And so apparitions are incredibly common around here. I mean, anybody who lives in an old house has a story to tell about a lingering apparition. Now, some theories suggest that that's like an imprint, almost like a hologram. That's not really a spirit, but it's an imprint, sort of like a photograph. Whereas in other situations, there are groups of individuals around here who actually go to these homes and they take photographs, and these photographs are just incredible. And I've actually done some of these photographing deals myself. Some of these apparition spirits, ghosts, lingering souls, seem to communicate and know what's going on in the here and now. So there are a variety of different levels of spirit.
 
 [02:22:24] Art Bell:  
-Well, that's exactly where I was going to go. Yeah. I have run into two kinds of ghost stories. One is the sort of ghost story that you hear where somebody is doing something again and again and again. Maybe a hanging themselves or some violent death seems to bring this on a lot. They're doing some repetitive action. A woman in a white dress is seen walking down a lonely road late at night, again and again and again and again in some repetitive tape loop of hell. It must be you. It would imagine that. Oh, definitely. And then there is a second kind of ghost that seems to be contemporary. Even has contemporary information or information that the subject that is passed to had no prior knowledge of and could not have had prior knowledge of, and that seems indicate that there's a conscious spirit here now.
+Well, that's exactly where I was going to go. Yeah. I have run into two kinds of ghost stories. One is the sort of ghost story that you hear where somebody is doing something again and again and again. Maybe a hanging themselves or some violent death seems to bring this on a lot. They're doing some repetitive action. A woman in a white dress is seen walking down a lonely road late at night, again and again and again and again in some repetitive tape loop of hell. It must be. You would imagine that.
+
+[02:22:59] Carla Wills-Brandon:  
+Oh, definitely.
+
+[02:23:00] Art Bell:  
+And then there is a second kind of ghost that seems to be contemporary. Even has contemporary information or information that the subject that is passed to had no prior knowledge of and could not have had prior knowledge of, and that seems to indicate that there's a conscious spirit here now.
 
 [02:23:22] Carla Wills-Brandon:  
-I totally agree, and a lot of people get very confused with regard to after death communication because an after death communication can take place 20 years after a passing, and the person doesn't necessarily have to be experiencing a near death experience, nor do they have to be experiencing a deathbed vision, but they receive a visitation, and the visitation may be, you know, just as solid as all get out, walking through the door. A woman that I did work with for many years, she lost her husband in a very very tragic death, and she was sitting listening to jazz music, and they had had a very very hard marriage, and as a matter of fact, right before his death, they were just beginning to piece things back together again. And in he walks. This is ten years later, and he sits down. And she said she was just stunned. And when she came in, of course, her first words to me were, "Please do not refer me for medication, but I really need to share this with you, and please don't tell anybody." And she said he was as solid as anything, and shared with her that he was very proud of her for the way in which she was raising the children, and that he was really really sorry for any pain that he had inflicted upon her. And she described his clothes to the detail, down to the detail. And she said he looked younger, and he looked healthy, and he looked happy, and that his main concern seemed to be for her, and so an after-death communication can take place anytime.
+I totally agree, and a lot of people get very confused with regard to after death communication because an after death communication can take place 20 years after a passing, and the person doesn't necessarily have to be experiencing a near-death experience, nor do they have to be experiencing a deathbed vision, but they receive a visitation, and the visitation may be, you know, just as solid as all get out, walking through the door. A woman that I did work with for many years, she lost her husband in a very, very tragic death, and she was sitting listening to jazz music, and they had had a very, very hard marriage, and as a matter of fact, right before his death, they were just beginning to piece things back together again. And in he walks. This is ten years later, and he sits down. And she said she was just stunned. And when she came in, of course, her first words to me were, "Please do not refer me for medication, but I really need to share this with you, and please don't tell anybody." And she said he was as solid as anything, and shared with her that he was very proud of her for the way in which she was raising the children, and that he was really, really sorry for any pain that he had inflicted upon her. And she described his clothes to the detail, down to the detail. And she said he looked younger, and he looked healthy, and he looked happy, and that his main concern seemed to be for her, and so an after-death communication can take place anytime.
 
 [02:24:58] Art Bell:  
 Oh, I sure would like to have that for my dad.
@@ -1807,7 +1873,13 @@ There are ways to do it.
 West of the Rockies, you're on the air with Dr. Wills-Brandon. Hi.
 
 [02:25:06] Caller 4:  
-Hello. Hello. Oh, okay. Hi.
+Hello?
+
+[02:25:07] Art Bell:  
+Hello.
+
+[02:25:08] Caller 4:  
+Oh, okay. Hi.
 
 [02:25:09] Art Bell:  
 Hi. Where are you?
@@ -1837,10 +1909,10 @@ Sure.
 We'll be right back, and I'm going to hold you over. I've never seen anything like that. And I'm sitting here debating about whether I would want to. Yes, I think I would actually. You know what? Maybe you don't have to see for miles and miles and miles and miles. Really? You're gonna. All you have to be able to do is see across about two tenths of one centimeter to another dimension. How about that?
 
 [02:27:41] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:28:16] Art Bell:  
-It's what I call a no bull presentation, Doctor Carla Wills-Brandon, and we're talking about death bed visions, the straight stuff with a lot of science to back it up, and we'll be right back. Right, back we go to my guest, Dr. Carla Wills-Brandon. Doctor, welcome back. And so many people want to speak with you, but there's a young lady been waiting on the line. Go ahead. It was particularly fascinating that you had actually seen this.
+It's what I call a no-bull presentation, Doctor Carla Wills-Brandon, and we're talking about deathbed visions, the straight stuff with a lot of science to back it up, and we'll be right back. Right, back we go to my guest, Dr. Carla Wills-Brandon. Doctor, welcome back. And so many people want to speak with you, but there's a young lady been waiting on the line. Go ahead. It was particularly fascinating that you had actually seen this.
 
 [02:28:48] Caller 4:  
 Well, are you talking about the actual emanation of like the smoke vapor from the person, or the aura?
@@ -1849,7 +1921,7 @@ Well, are you talking about the actual emanation of like the smoke vapor from th
 Ah, both. Okay. But particularly the first. I mean, if you normally see auras, then it would be interesting to know at the moment of death what change you saw and compare that to what the doctor knows.
 
 [02:29:08] Caller 4:  
-Yes. As far as what I've seen, as I said, I've done hospice work for a few years, and I actually was there at time of death for or casting for two people. The first person I was really the person was resting very quietly. They had been pretty much non responsive for quite some time, and this was very very early in the morning. It was about two o'clock, and I was just sitting there watching them breathing. And all of a sudden, I noticed that you know it was kind of an observation or a feeling as I was looking that I didn't see the next breath. You know, the chest wasn't rising. And as I was looking at the person, I did notice that there was a like a little very thin wispy kind of bluish, gray, kind of looked like smoke. Almost, it was kind of curling up from the top of the head, which would be up by the crown of the head.
+Yes. As far as what I've seen, as I said, I've done hospice work for a few years, and I actually was there at time of death for or casting for two people. The first person I was really the person was resting very quietly. They had been pretty much non responsive for quite some time, and this was very, very early in the morning. It was about two o'clock, and I was just sitting there watching them breathing. And all of a sudden, I noticed that you know it was kind of an observation or a feeling as I was looking that I didn't see the next breath. You know, the chest wasn't rising. And as I was looking at the person, I did notice that there was a like a little very thin wispy kind of bluish, gray, kind of looked like smoke. Almost, it was kind of curling up from the top of the head, which would be up by the crown of the head.
 
 [02:30:11] Art Bell:  
 That's it. That's it, huh?
@@ -1885,7 +1957,7 @@ I have nothing to add to that. I appreciate the call. Thank you very much, and t
 Hello there.
 
 [02:31:07] Art Bell:  
-I think I press. Oh, I didn't press the right button. Let me try it now. Now on the international line, I think you're on the air. Hello.
+I think I pressed. Oh, I didn't press the right button. Let me try it now. Now on the international line, I think you're on the air. Hello.
 
 [02:31:13] Art Bell:  
 Hello.
@@ -1909,7 +1981,7 @@ Ah, glad to be here. I've listened to you for years and years, and really enjoye
 Thank you.
 
 [02:31:30] Caller 5:  
-I still enjoy it. Actually, I have two things that actually happened. One with a near death experience, or not near death. I'm sorry, but with a death experience. I took care of my mom here several years ago, and I lost her to cancer. But not the night she died, but the next night, about two, I'd say about two or three o'clock in the morning, and I was in a sleep, and I felt like, you know, when you're a little kid, you get the kiss on the forehead when your mommy and daddy's like kissing you goodnight.
+I still enjoy it. Actually, I have two things that actually happened. One with a near-death experience, or not near death. I'm sorry, but with a death experience. I took care of my mom here several years ago, and I lost her to cancer. But not the night she died, but the next night, about two, I'd say about two or three o'clock in the morning, and I was in a sleep, and I felt like, you know, when you're a little kid, you get the kiss on the forehead when your mommy and daddy's like kissing you goodnight.
 
 [02:32:00] Art Bell:  
 Oh yes.
@@ -1939,7 +2011,7 @@ Go. I want another room now. True story.
 Yeah, I appreciate it, especially all the way from Korea. Okay,
 
 [02:34:37] Caller 5:  
-Thank you,
+Thank you.
 
 [02:34:39] Art Bell:  
 Thank you. Thank you. Take care.
@@ -1960,7 +2032,7 @@ Definitely.
 And just continue the process. I'm a firm believer that they hear us, and eventually, on down the line, chances are you'll make contact.
 
 [02:36:53] Art Bell:  
-Wish for it to be so. In other words, all right, all right. First time caller line, you're on the air with Dr. Carla Wills-Brandon. Hi.
+Wish for it to be so. In other words, all right, all right. First-time caller line, you're on the air with Dr. Carla Wills-Brandon. Hi.
 
 [02:37:00] Caller 6:  
 Hello. This has been weighing rather heavily on my mind because it just happened on Sunday. I was in Navarre, which is just outside of Gulf Breeze, Florida, and I was at the beach. And I went out swimming, and I was trying to teach my nephew how to boogie board. Well, sure enough, my boogie board broke, and then I had noticed a man. He was probably one of the older men out there, and I was staying out there a little bit longer. And I had an uncontrollable thirst. I couldn't control it, and I had to go back to shore. Well, sure enough, as soon as I had hit the shore, my nephew or my niece had come in to tell me my nephew had passed out. The timing of the event was the man actually ended up drowning. He died, and it was at the exact moment that it had occurred. The reason why it's been weighing so heavily on my mind is because my niece had called me over and warning, telling me that my nephew had passed out, and I was the only one that could tend to my nephew. So as I went to see my nephew, he had he was it was a rather nice day. It's Florida, but he had complained of not only blacking out, but then he was shivering, couldn't move. We finally got him some water, calmed him down, and I had this overwhelming compulsion to get off the island altogether. The reason why that is so important is because I'm a big guy, I'm about six foot two, 300 pounds, a fairly good swimmer, and my wife was sitting there on the beach, and they actually pulled him ashore about 10 feet away from her. She was right there, right in the general area that we were swimming, and it's as if it seemed to me that by my nephew passing at or passing out at the very moment that that gentleman died, kind of pulled me out of the water, because I know my personal characteristic would have been the fact that I would have gone out to the water and tried my best to save him. I found out the next day the actual reason that he drowned was he was trying to save someone else. And it's been overwhelming in my mind trying to when something is so blatantly obvious that had pulled me out of that water and perhaps saved me from drowning myself trying to save that person. And the but the biggest part of this and I guess this is a deathbed intervention perhaps is the fact that the coincidence of my nephew passing out at the exact moment he has never passed out in his entire life before. The prior yet the Saturday we had taken a six-mile walk for the March of Dimes and he was full of energy not a problem, and then just out of nowhere, you know, we'd only been at the beach for 30 minutes, couldn't have, you know, suffered from heat exhaustion. It was a very beautiful day.
@@ -1978,7 +2050,7 @@ Gotcha.
 And so that's been kind of weighing on my mind, implications of that entire event, and perhaps the relationship between him passing out and the person dying at that very moment. Doctor,
 
 [02:40:18] Carla Wills-Brandon:  
-See the strong intuitive sense that is being discussed here. It's like an immediate intuitive sense, intuitively knowing what is happening, and that's very very common for some people when in the presence of death, that the coincidences that are taking place make absolute, crystal clear sense.
+See the strong intuitive sense that is being discussed here. It's like an immediate intuitive sense, intuitively knowing what is happening, and that's very, very common for some people when in the presence of death, that the coincidences that are taking place make absolute, crystal clear sense.
 
 [02:40:41] Art Bell:  
 You don't think that our minds just find it, do you?
@@ -1993,7 +2065,7 @@ All right, Wildcard Line, you're on the air with Dr. Wills-Brandon. Good morning
 Hi, good morning. And Doctor, I think you're a great guest. I could listen to this for hours. And I think the timing of you being on here is very prescient. As Art talked about, we live in interesting times and in quickening times. And I think the timing of you being on here is just great. And I think you're doing a great service. My question is this: You mentioned that, and I find it very difficult to believe how the religious community could be hesitant or opposed to what you're saying, when at least from a from the Christian side of it, fundamentalist or Catholic, however, the whole Bible points exactly to everlasting life, and it speaks directly about death and what it is. In fact, if these religious types would just look at the book, the first I wonder if it's the fear of death. Here's my point: that these people are denying something about death, because the first lie that the supposedly the human race fell into was when Satan said, "You surely won't die." And it seems like ever since then we've had this aversion. Obviously, where it seems more than an aversion to death. I'm just wondering if these people still have that in them where they can't seem to face what you're saying because you mentioned that it won't be peachy keen and there are levels. Yet when you just read the scriptures themselves, especially in 2 Corinthians 5, it speaks directly to that issue, saying that everyone will be you know judged. I'm not talking about whipped or beaten, but everyone will be judged by their works. So there are levels in there. And so could you tell me when that nun and priest spoke to that man or came to that man and they told him that there's going to be certain levels or certain lessons to be learned? Could you describe a little bit more and how long those lessons might take?
 
 [02:43:21] Carla Wills-Brandon:  
-That wasn't shared with me, but there are all sorts of philosophies and traditions regarding spirituality that discuss this in depth, and these philosophies have been around for eons and eons. And also, I do also want to share that within the Christian tradition, within the early Christian tradition, there are lots of examples of deathbed visions and near death experiences. Also, in the Jewish religion, some of the most famous rabbis of earlier times shared deathbed visions. So these have been with us for quite some time. In most religions, it's you can easily find these things. But I think that today religion has become it's so political. It's very political, and it's become a business, sadly, and an awful lot of people who are in the business of religion, in my opinion, they need to take care of some of their own unfinished business and heal themselves before they attempt to spread the message. That's just a very.
+That wasn't shared with me, but there are all sorts of philosophies and traditions regarding spirituality that discuss this in depth, and these philosophies have been around for eons and eons. And also, I do also want to share that within the Christian tradition, within the early Christian tradition, there are lots of examples of deathbed visions and near-death experiences. Also, in the Jewish religion, some of the most famous rabbis of earlier times shared deathbed visions. So these have been with us for quite some time. In most religions, it's you can easily find these things. But I think that today religion has become it's so political. It's very political, and it's become a business, sadly, and an awful lot of people who are in the business of religion, in my opinion, they need to take care of some of their own unfinished business and heal themselves before they attempt to spread the message. That's just a very.
 
 [02:44:31] Art Bell:  
 But again, you say though that a lot of people who have not all their life been religious and didn't get religion facing the moment of their death have had these experiences nonetheless. What about entire societies that are non-Christian or non-Jewish and don't particularly believe in life after death necessarily? What about studies? Do you get anything from anything like that?
@@ -2017,7 +2089,7 @@ Hello. I am calling from Ontario, Canada.
 Oh, actually, you're not supposed to be on the international line. So.
 
 [02:45:30] Caller 8:  
-Yeah, I know. As I was listening to the, you're a gentleman there who speaks the ad. He spoke the number so fast. It's the only one I could write down.
+Yeah, I know. As I was listening to your gentleman there who speaks the ad. He spoke the number so fast. It's the only one I could write down.
 
 [02:45:37] Art Bell:  
 Well, I'm just amazed you made it through. Anyway,
@@ -2029,13 +2101,19 @@ Thank you.
 Go ahead.
 
 [02:45:40] Caller 8:  
-Okay, great. First-time caller, and I-I think this is along the lines which people are talking about. When I was about five years old, I was sleeping in my room upstairs, and I just awoke throughout the night. One time during the night, and at the end of my bed was standing my mother. My mother's alive to this day. She's still alive. She's healthy and everything. And there she was standing, and when I saw her, I immediately kind of got scared. Like I'm only five years old at the time, but I knew that there was something wrong. I knew it was my mom, but I knew there was something wrong. And I could remember her being ghost-like, basically sort of a white outline, but like all her features were there. Yes. And her eyes were black. I know that. And she was pointing, and I looked to where she was pointing, and I had a little pile of stuffed animals, so I figured she was angry because I didn't put them away. And I remember pulling the sheet over my head and pulling it down over my eyes, and looking again, and she was still pointing. And at this point, she locked eyes with me, and she just basically loomed towards me, and this scared the hell out of me. And I threw the blankets aside and I ran through her, down to the hallway, and actually, it's fun. I still tell this story. My heart rate accelerates as I tell it.
+Okay, great. First-time caller, and I think this is along the lines which people are talking about. When I was about five years old, I was sleeping in my room upstairs, and I just awoke throughout the night. One time during the night, and at the end of my bed was standing my mother. My mother's alive to this day. She's still alive. She's healthy and everything. And there she was standing, and when I saw her, I immediately kind of got scared. Like I'm only five years old at the time, but I knew that there was something wrong. I knew it was my mom, but I knew there was something wrong. And I could remember her being ghost-like, basically sort of a white outline, but like all her features were there.
+
+[02:46:26] Art Bell:  
+Yes.
+
+[02:46:26] Caller 8:  
+And her eyes were black. I know that. And she was pointing, and I looked to where she was pointing, and I had a little pile of stuffed animals, so I figured she was angry because I didn't put them away. And I remember pulling the sheet over my head and pulling it down over my eyes, and looking again, and she was still pointing. And at this point, she locked eyes with me, and she just basically loomed towards me, and this scared the hell out of me. And I threw the blankets aside and I ran through her, down to the hallway, and actually, it's funny. I still tell this story. My heart rate accelerates as I tell it.
 
 [02:47:03] Art Bell:  
 No, go ahead, go ahead. We don't have a lot of time, so hurry.
 
 [02:47:06] Caller 8:  
-Okay. And I got to the end of the stairwell, and there she was. She turned around and she started floating down the hallway towards me. So I ran down the stairs, jumped into her bedroom, and when I jumped into her bed, I hit her in the back like I knew she was still in bed. And the thing I'm getting at is, what was that? What was I having a ghost-like vision of somebody who is still alive? And I woke up in my mother's bed the next day, and I knew she was there because I so I hit her in the back. Did you keep me on the line so I could hear the answer too?
+Okay. And I got to the end of the stairwell, and there she was. She turned around and she started floating down the hallway towards me. So I ran down the stairs, jumped into her bedroom, and when I jumped into her bed, I hit her in the back like I knew she was still in bed. And the thing I'm getting at is, what was that? What, was I having a ghost-like vision of somebody who is still alive? And I woke up in my mother's bed the next day, and I knew she was there because I hit her in the back. Could you keep me on the line so I could hear the answer too?
 
 [02:47:35] Art Bell:  
 Oh, you'll hear the answer, sir, on your radio. Believe me. Okay. And I don't know what answer there is to that. We've had a discussion about living ghosts before, Doctor. I'm sure you've heard it on the program.
