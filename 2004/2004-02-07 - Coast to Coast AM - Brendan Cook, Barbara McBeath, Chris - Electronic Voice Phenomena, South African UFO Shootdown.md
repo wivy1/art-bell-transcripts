@@ -590,7 +590,7 @@ Or I guess cold spots.
 Yeah.
 
 [00:34:21] Art Bell:  
-Actually. All right. Very briefly, I would like to know from each of you what you think you know after hearing years of these EVPs? Don't worry, folks, we're about playing. But I want to know what each of you thinks about the nature of the other side, what it's like over there, based on what you've heard over the years. What do you think the other side is like?
+Actually. All right. Very briefly, I would like to know from each of you what you think you know after hearing years of these EVPs? Don't worry, folks, we're about to play them. But I want to know what each of you thinks about the nature of the other side, what it's like over there, based on what you've heard over the years. What do you think the other side is like?
 
 [00:34:46] Barbara McBeath:  
 I think the realm that ghosts are in, I feel like most of them are very tormented mentally. They're not happy.
@@ -1049,7 +1049,7 @@ All right. Well, then people should know it's not just y'all. This is going on a
 Subscribe to the After Dark Newsletter and reserve your free CD of Art Bell and the late Father Malachi Martin. 888-727-5505. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:04:17] Art Bell:  
-Brendan Cook and Barbara McBeath, the GIS, the Ghost Investigators Society, are here. They do recordings from the other side, mostly graveyards, prisons, that sort of thing. By their choice, that's where they go, and they definitely get them. We've had a couple of Indian voices, and I can't make heads or tails of it. But maybe one of you out there will. In the meantime, we're about to get into some voices that you will be able to understand. Voices not from this side. I think it's very important that all of you know. Over the years, we have encouraged the audience to do this themselves, to take tape recorders or then later some sort of digital recording device into cemeteries, into different areas where you think there might be a presence, and try it yourself. And I've got to tell you, personal, honest observation here, that I don't know. You know, there's millions of you out there, right? So a portion of 1% is going to do it. You know, they're going to try it themselves. And I'm telling you, I have had over the years hundreds and hundreds of emails from people who have tried it and it worked. They got EVPs and scared the hell out of themselves. And I'm sure that you two get emails just like that, don't you?
+Brendan Cook and Barbara McBeath, the GIS, the Ghost Investigators Society, are here. They do recordings from the other side, mostly graveyards, prisons, that sort of thing. By their choice, that's where they go, and they definitely get them. We've had a couple of Indian voices, and I can't make heads or tails of it. But maybe one of you out there will. In the meantime, we're about to get into some voices that you will be able to understand. Voices not from this side. I think it's very important that all of you know. Over the years, we have encouraged the audience to do this themselves, to take tape recorders or then later some sort of digital recording device into cemeteries, into different areas where you think there might be a presence, and try it yourself. And I've got to tell you, a personal, honest observation here, that I don't know. You know, there's millions of you out there, right? So a portion of 1% is going to do it. You know, they're going to try it themselves. And I'm telling you, I have had over the years hundreds and hundreds of emails from people who have tried it and it worked. They got EVPs and scared the hell out of themselves. And I'm sure that you two get emails just like that, don't you?
 
 [01:05:50] Brendan Cook:  
 Oh, of course, yes. In fact, the last voice we're going to play on your show tonight is a voice that was sent in from a lady who had started doing this, trying to prove us wrong.
@@ -1553,7 +1553,7 @@ Over half. That is that's actually you hadn't told me that before. I didn't real
 Yes, it is, and we've even recorded them. What sounds like children in prisons, in areas that you wouldn't even think a child ghost would be.
 
 [01:32:03] Art Bell:  
-No, indeed not. Well, any conclusions are just the unknown.
+No, indeed not. Well, any conclusions or just the unknown?
 
 [01:32:10] Barbara McBeath:  
 Just part of the unknown.
@@ -1715,7 +1715,7 @@ I was listening. I could hear. Well, you're in a mausoleum. Obviously, there's g
 I think that was pretty interesting. Where it echoes like that.
 
 [01:41:49] Art Bell:  
-So do I. Once again, straight from the mausoleum. Listen carefully. This one's a creepout for sure, folks. Creepy. A mausoleum is creepy. Now, you know, I know that you two are sort of wrong phrase in the business, but your this is your passion. It's what you do. But still, and all going into graveyards and mausoleums, that's creepy. I mean, aren't you all creeped out, or are you so?
+So do I. Once again, straight from the mausoleum. Listen carefully. This one's a creepout for sure, folks. Creepy. A mausoleum is creepy. Now, you know, I know that you two are sort of wrong phrase in the business, but your this is your passion. It's what you do. But still in all, going into graveyards and mausoleums, that's creepy. I mean, aren't you all creeped out, or are you so?
 
 [01:42:41] Brendan Cook:  
 You know, honestly, I cannot think of anything I'd rather be doing than on a warm summer night going and getting a hamburger and sitting in the cemetery.
@@ -1829,7 +1829,7 @@ God! I don't know why I'm laughing. All right, now to me, as I listen to that, t
 Yeah, I like that flashlight.
 
 [01:51:51] Art Bell:  
-It's a kid, no doubt. There's also a kind of an eerie background sound to that. Is that a digital artifact that we're hearing? The sort of aside from the echo, aside from the child's voice, a kind of an eerie.
+It's a kid, no doubt. There's also a kind of an eerie background sound to that. Is that a digital artifact that we're hearing? The sort of aside from the echo, and aside from the child's voice, a kind of an eerie.
 
 [01:52:14] Brendan Cook:  
 That one actually, I think that that was actually an analog recording.
@@ -1901,7 +1901,7 @@ You know, to me, it's creepy. They're come on, they're disembodied voices from t
 Well, I think it's probably people's perspective of it.
 
 [01:56:07] Art Bell:  
-Yes, I think you really have a little bit disagreement about this, don't you? In other words, Barbara, you tend to think of this all very positively for the most part, and Brendan, not perhaps you, not quite so much.
+Yes, I think you really have a little bit of disagreement about this, don't you? In other words, Barbara, you tend to think of this all very positively for the most part, and Brendan, not perhaps you, not quite so much.
 
 [01:56:21] Brendan Cook:  
 I don't know if I would say that.
@@ -1976,7 +1976,7 @@ I think that they're very aware of us.
 Is there any indication that the barrier between us is breaking down? That you're getting more and more EVPs? That communication is increasing, or is it always? Do you believe at a steady pace?
 
 [02:00:28] Barbara McBeath:  
-Ah, that would be hard one to answer. There's times when we go to locations where we know there's activity, and we won't get anything. And I believe that there are conditions that I don't know what the conditions are, but I believe that there are conditions that allow activity to take place at certain times.
+Ah, that would be a hard one to answer. There's times when we go to locations where we know there's activity, and we won't get anything. And I believe that there are conditions that I don't know what the conditions are, but I believe that there are conditions that allow activity to take place at certain times.
 
 [02:00:52] Art Bell:  
 Number seventeen. We want to try to get to some phone calls before the program ends. So number seventeen.
@@ -2297,7 +2297,7 @@ Yes.
 And well, we tried doing that, but got no response. But I think the problem is down here is that nobody alive really wants to talk to you.
 
 [02:19:08] Art Bell:  
-So I was. I never thought it that way. All right, thank you very much. East of the Rockies, you're on the air with GIS. Good evening.
+So I was. I never thought of it that way. All right, thank you very much. East of the Rockies, you're on the air with GIS. Good evening.
 
 [02:19:17] Caller 3 (Joe):  
 Hi, this is Joe in Nashville.
