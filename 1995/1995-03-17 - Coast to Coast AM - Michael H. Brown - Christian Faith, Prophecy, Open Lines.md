@@ -137,7 +137,7 @@ That'll do. All right, so let's find out then. How in the world do we get from t
 [00:13:11] Michael H. Brown:  
 Well, in nineteen- I was, I was born a Catholic. I fell away from the faith, I guess, around late junior high, in junior high school and high school. Certainly in college, even though I went to a Jesuit university in New York City, and for years afterwards, I was in, I guess you'd call it, the- that fast track in the Upper East Side of Manhattan, and with no time certainly for, for Sunday Mass or anything of the sort, which was kind of considered superstition.
 
-But in 1983, in the middle of writing that mafia book, by the way, I had a I had a series of experiences that, to me, indicated that there was actually a a force of evil in in in the world. Not just- I used to think, I think a lot of us think of evil as a generic term, something that means negative, people who do what's not right, criminals and so forth. But, you know, to think in terms of actual evil force, a devil, real, real evil-
+But in 1983, in the middle of writing that mafia book, by the way, I had a I had a series of experiences that, to me, indicated that there was actually a a force of evil in the world. Not just- I used to think, I think a lot of us think of evil as a generic term, something that means negative, people who do what's not right, criminals and so forth. But, you know, to think in terms of actual evil force, a devil, real, real evil-
 
 [00:14:15] Art Bell:  
 The devil.
@@ -294,13 +294,13 @@ The Final Hour is, talks about the final hour of of our era, and what I say in t
 That's right.
 
 [00:28:40] Michael H. Brown:  
-That that say that we're approaching, as I said, some type of major series of events, and that that that are going to break down or purify us, break down this evil, purify us from this evil, and lead us into some type of major reawakening. Are these that we do need a wake-up call?
+That that say that we're approaching, as I said, some type of major series of events, and that are going to break down or purify us, break down this evil, purify us from this evil, and lead us into some type of major reawakening. Are these that we do need a wake-up call?
 
 [00:29:02] Art Bell:  
 Are these the final days?
 
 [00:29:05] Michael H. Brown:  
-The final days, to me, implies the end of the world or or or the end of the Book of Revelation. And I'll say this: I think that we're going through parts of the Book of Revelation, but I I I never would say that we're approaching the end of the world.
+The final days, to me, implies the end of the world or the end of the Book of Revelation. And I'll say this: I think that we're going through parts of the Book of Revelation, but I never would say that we're approaching the end of the world.
 
 We're approaching the end of an era, and therefore it is the later days of an era.
 
@@ -344,7 +344,7 @@ And I, if you look, matter of fact, if you look at the ten, the ten most costly 
 
 Something seems to be afoot, and a lot of the activity is in California. And and what I see is that this is building momentum and building momentum until we're going to have perhaps one of these major earthquakes or a major storm of unprecedented proportion, whether in California or on the East Coast here or wherever.
 
-You know, you even I even look at this this this earthquake in Kobe, Japan. That the, the name Kobe means the doorway of God. In Japan, there were 5,000 were killed, and you start to wonder. You know, is God trying to tap us on his shoulder before stronger medicine?
+You know, you even I even look at this earthquake in Kobe, Japan. That the, the name Kobe means the doorway of God. In Japan, there were 5,000 were killed, and you start to wonder. You know, is God trying to tap us on his shoulder before stronger medicine?
 
 [00:33:56] Art Bell:  
 It's a it's very good question, and I must say that a lot of us who are not gifted prophets still feel something, and there are a lot of people out in the audience who have this general sense of unease that something big is is coming soon.
@@ -423,7 +423,7 @@ A disc?
 [00:39:42] Michael H. Brown:  
 Like a disc that, not a UFO or anything, but just something that seemed to be shielding shielding the sunlight, so you could stare at the sun for ten minutes without blinking, and without seeing sunspots. And and instead of sunspots, at one point in association with Medjugorje, I saw these reddish, purplish hearts floating across my field of vision. And and just the we I saw other aerial phenomena while I was there, not UFOs, but rather more like the signs and wonders described in the New Testament.
 
-And I think really the most impressive the most impressive thing was just this feeling in your heart of of peace. Here you are in the stony hinterlands of of Yugoslavia, with nothing around, with no pools, with no TV, with no air conditioning. A lot of times, with no heat if you're there during a cold month, and you didn't want to leave. And a peasant village that's right out of pre-World War II. And I mean, where people still used horse and and and buggy or horses to cart around their firewood.
+And I think really the most impressive the most impressive thing was just this feeling in your heart of of peace. Here you are in the stony hinterlands of of Yugoslavia, with nothing around, with no pools, with no TV, with no air conditioning. A lot of times, with no heat if you're there during a cold month, and you didn't want to leave. And a peasant village that's right out of pre-World War II. And I mean, where people still used horse and buggy or horses to cart around their firewood.
 
 [00:40:51] Art Bell:  
 When you ask yourself, "Did I really see this, or did I see what I wanted to see?" How do you how do you answer it?
@@ -469,7 +469,7 @@ Yeah, sure. Respond any way you want.
 [00:44:46] Michael H. Brown:  
 I I would I would really draw a differentiation between Hulk or a comic strip character and this tremendously nefarious force who is a a real force in the world and in our lives, and and also can cause a lot of supernatural phenomena.
 
-With witches, most most people practicing Wicca or witchcraft are not evil people, but they I believe that that and excuse me for sounding pretentious when I refer to things like this as as as I did in the previous half hour. But it's a deception, and that's where the confusion is.
+With witches, most most people practicing Wicca or witchcraft are not evil people, but they I believe that that and excuse me for sounding pretentious when I refer to things like this as I did in the previous half hour. But it's a deception, and that's where the confusion is.
 
 You see, witchcraft does relate to demonic activity. It goes back to ancient Babylon. It goes back to Neanderthal times in Europe when they had pantheism and worship of horned-headed creatures and so forth, representations on old cave walls, or at least relics soon after the Cro-Magnon man, I should say, not Neanderthal, and and then it came through history, through ancient Babylon, through these strange gods and goddesses, and and it came through Egypt in the time of the pyramids, and it came through the secret societies of Europe, and then the witchcraft in Germany, the secret societies that took took a foothold even here in America, and now we call it witchcraft and the New Age movement or the occult and so forth.
 
@@ -872,7 +872,7 @@ Okay, the Illuminati. And everything I've ever heard about this has never- I mea
 All right, let's ask.
 
 [01:19:13] Michael H. Brown:  
-Well, you know, I don't think you can really prove it. There's, again, a lot of these things operate in a different, quite frankly, a different dimension. But there, yeah, you know, there are organizations that have been very humanistic and, quite frankly, anti-Christian with that are based in some of the ancient mystery religions like the Egyptian stuff we mentioned earlier, and now they're considered just kind of like social clubs. But some movers and shakers in the banking world and and and government and so forth belong just for political purposes, and yet seems tied into organizations that in the past have bankrolled people like Vladimir Lenin and of course the one who brought communism to full force in the Soviet Union. So I think there's there's something to it.
+Well, you know, I don't think you can really prove it. There's, again, a lot of these things operate in a different, quite frankly, a different dimension. But there, yeah, you know, there are organizations that have been very humanistic and, quite frankly, anti-Christian with that are based in some of the ancient mystery religions like the Egyptian stuff we mentioned earlier, and now they're considered just kind of like social clubs. But some movers and shakers in the banking world and government and so forth belong just for political purposes, and yet seems tied into organizations that in the past have bankrolled people like Vladimir Lenin and of course the one who brought communism to full force in the Soviet Union. So I think there's there's something to it.
 
 Quite frankly, the one who wrote about this was Pat Robertson in a book called The New World Order. So I think there's something behind it, but I'm no expert at it.
 
@@ -1101,7 +1101,7 @@ Well, certainly, if you look in the Book of Revelation and you see the reference
 Yes.
 
 [01:43:00] Michael H. Brown:  
-A place, you know, where all of the merchants of the earth came and and and had all these luxuries and and and all of these jewels and precious stones and pearls and linen and purple and silk and all this other stuff, and also was into sensuality and all kinds of promiscuity and and so forth, perversions. And of course, we know what happened to Babylon; it was destroyed. So maybe it pertains - the fall of Babylon pertains to what's going on in American cities these days, especially New York and Los Angeles, San Francisco.
+A place, you know, where all of the merchants of the earth came and had all these luxuries and all of these jewels and precious stones and pearls and linen and purple and silk and all this other stuff, and also was into sensuality and all kinds of promiscuity and and so forth, perversions. And of course, we know what happened to Babylon; it was destroyed. So maybe it pertains - the fall of Babylon pertains to what's going on in American cities these days, especially New York and Los Angeles, San Francisco.
 
 [01:43:37] Art Bell:  
 Michael, how do you view AIDS?
@@ -1180,7 +1180,7 @@ But I'll tell you, I mean, you get this constantly through these Marian appariti
 
 Here in America, we're starting to see with Hurricane Andrew, with these bizarre storms that have hit the East Coast. We're always hearing "storm of the century," "storm of the century." It's true. California earlier this week, "storm of the century" geographically, with so many counties involved. How many storms of the century do we need? Holland, Holland, which is one of the most liberal countries on earth, just was flooded out. I mean, we're constantly hearing about the Mississippi flooding, or the Rhine flooding, or, or like I said, the earthquake in Colombia, or volcanoes and so forth.
 
-When are we going to wake up and realize that something is fundamentally wrong, and that these events are going to increase in frequency and intensity until we wake up? And and and if we don't wake up, then we're going to see something of global proportions. We're going to see some type of nearly cosmic event.
+When are we going to wake up and realize that something is fundamentally wrong, and that these events are going to increase in frequency and intensity until we wake up? And if we don't wake up, then we're going to see something of global proportions. We're going to see some type of nearly cosmic event.
 
 [01:51:18] Art Bell:  
 All right. On the first-time caller line, you're on the air with Michael Brown.
@@ -1232,7 +1232,7 @@ So, I mean, I think in our lifetimes, if we're in our forties and fifties, certa
 
 And I think I got to tell you, Art, I'll tell you straight from the shoulder because that's the way I like to talk when I get in this realm. If America doesn't change course, and it's a good country with good people with a good heart and a good spirit, it was founded on Christianity and even Washington had an alleged apparition of a angelic or a female being, a beautiful being. If it doesn't change current course, America as we know it is going to basically dissemble. It's going to it's going to fall apart. It's not going to be recognizable in 25 to 30 years through through not just natural disasters, but through societal chaos and rioting and economic problems.
 
-And I and I think that I think you're going to see some very interesting economic things in the in the in the future as well as all of these other events. I would again keep an eye on all kinds of events occurring in in parts of the country as being precursors for larger storms and and and larger, larger societal chaos, larger crimes.
+And I and I think that I think you're going to see some very interesting economic things in the in the in the future as well as all of these other events. I would again keep an eye on all kinds of events occurring in in parts of the country as being precursors for larger storms and larger, larger societal chaos, larger crimes.
 
 [01:57:55] Art Bell:  
 The knocks on the door will get more frequent, more urgent, and louder until the door itself is blown in.
@@ -1308,7 +1308,7 @@ That's what's wrong with America. We're debating whether we want the police or t
 That's right.
 
 [02:06:41] Caller 12 (Leonard):  
-And it doesn't matter which you have. If they have God and they're trying to save lives, they're good. If they've got the devil and they're trying to kill lives, they're bad. And the same thing is true with everything else in America. The the the Bible is like the steering wheel. It's the moral steering wheel by which God rules America. And when we lose the steering wheel, it's like the the Susan B. Smith. The the car runs into the lake without the Bible or without the steering wheel, either one.
+And it doesn't matter which you have. If they have God and they're trying to save lives, they're good. If they've got the devil and they're trying to kill lives, they're bad. And the same thing is true with everything else in America. The Bible is like the steering wheel. It's the moral steering wheel by which God rules America. And when we lose the steering wheel, it's like the the Susan B. Smith. The the car runs into the lake without the Bible or without the steering wheel, either one.
 
 [02:07:11] Art Bell:  
 All right. Well, a lot of us, Leonard, would say that the car is now in the lake and the water is pouring through the windows. And they're knocking on the door in New Orleans. How's that? I could almost go preach on Sunday with some of that.
