@@ -1423,7 +1423,7 @@ Found it appropriate though. It fits you.
 [01:37:35] Art Bell:  
 No, it doesn't. You know, I am intrigued, but more repulsed by politics. Ah
 
-[01:37:42] Unknown Speaker 4:  
+[01:37:42] Caller 17 (Joe):  
 Well,
 
 [01:37:43] Caller 17 (Joe):  
@@ -2251,7 +2251,7 @@ Three weeks later, you find the doctor is now the PhD has committed suicide.
 [02:17:21] Caller 22:  
 Yeah.
 
-[02:17:21] Unknown Speaker 5:  
+[02:17:21] Unknown Speaker 4:  
 Huh.
 
 [02:17:22] Caller 22:  
