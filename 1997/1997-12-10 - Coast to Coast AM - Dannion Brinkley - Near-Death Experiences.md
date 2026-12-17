@@ -46,7 +46,7 @@ And I'll be so happy. I won't know what to because it's driving me crazy, Art. Y
 All right. And you, indeed, the audience is going to hear about this latest saga. But we are now on the air in those intervening months in many more places, and there are many people who have never heard of you. So we're going to try and do the Dannion 101 early years as quick as we can, and I can help you with that. You were not such a nice guy when you were young, eh?
 
 [00:05:51] Dannion Brinkley:  
-Oh, born a complete jerk, raised in South Carolina. I'm 47 years old. I was born in 1950. I grew up in South Carolina. Whole early life had nothing to do with trying to understand the light or anything to do with spirituality. I was a fighter and a mostly a jerk, jackass, and I thought intimidation was how you handled everything.
+Oh, born a complete jerk, raised in South Carolina. I'm 47 years old. I was born in 1950. I grew up in South Carolina. My whole early life had nothing to do with trying to understand the light or anything to do with spirituality. I was a fighter and a mostly a jerk, jackass, and I thought intimidation was how you handled everything.
 
 [00:06:14] Art Bell:  
 And one time you told me you were a killer.
@@ -110,7 +110,7 @@ They still do.
 Yeah, they still do. I'm sure that's right. All right. Well, anyway, so that's the kind of guy you were.
 
 [00:13:03] Dannion Brinkley:  
-Oh yeah. Then one day. No, not one day. Three days after I got home, and I was when you come home from being gone. In the grocery business, there is the most frightening word that exists is called perishable. So when that word is the most terrifying word in existence, and I come home and my part in the family business has to do with produce and compressors and all that kind of stuff, and it was going out. No one cares where I've been and what I've been doing. I had to have that compressor fixed. I had an absolutely wonderful wife. Who this lady had been calling on the phone that I bought an antique car was how I kept my mind comfortable. I would fix old a car and repair it and sell it, one old car at a time. And I had bought a car from a lady that I had to tear down the garage, tear the garage open to get it and take the car out. And I told her I would fix the door. And the guy I paid to fix the door didn't do it. And I come home and I'm not saying that women are tough or bad or anything like that, but I can promise you they have a stare that can melt plaster off of a wall. Question in my mind. So I walk in the house to that glare of this lady calling him because the door wasn't fixed. I had a compressor down and I had to get my reports written and submitted. These are my days after I come back from this living the life. Yeah. She was so upset, so to just before dinner, so that I could at least take some of the heat off. I was going to call him so that she could hear me talking to him and ask him why it hadn't been done and to get it done.
+Oh yeah. Then one day. No, not one day. Three days after I got home, and I was when you come home from being gone. In the grocery business, there is the most frightening word that exists is called perishable. So when that word is the most terrifying word in existence, and I come home and my part in the family business has to do with produce and compressors and all that kind of stuff, and it was going out. No one cares where I've been and what I've been doing. I had to have that compressor fixed. I had an absolutely wonderful wife. Who this lady had been calling on the phone that I bought an antique car. It was how I kept my mind comfortable. I would fix old a car and repair it and sell it, one old car at a time. And I had bought a car from a lady that I had to tear down the garage, tear the garage open to get it and take the car out. And I told her I would fix the door. And the guy I paid to fix the door didn't do it. And I come home and I'm not saying that women are tough or bad or anything like that, but I can promise you they have a stare that can melt plaster off of a wall. Question in my mind. So I walk in the house to that glare of this lady calling him because the door wasn't fixed. I had a compressor down and I had to get my reports written and submitted. These are my days after I come back from this living the life. Yeah. She was so upset, so to just before dinner, so that I could at least take some of the heat off. I was going to call him so that she could hear me talking to him and ask him why it hadn't been done and to get it done.
 
 [00:14:46] Art Bell:  
 I'd never heard all this before. Okay. So now I understand why you were on the phone.
@@ -835,7 +835,7 @@ I was making the decision on the surgery. You and I was glad that you were there
 Oh yeah, all the final papers were getting made out. Sure.
 
 [01:13:19] Dannion Brinkley:  
-Yeah, I had to do it all, and what to do with my life and my little stuff I have and what I'd hope for you know, the centers and fulfilling my visions and my work and all that stuff. You were there. It's like you know, it was really happening. It's not. It's not a dime novel. And it was good to have you there because you drew from the experience of everybody you have, and you drew from a good friend, Art Bell, just like Ramona. Ramona and P in there helped me a lot.
+Yeah, I had to do it all, and what to do with my life and my little stuff I have and what I'd hope for you know, the centers and fulfilling my visions and my work and all that stuff. You were there. It's like you know, it was really happening. It's not. It's not a dime novel. And it was good to have you there because you drew from the experience of everybody you have, and you drew from a good friend, Art Bell, just like Ramona. Ramona and being there helped me a lot.
 
 [01:13:47] Art Bell:  
 All I could think of, all I could think of, was to have people pray for you. And Dannion, you know, you and I, we may be a little different because I haven't been where you've been. I haven't died. I haven't seen all of this, and I must tell you, Dannion, I have this hard-headed, idiotic thing that things that I haven't experienced, I haven't touched, I can't prove. I can't know for a hundred percent with a hundred percent surety. I don't know these things that you know, but I think I believe. No, I know I believe that there is power in prayer. There is actually power in prayer. Scientists are now proving it.
@@ -1482,10 +1482,10 @@ Yeah, maybe. Maybe. Zahi Hawass, Dr. Hawass, called me from Cairo several times 
 Yeah, well, I'm glad you're doing it.
 
 [02:12:23] Art Bell:  
-Anyway, we are going on that, and anybody wants to come along, it's 1-800-888-5509. I forget to give that out. It's 1-800-888-5509, or if you're in California, area code 310-568-0138.
+Anyway, we are going on that, and anybody who wants to come along, it's 1-800-888-5509. I forget to give that out. It's 1-800-888-5509, or if you're in California, area code 310-568-0138.
 
 [02:12:46] Dannion Brinkley:  
-It's just one of those rare times. Art, I look forward to it. I get it's a family on this boat. I mean, on the ship, and I can spend that time. And I like cruises. Their quality, and it's people yearning for it. And we get a chance to, if all that Cayce stuff is true.
+It's just one of those rare times. Art, I look forward to it. I get it's a family on this boat. I mean, on the ship, and I can spend that time. And I like cruises. They're quality, and it's people yearning for it. And we get a chance to, if all that Cayce stuff is true.
 
 [02:13:04] Art Bell:  
 Yeah.
@@ -1728,7 +1728,7 @@ But why didn't you tell me?
 Well, I didn't realize it fully like I do now.
 
 [02:25:28] Dannion Brinkley:  
-Okay, well, thanks a lot, Archer. You know, if somebody would have told me, I wouldn't have believed it. But you know, I have to learn the way I learn. I'm glad you learn it a lot easier.
+Okay, well, thanks a lot, Archer. You know, if somebody would have told me, I wouldn't have believed it. But you know, I have to learn the way I learn. I'm glad you learned it a lot easier.
 
 [02:25:39] Caller 5 (Archer):  
 Right. I'm working with a mutual friend of ours right now to learn more every day.
@@ -1854,7 +1854,7 @@ Yeah, that's a. You want to tell everybody how you picked CIA? I mean, Compassio
 Yeah, friends of mine from a long time ago. Just what we were talking about in the beginning of the show. It was a way to kind of gig them back. That now the part that's what everybody refers to as the CIA, but it was a lot of agencies that I just took that and did it in such a way that Compassion in Action, the Twilight Brigade, and how it's set up is much formatted the way that that operation was in those days, and it's done. You know, it's done overtly instead of covertly, but it's the same way. And I figured that when you did something that honors, protect a country as great as this, and in soldiers and in people in nursing homes, that if you did it the same way and you put love and a true honesty about what you say instead of what our intelligence apparatus in the covert world that we now live in became in existence that maybe I could transform it, and I go to soldiers and you know my regular people. So people, if they want to know more about it, write me, and I'll pass that on and see who it gets out. And you know, if you want to know what I'm doing and get the newsletter, okay, write me. I will get it out, and I will have it right. You know, unless I die again, and then I'll get behind. But you know, I'm sorry for those that I'm late.
 
 [02:31:59] Art Bell:  
-Unless I die again, then I'll get behind. I want to. I got to remember that since
+Unless I die again, then I'll get behind. I want to. I got to remember that sentence.
 
 [02:32:05] Dannion Brinkley:  
 Unless I die again, I won't get behind.
