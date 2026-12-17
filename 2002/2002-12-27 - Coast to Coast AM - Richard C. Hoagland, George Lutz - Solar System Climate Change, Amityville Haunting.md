@@ -2423,7 +2423,7 @@ Thank you, Art.
 I appreciate the interview. I appreciate how candid you have been. And take care, my friend.
 
 [02:47:02] George Lutz:  
-I wish you well, and I'll send you what you asked for.
+I wish you well, and I'll send you what you asked for. Thank you. Bye-bye.
 
 [02:47:04] Art Bell:  
-Thank you. Bye-bye. Good night. Good night, George. Good night, all. And here's Crystal to take us out from the high desert. Ta-ta.
+Good night. Good night, George. Good night, all. And here's Crystal to take us out from the high desert. Ta-ta.
