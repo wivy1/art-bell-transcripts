@@ -5,7 +5,7 @@
 **Topics:** Hurricane Wilma, HAARP, Weather and Mind Control  
 
 [00:00:01] Art Bell:  
-We here in South Florida, or some part of the southern U.S., is getting a strong hurricane. Any chance you're doing the weather manipulation? He says. I know it's the topic for tonight's show. Well, to some degree, that's true. Coming up in the next hour, we'll have Nick Begich here, Dr. Begich, who wrote, of course, among other things, "Angels Don't Play This HAARP." Now, I'll have a lot of questions about that, as you can imagine. It's been a while since we've talked. The Bell family is just spiffy. That would be Art, myself, Ramona, Yeti, Comet Shadow, Dusty, Abidos. And by the way, Abidos is in tonight's ham cam slot. That's Abby lying right on Ramona last night, so that's as early a picture as last night. Now, take a good look at Abidos, because after about eight o'clock tomorrow, his maleness, his male identity, is due to be modified. So these are the closing hours of his continued possession of. You know, I kind of feel sorry for my any male. Anyway, so there he was last night. What an unusual little cat that is. He doesn't make a sound, folks. He's never made any sound other than when he wanted to come in the house, and then he screamed bloody murder. Since then, two and a half months, the most he does he goes he grunts. That's about it. That's all Abby, Abidos ever says. Now, I would like to invite you all, as I have in the past, to listen to amateur radio, ham radio, at a very unique site called `www.smeter.net`. That's S-M-E-T-E-R dot net. It's there twenty four hours a day. One of the receivers is the Pahrump receiver, which is located at KNYE radio and utilizes the KNYE tower. And you can listen to short wave now. Warning, there may not be too much short wave to listen to right now. The solar conditions at the moment are really, really unusual. They are so unusual. In fact, if you look at the X-ray chart, it's flat lined. I mean, baby, there is nothing going on. It is just flat lined, and the band sounds just like that. So it's very difficult for anybody to talk to anybody anywhere, but it can be done. So you can have fun with that. It's there, 24 hours a day, seven days a week. `www.smeter.net`, S-M-E-T-E-R dot net. Now we just got back from a trip to Idaho. Took the RV up to Idaho and had a blast. Went to see a friend of mine, Mac, and boy did and his family, and we had a blast. So we're getting out a little bit. Coming up next week is going to be a kind of a fun affair, I think. Ghost to Ghost is not one day next week, but it's two days. Here's what we're going to do on the 30th. We're going to have a very old Ghost to Ghost. They're going back, I think, to the mid-'90s or early '90s. I don't know, way back, and they're getting a Ghost to Ghost because those stories, of course, are eternal, aren't they? And then on the 31st, I will be here doing a live Ghost to Ghost. Now, I want to talk to you a little bit about that live Ghost to Ghost. All right. Continuing program notes here. What I would like you to do is to send me a short synopsis of your ghost story, the most titillating part, so that I can understand what I'm dealing with, and include your phone number, please, because we will repeat last year's successful effort at Ghost to Ghost, and I'm going to give you my email addresses. So run and get a pencil or a pen, please, and send me a short synopsis of your ghost story. Only the very best, scariest, wildest stories are told, and the way this is accomplished by your sending me a little bit of email including your phone number and we, I should say, I will call you. All right. So any emails with your short synopsis and phone number should be sent to Art Bell, A-R-T-B-E-L-L, at AOL dot com or Art Bell at mindspring dot com. That's probably the main one. Art Bell at `mindspring.com`. M-I-N-D-S-P-R-I-N-G. Art Bell at `mindspring.com`, and again include a synopsis and your phone number. And if it's a good one, we'll call you on the 31st. And that's how we're going to do Ghost to Ghost that, and of course open lines as well. But we are going to rely heavily on your input. So make it good and include your phone number. And who knows, you could be part of this year's Ghost to Ghost program. Something I've been doing for, gee, an awful lot of years now. In a moment, we'll look at this horrible thing, this horrid horrid thing, bearing down at this very hour, on Florida, the Keys, and then Florida. Coming up. CNN, of course, into full-time coverage. The latest on Wilma at this hour, at 24.5 north and 83.6 west, or about 115 miles west of Key West, Florida, which is now beginning to take quite a battering. Winds are now 115 miles an hour. It's been upgraded to a Category Three hurricane, moving northeast at 18 miles an hour, the barometric pressure 957 millibars, and I understand stabilizing at that, so it may remain exactly where it is. A category three. Now you may recall from previous programs, I've turned Mark Sudduth, who is a hurricane hunter. You've got to be out of your mind, in my opinion, to do these kinds of things. Though I certainly did earlier in my life, didn't I? Mark is was in Naples, Florida, but I guess he decided that wasn't dangerous enough. So now we find him, I believe, in Everglades City. Mark, welcome to the program.
+We here in South Florida, or some part of the southern U.S., is getting a strong hurricane. Any chance you're doing the weather manipulation? He says. I know it's the topic for tonight's show. Well, to some degree, that's true. Coming up in the next hour, we'll have Nick Begich here, Dr. Begich, who wrote, of course, among other things, "Angels Don't Play This HAARP." Now, I'll have a lot of questions about that, as you can imagine. It's been a while since we've talked. The Bell family is just spiffy. That would be Art, myself, Ramona, Yeti, Comet Shadow, Dusty, Abydos. And by the way, Abydos is in tonight's ham cam slot. That's Abby lying right on Ramona last night, so that's as early a picture as last night. Now, take a good look at Abydos, because after about eight o'clock tomorrow, his maleness, his male identity, is due to be modified. So these are the closing hours of his continued possession of. You know, I kind of feel sorry for my any male. Anyway, so there he was last night. What an unusual little cat that is. He doesn't make a sound, folks. He's never made any sound other than when he wanted to come in the house, and then he screamed bloody murder. Since then, two and a half months, the most he does he goes he grunts. That's about it. That's all Abby - Abydos ever says. Now, I would like to invite you all, as I have in the past, to listen to amateur radio, ham radio, at a very unique site called `www.smeter.net`. That's S-M-E-T-E-R dot net. It's there 24 hours a day. One of the receivers is the Pahrump receiver, which is located at KNYE radio and utilizes the KNYE tower. And you can listen to shortwave now. Warning, there may not be too much shortwave to listen to right now. The solar conditions at the moment are really, really unusual. They are so unusual. In fact, if you look at the X-ray chart, it's flat lined. I mean, baby, there is nothing going on. It is just flat lined, and the band sounds just like that. So it's very difficult for anybody to talk to anybody anywhere, but it can be done. So you can have fun with that. It's there, 24 hours a day, seven days a week. `www.smeter.net`, S-M-E-T-E-R dot net. Now we just got back from a trip to Idaho. Took the RV up to Idaho and had a blast. Went to see a friend of mine, Mac, and boy did and his family, and we had a blast. So we're getting out a little bit. Coming up next week is going to be a kind of a fun affair, I think. Ghost to Ghost is not one day next week, but it's two days. Here's what we're going to do on the 30th. We're going to have a very old Ghost to Ghost. They're going back, I think, to the mid-'90s or early '90s. I don't know, way back, and they're getting a Ghost to Ghost because those stories, of course, are eternal, aren't they? And then on the 31st, I will be here doing a live Ghost to Ghost. Now, I want to talk to you a little bit about that live Ghost to Ghost. All right. Continuing program notes here. What I would like you to do is to send me a short synopsis of your ghost story, the most titillating part, so that I can understand what I'm dealing with, and include your phone number, please, because we will repeat last year's successful effort at Ghost to Ghost, and I'm going to give you my email addresses. So run and get a pencil or a pen, please, and send me a short synopsis of your ghost story. Only the very best, scariest, wildest stories are told, and the way this is accomplished by your sending me a little bit of email including your phone number and we, I should say, I will call you. All right. So any emails with your short synopsis and phone number should be sent to Art Bell, A-R-T-B-E-L-L, at AOL dot com or Art Bell at mindspring dot com. That's probably the main one. Art Bell at `mindspring.com`. M-I-N-D-S-P-R-I-N-G. Art Bell at `mindspring.com`, and again include a synopsis and your phone number. And if it's a good one, we'll call you on the 31st. And that's how we're going to do Ghost to Ghost that, and of course open lines as well. But we are going to rely heavily on your input. So make it good and include your phone number. And who knows, you could be part of this year's Ghost to Ghost program. Something I've been doing for, gee, an awful lot of years now. In a moment, we'll look at this horrible thing, this horrid horrid thing, bearing down at this very hour, on Florida, the Keys, and then Florida. Coming up. CNN, of course, into full-time coverage. The latest on Wilma at this hour, at 24.5 north and 83.6 west, or about 115 miles west of Key West, Florida, which is now beginning to take quite a battering. Winds are now 115 miles an hour. It's been upgraded to a Category Three hurricane, moving northeast at 18 miles an hour, the barometric pressure 957 millibars, and I understand stabilizing at that, so it may remain exactly where it is. A category three. Now you may recall from previous programs, I've turned Mark Sudduth, who is a hurricane hunter. You've got to be out of your mind, in my opinion, to do these kinds of things. Though I certainly did earlier in my life, didn't I? Mark is was in Naples, Florida, but I guess he decided that wasn't dangerous enough. So now we find him, I believe, in Everglades City. Mark, welcome to the program.
 
 [00:07:24] Mark Sudduth:  
 Good to be here. Thanks for having me, Art.
@@ -26,10 +26,10 @@ Yes, that's exactly right. These are sort of remotely operated cameras and weath
 Well, Mark, it's coming now. Where you are presently, that city, Everglades City, probably is not going to be the place to be come about dawn, is it?
 
 [00:08:42] Mark Sudduth:  
-Right, not going to be place to be near dawn. I think the storm surge is going to come in rather quickly, like it did during Katrina. The people that are still here, and there are people here. We, I mean, the indication of that. I'm going to take some pictures of it as I leave, and I hope it's not pictures of cars that don't have owners. But there's all these automobiles parked up on the little bridge that comes down into Everglades City. They're parked up there like rats that have been placed on higher ground, if you will. And that, to me, means that the owners are still here in Everglades City, which is about three feet above sea level on average.
+Right, not going to be a place to be near dawn. I think the storm surge is going to come in rather quickly, like it did during Katrina. The people that are still here, and there are people here. We, I mean, the indication of that. I'm going to take some pictures of it as I leave, and I hope it's not pictures of cars that don't have owners. But there's all these automobiles parked up on the little bridge that comes down into Everglades City. They're parked up there like rats that have been placed on higher ground, if you will. And that, to me, means that the owners are still here in Everglades City, which is about 3 feet above sea level on average.
 
 [00:09:25] Art Bell:  
-Three feet above sea level, and what is the projected storm surge there?
+3 feet above sea level, and what is the projected storm surge there?
 
 [00:09:31] Mark Sudduth:  
 Anywhere from maybe 12 to 15 feet.
@@ -38,19 +38,19 @@ Anywhere from maybe 12 to 15 feet.
 12 to 15 feet. So in other words, you could get as much as 12 feet of water right there.
 
 [00:09:44] Mark Sudduth:  
-Yes, we can have twelve, maybe fifteen feet of water rising in here, coming in rapidly. That'll have some waves on top of it, perhaps, and it's just not a good thing to be in. I learned that. Seeing the damage after Katrina.
+Yes, we can have 12, maybe 15 feet of water rising in here, coming in rapidly. That'll have some waves on top of it, perhaps, and it's just not a good thing to be in. I learned that seeing the damage after Katrina.
 
 [00:09:59] Art Bell:  
-Yeah, that's very interesting. So the residents of that area have all parked their cars. You would judge how far above sea level.
+Yeah, that's very interesting. So the residents of that area have all parked their cars. You would judge how far above sea level?
 
 [00:10:08] Mark Sudduth:  
-Well, those cars are not very much above sea level at all. They are.
+Well, those cars are not very much above sea level at all. They are -
 
 [00:10:14] Art Bell:  
 Oh.
 
 [00:10:14] Mark Sudduth:  
-Parked up on this bridge, so they are maybe another eight or nine feet above sea level.
+Parked up on this bridge, so they are maybe another 8 or 9 feet above sea level.
 
 [00:10:19] Art Bell:  
 I see.
@@ -68,7 +68,7 @@ It's an amazing hurricane, isn't it, Art? It was the strongest hurricane ever re
 Right.
 
 [00:11:06] Mark Sudduth:  
-With a two-mile-wide eye, and then it buried itself over the Yucatan after going through an eyewall replacement cycle, and the eye grew larger. It battered them for hours upon hours. Then it moved off the Yucatan after leaving southern Florida in a state of wait and anguish. However, giving people more time, which was good. The talk was maybe it'll just be an 80 knot hurricane, and so it won't be as bad. And then all of a sudden, six hours before landfall, here we're looking at a large, angry, well-defined Category Three hurricane with a huge wind field, a lot like Katrina had, a large wind field. So this means a large area.
+With a two-mile-wide eye, and then it buried itself over the Yucatan after going through an eyewall replacement cycle, and the eye grew larger. It battered them for hours upon hours. Then it moved off the Yucatan after leaving southern Florida in a state of wait and anguish. However, giving people more time, which was good. The talk was maybe it'll just be an 80-knot hurricane, and so it won't be as bad. And then all of a sudden, six hours before landfall, here we're looking at a large, angry, well-defined Category Three hurricane with a huge wind field, a lot like Katrina had, a large wind field. So this means a large area.
 
 [00:11:51] Art Bell:  
 What happened?
@@ -92,7 +92,7 @@ Right, and the eye grew larger as we have seen. The hurricane has picked up a fa
 All right, so it's going to be moving over the Everglades area. Basically, we're talking about a swamp anyway, with swamp water temperatures still in the 80s, and then it's going to move over to the east coast of Florida,
 
 [00:13:21] Mark Sudduth:  
-Over a lot of people in Miami-Dade, Broward County, and then all the way up towards Palm Beach, even up as far north as Titusville could see hurricane force winds. That's a lot of people, millions of people, that are going to be affected by this hurricane.
+Over a lot of people in Miami-Dade, Broward County, and then all the way up towards Palm Beach, even up as far north as Titusville could see hurricane-force winds. That's a lot of people, millions of people, that are going to be affected by this hurricane.
 
 [00:13:38] Art Bell:  
 Mark, do you have any personal theories about the hurricane season thus far this year? I mean, it's been everybody, I think, would agree it's been incredible. We're already up now to a named storm, Alpha. Do you have any theories about why you think it's been this bad, and is it going to get worse?
@@ -116,7 +116,7 @@ Yes, it's very possible. When we see these kind of water temperatures persisting
 Hey, Mark, just a theoretical question: Could this hurricane cross the Florida Peninsula, get out into the Atlantic, and meet up with the low pressure or tropical Alpha thing, and then sort of merge? Could that happen?
 
 [00:16:16] Mark Sudduth:  
-Yes, it really could, and it would absorb some of the energy from Alpha and perhaps be transitioning. It's going to transition into a very strong sort of mid latitude extratropical cyclone, or more of a nor'easter, like a winter type storm,
+Yes, it really could, and it would absorb some of the energy from Alpha and perhaps be transitioning. It's going to transition into a very strong sort of mid-latitude extratropical cyclone, or more of a nor'easter, like a winter-type storm -
 
 [00:16:34] Art Bell:  
 Right?
@@ -131,7 +131,7 @@ Well, listen, you do leave out these pods with recording equipment, some of it v
 Yeah, absolutely. We're hoping that we can see what these effects are during the hurricane because the daytime comes in and allows us to do that. That's obviously a very good thing, and for anybody that has stayed here, in the Everglades City area, maybe the daytime will allow them a chance if they see that water coming up to finally get out here. I don't know. I just think a hurricane is much more bearable during the daytime, and we can learn a lot more from it if we can see it.
 
 [00:17:32] Art Bell:  
-Why, Mark? Do you chase hurricanes?
+Why, Mark, do you chase hurricanes?
 
 [00:17:36] Mark Sudduth:  
 That is a very good question. I am very interested in this kind of power that makes these trees move like they do. That makes the noise that it does. That makes millions of people react, you know, in a way that they wouldn't normally react to just a thunderstorm or a cold front coming.
@@ -146,7 +146,7 @@ And absolutely. And I, if hurricanes did not hurt people and kill people and des
 All right, we're about done here, Mark. Time-wise, but very quickly, go ahead and plug your website, would you please? Because Mark is, I don't know, doing this kind of as a job, right, Mark?
 
 [00:18:32] Mark Sudduth:  
-This is my job. It is, and I work with some great people. Folks can visit `HurricaneTrack.com`, and one of the things I want to mention real quick: if you want to see this season end to end, from A to W, I was there for almost every one of them except Cindy. We're producing a DVD that is going to be absolutely incredible, and I'm going to send you one, Art, through your good friend Paul Bowman, and folks can look that all up at `HurricaneTrack.com`. We really are the science behind the reporting, and I mean, Art, you know from your storm chasing days that the science really makes the chasing and the adventure a full plate, and it really helps to round it all out.
+This is my job. It is, and I work with some great people. Folks can visit `hurricanetrack.com`, and one of the things I want to mention real quick: if you want to see this season end to end, from A to W, I was there for almost every one of them except Cindy. We're producing a DVD that is going to be absolutely incredible, and I'm going to send you one, Art, through your good friend Paul Bowman, and folks can look that all up at `hurricanetrack.com`. We really are the science behind the reporting, and I mean, Art, you know from your storm chasing days that the science really makes the chasing and the adventure a full plate, and it really helps to round it all out.
 
 [00:19:14] Art Bell:  
 Oh, Mark, I know your streaming was cool, by the way. Paul Bowman, as you mentioned, turned me on to it, and I watched you going down the coast of Florida, headed into danger the other day. Just watched your vehicle, you know, going on down the freeway, it was pretty cool, and I could even hear you in the background. So technology has done a lot for us, and you're square in the middle of it. So Mark Sudduth, buddy, thank you very much for being here once again. As we're on the air, another yet another night when a hurricane's closing in. Rain pounded Key West late Sunday as Hurricane Wilma accelerated towards storm weary. That's an understatement. Florida threatening residents with 115 mile an hour winds, tornadoes. Oh, there's going to be a lot of tornadoes because there is a there's cold air to the north and it's mixing, and they're already getting tornadoes and waterspouts, a surge of seawater that could flood the keys, the state's southwest coast. The Category three hurricane expected to make landfall before dawn Monday in the state's southwest corner, likely near Naples and Marco Island. According to Max Mayfield, so we'll see. It's certainly going to go across the swampy southern part of Florida, and then the eastern part of the state is going to take it. There's looting down in Mexico after Wilma, which of course stayed over the Cancun area and just rotated, and now things are pretty wrecked down there, as you might imagine. About ten thousand Americans got to get out, and there is looting. We'll have more. And there's so many things that I want to talk to you about. I get so little airtime as compared to when you know I was on for both days each weekend, that there's just a whole lot I want to talk to you about. One of those things, even in the middle of a hurricane, is is bird flu. So, stay right there, and we shall continue. Open lines coming right up. This is a subject I have just got to take a moment to talk to you about. The headline tonight is Britain: Bird flu is deadly H5N1 strain. London. The British government said Sunday that a strain of bird flu that killed a parrot in quarantine is, in fact, the deadly H5N1 strain that has plagued Asia and recently spread now, of course, to Europe. Scientists determined that the parrot imported from South America died of, in fact, the strain of avian flu that has devastated poultry stocks, killed 61 people in Asia over the past two years. Now, I've been doing a lot of reading about the bird flu, and as you know, or should know, if you've had your head anywhere other than deep in the sand, this is thought to probably very soon now, jump to or possibly jump to the possibility of human to human infection. Should that occur, I've read the mortality rate for this kind of flu is about 55 percent. 55 percent. Now, in the 1918 flu epidemic, the I think it was five or ten percent at the most. Five percent is what I've heard. That went around the world three times in an era where we had no airplanes, no airplanes, killed millions and millions of people. This is worse. Much worse. If it becomes, if you hear a story, legitimate story, that says that human-to-human contamination of this H5N1 has begun. All I can tell you is find a place away from people. And I know it sounds impossible to do, but I mean for you and your family, for your sake, find place as far away from people as you can get, with as much storage of food and water and essentials as you can possibly manage, and stay the hell away from people. And that's about all you can do. There are some drugs that might have some effectiveness against this strain, should it develop. Tamiflu, for example. But stocks are low on that. So you know you bet you keep this one way high on your personal radar for you and the sake of your family. Keep it very high on your radar. If you begin to hear about person to person transmission, the time available to you to get ready and do what you're going to do for you and your family is going to be very short indeed. So keep your eye on that one. It may not come. It may not be this year. It may not be next year, or it could be next month. But keep it very high on your personal radar, please. All right. Let us begin on the international line. You're on the air. Hello. Where are you calling from, please?
@@ -170,7 +170,7 @@ Yeah.
 What are you doing in Singapore?
 
 [00:24:51] Caller 1:  
-I've been living and working here for twenty years. Came over with an American company and then ended up starting my own in the state.
+I've been living and working here for 20 years. Came over with an American company and then ended up starting my own and stayed.
 
 [00:25:00] Art Bell:  
 So you really like Singapore?
@@ -224,7 +224,7 @@ Oh, right now I'm in Kallang area. It's an industrial building. We stay up in th
 And out of curiosity, how do you get onto the program, and how do you manage to hear it in Singapore?
 
 [00:27:21] Caller 1:  
-Well, you know, when I moved from the states, I used to listen to talk radio in Houston, and got over here and you know signed up for Real and searched for talk radio and found this show called Art Bell and listened to it and was I was really hooked because it's it has been the strangest journey in a way. Oh, it had two. I went. My wife and I went to a place in Houston that had some soothsayers, and there was two of them: one a palm reader and one a card reader. Went to the one, and she said, "You're going to move overseas in the next six months," and I couldn't possibly think of what that meant. Went over to the other one, and she said the exact same thing. And you know, he kind of looked to make sure nobody can see anybody from across the room, and they're completely blocked off.
+Well, you know, when I moved from the States, I used to listen to talk radio in Houston, and got over here and you know signed up for Real and searched for talk radio and found this show called Art Bell and listened to it and was - I was really hooked because it's - it has been the strangest journey in a way. Oh, I had two. I went - My wife and I went to a place in Houston that had some soothsayers, and there was two of them: one a palm reader and one a card reader. Went to the one, and she said, "You're going to move overseas in the next six months," and I couldn't possibly think of what that meant. Went over to the other one, and she said the exact same thing. And you know, you kind of look to make sure nobody can see anybody from across the room, and they're completely blocked off.
 
 [00:28:14] Art Bell:  
 And there you are in Singapore.
@@ -278,13 +278,13 @@ Okay. Leading into my prediction, I was having a daydream the other day. I was j
 Right.
 
 [00:30:40] Caller 2:  
-And forming a bigger storm,
+And forming a bigger storm.
 
 [00:30:42] Art Bell:  
 Right.
 
 [00:30:42] Caller 2:  
-And I was watching The Weather Channel about this in my dream and it was planted for the this period around 2006 and I you know I was kind of a little startled by it and all
+And I was watching The Weather Channel about this in my dream and it was planted for this period around 2006 and I, you know, I was kind of a little startled by it and all -
 
 [00:30:56] Art Bell:  
 Right. So you think that this might occur in 2006?
@@ -308,16 +308,16 @@ Well, we're all glued to the television set. All channels have different little 
 Sure.
 
 [00:32:02] Caller 3 (Larry):  
-Right now, here in Fort Lauderdale, everything is very, very calm. It's the calm before the storm. The winds are only about 35 miles an hour. The pictures we're seeing from Key West is they're just starting to get their hurricane force winds, with the eye approximately, I may be wrong, in a sixty, seventy miles from them right now, and it's probably just going to skirt them. But it's still on that beeline, headed right for between like Miami and Fort Lauderdale, and they're saying that it's not going to diminish like the other hurricanes did. They think it's going to keep its strong category three.
+Right now, here in Fort Lauderdale, everything is very, very calm. It's the calm before the storm. The winds are only about 35 miles an hour. The pictures we're seeing from Key West is they're just starting to get their hurricane-force winds, with the eye approximately, I may be wrong on this, 60, 70 miles from them right now, and it's probably just going to skirt them. But it's still on that beeline, headed right for between like Miami and Fort Lauderdale, and they're saying that it's not going to diminish like the other hurricanes did. They think it's going to keep its strong Category 3.
 
 [00:32:34] Art Bell:  
-That's right. So that means that conceivably, your area and Miami-Dade north could see hundred mile an hour winds.
+That's right. So that means that conceivably, your area and Miami-Dade north could see 100-mile-an-hour winds.
 
 [00:32:45] Caller 3 (Larry):  
-Well, one hundred and fifteen is what it's at right now, and like you said before, a lot of people think when it hits land it diminishes, but the Everglades is basically warm water which can help fuel it. But there's two caveats that we have are two good things. One is it's moving very fast. They said that unlike some other storms, it'll move off the coast very rapidly. They expect it to maybe increase to 20 miles an hour in its movement. And the second thing is, if we lose power and we seem to always lose power, it won't have that horrible hot weather afterwards. They're predicting the low temperatures, and for us, it's low up to or down to 50 degrees by tomorrow night. So if we do lose power, we won't be baking. Yeah, because a lot of people have these aluminum shutters on, and you're like a baked potato with this aluminum, you know, surrounding the house, which I put up today.
+Well, 115 is what it's at right now, and like you said before, a lot of people think when it hits land it diminishes, but the Everglades is basically warm water which can help fuel it. But there's two caveats that we have are two good things. One is it's moving very fast. They said that unlike some other storms, it'll move off the coast very rapidly. They expect it to maybe increase to 20 miles an hour in its movement. And the second thing is, if we lose power and we seem to always lose power, it won't have that horrible hot weather afterwards. They're predicting the low temperatures, and for us, it's low up to or down to 50 degrees by tomorrow night. So if we do lose power, we won't be baking. Yeah, because a lot of people have these aluminum shutters on, and you're like a baked potato with this aluminum, you know, surrounding the house, which I put up today.
 
 [00:33:35] Art Bell:  
-Even so, sir, just a few minutes of 100 mile an hour plus winds-that's going to do all kinds of damage. I mean, even if it's not sitting on you, sustained five, ten, fifteen, twenty minutes of a hundred miles an hour, and there's serious damage.
+Even so, sir, just a few minutes of 100-mile-an-hour-plus winds - that's going to do all kinds of damage. I mean, even if it's not sitting on you, sustained 5, 10, 15, 20 minutes of 100 miles an hour, and there's serious damage.
 
 [00:33:52] Caller 3 (Larry):  
 This is why I put up the shutters. But I have to say, the house next door to me, they have even stronger shutters. They didn't do it. Neighbor next to him did put them up. It's just people trying to play the guessing game, and they've been begging people, especially in the Keys, to get out. A lot of people did not. They've been interviewing people that are still on their boats, even.
@@ -335,13 +335,13 @@ It is like something out of a movie, and I want to solicit your opinion on somet
 I look for connections, and I got into a debate just last night with a friend of mine over this, who says that's the crackpot view. And I cited the number of serious people in this country that are looking into it. I also heard you say something else, and I look for a connection. Something you said earlier: the ham radio signals are very, very bad now.
 
 [00:35:31] Art Bell:  
-Oh, they are.
+Oh, they are?
 
 [00:35:32] Caller 3 (Larry):  
 I would want to know, you know, in detail what electromagnetic fields are moving, and if anything from that end of the spectrum could be causing this. And if it is, is it being manipulated? I see one thing. I've seen hurricanes come off the from the east, right straight into Florida this year. Every hurricane seems to be heading for a place where there's oil refineries or oil drilling. We have Port Everglades here, one of the largest storage tanks of oil in the southeast, and it seems like this thing is heading right for that. Katrina, Katrina came in from the other side, right towards that. And then, if you look at all the lines, they're all in the Gulf, heading right towards the you know the oil rigs and stuff. So you have to wonder. I you know they look at you as a crackpot when you say that it's manipulated.
 
 [00:36:22] Art Bell:  
-I know,
+I know.
 
 [00:36:23] Caller 3 (Larry):  
 But if you start thinking about mind control and stuff, I think it's a very real possibility.
@@ -386,7 +386,7 @@ I just wanted to mention one real quick thing. I wanted to thank you for replyin
 Oh, yes. You're very welcome.
 
 [00:37:28] Caller 4 (Brad):  
-Well, I appreciate that. My condolences to Abby Doe.
+Well, I appreciate that. My condolences to Abydos.
 
 [00:37:31] Art Bell:  
 Thank you.
@@ -398,16 +398,16 @@ By the way, and just basically, Art, I just wanted to comment on this whole thin
 Well, you know, you're now the second person to say that it's like something out of a movie with what everything that's been going on out of a book. I won't do the plug that I probably could do out of a movie, a modern movie, a catastrophic movie of something. I mean, what's going on right now is just simply astounding.
 
 [00:38:21] Caller 4 (Brad):  
-Do you see this as an end times kind of event?
+Do you see this as an end-times kind of event?
 
 [00:38:24] Art Bell:  
 Oh God, I don't know. Honestly, I don't know an end times event for some people. Because that's the only way to say it safely. I don't know, sir. Nobody knows about those end times. Not really. They're certainly going to be in touch with it. Would appear the edge of the eye wall, and they've mainly not evacuated from Key West. Strong, hard-headed Conchs that they are, they're mostly staying in place. Now they're not going to move. There's already water over all the, you know, the roads connecting them to mainland, so they're where they're going to be. 954 millibars, 115 miles an hour, moving northeast at 18 miles an hour. Wilma, we'll watch it as the night continues. Our guest coming in a moment, Dr. Nick Begich. Now, just quickly, a couple of notes that I want to repeat, and that is Ghost to Ghost. Yes, I will do it on the 31st. On the 30th, we're going to have a very old Ghost to Ghost, back to the '90s, way back. And then on the 31st, I'll be here live. And for that event, I want you to write me a short synopsis of the very best. That's all we're going to put on the air. The very best ghost story is just a short synopsis, and your phone number. And then, of course, you are going to have to be available on that night because I will probably be trying to call you if you sent me a good ghost story. Send those ghost stories to Art Bell at `aol.com` or Art Bell at `mindspring.com`. M-I-N-D-S-P-R-I-N-G. Art Bell, A-R-T-B-E-L-L, lowercase at `mindspring.com`. Now, Doctor Nick Begich serves as executive director of the Lay Institute on Technology. He is the publisher and co-owner of Earthpulse Press Incorporated. He was twice elected president of both the Alaska Federation of Teachers and the Anchorage Council of Education. He received his doctorate in traditional medicine from the Open International University for Complementary Medicine in 1994. Dr. Begich has also worked as both a tribal administrator and village planner for the Chickaloon Village Traditional Council, a federally recognized American Indian tribe, tribe nation based in Alaska. He has written a number of books. Angels Don't Play This HAARP, and they don't. Earth Rising: The Revolution Toward a Thousand Years of Peace. Earth Rising II: The Betrayal of Science, Society, and the Soul. And then finally, a DVD: Mind Control, A Brave New World, or Enhancing Human Performance Technologies of the 21st Century. So, it is indeed an auspicious eve for Dr. Begich to be with us, which he will be in a moment. Dr. Nick Begich wrote, "Angels Don't Play This HAARP," along with a lot of other things, and so he's a you know he's a veteran in the I guess the same sense that I am. He's watched all this develop very carefully, and here we are, yet again, Doctor Begich. Welcome to the program on a night when a major hurricane is approaching the shores of the United States.
 
 [00:42:21] Nicholas J. Begich:  
-Yeah, well, you know, it's you know the time of extremes in terms of weather and climate, and I think, you know, we've been talking about this now for well at least a decade. You and I, it's continued to
+Yeah, well, you know, it's you know the time of extremes in terms of weather and climate, and I think, you know, we've been talking about this now for well at least a decade. You and I, it's continued to -
 
 [00:42:33] Art Bell:  
-That's right
+That's right.
 
 [00:42:34] Nicholas J. Begich:  
 Meet our expectations, no matter how bad they might be, and unfortunately, you know, this is just another reflection of some of the expectations a lot of us have had.
@@ -422,7 +422,7 @@ Yeah, you know, I would not at all, because there's plenty in the scientific lit
 So there's a treaty saying that we nor others shall do such a thing. However,
 
 [00:44:05] Nicholas J. Begich:  
-Right
+Right.
 
 [00:44:06] Art Bell:  
 Treaties are not always specifically adhered to, are they?
@@ -1166,7 +1166,7 @@ And when you do lecture on HAARP, what generally is the reaction of the audience
 Oh yeah, you know, we've lectured in 22 countries. I've worked in a lot of different venues, and you know, in the course of that, we've met a lot of pretty interesting folks, both in and out of the sciences. And I think that's been perhaps some of the best of this. You know, in our work in the European Parliament, I was approached by the technology advisor to Santer at the time, and was assured that they would look into this, you know, this whole issue and would report on it. And actually, what they did is did a comprehensive report on energy generally in terms of its effects on health and environment, and really began to look at this whole area. And then did quite a bit more in the area of non-lethal weapons and creating policy standards there for NATO Europe, as well as a number of other areas where initiatives were taken. You know, partially from the information we provided in the networks we were able to connect with in Europe. So lectures have been extremely valuable in getting this story out.
 
 [01:56:51] Art Bell:  
-All right, here come some comments from my audience or questions. First time caller line, your turn with Dr. Nick Begich. Hi. Hello. First time caller line.
+All right, here come some comments from my audience or questions. First-time caller line, your turn with Dr. Nick Begich. Hi. Hello. First-time caller line.
 
 [01:57:04] Caller 5:  
 Hello.
@@ -1535,7 +1535,7 @@ Okay. That magnetic field is generated by the molten middle of the planet.
 Well, it's by a complex number of interactions. It's both the solar activity affecting the magnetic field lines, which are by the rotation of the planet, and the whole dynamic creates those magnetic field lines, like a big magnet would. In a science experiment from high school, you get those same kind of magnetic field lines.
 
 [02:21:07] Art Bell:  
-All right, stay close to the phone for me. I think we lost that last caller. First time caller line, you're on the air with Dr. Nick Begich. Hello.
+All right, stay close to the phone for me. I think we lost that last caller. First-time caller line, you're on the air with Dr. Nick Begich. Hello.
 
 [02:21:15] Caller 11 (Scott):  
 Good morning.
@@ -1622,7 +1622,7 @@ All right. Well, there's somebody who wants action.
 Absolutely, and you know that's part of what the Lay Foundation is being established to accomplish, and it's been put together by one of the heirs of Herman Lay, who was the founder of Lay's Potato Chips that merged with Frito and PepsiCo. So she has actually created Dorothy Lay has created a foundation. I'm their executive director and a member of the board, to do exactly that, to make sure that we can get this information out. One of the things we'll be doing is putting together a website with our entire research bibliography, eventually loaded into it, and making that available to researchers, politicians, and media, where it might be more useful than sitting in our you know in our library just gathering dust.
 
 [02:27:21] Art Bell:  
-Excellent, doctor. Listen, we're out of time. Okay, we'll do it again. The number, the number to order the DVD. Of course, we'll do it again. Number to order the DVD is 888-690-1277, mind control. That's what it's about. 888-690-1277. Correct, doctor.
+Excellent, doctor. Listen, we're out of time. Okay, we'll do it again. The number, the number to order the DVD. Of course, we'll do it again. Number to order the DVD is 888-690-1277, mind control. That's what it's about. 888-690-1277. Correct, doctor?
 
 [02:27:38] Nicholas J. Begich:  
 That's it.
@@ -1631,7 +1631,7 @@ That's it.
 All right, buddy. Listen, thank you for being here.
 
 [02:27:41] Nicholas J. Begich:  
-Hey, thanks for having me, and I'll get hold of Doctor Eastlund. We'll see if we can do it again, and maybe have a really interesting.
+Hey, thanks for having me, and I'll get hold of Doctor Eastlund. We'll see if we can do it again, and maybe have a really interesting -
 
 [02:27:46] Art Bell:  
 Looking forward to it. Take care, Dr. Nick Begich. Don't forget, if you've got a good Ghost to Ghost story, write a little synopsis, put your phone number at the bottom, and we'll call you. A live Ghost to Ghost coming up October 31st.
