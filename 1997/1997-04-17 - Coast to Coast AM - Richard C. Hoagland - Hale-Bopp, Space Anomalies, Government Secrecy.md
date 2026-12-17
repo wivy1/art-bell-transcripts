@@ -2164,10 +2164,10 @@ Real TV, right?
 Real TV, yes. Right.
 
 [03:06:37] Caller 3 (Boris):  
-So I sent a tape to them, I talked to the folks, and they called me back and said, " Unfortunately, we cannot accept it right now because we don't have a have much interest for your vote. All
+So I sent a tape to them, I talked to the folks, and they called me back and said, "Unfortunately, we cannot accept it right now because we don't have a have much interest for your vote."
 
 [03:06:47] Art Bell:  
-Right. Well, if you will send it to me, I I will show some interest and watch it and and pass it on to other people. East of the Rockies, you're on
+All right. Well, if you will send it to me, I I will show some interest and watch it and and pass it on to other people. East of the Rockies, you're on
 
 [03:06:58] Art Bell:  
 The air with Richard C. Hoagland. Hi.
@@ -2188,17 +2188,13 @@ Chicago, yes, sir.
 Sir, I have a question. What's your opinion
 
 [03:07:08] Caller 4 (Mo):  
-About the upcoming polar shift? Again, when is
-
-It going to be one?
+About the upcoming polar shift? Again, when is it going to be one?
 
 [03:07:09] Art Bell:  
 All right, Richard. Does a polar
 
 [03:07:10] Art Bell:  
-Shift
-
-At any point seem part of the model if things continue in a direction that we hope they don't?
+Shift at any point seem part of the model if things continue in a direction that we hope they don't?
 
 [03:07:22] Richard C. Hoagland:  
 Well, we know there have been shifts in the past. The problem is the precision of predicting when they will occur in the future. it's very difficult to get precision in terms of times. All we can say is it happened before and they will happen again. The problem is pinning down when.
