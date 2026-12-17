@@ -728,7 +728,7 @@ That's that's the way I feel, and
 I'm I think that's a good analogy,
 
 [01:16:23] Art Bell:  
-And I'm comfortable with that, centered with that, as you would say. I've got a fact for you here, and it says simply: if God is so perfect, then why is His creation so imperfect? You want to take a shot at that?
+And I'm comfortable with that, centered with that, as you would say. I've got a fax for you here, and it says simply: "If God is so perfect, then why is His creation so imperfect?" You want to take a shot at that?
 
 [01:16:39] Moira Timms:  
 Yes, we had a thing called the Fall, and that was where we ate of the tree of knowledge, and we disqualified ourselves from paradise.
