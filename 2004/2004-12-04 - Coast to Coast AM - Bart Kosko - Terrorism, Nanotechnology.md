@@ -5,7 +5,7 @@
 **Topics:** Terrorism, Nanotechnology  
 
 [00:00:30] Art Bell:  
-From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be in the world's prolific time zones. I'm Art Bell, and this program covers all of them, Coast to Coast AM. And it's great to be back. In case you were wondering why I was not here last week, and you heard instead replays of former triumphs. Answer is well, I went to the dentist on Tuesday of that week, thinking, well, Tuesday, even though it's for a root canal, yeah, that's right, a root canal will be, you know, just fine in terms of getting me back in action by Saturday. But following the new canal, I got a temperature, and it lasted for quite a number of days, right on through the weekend. Hot, cold, hot, cold, hot, cold, shivering. You know, not mentally fit to be on the radio. God knows what I might have said. So that's where I was. That's why.
+From the High Desert and the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be in the world's prolific time zones. I'm Art Bell, and this program covers all of them, Coast to Coast AM. And it's great to be back. In case you were wondering why I was not here last week, and you heard instead replays of former triumphs. Answer is well, I went to the dentist on Tuesday of that week, thinking, well, Tuesday, even though it's for a root canal, yeah, that's right, a root canal will be, you know, just fine in terms of getting me back in action by Saturday. But following the new canal, I got a temperature, and it lasted for quite a number of days, right on through the weekend. Hot, cold, hot, cold, hot, cold, shivering. You know, not mentally fit to be on the radio. God knows what I might have said. So that's where I was. That's why.
 
 Looking briefly at the world, never a pleasant task. A Baghdad, Iraq, story one. Suicide car bombs struck Iraqi police and Kurdish militiamen in Baghdad and northern Iraq on Saturday, killed at least 16, wounding dozens, and again demonstrating the lethal reach of Iraq's insurgency just weeks ahead of crucial elections. Do you think they will pull off the elections? They've been saying that even imperfect elections in Iraq are better than none at all. In other words, even though not all can vote, it's better than nothing. Do you think that's true? Maybe. A former military spokesman in Iraq said that on Saturday the new pictures, new ones, apparently showing abuse of Iraqi prisoners, were the acts of an isolated few, but will be used by some to try and tarnish the entire U.S. military. You know, I'm sure that there were instances where we didn't treat Iraqi prisoners totally humanely, or Al Qaeda totally humanely. But this is, after all, a war, right? And I know all about the Geneva Conventions, but in war, in truth, not everything always follows the rule book. I mean, that's-I guess-that's all I'll say about that. French police misplace explosives on jet. Misplace police at Paris's top airport lost track of a passenger's bag in which apparently plastic explosives were placed to train bomb-sniffing dogs. But it looks like the bag might have gotten on any of about 90 flights from Charles de Gaulle. God, so they make a bomb to do a test and lose it, like everybody else's luggage. Great. Young people are now the savviest of the tech savvy, as likely to demand a speedy broadband connection as to download music onto an iPod or upload digital photos to their websites. The internet has shaped the way they work, relax, and even date. It's created a different notion of community for them and new avenues for expression that are at best liberating and fun, but they can also become a forum for pettiness and occasionally criminal exploitation. I give you the Nigerian letters. I, you know, I get no less than I don't know, 30 or 40 Nigerian things a day. Really, that many. My email addresses have been public for a very long time, and so you know, one time I began answering a Nigerian letter and corresponding with him just for fun. You can try that. You got to be careful, but you can toy with them as they toy with you. A woman's effort to this is on the regular news. Now we're not even to the unusual news, folks. This is on the regular news. Five minute drop.
 
@@ -21,22 +21,22 @@ And then there is this headline: " Strange, powerful storms in the U.S." A highl
 
 At least 80 whales and dolphins have died after deciding to kill themselves, beaching themselves on a remote island between the Australian mainland and the country's island state of Tasmania. The number of deaths on King Island could be higher, as some bodies might not have been washed up, but rather indeed washed back instead to sea, according to Warwick Brennan, a spokesperson for Tasmania's Department of Primary Industry, Water and Environment. You see, these things that happen around the world, folks, are really important. Even though you don't hear about them on the CBS Evening News or whatever, it's part of a picture. Brennan said on Monday, " What we found at first light this morning was 80 animals strewn across several hundred meters of beach. All of the animals, all of them, dead. There was a mixture of adults and juvenile animals, so it was a very grim sight." He said there were 55 dead long-finned pilot whales, 25 dead bottle-nosed dolphins on King Island, around 250 kilometers south of the Victorian state capital Melbourne. A further 17 whales were swimming around one kilometer offshore. The immediate focus of the rescue team will be to ensure that the group we see out there doesn't get any closer to shore. Now, there is probably something up when you hear a lot of stories like this. Again, I'm not declaring anything because I don't know. I'm just putting pieces together for you.
 
-Now, here's another interesting little ditty. `Scotsman.com` news is where this comes from, directly from Scotland. A headline: Vaccine will not stop next flu epidemic. Official warns. Drug companies will not be able to make enough vaccine, according to a World Health Organization official. They're not going to be able to make enough to prevent the next global flu pandemic. Now, pandemic is a very important word. Pandemic is defined very differently than epidemic. You go look it up. Pandemic is bad. Anyway, they're suggesting that we're going to have a new flu virus triggered by a viral strain originating in birds, countries should plan measures other than vaccinations to deal with a possible pandemic, according to the WHO Western Regional Director. No matter how much they manufacture, he said, expand production. I don't think the vaccines are going to be able to meet the requirement. WHO experts believe bird flu is the most likely candidate to combine with a human virus, creating new strains that could trigger a worldwide pandemic and kill an estimated 2 to 7 million people. The spokesperson called that a quote most conservative end quote estimate. Another problem is that a vaccine would not be mass-produced until it is tailored to the specific flu strain causing the pandemic after it breaks out, meaning a delay of five or six months, perhaps, before the vaccines could possibly be available. So, there you have it. Those are little pieces, and I suggest to you that those little pieces go together and all meet very precisely in a puzzle called " What's Going On" on Mother Earth. I'm Art Bell.
+Now, here's another interesting little ditty. `scotsman.com` news is where this comes from, directly from Scotland. A headline: Vaccine will not stop next flu epidemic. Official warns. Drug companies will not be able to make enough vaccine, according to a World Health Organization official. They're not going to be able to make enough to prevent the next global flu pandemic. Now, pandemic is a very important word. Pandemic is defined very differently than epidemic. You go look it up. Pandemic is bad. Anyway, they're suggesting that we're going to have a new flu virus triggered by a viral strain originating in birds, countries should plan measures other than vaccinations to deal with a possible pandemic, according to the WHO Western Regional Director. No matter how much they manufacture, he said, expand production. I don't think the vaccines are going to be able to meet the requirement. WHO experts believe bird flu is the most likely candidate to combine with a human virus, creating new strains that could trigger a worldwide pandemic and kill an estimated 2 to 7 million people. The spokesperson called that a quote most conservative end quote estimate. Another problem is that a vaccine would not be mass-produced until it is tailored to the specific flu strain causing the pandemic after it breaks out, meaning a delay of five or six months, perhaps, before the vaccines could possibly be available. So, there you have it. Those are little pieces, and I suggest to you that those little pieces go together and all meet very precisely in a puzzle called "What's Going On" on Mother Earth. I'm Art Bell.
 
 [00:20:58] Ross Mitchell:  
-Get it in writing with the After Dark newsletter, subscribe by calling 1-888-727-5505.
+Get it in writing with the After Dark newsletter. Subscribe by calling 1-888-727-5505.
 
 [00:23:01] Art Bell:  
 All right, now y'all listen carefully. The numbers are a little bit different on the weekend, and here they are.
 
 [00:23:07] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies. Call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:48] Art Bell:  
 Indeed, and listen, please, everybody, dial those numbers carefully, very carefully. Write them down and then dial them carefully. This week, I had to talk to some poor lady who lives here in Pahrump, Nevada, and called me up and said, "Art, what am I going to do? I'm one digit off one of your phone numbers, and people call me up at 3:30 and 4 and 4:30 in the morning, and they want to talk about UFOs and stuff, and they wake me up." Well, I suggested she change her number. It didn't sound like she was going to do that, and so please, please dial carefully. Let us now venture into the world of well, who knows what? Unscreened calls, just into the night with whatever happens to be out there. First-time caller line, you are on the air. Hello.
 
 [00:25:00] Caller 1 (Mark):  
-Hi, Art. My name's Mark. I'm calling from Eastern Iowa, listening on KXIC.
+Hi, Art. My name's Mark. I'm calling from eastern Iowa. We're listening on KXIC.
 
 [00:25:05] Art Bell:  
 And talking on a cell phone.
@@ -150,7 +150,7 @@ I'm in Bryan, Texas.
 Bryan, Texas. All right.
 
 [00:29:07] Caller 3 (Dave):  
-And the reason I was calling, everybody seems to well, so many people think that the ice is causing, I mean, that the weather is causing the ice, whereas I say that the ice is causing the weather.
+And the reason I was calling, everybody seems to- well, so many people think that the ice is causing, I mean, that the weather is causing the ice, whereas I say that the ice is causing the weather.
 
 [00:29:21] Art Bell:  
 That's a very scientifically sound thing to say.
@@ -216,7 +216,7 @@ Because it's one of the fastest growing religions in the world, and they believe
 Oh.
 
 [00:32:59] Caller 4:  
-They believe in auxiliary language that all of humanity can understand.
+They believe in an auxiliary language that all of humanity can understand.
 
 [00:33:04] Art Bell:  
 But is a one-world government a matter of really a matter of religion?
@@ -228,7 +228,7 @@ According to the prophet-founder of the Bahá'í Faith, yes.
 It is, huh? All right, and what else do they believe?
 
 [00:33:17] Caller 4:  
-They also believe in eliminations of all forms of prejudice, eliminate eliminations of equality of men and women, and eliminations of extreme wealth and poverty.
+They also believe in eliminations of all forms of prejudice, eliminate- eliminations of equality of men and women, and eliminations of extreme wealth and poverty.
 
 [00:33:28] Art Bell:  
 Elimination of extreme wealth and poverty.
@@ -258,7 +258,7 @@ Yes, as a matter of fact, they do. A small office, by the way.
 I can imagine the UN giving them space based on some of what you just said. Sure.
 
 [00:33:58] Caller 4:  
-Right, and the what's intriguing about the faith is that it was founded in Persia in the 1850s, where these ideas were considered radical.
+Right, and the- what's intriguing about the faith is that it was founded in Persia in the 1850s, where these ideas were considered radical.
 
 [00:34:08] Art Bell:  
 They still are.
@@ -270,7 +270,7 @@ Yes.
 Yes.
 
 [00:34:10] Caller 4:  
-But even for its day, and the place in history, and the place in the on the earth, I mean.
+But even for its day, and the place in history, and the place in the- on the earth, I mean.
 
 [00:34:15] Art Bell:  
 Well, I'll tell you what. You get me a Bahá'í big guy, and we'll go to town.
@@ -282,13 +282,13 @@ A what?
 A Bahá'í big guy.
 
 [00:34:23] Caller 4:  
-Big what's that?
+Big- what's that?
 
 [00:34:24] Art Bell:  
 A big guy.
 
 [00:34:25] Caller 4:  
-Oh, actually, there's a nine of them.
+Oh, actually, there's nine of them.
 
 [00:34:27] Art Bell:  
 Well, all right. Just give me one.
@@ -348,7 +348,7 @@ And he told him he couldn't find anything. They called him back two or three tim
 Yes, that's quite common, actually, around broadcast facilities, AM and FM stations. Fences are regularly grounded very carefully to prevent exactly that occurrence because even a commercial AM or FM station could electrify a fence with its radiation. It's pretty common.
 
 [00:36:06] Caller 5 (Kevin):  
-Yeah, it was just it was. I just thought it was kind of neat because you know I thought about your antenna and I thought it was kind of a cool story to tell.
+Yeah, it was just- it was- I just thought it was kind of neat because, you know, I thought about your antenna and I thought it was kind of a cool story to tell.
 
 [00:36:13] Art Bell:  
 In fact, to build on your cool story, I lived on the island of Okinawa for ten years, and there was a transmitter at the northern end of the island of Okinawa, which was running one million watts and sending its propaganda. We do propagandize, you know, to North Korea from Okinawa, and it was so strong, one million watts, and there was one little Okinawan slash Japanese village between the antennas and the ocean. And let me tell you, just about everything in that village lit up. All the fences were electrified. You could hold a bulb in the air and it would light up. It's a lot of radiation. Wildcard line, you're on the air. Hello.
@@ -405,7 +405,7 @@ What is it that you were controlling the quality of?
 They were using gyroscopes, and we were testing a lot of the circuit cards and stuff that was going into the system.
 
 [00:38:28] Art Bell:  
-Well, they probably would not have told you in programs like that, like that man says he worked in. Everything is pretty much compartmentalized, so that you know, person working on one aspect of circuitry doesn't know what another is doing, and they certainly don't have the big picture of what the goals are. HAARP is a very interesting, very, very interesting project, and could account for some of what we're seeing. First time caller line, you are on the air. Hello.
+Well, they probably would not have told you in programs like that, like that man says he worked in. Everything is pretty much compartmentalized, so that you know, person working on one aspect of circuitry doesn't know what another is doing, and they certainly don't have the big picture of what the goals are. HAARP is a very interesting, very, very interesting project, and could account for some of what we're seeing. First-time caller line, you are on the air. Hello.
 
 [00:39:01] Caller 7 (Axel):  
 Yes, Art.
@@ -456,10 +456,10 @@ Just to let people know that you know, if you have the wrong people in there, th
 No, no, no, no, sir. You signed those away. You signed your rights away. When you moved in, you had to sign a little thing that agreed to all of that stuff that you're now complaining about. Well, so-
 
 [00:40:01] Caller 7 (Axel):  
-Let me explain a little.
+Let me explain a little bit.
 
 [00:40:02] Art Bell:  
-You got to read the fine print.
+You've got to read the fine print.
 
 [00:40:04] Caller 7 (Axel):  
 That's true, but there are state laws that you know the homeowners association can only go so far. Now what this situation is that they've allowed one product in, and then they've let certain people have it, but then they've decided that they don't want to let anybody else have it. So there's a state law about being arbitrary and capricious,
@@ -471,7 +471,7 @@ Yes.
 Which they are violating.
 
 [00:40:27] Art Bell:  
-Yeah, well you'll have to take them to court. You'll have a big long battle on your hands.
+Yeah, well, you'll have to take them to court. You'll have a big long battle on your hands.
 
 [00:40:30] Caller 7 (Axel):  
 Yeah, I think that's probably what it's coming to.
@@ -483,22 +483,22 @@ You should have read the damn contract in the first place.
 I just warn people that please make sure that when you do have people in an R- in the CC&Rs, to make sure that they're people that will follow the rules and not make up their own rules.
 
 [00:40:45] Art Bell:  
-All right. Well, I would also caution people to read the CC&Rs. Look, you're signing a private contract, and yeah, you may think it violates this or that, and you can't. They won't let you put up an antenna, or you know, your grass has to be cut at a certain level, or whatever. These are CC&Rs. These are things that you sign, and it's your fault if you don't read it. Make sure that you read it. All the fine little print. I know when you go to a closing on something, it's very easy to be in a hurry, and just you know they throw documents in front of you here, sign this, sign this, sign this, and you're signing along, right? And you're not paying attention to what you're signing. Well, that will come back and bite you, probably in the rear end. So pay attention to what you're reading. I listen to a lot of people like that man complaining about some new regulation or rule or something in the CC&Rs that they just got in trouble for, and they didn't even know that they had agreed to. Well, you did agree to it, and that's all on you, people. You're in the fast lane and you're in a hurry, and I know you just keep signing those papers, right? And then later you find out that you have agreed to some totally egregious Nazi-like something or another that some of these places have. Well, again, really, it's on you. Coming up in a moment, we've got a very interesting program ahead. Professor Bart Kosko is going to be here. He's quite something. So stay right where you are. First time caller line, you are on the air. As it passed overhead, the stars and the full moon at times went away. This is going to be something.
+All right. Well, I would also caution people to read the CC&Rs. Look, you're signing a private contract, and yeah, you may think it violates this or that, and you can't. They won't let you put up an antenna, or you know, your grass has to be cut at a certain level, or whatever. These are CC&Rs. These are things that you sign, and it's your fault if you don't read it. Make sure that you read it. All the fine little print. I know when you go to a closing on something, it's very easy to be in a hurry, and just you know they throw documents in front of you here, sign this, sign this, sign this, and you're signing along, right? And you're not paying attention to what you're signing. Well, that will come back and bite you, probably in the rear end. So pay attention to what you're reading. I listen to a lot of people like that man complaining about some new regulation or rule or something in the CC&Rs that they just got in trouble for, and they didn't even know that they had agreed to. Well, you did agree to it, and that's all on you, people. You're in the fast lane and you're in a hurry, and I know you just keep signing those papers, right? And then later you find out that you have agreed to some totally egregious Nazi-like something or another that some of these places have. Well, again, really, it's on you. Coming up in a moment, we've got a very interesting program ahead. Professor Bart Kosko is going to be here. He's quite something. So stay right where you are. First-time caller line, you are on the air. As it passed overhead, the stars and the nearly full moon at the time went away. This is going to be something.
 
 [00:42:35] Ross Mitchell:  
 Want to time travel?
 
 [00:42:37] Art Bell:  
-Pretty cool. Coast to Coast AM.
+It's pretty cool. Coast to Coast AM.
 
 [00:42:37] Ross Mitchell:  
 Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
 
 [00:44:22] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:03] Art Bell:  
-It is, and quite an adventure lies directly ahead. Professor Bart Kosko, actually a professor of electrical engineering at the University of Southern California, is just ahead. That's, by the way, where he teaches courses on information science, neural networks, fuzzy logic, and statistics, signal processing. Doctor Kosko holds degrees in philosophy, economics, mathematics, electrical engineering. He's an elected governor of the economics- of the International, rather, Neural Network Society. Has chaired and co-chaired several international conferences on neural and fuzzy systems conferences. He is on the editorial board of several scientific and mathematical journals. He has published well over a hundred scientific papers, so he has not perished. Has published several popular essays in venues from Scientific American to the New York Times. Is a frequent contributor to the opinion pages of the LA Times. He is also author of several books. He currently holds one of the first National Science Foundation research contracts on the new field of noise processing. In addition, he is a former consultant to the Tomahawk cruise missile and other smart weapons systems. He has written books entitled "Fuzzy Engineering," " Intelligent Signal Processing," and " Heaven, of course, in a Chip." Heaven in a Chip-that is an absolutely fascinating concept, and one perhaps that may not be that far away. In a moment, Professor Kosko.
+It is, and quite an adventure lies directly ahead. Professor Bart Kosko, actually a professor of electrical engineering at the University of Southern California, is just ahead. That's, by the way, where he teaches courses on information science, neural networks, fuzzy logic, and statistics, signal processing. Doctor Kosko holds degrees in philosophy, economics, mathematics, electrical engineering. He's an elected governor of the economics- of the International, rather, Neural Network Society. Has chaired and co-chaired several international conferences on neural and fuzzy systems conferences. He is on the editorial board of several scientific and mathematical journals. He has published well over a hundred scientific papers, so he has not perished. Has published several popular essays in venues from Scientific American to the New York Times. Is a frequent contributor to the opinion pages of the L.A. Times. He is also author of several books. He currently holds one of the first National Science Foundation research contracts on the new field of noise processing. In addition, he is a former consultant to the Tomahawk cruise missile and other smart weapons systems. He has written books entitled "Fuzzy Engineering," "Intelligent Signal Processing," and "Heaven, of course, in a Chip." Heaven in a Chip: that is an absolutely fascinating concept, and one perhaps that may not be that far away. In a moment, Professor Kosko.
 
 [00:47:03] Art Bell:  
 Well, all right, Professor Kosko, welcome back to the program.
@@ -696,7 +696,7 @@ Let me just one more example. If you look at the kind of controls on the Patriot
 Hold on. We're at the bottom of the hour, so hold tight, and we'll pick right back up on that. I know the Patriot Act, and a lot of things we're doing are pretty extreme in the fight we're fighting. But then, listening to the professor, it is likely that something is going to happen. I guess that would be, despite our best efforts, there's nothing we can do about it, it's going to happen. I don't know. That's a very good question, isn't it? In the middle of the night, in the dark, I'm Art Bell. This is Coast to Coast AM.
 
 [01:06:09] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:53] Art Bell:  
 Absolutely nothing. Well, I don't know about that. War has its upside for some; those who make bullets, guns, Tomahawk missiles. I mean, I guess you can find a little something in it for a few, right? It certainly is an interesting premise that the professor has. That we're totally overreacting to this terrorist threat, on the one hand, but on the other hand, acknowledging that something big and bad and awful will happen. So, I do understand what you're saying, Professor. You do, however, feel that there is the possibility, for example, of a nuclear device, even a dirty bomb, getting in on a container ship, right?
@@ -960,7 +960,7 @@ It be a big deal.
 All right, all right, Professor, hold tight. We're at the top of the hour. Yes, we have all these laws. We prohibit so much in research in these areas, and the Chinese are not so prohibited. What happens if they get it all together first? Maybe that'd be a good question for the professor. What would we face if they filed all the patents?
 
 [01:27:48] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:28] Art Bell:  
 Good morning, everybody. Professor Bart Kosko is my guest. Thomas in Marietta, Georgia, just simply Fast Blasts me the following, he just Thomas just says Twelve Monkeys. Right on, Thomas. Exactly, exactly what we're talking about. Twelve Monkeys. You see that movie? Maybe not. It was about somebody with a biological, well, end of the world basically, and you know the movie started out with a scene at the well. In anyway, in the movie, there was a scene at the airport where they inspected this stuff, and it was clear and it was odorless, and they opened it up, and it was basically the end of the world. Customs did it for him. Opened it up. Went, this? That was the beginning of the end of the world. The only way it could be altered would be to travel back in time. Something, by the way, that scientists say is rather improbable. Traveling back in time, most of them, anyway. So, short of that, Twelve Monkeys. That scenario is, unfortunately, fairly likely. Or not? We'll ask Professor Kosko.
@@ -1281,7 +1281,7 @@ It's got to set the example.
 All right, hold it right there. We're at the bottom of the hour. Professor Bart Kosko is my guest. I'm Art Bell.
 
 [01:49:48] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number. Pressing option five and dialing toll free 800-893-0903 . From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:29] Art Bell:  
 If you want to remind yourself of how it could happen, just go back sometime. I'm sure you taped it or saved it or something. Or if you didn't get hold of the TV version of The Stand, do you remember The Stand? Just go back and watch the first ten minutes of The Stand. My guest this night is Professor Bart Kosko, and we're talking about all kinds of well, kind of scary things: stem cell research, where it's going, nanotechnology, where it is now, and it's already upon us, really, as he demonstrated with the nano pants and the nano golf balls and what have you. It's already here, and that one's well underway. All kind of just kind of scary stuff, really. Professor, welcome back. I want to change gears very quickly because I know you want to say something about cell phones, and cell phones are actually one of my favorite topics, Professor. I hate them. However, I do note that read a story earlier that some of them have begun to blow up. There's a story about cell phones blowing up. Have you read that?
@@ -1401,7 +1401,7 @@ Again, I wear extended wear contacts longer than you're supposed to, and I take 
 Do you think the manufacturers and distributors and so on of cell phones, are aware of this? Very aware of this risk. I know there's certainly been studies done and all the rest of it. Are they aware of it? Scared of it?
 
 [02:01:12] Bart Kosko:  
-Yes, they are. There's a lot of controversy about that. They've been quite rightly first in line to criticize the study. For example, the study had people, in effect, tell the nurse that they've had this problem, and that's not quite the way you'd like to get access to people to randomly contact them. But still, statistically speaking, it seems to be a perfectly valid study as these things go. But yeah, they're looking at every as they would. I mean, after all, the tobacco companies until quite recently maintained that cigarettes were not addictive.
+Yes, they are. There's a lot of controversy about that. They've been quite rightly first in line to criticize the study. For example, the study had people, in effect, tell the nurse that they've had this problem, and that's not quite the way you'd like to get access to people to randomly contact them. But still, statistically speaking, it seems to be a perfectly valid study as these things go. But yeah, they're looking at it as they would. I mean, after all, the tobacco companies until quite recently maintained that cigarettes were not addictive.
 
 [02:01:43] Art Bell:  
 Well, that's true. And then there's electric lines. Now, there's been a big controversy about that. Now, electric lines-how they run all over the place.
@@ -1410,7 +1410,7 @@ Well, that's true. And then there's electric lines. Now, there's been a big cont
 There has been, and IEEE Spectrum recently summarized several of the major studies on that. And so far, on that, that appears to not cause any problem. And also, you can kind of move away from that, and the energy falls off with inverse square distance. It's very different, Art, than holding a device directly to your skull, your ear. I mean, that potentially is asking for trouble.
 
 [02:02:15] Art Bell:  
-Well, I suppose you could put it on a belt clip and use a you know a headphone microphone setup, right?
+Well, I suppose you could put it on a belt clip and use a, you know, a headphone microphone setup, right?
 
 [02:02:23] Bart Kosko:  
 I'm sure this-
@@ -1425,19 +1425,19 @@ You know, if the if it turns out that the causal agent is more tied to the batte
 Well, but not for health reasons. Well, well, I mean, I guess you could stretch it to that. I mean, if you get into an accident, that's health. But yeah, sort of from a different point of view. I mean, they're not really worried about the radiation.
 
 [02:03:00] Bart Kosko:  
-Those, I believe, most of those attempts have still will still allow you some kind of headset structure, which may very well minimize or eliminate entirely the risk here caused by the current cell phone technology.
+Those, I believe, most of those attempts have still- will still allow you some kind of headset structure, which may very well minimize or eliminate entirely the risk here caused by the current cell phone technology.
 
 [02:03:13] Art Bell:  
-So you're going to be watching this very closely.
+So you're going to be watching this very closely?
 
 [02:03:15] Bart Kosko:  
-Watch it very closely.
+I'll watch it very closely.
 
 [02:03:16] Art Bell:  
 Will nanotubes and artificial atoms give us computer chips powerful enough to achieve what you've called in your book Heaven in a Chip? That's such an attractive idea. Heaven in a Chip.
 
 [02:03:30] Bart Kosko:  
-It's my best bet, and the reason is that what we need to achieve heaven in a chip, a world where we get everything we want just by thinking about it, live millions of times faster than we want to create worlds, destroy worlds, replay memories at will. That just depends on speeding up really existing signal processing algorithms and detecting the signals. And given that nanotubes and their cousins, the so called artificial atoms and those kind of nano devices are the best bet we have. Now maybe something very different in ten fifteen years. I answer yes to that. Yes, with high confidence.
+It's my best bet, and the reason is that what we need to achieve heaven in a chip, a world where we get everything we want just by thinking about it, live millions of times faster than we want to create worlds, destroy worlds, replay memories at will. That just depends on speeding up really existing signal processing algorithms and detecting the signals. And given that nanotubes and their cousins, the so-called artificial atoms and those kind of nano devices are the best bet we have. Now maybe something very different in 10, 15 years. I answer yes to that. Yes, with high confidence.
 
 [02:04:04] Art Bell:  
 Wouldn't heaven in a chip be illegal?
@@ -1506,10 +1506,10 @@ Yes.
 Maybe it would turn out, Art, that you're allowed to do 20 minutes of our time per day, which would be many, many years, maybe centuries, if the chips were powerful enough inside that chip or on that program.
 
 [02:08:01] Art Bell:  
-In other words, you could live years of nanotime. It would seem like years to the person experiencing it, but in reality, you're suggesting it would only be
+In other words, you could live years of nanotime. It would seem like years to the person experiencing it, but in reality, you're suggesting it would only be minutes.
 
 [02:08:14] Bart Kosko:  
-Minutes. And that's because the time it takes electrical signals to flow from your big toe to your brain is relatively slow. Just it's terribly slow compared to chip time today. Let alone chip time ten, twenty, thirty years from now.
+And that's because the time it takes electrical signals to flow from your big toe to your brain is relatively slow. Just it's terribly slow compared to chip time today. Let alone chip time 10, 20, 30 years from now.
 
 [02:08:27] Art Bell:  
 Wow, wow! How are we doing, even in the rudimentary most way, Professor, with interfacing humans to machines? I'm aware of some experimental programs the Air Force might be doing.
@@ -1530,13 +1530,13 @@ Well, or in a fighter plane, for example, using thought to control weapons syste
 That's within the realm of possibility.
 
 [02:09:27] Art Bell:  
-In other words, a fighter jet controlled at the speed of thought. That's what we're talking about. My guest is Professor Kosko, and when we come back, we're going to begin to go to the phones and allow you to ask some questions. But this is really fascinating stuff, and you know what? It's not very far away. In fact, some of it has already begun. So if you think you're hearing science fiction, well, maybe you are a little bit. But we are racing toward it right now from the high desert in the middle of the night. I'm Art Bell.
+In other words, a fighter jet controlled at the speed of thought. That's what we're talking about. My guest is Professor Kosko, and when we come back, we're going to begin to go to the phones and allow you to ask some questions. But this is really fascinating stuff, and you know what? It's not very far away. In fact, some of it has already begun. So if you think you're hearing science fiction, well, maybe you are a little bit. But we are racing toward it right now from the High Desert in the middle of the night. I'm Art Bell.
 
 [02:11:20] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:01] Art Bell:  
-Heaven in a chip. Oh yes. Even if you know, I got to think about it. Even if it was really short little trips, nano trips, so to speak, and you were back fairly rapidly. Well, who wouldn't want another shot of that right away? Oh no. Now I think that'd be illegal as heck. That'd be imported from some, probably from China. Heaven in a chip trips from China could be, huh? We'll be right back. I'll say. Pretty interesting. Brandy in Niagara-on-the-Lake writes, " Heaven chips, what you're describing has been explored in science fiction. There's an episode called ' Better Than Life' in the TV show Red Dwarf. I think they have a book by that name too." So, I, you know, my position is it would be absolutely illegal. No doubt it's coming, and probably from China. They'd probably be the center of it. You know, the way the Golden Triangle is for dope or whatever. Professor, one other thing before we get the phones, the big question, and that is, do you feel? And this was a question I was entitled to ask you. There is more to the self or soul than memory and signal processing. Now you work in those fields, and you're a scientist. And I wonder how hardcore you are. I mean, is the human brain nothing more than an extremely complex? Oh yes, indeed. But nothing more than signal processing and memory and speed and computation. Is there a soul beyond all of that? Do you think, professor?
+Heaven in a chip. Oh yes. Even if you know, I got to think about it. Even if it was really short little trips, nano trips, so to speak, and you were back fairly rapidly. Well, who wouldn't want another shot of that right away? Oh no. Now I think that'd be illegal as heck. That'd be imported from some, probably from China. Heaven in a chip trips from China could be, huh? We'll be right back. I'll say. Pretty interesting. Brandy in Niagara-on-the-Lake writes, "Heaven chips, what you're describing has been explored in science fiction. There's an episode called 'Better Than Life' in the TV show Red Dwarf. I think they have a book by that name too." So, I, you know, my position is it would be absolutely illegal. No doubt it's coming, and probably from China. They'd probably be the center of it. You know, the way the Golden Triangle is for dope or whatever. Professor, one other thing before we get the phones, the big question, and that is, do you feel? And this was a question I was entitled to ask you. There is more to the self or soul than memory and signal processing. Now you work in those fields, and you're a scientist. And I wonder how hardcore you are. I mean, is the human brain nothing more than an extremely complex? Oh yes, indeed. But nothing more than signal processing and memory and speed and computation. Is there a soul beyond all of that? Do you think, professor?
 
 [02:14:09] Bart Kosko:  
 Two questions there. The first question is: Just memory and signal processing? Answer: Yes. Is there more? No.
@@ -1557,7 +1557,7 @@ Not necessarily no to God, Art, but I'm not convinced of that. I think God's too
 You know, well, a fair amount. I don't know how much we actually know about the brain yet. We've it's still pretty big frontier, isn't it?
 
 [02:14:55] Bart Kosko:  
-Big frontier. Yeah. We don't know about the micro circuitry. We know how neurons work. We know how groups of neurons, neural networks work. Something about how networks of networks work. We can hook you up and take a functional magnetic resonance image while you're talking and watch different portions of your brain light up and so forth.
+Big frontier. Yeah. We don't know about the microcircuitry. We know how neurons work. We know how groups of neurons, neural networks work. Something about how networks of networks work. We can hook you up and take a functional magnetic resonance image while you're talking and watch different portions of your brain light up and so forth.
 
 [02:15:12] Art Bell:  
 Yeah.
@@ -1620,22 +1620,22 @@ Well, that's what you just said. Authority. The ultimate authority is God, right
 Yeah, on that model, yeah the person or the thing throwing the lightning bolts or controlling the weather, and it's quite natural to see how we would have believed that in earlier times.
 
 [02:18:07] Art Bell:  
-So, without any question, if Professor Kosko were drawing his near to last breath, and somebody said, " Professor, you wouldn't believe it. We've got this new computer. Microsoft just came out with this new chip, and we can actually take the contents of your brain, every last neural activity, and we can download it into Microsoft's latest." Just before you're going to die, you'd obviously then opt for that, just like that. I- right?
+So, without any question, if Professor Kosko were drawing his near to last breath, and somebody said, "Professor, you wouldn't believe it. We've got this new computer. Microsoft just came out with this new chip, and we can actually take the contents of your brain, every last neural activity, and we can download it into Microsoft's latest." Just before you're going to die, you'd obviously then opt for that, just like that. I- right?
 
 [02:18:42] Bart Kosko:  
-Yeah, and I want my copyright protection in it. Yes, I would. In a heartbeat. I am a cryonist too. In case I, as likely, I won't see that day. I want to keep the rough synaptic structure intact as best I can. Not a great way to do it, but we can do that. But absolutely, Art, I-
+Yeah, and I want my copyright protection in it. Yes, I would. In a heartbeat. I am a cryonicist too. In case I, as likely, I won't see that day. I want to keep the rough synaptic structure intact as best I can. Not a great way to do it, but we can do that. But absolutely, Art, I-
 
 [02:18:57] Art Bell:  
 I understand there's a better chance to do that if you have your head lopped off. Do you have that in your contract?
 
 [02:19:01] Bart Kosko:  
-I'm an all body patient.
+I'm an all-body patient.
 
 [02:19:03] Art Bell:  
-You're an all body patient. Well, let's see. Does that make you an optimist or a pessimist?
+You're an all-body patient. Well, let's see. Does that make you an optimist or a pessimist?
 
 [02:19:08] Bart Kosko:  
-It's a sentimentalist. I like to take all the-
+It's a sentimentalist. I'd like to take all the parts with it.
 
 [02:19:12] Art Bell:  
 How much of a chance? Since you're a mathematician, you compute odds all the time. Have you computed the odds of your being frozen and then successfully continued in some manner?
@@ -1716,7 +1716,7 @@ You think you'd make a good Greek god?
 I think it'd be a lot of fun. Not you?
 
 [02:22:59] Art Bell:  
-It might, and it might have, like everything else, some drawbacks. I mean, in the thousandth year, you might be begging for the release of nothingness. I don't know. There's always some catch, though. Anyway, let's take some phone calls. First time caller line, you're on the air with Professor Kosko. Hi.
+It might, and it might have, like everything else, some drawbacks. I mean, in the thousandth year, you might be begging for the release of nothingness. I don't know. There's always some catch, though. Anyway, let's take some phone calls. First-time caller line, you're on the air with Professor Kosko. Hi.
 
 [02:23:19] Caller 8:  
 Yeah, I was wondering earlier in the conversation you mentioned that we are more danger of disease rather than terrorism.
@@ -1755,7 +1755,7 @@ Yeah. So there is a case where harmonics and frequencies facilitate nanotechnolo
 What a world it's going to be! It's almost hard to imagine. And but yet that's what you've done in your books. Now, what would you most recommend people read as a first step? I mean, if they've enjoyed what they've heard tonight, I know a lot of them have. How should they follow up by reading what that you have written?
 
 [02:25:01] Bart Kosko:  
-The book is called Heaven in a Chip from Random House. It's available at `Amazon.com` and other fine bookstores near you. But the book contains, in its final chapter, 15. The title, as a chapter called that, and a lot of the underlying technology is spread out in a hundred pages of very fine endnotes, in case you're interested.
+The book is called Heaven in a Chip from Random House. It's available at `amazon.com` and other fine bookstores near you. But the book contains, in its final chapter, 15, the title, as a chapter called that, and a lot of the underlying technology is spread out in 100 pages of very fine endnotes, in case you're interested.
 
 [02:25:19] Art Bell:  
 Okay, I have seen it at various bookstores, so I know it's all over the place. Correct?
@@ -1782,10 +1782,10 @@ Okay.
 Okay. With all the problems the cell phone is going to be having in the years to come with possible tumors, don't you think these companies that put them out would want to change it before all the lawsuits start to happen?
 
 [02:26:01] Art Bell:  
-Okay. That's a it's a very good question, Professor.
+Okay. That's a- it's a very good question, Professor.
 
 [02:26:03] Caller 9 (Carrie):  
-Because you know how we're living in a sue me, sue you world now. You know.
+Because you know how we're living in a sue-me, sue-you world now. You know.
 
 [02:26:07] Art Bell:  
 Yep. Yep. Yep. Professor?
@@ -1863,7 +1863,7 @@ Very common.
 Yeah, but they're saying this almost as though they know it's going to happen. I know it's eerie to, you know, to think of it that way. But when you read these stories after stories after story, it's like it's never happened. But they're saying, hey, it's going to happen, and they think it's going to happen soon. There must be a reason that they think it's going to happen soon, Professor. Hold it right there. I mean, are they suddenly observing a lot of things jumping from species to species, or is it the experimentation we're doing in labs, putting human genes into animals and stuff like that.
 
 [02:34:09] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:51] Art Bell:  
 Why, it is. You know, sometimes there's something that you have, and the time is so right for it. I was going to hold this for tomorrow night, but really, I can't. In all good conscience, it's an article by Rick Weiss in the Washington Post. It's called " Scientists Debate Blending Species." November 21, 2004, Washington Post. In Minnesota, pigs are being born with human blood in their veins. In Nevada, there are sheep whose livers and hearts are largely human. In California, mice peer from their cages with human brain cells firing in their skulls. These aren't outcasts from The Island of Doctor Moreau, the 1986 novel by H.G. Wells, which a rogue doctor develops creatures that are part animal and part human. These are real, real creations of real scientists. Biologists call these hybrids chimeras, after the mythical Greek creature with a lion's head, a goat's body, and a serpent's tail. They are products of experiments in which human stem cells were added to developing animal fetuses. Chimeras are allowing scientists to watch for the first time how human cells and organs mature and interact, not in the cold isolation of laboratory dishes, mind you, but inside the bodies of living creatures. Some are already revealing deep secrets of human biology, perhaps pointing the way toward new medical treatments. But with no federal guidelines in place, an awkward question hovers above the work: How human must a chimera be before stringent research rules ought to kick in? The National Academy of Sciences, which advises the federal government, has been studying that issue and hopes to make some recommendations by perhaps February. They say "We need to establish some kind of guidelines as to what the scientific community ought not to do," said James Battey, chairman of the National Institutes of Health Care Stem Cell Task Force.
@@ -1913,7 +1913,7 @@ Well, it sure is a good thing we don't have reckless scientists around, huh?
 That is a good thing. I think we don't have as many as the movies suggest, but we do have mistakes and always be carelessness, and we have a lot more negligence than recklessness.
 
 [02:39:44] Art Bell:  
-Well, yes, absolutely true. But there is recklessness, right? And when you start talking about it at the levels, you know, of the consequences that might happen here when we start mixing it up. Well, let's go back to the phones. First time caller line, you're on the air with Professor Kosko. Hello.
+Well, yes, absolutely true. But there is recklessness, right? And when you start talking about it at the levels, you know, of the consequences that might happen here when we start mixing it up. Well, let's go back to the phones. First-time caller line, you're on the air with Professor Kosko. Hello.
 
 [02:40:05] Caller 11:  
 Art?
@@ -1967,7 +1967,7 @@ That's true. That's true. And I'm sure downtown at the precinct, they probably u
 You mentioned recklessness and negligence.
 
 [02:42:21] Art Bell:  
-Well, wild card line, you're on the air. Hello.
+Well, Wildcard line, you're on the air. Hello.
 
 [02:42:26] Caller 12:  
 Hello, Art.
@@ -2153,7 +2153,7 @@ Uh huh.
 I mean, sorry, it's just not intense enough to trigger.
 
 [02:50:49] Art Bell:  
-Got it. Oh, wildcard line. You're on the air with Professor Kosko. Hello.
+Got it. Oh, Wildcard line. You're on the air with Professor Kosko. Hello.
 
 [02:50:54] Caller 15 (Thomas):  
 Hello. Hello. Oh, this is Thomas from San Diego.
@@ -2168,10 +2168,10 @@ Two quick things about the magnetic stuff going to your brain with the cell phon
 Oh yes.
 
 [02:51:10] Caller 15 (Thomas):  
-Do anything?
+Those do anything?
 
 [02:51:11] Art Bell:  
-That's a very good first question. They offer these little; they're advertised, Professor. Have you seen them?
+That's a very good first question. They offer these little- they're advertised, Professor. Have you seen them?
 
 [02:51:17] Bart Kosko:  
 I've seen that. Yes.
@@ -2237,10 +2237,10 @@ Well, all right. It's as always. It's been absolutely fascinating having you her
 Thank you.
 
 [02:53:05] Art Bell:  
-Heaven in a Chip is a book, Professor. Thanks for being here.
+Heaven in a Chip is a book. Professor, thanks for being here.
 
 [02:53:07] Bart Kosko:  
 Thank you.
 
 [02:53:08] Art Bell:  
-Good night. That's how quickly it goes. It just races, doesn't it? All right, everybody. Tomorrow night, Matthew Alper will no doubt make a lot of people angry, but it's an absolutely fascinating topic-The God Part of the Brain. And I'll tell you what. Tomorrow night, Matthew's going to be bragging a little bit because the scientific community appears to have caught up with him. From the high desert in the middle of the night until tomorrow night. Good night.
+Good night. That's how quickly it goes. It just races, doesn't it? All right, everybody. Tomorrow night, Matthew Alper will no doubt make a lot of people angry, but it's an absolutely fascinating topic: The God Part of the Brain. And I'll tell you what. Tomorrow night, Matthew's going to be bragging a little bit because the scientific community appears to have caught up with him. From the High Desert in the middle of the night until tomorrow night. Good night.
