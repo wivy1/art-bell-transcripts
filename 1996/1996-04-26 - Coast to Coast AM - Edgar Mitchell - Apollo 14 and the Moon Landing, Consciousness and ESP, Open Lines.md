@@ -983,7 +983,7 @@ We had great views. What I'm talking about is micro navigation here.
 [00:59:19] Art Bell:  
 Oh, I see.
 
-[00:59:20] Unknown Speaker 1:  
+[00:59:20] Art Bell:  
 Okay.
 
 [00:59:20] Edgar Mitchell:  
@@ -1867,13 +1867,13 @@ Yeah, name's Andy, and I just I wanted to know how the doctor felt about, or if 
 [02:27:39] Edgar Mitchell:  
 Very well.
 
-[02:27:40] Unknown Speaker 2:  
+[02:27:40] Unknown Speaker 1:  
 But he's not yet...
 
 [02:27:41] Caller 20 (Andy):  
 Oh, really?
 
-[02:27:42] Unknown Speaker 3:  
+[02:27:42] Unknown Speaker 2:  
 Really?
 
 [02:27:42] Caller 20 (Andy):  
