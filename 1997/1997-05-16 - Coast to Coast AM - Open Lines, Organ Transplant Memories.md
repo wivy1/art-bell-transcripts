@@ -1999,226 +1999,226 @@ I would like to offer to be on the program some night.
 [01:56:17] Art Bell:  
 Well, you can offer. You can offer if you wish, but I, you know, on the face of it, you're beginning with something that is simply not true. You can't say there's one stick. There's not one stick of science, one shred of scientific evidence that evolution is true. There's all kinds of evidence that evolution is true. I'm sorry, your statement is simply totally inoperative. It may not be a conclusive done deal, but your statement that there's not one shred of evidence indicating that evolution is a fact is fatally ridiculous, absolutely ridiculous. So there would be no argument with you. You're accepting that as a matter of conviction, like a religion. So there would be no arguing with you. And with regard to the abortion, I'll simply refer you to what I said a little while ago. Even if it's one in a thousand, if a doctor told me that to continue with a birth would kill my wife, I'm telling you right now, there would be no choice. I would say, save my wife. And if you or anybody else got in my way, you'd have immediate physical problems. Do you understand? So I I don't begrudge you, sir, your belief system. But you try and get in the way of my wife's life, and yours won't be worth two cents if you follow me. Wildcard line, you're on the air. Hello,
 
-[01:58:10] Caller 24:  
+[01:58:10] Caller 24 (Ten):  
 KQMS, Redding, California.
 
 [01:58:12] Art Bell:  
 Well, good morning to you.
 
-[01:58:14] Caller 24:  
+[01:58:14] Caller 24 (Ten):  
 How come people think it's okay to talk about pagans like that?
 
 [01:58:18] Art Bell:  
 Well, they can look. This is open lines. They can say anything they want.
 
-[01:58:22] Caller 24:  
+[01:58:22] Caller 24 (Ten):  
 I know, but you know, you don't hear people calling you up really just saying things like about black people like that.
 
 [01:58:27] Art Bell:  
 Sometimes they might. Oh, yes, you do.
 
-[01:58:29] Caller 24:  
+[01:58:29] Caller 24 (Ten):  
 Sometimes they might. Well, even the Pope made fun of us.
 
 [01:58:34] Art Bell:  
 Yeah.
 
-[01:58:36] Caller 24:  
+[01:58:36] Caller 24 (Ten):  
 Why do people think that's okay?
 
 [01:58:40] Art Bell:  
 Because it's easy to pick on minorities, hon. That's why.
 
-[01:58:45] Caller 24:  
+[01:58:45] Caller 24 (Ten):  
 Well, it isn't okay, and it hurts my feelings.
 
 [01:58:49] Art Bell:  
 Are you a pagan?
 
-[01:58:50] Caller 24:  
+[01:58:50] Caller 24 (Ten):  
 Yeah.
 
 [01:58:51] Art Bell:  
 Define a pagan.
 
-[01:58:53] Caller 24:  
+[01:58:53] Caller 24 (Ten):  
 Well.
 
 [01:58:54] Art Bell:  
 Yes.
 
-[01:59:00] Caller 24:  
+[01:59:00] Caller 24 (Ten):  
 A pagan is anybody who's not a Christian. Number one.
 
 [01:59:04] Art Bell:  
 Oh.
 
-[01:59:05] Caller 24:  
+[01:59:05] Caller 24 (Ten):  
 That's according to their definition.
 
 [01:59:06] Art Bell:  
 Oh, you mean the Christian definition? Mm-hmm. Well, don't give me don't give me the Christian definition. Give me your definition.
 
-[01:59:14] Caller 24:  
+[01:59:14] Caller 24 (Ten):  
 My definition.
 
 [01:59:15] Art Bell:  
 Yes.
 
-[01:59:17] Caller 24:  
+[01:59:17] Caller 24 (Ten):  
 Well, I don't know. I've never been asked that before.
 
 [01:59:20] Art Bell:  
 I specialize in doing those things.
 
-[01:59:23] Caller 24:  
+[01:59:23] Caller 24 (Ten):  
 I noticed.
 
 [01:59:24] Art Bell:  
-I mean, you're saying I'm a pagan. Yeah. Okay. So, what's a pagan? What do you believe? What do you believe that causes you to say I'm a pagan? Forget the dictionary definition. Let's hear your definition of what a pagan is. Somebody who has broken all ten commandments.
+I mean, you're saying, "I'm a pagan." Yeah. Okay. So, what's a pagan? What do you believe? What do you believe that causes you to say "I'm a pagan"? Forget the dictionary definition. Let's hear Ten's definition of what a pagan is. Somebody who has broken all Ten Commandments?
 
-[01:59:45] Caller 24:  
+[01:59:45] Caller 24 (Ten):  
 No.
 
 [01:59:46] Art Bell:  
-Somebody who does not believe there is a creator.
+Somebody who does not believe there is a creator?
 
-[01:59:50] Caller 24:  
+[01:59:50] Caller 24 (Ten):  
 Oh no! I believe in the goddess and the god. In fact, I made. I think we're made in their image.
 
 [01:59:55] Art Bell:  
-Somebody who worships idols.
+Somebody who worships idols?
 
-[01:59:59] Caller 24:  
+[01:59:59] Caller 24 (Ten):  
 What's an idol?
 
 [02:00:01] Art Bell:  
 Oh, don't you remember idols? Don't you remember when Moses was up there getting the tablets, and they were down there worshiping the gold idols?
 
-[02:00:09] Caller 24:  
+[02:00:09] Caller 24 (Ten):  
 Yeah.
 
-[02:00:11] Caller 24:  
+[02:00:11] Caller 24 (Ten):  
 Could be,
 
 [02:00:12] Art Bell:  
 Huh. So, do you worship a golden calf?
 
-[02:00:15] Caller 24:  
+[02:00:15] Caller 24 (Ten):  
 Nope.
 
 [02:00:16] Art Bell:  
 Or another type of idol like that?
 
-[02:00:18] Caller 24:  
+[02:00:18] Caller 24 (Ten):  
 Nope. I don't worship.
 
 [02:00:20] Art Bell:  
 How about the dollar bill?
 
-[02:00:22] Caller 24:  
+[02:00:22] Caller 24 (Ten):  
 Heck yeah.
 
 [02:00:23] Art Bell:  
 Yeah, I've got a little shrine for a hundred here, you know.
 
-[02:00:25] Caller 24:  
+[02:00:25] Caller 24 (Ten):  
 Hey, I have the dollar bill or the hundred dollar bill with your face on it right above here.
 
 [02:00:30] Art Bell:  
 Is
 
-[02:00:31] Caller 24:  
+[02:00:31] Caller 24 (Ten):  
 I said, hey,
 
 [02:00:31] Art Bell:  
 You know, I was wondering who did that. Somebody made up a dollar bill.
 
-[02:00:35] Caller 24:  
+[02:00:35] Caller 24 (Ten):  
 You look pretty good too. Hey, I just wanted to tell you, you know that guy who called or faxed in and said you're ugly and you shouldn't be on TV.
 
 [02:00:43] Art Bell:  
 Yeah,
 
-[02:00:43] Caller 24:  
+[02:00:43] Caller 24 (Ten):  
 That was rude.
 
 [02:00:44] Art Bell:  
 Oh no, it's all right.
 
-[02:00:46] Caller 24:  
+[02:00:46] Caller 24 (Ten):  
 Well, I don't think you're ugly, and I still don't want to see you on TV.
 
 [02:00:51] Art Bell:  
 Thank you.
 
-[02:00:52] Caller 24:  
+[02:00:52] Caller 24 (Ten):  
 I know.
 
 [02:00:53] Art Bell:  
 That's good because I'm really swearing it off.
 
-[02:00:56] Caller 24:  
+[02:00:56] Caller 24 (Ten):  
 Good.
 
 [02:00:56] Art Bell:  
 I'm of course. How could you
 
-[02:00:58] Caller 24:  
+[02:00:58] Caller 24 (Ten):  
 Say that?
 
 [02:00:59] Art Bell:  
 Really?
 
-[02:00:59] Caller 24:  
+[02:00:59] Caller 24 (Ten):  
 Yeah, I really.
 
 [02:01:00] Art Bell:  
 I'm swearing it off. That's it. I mean, that's it. And I'm really I'm getting offered TV programs and series now and all kinds of stuff. And I'm going to.
 
-[02:01:06] Caller 24:  
+[02:01:06] Caller 24 (Ten):  
 Oh, I did. Well, no, I did enjoy. I enjoyed when you were on Dark Skies. You know, that was kind of a neat little thing.
 
 [02:01:11] Art Bell:  
 Yeah, that was cool.
 
-[02:01:12] Caller 24:  
-That was cool. But listen, I want to tell you to prove my point. I don't watch Larry King. tell you anything? you know what I mean.
+[02:01:12] Caller 24 (Ten):  
+That was cool. But listen, I want to tell you to prove my point. I don't watch Larry King. Tell you anything? You know what I mean.
 
 [02:01:23] Art Bell:  
 I watch Larry King about once a year.
 
-[02:01:25] Caller 24:  
+[02:01:25] Caller 24 (Ten):  
 Yeah, well, I don't watch him at all.
 
 [02:01:27] Art Bell:  
 Well, if he does something like on Area 51 or something like that. I'll watch that.
 
-[02:01:30] Caller 24:  
+[02:01:30] Caller 24 (Ten):  
 I think somebody videotaped that for me.
 
 [02:01:33] Art Bell:  
 Yeah, see, there you are.
 
-[02:01:34] Caller 24:  
+[02:01:34] Caller 24 (Ten):  
 Can I say one more thing?
 
 [02:01:35] Art Bell:  
 One more thing.
 
-[02:01:38] Caller 24:  
+[02:01:38] Caller 24 (Ten):  
 And then I'm going to go look up the definition of a pagan or figure one out, and
 
 [02:01:41] Art Bell:  
 I. I wouldn't do that. I just stick with whatever you believe. Anyway, go ahead.
 
-[02:01:45] Caller 24:  
-Okay. about cynicism about the government, like you were talking about yesterday.
+[02:01:45] Caller 24 (Ten):  
+Okay, about cynicism about the government, like you were talking about yesterday.
 
 [02:01:49] Art Bell:  
 Oh yes.
 
-[02:01:50] Caller 24:  
+[02:01:50] Caller 24 (Ten):  
 You know, there's this really. I don't know. People have this really weird attitude. They, and it's my opinion that the government doesn't make the nation. The people make the nation.
 
 [02:01:59] Art Bell:  
