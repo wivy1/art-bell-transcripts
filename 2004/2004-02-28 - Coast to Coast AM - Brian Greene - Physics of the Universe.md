@@ -510,7 +510,7 @@ Oh, that's right. That's right. Personally, personally, I personally, I believe 
 There probably are. I listen, sir. Hold it, sir, sir. I'm sorry. I gotta go. This hour is over, so I gotta go. Thank you very much, and take care. When we get back, it's going to be Brian Greene. The Fabric of the Cosmos is the book he wrote. Time. We'll talk about time. All my favorite subjects. He's a sort of a Carl Sagan type, and it should be fun. So, if you'll just stay right where you are, we've got a fascinating entertainment lined up for you this evening. Don't move.
 
 [00:43:40] Ross Mitchell:  
-Subscribe to After Dark. Call toll free one eight eight eight seven two seven five five zero five.
+Subscribe to After Dark. Call toll free 1-888-727-5505.
 
 [00:44:56] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
