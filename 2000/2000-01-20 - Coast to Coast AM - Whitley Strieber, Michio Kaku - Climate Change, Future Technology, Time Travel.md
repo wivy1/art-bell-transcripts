@@ -11,7 +11,7 @@ Now, because there is a lot of news to talk about that relates coincidentally to
 
 The moon tonight, as you know, is in total. Has gone through total eclipse. It's going through it, and you know, I live here in the desert where I swear to you, we must have, on average, 345 days at least, if not more, of pure sunshine, clear skies in the desert, because that's what you get, except when you have a celestial event of this magnitude, and then the high clouds come in, and screw up picture taking totally. So I have taken a fairly pathetic picture of the moon as it looks here. About twenty minutes ago, just as the moon was starting to come back, barely you could see a little bit at the bottom, and it is a pathetic picture because I was doing it through the clouds. So, if any of you out there, and I presume that some of you out there have done good things and have really good pictures. I would like to invite you now to send them to my webmaster, who is alert and ready, and all set to receive your pictures and put up the really good ones. So, who out there got a really, really good picture of what was, in fact, a blood-red moon in eclipse? Send your pictures right now at the speed of light to webmaster at `artbell.com`. That's the address, and we will share them with the world as the moon does its thing. Kind of an eerie thing too, isn't it, to see the moon disappear that way? Anyway, send your best candidates right now to webmaster at artbell dot com, and we'll get them up for you. Coming up in a moment, my co-author of a soon to be announced New York Times best-selling book called "The Coming Global Superstorm," and we're going to cover sort of a multitude of things here. Should be rather interesting.
 
-[00:05:26] Ross Mitchell:  
+[00:05:26] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell on the Premiere Radio Network
 
 [00:06:02] Art Bell:  
@@ -808,7 +808,7 @@ That's right. The galaxy could be teeming, teeming with radio messages and signa
 [01:02:23] Art Bell:  
 I've got you. All right, hold on, doctor. We're at the bottom of another hour. Doctor Michio, Professor Michio Kaku is here, and we're talking about all kinds of stuff. And now, you know, they've got this person who's going to make a black hole in his basement. I'll tell you more about that in a moment.
 
-[01:03:58] Ross Mitchell:  
+[01:03:58] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:04:35] Art Bell:  
