@@ -2110,7 +2110,7 @@ Yeah, and I wasn't particularly in shape, kid. So I took a few breaks along the 
 No. It was precognition.
 
 [02:22:46] Caller 38:  
-Well, now see, I've had two theories explain me, and I don't know if either makes sense. One person told me they felt that before we came to Earth, we had our life shown to us what some things we were experiencing when something like that happened.
+Well, now see, I've had two theories explained to me, and I don't know if either of them make sense. One person told me they felt that before we came to Earth, we had our life shown to us what some things we were experiencing when something like that happened.
 
 [02:23:00] Art Bell:  
 No, I think that's reaching. I think it was a simple case, sir, of precognition, and by that I mean the mind does appear capable of, on occasion, giving you a momentary precise look into the rather immediate future. You know, it has happened to me only once, and it's happened to a lot of other people. It seems to be an ability we have. We cannot seem to control it. We can't call it up on demand. Although there are people who claim they can. It just happens. It may be that oxygen deprivation at 11,000 feet, which begins about there, may have had you in a slightly altered state. I think what you described is pretty much a simple case of precognition. East of the Rockies, you're on the air. Hello.
@@ -2236,7 +2236,7 @@ And walked past it. There was no flashing lights. There was none of this big, yo
 Well, it's worthy of Hollywood. Believe me, it definitely is.
 
 [02:29:05] Caller 40 (Tom):  
-But it wasn't. But it, it would make a dime on Hollywood because it wasn't the big flashing lights kind of stuff we're all used to seeing. You know what I'm saying? Does that make sense to you?
+But it wasn't. But it, it wouldn't make a dime on Hollywood because it wasn't the big flashing lights kind of stuff we're all used to seeing. You know what I'm saying? Does that make sense to you?
 
 [02:29:14] Art Bell:  
 Well, with today's special effects, believe me, they could dramatize that. They could show you whizzing to work, right? I mean, just blowing through lights, and then they-oh,
