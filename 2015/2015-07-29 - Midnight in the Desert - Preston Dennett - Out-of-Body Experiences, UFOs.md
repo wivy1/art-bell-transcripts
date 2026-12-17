@@ -21,7 +21,7 @@ Here's my thinking. Who are we to say that a UFO has got to look like a flying s
 
 Well, all right. Coming up, Preston Dennett began investigating UFOs and the paranormal. Tonight we're not going to concentrate so much on UFOs. Well, a little cube talk at the beginning, and then out of body, and maybe some ghosts. Anyway, he started all this back in '86 when he discovered that his family, friends, co-workers were having dramatic and unexplained encounters. Since then, he's interviewed hundreds of witnesses, investigated a wide variety of paranormal phenomena. He is a field investigator for the MUFON UFO Network, a ghost hunter, a paranormal researcher, the author of 17 books and 100 articles. Wow, been all over the place. Radio shows, TV shows, History Channel's Deep Sea UFOs, UFO Hunters. His research has been on presented, for example, by the LA Times, LA Daily News, Dallas Morning News. You get the idea. All over the place. He's taught various classes on paranormal subjects and lectures across the U.S. He currently lives in Reseda, California, and he'll tell you all about his website. He will be here in a few moments.
 
-[00:13:28] Ross Mitchell:  
+[00:13:28] Ross Mitchell (recording):  
 The clock strikes twelve and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [00:13:44] Art Bell:  
