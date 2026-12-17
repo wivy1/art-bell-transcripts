@@ -173,7 +173,7 @@ Well, yeah. Remember when we picked the first El Nino before this one?
 I certainly do. Yes.
 
 [00:14:08] Stan Deyo:  
-What were we four, five months ahead of the other guys?
+What were we, four or five months ahead of the other guys?
 
 [00:14:10] Art Bell:  
 That's right.
@@ -476,7 +476,7 @@ And I take your point about the North Pole sea patrol because, with the current 
 Well, the real enemy may not be man at all. The real enemy may be the changes that are about to occur, and whether we're fast enough to adapt to them and somehow come out on top of it. I don't know.
 
 [00:38:30] Stan Deyo:  
-I know. I know. I tend to think that certainly a great deal of it will be, you know, the events in geophysics and astrophysics. I still, you know, think that we have to look out for near Earth asteroids and comets. If the sun, for instance, flares at the right time, it can change orbits of a number of things if they're close to the sun at that time, and we'll have to recalibrate to, you know, recalculate their orbits. And by the time we do, taking enough readings, it may be well on the way to hitting us.
+I know. I know. I tend to think that certainly a great deal of it will be, you know, the events in geophysics and astrophysics. I still, you know, think that we have to look out for near Earth asteroids and comets. If the sun, for instance, flares at the right time, it can change orbits of a number of things if they're close to the sun at that time, and we'll have to recalibrate to, you know, recalculate their orbits. And by the time we do, we've taken enough readings, it may be well on the way to hitting us.
 
 [00:38:58] Art Bell:  
 There was another recent very near hit, near miss for the Earth, and again, they didn't know about it until after it had passed.
@@ -890,7 +890,7 @@ And that would last a minimum of hundreds of billions of years, perhaps trillion
 And you're suggesting it has only now just begun, or we have just documented it.
 
 [01:13:31] Paul J. Steinhardt:  
-It has only just begun. In other words, when the universe was forming its stars and galaxies, we know that during that period the universe had to have its expansion rate had to be slowing down during that period. Otherwise, it would be stretching so fast you couldn't form stars and galaxies. So after the stars and galaxies have formed, then only we let's say even only recently on a cosmic timescale has this period of accelerated expansion begun, and it will pick up speed over the coming billions of years. So every 15 billion years or so now the universe is going to double in linear size, or its volume is going to increase by a factor. Is it going to be stretched by a factor of eight? And if you repeat that 15 billion years, 15 billion years again and again, increasing by eight each time, then after a trillion years already, the universe will seem essentially empty. This will not stretch apart us. This will not stretch apart our galaxy. But all the distant galaxies will begin to disappear from our field of view.
+It has only just begun. In other words, when the universe was forming its stars and galaxies, we know that during that period the universe had to have its expansion rate had to be slowing down during that period. Otherwise, it would be stretching so fast you couldn't have formed stars and galaxies. So after the stars and galaxies have formed, then only we let's say even only recently on a cosmic timescale has this period of accelerated expansion begun, and it will pick up speed over the coming billions of years. So every 15 billion years or so now the universe is going to double in linear size, or its volume is going to increase by a factor. Is it going to be stretched by a factor of eight? And if you repeat that 15 billion years, 15 billion years again and again, increasing by eight each time, then after a trillion years already, the universe will seem essentially empty. This will not stretch apart us. This will not stretch apart our galaxy. But all the distant galaxies will begin to disappear from our field of view.
 
 [01:14:43] Art Bell:  
 So the stars away from us, the stars in the night sky, will go away.
@@ -1595,7 +1595,7 @@ Yes, so in the center of a black hole, much like when you go back in the early u
 Professor, are you looking forward to the a development of a quantum computer?
 
 [02:28:12] Paul J. Steinhardt:  
-Sure, that's one of the very exciting idea that's developed and been developing over the last few decades, and now has become a very active area of research. It's both exciting in the sense that there would be when developed, there would be new kinds of computation that become possible. It's also exciting because the actual development of the computer itself probes some really interesting aspects of quantum physics.
+Sure, that's one of the very exciting idea that's developed and been developing over the last few decades, and now has become a very active area of research. It's both exciting in the sense that there would be, when it's finally developed, there would be new kinds of computation that become possible. It's also exciting because the actual development of the computer itself probes some really interesting aspects of quantum physics.
 
 [02:28:42] Art Bell:  
 What sort of information do you imagine and computational capabilities would a quantum computer have?
@@ -1745,7 +1745,7 @@ And I think the general belief is that's the more likely possibility. So it wasn
 Do we understand what would happen if two big black holes collided?
 
 [02:47:40] Paul J. Steinhardt:  
-We understand an awful lot about it. Yes, we understand that they would begin to. Well, generally, you don't expect this a head-on collision, but rather they spiral in on one another and get closer and closer until finally they merge. And we understand quite a bit about that, even a lot having to do with the detailed signature of gravitational waves that we produce during the final moments as you approach the final moments of infall, and in fact, we're using that information to help screen out other kinds of sources of noise that might affect our gravitational wave detectors to try to specifically look for that that inspiraling effect of black holes on our gravitational wave detectors.
+We understand an awful lot about it. Yes, we understand that they would begin to. Well, generally, you don't expect this a head-on collision, but rather they spiral in on one another and get closer and closer until finally they merge. And we understand quite a bit about that, even a lot having to do with the detailed signature of gravitational waves that would be produced during the final moments as you approach the final moments of infall, and in fact, we're using that information to help screen out other kinds of sources of noise that might affect our gravitational wave detectors to try to specifically look for that that inspiraling effect of black holes on our gravitational wave detectors.
 
 [02:48:28] Art Bell:  
 Would there be would they in essence merge like the perfect black hole storm, or would there be some incalculable release of energy?
