@@ -272,7 +272,7 @@ Yes.
 Something just clicked. My son and I were sitting here looking at it, and he says, " Look, Dad, those are just like the patterns on those the the round disc part of the Roswell or alleged Roswell pieces of the UFO that Art’s got.”
 
 [00:32:00] Art Bell:  
-Art's parts.
+Art's Parts.
 
 [00:32:02] Stan Deyo:  
 You see what I'm talking about? You know that circular thing?
@@ -1272,7 +1272,7 @@ Yes, I was listening to your new affiliate in Washington, and I'm sad that it's 
 Ah, yes, sir.
 
 [01:32:09] Caller 19 (Jim):  
-With Major Ed Dames and arts parts, because he said that the parts were from a time machine, correct?
+With Major Ed Dames and Art's Parts, because he said that the parts were from a time machine, correct?
 
 [01:32:18] Art Bell:  
 Ah, correct. That is what he said. Yes.
