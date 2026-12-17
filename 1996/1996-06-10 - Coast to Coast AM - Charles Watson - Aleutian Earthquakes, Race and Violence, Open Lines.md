@@ -2665,7 +2665,7 @@ Yes,
 [02:19:43] Caller 32 (Scott):  
 And that was centered directly under underneath Coalinga, downtown Coalinga, and it was not something comparable in by any sense. I mean, no.
 
-[02:19:55] Unknown Speaker 8:  
+[02:19:55] Art Bell:  
 Well,
 
 [02:19:56] Art Bell:  
@@ -2741,7 +2741,7 @@ But as a general rule, I believe that it is our life, your life, my life, and I 
 
 I've got more on this in a moment.
 
-[02:26:07] Unknown Speaker 9:  
+[02:26:07] Unknown Speaker 8:  
 Watson.
 
 [02:26:29] Art Bell:  
@@ -2822,7 +2822,7 @@ That's what he claims. Yes.
 [02:34:55] Caller 35 (Gary):  
 So would that make you a farmer or rancher?
 
-[02:34:57] Unknown Speaker 10:  
+[02:34:57] Unknown Speaker 9:  
 Ha ha.
 
 [02:34:58] Art Bell:  
@@ -2932,7 +2932,7 @@ Well, because
 [02:39:42] Caller 36:  
 We're afraid of the beef.
 
-[02:39:43] Unknown Speaker 11:  
+[02:39:43] Unknown Speaker 10:  
 Thank
 
 [02:39:45] Art Bell:  
