@@ -329,7 +329,7 @@ Love of the torture.
 [00:20:11] Art Bell:  
 But I mean, that's just not kind of torture. That's the real thing. That's really torture. That's going beyond what a human being, the point where they can go and then somehow mustering it up inside and continuing on. Girls, hold on for a moment. We're at the bottom of the hour. And then of course there's the issue of why would Playboy centerfolds choose to do this? Grizzled guys with you know big guns, yeah maybe. But these girls, huh? Why?
 
-[00:21:55] Ross Mitchell:  
+[00:21:55] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:29] Art Bell:  
@@ -758,8 +758,8 @@ No, you never really think to you know blame him for anything. But now that you 
 [00:42:08] Art Bell:  
 I knew it. I knew it. I knew it. Well, listen, three at first, and now two, boy, Playboy Playmates. I've never had them on the phone.
 
-[00:43:19] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[00:43:19] Ross Mitchell (recording):  
+Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:43:52] Art Bell:  
 Do you have any idea what a deathbed vision is? Well, me either. Not exactly. I know what an NDE is, but a deathbed vision. Carla Wills-Brandon, Doctor Brandon. No, she is a doctor, and we'll get to her and what deathbed visions are all about in a moment. Just a couple of things to think about in the news that I just have to touch on. By the way, we just got what an extreme pleasure it was to interview members of the Playboy Extreme Eco-Challenge team in the last hour. Absolutely amazing. I mean, just I don't know whether you saw Eco-Challenge. I recommend it to my audience that you see it. But nothing but respect for them. Playmates, yes. Beautiful playmates, yes. In fact, yes. We've got photographs on my website. If you'll go to program tonight's guest info, you'll see the Playboy Extreme Team and you'll see Jennifer LaVoie's site up there as well. That's worth a visit, guys. Anyway, that they did that was beyond all belief for me. In a moment, deathbed visions. Right now, just a couple of items. One from CNN. Let me read a little bit of this. While giving a boost to Mars exploration, thank you very much. The proposed 2002 budget for NASA would scrap a mission to Pluto, tighten the reins on the International Space Station, and cut programs that monitor world climate changes. And I thought, boy, that's interesting. They're cutting the funds for solar and alternative energy development, slashing them, and now they're going to cut the program that monitors world climate change. Does anybody out there see a pattern? Now the U.S. is still trying to get its plane and people, people and plane, I guess, should be in that order, back from China, and it's beginning to get pretty serious. We've had a powerful X-class solar flare, as you know, we had that last night during the program, which triggered radio blackouts and a minor radiation storm, but it also hurled a coronal mass ejection toward Earth. So, today's CME joins another CME already en route to our planet. Now, that's pretty interesting. Forecasters estimate now a 25% chance, at least, of severe geomagnetic activity at middle latitudes. That would be me when the CMEs arrive late Wednesday or Thursday. So, in other words, one coronal mass ejection is now joining another, and they're coming right at Mother Earth. Now, these are not as bad, thankfully, as the horrible one, the big one, the monster that missed us, but they have joined like the perfect storm into the perfect CME, and it should be here late Wednesday or Thursday. Skywatchers should be ready for the aurora after sunset on Wednesday tomorrow night. So any time after sunset, keep your eyes peeled. And there's just one more item that I've got to get out to you, and that is. Last night, toward the end of the program, oh my God, did we have some remarkable calls? And I'm going to follow up on it. I promise you, I'm getting zillions of email, and I'm looking for more. We had a call from a man who said that he remembered his memory. Well, first of all, we were talking about time. Let me set it up that way. We were talking about time and the nature of time and time travel and so forth and so on. And the possibility that time travelers could manipulate time. I think you've all seen that-that you could go back in time and change something, and then that would change everything that had ever been. Well, think about this, folks. Suppose somebody had changed something in the past. We would all of a sudden, boom, like that, we'd have new memories, and the old memories would be gone. Only maybe they wouldn't be entirely gone, and that's where it got really interesting. A fellow called up and basically said that you know he remembers from being in high school that he read a book, a history book, saying that Nelson Mandela had been killed, that he didn't get out as we all know and go on to freedom and running South Africa, that instead he was killed in a different timeline. And then I started getting emails like crazy. Here's someone else, Art. Talk about creepy. I also remember reading in the newspaper about Mandela's death in prison. Wonder what all this means, and on and on and on and on. So let's consider that for a second. What if time is being manipulated, kind of like in the movie Frequency? Well, we wouldn't know it exactly, or would we? We might know a little bit about it. We might be our memories might be a little confused about some events. And so, trust me, as I am following up on the shadow people with a guest on the subject Thursday, I will find a guest on the phenomena that we're talking about right now that I don't fully understand, but another one uncovered on this program that I guarantee you, I guarantee you, we're going to follow up on. Be right back.
@@ -946,8 +946,8 @@ Oh good, I can't wait.
 [01:03:10] Art Bell:  
 All right, doctor, hold on, stay right there. My guest is a very interesting woman indeed. She is Carla Wills-Brandon, doctor. I'm Art Bell. We're talking about deathbed visions, and there's a lot to talk about, believe me, so keep it parked right where you've got it. It's going to be quite a night. Already has been, actually.
 
-[01:04:29] Ross Mitchell:  
-Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[01:04:29] Ross Mitchell (recording):  
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:05:13] Art Bell:  
 Certainly, as my guest is Dr. Carla Wills-Brandon. We're talking about deathbed visions. Really interesting subject. Not the same as NDEs. Very distinctly different. We'll get right back to her. By the way, I understand that we are having flare activity. That is to say, we're having a geomagnetic storm right now. So, if you're having trouble receiving us at a distance, that's why. The sun's doing it, folks. We'll be right back. All right, back now to our guest, Dr. Carla Wills-Brandon. Dr. Brandon, welcome back.
@@ -1144,7 +1144,7 @@ It's heartbreaking. Oh, I'm sure you do too.
 [01:24:38] Art Bell:  
 So do I. The only, hold on, we're at the top of the hour. The only really heartbreaking thing about all of this is if it's not true, if it's true-
 
-[01:25:27] Ross Mitchell:  
+[01:25:27] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:05] Art Bell:  
@@ -1380,8 +1380,8 @@ Have you ever considered that science for scientists is their religion, and peop
 [01:43:41] Art Bell:  
 Yeah, but for me, scientists, good ones, sitting up there in front of I don't know a congressional committee and on Dan Rather at night saying, look, at the moment of death, three quarters of an ounce is lost. Science cannot tell us why. We have no idea why, but it does indicate, give credence to the thought that there is something that leaves the body at the instant of death. That's really important. Hold on, we're at the bottom of the hour, doctor, and we'll be right back. I'm Art Bell. This is Coast to Coast AM.
 
-[01:45:36] Ross Mitchell:  
-Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+[01:45:36] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:46:08] Art Bell:  
 Good morning from the High Desert. We'll get back to my guest in a moment. I'm getting reports that NOAA has issued tornado warnings or watches for parts of Iowa, Kansas, Missouri, Nebraska, Oklahoma, and Texas. And if you look at the Weather Channel weather map right now, you'll see the hail line and the tornado warning line crosses about a third of the nation. Now this is springtime, and it's time that these kinds of things happen. But I can't remember a time when I've seen it across as large an area as this. And listen to me, you watch out. As the day wears on today, and we get solar heating, it's going to obviously get much worse in those areas and areas just to the east as the you know system moves east. If that's what it's doing, I think it is. So you keep your head down today, y'all. Here. Well, all right. Let me do the book plug here because my guests never do, or a lot of the good ones forget. So if you want to get a copy of One Last Hug Before I Go: The Mystery and Meaning of Deathbed Visions, and I bet you do. There's two ways to do it. One, you can go to my website under tonight's guest information. Easy to get to, and you'll have a link to `amazon.com`, where you can usually get a deal. God, I hope they stay in business. They discount so well. That's one way, and the other way is HCI Publishing, and their number, an 800 number. Doctor, is it good? 24 hours a day?
@@ -1608,7 +1608,7 @@ That's absolutely wonderful.
 [02:05:34] Art Bell:  
 It'd be very interesting to see what's out there after all of this. All right, stay right where you are, my guest.
 
-[02:05:58] Ross Mitchell:  
+[02:05:58] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:07:15] Art Bell:  
@@ -1908,7 +1908,7 @@ Sure.
 [02:26:00] Art Bell:  
 We'll be right back, and I'm going to hold you over. I've never seen anything like that. And I'm sitting here debating about whether I would want to. Yes, I think I would actually. You know what? Maybe you don't have to see for miles and miles and miles and miles. Really? You're gonna. All you have to be able to do is see across about two tenths of one centimeter to another dimension. How about that?
 
-[02:27:41] Ross Mitchell:  
+[02:27:41] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:28:16] Art Bell:  
