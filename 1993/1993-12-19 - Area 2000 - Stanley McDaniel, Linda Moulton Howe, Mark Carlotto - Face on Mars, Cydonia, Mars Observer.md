@@ -190,7 +190,13 @@ In other words, it would have actually settled the question.
 Oh yes, probably, probably, not absolutely, but it would have given such quality that a great deal more information would be obtained.
 
 [00:23:59] Art Bell:  
-All right, professor. Let me quickly identify the station. We'll be right back to you. Early. Professor Stanley McDaniel is my guest. This is Area 2000.
+All right, professor. Let me quickly identify the station. We'll be right back to you.
+
+[00:24:02] Stanley McDaniel:  
+Surely.
+
+[00:24:03] Art Bell:  
+Professor Stanley McDaniel is my guest. This is Area 2000.
 
 [00:24:12] Unknown Speaker 2:  
 From Jackie Gaughan's Plaza downtown. This is KDWN Las Vegas.
