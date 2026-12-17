@@ -455,7 +455,7 @@ Hey Art, this is Keith in Greenville, Michigan.
 Hello.
 
 [00:38:33] Caller 9 (Keith):  
-And I had a weird incident happen when I was a senior in high school. I had a dream that my grandfather passed away, and my dad told me that he passed away. And around my, I remember the dream. Around my dad, it was all black.
+And I had a weird incident happen when I was a senior in high school. I had a dream that my grandfather passed away, and my dad told me that he passed away. And around my, I remember the dream. All around my dad, it was all black.
 
 [00:38:50] Art Bell:  
 This was the very day, same day.
@@ -467,7 +467,7 @@ Yes.
 How do you?
 
 [00:38:54] Caller 9 (Keith):  
-Yep, it happened about. I remember my dad kept telling me, "Grandpa's dead," and I kept saying no. And I go to my dad and try to give him a hug. He pushes away. Keith, your grandfather's dead. I said no. And I woke up from the dream was like twenty after four in the morning. And I got go to school in the morning. Tell my mom about it. And probably just ten minutes later, phone rang. And my mom took it, went to the bathroom, and came out. Said Keith, your dad wants to talk to you. My parents were divorced.
+Yep, it happened about. I remember my dad kept telling me, "Grandpa's dead," and I kept saying no. And I go to my dad and try to give him a hug. He pushes away. Keith, your grandfather's dead. I said no. And I woke up from the dream was like twenty after four in the morning. And I got to go to school in the morning and tell my mom about it. And probably just ten minutes later, phone rang. And my mom took it and went to the bathroom, and came out and said, Keith, your dad wants to talk to you. My parents were divorced.
 
 [00:39:22] Art Bell:  
 Okay, well, I think there and then he told you. I think there's absolutely no question that the human mind does receive these kinds of messages in the form of a dream or even in a waking state. I think there's no question about it. At least none in my mind. The only question remaining in my mind, and it'll probably forever be there is what's over on the other side of this physical existence. But the fact that we have increased abilities that we don't yet understand in our brains, I think, is almost simply without question. The living human brain, without question, has qualities that I think will not know about for decades or perhaps a hundred years yet. First-time caller line, you're on the air. Hi.
@@ -665,7 +665,7 @@ I interviewed Drosnin, and I must say he is very, very, very convincing. It seem
 Well, I think as with the code in our DNA, I believe that the Bible Code, as we know it today, is incomplete. I think they we have only scratched the surface, and that is why the jury is still out. My sense is that as we go into the deeper message of the way the Bible code works, there will be less question as to whether or not it's an authentic code or not. And so
 
 [00:56:28] Art Bell:  
-The question, like as in the Bible code, when I had Drosnin, I asked him this, and I'll ask you: What are the odds that this message has occurred by chance, as a coincidence of some sort of odd circumstances? I'm sure you've done the math, or somebody has, on what you found.
+The question, like as in the Bible code, when I had Drosnin on, I asked him this, and I'll ask you: What are the odds that this message has occurred by chance, as a coincidence of some sort of odd circumstances? I'm sure you've done the math, or somebody has, on what you found.
 
 [00:56:47] Gregg Braden:  
 Sure. Well, I ask myself that question as we begin to share what this code is saying tonight. The first time that the translation came back to me from the linguist who was helping with translate these ancient languages. My next question is, what was the precisely? What are the chances? Could this be a fluke?
@@ -734,7 +734,7 @@ The introduction into the cells of all life. It is a very brief message. And we 
 Well, I'm dying to know, and everybody else is too. So, how much have you actually found it before you give it to me? How much have you actually found in there? You found this. Have you found more? Is there more yet to find?
 
 [01:02:33] Gregg Braden:  
-The introduction has been found, validated, and confirmed by the experts, and I'm comfortable sharing that. The deeper layers of the message, until we can validate precisely everything that's happening, I feel responsibility to have that all confirmed and validated before. And we're still working on it. We don't know. We simply don't know what all the deeper layers are saying to us. But I'd like to share early on, right now, the introduction into the cells of all life, from a single cell amoeba to a blade of grass to the complexity of a human, at this topmost layer reads the same, and it literally reads as the words "God eternal within the body." God eternal within the body. And when we look at a strand of DNA, at the topmost layer, we're literally looking at different combinations of those words of God within the body.
+The introduction has been found, validated, and confirmed by the experts, and I'm comfortable sharing that. The deeper layers of the message, until we can validate precisely everything that's happening, I feel a responsibility to have that all confirmed and validated before. And we're still working on it. We don't know. We simply don't know what all the deeper layers are saying to us. But I'd like to share early on, right now, the introduction into the cells of all life, from a single cell amoeba to a blade of grass to the complexity of a human, at this topmost layer reads the same, and it literally reads as the words "God eternal within the body." God eternal within the body. And when we look at a strand of DNA, at the topmost layer, we're literally looking at different combinations of those words of God within the body.
 
 [01:03:30] Art Bell:  
 God eternal
@@ -1418,7 +1418,7 @@ Well, the scrolls we've written about the scrolls extensively in past books, and
 How? I mean, obviously, you're on this talk program, but this is not going to imprint the message around the world. What's it going to take to do that? I mean, to accomplish what you hope for this?
 
 [02:06:29] Gregg Braden:  
-Well, the book right now, book has been out only a year, and my experience are new ideas. It takes a year or so to really, really grab hold. The book now is in 15 different languages. We just two weeks ago complete a 90 minute documentary broadcast that it'll be shown for broadcast on science stations and things like that. That will really, I think, in a very lay person format,
+Well, the book right now, the book has been out only a year, and my experience are new ideas. It takes a year or so to really, really grab hold. The book now is in 15 different languages. We just two weeks ago completed a 90 minute documentary broadcast that it'll be shown for broadcast on science stations and things like that. That will really, I think, in a very lay person format,
 
 [02:06:58] Art Bell:  
 Good
@@ -1475,7 +1475,7 @@ All right, I think we've laid this out sufficiently well. What I'd like to do is
 Sure.
 
 [02:11:22] Art Bell:  
-It'll be fascinating to see what they have to say. Gregg Braden is my guest. He'll relax for a moment. You will prepare your questions, call, and of course, when you get on the air, turn your radios down. Right from the high desert, the middle of the night, the darkness. This is Coast to Coast AM. Good morning.
+It'll be fascinating to see what they have to say. Gregg Braden is my guest. He'll relax for a moment. You will prepare your questions, call, and of course, when you get on the air, turn your radios down. Right from the high desert in the middle of the night, the darkness. This is Coast to Coast AM. Good morning.
 
 [02:13:30] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1712,7 +1712,7 @@ And did you - were you aware of that?
 Well, certainly.
 
 [02:27:00] Caller 15 (Olwen):  
-Well, I thought maybe you might be. But the other thing I wanted to ask you about, you know, first of all, I will say this, and I think you'll agree with me: God reveals, and God reveals in His time what we need to know, and He's revealing God. And I think what you're doing is wonderful. And I wanted to ask you something about Genesis 1 and 2, where God says He created He male and she female in His own image, and then in Genesis 2 He forms from the male and female, and they're separate there. But then He says, "The man shall leave his family and cleave to his wife, and they shall be as one."
+Well, I thought maybe you might be. But the other thing I wanted to ask you about, you know, first of all, I will say this, and I think you'll agree with me: God reveals, and God reveals in His time what we need to know, and He's revealing God. And I think what you're doing is wonderful. And I wanted to ask you something about Genesis 1 and 2, where God says that He created He male and she female in His own image, and then in Genesis 2 He forms from the male and female, and they're separate there. But then He says, "The man shall leave his family and cleave to his wife, and they shall be as one."
 
 [02:27:36] Art Bell:  
 Ma'am, I don't think Gregg Braden is a biblical expert.
@@ -1808,7 +1808,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 It is, and if that's the race, well, as you look around the world right now, if you answer absolutely honestly, which side do you think is winning right now? My guest is Gregg Braden. His book is The God Code: The Secret of Our Past, the Promise of Our Future. Well, I wonder if it's a promise, Gregg. As I mentioned, we're in a race. I think you would agree with that, acknowledging the possibility of blowing ourselves to smithereens. So, if you consider that we're in that race, and you look around the world right now, how are we doing?
 
 [02:36:55] Gregg Braden:  
-Well, I'm going to preface my answer by saying I'm an optimist, Art, and you know that from talking me in the past. I had this conversation with an Air Force Colonel on a flight that I took just within the last few weeks. End up sitting next to me on the plane. We had three hours to talk about precisely what we're talking about now, and what we both found is that there are two very different ways that are unfolding right now of trying to achieve the same goal. There's a military solution to try to achieve peace, and there are people changing consciousness to try to achieve peace, and they're both playing out simultaneously. And the possibility came to me that maybe the way we've always tried to achieve peace in the past through war, maybe what we're doing-and I'm not saying it's right, wrong, good, or bad, or that I agree or disagree-but it may be that we bought ourselves some time using the old ways of doing it, allowing the new ways to become firmly anchored in place, and that there's a convergence point where these two meet. And I think we're defining that time right now. It's a different way of thinking about it, isn't it?
+Well, I'm going to preface my answer by saying I'm an optimist, Art, and you know that from talking to me in the past. I had this conversation with an Air Force Colonel on a flight that I took just within the last few weeks. End up sitting next to me on the plane. We had three hours to talk about precisely what we're talking about now, and what we both found is that there are two very different ways that are unfolding right now of trying to achieve the same goal. There's a military solution to try to achieve peace, and there are people changing consciousness to try to achieve peace, and they're both playing out simultaneously. And the possibility came to me that maybe the way we've always tried to achieve peace in the past through war, maybe what we're doing-and I'm not saying it's right, wrong, good, or bad, or that I agree or disagree-but it may be that we bought ourselves some time using the old ways of doing it, allowing the new ways to become firmly anchored in place, and that there's a convergence point where these two meet. And I think we're defining that time right now. It's a different way of thinking about it, isn't it?
 
 [02:38:05] Art Bell:  
 Ah, it is indeed, and also somewhat evasive.
@@ -1925,7 +1925,7 @@ Well, the two very big, broad questions.
 Yes.
 
 [02:47:02] Gregg Braden:  
-The I'm wondering if we can combine the two of them together. The idea of marrying science and spirituality-they are two information systems, and again, I'm looking at this from a scientific perspective, and looking at as a unifying principle without the cultural implications. I'm I am agreeing, acknowledging those cultural implications are there. For me, the focus is a focus of peace. We find ourselves in a world today where peace is a strategic imperative. It's no longer a nice philosophical concept. We've got to find a way to become greater than our differences. We need a something a unifying principle that excludes no one to do that. Spirituality is an information system that has been around for at least eight thousand years, and it is a very complete information system that uses a different language. Science, Western science, is only about four hundred years old. It's good. It simply is incomplete. When we marry those two kinds of information together, it yields a wisdom greater than either one do individually. And I think it behooves us to do that. I believe that that is the ultimate wisdom of where we're going.
+The I'm wondering if we can combine the two of them together. The idea of marrying science and spirituality-they are two information systems, and again, I'm looking at this from a scientific perspective, and looking at it as a unifying principle without the cultural implications. I'm I am agreeing, acknowledging those cultural implications are there. For me, the focus is a focus of peace. We find ourselves in a world today where peace is a strategic imperative. It's no longer a nice philosophical concept. We've got to find a way to become greater than our differences. We need a something a unifying principle that excludes no one to do that. Spirituality is an information system that has been around for at least eight thousand years, and it is a very complete information system that uses a different language. Science, Western science, is only about four hundred years old. It's good. It simply is incomplete. When we marry those two kinds of information together, it yields a wisdom greater than either one do individually. And I think it behooves us to do that. I believe that that is the ultimate wisdom of where we're going.
 
 [02:48:19] Art Bell:  
 How were you struck by that article, The God Gene?
