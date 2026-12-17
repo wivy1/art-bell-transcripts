@@ -1709,13 +1709,7 @@ Guess when they're going to open it.
 Probably July twentieth.
 
 [01:51:00] Richard C. Hoagland:  
-No, remember things are processing and orbiting. It
-
-[01:51:03] Art Bell:  
-Doesn't
-
-[01:51:03] Richard C. Hoagland:  
-Repeat.
+No, remember things are processing and orbiting. It doesn't repeat like that.
 
 [01:51:04] Art Bell:  
 You had me stuck on July twentieth. Yeah, yeah. Don't,
