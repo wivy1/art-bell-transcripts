@@ -101,7 +101,7 @@ I did not know it until just recently. Well, anyhow, I had religious literature,
 [00:21:44] Art Bell:  
 All right. Well, good luck to you. You got to get permission to sue the government. Anyway, you should be careful what you read. Oh, my. I can picture the guys in my mind right now. Here you go, sir. Free tracks from the press. I'm sorry, I don't believe a word of it. We'll be right back.
 
-[00:23:03] Ross Mitchell:  
+[00:23:03] Ross Mitchell (recording):  
 Taking your calls from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. This is coast to coast AM with Art Bell. Now here again is Art.
 
 [00:23:19] Art Bell:  
@@ -3804,7 +3804,7 @@ Yeah.
 [04:16:18] Art Bell:  
 History. Like this call. That was insulting. Very insulting. Anybody know what this is?
 
-[04:22:33] Ross Mitchell:  
+[04:22:33] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [04:23:23] Art Bell:  
