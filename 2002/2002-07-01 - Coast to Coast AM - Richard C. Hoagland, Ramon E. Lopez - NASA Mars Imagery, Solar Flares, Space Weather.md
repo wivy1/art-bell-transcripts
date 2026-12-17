@@ -5,10 +5,10 @@
 **Topics:** NASA Mars Imagery, Solar Flares, Space Weather  
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening, good morning, and here I am again. Welcome everybody. God, it's good to be back. I'm Art Bell, and this is Coast to Coast AM, covering the actually the entire world, one way or the other, it's great to be here. One big part of the world now being covered once again. Our good friends at WBT I mean WBT in Charlotte, holy mackerel, eleven ten on the dial in Charlotte, North Carolina, fifty thousand watts, clear channel, going from I guess Canada down to Cuba. Actually, not guessing. It does actually cover from Canada to Cuba. I mean, it's incredible. They're back, and they're not only back. They're back with their FM too. WBT-FM in Chester, South Carolina, and they're 99.3. 100 kilowatts, 100,000 watts on 99.3. The GM there, Rick Jackson. The PD, Bill White. Hey, both of you. Thank you very much. I know you trucked on up and down the highway there with the WPD for about a year, and now you're back, and it's great to have you. One monstrosity of a station. Great to be back on WBT. Listen, give you some idea, just a quick idea of what we. Oh, before I even say that, coming up in a moment, Richard C. Hoagland's update. See if you can digest this. Richard C. Hoagland and Company had a a telephone conference call with NASA today. Right, Richard actually talking to NASA, or NASA more likely talking to Richard? And how likely in a world of things is that? Not real likely. All right, vacation. We went, took as I said I was going to do. We just took several short trips in the RV and had a blast. Oh God, we had a great time. And we went to Oceano, which is just to the coast from San Luis Obispo, where it's foggy and like in the mid 60s. You know that kind of temperature here where I am in the desert. It's been typically 108, 109. I think I saw 111 degrees today. Oh, it's really hot in the desert now. That's that's why they call it the desert. So it was kind of neat to get into the mid 60s and a little fog and all of that. And then, well, then I decided the hams, the ham operators in the audience may appreciate this, and they may wonder about it, and you may too. I decided that I wanted to really get a very, very strong shortwave signal out on all the various shortwave bands, and so I again modified the antenna on my RV. I don't think anybody's ever seen anything like this. I've got the picture up on the website for you to see. It is it is incredible. It's 125 feet, maybe 127 feet of wire on top of the RV, and oh my goodness gracious, does it put out a gigantic signal! I just sort of rolled the dice, you know, and put this put this together, and you can see a picture of it. You just-it's one of those things where you've got to see it to believe it, to understand the scale of it. And so, we built that antenna, which just gets out like crazy. And then later this week, the end of the week, weekend. Bonnie Crystal, you remember Bonnie Crystal, who goes into caves, who now, by the way, says she has found the deepest hole she believes in the world-the deepest hole in the world in Peru. We're going to have her back on the show again shortly. Is going to come down. She's a ham too, and we're going to put a linear amplifier in at about the 500 watt level, and use this antenna. And so together, that absorbed some of my vacation getting all this done. And yet, what is to do? But this thing is going to glow as it goes down the road. Really, something. So that that that picture is on the website right now, kind of connected to my vacation. The sun today had the sun exploded today. You've got to see this photograph. It's absolutely blinking, unbelievable. What happened on the sun today? That's going to be the subject of our second hour guest, Ramon E. Lopez. You've got to take a look at this picture. This just occurred today, July first, and we have a really good graphic photograph of you. It's called " The Sun Has Legs." It was a huge. Oh my God! It was a huge eruption on the sun. So you're definitely going to want to see that, and we're going to get a link to the story for you as well. It's just it's just a blow away. It's absolutely the one of the biggest eruptions on the sun that I've ever seen. Fortunately, it it looks like it's not aimed toward Earth. Under Spirits and Ghosts, third item on the website, second photo down, first one also, but second photo down, a paranormal researcher in Tampa Bay, Florida, had a feeling that something was following him, and somebody snapped a photograph from behind, and actually it was Kathy, not a he, but a her, and you can see this ghost, this incredible thing, following this woman, caught in a photograph, incredible photograph. All of this is up on my website right now at `artbell.com`. That's `Artbell.com`. So, just briefly, briefly looking around the world, because I need to get Richard on. A Russian passenger jet with dozens of people aboard, and a two-pilot cargo plane collided late Monday over southern Germany in a fireball. Looks like it's killed all aboard both. A couple of pilots for a major airline. Breaking news at this hour: were just arrested for. If they weren't arrested, they were certainly prevented from getting on their planes and taking people on the appointed route, because it was determined they had been imbibing alcohol. Both of them. That would be the pilot and the co-pilot. and they got really belligerent when they were confronted, and then they were tested, and they were, and so anyway, they're they're history. That's incredible. That's absolutely incredible. That's incredible. U.S. planes bombed a village in central Afghanistan Monday. After the U.S. military said that American forces came under fire, now Afghan said villagers there were celebrating a wedding, and that scores were killed or injured, including women and children. We will investigate what has happened there. Federal executions are now held to be unconstitutional. The judge in New York said too many innocent people have been executed before they could be vindicated. The WorldCom probe continues. WorldCom of course breaking while I was gone. You know this WorldCom thing. This is just a criminal. You know people need to go to jail and real quickly too. You know there's a loss of confidence in our entire economic system. The Dow dived 133 today. The Nasdaq fell 60. God, that's awful. Absolutely awful. The the Dow is let me see 9109 now and the Nasdaq is 1403. And you know confidence is just gone. When large companies like this conduct fraud and they cook the books, then. the public loses confidence, and I don't blame them. And that's being reflected in what's going on in the market right now. And people need to go to jail. I mean, they can't treat this the way they treat a lot of white collar crime in America, and that is just a little slap on the hand, or the worst, you know, a little vacation spot for a little while. That just can't happen. This is going to have to end with people in jail. It better end with people people in jail. That's all I have to say about that. They need to flat go to jail, just the way any criminal needs to go to jail. And confidence in our economy has got to be restored, and that's what they've got to do right away. And they had better not wait.
+From the High Desert and the Great American Southwest. I bid you all good evening, good morning, and here I am again. Welcome everybody. God, it's good to be back. I'm Art Bell, and this is Coast to Coast AM, covering the actually the entire world, one way or the other, it's great to be here. One big part of the world now being covered once again. Our good friends at WBT I mean WBT in Charlotte, holy mackerel, eleven ten on the dial in Charlotte, North Carolina, fifty thousand watts, clear channel, going from I guess Canada down to Cuba. Actually, not guessing. It does actually cover from Canada to Cuba. I mean, it's incredible. They're back, and they're not only back. They're back with their FM too. WBT-FM in Chester, South Carolina, and they're 99.3. 100 kilowatts, 100,000 watts on 99.3. The GM there, Rick Jackson. The PD, Bill White. Hey, both of you. Thank you very much. I know you trucked on up and down the highway there with the WPD for about a year, and now you're back, and it's great to have you. One monstrosity of a station. Great to be back on WBT. Listen, to give you some idea, just a quick idea of what we did. Oh, before I even say that, coming up in a moment, Richard C. Hoagland's update. See if you can digest this. Richard C. Hoagland and Company had a a telephone conference call with NASA today. Right, Richard actually talking to NASA, or NASA more likely talking to Richard? And how likely in a world of things is that? Not real likely. All right, vacation. We went, took as I said I was going to do. We just took several short trips in the RV and had a blast. Oh God, we had a great time. And we went to Oceano, which is just to the coast from San Luis Obispo, where it's foggy and like in the mid 60s. You know that kind of temperature here where I am in the desert. It's been typically 108, 109. I think I saw 111 degrees today. Oh, it's really hot in the desert now. That's that's why they call it the desert. So it was kind of neat to get into the mid 60s and a little fog and all of that. And then, well, then I decided the hams, the ham operators in the audience may appreciate this, and they may wonder about it, and you may too. I decided that I wanted to really get a very, very strong shortwave signal out on all the various shortwave bands, and so I again modified the antenna on my RV. I don't think anybody's ever seen anything like this. I've got the picture up on the website for you to see. It is incredible. It's 125 feet, maybe 127 feet of wire on top of the RV, and oh my goodness gracious, does it put out a gigantic signal! I just sort of rolled the dice, you know, and put this together, and you can see a picture of it. You just-it's one of those things where you've got to see it to believe it, to understand the scale of it. And so, we built that antenna, which just gets out like crazy. And then later this week, the end of the week, weekend. Bonnie Crystal, you remember Bonnie Crystal, who goes into caves, who now, by the way, says she has found the deepest hole she believes in the world-the deepest hole in the world in Peru. We're going to have her back on the show again shortly. Is going to come down. She's a ham too, and we're going to put a linear amplifier in at about the 500 watt level, and use this antenna. And so together, that absorbed some of my vacation getting all this done. And yet, what is to do? But this thing is going to glow as it goes down the road. Really, something. So that picture is on the website right now, kind of connected to my vacation. The sun today had the sun exploded today. You've got to see this photograph. It's absolutely blinking, unbelievable. What happened on the sun today? That's going to be the subject of our second hour guest, Ramon E. Lopez. You've got to take a look at this picture. This just occurred today, July first, and we have a really good graphic photograph of you. It's called "The Sun Has Legs." It was a huge. Oh my God! It was a huge eruption on the sun. So you're definitely going to want to see that, and we're going to get a link to the story for you as well. It's just a blow away. It's absolutely the one of the biggest eruptions on the sun that I've ever seen. Fortunately, it it looks like it's not aimed toward Earth. Under Spirits and Ghosts, third item on the website, second photo down, first one also, but second photo down, a paranormal researcher in Tampa Bay, Florida, had a feeling that something was following him, and somebody snapped a photograph from behind, and actually it was Kathy, not a he, but a her, and you can see this ghost, this incredible thing, following this woman, caught in a photograph, incredible photograph. All of this is up on my website right now at `artbell.com`. That's `Artbell.com`. So, just briefly, briefly looking around the world, because I need to get Richard on. A Russian passenger jet with dozens of people aboard, and a two-pilot cargo plane collided late Monday over southern Germany in a fireball. Looks like it's killed all aboard both. A couple of pilots for a major airline. Breaking news at this hour: were just arrested for. If they weren't arrested, they were certainly prevented from getting on their planes and taking people on the appointed route, because it was determined they had been imbibing alcohol. Both of them. That would be the pilot and the co-pilot. And they got really belligerent when they were confronted, and then they were tested, and they were, and so anyway, they're they're history. That's incredible. That's absolutely incredible. That's incredible. U.S. planes bombed a village in central Afghanistan Monday. After the U.S. military said that American forces came under fire, now Afghan said villagers there were celebrating a wedding, and that scores were killed or injured, including women and children. We will investigate what has happened there. Federal executions are now held to be unconstitutional. The judge in New York said too many innocent people have been executed before they could be vindicated. The WorldCom probe continues. WorldCom of course breaking while I was gone. You know this WorldCom thing. This is just a criminal. You know people need to go to jail and real quickly too. You know there's a loss of confidence in our entire economic system. The Dow dived 133 today. The Nasdaq fell 60. God, that's awful. Absolutely awful. The the Dow is let me see 9109 now and the Nasdaq is 1403. And you know confidence is just gone. When large companies like this conduct fraud and they cook the books, then the public loses confidence, and I don't blame them. And that's being reflected in what's going on in the market right now. And people need to go to jail. I mean, they can't treat this the way they treat a lot of white collar crime in America, and that is just a little slap on the hand, or the worst, you know, a little vacation spot for a little while. That just can't happen. This is going to have to end with people in jail. It better end with people people in jail. That's all I have to say about that. They need to flat go to jail, just the way any criminal needs to go to jail. And confidence in our economy has got to be restored, and that's what they've got to do right away. And they had better not wait.
 
 [00:09:20] Art Bell:  
-Just a very quick note here. This is interesting stuff as well. Little Pahrump, Nevada, the little town I live in here in the desert. On this July fourth, coming up about nine fifteen at night, it's going to have the biggest. Now, this I know it seems incredible, the biggest fireworks display demonstration for the fourth of July in the entire state of Nevada, in our state of Nevada, we are going to have. I have no idea where they where they got all these fireworks. I don't know. Big sixteen inch shells. You know, I mean, these are monstrous, and it's going to be the biggest in the in the state of Nevada. So if you're within driving distance of of our beautiful little Pahrump, Nevada, why you want might want to make it for the Fourth of July. Man, it is going to be one blowout here, and of course KNYE ninety five point one, our little radio station here, will choreograph the thing, and it's going to be something. I mean, can you imagine that? I I meant to ask them, you know, where where they got so many fireworks for little Pahrump, but in Pahrump you don't ask those kind of questions. You just enjoy the show. All right, now there was a phone conversation, a teleconference that took today, a place today between NASA and Richard C. Hoagland, as a result of some action by Peter Gersten that I know you've been hearing about on the program, and I shall certainly miss some of it, and a threat to sue or something like that. Anyway, a one-time advisor to Walter C. Cronkite, a one of NASA's favorite people in all the world, to be sure, the Angstrom Science Award winner, the man who's been on the program with me now for more years than I care to remember, Richard C. Hoagland. Richard, what is going on?
+Just a very quick note here. This is interesting stuff as well. Little Pahrump, Nevada, the little town I live in here in the desert. On this July fourth, coming up about nine fifteen at night, it's going to have the biggest. Now, this I know it seems incredible, the biggest fireworks display demonstration for the fourth of July in the entire state of Nevada, in our state of Nevada, we are going to have. I have no idea where they where they got all these fireworks. I don't know. Big sixteen inch shells. You know, I mean, these are monstrous, and it's going to be the biggest in the state of Nevada. So if you're within driving distance of of our beautiful little Pahrump, Nevada, why you want might want to make it for the Fourth of July. Man, it is going to be one blowout here, and of course KNYE ninety five point one, our little radio station here, will choreograph the thing, and it's going to be something. I mean, can you imagine that? I I meant to ask them, you know, where where they got so many fireworks for little Pahrump, but in Pahrump you don't ask those kind of questions. You just enjoy the show. All right, now there was a phone conversation, a teleconference that took today, a place today between NASA and Richard C. Hoagland, as a result of some action by Peter Gersten that I know you've been hearing about on the program, and I shall certainly miss some of it, and a threat to sue or something like that. Anyway, a one-time advisor to Walter C. Cronkite, a one of NASA's favorite people in all the world, to be sure, the Angstrom Science Award winner, the man who's been on the program with me now for more years than I care to remember, Richard C. Hoagland. Richard, what is going on?
 
 [00:11:07] Richard C. Hoagland:  
 Good morning, Art.
@@ -35,10 +35,7 @@ A lot happens. A lot happens.
 I know.
 
 [00:11:20] Richard C. Hoagland:  
-So the the way we assure that things move forward is we send you on vacation, and and
-
-[00:11:26] Richard C. Hoagland:  
-Things happen.
+So the way we assure that things move forward is we send you on vacation, and things happen.
 
 [00:11:27] Art Bell:  
 Yeah.
@@ -68,10 +65,10 @@ So he called Peter with Don Savage, who's an old friend of yours.
 Of course, yes, of course,
 
 [00:12:00] Richard C. Hoagland:  
-And they wanted a conference call with Peter. Well, Peter sent me an email and said, " Guess who just called me?"
+And they wanted a conference call with Peter. Well, Peter sent me an email and said, "Guess who just called me?"
 
 [00:12:07] Art Bell:  
-Well, if you wouldn't mind, what's the background of that? I mean, they wouldn't just call wanting a conference call, Peter, unless I heard Peter been threatening someone got a lawsuit, right?
+Well, if you wouldn't mind, what's the background of that? I mean, they wouldn't just call wanting a conference call with Peter unless I heard Peter been threatening some kind of lawsuit, right?
 
 [00:12:13] Richard C. Hoagland:  
 Ah, exactly. A year ago, March sixteenth of two thousand one, he had sent on behalf of this organization that he and I and David Jinks created, called FACETS, the Formal Action Committee for Extraterrestrial Studies.
@@ -80,7 +77,7 @@ Ah, exactly. A year ago, March sixteenth of two thousand one, he had sent on beh
 Right.
 
 [00:12:27] Richard C. Hoagland:  
-We sent a letter to headquarters, basically saying, " Look, you know, stop kidding around with Cydonia and the other artifact imagery. Give us what you've got."
+We sent a letter to headquarters, basically saying, "Look, you know, stop kidding around with Cydonia and the other artifact imagery. Give us what you've got."
 
 [00:12:36] Art Bell:  
 Uh-huh.
@@ -92,7 +89,7 @@ Uh-huh.
 Right.
 
 [00:12:41] Richard C. Hoagland:  
-And in May of two thousand one, May eleventh to be precise, we got a three-page letter from the associate administrator of all of NASA, Dr. Ed Weiler, basically saying, " Okay, guys, request heard. We acted upon it. The image is somewhere on the website, and we'd like to have some more suggestions for images we could take to make your little hearts beat faster."
+And in May of two thousand one, May eleventh to be precise, we got a three-page letter from the associate administrator of all of NASA, Dr. Ed Weiler, basically saying, "Okay, guys, request heard. We acted upon it. The image is somewhere on the website, and we'd like to have some more suggestions for images we could take to make your little hearts beat faster."
 
 [00:13:02] Art Bell:  
 So they were actually asking for suggestions of what to go photograph.
@@ -188,7 +185,7 @@ Apparently, from the White House on down, there has been issued an order that be
 Right,
 
 [00:16:26] Richard C. Hoagland:  
-Costing 750 million dollars, almost a billion dollars for two robot mobile labs that will rove, you know, a few miles from the landing site and do all kinds of neat stuff in 2004.
+Costing $750 million, almost $1 billion for two robot mobile labs that will rove, you know, a few miles from the landing site and do all kinds of neat stuff in 2004.
 
 [00:16:40] Art Bell:  
 Is that still in the cheaper, faster category?
@@ -242,7 +239,7 @@ Right, and the reason they lost Mars Polar Lander is they claim they didn't have
 And if it dies, we want to know why.
 
 [00:18:27] Richard C. Hoagland:  
-And and and to maintain attitude control through January 2004.
+And to maintain attitude control through January 2004.
 
 [00:18:30] Unknown Speaker 1:  
 Right.
@@ -251,40 +248,25 @@ Right.
 Well, this impacts directly, as Garvin was at great pains to go through today in excruciating detail, the reasons why they can't take all the pictures that they would otherwise have liked.
 
 [00:18:43] Art Bell:  
-That excruciating detail, by the way, for you, Richard, in the in the in that phone call. That's karma.
+That excruciating detail, by the way, for you, Richard, in that phone call. That's karma.
 
 [00:18:48] Richard C. Hoagland:  
-Thank you. Well,
-
-[00:18:50] Art Bell:  
-I
-
-[00:18:52] Richard C. Hoagland:  
-Was kind of lapping it up, and poor Peter, I could hear his eyes glazing over, you know, from Arizona. But it was important that Garvin and I established a kind of a rapport at a technical level, among other many levels, as we'll get to as the you know next few minutes progress. So he spent about a half of the two hour long phone call, about an hour, going through all the reasons why we did not have pictures yet that we had requested from our surveyor. The bottom line being that they're in the extended extended mission, they have fewer and fewer people, they have a limited list of targets that they can turn the spacecraft and point to.
+Thank you. Well, I was kind of lapping it up, and poor Peter, I could hear his eyes glazing over, you know, from Arizona. But it was important that Garvin and I established a kind of a rapport at a technical level, among other many levels, as we'll get to as the you know next few minutes progress. So he spent about a half of the two hour long phone call, about an hour, going through all the reasons why we did not have pictures yet that we had requested from our surveyor. The bottom line being that they're in the extended extended mission, they have fewer and fewer people, they have a limited list of targets that they can turn the spacecraft and point to.
 
 [00:19:32] Art Bell:  
 All right, I think I get the picture there. Hold on, Richard. We're at the bottom of the hour. Richard C. Hoagland is here, and he's been talking to NASA.
 
 [00:19:40] Art Bell:  
-And
-
-[00:19:44] Art Bell:  
-We'll get the rest of the story coming up. It's
-
-[00:19:46] Art Bell:  
-Kind
-
-[00:19:48] Art Bell:  
-Of my philosophy of life. You just go straight on ahead, folks.
+And we'll get the rest of the story coming up. It's kind of my philosophy of life. You just go straight on ahead, folks.
 
 [00:21:50] Art Bell:  
-In your wildest dreams, did you ever imagine that the big fire in Colorado and the the Rodeo Fire, now the single fire in Arizona, all could have been started by human beings? It's just unbelievable. Bureau of Bureau of Indian Affairs worker admitted starting the Rodeo Fire during a preliminary hearing U.S. District Court Sunday morning. At one point, this man got up and said, " I'm sorry for what I did." Judge told him, " Shut up." But I mean, let's think about this for a moment. We've got a weather change underway. I mean, it's happening, folks. The weather is changing as we watch it. There's no question about it. There's not enough snow on the mountains. There's not enough rain. There's not enough moisture. Things are tinder dry. It's bad enough, and we've got humans. Particularly humans are supposed to be taking care of us out there, starting fires. It's incredible.
+In your wildest dreams, did you ever imagine that the big fire in Colorado and the the Rodeo Fire, now the single fire in Arizona, all could have been started by human beings? It's just unbelievable. Bureau of Bureau of Indian Affairs worker admitted starting the Rodeo Fire during a preliminary hearing U.S. District Court Sunday morning. At one point, this man got up and said, "I'm sorry for what I did." Judge told him, "Shut up." But I mean, let's think about this for a moment. We've got a weather change underway. I mean, it's happening, folks. The weather is changing as we watch it. There's no question about it. There's not enough snow on the mountains. There's not enough rain. There's not enough moisture. Things are tinder dry. It's bad enough, and we've got humans. Particularly humans are supposed to be taking care of us out there, starting fires. It's incredible.
 
 [00:23:06] Art Bell:  
 You know, whatever you think of Richard C. Hoagland, he's a wild guy. I know. You've got to give him credit for his work on Europa and the ice planet, the water planet, or moon Europa, and then of course Mars and the water on Mars. He was way ahead of the curve on all of that. He was right about all of that, and so I guess I don't wonder that NASA is back speaking with him about likely targets for an upcoming mission. Richard, you're back on the air, so we're getting to the bottom line of this phone call here.
 
 [00:23:37] Richard C. Hoagland:  
-Well, the bottom line was that he promised today, this is Dr. Garvin, that he was going to pulse Malin again about the target list. We are in the queue. Apparently, the images are in the computer. They're supposed to be taken on some kind of a basis between now and 2004. The priority is lower than the other two priorities, which are to save the spacecraft, because every time they turn to take a picture at an angle, art they use hydrazine. They use fuel,
+Well, the bottom line was that he promised today, this is Dr. Garvin, that he was going to pulse Malin again about the target list. We are in the queue. Apparently, the images are in the computer. They're supposed to be taken on some kind of a basis between now and 2004. The priority is lower than the other two priorities, which are to save the spacecraft, because every time they turn to take a picture at an angle, Art, they use hydrazine. They use fuel,
 
 [00:24:06] Art Bell:  
 Right?
@@ -328,11 +310,8 @@ Right. It's still the top of your list. Cydonia
 [00:25:04] Richard C. Hoagland:  
 Top of our list.
 
-[00:25:04] Unknown Speaker 2:  
-Okay,
-
-[00:25:05] Art Bell:  
-Right.
+[00:25:04] Art Bell:  
+Okay, right.
 
 [00:25:05] Richard C. Hoagland:  
 But we have others. We have the glass tunnels. We have the flying saucer I found in Valles Marineris. We have the original tetrahedral pyramids that Sagan wrote about back in Cosmic, in *Cosmos*.
@@ -359,10 +338,7 @@ Jim went the next mile and he said some very critical things for everybody who's
 Right.
 
 [00:25:55] Richard C. Hoagland:  
-Because we were promised that by Roger Gibbs on the ninth of May, he said to a gal named Gwen in in response to a question from her in that audience that they had already taken color, which this famous camera on Odyssey can take, as well as nighttime infrared of Cydonia, which
-
-[00:26:13] Richard C. Hoagland:  
-Will give us stunning science, real science, for the first time to complement all the black and white stuff we've had over the years. Garvin claimed he did not know about the existence of these images that they had been taken.
+Because we were promised that by Roger Gibbs on the ninth of May, he said to a gal named Gwen in response to a question from her in that audience that they had already taken color, which this famous camera on Odyssey can take, as well as nighttime infrared of Cydonia, which will give us stunning science, real science, for the first time to complement all the black and white stuff we've had over the years. Garvin claimed he did not know about the existence of these images that they had been taken.
 
 [00:26:28] Art Bell:  
 No kidding.
@@ -370,23 +346,17 @@ No kidding.
 [00:26:28] Richard C. Hoagland:  
 So I, he's the head science guy for Mars Exploration at headquarters. So I gently refreshed his memory and specified it was Dr. Roger Gibbs, project manager at JPL of Odyssey, who that night in open forum said they had been taken. I gave him the date, the event, the time, the person who asked the question, and he then promised, with Peter as my witness, to immediately send Christensen, who is the principal investigator of the THEMIS camera,
 
-[00:26:56] Unknown Speaker 3:  
+[00:26:56] Unknown Speaker 2:  
 Right,
 
 [00:26:56] Richard C. Hoagland:  
-An email asking him where are these images,
-
-[00:26:59] Art Bell:  
-And
-
-[00:27:00] Richard C. Hoagland:  
-He promised he would send me copies of said email. That's only one of several things that Dr. Garvin promised this morning. Number two, he said that he would try to move our target list from MGS while not removing it from the MGS list, so the surveyor still will ultimately take those pictures.
+An email asking him, where are these images? And he promised he would send me copies of said email. That's only one of several things that Dr. Garvin promised this morning. Number two, he said that he would try to move our target list from MGS while not removing it from the MGS list, so the surveyor still will ultimately take those pictures.
 
 [00:27:20] Art Bell:  
 Right.
 
 [00:27:21] Richard C. Hoagland:  
-To move the same targets over to the Odyssey list for both infrared and color photography, which even though it is a lower resolution, if we got color at 18 meters of some of these things, it would tell us so much more. If we got infrared at 100 meters, it would tell us so much more of the nature of these objects. And we picked them because they look like artifacts. he then said that he would go to his colleague, who is a scientist in charge of the German camera on the ESA mission, the European Space Agency, has a mission leaving for Mars next year,
+To move the same targets over to the Odyssey list for both infrared and color photography, which even though it is a lower resolution, if we got color at 18 meters of some of these things, it would tell us so much more. If we got infrared at 100 meters, it would tell us so much more of the nature of these objects. And we picked them because they look like artifacts. He then said that he would go to his colleague, who is a scientist in charge of the German camera on the ESA mission, the European Space Agency, has a mission leaving for Mars next year,
 
 [00:27:59] Art Bell:  
 Right?
@@ -394,13 +364,13 @@ Right?
 [00:27:59] Richard C. Hoagland:  
 Which is carrying an incredible multiple-use German framing camera. The difference between the cameras that are on these spacecraft and the framing camera.
 
-[00:28:09] Unknown Speaker 4:  
+[00:28:09] Unknown Speaker 3:  
 Right.
 
 [00:28:09] Richard C. Hoagland:  
 Framing camera takes one picture, snap. The whole thing is there.
 
-[00:28:13] Unknown Speaker 5:  
+[00:28:13] Unknown Speaker 4:  
 Right.
 
 [00:28:13] Richard C. Hoagland:  
@@ -431,10 +401,10 @@ No, go ahead.
 I have been at this 20 years. I am as cynical and as you know angry about being stonewalled as anybody in this country.
 
 [00:30:02] Art Bell:  
-We know. So you're happy. Something is really. So
+We know. So if you're happy, something is really happening.
 
 [00:30:04] Richard C. Hoagland:  
-If I am pleasantly surprised at what's going on,
+So if I am pleasantly surprised at what's going on,
 
 [00:30:08] Art Bell:  
 Yeah,
@@ -442,7 +412,7 @@ Yeah,
 [00:30:08] Richard C. Hoagland:  
 I have some reason to be cautiously optimistic. Now we built into this dialogue points where both of us have to come across with with things on the table, real stuff, action items.
 
-[00:30:21] Unknown Speaker 3:  
+[00:30:21] Unknown Speaker 2:  
 Yes.
 
 [00:30:21] Richard C. Hoagland:  
@@ -485,22 +455,16 @@ Okay.
 He's going to send the emails. Christensen either has taken them or has not taken them. You know, there'll be clarification, and I'm supposed to get copies of all that correspondence.
 
 [00:31:07] Art Bell:  
-All
-
-[00:31:08] Art Bell:  
-Right, that's a big probably
+All right, that's a big deal.
 
 [00:31:08] Richard C. Hoagland:  
-Beginning with the beginning of business the day tomorrow.
+Probably beginning with the beginning of business the day tomorrow.
 
 [00:31:11] Art Bell:  
 All right, good.
 
 [00:31:12] Richard C. Hoagland:  
-In addition to offering to go to the Germans to let us use their camera, which is a two meter framing camera and a twenty meter stereo camera, which he offered to act as a go between and send me copies of the email he
-
-[00:31:27] Richard C. Hoagland:  
-Sent to that scientist, he then was holding out the prospect of a mission that NASA is flying in 2005 called MRO, Mars Reconnaissance Orbiter. He said they'll pick a sexier title when they get the school kids to come up with the right kind of name. That one will have literally centimeter resolution art, inches resolution, and I said, you know, kind of in a snap way, I said, oh, Jim, we'll be able to see the girders, won't we? And he didn't say no. In fact, what he said, and Peter again is my witness, and Peter is going to put together a kind of a briefing paper where he lists what he heard.
+In addition to offering to go to the Germans to let us use their camera, which is a two meter framing camera and a twenty meter stereo camera, which he offered to act as a go between and send me copies of the email he sent to that scientist, he then was holding out the prospect of a mission that NASA is flying in 2005 called MRO, Mars Reconnaissance Orbiter. He said they'll pick a sexier title when they get the school kids to come up with the right kind of name. That one will have literally centimeter resolution art, inches resolution, and I said, you know, kind of in a snap way, I said, oh, Jim, we'll be able to see the girders, won't we? And he didn't say no. In fact, what he said, and Peter again is my witness, and Peter is going to put together a kind of a briefing paper where he lists what he heard.
 
 [00:32:09] Art Bell:  
 Yep, yep, yep.
@@ -515,7 +479,7 @@ Now, oh man, that there's a big drop and a big one.
 Of course, the whole conversation was.
 
 [00:32:29] Art Bell:  
-And now, how would you how would you interpret that? What do you expect to see based on
+And now, how would you interpret that? What do you expect to see based on
 
 [00:32:32] Richard C. Hoagland:  
 That? The girders. The problem we've been having with this imagery is, I've said on the show again and again, is is a gizy problem. We're either standing up too close or back too far. If you don't get in the zone where you can see the structural detail of put together artificial stuff,
@@ -533,7 +497,7 @@ Yes.
 If you get back too far, people can claim it was just a trick of light and shadow.
 
 [00:32:56] Art Bell:  
-No, no, no. A good example is I have a desk in front of me where you know it's wood grain, and you can see the grain running through the wood. Well, if you back far enough, you see the wood grain, but it's obvious that it's a desk. If you if you take a a macro lens and just go in on the wood grain, you'll begin to see pictures of Jesus in there. You know, so it's the same kind of thing.
+No, no, no. A good example is I have a desk in front of me where you know it's wood grain, and you can see the grain running through the wood. Well, if you back far enough, you see the wood grain, but it's obvious that it's a desk. If you take a a macro lens and just go in on the wood grain, you'll begin to see pictures of Jesus in there. You know, so it's the same kind of thing.
 
 [00:33:18] Richard C. Hoagland:  
 Now, if you go into a newspaper print and you look at the dots that make up a picture,
@@ -548,7 +512,7 @@ If you're at a medium distance, you just see the dots. If you get super close on
 Yeah, that's right.
 
 [00:33:29] Richard C. Hoagland:  
-Well, we're going to get with MRO close enough to see the geometry. Now, guess what he's offering? He said they are reserving from the principal investigator, the chief scientist in charge of that camera, about 10% to 20% of the photography for NASA headquarters, it's called director's discretion. It's like the head of any major observatory in the in the world.
+Well, we're going to get with MRO close enough to see the geometry. Now, guess what he's offering? He said they are reserving from the principal investigator, the chief scientist in charge of that camera, about 10% to 20% of the photography for NASA headquarters, it's called director's discretion. It's like the head of any major observatory in the world.
 
 [00:33:51] Art Bell:  
 Sure,
@@ -566,10 +530,7 @@ That if he has something really hot, he wants to look at
 That he can press
 
 [00:33:57] Richard C. Hoagland:  
-Ahead. Look exactly. They promised us, and again, this is going to be part of the bona fides that we're going to see if it works out as the months go on. That we will have access to that 10% or 20% for targets specifically mandated by the anomalous community. But this is not where where where we where we left it. It was evident in that conversation that what he was doing is trying to show us that there's all kinds of tools they're trying to make available to get good data to resolve this with better and better data. But I said in the second hour of the conversation, look, Jim. Unless we get a dialogue started, unless we can sit at the same table as you guys and all share this information as equals, it
-
-[00:34:41] Richard C. Hoagland:  
-Doesn't mean dilly squat. If we're on the outside looking in, and you're on the inside, and you're NASA, and we're not, it's not going to work. So he then spent the second hour going through a series of recommendations to me, basically, and to the other scientists, you know, as part of the extended enterprise family, like Carlotto and Lan Fleming and Bob Williams and you know, Dr. Crater and McDaniel and all those people that you know. That we create a proposal, which then will come into headquarters to be reviewed and he indicated as strongly as he could without saying it that the review, as part of the publish or perish process, would this time be favorable. Because I told him, look, you know we've been to these conferences, we've been to LPI, we've been to the AGU, and every time we send in an abstract, it's killed. I said you can't very well have a dialogue with people who don't think you're in the same universe. He admitted we had strong points. He then suggested that he is controlling the setup in the next year or so of an international, second international Mars conference. They did one in ' 99, and he proposed, pursuant to this conversation as it evolved in the two hours, that he set up something called a Martian enigmas panel, and that our guys either be invited to present papers or present in a live roundtable discussion, similar to what was held at Caltech back during the Mariner days, Mariner nine, a discussion of the enigmas, the artifacts, what they look like, what they might be telling us, and how we can further pursue to resolve the issues. This is such a sea change in content and in atmosphere from the adversarial " We're NASA and you're not, go away, stop bothering us." Yes, we've had for the last generation. That frankly, I think today was not a bad day for artifacts.
+Ahead. Look exactly. They promised us, and again, this is going to be part of the bona fides that we're going to see if it works out as the months go on. That we will have access to that 10% or 20% for targets specifically mandated by the anomalous community. But this is not where we left it. It was evident in that conversation that what he was doing is trying to show us that there's all kinds of tools they're trying to make available to get good data to resolve this with better and better data. But I said in the second hour of the conversation, look, Jim. Unless we get a dialogue started, unless we can sit at the same table as you guys and all share this information as equals, it doesn't mean diddly squat. If we're on the outside looking in, and you're on the inside, and you're NASA, and we're not, it's not going to work. So he then spent the second hour going through a series of recommendations to me, basically, and to the other scientists, you know, as part of the extended enterprise family, like Carlotto and Lan Fleming and Bob Williams and you know, Dr. Crater and McDaniel and all those people that you know. That we create a proposal, which then will come into headquarters to be reviewed and he indicated as strongly as he could without saying it that the review, as part of the publish or perish process, would this time be favorable. Because I told him, look, you know we've been to these conferences, we've been to LPI, we've been to the AGU, and every time we send in an abstract, it's killed. I said you can't very well have a dialogue with people who don't think you're in the same universe. He admitted we had strong points. He then suggested that he is controlling the setup in the next year or so of an international, second international Mars conference. They did one in ' 99, and he proposed, pursuant to this conversation as it evolved in the two hours, that he set up something called a Martian enigmas panel, and that our guys either be invited to present papers or present in a live roundtable discussion, similar to what was held at Caltech back during the Mariner days, Mariner nine, a discussion of the enigmas, the artifacts, what they look like, what they might be telling us, and how we can further pursue to resolve the issues. This is such a sea change in content and in atmosphere from the adversarial "We're NASA and you're not, go away, stop bothering us." Yes, we've had for the last generation. That frankly, I think today was not a bad day for artifacts.
 
 [00:36:42] Art Bell:  
 Well, Richard, if the new photos are taken, if the IRs are released, and you know, why why do you suppose, having not seen them, that he would make a a comment as I don't know, provocative, I guess that'd be the right word, as that about how happy you'll be to see them. I mean, he knows what boils your blood, right? So then I know what he means, and that that means that.
@@ -605,7 +566,7 @@ That's what you
 Pointed out. The main reason to go to Mars.
 
 [00:38:55] Richard C. Hoagland:  
-That is what Peter pointed out, and that was a point on which Garvin blinked. He said, " Well, I'm not really prepared to talk about that today. I I came here to talk about your images and your requests and how we're trying to fulfill those." So it was that I used as the break point to get into the politics of Brookings,
+That is what Peter pointed out, and that was a point on which Garvin blinked. He said, "Well, I'm not really prepared to talk about that today. I I came here to talk about your images and your requests and how we're trying to fulfill those." So it was that I used as the break point to get into the politics of Brookings,
 
 [00:39:14] Art Bell:  
 Yes,
@@ -620,7 +581,7 @@ Yes.
 The politics of how do you include us?
 
 [00:39:19] Art Bell:  
-Did he did he did he engage you on the Brookings subject?
+Did he engage you on the Brookings subject?
 
 [00:39:23] Richard C. Hoagland:  
 Only that it was not the way science should proceed, and I said this was the red flag that basically got everybody upset. You know, several years ago when McDaniel made a big issue of it, because if you're telling scientists what they can or cannot talk about before they even find it by a bureaucracy that's paid by the American taxpayer, it has a chilling effect on the entire process. He agreed. That's where we got into the discussion, which lasted another hour, of how we could be invited into these meetings and conferences and present papers and be part of the dialogue that would bring in the mainstream guys and make them look at this evidence
@@ -665,7 +626,7 @@ Thanks, Art.
 Later, Richard. That's Richard C. Hoagland. All right, coming up, the biggest explosion I've seen anybody's seen in a long, long time occurred on the sun today. You want to see photos of it? It's at `ArtBell.com` on my website right now. `ArtBell.com`. This is one monstrous explosion on the sun, and the sun is what we're going to be talking about coming up next with my guest Ramon E. Lopez from the High Desert. I'm Art Bell, and this is Coast.
 
 [00:44:28] Art Bell:  
-There has been a massive explosion on the sun. It occurred today, July 1st. We've got the photos on my website. Just prior to airtime, got them off. The website moved its server locations, and several of the functions of the website are not yet restored. Keith managed to get it up there anyway, and you've got to see this photograph. You've got to see it. We don't have the webcam up there yet because the FTP is still in the dumper. But I assume and I hope that the people responsible for this are working on it hard, so we should have that shortly for you. hopefully. Now this image of our sun is a pretty sobering thing to look at. Again, this occurred today, July 1st. You're going to want to see this. Absolutely incredible! God, it's at `artbell.com` under What's New. Actually, we've got a couple of slightly different photographs up there. One says the sun has legs. Question mark. The other image shows huge eruption on sun, and that's going to be the subject. I understand George interviewed my guest coming up at some previous time on the show, but here he comes again. Ramon E. Lopez is a distinguished professor in the Department of Physics, University of Texas El Paso. Received his BS degree in physics in 1980 from the University of Illinois, and his M.S., Ph.D. in space physics in eighty-two and eighty-six, respectively, from Rice. His current research focuses on dynamics of the space environment and comparisons between global computer simulations of the magnetosphere and observations. He has authored and/or co-authored sixty-eight scientific publications, seventeen non-scientific publications, including the popular science book *Storms from the Sun*. He is a fellow of the American Physical Society, a member of the Committee on Undergraduate Science Education of the National Research Council, has served as a chair of or member of several committees of the American Geophysical Union and the American Physical Society. From 1994 through '99, was director of education and outreach programs of the American Physical Society. Dr. Lopez is active in science education reform both locally and nationally. That's interesting. He has served as an educational consultant for a number of school districts around the country, state education agencies in California, Maryland, North Carolina, and Texas, and for organizations including Discovery Communications Inc., the National Science Resources Center, and various government agencies. In a moment, we are going to talk about the sun.
+There has been a massive explosion on the sun. It occurred today, July 1st. We've got the photos on my website. Just prior to airtime, got them off. The website moved its server locations, and several of the functions of the website are not yet restored. Keith managed to get it up there anyway, and you've got to see this photograph. You've got to see it. We don't have the webcam up there yet because the FTP is still in the dumper. But I assume and I hope that the people responsible for this are working on it hard, so we should have that shortly for you, hopefully. Now this image of our sun is a pretty sobering thing to look at. Again, this occurred today, July 1st. You're going to want to see this. Absolutely incredible! God, it's at `artbell.com` under What's New. Actually, we've got a couple of slightly different photographs up there. One says the sun has legs. Question mark. The other image shows huge eruption on sun, and that's going to be the subject. I understand George interviewed my guest coming up at some previous time on the show, but here he comes again. Ramon E. Lopez is a distinguished professor in the Department of Physics, University of Texas El Paso. Received his BS degree in physics in 1980 from the University of Illinois, and his M.S., Ph.D. in space physics in eighty-two and eighty-six, respectively, from Rice. His current research focuses on dynamics of the space environment and comparisons between global computer simulations of the magnetosphere and observations. He has authored and/or co-authored sixty-eight scientific publications, seventeen non-scientific publications, including the popular science book *Storms from the Sun*. He is a fellow of the American Physical Society, a member of the Committee on Undergraduate Science Education of the National Research Council, has served as a chair of or member of several committees of the American Geophysical Union and the American Physical Society. From 1994 through '99, was director of education and outreach programs of the American Physical Society. Dr. Lopez is active in science education reform both locally and nationally. That's interesting. He has served as an educational consultant for a number of school districts around the country, state education agencies in California, Maryland, North Carolina, and Texas, and for organizations including Discovery Communications Inc., the National Science Resources Center, and various government agencies. In a moment, we are going to talk about the sun.
 
 [00:47:34] Art Bell:  
 Now here is Dr. Lopez. Doctor, welcome to the program.
@@ -674,7 +635,7 @@ Now here is Dr. Lopez. Doctor, welcome to the program.
 Good evening, Art.
 
 [00:47:39] Art Bell:  
-Good evening. You come on the program on an interesting evening. You know, as we have this incredible photograph of a gigantic explosion at the sun. It's my understanding. Fortunately, it's not aimed at Earth, but kind of like a recent asteroid path, a pass that I guess, as usual, they found out about. You know these asteroids that zip by Earth, two days after the fact, a day or two after the fact, they always say, " Well, we had a really close call," and the really close calls are never known about until after the fact. With the sun, we get a little bit of warning. I mean, we've got the satellite that out there looks at the sun, and it sees the kind of takes kind of photographs that we've got up on our website tonight, and we we get a little bit of warning. But is this one spectacular photograph or what?
+Good evening. You come on the program on an interesting evening. You know, as we have this incredible photograph of a gigantic explosion at the sun. It's my understanding. Fortunately, it's not aimed at Earth, but kind of like a recent asteroid path, a pass that I guess, as usual, they found out about. You know these asteroids that zip by Earth, two days after the fact, a day or two after the fact, they always say, "Well, we had a really close call," and the really close calls are never known about until after the fact. With the sun, we get a little bit of warning. I mean, we've got the satellite that out there looks at the sun, and it sees the kind of takes kind of photographs that we've got up on our website tonight, and we we get a little bit of warning. But is this one spectacular photograph or what?
 
 [00:48:28] Ramon E. Lopez:  
 It's a really marvelous prominence, and I I hope that all of your listeners go and check out your website. The picture was taken by a satellite called SOHO, which sits a million miles upstream of the Earth at the point where the Earth's gravity and the sun's gravity balance, and so it sits there and looks at the sun and takes pictures and is beaming these pictures back constantly.
@@ -692,58 +653,52 @@ Ninety-three million miles, and they only have the satellite a million miles out
 That's right. It's what we call a local gravitational minimum, so you can set something there and it'll more or less stay there.
 
 [00:49:13] Art Bell:  
-That's incredible. So then, the sun's mass is that much. As a matter of fact, the explosion today-they say that was thirty times, thirty times the diameter of the Earth.
+That's incredible. So then, the sun's mass is that much bigger. As a matter of fact, the explosion today-they say that was thirty times, thirty times the diameter of the Earth.
 
 [00:49:27] Ramon E. Lopez:  
 That's right. It was pretty huge. That's a pretty large fraction of the sun because the sun is about a hundred Earths across. So that's a very, very large prominence, and and it is really quite spectacular.
 
 [00:49:43] Art Bell:  
-Now, if that that that fiery extrusion that we're looking at right there had been aimed instead of where it is, just you know a few more days had gone by and it had been aimed at Earth, just presume that had been aimed at Earth. What would we experience?
+Now, if that fiery extrusion that we're looking at right there had been aimed instead of where it is, just you know a few more days had gone by and it had been aimed at Earth, just presume that had been aimed at Earth. What would we experience?
 
 [00:50:02] Ramon E. Lopez:  
 Well, it would depend on really whether there was a large coronal mass ejection, whether a large amount of hot gas, electrically charged gas, was thrown out of the sun. It would also depend on on how fast it was traveling and how strong the magnetic field is, you could have everything from nothing happening to a major magnetic storm. So it's really hard to tell.
 
 [00:50:24] Art Bell:  
-Okay, I I read you know talking about airline passengers, people flying in airplanes. As as bad as it is today, from a lot of points of view, there is something that when I read it, it sent little chills down my spine. And I know the sun. I'm a ham operator. I depend on these sun cycles for really good communication or really bad communication, depending on what the sun does. But there is a chart, Dr. Lopez, that that will show the effect on airline passengers at high altitude at varying degrees of a sun sun eruption now now there is a very high degree I forget what they call it a super flare or something like that we had one of those a few a couple years ago super flare and when you read the effect on passengers should there be a super flare at altitude it it said you would take something like a hundred chest x rays instantly
+Okay, I I read you know talking about airline passengers, people flying in airplanes. As as bad as it is today, from a lot of points of view, there is something that when I read it, it sent little chills down my spine. And I know the sun. I'm a ham operator. I depend on these sun cycles for really good communication or really bad communication, depending on what the sun does. But there is a chart, Dr. Lopez, that that will show the effect on airline passengers at high altitude at varying degrees of a sun eruption. Now, there is a very high degree, I forget what they call it, a super flare or something like that. We had one of those a few, a couple years ago, super flare. And when you read the effect on passengers, should there be a super flare at altitude, it said you would take something like a hundred chest X-rays instantly.
 
 [00:51:21] Ramon E. Lopez:  
-That is a possibility it's a pretty extreme possibility but you know extreme events do happen
+That is a possibility. It's a pretty extreme possibility, but you know, extreme events do happen.
 
 [00:51:27] Art Bell:  
-Did
+Did happen.
 
 [00:51:27] Ramon E. Lopez:  
-Happen yeah in fact there was one the flare you're talking about was March 31st of 2001 I believe and that that's the one that reset the whole flare scale it was off scale so they had to recalibrate
+Yeah, in fact, there was one. The flare you're talking about was March 31st of 2001, I believe, and that's the one that reset the whole flare scale. It was off scale, so they had to recalibrate.
 
 [00:51:43] Art Bell:  
-It it actually went off scale
+It actually went off scale?
 
 [00:51:44] Ramon E. Lopez:  
 Yeah.
 
-[00:51:45] Unknown Speaker 6:  
+[00:51:45] Unknown Speaker 5:  
 Huh.
 
 [00:51:46] Ramon E. Lopez:  
 And and we know that that in historical times there have been even larger flares. In in 1859 there was a doozy of a flare. It's kind of hard to to say exactly how big it was because we don't didn't have the kind of instruments we have now. But we do know that that was one of the the hugest events in history because that produced a tremendous magnetic storm with aurora seen down in Havana, Cuba.
 
 [00:52:11] Art Bell:  
-Well, this is a very controversial thing, but airline passengers-that's one thing. They may have risk for one of those super flares, a very small risk. But what about pilots, co-pilots, and what about flight stewardesses and people who work on the airlines and spend all their time at altitude when they go through a solar maximum, and they're going from New York to Los Angeles and back a couple, few times every day, whatever. I would think that their exposure would be in a different category, wouldn't
+Well, this is a very controversial thing, but airline passengers-that's one thing. They may have risk for one of those super flares, a very small risk. But what about pilots, co-pilots, and what about flight stewardesses and people who work on the airlines and spend all their time at altitude when they go through a solar maximum, and they're going from New York to Los Angeles and back a couple, few times every day, whatever. I would think that their exposure would be in a different category, wouldn't it?
 
 [00:52:41] Ramon E. Lopez:  
-It? It is, and in fact, there is increasing attention given to this. The the the European Union has passed regulations, in fact, that limit the amount of exposure that pilots and flight attendants can have in a given year.
+It is, and in fact, there is increasing attention given to this. The European Union has passed regulations, in fact, that limit the amount of exposure that pilots and flight attendants can have in a given year.
 
 [00:52:58] Art Bell:  
 Really?
 
 [00:52:59] Ramon E. Lopez:  
-Yeah. And
-
-[00:53:00] Art Bell:  
-And
-
-[00:53:00] Ramon E. Lopez:  
-How do they like with radiation workers? You have to limit the exposure.
+Yeah. And it's the same way with radiation workers. You have to limit the exposure.
 
 [00:53:04] Art Bell:  
 Uh huh. And and and and what sort of scale is that? I mean, do they, you know, after 50 flights, do they say, look, we're in a period of high activity from the sun, and you have now exceeded your exposure limit. You're grounded, or what?
@@ -773,7 +728,7 @@ They divert. They divert their airplanes.
 Oh, they actually divert airplanes.
 
 [00:54:37] Ramon E. Lopez:  
-Yes, and it costs it costs them millions of dollars a year.
+Yes, and it costs them millions of dollars a year.
 
 [00:54:43] Art Bell:  
 This has been the the we we have a 22 year solar cycle or an 11 year cycle depending on how you look at it the hams say 11 years where it you have a solar maximum and then a solar minimum then 11 years later you have a solar maximum again this latest solar maximum we just went through has been really weird really weird I mean we all thought it was over and there was a dip and then all of a sudden there was a second peak in the solar cycle and it just went berserk again is that unusual
@@ -815,7 +770,7 @@ That's right. It's fusion of hydrogen into helium in the core, and so a small am
 How does a sun get to be a sun? I mean, we all understand what a planet is. I don't think we understand a lot about suns. How does a sun get to be a sun?
 
 [00:56:37] Ramon E. Lopez:  
-Stars are formed when there's enough material as it collapses that the temperatures and pressures in the center become high enough so that the hydrogen can be fused together to make helium, and in that process, a certain amount of mass is converted into energy through essentially E equals MC squared. That tells you how much energy is produced for a given amount of mass. And actually, we understand pretty well how the sun works, how it how it creates its energy, and how stars form and evolve. There's really quite a lot that's that's known about that in the broad sense.
+Stars are formed when there's enough material as it collapses that the temperatures and pressures in the center become high enough so that the hydrogen can be fused together to make helium, and in that process, a certain amount of mass is converted into energy through essentially E equals MC squared. That tells you how much energy is produced for a given amount of mass. And actually, we understand pretty well how the sun works, how it creates its energy, and how stars form and evolve. There's really quite a lot that's that's known about that in the broad sense.
 
 [00:57:19] Art Bell:  
 Okay, so take Jupiter for example, which is pretty massive. How does that compare in size to the sun?
@@ -884,16 +839,13 @@ But is our sun fairly stable? Right, but fairly stable. Right, but I read the st
 There are observations of stars that are not too dissimilar from our sun that that do have more variability than our sun, but we're not sure if you know they're dissimilar enough that that that's really the the cause. We don't also don't know about any other companions for some of these stars. Some of them we do know about companions, and that that has something to do with stellar evolution as well.
 
 [01:01:50] Art Bell:  
-Does it? In other words, other other mass, major mass. That's
-
-[01:01:54] Unknown Speaker 7:  
-Right.
+Does it? In other words, other mass, major masses?
 
 [01:01:54] Ramon E. Lopez:  
-Most most stars are actually binary systems, and so our sun is is is not a binary star.
+That's right. Most stars are actually binary systems, and so our sun is not a binary star.
 
 [01:02:01] Art Bell:  
-When a when a large comet comes by, there are a lot of people who believe it creates disturbance on the sun when when a comet passes by, and you you wouldn't think that would be true. Have you heard of that theory?
+When a large comet comes by, there are a lot of people who believe it creates disturbance on the sun when when a comet passes by, and you you wouldn't think that would be true. Have you heard of that theory?
 
 [01:02:13] Ramon E. Lopez:  
 I have not heard of that, and I would be very surprised if there was any effect, because comets, there's just not enough gravity to perturb a star. And
@@ -914,7 +866,7 @@ Dr. Ramon E. Lopez is here. He's a distinguished professor in the Department of 
 Well, all right. Eruptions like the one, the one we had today, July first. Generally, if they'd been aimed at Earth, it'd been trouble. You know, a Japanese satellite was killed, I think, in May by an eruption from the sun. Are you familiar with that story, by the way, Doctor?
 
 [01:05:56] Ramon E. Lopez:  
-Yes, I am. That was a Japanese space science satellite. that was on its way to to Mars. It's popularly known as PLANET-B, the name of the satellite. Nozomi is the actual name. It was launched by the equivalent of Japan's NASA, but it didn't die completely.
+Yes, I am. That was a Japanese space science satellite that was on its way to Mars. It's popularly known as PLANET-B, the name of the satellite. Nozomi is the actual name. It was launched by the equivalent of Japan's NASA, but it didn't die completely.
 
 [01:06:15] Art Bell:  
 It just got wounded.
@@ -923,7 +875,7 @@ It just got wounded.
 It got wounded. It lost its communications and some of its scientific instruments were short circuited, but they they have been able to restore communication and some functioning of that particular probe. But that got zapped by a solar flare that went off on the sun.
 
 [01:06:34] Art Bell:  
-Oh well, then here's an interesting question. We're contemplating, in fact, we're talking about in the first hour of Richard C. Hoagland, the possibility of a manned mission to Mars. Now, if there had been men in a rocket on the way to Mars, and they had been roughly where that Japanese satellite was. What would be the probable biological effect on on on men?
+Oh well, then here's an interesting question. We're contemplating, in fact, we're talking about in the first hour of Richard C. Hoagland, the possibility of a manned mission to Mars. Now, if there had been men in a rocket on the way to Mars, and they had been roughly where that Japanese satellite was. What would be the probable biological effect on men?
 
 [01:06:57] Ramon E. Lopez:  
 Very nasty, unless you've got a good storm shelter. That's something that you're going to have to have if you go to Mars. You're going to have to have some place to hide out with thick walls that will stop the radiation.
@@ -1097,13 +1049,13 @@ I can believe that some people might, you know, throw out a crazy idea like that
 Oh yes,
 
 [01:21:37] Ramon E. Lopez:  
-And the moon is pulling on us all the time. We're also pulling on the moon. No, it's not very likely that you could even just from theoretically, you could move a rock in a way that you could get it to to graze Earth. You could move Earth's orbit very much at all, because Earth would pull on the rock. The rock would pull on Earth. The forces would be the same, but the accelerations would be divided by the mass. The force divided by the mass, and so the acceleration on the Earth and the change in the Earth's velocity would be very very tiny unless the rock was of comparable size to the Earth. So you would have to move something like say the size of Venus and swing it by the Earth before you would get much enough of an effect on Earth. Well,
+And the moon is pulling on us all the time. We're also pulling on the moon. No, it's not very likely that you could even just from theoretically, you could move a rock in a way that you could get it to to graze Earth. You could move Earth's orbit very much at all, because Earth would pull on the rock. The rock would pull on Earth. The forces would be the same, but the accelerations would be divided by the mass. The force divided by the mass, and so the acceleration on the Earth and the change in the Earth's velocity would be very very tiny unless the rock was of comparable size to the Earth. So you would have to move something like say the size of Venus and swing it by the Earth before you would get much of an effect on Earth's orbit.
 
 [01:22:27] Art Bell:  
-I didn't think much of the idea at the time myself. I thought you know just a little small miscalculation one way or the other. Anyway,
+Well, I didn't think much of the idea at the time myself. I thought you know just a little small miscalculation one way or the other. Anyway,
 
 [01:22:34] Ramon E. Lopez:  
-Yeah, that kind of that thing also. Yeah, you know, you just miss a little bit, and you're in you're in deep trouble. We could have another moon because actually, the best theories for the creation of the moon is that early in Earth's history, an object about the size of Mars slammed into the Earth and threw off a bunch of material which coalesced into the moon.
+Yeah, that kind of that thing also. Yeah, you know, you just miss a little bit, and you're in deep trouble. We could have another moon because actually, the best theories for the creation of the moon is that early in Earth's history, an object about the size of Mars slammed into the Earth and threw off a bunch of material which coalesced into the moon.
 
 [01:22:54] Art Bell:  
 Coalesced into the moon. Actually, aren't there people who say that the moon, if you fit it in a certain way, would fit right in that the moon was in fact blown off Earth? That somehow it fits into you know the hole. Well,
@@ -1120,7 +1072,7 @@ Yes.
 [01:23:34] Art Bell:  
 That would have been some big bang. All right.
 
-[01:23:36] Unknown Speaker 8:  
+[01:23:36] Unknown Speaker 6:  
 Yes.
 
 [01:23:37] Art Bell:  
@@ -1130,10 +1082,10 @@ Hold on, doctor. We're at the top of the hour. We will be right back.
 Good morning. We're talking about the sun with my guest, Dr. Ramon E. Lopez. He's written a book. If you'd like to read it, I'll go on up to my website. Besides looking at the photograph of what happened on the Sun July 1st, now yesterday, you can check out his book. Obviously, go to my website under tonight's guest info. His book is simply called Storms on from the Sun. *Storms from the Sun*. And we've got a link to the book. And believe me, there are storms coming from the Sun, and they may be getting a little hotter. I wonder if that'd be the right way to put it. Certainly, our weather is getting a little bit hotter. In fact, there was a story about Mars the other day, and then the polar caps melting. I wonder if anybody saw that one. But see, they're further away than we are. So, what about us?
 
 [01:27:33] Art Bell:  
-Once again, Doctor Lopez and Doctor, I'm going to ask you a question that's probably non, very non-scientific, but I've I've been getting all these emails from people who say the same thing that we. I think we had somebody come on the show. Oh God, I don't know, some time ago, and they said, " Art, I've noticed something weird about the sun lately. That it has a lot more. It's a lot brighter, and it has a lot more white content in the sunlight. That that as I remember it when I was younger, there was a lot more yellow content in the light from the sun. And and you wouldn't believe after that phone call, Doctor, I had all this landslide of emails saying, ' Yes, I've noticed the same thing. A lot more white content in the sun. Now, is that sort of mass hallucination, or could there be something to it?
+Once again, Doctor Lopez and Doctor, I'm going to ask you a question that's probably non, very non-scientific, but I've I've been getting all these emails from people who say the same thing that we. I think we had somebody come on the show. Oh God, I don't know, some time ago, and they said, "Art, I've noticed something weird about the sun lately. That it has a lot more. It's a lot brighter, and it has a lot more white content in the sunlight. That that as I remember it when I was younger, there was a lot more yellow content in the light from the sun." And you wouldn't believe after that phone call, Doctor, I had all this landslide of emails saying, "Yes, I've noticed the same thing. A lot more white content in the sun." Now, is that sort of mass hallucination, or could there be something to it?
 
 [01:28:24] Ramon E. Lopez:  
-I don't know, to tell you the truth. I can't say that I've noticed anything, and I haven't seen anyone in the scientific community report anything along those lines that the that the sun is brighter somehow, or that that there's more. I mean, after all, white light is just a combination of all of the colors.
+I don't know, to tell you the truth. I can't say that I've noticed anything, and I haven't seen anyone in the scientific community report anything along those lines that the sun is brighter somehow, or that that there's more. I mean, after all, white light is just a combination of all of the colors.
 
 [01:28:43] Art Bell:  
 Right.
@@ -1154,13 +1106,13 @@ Good point.
 At sunset, the sun is very red because as the light is coming to us through a lot atmosphere, the blue light gets all knocked out, leaving mostly the red and the orange hues.
 
 [01:29:13] Art Bell:  
-Good point
+Good point.
 
 [01:29:14] Ramon E. Lopez:  
-To to come to us. so it depends on you know what time of day you see the sun. It depends if there's a lot of dust in the air. You know, after Mount Pinatubo went off, we had spectacular sunsets because of the scattering of of sunlight in the atmosphere from the dust from that particular volcanic eruption.
+To come to us. So it depends on you know what time of day you see the sun. It depends if there's a lot of dust in the air. You know, after Mount Pinatubo went off, we had spectacular sunsets because of the scattering of of sunlight in the atmosphere from the dust from that particular volcanic eruption.
 
 [01:29:31] Art Bell:  
-I've had people on my program, Doctor, debating our trip to the moon. You know, we went to the moon, and of course haven't been back since. But we did go to the moon, so they say. There's a certain group out there that says, " Oh no, we didn't. We never did go to the moon. It's all a bunch of baloney. It was all fake. I'm sure you've heard of all that stuff going on." And one of the things, one of the pieces of evidence they cite for the fact that we never could have gone to the moon is the amount of radiation that the the astronauts would have been exposed to going and coming from the moon, and they say they'd been killed.
+I've had people on my program, Doctor, debating our trip to the moon. You know, we went to the moon, and of course haven't been back since. But we did go to the moon, so they say. There's a certain group out there that says, "Oh no, we didn't. We never did go to the moon. It's all a bunch of baloney. It was all fake. I'm sure you've heard of all that stuff going on." And one of the things, one of the pieces of evidence they cite for the fact that we never could have gone to the moon is the amount of radiation that the the astronauts would have been exposed to going and coming from the moon, and they say they'd been killed.
 
 [01:30:07] Ramon E. Lopez:  
 That's not true.
@@ -1181,10 +1133,10 @@ Close. You fly through the Van Allen radiation belts very quickly. You don't get
 How much trouble?
 
 [01:30:47] Ramon E. Lopez:  
-Some estimates indicate a thirty percent fatality rate from acute radiation poisoning.
+Some estimates indicate a 30% fatality rate from acute radiation poisoning.
 
 [01:30:52] Art Bell:  
-Thirty percent.
+30%.
 
 [01:30:53] Ramon E. Lopez:  
 Yeah, so one of the three guys might have died in two weeks. The other two would have been very sick and probably would have gotten some kind of cancer not too long after that, I would guess, or they would have had some problems to be sure, because they would have gotten a pretty nasty dose of radiation.
@@ -1199,7 +1151,7 @@ It was, and NASA didn't realize it until they looked at this August 1972 flare. 
 What made you decide to write this book anyway?
 
 [01:31:23] Ramon E. Lopez:  
-Well, I have always been interested in communicating this kind of science to the public at large. there's a tremendous fascination with space, and that's how I got into this business. I mean, I was a kid when the Apollo missions were going on, and and the moon landings made a huge impact on me, and that's why I went into space science. I think it's the responsibility of scientists to communicate to the public because people want to know.
+Well, I have always been interested in communicating this kind of science to the public at large. There's a tremendous fascination with space, and that's how I got into this business. I mean, I was a kid when the Apollo missions were going on, and and the moon landings made a huge impact on me, and that's why I went into space science. I think it's the responsibility of scientists to communicate to the public because people want to know.
 
 [01:31:51] Art Bell:  
 How old are you now?
@@ -1235,19 +1187,19 @@ No, I didn't. But the Martian ice caps do go through phases where they really sh
 Now, wouldn't that relate back to the sun, perhaps?
 
 [01:34:28] Ramon E. Lopez:  
-Yes and no. I mean, it's just the Martian seasons. The Martian seasons are more accentuated than ours, but I don't think it's because of any significant change in the in the sun. Well,
+Yes and no. I mean, it's just the Martian seasons. The Martian seasons are more accentuated than ours, but I don't think it's because of any significant change in the sun. Well,
 
 [01:34:40] Art Bell:  
 That's what the story seemed to attribute it to, and and I thought, gee whiz, if there you know that much change is going to occur on Mars, what's going to happen here? They didn't mention that in the story. So
 
-[01:34:48] Unknown Speaker 9:  
+[01:34:48] Unknown Speaker 7:  
 Yeah,
 
 [01:34:49] Ramon E. Lopez:  
 I think it's just the the normal seasonal changes on Mars. I I don't know that anybody has any evidence for for any significant global warming on Mars.
 
 [01:34:57] Art Bell:  
-Mm-hmm. a lot of people, in fact, more than ought to be, are using cell phones now. I mentioned you. I'm ham operator. Very interesting thing heard the other day. I just built a new antenna that I put in my RV when I was on vacation. I spent most of my time with this antenna, and and I got to build this monstrous antenna on top of my RV, and I sat in my driveway in the RV, in the RV, talking to this guy in Belfast, Northern Ireland, at high noon here. Incredibly good conditions on 21 megahertz, courtesy of the sun, of course, and the way it was affecting the ionosphere that day. Next day it was deader than a doornail. I mean, just deader than a doornail, and it was just a C flare, but this C flare was this long, drawn out C. I've never seen anything quite like it. Usually, you know, you look at a graph and it's up and down, pretty sharply up and down. But this C flare just continued and kept on going and going and going, and it really apparently affected the ionosphere. So even people, not just hams, but people using cell phones can have effects from a really bad day from the sun, can't they?
+Mm-hmm. A lot of people, in fact, more than ought to be, are using cell phones now. I mentioned to you, I'm a ham operator. A very interesting thing occurred the other day. I just built a new antenna that I put in my RV when I was on vacation. I spent most of my time with this antenna, and and I got to build this monstrous antenna on top of my RV, and I sat in my driveway in the RV, in the RV, talking to this guy in Belfast, Northern Ireland, at high noon here. Incredibly good conditions on 21 megahertz, courtesy of the sun, of course, and the way it was affecting the ionosphere that day. Next day it was deader than a doornail. I mean, just deader than a doornail, and it was just a C flare, but this C flare was this long, drawn-out C flare. I've never seen anything quite like it. Usually, you know, you look at a graph and it's up and down, pretty sharply up and down. But this C flare just continued and kept on going and going and going, and it really apparently affected the ionosphere. So even people, not just hams, but people using cell phones can have effects from a really bad day from the sun, can't they?
 
 [01:36:06] Ramon E. Lopez:  
 That's right. And there are other effects which wouldn't affect ham operators, but do affect cell phones, namely radio noise from the sun. If you are, say, at sunset and you get your cell phone, and the tower that's closest to your phone happens to be due west of you, well, that's also the direction of the sun.
@@ -1259,7 +1211,7 @@ Right.
 And so there's a lot of background radio noise in that direction as well. Actually, be the other way around because you want to be pointing, have the sun pointing at the tower. So actually, you'd want the tower to be east of you, but you wouldn't, I should say, because the tower is going to have a hard time sorting out your signal from the radio noise from the sun. There was a paper published just just some months ago by colleagues of mine, actually, that looked at historical data of solar radio noise and compared it to, you know, what cell phones are using in terms of their power and how much signal to noise you've got to have to be able to to get a clear signal from from the from the towers. And they determined that in fact a lot of times that our cell phones just aren't don't seem to be working right. It's probably radio noise. And in fact, during solar maximum, when there's more radio noise and radio noise bursts from the sun, it could be, you know, every few days that there would be significant cell phone problems, depending on where the sun was, where you are, where the tower
 
 [01:37:33] Art Bell:  
-Is. Yeah, I had never thought of that. Now, I'm a, I've been a big satellite dish aficionado. I've got about six satellite dishes here at home, and I know that at equinox, when the sun lines up with the low noise amplifier at the at the focal point of the dish, and you know it lines up, everything goes dead. I mean, the sun takes over, and there's so much noise that the satellite is just simply it doesn't exist while it's while it's lined up. And so you're, it's really sort of the same thing with cell phones, isn't it? Same,
+Is. Yeah, I had never thought of that. Now, I'm a, I've been a big satellite dish aficionado. I've got about six satellite dishes here at home, and I know that at equinox, when the sun lines up with the low noise amplifier at the focal point of the dish, and you know it lines up, everything goes dead. I mean, the sun takes over, and there's so much noise that the satellite is just simply it doesn't exist while it's lined up. And so you're, it's really sort of the same thing with cell phones, isn't it? Same,
 
 [01:38:07] Ramon E. Lopez:  
 Absolutely,
@@ -1298,7 +1250,7 @@ Yeah, that was Galaxy 4.
 Galaxy 4, thank you. And
 
 [01:39:32] Ramon E. Lopez:  
-That went down in May of 1998. It was carrying somewhere between 80 and 90 percent of the pager traffic in the United States, and all those pagers went down. It was also carrying a lot of live feeds for NPR and PBS and and other television and radio shows. I wouldn't be surprised that your show, in part, is distributed over over satellite network.
+That went down in May of 1998. It was carrying somewhere between 80 and 90% of the pager traffic in the United States, and all those pagers went down. It was also carrying a lot of live feeds for NPR and PBS and and other television and radio shows. I wouldn't be surprised that your show, in part, is distributed over over satellite network.
 
 [01:39:54] Art Bell:  
 Well, it's on many satellites. Fortunately, not Galaxy 4. So, listen. Now we have something called space weather, and I can go to a site. In fact, off my site, there's a link. Today's space weather. It says solar activity forecast. Let's see, solar activity expected to be low, low to moderate. Regions 17 and 19 both have potential for an isolated M-class flare. Geophysical activity forecast. The geomagnetic field expected to continue at quiet to active levels with isolated minor storm conditions at high latitudes. These disturbed conditions are likely to subside by day three. Now, that's the forecast for July first. We get a weather forecast every day on local TV and radio stations and so forth. Do you think the day will come when we will get a daily solar forecast?
@@ -1340,7 +1292,7 @@ They put down in Tokyo. Yeah, because again, they're not so much worried about t
 They don't tell the public that. They don't say because of activity on the sun.
 
 [01:42:02] Ramon E. Lopez:  
-I have never heard of a case where they announce that that's the issue. I have heard of cases where they put down, say in Tokyo or other places at lower latitudes, saying, " Well, we're having experiencing technical difficulties." And you know how the airlines are when whenever there's a problem. I mean, just the other day, I sat in the plane for an hour, not really knowing what was going on, and then the captain shows up. His other flight was delayed, and so we weren't really told what what the story was. We just knew that we were going to be delayed for a while, and then the flight crew showed up. And
+I have never heard of a case where they announce that that's the issue. I have heard of cases where they put down, say in Tokyo or other places at lower latitudes, saying, "Well, we're having experiencing technical difficulties." And you know how the airlines are when whenever there's a problem. I mean, just the other day, I sat in the plane for an hour, not really knowing what was going on, and then the captain shows up. His other flight was delayed, and so we weren't really told what what the story was. We just knew that we were going to be delayed for a while, and then the flight crew showed up. And
 
 [01:42:33] Art Bell:  
 Do you think they don't want the public to understand something of that magnitude? That that I mean, why wouldn't they tell the public the truth? Do they think it would panic the public, or do they think it would scare the public, or it's just something the public doesn't need to know?
@@ -1352,10 +1304,10 @@ I think certainly, from the point of view of an airline executive, you know, the
 Yeah, I know, but they have like on booze and and cigarettes and things like that. They have all these warnings for pregnant women, right?
 
 [01:43:20] Ramon E. Lopez:  
-Right, and I wouldn't be surprised if over time we start to see more of that in the airline industry, like in Europe, that the the European Union has adopted these kinds of guidelines, and those guidelines have not been adopted here in the states yet. But the airlines are aware of this, and they're already dealing with some of
+Right, and I wouldn't be surprised if over time we start to see more of that in the airline industry, like in Europe, that the the European Union has adopted these kinds of guidelines, and those guidelines have not been adopted here in the states yet. But the airlines are aware of this, and they're already dealing with some of these issues.
 
 [01:43:39] Art Bell:  
-These. So you think they're coming?
+So you think they're coming?
 
 [01:43:41] Ramon E. Lopez:  
 Yeah, they're they're coming, and the airlines, they are responsible organizations, and they're they're aware of these things. There's a meeting that happens at the Space Environment Center in Boulder. Doctor,
@@ -1373,13 +1325,13 @@ Tell you something: if you go to my website and over on the left-hand side, down
 Thanks, Art.
 
 [01:47:56] Art Bell:  
-So, do you do you ever see a day when the the American public, other than say those going to fly over the pole, will be concerned enough, or or will get technological enough that we'll be so concerned with the space weather that we might get it almost like a weather forecast.
+So, do you ever see a day when the the American public, other than say those going to fly over the pole, will be concerned enough, or or will get technological enough that we'll be so concerned with the space weather that we might get it almost like a weather forecast.
 
 [01:48:14] Ramon E. Lopez:  
-Some people might. It depends on on on what they're doing. You know, we think about the weather forecast, and there are these prediction centers within the National Weather Service. One of them is the Space Environment Center in Boulder. Space weather is already part of the National Weather Service, and they issue reports. And people whose business or livelihoods or or activity in some way depend on space weather are already paying attention to those reports. It's like here, living in Texas, I don't really pay attention to the predictions from the National Hurricane Prediction Center, but if I lived in Florida, I would pay attention.
+Some people might. It depends on what they're doing. You know, we think about the weather forecast, and there are these prediction centers within the National Weather Service. One of them is the Space Environment Center in Boulder. Space weather is already part of the National Weather Service, and they issue reports. And people whose business or livelihoods or or activity in some way depend on space weather are already paying attention to those reports. It's like here, living in Texas, I don't really pay attention to the predictions from the National Hurricane Prediction Center, but if I lived in Florida, I would pay attention.
 
 [01:48:48] Art Bell:  
-Well, I have I rely heavily on atomic clocks. For example, you know I've got to be exacting because it's a network operation. If you don't do things at the right time, they cut you right off, and so you've got to do it exactly right. And so my clocks have to be dead on. So I use these atomic clocks that get a signal from Boulder, Colorado, at 18 minutes past the hour. I believe it is. They give current solar conditions on 2.5, 5, 10, 15, 20 megahertz, and you can listen on a shortwave radio and get those current conditions, or you can get it on the net now. But I've noticed that when things are really bad, the atomic clocks, you know, sort of can lose their mind. and the signals just stop coming through the way they ought to.
+Well, I have I rely heavily on atomic clocks. For example, you know I've got to be exacting because it's a network operation. If you don't do things at the right time, they cut you right off, and so you've got to do it exactly right. And so my clocks have to be dead on. So I use these atomic clocks that get a signal from Boulder, Colorado, at 18 minutes past the hour. I believe it is. They give current solar conditions on 2.5, 5, 10, 15, 20 megahertz, and you can listen on a shortwave radio and get those current conditions, or you can get it on the net now. But I've noticed that when things are really bad, the atomic clocks, you know, sort of can lose their mind. And the signals just stop coming through the way they ought to.
 
 [01:49:35] Ramon E. Lopez:  
 There might be some radio interference. Yeah, I assume that that they're they're transmitting those signals by radio.
@@ -1439,7 +1391,7 @@ Hey, listen, I lived in Anchorage, Alaska, for three years, and trust me when I 
 Yeah, and there are studies that have shown that exposing people during those long dark days to to sun lamps and things like that does improve their mood and their their physiology. We evolved as tropical animals, so yeah, there's there are so many connections, and so many of them are so subtle. It's really hard to say what's causing what and what the real links are. But yes, the sunlight does affect our mood and our well-being, and the link between mind and body is very strong.
 
 [01:53:05] Art Bell:  
-There are even those who would suggest that it create that it affects overall behavior. In other words, that under certain conditions we have wars. I mean, not just individual behavior, but but but collective behavior. Now, I realize that's a big reach, but if it affects an individual, it affects all individuals. If it affects all individuals, then you could speculate, I suppose, that that large events like war and and or peace or whatever might be some direct or indirect effect from the sun.
+There are even those who would suggest that it create that it affects overall behavior. In other words, that under certain conditions we have wars. I mean, not just individual behavior, but collective behavior. Now, I realize that's a big reach, but if it affects an individual, it affects all individuals. If it affects all individuals, then you could speculate, I suppose, that that large events like war and and or peace or whatever might be some direct or indirect effect from the sun.
 
 [01:53:38] Ramon E. Lopez:  
 Well, there there are some things such as you know, on very hot days, people get very irritable, and you can have a lot of
@@ -1472,7 +1424,7 @@ And the heavens were there, and I'm sure that from the very earliest times, peop
 Well, there you go. That that goes to behavior, right? Or or let's see, maybe behavior isn't the right word. Ah, predicted effect on behavior.
 
 [01:55:10] Ramon E. Lopez:  
-But here again, where does you know the role of self fulfilling prophecy? If you tell people now is the time that you should launch an attack on the neighboring kingdom because the stars are right, well then the king might actually do it, and then people say, " Aha! You see, the stars were right, and so we had a war."
+But here again, where does you know the role of self fulfilling prophecy? If you tell people now is the time that you should launch an attack on the neighboring kingdom because the stars are right, well then the king might actually do it, and then people say, "Aha! You see, the stars were right, and so we had a war."
 
 [01:55:29] Art Bell:  
 Well, we don't have kings, but we had Ronald Reagan, and he and his wife used to regularly consult an astrologer. I'm sure you're aware of that.
@@ -1490,7 +1442,7 @@ So, you know, maybe maybe it's all bunk, maybe it's all baloney, but maybe also.
 I would say that there is no scientific basis in astrology. The motion of these heavenly bodies do not influence us in the way that astrology would argue. I would say that yes, there's a lot of cultural and psychological impact of things all around us in our environment, but cause and effect-that's a different story.
 
 [01:56:08] Art Bell:  
-Well, then, then okay, fine. Let's let's move on to the moon then, because there's something a little closer we can talk about now. I've been in talk radio all my adult life, thirty, forty years. What I don't even want to think about it right now. Thirty-five years, God, long time. I can tell you that when there's a full moon, there's no question. I can plan on it, Doctor. I can plan on it if I want to do a wild, outrageous, open line show. All I've got to do is plan it around a full moon, and I do, and it works. And emergency rooms can tell you, and police forces, police, cops on the beat can tell you, dispatchers. I was one of those for a while. Can tell you. anybody who deals with the public, in fact, can tell you when there's a full moon, people act differently. Now you're going to say there's no scientific basis for something like that, right?
+Well, then, then okay, fine. Let's let's move on to the moon then, because there's something a little closer we can talk about now. I've been in talk radio all my adult life, thirty, forty years. What I don't even want to think about it right now. Thirty-five years, God, long time. I can tell you that when there's a full moon, there's no question. I can plan on it, Doctor. I can plan on it if I want to do a wild, outrageous, open line show. All I've got to do is plan it around a full moon, and I do, and it works. And emergency rooms can tell you, and police forces, police, cops on the beat can tell you, dispatchers. I was one of those for a while. Can tell you. Anybody who deals with the public, in fact, can tell you when there's a full moon, people act differently. Now you're going to say there's no scientific basis for something like that, right?
 
 [01:57:06] Ramon E. Lopez:  
 Not necessarily.
@@ -1511,13 +1463,13 @@ I do not know of any clear statistical evidence that that is the case. I would n
 Well, then, then with respect to what the police would tell you, the cop cop on the beat would tell you, you say there probably is something to that.
 
 [01:58:16] Ramon E. Lopez:  
-I don't know. I don't know. I've heard you know I've heard a lot of these anecdotes, and and and and many people have said yes. In my experience, but as as one researcher, actually an education researcher, said that statistics is not the plural of anecdote. Statistics,
+I don't know. I don't know. I've heard you know I've heard a lot of these anecdotes, and many people have said yes. In my experience, but as as one researcher, actually an education researcher, said that statistics is not the plural of anecdote.
 
 [01:58:38] Art Bell:  
-Sort of anecdote. Well,
+Statistics are sort of anecdotal.
 
 [01:58:39] Ramon E. Lopez:  
-You know, I I don't know whether there whether anyone has done a serious study to to really establish what are correlations here, and then if you get a correlation, have you got some kind of mechanism?
+Well, you know, I I don't know whether there whether anyone has done a serious study to to really establish what are correlations here, and then if you get a correlation, have you got some kind of mechanism?
 
 [01:58:51] Art Bell:  
 Well, how much anecdotal evidence do you need to create a statistic?
@@ -1565,7 +1517,7 @@ Well, you won't do a speed of light because you'll get up to a million miles an 
 Kilometers. Yeah, I said darn near.
 
 [02:01:37] Ramon E. Lopez:  
-But yeah, you can, in principle, go quite fast, and it's not just science fiction; it's science fact. You can do the calculations, and people are actually working on this. There, there is an effort within NASA to explore, shall we say, alternative propulsion technologies, and solar sails are definitely, definitely one of those. No satellite has used solar sail in any significant way yet, but there have been plenty of these things on the drawing on the drawing boards. It was a Soviet back in the days of the Soviet Union, right, right at the time of the collapse. a Russian space mission called Regatta, which was going to use solar sails for station keeping. I saw a mock-up of the satellite in their clean room in the Space Research Institute in Moscow. The only reason it didn't fly is because the Soviet Union collapsed and so did the economy.
+But yeah, you can, in principle, go quite fast, and it's not just science fiction; it's science fact. You can do the calculations, and people are actually working on this. There, there is an effort within NASA to explore, shall we say, alternative propulsion technologies, and solar sails are definitely, definitely one of those. No satellite has used solar sail in any significant way yet, but there have been plenty of these things on the drawing boards. It was a Soviet back in the days of the Soviet Union, right, right at the time of the collapse, a Russian space mission called Regatta, which was going to use solar sails for station keeping. I saw a mock-up of the satellite in their clean room in the Space Research Institute in Moscow. The only reason it didn't fly is because the Soviet Union collapsed and so did the economy.
 
 [02:02:33] Art Bell:  
 So that would mean that satellites, instead of having a finite amount of fuel in which to do their station keeping, could, like a boat sails on the ocean, simply tack. Put the sail out. Essentially,
@@ -1589,7 +1541,7 @@ That's the idea. Wow! Don't know if it'll work, but it's a great idea.
 Well, is NASA looking at this now? I mean,
 
 [02:03:37] Ramon E. Lopez:  
-Oh, yeah, he got funded. He got a he got a good deal of money to explore the feasibility of this. Dr. Robert Winglee at University of Washington in Seattle.
+Oh, yeah, he got funded. He got a good deal of money to explore the feasibility of this. Dr. Robert Winglee at University of Washington in Seattle.
 
 [02:03:46] Art Bell:  
 Are there any active plans to put up a satellite that would utilize that technology?
@@ -1603,8 +1555,8 @@ Yes,
 [02:04:10] Ramon E. Lopez:  
 And and they've flown a couple of spacecraft with with that, including satellites that use electric propulsion rather than chemical propulsion.
 
-[02:04:20] Unknown Speaker 10:  
-Wow,
+[02:04:20] Art Bell:  
+Wow.
 
 [02:04:20] Ramon E. Lopez:  
 Electricity to accelerate the gas because with normal chemical propulsion, burning stuff, you can only get about eight kilometers per second, or so in in thrust, but with electric propulsion, in principle, you could get hundreds of kilometers per second of thrust. So a very small amount of propellant will push you a lot further. So there are all kinds of ideas for interesting and novel ways to to move spacecraft around, and solar sails are one of them. I think solar sails will fly.
@@ -1619,7 +1571,7 @@ Some point, yeah.
 And do you think we could use solar sails for manned missions ultimately?
 
 [02:05:05] Ramon E. Lopez:  
-I'm not sure because the the the thing with a solar sail is that the propulsion is essentially free, but it's going to be a very slow acceleration. Going to take time. If you're going far distances across the the solar system, then you can reach pretty high speeds. It's probably more useful for unmanned spacecraft than for manned missions.
+I'm not sure because the thing with a solar sail is that the propulsion is essentially free, but it's going to be a very slow acceleration. Going to take time. If you're going far distances across the the solar system, then you can reach pretty high speeds. It's probably more useful for unmanned spacecraft than for manned missions.
 
 [02:05:29] Art Bell:  
 Because of the time element.
@@ -1685,7 +1637,7 @@ The internet is like a cockroach; you can't kill it.
 All right. Yeah, we might all be gone, the humans, but the internet will still be there. First time caller line, you're on the air with Dr. Lopez. Hello.
 
 [02:11:56] Caller 1 (Gil):  
-Yeah, this is Gil in Lockhart, Texas. get you on KLBJ and out of Austin.
+Yeah, this is Gil in Lockhart, Texas. Get you on KLBJ and out of Austin.
 
 [02:12:03] Art Bell:  
 Yes, sir.
@@ -1703,7 +1655,7 @@ There are other spacecraft that do that. We can measure pretty precisely what's 
 Thought, Doctor. There were also plans. The Russians had the plans, and I know we've thought of it too, of putting up gigantic mirrors, gigantic reflecting devices that could, from space, turn either specific areas or large areas of Earth from virtually from from night into day. That it could be done.
 
 [02:14:47] Ramon E. Lopez:  
-In principle, you could reflect sunlight onto Earth, onto the night side, yeah, and light up light up areas. I don't know of any U.S. projects to do that. There, there was some research that was done in the late seventies and early 80s, of putting up big Manhattan-sized, you know, like like the island of Manhattan-sized satellites to collect up solar energy, convert it into electricity, and beam it by microwaves
+In principle, you could reflect sunlight onto Earth, onto the night side, yeah, and light up areas. I don't know of any U.S. projects to do that. There, there was some research that was done in the late seventies and early 80s, of putting up big Manhattan-sized, you know, like like the island of Manhattan-sized satellites to collect up solar energy, convert it into electricity, and beam it by microwaves
 
 [02:15:10] Art Bell:  
 Back to Earth. Yes,
@@ -1757,22 +1709,22 @@ Hi, Art. Hi, Dr. Lopez. I wanted to share with you an observation I made. I've b
 Doctor,
 
 [02:17:53] Ramon E. Lopez:  
-Well, I don't know very much about bees, although I have read that some bees do use the sun for navigation. the easiest way to know where you are in the solar cycle is to directly observe the sun, and and that's probably the best thing to do. The the amount of radiation change in solar radiation over the solar cycle, in terms of the total solar output, is actually pretty small. So it's just that during solar maximum, you have more these these larger magnetic storms, and and that's the the real change in in space weather.
+Well, I don't know very much about bees, although I have read that some bees do use the sun for navigation. The easiest way to know where you are in the solar cycle is to directly observe the sun, and and that's probably the best thing to do. The the amount of radiation change in solar radiation over the solar cycle, in terms of the total solar output, is actually pretty small. So it's just that during solar maximum, you have more these these larger magnetic storms, and and that's the the real change in in space weather.
 
 [02:18:27] Art Bell:  
 Let's talk ozone for a second, because I have a lot of friends in Australia, New Zealand, and I'm told that the children there are required to wear head cover. They're actually required to wear head cover because, of course, toward the the Antarctic, getting closer and closer, there's not as much ozone, and so radiation is just blasting through to the degree that it becomes dangerous for people on the ground. Doctor,
 
 [02:19:01] Ramon E. Lopez:  
-Yeah, anytime you're getting a lot of sunlight, actually, you you do have to be careful, and I I always put on you know sunscreen when when I go to the beach and stuff like
+Yeah, anytime you're getting a lot of sunlight, actually, you you do have to be careful, and I I always put on you know sunscreen when when I go to the beach and stuff like that.
 
 [02:19:10] Art Bell:  
-That. Yeah, but and the ozone hole has actually made it to above you.
+Yeah, but and the ozone hole has actually made it to above you.
 
 [02:19:15] Ramon E. Lopez:  
-Then then you're you're even in more danger from from the the bad ultraviolet. the the whole question of the ozone hole is still, you know, we know that there's some solar cycle effect, and we also know that there was clearly a man-made effect with the chlorofluorocarbons, and I don't know where where current research on that stands at this point. You know whether the the hole is continuing to grow, and and when people expect that the man-made effect will clear out, because we have discontinued the use of that particular class of chemicals, the these ones that destroyed the ozone. So eventually they'll cycle out of the atmosphere. But I don't I don't know where where we stand with predictions of when that's going to happen.
+Then you're even in more danger from the bad ultraviolet. The whole question of the ozone hole is still, you know, we know that there's some solar cycle effect, and we also know that there was clearly a man-made effect with the chlorofluorocarbons, and I don't know where where current research on that stands at this point. You know whether the the hole is continuing to grow, and and when people expect that the man-made effect will clear out, because we have discontinued the use of that particular class of chemicals, the these ones that destroyed the ozone. So eventually they'll cycle out of the atmosphere. But I don't know where where we stand with predictions of when that's going to happen.
 
 [02:20:02] Art Bell:  
-Well, we don't we don't make changes that affect economics very frequently. We just don't do it at that of that magnitude. So science must have been pretty damn sure that we were contributing to the size of the ozone hole, or it must have been a good enough bet to to cause the economic dislocation that the change in not using a freon anymore, you know, and all the rest of it caused.
+Well, we don't make changes that affect economics very frequently. We just don't do it at that of that magnitude. So science must have been pretty damn sure that we were contributing to the size of the ozone hole, or it must have been a good enough bet to to cause the economic dislocation that the change in not using a freon anymore, you know, and all the rest of it caused.
 
 [02:20:30] Ramon E. Lopez:  
 Yeah, the scientific community was was pretty sure. In fact, the guys who who pioneered that work won the Nobel Prize.
@@ -1787,7 +1739,7 @@ Mario Molina, Mexican American, by the way. Oh,
 Oh, very good. How how long, as a matter of curiosity, do the scientists, you fellows, feel that we have to wait before the turnaround begins to occur? And if it's all true, how how big is that hole going to get before it starts getting smaller,
 
 [02:21:01] Ramon E. Lopez:  
-I I don't know, not my area of expertise. I have read some things about it saying that they're that the freon and those things will cycle out of the atmosphere, but I don't I don't remember the timescales by which that would happen. But that is independent of of any solar cycle effect. And again, as the sunspot number increases, it seems that there's some kind of effect on.
+I I don't know, not my area of expertise. I have read some things about it saying that they're that the freon and those things will cycle out of the atmosphere, but I don't remember the timescales by which that would happen. But that is independent of of any solar cycle effect. And again, as the sunspot number increases, it seems that there's some kind of effect on.
 
 [02:21:24] Art Bell:  
 Well, again, though that that that would depend on whether you're under one of these holes. I mean, if if if there's if if the solar cycle is very very active and you happen to be under one of these holes, wouldn't there be a possibility of getting an increased amount of radiation? I mean, even above and beyond what you're getting because you're under the hole.
@@ -1795,14 +1747,14 @@ Well, again, though that that that would depend on whether you're under one of t
 [02:21:45] Ramon E. Lopez:  
 Well, you will get an increased amount of ultraviolet radiation, yeah, and that translates directly into increased skin skin cancer rates.
 
-[02:21:53] Unknown Speaker 11:  
+[02:21:53] Unknown Speaker 8:  
 Which
 
 [02:21:54] Art Bell:  
 Have
 
 [02:21:54] Ramon E. Lopez:  
-Been how much? I don't know. I don't know. the the The increase in skin cancer rates are probably, you know, overall pretty small in terms of total number of of additional incidences. It's not something that's acute. It's not immediately threatening. It's there though, and people do have to be aware of it.
+Been how much? I don't know. I don't know. The increase in skin cancer rates are probably, you know, overall pretty small in terms of total number of of additional incidences. It's not something that's acute. It's not immediately threatening. It's there though, and people do have to be aware of it.
 
 [02:22:18] Art Bell:  
 Well, I I can't remember the stat, but there was a stat saying that for every percentile of loss of ozone above even North America, where we are, there would be x number of additional cancers per year. I think, right?
@@ -1850,7 +1802,7 @@ No, magnetic fields are produced by electric charges in motion,
 Right? But isn't
 
 [02:24:48] Ramon E. Lopez:  
-That or changing changing electric fields in in space and time, and that is independent of the the size of the object. I mean, Earth, for all practical purposes, is neutrally charged. There are equal number of positive and and and negative charges, and the same thing with Jupiter and the other the other planets. It's motions of conducting material inside these planets, and that's that's driven more by the history of the planet. Is this is the center of the planet still molten? So so that metals and other conductors can flow around and create electric currents. I mean, that those are really the questions of of how planetary magnetism is is generated.
+That or changing changing electric fields in in space and time, and that is independent of the the size of the object. I mean, Earth, for all practical purposes, is neutrally charged. There are equal number of positive and negative charges, and the same thing with Jupiter and the other planets. It's motions of conducting material inside these planets, and that's that's driven more by the history of the planet. Is this is the center of the planet still molten? So so that metals and other conductors can flow around and create electric currents. I mean, that those are really the questions of of how planetary magnetism is is generated.
 
 [02:25:31] Art Bell:  
 Okay. East of the Rockies, you're on the air with Dr. Lopez. Hello.
@@ -1898,10 +1850,10 @@ Oh, it it puzzled scientists for a long time. In fact, when the first coronal ob
 Exactly.
 
 [02:26:45] Ramon E. Lopez:  
-What's happening is that it's not thermal transmission of energy; it's mechanical. The surface of the sun is churning and churning away, and it's dragging and twisting the magnetic field of the sun with it. And that those twists represent energy, stored energy. Just like if you take a rubber band and twist it up, that's stored energy, and when that rubber band snaps, it releases that stored energy. Right. Things like that are happening continuously in the surface and in the atmosphere of the sun, transmitting essentially mechanical motion in the upper layers of the sun into energy into the atmosphere of the sun. So it's not a thermal process. It's not. So all of the
+What's happening is that it's not thermal transmission of energy; it's mechanical. The surface of the sun is churning and churning away, and it's dragging and twisting the magnetic field of the sun with it. And that those twists represent energy, stored energy. Just like if you take a rubber band and twist it up, that's stored energy, and when that rubber band snaps, it releases that stored energy. Right. Things like that are happening continuously in the surface and in the atmosphere of the sun, transmitting essentially mechanical motion in the upper layers of the sun into energy into the atmosphere of the sun. So it's not a thermal process. It's not a problem.
 
 [02:27:26] Art Bell:  
-All of the energy then is released in the atmosphere of the sun, or or in the outer the corona of the sun.
+So all of the energy then is released in the atmosphere of the sun, or in the outer corona of the sun?
 
 [02:27:31] Ramon E. Lopez:  
 A lot of it is.
@@ -1919,7 +1871,7 @@ Hold tight. We're at the bottom of the hour. We'll be right back. Dr. Ramon E. L
 My guest is Dr. Ramon E. Lopez, who wrote a book called *Storms from the Sun*, and you can read much more about it by going to my website. Under tonight's guest info, you'll be led right to the right place to grab up *Storms from the Sun*. And I personally think the sun has a whole lot to do with a whole lot of things that a lot of people think of as myth, like the stock market, human behavior, you know, that kind of stuff.
 
 [02:30:12] Art Bell:  
-All right, a couple of observations from me, Doctor. Again, I'm a ham operator, and I one of the things I do. I'm a six meter fanatic. I like six meters, which is 50 megahertz roughly. And what I found something very interesting that you can go to the space weather website, and you can look at the chart. And as a sun eruption begins, you can see the chart begin to climb. And what I found is you can take. I've got a six meter beam at 100 feet, pointed, course, horizontally. But even even at that, you can listen to the noise level at fifty megahertz. Just you know, simply listening to the noise, and even before the chart will begin to rise on the internet, you can you can see a six to a ten dB rise in the base noise level at fifty megahertz as the eruption begins. It's really fascinating.
+All right, a couple of observations from me, Doctor. Again, I'm a ham operator, and I one of the things I do. I'm a six meter fanatic. I like six meters, which is 50 megahertz roughly. And what I found something very interesting that you can go to the space weather website, and you can look at the chart. And as a sun eruption begins, you can see the chart begin to climb. And what I found is you can take. I've got a six meter beam at 100 feet, pointed, course, horizontally. But even even at that, you can listen to the noise level at fifty megahertz. Just you know, simply listening to the noise, and even before the chart will begin to rise on the internet, you can see a six to a ten dB rise in the base noise level at fifty megahertz as the eruption begins. It's really fascinating.
 
 [02:31:08] Ramon E. Lopez:  
 Very interesting.
@@ -1951,7 +1903,7 @@ Eight minutes. Well, the thing goes off in the sun, and we don't know that it's 
 [02:32:26] Art Bell:  
 Ah, okay, very interesting. So a day or two. Well, what we've noticed is that Hams, that is, that from you know you see that event as it occurs on the Sun, and and you can actually then watch the chart on the internet start up. That's that's really interesting. But then two three days later, the ionosphere begins to absorb, and all of a sudden, signals aren't going anywhere anymore in the short wave spectrum.
 
-[02:32:53] Unknown Speaker 12:  
+[02:32:53] Unknown Speaker 9:  
 Mm-hmm.
 
 [02:32:54] Art Bell:  
@@ -1960,7 +1912,7 @@ Ah, very interesting. In fact, as you're listening, it can just suddenly go dead
 [02:33:49] Ramon E. Lopez:  
 Mm-hmm. Yeah, yeah, that that makes perfect sense because the ionosphere does get disturbed by by these magnetic storms, and then it doesn't can't be used as you described it as a nice mirror type of surface to bounce radio signals off and to increase your range. And it's not only just the bouncing of radio signals; it's any radio signal that's got to go through the ionosphere can be distorted. So, for example, if you depend on GPS, you may have some trouble getting a GPS lock during one of these periods of ionospheric disturbance because the the scintillation of the radio signals through the ionosphere are making it difficult to get a good fix.
 
-[02:34:31] Unknown Speaker 13:  
+[02:34:31] Unknown Speaker 10:  
 Well,
 
 [02:34:31] Art Bell:  
@@ -1996,7 +1948,7 @@ So oil companies also pay attention to space weather forecasts, and they are mon
 [02:36:11] Art Bell:  
 Oh, isn't that interesting? You know, I'd heard about all the rest of it, but never oil pipelines. But that, you know, on reflection, that makes absolute sense. Of course. Yeah.
 
-[02:36:19] Unknown Speaker 14:  
+[02:36:19] Unknown Speaker 11:  
 Wow.
 
 [02:36:20] Ramon E. Lopez:  
@@ -2021,16 +1973,16 @@ That's Lopez, sir. What couldn't we do for you? Do you have a question?
 Oh, Lopez, is it?
 
 [02:36:44] Art Bell:  
-Yes. Well, hey,
+Yes. Well,
 
 [02:36:46] Caller 4:  
-The propagation on my radios are terrible out here. Yeah, sorry. Hey, you guys, look, I I agree. At I'm a three day I'm three days older than you are. That humans are actually contributing to global warming, but prior to the use of oil and electricity or the implementation of, we all burn wood. Doesn't that continue to contribute to the greenhouse effect?
+Hey, the propagation on my radios are terrible out here. Yeah, sorry. Hey, you guys, look, I I agree. At I'm a three day I'm three days older than you are. That humans are actually contributing to global warming, but prior to the use of oil and electricity or the implementation of, we all burn wood. Doesn't that continue to contribute to the greenhouse effect?
 
 [02:37:18] Art Bell:  
-Oh, it absolutely does. Yes, burning of wood is banned many times when we have real bad pollution problems and air inversions and all the rest of it. we ban the burning of wood. So man, as long as he's been around, burning wood and having fire, he's been doing that, contributing it to some degree, right, Doctor?
+Oh, it absolutely does. Yes, burning of wood is banned many times when we have real bad pollution problems and air inversions and all the rest of it. We ban the burning of wood. So man, as long as he's been around, burning wood and having fire, he's been doing that, contributing it to some degree, right, Doctor?
 
 [02:37:39] Ramon E. Lopez:  
-That's correct. the The difference is one of scale. You know, in the past, humans have affected the climate generally locally. There are cases of civilizations that have had serious problems because of over farming in the Middle East. What used to be the Fertile Crescent, there are many areas that are desert now, and in part because of human human farming and and getting a lot of salt into the land through irrigation. But those were always local effects. The difference is that we've got to the point where making global impact because we are now so numerous and so prolific; it's just a different scale of of the kind of thing that we can do.
+That's correct. The difference is one of scale. You know, in the past, humans have affected the climate generally locally. There are cases of civilizations that have had serious problems because of over farming in the Middle East. What used to be the Fertile Crescent, there are many areas that are desert now, and in part because of human human farming and and getting a lot of salt into the land through irrigation. But those were always local effects. The difference is that we've got to the point we're making global impact because we are now so numerous and so prolific; it's just a different scale of of the kind of thing that we can do.
 
 [02:38:22] Art Bell:  
 Well, you sound as though you're leaning toward believing a pretty big hand of man effect on our environment. Yes.
@@ -2057,7 +2009,7 @@ That's fine.
 And to some degree, they're based in science. But like all of us, you know, we all have our own point of view around politics and what we think we should be doing. And I tend to be a supporter of the administration in general.
 
 [02:41:01] Art Bell:  
-Okay, all right, so so you you sort of you may disagree scientifically if it's suggested to you that. a man's hand has no effect on what's going on right now.
+Okay, all right, so so you you sort of you may disagree scientifically if it's suggested to you that a man's hand has no effect on what's going on right now.
 
 [02:41:19] Ramon E. Lopez:  
 I would disagree scientifically. Yes.
@@ -2099,10 +2051,16 @@ The last reversal.
 I'm sorry.
 
 [02:42:03] Ramon E. Lopez:  
-Yeah, the last reversal I believe took place. I don't know, somewhere around seven hundred thousand years ago. The evidence seems to be that over the last couple hundred million years, it's been roughly half million year intervals. Although that that's highly variable, the amount of time it takes. Wait
+Yeah, the last reversal I believe took place. I don't know, somewhere around seven hundred thousand years ago. The evidence seems to be that over the last couple hundred million years, it's been roughly half million year intervals. Although that that's highly variable, the amount of time it takes.
 
 [02:42:23] Art Bell:  
-A minute. Wait a minute. You said the last reversal was about seven hundred thousand years ago, right? Right. And then you said reversals take place roughly how frequently?
+Wait a minute. Wait a minute. You said the last reversal was about seven hundred thousand years ago, right?
+
+[02:42:33] Ramon E. Lopez:  
+Right.
+
+[02:42:34] Art Bell:  
+And then you said reversals take place roughly how frequently?
 
 [02:42:37] Ramon E. Lopez:  
 About every every half a million years or so, every five hundred thousand years, roughly. I mean, there's well,
@@ -2135,13 +2093,13 @@ Well, it's this issue of the seafloor spreading. You can you can, we know roughl
 Right?
 
 [02:44:22] Ramon E. Lopez:  
-And then using that as a as a time marker, you can say, well, how long did it take for these alternating strips of magnetic field to appear on the the seafloor?
+And then using that as a time marker, you can say, well, how long did it take for these alternating strips of magnetic field to appear on the the seafloor?
 
 [02:44:36] Art Bell:  
 It's fascinating. So
 
 [02:44:38] Ramon E. Lopez:  
-You can you can tell that way by actually going and measuring one strip that's pointing one direction and one strip that's pointing the other direction, and how big is the space at the boundary?
+You can tell that way by actually going and measuring one strip that's pointing one direction and one strip that's pointing the other direction, and how big is the space at the boundary?
 
 [02:44:48] Art Bell:  
 Well, we could be in a in a the beginning of a reversal now.
@@ -2159,7 +2117,7 @@ Well, good evening.
 Good evening.
 
 [02:44:58] Caller 6 (Dave):  
-Dave in Phoenix, KFYI five fifty.
+Dave in Phoenix, KFYI 550.
 
 [02:45:00] Art Bell:  
 Yes, sir.
