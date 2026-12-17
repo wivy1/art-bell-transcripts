@@ -1833,7 +1833,7 @@ Wow.
 We're also at coincidentally, as has happened in prior civilizations on this on this planet, we're going to go through cataclysmic natural catastrophes, right coinciding with that time, and the social chaos and the breakdown that we're seeing in confidence in governments all over the world is just one example of how things are leading that way. It's all coming to a head, to a focal point, and that'll be shortly around the turn of the century.
 
 [02:50:39] Art Bell:  
-Well, it's what I call the quickening. It's just the process leading up to what you describe as one resolution to it. But you know, there will be something on the other side of what you're talking about. I don't know what, but something, sir. I've got to run. We're at the top of the hour now. From the high desert, Bell, and this is the CBC Radio Network. Don't touch that dial, for in many markets we will be right back. Trust me, or morning shows
+Well, it's what I call the quickening. It's just the process leading up to what you describe as one resolution to it. But you know, there will be something on the other side of what you're talking about. I don't know what, but something, sir. I've got to run. We're at the top of the hour now. From the high desert, I'm Art Bell, and this is the CBC Radio Network. Don't touch that dial, for in many markets we will be right back. Trust me, or morning shows
 
 [02:51:15] Art Bell:  
 Come next, whatever. Have you heard
