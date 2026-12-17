@@ -32,7 +32,7 @@ Yes.
 Yeah.
 
 [00:02:24] Linda Moulton Howe:  
-Go ahead, Art. What were you?
+Go ahead, Art. What were you going to do?
 
 [00:02:25] Art Bell:  
 No, that's quite all right. Comet Hale-Bopp. I mean, I'm going to reminisce with you, I suppose.
