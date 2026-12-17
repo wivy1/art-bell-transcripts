@@ -1385,7 +1385,7 @@ You know what? We're done. The show is over. There's nothing I can do about it. 
 I am. Yeah, three in the morning here, but that's fine. It's just night.
 
 [02:23:36] Art Bell:  
-Thank you so much. It's been an honor having you on the show, StarTalk.
+Thank you so much. It's been an honor having you on the show. StarTalk.
 
 [02:23:40] Neil deGrasse Tyson:  
 Thanks. And the questions were great. And thanks for fixing that. StarTalk began October 25th, but it goes every week for ten weeks. Yeah.
