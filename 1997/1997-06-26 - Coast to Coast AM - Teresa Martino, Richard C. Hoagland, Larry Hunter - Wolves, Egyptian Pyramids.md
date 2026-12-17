@@ -238,7 +238,7 @@ And also, well, if you're in bear country too, you want to really watch where th
 [00:18:26] Art Bell:  
 I'm sure that's true. All right, Teresa, stand by. We'll get back to you in a moment. Her book is The Wolf, the Woman, and the Wilderness. And she actually took a wolf back to the wilderness and taught it how to be a wolf again. Can you imagine? I'm Art Bell. This is CBC.
 
-[00:19:26] Ross Mitchell:  
+[00:19:26] Ross Mitchell (recording):  
 First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:19:44] Art Bell:  
@@ -496,8 +496,8 @@ And that's a very beautiful thing.
 [00:37:46] Art Bell:  
 Well, not many people are willing or able to be fair to them. I mean, yeah, if you live in the middle of a city now, for example, there just simply is not the time. Yeah. There's not the atmosphere. You're just not able to do it. So you're in a very unique position, Teresa. There you are in the middle of nowhere on an island. And we'll talk a little more about that in a moment. Teresa, stand by. We're at the top of the hour, and we'll be right back. All right? Yeah. All right, stay right there. This, of course, is CBC. Listen to what she's saying carefully. It is if you just slow down and check it out a little bit. We'll be right back.
 
-[00:39:17] Ross Mitchell:  
-Free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+[00:39:17] Ross Mitchell (recording):  
+Toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:39:37] Art Bell:  
 Certainly, as my guest is T. Martino, Teresa Martino. Her book is The Wolf, the Woman, the Wilderness. And it is the story of the return to wilderness of a wolf, and I guess a woman too, because Teresa is doing roughly the opposite of what I've been doing. I've been trying to tame a wild animal, and she took a wild animal that wasn't quite wild and reintroduced it to the wild. It's a small, time-consuming, incremental, incredibly delicate thing to do. It's quite a story. We'll get back to hers in a moment.  There are many, many, many wonderful pictures in Teresa's book. But there is one toward the very beginning of Mackenzie that is absolutely a classic. Teresa, welcome back.
@@ -766,7 +766,7 @@ And I was really more into it in the personalities and the love of the animals a
 [00:58:11] Art Bell:  
 I have had horses as well and love them. So wonderful. We've been down some of the same roads. All right, we're going to open the phone lines when we come back and let people ask you questions if that would be all right. Great. All right, Teresa Martino, T for Teresa Martino, is my guest. Her book, and it's really a good read, folks. I'm Art Bell, and from the high desert, this is the CBC Independent American Network.
 
-[00:59:14] Ross Mitchell:  
+[00:59:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:59:42] Art Bell:  
@@ -1126,8 +1126,8 @@ Night, everybody.
 [01:19:05] Art Bell:  
 That's Teresa Martino. The wolf, the woman, the wilderness. Meet wild animals. Meet. I'm Art Bell and this is CBC. Don't go anywhere.
 
-[01:19:29] Ross Mitchell:  
-The Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+[01:19:29] Ross Mitchell (recording):  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:20:03] Art Bell:  
 It is. Good morning, everybody. I'm Art Bell. Coming up, the program that you have been bugging me for. Those of you who have wanted to know, with the not so subtle hints. What's been going on in Egypt are about to find out. I would like to address the audience that's coming along with me to Egypt in October. Several of you have called the agency and said, "Well, is this going to mean that we can't go to Giza?" No. No, it isn't. All of you are going to get to go now. Whether I'm going to be able to get off the ship at Alexandria after tonight's program is another question. Hopefully, the answer is yes. Possibly, the answer is no. That gives you some idea of what you're about to hear or the gravity of it. Richard C. Hoagland and his agent provocateur. That's the word I'll use. Just back from Egypt, literally hours ago, with proof in hand, and we're going to tell you all about it, coming up in a moment. So buckle in, everybody.  Now, Angstrom Science Award winner, investigator, science advisor to Walter Cronkite and one-time science advisor to NASA. As a matter of fact, when you enter NASA grounds now in Houston, you will see a large statue erected to Richard C. Hoagland. He's my guest, Richard.
@@ -1279,7 +1279,7 @@ All right, hold it right there. We'll be right back, and when we get back, folks
 [01:38:33] KSTP Station ID:  
 The talk station, AM 1500, KSTP.
 
-[01:39:21] Ross Mitchell:  
+[01:39:21] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:39:46] Art Bell:  
@@ -1510,7 +1510,7 @@ Well, it was sort of that, and through Reuters, I think. Okay. But the Egyptians
 [01:59:41] Art Bell:  
 All right, you two, hold on, and folks, we have only just begun. You have not heard the really incredible part yet. Stay right where you are. This is CBC.
 
-[02:00:05] Ross Mitchell:  
+[02:00:05] Ross Mitchell (recording):  
 At 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:00:24] Art Bell:  
@@ -1660,7 +1660,7 @@ Or the policeman either. Yes, but I got their stories and I cross referenced it 
 [02:17:50] Art Bell:  
 All right, gentlemen, we've got a pause right there. When we come back, the big news. This has been leading up to what we're about to tell you is going on inside the pyramid, with nobody's knowledge, has secretly been going on for some time. So brace yourself. I promise you that coming up in this next half hour, because I realize we'll lose many of you at the end of this half hour. So it's all coming together. Stay right where you are. This is CBC.
 
-[02:18:56] Ross Mitchell:  
+[02:18:56] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:19:20] Art Bell:  
@@ -1978,8 +1978,8 @@ No way. Well, when so we've got the MacGuffin, gentlemen. We have them by the ha
 [02:39:54] Art Bell:  
 All right, look, we will be back in a moment, but I want to tell my audience, both of you stand by. There you have it. Secret digging. We'll use the word secret digging until we see whether any charges are filed over all of this. Zahi Hawass about to be confronted by a general and by the police. And they're digging, or they may already be into that chamber. That's the news that we were waiting to break. The pictures, the photograph should be up on the website shortly. I'll check into it, and we'll be back in moment. I'm Art Bell. This is CBC.
 
-[02:41:15] Ross Mitchell:  
-Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+[02:41:15] Ross Mitchell (recording):  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:41:36] Art Bell:  
 It is, and we'll get back to my guests Larry Hunter and Richard C. Hoagland in a moment.   All right, back now to my guests, and by now you know what's going on. Larry Hunter and of course Richard C. Hoagland. Gentlemen, welcome back. Actually, we still really do maintain the great majority of our affiliates at this hour. I had forgotten we shifted the whole program an hour earlier. I'm not even used to it myself yet. So we have the majority of the audience with us.
@@ -2269,7 +2269,7 @@ Be in my notes because over the last, well, ever since I exposed the sabotage ag
 [02:58:54] Art Bell:  
 Larry and Richard, hold on. We'll be back to you in a moment. So, folks, minus some of the details, you've got the story. They've been digging and digging, and nobody knew about it until now.
 
-[02:59:14] Ross Mitchell:  
+[02:59:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:00:20] Art Bell:  
