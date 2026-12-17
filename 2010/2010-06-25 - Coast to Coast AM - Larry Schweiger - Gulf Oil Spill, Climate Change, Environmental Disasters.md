@@ -89,10 +89,10 @@ Oh my gosh, Larry! We're already at the bottom. They are. I can't believe the ti
 
 Voila, the other side of the world. Hi, everybody. Well, my guest is Larry Schweiger, who is indeed the chief executive officer of the National Wildlife Federation. Very concerned about what's going on, as you might imagine. I am. I'm always astounded at the political anger that just spews forth like a Philippine volcano, it's getting active. You know, when you start talking about global warming or you begin talking about anything environmental, it's like real anger, real anger. Lies, lies, globalist, on and on and on. That's putting it mildly. I'm paraphrasing. I couldn't read a lot of what's being sent. It's so political. It's pathetic. Do you honestly not think this is going? Well, anyway, we've got things to do.
 
-Look, Ian Punnett is going to be here, I believe, tomorrow night. But he's also here right now to tell you about tomorrow night. Good evening,
+Look, Ian Punnett is going to be here, I believe, tomorrow night. But he's also here right now to tell you about tomorrow night. Good evening.
 
 [00:21:42] Ian Punnett:  
-Art. You know, it's funny you should bring that up. And good evening to you. The in the first hour we're going to revisit last week's guest. We talked to Dr. Peter Ward, who's professor at University of Washington, about what's going on in the Gulf. And he we talked about the possibility of this Gulf oil spill. What would have to be happening before this became a planet killer? What would be the triggers? What would have to be the dominoes that would have to fall? And the subject came up about methane buildup in the Persian sorry in the Gulf of Mexico as a result of all this decaying matter.
+Art, you know, it's funny you should bring that up. And good evening to you. The in the first hour we're going to revisit last week's guest. We talked to Dr. Peter Ward, who's professor at University of Washington, about what's going on in the Gulf. And he we talked about the possibility of this Gulf oil spill. What would have to be happening before this became a planet killer? What would be the triggers? What would have to be the dominoes that would have to fall? And the subject came up about methane buildup in the Persian sorry in the Gulf of Mexico as a result of all this decaying matter.
 
 [00:22:18] Art Bell:  
 Right.
