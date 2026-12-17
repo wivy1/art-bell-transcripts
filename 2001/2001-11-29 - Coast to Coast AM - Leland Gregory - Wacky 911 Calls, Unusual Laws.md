@@ -748,7 +748,7 @@ You trick people into believing that they're seeing one thing when they're getti
 [00:40:09] Art Bell:  
 Well, so there you are. So they got that guy. They got him. The guy's good. I'd still like to see him levitate. I'm kind of into levitation. Wouldn't that be fun to be able to levitate, just sort of hang in midair and relax?
 
-[00:41:01] Ross Mitchell:  
+[00:41:01] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:41:06] Art Bell:  
