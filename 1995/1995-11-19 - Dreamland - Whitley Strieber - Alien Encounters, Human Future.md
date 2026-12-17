@@ -380,7 +380,7 @@ For a.
 [00:38:18] Art Bell:  
 We're going to hold it right there. We're at a break. We'll be right back. Whitley Strieber is my guest.
 
-[00:38:29] Ross Mitchell:  
+[00:38:29] Ross Mitchell (recording):  
 Seven one two two two, or the wild card line at 702-727-1295. This is the CBC Radio Network.
 
 [00:38:38] Art Bell:  
