@@ -4,7 +4,7 @@
 **Guest:** Arvol Looking Horse  
 **Topics:** Lakota Prophecies, Earth Changes, Lakota Spirituality  
 
-[00:00:00] Ross Mitchell:  
+[00:00:00] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wild Card line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:01:18] Art Bell:  
@@ -102,7 +102,7 @@ I am. I just got done with our Sundance. I sacrificed myself to the Tree of Life
 [00:18:29] Art Bell:  
 I really must understand more about the white buffalo, and I think many people want to know about that. So hold on, we are at the bottom of the hour. Chief Arvol Looking Horse is my guest, and we've got a lot to learn. I've got a lot to learn, certainly, about these Indian nations about which I know so very little, and that includes the White Buffalo. We obviously have the right man to tell us about this, and he'll be right back.
 
-[00:19:59] Ross Mitchell:  
+[00:19:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:20:35] Art Bell:  
@@ -468,7 +468,7 @@ Yeah, they are very important. But we're not communicating to our children, and 
 [01:00:17] Art Bell:  
 Chief, hold on, we're at the bottom of the hour. I would like to open up some phone lines and allow some of you to ask questions. No doubt, the ones I haven't gotten to. I'm Art Bell. This is Coast to Coast AM.
 
-[01:00:44] Ross Mitchell:  
+[01:00:44] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:01:51] Art Bell:  
@@ -765,7 +765,7 @@ Yeah, I'd like to stay one more hour.
 [01:19:00] Art Bell:  
 Good, please stay right where you are then, and we'll be right back. My guest, we are honored to have Chief Arvol Looking Horse here, Chief of the Lakota, Dakota, and Nakota spiritual leader. I'm Art Bell. This is Coast to Coast AM.
 
-[01:20:06] Ross Mitchell:  
+[01:20:06] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033, west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:20:45] Art Bell:  
