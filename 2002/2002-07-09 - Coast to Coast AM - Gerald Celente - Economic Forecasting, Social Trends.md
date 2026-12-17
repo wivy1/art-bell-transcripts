@@ -391,7 +391,7 @@ Yeah, I have Matt back.
 I should. I really should.
 
 [00:32:10] Caller 7 (Daniel):  
-Yeah, but I think that the trend right now is people don't want to look at the end you know the actual end, but they're still intrigued. It's almost like going by and seeing an accident that you don't really want to look at it, but you know it interests you still.
+Yeah, but I think that the trend right now is people don't want to look at the end you know the actual end, but they're so intrigued. It's almost like going by and seeing an accident that you don't really want to look at it, but you know it interests you still.
 
 [00:32:24] Art Bell:  
 Yes,
@@ -766,7 +766,7 @@ Please.
 We call it the five O's. The first one is overproduction. Worldwide, there's overproduction. I could get anything you could get made anyplace else, and then the second one is overcapacity. They've done it. I go now into a store, a Marshalls. I'll buy a Donna Karan shirt that has a $58 retail value that was made in Kazakhstan, and now it's selling for $12 with that little red tag on it. Here's the difference. In the old days, when I was a kid, I used to hear no one has the skilled workforce of the American worker. Well, guess what? That's not true anymore. Number two is when I was a kid and coming from a large family of seven children. When you bought something inexpensive in the stores, it was cheap. It was made cheap. It looked cheap. Now you can buy good at a low price. The third O is overpopulation. If you start from whenever zero was and go to 1920, there were 2 billion people. Now we have 6 billion people. What that means with overpopulation is you have a nearly infinite supply of cheap labor, according to the World Bank, widely.
 
 [00:55:27] Art Bell:  
-But you know, you know what you're saying. Sounds kind of good in a way. I mean, if we can continue to be the masters of information technology, and we can sort of continue to-I don't know how else to put it-rule the world more or less, then you know, goods are cheap and plenty, and that's a good thing, isn't it?
+But you know, you know what you're saying. It sounds kind of good in a way. I mean, if we can continue to be the masters of information technology, and we can sort of continue to-I don't know how else to put it-rule the world more or less, then you know, goods are cheap and plenty, and that's a good thing, isn't it?
 
 [00:55:49] Gerald Celente:  
 It's a good thing if you're only selling information technology, and the rest of the world needs it, and you're the only one that has it. But how about all these other jobs that you need in the United States? For instance, only 25% of our adult population has four years of college or more, and today, really, a college diploma is worth a little bit more than a high school diploma when I got out of school. So what I'm saying is, in the old days,
@@ -925,7 +925,7 @@ You know I'm an Italian. If the Italians did what these guys are doing, they'd c
 Yeah, watching the Wall Street reporters, you know, on CNBC and the Fox Financial Channel and stuff, is almost it's almost entertainment, actually. You know, they're pulling out their hair on TV.
 
 [01:10:59] Gerald Celente:  
-Yeah, well, you know, and what I love is like how these guys on CNBC that got call the economy wrong continually. Now they've even they've the Peter Principle is at work. They've elevated them to their highest level of incompetency. Now they even comment on foreign policy issues.
+Yeah, well, you know, and what I love is like how these guys on CNBC that got called the economy wrong continually. Now they've even they've the Peter Principle is at work. They've elevated them to their highest level of incompetency. Now they even comment on foreign policy issues.
 
 [01:11:18] Art Bell:  
 Yeah, yeah.
@@ -1602,13 +1602,13 @@ I don't know. I'm not going to recognize it from that. I guarantee you.
 All right. Okay. All right. Anyway, first of all, I wanted to say that you know, back in the '60s, we had an expression, "Tell it like it is," and from my point of view, your guest is doing exactly that, and I just was wondering how he goes about doing his research, and also, you know, who, like, are there institutions that buy this research, or what? How is it disseminated? And you know,
 
 [02:10:48] Gerald Celente:  
-What we say that current events form future trends. We don't use inside information. We read a lot of newspapers. For instance, you can read the New York Times, USA Today, and the Financial Times, and you'll get a good enough take on what's going on. The secret is to read with a purpose, and that means you're looking for trend information within it, and you have to discard as you're reading the spin, so they may use words like militant, right wing, left wing, terrorist, and you can see how they're skewing the story. We try to just find whatever facts are there, if they are facts, and you could start seeing the progression take place. The other trick is that you have to stay tuned all the time. We say that if you miss three days of news, and I'm talking about intense news, then it's like walking in on the second act of a play.
+What we say that current events form future trends. We don't use inside information. We read a lot of newspapers. For instance, you can read the New York Times, USA Today, and the Financial Times, and you'll get a good enough take on what's going on. The secret is to read with a purpose, and that means you're looking for trend information within it, and you have to discard as you're reading the spin, so they may use words like militant, right wing, left wing, terrorist, and you can see how they're skewing the story. We try to just find whatever facts are there, if they are facts, and you can start seeing the progression take place. The other trick is that you have to stay tuned all the time. We say that if you miss three days of news, and I'm talking about intense news, then it's like walking in on the second act of a play.
 
 [02:11:43] Art Bell:  
 It is, yes.
 
 [02:11:44] Gerald Celente:  
-So that's what all we do, but we do it with we're political atheists. We don't look at the world for the way we want it to be. We're issues and events. We look at them for what they are.
+So that's what all we do, but we do it with we're political atheists. We don't look at the world for the way we want it to be, or issues and events. We look at them for what they are.
 
 [02:11:55] Art Bell:  
 Well, now, are you really a political atheist?
