@@ -2168,7 +2168,13 @@ We shall see indeed. And thank you for the call from right here in Pahrump.
 Thank you. Happy New Year.
 
 [01:54:16] Art Bell:  
-Take care. And that is indeed what he's listening to: KNYE. And that, by the way, for those who ask, stands for Nye County, the county in which I live. That's N Y E, Nye County. Kind of an unusual county as counties go, by the way. If you would like to email me, you may do so. I'm Art Bell at `aol.com`, or perhaps better, because it's a little bigger, Art Bell at mindspring dot com. That's A R T B E L L at mindspring M I N D S P R I N G dot com. And I would love to hear from you. I simply would love it, as I love being on the air. Really is a blast. Wildcard line, if you got a fast one for me, I'll squeeze you in. Hello. Hello. Yes, sir.
+Take care. And that is indeed what he's listening to: KNYE. And that, by the way, for those who ask, stands for Nye County, the county in which I live. That's N Y E, Nye County. Kind of an unusual county as counties go, by the way. If you would like to email me, you may do so. I'm Art Bell at `aol.com`, or perhaps better, because it's a little bigger, Art Bell at mindspring dot com. That's A R T B E L L at mindspring M I N D S P R I N G dot com. And I would love to hear from you. I simply would love it, as I love being on the air. Really is a blast. Wildcard line, if you got a fast one for me, I'll squeeze you in. Hello.
+
+[01:55:07] Caller 46 (Rick):  
+Hello?
+
+[01:55:07] Art Bell:  
+Yes, sir.
 
 [01:55:09] Caller 46 (Rick):  
 Hello, Art.
