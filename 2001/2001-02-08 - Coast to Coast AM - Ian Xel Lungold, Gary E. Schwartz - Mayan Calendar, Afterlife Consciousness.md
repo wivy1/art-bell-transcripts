@@ -5,7 +5,7 @@
 **Topics:** Mayan Calendar, Afterlife Consciousness  
 
 [00:00:24] Art Bell:  
-From the high desert and the Great American Southwest, I bid you all good evening and/or good morning, as the case may be, and welcome to the best nighttime talk radio in the world, stretching virtually across the world from Guam in the west to the U.S. Virgin Islands in the east, south into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Howdy! First of all, I would like to welcome yet another new affiliate. That would be KSUE in Susanville, California. 1240 on the dial there. So, hello, Susanville. Listen, Keith Rowland, my esteemed webmaster, has a come up with a really, I think, unique feature. Most radio programs will not list the affiliates that they're run on, and there is a reason they do that. They're usually afraid that other networks or radio shows will try and steal them away. Well, we list our affiliates, and boy, did Keith come up with a cool way of doing it! If you go to my website at `www.artbell.com`, and you go to the "What's New" thing on the left there, you'll see an updated affiliates list. But what a unique way of doing it! There is a picture of the United States, Hawaii, Alaska, Guam, and all the various states. And wherever you live, all you have to do is click on that state, and voila! All of the affiliates in your state, in your area, will be listed. That is pretty cool work, if I do say so myself. And I do. It's not mine; it's Keith's. Really cool stuff. So if you're looking for an affiliate in your area, that's the way to do it. Just go up there and click on your state. I see that he had to use extensions for all the northeast states that are so close together. But it's really cool. You just click on whatever state you're in, take a look, see, and it'll tell you all the affiliates that are there. That is pretty cool stuff. So that's on the website right now at `www.artbell.com`. In the news tonight, let me see. Sharon defers talks after car bomb. Figures. New quakes hit India. That's pretty serious. A 5.3 magnitude injures 25. Doesn't kill anybody yet that we know of. Let's see. Congress reviews Bush tax plan. Argentina won't enter arms race. That's about as interesting as it gets. Couple of items. Somebody, I don't know how this got out. It's not real. Wasn't really a secret, but somehow it got out. Somebody sent me an email saying someone told me Dan Aykroyd was going to be on the show. Is this true? He's not on the limited list on the website. Yes, it's true. Dan Aykroyd is going to be on. Dan Aykroyd had a very serious UFO sighting. A very very serious UFO sighting, and so we're scheduling Dan Aykroyd for some time toward the end of the month. So it's true. I just don't know how it got out. All right. In a moment, we're going to do something a little different. I ran into somebody today who sent me a fax that I thought was really cool, interesting. It just said, "Time is not speeding up; creation is." And he goes on to say, "We now have scientific proof from every discipline imaginable that the Mayan calendar is the timing of the unfolding of all creation slash evolution for the last 16.4 billion years. We now know the exact schedule. Get this: the exact schedule of creation, including the future. We now can prove, as if it was needed, that more and more is happening in every second. It's the quickening with a different, a sort of different angle here, very different angle. Creation, my guest says is speeding up. My guest is going to be Ian Xel Lungold, and I really want to know what he's talking about. He's a layman. He's, however, done some work, scientific work in this area, with some credentialed scientists, and so I'm very curious about what the man has to say. In a moment, we will find out. Here's somebody who wants to keep our current sounder. You know the trash cans falling down the stairs. It's Larice who says, and why did ten-year-old Scarlet push her grandparents' metal trash cans down the wooden stairs? Because it sounds so cool, of course. Ha! Look at those cans go. All right. Good morning, everybody. Here we go. This is Ian Xel Lungold. Ian, welcome to the program.
+From the high desert and the Great American Southwest, I bid you all good evening and/or good morning, as the case may be, and welcome to the best nighttime talk radio in the world, stretching virtually across the world from Guam in the west to the U.S. Virgin Islands in the east, south into South America, north all the way to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Howdy! First of all, I would like to welcome yet another new affiliate. That would be KSUE in Susanville, California. 1240 on the dial there. So, hello, Susanville. Listen, Keith Rowland, my esteemed webmaster, has come up with a really, I think, unique feature. Most radio programs will not list the affiliates that they're run on, and there is a reason they do that. They're usually afraid that other networks or radio shows will try and steal them away. Well, we list our affiliates, and boy, did Keith come up with a cool way of doing it! If you go to my website at `www.artbell.com`, and you go to the "What's New" thing on the left there, you'll see an updated affiliates list. But what a unique way of doing it! There is a picture of the United States, Hawaii, Alaska, Guam, and all the various states. And wherever you live, all you have to do is click on that state, and voila! All of the affiliates in your state, in your area, will be listed. That is pretty cool work, if I do say so myself. And I do. It's not mine; it's Keith's. Really cool stuff. So if you're looking for an affiliate in your area, that's the way to do it. Just go up there and click on your state. I see that he had to use extensions for all the northeast states that are so close together. But it's really cool. You just click on whatever state you're in, take a look, see, and it'll tell you all the affiliates that are there. That is pretty cool stuff. So that's on the website right now at `www.artbell.com`. In the news tonight, let me see. Sharon defers talks after car bomb. Figures. New quakes hit India. That's pretty serious. A 5.3 magnitude injures 25. Doesn't kill anybody yet that we know of. Let's see. Congress reviews Bush tax plan. Argentina won't enter arms race. That's about as interesting as it gets. Couple of items. Somebody, I don't know how this got out. It's not real. Wasn't really a secret, but somehow it got out. Somebody sent me an email saying someone told me Dan Aykroyd was going to be on the show. Is this true? He's not on the limited list on the website. Yes, it's true. Dan Aykroyd is going to be on. Dan Aykroyd had a very serious UFO sighting. A very very serious UFO sighting, and so we're scheduling Dan Aykroyd for some time toward the end of the month. So it's true. I just don't know how it got out. All right. In a moment, we're going to do something a little different. I ran into somebody today who sent me a fax that I thought was really cool, interesting. It just said, "Time is not speeding up; creation is." And he goes on to say, "We now have scientific proof from every discipline imaginable that the Mayan calendar is the timing of the unfolding of all creation slash evolution for the last 16.4 billion years. We now know the exact schedule. Get this: the exact schedule of creation, including the future. We now can prove, as if it was needed, that more and more is happening in every second." It's the quickening with a different, a sort of different angle here, very different angle. Creation, my guest says, is speeding up. My guest is going to be Ian Xel Lungold, and I really want to know what he's talking about. He's a layman. He's, however, done some work, scientific work in this area, with some credentialed scientists, and so I'm very curious about what the man has to say. In a moment, we will find out. Here's somebody who wants to keep our current sounder. You know the trash cans falling down the stairs. It's Larice who says, and why did ten-year-old Scarlet push her grandparents' metal trash cans down the wooden stairs? Because it sounds so cool, of course. Ha! Look at those cans go. All right. Good morning, everybody. Here we go. This is Ian Xel Lungold. Ian, welcome to the program.
 
 [00:05:21] Ian Xel Lungold:  
 Good morning.
@@ -17,7 +17,7 @@ Good morning. Every now and then, I take somebody like yourself that just faxes 
 Absolutely.
 
 [00:05:36] Art Bell:  
-Okay. Now, time is not speeding up. Creation is. First of all, you said creation slash evolution. So I guess we got to get that straight. Does is there any? Do you have a preference, or could it be either or? Either or. Either or.
+Okay. Now, time is not speeding up. Creation is. First of all, you said creation slash evolution. So I guess we ought to get that straight. Does is there any? Do you have a preference, or could it be either or? Either or. Either or.
 
 [00:05:53] Ian Xel Lungold:  
 Yes.
@@ -32,7 +32,7 @@ Creation is evolving.
 Creation is evolving.
 
 [00:06:00] Ian Xel Lungold:  
-Is evolving.
+Consciousness is evolving.
 
 [00:06:01] Art Bell:  
 Yeah. Okay. I can get behind that. It could be either one, really, or both. Actually, in other words, it could be what we call evolution. It could have begun. I suppose the whole thing could have started as the process of creation, and evolution is what we see unfolding scientifically.
@@ -68,13 +68,13 @@ Yes.
 Right. Gotcha. All right, but you say it's speeding up.
 
 [00:07:29] Ian Xel Lungold:  
-Right. Well, actually, my encounter, like I said, was built on nine different levels. The first level was 16.4 billion years or so long.
+Right. Well, actually, the Mayan calendar, like I said, was built on nine different levels. The first level was 16.4 billion years or so long.
 
 [00:07:40] Art Bell:  
 Boom.
 
 [00:07:42] Ian Xel Lungold:  
-The second level is some 820 million years long. Now, each of these levels turns out to be 20 times shorter than the level it just that came before it.
+The second level is some 820 million years long. Now, each of these levels turns out to be 20 times shorter than the level that came before it.
 
 [00:07:59] Art Bell:  
 Uh huh. Hence the speeding up.
@@ -83,19 +83,13 @@ Uh huh. Hence the speeding up.
 Well, when we look at the historical record, we can see that the same amount of change happens in each one of these stages, but in 20 times less.
 
 [00:08:15] Art Bell:  
-Faster and faster and
-
-[00:08:16] Ian Xel Lungold:  
-Faster.
-
-[00:08:17] Art Bell:  
-Okay,
+Faster and faster and faster. Okay.
 
 [00:08:18] Ian Xel Lungold:  
 And this is what you were describing as the quickening.
 
 [00:08:22] Art Bell:  
-That I just called it that for lack of any anything else. I could feel it. I could sense it. I knew it, and so I began to document it, and I wrote that book. You know, it's called the quickening. And but your explanation sounds quite logical to me thus far.
+That I just called it that for lack of any anything else. I could feel it. I could sense it. I knew it, and so I began to document it, and I wrote that book. You know, it's called The Quickening. And but your explanation sounds quite logical to me thus far.
 
 [00:08:37] Ian Xel Lungold:  
 Actually, that's what I've found too. I've been talking to a lot of people about this since I was introduced to the subject about a year and a half ago, and everyone that I've talked to has experienced an acceleration of events in their life, or breakthroughs, or developments in their lives. There is just no disagreement that more and more is happening in everybody's life, in every moment of everybody's life.
@@ -116,7 +110,7 @@ Well, let's do a little bit of background first.
 Sure. Oh, sure.
 
 [00:09:37] Ian Xel Lungold:  
-Because the future is predicated on what has already passed. We can predict the future in general by looking at the patterns of the past, this is actually what the Mayan civilization had going for it for its five thousand years of existence, and now we're coming up on a time when we can once again view this information and apply it to our future as predictions. So let's take a look at the different cycles and what those cycles have produced.
+Because the future is predicated on what has already passed. We can predict the future in general by looking at the patterns of the past, this is actually what the Mayan civilization had going for it for its 5,000 years of existence, and now we're coming up on a time when we can once again view this information and apply it to our future as predictions. So let's take a look at the different cycles and what those cycles have produced.
 
 [00:10:10] Art Bell:  
 Now you did this by correlating two calendars, right? The Mayan and the Gregorian.
@@ -215,7 +209,7 @@ Right.
 And we should look at the end of the Mayan calendar in a very similar way.
 
 [00:15:29] Art Bell:  
-Okay, but again, you now say you cannot project from that which has ended, or can you? Because in here, in the facts you sent, you're saying yes, you can. Creation is speeding up, and that we can virtually tell that what's going to happen in the future,
+Okay, but again, you now say you cannot project from that which has ended, or can you? Because in here, in the fax you sent, you're saying yes, you can. Creation is speeding up, and that we can virtually tell that what's going to happen in the future,
 
 [00:15:46] Ian Xel Lungold:  
 Up till a certain point, and then we're going to have conjecture after that. Because once the Mayan calendar ends, pretty much its prediction ends. But we can extrapolate what happens after that. But what I think that we should go over a little bit about this Mayan calendar to show people what kinds of things have happened, how we came to understand how we can predict anything.
@@ -236,10 +230,10 @@ Here we go. Now each of these nine levels has thirteen sections. It starts with 
 Okay.
 
 [00:17:27] Ian Xel Lungold:  
-Or excuse me, the first cell of life, one point six, one point two six billion years ago, one and a quarter billion years ago. Then the next cycle, called the mammalian cycle, was 820 million years long, and it was its product in the last part of it was the first animal, some 850 million years ago. Then we come into the familial cycle. Now the familial cycle was a consciousness that was earned or evolved to by the first anthropoids, the monkeys. We went from that into a 2 million-year-long cycle called the tribal cycle, and this is when the first humans appeared and formed tribes. After that was the cultural cycle. The cultural cycle has been running for a hundred and two thousand years, and this was actually in the seventh day of that we got to where we were moved into the national cycle, which was when written language was invented, as well as the first nation, Egypt, and things like bronze were invented right during that period of time. That's a 5,125-year-long cycle. The planetary cycle, which we have just moved out of, was 256 years long. This was the period of industrialism, starting in 1775.
+Or excuse me, the first cell of life, 1.6, 1.26 billion years ago, one and a quarter billion years ago. Then the next cycle, called the mammalian cycle, was 820 million years long, and it was its product in the last part of it was the first animal, some 850 million years ago. Then we come into the familial cycle. Now the familial cycle was a consciousness that was earned or evolved to by the first anthropoids, the monkeys. We went from that into a 2 million-year-long cycle called the tribal cycle, and this is when the first humans appeared and formed tribes. After that was the cultural cycle. The cultural cycle has been running for 102,000 years, and this was actually in the seventh day of that we got to where we were moved into the national cycle, which was when written language was invented, as well as the first nation, Egypt, and things like bronze were invented right during that period of time. That's a 5,125-year-long cycle. The planetary cycle, which we have just moved out of, was 256 years long. This was the period of industrialism, starting in 1775.
 
 [00:19:09] Art Bell:  
-Certainly was, yes.
+It certainly was, yes.
 
 [00:19:11] Ian Xel Lungold:  
 And we then moved into the galactic cycle, which started January 5th, 1999, and it will be running for 12.8 years.
@@ -278,7 +272,7 @@ It may be.
 It may be the physical end of us.
 
 [00:19:48] Ian Xel Lungold:  
-Maybe. But what I want to point up here is that every bit, each one of these cycles contains the same amount of creation in twenty times less time. The same amount of creation that took for in sixteen point four billion years, when creation was moving very slow, is going to happen now in these twelve point eight years. And the same amount of creation, the same amount of change in all of our lives, the same amount of technology increase, the same amount of understanding that we will increase in this last 12.8 years will happen in the last 260 days as well.
+Maybe. But what I want to point up here is that every bit, each one of these cycles contains the same amount of creation in 20 times less time. The same amount of creation that took for in 16.4 billion years, when creation was moving very slow, is going to happen now in these 12.8 years. And the same amount of creation, the same amount of change in all of our lives, the same amount of technology increase, the same amount of understanding that we will increase in this last 12.8 years will happen in the last 260 days as well.
 
 [00:20:27] Art Bell:  
 Oh, brother, that's some cycle.
@@ -290,7 +284,7 @@ It's really tremendous.
 All right, hold it right there. We'll be right back. He took 100 pounds of clay and made a really cute Raiders cheerleader. I'm Art Bell, and this is Coast to Coast AM. In one of those cycles and moving pretty fast. Stay right where you are.
 
 [00:22:10] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295, to talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295, to talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:22:44] Art Bell:  
 Well, all right, I think I understand all of this. In other words, these various periods on the Mayan calendar, these increasingly shorter and shorter periods of creation, all have within them the exact same amount of creation in a much shorter time. Until we're sort of squeezed into an extremely short amount of time, and then who knows what happens after that? That's what we're going to try to find out here in a moment. What happens after that, and what that means for all of us, makes sense. Well, all right. Socially, we seem to be on in a race. You know, it's just it's socially we're moving faster and faster, politically faster and faster, economically faster and faster. Not necessarily always up or down, but both directions, I suppose, in cycles. Environmentally, we're changing, in my opinion, far too fast. As a matter of fact, there was a story on the Drudge page about shark attacks on humans. You know, following what Linda said yesterday. Remember that about Alaska. You remember that? And now all of a sudden, we're finding out sharks are acquiring a greater taste for humans. Environmentally, we all know things are really rapidly changing, and not necessarily as we perceive it for the good. Once again, here is Ian Xel Lungold. Ian, so it as these periods shorten, everything speeds up.
@@ -308,7 +302,7 @@ Well, that's a good question, and that most of that information I have in detail
 All right. Yes. We'll get a link up now on the website to that.
 
 [00:24:40] Ian Xel Lungold:  
-Oh, thank you very much. Now, what I wanted to do really quickly is is give some credibility to this Mayan calendar and what we can actually prove about a very recent period of time and how these how things have unfolded along the Mayan calendar.
+Oh, thank you very much. Now, what I wanted to do really quickly is give some credibility to this Mayan calendar and what we can actually prove about a very recent period of time and how these how things have unfolded along the Mayan calendar.
 
 [00:24:56] Art Bell:  
 Good, go ahead, prove it.
@@ -326,7 +320,7 @@ Well, the days are periods of enlightenment or breakthroughs, and what we have h
 Indeed.
 
 [00:25:48] Ian Xel Lungold:  
-Twenty years later was the second day of the second day of the planetary cycle, and then the optical telegraph was developed by Paris-Lille in 1794.
+Twenty years later was the second day of the planetary cycle, and then the optical telegraph was developed by Paris-Lille in 1794.
 
 [00:26:05] Art Bell:  
 Okay.
@@ -371,7 +365,7 @@ Right. Gotcha.
 So, the actual technological developments have been following the Mayan calendar without anyone knowing about it.
 
 [00:26:59] Art Bell:  
-I'm with you. How now? You do say in the facts that you sent me that you know the exact schedule of creation, including the future. Did you mean that?
+I'm with you. How now? You do say in the fax that you sent me that you know the exact schedule of creation, including the future. Did you mean that?
 
 [00:27:09] Ian Xel Lungold:  
 Yes, in general. What that means is that there are certain purposes or certain outcomes of each one of these sections.
@@ -425,7 +419,7 @@ Wow. So we're close.
 We are very close.
 
 [00:28:27] Art Bell:  
-And getting closer all the time, according your theory,
+And getting closer all the time, according to your theory.
 
 [00:28:31] Ian Xel Lungold:  
 Yes,
@@ -434,19 +428,19 @@ Yes,
 It kind of makes sense to me. Can you go beyond the next? Can you go to the next step?
 
 [00:28:40] Ian Xel Lungold:  
-Yes, as a matter of fact, let's talk about the day five, the fifth day of every one of these cycles was a huge breakthrough for consciousness. In the cellular cycle, during day five, we actually had the solar system disk formed. That was six point five billion years ago.
+Yes, as a matter of fact, let's talk about the day five, the fifth day of every one of these cycles was a huge breakthrough for consciousness. In the cellular cycle, during day five, we actually had the solar system disk formed. That was 6.5 billion years ago.
 
 [00:28:58] Art Bell:  
 That was a big one.
 
 [00:28:59] Ian Xel Lungold:  
-In the mammalian cycle, some three hundred and fifteen million years ago, there was a transition of life from sea to land.
+In the mammalian cycle, some 315 million years ago, there was a transition of life from sea to land.
 
 [00:29:08] Art Bell:  
 Yes.
 
 [00:29:08] Ian Xel Lungold:  
-In the anthropoid cycle, some sixteen million years ago, we had the advent of color vision in the human cycle or the cultural cycle. Excuse me, tribal cycle. Some eight hundred thousand years ago, the discovery of fire, just before the ice age. In the cultural cycle, some forty thousand years ago, we have aesthetics, art, the beginning, as I was saying before, of telepathy. The great cycle, which was the national cycle, this is the five thousand one hundred twenty-five year cycle of all of written history. That the fifth day of that was A.D. forty, which was when Jesus Christ walked the earth.
+In the anthropoid cycle, some 16 million years ago, we had the advent of color vision in the human cycle or the cultural cycle. Excuse me, tribal cycle. Some 800,000 years ago, the discovery of fire, just before the ice age. In the cultural cycle, some 40,000 years ago, we have aesthetics, art, the beginning, as I was saying before, of telepathy. The great cycle, which was the national cycle, this is the 5,125-year cycle of all of written history. That the fifth day of that was A.D. 40, which was when Jesus Christ walked the earth.
 
 [00:29:56] Art Bell:  
 If mankind is to acquire the ability to think across space and/or time, telepathy, to transmit messages from human to human in the classic form of telepathy, how would you imagine this to unfold? Would it be a creation-type change, where newborns would begin to have this ability? Would those who are living at that time begin to acquire that ability? How might it manifest itself?
@@ -494,22 +488,22 @@ There was the finishing of the Panama Canal, which is a very important work of m
 That's right, and then you're screaming and yelling, and mom's putting stuff on your knees.
 
 [00:32:31] Ian Xel Lungold:  
-Right, and some of us have used a hammer, you know, and applied the hammer to the wrong spot. Yeah, that kind of thing happens. Now in the cellular cycle, five billion years ago, we had a meteor bombardment here on Earth for some two hundred million years.
+Right, and some of us have used a hammer, you know, and applied the hammer to the wrong spot. Yeah, that kind of thing happens. Now in the cellular cycle, 5 billion years ago, we had a meteor bombardment here on Earth for some 200 million years.
 
 [00:32:48] Art Bell:  
 Well, what would you imagine for this upcoming dark cycle with everything speeding up? The dark side would speed up as well, I imagine.
 
 [00:32:58] Ian Xel Lungold:  
-Yes, some people are going to experience a lot more stress, and then go through psychological changes because of that. Some people are going to exhibit another completely opposite effect in finding more of a peace of a natural order. And it depends on which way you're paying attention, which way your intention goes, as to what kind of experience you're going to have. But in the fifth night, there is always a disaster, and what we have coming up on us is a fifth night. And I wanted to kind of go through some of these path cycles to give people a perspective of what's coming up,
+Yes, some people are going to experience a lot more stress, and then go through psychological changes because of that. Some people are going to exhibit another completely opposite effect in finding more of a peace of a natural order. And it depends on which way you're paying attention, which way your intention goes, as to what kind of experience you're going to have. But in the fifth night, there is always a disaster, and what we have coming up on us is a fifth night. And I wanted to kind of go through some of these past cycles to give people a perspective of what's coming up,
 
 [00:33:45] Art Bell:  
 And so what might we expect in the fifth night?
 
 [00:33:48] Ian Xel Lungold:  
-Well, here in the mammalian cycle we had the Permo-Triassic extinction of ninety-seven percent of all life. In the human cycle we had the Holocene Ice Age. In the cultural cycle we had the extinction of the Neanderthals. In the national cycle there was the collapse of Rome. In the planetary cycle was World War II and the development of atomic bombs.
+Well, here in the mammalian cycle we had the Permo-Triassic extinction of 97% of all life. In the human cycle we had the Holocene Ice Age. In the cultural cycle we had the extinction of the Neanderthals. In the national cycle there was the collapse of Rome. In the planetary cycle was World War II and the development of atomic bombs.
 
 [00:34:09] Art Bell:  
-Right
+Right.
 
 [00:34:09] Ian Xel Lungold:  
 Now these were all in the fifth night. We have a fifth night that we're approaching. It will actually occur or start occurring on November 18th of 2007.
@@ -536,7 +530,7 @@ And what happens then is the momentum, the mass of that whole weight is rolling 
 And it would be at this point just conjecture on your part to say what that anything would be.
 
 [00:35:21] Ian Xel Lungold:  
-In this case, anything in the five billion years ago was a meteor bombardment. The next was the Permo-Triassic extinction period. So many things that
+In this case, anything in the 5 billion years ago was a meteor bombardment. The next was the Permo-Triassic extinction period. So many things that
 
 [00:35:35] Art Bell:  
 Well, according to the kind of acceleration and change you're talking about, we're going to bump straight into a black hole or something.
@@ -578,7 +572,7 @@ And adaptation.
 So you can't really.
 
 [00:36:34] Ian Xel Lungold:  
-If we do it consciously, we will have a much smoother transition. You see, the World War II was a very definite intent. It was an intent, a focused intent to dominate the world, which is not necessarily a good one, but it was definitely a focused intent. The extinction of ninety percent of all life was not as focused of an intent; it was a general intent. So we can see that consciousness is becoming more and more conscious, more and more in control of its own destiny. And that's where we're coming up on. That's what's most important about getting this understanding and substantiating these facts for yourself-not just believing it, not just listening to a little blurb on the radio about it, but actually really getting in there and knowing these, recognizing this pattern. Because with that recognition, we as a race will be able to take huge step forward in our own consciousness.
+If we do it consciously, we will have a much smoother transition. You see, the World War II was a very definite intent. It was an intent, a focused intent to dominate the world, which is not necessarily a good one, but it was definitely a focused intent. The extinction of 90% of all life was not as focused of an intent; it was a general intent. So we can see that consciousness is becoming more and more conscious, more and more in control of its own destiny. And that's where we're coming up on. That's what's most important about getting this understanding and substantiating these facts for yourself, not just believing it, not just listening to a little blurb on the radio about it, but actually really getting in there and knowing these, recognizing this pattern. Because with that recognition, we as a race will be able to take huge steps forward in our own consciousness.
 
 [00:37:35] Art Bell:  
 All right. Well, just take a little piece of what's going on right now. I discuss it a lot. The environment.
@@ -704,10 +698,10 @@ Thank you very much.
 Take care, my friend. I'm Art Bell. This is Coast to Coast AM. Dr. Gary Schwartz up next.
 
 [00:43:12] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach out on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:43:48] Art Bell:  
-Good morning, everybody. Somebody just sent me a real quick message on the fast blast and said I saw an outside picture, which I sometimes, by the way, put up on the webcam during the day, and there was no pirate flag up. What happened? Well, we had fifty mile an hour winds. That's what happened, matey. And when you get fifty mile an hour winds, it'll take any flag and rip it to fresh shreds, and it's done that too. So when the winds increase exponentially around here, as in quickening weather, we take the flag down, so it may fly another day. Anyway, coming up in a moment is Dr. Schwartz, Dr. Gary E. R. Schwartz. I'll tell you all about him in just a moment. All right, comes now, Dr. Gary E. R. Schwartz, Ph.D. Actually, just before he gets here, we've got a new feature on the website, which I think is really cool. Keith really did this one up just right. And if you want to know where an affiliate is in your area, he's got a map of the U.S. with each state. Click on your state; it will then list all of the affiliates in your state by city and call letters and frequencies and what have you. Really, really a cool piece of programming. But somebody just pointed out to me that Keith has not put on St. Thomas in the Virgin Islands. I'll have to check that out. He may have missed the Virgin Islands. I guess he got Guam though. Gary E. R. Schwartz is a professor of psychology, medicine, neurology, psychiatry, and surgery. That's a lot at the University of Arizona. Director of the UA Human Energy Systems Laboratory and director of the Bioenergy Core at the UA Pediatric Alternative Medicine Research Center. He received his Ph.D. in clinical psychology from Harvard University, in 1971, was an assistant professor at Harvard for five years. He was a professor of psychology and psychiatry at Yale University, director of the Yale Psychophysiology Center, and co-director of the Yale Behavioral Medicine Clinic. Before moving to Arizona back in 1988, he has published more than 300 scientific papers, including six papers in the journal Science, very prestigious. Co-edited eleven academic books and written "The Living Energy Universe," and a lot more. But the living energy universe is an interesting concept, from the sub-atomic. Hello, from the subatomic to the cosmic, from cells and ideas to souls and God, all dynamic systems have memory. Using the tools of science, University of Arizona scientists Gary Schwartz and Linda Russek demonstrate that everything in the universe is alive, eternal, and evolving. That would include us, right? Their new model of life, the Universal Living Memory Theory, is reconfiguring the scientific landscape. Schwartz and Russek usher the reader through new doorways to profound discoveries. Here is stunning but sober emerging evidence that every idea ever thought and every awareness ever generated is even now contained in the universe as information or memory. That consciousness survives death. That God exists and is evolving. Dr. Schwartz is no longer on the phone. We're going to have to get him back on the phone again. I see. So I guess I can do that. Let me do that. In fact, as I speak to you, watch. I can do this. As I speak to you, I think these things happen in live radio. And with any luck at all, we'll have Dr. Schwartz with us in a moment. In fact, let me do this and this, and Dr. Schwartz.
+Good morning, everybody. Somebody just sent me a real quick message on the Fast Blast and said I saw an outside picture, which I sometimes, by the way, put up on the webcam during the day, and there was no pirate flag up. What happened? Well, we had 50-mile-an-hour winds. That's what happened, matey. And when you get 50-mile-an-hour winds, it'll take any flag and rip it to fresh shreds, and it's done that too. So when the winds increase exponentially around here, as in quickening weather, we take the flag down, so it may fly another day. Anyway, coming up in a moment is Dr. Schwartz, Dr. Gary E. R. Schwartz. I'll tell you all about him in just a moment. All right, comes now, Dr. Gary E. R. Schwartz, Ph.D. Actually, just before he gets here, we've got a new feature on the website, which I think is really cool. Keith really did this one up just right. And if you want to know where an affiliate is in your area, he's got a map of the U.S. with each state. Click on your state; it will then list all of the affiliates in your state by city and call letters and frequencies and what have you. Really, really a cool piece of programming. But somebody just pointed out to me that Keith has not put on St. Thomas in the Virgin Islands. I'll have to check that out. He may have missed the Virgin Islands. I guess he got Guam though. Gary E. R. Schwartz is a professor of psychology, medicine, neurology, psychiatry, and surgery. That's a lot at the University of Arizona. Director of the UA Human Energy Systems Laboratory and director of the Bioenergy Core at the UA Pediatric Alternative Medicine Research Center. He received his Ph.D. in clinical psychology from Harvard University, in 1971, was an assistant professor at Harvard for five years. He was a professor of psychology and psychiatry at Yale University, director of the Yale Psychophysiology Center, and co-director of the Yale Behavioral Medicine Clinic. Before moving to Arizona back in 1988, he has published more than 300 scientific papers, including six papers in the journal Science, very prestigious. Co-edited eleven academic books and written "The Living Energy Universe," and a lot more. But the living energy universe is an interesting concept, from the sub-atomic. Hello, from the subatomic to the cosmic, from cells and ideas to souls and God, all dynamic systems have memory. Using the tools of science, University of Arizona scientists Gary Schwartz and Linda Russek demonstrate that everything in the universe is alive, eternal, and evolving. That would include us, right? Their new model of life, the Universal Living Memory Theory, is reconfiguring the scientific landscape. Schwartz and Russek usher the reader through new doorways to profound discoveries. Here is stunning but sober emerging evidence that every idea ever thought and every awareness ever generated is even now contained in the universe as information or memory. That consciousness survives death. That God exists and is evolving. Dr. Schwartz is no longer on the phone. We're going to have to get him back on the phone again. I see. So I guess I can do that. Let me do that. In fact, as I speak to you, watch. I can do this. As I speak to you, I think these things happen in live radio. And with any luck at all, we'll have Dr. Schwartz with us in a moment. In fact, let me do this and this, and Dr. Schwartz.
 
 [00:48:07] Gary E. Schwartz:  
 Hello.
@@ -734,7 +728,7 @@ Okay.
 So let's see what we can do with this. This is quite a theory you have in this book. Explain it to me. That everything has memory. Basically, is it right?
 
 [00:48:36] Gary E. Schwartz:  
-That's correct. Now there are two two parts in order to explain this in simple language. The first is the realization that information, as well as energy, does not disappear when it goes out into space. And as we describe in the book, I tell this story of me sitting out in the in Vancouver. I don't know if you remember this, but where the light is coming off my body, and I'm had this realization. This is in the early 1980s when I was a professor at Yale, and I was reading this book about modern physics, and I was very confused about it. And I was in Vancouver, British Columbia, at the time. And anyway, it was two o'clock in the morning, and I'm sitting out pondering the nature of light, and the moon is shining, and I'm standing near to the window, and I can see thousands of houses to the light to the right that have lights on, and also thousands of houses to the left because I'm way up on a penthouse. And I realized that if I looked into those windows with a telescope, I could see what was happening in each of those.
+That's correct. Now there are two parts in order to explain this in simple language. The first is the realization that information, as well as energy, does not disappear when it goes out into space. And as we describe in the book, I tell this story of me sitting out in the in Vancouver. I don't know if you remember this, but where the light is coming off my body, and I'm had this realization. This is in the early 1980s when I was a professor at Yale, and I was reading this book about modern physics, and I was very confused about it. And I was in Vancouver, British Columbia, at the time. And anyway, it was two o'clock in the morning, and I'm sitting out pondering the nature of light, and the moon is shining, and I'm standing near to the window, and I can see thousands of houses to the light to the right that have lights on, and also thousands of houses to the left because I'm way up on a penthouse. And I realized that if I looked into those windows with a telescope, I could see what was happening in each of those.
 
 [00:49:48] Art Bell:  
 Might not want to, but yeah, right.
@@ -758,13 +752,13 @@ Right.
 Sorry, couldn't resist.
 
 [00:50:53] Gary E. Schwartz:  
-Yes, in fact, I tell the story that that after I realized that I was that I and everybody else was leaving there an imprint of this information going out into space, and that once it was going out there was no way to get rid of it. I realized that we had some kind of responsibility for the kind of energy and information we leave behind, and I immediately decided to lose weight. I didn't think to put my clothing on, by the way. But you know, humor aside, the whole basis of astrophysics is the idea that information and energy in the universe, when it gets out into the vacuum of space, it continues and doesn't really lose, you know, much of any of its integrity. That's why you can have satellites that can be put up in, you know, telescopes can be put up in satellites where they can look back to purportedly to photons that have been around for 12 billion years.
+Yes, in fact, I tell the story that after I realized that I was that I and everybody else was leaving there an imprint of this information going out into space, and that once it was going out there was no way to get rid of it. I realized that we had some kind of responsibility for the kind of energy and information we leave behind, and I immediately decided to lose weight. I didn't think to put my clothing on, by the way. But you know, humor aside, the whole basis of astrophysics is the idea that information and energy in the universe, when it gets out into the vacuum of space, it continues and doesn't really lose, you know, much of any of its integrity. That's why you can have satellites that can be put up in, you know, telescopes can be put up in satellites where they can look back to purportedly to photons that have been around for 12 billion years.
 
 [00:51:51] Art Bell:  
 Well, that's true, but that's in the vacuum of space. Here on Earth, we have to contend with atmosphere that diffuses light.
 
 [00:51:57] Gary E. Schwartz:  
-Right, it diffuses light, but the point that I'm trying to is to make is that in the vacuum of space, energy and information does not by itself degrade or disappear. So that's the first point, and then we'll get to what happens if the light is in fact contained or modified along the way, which is how it gets to the idea that this is not just dead information, but it is actually living information, and that's the second part of the analysis. But the first part we have to understand is that information and energy does not just simply quote disappear. It may be revised along the way, but it does not end. Otherwise, we could we couldn't have a science of astrophysics. So that's fact one. Now the second part, which is what makes the work exciting, is you take that idea and you combine it with the logic of how feedback works. Now, what's feedback? We take a microphone, for example, and plug it into a an amplifier with a speaker, and then we point the microphone toward the speaker, and what happens?
+Right, it diffuses light, but the point that I'm trying to make is that in the vacuum of space, energy and information does not by itself degrade or disappear. So that's the first point, and then we'll get to what happens if the light is in fact contained or modified along the way, which is how it gets to the idea that this is not just dead information, but it is actually living information, and that's the second part of the analysis. But the first part we have to understand is that information and energy does not just simply quote disappear. It may be revised along the way, but it does not end. Otherwise, we could we couldn't have a science of astrophysics. So that's fact one. Now the second part, which is what makes the work exciting, is you take that idea and you combine it with the logic of how feedback works. Now, what's feedback? We take a microphone, for example, and plug it into an amplifier with a speaker, and then we point the microphone toward the speaker, and what happens?
 
 [00:53:07] Gary E. Schwartz:  
 Well, hey, you did that.
@@ -773,7 +767,7 @@ Well, hey, you did that.
 I'm fast.
 
 [00:53:10] Gary E. Schwartz:  
-Very fast. I'm impressed.
+You're very fast. I'm impressed.
 
 [00:53:12] Art Bell:  
 That's feedback for you.
@@ -797,7 +791,7 @@ So, now the question is, where did that sound come from? Okay, we don't typicall
 Well, it's a loop, right? Feedback is a loop.
 
 [00:53:44] Gary E. Schwartz:  
-It's feedback is a loop. But the question is, how does you go from no sound to sound? And I wanted to give students a feeling for how this worked. Okay, now I have to explain that Einstein was a hero of mine, and you know how it was that he actually originally stumbled upon the theory of general relativity.
+It's feedback is a loop. But the question is, how do you go from no sound to sound? And I wanted to give students a feeling for how this worked. Okay, now I have to explain that Einstein was a hero of mine, and do you know how it was that he actually originally stumbled upon the theory of general relativity?
 
 [00:54:02] Art Bell:  
 Sorry, I'm having a little trouble with my right ear right now. How he stumbled upon the theory of relativity?
@@ -893,7 +887,7 @@ Magic happens because you start accumulating complex information. That's how a f
 All right, and I want to talk about that. Stay right there. We're at the bottom of the hour. We'll be right back. Actually, under the right conditions, particularly out here where I live, you can see for miles.
 
 [01:02:14] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:03:52] Art Bell:  
 You know, I always thought this song had some profound meaning, but I've been told by some who claim to know that it was nothing more than a breakfast. The author of this song was eating chicken and eggs, and he was just about to mix the chicken with the eggs. Mother and child reunion. Wonder how those guys can talk so quickly without feeding back. Doctor, welcome back. Hi. Hi. All right. Well, I think I certainly understand the concept of feedback, and as you have demonstrated it here. Where are we going with this in terms of?
@@ -929,7 +923,7 @@ We ideas in science are always changing, and you know, I'm very, I love that fac
 And so you told her.
 
 [01:08:26] Gary E. Schwartz:  
-So I told her. Now why did I tell her? Here's the reason why. I meet this woman in 1993 at a scientific meeting, a conservative scientific meeting, and actually at this meeting, and this is important to know, is that her father had been a distinguished cardiologist, and he had recently died, and they were honoring her father with an endowed named lecture. And Linda and I started talking, and we shared very deep secrets with each other, and I wanted to meet her again, so I flew out a couple of weeks later from Tucson, Arizona, to Boca Raton, Florida, where she was living. And I was just coming in for an evening because I was flying to New York to family celebration and then flying back to Boca so I could then go back to Tucson. Well, anyway, so we're talking and talking, and four o'clock in the morning, she's driving me to the to a Florida airport for me to catch an early flight back so I can be in Tucson on Monday afternoon to give a lecture. And she asked me a question that no one had ever asked me before. She said, "Gary, she says, do you think it's possible that my father is still alive? Do you believe in the possibility of survival of consciousness after death?" And I said, essentially, "Excuse me, give us a stand." No one ever asked me this question before. She said, "Really?" And I said, "Well, would it matter to you what I think? And she said, yes. And I said, well, why? Why would it matter to you what I think? And she said, well, because you're a serious scientist, and if you have a reason, think it is possible, you probably have a good reason. So I said, well, to tell you the truth, many years ago, when I'd been at Yale, I had stumbled upon this theory called systemic memory. And I said, although I hadn't told the logic to anyone, so I didn't know then if it was correct, and of course I had never done any research in the area, so I didn't know really it was true. I said, but to tell you the truth, everything I know about physics and chemistry and biology and psychology and so on would lead me to think the theory was plausible. So she says, well, what's the theory? Well, you have to remember, it's four o'clock in the morning. I'm exhausted. So I said, Linda, look, tell you what, I'll come back and visit you in another couple of weeks, and on the lightest day, I'll tell you the whole theory, know from the very beginning, and then you can come to your own conclusion. So I flew back, and I tell her the theory. We take a long walk. Now, obviously, Linda's biased. She's had a father that she dearly loved. She's looking for a scientific reason to believe that he's still here, and so she's going to obviously be predisposed to think that this is possible. On the other hand, she was also her father's daughter. I mean, Linda's father had published over two hundred scientific papers, edited seven books in the field of cardiology. I mean, they had done research together, so she was you know trained to be skeptical like I was. So she searched for a flaw in the logic, and she couldn't find one.
+So I told her. Now why did I tell her? Here's the reason why. I meet this woman in 1993 at a scientific meeting, a conservative scientific meeting, and actually at this meeting, and this is important to know, is that her father had been a distinguished cardiologist, and he had recently died, and they were honoring her father with an endowed named lecture. And Linda and I started talking, and we shared very deep secrets with each other, and I wanted to meet her again, so I flew out a couple of weeks later from Tucson, Arizona, to Boca Raton, Florida, where she was living. And I was just coming in for an evening because I was flying to New York to family celebration and then flying back to Boca so I could then go back to Tucson. Well, anyway, so we're talking and talking, and four o'clock in the morning, she's driving me to the to a Florida airport for me to catch an early flight back so I can be in Tucson on Monday afternoon to give a lecture. And she asked me a question that no one had ever asked me before. She said, "Gary, she says, do you think it's possible that my father is still alive? Do you believe in the possibility of survival of consciousness after death?" And I said, essentially, "Excuse me, give us a stand." No one had ever asked me this question before. She said, "Really?" And I said, "Well, would it matter to you what I think?" And she said, "Yes." And I said, "Well, why? Why would it matter to you what I think?" And she said, "Well, because you're a serious scientist, and if you have a reason to think it's possible, you probably have a good reason." So I said, well, to tell you the truth, many years ago, when I'd been at Yale, I had stumbled upon this theory called systemic memory. And I said, although I hadn't told the logic to anyone, so I didn't know then if it was correct, and of course I had never done any research in the area, so I didn't know really it was true. I said, but to tell you the truth, everything I know about physics and chemistry and biology and psychology and so on would lead me to think the theory was plausible. So she says, well, what's the theory? Well, you have to remember, it's four o'clock in the morning. I'm exhausted. So I said, Linda, look, tell you what, I'll come back and visit you in another couple of weeks, and in the light of day, I'll tell you the whole theory, know from the very beginning, and then you can come to your own conclusion. So I flew back, and I tell her the theory. We take a long walk. Now, obviously, Linda's biased. She's had a father that she dearly loved. She's looking for a scientific reason to believe that he's still here, and so she's going to obviously be predisposed to think that this is possible. On the other hand, she was also her father's daughter. I mean, Linda's father had published over 200 scientific papers, edited seven books in the field of cardiology. I mean, they had done research together, so she was you know trained to be skeptical like I was. So she searched for a flaw in the logic, and she couldn't find one.
 
 [01:11:05] Art Bell:  
 Well, I might have one.
@@ -947,7 +941,7 @@ So she says, "Gary," she says, "Do you realize how important this is?" And I sai
 Sure,
 
 [01:11:30] Gary E. Schwartz:  
-Who's just been asked by a very special person to do research in an area that you know your some of your colleagues going to be very upset with. In fact, now that our work has become fairly public, it's been on HBO and arts and entertainment and Dateline and so on and so forth. The way we like to put this is that some of my colleagues would prefer that we'd be doing this research somewhere else.
+Who's just been asked by a very special person to do research in an area that you know some of your colleagues are going to be very upset with. In fact, now that our work has become fairly public, it's been on HBO and arts and entertainment and Dateline and so on and so forth. The way we like to put this is that some of my colleagues would prefer that we'd be doing this research somewhere else.
 
 [01:11:49] Art Bell:  
 Sure. So on the one hand, you're thinking Yale, Harvard, my career, right? Everything that I've been so far. On the other hand, you're thinking great-looking woman and my theory, what do I do here?
@@ -983,25 +977,19 @@ So she purchased microphones that went down to five hertz. You know, the ear onl
 That's right.
 
 [01:13:54] Gary E. Schwartz:  
-And it went up to one hundred thousand hertz, and the ear typically hears twenty thousand.
+And it went up to 100,000 hertz, and the ear typically hears 20,000.
 
 [01:13:59] Art Bell:  
 The best ears do.
 
 [01:14:00] Gary E. Schwartz:  
-Yes, and this was put into what was called a Hewlett Packard spectrum analyzer that that did these kinds of analyses for the whole spectrum in real time. So we were able to actually look and see what these microphones were picking up, and then what Linda did was she would attempt to for example, look at her father's picture
-
-[01:14:22] Art Bell:  
-And
-
-[01:14:23] Gary E. Schwartz:  
-Invite her father to try to communicate with her. And what we did was we recorded the sounds. Okay, we also recorded brainwaves and electrocardiograms and so on. Sure, but we were interested to see whether or not there was anything might be picked up. Now I must tell you that the thing is true. In those days, I thought all of this was crazy. I mean, I thought it was just you know a little nuts. But the problem was it was consistent with the theory, and so we started trying it. And what happened was, just to make the long story short, is we began to see anomalous phenomena occurring that suggested that there was some sort of energetic pattern that would be coming in that we could not explain under normal circumstances.
+Yes, and this was put into what was called a Hewlett-Packard spectrum analyzer that did these kinds of analyses for the whole spectrum in real time. So we were able to actually look and see what these microphones were picking up, and then what Linda did was she would attempt to, for example, look at her father's picture and invite her father to try to communicate with her. And what we did was we recorded the sounds. Okay, we also recorded brainwaves and electrocardiograms and so on. Sure, but we were interested to see whether or not anything might be picked up. Now I must tell you that, to tell you the truth, in those days, I thought all of this was crazy. I mean, I thought it was just you know a little nuts. But the problem was it was consistent with the theory, and so we started trying it. And what happened was, just to make the long story short, is we began to see anomalous phenomena occurring that suggested that there was some sort of energetic pattern that would be coming in that we could not explain under normal circumstances.
 
 [01:15:09] Art Bell:  
 Any particular frequency range?
 
 [01:15:11] Gary E. Schwartz:  
-Well, we were seeing it actually in the very highest frequencies. I mean, literally up in the ninety to one hundred k, you know, thousand hertz range. However, I looked at all that data. We did many experiments because remember we were doing this on the side. We were doing, you know, we had our regular careers and we were doing. So this was on the side. But what it all it did was all these early studies did was suggested that something might be possible, and it wasn't really until we began our mediumship research that we began to get the kinds of you know jaw dropping findings that turned out.
+Well, we were seeing it actually in the very highest frequencies. I mean, literally up in the 90 to 100 k, you know, thousand hertz range. However, I looked at all that data. We did many experiments because remember we were doing this on the side. We were doing, you know, we had our regular careers and we were doing it. So this was on the side. But what it all it did was all these early studies did was suggested that something might be possible, and it wasn't really until we began our mediumship research that we began to get the kinds of you know jaw-dropping findings that turned out to be.
 
 [01:15:46] Art Bell:  
 All right, we'll get to those. Let me try what I thought might have been a flaw.
@@ -1046,7 +1034,7 @@ Precisely.
 And here's what the theory predicted. What the theory predicted and predicts is that in the same way that our energy and information is contained within a structure which has cells and boundaries, okay, which is what defines our body. Right. The reason that we, the reason that we have energy and information that we don't just all diffuse into space is because we also have a locality, which is based on the boundary conditions and ways of maintaining this system. What the theory predicted was that the history of our boundary conditions also was retained. In other words,
 
 [01:17:26] Art Bell:  
-Meaning
+Meaning?
 
 [01:17:27] Gary E. Schwartz:  
 Meaning that literally, the cellular membranes and literally the even the skin that we have, all of that energy and information is as preserved as everything else. So that which enabled us to have integrity and circulate as an internal feedback loop to begin with, does not disappear. That's why, by the way, you could see my naked image in space because it, in fact, maintained not just its static form, but all the structural components of what made it a form to begin with.
@@ -1109,13 +1097,13 @@ And then you've got a control microphone that's just picking up quote background
 Uh huh.
 
 [01:20:53] Gary E. Schwartz:  
-And then what would happen is that Linda would invite her father to make his presence known. Now of course, what did this require? This required the plausibility that her father was still there, and that he could function. And we described this in our scientific papers as a quote departed, hypothesized co investigator. You know that's scientific jargon for saying
+And then what would happen is that Linda would invite her father to make his presence known. Now of course, what did this require? This required the plausibility that her father was still there, and that he could function. And we described this in our scientific papers as a quote, "departed, hypothesized co-investigator." You know that's scientific jargon for saying
 
 [01:21:18] Art Bell:  
 Yes,
 
 [01:21:19] Gary E. Schwartz:  
-Yeah, right. That her dead father is is working with us.
+Yeah, right. That her dead father is working with us.
 
 [01:21:22] Art Bell:  
 How though were you able to discern the fact that the energy that you were hearing wasn't coming from Linda?
@@ -1139,19 +1127,19 @@ Exactly, and that's why we said we must do these kinds of experiments where the 
 Well, actually, if you never had proven in any way that it was Linda's father, you still would be on to something very serious from a scientific point of view.
 
 [01:22:56] Gary E. Schwartz:  
-Oh, absolutely. But I mean, and you know, we've done research now in water, and we've done research with cardiac transplant patients, and so on and so forth. But since I was so nervous about all of this, you know, I didn't really want to address any of it, and it was Linda's pushing me that said, "Come on, Gary, this is too important to ignore. And so, when people ask me, you know, why I started doing this work, I say, well, I was pushed there by science, but I was pulled there by love.
+Oh, absolutely. But I mean, and you know, we've done research now in water, and we've done research with cardiac transplant patients, and so on and so forth. But since I was so nervous about all of this, you know, I didn't really want to address any of it, and it was Linda's pushing me that said, "Come on, Gary, this is too important to ignore." And so, when people ask me, you know, why I started doing this work, I say, well, I was pushed there by science, but I was pulled there by love.
 
 [01:23:24] Art Bell:  
 Well, that I understand. All right, Dr. Schwartz, hold on, stay right there. We've reached a pretty interesting point here. Now, if he had never gone any further and had never proven that it was a separate entity, as I just mentioned to him, he'd still be onto something really big. Because, what was the human mind doing that would produce spikes in a microphone, actual high-frequency spikes, much higher than we're able to hear, that you could record when thinking about such things? That alone would be a big scientific discovery. But if, in fact, it's actually led to the discovery of life on the other side. Well, that's much bigger.
 
 [01:24:45] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:25:33] Art Bell:  
 Yes, indeed. If you're teaching at Harvard and Yale, and you have colleagues that are probably shaking their heads at you, you've got a lot to lose potentially in this kind of investigation. But on the other hand, what question can any of you out there think of that's more important than whether we continue, whether our consciousness continues? I really can't think of any more important question. So we will press the good doctor when we come back from the break, and we'll find out how he was able to actually discern that there is a consciousness that continues. It's an incredible field to follow, and follow it we shall. All right, back now to Dr. Gary E. Schwartz, and we're talking about whether consciousness actually survives physical death. That really is what it's all about, and the early experiments with his wife, Linda, showing promise, but not conclusive by any means, with respect to whether you were actually seeing another consciousness or an extension of Linda's mind. Something I think we know through lots of disciplines like remote viewing and other things that people seem to be able to do with their living minds, Doctor.
 
 [01:26:56] Gary E. Schwartz:  
-Right, exactly. Here's how our work with mediums began, and what initially appointed us in the direction of saying, "Wow, there may be a real phenomena here, and that we can bring it into the laboratory and actually provide definitive, you know, data one way or another that the phenomena that you know Linda's father is here, and therefore potentially all of our fathers and mothers and so on, are potentially with us." Here's what happened in 1997. I was in California, and I was giving an invited address at the California Biofeedback Society, which is not important. But I was there, and I was in the same city where a woman who I had learned about, a housewife from Irvine, California, her name is Laurie Campbell, who, by the way, now has her own website. It's `LaurieCampbell.net`. `www.LaurieCampbell.net`. She's a very phenomenal medium. I, of course, had never met a medium before, but I was told that I should meet this woman because she was interested in science. Now, by the way, you know most mediums are not interested in science. They're you know they're helping grieving people or they're being famous, or they're being frauds. But they're typically not interested in science. So I went to meet this woman, and I went to be as an observer, okay? And I go to meet this woman, and she's going to read somebody else. And I walk in, and the first thing she says to me, she says, your mother's here. Of course, I don't see my mother, and she says, "Well, you know, I can see your mother. She's deceased, right?" And I said, "Yes." And then she goes on to describe my mother, and she describes my mother to a T. Her size, her weight, her personality, and then and my mother is now giving me messages that I need to call my brother because she's concerned about his welfare, which turned out to be true. So on and so forth. And I said, "Well, thank you very much, Laurie, but I'm really here to observe you as a scientist." Okay. So she is now interacting with this other person, and I'm watching how she works. And then she comes back and she's oh she says your father's here, and I said, "Excuse me," and then she goes on to describe my father who's standing behind my mother, and he's also short. He's a small man, and he's very quiet, so on and so forth. And she describes my father to a T. So now I start getting interested, and I said, Laurie, I said, can I ask a question? She said, yes. I said, can you give me information, any information about a man named Henry? Now Henry was Linda's father's name, and you know, purportedly we have been doing research with Henry, right?
+Right, exactly. Here's how our work with mediums began, and what initially pointed us in the direction of saying, "Wow, there may be a real phenomena here, and that we can bring it into the laboratory and actually provide definitive, you know, data one way or another that the phenomena that you know Linda's father is here, and therefore potentially all of our fathers and mothers and so on, are potentially with us." Here's what happened in 1997. I was in California, and I was giving an invited address at the California Biofeedback Society, which is not important. But I was there, and I was in the same city where a woman who I had learned about, a housewife from Irvine, California, her name is Laurie Campbell, who, by the way, now has her own website. It's `lauriecampbell.net`. `www.lauriecampbell.net`. She's a very phenomenal medium. I, of course, had never met a medium before, but I was told that I should meet this woman because she was interested in science. Now, by the way, you know most mediums are not interested in science. They're you know they're helping grieving people or they're being famous, or they're being frauds. But they're typically not interested in science. So I went to meet this woman, and I went to be as an observer, okay? And I go to meet this woman, and she's going to read somebody else. And I walk in, and the first thing she says to me, she says, "Your mother's here." Of course, I don't see my mother, and she says, "Well, you know, I can see your mother. She's deceased, right?" And I said, "Yes." And then she goes on to describe my mother, and she describes my mother to a T. Her size, her weight, her personality, and then and my mother is now giving me messages that I need to call my brother because she's concerned about his welfare, which turned out to be true. So on and so forth. And I said, "Well, thank you very much, Laurie, but I'm really here to observe you as a scientist." Okay. So she is now interacting with this other person, and I'm watching how she works. And then she comes back and she's oh she says, "Your father's here," and I said, "Excuse me," and then she goes on to describe my father who's standing behind my mother, and he's also short. He's a small man, and he's very quiet, so on and so forth. And she describes my father to a T. So now I start getting interested, and I said, "Laurie," I said, "Can I ask a question?" She said, "Yes." I said, "Can you give me information, any information about a man named Henry?" Now Henry was Linda's father's name, and you know, purportedly we have been doing research with Henry, right?
 
 [01:29:35] Art Bell:  
 Yes.
@@ -1199,7 +1187,7 @@ That was an absolute jolt. Let me tell you something. We have done now three yea
 Right, I'm with you.
 
 [01:33:27] Gary E. Schwartz:  
-So it was at that moment that Linda and I said, "Wait a second. This woman may be doing something that's extraordinary, and if she's willing to come into a laboratory, maybe we can design experiments to actually prove whether or not Laurie is getting information from a living, conscious entity.
+So it was at that moment that Linda and I said, "Wait a second. This woman may be doing something that's extraordinary, and if she's willing to come into a laboratory, maybe we can design experiments to actually prove whether or not Laurie is getting information from a living, conscious entity."
 
 [01:33:47] Art Bell:  
 Well, you're already pretty far along that trail.
@@ -1253,19 +1241,19 @@ The question was how could we prove that they were actually that Laurie was actu
 That's right.
 
 [01:35:39] Gary E. Schwartz:  
-So here's the experiment that came to us. It turned out that Medium One, which was with Susy, is a very good artist. So we proposed the following experiment. Susy would first of all, in the privacy of her home in Tucson, invite these four people to serve as part of the hypothesized co-investigators. And by the way, obviously we have to take Susy's word for this. So she proposally does it and says yes. Everybody wants to collaborate. Okay. Step two, in the privacy of her own home, what Susy does is she invites each of these four people to suggest a picture that Susy is going to draw for them. So each of these people ask Susy to draw a picture because remember Susy's a medium. So Susy draws these pictures. Okay, one for each. The part of that path that's going down. Right. Of course, we do not know what they are. We're totally blind to this, right? Because Susy does this by herself. In addition, Susy draws a control picture. She draws a picture for herself.
+So here's the experiment that came to us. It turned out that Medium One, which was with Susy, is a very good artist. So we proposed the following experiment. Susy would first of all, in the privacy of her home in Tucson, invite these four people to serve as part of the hypothesized co-investigators. And by the way, obviously we have to take Susy's word for this. So she proposally does it and says yes. Everybody wants to collaborate. Okay. Step two, in the privacy of her own home, what Susy does is she invites each of these four people to suggest a picture that Susy is going to draw for them. So each of these people ask Susy to draw a picture because remember Susy's a medium. So Susy draws these pictures. Okay, one for each departed, hypothesized co-investigator. Right. Of course, we do not know what they are. We're totally blind to this, right? Because Susy does this by herself. In addition, Susy draws a control picture. She draws a picture for herself.
 
 [01:36:42] Art Bell:  
 Okay.
 
 [01:36:43] Gary E. Schwartz:  
-And this is a control for telepathy or remote viewing, and as to what extent Laurie get information about her picture,
+And this is a control for telepathy or remote viewing, and as to what extent can Laurie get information about her picture?
 
 [01:36:48] Art Bell:  
 Right?
 
 [01:36:49] Gary E. Schwartz:  
-Okay, so she's got these five pictures. They're put into an envelope, dated and sealed. Okay, then that's part one of the experiment. Part two, Laurie Campbell is flown to Tucson, and in a separate building, she has not yet met Susy. Laurie was medium two in two two hour sessions. She is asked to contact each of the four departed, hypothesized co-investigators, each of the four dead people, and her task is to attempt to see and describe each of their respective pictures. Because the task of the dead people is to try to show them or tell her what their pictures are. Linda calls it from here to there and back again experiment. Okay, here, Susy, you know, medium one, there to the dead people and back again.
+Okay, so she's got these five pictures. They're put into an envelope, dated and sealed. Okay, then that's part one of the experiment. Part two, Laurie Campbell is flown to Tucson, and in a separate building, she has not yet met Susy. Laurie was medium two. In two two-hour sessions, she is asked to contact each of the four departed, hypothesized co-investigators, each of the four dead people, and her task is to attempt to see and describe each of their respective pictures. Because the task of the dead people is to try to show them or tell her what their pictures are. Linda calls it from here to there and back again experiment. Okay, here, Susy, you know, medium one, there to the dead people and back again.
 
 [01:37:39] Art Bell:  
 Gotcha,
@@ -1283,7 +1271,7 @@ Now, in addition, Laurie's task is to guess what the control picture is. Can she
 Right?
 
 [01:38:14] Gary E. Schwartz:  
-Because we have never seen the pictures. Now, part three. Medium one and Medium two meet for the first time, and this is all, of course, videotaped. And then there and there are three experimenters: Linda's, myself, and also Dr. Donald Watson, who is the person that introduced us to Laurie Campbell. And here's what happens. First of all, what Laurie Campbell attempts to do, and also what we attempt to do, is based on our what Susy does is she opens the pictures in front of the cameras. So for the first time, we now see the five pictures.
+Because we have never seen the pictures. Now, part three. Medium one and Medium two meet for the first time, and this is all, of course, videotaped. And then there are three experimenters: Linda, myself, and also Dr. Donald Watson, who's a psychiatrist, who is the person that introduced us to Laurie Campbell. And here's what happens. First of all, what Laurie Campbell attempts to do, and also what we attempt to do, is based on our what Susy does is she opens the pictures in front of the cameras. So for the first time, we now see the five pictures.
 
 [01:38:49] Art Bell:  
 Right.
@@ -1295,7 +1283,7 @@ But we don't know which picture is associated with which person.
 Mm-hmm.
 
 [01:38:53] Gary E. Schwartz:  
-Right. So we're kept blind to that. Sure. But we see the pictures. Now, our task, first of all, is to see whether we can guess just by our own intuitions and our own knowledge of the people, which picture we think was drawn by each person. And by the way, the probability of getting guessing this by chance is going to be one in five or twenty percent. Sure. Right? Okay. Then part two, what we did is that each of us independently used the color and form information provided by Laurie during her mediumship sessions to see if we could guess which picture was drawn by which person.
+Right. So we're kept blind to that. Sure. But we see the pictures. Now, our task, first of all, is to see whether we can guess just by our own intuitions and our own knowledge of the people, which picture we think was drawn by each person. And by the way, the probability of getting guessing this by chance is going to be one in five or 20%. Sure. Right? Okay. Then part two, what we did is that each of us independently used the color and form information provided by Laurie during her mediumship sessions to see if we could guess which picture was drawn by which person.
 
 [01:39:29] Art Bell:  
 Right.
@@ -1313,13 +1301,13 @@ Well, we well all of us actually. Well, yeah. Well, we were the control group, b
 Right?
 
 [01:39:50] Gary E. Schwartz:  
-Okay, as opposed to using what Laurie had received during the mediumship. So during these quote control guesses, our average estimate accuracy of guessing the pictures was twenty percent. I got twenty percent. I think Don Watson got twenty percent. Somebody else got forty percent, and I think Linda got zero percent or something like that. It averaged out to forty percent. We have the numbers reported in a paper. However, when we used the color and form information that had been obtained when Laurie medium two was connecting with the deceased people, each of us independently got a hundred percent accuracy.
+Okay, as opposed to using what Laurie had received during the mediumship. So during these quote control guesses, our average estimate accuracy of guessing the pictures was 20%. I got 20%. I think Don Watson got 20%. Somebody else got 40%, and I think Linda got 0% or something like that. It averaged out to 40%. We have the numbers reported in a paper. However, when we used the color and form information that had been obtained when Laurie medium two was connecting with the deceased people, each of us independently got 100% accuracy.
 
 [01:40:28] Art Bell:  
 Oh my!
 
 [01:40:29] Gary E. Schwartz:  
-Hundred percent perfect. Now this was disturbing. Let me tell you why. This is now where you get to the details, where the data are so fascinating. Let's take the control picture first. When Laurie was attempting to get information about Susy's picture, here's what happens. She starts describing an apartment which she's never been to. She sees a couch. She sees a chair. She sees where Susy sits. She sees a television. She sees artwork on the walls, and she describes, I would say, at least ninety percent accurately, Susy's apartment, a place she's never been. Now remember, Laurie is very quote psychic, so she's already showing she can do remote viewing. When we ask her to describe the picture, she has no trouble, meaning she sees a vase, a purple vase, green stems, multiple shapes, and what she describes as quote a rainbow of colors. Well, it turns out that there was only one picture that had a vase, a purple vase with a green stem, and a literally all different shapes and sizes of flowers, literally a rainbow of colors, and that was quote Susy's picture. Interestingly, she also got other information that was unanticipated. For example, she says that she's shown where Susy lived as a child, and that she's being shown a farmhouse. It looked like a farmhouse to her that was white, and in the backyard there was a garden and a cow. Well, Susy later explained to us she didn't live in a farmhouse, but it was light colored, but in the backyard there was a vegetable garden, and there also was a cow. So, so obviously Laurie was getting information, and of course this you could say well this is telepathic, this is remote viewing. So therefore, how do we jump from that to saying maybe the whole thing is telepathy? So now we get to the part of what happens when she's talking to the dead people. Well, when she attempts to talk to the dead people, here's what happens: Laurie is overwhelmed with emotion and information from the dead people. For example, when she attempts to contact Linda's father, she receives all kinds of information about how much he loves his daughters and he loves his wife and so on and so forth. And then at some point he says that he wants to tell Linda that he has been seeing his wife, Linda's mother, in her bedroom at night with the shades closed, still crying. Now this is seven years now after her father has died. Nobody knows that her mother is still crying with the windows with the drapes closed. So obviously after the experiment, Linda called her mother to find out if this was true, and her mother confessed that she was still doing this. Okay, when Laurie is getting this all this personal information, she found it very hard to get information about the pictures. She was so overwhelmed by the personal information,
+100% perfect. Now this was disturbing. Let me tell you why. This is now where you get to the details, where the data are so fascinating. Let's take the control picture first. When Laurie was attempting to get information about Susy's picture, here's what happens. She starts describing an apartment which she's never been to. She sees a couch. She sees a chair. She sees where Susy sits. She sees a television. She sees artwork on the walls, and she describes, I would say, at least 90% accurately, Susy's apartment, a place she's never been. Now remember, Laurie is very quote psychic, so she's already showing she can do remote viewing. When we ask her to describe the picture, she has no trouble, meaning she sees a vase, a purple vase, green stems, multiple shapes, and what she describes as quote a rainbow of colors. Well, it turns out that there was only one picture that had a vase, a purple vase with a green stem, and a literally all different shapes and sizes of flowers, literally a rainbow of colors, and that was quote Susy's picture. Interestingly, she also got other information that was unanticipated. For example, she says that she's shown where Susy lived as a child, and that she's being shown a farmhouse. It looked like a farmhouse to her that was white, and in the backyard there was a garden and a cow. Well, Susy later explained to us she didn't live in a farmhouse, but it was light colored, but in the backyard there was a vegetable garden, and there also was a cow. So, so obviously Laurie was getting information, and of course this you could say well this is telepathic, this is remote viewing. So therefore, how do we jump from that to saying maybe the whole thing is telepathy? So now we get to the part of what happens when she's talking to the dead people. Well, when she attempts to talk to the dead people, here's what happens: Laurie is overwhelmed with emotion and information from the dead people. For example, when she attempts to contact Linda's father, she receives all kinds of information about how much he loves his daughters and he loves his wife and so on and so forth. And then at some point he says that he wants to tell Linda that he has been seeing his wife, Linda's mother, in her bedroom at night with the shades closed, still crying. Now this is seven years now after her father has died. Nobody knows that her mother is still crying with the windows with the drapes closed. So obviously after the experiment, Linda called her mother to find out if this was true, and her mother confessed that she was still doing this. Okay, when Laurie is getting this all this personal information, she found it very hard to get information about the pictures. She was so overwhelmed by the personal information,
 
 [01:43:32] Art Bell:  
 Right,
@@ -1349,7 +1337,7 @@ So, so Susy said. So Linda said, "Well, why'd you draw a poinsettia?" And she sa
 It is really interesting. I'll go for that, Dr. Schwartz. Hold on, and we'll be right back to you. Well, if you buy all of this, and you buy that, there really is consciousness that survives death, and I strongly suspect that. Then the next thing you have to wonder about is the nature of the other side. I wonder if we know anything. We'll be right back.
 
 [01:46:36] Ross Mitchell:  
-Take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:47:12] Art Bell:  
 I'm Art Bell with Dr. Gary Schwartz, and we're talking about something pretty important to most of us. Whether there's anything after all of this, and what his work would seem to indicate there is, and if there is, then the next logical question, for me anyway, is what's it going to be like? Are you curious? What's it going to be like? You've got to sort of establish a baseline first, and that's what we've done in terms of trying to prove to you that his research is valid. But after that, you kind of want to know. Well, then, you know, what's coming? Well, all right. Once again, here is Dr. Schwartz. Doctor, it's obvious then that you have begun to actually prove that there is a consciousness that it that you know survives death. If that's the case, then as I've said, I'm really interested to know, and I'm sure a lot of people are. What comes next? What, you know? Obviously, there must have been. You must have asked some questions when you began to perceive yourself that you were really onto it. You must have had a natural curiosity.
@@ -1388,7 +1376,7 @@ Right.
 But in fact, they actually have more flexibility into what form they actually wish to appear. So I've you know people have said that my mother appears to them to be heavier. That's when she wants to show herself because my mother was actually quite obese. But they've also shown her in her younger form as being you know vibrant and quite thin and beautiful, and they still describe her the same you know the same size the same you know so there's the recognition part, but there's, if you would, a flexibility. Now you could say, well, that just means that they're just tuning into different histories of the memory, either the early memory or the later memory
 
 [01:52:51] Art Bell:  
-Right
+Right.
 
 [01:52:51] Gary E. Schwartz:  
 Or what you could say is that actually it's what the dead people are telling the mediums are true, which is that what they do is they show themselves in a form that their loved ones will recognize, but they actually have flexibility.
@@ -1439,10 +1427,10 @@ Today, we take it all for granted. Now, here's what we say. Today, if I asked yo
 Oh boy!
 
 [01:59:07] Gary E. Schwartz:  
-If not, actually have, and this is predicted by the systemic memory hypothesis, actually have technology to visualize the dynamic energy and information of our loved ones right in front of us. Okay, and not only that. You ready for this? Ten to twenty years. No, all of this we will take for granted. That the distant, that that that here and there are just two sides of the same coin. That we're all going to take it for granted. And most people would say, I can't imagine that. And what I would say is, the people who can't imagine that are probably the same people who couldn't imagine airplanes a hundred years ago.
+If not, actually have, and this is predicted by the systemic memory hypothesis, actually have technology to visualize the dynamic energy and information of our loved ones right in front of us. Okay, and not only that. You ready for this? Ten to twenty years. No, all of this we will take for granted. That the distant, that here and there are just two sides of the same coin. That we're all going to take it for granted. And most people would say, I can't imagine that. And what I would say is, the people who can't imagine that are probably the same people who couldn't imagine airplanes a hundred years ago.
 
 [01:59:40] Art Bell:  
-Yeah, probably Sprint will be offering the other side for twenty-five cents a minute. Big weekend plan, something I don't know.
+Yeah, probably Sprint will be offering the other side for 25 cents a minute. Big weekend plan, something I don't know.
 
 [01:59:46] Gary E. Schwartz:  
 Absolutely, we'll pay for it.
@@ -1523,13 +1511,13 @@ Now, let's consider implications for things like quote the death penalty.
 That's an interesting one.
 
 [02:04:29] Gary E. Schwartz:  
-Sure. I mean, what happens if quote the death penalty is not the ultimate punishment? And what happens also if we also use that that that punishment procedure ineffectually and inaccurately, which, by the way, as you know, is what's happened. Many innocent people have been inadvertently killed, and even when the prosecutors knew that that was the case. And the question is, if their souls continue after they've died, the problem hasn't quote ended. And not only that, the implications are very deep for the fact that we will not escape what we do on the which leads us to another whole area about what we talk about in the into the epilogue in our book, which is called "Moving Toward Integrity Love." The choice to be open is ours, and one of the things that we talk about in this book is that if it turns out that there really is survival of consciousness after death, and they can see things that we can't see, two things will happen. Number one, if we lie and cheat on the earth, it's going to come back to haunt us because not only there's going to be a record of it, but people are actually witnessing it as we're doing it. So we may be getting it away with it down here, but we're going to have to face it later on. Secondly, what happens if you can learn to connect with your deceased loved ones or your quote guides? They may be able to inform you about who's lying and cheating to you at the time that they're actually doing it. Well, if we could tell when we're on the Earth by getting feedback from there that we're being deceived, what's going to happen? We're going to ultimately be able to eliminate disintegrity.
+Sure. I mean, what happens if quote the death penalty is not the ultimate punishment? And what happens also if we also use that punishment procedure ineffectually and inaccurately, which, by the way, as you know, is what's happened. Many innocent people have been inadvertently killed, and even when the prosecutors knew that that was the case. And the question is, if their souls continue after they've died, the problem hasn't quote ended. And not only that, the implications are very deep for the fact that we will not escape what we do on the Earth. Which leads us to another whole area about what we talk about into the epilogue in our book, which is called "Moving Toward Integrity Love." The choice to be open is ours, and one of the things that we talk about in this book is that if it turns out that there really is survival of consciousness after death, and they can see things that we can't see, two things will happen. Number one, if we lie and cheat on the earth, it's going to come back to haunt us because not only is there going to be a record of it, but people are actually witnessing it as we're doing it. So we may be getting it away with it down here, but we're going to have to face it later on. Secondly, what happens if you can learn to connect with your deceased loved ones or your quote guides? They may be able to inform you about who's lying and cheating to you at the time that they're actually doing it. Well, if we could tell when we're on the Earth by getting feedback from there that we're being deceived, what's going to happen? We're going to ultimately be able to eliminate disintegrity.
 
 [02:06:23] Art Bell:  
 I wonder if action could be taken from the other side. That's kind of an interesting question, Doctor. Let's make sure we get back to that. Yeah, we will get back to that. Hold on, we'll break right here and be right back. This is Coast to Coast AM. On this side, maybe that one too.
 
 [02:08:18] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:55] Art Bell:  
 All right, Doctor Gary E. R. Schwartz is my guest, and we're talking about life after death, and what's over there on the other side. Whether consciousness continues, and he maintains, it certainly does. And we're going to open up the phone lines now and let you speak with him and ask him questions. So, if you're a doubter, if you think it's all baloney, call. If you have questions about his experiments, what he's done, and what he believes, and why he believes it, call. So, under any circumstances, pick up the telephone. We'll get started in a moment. Once again, Dr. Schwartz, and a question from Michael in Salt Lake City, Utah. Could the testimony of the dead, at some future date, far future date, be admissible in court?
@@ -1580,7 +1568,7 @@ No, I've got all the callers lined up.
 You got all the callers lined up.
 
 [02:13:23] Art Bell:  
-Yeah, let's go. First time caller line. You're on the air with Dr. Schwartz. Hi.
+Yeah, let's go. First-time caller line. You're on the air with Dr. Schwartz. Hi.
 
 [02:13:28] Caller 1 (Ganesh):  
 Hello.
@@ -1661,7 +1649,7 @@ Right. Well, you know, one of the things you know I mentioned is that some ideas
 Sure,
 
 [02:18:15] Gary E. Schwartz:  
-You know, every now and then ideas do come to us that have that kind of revising capacity. And I think that if we become open to that kind of revision, which, by the way, is the whole heart of the theory, is that that everything is evolving, even quote God, Him, Her, itself.
+You know, every now and then ideas do come to us that have that kind of revising capacity. And I think that if we become open to that kind of revision, which, by the way, is the whole heart of the theory, is that everything is evolving, even quote God, Him, Her, itself.
 
 [02:18:33] Art Bell:  
 Is there a hell?
@@ -1820,7 +1808,7 @@ They're typically surprised. What they often report is that they want to try to 
 Right,
 
 [02:24:48] Gary E. Schwartz:  
-Then they come back into their bodies. They discover that that they're actually still alive. They write down or somehow share with a nurse or a doctor what it is that's been observed, and lo and behold, they discover that what they perceived was accurate. Okay, now let's make the assumption for the moment. Let's just speculate for the moment that this is not a hallucination, or that it's not an it's not to be explained by some other way. That they're having this as a conscious experience. The question is, how does somebody see without their eyes and hear without their ears? Now I don't know about you, sir, but when I close my eyes, I can't see, and when I hold my ears, I can't hear. So normally we say we need our eyes and ears in order to hear. Well, let me tell you what the systemic memory theory predicts. It predicts that the entire neural organization and history of the eyes and the ears and the brain continue in their organized form, what we call an info-energy system, even when the material structure is deconstructed. And that information and energy, by the way, extends outside the body, and it has a feedback process of functioning. Therefore, the explanation for why a person can see and hear when they're quote dead is not because they've they don't have eyes and ears, but in fact they do have eyes, they do have ears, they do have nervous systems, but though that information and energy is stored in what we call an info energy system, and it's not apples and oranges, it is the same basic principle.
+Then they come back into their bodies. They discover that they're actually still alive. They write down or somehow share with a nurse or a doctor what it is that's been observed, and lo and behold, they discover that what they perceived was accurate. Okay, now let's make the assumption for the moment. Let's just speculate for the moment that this is not a hallucination, or that it's not an it's not to be explained by some other way. That they're having this as a conscious experience. The question is, how does somebody see without their eyes and hear without their ears? Now I don't know about you, sir, but when I close my eyes, I can't see, and when I hold my ears, I can't hear. So normally we say we need our eyes and ears in order to hear. Well, let me tell you what the systemic memory theory predicts. It predicts that the entire neural organization and history of the eyes and the ears and the brain continue in their organized form, what we call an info-energy system, even when the material structure is deconstructed. And that information and energy, by the way, extends outside the body, and it has a feedback process of functioning. Therefore, the explanation for why a person can see and hear when they're quote dead is not because they've they don't have eyes and ears, but in fact they do have eyes, they do have ears, they do have nervous systems, but though that information and energy is stored in what we call an info energy system, and it's not apples and oranges, it is the same basic principle.
 
 [02:26:27] Caller 3 (Michael):  
 Well, now you've introduced a third theory.
@@ -1880,7 +1868,7 @@ You assume it because you are because we are interacting directly.
 All right, you two. You two, hold on. You both of you, hold on. We'll be right back.
 
 [02:29:16] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:29:51] Art Bell:  
 It is indeed, and this is kind of an interesting discussion. I'm not sure that the good doctor has proven conclusively in my mind that this information flow that's out there, and I certainly believe it is, is driven by consciousness. But there are certainly strong signs to suggest that it is, and I'm kind of curious how our detractor here is absolutely convinced that it could not be driven by consciousness. That's one little thing that I haven't figured out yet. At any rate, we'll get back to the both of them in a moment. All right, back to Dr. Schwartz and our caller. Caller,
@@ -1919,7 +1907,7 @@ Yes, right. Caller, let me make a response. Go ahead. First of all, I agree with
 Yes,
 
 [02:33:22] Gary E. Schwartz:  
-Then one would have both a logical and I would say moral responsibility to do so. Okay. So I'm totally in agreement philosophically with the and scientifically with the caller. The question is, why do I feel then compelled as a scientist to insert consciousness into this process? And the reason is partly because it is, in fact, what people report. The truth is that that Joe McMoneagle, who is a remote viewer, as you know, and who is one of the first people that I read about and also personally met, had one of these near death out of body experiences.
+Then one would have both a logical and I would say moral responsibility to do so. Okay. So I'm totally in agreement philosophically with the and scientifically with the caller. The question is, why do I feel then compelled as a scientist to insert consciousness into this process? And the reason is partly because it is, in fact, what people report. The truth is that Joe McMoneagle, who is a remote viewer, as you know, and who is one of the first people that I read about and also personally met, had one of these near-death, out-of-body experiences.
 
 [02:34:02] Art Bell:  
 That's McMoneagle, I think.
@@ -1985,7 +1973,7 @@ Right.
 Well, by the way, how do you know that you're talking to the real Dr. Gary Schwartz, or whether you're talking to one of my students who's making believe that he's me? The point is, these really are difficult questions, and they need to be asked, and we do raise them in the book.
 
 [02:38:07] Art Bell:  
-All right. First time caller line. You're on the air with Dr. Schwartz. Hi.
+All right. First-time caller line. You're on the air with Dr. Schwartz. Hi.
 
 [02:38:11] Caller 5 (Gary):  
 Hello. Hello. Yeah. My name's Gary. I'm calling from Omaha. Welcome back, Art.
@@ -2156,7 +2144,7 @@ I'll do it.
 All right, good. Any more questions? They sure have been interesting, haven't they? I'm Art Bell. This is Coast to Coast AM, rocking on through the night. One more hour to go in most markets. Is yours one of them? If not, ask.
 
 [02:50:59] Ross Mitchell:  
-Wanna take ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:51:35] Art Bell:  
 It certainly is. Good morning, everybody. Don't forget tomorrow night predictions. That which we didn't get to do between Christmas and the New Year, we're going to do tomorrow night, possibly on into the beginning of Monday as well. So, if you would like to register your yearly prediction with the Bell family list, which then is secreted into the Bell family vault until a year or sometimes even longer passes, tomorrow night will be your opportunity, and we'll review some of those done in the past as well. That's all tomorrow night. Back to Doctor Schwartz in a moment. All right, Andrea from San Diego on the Fast Blast asks: Is there sex after death? And if not, what kind of lousy death is it?
@@ -2192,19 +2180,19 @@ On the way, but after someone's died.
 Oh, I see. You said even between here and there. I thought you meant in transit.
 
 [02:53:02] Gary E. Schwartz:  
-No, no, no. That I haven't heard. But one blows the mile-high club right away. But the but you know but seriously that these are stories that we've heard and they're from very credible sources. I'll give you an example. There's a woman who we know, who and this is I find this is the part that I find just absolutely unbelievable. What is true? She has both an MD and two PhDs.
+No, no, no. That I haven't heard. But one blows the mile-high club right away. But the but you know but seriously that these are stories that we've heard and they're from very credible sources. I'll give you an example. There's a woman who we know, who and this is I find this is the part that I find just absolutely unbelievable, but it's true. She has both an MD and two PhDs.
 
 [02:53:28] Art Bell:  
 Okay.
 
 [02:53:28] Gary E. Schwartz:  
-Okay. Very intelligent woman, obviously, and very sophisticated. Her husband died, and she's a very open woman, and she started receiving what she believed to be communication from her deceased husband. Yes. By the way, was also a physician.
+Okay. Very intelligent woman, obviously, and very sophisticated. Her husband died, and she's a very open woman, and she started receiving what she believed to be communication from her deceased husband. Yes. By the way, he was also a physician.
 
 [02:53:45] Art Bell:  
 Yes.
 
 [02:53:46] Gary E. Schwartz:  
-And since she's been open to this, and she's by the way gone to mediums and under controlled circumstances, and had has received information that's confirmed this. At least they're telling her what she herself is experiencing, which is one way to get evidence. She said that what she does with her husband, departed husband, is not only does she talk to him to get advice and so on in her continued life, but also she will ask him to give her hugs. She will ask him to kiss her, and to remain in physical contact. Now, no, I have not asked her about whether or not she's continued to have sex with her husband. I'm not that bold, but she has said that she literally feels his touch, experiences his interaction, and you could say, well, that's just her fantasy, or maybe she's got a level of connection that most of us don't have.
+And since she's been open to this, and she's by the way gone to mediums and under controlled circumstances, and had has received information that's confirmed this. At least they're telling her what she herself is experiencing, which is one way to get evidence. She said that what she does with her husband, her departed husband, is not only does she talk to him to get advice and so on in her continued life, but also she will ask him to give her hugs. She will ask him to kiss her, and to remain in physical contact. Now, no, I have not asked her about whether or not she's continued to have sex with her husband. I'm not that bold, but she has said that she literally feels his touch, experiences his interaction, and you could say, well, that's just her fantasy, or maybe she's got a level of connection that most of us don't have.
 
 [02:54:36] Art Bell:  
 All right. Well, I'm not going to follow up on that at all. Instead, I'm going to ask you one more.
@@ -2282,13 +2270,13 @@ I understand.
 Yeah, so it's really fascinating.
 
 [02:59:23] Gary E. Schwartz:  
-Are you suggesting that that you actually are able to see better in the presence of an MRI?
+Are you suggesting that you actually are able to see better in the presence of an MRI?
 
 [02:59:30] Caller 8 (Joy):  
 Exactly. That's what I'm trying to say.
 
 [02:59:33] Gary E. Schwartz:  
-Oh my God! Listen, I don't usually say this, okay, but we are holding this conference called Celebrating the Living Soul, Living Energy Universe, March 8th through 10th, okay, at the university. It's the first time ever, and we're going to be talking about all the science and survival of consciousness after death. We're going to be talking about our research in the Human Energy Systems Laboratory. We're going to have a medium present. You can find out about it at the website `LivingEnergyUniverse.com`. If there's any way that you could potentially attend this workshop, we would love it because we're deeply interested in the very phenomena that you are reporting, and I would love our audience to hear about this and also to show you what we're doing in the laboratory, because we've been recording twelve gigahertz signals coming off the body, and finding that the body actually generates very high frequency signals.
+Oh my God! Listen, I don't usually say this, okay, but we are holding this conference called Celebrating the Living Soul in the Living Energy Universe, March 8th through 10th, okay, at the university. It's the first time ever, and we're going to be talking about all the science and survival of consciousness after death. We're going to be talking about our research in the Human Energy Systems Laboratory. We're going to have a medium present. You can find out about it at the website `livingenergyuniverse.com`. If there's any way that you could potentially attend this workshop, we would love it because we're deeply interested in the very phenomena that you are reporting, and I would love our audience to hear about this and also to show you what we're doing in the laboratory, because we've been recording 12 gigahertz signals coming off the body, and finding that the body actually generates very high frequency signals.
 
 [03:00:20] Caller 8 (Joy):  
 Yeah, and I can really truthfully say if anything was really helpful is the instruction that I got at Monroe Institute because it allowed me to sequence things, and I actually got into MRI after that whole situation.
@@ -2354,7 +2342,7 @@ Well, I hope she goes to the conference or gets in contact with you because that
 Great, or any other electromagnetic signals that relate to all of this.
 
 [03:03:07] Art Bell:  
-Yeah, but MRI in particular, because it's just a it it's almost a strong enough field to distort things about it. I mean, it's really gigantic. That's right. That's really interesting. First time caller line, you're on the air with Dr. Schwartz. Hi.
+Yeah, but MRI in particular, because it's almost a strong enough field to distort things about it. I mean, it's really gigantic. That's right. That's really interesting. First-time caller line, you're on the air with Dr. Schwartz. Hi.
 
 [03:03:22] Caller 9 (John):  
 Hello.
@@ -2408,7 +2396,7 @@ To corroborate this for my book, and I had never before been to a medium,
 Right?
 
 [03:04:33] Caller 9 (John):  
-But one night I was searching the, surfing the web for other things. I'm a jazz musician, and I was doing other things. And all of a sudden, I was on the `Amazon.com` looking up some books, and somehow there was an advertisement there for a very famous medium whose name is George Anderson.
+But one night I was searching the, surfing the web for other things. I'm a jazz musician, and I was doing other things. And all of a sudden, I was on the `amazon.com` looking up some books, and somehow there was an advertisement there for a very famous medium whose name is George Anderson.
 
 [03:04:54] Gary E. Schwartz:  
 Right.
@@ -2462,7 +2450,7 @@ And that is, please go to the website. You'll find our phone number and an email
 What through the website number?
 
 [03:06:22] Gary E. Schwartz:  
-The website is `www.LivingEnergyUniverse`. That's one word: `livingenergyuniverse.com`. We are always searching for people who are like yourself, have had these kinds of experiences, and are then also validating them. So you're, as you said, you're both a medium and a sitter. That's and you're also doing this scientifically. By the way, I was also a jazz musician, so I appreciate music. I still am. And anyway, so I feel well blessed to be on this whole program and have for Art to have invited me on this. But for these for your comment, for example, to come through right now, it's very important that your book get written. It's very important that it be that we can and one of the things that's very interesting about our research is that we can provide scientific validation under even double blind conditions.
+The website is `www.livingenergyuniverse`. That's one word: `livingenergyuniverse.com`. We are always searching for people who are like yourself, have had these kinds of experiences, and are then also validating them. So you're, as you said, you're both a medium and a sitter. That's and you're also doing this scientifically. By the way, I was also a jazz musician, so I appreciate music. I still am. And anyway, so I feel well blessed to be on this whole program and have for Art to have invited me on this. But for your comment, for example, to come through right now, it's very important that your book get written. It's very important that it be that we can and one of the things that's very interesting about our research is that we can provide scientific validation under even double-blind conditions.
 
 [03:07:19] Caller 9 (John):  
 That's why I did all these multiple sittings because I now after five of them, it's just too it's you know the probability is getting astronomical. Sure.
@@ -2471,7 +2459,7 @@ That's why I did all these multiple sittings because I now after five of them, i
 Taken detailed notes on this? Have you kept records?
 
 [03:07:31] Caller 9 (John):  
-Yeah, I'm taping them all and corroborating all the data and researching and aligning all the ones that are working. And it's, it's, it's. I'm flabbergasted. As a matter of fact, I'm even flabbergasted. I'm on the phone because I've never called Art. It even attempted. And today I just had my last medium sitting, which was mind blowing. I knew I'd never go to sleep tonight because it was so unbelievable. And then on the way back from my recording studio, I turned Art's show on. And then what is absolutely on but you talking about this? That's just too synchronic.
+Yeah, I'm taping them all and corroborating all the data and researching and aligning all the ones that are working. And I'm flabbergasted. As a matter of fact, I'm even flabbergasted. I'm on the phone because I've never called Art. It even attempted. And today I just had my last medium sitting, which was mind blowing. I knew I'd never go to sleep tonight because it was so unbelievable. And then on the way back from my recording studio, I turned Art's show on. And then what is absolutely on but you talking about this? That's just too synchronic.
 
 [03:08:03] Gary E. Schwartz:  
 Isn't the universe wonderful?
@@ -2486,13 +2474,13 @@ Right.
 How many people, mediums, professional mediums, and just people who can do the things these people are talking about, would, do you think, step out, step forward, and subject themselves to scientific scrutiny, in trying to figure out what it is they're really doing?
 
 [03:08:43] Gary E. Schwartz:  
-Well, obviously, this is an extreme minority, but I think that there's a tremendous transformation that's taking place, and that that, for example, just let me give you an example of this. There's another gentleman of all places in Los Angeles, who had a very similar experience. It wasn't his wife; it was a dear male friend. He's a psychiatric social worker. His name is George Dalzell, and he also has a website. And he began to have mediumistic experiences. And he went to mediums, and it was corroborated. And he's written a book, which, by the way, Linda and I have written a foreword for, which provides evidential information. And he's now participated in our research, and I find it very quote coincidental that within just a few months, there are now two people from Los Angeles who seem to have these kinds of very unique experiences. What I can share is, and it's been my experience, is that shows like yours and yours in particular, and when as people hear about our research, they start feeling more comfortable about sharing their experience.
+Well, obviously, this is an extreme minority, but I think that there's a tremendous transformation that's taking place, and that, for example, just let me give you an example of this. There's another gentleman of all places in Los Angeles, who had a very similar experience. It wasn't his wife; it was a dear male friend. He's a psychiatric social worker. His name is George Dalzell, and he also has a website. And he began to have mediumistic experiences. And he went to mediums, and it was corroborated. And he's written a book, which, by the way, Linda and I have written a foreword for, which provides evidential information. And he's now participated in our research, and I find it very quote coincidental that within just a few months, there are now two people from Los Angeles who seem to have these kinds of very unique experiences. What I can share is, and it's been my experience, is that shows like yours and yours in particular, and when as people hear about our research, they start feeling more comfortable about sharing their experience.
 
 [03:09:49] Art Bell:  
 Of course, that would be true. Sure, as we expose it. Hold on, we're at the bottom of the hour. We'll be right back.
 
 [03:11:31] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:12:08] Art Bell:  
 And maybe we will survive. I don't know. I hope so. I hope there's something else, and I'm sure most of you do too. And that's what we're talking about with Dr. Schwartz. We'll get right back to it. All right, back to the other side with Dr. Schwartz. Doctor, welcome back.
@@ -2522,7 +2510,7 @@ Great show tonight.
 Thank you.
 
 [03:13:15] Caller 10 (Ed):  
-Oh, welcome back, Mr. Bell and Dr. Schwartz. You know, earlier today you were in the program. You were talking about how Einstein was imagining himself to be a- I'm sorry. To imagining himself as a beam of light, and that you imagined yourself to be in a feedback loop. Well, I was trying to imagine what it would be like for myself to be a spirit on the other side.
+Oh, welcome back, Mr. Bell and Dr. Schwartz. You know, earlier today in the program, you were talking about how Einstein was imagining himself to be a- I'm sorry. To imagining himself as a beam of light, and that you imagined yourself to be in a feedback loop. Well, I was trying to imagine what it would be like for myself to be a spirit on the other side.
 
 [03:13:46] Gary E. Schwartz:  
 Yeah.
@@ -2549,7 +2537,7 @@ And I think it's a very I'm fascinated.
 You know, you mentioned also heaven and hell, and I was thinking, hell might be, and it kind of relates to karma. Hell might be having to observe myself.
 
 [03:16:19] Art Bell:  
-It might. It might be actually somebody sent. Thank you, a message of a fast blast message about hell and said, you know, if there was open communications with our Sprint 25 cents a minute or whatever to the other side. Who would want to hear about all the negatives of hell?
+It might. It might be actually somebody sent. Thank you, a message, a Fast Blast message about hell and said, you know, if there was open communications with our Sprint 25 cents a minute or whatever to the other side. Who would want to hear about all the negatives of hell?
 
 [03:16:38] Gary E. Schwartz:  
 That's right.
@@ -2561,7 +2549,7 @@ I would. I mean, I would if somebody were to describe to me the hell they were l
 Yes, but you're a very open minded person, aren't? And you have a very inquisitive mind.
 
 [03:16:59] Art Bell:  
-Ah, perhaps too inquisitive. First time caller line. You're on the air with Dr. Schwartz. Hi.
+Ah, perhaps too inquisitive. First-time caller line. You're on the air with Dr. Schwartz. Hi.
 
 [03:17:06] Caller 11 (Emily):  
 Hello.
@@ -2693,7 +2681,7 @@ Okay.
 When we do past life regressions, for example, and people have experiences, and they have quote memories, and they feel very strong. The question is, and I consider this really a very interesting question: is how do we know when we have such an experience, whether that memory is really quote our memory, or what we're doing is we're just deeply resonating with somebody else's memory? That would be the next question, right? And let me tell you, the answer to that question is I don't have an answer to that question right now. I don't know how to make that discrimination, and I think it's again one of those great questions that we have to look to for the future.
 
 [03:26:48] Caller 13 (Brian):  
-Well, the reason I was coming to this was I had heard someone once before, I believe, on Coast to Coast AM last summer when Art wasn't there, say something to the effect that that they believed that people were born sometimes memories from their prior lives, and that they would have dreams about this, and then that's when they would get into past regression, past life regression. And the reason that this kind of touched chord with me was that I remember when I was very, very young, having these just strange nightmares where I was repeatedly, very vividly watching myself from the point of view of an older man falling to my death. And it just the idea that, gee, is that just some kind of leftover memory from a prior life? And now you're saying is it could be a resonance from someone else? That that makes sense. I was just that's why that's what keyed this question.
+Well, the reason I was coming to this was I had heard someone once before, I believe, on Coast to Coast AM last summer when Art wasn't there, say something to the effect that they believed that people were born sometimes with memories from their prior lives, and that they would have dreams about this, and then that's when they would get into past regression, past life regression. And the reason that this kind of touched chord with me was that I remember when I was very, very young, having these just strange nightmares where I was repeatedly, very vividly watching myself from the point of view of an older man falling to my death. And it just the idea that, gee, is that just some kind of leftover memory from a prior life? And now you're saying is it could be a resonance from someone else? That makes sense. I was just that's why that's what keyed this question.
 
 [03:27:41] Gary E. Schwartz:  
 I hear what you're saying. I mean, I don't have an answer to your question. I guess the further to do is just adding more complication to your question.
