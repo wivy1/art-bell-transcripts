@@ -811,7 +811,7 @@ I'm calling from Daytona Beach, Florida. This is Steve.
 Hi, Steve.
 
 [01:50:05] Caller 9 (Steve):  
-Yes, I like to know a few things. Number one, this select antenna that the people that you advertise sometimes with.
+Yes, I like to know a few things. Number one, this Select-A-Tenna that the people that you advertise sometimes with.
 
 [01:50:14] Art Bell:  
 Yes.
@@ -838,7 +838,7 @@ It'll cut 90 percent of that out.
 Right.
 
 [01:50:47] Art Bell:  
-Not all of it because nothing will do that, but about 90 percent without adding any noise. A lot of schemes to increase AM signals add noise with the signal. The select antenna the signal without adding any noise at all, and then during the day, it would enable you to hear radio stations that you would just plain not even hear.
+Not all of it because nothing will do that, but about 90 percent without adding any noise. A lot of schemes to increase AM signals add noise with the signal. The Select-A-Tenna increases the signal without adding any noise at all, and then during the day, it would enable you to hear radio stations that you would just plain not even hear.
 
 [01:51:10] Caller 9 (Steve):  
 Right.
@@ -862,7 +862,7 @@ Yes,
 They had a special apparatus that could pick up AM stations in the lower 48, and he was not sure what the name of it was. He thought the name of it was called the Eliminator, like you like you want to assassinate somebody.
 
 [01:51:35] Art Bell:  
-Yeah, he was. Yeah, well, that's G. Gordon Liddy thinking for you. No, it's a select antenna, I'm sure. And they also put up big sky hooks up there. They listen to us up there on the North Slope a lot.
+Yeah, he was. Yeah, well, that's G. Gordon Liddy thinking for you. No, it's a Select-A-Tenna, I'm sure. And they also put up big sky hooks up there. They listen to us up there on the North Slope a lot.
 
 [01:51:47] Caller 9 (Steve):  
 But the way he was explaining it, they told him that the people in the oil industry can amplify a signal seventy-five times what it is. You know, like something you put on the frequency and you turn the volume, and you don't hear nothing, right?
