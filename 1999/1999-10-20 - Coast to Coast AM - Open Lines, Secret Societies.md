@@ -4259,7 +4259,13 @@ It was. Thank you. And keep sailing.
 Okay.
 
 [03:06:21] Art Bell:  
-All right. East of the Rockies, you're on the air. Hello. Hello. Hello. Yes.
+All right. East of the Rockies, you're on the air.
+
+[03:06:24] Caller 31:  
+Hello. Hello. Hello?
+
+[03:06:27] Art Bell:  
+Yes.
 
 [03:06:28] Caller 31:  
 Am I reaching here?
