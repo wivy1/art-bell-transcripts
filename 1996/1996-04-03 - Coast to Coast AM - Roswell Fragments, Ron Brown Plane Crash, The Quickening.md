@@ -441,7 +441,7 @@ You had a reason.
 [00:39:26] Caller 8:  
 Yes, I did. I wanted to talk about the invasion of a 26-unit apartment building consisting of mostly illegal aliens.
 
-[00:39:41] Unknown Speaker 1:  
+[00:39:41] Art Bell:  
 The
 
 [00:39:41] Art Bell:  
@@ -1424,7 +1424,7 @@ Fairly intense. How did you stumble into this?
 [01:40:34] Caller 19 (Scott):  
 I'm an artist.
 
-[01:40:35] Unknown Speaker 2:  
+[01:40:35] Unknown Speaker 1:  
 Huh.
 
 [01:40:36] Caller 19 (Scott):  
@@ -1933,7 +1933,7 @@ Oh, absolutely. But see now, their means have have been met as far as now that t
 [02:22:35] Art Bell:  
 Well, the fax didn't say they got what they wanted, sir. It said they got what they deserved, and and they were referring to the two people got beaten, and that's absolutely asinine, in my opinion. They did not get what they deserved. What they deserve is what a court would hand them for very serious felonies that were committed. That's what they deserve, and they deserve, as the rest of us, a fair trial, and they even deserve to be rendered innocent until be until proven guilty. They do enjoy those privileges, as do we, under the Constitution. Did you know that? We'll be back.
 
-[02:28:30] Unknown Speaker 3:  
+[02:28:30] Unknown Speaker 2:  
 That for you.
 
 [02:29:26] Art Bell:  
