@@ -71,7 +71,7 @@ Well, yeah, everybody.
 Yeah.
 
 [00:17:34] Caller 2 (Tony):  
-Everybody, virtually. But here, let me get a breath of fresh air here. Ah, that feels good. She and everybody else that saw that UFO. It just came to mind to me that there are many accounts of mile-wide triangular chevron-shaped UFOs. One of which was in Hudson Valley, New York, and appeared over several different. Time throughout the mid ' 80s, and it was reported to be the same width and virtual size of the Phoenix Triangle as well as the Belgium triangles. Oh yes, you remember about those?
+Everybody, virtually. But here, let me get a breath of fresh air here. Ah, that feels good. She and everybody else that saw that UFO. It just came to mind to me that there are many accounts of mile-wide triangular chevron-shaped UFOs. One of which was in Hudson Valley, New York, and appeared over several different. Time throughout the mid '80s, and it was reported to be the same width and virtual size of the Phoenix Triangle as well as the Belgium triangles. Oh yes, you remember about those?
 
 [00:18:17] Art Bell:  
 Yes, and the one I saw, Tony. Don't forget that one. Yeah. Where are we going? There are triangles. Yes.

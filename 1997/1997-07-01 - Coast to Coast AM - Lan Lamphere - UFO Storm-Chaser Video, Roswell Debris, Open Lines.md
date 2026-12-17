@@ -137,7 +137,7 @@ So. Yeah, I'm sitting here watching NASA Select right now on the current mission
 What do you see?
 
 [00:12:46] Caller 3 (John):  
-Well, of course, December of ' 96 was STS-80. In between, we've had a few missions that have had problems. The current mission on their Houston Control Center display is showing STS-94, 94, and their Mission Control narrator is calling it Mission Control 94, STS-94, audibly on the voice track. You know when he's announcing.
+Well, of course, December of '96 was STS-80. In between, we've had a few missions that have had problems. The current mission on their Houston Control Center display is showing STS-94, 94, and their Mission Control narrator is calling it Mission Control 94, STS-94, audibly on the voice track. You know when he's announcing.
 
 [00:13:18] Art Bell:  
 Yes.
@@ -479,7 +479,7 @@ Hi, Art. This is Kent from Ankeny, Iowa. I was just wondering. Any more informat
 Not particularly. And people ask me that all the time. Strange Universe reran the show on it here the other day. Yeah. And no, as far as I know, Mel is sipping martinis somewhere in Australia. Oh, I'll be having fun. Probably.
 
 [00:29:37] Caller 7 (Kent):  
-Well, I mean, I have no idea if you know it's true or not, but certainly it's possible. And the reason I say that is there's a town in Pennsylvania called Centralia, and back in ' 87, my grandfather died. Into our family, we went to Centralia, which was his boyhood hometown, and they had a sinkhole where they had dropped. I don't remember the exact number. I think it was two. This sinkhole.
+Well, I mean, I have no idea if you know it's true or not, but certainly it's possible. And the reason I say that is there's a town in Pennsylvania called Centralia, and back in '87, my grandfather died. Into our family, we went to Centralia, which was his boyhood hometown, and they had a sinkhole where they had dropped. I don't remember the exact number. I think it was two. This sinkhole.
 
 [00:30:03] Art Bell:  
 Really?
@@ -808,7 +808,7 @@ This is the freak in the Midwest. Doing?
 You already asked that.
 
 [00:55:31] Caller 15:  
-I know. That's why I call myself a freak. Anyway, listen. I have a book from back in ' 86, put out by Brad Steiger. Yes. Called the True Psychic Enquirer. Right. Are you familiar with that?
+I know. That's why I call myself a freak. Anyway, listen. I have a book from back in '86, put out by Brad Steiger. Yes. Called the True Psychic Enquirer. Right. Are you familiar with that?
 
 [00:55:45] Art Bell:  
 Brad's good friend. Oh, really? I don't know that particular book. He has written like about 140 books.

@@ -1439,7 +1439,7 @@ Something behind a little eight-inch square door.
 Gotcha.
 
 [01:52:57] Richard C. Hoagland:  
-Now, as soon as I heard this, and this was from you know back in ' 93, I said to myself, "Aha!" Because it confirmed in my mind my own model, which is that the Great Pyramid is not a tomb, it's a time capsule. And how do you protect an extraordinarily important find in the middle of six and a half million tons of limestone piled up in a cone shape, which has been ravaged by you know imams and Englishmen and Frenchmen and Japanese and American tourists and graffitized and attacked by every possible culture to try to get at the treasure in the pyramid. Yes. Answer. You put the real prize deep inside up a tiny narrow shaft that no human being could ever get into until the culture behind that human being developed science and technology and engineering and robots.
+Now, as soon as I heard this, and this was from you know back in '93, I said to myself, "Aha!" Because it confirmed in my mind my own model, which is that the Great Pyramid is not a tomb, it's a time capsule. And how do you protect an extraordinarily important find in the middle of six and a half million tons of limestone piled up in a cone shape, which has been ravaged by you know imams and Englishmen and Frenchmen and Japanese and American tourists and graffitized and attacked by every possible culture to try to get at the treasure in the pyramid. Yes. Answer. You put the real prize deep inside up a tiny narrow shaft that no human being could ever get into until the culture behind that human being developed science and technology and engineering and robots.
 
 [01:53:57] Art Bell:  
 There are still aspects of this tunnel, though, that we do not understand. In other words, why would there be a door that a human could not get to? That even if you could get to, could not be opened.
@@ -1595,7 +1595,7 @@ Larry, well, that's according to information that you developed independently, a
 All right.
 
 [02:11:29] Richard C. Hoagland:  
-So in the fall of ' 96, I'm sitting literally in Ken Johnston's driveway at three o'clock in the morning, in I believe September, and I'm using this portable laptop and I'm running the calculations for when they, whoever they are, Hawass, El Baz and company, would probably attempt to go through that door with an optical probe. And I ran several dates, and the date that I picked, and I came on your
+So in the fall of '96, I'm sitting literally in Ken Johnston's driveway at three o'clock in the morning, in I believe September, and I'm using this portable laptop and I'm running the calculations for when they, whoever they are, Hawass, El Baz and company, would probably attempt to go through that door with an optical probe. And I ran several dates, and the date that I picked, and I came on your
 
 [02:11:58] Art Bell:  
 Yes, correct.
@@ -1628,7 +1628,7 @@ Ten days for the December trip. Yeah, approximately that time.
 Recalling that Zahi was restored by American authorities. That was back in '93.
 
 [02:15:26] Richard C. Hoagland:  
-Yeah, in the fall of ' 93.
+Yeah, in the fall of '93.
 
 [02:15:27] Art Bell:  
 So in other words, in a way, he's our guy from that point.
@@ -1724,13 +1724,13 @@ It was not conclusive. Now it's very important to get the time sequence. These p
 Yep. Me too.
 
 [02:24:17] Richard C. Hoagland:  
-They were up there in April of ' 96 with film cameras as part of Schor's expedition, right? And reported nothing unusual in the chamber just above the King's Chamber, right? In November of ' 96, when they were up there, they reported and they actually recorded certain tests, certain sound tests, that there was a long tunnel about 60 feet long, that had been dug parallel to the south wall of the Davison chamber, which fronts on that secret room about 100 feet beyond, if our calculations are correct. And it's what's below that passage that I have.
+They were up there in April of '96 with film cameras as part of Schor's expedition, right? And reported nothing unusual in the chamber just above the King's Chamber, right? In November of '96, when they were up there, they reported and they actually recorded certain tests, certain sound tests, that there was a long tunnel about 60 feet long, that had been dug parallel to the south wall of the Davison chamber, which fronts on that secret room about 100 feet beyond, if our calculations are correct. And it's what's below that passage that I have.
 
 [02:25:01] Larry Hunter:  
 That when Richard's doing his, I have mine, and when Richard's feeding me information, I'm seeing things that that I haven't revealed by the modern workers as to what he's really up to.
 
 [02:25:13] Richard C. Hoagland:  
-Okay, so the sequence is important because remember, according to Larry's guard, his source in December of ' 96, El Baz and company went in on October 20th, and the Schor people reported that the digging didn't start until November, a few days later. So that's what got me very excited, and I've been attempting to get more of this video to verify it. I've now got some of it. I've actually been provided some of the Schor video, and yes, there is something going on this existing video. There were
+Okay, so the sequence is important because remember, according to Larry's guard, his source in December of '96, El Baz and company went in on October 20th, and the Schor people reported that the digging didn't start until November, a few days later. So that's what got me very excited, and I've been attempting to get more of this video to verify it. I've now got some of it. I've actually been provided some of the Schor video, and yes, there is something going on this existing video. There were
 
 [02:25:52] Larry Hunter:  
 About the power cables running up.

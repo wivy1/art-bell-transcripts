@@ -176,7 +176,7 @@ But there were these extraordinary phenomena.
 Yes.
 
 [00:21:27] Malachi Martin:  
-Well, I'm very glad you've told me that because nobody else did. Nobody brought it to my attention. What I used to say, and it still holds retroactively, that if between the end of winter ' 97 and the end of spring ' 97, there were such signs in the skies. Then that heralded something very, very awesome, and something awesome and therefore fearful in within say six or nine months of that time. Certainly before winter of 1998 is over, and probably before this calendar year ' 97 is over. And I still say it,
+Well, I'm very glad you've told me that because nobody else did. Nobody brought it to my attention. What I used to say, and it still holds retroactively, that if between the end of winter '97 and the end of spring '97, there were such signs in the skies. Then that heralded something very, very awesome, and something awesome and therefore fearful in within say six or nine months of that time. Certainly before winter of 1998 is over, and probably before this calendar year '97 is over. And I still say it,
 
 [00:22:21] Art Bell:  
 Father. You said you worked extensively on the Dead Sea Scrolls. How much of the information in the Dead Sea Scrolls is now not public, and will it ever be? And what do the Dead Sea Scrolls reveal?
@@ -857,7 +857,7 @@ They are fulfilling his will now. There's this about it, that God is infinitely 
 Well, I hope that helps you. Obviously, it's an answer you've never received before.
 
 [01:29:12] Caller 1:  
-That's true. I've listened to you since ' 92, and this is my first time I've called, and I really appreciate your program.
+That's true. I've listened to you since '92, and this is my first time I've called, and I really appreciate your program.
 
 [01:29:20] Art Bell:  
 Okay, well thank you very much for the call, and good luck to you.
@@ -2222,7 +2222,7 @@ My name is James. I'm from El Paso, Texas.
 El Paso.
 
 [02:35:26] Caller 13 (James):  
-Yes, sir. I myself have been practicing Wicca for a number of years, and in growing up, I was around many people who had, I guess, in one way or another, stepped into the occult. You know, my mother was into astrology. My father was part of the Rosicrucians back in the ' 70s. Yes. Yes. And my wife was featured in a book called Something in the Blood. It was about vampiric lifestyles. And in dealing with all that, I found all the Alman Market. You know, I read quite a bit, and I found a void in books that deal with occult crimes, and so I am putting together a manuscript on a book, and I've researched occult crimes quite exhaustingly. And I have a question for you, Father. I found that many of the people who do commit these horrid crimes were tormented as children. You know, were probably picked on in school, had abusive parents.
+Yes, sir. I myself have been practicing Wicca for a number of years, and in growing up, I was around many people who had, I guess, in one way or another, stepped into the occult. You know, my mother was into astrology. My father was part of the Rosicrucians back in the '70s. Yes. Yes. And my wife was featured in a book called Something in the Blood. It was about vampiric lifestyles. And in dealing with all that, I found all the Alman Market. You know, I read quite a bit, and I found a void in books that deal with occult crimes, and so I am putting together a manuscript on a book, and I've researched occult crimes quite exhaustingly. And I have a question for you, Father. I found that many of the people who do commit these horrid crimes were tormented as children. You know, were probably picked on in school, had abusive parents.
 
 [02:36:27] Malachi Martin:  
 That's right. You're right there.

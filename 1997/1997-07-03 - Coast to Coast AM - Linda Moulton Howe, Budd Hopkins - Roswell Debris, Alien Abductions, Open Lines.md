@@ -369,7 +369,7 @@ Well, it's more the evolution of their interaction with us than their own person
 Sure.
 
 [00:50:58] Budd Hopkins:  
-And I think Roswell could be regarded as a crash of a getaway car at a time when nobody yet figured out what the crime was. Put well, in a certain sense, human beings have always been the object of the UFO occupants' interest, and I think that, of course, the abduction phenomenon, which the public tends to think of as somehow beginning with the Betty and Barney Hill case, the 1961 case that came to light in ' 66, but it was just, of course, the first one that's come to light. And I have I've worked with two people who had abduction cases in the 1920s, and they're totally classic cases with every kind of post-traumatic stress disorder symptom showing up.
+And I think Roswell could be regarded as a crash of a getaway car at a time when nobody yet figured out what the crime was. Put well, in a certain sense, human beings have always been the object of the UFO occupants' interest, and I think that, of course, the abduction phenomenon, which the public tends to think of as somehow beginning with the Betty and Barney Hill case, the 1961 case that came to light in '66, but it was just, of course, the first one that's come to light. And I have I've worked with two people who had abduction cases in the 1920s, and they're totally classic cases with every kind of post-traumatic stress disorder symptom showing up.
 
 [00:51:53] Art Bell:  
 Can you tell us? Can you tell us something about those? I've never heard a word about anything from the 1920s.
@@ -2005,13 +2005,13 @@ I know that's great. Well, you deserve it. You earned it.
 Thank you.
 
 [02:47:32] Caller 25 (Robert):  
-I have something here-an article. I got a few things, if you don't mind. I don't know if this connects with the animal mutilations or not, but from the Associated Press back in the latter part of ' 95, and I kept this because I wanted to read it to you. It's called biopharming. Spell B-I-O-P-H-A-R-M-I-N-G. It said here that it gets the FDA go ahead. Says Washington. It sounds like science fiction. Milking enough medicine out of ten genetically engineered goats to replace an entire pharmaceutical factory, but some researchers consider milk medicines the future in affordable drugs. And last week, the Food and Drug Administration quietly signaled it is ready to go into business with biofarmers. The FDA issued the nation's first guidelines for medicines milked from animals whose genetic makeup has been altered by scientists.
+I have something here-an article. I got a few things, if you don't mind. I don't know if this connects with the animal mutilations or not, but from the Associated Press back in the latter part of '95, and I kept this because I wanted to read it to you. It's called biopharming. Spell B-I-O-P-H-A-R-M-I-N-G. It said here that it gets the FDA go ahead. Says Washington. It sounds like science fiction. Milking enough medicine out of ten genetically engineered goats to replace an entire pharmaceutical factory, but some researchers consider milk medicines the future in affordable drugs. And last week, the Food and Drug Administration quietly signaled it is ready to go into business with biofarmers. The FDA issued the nation's first guidelines for medicines milked from animals whose genetic makeup has been altered by scientists.
 
 [02:48:28] Art Bell:  
 Great,
 
 [02:48:30] Caller 25 (Robert):  
-And that was back in the latter part of ' 95. I've never heard another word about
+And that was back in the latter part of '95. I've never heard another word about
 
 [02:48:34] Art Bell:  
 It. Just let me run right out and get some goat's milk. Yum.
