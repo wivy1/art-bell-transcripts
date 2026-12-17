@@ -1985,10 +1985,10 @@ Yeah, I agree.
 I think that's so.
 
 [02:06:58] Art Bell:  
-Yeah, I kind of think all they did was buy time, though. So I'm on the same page with you. Thank you very much for the call, number 41. That is what I think that the powers that be really had no choice. They had to do these bailouts, obnoxious as it was, and they had to do. But all they did was buy time. They bought time, and that will make some of you nervous, and you should be. Think that there is another financial problem coming as a result of what's been printed. I don't know how deep, and how big it'll be. Whether it'll be as she imagines, in prediction number forty-one. But I do think there are big problems ahead in that area. West of the Rockies, you're on the air. Good morning,
+Yeah, I kind of think all they did was buy time, though. So I'm on the same page with you. Thank you very much for the call, number 41. That is what I think that the powers that be really had no choice. They had to do these bailouts, obnoxious as it was, and they had to do. But all they did was buy time. They bought time, and that will make some of you nervous, and you should be. Think that there is another financial problem coming as a result of what's been printed. I don't know how deep, and how big it'll be. Whether it'll be as she imagines, in prediction number forty-one. But I do think there are big problems ahead in that area. West of the Rockies, you're on the air. Good morning.
 
 [02:07:51] Caller 44 (Phil):  
-Art. How you doing?
+Art, how you doing?
 
 [02:07:53] Art Bell:  
 I'm doing okay, sir. Where are you, and what is your first name?
