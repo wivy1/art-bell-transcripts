@@ -101,10 +101,10 @@ I understand that, and I think I told you at the time I was there 60 years ago. 
 Okay.
 
 [00:14:08] Caller 1 (Larry):  
-You're really a fond of the UFO story, right? You
+You're really a fond of the UFO story, right? You follow?
 
 [00:14:15] Art Bell:  
-Follow? You mean I? I UFOs are something I look into on the program. Yes, of course.
+You mean I? I UFOs are something I look into on the program. Yes, of course.
 
 [00:14:20] Caller 1 (Larry):  
 Well, I know of a 110 year old newspaper which has on the front page a UFO story.
