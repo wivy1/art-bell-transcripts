@@ -44,85 +44,70 @@ And and we've had eyewitnesses who have described beams of light coming down aro
 Well, I guess for insurance purposes and their livelihood, it had to get solved more or less in this way.
 
 [00:05:33] Linda Moulton Howe:  
-Yeah, and after talking with her, she is a dear person, and I don't think people realize how they are elderly and they have been there all of their lives. And this was something that was shocking to her. She said, " I just don't want anything like this to happen ever again, and I don't want to have to talk with people about what happened to our cows because we feel that rustlers did it. That was kind of her bottom line. But you know, there's another thing, as Dreamland listeners know, disappearing animals have long been part of the strange reports associated with glowing lights in the sky, especially when the lights have been glowing orange spheres. And in the past two weeks, slow moving orange glowing spheres have been seen by several people in Cashmere and Wenatchee, Washington, about 80 miles east of Seattle in the Cascade Mountain Range. Last Monday night, on January 16th, Mabel and Bill Block were driving to their Cashmere home around 10:30 p.m. on a road near the Wenatchee River when they were so startled by three orange glowing lights in the sky that they pulled over to the side of the road.
+Yeah, and after talking with her, she is a dear person, and I don't think people realize how they are elderly and they have been there all of their lives. And this was something that was shocking to her. She said, "I just don't want anything like this to happen ever again, and I don't want to have to talk with people about what happened to our cows because we feel that rustlers did it." That was kind of her bottom line. But you know, there's another thing, as Dreamland listeners know, disappearing animals have long been part of the strange reports associated with glowing lights in the sky, especially when the lights have been glowing orange spheres. And in the past two weeks, slow moving orange glowing spheres have been seen by several people in Cashmere and Wenatchee, Washington, about 80 miles east of Seattle in the Cascade Mountain Range. Last Monday night, on January 16th, Mabel and Bill Block were driving to their Cashmere home around 10:30 p.m. on a road near the Wenatchee River when they were so startled by three orange glowing lights in the sky that they pulled over to the side of the road.
 
-[00:06:47] Unknown Speaker 1:  
-We all of a sudden we saw they light three of them right in a row over the river, and I, I said to Bill, " Did you ever see those before?" And he said, " No." I said, " Well, maybe they strung some lights across there to keep the aircraft from coming down too low or something." And then we saw them moving, and there was no noise, and we stopped the car,
+[00:06:47] Mabel Block (recording):  
+We all of a sudden we saw these lights, three of them right in a row over the river, and I said to Bill, "Did you ever see those before?" And he said, "No." I said, "Well, maybe they strung some lights across there to keep the aircraft from coming down too low or something." And then we saw them moving, and there was no noise, and we stopped the car.
 
-[00:07:11] Unknown Speaker 2:  
+[00:07:11] Bill Block (recording):  
 Pulled off the highway, and when we pulled off the highway, we got out of the car vehicle and watched them, and they were about four to five hundred feet above the river, glowing. They were a bright orange glowing object and flying. You could actually see the flickering of the glow, you know.
 
-[00:07:30] Linda Moulton Howe:  
-Yeah, like it sparkled. Yeah,
+[00:07:30] Linda Moulton Howe (recording):  
+Yeah, like it sparkled?
 
-[00:07:32] Unknown Speaker 3:  
-You
+[00:07:32] Bill Block (recording):  
+Yeah. You could actually see like it was burning or something. You know, it was sparkling underneath, and they were just gliding along.
 
-[00:07:32] Unknown Speaker 2:  
-Could actually see like it was burning or something. You know, it was sparkling underneath, and they were just gliding along.
-
-[00:07:39] Unknown Speaker 1:  
+[00:07:39] Mabel Block (recording):  
 No noise.
 
-[00:07:41] Unknown Speaker 4:  
-It
+[00:07:41] Mabel Block (recording):  
+It was kind of weird.
 
-[00:07:41] Unknown Speaker 2:  
-Was
+[00:07:43] Bill Block (recording):  
+Yeah, not a sound. As they proceeded to go up above over the hills, we watched them. As we turned around, here come three more, two in the front and one kind of in behind in sort of a triangular formation, and they proceeded the same way up above the river and just glowing very silently, not a noise at all.
 
-[00:07:41] Unknown Speaker 5:  
-It
-
-[00:07:41] Unknown Speaker 1:  
-Was kind of weird.
-
-[00:07:43] Unknown Speaker 2:  
-Yeah, not a sound. As they proceeded to go up above over the hills, we watched them. As we turned around, here come three more, two in the front and one kind of in behind in sort of a triangular formation, and and they proceeded the same way up above the river and just glowing very silently, not not a noise at all.
-
-[00:08:07] Linda Moulton Howe:  
+[00:08:07] Linda Moulton Howe (recording):  
 Did anybody else driving along the road stop and pull over like you did?
 
-[00:08:11] Unknown Speaker 2:  
+[00:08:11] Bill Block (recording):  
 Yes, on the opposite side of the road, they were stopped and looking at them also.
 
-[00:08:15] Unknown Speaker 1:  
+[00:08:15] Mabel Block (recording):  
 The ones that were going towards Wenatchee, there was two cars that stopped and watched them.
 
-[00:08:21] Linda Moulton Howe:  
+[00:08:21] Linda Moulton Howe (recording):  
 So these lights caught the attention of at least three different drivers in three different cars, including yourself, to the point that three cars stopped on the side of the road to watch this.
 
-[00:08:32] Unknown Speaker 2:  
+[00:08:32] Bill Block (recording):  
 Yes, yes.
 
-[00:08:32] Unknown Speaker 1:  
+[00:08:32] Mabel Block (recording):  
 And they got out, and you know I would have went across to talk to them, but you know it's not all that safe anymore, and I should have probably.
 
-[00:08:42] Unknown Speaker 2:  
+[00:08:42] Bill Block (recording):  
 Also, just about a week or so before, one of the KPQ radio stations, one of the announcers saw these three bright orange glowing objects also.
 
 [00:08:57] Linda Moulton Howe:  
 Chris Lundgren is KPQ radio's afternoon newsman in Wenatchee, Washington. The week before, on January 8, not far from Mr. and Mrs. Block's sighting, Mr. Lundgren saw orange glowing lights and reported them on the news.
 
-[00:09:12] Chris Lundgren:  
+[00:09:12] Chris Lundgren (recording):  
 And in the sky, probably 300 to 400 feet up, under the cloud cover, were three gold, orange balls of light traveling very slowly north to south. And they reminded me they were in a formation that reminded me of Orion's belt, a kind of a one-two-three formation.
 
-[00:09:33] Linda Moulton Howe:  
+[00:09:33] Linda Moulton Howe (recording):  
 Meaning, like a slanted line.
 
-[00:09:35] Chris Lundgren:  
+[00:09:35] Chris Lundgren (recording):  
 Yeah, at a bit of an angle. So they were traveling. Oh, as I said, very slowly north to south.
 
-[00:09:42] Linda Moulton Howe:  
+[00:09:42] Linda Moulton Howe (recording):  
 Now you were under the cloud cover. Any sound?
 
-[00:09:45] Chris Lundgren:  
-No sound, none at all. They glowed fairly brightly, and unfortunately, I didn't have a camera or binoculars or anything of that that nature with me. So I stood there probably six or seven minutes and watched these things float towards me, much much slower than an aircraft would have, and stood there long enough to try to discount what they were. Well, I never could. They they remained glowing orange yellow balls of light, and after I determined that they were separate because the one in the center of the of the three seemed to move a bit to the right and then would move a bit to the left, so they identify themselves as being individual objects. After probably a good six or seven minutes, they just simply floated up into the cloud cover one at a time.
+[00:09:45] Chris Lundgren (recording):  
+No sound, none at all. They glowed fairly brightly, and unfortunately, I didn't have a camera or binoculars or anything of that nature with me. So I stood there probably six or seven minutes and watched these things float towards me, much slower than an aircraft would have, and stood there long enough to try to discount what they were. Well, I never could. They remained glowing orange yellow balls of light, and after I determined that they were separate because the one in the center of the three seemed to move a bit to the right and then would move a bit to the left, so they identify themselves as being individual objects. After probably a good six or seven minutes, they just simply floated up into the cloud cover one at a time.
 
 [00:10:29] Linda Moulton Howe:  
-Now
-
-[00:10:31] Linda Moulton Howe:  
-The local sheriff's office was contacted, and so was the National Weather Service. But so far, those authorities have no explanation for these slow-moving, orange-glowing spheres in the night skies over Wenatchee and Cashmere, Washington. And are, I am reminded of a statement made to me by a deputy sheriff out in Elizabeth, Colorado, back in around 1980. He said that he made the association that when these red-orange glowing spheres of light showed up in the pastures, and that he and other deputies were ordered to go out to try to track whatever these phenomena were, that that's when they had animal mutilation.
+Now the local sheriff's office was contacted, and so was the National Weather Service. But so far, those authorities have no explanation for these slow-moving, orange-glowing spheres in the night skies over Wenatchee and Cashmere, Washington. And Art, I am reminded of a statement made to me by a deputy sheriff out in Elizabeth, Colorado, back in around 1980. He said that he made the association that when these red-orange glowing spheres of light showed up in the pastures, and that he and other deputies were ordered to go out to try to track whatever these phenomena were, that that's when they had animal mutilation.
 
 [00:11:11] Linda Moulton Howe:  
 And he said when the orange-glowing balls went away, so did the mutilation. I don't know if there's going to be a link this time, but I'm certainly hoping that our Dreamland listeners up in the West will keep an ear and eye out for any reports locally of any unusual phenomena, whether it's animal mutilations or anything else, because these clearly fall into the category of these very odd red, orange, or orange gold spheres that were reported definitely back in the 60s and the 70s when there were so many flaps back then too.
@@ -137,13 +122,13 @@ Yeah.
 You know, or the object of our attention. But rarely is it the sky. I mean, unless there's a big jet sound or you look up, you don't look up. So a lot of people don't see them because they don't look.
 
 [00:12:23] Linda Moulton Howe:  
-Well, what is intriguing is whatever the Blocks saw actually seemed to be in formation-three in a sort of triangular pattern-and then followed by three more in that area up there. Those that Cascade Mountain range that has the-it's really wilderness in between areas that I've gotten reports everything from Bigfoot to mutilations to lights, on either side of that mountain range. Who knows what all is up there? But I sure would welcome hearing from any of our listeners who may have seen anything else, either like this report or the triangles or the rectangles or the discs or boomerangs or whatever else might be strange out there in the sky. All
+Well, what is intriguing is whatever the Blocks saw actually seemed to be in formation-three in a sort of triangular pattern-and then followed by three more in that area up there. Those that Cascade Mountain range that has the-it's really wilderness in between areas that I've gotten reports everything from Bigfoot to mutilations to lights, on either side of that mountain range. Who knows what all is up there? But I sure would welcome hearing from any of our listeners who may have seen anything else, either like this report or the triangles or the rectangles or the discs or boomerangs or whatever else might be strange out there in the sky.
 
 [00:13:09] Art Bell:  
-Right, and to do that, they can get hold of you and/or one of your publications. All
+All right, and to do that, they can get hold of you and/or one of your publications.
 
 [00:13:14] Linda Moulton Howe:  
-Right. Well, let's start with my address is post office box five three eight, and that's in Huntingdon Valley, Pennsylvania, and the zip code is 19006. My fax number is area code 215, 491, 9840, and the email address is l m h 333 at a o l dot com. For those of you, that means that's America Online, and it's l m h 333 at a o l dot com. And finally, a toll-free 800 number for information about my books and documentaries, and possibly to leave a very brief message, is eight hundred seven zero seven nine nine nine three. Again, that's eight hundred seven zero seven nine nine nine three. And I will look forward to hearing from you all, and also to let the Northwest people, well, everybody actually in the United States, to know that the 24-hour UFO hotline in Seattle, run by Peter Davenport, is taking these reports and trying to collate and tabulate. And they are at area code two zero six seven two two, three thousand. I think they are really one of the few places trying to keep track of everything that's going on.
+All right. Well, let's start with my address is post office box five three eight, and that's in Huntingdon Valley, Pennsylvania, and the zip code is 19006. My fax number is area code 215, 491, 9840, and the email address is l m h 333 at a o l dot com. For those of you, that means that's America Online, and it's l m h 333 at a o l dot com. And finally, a toll-free 800 number for information about my books and documentaries, and possibly to leave a very brief message, is eight hundred seven zero seven nine nine nine three. Again, that's eight hundred seven zero seven nine nine nine three. And I will look forward to hearing from you all, and also to let the Northwest people, well, everybody actually in the United States, to know that the 24-hour UFO hotline in Seattle, run by Peter Davenport, is taking these reports and trying to collate and tabulate. And they are at area code two zero six seven two two, three thousand. I think they are really one of the few places trying to keep track of everything that's going on.
 
 [00:15:06] Art Bell:  
 They're very active, very active. All right, Linda. As always, thank you. You're a sweetheart. We'll see you next week with another report, I presume, from home.
@@ -251,13 +236,7 @@ Well, generally, sometimes, sometimes he he is taking part in this, and but most
 Well, I'll tell you, if I woke up and somebody was pulling my hair to wake me up, and it wasn't the one next to me. I just don't know what I'd do. I guess because it began early for you, you could tolerate it. But I don't see how the average person could maintain sanity.
 
 [00:20:26] Michelle LaVigne:  
-Well, you know, the thing is, is at one point it it sounds where I am now in my understanding and in my experiences, it makes it sound like it was always easy, but it really wasn't. I
-
-[00:20:36] Unknown Speaker 6:  
-Went
-
-[00:20:36] Michelle LaVigne:  
-Through periods of of being terrified of what's going on, of not understanding why this is happening to me or how this is happening to me. I had periods in my life where I was so terrified to even open my eyes at night because if I woke up in the middle of the night, I thought to myself, My God, they're here, they're here, and I would close my eyes really tight and hope that that nothing happens. And you know, so it does. You know, I have run the gambit of emotions. Right now in my life, I'm not afraid of my encounters, and I'm not afraid of my visitors, if you will. So when I'm woken up by them, it's almost like I expect it. You know, after it happens too so long, and there are methods to learn to to get over that startle reflex. And if you once you practice those methods and you conquer the startle reflex, then when they come to you, the it's not as as frightening. You're prepared for it.
+Well, you know, the thing is, is at one point it it sounds where I am now in my understanding and in my experiences, it makes it sound like it was always easy, but it really wasn't. I went through periods of being terrified of what's going on, of not understanding why this is happening to me or how this is happening to me. I had periods in my life where I was so terrified to even open my eyes at night because if I woke up in the middle of the night, I thought to myself, My God, they're here, they're here, and I would close my eyes really tight and hope that that nothing happens. And you know, so it does. You know, I have run the gambit of emotions. Right now in my life, I'm not afraid of my encounters, and I'm not afraid of my visitors, if you will. So when I'm woken up by them, it's almost like I expect it. You know, after it happens too so long, and there are methods to learn to to get over that startle reflex. And if you once you practice those methods and you conquer the startle reflex, then when they come to you, the it's not as as frightening. You're prepared for it.
 
 [00:21:29] Art Bell:  
 All right. I remember how Peter Pan got out his window. How'd you get out? How do you? I mean, how do they get you from point A, your bedroom, to point B? I presume their craft.
@@ -268,7 +247,7 @@ Well, generally there's usually a beam of light coming from the craft and I can'
 [00:22:19] Art Bell:  
 You know, you listen to Linda Moulton Howe, I'm sure, who was on the on the air prior to yourself,
 
-[00:22:26] Unknown Speaker 7:  
+[00:22:26] Unknown Speaker 1:  
 Right?
 
 [00:22:26] Art Bell:  
@@ -392,13 +371,13 @@ There are people who say they lie.
 Oh yeah, yeah, and you know that they do play head games on people, and so I know that sometimes people who are experiencing things that seem like lies, when they get these partial memories and everything, as they start to fill them in, they realize that they were some sort of test or that they were some sort of event, and also that ETS have this really silly sense of humor that some people just don't get. So when when the ETS play a joke on them,
 
 [00:27:22] Art Bell:  
-Silly. Now that's actually interesting. I
+Silly. Now that's actually interesting.
 
 [00:27:23] Michelle LaVigne:  
-Know I'm going to get mail on this one. All right,
+I know I'm going to get mail on this one.
 
 [00:27:24] Art Bell:  
-Wait, wait. This is very interesting. Describe their sense of humor. You said silly. Do you mean silly as in dry or just silly as in camp or? Well,
+All right, wait, wait. This is very interesting. Describe their sense of humor. You said silly. Do you mean silly as in dry or just silly as in camp or? Well,
 
 [00:27:36] Michelle LaVigne:  
 Let's just let's just put it this way. One of the favorite things that they like to do to people is they like to return you to your home, and put you in your bed, cover you, cover you with your blankets, and then push your blankets, tuck them in underneath your your mattress so tight that you can't barely breathe, that you can't move. If you have a spouse or even a dog living with you, they'll put the spouse or the dog on top of the blankets to make make them even tighter. Okay, and then they'll look at you and say, " Sleep tight."
@@ -435,11 +414,8 @@ All right, Michelle, hold tight. When we come back, I want you to describe the b
 [00:28:58] Michelle LaVigne:  
 Well, I would say that the small ones average from probably about the height of a doorknob. That's like three feet or so to maybe close, maybe a little bit up to four feet or so around there. And the taller ones who are who are noticeably thinner thinner, and I think they're even a little bit longer than the shorter ones. Tend to maybe go from like four, four and a half feet. I've seen them probably up to about five feet. I'm five four, so I'm just sort of judging by my own height.
 
-[00:29:31] Unknown Speaker 8:  
-Okay.
-
-[00:29:32] Art Bell:  
-Gosh. So they come in all kinds of varieties and sizes.
+[00:29:31] Art Bell:  
+Okay. Gosh. So they come in all kinds of varieties and sizes.
 
 [00:29:37] Michelle LaVigne:  
 Well, they come in an assortment. I mean, it's like I think the same question if somebody said, " So, what does the average human look like?"
@@ -547,13 +523,10 @@ You sound like my dentist. No, no. How much pain?
 Enough pain that I've been in tears. often though I found that when I'm if they're doing something that hurts me, if I tell them they're doing something that hurts me, I tell them it hurts. They stop the pain. They might not stop the procedure, but they do something to numb me from not feeling the pain.
 
 [00:37:55] Art Bell:  
-Well, that's better than my dentist most times. All right. actually, I'm cool to her. She's very nice. She's a pain-free dentist and very nice lady. look, it's
+Well, that's better than my dentist most times. All right. Actually, I'm cool to her. She's very nice. She's a pain-free dentist and very nice lady.
 
-[00:38:07] Unknown Speaker 9:  
-Always
-
-[00:38:08] Michelle LaVigne:  
-Good to be nice to your dentist because you're going to have to go back.
+[00:38:07] Michelle LaVigne:  
+Look, it's always good to be nice to your dentist because you're going to have to go back.
 
 [00:38:10] Art Bell:  
 Oh well, that's well said. Yes. all right. Suppose I, at my late age now I'm fifty. Suppose I were to begin to be abducted. Could I do anything about it? First of all, could I prevent it?
@@ -571,10 +544,10 @@ The people I know who've tried that have sleptwalked in the middle of the night 
 Yeah.
 
 [00:38:52] Michelle LaVigne:  
-I know people who, or the video recorder mysteriously unplugs itself, or the battery runs dead. You know, I know people who believe that you leave a TV on, they can't bother you. You sleep with an amethyst around your neck, they can't touch you. You put salt on your window sills, they can't get by it. I mean, I've heard all of them, and and I've tried several of them, even. Or you
+I know people who, or the video recorder mysteriously unplugs itself, or the battery runs dead. You know, I know people who believe that you leave a TV on, they can't bother you. You sleep with an amethyst around your neck, they can't touch you. You put salt on your window sills, they can't get by it. I mean, I've heard all of them, and I've tried several of them, even.
 
 [00:39:15] Art Bell:  
-Have.
+Or you have.
 
 [00:39:15] Michelle LaVigne:  
 And at some points, I've tried them even just to see if they've worked. Do you know what I'm saying?
@@ -630,7 +603,7 @@ Yeah. Okay. What is all right? So I am not a victim.
 [00:42:18] Michelle LaVigne:  
 Okay. So and then the next thing you have to do is you have to first you have to start understanding that your emotions are going to run in cycles, okay. And you have to start understanding your cycles of emotions. You have. I'm trying to nutshell this for you very quickly.
 
-[00:42:32] Unknown Speaker 7:  
+[00:42:32] Unknown Speaker 1:  
 Sure.
 
 [00:42:33] Michelle LaVigne:  
@@ -655,13 +628,10 @@ Speak back to us in aloud?
 Well, actually, it's not common, but it does happen. It that's one of the one of the myths that they only talk with telepathy. They actually do also make sound.
 
 [00:44:16] Art Bell:  
-They
-
-[00:44:16] Unknown Speaker 10:  
-Do, and
+They do.
 
 [00:44:17] Michelle LaVigne:  
-I'm not sure that all of them know how to talk English. I couldn't tell you that. The ones that I have heard talk English, their their voices seem very nasally, and they sound rather mechanical when they speak. But like they're having a difficult time pronouncing some of the words. But I think the myth that they don't talk with with sound at all comes from the fact that they do seem to prefer telepathy. And also, when they do speak verbally, their mouths don't really move. It's almost like a small quiver on on the slit of their mouth. They they don't articulate like with their lips the way we do.
+And I'm not sure that all of them know how to talk English. I couldn't tell you that. The ones that I have heard talk English, their their voices seem very nasally, and they sound rather mechanical when they speak. But like they're having a difficult time pronouncing some of the words. But I think the myth that they don't talk with with sound at all comes from the fact that they do seem to prefer telepathy. And also, when they do speak verbally, their mouths don't really move. It's almost like a small quiver on on the slit of their mouth. They they don't articulate like with their lips the way we do.
 
 [00:44:55] Art Bell:  
 Then I wonder how it really is possible to discern the difference between hearing something in your mind and hearing it with your ear. Yeah,
@@ -705,23 +675,20 @@ So, you went to him and told him about all of this. I'm sure. And he did what? D
 [00:46:11] Michelle LaVigne:  
 Well, actually, I was I was pre-screened by several people before I even met John.
 
-[00:46:16] Unknown Speaker 7:  
+[00:46:16] Unknown Speaker 1:  
 Oh, bad.
 
 [00:46:17] Michelle LaVigne:  
-I was screened by my the MUFON director of my state. I was screened by one of John's associates three times, with tape, which were all taped and sent to John, and eventually, I had an interview with John. And during that interview was when he decided that we should probably work on a regression. He had asked me to bring a list of maybe three or four questions that I had that he could probably hit on during the regression, and I brought him a list of fifty-one. So
-
-[00:46:49] Michelle LaVigne:  
-I was a little anxious at that time. But I'd like to go back to your question about how do I know that I'm not crazy? Sure. There are there are physical things that happen dramatically. Wake up in someone else's clothing. I've had times where I've gone to bed. It is a joke in my family. I write my name whenever I have a nice nightgown that I want to keep. I write my name on the tag. You know, I know it sounds silly, but I have had times where I have gone to bed in my clothing that I've owned and woken up the next morning with something that I've never seen in my life.
+I was screened by my the MUFON director of my state. I was screened by one of John's associates three times, with tape, which were all taped and sent to John, and eventually, I had an interview with John. And during that interview was when he decided that we should probably work on a regression. He had asked me to bring a list of maybe three or four questions that I had that he could probably hit on during the regression, and I brought him a list of fifty-one. So I was a little anxious at that time. But I'd like to go back to your question about how do I know that I'm not crazy? Sure. There are there are physical things that happen dramatically. Wake up in someone else's clothing. I've had times where I've gone to bed. It is a joke in my family. I write my name whenever I have a nice nightgown that I want to keep. I write my name on the tag. You know, I know it sounds silly, but I have had times where I have gone to bed in my clothing that I've owned and woken up the next morning with something that I've never seen in my life.
 
 [00:47:21] Art Bell:  
-Be very disturbing.
+It would be very disturbing.
 
 [00:47:22] Michelle LaVigne:  
-It is very disturbing, and it also is something that you really can't do psychosomatically. I
+It is very disturbing, and it also is something that you really can't do psychosomatically, I don't believe.
 
 [00:47:29] Art Bell:  
-Don't believe. you have children? How many?
+You have children? How many?
 
 [00:47:30] Michelle LaVigne:  
 I have three children.
@@ -754,16 +721,16 @@ From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate 
 It is, and my guest is veteran abductee Michelle LaVigne. I say veteran; it's been going on all her life, literally hundreds of times, and so she finally settled in and wrote the Alien Abduction Survival Guide, and that's kind of what we're talking about. I've got a number of interesting questions, many of them coming in by fax. Kind of, some of them sort of silly, like she said the aliens' humor is on occasion. At least I consider them that way, but we will nevertheless ask them in a moment. How many of you remember a time, Helvine? You are a veteran, aren't you?
 
 [00:49:32] Michelle LaVigne:  
-I guess so. I
+I guess so.
 
 [00:49:33] Art Bell:  
-Guess so. All right. These are kind of silly questions. I wouldn't think to ask, but two of my faxers have. Michelle, what if you wanted to be abducted? What if you've never been abducted? You feel left out. You want the scientific adventure. You want the thrill, the scare. Is there any way to actually go about inviting abduction?
+I guess so. All right. These are kind of silly questions. I wouldn't think to ask, but two of my faxers have. Michelle, what if you wanted to be abducted? What if you've never been abducted? You feel left out. You want the scientific adventure. You want the thrill, the scare. Is there any way to actually go about inviting abduction?
 
 [00:49:58] Michelle LaVigne:  
-I really couldn't tell you. I, I never really had to give it much thought, to be honest with you. And I don't really know anyone who has found a way. Aside from the occasional people who happen to be in the wrong place at the wrong time, if you will, it seems that abductees generally are from genetic lines of abductees, or sometimes people who marry into a genetic line that has abductions going on with it will start being will start being abducted by association. Has
+I really couldn't tell you. I, I never really had to give it much thought, to be honest with you. And I don't really know anyone who has found a way. Aside from the occasional people who happen to be in the wrong place at the wrong time, if you will, it seems that abductees generally are from genetic lines of abductees, or sometimes people who marry into a genetic line that has abductions going on with it will start being abducted by association.
 
 [00:50:30] Art Bell:  
-It ever been an official cause for divorce that you know of?
+Has it ever been an official cause for divorce that you know of?
 
 [00:50:35] Michelle LaVigne:  
 Officially, I I don't know I don't know if it would be the actually officially, but I have seen I have seen some marriages break up over it.
@@ -786,7 +753,7 @@ Ah, now you're talking.
 [00:52:21] Michelle LaVigne:  
 Yeah, and they'll do that to people. And but and you know the person usually you know is so excited. I'm going to be the one, and I'm going to show the world, and I finally have proof. And then, right before they bring you home, they tell you, " Well, I'm sorry, you know, plans have changed. We can't let you do this." And they take
 
-[00:52:36] Unknown Speaker 11:  
+[00:52:36] Unknown Speaker 2:  
 The
 
 [00:52:36] Art Bell:  
@@ -922,10 +889,7 @@ I I think the scientific, but my personal opinion right now is that the scientif
 Well, with the recent experiences of the White House, the lawn, and all the rest of it, I'd say it'd be very inadvisable to land there.
 
 [01:02:37] Art Bell:  
-They're
-
-[01:02:38] Art Bell:  
-Not happy about that kind of thing. All right, Michelle, hold on just a moment. We'll be right back to you. My guest is Michelle LaVigne. The book she has written, " The Alien Abduction Survival Guide," and yes, we will tell you how to get it. our newsletter, Michelle LaVigne, and the time always seems too short. Michelle, let's go east of the Rockies and say you're on with Michelle. Hi.
+They're not happy about that kind of thing. All right, Michelle, hold on just a moment. We'll be right back to you. My guest is Michelle LaVigne. The book she has written, "The Alien Abduction Survival Guide," and yes, we will tell you how to get it. our newsletter, Michelle LaVigne, and the time always seems too short. Michelle, let's go east of the Rockies and say you're on with Michelle. Hi.
 
 [01:03:02] Caller 3:  
 Yeah, there's one real quick thing I want to say. Do you recall the spaceships that they were seeing in Korea here about two weeks ago?
@@ -981,7 +945,7 @@ Far as the gender makeup goes, yes, I've taught classes with mixed genders in th
 [01:04:33] Art Bell:  
 Okay.
 
-[01:04:34] Unknown Speaker 12:  
+[01:04:34] Unknown Speaker 3:  
 I've
 
 [01:04:35] Michelle LaVigne:  
@@ -1045,25 +1009,25 @@ Or whether the time spent there was relevant to the time spent away.
 That's a very good point. Often the time isn't relevant to the time spent away. Other times, when I was a child, I was I had missing time where my parents had actually called the police looking for me and a cousin of mine and a cousin's friend who had all gone to play together. The three of us. We were playing in the backyard of this cousin's friend. It was morning. It was about ten in the morning. We were playing. We were playing, rolling around the grass and sitting there. And I remember hearing silence. And I know that sounds strange, but just it was just got so silent that it made your ears feel funny. Looking up and seeing this silvery craft coming towards us. And next thing you know, I'm looking at a dark night sky, and it had been it was past eight thirty that night, and we had been gone the whole time.
 
 [01:09:25] Caller 4:  
-All right, caller. Okay, would you do me? would you do me a favor? Yeah. Okay, and this is this is not necessarily a credibility question, but then again, it may be. This is how everybody takes it. But would you hum me a above high C?
+All right, caller. Okay, would you do me? would you do me a favor? Yeah. Okay, and this is this is not necessarily a credibility question, but then again, it may be. This is how everybody takes it. But would you hum the A above high C?
 
 [01:09:39] Art Bell:  
-All
+All right.
 
 [01:09:40] Caller 4:  
-Right. I'm sure.
+I'm sure.
 
 [01:09:41] Michelle LaVigne:  
 I probably couldn't hum the A above high C very very well. When I had been doing it, I have a piano. When I had been doing it, I practiced for several days against the piano. As a matter of fact, when when I actually was trying it and it didn't work, I changed the key, the pitch of the key, a couple of times in case I am stone, yeah, stone deaf or something or tone
 
-[01:10:02] Unknown Speaker 13:  
+[01:10:02] Unknown Speaker 4:  
 Stone
 
 [01:10:02] Art Bell:  
-Tone deaf. I think it is. Tone
+Tone deaf. I think it is.
 
 [01:10:03] Michelle LaVigne:  
-Deaf. There we go. Yeah.
+Tone deaf. There we go. Yeah.
 
 [01:10:05] Art Bell:  
 It's a good point, and it's a good point, and and I guess you wouldn't really have any way of knowing for sure whether you had it right.
@@ -1189,10 +1153,10 @@ Sure,
 You wouldn't. I'm looking at these things. They were pretty, but they didn't mean anything to me. I said no, and then he said, " So what difference does it make? I could point to any of these, and it wouldn't make any difference to you, because you don't have a starting point."
 
 [01:18:08] Art Bell:  
-He had a good. He had a good point, and we'll be right back to you, Michelle. Michelle LaVigne, experienced abductee. All right, let's roll. I'm so
+He had a good point, and we'll be right back to you, Michelle. Michelle LaVigne, experienced abductee. All right, let's roll.
 
 [01:18:17] Michelle LaVigne:  
-Awake.
+I'm still awake.
 
 [01:18:19] Art Bell:  
 Yeah, that's right. It's getting late. First time caller line. You're on the air with Michelle LaVigne.
@@ -1231,13 +1195,13 @@ Yeah, actually, this is the this is the really neat part that that you don't see
 Michelle, and call her. Hold on. You know, that is so interesting because it seems to me that's the road to proof. In other words, if people in disparate places who have not known each other in any other way are able to separately corroborate a conversation. You're approaching some pretty significant proof. It seems to me.
 
 [01:20:31] Michelle LaVigne:  
-It's outstanding. It really is. Because generally in the past, if one person has had a memory of an event and they remember seeing another event, maybe that other person doesn't really have a memory of it. But what we're seeing more and more recently, and I don't know if it's that people are or that the ETS are allowing people to have more control, or that people are learning to to to control this more, or maybe people are reading the book and they're starting to understand. Plug plug. No, but seriously. Oh, we'll get the plug
+It's outstanding. It really is. Because generally in the past, if one person has had a memory of an event and they remember seeing another event, maybe that other person doesn't really have a memory of it. But what we're seeing more and more recently, and I don't know if it's that people are or that the ETS are allowing people to have more control, or that people are learning to control this more, or maybe people are reading the book and they're starting to understand. Plug plug. No, but seriously.
 
 [01:21:01] Art Bell:  
-In. No worry. The
+Oh, we'll get the plug in. Don't worry.
 
 [01:21:03] Michelle LaVigne:  
-Caller.
+The caller.
 
 [01:21:04] Art Bell:  
 We don't have much time, and I think the caller had another question.
@@ -1329,7 +1293,7 @@ Huh. Is impregnation always? Do you think an antiseptic sort of medical procedur
 [01:25:44] Michelle LaVigne:  
 Well, first off, I'd like to separate the nakedness from the sex, okay? Because there is sex involved in some of the procedures. Often, abductees have their clothes removed, but it's not like orgy time, okay? It doesn't really connect. I mean, if you're naked and scared, you're not going to be
 
-[01:26:03] Unknown Speaker 14:  
+[01:26:03] Unknown Speaker 5:  
 Naked
 
 [01:26:04] Art Bell:  
@@ -1423,31 +1387,28 @@ Like sex between two humans.
 Mm-hmm.
 
 [01:29:14] Art Bell:  
-I'm glad I asked. East of the Rockies, you're on the air with Michelle LaVigne. Hello,
+I'm glad I asked. East of the Rockies, you're on the air with Michelle LaVigne. Hello.
 
 [01:29:18] Caller 9 (Larry):  
-Art. Hi, this is Larry from Abilene.
+Art, hi, this is Larry from Abilene.
 
 [01:29:20] Art Bell:  
-Abilene, Kansas. Yes, indeed, of course.
+Abilene.
+
+[01:29:22] Caller 9 (Larry):  
+Kansas.
+
+[01:29:23] Art Bell:  
+Yes, indeed, of course.
 
 [01:29:24] Caller 9 (Larry):  
 I'm a single guy looking for a nice Jewish alien girl. I wanted to know if there's any possibility that I could play guinea pig. Everybody says that the minute they want, if they were to see a craft, yeah. See,
 
 [01:29:38] Art Bell:  
-In other
-
-[01:29:39] Caller 9 (Larry):  
-Words,
-
-[01:29:39] Unknown Speaker 15:  
-In other words,
-
-[01:29:39] Art Bell:  
-You want to be abducted,
+In other words, you want to be abducted, right?
 
 [01:29:41] Caller 9 (Larry):  
-Right? If Michelle's getting abducted on a regular basis, seems unfair to you. Take my name along. I'll play guinea pig. I can't be hypnotized. You know, whatever. All right.
+If Michelle's getting abducted on a regular basis, seems unfair to you. Take my name along. I'll play guinea pig. I can't be hypnotized. You know, whatever. All right.
 
 [01:29:50] Michelle LaVigne:  
 You know, I get it. I get this a lot. A lot of that, sure.
@@ -1495,10 +1456,16 @@ Medford, Oregon.
 Yes, sir. It's Michelle.
 
 [01:30:31] Art Bell:  
-Yeah. That's
+Yeah. That's right.
 
 [01:30:32] Caller 10 (Kurt):  
-Right. Hi, Michelle. Hi. I was when I was a child, I was abducted several times.
+Hi, Michelle.
+
+[01:30:34] Michelle LaVigne:  
+Hi.
+
+[01:30:36] Caller 10 (Kurt):  
+I was when I was a child, I was abducted several times.
 
 [01:30:40] Michelle LaVigne:  
 Mm-hmm.
@@ -1510,13 +1477,13 @@ And it seems that they showed me things that were rather horrifying. Like puttin
 Earth changes,
 
 [01:31:00] Caller 10 (Kurt):  
-Yeah. Right, exactly. And that's one of my questions. Maybe you could relate to something about that. And the second one is, are we somewhat asleep? Like, I don't know if you remember the Twilight Zone that that came on several years ago. It was about mannequins, and they didn't know that when they were human, they didn't realize that they were mannequins, and that when when they realized toward the end that they were mannequins, they were told, " Well, why didn't you come back on time? And I
+Yeah. Right, exactly. And that's one of my questions. Maybe you could relate to something about that. And the second one is, are we somewhat asleep? Like, I don't know if you remember the Twilight Zone that that came on several years ago. It was about mannequins, and they didn't know that when they were human, they didn't realize that they were mannequins, and that when when they realized toward the end that they were mannequins, they were told, "Well, why didn't you come back on time?" And-
 
 [01:31:30] Art Bell:  
-Remember that
+I remember that one.
 
 [01:31:31] Caller 10 (Kurt):  
-One. Do you remember that?
+Do you remember that?
 
 [01:31:31] Art Bell:  
 Oh, that was a great one. Yes, of course I do. In other words, Michelle, are we in some sort of altered reality now? And the real, boy, real reality. That sounds great. The real thing is somewhere else.
@@ -1524,11 +1491,8 @@ Oh, that was a great one. Yes, of course I do. In other words, Michelle, are we 
 [01:31:47] Michelle LaVigne:  
 Well, if you believe what they're telling you, if you believe what they're telling a lot of abductees, then the answer to that would be yes. Basically, the way it was laid out to me is that only things that are eternal are real, and I don't mean just linearly in time eternal, but I mean things that are that are well. Basically, if it has even even linear sense, if it has an ending in any direction, then it has a beginning in that same direction.
 
-[01:32:14] Unknown Speaker 16:  
-Isn't
-
-[01:32:18] Michelle LaVigne:  
-Real. Meaning our physical lives here on Earth aren't really part of reality, and we're sort of like a a node in in a physical existence that was created to be worked for for reality to work some some sort of problem out, so like a clockwork Earth type of thing. And it gets actually really complicated from there.
+[01:32:14] Michelle LaVigne:  
+It isn't real. Meaning our physical lives here on Earth aren't really part of reality, and we're sort of like a a node in in a physical existence that was created to be worked for for reality to work some some sort of problem out, so like a clockwork Earth type of thing. And it gets actually really complicated from there.
 
 [01:32:41] Art Bell:  
 Gee, that was complicated enough for me. Hold on one second, Michelle. We'll be right back to you. My guest is Michelle LaVigne, and all mannequins should now listen carefully. Betty Andreasson Luca said the alien abduction survival guide may be an aid to help one through the journey and psychological maze created by a UFO experience. I heartily recommend reading this book. That's pretty good, pretty good testimonial, I should say. And it's from Wild Flower Press. And I'm going to let you give the number one more time. What what is the number, Michelle?
@@ -1543,13 +1507,10 @@ Okay, back to the phones. West of the Rockies, you're on the air with Michelle L
 Good evening, Arthur.
 
 [01:33:32] Art Bell:  
-Good evening to you. Where are you,
+Good evening to you. Where are you?
 
-[01:33:33] Unknown Speaker 17:  
-Michelle?
-
-[01:33:35] Caller 11 (Mitch, the Magic Christian):  
-Hello. This is Mitch, the Magic Christian in Ventura, California.
+[01:33:33] Caller 11 (Mitch, the Magic Christian):  
+Michelle, hello. This is Mitch, the Magic Christian in Ventura, California.
 
 [01:33:36] Art Bell:  
 Uh huh.
@@ -1557,15 +1518,17 @@ Uh huh.
 [01:33:37] Caller 11 (Mitch, the Magic Christian):  
 I have a couple of questions, and I'll take my answer on the air.
 
+[01:33:40] Art Bell:  
 All right.
 
-Yes, Michelle, have you ever been in contact with anyone from the scientific or medical or military from the federal government of the United States.
+[01:33:41] Caller 11 (Mitch, the Magic Christian):  
+Yes, Michelle, have you ever been in contact with anyone from the scientific or medical or military from the federal government of the United States?
 
 [01:33:49] Art Bell:  
 All right, Hall number one. All right, that's then Hall. There, have you? Has anybody from the government contacted you?
 
 [01:33:55] Michelle LaVigne:  
-No, not that I know of. I mean, I have some friends who are very conspiracy-minded, and wonder if some of the friends I have maybe military plans. But to my understanding, to my knowledge, no one from the government has contacted me.
+No, not that I know of. I mean, I have some friends who are very conspiracy-minded, and wonder if some of the friends I have may be military plants. But to my understanding, to my knowledge, no one from the government has contacted me.
 
 [01:34:07] Caller 11 (Mitch, the Magic Christian):  
 All right, that's surprising. Number two, in your conversations with the your fellow abductees in what you call the ET environment, have you ever found any what you might have perceived to be as holy spirit-filled, Bible-believing children of the King? You know, Jesus Christ.
@@ -1577,10 +1540,10 @@ All right, thanks. That's why he calls himself the Magic Christian. He is indeed
 Well, I think that that there's a very wide assortment of people, and many of the people have very strong Christian beliefs. My beliefs tend to be Christian in nature, but not not church religious.
 
 [01:35:02] Art Bell:  
-No, I understand. You know what I
+No, I understand.
 
 [01:35:03] Michelle LaVigne:  
-Mean?
+You know what I mean?
 
 [01:35:04] Art Bell:  
 Yeah.
@@ -1694,7 +1657,4 @@ Yeah, I know. See you later.
 Thank you, Art. Bye, bye.
 
 [01:39:54] Art Bell:  
-Take care. That's it, folks. We are out of time. Again, my special edition book, 1-800-864-7991, from an area near Dreamland in the Pacific Southwest. I'm Art Bell. Actually, the High Desert. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for
-
-[01:40:38] Unknown Speaker 18:  
-Dreamland.
+Take care. That's it, folks. We are out of time. Again, my special edition book, 1-800-864-7991, from an area near Dreamland in the Pacific Southwest. I'm Art Bell. Actually, the High Desert. Good night. This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
