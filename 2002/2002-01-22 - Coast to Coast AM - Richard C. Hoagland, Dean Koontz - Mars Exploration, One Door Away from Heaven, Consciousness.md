@@ -131,7 +131,7 @@ So, yeah, where- is there something wrong with this picture?
 Yes.
 
 [00:28:38] Richard C. Hoagland:  
-Yeah, of course there is. You know, we're not dummies out here. This is doublespeak. You know, newspeak or Williamspeak, whatever you want to call it. Some political force, and I really think it's this audience. I think it's the folks out there, you boys and girls, and everybody listening to us tonight. I think you can take extraordinary pride in forcing this space agency to make this a high priority. Now we get to the good stuff because unlike a just black and white visual image,
+Yeah, of course there is. You know, we're not dummies out here. This is doublespeak. You know, newspeak or Orwellian speak, whatever you want to call it. Some political force, and I really think it's this audience. I think it's the folks out there, you boys and girls, and everybody listening to us tonight. I think you can take extraordinary pride in forcing this space agency to make this a high priority. Now we get to the good stuff because unlike a just black and white visual image,
 
 [00:29:06] Art Bell:  
 Right.
@@ -437,7 +437,7 @@ Which we will stay on top of.
 Yes, please. How I know that you come to us between working on the new movie, right?
 
 [00:41:59] Richard C. Hoagland:  
-Oh, I'm having so much fun with.
+Oh, I'm having so much fun with the movie.
 
 [00:42:01] Art Bell:  
 Are you? Is it fun?
@@ -1262,13 +1262,13 @@ Dean. I like to say, you know, you're obviously my favorite author. Dad first tu
 All good questions. Or do you have dreams? Or do you wake up in the morning and say, "Oh my God, I've got one!"
 
 [02:58:35] Dean Koontz:  
-It's I've never found my dreams being very useful to turn into to anything. The and I as for a think tank, the I don't know. I think most writers probably like this, but I know I am that to work up the energy and the passion to write a novel of some length, the idea has to kind of spring out of my own strange head. And as other people's ideas can look perfectly fine to me, but if I were to sit down and try to write it, I would have no interest in it. It has to be something that's secret and held within me, and that you kind of create almost as if you're feeling you're giving a gift to somebody and you don't want them to know what it is until it's finished. So they all come from within and basically come from looking at the world around me and thinking, "What if?"
+It's I've never found my dreams being very useful to turn into to anything. The and I as for a think tank, the I don't know. I think most writers are probably like this, but I know I am that to work up the energy and the passion to write a novel of some length, the idea has to kind of spring out of my own strange head. And as other people's ideas can look perfectly fine to me, but if I were to sit down and try to write it, I would have no interest in it. It has to be something that's secret and held within me, and that you kind of create almost as if you're feeling you're giving a gift to somebody and you don't want them to know what it is until it's finished. So they all come from within and basically come from looking at the world around me and thinking, "What if?"
 
 [02:59:26] Art Bell:  
 But is there- there must be times with all the books you've written when you go, Ah, got it! I know what I'm going to do.
 
 [02:59:33] Dean Koontz:  
-Yeah, there are those moments, and but often they're character driven, so I don't really know where it's going, but I may get that little little momentary thing. I in sometimes it'll just be the little glimpse. Sometimes it'll be at what you'd almost call a gimmick, but those kind of books I end up not writing. So it's generally a situation that occurs to me that sounds interesting, and then I find out where it goes from there.
+Yeah, there are those moments, and but often they're character driven, so I don't really know where it's going, but I may get that little little momentary thing. I- in- well, sometimes it'll just be a little glimpse. Sometimes it'll be at what you'd almost call a gimmick, but those kind of books I end up not writing. So it's generally a situation that occurs to me that sounds interesting, and then I find out where it goes from there.
 
 [03:00:02] Art Bell:  
 Well, now there is also an interesting question: How many books do you begin, and then you know you get through a few chapters, and you say this isn't a book; I quit.
@@ -1295,7 +1295,7 @@ Yes, sir.
 Yes. Actually, you mentioned past lives. I'm a firm believer in old souls, and in fact, I think a lot of people that are artistic and creative and express themselves like you do, sir. I believe that you almost, I believe we draw upon even our old souls or even past lives within ourselves. Because you mentioned that when you write, that you felt it was almost in a sense where you're listening to almost like a narration in a sense. And my question to you, sir, is do you often think that sometimes almost like you're having help not only from within yourself but also maybe from drawn on from maybe almost an old soul situation, maybe even a past life? Because I think as somebody who's got so many characters as you do, and to paint such a picture as you do, I think sometimes it's not only just the imagination, but I think we draw within something. Maybe some people find hard to even explain in mere words.
 
 [03:03:03] Dean Koontz:  
-It, I can tell you that that thought passes through your mind at times. It, I go back something I said earlier. When I was eight years old, I was writing stories and drawing little covers and stapling one margin, and I was considerate kid, so I put electrician's tape over the staples so nobody hurt themselves. And where was that coming from? Because I lived in a house with no books. We were very poor. My father was a violent alcoholic, and books were not only shunned, frowned upon, but considered such a waste of time that there was never one in our house.
+It, I can tell you that that thought passes through your mind at times. It- I go back to something I said earlier. When I was eight years old, I was writing stories and drawing little covers and stapling one margin, and I was considerate kid, so I put electrician's tape over the staples so nobody hurt themselves. And where was that coming from? Because I lived in a house with no books. We were very poor. My father was a violent alcoholic, and books were not only shunned, frowned upon, but considered such a waste of time that there was never one in our house.
 
 [03:03:40] Art Bell:  
 Wow!
@@ -1382,7 +1382,7 @@ Hi, my name is Valerie, and I'm from Oregon.
 Yes, Valerie.
 
 [03:11:01] Caller 11 (Valerie):  
-I had first of all want to make a comment that I thought what Dean said about you know everybody being interconnected and how we're everything that we do affects each other is
+I had- first of all, I want to make a comment that I thought what Dean said about you know everybody being interconnected and how we're everything that we do affects each other is
 
 [03:11:12] Art Bell:  
 That's right.
@@ -1400,7 +1400,7 @@ And does it affect? Do you stay away from fiction because maybe it might affect 
 And you might subconsciously grab something from what you read. Oh, that's a very good question. What do you read, Dean, or do you?
 
 [03:11:42] Dean Koontz:  
-Well, when I was younger, and not still not too many years ago, probably until about eight or nine years ago, I read a couple hundred novels a year. That never bothered me. It energized me to read fiction that I liked by other people. But as the years passed, I and you've read hundreds and hundreds, and ultimately a couple thousand novels, you get harder and harder to please, and you start, and especially when you're doing it every day, and you think you're improving and trying, struggling to improve and polish and learn better, then you start seeing the tricks in other books, and so it becomes a little harder. But I still read people, a lot of people for pleasure. Jim Harrison, Anne Tyler, always go back and reread Dickens. But a lot of my reading is nonfiction, and I'm interested in biographies and science of all forms. I've always been interested in.
+Well, when I was younger, and up until not too many years ago, probably until about eight or nine years ago, I read a couple hundred novels a year. That never bothered me. It energized me to read fiction that I liked by other people. But as the years passed, I and you've read hundreds and hundreds, and ultimately a couple thousand novels, you get harder and harder to please, and you start, and especially when you're doing it every day, and you think you're improving and trying, struggling to improve and polish and learn better, then you start seeing the tricks in other books, and so it becomes a little harder. But I still read people, a lot of people for pleasure. Jim Harrison, Anne Tyler, always go back and reread Dickens. But a lot of my reading is nonfiction, and I'm interested in biographies and science of all forms. I've always been interested in.
 
 [03:12:31] Caller 11 (Valerie):  
 You seem to be a very intelligent man.
@@ -1451,7 +1451,7 @@ It's- I don't pretend to understand any dot com business where you seem to lose 
 Right. So people can get your book there. We've got a link on my website for them to do that, and any of your other books. And if you were to recommend, of course, an author is always going to say his last book, the one that you've got out right now. But other than your last book, eliminating that from the question, if you were to recommend any book as the first book, Dean Koontz's book, anybody should read. What would it be?
 
 [03:13:52] Dean Koontz:  
-I'm asking. I always, I can't give one, but I say From the Corner of His Eye and Watchers, Lightning, Fear Nothing. That little group that's won me a lot of followers.
+I'm asking. I always, I can't give one, but I say From the Corner of His Eye and Watchers, Lightning, Fear Nothing. That little group has won me a lot of followers.
 
 [03:14:05] Art Bell:  
 All right, Dean. What a pleasure it has been to have you on the program. Thank you.
