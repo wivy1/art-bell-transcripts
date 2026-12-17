@@ -901,10 +901,10 @@ As long as it's OPB, other people's blood, it's easy to joke. You know.
 Yeah, I know.
 
 [00:55:41] Art Bell:  
-Yeah, I'm reviewing the tape. It may not be of a chupacabra, but it's awfully big. So I'm trying to decide about that. That's
+Yeah, I'm reviewing the tape. It may not be of a chupacabra, but it's awfully big. So I'm trying to decide about that.
 
 [00:55:48] Caller 13 (Pete):  
-What I wondered if maybe it was doctored or something like that.
+That's what I wondered if maybe it was doctored or something like that.
 
 [00:55:50] Art Bell:  
 No, not doctored. I don't think doctored. I've just got to figure out what it is. It's gigantic and it's ugly.
@@ -913,10 +913,10 @@ No, not doctored. I don't think doctored. I've just got to figure out what it is
 Was it dead? Or I see. Oh
 
 [00:55:58] Art Bell:  
-Yeah. I
+Yeah.
 
 [00:55:58] Caller 13 (Pete):  
-Listened your show.
+I just listened to your show.
 
 [00:56:00] Art Bell:  
 Absolutely, absolutely dead.
