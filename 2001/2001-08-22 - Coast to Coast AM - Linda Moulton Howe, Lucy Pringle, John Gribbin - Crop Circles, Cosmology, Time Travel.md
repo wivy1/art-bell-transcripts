@@ -801,13 +801,13 @@ I had two comments to make. One on the crop circle first, and then I want to say
 Of course.
 
 [01:54:46] Caller 2:  
-Yeah. You know, in his book, he describes. Well, first of all, he describe what he describes as the aliens is. You know, there's like really close resemblance to what we're seeing in that crop circle, and also, he said that you know in the when they when the Verdants, he calls them are gonna you know start making it known that they're out there you know they're gonna start doing these things. You know, they say big things like big impressive things, and this could just be the beginning of it. You know, this these huge, epic crop circles, and then this picture of them. You know, it just could be one of the first steps in there.
+Yeah. You know, in his book, he describes. Well, first of all, he describe what he describes as the aliens is. You know, there's, like, a really close resemblance to what we're seeing in that crop circle, and also, he said that you know in the when they when the Verdants, he calls them are gonna you know start making it known that they're out there you know they're gonna start doing these things. You know, they say big things like big impressive things, and this could just be the beginning of it. You know, this these huge, epic crop circles, and then this picture of them. You know, it just could be one of the first steps in there.
 
 [01:55:27] Art Bell:  
 Have you, sir? Let me stop you. Have you seen these new crop circles yet?
 
 [01:55:31] Caller 2:  
-Yeah, yeah. I took. I just took a look at them.
+Yeah, yeah. I took- I just took a look at them.
 
 [01:55:33] Art Bell:  
 All right. Let me call your attention to the second one. Is there any way, in your estimation, that that is not a face?
@@ -828,7 +828,7 @@ So in other words, as a matter of fact, you're right. It is now. So getting a fa
 Right. Right. And he said, you know, he said it would happen slowly. It would start out little things, and then get bigger and bigger and bigger.
 
 [01:56:16] Art Bell:  
-Yeah, but this is a if this is real, it's a quantum leap.
+Yeah, but this is a- if this is real, it's a quantum leap.
 
 [01:56:19] Caller 2:  
 Oh, for sure, for sure.
@@ -849,7 +849,7 @@ You know, I definitely believe in ghosts and this sort of thing, but you know, I
 Yes.
 
 [01:56:40] Caller 2:  
-All the rest of little dots, pieces of dirt on the
+All the rest of the little dots, pieces of dirt on the-
 
 [01:56:44] Art Bell:  
 Windshield.
@@ -858,13 +858,13 @@ Windshield.
 Windshield, right? They come into focus too, and it stays in the exact same place in relationship to those dots as it moves across the road.
 
 [01:56:51] Art Bell:  
-Uh huh. Yes, I've heard that from others, but it sure does look like a sort of pseudo human figure, doesn't it?
+Uh huh. Yes, I've heard that from others, but it sure does look like a sort of pseudo-human figure, doesn't it?
 
 [01:56:58] Caller 2:  
 True.
 
 [01:57:00] Art Bell:  
-True. Also it's also it seems to change the thing that impressed me was it seems to change density. In other words, it's almost translucent. But then at other times, it's almost a solid.
+True. Also, it's also- it seems to change- the thing that impressed me was it seems to change density. In other words, it's almost translucent. But then at other times, it's almost a solid.
 
 [01:57:14] Caller 2:  
 But that's what I think is just an effect of the camera going in and out of focus.
@@ -876,7 +876,7 @@ You think so?
 That's exactly what happens to these other dots on the windshield. These like little specks of dirt or whatever. So they kind of lose density.
 
 [01:57:27] Art Bell:  
-So it might be a human like smudge on a windshield.
+So it might be a human-like smudge on a windshield.
 
 [01:57:30] Caller 2:  
 That's what I think it is.
