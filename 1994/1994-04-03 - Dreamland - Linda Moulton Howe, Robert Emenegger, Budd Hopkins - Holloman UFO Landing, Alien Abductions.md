@@ -314,7 +314,7 @@ But the point is.
 [00:23:51] Art Bell:  
 All right, Budd. Listen, point is we're at the bottom of the hour right now, so let's take a quick break and we'll be right back. My guest is Budd Hopkins, and this is already fascinating stuff. You're listening to Dreamland on a Sunday night from the CBC Radio Network.
 
-[00:24:29] Ross Mitchell:  
+[00:24:29] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Dreamland with Art Bell on the CBC Radio Network.
 
 [00:24:36] Art Bell:  
@@ -500,7 +500,7 @@ Without any, could you imagine being in the bond market when something like that
 [00:45:19] Art Bell:  
 No, I cannot. Budd Hopkins, hold on. We're going to take a break. Top of the hour, then we'll come back and take phone calls. This is Dreamland on a Sunday evening. I'm Art Bell. My guest is Budd Hopkins, nation's premier UFO investigator. Get close to your telephone. Get ready because you're about to have an opportunity to speak
 
-[00:45:51] Ross Mitchell:  
+[00:45:51] Ross Mitchell (recording):  
 88255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network,
 
 [00:46:07] Art Bell:  
@@ -840,7 +840,7 @@ Yes, it really is.
 [01:05:56] Art Bell:  
 All right, Budd Hopkins is my guest. This is Dreamland on a Sunday night. I'm Art Bell. If you'd like to join us, pick up a telephone. I know it's very busy, but keep trying. You will get through. You're listening to the CBC Network.
 
-[01:06:31] Ross Mitchell:  
+[01:06:31] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the Wildcard Line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell
 
 [01:07:02] Art Bell:  
