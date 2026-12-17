@@ -4,7 +4,7 @@
 **Guests:** Robert Bauval, Graham Hancock, Richard C. Hoagland  
 **Topics:** Sphinx Excavation, Giza Pyramids  
 
-[00:00:26] Ross Mitchell:  
+[00:00:26] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:00:50] Art Bell:  
@@ -118,7 +118,7 @@ I would like to state immediately in response to that, Richard, that we cannot b
 [00:19:26] Art Bell:  
 All right, gentlemen, let's hold it right there. It's obvious where we're going from there, at least it is to me. And so we'll pick up on that exact point when we come back. I'm Art Bell. This is the CBC Radio Network. Don't forget, we're going to Egypt next year. If you want to be part of it and come along, you're on the East Coast. Call 800-624-7779. Midwest 800-633-2732. In the West 800-848-7120 nine a.m. Sunday or eight a.m. Monday morning. We'll be right back.
 
-[00:20:47] Ross Mitchell:  
+[00:20:47] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [00:20:50] Art Bell:  
