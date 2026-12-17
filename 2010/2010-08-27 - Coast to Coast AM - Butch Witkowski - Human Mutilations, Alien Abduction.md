@@ -12,10 +12,10 @@ Looking briefly at the national news: bad eggs, bad, bad eggs, making a lot of p
 Butch Witkowski has been an independent researcher since way back in '89, when he and four others witnessed a UFO of unbelievable size hover over A Mountain- not a mountain, but A Mountain, I guess is the name of it in Tucson, Arizona. Butch joined MUFON in 2007, giving him considerably more access to cases, of course, and on-site investigations. He became a field investigator, state section director, and chief investigator for Pennsylvania MUFON. Butch also was made a member of the STAR Team. After relinquishing his position as chief investigator, he began the UFO Research Center of Pennsylvania. There, he brought together the best like-minded researchers he could find in all kinds of fields: forensics, photography, chemistry, law enforcement, biology, EVP, private detectives, fraud investigators, private pilots, computer techs, biochemists, geology, hazardous materials, paranormal, and cryptozoology researchers, along with a number of consultants in ufology, paranormal abduction, and cryptozoology. They'll pursue both historical and new cases. Hopefully, resolve some of these cases of high strangeness. He feels that this research group was needed, and the way to go forward in the quest for the truth. So even though it is somewhat speculative in nature, this evening we will look into human abduction and human mutilation. All of that beginning in a moment. Well, all right, away we go, Butch Witkowski. Butch, welcome to Coast to Coast AM.
 
 [00:08:37] Butch Witkowski:  
-Glad to be here.
+I'm glad to be here.
 
 [00:08:39] Art Bell:  
-Good to have you. I have some, and I get these little computer messages as we go on with the program, and there are some who are already saying, "Look out for Butch; it's going to be disinformation."
+Good to have you. I have some, you know, I get these little computer messages as we go on with the program, and there are some who are already saying, "Look out for Butch; it's going to be disinformation."
 
 [00:08:53] Butch Witkowski:  
 Wow.
@@ -84,13 +84,13 @@ Yes. Yes.
 How would you rate that in the, I don't know, on a scale of one to ten in the abduction stories?
 
 [00:18:13] Butch Witkowski:  
-I would say it's definitely an eight.
+I would say it's definitely an 8.
 
 [00:18:16] Art Bell:  
-Up there at an eight, huh?
+Up there at an 8, huh?
 
 [00:18:17] Butch Witkowski:  
-Yeah. If he had just a little bit more evidence, it would probably be a ten.
+Yeah. If he had just a little bit more evidence, it would probably be a 10.
 
 [00:18:22] Art Bell:  
 Yeah, evidence, of course, is very, very difficult. Do you have any idea, or even a best guess? I'll settle for a best guess, Butch, about why aliens would abduct and even mutilate a human being, or a cow for that matter. In other words, what are the things going on?
@@ -99,7 +99,7 @@ Yeah, evidence, of course, is very, very difficult. Do you have any idea, or eve
 Why? There have been so many. I've found so many different reasons that that was taking place from the, of course, the government side of it, where people are saying, well, the government is doing that because they made this deal with the aliens back in the '50s to abduct people just for experimentation or examination, and then they would return them, and then you get the cows are used for some mixture of their blood and organs to make some type of a food supply that they rub on themselves, which is saturated in their skin because they do not eat like we do. You know, there's just one after the other, which nobody can ever say anything that you know this stuff has taken place, or you know we know of the abduction scenario. You know we know there's a capture, we know there's an examination, we know there's a conference where the abductors speak to the abductees, we know there's a tour of the ship, lost time, the return, and it's all the same. It never changes in that respect.
 
 [00:19:49] Art Bell:  
-Well, that's almost evidence of a sort all by itself. The fact that it never changes. All right, Todd Butch, hold tight. We're at a break point, and we're going to come back and get a whole lot deeper into this. And anybody who knows anything about the mutilation of human beings by others from elsewhere, we'll be talking to you too. Other side of the world, actually, from the majority of you. Good morning. I am Art Bell, and it is a night off for George. We're looking into human abduction and mutilation, and we'll get back to that in a moment. Coming up tomorrow night, continuing the Coast Weekend, is Ian Punnett, here now to tell us what's up for Saturday. Hi, Ian.
+Well, that's almost evidence of a sort all by itself. The fact that it never changes. All right, Todd, Butch, hold tight. We're at a break point, and we're going to come back and get a whole lot deeper into this. And anybody who knows anything about the mutilation of human beings by others from elsewhere, we'll be talking to you too. Other side of the world, actually, from the majority of you. Good morning. I am Art Bell, and it is a night off for George. We're looking into human abduction and mutilation, and we'll get back to that in a moment. Coming up tomorrow night, continuing the Coast Weekend, is Ian Punnett, here now to tell us what's up for Saturday. Hi, Ian.
 
 [00:20:37] Ian Punnett:  
 Hey, Art. I never really noticed it until I just heard it right there. But it almost sounds like Charlie Daniels is rapping. It's coming pretty close to a rap.
@@ -134,7 +134,7 @@ Yeah, quite. It's a case that we've been working on for a little over two years.
 Oh, it is.
 
 [00:27:13] Butch Witkowski:  
-Yes, I would definitely like Barbara to contact me because there's a couple things that she just said that we're unfamiliar with.
+Yes, I would definitely like Barbara to contact me because there's a couple of things that she just said that we're unfamiliar with.
 
 [00:27:22] Art Bell:  
 Oh, really?
@@ -236,13 +236,13 @@ The last check I did with the National Crime Reporting System, which is where al
 250,000 a year. That's in the U.S.
 
 [00:35:38] Butch Witkowski:  
-Yeah, only in the U.S. We couldn't get any numbers outside the U.S. Because most of the countries don't keep any numbers. You know, fifty people walk off in Africa. That's fifty people just walked off.
+Yeah, only in the U.S. We couldn't get any numbers outside the U.S. Because most of the countries don't keep any numbers. You know, if 50 people walk off in Africa, that's 50 people that just walked off.
 
 [00:35:49] Art Bell:  
 Right,
 
 [00:35:50] Butch Witkowski:  
-But it still left that five percent, which was about 30,000. So if you take that 30,000, you know, times the ten-year period that I looked at. Quite a bit of people, and that's
+But it still left that 5%, which was about 30,000. So if you take that 30,000, you know, times the 10-year period that I looked at, it's quite a bit of people, and that's
 
 [00:36:02] Art Bell:  
 That's a lot of people. But you're not on a cell phone, are you?
@@ -251,7 +251,7 @@ That's a lot of people. But you're not on a cell phone, are you?
 No.
 
 [00:36:07] Art Bell:  
-Okay. A quarter of a million, 95 percent or five percent of that 250,000 is still a lot of people, and those people are simply never,
+Okay. A quarter of a million, 95% or 5% of that 250,000 is still a lot of people, and those people are simply never,
 
 [00:36:19] Butch Witkowski:  
 Yeah,
@@ -488,7 +488,7 @@ Ah, you know, there are so many stories when it comes to the mutilation and the 
 At least you know when you have implants, you have some form of evidence. And of course, I guess even with human mutilations, you have evidence occasionally. I just think the majority of them are not returned. And again, we've got so many disappearances that are unaccounted for, simply, totally unaccounted for, that they could be taking people, and we would not know they were taking people.
 
 [01:08:02] Butch Witkowski:  
-Exactly, and it's the numbers are staggering. I mean, so you know, I only did ten years. So if I go back to the turn of the century and use the same formula. We'd be talking about billions of people, not millions.
+Exactly, and it's the numbers are staggering. I mean, so you know, I only did 10 years. So if I go back to the turn of the century and use the same formula. We'd be talking about billions of people, not millions.
 
 [01:08:22] Art Bell:  
 Are there any ongoing cases right now?
@@ -855,7 +855,7 @@ And as far as those marks on your children's bodies, you need to photograph thos
 Okay.
 
 [01:54:35] Art Bell:  
-All right. Okay. Listen. Thank you. Thank you very very much for the call. He sounded absolutely honest to me, and kind of scared. Let's go way up north, Alberta, Canada. Brings Gloria. You're on the air, Gloria.
+All right. Okay. Listen. Thank you. Thank you very very much for the call. He sounded absolutely honest to me, and kind of scared. Let's go way up north. Alberta, Canada, brings Gloria. You're on the air, Gloria.
 
 [01:54:52] Caller 4 (Gloria):  
 Oh, hi there, Art and Butch.
@@ -920,7 +920,7 @@ And he was freaking out, and he never really freaked out about things. And Bradl
 Well, what became for the sake of time here? What became of it? What happened?
 
 [02:03:46] Caller 5 (Judith):  
-Well, it was gone. That's what I'm trying to say. We're in the house, and you know, my sister saying, "We'll have some coffee." I had a quick cup of coffee. I said, "I got to go out and get this thing before it gets dark," because it was in the winter. It was starting to get dark, and I told them, you know, that I had this thing in the tree, and they all kind of like laughed at me, and they didn't remember the light they saw in the summer. I guess I'm getting into something I didn't mean to. My parents had followed a light like 16 or 20 years before that. They followed a light one night for miles.
+Well, it was gone. That's what I'm trying to say. We're in the house, and you know, my sister's saying, "Well, have some coffee." I had a quick cup of coffee. I said, "I got to go out and get this thing before it gets dark," because it was in the winter. It was starting to get dark, and I told them, you know, that I had this thing in the tree, and they all kind of like laughed at me, and they didn't remember the light they saw in the summer. I guess I'm getting into something I didn't mean to. My parents had followed a light like 16 or 20 years before that. They followed a light one night for miles.
 
 [02:04:11] Art Bell:  
 Right,
@@ -935,7 +935,7 @@ But okay, listen. Thank you. We're going to have to go, but thank you very, very
 No, not at all. No, not in any of the research I've done have we come across anything like that.
 
 [02:04:55] Art Bell:  
-You never know what you're going to get on these lines. All right, to Davis, Oklahoma, Farley, and you're on the air.
+Oh, you never know what you're going to get on these lines. All right, to Davis, Oklahoma, Farley, and you're on the air.
 
 [02:05:02] Caller 6 (Farley):  
 Hi, thanks for taking my call.
@@ -977,7 +977,7 @@ Oh, oh, yeah, yeah. There's people on the West Coast, and then of course you hav
 Okay, to Jason in Palm Springs. Hi, Jason, you're on the air.
 
 [02:07:40] Caller 7 (Jason):  
-Oh, hi. I haven't talked to you since I called up one time and told you I could hear you getting sicker as the night went on. You needed to take a off and play some of the ones that you had already done, and the rest is history. So how's it been over the years?
+Oh, hi. I haven't talked to you since I called up one time and told you I could hear you getting sicker as the night went on. You needed to take off and play some of the ones that you had already done, and the rest is history. So how have you been over the years?
 
 [02:07:54] Art Bell:  
 I'm fine.
@@ -1013,7 +1013,7 @@ Yep.
 Okay.
 
 [02:10:25] Butch Witkowski:  
-I found we you know I've read a lot of stuff and looked at a lot of reports on, you know, Nephilim and the fallen angels, and although some of the theories seem like they're tailor made to give you an answer, they just take you off in a totally different direction. Next thing you know, it's just a religious thing. Or,
+I found we you know I've read a lot of stuff and looked at a lot of reports on, you know, Nephilim and the fallen angels, and although some of the theories seem like they're tailor-made to give you an answer, they just take you off in a totally different direction. Next thing you know, it's just a religious thing. Or,
 
 [02:10:47] Art Bell:  
 Well, I think people tend to ascribe whatever their belief system tells them they think it would be to that. But you're sticking with aliens, okay? Drew in Tulsa, Oklahoma. You're on the air with Butch Witkowski and Art Bell.
@@ -1055,7 +1055,7 @@ No, no, no, you can't. But until there's better evidence, I'm going to stick wit
 Good enough. Pasadena, California brings Roger. You're on the air, Roger. Welcome.
 
 [02:13:24] Caller 9 (Roger):  
-Hey, Art. Thanks. I appreciate it. How you doing, buddy?
+Hey, Art. Thanks. I appreciate it. How are you doing, buddy?
 
 [02:13:28] Art Bell:  
 Fine.
@@ -1106,7 +1106,7 @@ We're going to leave it at that. High in protein, think about that. High in prot
 Have it on the website. What we try to do is we have a newsletter every month, and we try to put stuff in there regarding what we're doing and what we're investigating and into a newsletter type format. So everybody's welcome to look at it, and if they have any questions, we have a contact us page. They can send us an email, and we'll have somebody get back to them within 24 hours. Our average right now is about 50 to 65 minutes. So we do real well.
 
 [02:19:57] Art Bell:  
-Your average is going to get spoiled tonight. Can you give us an address or something?
+Well, your average is going to get spoiled tonight. Can you give us an address or something?
 
 [02:20:01] Butch Witkowski:  
 Yep. They can get me direct by my email, which is Butch 221 at dejazzd, D-E-J-A-Z-Z-D dot com, or my assistant director, which is John Bainbridge, and his is C-C-I, John 2 at Comcast dot, I believe is dot com, yes, and our website is www dot, all one word, PA UFO Search dot com, and we have somebody get back to them right away. Like I said, we usually answer pretty quick. And I'm sorry that Comcast is dot net, not dot.
@@ -1151,7 +1151,7 @@ I'm not sure. I just kind of went out and because I knew that hospital thing was
 Right.
 
 [02:23:36] Caller 12 (Jeremy):  
-So it'll be so it's in your spine, and sorry, I'm just kind of.
+So it'll be so it's in your spine, and sorry, I'm just kind of out of it.
 
 [02:23:42] Art Bell:  
 That's all right. So that's the vibration that he felt.
@@ -1196,7 +1196,7 @@ First time I've heard it too. Yeah,
 That's something there.
 
 [02:27:15] Art Bell:  
-Okay, Kelly, Saint Paul, Minnesota. I guess,
+Okay, Kelly, St. Paul, Minnesota. I guess,
 
 [02:27:19] Caller 14 (Kelly):  
 Mr. Bell, good afternoon or good morning, wherever you may be. It's great to hear you again.
@@ -1223,7 +1223,7 @@ Yeah, let me put it this way: at least anything that we'd be able to read.
 Yeah, anything that I could put in somebody's hands to help them find what they're looking for, or find what they're looking for. We have our own database, and I have access to a couple other databases, and you know, I've got scads of information. I you know, even if it comes to just if I have to photocopy something out of a book and email it to them, or you know, I'll do whatever I can do for them.
 
 [02:29:12] Art Bell:  
-Okay, Alan in Memphis, Tennessee, you're on the-
+Okay, Alan in Memphis, Tennessee, you're on the air.
 
 [02:29:16] Caller 15 (Alan):  
 How are y'all doing tonight?
@@ -1316,7 +1316,7 @@ Yes, it is.
 Take care and good night, my friend.
 
 [02:37:51] Butch Witkowski:  
-Good night and take care.
+Good night. You take care.
 
 [02:37:52] Art Bell:  
-All right, folks from the other side of the world. That's it for this day. I'm Art Bell in for George Noory, who will be back next week. Tomorrow night, Ian Punnett. From Manila, Philippines. Night all.
+All right, folks, from the other side of the world. That's it for this day. I'm Art Bell in for George Noory, who will be back next week. Tomorrow night, Ian Punnett. From Manila, Philippines. Night all.
