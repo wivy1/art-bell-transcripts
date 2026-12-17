@@ -56,7 +56,7 @@ Okay, let's give it a try.
 [00:14:24] EVP recording:  
 Help! I'm in here.
 
-[00:14:27] Barry (recording):  
+[00:14:27] Barry Boris (recording):  
 Is anybody in here?
 
 [00:14:32] EVP recording:  
@@ -74,7 +74,7 @@ Help! I'm in here. Yeah, help! I'm in here. Sure enough, I hate to do this becau
 [00:14:55] EVP recording:  
 Help! I'm in here.
 
-[00:15:00] Barry (recording):  
+[00:15:00] Barry Boris (recording):  
 Is anybody in here?
 
 [00:15:04] EVP recording:  
@@ -155,7 +155,7 @@ Let's let everybody decide. Here we go.
 [00:19:20] Brendan Cook (recording):  
 I'm going to go see if the cell door is open.
 
-[00:19:27] Barry (recording):  
+[00:19:27] Barry Boris (recording):  
 Yeah,
 
 [00:19:28] Brendan Cook (recording):  
@@ -496,7 +496,7 @@ This one, you will hear Barry talking to Roger, and Barry is kind of harassing R
 [00:38:07] Art Bell:  
 Kill them both. Okay, here we go.
 
-[00:38:11] Barry (recording):  
+[00:38:11] Barry Boris (recording):  
 I think you've seen that movie at the LDS Temple.
 
 [00:38:27] Roger (recording):  
@@ -520,7 +520,7 @@ Yes.
 [00:38:47] Art Bell:  
 So let's see what number five does now. That's still there.
 
-[00:38:50] Barry (recording):  
+[00:38:50] Barry Boris (recording):  
 I think you've seen that movie at the LDS Temple.
 
 [00:38:53] Roger (recording):  
@@ -1129,7 +1129,7 @@ Really? Okay, here we go.
 [01:09:56] Brendan Cook (recording):  
 Who's Roger with then? He was talking to somebody?
 
-[01:09:59] Barry (recording):  
+[01:09:59] Barry Boris (recording):  
 He could be talking to somebody. Have nobody with him.
 
 [01:10:03] EVP recording:  
