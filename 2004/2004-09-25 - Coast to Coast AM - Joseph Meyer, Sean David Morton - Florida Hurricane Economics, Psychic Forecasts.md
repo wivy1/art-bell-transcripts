@@ -1656,10 +1656,10 @@ Just you can submit it through the website at DelphiAssociates dot org. We love 
 All right,
 
 [02:22:08] Sean David Morton:  
-Triple eight four five two seven nine nine nine. You can leave a message actually at the twenty four hour all right order line. You
+Triple eight four five two seven nine nine nine. You can leave a message actually at the 24-hour order line.
 
 [02:22:13] Art Bell:  
-Gave that very quickly. Give that number again. A lot of people are trying to write it down.
+All right. You gave that very quickly. Give that number again. A lot of people are trying to write it down.
 
 [02:22:17] Sean David Morton:  
 Okay, it's eight eight eight four five two seven nine nine nine triple eight four five two seven triple nine. That's the twenty four hour seven day week order line for this. Or as I said, just go to the website and it says, you know, email Sean.
@@ -1772,10 +1772,10 @@ One of them is what you see for the Hawaiian Islands specifically, and then my s
 Hold up, one at a time. Hawaii. Do you see anything for Hawaii?
 
 [02:29:25] Sean David Morton:  
-One of the biggest things that I see right now. I mean, I see Hawaii actually fairly isolated from any of the hurricane stuff that I see mostly in the Atlantic and the Gulf of Mexico. Years from now, and this is further on in the future, I actually see Hawaii as a much larger island that the chain of islands that because of the readjustment of the mass of the water on the planet, I see Hawaii as being much larger, almost like a crescent shaped islands
+One of the biggest things that I see right now. I mean, I see Hawaii actually fairly isolated from any of the hurricane stuff that I see mostly in the Atlantic and the Gulf of Mexico. Years from now, and this is further on in the future, I actually see Hawaii as a much larger island that the chain of islands that because of the readjustment of the mass of the water on the planet, I see Hawaii as being much larger, almost like a crescent-shaped island.
 
 [02:29:50] Art Bell:  
-Get larger because of volcanoes.
+Islands get larger because of volcanoes.
 
 [02:29:52] Sean David Morton:  
 Yeah, well, because of the volcanoes, but there's going to be, as I said, well, remember the planet is always going to be two thirds water, one third land. So as there is a shift in global water, I and because of the volcanic activity there as well, I see Hawaii as a much larger chain of islands.
@@ -1917,8 +1917,8 @@ And now you've got seventy years, which puts us up to about two thousand eightee
 [02:45:54] Art Bell:  
 All right, a lot of people want to talk to you. First time caller line on the air with Sean David Morton. Hello.
 
-[02:45:59] Unknown Speaker 3:  
-Hi,
+[02:45:59] Caller 19:  
+Hi, Art.
 
 [02:46:00] Caller 19:  
 I just got a quick question. I haven't heard Sean here talk too much about the Midwest here. You see, I'm up in Michigan here, and I was just wondering about if you know anything about the Madrid Fault Line or any kind of prediction on it.
@@ -1935,7 +1935,7 @@ Sean, anything on that?
 [02:46:24] Sean David Morton:  
 Absolutely, and a couple things too. If you're in Michigan, I'm actually going to be in Farmington, Michigan, for the Farmington Funny Film Festival up there, my movie that I wrote and directed, my comedy Joe Killionaire, is going to be showing there, and also in Erie, Pennsylvania, on October eighth, and then Farmington, the Farmington Film Festival on the ninth. So I'm actually going to be in that area,
 
-[02:46:44] Unknown Speaker 4:  
+[02:46:44] Unknown Speaker 3:  
 Right?
 
 [02:46:45] Sean David Morton:  
