@@ -120,10 +120,10 @@ Well, that's lovely, but I'm not ready to book a ticket.
 No, but by looking at the physiology of how this Martian creature works.
 
 [00:20:23] Art Bell:  
-Oh, by the way, let me add one more thing. How to build a Martian alien or a Martian creature? I guess would be home world to the Martian, right? So it seems to me, from almost all the pictures I've looked at of Mars, and I've looked at thousands, the best way to build a Martian creature would be with rocks.
+Oh, by the way, let me add one more thing. How to build a Martian alien or a Martian creature? I guess it would be home world to the Martian, right? So it seems to me, from almost all the pictures I've looked at of Mars, and I've looked at thousands, the best way to build a Martian creature would be with rocks.
 
 [00:20:45] Caller 4 (Plasmon Polariton):  
-Well, there's plenty of that available, but there's also carbon dioxide, and carbon dioxide can be turned into oxygen just the way it's been done on Earth with diatoms. We've got. I think I sent you some links to pictures of diatoms on Mars, as of the creature itself, and the diatoms is what generated the oxygen on Earth. We used to have an atmosphere that was rich in carbon dioxide, just like Mars, and a lot of nitrogen, carbon dioxide-nothing to breathe.
+Well, there's plenty of that available, but there's also carbon dioxide, and carbon dioxide can be turned into oxygen just the way it's been done on Earth with diatoms. We've got. I think I sent you some links to pictures of diatoms on Mars, as well as of the creature itself, and the diatoms is what generated the oxygen on Earth. We used to have an atmosphere that was rich in carbon dioxide, just like Mars, and a lot of nitrogen, carbon dioxide-nothing to breathe.
 
 [00:21:13] Art Bell:  
 All right. Well, listen to me if you're really serious about this. In my opinion, sir, what you should do is immediately get hold of NASA because you make a lot of money. I don't know if NASA's figured it out or if this is new technology. Sounds new, and so if you really can do that, then by all means, my goodness, yes, yes, yes, definitely. Let's go to Oklahoma City. Hello there.
@@ -135,7 +135,7 @@ Hello.
 Yes, sir.
 
 [00:21:47] Caller 5 (Mike):  
-Yeah, this is Mike. We're just South Oklahoma City, there.
+Yeah, this is Mike. We're just south of Oklahoma City, there.
 
 [00:21:52] Art Bell:  
 Yes, sir.
@@ -159,7 +159,7 @@ Isn't that your Roswell?
 It is, but that's my "I'm Married to an Alien" line. Didn't you hear me at the beginning?
 
 [00:22:29] Caller 5 (Mike):  
-Wouldn't you know
+Wouldn't you know it?
 
 [00:22:31] Art Bell:  
 So, are you married to an alien?
@@ -309,7 +309,7 @@ Hi.
 Yes.
 
 [00:28:08] Caller 7:  
-Art, it's an honor and a privilege. I've been listening to for years, and just glad to hear you back.
+Art, it's an honor and a privilege. I've been listening to you for years, and just glad to hear you back.
 
 [00:28:14] Art Bell:  
 Well, thank you. Good to be back. And you are obviously because of this line, you're married to an alien, right?
@@ -969,7 +969,7 @@ Hello. How are you doing? Can you hear me?
 I hear you fine. Michael, do you have any comment on the concept of intergalactic blanks?
 
 [00:54:28] Caller 13 (Mike Gingrich):  
-Intergalactic.
+Intergalactic blanks.
 
 [00:54:30] Art Bell:  
 Never mind. It was just a joke. What's up?
@@ -1101,7 +1101,7 @@ The thing that was about that show, which was crucial, is that Colonel Alexander
 That's right.
 
 [01:00:32] Caller 14 (Ryan):  
-And the very this is my point of all this. The very end of the show, I'm amazed that people haven't picked this up. But at the end of the show, you asked Colonel Corso, "Why you coming forward now, Colonel?" And he told you something that was very telling to me that stuck with me all these years. He said he's doing it; that he did it for the grandkids, for his boys. That he wanted to have a record for them. So I don't think somebody who is at the end of their life, because he died the following year, sadly, and he said that he wanted the record for his grandkids. I just can't see someone like that disrespect his family, disrespect his, dishonor his grandkids. And I just wanted to put that out there. Is to me that what's what really convinced me that he was telling the truth.
+And the very this is my point of all this. The very end of the show, I'm amazed that people haven't picked this up. But at the end of the show, you asked Colonel Corso, "Why are you coming forward now, Colonel?" And he told you something that was very telling to me that stuck with me all these years. He said he's doing it; that he did it for the grandkids, for his boys. That he wanted to have a record for them. So I don't think somebody who is at the end of their life, because he died the following year, sadly, and he said that he wanted the record for his grandkids. I just can't see someone like that disrespect his family, disrespect his, dishonor his grandkids. And I just wanted to put that out there. Is to me that what's what really convinced me that he was telling the truth.
 
 [01:01:19] Art Bell:  
 Good for you. I thought he was telling the truth too, sir. Thank you for the call. I thought Colonel Corso absolutely was telling the truth. And I, you know, when you spend hours interviewing somebody like this. I'm not saying that you have an absolute truth detector, but my BS detector is pretty darn good. And Corso came across as absolutely the real thing to me. So, you know, I'm not sure what to say except I think he was the real deal. And beyond my thinking, he was the real deal. The way he laid it out, as I just mentioned, made sense to me. If you were going to release new technology that had come into your hands as a result of a crash at Roswell, that's exactly how you would do it without creating, you know, all kinds of very serious suspicion. Don't you think? I do. Let's go to Daniel on Skype. Daniel, hello.
@@ -1185,7 +1185,7 @@ And when I watched Obama talking the other day about it,
 He was-
 
 [01:05:08] Caller 16:  
-Got this strange. He was pushing it. He was just.
+Got this strange feeling. He was pushing it. He was just.
 
 [01:05:11] Art Bell:  
 Yeah, I know. I know. I know. I know. And here's what I have to say about it, okay? And I think I said this on Facebook. We don't need gun control. We need mental health. What happened? Ronald Reagan was a president that I very much admired, but he did something during his tenure that I did not admire that much. He basically opened the doors of the mental asylums across America, and out they went. Now, I think we have a mental health problem, not a gun problem. Guns are just things. People are the ones who decide to use them, and a decision to use one randomly, as in going into a school and shooting up a bunch of people. So if that was accurate, you can be in the news. That's crazy, isn't it? C-R-A-Z-Y, crazy. So that's just my opinion. I understand there are many, but that's mine. And we don't need gun control. We need control of people. Anyway, we have open lines tonight. Anything you want to talk about? I've got a special line. And if you think you're married to an alien, that's right. It's called "I'm Married to an Alien" line. If you're married to an alien, call me at area code 575-208-7787. Let me give that one more time, because it's not a normal number we give out. Area code 575-208-7787. That said, let's. Well, no. Wait a minute. There we go. We've got one. Are you married to an alien? Hello. Going once. Going twice. He hung up. See, she was probably lurking in the background. Let's go to the state of Virginia. You're on the air. Hello.
@@ -1359,7 +1359,7 @@ They do. There's no doubt about it. Yeah, yeah. You won't hear any argument from
 I bet,
 
 [01:14:26] Caller 19 (Jaffe):  
-As far as that goes. But let me tell. I'll let you on something here, Art. Before you let me go, professional elf, English language facilitator, trademark it, baby. It's a joke.
+As far as that goes. But let me tell. I'll let you in on something here, Art. Before you let me go, professional elf, English language facilitator, trademark it, baby. It's a joke.
 
 [01:14:40] Art Bell:  
 I got it.
@@ -1680,7 +1680,7 @@ Yes.
 So as you look at each other, I mean, really examine each other. Is there anything somewhat alien about the other?
 
 [01:25:24] Caller 21 (Stan):  
-I don't know. This is not a joke. My wife might have a more interesting answer to that question.
+I don't know. This is not a joke. My wife might have a more interesting answer to that question than I would.
 
 [01:25:36] Art Bell:  
 All right.
@@ -1743,7 +1743,7 @@ Sure.
 I had some UFO experiences, and I met this very strange man after I had them. Well, not only could that person call me on the phone and tell me what I was thinking, I also watched them walk out of their own body into someone else's, and that I wondered if he could tell us whether or not anyone else had ever mentioned that.
 
 [01:27:39] Art Bell:  
-Well, it's something that you wouldn't keep quiet about, I would think. Somebody walking out of a body into another. Yikes! So yes, number one, he's scheduled. Number two, yes, you can ask him that. That show really was for me a mind blower in every way. In fact, if you are a time traveler and you can go back and listen to the Doctor Jacobs show, do it. That's one show you don't want to miss. Trust me on this. If you're a time traveler, do it. Barbara on Skype, you're on the air.
+Well, it's something that you wouldn't keep quiet about, I would think. Somebody walking out of a body into another body. Yikes! So yes, number one, he's scheduled. Number two, yes, you can ask him that. That show really was for me a mind blower in every way. In fact, if you are a time traveler and you can go back and listen to the Doctor Jacobs show, do it. That's one show you don't want to miss. Trust me on this. If you're a time traveler, do it. Barbara on Skype, you're on the air.
 
 [01:28:18] Caller 23 (Barbara):  
 Yeah. Hi.
@@ -2172,7 +2172,7 @@ Yes. Thanks for taking my call. The reason I'm calling, I'm a long-time listener
 Oh, night terrors are terrible.
 
 [01:49:04] Caller 28 (Sylvia):  
-They are. They're horrible. My husband sleeps with one eye open. Believe me, he's still not used to them. Anyhow, one in particular-I had been seven or eight years old, you know, second grade, and something was in my bed with me. The only way to explain it is it was slimy and had a thorn. It was at the end of my bed where my feet would go, and every time my feet would touch it, I would start hollering. And finally, my dad came and he took whatever was inside my bed and threw it away in my trash can. And to this day, I have no idea what it was.
+They are. They're horrible. My husband sleeps with one eye open. Believe me, he's still not used to them. Anyhow, one in particular-I had to have been seven or eight years old, you know, second grade, and something was in my bed with me. The only way to explain it is it was slimy and had a thorn. It was at the end of my bed where my feet would go, and every time my feet would touch it, I would start hollering. And finally, my dad came and he took whatever was inside my bed and threw it away in my trash can. And to this day, I have no idea what it was.
 
 [01:49:45] Art Bell:  
 Okay, so this was not part of a night terror. This was the real McCoy.
