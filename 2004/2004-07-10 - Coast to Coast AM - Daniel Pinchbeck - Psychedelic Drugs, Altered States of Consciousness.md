@@ -5,10 +5,10 @@
 **Topics:** Psychedelic Drugs, Altered States of Consciousness  
 
 [00:00:26] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's 25 time zones. That's right, 25, all covered like a great big quilted blanket by Coast to Coast AM. This program. It is my honor and pleasure to be with you for the weekend. The weekend is mine. How are you all doing? It's been a great week for me. I have spent it mainly updating. Actually, two new computers, which I had load completely, and then update all my other computers. And oh my! I'm so glad to be done with all of that. Anyway, let's take a look at what's going on in the world. Well, look at this-nothing but good news. Not the Philippines confirmed Saturday that it would withdraw its small peacekeeping contingent from Iraq August 20th as planned, but unclear if the announcement may have saved the life of a Filipino hostage who's being held in Iraq. His family's been pleading for his release. Governor government officials said that truck driver Angelo dela Cruz had been released, but the Arab television Al Jazeera said, "No, no, no." So we don't know. Democratic presidential candidate Kerry says his selection of John Edwards as his running mate seems to have injected energy into the campaign. Still, he recognizes the dangers of being swept up by the excitement of the moment and possibly growing complacent. We're going to campaign intensely, he says. This is not going to there's not going to be any let up. I'm confident that the enthusiasm we're seeing is real. President Bush, he's right about this one. The only way that gay marriage in America is going to be made illegal is with a change in the Constitution, because otherwise, if you look at it carefully, it is constitutional. Something I told you a long time ago. So the president is doing the right constitutional thing, but I think the wrong thing. I just don't see the harm in it. Nevertheless, the president, in a move that nobody thinks is going to go through anyway, is going to try and get a constitutional amendment saying marriage may only be between a man and a woman. It's probably not going to happen, but you know he's got to fight for the right. That would be the political right. This is a very weird story. Relatives of a Marine who surfaced in Beirut nearly three weeks after an apparent kidnapping in Iraq. Remember, they were going to be, or they said they beheaded him. Actually, these relatives are appealing for understanding from fellow Arabs. Saying the Lebanese-born man immigrated and joined the Marines for financial reasons. Corporal Wassef Ali Hassoun was doing well, recovering at a U.S. military hospital in Germany after being flown out of Lebanon on Friday. So nobody really knows exactly what happened here. Did he? Did he? Well, they just don't know. Strange, he would turn up in Lebanon. Now that a Senate committee has concluded the CIA falsely claimed that Iraq had weapons of mass destruction, expect more caution on Capitol Hill. The next time a president seeks approval for preemptive military action, but don't expect America to strike only after an attack. Even the harshest critics of the Bush administration's policy of preemption say the U.S. must act in the face of a clear threat. Oh, by the way, I wonder if any of you can confirm this for me. I'll be watching for it. A friend of mine told me there's going to be a 3:01 a.m. Pacific time launch from Vandenberg, a pretty big rocket going into orbit and taking a satellite into orbit. And so I don't know it for sure, but I'm certainly going to wander out onto the porch at about 3:01 and see if I can see something ascending into the heavens. Does anybody know if that schedule is on? If so, I'll let the audience know. 3:01 a.m. Pacific time from Vandenberg, or if that has now changed, I'd be certainly very, very interested. And so, if any of you have the schedule or know what's going to happen, just give me a quick, fast blast, and we'll take it from there. Curtis of El Dorado, California says, "Me and my wife got a chance finally to see the movie 'Day After Tomorrow.' We thought it was excellent. Hope to see more to come." Curtis and Patricia, thanks. Well, The Day After Tomorrow is doing very well indeed. In fact, worldwide, it is now already has topped the $500 million mark. That's incredible, absolutely incredible. DVD sales. Well, it's still in theaters, and then DVD sales will come. Actually, it's believe it or not, The Day After Tomorrow now is, I think, like number 35 or 34 or something like that worldwide all-time movies of all-time gross. What they have is some list of the gross a movie makes you know worldwide all-time movies. I mean, for all of moviedom, all of time period, over $500 million in number 35 or something like that all-time that's incredible, absolutely incredible. So there is a lot of weather-related news. That's probably one reason why an awful lot of people want to see it because people know inside they know the change is going on. Doctor Reese Halter, the president of Global Forest Science, says that prolonged drought conditions have created a once-in-a-400-year fire threat for British Columbia's coastal forests. Expect a lot of this stuff, folks. He says the last time this province was this dry was more than four centuries ago, with disastrous results. It cooperates with the long drought in the 1580s when we had coastal forests ablaze. He said he warns. The evidence shows wildfires of 2003 could be just a warm-up for worse things to come. All the evidence goes to show that it could be as bad, and the shift may go from the interior to the coast. He said. Halter also warns the mountain pine beetle infestation in north central B.C. has created vast areas of tinder dry forest, compounding the potential risk. At some critical point, the stars, as it were, all are going to line up, and there's going to be a really big fire in British Columbia. And I've got some friends that I talk to on ham radio in B.C. And you know, there are times when their temperatures exceed ours down here in the desert. Bear in mind, I'm about 25 miles from Death Valley, and they named it that for a reason. Look around the rest of the world. The Guardian. The first sign that anything was amiss came just after about 11:30 a.m. This is a Thursday, July 8th, story in the Guardian, the skies got dark, the temperature plummeted, and the first raindrops began to fall on the fishing villages along the Devon coast. Within an hour, winds were up to 60 miles an hour, and by late afternoon, the storm had swept across southern England and hit London. It had happened, if it had happened, for example, in October or November, why nobody would have batted an eyelid. But not this time of year. Falling trees, with their summer canopies of leaves catching the full force of the wind, brought down power lines, left more than 13,000 homes without electricity across Kent, Sussex, and Surrey, while the predicted fall in temperatures led British Gas to put its winter emergency contingency plan into operation, as it prepared for a surge in demand with people switching on their central heating. Their central heating in July, folks. In England, I'm telling you, I'm telling you, look for a lot more of this. There are now more sunspots than there have been in the last 1,000 years. This could be a cause of global warming. Also, vast areas of cold water have suddenly appeared in the North Pacific and the North Atlantic, meaning we could be on our way to a superstorm. Is coming from Whitley Strieber's Unknown Country. Oceanographers are racing to study the unexpected event. It is possible that this is happening because the great oscillation that moves ocean water from the north to the south is weakening and getting smaller. This new abnormality suggests that the situation is getting worse, much worse, much more quickly than anybody anticipated. Should it persist, it will result in a very early autumn in the northern hemisphere, which will be accompanied by very violent weather. But would it or could it trigger a really big storm like portrayed in Superstorm and The Day After Tomorrow. Well, not unless tropical air penetrates deep into the Arctic in August. Should air temperatures at Quick Watch High Arctic monitoring points soar to above 85 degrees Fahrenheit in August or September, and the conditions now present in the northern ocean persist, the extreme weather could indeed result. David Whitehouse writes in the BBC News that Swiss researcher Sami Solanki used ice cores from Greenland to compare today's sunspot activity with that of the past. Seems over the last century, as the Earth's climate has become warmer, the number of sunspots has increased. Now, this trend is being made worse by greenhouse gases, but they are not the only cause of global warming. Sunspots have been monitored since. Did you know this? 1610, shortly after the invention of the telescope, they began counting. The sun usually has an 11-year cycle of activity, but this isn't always regular. Between about 1645 and 1715, there were fewer sunspots than usual on the sun's surface. At that time, the Earth experienced a long period of cold weather known as the Little Ice Age. Looking at sunspot activity during the past 15, or make that 1150 years, Solanki has found that the sun has never been as active as it has during the past 60 years. That's interesting. The sun has never been as active as it has during the past 60 years. However, during the past 20 years, the number of sunspots has remained about the same. Yet the average temperature of the Earth has continued to rise. This, if you want to believe that, could be due to fossil fuel burning or not. Who knows? The fact of the matter is, though, the climate is clearly changing, and I'll say it for the millionth time. There is not much we can do to affect it, even if it's fossil fuels. Frankly, it's already underway, and what we should do is be prepared. We should begin to anticipate the areas that will no longer grow what they now grow, and look for areas where we would plant what we're going to continue to need. Had Shakespeare been a solar physicist, he may have written, "Hell hath no fury like the sun." Although, the sun provides the means for life here on Earth, it does have a dark side. The sun regularly sends massive solar explosions of radioactive plasma, with the intensity of a billion megaton bombs. A billion megaton bombs hurling through the solar system, and perhaps even more astounding, scientists now have the ability to track that energy billions of miles away, thanks to an armada of explorers, including Mars Odyssey, Ulysses, Cassini, and the Voyagers, not to mention solar and Earth orbiting craft. It was with this unprecedented scientific fleet that scientists observed the events that took place late October and November. Do you all remember when the sun unleashed the most powerful solar flares ever detected in the history of looking at these things? I mean, there was a blast. Thank God it was not directed at Earth, but you know, had it been, there would have been a real collapse. Even as it was, a sort of timeline emerged, tracking the largest of the related coronal mass ejections from the sun all the way to Voyager, expected to receive the shock blast sometime this month, they will get it. By the way, then on to the heliosphere, which delineates our solar system from interstellar space. The force of the blast is expected to extend that region by as much as 400 million miles. All told, about 17 major flares erupted on the sun during those two weeks. Boy, they were some rough ones. The result of energy building up in the sun's magnetic field lines until they become strained enough to suddenly snap, like an overstretched rubber band. The related CME or coronal mass ejection were the largest explosions in the solar system, capable of launching up to 10 billion tons of electrified gas into space, normally at speeds of one to two million miles an hour. While we're protected, of course, by Earth's magnetosphere and the atmosphere, power grids, radio, and GPS signals, satellites, and astronauts in space are indeed vulnerable. Unfortunately, effects on Earth from these events were minimal. In effect, a testament to the fleet of monitors that issued warnings as early as October 21st. Most Earth-orbiting spacecraft were put into safe mode to protect them from the massive onslaught of radiation. Power grids were safe, with the exception of a blackout in Sweden, airplanes were rerouted to a more southern route to move them away from the increased radiation at the pole. At Mars, the MARIE instrument on the Mars Odyssey spacecraft was not as lucky. Ironically, its task was to better understand solar radiation on Mars. It understands quite a bit now. It was able to make observations up until a powerful October 28 CME overheated a power converter, and it no longer works. The Hubble Space Telescope may have discovered as many as 100 new planets orbiting stars in our own galaxy, Hubble's harvest comes from a sweep of thousands of stars in the dome-like bulge of the Milky Way. It confirms, it will almost double the number of planets known to be circling other stars to about two hundred and thirty. The discovery is going to lend support to the idea that almost every Sun-like star in our galaxy and probably the universe is accompanied by planets. They're out there. Steven Beckwith, director of the Space Telescope Science Institute, told BBC News Online, "Quote: I think this work has the potential to be the most significant advance in discovering extrasolar planetary systems since the first planets were discovered in the mid 1990s, end quote. So, what we've got here is indeed interesting, and it provokes a question: If, in fact, most of the stars we see, and even with the naked eye on a good dark night, why you can see more than you can count-thousands, hundreds of thousands, millions-I don't know-you can detect from where I live on a good dark night the Milky Way from one end to the other, from one horizon to the other. It is incredible. Now, what they're telling us is most, if not all, of those stars have planets surrounding them. That would mean that life, if life is even, I don't know, fairly common, should be everywhere out there. There should be planets crawling with life. I mean, if you've got uncountable stars, and then multiply that by uncountable numbers of planets, and a very great deal of time that has passed, there should be almost uncountable numbers of civilizations out there with life. But if they're there, where are they? We haven't heard a peep, not one thing. Wonder if any of you have thoughts on that. Even those at SETI, Dr. Shostak and others, are saying publicly now that you know if X number of years go by and we don't get some sort of detection of life at some point, SETI's going to have to say something. Well, you know we've looked at some percentage of what there is to look at, and we haven't found anything. Nothing. Now I understand that the years when any emerging life might have radio and television and be emitting radio frequency would be in the larger scheme of things perhaps very narrow. But even so, the just the numbers alone of civilizations that ought to be out there should be staggering. And there's just not a peep. SETI listens, and of course we have sightings. You can say, well, Art, you know, there's sightings and there's people that have been snatched up and all the rest of that. And surely there does seem to be something to that. But it's not ironclad. Nothing is yet ironclad. We have no message, no clear unambiguous contact to the point where everybody agrees: yes, we have been contacted. Yes, there is life out there. Nothing yet, and to me, that's incredible. All those stars, the Hubble discovering planet after planet, to the point where they're now saying, "Well, planets are common around stars, and life should be at least reasonably common." So, if they're out there, where the hell are they? Anyway, we're going to do open lines coming up in this next half hour, and at the top of the next hour, we're going to be talking about psychedelics, mind drugs. Daniel Pinchbeck is going to be my guest. It's going to be a wild night, so I suggest you buckle in and get ready for the ride from the high desert. I'm Art Bell.
+From the High Desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's 25 time zones. That's right, 25, all covered like a great big quilted blanket by Coast to Coast AM. This program. It is my honor and pleasure to be with you for the weekend. The weekend is mine. How are you all doing? It's been a great week for me. I have spent it mainly updating. Actually, two new computers, which I had load completely, and then update all my other computers. And oh my! I'm so glad to be done with all of that. Anyway, let's take a look at what's going on in the world. Well, look at this-nothing but good news. Not the Philippines confirmed Saturday that it would withdraw its small peacekeeping contingent from Iraq August 20th as planned, but unclear if the announcement may have saved the life of a Filipino hostage who's being held in Iraq. His family's been pleading for his release. Governor government officials said that truck driver Angelo dela Cruz had been released, but the Arab television Al Jazeera said, "No, no, no." So we don't know. Democratic presidential candidate Kerry says his selection of John Edwards as his running mate seems to have injected energy into the campaign. Still, he recognizes the dangers of being swept up by the excitement of the moment and possibly growing complacent. We're going to campaign intensely, he says. This is not going to there's not going to be any let up. I'm confident that the enthusiasm we're seeing is real. President Bush, he's right about this one. The only way that gay marriage in America is going to be made illegal is with a change in the Constitution, because otherwise, if you look at it carefully, it is constitutional. Something I told you a long time ago. So the president is doing the right constitutional thing, but I think the wrong thing. I just don't see the harm in it. Nevertheless, the president, in a move that nobody thinks is going to go through anyway, is going to try and get a constitutional amendment saying marriage may only be between a man and a woman. It's probably not going to happen, but you know he's got to fight for the right. That would be the political right. This is a very weird story. Relatives of a Marine who surfaced in Beirut nearly three weeks after an apparent kidnapping in Iraq. Remember, they were going to be, or they said they beheaded him. Actually, these relatives are appealing for understanding from fellow Arabs. Saying the Lebanese-born man immigrated and joined the Marines for financial reasons. Corporal Wassef Ali Hassoun was doing well, recovering at a U.S. military hospital in Germany after being flown out of Lebanon on Friday. So nobody really knows exactly what happened here. Did he? Did he? Well, they just don't know. Strange, he would turn up in Lebanon. Now that a Senate committee has concluded the CIA falsely claimed that Iraq had weapons of mass destruction, expect more caution on Capitol Hill. The next time a president seeks approval for preemptive military action, but don't expect America to strike only after an attack. Even the harshest critics of the Bush administration's policy of preemption say the U.S. must act in the face of a clear threat. Oh, by the way, I wonder if any of you can confirm this for me. I'll be watching for it. A friend of mine told me there's going to be a 3:01 a.m. Pacific time launch from Vandenberg, a pretty big rocket going into orbit and taking a satellite into orbit. And so I don't know it for sure, but I'm certainly going to wander out onto the porch at about 3:01 and see if I can see something ascending into the heavens. Does anybody know if that schedule is on? If so, I'll let the audience know. 3:01 a.m. Pacific time from Vandenberg, or if that has now changed, I'd be certainly very, very interested. And so, if any of you have the schedule or know what's going to happen, just give me a quick, fast blast, and we'll take it from there. Curtis of El Dorado, California says, "Me and my wife got a chance finally to see the movie 'Day After Tomorrow.' We thought it was excellent. Hope to see more to come." Curtis and Patricia, thanks. Well, The Day After Tomorrow is doing very well indeed. In fact, worldwide, it is now already has topped the $500 million mark. That's incredible, absolutely incredible. DVD sales. Well, it's still in theaters, and then DVD sales will come. Actually, it's believe it or not, The Day After Tomorrow now is, I think, like number 35 or 34 or something like that worldwide all-time movies of all-time gross. What they have is some list of the gross a movie makes you know worldwide all-time movies. I mean, for all of moviedom, all of time period, over $500 million in number 35 or something like that all-time that's incredible, absolutely incredible. So there is a lot of weather-related news. That's probably one reason why an awful lot of people want to see it because people know inside they know the change is going on. Doctor Reese Halter, the president of Global Forest Science, says that prolonged drought conditions have created a once-in-a-400-year fire threat for British Columbia's coastal forests. Expect a lot of this stuff, folks. He says the last time this province was this dry was more than four centuries ago, with disastrous results. It cooperates with the long drought in the 1580s when we had coastal forests ablaze. He said he warns. The evidence shows wildfires of 2003 could be just a warm-up for worse things to come. All the evidence goes to show that it could be as bad, and the shift may go from the interior to the coast. He said. Halter also warns the mountain pine beetle infestation in north central B.C. has created vast areas of tinder dry forest, compounding the potential risk. At some critical point, the stars, as it were, all are going to line up, and there's going to be a really big fire in British Columbia. And I've got some friends that I talk to on ham radio in B.C. And you know, there are times when their temperatures exceed ours down here in the desert. Bear in mind, I'm about 25 miles from Death Valley, and they named it that for a reason. Look around the rest of the world. The Guardian. The first sign that anything was amiss came just after about 11:30 a.m. This is a Thursday, July 8th, story in the Guardian, the skies got dark, the temperature plummeted, and the first raindrops began to fall on the fishing villages along the Devon coast. Within an hour, winds were up to 60 miles an hour, and by late afternoon, the storm had swept across southern England and hit London. It had happened, if it had happened, for example, in October or November, why nobody would have batted an eyelid. But not this time of year. Falling trees, with their summer canopies of leaves catching the full force of the wind, brought down power lines, left more than 13,000 homes without electricity across Kent, Sussex, and Surrey, while the predicted fall in temperatures led British Gas to put its winter emergency contingency plan into operation, as it prepared for a surge in demand with people switching on their central heating. Their central heating in July, folks. In England, I'm telling you, I'm telling you, look for a lot more of this. There are now more sunspots than there have been in the last 1,000 years. This could be a cause of global warming. Also, vast areas of cold water have suddenly appeared in the North Pacific and the North Atlantic, meaning we could be on our way to a superstorm. Is coming from Whitley Strieber's Unknown Country. Oceanographers are racing to study the unexpected event. It is possible that this is happening because the great oscillation that moves ocean water from the north to the south is weakening and getting smaller. This new abnormality suggests that the situation is getting worse, much worse, much more quickly than anybody anticipated. Should it persist, it will result in a very early autumn in the northern hemisphere, which will be accompanied by very violent weather. But would it or could it trigger a really big storm like portrayed in Superstorm and The Day After Tomorrow. Well, not unless tropical air penetrates deep into the Arctic in August. Should air temperatures at Quick Watch High Arctic monitoring points soar to above 85 degrees Fahrenheit in August or September, and the conditions now present in the northern ocean persist, the extreme weather could indeed result. David Whitehouse writes in the BBC News that Swiss researcher Sami Solanki used ice cores from Greenland to compare today's sunspot activity with that of the past. Seems over the last century, as the Earth's climate has become warmer, the number of sunspots has increased. Now, this trend is being made worse by greenhouse gases, but they are not the only cause of global warming. Sunspots have been monitored since. Did you know this? 1610, shortly after the invention of the telescope, they began counting. The sun usually has an 11-year cycle of activity, but this isn't always regular. Between about 1645 and 1715, there were fewer sunspots than usual on the sun's surface. At that time, the Earth experienced a long period of cold weather known as the Little Ice Age. Looking at sunspot activity during the past 15, or make that 1150 years, Solanki has found that the sun has never been as active as it has during the past 60 years. That's interesting. The sun has never been as active as it has during the past 60 years. However, during the past 20 years, the number of sunspots has remained about the same. Yet the average temperature of the Earth has continued to rise. This, if you want to believe that, could be due to fossil fuel burning or not. Who knows? The fact of the matter is, though, the climate is clearly changing, and I'll say it for the millionth time. There is not much we can do to affect it, even if it's fossil fuels. Frankly, it's already underway, and what we should do is be prepared. We should begin to anticipate the areas that will no longer grow what they now grow, and look for areas where we would plant what we're going to continue to need. Had Shakespeare been a solar physicist, he may have written, "Hell hath no fury like the sun." Although, the sun provides the means for life here on Earth, it does have a dark side. The sun regularly sends massive solar explosions of radioactive plasma, with the intensity of a billion megaton bombs. A billion megaton bombs hurling through the solar system, and perhaps even more astounding, scientists now have the ability to track that energy billions of miles away, thanks to an armada of explorers, including Mars Odyssey, Ulysses, Cassini, and the Voyagers, not to mention solar and Earth orbiting craft. It was with this unprecedented scientific fleet that scientists observed the events that took place late October and November. Do you all remember when the sun unleashed the most powerful solar flares ever detected in the history of looking at these things? I mean, there was a blast. Thank God it was not directed at Earth, but you know, had it been, there would have been a real collapse. Even as it was, a sort of timeline emerged, tracking the largest of the related coronal mass ejections from the sun all the way to Voyager, expected to receive the shock blast sometime this month, they will get it. By the way, then on to the heliosphere, which delineates our solar system from interstellar space. The force of the blast is expected to extend that region by as much as 400 million miles. All told, about 17 major flares erupted on the sun during those two weeks. Boy, they were some rough ones. The result of energy building up in the sun's magnetic field lines until they become strained enough to suddenly snap, like an overstretched rubber band. The related CME or coronal mass ejection were the largest explosions in the solar system, capable of launching up to 10 billion tons of electrified gas into space, normally at speeds of one to two million miles an hour. While we're protected, of course, by Earth's magnetosphere and the atmosphere, power grids, radio, and GPS signals, satellites, and astronauts in space are indeed vulnerable. Unfortunately, effects on Earth from these events were minimal. In effect, a testament to the fleet of monitors that issued warnings as early as October 21st. Most Earth-orbiting spacecraft were put into safe mode to protect them from the massive onslaught of radiation. Power grids were safe, with the exception of a blackout in Sweden, airplanes were rerouted to a more southern route to move them away from the increased radiation at the pole. At Mars, the MARIE instrument on the Mars Odyssey spacecraft was not as lucky. Ironically, its task was to better understand solar radiation on Mars. It understands quite a bit now. It was able to make observations up until a powerful October 28 CME overheated a power converter, and it no longer works. The Hubble Space Telescope may have discovered as many as 100 new planets orbiting stars in our own galaxy, Hubble's harvest comes from a sweep of thousands of stars in the dome-like bulge of the Milky Way. It confirms, it will almost double the number of planets known to be circling other stars to about 230. The discovery is going to lend support to the idea that almost every Sun-like star in our galaxy and probably the universe is accompanied by planets. They're out there. Steven Beckwith, director of the Space Telescope Science Institute, told BBC News Online, quote, "I think this work has the potential to be the most significant advance in discovering extrasolar planetary systems since the first planets were discovered in the mid-1990s," end quote. So, what we've got here is indeed interesting, and it provokes a question: If, in fact, most of the stars we see, and even with the naked eye on a good dark night, why you can see more than you can count - thousands, hundreds of thousands, millions, I don't know - you can detect from where I live on a good dark night the Milky Way from one end to the other, from one horizon to the other. It is incredible. Now, what they're telling us is most, if not all, of those stars have planets surrounding them. That would mean that life, if life is even, I don't know, fairly common, should be everywhere out there. There should be planets crawling with life. I mean, if you've got uncountable stars, and then multiply that by uncountable numbers of planets, and a very great deal of time that has passed, there should be almost uncountable numbers of civilizations out there with life. But if they're there, where are they? We haven't heard a peep, not one thing. Wonder if any of you have thoughts on that. Even those at SETI, Dr. Shostak and others, are saying publicly now that you know if X number of years go by and we don't get some sort of detection of life at some point, SETI's going to have to say something. Well, you know we've looked at some percentage of what there is to look at, and we haven't found anything. Nothing. Now I understand that the years when any emerging life might have radio and television and be emitting radio frequency would be in the larger scheme of things perhaps very narrow. But even so, the just the numbers alone of civilizations that ought to be out there should be staggering. And there's just not a peep. SETI listens, and of course we have sightings. You can say, well, Art, you know, there's sightings and there's people that have been snatched up and all the rest of that. And surely there does seem to be something to that. But it's not ironclad. Nothing is yet ironclad. We have no message, no clear unambiguous contact to the point where everybody agrees: yes, we have been contacted. Yes, there is life out there. Nothing yet, and to me, that's incredible. All those stars, the Hubble discovering planet after planet, to the point where they're now saying, "Well, planets are common around stars, and life should be at least reasonably common." So, if they're out there, where the hell are they? Anyway, we're going to do open lines coming up in this next half hour, and at the top of the next hour, we're going to be talking about psychedelics, mind drugs. Daniel Pinchbeck is going to be my guest. It's going to be a wild night, so I suggest you buckle in and get ready for the ride from the High Desert. I'm Art Bell.
 
 [00:22:37] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:31] Art Bell:  
 Well, all right. I'm getting word here that maybe tonight's launch or tomorrow morning's launch, however you look at it, is has been put off or is wrong. It says 3:01 is coming Tuesday morning, according to Dean in Bakersfield, California. So we'll keep an eye on that. I'm sure we'll get more messages, but I'll try and keep you informed. Those are quite spectacular to watch if you're somewhere on the West Coast, particularly in the southern part of the U.S. Anything that goes up from Vandenberg that big is really something to see. Pretty interesting stuff on the front of the `coasttocoastam.com` website right now. There's an article that, and you read the whole thing. It's going to kind of relate to what we're going to talk about tonight. Last month, apparently, the Utah Supreme Court ruled that peyote can be used by non-Native Americans for religious purposes. So, I guess if as long as you're saying that you want to have some sort of religious experience, the way I read this, I mean, let's read it again to be sure. Last month, the Utah Supreme Court ruled that peyote can be used by non-Native Americans for religious purpose. Now, the entire story is there if you want to read it. We're going to be talking to Daniel Pinchbeck tonight about not just peyote, but a lot of mind-expanding drugs. And a lot of people think that's sort of just an artifact of the '60s, and to some degree it is. But there's a lot going on in the modern world, and it'll be a very, very interesting discussion. He's a very bright guy, so that coming up in I don't know, 20 minutes. First-time caller line, you are on the air. Hello.
@@ -17,13 +17,13 @@ Well, all right. I'm getting word here that maybe tonight's launch or tomorrow m
 Hi, Art. Hi. Interesting story. It's been several years ago, but we did some work at Tonopah Auxiliary Airfield, which is I think it's about 63 miles north, kind of west of Area 51.
 
 [00:25:37] Art Bell:  
-Yes,
+Yes.
 
 [00:25:38] Caller 1:  
 And they were pouring runways, and it was very hot, and you can only work during the day on that base because you sign over all your rights and you come under their command and their control.
 
 [00:25:50] Art Bell:  
-So you're you were what part of a crew that was pouring these contract or these?
+So you're- you were, what, part of a crew that was pouring these contract- or these?
 
 [00:25:53] Caller 1:  
 No, we were actually working on the concrete after they got done pouring it.
@@ -35,7 +35,7 @@ Ah, you were one of the smoothers.
 Well, not a smoother. Doing controlled expansion joints.
 
 [00:26:07] Art Bell:  
-Okay. Well, anyway, so
+Okay. Well, anyway, so-
 
 [00:26:08] Caller 1:  
 No, it was so hot, and you can't work.
@@ -44,7 +44,7 @@ No, it was so hot, and you can't work.
 Yeah, I've got it.
 
 [00:26:11] Caller 1:  
-At night,
+At night.
 
 [00:26:12] Art Bell:  
 I know it's hot.
@@ -74,16 +74,16 @@ And I asked the guy,
 No, no.
 
 [00:26:35] Caller 1:  
-Do you think it's something we built or one that we captured? And he goes, " I don't even want to talk about it. I'm just telling you what I saw."
+Do you think it's something we built or one that we captured? And he goes, "I don't even want to talk about it. I'm just telling you what I saw."
 
 [00:26:42] Art Bell:  
-You're so. This is something he told you, or something you personally observed?
+You're- so this is something he told you, or something you personally observed?
 
 [00:26:47] Caller 1:  
 No, it's something he told me. He was in charge of the crew. He's not into that stuff. He's never talked about it. He just told me that it was a very weird experience because they saw lots of things flying there that you know the people the MPs I guess would come up and you know tell them to lay down or put your head in a trash can or whatever.
 
 [00:27:06] Art Bell:  
-That really is interesting. So you couldn't work during the day because of the heat and because of the cracking of the concrete. And that I surely do understand. And so they made you work at night. And so they
+That really is interesting. So you couldn't work during the day because of the heat and because of the cracking of the concrete. And that I surely do understand. And so they made you work at night. And so they-
 
 [00:27:16] Caller 1:  
 Reluctantly they had to let us because if they didn't let us cut at night, it would be cracked by morning.
@@ -92,13 +92,13 @@ Reluctantly they had to let us because if they didn't let us cut at night, it wo
 Yeah, I've got you. That sounds realistic. I wish you had seen it yourself. So it was a first-hand report. You believe him?
 
 [00:27:29] Caller 1:  
-I absolutely believe him. One hundred percent. He said it that one time, and he's never mentioned it again. Because I think that it scared him.
+I absolutely believe him. 100%. He said it that one time, and he's never mentioned it again. Because I think that it scared him.
 
 [00:27:38] Art Bell:  
 All right, all right. I very much appreciate the call. Well, I do live adjacent to an area here, as you know, where a great deal of development of latest, who knows what generation aircraft are being worked on, so a lot of things do indeed fly in this area, and we see a lot of things in the night sky here. How many can be attributed to our stuff? Probably most. How many might be their stuff? Well, if we have indeed collected from some crash, previous crash, whether it be Roswell or something else, a craft, it would make sense we would attempt certainly to back engineer, to figure out what made it tick, as it were, and to try and fly it. And so, could those be the things we are seeing? Yes, could be. Wildcard line, you're on the air. Hi.
 
 [00:28:31] Caller 2 (Steve):  
-Hey Art, how you doing?
+Hey, Art, how you doing?
 
 [00:28:32] Art Bell:  
 I'm doing well, and who would you be, and where would you be?
@@ -119,7 +119,7 @@ I love that program. I love it.
 You do.
 
 [00:28:52] Art Bell:  
-And people are telling me the CD of the or the DVD of the first season is out. I haven't seen it yet.
+And people are telling me the CD of the- or the DVD of the first season is out. I haven't seen it yet.
 
 [00:28:58] Caller 2 (Steve):  
 Is it really?
@@ -134,19 +134,19 @@ God, I want to buy that. But you are the cause of me actually getting into this 
 Well, good.
 
 [00:29:05] Caller 2 (Steve):  
-And I season two comes out. The first show is on the 25th.
+And I- season 2 comes out. The first show is on the 25th.
 
 [00:29:10] Art Bell:  
 Yeah, everybody should know it's on Showtime. It's called Dead Like Me, and it's really cool.
 
 [00:29:14] Caller 2 (Steve):  
-Yep,
+Yep, and it comes out-
 
 [00:29:14] Art Bell:  
-And it comes out so different.
+It's so different.
 
 [00:29:16] Caller 2 (Steve):  
-Twenty-fifth is season two, episode one. Yay! Well, well, I and I cannot tell you how, but I saw season two, episode one today.
+25th is season 2, episode 1. Yay! Well, well, I- and I cannot tell you how, but I saw season 2, episode 1 today.
 
 [00:29:27] Art Bell:  
 How?
@@ -155,19 +155,19 @@ How?
 I can't tell you that.
 
 [00:29:32] Art Bell:  
-Yeah, well, I don't give anything away. I don't want to be told.
+Yeah, well, I- don't give anything away. I don't want to be told.
 
 [00:29:36] Caller 2 (Steve):  
-I'll fast blast it to you later.
+I'll fast-blast it to you later.
 
 [00:29:39] Art Bell:  
-Well, don't fast blast me any endings or anything like that.
+Well, don't fast-blast me any endings or anything like that.
 
 [00:29:43] Caller 2 (Steve):  
 No. Can I give away a couple spoilers? Little tiny spoilers.
 
 [00:29:48] Art Bell:  
-Very very small spoilers.
+Very, very small spoilers.
 
 [00:29:50] Caller 2 (Steve):  
 They are very small, just to make sure that I'm not full of it.
@@ -176,7 +176,7 @@ They are very small, just to make sure that I'm not full of it.
 All right. Yeah. Okay. I'll take that.
 
 [00:29:55] Caller 2 (Steve):  
-Well, George, Georgia, Meg's out with the guy, who is nowhere near as hot as me, and he's an idiot, and she gets the promotion.
+Well, George, Georgia makes out with the guy, who is nowhere near as hot as me, and he's an idiot, and she gets the promotion.
 
 [00:30:05] Art Bell:  
 All right, stop there! Don't, no, no, stop right there! All right, okay, stop right there. That's enough. Thank you. It's a very cool series. No question about it. It's called Dead Like Me, and George is way cool. And I don't like TV, but I mean, I would volunteer. I really would volun- You know me and TV. I avoid it like the plague. But I would volunteer to have me soul snatched by George. I really would. I mean, there's got to be an occasion, one of these seasons, where they can kill off a talk show host, right? So I'd love to be killed and have my soul taken by George. I mean, it's really a cool program. So if you haven't seen it up until now, as he suggested, the 25th would be the premiere of the second season on Showtime, and it's very, very different. East of the Rockies, you're on the air. Hi.
@@ -191,10 +191,10 @@ Hey.
 And I'm calling. I enjoyed the discourse this evening, and I have a couple comments. One, I can remember when Carl Sagan talked about his theoretical postulate that there are billions of stars, and then billions and billions of planets and things. But I would assume now, in the last 20 years, with the space telescopes, we've been able to chart and at least understand the distribution of light matter to dark matter.
 
 [00:31:26] Art Bell:  
-Well, when Sagan was first saying that, sir, yes, we really didn't have the confirmation of the planet part of his equation. Yes. Since then, though, we have been getting confirmation of that, and it turns out planets are going to be common. So, as I said in my dissertation, it life ought to be common.
+Well, when Sagan was first saying that, sir, yes, we really didn't have the confirmation of the planet part of his equation. Yes. Since then, though, we have been getting confirmation of that, and it turns out planets are going to be common. So, as I said in my dissertation, it- life ought to be common.
 
 [00:31:44] Caller 3 (Frank):  
-Absolutely. And another question you mentioned SETI, and years ago I had done some research on the program and also the radio telescopes that were used to, I guess, interpret and to send out radio signals and things, and to map, in the sense, parts of the universe. What I found interesting was the fact that they only focus on a very small, small area, and I would assume that maybe if they shifted their focus many degrees, there would be a lot more interesting information to be had, and probably we'll be doing that in the future.
+Absolutely. And another question. You mentioned SETI, and years ago I had done some research on the program and also the radio telescopes that were used to, I guess, interpret and to send out radio signals and things, and to map, in the sense, parts of the universe. What I found interesting was the fact that they only focus on a very small, small area, and I would assume that maybe if they shifted their focus many degrees, there would be a lot more interesting information to be had, and probably we'll be doing that in the future.
 
 [00:32:18] Art Bell:  
 Have you ever had to mow a lawn?
@@ -212,16 +212,16 @@ We have some wonderful chaos algorithms that might help in that, with regard to 
 Well, all right, thank you very much, and take care. I still want to know why we have not heard from them. You would imagine there would be many civilizations behind us, perhaps just emerging, crawling up from the lightning-struck mud puddle, and then all the way to what we would consider gods and all those in between. Well, we should have caught a few of those in between by now. Of course, maybe we have. West of the Rockies, you're on the air. Hello.
 
 [00:33:23] Caller 4 (Nick):  
-Hi, Art. Hi. This is Nick from Oak Harbor, and I just wanted to comment about that very subject. I, and I'm sure you've heard this before, but I think people need to think about it. Perhaps we're spending too much time trying to apply our own standards and our own technologies to what some other civilizations might have, and so we're looking perhaps in the wrong places for the
+Hi, Art. Hi. This is Nick from Oak Harbor, and I just wanted to comment about that very subject. I, and I'm sure you've heard this before, but I think people need to think about it. Perhaps we're spending too much time trying to apply our own standards and our own technologies to what some other civilizations might have, and so we're looking perhaps in the wrong places for the wrong thing.
 
 [00:33:46] Art Bell:  
-Could let your imagination run wild, Nick, and come up with a new way to look, I know they're switching, for example, over to light from radio to light. But how else would you look?
+Well, if you could let your imagination run wild, Nick, and come up with a new way to look, I know they're switching, for example, over to light from radio to light. But how else would you look?
 
 [00:34:01] Caller 4 (Nick):  
-I don't know that I don't know that I have the answer to that because I'm not one of them. But there must be as many different ways of communicating as there are civilizations, probably, or at least you know quite a few different ways, and we may not even have a clue, which is why I don't have an answer for that because maybe we don't even have a clue.
+I don't know that I have the answer to that because I'm not one of them. But there must be as many different ways of communicating as there are civilizations, probably, or at least you know quite a few different ways, and we may not even have a clue, which is why I don't have an answer for that because maybe we don't even have a clue.
 
 [00:34:21] Art Bell:  
-Well, Nick, if you listen to a lot of people who speak on these subjects, the only thing that appears to go faster than light would seem to be thought. Now that may turn out to be the way that we end up communicating with some other life form. Maybe at the speed of thought,
+Well, Nick, if you listen to a lot of people who speak on these subjects, the only thing that appears to go faster than light would seem to be thought. Now, that may turn out to be the way that we end up communicating with some other life form. Maybe at the speed of thought.
 
 [00:34:40] Caller 4 (Nick):  
 Which is a great idea. Great way to go.
@@ -260,7 +260,7 @@ Well, it's also known by Mexican mint. It's a rare strain of salvia plant, and i
 Well, there's a lot of things like that out there. I know here in the high desert, sir, there are a lot of things that regularly grow in people's front yards. You know what you'd think of as weeds or something, and they can be anywhere from substances that will take you on a really wild trip to things that will kill you. The trouble is knowing the difference.
 
 [00:36:51] Caller 5 (Carlisle):  
-Yeah,
+Yeah.
 
 [00:36:52] Art Bell:  
 I don't.
@@ -269,7 +269,7 @@ I don't.
 I'm aware of some of those, but one of the things about this particular plant, it only grows native to Mexico, by the way, in Oaxaca.
 
 [00:37:00] Art Bell:  
-Yes,
+Yes.
 
 [00:37:00] Caller 5 (Carlisle):  
 But as far as I know, no one's ever been harmed by it. If you take too much, although it does have one problem, it will make you pass out. That's the only real problem with it. But if people are really moderate and start out very small, they can usually find a level where it won't do that. And I've seen some extraordinary things, as many people have, that put peyote and mescaline to shame, in my opinion.
@@ -338,7 +338,7 @@ That's why I say it. And thank you very much for having me on.
 You're very welcome. Take care. And I wonder. I surely would love to establish contact, wouldn't you? In my lifetime, I would love to see that occur because I have this feeling, just this very strong feeling, that there is life out there, be it rare or be it common. And I'm beginning to agree with the last caller that it is rare, very rare, but it's there, and eventually we'll connect with them, and then we'll find out we're no longer alone. Or maybe contact will come in a flash, in a thought, by a brain talking to another brain. Daniel Pinchbeck is coming up in a moment. We're going to talk about psychedelic drugs, the state of psychedelic drugs. He's got a lot to say, and I know a lot of you have been looking forward to this program. So it's coming up next from the High Desert in the middle of the night. This is Coast to Coast AM.
 
 [00:44:29] Ross Mitchell:  
-With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:10] Art Bell:  
 Can you feel the spirit of the late Terence McKenna with us this night? I can. Daniel Pinchbeck has written for the New York Times Magazine, Esquire, The Village Voice, and many other publications. He is currently writing a column, "Here and Now," for *Arthur*, which is a new magazine, following in the tradition of the original Rolling Stone. His book, Breaking Open the Head, chronicles his own investigation of shamanism and psychedelic drugs. For the book, he underwent an initiation with a West African tribe in Gabon, visited Indians in the Ecuadorian Amazon, as well as in the mountains of Oaxaca, Mexico. He also wrote about the Burning Man festival. His new book, "2012: The Return of Quetzalcoatl and the Prophecies of Shamanic and Traditional Cultures," including the Hopi, classical Maya, Hindu, and Christian apocalyptic traditions. He believes that these prophecies are telling us something crucial about what's happening in our world today. If they need to be understood properly, he argues in the book, which is due out, by the way, next summer, that the prophecies describe some sort of phase shift or perhaps transformation into a new form of human consciousness. Well, that would be a jump, wouldn't it? The most significant change, he says, since the development of language. So, in a moment, Daniel Pinchbeck. Boy, depend on music to provide the right set and setting for what you're about to do. Daniel Pinchbeck. Hi there, Daniel. Welcome back to the program.
@@ -515,7 +515,7 @@ Man, that's wild. This is a pretty common experience. I mean, are you just givin
 It seems to be pretty completely universal, actually.
 
 [00:58:39] Art Bell:  
-My my.
+My, my.
 
 [00:58:40] Daniel Pinchbeck:  
 Yeah, and I mean, and the first thing that one feels when one kind of arrives at this other realm or whatever it is is that it's incredibly different. And the best that I could do to describe it, and I actually, I mean, I have actually seen elves a few times, but usually on DMT, you know, haven't seen elves. It's more like some kind of like thousand-eyed, chattering, sort of hyperorganic entities who are in this kind of strange, vaulted, kind of plastic feeling space.
@@ -563,7 +563,7 @@ That quickly?
 The whole experience lasts about you know five to seven minutes.
 
 [01:01:46] Art Bell:  
-I'd heard it was very short. I and does it feel short? In other words,
+I'd heard it was very short. I- and does it feel short? In other words-
 
 [01:01:51] Daniel Pinchbeck:  
 No, it feels like a different kind of time. And in fact, the second time I did it was with a group of people. And as I was kind of in this overwhelming reality, I said out loud, "You know, thank you very much. You know, trying to be courteous to the entities there. You know, I really appreciate this. And now I'd like to go back to my reality."
@@ -581,10 +581,10 @@ Yes,
 All of them were sort of. It was like they'd become the kind of cosmic cartoon superheroes of their greatest fantasies. They all had these kind of armatures around them and you know, kind of suits of multicolored, kind of prismatic, and it was just such a strange thing. It was like I, you know, I was just baffled, basically, because it just didn't seem possible that a drug could create this effect. It wasn't like all over everything. It was like each person individually was in this kind of their own separate kind of superhero or kind of cosmic deity armature.
 
 [01:03:22] Art Bell:  
-This is all right, Daniel. Hold on, we're at the bottom of the hour from the high desert in the middle of the night. Oh, this will be some trip tonight. You're listening to Coast to Coast AM. I'm Art Bell.
+This is all right, Daniel. Hold on, we're at the bottom of the hour. From the High Desert in the middle of the night. Oh, this will be some trip tonight. You're listening to Coast to Coast AM. I'm Art Bell.
 
 [01:05:26] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:07] Art Bell:  
 Absolutely intriguing. I mean, you've got to give it a little thought. If all those, or even the great majority of those, using this DMT, and I've certainly never used it, but if they actually experience roughly the same thing, generally the same alternate reality, then if that's really true, that would suggest that that alternate reality is real. How could it suggest anything else? How could there be such a uniform chemical effect on any brain that would take it to the same place? Couldn't be. So that means there has really got to be something to it. When you think about it, that really is something. Professor Michio Kaku, who I'm honored to interview frequently, talks all the time about eleven dimensions. All the time about eleven dimensions, beginning to be pretty-I don't want to say generic because it's still exotic-but I mean, you know, talked about right across the scientific community. And so, are you suggesting, Daniel, that DMT may be a legitimate ticket to a glimpse of one of those dimensions?
@@ -722,7 +722,7 @@ So it basically gives people a few months to you know, but then they have to be 
 Well, there are medicine. There are two strong aspects to addiction, right? One is physical,
 
 [01:15:46] Daniel Pinchbeck:  
-Right,
+Right.
 
 [01:15:46] Art Bell:  
 And the other is psychological,
@@ -854,10 +854,10 @@ Which is basically what I think happened to me. It's the energy can be sort of u
 Daniel, think about that and stay right there. We're at the top of the hour. Daniel Pinchbeck is my guest, and you're listening to one of several journeys Daniel took to the center of his mind. I'm Art Bell.
 
 [01:26:35] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 1-800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 1-800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:27:17] Art Bell:  
-This, of course, is a little more than vaguely Peruvian. It's Cusco you're listening to, and of things Peruvian, I thought I'd mention my very good friend, and you'll remember her from years ago on this program, Bonnie Crystal, in search of the deepest holes in the ground in the earth. She's in Peru right now. I'm going to have her on for at least an hour. About August first, she's in Peru with thousands and thousands of feet of rope and an entire crew, and they're attempting to go further into the earth than anybody's ever gone. That's what she does. So she's in Peru at the moment. I've got a schedule to try and meet her on the air and talk with her on ham radio. But she's down at the base camp now, at a high altitude, where they have found some caves they're going to explore. And Bonnie will indeed be on the program by satellite, or however we're going to get her on. About or on August first. So you're going to want to listen for that. Daniel Pinchbeck is my guest, and what a fascinating topic this all is. We're talking about psychedelic drugs. Pretty cool. You don't frequently get guests who write on a subject as Daniel has written on this subject. By the way, I should promote his book for him. It's Breaking Open the Head. Now there's a title for you: Breaking Open the Head. You can get it at `Amazon.com` and so forth. And we are talking about psychedelic drugs. And Daniel was telling us about DPT, and he said he admits that it opened some kind of door. That's just an expression, but he had to have an exorcism. And he actually, well, it sounded like you were worried that some of that negative energy that was, I guess, surrounding you could that have had anything to do with your father's death?
+This, of course, is a little more than vaguely Peruvian. It's Cusco you're listening to, and of things Peruvian, I thought I'd mention my very good friend, and you'll remember her from years ago on this program, Bonnie Crystal, in search of the deepest holes in the ground in the earth. She's in Peru right now. I'm going to have her on for at least an hour. About August first, she's in Peru with thousands and thousands of feet of rope and an entire crew, and they're attempting to go further into the earth than anybody's ever gone. That's what she does. So she's in Peru at the moment. I've got a schedule to try and meet her on the air and talk with her on ham radio. But she's down at the base camp now, at a high altitude, where they have found some caves they're going to explore. And Bonnie will indeed be on the program by satellite, or however we're going to get her on. About or on August first. So you're going to want to listen for that. Daniel Pinchbeck is my guest, and what a fascinating topic this all is. We're talking about psychedelic drugs. Pretty cool. You don't frequently get guests who write on a subject as Daniel has written on this subject. By the way, I should promote his book for him. It's Breaking Open the Head. Now there's a title for you: Breaking Open the Head. You can get it at `amazon.com` and so forth. And we are talking about psychedelic drugs. And Daniel was telling us about DPT, and he said he admits that it opened some kind of door. That's just an expression, but he had to have an exorcism. And he actually, well, it sounded like you were worried that some of that negative energy that was, I guess, surrounding you could that have had anything to do with your father's death?
 
 [01:29:25] Daniel Pinchbeck:  
 My father actually died before that. But it was, there was a, and you know, it's interesting. I mean, our kind. I was just thinking about this over the break. I mean, you know, there were dark things that happened during my investigation. You know, psychedelics. It was mainly this DPT thing, kind of ripped the veil off in terms of this darkness and shadow material.
@@ -905,10 +905,10 @@ Gotcha. So it can go both ways.
 Well, yeah, and the more you're rooted in a tradition, and you know, are kind of pushing the energy up. And I think that part of my problem was, you know, as a kind of New York, you know, nihilistic kid, the background I was coming out of, you know, I was a little bit attracted to the dark side, you know, and that attraction kind of pulled me in, and even that I don't think is all bad, you know, because the dark side is part of us, and there's something ridiculous about the New Age spirituality, which is always kind of insisting on this kind of bliss, money,
 
 [01:33:48] Art Bell:  
-Oh I know,
+Oh, I know.
 
 [01:33:49] Daniel Pinchbeck:  
-Light,
+Light.
 
 [01:33:49] Art Bell:  
 I know.
@@ -929,7 +929,7 @@ Well, you see this attitude that you're expressing right now is clearly why it's
 Well, I have to say that from my perspective as a messenger,
 
 [01:35:34] Art Bell:  
-Yes,
+Yes.
 
 [01:35:35] Daniel Pinchbeck:  
 And I, you know that in this new book I've been studying the prophecies around 2012.
@@ -977,10 +977,10 @@ Oh yes.
 So we seem to be, you know, so basically the you know what I came to understand when I put these two things together. The one hand, there's this kind of shamanic and occult and psychic reality which our society has completely negated and suppressed, but actually is completely real. And then there's this kind of materialist destruction of the planet taking place. That these had to be reconciled. And what I really began to understand is that the kind of material destruction of the biosphere is a willed cataclysm, which is carefully designed to force a evolution of human consciousness to a different level. And what I'm presenting in the next book is ultimately, I think that once we get through the transition, we'll enter an incredibly harmonious and harmonic.
 
 [01:40:04] Art Bell:  
-Is it going to be a sudden transition, Daniel, or a more a subtle one?
+Is it going to be a sudden transition, Daniel, or a more- a subtle one?
 
 [01:40:11] Daniel Pinchbeck:  
-I wish I knew that. I mean, I can see the endpoint, the kind of turnaround, and I can see where we are now. But I think that a lot is up to the individuals to you know kind of activate their will. You know, it's like I was talking to this new age woman writer channeler, and she was saying, "Oh, you know, the prophecy says that there's going to be the Rainbow Nation. We're all going to walk in harmony." And I was like, "You know, and it's all well and good, you know, to say that, but if you're not actually doing something towards that, I think that that's a problem. And even with Terence McKenna, you know, much as I totally adore his writing, I think that he's a genius. There was a sense that, you know, oh, it's just going to happen. You know, this 2012, you know, eschaton, concrescence point is just it's just going to happen. We don't really have to do anything. It's just you know, it's kind of a passive situation. And I think it's quite the opposite. I think that we're actually already in the prophecy. We're in the transition to the new structure, but it requires individuals willing and doing and awakening to
+I wish I knew that. I mean, I can see the endpoint, the kind of turnaround, and I can see where we are now. But I think that a lot is up to the individuals to, you know, kind of activate their will. You know, it's like I was talking to this New Age woman writer, channeler, and she was saying, "Oh, you know, the prophecy says that there's going to be the Rainbow Nation. We're all going to walk in harmony." And I was like, "You know, and it's all well and good, you know, to say that, but if you're not actually doing something towards that, I think that that's a problem." And even with Terence McKenna, you know, much as I totally adore his writing, I think that he's a genius. There was a sense that, you know, oh, it's just going to happen. You know, this 2012, you know, eschaton, concrescence point is just- it's just going to happen. We don't really have to do anything. It's just you know, it's kind of a passive situation. And I think it's quite the opposite. I think that we're actually already in the prophecy. We're in the transition to the new structure, but it requires individuals willing and doing and awakening to-
 
 [01:41:18] Art Bell:  
 And where do you see the evidence of this being underway already?
@@ -1037,10 +1037,10 @@ So, an event outside that arena altogether.
 Yeah, I mean, you know, new things manifest in a new way.
 
 [01:46:43] Art Bell:  
-Yeah, that's fact. All right, thank you for thank you very much. Hold on, Daniel. We'll get back to all of this. With Daniel Pinchbeck, he thinks there's going to be an evolutionary step for mankind. That it's going to be like the gigantic light bulb goes on, and of course, it's a race because there's a darkness out there from the high desert. I'm Art Bell.
+Yeah, that's fact. All right, thank you for thank you very much. Hold on, Daniel. We'll get back to all of this. With Daniel Pinchbeck, he thinks there's going to be an evolutionary step for mankind. That it's going to be like the gigantic light bulb goes on, and of course, it's a race because there's a darkness out there. From the High Desert, I'm Art Bell.
 
 [01:48:33] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From West of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call Art at 1-800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:14] Art Bell:  
 Even if you're not going to take the trip yourself, and it's certainly not recommended by for all, or maybe it is by Daniel. I don't know, but it sure is fascinating to hear the experiences of one who has taken these trips, and boy, he has taken a few. The DPT one was really fascinating. We're going to get back to that in a way in a moment. Stay right there. The phones have been, you know, lit like a December 25th tree for the hours that we've been on. So it's obvious you want to talk to Daniel, and you're going to get your opportunity. I promise. We're talking about psychedelics, DMT. It's some derivatives of it, and then DPT, kind of a scary drug to be sure. In either way, whether it's DMT or DPT or something else, these are really, really powerful experiences that you've described, Daniel. Very powerful. No matter how you look at it, pro or negative, and you've had both. So, you know, this is part of the danger question, Daniel. Haven't there been people, or are they just government-generated disinformation stories? You know, people have ended up in psych wards. I mean, popped some sort of something, and you know, like the song says, you might not come back. Have there been people, Daniel, who haven't come back?
@@ -1106,7 +1106,7 @@ You know, it's possible, but I feel like this whole area of inquiry, for me, the
 Well, maybe I can request a stat from you during the '60s. Do we have any records at all, Daniel, that would show how many people ended up in psych wards? It's such an old thing to hear. I mean, you confirm it did happen, but how many? I mean, does anybody have any studies showing?
 
 [01:56:12] Daniel Pinchbeck:  
-I have no clue. I think that the number has been wildly
+I have no clue. I think that the number has been wildly-
 
 [01:56:16] Art Bell:  
 Exaggerated.
@@ -1115,7 +1115,7 @@ Exaggerated.
 Correct. You know, but you know, I just keep insisting on it. And you know, I have a lot of friends who are psychonauts and trippers. And what sort of bums me out about the way they handle this stuff is that they don't go out of their way to try the indigenous shamanic traditional methods, which create a totally different context for these substances and give you an incredibly different sense of their meaning and possibility. And in November, I actually have an article out in Black Book Magazine. In November, I went down to Brazil and I went deep into the Amazon on a rickety boat that took like four days to get there, where we went to the center of this religion called Santo Daime, which uses ayahuasca as its sacrament. Kind of mixes Christian and indigenous elements.
 
 [01:57:10] Art Bell:  
-Right,
+Right.
 
 [01:57:10] Daniel Pinchbeck:  
 And it was an amazing experience. And these ceremonies were incredibly visionary. The music was incredibly beautiful. It was the most profound connection to kind of sacredness that I ever experienced.
@@ -1178,7 +1178,7 @@ Yeah, they're very elf-like, you know, kind of attenuated limbs, chirpy, kind of
 Man.
 
 [02:00:50] Daniel Pinchbeck:  
-Anyway, so I was sort of with that for a little bit, and then I was like, you know, I'm bored of these elves. It just seemed more distraction, and it seemed more like something that was just being generated at a certain level of the mind. And so I went back to the ceremony, and I actually just invested in the dancing and the singing, and spent the rest of the night there. And I realized that when you fully got into the ceremony, that the whole point of doing it is to kind of raise the group vibration and to focus positive energy. And it was the most amazing experience, devotional experience that I'd ever had in my life. And I was not somebody who had ever been very interested in kind of devotion as a spiritual practice. I mean, called Bhakti Yoga. You know, so
+Anyway, so I was sort of with that for a little bit, and then I was like, you know, I'm bored of these elves. It just seemed more distraction, and it seemed more like something that was just being generated at a certain level of the mind. And so I went back to the ceremony, and I actually just invested in the dancing and the singing, and spent the rest of the night there. And I realized that when you fully got into the ceremony, that the whole point of doing it is to kind of raise the group vibration and to focus positive energy. And it was the most amazing experience, devotional experience that I'd ever had in my life. And I was not somebody who had ever been very interested in kind of devotion as a spiritual practice. I mean, called Bhakti Yoga. You know, so-
 
 [02:01:31] Art Bell:  
 Then you're saying elves are passe.
@@ -1226,7 +1226,7 @@ Well, I just had to go back and you know see what was going on again.
 Curiosity, huh?
 
 [02:03:53] Daniel Pinchbeck:  
-Well, you know, yeah. I mean, obviously, since I'm somebody who seems to be involved in this investigation, I have some
+Well, you know, yeah. I mean, obviously, since I'm somebody who seems to be involved in this investigation, I have some-
 
 [02:04:00] Art Bell:  
 Responsibilities.
@@ -1283,10 +1283,10 @@ Uh huh. Well, so it has always been, I think. That's fascinating. So I can only 
 I don't know. I think that I sound pretty sensible when I talk about. I haven't gotten excessive amount of criticism. I mean, I would say that it's you know my problem has been more that I mean you know it's interesting to be in New York City and to be part of the kind of mainstream media world here, and to be trying to move these ideas more into the mainstream of the culture, and that's definitely a huge struggle. And basically, what you get is kind of incomprehension and people just not wanting to think about these areas.
 
 [02:06:15] Art Bell:  
-I'm sure
+I'm sure.
 
 [02:06:15] Daniel Pinchbeck:  
-Because they yeah because obviously it sort of threatens the kind of knowledge system that people are trying to hold on to.
+Because they- yeah, because obviously it sort of threatens the kind of knowledge system that people are trying to hold on to.
 
 [02:06:22] Art Bell:  
 Well, it you know if all of what you have described comes to pass or came to pass in terms of some evolutionary jump, gosh, that's a real biggie, and you'd have to say that most people out there don't see it coming.
@@ -1295,7 +1295,7 @@ Well, it you know if all of what you have described comes to pass or came to pas
 It does seem to be the case, although I mean you know you do have for instance, like the Evangelical Christians, completely absorbed in the kind of apocalypse scenario.
 
 [02:06:51] Art Bell:  
-Yes,
+Yes.
 
 [02:06:51] Daniel Pinchbeck:  
 But they see it on such a literal, kind of atavistic level that, to me, it's kind of pathetic. You know that's why you really need to go into kind of, you know, like the Jungian perspective, which sees the apocalypse essentially as a psychic event. One of Jung's disciples, Edinger, describes it as the momentous moment of the coming to self-realization of human consciousness.
@@ -1307,7 +1307,7 @@ Yes, but you don't really disagree with the Christians about the apocalyptic nat
 Well, I yeah, I agree. I believe that we are in the apocalypse. Yes.
 
 [02:07:33] Art Bell:  
-Well, there you are. So the differences you describe are I don't know how meaningful they are. I mean, if you really agree.
+Well, there you are. So the differences you describe are- I don't know how meaningful they are. I mean, if you really agree.
 
 [02:07:42] Daniel Pinchbeck:  
 Well, I don't think as in the Left Behind series, Christ is going to come on a white horse and you know kill millions of you know Islamic people or whatever. I mean, I think it's a little bit more subtle than that. I mean, I think it's more like you know that Christ was a real avatar and that he came at a certain point to bring a kind of higher vibrational level of consciousness to humanity. And because it was so higher, it kind of shook everything down to its core. And we're moving to the point where we're going to have to be able to integrate that level.
@@ -1316,7 +1316,7 @@ Well, I don't think as in the Left Behind series, Christ is going to come on a w
 All right. All right. Hold on, Daniel. What we're going to do is open the phone lines when we get back, and this really should be something because this program really has been something if you've been listening. My guest is Daniel Pinchbeck, and his book is Breaking Open the Head.
 
 [02:09:57] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint Access number, pressing option five, and dialing toll free 1-800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:10:39] Art Bell:  
 I bet it's interesting reading his book. I really do. Breaking Open the Head. Daniel Pinchbeck is my guest, and if he writes the way he talks, then it's going to be a very honest assessment. A very honest assessment of the world of psychedelics as he knows them, because he's really given us that the positive from his point of view, and certainly the negative as well. Fascinating stuff, and we're about to go to the phones. I have just a couple of more questions. Then it's off to all of you. Just a couple of more questions, Daniel. Then I'd really like to go to the phones. Let me be clear on this: to you, the year 2012 means what?
@@ -1325,7 +1325,7 @@ I bet it's interesting reading his book. I really do. Breaking Open the Head. Da
 Well, from the Mayan perspective, it means that they were basically, if you look at the Mayan and Toltec civilizations, for about a thousand years, they were obsessed with trying to establish this particular date. Which I think there's a really good book called "Maya Cosmogenesis 2012," where it's established December 21st, 2012, and it's kind of imprinted in a lot of their sculptures and stonework. And at that point, the Earth and the Sun come into direct alignment with the center of the Milky Way, and which the Mayans knew as the cosmic mother, and they also called it a black hole. Interestingly enough, because it turns out that there is a huge black hole at the center of the Milky Way.
 
 [02:12:19] Art Bell:  
-Oh yes,
+Oh, yes.
 
 [02:12:19] Daniel Pinchbeck:  
 That was discovered recently. Yes, by astronomers. So it's pretty interesting that the Mayans had this idea, you know, over a thousand years ago, and basically it's kind of like a you'd say a vibrational step up or reintegration point, a kind of reconnection with the cosmic center, with the kind of you know, intelligent force, guiding force behind the whole situation we're in.
@@ -1355,7 +1355,7 @@ I mean, nobody's ever made any sense out of the crop circles. So where did you g
 Well, there was particularly there was one in summer of 2001, which was a mirror image of something that Carl Sagan had sent into space in the early '70s.
 
 [02:14:37] Art Bell:  
-Oh, quite right. You mean the an answer, an apparent answer to the message
+Oh, quite right. You mean the- an answer, an apparent answer to the message-
 
 [02:14:42] Daniel Pinchbeck:  
 That turned up in the Chilbolton field?
@@ -1466,7 +1466,7 @@ Well, you do in a way. I mean, you're saying, look, if you're going to do this, 
 I think it's important. I think that it you know it's useful. I've also talked to people, especially in the northwest. You know, people. I mean, in the northwest, you have the phenomenon of a lot of kind of hippie parents moved out there in the '60s and kind of semi-commune situations. Now you have a second, or almost like a second and a half generation of kids who've been you know grown up with psychedelic experience. In some cases, I think that they are kind of naturally rediscovering traditional ways. You even without any contact with indigenous people. You know, they're kind of becoming more ceremonial about the way they're thinking about using these substances. And that seems positive.
 
 [02:22:26] Art Bell:  
-All right, wildcard line. You're on the air with Daniel Pinchbeck. Hi.
+All right, Wildcard line. You're on the air with Daniel Pinchbeck. Hi.
 
 [02:22:31] Caller 8 (BD):  
 Hey Art, BD in Las Vegas.
@@ -1496,7 +1496,7 @@ No no yeah I'll settle for the one we're in right now. You're saying that our go
 Well, I mean that's known. I mean it's well known that this substance I think is called Provigil.
 
 [02:25:22] Art Bell:  
-Yes,
+Yes.
 
 [02:25:22] Daniel Pinchbeck:  
 It's also being used by students for you know exam grinding or whatever.
@@ -1505,7 +1505,7 @@ It's also being used by students for you know exam grinding or whatever.
 Uh huh. Okay, well I don't know anything about it.
 
 [02:25:31] Daniel Pinchbeck:  
-Yeah, well,
+Yeah, well-
 
 [02:25:31] Art Bell:  
 I don't mean I'm sorry. I mean,
@@ -1523,10 +1523,10 @@ Yeah, they're using. They're as far as I know, they're using this compound. Yeah
 I know that pilots were given what amounts to speed on occasion if they need it. I've heard that story, and you're suggesting that ground troops are being given some sort of.
 
 [02:25:56] Daniel Pinchbeck:  
-Well, as far as I know, that's what I've read myself. But I mean, you know, I think that the government, you know, if you want to get into the kind of paranoid, spooky stuff, they're probably
+Well, as far as I know, that's what I've read myself. But I mean, you know, I think that the government, you know, if you want to get into the kind of paranoid, spooky stuff, they're probably-
 
 [02:26:07] Art Bell:  
-Sure
+Sure.
 
 [02:26:07] Daniel Pinchbeck:  
 Very interested in. Well, you know, I don't really like to go in that area so much anymore. But anyway, they're very interested in different behavior modification substances, but psychedelics. My guess is they've kind of closed the book on; they're just not that interested because you can't really control anybody's behavior with psychedelics.
@@ -1550,10 +1550,10 @@ How did you discover ayahuasca? You talk a lot about it now, so obviously it's r
 My it's probably my favorite of all the substances.
 
 [02:28:00] Art Bell:  
-I sense that,
+I sense that.
 
 [02:28:02] Daniel Pinchbeck:  
-And I don't know. A friend of mine told me about it. I first did it in downtown New York, and I write about this in Breaking Open the Head. I did this sort of new age ceremony where we all had to wear adult Depends diapers and keep like a vomit bucket near us in case this stuff came out in the direction. You know, but you know, it just
+And I don't know. A friend of mine told me about it. I first did it in downtown New York, and I write about this in Breaking Open the Head. I did this sort of new age ceremony where we all had to wear adult Depends diapers and keep like a vomit bucket near us in case this stuff came out in the direction. You know, but you know, it just-
 
 [02:28:23] Art Bell:  
 It sounds better and better.
@@ -1574,7 +1574,7 @@ You've toughened up, right?
 I've toughened up.
 
 [02:28:48] Art Bell:  
-Yeah,
+Yeah.
 
 [02:28:49] Daniel Pinchbeck:  
 But it's basically sort of sends you into a kind of waking dream state.
@@ -1595,7 +1595,7 @@ Well, I think it's there's one thing I really like about the natural psychedelic
 All right, hold on, we're the bottom of the hour, Daniel. Yeah, y'all, great. Just sounds like a ball of fun, doesn't it? Strap on the adult Depends and have the vomit bag close by and get ready for. Well, I don't know. It's a picture. In the middle of the night, only in the middle of the night do you hear stuff like this. Coast to Coast AM at your service.
 
 [02:31:25] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 1-800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 1-800-825-5033. From west of the Rockies, call 1-800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 1-800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:32:31] Art Bell:  
 From Ephedra, Salcedo, California. Hi, Art. Please ask your guest about the government's recent crackdown on ephedra and M-A-H-U-A-N-G. Long is it? I and many friends have long been fans of ephedra tea. Ephedra tea, or is that ephedra tea? The whole herb over coffee, and I've noticed it's very strong psychedelic effects. Signed, Pedro. Sorry, couldn't resist. All right, what was the name of the book that your next book, Daniel?
@@ -1607,7 +1607,7 @@ From Ephedra, Salcedo, California. Hi, Art. Please ask your guest about the gove
 Okay, and when will that be available?
 
 [02:33:29] Daniel Pinchbeck:  
-That will be available probably like next summer, but I mean, I'm sort of I'm writing a column for this magazine, Arthur, and I'm kind of throwing in ideas from that book on a bi-monthly basis. So
+That will be available probably like next summer, but I mean, I'm sort of- I'm writing a column for this magazine, *Arthur*, and I'm kind of throwing in ideas from that book on a bi-monthly basis. So-
 
 [02:33:41] Art Bell:  
 Okay, so people can look at that as well.
@@ -1724,7 +1724,7 @@ Well, it's a fascinating area. I'm sure George will get intrigued and explore th
 Yeah, I would love it, Arthur. If you can, I'll get in touch with you. I'll talk to Lex or something. Daniel, more question and comment about the what we have is you know in this country the legislation everything scheduled is including marijuana is a Schedule I substance, which is ridiculous in my opinion with medical marijuana's abilities to be able to cure certain diseases. I just find it really hard to deal with when it comes to the way that they're treating the churches, the religious implications of this, we do have some moves going on now. In Utah, just recently, from what I understand, approved that non-white or white people can actually get the same privileges as the Native American church, the Paiute Church of God.
 
 [02:40:49] Art Bell:  
-All right, we're about to run out of time. So the bottom line here is
+All right, we're about to run out of time. So the bottom line here is-
 
 [02:40:52] Caller 11:  
 Okay. So the comment then, Daniel, like the União do Vegetal, the Santo Daime church, how do you see that happening in the future?
@@ -1763,7 +1763,7 @@ Huh. Yeah, I mean, there's the whole family of. Well, I mean, there's Datura. Be
 Daniel, tomorrow night, I'm going to have Evelyn Paglini here. She's a witch. She's a really powerful witch. And witches, for one thing, they don't joke around. They firmly and absolutely believe that magic, so-called as we call it, is real. They also use in their ceremonies a great number of things, various forms of incense, and there are all kinds of ceremonies involved in witchcraft. Is that sort of an American version of a path? The same kind of path that can be followed other ways in other parts of the world?
 
 [02:44:16] Daniel Pinchbeck:  
-I suppose. I mean, I, you know, personally, I find some of that. You know, I mean, you know, all power to this woman and her powerful witchiness. You know, I mean, that's all good, I guess. But, you know, I, I'm kind of more into like the whole idea of, you know, the Taoist teachings. I mean, in the Tao, it talks about how, you know, occult abilities are just flowers of the Tao and the beginnings of foolishness. That it's kind of like
+I suppose. I mean, I, you know, personally, I find some of that. You know, I mean, you know, all power to this woman and her powerful witchiness. You know, I mean, that's all good, I guess. But, you know, I, I'm kind of more into like the whole idea of, you know, the Taoist teachings. I mean, in the Tao, it talks about how, you know, occult abilities are just flowers of the Tao and the beginnings of foolishness. That it's kind of like-
 
 [02:44:39] Art Bell:  
 Yes, but you saw some of the very same dark forces that they talk about, right?
@@ -1772,7 +1772,7 @@ Yes, but you saw some of the very same dark forces that they talk about, right?
 Which makes me even more gives me an even deeper level of understanding of why there's not really much sense in eliciting that kind of stuff. That, you know, I mean, reality itself is magic. You know, we're, you know, we're living in, you know, I mean, the Buddhists interestingly called it Maya, the world of illusion. Interestingly, that's the same name as the you know civilization of the classical Maya, who were very involved in magic and illusion. I think that what we need to do at this point is rather than kind of separating off into these kind of ceremonial magical situations, is to invest deeper in the magic that is real reality. You know if that makes any sense.
 
 [02:45:23] Art Bell:  
-I think so. First time caller line, you're on the air with Daniel Pinchbeck. Hi.
+I think so. First-time caller line, you're on the air with Daniel Pinchbeck. Hi.
 
 [02:45:28] Caller 13:  
 Hi. How are you? Terrific show. Thank you, Daniel. Have you had occasion to take or use Salvia divinorum, the sacred sage?
@@ -1802,7 +1802,7 @@ And you know the thing about salvia. Salvia divinorum is a herb from the Mazatec
 Very interesting. Thank you.
 
 [02:47:20] Art Bell:  
-Yeah, very interesting indeed. This whole thing is absolutely fascinating. I know that some people listening to this conversation won't get past the surface of some prejudice they have, and that's fine. But the others who are listening, I think, are getting a great deal out of it. Maybe one more wildcard line. You're on the air with Daniel Pinchbeck. Hello.
+Yeah, very interesting indeed. This whole thing is absolutely fascinating. I know that some people listening to this conversation won't get past the surface of some prejudice they have, and that's fine. But the others who are listening, I think, are getting a great deal out of it. Maybe one more. Wildcard line, you're on the air with Daniel Pinchbeck. Hello.
 
 [02:47:41] Caller 14:  
 Hello.
@@ -1886,7 +1886,7 @@ I understand, and reading what you've got to say about these experiences should 
 Sure.
 
 [02:50:29] Art Bell:  
-And I'm sure you're hoping they will go to `Amazon.com` and get Breaking Open the Head.
+And I'm sure you're hoping they will go to `amazon.com` and get Breaking Open the Head.
 
 [02:50:35] Daniel Pinchbeck:  
 Why not?
