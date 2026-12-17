@@ -573,7 +573,7 @@ And and and so they can go back and and say and say, well, I don't believe in th
 [00:55:07] Art Bell:  
 All right, well I want to talk to you about Heaven's Gate, and I want to talk to you about Dr. Steven Greer, who just recently made a very serious attempt, valiant attempt that really went nowhere in the press, and it should have. So stay right there, Kevin. We'll be back to you. It's the bottom of the hour. Once again, I'm Art Bell. We are talking ufology, the I guess, of ufology in a way, with a man who should know about it, Kevin Randle. I'm Art Bell, and this is the American CBC Radio Network.
 
-[00:55:41] Unknown Speaker 1:  
+[00:55:41] Art Bell:  
 Don't touch that dial.
 
 [00:55:43] Ross Mitchell:  
@@ -1197,7 +1197,7 @@ What about Bentwaters?
 [01:47:05] Kevin Randle:  
 Bentwaters, I think, is a very very important case. We have we have an Air Force Lieutenant Colonel, for example, sending a letter to the Ministry of Defense in Great Britain talking about the events. Right. We have we have physical evidence left on the ground. We have some very highly credible people telling a story of what happened to them at Bentwaters. I think it's a highly significant case, and and that it should be pursued. And what most people don't know is there was a case that took place in 1956 from the Bentwaters area, a radar case.
 
-[01:47:36] Unknown Speaker 2:  
+[01:47:36] Unknown Speaker 1:  
 Oh.
 
 [01:47:37] Kevin Randle:  
