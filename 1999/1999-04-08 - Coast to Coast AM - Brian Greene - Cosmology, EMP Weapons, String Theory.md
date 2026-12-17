@@ -29,7 +29,7 @@ Sure, I'm a theoretical physicist, and I've been working on the search for a uni
 So you've been working on more or less a theory of everything.
 
 [00:09:39] Brian Greene:  
-That's what people in the field have typically called it, because it is a theory that may know no bounds of applicability. It may work everywhere and every when. And in that sense, it would be a theory of everything.
+That's what people in the field have typically called it, because it is a theory that may know no bounds of applicability. It may work everywhere and everywhen. And in that sense, it would be a theory of everything.
 
 [00:09:52] Art Bell:  
 Would it be an absolute, universal theory? In other words, would that theory be applicable on Earth and something 15 billion light years away from Earth?
@@ -245,7 +245,7 @@ Thank you.
 All right. String theory. I've never exactly properly understood string theory, which is the theory, I guess, that you're trying to say explains all. Correct?
 
 [00:24:26] Brian Greene:  
-Yes, or that at least is their closest attempt at the moment to explain everything.
+Yes, or that at least is our closest attempt at the moment to explain everything.
 
 [00:24:31] Art Bell:  
 All right. To a real neophyte, how would you lay out string theory, or is that possible?
@@ -947,7 +947,7 @@ Well, God, it's tough. Imagine taking a piece of paper and crumpling it up in so
 Well, I crumpled up the story about Dr. Krauss, and it's- You should see all the little crevices in here. But I guess what I mean is, could- would one imagine that these other universes would have sentient beings, would have a world as perhaps some sort of world that there would be the same space, the same world, the same rocks and minerals and water?
 
 [01:22:00] Brian Greene:  
-Yeah. Well, I would encourage you and the listeners to actually think of these extra dimensions as not really being a different universe, but rather an augmentation of our universe. This is a form that we believe describes our universe, even though it's rather foreign to the universe as we usually think about it. Look, when we go about our day-to-day business, we either walk left, right, back, forth, or up, down. That really seems to be it. That seems to exhaust the dimensions in our universe. But what this theory says is that our universe, as we currently know it, is but a small piece of a grander structure, which involves these extra dimensions. So it's really our universe that we're talking about. We talk about these extra dimensions, and the properties of physics should be the same in these extra dimensions as in our obvious big dimensions. They are part and parcel of one and the same universe.
+Yeah. Well, I would encourage you and the listeners to actually think of these extra dimensions as not really being a different universe, but rather an augmentation of our universe. This is a form that we believe describes our universe, even though it's rather foreign to the universe as we usually think about it. Look, when we go about our day-to-day business, we either walk left, right, back, forth, or up, down. That really seems to be it. That seems to exhaust the dimensions in our universe. But what this theory says is that our universe, as we currently know it, is but a small piece of a grander structure, which involves these extra dimensions. So it's really our universe that we're talking about when we talk about these extra dimensions, and the properties of physics should be the same in these extra dimensions as in our obvious big dimensions. They are part and parcel of one and the same universe.
 
 [01:22:53] Art Bell:  
 Part and parcel. So different. Boy, am I having a hard time with that. There are multiple dimensions, but they are part and parcel of the dimension we're in.
@@ -1046,7 +1046,7 @@ Well, they had a good one come up with that one, I'll tell you.
 Right.
 
 [01:30:13] Art Bell:  
-All right. This is a little bit out of your field, but it's a story, Doctor, that I've really been tracking. I would love to get your take on it. Anyway, we have a lot of things that are seemingly changing rapidly now with our climate and with our environment. Here is a story dated, let me see, April 8th. So it's brand new story, Reuters. It says two Antarctic ice shelves have broken up now more quickly than anyone predicted, indicating the effects of global warming may be accelerating. Now it's the Larsen B and Wilkins ice shelves. They're said to be, the scientists' words now, in, quote, "full retreat," end quote, having lost 1,100 square miles, 3,000 square kilometers of their entire area last year alone. Now the scientists are saying they are indeed alarmed because the loss is nearly as much activity in one year as we've seen in the past 10 to 15 years on average. There seems to be something quite significant going on-global warming, whatever you want to call it-certainly is going on, and our weather appears to be getting more violent. Have you any comments at all on this or any possible physics that could be relating to what's going on?
+All right. This is a little bit out of your field, but it's a story, Doctor, that I've really been tracking. I would love to get your take on it. Anyway, we have a lot of things that are seemingly changing rapidly now with our climate and with our environment. Here is a story dated, let me see, April 8th. So it's brand new story, Reuters. It says, "Two Antarctic ice shelves have broken up now more quickly than anyone predicted, indicating the effects of global warming may be accelerating." Now it's the Larsen B and Wilkins ice shelves. They're said to be, the scientists' words now, in, quote, "full retreat," end quote, having lost 1,100 square miles, 3,000 square kilometers of their entire area last year alone. Now the scientists are saying they are indeed alarmed because the loss is nearly as much activity in one year as we've seen in the past 10 to 15 years on average. There seems to be something quite significant going on-global warming, whatever you want to call it-certainly is going on, and our weather appears to be getting more violent. Have you any comments at all on this or any possible physics that could be relating to what's going on?
 
 [01:31:49] Brian Greene:  
 Sure. First, I should say I'm again certainly not an expert on these particular climate issues and so forth. So, my understanding of this largely comes from sources that everybody has access to, popular press and so forth. But it certainly does seem to be the case that many people, at various times in the last 5, 10, 15 years, have worried about the possibility that what we are doing to our environment may be causing climatic changes, which could result in a raising of the average temperature on Earth, which could result in melting of polar ice caps, some of the developments that you described in the article today, but it's also the case that it's very difficult to judge whether or not this is actually happening because you know Earth itself can go through a variety of climate swings, and one really needs to assess the average climate changes over a very long period of time to get a good sampling of whether or not the changes that people are worried about are happening.
@@ -1496,7 +1496,7 @@ Yes, sir.
 Contact me privately.
 
 [02:01:40] Caller 6 (Michael):  
-Can you- Do you have a way of me reading this?
+Can you- Do you have a way of me reaching out to you?
 
 [02:01:43] Art Bell:  
 Ah, yes. You can fax me at area code- Oh, we've got a new area code here. 775.
@@ -1508,7 +1508,7 @@ Mm-hmm.
 727-8499. That's probably the best way. My email mailbox is hopelessly clogged, so fax me if you can. All right.
 
 [02:02:00] Caller 6 (Michael):  
-Okay. By the way, thank you, Art. I do look forward to talking to you because this technology is much vaster, and I really think it connects to his string theory because my mind just started just whizzing and started connecting so many things. So I look forward to talking to you. Thank you for the time, fellow.
+Okay. By the way, thank you, Art. I do look forward to talking to you because this technology is much vaster, and I really think it connects to his string theory because my mind just started just whizzing and started connecting so many things. So I look forward to talking to you. Thank you for the time, fellas.
 
 [02:02:13] Art Bell:  
 All right. Take care. There are, Doctor, aren't there, people occasionally who have not come up through the strict scientific academic halls who come up with something brilliant?
@@ -2021,7 +2021,7 @@ Yeah. So it's a question that many people come to. They say, "Well, if the unive
 Yes, I would have asked that question in about five minutes.
 
 [02:36:13] Brian Greene:  
-Right, and we believe- Well, first of all, if it's possible that the universe is just infinite, that it goes on forever and there is no edge, that's one way of answering that question.
+Right, and we believe- Well, first of all, it's possible that the universe is just infinite, that it goes on forever and there is no edge. That's one way of answering that question.
 
 [02:36:21] Art Bell:  
 You mean empty space?
