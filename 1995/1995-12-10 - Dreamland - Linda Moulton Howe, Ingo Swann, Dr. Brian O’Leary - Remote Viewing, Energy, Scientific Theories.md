@@ -5,7 +5,7 @@
 **Topics:** Remote Viewing, Energy, Scientific Theories  
 
 [00:00:24] Art Bell:  
-Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland. It absolutely everybody. Another Sunday evening, another Dreamland underway. I'm Art Bell. Got an interesting show planned for you this evening.
+Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland. It absolutely is. Good evening, everybody. Another Sunday evening, another Dreamland underway. I'm Art Bell. Got an interesting show planned for you this evening.
 
 [00:00:55] Art Bell:  
 Linda
