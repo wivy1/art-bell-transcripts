@@ -200,7 +200,13 @@ Makes sense.
 But it is interesting that it would be flying around. Again, I place no particular significance on it, but I do share it with our viewers. Again, on the issues of satellite affairs and images and so on and so forth, and particularly pilots, if people can add anything to what you and I've been talking about tonight, They should call either you or email you or give us a call on the hotline here in Seattle. We'd love to take the information.
 
 [00:30:07] Art Bell:  
-All right. What I would like to do is invite that right now. So let me ask my audience, folks, please, if you would, if you're calling for any other reason other than information on what we're talking about, the Cheyenne Mountain business, those photographs, or the Seattle sightings, or whatever might be going on tonight now, because I've got some indication there are again things being seen in the Tucson area. So if if you have no information on any of this, hang up right now, please, and. and we'll try and take a few calls between now and the top of the hour and see what we get. So only people with information on what we've been discussing should be calling now on whatever number. All right. So I'm going to go and screen a few calls. Peter Davenport from the UFO Reporting Center in Seattle is my guest. He'll be right back. Again, a lot of very strange things going on. Peter, are you there? I am here. All right, let's try and take a few calls and see what we get. Wildcard line, you're on the air with Art Bell and Peter Davenport. Good evening.
+All right. What I would like to do is invite that right now. So let me ask my audience, folks, please, if you would, if you're calling for any other reason other than information on what we're talking about, the Cheyenne Mountain business, those photographs, or the Seattle sightings, or whatever might be going on tonight now, because I've got some indication there are again things being seen in the Tucson area. So if if you have no information on any of this, hang up right now, please, and. and we'll try and take a few calls between now and the top of the hour and see what we get. So only people with information on what we've been discussing should be calling now on whatever number. All right. So I'm going to go and screen a few calls. Peter Davenport from the UFO Reporting Center in Seattle is my guest. He'll be right back. Again, a lot of very strange things going on. Peter, are you there?
+
+[00:31:34] Peter Davenport:  
+I am here.
+
+[00:31:34] Art Bell:  
+All right, let's try and take a few calls and see what we get. Wildcard line, you're on the air with Art Bell and Peter Davenport. Good evening.
 
 [00:31:41] Caller 1:  
 Hello, how are you doing?
