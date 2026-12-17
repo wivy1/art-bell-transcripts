@@ -2696,7 +2696,7 @@ But when, yeah, later, when I finally got through again. But that's all I wanted
 [02:36:09] Art Bell:  
 Okay, well then, thanks for calling.
 
-[02:36:11] Unknown Speaker 17:  
+[02:36:11] Caller 37 (Jeff):  
 Okay,
 
 [02:36:12] Caller 37 (Jeff):  
@@ -2780,7 +2780,7 @@ It's the revenge of the frogs.
 [02:39:35] Caller 39:  
 No, not the revenge of frogs. No, no, no,
 
-[02:39:38] Unknown Speaker 18:  
+[02:39:38] Unknown Speaker 17:  
 No, no.
 
 [02:39:38] Art Bell:  
