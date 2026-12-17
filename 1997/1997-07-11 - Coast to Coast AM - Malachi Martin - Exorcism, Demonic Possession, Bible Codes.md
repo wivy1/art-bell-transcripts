@@ -365,19 +365,19 @@ Well, no, that's wrong. Now, let me get back to you on that. Yeah, actually, it'
 We can talk separately, but we have all the time in the world.
 
 [00:40:38] Art Bell:  
-All right. Here's the facts I want to read you. We're going to get down to some hard stuff here.
+All right. Here's the fax I want to read you. We're going to get down to some hard stuff here.
 
 [00:40:42] Malachi Martin:  
 Yes.
 
 [00:40:43] Art Bell:  
-Dear Art, I'm sure the Good Father would agree that belief in God must come from one's own faith.
+"Dear Art, I'm sure the Good Father would agree that belief in God must come from one's own faith."
 
 [00:40:48] Malachi Martin:  
 Yes.
 
 [00:40:48] Art Bell:  
-Then it would it not be true that faith is necessary for one to believe that demons also exist? I personally believe that His God, meaning Your Father, or any God, does not exist. To me, it's all a fairy tale. So, would my non-belief of the angel and demon, God and devil, heaven and hell, dogma mean that I am one whose body cannot be possessed, and if so, what does that say about that particular theology? So I guess number one, would somebody of his sort be somebody whose body could not be possessed?
+"Then would it not be true that faith is necessary for one to believe that demons also exist? I personally believe that his God," meaning yours, Father, "or any God, does not exist. To me, it's all a fairy tale. So, would my non-belief of the angel and demon, God and devil, heaven and hell, dogma mean that I am one whose body cannot be possessed, and if so, what does that say about that particular theology?" So I guess number one, would somebody of his sort be somebody whose body could not be possessed?
 
 [00:41:28] Malachi Martin:  
 No, no, no. His body can be possessed. His belief or disbelief is no guarantee his body won't be possessed or can't be possessed. But that doesn't mean it will be either. The profile we try to create, the profile of the possessable person, Art. We've tried it since 1970, and there is no profile.
@@ -386,16 +386,16 @@ No, no, no. His body can be possessed. His belief or disbelief is no guarantee h
 There is no profile. No,
 
 [00:41:53] Malachi Martin:  
-It's a random thing happening. Rich,
+It's a random thing happening.
 
 [00:41:56] Art Bell:  
-Poor, good, evil,
+Rich, poor, good, evil,
 
 [00:41:57] Malachi Martin:  
-Male, female, homosexual, heterosexual, educated uneducated, it doesn't make any difference. That's not the norm apparently. We don't know what the norm is. It looks to us like completely random choice. Because, Art, between you and me and the Holy Spirit, I know very naughty people. I really do, in New York. I mean, people who have morals that I can't share. I know mafia people. I've come across my share of these people in many walks of life. But they're not possessed. They're just very naughty.
+Male, female, homosexual, heterosexual, educated, uneducated, it doesn't make any difference. That's not the norm apparently. We don't know what the norm is. It looks to us like completely random choice. Because, Art, between you and me and the Holy Spirit, I know very naughty people. I really do, in New York. I mean, people who have morals that I can't share. I know mafia people. I've come across my share of these people in many walks of life. But they're not possessed. They're just very naughty.
 
 [00:42:30] Art Bell:  
-How how actually, it's a very good question. There are, as you point out, many naughty people. It's a very kind word.
+How actually, it's a very good question. There are, as you point out, many naughty people. It's a very kind word.
 
 [00:42:37] Malachi Martin:  
 Yeah.
