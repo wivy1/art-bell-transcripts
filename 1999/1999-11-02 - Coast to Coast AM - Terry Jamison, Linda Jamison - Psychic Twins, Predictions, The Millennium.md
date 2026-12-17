@@ -619,7 +619,7 @@ Worked with this art, we realized that we could predict accurately for friends a
 [00:54:37] Art Bell:  
 Well, that was going to be my next question. You use the word channeling, which I've always been a little suspicious of, channeling.
 
-[00:54:43] Unknown Speaker 2:  
+[00:54:43] Art Bell:  
 But
 
 [00:54:45] Art Bell:  
@@ -2119,13 +2119,13 @@ That'll get it to me.
 [02:06:46] Caller 27 (Marty):  
 Yeah, it's really interesting.
 
-[02:06:47] Unknown Speaker 64:  
+[02:06:47] Art Bell:  
 Okay.
 
 [02:06:48] Caller 27 (Marty):  
 And also for the twins, what do you foresee happening May third of two thousand when seven planets line up in the sign of of Taurus?
 
-[02:06:58] Unknown Speaker 65:  
+[02:06:58] Unknown Speaker 64:  
 Okay, good question. Around
 
 [02:07:00] Caller 27 (Marty):  
@@ -2137,13 +2137,13 @@ Huh.
 [02:07:09] Caller 27 (Marty):  
 May third is a powerful day,
 
-[02:07:12] Unknown Speaker 65:  
+[02:07:12] Caller 27 (Marty):  
 Astrologically. I understand, and that is going to create tumult on this planet.
 
 [02:07:17] Art Bell:  
 Well, I thought it was May fifth actually. I think it's May fifth of two thousand when all the planets align.
 
-[02:07:24] Unknown Speaker 65:  
+[02:07:24] Unknown Speaker 64:  
 Marty. Oh well.
 
 [02:07:26] Art Bell:  
@@ -2167,94 +2167,94 @@ KOGO, yes.
 [02:07:45] Caller 28:  
 KOGO Radio. I'm really enjoying the program. I just wanted to see how the ladies felt about a couple of issues. I'll just give them all three out.
 
-[02:07:55] Unknown Speaker 66:  
+[02:07:55] Unknown Speaker 65:  
 Just a tiny bit louder, please.
 
 [02:07:57] Caller 28:  
 Yeah. Sure. I can just go ahead. I just wanted to get your opinion on a few things, and one was if you, what your feelings were about the John Bonnet murder.
 
-[02:08:08] Unknown Speaker 67:  
+[02:08:08] Unknown Speaker 66:  
 I was waiting for that question.
 
 [02:08:10] Caller 28:  
 And the next one. Well, hold it. Okay. One at a time.
 
-[02:08:15] Unknown Speaker 67:  
+[02:08:15] Unknown Speaker 66:  
 Yeah, one at a time. Well, we definitely saw the parents being involved. Yes. From the very beginning.
 
 [02:08:23] Caller 28:  
 Wow. Okay. And the next.
 
-[02:08:24] Unknown Speaker 67:  
+[02:08:24] Unknown Speaker 66:  
 We don't feel they'll be convicted, however.
 
 [02:08:27] Caller 28:  
 Yeah, that's kind of what I think too. The next one was, what? What do you think about the Egyptian pyramids and what they actually meant?
 
-[02:08:36] Unknown Speaker 67:  
+[02:08:36] Unknown Speaker 66:  
 Oh wow, that's pretty deep.
 
 [02:08:38] Art Bell:  
 Yes, it is.
 
-[02:08:41] Unknown Speaker 67:  
+[02:08:41] Unknown Speaker 66:  
 They were supposedly built by aliens, I believe, extraterrestrial energy in part. I mean, guided it.
 
 [02:08:50] Art Bell:  
 Oh. Well, that that may be. We know the Egyptians certainly had a hand in building it because.
 
-[02:08:56] Unknown Speaker 67:  
+[02:08:56] Unknown Speaker 66:  
 Oh yes.
 
 [02:08:56] Art Bell:  
 I've been to the graves of those who built it.
 
-[02:08:59] Unknown Speaker 67:  
+[02:08:59] Unknown Speaker 66:  
 Oh yes, Egyptians actually did, but there was ET guidance.
 
 [02:09:02] Art Bell:  
 Well, there was some kind of guidance because they could not have raised those stones. There's no way. Even the Egyptologists, the most conservative of them, say they don't have the slightest idea of how that was done. So you're saying there was intervention?
 
-[02:09:18] Unknown Speaker 67:  
+[02:09:18] Unknown Speaker 66:  
 Oh yes, yes, absolutely, absolutely.
 
 [02:09:20] Art Bell:  
 All right. Listen, ladies, it has been wonderful.
 
-[02:09:23] Unknown Speaker 67:  
+[02:09:23] Unknown Speaker 66:  
 Been a joy.
 
 [02:09:23] Art Bell:  
 I want to give your number out, and it's good until what? Ten o'clock Pacific time.
 
-[02:09:28] Unknown Speaker 67:  
+[02:09:28] Unknown Speaker 66:  
 10 p.m. Oh yeah.
 
 [02:09:29] Art Bell:  
 All right. Is area code three two three five one two five four two four? That's three two three five one two five four two four. Do you ladies have any plans to get on the internet?
 
-[02:09:44] Unknown Speaker 67:  
+[02:09:44] Unknown Speaker 66:  
 We we've been on and off a couple times. We just we're still getting the website to get back on. When we have the web number, we will give it to you. The web
 
 [02:09:54] Art Bell:  
 Address.
 
-[02:09:55] Unknown Speaker 67:  
+[02:09:55] Unknown Speaker 66:  
 Address. Yes. We will give it to you, Art.
 
 [02:09:57] Art Bell:  
 So it is coming back then.
 
-[02:09:58] Unknown Speaker 67:  
+[02:09:58] Unknown Speaker 66:  
 Yes. In about a week.
 
 [02:10:00] Art Bell:  
 All right. Listen, if you suddenly pick up anything that is really going to happen in the very near term, right? I, you've got my number, and I sure would appreciate a call.
 
-[02:10:10] Unknown Speaker 67:  
+[02:10:10] Unknown Speaker 66:  
 Okay, we'll call you.
 
-[02:10:11] Unknown Speaker 68:  
+[02:10:11] Unknown Speaker 67:  
 You'll be the first one.
 
 [02:10:12] Art Bell:  
@@ -2421,7 +2421,7 @@ What do you call cold?
 [02:20:49] Caller 31 (Steve):  
 Well, it's down below sixty degrees.
 
-[02:20:52] Unknown Speaker 69:  
+[02:20:52] Unknown Speaker 68:  
 Okay.
 
 [02:20:53] Art Bell:  
@@ -2526,7 +2526,7 @@ Mm-hmm.
 [02:24:33] Caller 33 (Joe):  
 Anyways, and it just these things. Cause these groups kind of disguise themselves as just self-help seminar kind of things.
 
-[02:24:38] Unknown Speaker 70:  
+[02:24:38] Unknown Speaker 69:  
 Mm-hmm.
 
 [02:24:39] Caller 33 (Joe):  
@@ -2556,7 +2556,7 @@ I would say it more accurately belongs in Current Affairs.
 [02:25:10] Caller 33 (Joe):  
 Yeah, and you know what? After the next time I checked, about three of the copies were gone.
 
-[02:25:15] Unknown Speaker 70:  
+[02:25:15] Unknown Speaker 69:  
 Huh.
 
 [02:25:15] Caller 33 (Joe):  
@@ -2586,7 +2586,7 @@ Really?
 [02:26:43] Caller 34 (Ben):  
 Yeah. It used to be a lot higher, and also along with that, we you now that that this initiative passed, you can't the state can't raise taxes or increase taxes or come up with new taxes without a popular vote.
 
-[02:27:00] Unknown Speaker 71:  
+[02:27:00] Unknown Speaker 70:  
 Gotcha.
 
 [02:27:01] Caller 34 (Ben):  
