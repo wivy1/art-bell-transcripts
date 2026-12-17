@@ -1465,8 +1465,11 @@ Talk to the dead. Talk to the dead. Talk to the dead.
 [01:38:55] Art Bell:  
 Oh brother. One more time, "Talk to the dead."
 
+[01:38:57] Barry (recording):  
+There's no bodies down there.
+
 [01:38:57] EVP recording:  
-No body down to the dead. Talk to the dead. Talk to the dead,
+Talk to the dead. Talk to the dead. Talk to the dead.
 
 [01:39:13] Art Bell:  
 Huh? That's just great, absolutely great.
@@ -1991,7 +1994,7 @@ Yep, I would say quite clearly that's exactly what it says. Blasphemy. Blasphemy
 Yes.
 
 [02:07:35] Art Bell:  
-Now, obviously, as a result of this program, as well as the others we have done, people are going to go and try this themselves. A brand new tape, folks, never recorded on a recorder of some sort, and then an external microphone so you don't pick up the machine noises. You know, the motor running in the tape recorder, it'll kind of put a rumble in there. But if they get these, you welcome people to send them into you.
+Now, obviously, as a result of this program, as well as the others we have done, people are going to go and try this themselves. A brand new tape, folks, never recorded on, a recorder of some sort, and then an external microphone so you don't pick up the machine noises. You know, the motor running in the tape recorder, it'll kind of put a rumble in there. But if they get these, you welcome people to send them in to you?
 
 [02:07:59] Brendan Cook:  
 Oh yes, you know we would love people, you know, to hear what people have got, and you know.
@@ -2717,7 +2720,7 @@ Well, my wife hears most. The wife and actually the kids too. But a couple times
 Have you researched this house? Have you done some history research?
 
 [02:40:22] Art Bell:  
-Listen, everybody, we're woefully short on time. I'm sorry. Please contact them by email. Listen, you two, we're out of time. We're just flat out of time. I'm holding the show to a four-hour format while my back heals, and we'll be back to a five-hour format shortly. In case anybody's curious, I want to thank you two for being here tonight. And it scared the you know what out of me as usual.
+Listen, everybody, we're woefully short on time. I'm sorry. Please contact them by email. Listen, you two, we're out of time. We're just flat out of time. I'm holding the show to a four-hour format while my back heals, and we'll be back to a five-hour format shortly, in case anybody's curious. I want to thank you two for being here tonight. And it scared the you know what out of me as usual.
 
 [02:40:44] Brendan Cook:  
 Thank you, Art.
@@ -2729,7 +2732,7 @@ We will do it again.
 It's a pleasure.
 
 [02:40:47] Art Bell:  
-Notify me y'all when you've got another collection of voices from the other side. All right.
+Notify me, y'all, when you've got another collection of voices from the other side. All right?
 
 [02:40:53] Brendan Cook:  
 We'll definitely do that.
@@ -2737,7 +2740,7 @@ We'll definitely do that.
 [02:40:54] Art Bell:  
 Night all.
 
-[02:40:55] Brendan Cook:  
+[02:40:55] Barbara McBeath:  
 Good night.
 
 [02:40:56] Art Bell:  
