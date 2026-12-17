@@ -366,25 +366,25 @@ Not that I'm aware of, with the exception of that paper written by Jean-Jacques 
 Complete government silence.
 
 [00:40:19] Colm Kelleher:  
-That's right. And one of the really interesting questions is why are all of these formations being done in Europe in terms of complexity? Compared to the kinds of formations that have been seen over here, there's been a few in Montana in the last year or two that we looked at, actually, but the complexity is orders of magnitude lower.
+That's right. And one of the really interesting questions is why are all of these formations being done in Europe in terms of complexity compared to the kinds of formations that have been seen over here? There's been a few in Montana in the last year or two that we looked at, actually, but the complexity is orders of magnitude lower.
 
 [00:40:44] Art Bell:  
 Well, I hope it's not some sort of comment on expectation of IQ.
 
 [00:40:50] Colm Kelleher:  
-Yeah, that's definitely an interesting possibility. But the kinds of formations that are being seen in Utah, Montana, in the last three or four years, are very reminiscent of the sort of formations that were seen in the United Kingdom in 1992 and 1991.
+Yeah, that's definitely an interesting possibility. But the kinds of formations that are being seen in Utah and Montana in the last three or four years, are very reminiscent of the sort of formations that were seen in the United Kingdom in 1992 and 1991.
 
 [00:41:08] Art Bell:  
 At the very beginning, yes.
 
 [00:41:09] Colm Kelleher:  
-It's like there's a disconnect, a time disconnect between what's happening over here on this side of the pond, as compared to Europe.
+It's like there's a disconnect, a time disconnect, between what's happening over here on this side of the pond as compared to Europe.
 
 [00:41:20] Art Bell:  
 Well, the whole thing is really odd. It defies explanation right now, other than I suppose what's being discussed on your lists about the possibility of aircraft having done it.
 
 [00:41:31] Colm Kelleher:  
-Yeah, and I mean the discussion is definitely you know that's all it is, it's discussion. It's definitely informed discussion, but certainly no conclusions. And we have not.
+Yeah, and I mean the discussion is definitely... you know, that's all it is, it's discussion. It's definitely informed discussion, but certainly no conclusions. And we have not...
 
 [00:41:43] Art Bell:  
 As a matter of interest, how high level are the people engaged in this discussion that have been intrigued by this and are looking at it?
@@ -409,7 +409,7 @@ All right, Colm, we're going to a break here at the top of the hour, and then we
 
 Organization of its kind, NIDS, the National Institute for Discovery Science. He's the deputy administrator, and we're talking about the things that are happening right now, and they are many, including the incredible formations in Great Britain, and now coming up the animal mutilations right here, at home. All of that's up for discussion. Stay right where you are.
 
-NIDS. This is a number you should you know write down on a piece of paper, a post it or something, and put on your fridge. If anything weird happens to you, if anything strange is going on, inexplicable, literally anything, you can call NIDS. They've got a website as well, but I'm going to give you their hotline number, and it's manned right now, right this minute. If you have something you've been wanting to report, and perhaps you've been sort of hesitating, I know that feeling. I thought very hard before I reported my UFO sighting with my wife on the air. I thought really hard about that. Believe me. So I understand. But the only way we're ever going to get to the bottom of all of this is with your help. NIDS is the national organization that has the manpower, the financial ability, and the expertise, top of the line expertise, to investigate these things. The hotline number is area code 702-798-1700. That's 702-798-1700. And they will treat your inquiry with a great. They will respect your privacy. Let me put it that way. Once again, Colm Kelleher. Colm, welcome back.
+NIDS. This is a number you should you know write down on a piece of paper, a Post-it or something, and put on your fridge. If anything weird happens to you, if anything strange is going on, inexplicable, literally anything, you can call NIDS. They've got a website as well, but I'm going to give you their hotline number, and it's manned right now, right this minute. If you have something you've been wanting to report, and perhaps you've been sort of hesitating, I know that feeling. I thought very hard before I reported my UFO sighting with my wife on the air. I thought really hard about that. Believe me. So I understand. But the only way we're ever going to get to the bottom of all of this is with your help. NIDS is the national organization that has the manpower, the financial ability, and the expertise, top-of-the-line expertise, to investigate these things. The hotline number is area code 702-798-1700. That's 702-798-1700. And they will treat your inquiry with a great... They will respect your privacy. Let me put it that way. Once again, Colm Kelleher. Colm, welcome back.
 
 [00:46:06] Colm Kelleher:  
 Thank you.
