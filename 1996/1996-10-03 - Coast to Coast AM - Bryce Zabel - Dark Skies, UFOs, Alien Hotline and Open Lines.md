@@ -116,7 +116,7 @@ Yeah, that
 Means that is a neat idea.
 
 [00:14:20] Bryce Zabel:  
-Well, it's challenging, and certainly my intention to do it now. And let's let's knock on wood and hope that NBC will allow us to grow these characters.
+Well, it's challenging, and it's certainly my intention to do it now. And let's let's knock on wood and hope that NBC will allow us to grow these characters.
 
 [00:14:30] Art Bell:  
 That's an intriguing idea. So, is it going to be linear in time, or will it will it take jumps?
@@ -128,7 +128,7 @@ It's not quantum leap. We're not we're not jumping around within our time frame.
 All right. Did you receive any hostility from our government or from the Air Force or from the Navy or anybody else involved? Any serious hostility about doing this?
 
 [00:15:16] Bryce Zabel:  
-No one has officially called this up, if you mean, you know, on the phone and said, you know, knock this stuff off.
+No one has officially called us up, if you mean, you know, on the phone and said, you know, knock this stuff off.
 
 [00:15:24] Art Bell:  
 Right.
@@ -314,10 +314,10 @@ So you know, we we intend to have some fun with all this as well.
 How did you pick the character for Loengard?
 
 [00:30:28] Bryce Zabel:  
-Well, John Loengard is is the name of a character that I've been playing around with, putting in a UFO series since 1991. I originally thought of him as John Lonegard, L-O-N-E, and then G-U-A-R-D. Lonegard,
+Well, John Loengard is is the name of a character that I've been playing around with, putting in a UFO series since 1991. I originally thought of him as John Lone Guard, L-O-N-E, and then G-U-A-R-D. Lone Guard.
 
 [00:30:42] Art Bell:  
-I've got it.
+Lone Guard, I've got it.
 
 [00:30:43] Bryce Zabel:  
 Single sentry protecting the truth and all that kind of thing, and then I did kind of a scrambling of the letters to make it John Loengard. And when Brent and I began to develop Dark Skies, I kind of brought John Loengard out of retirement and gave him the lead role there.
@@ -470,7 +470,7 @@ All right. Good. Bryce Zabel is my guest. He is the executive producer of Dark S
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255, east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:07] Art Bell:  
-It absolutely is. Good morning, everybody. I'm Art Bell. Bryce Zabel is my guest. He's executive producer of Dark Skies, and he's about to face his viewers. Wonder if that's something he's always wanted to do. We'll ask him in a moment. I want to deal with a little real news that is going on. This from the Associated Press. Thanks to KOH. Thank you, guys. People from L.A. to San Francisco, and I'm about to correct that, have reported seeing a mysterious green flash all across the sky. Authorities say they have no idea what it is. Others think it's a meteor. Frank O'Donnell, a spokesman for NASA's Jet Propulsion Lab in Pasadena, says he has no information on what it is, but he says if it was that high up, it probably was a meteor or a reentering satellite. The FAA says they received many reports of the flash from as far away as San Francisco. They must not have quite the network we do. I just got a call from Fairbanks, Alaska. They saw it there, and then I got one other item. "Hey, Art, something out here in California hit the ground. The tracked object came over a few counties near Yosemite in the Central Valley. It hit here in Mariposa, we believe, on a ranch. A close family friend says this. He manages that ranch. Said the object lit the sky almost to daylight, and he thought for a second that a beam of light hit the car." We are getting reports, and as I just said, I had a call from Fairbanks. They saw it there. It's everywhere. So back to Bryce Zabel as we track this real bright object in a dark sky, and we will talk more about Dark Skies. Have lots of good questions, Bryce. Are you there?
+It absolutely is. Good morning, everybody. I'm Art Bell. Bryce Zabel is my guest. He's executive producer of Dark Skies, and he's about to face his viewers. I wonder if that's something he's always wanted to do. We'll ask him in a moment. I want to deal with a little real news that is going on. This from the Associated Press. Thanks to KOH. Thank you, guys. People from L.A. to San Francisco, and I'm about to correct that, have reported seeing a mysterious green flash all across the sky. Authorities say they have no idea what it is. Others think it's a meteor. Frank O'Donnell, a spokesman for NASA's Jet Propulsion Lab in Pasadena, says he has no information on what it is, but he says if it was that high up, it probably was a meteor or a reentering satellite. The FAA says they received many reports of the flash from as far away as San Francisco. They must not have quite the network we do. I just got a call from Fairbanks, Alaska. They saw it there, and then I got one other item. "Hey, Art, something out here in California hit the ground. The tracked object came over a few counties near Yosemite in the Central Valley. It hit here in Mariposa, we believe, on a ranch. A close family friend says this. He manages that ranch. Said the object lit the sky almost to daylight, and he thought for a second that a beam of light hit the car." We are getting reports, and as I just said, I had a call from Fairbanks. They saw it there. It's everywhere. So back to Bryce Zabel as we track this real bright object in a dark sky, and we will talk more about Dark Skies. Have lots of good questions, Bryce. Are you there?
 
 [00:43:56] Bryce Zabel:  
 I am. I wish I had one of your phones. I'd be out in the backyard looking for this green thing.
@@ -560,13 +560,13 @@ Well, not only we're not going to avoid it; it's coming up in our, I think, our 
 Oh, it is.
 
 [00:46:37] Bryce Zabel:  
-We're doing an episode called Dreamland, takes place in Las Vegas. Howard Hughes is one of the main characters in it.
+We're doing an episode called Dreamland. It takes place in Las Vegas. Howard Hughes is one of the main characters in it.
 
 [00:46:43] Art Bell:  
-Of course, how could you not have Howard? And
+Of course, how could you not have Howard?
 
 [00:46:46] Bryce Zabel:  
-We will come up with yet another alternative theory for some of what went on out there.
+And we will come up with yet another alternative theory for some of what went on out there.
 
 [00:46:51] Art Bell:  
 All right, let's go.
@@ -683,7 +683,7 @@ And and I think we were relatively successful with that one.
 Where indeed you were. Where does where did you get the the title " Dark Skies" and what does it mean, if anything?
 
 [00:52:32] Bryce Zabel:  
-Well, I give Brent the credit for that one. I was working on a series that was that had a lot of the precedence to what " Dark Skies" has become. And when Brent and I started throwing things around one day talking about UFOs, he called me the next day. His wife was my assistant at the time, and he called into her and said, "Tell Bryce to think about Dark Skies, and he can use it if he wants it." And of course, that led to our partnership. And and Dark Skies for us now has taken on. Dark Skies means the resistance that begins to form in 1996 after a TV series is put on the air.
+Well, I give Brent the credit for that one. I was working on a series that was that had a lot of the precedents to what "Dark Skies" has become. And when Brent and I started throwing things around one day talking about UFOs, he called me the next day. His wife was my assistant at the time, and he called into her and said, "Tell Bryce to think about Dark Skies, and he can use it if he wants it." And of course, that led to our partnership. And and Dark Skies for us now has taken on. Dark Skies means the resistance that begins to form in 1996 after a TV series is put on the air.
 
 [00:53:11] Art Bell:  
 Yeah, I see.
@@ -893,7 +893,7 @@ I guess we just hadn't gotten around to it. I don't claim to have invented Super
 Bryce, with your experience in network television, how many shows are proposed to the major networks versus how many eventually get on the air?
 
 [01:07:14] Bryce Zabel:  
-It's a it's a shocking amount that they develop every every year. First of all, you know there's there's ten thousand members of the Writers Guild for just for an example, and and a lot of them are TV writers and trying to pitch shows to the network. the network, you know, here's thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is is is very very difficult. And and so you know, when once you you get one on, you want to do everything you can to keep it on. That's for sure.
+It's a it's a shocking amount that they develop every every year. First of all, you know there's there's ten thousand members of the Writers Guild for just for an example, and and a lot of them are TV writers and trying to pitch shows to the network. the network, you know, hears thousands of pitches. There's no single network, but all the networks hear thousands of pitches out of which they may decide to, you know, develop scripts for several hundred. Out of which they may, you know, well, they actually they might develop more scripts than that. But I mean, it's a winnowing process, and it's one hoop after another. And to actually get a show on the air is is is very very difficult. And and so you know, when once you you get one on, you want to do everything you can to keep it on. That's for sure.
 
 [01:08:01] Art Bell:  
 See, that's good. You just stopped a bunch of eighteen year olds from packing from your earlier statement.
