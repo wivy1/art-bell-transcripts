@@ -2159,7 +2159,13 @@ Yeah, sounds like me, all right.
 Oh my.
 
 [02:12:37] Art Bell:  
-All right, my friend. I listen. I'm short on time. I gotta go. I've got to look for somebody overseas very quickly. Hello. Hello. Ito, Hi. Hello. Hello.
+All right, my friend. I listen. I'm short on time. I gotta go. I've got to look for somebody overseas very quickly. Hello. Hello. Ito, Hi.
+
+[02:12:47] Caller 27 (Carlin):  
+Hello?
+
+[02:12:48] Art Bell:  
+Hello?
 
 [02:12:50] Caller 27 (Carlin):  
 Oh, is this me?
