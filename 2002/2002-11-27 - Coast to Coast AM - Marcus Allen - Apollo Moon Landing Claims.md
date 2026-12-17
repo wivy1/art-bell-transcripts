@@ -1393,7 +1393,7 @@ So the Apollo astronauts would have done a great deal of simulation and training
 No.
 
 [01:34:19] Marcus Allen:  
-And you hear the little motor clicking and little film winding forward, and basically it's an almost instinctive thing. Now we don't even think about it.
+And you hear the little motor clicking and the little film winding forward, and basically it's an almost instinctive thing. Now we don't even think about it.
 
 [01:34:29] Art Bell:  
 But I mean, we're here tonight to talk about you know the fact that you don't even think man went to the moon. Now, how does this go to prove other? I'm certainly on track with you on the film problem, the radiation problem, even the radiation problem for the humans. But I don't see where we're going here that talks about look here, we weren't on the moon.
@@ -1411,7 +1411,7 @@ That the chances of man surviving in space were diminished considerably.
 Like you'd crash the craft, you'd die of radiation, whatever. Yeah.
 
 [01:35:11] Marcus Allen:  
-We have to also take into account the fact that if had announced that the Apollo landings would take place live on television. So, if you're going to do something live on television, any producer will tell you that you want to make sure that all the known things that can go wrong are ironed out beforehand, and ideally it goes without a hitch.
+We have to also take into account the fact that NASA had announced that the Apollo landings would take place live on television. So, if you're going to do something live on television, any producer will tell you that you want to make sure that all the known things that can go wrong are ironed out beforehand, and ideally it goes without a hitch.
 
 [01:35:36] Art Bell:  
 Yeah.
@@ -2188,7 +2188,7 @@ Well, he could have been sacked. All right, listen. I've got some phone lines, a
 Okay, yeah, sure.
 
 [02:21:59] Art Bell:  
-You know, some of them probably going to be a little hostile. You never can tell.
+You know, some of them are probably going to be a little hostile. You never can tell.
 
 [02:22:02] Marcus Allen:  
 I look forward to that.
