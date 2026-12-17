@@ -1884,116 +1884,113 @@ Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1
 [02:57:46] Art Bell:  
 Well, every now and then somebody in one of these chat rooms comes up with a gem. I've got to explain this so that it'll come out right. But the way it works is they have these chat rooms on America Online. The one we're using is called the Grassy Knoll chat room. And when they get enough people in there, or when the room reaches its maximum, which I think is 46 people in this case, something like that, it automatically clones itself. In other words, it creates a second chat room. The room clones itself. Somebody a few minutes ago said something that I thought was a riot. They said, "When the room clones, you know, they ought to call it Dolly." Dolly the clone chat room. I think it's great. AOL ought to take it under consideration. Dolly one, Dolly two, Dolly three. You know, does it not? Does it not affect you as it does me? Now I realize not all of you can catch all of the programs, but as we interview various people, Ed Dames, Robert, I'm not even going to go through them all. Morning Sky, Father Malachi Martin. By the way, he'll be on this week, oh, I ought to tell you what's coming up, shouldn't I? Coming up, March 28th, or in other words, this Friday, is Sarah McClendon. She is the Duchess of the White House News Corps. Call her the Dean of the White House News Corps, but Duchess would be more appropriate. I'll ask her about that. Sarah McClendon. Coming up tonight is Lyn Buchanan. Now he was very much involved in Project Stargate, and he is a remote viewer that we have never talked to. So I thought you'd be interested in hearing from him. I certainly am. And then April 10th, Elizabeth Claire Prophet, and between now and then, who knows what, whatever it is that we set up, and I'm going to fit in several nights of just open lines, so that you can talk about anything you want, as we are doing now. Wildcard line, you're on the air. Hello,
 
-[03:00:18] Caller 27:  
+[03:00:18] Caller 27 (Ten):  
 KQMS, Southern California.
 
 [03:00:20] Art Bell:  
 There she is.
 
-[03:00:21] Caller 27:  
+[03:00:21] Caller 27 (Ten):  
 There I am.
 
 [03:00:22] Art Bell:  
 Hi.
 
-[03:00:23] Caller 27:  
+[03:00:23] Caller 27 (Ten):  
 You know, I was thinking about time travel because that person asked, and I was thinking, where would I go? And you know, for a woman to travel back in time, it's kind of a step down.
 
 [03:00:32] Art Bell:  
-Well, it would depend on the on the country. There are a few places where it would have been okay.
+Well, it would depend on the country. There are a few places where it would have been okay.
 
-[03:00:38] Caller 27:  
+[03:00:38] Caller 27 (Ten):  
 Well, I mean, like where?
 
 [03:00:41] Art Bell:  
 Don't ask hard questions.
 
-[03:00:43] Caller 27:  
-Hey, Hey, I noticed that you were having a little difficulty visualizing the creative force as a female.
+[03:00:43] Caller 27 (Ten):  
+Hey, hey, I noticed that you were having a little difficulty visualizing the creative force as a female.
 
 [03:00:53] Art Bell:  
 No,
 
-[03:00:54] Caller 27:  
+[03:00:54] Caller 27 (Ten):  
 No, no.
 
 [03:00:54] Art Bell:  
-Actually, I really don't. Not the
+Actually, I really don't.
 
-[03:00:56] Caller 27:  
-Impression you gave during the interview.
+[03:00:56] Caller 27 (Ten):  
+Not the impression you gave during the interview.
 
 [03:00:58] Art Bell:  
 No, you're wrong.
 
-[03:01:01] Caller 27:  
+[03:01:01] Caller 27 (Ten):  
 Well, then correct me.
 
 [03:01:02] Art Bell:  
 I just did. You're wrong.
 
-[03:01:04] Caller 27:  
+[03:01:04] Caller 27 (Ten):  
 Expand on it. I want to.
 
 [03:01:05] Art Bell:  
 No, I think that the creative force, as you consider it, would contain, if in fact I led him in that direction, compassion, nurturing, a lot of things that people would attribute to a feminine characteristic. No, I have no problem with that at all.
 
-[03:01:30] Caller 27:  
+[03:01:30] Caller 27 (Ten):  
 That's all I wanted to say. Was good. I think a lot of people do have trouble, though, viewing God in different, you know, other than a patriarchal, stern policeman type manner.
 
 [03:01:43] Art Bell:  
-Well, I I think it just has to do with the the images that we have created. God as an old guy with a white beard, you know.
+Well, I think it just has to do with the images that we have created. God as an old guy with a white beard, you know.
 
-[03:01:50] Unknown Speaker 9:  
-Well,
-
-[03:01:50] Caller 27:  
-I think we've created some very unhealthy images that have damaged us.
+[03:01:50] Caller 27 (Ten):  
+Well, I think we've created some very unhealthy images that have damaged us.
 
 [03:01:55] Art Bell:  
 Perhaps so.
 
-[03:01:56] Caller 27:  
+[03:01:56] Caller 27 (Ten):  
 Well, I think that.
 
 [03:01:57] Art Bell:  
 And it may be that for that reason, society has treated women like dog poop.
 
-[03:02:04] Caller 27:  
-That's right. That's why I don't want to travel back in time. I kind
+[03:02:04] Caller 27 (Ten):  
+That's right. That's why I don't want to travel back in time. I kind of-
 
 [03:02:07] Art Bell:  
-Of well, what makes you what what what what make what makes you think it's going to be better in the future? I mean, suppose you were to go 50 years into the future and women couldn't vote anymore.
+Well, what makes you think it's going to be better in the future? I mean, suppose you were to go 50 years into the future and women couldn't vote anymore.
 
-[03:02:16] Caller 27:  
+[03:02:16] Caller 27 (Ten):  
 I know. I don't know. I think not. I think that I would fight for my right to vote. But you know, think about that. Only in 1920 we got the right to vote.
 
 [03:02:28] Art Bell:  
 Yeah.
 
-[03:02:28] Caller 27:  
+[03:02:28] Caller 27 (Ten):  
 I think about that all the time. It's just that's not very long ago.
 
 [03:02:31] Art Bell:  
 Right.
 
-[03:02:32] Caller 27:  
+[03:02:32] Caller 27 (Ten):  
 You know, men need to wake up.
 
 [03:02:36] Art Bell:  
 Well, one might make a case, though, that ever since women have had the right to vote,
 
-[03:02:43] Caller 27:  
+[03:02:43] Caller 27 (Ten):  
 Yeah,
 
 [03:02:43] Art Bell:  
 Things have been more or less going to hell. Now, how would you defend that?
 
-[03:02:48] Caller 27:  
+[03:02:48] Caller 27 (Ten):  
 I'd try to blame it on the men somehow.
 
 [03:02:50] Art Bell:  
-Yeah, I'm sure you would. Thank you, dear. That's our ten. Oh boy, west of the Rockies, you're on the air. Hello.
+Yeah, I'm sure you would. Thank you, dear. That's our Ten. Oh boy, west of the Rockies, you're on the air. Hello.
 
 [03:03:02] Caller 28 (Francis):  
 Yes, Art.
@@ -2031,7 +2028,7 @@ Okay. I think I could confirm what Sean David Morton was saying about the alien 
 [03:04:11] Art Bell:  
 Ah, you know what? You're not the only one. Since he was on the air, and since that photograph has been on my website, I have had a cascade of people saying, you know, including Linda Moulton Howe. She'll mention it next week. We talked privately.
 
-[03:04:26] Unknown Speaker 10:  
+[03:04:26] Unknown Speaker 9:  
 Huh.
 
 [03:04:26] Art Bell:  
@@ -2124,7 +2121,7 @@ Well, then I missed it.
 [03:08:09] Caller 31:  
 Well, I guess so.
 
-[03:08:11] Unknown Speaker 11:  
+[03:08:11] Unknown Speaker 10:  
 But I wonder what that
 
 [03:08:11] Art Bell:  
@@ -2286,7 +2283,7 @@ Before they became finite and invisible.
 [03:13:23] Caller 34 (Mike):  
 Yeah, but to you, they it would appear to to move just like light. It would still move at at that speed away from you. That's one of the interesting properties of light, though.
 
-[03:13:33] Unknown Speaker 12:  
+[03:13:33] Unknown Speaker 11:  
 All
 
 [03:13:33] Caller 34 (Mike):  
