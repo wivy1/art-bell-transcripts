@@ -128,9 +128,7 @@ I, you know, I my theory on the Kennedy thing is we're never going to know. I me
 Well, you know, in 1978, the House Committee on Assassinations conceded it was a conspiracy. They just didn't. They just locked it as it. But they did acknowledge, you know, 17 years ago that it was more than one shooter, if you will. So that that really is is not even a consideration.
 
 [00:13:22] Bruce Goldberg:  
-The question
-
-Is is that you know the evidence has been so tampered and lost brains and and and arrogance of the of the government's you know, claiming national security for their cover-ups, as they had with the UFO research and others, is that we're never going to know. I mean, we can't get to the material till what year, twenty thirty-nine or something.
+The question is, is that you know the evidence has been so tampered and lost brains and and and arrogance of the of the government's you know, claiming national security for their cover-ups, as they had with the UFO research and others, is that we're never going to know. I mean, we can't get to the material till what year, twenty thirty-nine or something.
 
 [00:13:39] Art Bell:  
 It is. It is first time I've heard the president's brain is missing.
@@ -259,9 +257,7 @@ I've also seen other blonde beings that were that had very strange kind of empty
 I didn't do it, Whitley. I, I ask all the researchers I talk to, what's most likely that they're visitors from our future, or visitors from elsewhere, and the most frequent answer I get is probably both.
 
 [00:26:28] Whitley Strieber:  
-Well, I'll tell you what
-
-I think they are. In in just to sum it up quickly, there are some of them are from elsewhere, some of them are born and raised here but essentially from non-human of non-human origin. Some of them are from our future, human and non-human. Some of them are from our past, human and non-human. Our own dead are involved in this and are actively participating.
+Well, I'll tell you what I think they are. In in just to sum it up quickly, there are some of them are from elsewhere, some of them are born and raised here but essentially from non-human of non-human origin. Some of them are from our future, human and non-human. Some of them are from our past, human and non-human. Our own dead are involved in this and are actively participating.
 
 [00:26:55] Whitley Strieber:  
 What's happening is huge. It's massive.
@@ -1307,14 +1303,11 @@ Are. And
 [01:46:38] Art Bell:  
 Another number for you is Doctor Goldberg's. His tapes, his information, all the rest of it. One eight hundred Karma for you. That's an easy number to remember, right, doctor? One eight hundred.
 
-[01:46:48] Unknown Speaker 12:  
-He
-
 [01:46:48] Bruce Goldberg:  
-Also writes me at forty three hundred Notoma and as Nancy A T O M A Avenue in Woodland Hills, California nine one three six
+You can also write to me at 4300 Natoma, N as Nancy, A-T-O-M-A Avenue in Woodland Hills, California 91364.
 
 [01:46:58] Art Bell:  
-Four. Okay,
+Okay,
 
 [01:46:58] Bruce Goldberg:  
 But
@@ -1323,9 +1316,7 @@ But
 The number is what everybody's going to remember. Okay. It's one eight hundred Karma for you, right?
 
 [01:47:04] Bruce Goldberg:  
-One eight
-
-Hundred five two seven six two four eight, which is one eight hundred Karma for you.
+1-800-527-6248, which is 1-800-KARMA for you.
 
 [01:47:08] Art Bell:  
 All right, East of the Rockies. You're on the air with Doctor Goldberg. Where are you calling from, please? Huh? Huh? Where are you calling sir? Wichita.
@@ -1340,9 +1331,7 @@ All right, go ahead. Okay,
 Now I do not dream.
 
 [01:47:23] Bruce Goldberg:  
-Yes, you do. Yes, you do. You
-
-Dream for three
+Yes, you do. Yes, you do. You dream for three
 
 [01:47:24] Bruce Goldberg:  
 Hours a night, or you would be a corpse right now. You would be. Oh, yeah. Seriously, the research in every dream laboratory, everything from UCLA to Maimonides in New York to every place else, shows that every human being, if you sleep for eight hours,
@@ -1351,9 +1340,7 @@ Hours a night, or you would be a corpse right now. You would be. Oh, yeah. Serio
 What he means, what doctor, what he means is he doesn't remember dreams.
 
 [01:47:40] Bruce Goldberg:  
-You
-
-Don't remember them, but you go into REM for three hours a night.
+You don't remember them, but you go into REM for three hours a night.
 
 [01:47:44] Caller 12:  
 Well, as a child, I can remember dreams, but I have not remembered dreams in probably thirty years. Okay, Dad, I have a hard time going to sleep, also. Right.
