@@ -92,7 +92,7 @@ Hey, all right. I'm very glad to be able to talk to you. I really enjoy the prog
 Thank you. It is a little different, isn't it?
 
 [00:15:06] Caller 3 (Paul):  
-It is very interesting. It's most interesting. I stay awake till you guys go off at night just to be able to listen to you. I got a couple little things if you don't mind. One was about Willie Nelson with his diesel fuel.
+It is very interesting. It's most interesting. I stay awake till you guys go off at night just to be able to listen to you. I got a couple of little things if you don't mind. One was about Willie Nelson with his diesel fuel.
 
 [00:15:19] Art Bell:  
 Yes.
@@ -637,7 +637,7 @@ All right, take care. Shooting cats and dogs, and oh yeah, we can tell the diffe
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:33] Art Bell:  
-It is, and I keep using this bumper music so that Phil Hendrie's parodies of me will continue to be contemporary in nature. Good morning, everybody. Jim Berkland, geologist Jim Berkland, as many of you know, or some don't, was suspended from a California government geology job when he made a prediction that he shouldn't have made. A major quake would occur during the '89 World Series. Well, it happened. Remember? And then they thanked him. They suspended him. It hit. Government told him, "Don't make any more predictions." Now he's retired. He publicly states, "Quake windows." Mr. Berkland uses tidal flooding tables based upon lunar perigee, the time when the moon is closest to the Earth, to affect more gravitational pull on the Earth. And I've got you know that caller and myself about weeks ago, both had the same idea. Jim Berkland would be exactly the guy to ask about it, and we shall in a moment. Couple of ways to open a bottle of champagne, right? One is, and then of course you get champagne everywhere. And another is to just open it a little bit, and you get right. Now, I know this is probably a crackpot idea, no doubt. But this call two weeks ago, I mentioned this myself, and this caller just mentioned it as well with respect to volcanoes and the dome of the volcano. We get stories constantly about the dome of a volcano growing x number of inches or feet or whatever it's done, you know, bulging. And both that caller and myself think that well, why not send some kind of a drilling team up to the dome of a volcano and drill a hole and let it go, you know, and prevent an explosion? Now that's probably a crackpot idea, but it seems like it ought to have some merit, maybe, except for the guys probably drilling the hole. Jim, what about that?
+It is, and I keep using this bumper music so that Phil Hendrie's parodies of me will continue to be contemporary in nature. Good morning, everybody. Jim Berkland, geologist Jim Berkland, as many of you know, or some don't, was suspended from a California government geology job when he made a prediction that he shouldn't have made. A major quake would occur during the '89 World Series. Well, it happened. Remember? And then they thanked him. They suspended him. It hit. Government told him, "Don't make any more predictions." Now he's retired. He publicly states, "Quake windows." Mr. Berkland uses tidal flooding tables based upon lunar perigee, the time when the moon is closest to the Earth, to affect more gravitational pull on the Earth. And I've got you know that caller and myself about two weeks ago both had the same idea. Jim Berkland would be exactly the guy to ask about it, and we shall in a moment. Couple of ways to open a bottle of champagne, right? One is, and then of course you get champagne everywhere. And another is to just open it a little bit, and you get right. Now, I know this is probably a crackpot idea, no doubt. But this call two weeks ago, I mentioned this myself, and this caller just mentioned it as well with respect to volcanoes and the dome of the volcano. We get stories constantly about the dome of a volcano growing x number of inches or feet or whatever it's done, you know, bulging. And both that caller and myself think that well, why not send some kind of a drilling team up to the dome of a volcano and drill a hole and let it go, you know, and prevent an explosion? Now that's probably a crackpot idea, but it seems like it ought to have some merit, maybe, except for the guys probably drilling the hole. Jim, what about that?
 
 [00:48:05] Jim Berkland:  
 Well, it's good to talk to you again, Art.
@@ -1027,7 +1027,7 @@ So, your what you believe is that it is the weight of the water.
 That's part of it, and that, and of course, the buildup of the pore pressure. The only thing holding a fault together is friction, and if you can inject a little grease, it'll cause allow it to slip, make an earthquake, and that's all an earthquake is. It's a moving along a fault line. Friction holds it together, and then it gets the high pore pressure that allows it to slip prematurely. It would eventually slip anyway.
 
 [01:15:46] Art Bell:  
-Okay, the fact that we just had an all-time record rainfall here might mean what?
+Okay, the fact that we just have had an all-time record rainfall here might mean what?
 
 [01:15:54] Jim Berkland:  
 That you're going to have a pretty good jolt now. In 1978, I ran into an article about earthquake phenomenon, and four scientists from USC had done a study of rainfall in Southern California, and they found an interesting fact that from 1900 to 1972, there had been, I believe, 22 quakes of a six magnitude.
@@ -1060,7 +1060,7 @@ Yeah, it's pretty hard. You have to learn from history. You know, I tell people,
 By summertime,
 
 [01:17:33] Jim Berkland:  
-June, July, and August are extremely high tide periods, and they're called Perigean spring tides. Now, in July 21st, there's a very close approach of the moon on the same day, only eight hours away from the full moon, and it's also the time of oh, as well just past the time of the equinox. So it's you know we're that's one the three months that I would say most likely for having a six plus in Southern California. Now, last year I was sort of neutral on Vladimir Keilis-Borok, the Russian seismologist who was calling for a 6.4 quake down there by September fifth.
+June, July, and August are extremely high tide periods, and they're called Perigean spring tides. Now, in July 21st, there's a very close approach of the moon on the same day, only eight hours away from the full moon, and it's also the time of oh, as well just past the time of the equinox. So it's you know we're that's one of the three months that I would say is most likely for having a six plus in Southern California. Now, last year I was sort of neutral on Vladimir Keilis-Borok, the Russian seismologist who was calling for a 6.4 quake down there by September fifth.
 
 [01:18:25] Art Bell:  
 Yes.
@@ -1459,7 +1459,7 @@ Yeah.
 So if we do start having a lot of quakes at the pole, is there something about that that should concern us?
 
 [01:53:16] Jim Berkland:  
-Well, I haven't really seen you know just an occasional one. I haven't seen a concentration of them at the extreme latitudes. But if we did, then that would you know cause some additional concern about the magnetic fields and -
+Well, I haven't really seen you know just an occasional one. I haven't seen a concentration of them up at the extreme latitudes. But if we did, then that would you know cause some additional concern about the magnetic fields and -
 
 [01:53:31] Art Bell:  
 Yes.
@@ -1489,7 +1489,7 @@ Big time. And five years ago, I would have scoffed at it. How can something on s
 Right.
 
 [01:54:56] Jim Berkland:  
-And on the very day of the 6.2 Morgan Hill quake, there was an X13. And on the day of the 7.4 Eureka, 1980, there was an X9. So when I saw the list of the actual biggest solar flares and compared them with the known earthquake times, there was a huge correlation. So I have to say, it doesn't matter if I understand the mechanism. If I see the timing correlation, I'm going to say it looks like there's a pattern. And I don't know what goes on when I turn on my television set. Just long as it get a picture and a sound, I'm happy. So, just as long as I see a correlation and I can make correlations into the future, make projections, and if I can be successful, then I accept that there's something going on.
+And on the very day of the 6.2 Morgan Hill quake, there was an X13. And on the day of the 7.4 at Eureka in 1980, there was an X9. So when I saw the list of the actual biggest solar flares and compared them with the known earthquake times, there was a huge correlation. So I have to say, it doesn't matter if I understand the mechanism. If I see the timing correlation, I'm going to say it looks like there's a pattern. And I don't know what goes on when I turn on my television set. Just long as it get a picture and a sound, I'm happy. So, just as long as I see a correlation and I can make correlations into the future, make projections, and if I can be successful, then I accept that there's something going on.
 
 [01:55:47] Art Bell:  
 All right. I so if you don't mind, I'd kind of like to start into the phones and see what people would like to ask you.
@@ -1657,7 +1657,7 @@ Well, they knew that in 1966 it had happened, in 1934 it had happened, in 1922 i
 So this was historical information?
 
 [02:05:37] Jim Berkland:  
-Twenty-two years, but they had to ignore the fact that in 1922 to '34 was only 12 years. But then, from '34 to '66, if you added the 12 years and the in the 30 years, you get 44 divided by two, you get twenty-two years.
+Twenty-two years, but they had to ignore the fact that in 1922 to '34 it was only 12 years. But then, from '34 to '66, if you added the 12 years and the in the 30 years, you get 44 divided by two, you get twenty-two years.
 
 [02:06:02] Art Bell:  
 So you're telling me they made this just on historical information?
@@ -1693,7 +1693,7 @@ And I was a member for three years, a four year program. And if your pet or wild
 Yes.
 
 [02:08:44] Jim Berkland:  
-And I'd known that the geyser was slowing down its eruption cycle prior to Northern California quakes. So on that noon time, I called her from my office and said, "Olga, these things are happening with the cats and the tides. What's happening with your geyser?" "Jim, We're about to phone you. This morning it didn't erupt for three hours and twelve minutes instead of the normal forty minutes." That was the all-time record and still stands. And I said, "Oh, looks like a big one in Northern California. I'm going to call USGS and predict it." She says, "If you don't, I'm going to."
+And I'd known that the geyser was slowing down its eruption cycle prior to Northern California quakes. So on that noon time, I called her from my office and said, "Olga, these things are happening with the cats and the tides. What's happening with your geyser?" "Jim, We're about to phone you. This morning it didn't erupt for three hours and twelve minutes instead of the normal forty minutes." That was the all-time record and still stands. And I said, "Oh, it looks like a big one in Northern California. I'm going to call USGS and predict it." She says, "If you don't, I'm going to."
 
 [02:09:15] Art Bell:  
 Oh.
@@ -1924,7 +1924,7 @@ Yes.
 It's, uh-
 
 [02:20:46] Jim Berkland:  
-Well, it goes through a zero, a null point. When you shift when the magnetic needle north seeking suddenly becomes south seeking, takes several thousand years for this transition to occur, based on studies that we did in the volcanic rocks.
+Well, it goes through a zero, a null point. When you shift when the magnetic needle north seeking suddenly becomes south seeking, it takes several thousand years for this transition to occur, based on studies that we did in the volcanic rocks.
 
 [02:21:02] Art Bell:  
 There are others, though, have said they occur quite quickly, relatively quickly.
