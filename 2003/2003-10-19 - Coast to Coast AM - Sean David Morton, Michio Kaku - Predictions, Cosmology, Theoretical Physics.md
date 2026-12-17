@@ -386,10 +386,10 @@ Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. Eas
 It's going to be a ride, all right. Dr. Michio Kaku, one of the world's greatest minds, is an internationally recognized authority in theoretical physics and the environment. He holds a Henry Semat professorship, rather in theoretical physics at the City College and the Graduate Center of the City University of New York. He has lectured around the world, and his Ph.D. level texts are required reading at many of the top physics laboratories around the world. Dr. Kaku graduated from Harvard in 1968, summa cum laude and number one in his physics class. He received a Ph.D. from the University of California at Berkeley Radiation Laboratory in 1972. He has held a lectureship at Princeton University in 1973. Then joined the faculty at the City University of New York, where he's been a professor of theoretical physics now for 25 years. His goal is to help complete Einstein's dream of a theory of everything. That would be a single equation. Perhaps it said no more than one inch long, which would unify all the fundamental forces in the universe. That's some goal to have, isn't it? In a moment, we'll begin a journey with Dr. Kaku. And now, Dr. Michio Kaku. Dr. Kaku, welcome back.
 
 [00:46:05] Michio Kaku:  
-Glad to be on, Art. Glad to hear your voice.
+Glad to be on, Art.
 
 [00:46:08] Art Bell:  
-Glad to hear your voice, Doctor. Lots of questions to ask you through the night, so we'll just have fun. Actually, somebody just fast blasted me the question that I had anyway. Somebody sent me this thing showing the universe as a sort of a faceted soccer ball, suggesting that the universe is finite, that you really, if you went past one edge of the soccer ball, you just re-enter the soccer ball from the opposite side. Do you hold any stock in that?
+Glad to hear your voice. Glad to hear your voice, Doctor. Lots of questions to ask you through the night, so we'll just have fun. Actually, somebody just fast blasted me the question that I had anyway. Somebody sent me this thing showing the universe as a sort of a faceted soccer ball, suggesting that the universe is finite, that you really, if you went past one edge of the soccer ball, you just re-enter the soccer ball from the opposite side. Do you hold any stock in that?
 
 [00:46:46] Michio Kaku:  
 Well, there's a possibility. If you take a look at the Earth, for example, the Earth looks infinite in two dimensions. If you're an ant on the Earth or the soccer ball,
@@ -860,7 +860,7 @@ There's no experience. There's no track record. So we would have almost no under
 Sure.
 
 [01:24:15] Michio Kaku:  
-And so, and now we have these satellites. We have these satellites in orbit, and they can locate these gamma ray bursters. They can locate these things right after they occur. But again, this is only within the last five years. Only within the last five years that we've been able to have a very rapid shifting of telescopes so that we can zero in on the embers of hypernovas.
+And so, and now we have these satellites. We have these satellites in orbit, and they can locate these gamma ray bursters. They can locate these things right after they occur. But again, this is only within the last five years. Only within the last five years that we've been able to have a very rapid, rapid shifting of telescopes so that we can zero in on the embers of hypernovas.
 
 [01:24:35] Art Bell:  
 Well, science is working so quickly that there's always something new for you to talk to us about when you get on the program. I mean, just literally, always something new to worry about. New discovery. Have new to worry about. That's right. All right, doctor, hold on. Professor Michio Kaku is our guest. Lots and lots to talk about as the night wears on and moving through it, we are Coast to Coast AM.
