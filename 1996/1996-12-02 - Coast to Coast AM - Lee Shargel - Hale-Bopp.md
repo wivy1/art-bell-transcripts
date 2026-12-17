@@ -4,7 +4,7 @@
 **Guest:** Lee Shargel  
 **Topic:** Hale-Bopp  
 
-[00:00:23] Ross Mitchell:  
+[00:00:23] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:00:47] Art Bell:  
