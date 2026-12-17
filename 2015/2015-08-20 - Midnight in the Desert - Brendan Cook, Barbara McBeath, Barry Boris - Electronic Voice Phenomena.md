@@ -174,7 +174,7 @@ Okay. How are decisions made about where to go to investigate to even try to get
 Well, a lot of times people will approach me and tell me I should check out a specific location, and I always get permission to access these places. Get permission by the property owner or the manager.
 
 [00:12:36] Art Bell:  
-That can't, you know, that can't be so easy, Barbara. I mean, a lot of people, yeah, a lot of people are afraid of ghosts, not only because they're ghosts, but because of property values. So, you know, if you say, " Well, we found a ghost at such and such a place or somebody's house," wouldn't that potentially affect their property values or something?
+That can't, you know, that can't be so easy, Barbara. I mean, a lot of people, yeah, a lot of people are afraid of ghosts, not only because they're ghosts, but because of property values. So, you know, if you say, "Well, we found a ghost at such and such a place or somebody's house," wouldn't that potentially affect their property values or something?
 
 [00:13:00] Brendan Cook:  
 Strangely, it. I mean, it used to be that way.
@@ -222,7 +222,7 @@ Easily a decade ago, we had investigated this place. We had mentioned it on the 
 Hundreds of times we've investigated that place,
 
 [00:14:23] Brendan Cook:  
-And we've mentioned it publicly quite a bit. It was all over our website at one point. And ownership change, and next thing we know, we're getting a cease and desist letter from a lawyer, going, " Ah, yes, any reference to this is now gone."
+And we've mentioned it publicly quite a bit. It was all over our website at one point. And ownership change, and next thing we know, we're getting a cease and desist letter from a lawyer, going, "Ah, yes, any reference to this is now gone."
 
 [00:14:37] Art Bell:  
 Really?
@@ -333,7 +333,7 @@ All right. If somebody at home,
 It's all in your perception, though.
 
 [00:19:12] Art Bell:  
-Well, I guess. But when they say things like " drag me to hell," you know, I mean, hard to take that. No, that was a name of some stupid movie, but the point is, when they say something that really sounds evil, and you got to admit you've had a few of those, right?
+Well, I guess. But when they say things like "drag me to hell," you know, I mean, hard to take that. No, that was a name of some stupid movie, but the point is, when they say something that really sounds evil, and you got to admit you've had a few of those, right?
 
 [00:19:32] Brendan Cook:  
 Yeah,
@@ -422,7 +422,7 @@ A census taker once tried to test me. I ate his liver with some fava beans and a
 [00:23:48] Leo Ashcraft:  
 The production crew took six weeks to turn the three-story house into the squalid home of the killer played by Ted Levine. A film crew spent three days shooting in the foyer as well as the dining room of the home near Perryopolis, about 30 miles southeast of Pittsburgh, the asking price just $300,000 for the home, which also features an in-ground pool and a vintage caboose as a pool house. But what about that creepy basement dungeon where Buffalo Bill kept one would-be victim and where he was eventually killed? Don't worry, that doesn't even exist. Those scenes were shot on a soundstage.
 
-Dark Matter News has obtained some rather creepy-sounding Sasquatch howls recorded in Cuyahoga National Park this year. The howler seems to howl in different directions. Responding whoops can be heard in the distance. Highway noise from the Ohio Turnpike can also be heard in the background. Over 20 years ago, recording of these same howls were recorded. The 1994 recording is known as the Ohio Howl. It was recorded on high bluffs above the Ohio River, looking towards West Virginia. That recording has stumped animal sound experts ever since. Scientific analysis has concluded that it was not a mechanical device, nor was it the vocalization of any known animal. The latest recording from the Cuyahoga Valley National Park was recorded around 11 p.m. near Hemlock Point in March of 2005 by Charlie Page. There have been sporadic sightings, sounds, and track finds near and within this park for decades. The park is huge, some 52 square miles, 50% larger than Manhattan. The park has many large marshes surrounded by lush nut-bearing forests. The combination of ingredients, along with the frequent rains, produces an abundance of small animals and deer herds, all of which provide sustenance for predators such as coyotes and sasquatch. A dozen or so Bigfoot could survive there unseen. Compared to the odds of seeing a Bigfoot, the odds of hearing a sasquatch are relatively good, as thousands of Bigfoot enthusiasts will attest. You can hear sasquatch making noise in the woods at night. We have obtained some artist renderings of the Bigfoot sighting from 1994, as well as the full audio recordings of the howls heard in 2015 and 1994 at `DarkMatterNews.com`. I'm Leo Ashcraft for Dark Matter News.
+Dark Matter News has obtained some rather creepy-sounding Sasquatch howls recorded in Cuyahoga National Park this year. The howler seems to howl in different directions. Responding whoops can be heard in the distance. Highway noise from the Ohio Turnpike can also be heard in the background. Over 20 years ago, recording of these same howls were recorded. The 1994 recording is known as the Ohio Howl. It was recorded on high bluffs above the Ohio River, looking towards West Virginia. That recording has stumped animal sound experts ever since. Scientific analysis has concluded that it was not a mechanical device, nor was it the vocalization of any known animal. The latest recording from the Cuyahoga Valley National Park was recorded around 11 p.m. near Hemlock Point in March of 2005 by Charlie Page. There have been sporadic sightings, sounds, and track finds near and within this park for decades. The park is huge, some 52 square miles, 50% larger than Manhattan. The park has many large marshes surrounded by lush nut-bearing forests. The combination of ingredients, along with the frequent rains, produces an abundance of small animals and deer herds, all of which provide sustenance for predators such as coyotes and sasquatch. A dozen or so Bigfoot could survive there unseen. Compared to the odds of seeing a Bigfoot, the odds of hearing a sasquatch are relatively good, as thousands of Bigfoot enthusiasts will attest. You can hear sasquatch making noise in the woods at night. We have obtained some artist renderings of the Bigfoot sighting from 1994, as well as the full audio recordings of the howls heard in 2015 and 1994 at `darkmatternews.com`. I'm Leo Ashcraft for Dark Matter News.
 
 [00:26:21] Art Bell:  
 Holy leaping iPhones and Androids! I never thought of it. It never occurred to me, but they make the perfect recording device. So you say, turn on the airplane mode, which, of course, disables the internet portion of it and other aspects. So you've now got a recorder with nothing else into it, right?
@@ -551,13 +551,13 @@ For that, and you get a lot of these that we're going to play tonight. I think w
 Okay, all right. I'm going to play this one again. Set it up for me first.
 
 [00:30:42] Brendan Cook:  
-Okay, so basically on this one, you're going to hear Barry, which is one of the GIS members, say, " I hope there's no bodies down there." Which Barbara tried to get away from it, saying it was a private residence. It was actually a funeral home, which is about as close as we can get to saying the name.
+Okay, so basically on this one, you're going to hear Barry, which is one of the GIS members, say, "I hope there's no bodies down there." Which Barbara tried to get away from it, saying it was a private residence. It was actually a funeral home, which is about as close as we can get to saying the name.
 
 [00:31:04] Art Bell:  
 Okay, that's fine. Don't say the name,
 
 [00:31:06] Brendan Cook:  
-Yeah. Yeah, yeah. So it was a funeral home. We were about ready to walk in. Barry says, " I hope there's no bodies down there." And this EVP right after him says, " Talk to the dead."
+Yeah. Yeah, yeah. So it was a funeral home. We were about ready to walk in. Barry says, "I hope there's no bodies down there." And this EVP right after him says, "Talk to the dead."
 
 [00:31:18] Art Bell:  
 All right, everybody, listen very closely for this and what he just said. Here we go.
@@ -644,7 +644,7 @@ Roger, I don't know if there is
 No. Yeah, I don't think Roger says anything in this.
 
 [00:34:14] Barbara McBeath:  
-Roger, what had happened was Roger had his flashlight, and he says and was taking pictures with a flash, and he says, " I hope our lights don't bother you." And this voice responded.
+Roger, what had happened was Roger had his flashlight, and he says and was taking pictures with a flash, and he says, "I hope our lights don't bother you." And this voice responded.
 
 [00:34:32] Art Bell:  
 And what we're going to hear is the response, right?
@@ -725,7 +725,7 @@ Okay. What people need to understand is, really, folks, you can take your cell p
 Yeah, walk through a cemetery. The cemeteries are beautiful and peaceful, and just take a walk.
 
 [00:37:40] Art Bell:  
-Oh, I know. A lot of times, I am kicking around during the afternoon. I say, " Hey, hon, let's go to a cemetery."
+Oh, I know. A lot of times, I am kicking around during the afternoon. I say, "Hey, hon, let's go to a cemetery."
 
 [00:37:45] Brendan Cook:  
 Well, I was going to say you know, if you don't see a ghost, you get a great story, right?
@@ -740,7 +740,7 @@ Entertaining,
 Huh. So let's try this. Have you ever experienced, or do you know of any actually humorous EVPs or ghost events? You know, because these just scare the hell out of me.
 
 [00:38:15] Brendan Cook:  
-Off the top of my, I mean, yes, there are definitely humorous EVPs,
+Off the top of my head, I mean, yes, there are definitely humorous EVPs,
 
 [00:38:20] Art Bell:  
 Really?
@@ -749,7 +749,7 @@ Really?
 And I mean, as many we've recorded in 20 years, it's hard to pinpoint one. I know we've all sat around a table, listened to it, and just laughed. The one that just immediately comes to my mind, I can't say because it wasn't very nice.
 
 [00:38:39] Art Bell:  
-Okay, well, okay, you know, I have a very perverted sense of humor. For example, when I have a friend who goes on vacation, I wait until they're gone for four or five days, and I write to him. I'd say, " Listen, not to worry. It wasn't a big fire, and I think it might be out now." My other neighbor just went on vacation while he was out in park somewhere, I said, " Don't worry, the police will fill you in when you get home." So that's my kind of sense of humor, you know. Pretty bad, huh?
+Okay, well, okay, you know, I have a very perverted sense of humor. For example, when I have a friend who goes on vacation, I wait until they're gone for four or five days, and I write to him. I'd say, "Listen, not to worry. It wasn't a big fire, and I think it might be out now." My other neighbor just went on vacation while he was out in park somewhere, I said, "Don't worry, the police will fill you in when you get home." So that's my kind of sense of humor, you know. Pretty bad, huh?
 
 [00:39:14] Barbara McBeath:  
 I know. There was one night we were out in a cemetery, and Brendan fell in an open grave that had been dug for a burial the next day.
@@ -788,7 +788,7 @@ Well played.
 Certainly, all of us are going to, I suppose, get there. All right, now I'm going to move on to the other ones you sent me on email, so I can get this out of the way. All right, and this is something about why can't they shut up? Fill me in.
 
 [00:40:22] Brendan Cook:  
-So this one, and I'm not sure if we included context with this or not, because again, excuse me, this is one of the older ones from nearly 15 years ago, but you're going to hear, I believe it's a woman, and this was in a private residence, and we were all talking. Just it really had nothing to do with ghosts, and you just hear this woman just annoyed sounding saying, " Why can't they shut up?"
+So this one, and I'm not sure if we included context with this or not, because again, excuse me, this is one of the older ones from nearly 15 years ago, but you're going to hear, I believe it's a woman, and this was in a private residence, and we were all talking. Just it really had nothing to do with ghosts, and you just hear this woman just annoyed sounding saying, "Why can't they shut up?"
 
 [00:40:50] Art Bell:  
 Okay. I haven't previewed any of these folks, so we get what we get.
@@ -803,7 +803,7 @@ Oh. Why can't they shut up?
 Oh man. Okay, so that one on all kinds of levels.
 
 [00:41:25] Brendan Cook:  
-Yeah, but okay, so here's a spin on that voice. You hear Barbara talking about one of the investigators who was alone when he got that voice. Yes, nothing to do with the voice we just recorded. It was a previous voice, and it almost makes you wonder if this spirit is refer, or you know, speaking back to Barbara, saying, " Well, why do they keep talking and not us, but the spirits that we're recording?"
+Yeah, but okay, so here's a spin on that voice. You hear Barbara talking about one of the investigators who was alone when he got that voice. Yes, nothing to do with the voice we just recorded. It was a previous voice, and it almost makes you wonder if this spirit is refer, or you know, speaking back to Barbara, saying, "Well, why do they keep talking and not us, but the spirits that we're recording?"
 
 [00:41:53] Art Bell:  
 Really? I didn't like it one bit. It sounded like a young person to me.
@@ -965,7 +965,7 @@ God. Oh yeah. You know what? I'm going to stop it.
 Yeah, no, that's basically just the voices.
 
 [00:49:45] Art Bell:  
-Yeah, am I hearing correctly when the voice comes in? Is the voice saying " Help me"?
+Yeah, am I hearing correctly when the voice comes in? Is the voice saying "Help me"?
 
 [00:49:52] Brendan Cook:  
 The child, the voice that sounds like a child.
@@ -974,7 +974,7 @@ The child, the voice that sounds like a child.
 Yes.
 
 [00:49:56] Brendan Cook:  
-It sounds like he's saying " Help me, can't breathe, couldn't breathe."
+It sounds like he's saying "Help me, can't breathe, couldn't breathe."
 
 [00:50:02] Art Bell:  
 All right. See that I want to hear again. So I don't know. I hate to play the whole thing again. But I guess I'm going to.
@@ -1025,7 +1025,7 @@ Waveform.
 Yes.
 
 [00:52:00] Barbara McBeath:  
-On the wave.
+On the waveform.
 
 [00:52:01] Art Bell:  
 Right.
@@ -1082,13 +1082,13 @@ Mhm.
 God.
 
 [00:54:25] Barbara McBeath:  
-It's heartbreaking. Oh, I can remember my feeling when I first heard it, and Brendan had called and said, " I we recorded something in that building." He says, and we hadn't been to that building since we had recorded it. It had been a couple of days, and he says, " I want you to listen to it and see what you think."
+It's heartbreaking. Oh, I can remember my feeling when I first heard it, and Brendan had called and said, "I we recorded something in that building." He says, and we hadn't been to that building since we had recorded it. It had been a couple of days, and he says, "I want you to listen to it and see what you think."
 
 [00:54:47] Brendan Cook:  
 Yeah, I didn't tell you at all what it said. What just it shouldn't be there, and that was it.
 
 [00:54:54] Art Bell:  
-Guys, I've got a question. Was there ever a time when you recorded something God knows like this, and you just said, " Okay, that's enough. We don't need to be doing this anymore." Did you ever come to that point?
+Guys, I've got a question. Was there ever a time when you recorded something God knows like this, and you just said, "Okay, that's enough. We don't need to be doing this anymore." Did you ever come to that point?
 
 [00:55:07] Brendan Cook:  
 No, not yet. No, never. I can see, and it's a good question. Actually, that's a question we've never been asked. You know, the fact that you ask it, I can see that there would be a point, but I haven't had it yet.
@@ -1118,10 +1118,10 @@ We've had me and Roger have had a couple of events that where we know that they'
 Oh,
 
 [00:56:59] Barbara McBeath:  
-And he was an older dog, and he just went flying sideways down the stairs. And that was when it dawned on me something's come home with us. And I said, " Get out of this house! You weren't invited to be here. Get out and go back where you came from." And that was the only event that's happened in this house that we're living in now.
+And he was an older dog, and he just went flying sideways down the stairs. And that was when it dawned on me something's come home with us. And I said, "Get out of this house! You weren't invited to be here. Get out and go back where you came from." And that was the only event that's happened in this house that we're living in now.
 
 [00:57:23] Art Bell:  
-Okay. All right. So we've got EVPs. Let's do it. Let me see if I can do it properly. I've got them scattered all over any number of computers here. This first one, I guess, has a title of " Let Me Go." If that helps you understand. Who wants to set it up, Barb? I guess.
+Okay. All right. So we've got EVPs. Let's do it. Let me see if I can do it properly. I've got them scattered all over any number of computers here. This first one, I guess, has a title of "Let Me Go." If that helps you understand. Who wants to set it up, Barb? I guess.
 
 [00:57:49] Brendan Cook:  
 Well, Barb's pointing at me, so apparently that's me.
@@ -1136,7 +1136,7 @@ Yeah. So this one, you're actually just going to hear Barbara say, and again, th
 Okay.
 
 [00:57:59] Brendan Cook:  
-You're just going to hear Barbara say, you know, boy, we were out there for a long time, and she's actually listening to her recorder. I'm the one that I think recorded this. Right after that, you hear Barbara kind of exclaim, " Well, we're still out there," and then this creepy kind of disembodied, and I hate to say it that way, but that's really what it sounds like. This voice says, " Let me go."
+You're just going to hear Barbara say, you know, boy, we were out there for a long time, and she's actually listening to her recorder. I'm the one that I think recorded this. Right after that, you hear Barbara kind of exclaim, "Well, we're still out there," and then this creepy kind of disembodied, and I hate to say it that way, but that's really what it sounds like. This voice says, "Let me go."
 
 [00:58:29] Art Bell:  
 Well, it is disembodied for sure, right?
@@ -1151,7 +1151,7 @@ Some other term
 To say that.
 
 [00:58:37] Art Bell:  
-So the " let me go" part is going to be the disembodied one.
+So the "let me go" part is going to be the disembodied one.
 
 [00:58:42] Brendan Cook:  
 Correct.
@@ -1202,7 +1202,7 @@ We were out for a long time. We're still out.
 Let me go. Let me go. Let me go.
 
 [01:00:08] Art Bell:  
-I don't suppose you want to speculate on what " Let Me Go" means.
+I don't suppose you want to speculate on what "Let Me Go" means.
 
 [01:00:14] Brendan Cook:  
 Ideally, I wouldn't, because
@@ -1277,7 +1277,7 @@ Okay. Alrighty. Two questions from the internet, if we could please. I get these
 Contemporary?
 
 [01:02:38] Art Bell:  
-Yeah. Yeah. Well, no, not contemporary. Useful information like, your chair is weak and will break soon. Just made that up. I mean, something.
+Yeah. Yeah. Well, no, not contemporary. Useful information like, your chair is weak and will break soon. I just made that up. I mean, something.
 
 [01:02:51] Brendan Cook:  
 Sure, there are cases where they.
@@ -1304,10 +1304,10 @@ They did.
 Yes, they do use plastic eyes on bodies.
 
 [01:03:26] Art Bell:  
-And the ghost voice said, " What exactly?"
+And the ghost voice said, "What exactly?"
 
 [01:03:29] Barbara McBeath:  
-It just said, " Plastic eyes."
+It just said, "Plastic eyes."
 
 [01:03:32] Art Bell:  
 That's awful. All right. Another question from the internet: What's with all the EVPs always being in English?
@@ -1343,10 +1343,10 @@ So, Terry's question went to triangulation of where the audio actually is emanat
 Does not work. Doesn't matter. Yeah, we have had the weirdest. We've had things where we audibly hear the voice, which is rare, but we audibly hear it, and it does not pick up on a recorder, or it only picks up on one. So, triangulating the source is a tad hard.
 
 [01:05:18] Art Bell:  
-All right, let's move on to the next one, and this is entitled " Beautiful," I think. Is that right? That makes sense. " Let Me Go" was the first. Oh, be careful! I'm sorry, not beautiful. Be careful. Says be careful. I guess. Who wants to take that one?
+All right, let's move on to the next one, and this is entitled "Beautiful," I think. Is that right? That makes sense. "Let Me Go" was the first. Oh, be careful! I'm sorry, not beautiful. Be careful. Says be careful. I guess. Who wants to take that one?
 
 [01:05:43] Barbara McBeath:  
-Well, I will. You'll hear me say, " Please come and talk with us," and it sounds like a child's voice that says, " Be careful."
+Well, I will. You'll hear me say, "Please come and talk with us," and it sounds like a child's voice that says, "Be careful."
 
 [01:05:54] Art Bell:  
 Well, here we go again with a child's voice. All right, listen carefully, everybody, and I have to play this more than once. Here we go.
@@ -1376,7 +1376,7 @@ Be careful. Be careful. Be careful.
 Be careful. Be careful. Yeah, that's
 
 [01:07:09] Barbara McBeath:  
-Walk around in the dark sometimes, and I could have been going downstairs. It could have been saying, " Be careful," you know, going down the stairs.
+Walk around in the dark sometimes, and I could have been going downstairs. It could have been saying, "Be careful," you know, going down the stairs.
 
 [01:07:17] Art Bell:  
 Right. This could have been. I well, there it goes to the guy's question. Do they ever say anything helpful? That certainly is helpful in a way, isn't it?
@@ -1564,13 +1564,13 @@ Yes, definitely, it makes it much easier to listen to.
 It's always a problem, of course, of signal versus noise. You can increase the audio gain, but you bring a lot of hiss and stuff with it, right?
 
 [01:17:22] Brendan Cook:  
-Right, right, and you know to kind of go to that. Some of the voices we played from the mausoleum. I mean, you can hear that echoy kind of, and it's just it's very hard to make out things that are being said. So yeah, I mean, you know, getting my being able to kind of filter some of that stuff out, you know, in real time, it helps a ton.
+Right, right, and you know to kind of go to that. Some of the voices we played from the mausoleum. I mean, you can hear that echoey kind of, and it's just it's very hard to make out things that are being said. So yeah, I mean, you know, getting a mic, being able to kind of filter some of that stuff out, you know, in real time, it helps a ton.
 
 [01:17:47] Art Bell:  
 Okay, let's go to one. I guess with Barry, something about wake up. Is that right?
 
 [01:17:55] Brendan Cook:  
-Okay. So this is a little bit different. This was from the prison in Rawlins, Wyoming, and you hear Barry. He's actually shutting a cell door, and it almost makes a cliched horror movie sound effect. So you hear the cell door just shutting and slamming, and you hear Barry go creepy. That's creepy, and this woman just almost like she's yelling slash whispering at him, saying, " Wake up!"
+Okay. So this is a little bit different. This was from the prison in Rawlins, Wyoming, and you hear Barry. He's actually shutting a cell door, and it almost makes a cliched horror movie sound effect. So you hear the cell door just shutting and slamming, and you hear Barry go creepy. That's creepy, and this woman just almost like she's yelling slash whispering at him, saying, "Wake up!"
 
 [01:18:29] Art Bell:  
 Again, this is in a prison.
@@ -1579,7 +1579,7 @@ Again, this is in a prison.
 Yeah.
 
 [01:18:33] Art Bell:  
-Well, you guys just really go to some of the best vacation spots anybody goes to. Prison. All right, let's listen to this. See what we get out of it. You ready?
+Well, you guys just really go to some of the best vacation spots anybody goes to. Prison. All right, let's listen to this and see what we get out of it. You ready?
 
 [01:18:47] Barry Boris (recording):  
 Creepy. Creepy.
@@ -1675,7 +1675,7 @@ Yes.
 And it's what called the question in mind something about a flash.
 
 [01:22:16] Brendan Cook:  
-Yeah. So this one again is Rawlins prison. Not the same night, though. I believe this was actually like a year later, and it was in the death house of Rawlins prison. We stayed the night there, the five of us. And Barry was testing out this new camera he had that had a new flash system. And you're going to hear Barry say, " Well, we'll see what the flash is going to do. We'll see." And this, like, really disgruntled old man. It is kind of in the background, but it's almost like he's making fun of Barry. He's being very sarcastic, and he says, " You'll see in a little bit."
+Yeah. So this one again is Rawlins prison. Not the same night, though. I believe this was actually like a year later, and it was in the death house of Rawlins prison. We stayed the night there, the five of us. And Barry was testing out this new camera he had that had a new flash system. And you're going to hear Barry say, "Well, we'll see what the flash is going to do. We'll see." And this, like, really disgruntled old man. It is kind of in the background, but it's almost like he's making fun of Barry. He's being very sarcastic, and he says, "You'll see in a little bit."
 
 [01:23:01] Art Bell:  
 Really? You'll see in a little bit. All right, let's listen to that. Here we go.
@@ -1720,13 +1720,13 @@ I do. Barbara still technically, I don't think has so it would have been the fir
 That's when we began getting slightly clearer copies. I mean, the digital just doesn't have the same kind of. I mean, after all, if you have a recorder, you've got a tape running across head, so you've got noise. That's all there is to it. All right, let's move on to the next one.
 
 [01:24:42] Barbara McBeath:  
-This next one is was at Deer Lodge Prison up in Montana, and you're going to hear this door, a cell door creaking shut, and the EVP says, " Help, I'm in here." It sounds like an old man, and then you'll hear Brendan say, " Is anybody in here?"
+This next one is was at Deer Lodge Prison up in Montana, and you're going to hear this door, a cell door creaking shut, and the EVP says, "Help, I'm in here." It sounds like an old man, and then you'll hear Brendan say, "Is anybody in here?"
 
 [01:25:02] Art Bell:  
-But the " Help, I'm in here" that's from the disembodied voice. Is that correct?
+But the "Help, I'm in here" that's from the disembodied voice. Is that correct?
 
 [01:25:06] Brendan Cook:  
-Right, and it was actually so. Deer Lodge Prison, just to kind of give a little backstory, is gigantic. I mean, this place is massive, and I think it was what 2003 was when we went. We were lucky enough to just have the caretaker hand us the keys and say, " Yeah, we'll see you Monday."
+Right, and it was actually so. Deer Lodge Prison, just to kind of give a little backstory, is gigantic. I mean, this place is massive, and I think it was what 2003 was when we went. We were lucky enough to just have the caretaker hand us the keys and say, "Yeah, we'll see you Monday."
 
 [01:25:27] Art Bell:  
 That is lucky.
@@ -1747,10 +1747,10 @@ Yeah.
 It's not. I mean, you know, you're most of the time you're not aware of anything going on around you. You're just in a dark location.
 
 [01:26:13] Brendan Cook:  
-So if you can get over atmosphere. Not a bad deal.
+So if you can get over atmosphere, it's not a bad deal.
 
 [01:26:17] Art Bell:  
-All right, so we're going to hear an old man and then say, " Help! I'm in here." Ah, here we go.
+All right, so we're going to hear an old man and then say, "Help! I'm in here." Ah, here we go.
 
 [01:26:28] EVP recording:  
 Help, I'm in here.
@@ -1758,8 +1758,11 @@ Help, I'm in here.
 [01:26:30] Art Bell:  
 Oh yeah.
 
+[01:26:33] Brendan Cook (recording):  
+Is anybody in here?
+
 [01:26:33] EVP recording:  
-Is anybody in here? Help, I'm in here. Help, I'm in here.
+Help, I'm in here. Help, I'm in here.
 
 [01:26:45] Art Bell:  
 Oh, gee. That's, I guess, what you would expect to hear from somebody in a jail, right?
@@ -1792,7 +1795,13 @@ So, I mean, I would imagine a lot of prisoners. That's all they know. You know, 
 Well, here is a little hell for you then, repetition.
 
 [01:27:48] EVP recording:  
-Help, I'm in here. Is anybody in here? Help, I'm in here. Help, I'm in here.
+Help, I'm in here.
+
+[01:27:48] Brendan Cook (recording):  
+Is anybody in here?
+
+[01:27:48] EVP recording:  
+Help, I'm in here. Help, I'm in here.
 
 [01:28:05] Art Bell:  
 A little hellish repetition. The two of you. Do you think? You don't think that all people, when they die, become stuck here? Do you?
@@ -1813,13 +1822,13 @@ Correct.
 Okay. All right. We've got yet another one. This is Brendan. I guess this is you, huh?
 
 [01:28:50] Brendan Cook:  
-Yes, actually, it is. And what you're going to hear is me just saying, " Okay, let's go see if Barb's upstairs." This was actually in that mausoleum that we do quite well. We did quite a bit of recording in. We don't so much anymore because we can't really get access. But I, you know, I'm downstairs with... it might have been my wife at the time. Again, this may have been 15 years ago.
+Yes, actually, it is. And what you're going to hear is me just saying, "Okay, let's go see if Barb's upstairs." This was actually in that mausoleum that we do quite well. We did quite a bit of recording in. We don't so much anymore because we can't really get access. But I, you know, I'm downstairs with... it might have been my wife at the time. Again, this may have been 15 years ago.
 
 [01:29:14] Art Bell:  
 Okay.
 
 [01:29:14] Brendan Cook:  
-So yeah, I say, hey, let's go see if Barb's upstairs, and this child says, and it's interesting because this was in the middle of the night. We had no flashlights on and no lights on in this mausoleum. So, if you can imagine being in this marble tomb that is pitch black, this child says, " I can't see."
+So yeah, I say, hey, let's go see if Barb's upstairs, and this child says, and it's interesting because this was in the middle of the night. We had no flashlights on and no lights on in this mausoleum. So, if you can imagine being in this marble tomb that is pitch black, this child says, "I can't see."
 
 [01:29:36] Art Bell:  
 All right, and that's what you're listening for, folks.
@@ -1861,7 +1870,7 @@ All right, let's see if Barb's upstairs.
 I can't see. I can't see. I can't see.
 
 [01:30:46] Art Bell:  
-You know what else it is? It's the plaintive. It's kind of a plaintive tone. It's a very young child, and it obviously is a plaintive tone, almost crying, saying, " I can't see." Very distressed. Very distressed. Yes, I would agree with that completely. That makes it so hard to take. You two, hold on. Listen to this. A man checked into a hotel. There was a computer in his room, so he decided to send mail to his wife. He accidentally typed in the wrong email address, and without realizing it, he sent that mail to a widow who had just returned from her husband's funeral. The woman decided to check her mail, expecting condolence messages from relatives and friends. After reading the first message, she passed out, fainted. The son rushed into the room, found his mom on the floor, saw the computer screen which read, " To my loving wife, I know you're surprised to hear from me. They have computers here, and we are allowed to send mails to loved ones. I've just been checked in. How are you and the kids? The place is really nice, but I'm lonely here. I've made necessary arrangements for your arrival tomorrow. Expecting you, darling. Can't wait to see you." Oh God. Oh well, I had to lighten it up somehow. My wife actually showed that to me earlier. Incredible. All right, well, back to the bad stuff or the good stuff, depending on how you look at it.
+You know what else it is? It's the plaintive. It's kind of a plaintive tone. It's a very young child, and it obviously is a plaintive tone, almost crying, saying, "I can't see." Very distressed. Very distressed. Yes, I would agree with that completely. That makes it so hard to take. You two, hold on. Listen to this. A man checked into a hotel. There was a computer in his room, so he decided to send mail to his wife. He accidentally typed in the wrong email address, and without realizing it, he sent that mail to a widow who had just returned from her husband's funeral. The woman decided to check her mail, expecting condolence messages from relatives and friends. After reading the first message, she passed out, fainted. The son rushed into the room, found his mom on the floor, saw the computer screen which read, "To my loving wife, I know you're surprised to hear from me. They have computers here, and we are allowed to send mails to loved ones. I've just been checked in. How are you and the kids? The place is really nice, but I'm lonely here. I've made necessary arrangements for your arrival tomorrow. Expecting you, darling. Can't wait to see you." Oh God. Oh well, I had to lighten it up somehow. My wife actually showed that to me earlier. Incredible. All right, well, back to the bad stuff or the good stuff, depending on how you look at it.
 
 [01:32:36] Barbara McBeath:  
 Art.
@@ -1933,13 +1942,13 @@ I believe it was too.
 Yeah. All right. Let's move on to the next one. We've got you know a lot of people calling wanting to talk, and I want to get them on the air with you all. But let's get through what we have. This next one, Barbara, either one of you.
 
 [01:34:40] Barbara McBeath:  
-Me, Brendan, Barbara, and Roger all recorded this, and it says, " You guys dead?"
+Me, Brendan, Barbara, and Roger all recorded this, and it says, "You guys dead?"
 
 [01:34:48] Art Bell:  
 You guys dead? Really?
 
 [01:34:51] Barbara McBeath:  
-This was in a cemetery, and Jenny recorded it, and she's saying who is present, and she says, " Me, Brendan, Barbara, and Roger."
+This was in a cemetery, and Jenny recorded it, and she's saying who is present, and she says, "Me, Brendan, Barbara, and Roger."
 
 [01:35:04] Art Bell:  
 Okay, here we go. You're listening for you guys dead. See if you hear it. Come on, go.
@@ -1954,7 +1963,7 @@ You guys dead? You guys dead? You guys dead?
 Oh yeah, that's what it says. All right, you guys dead.
 
 [01:35:29] Barbara McBeath:  
-Asking a question.
+It's asking a question.
 
 [01:35:32] Art Bell:  
 You think it's a question?
@@ -2014,7 +2023,7 @@ The second to the last one.
 Yeah.
 
 [01:36:54] Barry Boris:  
-Okay. We're leaving a local funeral home, and Brendan says, " I can hear from back here." I think he heard something audibly. And this recording comes on and says, " We're not done." It's a woman's voice.
+Okay. We're leaving a local funeral home, and Brendan says, "I can hear from back here." I think he heard something audibly. And this recording comes on and says, "We're not done." It's a woman's voice.
 
 [01:37:08] Art Bell:  
 Meaning they're not done, I guess. All right, here it comes.
@@ -2056,7 +2065,7 @@ I can hear it from back here.
 We're not done. We're not done. We're not done.
 
 [01:38:10] Art Bell:  
-We're not done. So the clear implication, I guess, was there if you could have heard that at the time, you probably would have stuck around because you would figured there's more to go.
+We're not done. So the clear implication, I guess, was there if you could have heard that at the time, you probably would have stuck around because you would have figured there's more to go.
 
 [01:38:22] Barbara McBeath:  
 That's right. See, and we were leaving. We were packing up our equipment and leaving this funeral home.
@@ -2065,7 +2074,7 @@ That's right. See, and we were leaving. We were packing up our equipment and lea
 I would have been throwing the stuff in the suitcase and running. Incredible stuff.
 
 [01:38:39] Barry Boris:  
-I feel like that myself sometimes.
+I feel like that myself sometimes, Art.
 
 [01:38:41] Art Bell:  
 Do you? It's good to hear that. Frequently, the GIS members do not admit real fright.
@@ -2089,7 +2098,7 @@ Ah, I don't know. I actually have probably as a fill-in, but that's about it. I'
 Or he's been working.
 
 [01:39:13] Art Bell:  
-Okay. All right. One more time with this next one, and I think we're listening for a ghost voice to say something like " Meet me out back."
+Okay. All right. One more time with this next one, and I think we're listening for a ghost voice to say something like "Meet me out back."
 
 [01:39:29] Barbara McBeath:  
 Yeah. Are you ready to do that one?
@@ -2098,7 +2107,7 @@ Yeah. Are you ready to do that one?
 I am. You want to set it up?
 
 [01:39:34] Barbara McBeath:  
-We were at a mausoleum, and you can hear Jenny. She recorded this, and she's asking Brendan for his flashlight. She says, " Can I see your light?" And Brendan replies, " Here." And this EVP, this woman said, " Meet me out back."
+We were at a mausoleum, and you can hear Jenny. She recorded this, and she's asking Brendan for his flashlight. She says, "Can I see your light?" And Brendan replies, "Here." And this EVP, this woman said, "Meet me out back."
 
 [01:39:56] Art Bell:  
 Okay, here we go.
@@ -2308,13 +2317,13 @@ About four months ago, we had a disembodied voice come to our front door.
 Oh.
 
 [01:47:30] Caller 3 (Michelle):  
-Basically, it was around four o'clock in the afternoon, and I was expecting one of the parents to come and pick up their child. And the child's only like 14 months. Anyway, so we're I was just washing my hands, and I heard this " Hello!" like this.
+Basically, it was around four o'clock in the afternoon, and I was expecting one of the parents to come and pick up their child. And the child's only like 14 months. Anyway, so we're I was just washing my hands, and I heard this "Hello!" like this.
 
 [01:47:49] Art Bell:  
 Yes.
 
 [01:47:49] Caller 3 (Michelle):  
-And so the baby actually thought that it was its mother, and so he crawled to the door. I walked to the door, and two other children ran to the door. And she was nowhere to be seen. And we so subsequently, the little baby just started to cry. So I picked him up. Anyway, she turned up some 15 minutes later, and I said to her, " Were you here, you know, 15 minutes ago?" And she said, " No." And I said, " Are you sure?" She said, " Absolutely. I've only just arrived." And I said, " Okay," but she said, " Oh, he's crying." I said, " Yes, he's crying because he thought you were at the door 15 minutes ago, as we all did." And she has an actually quite a distinctive voice, so I don't know whether it was a time slip or a ghost because we have you know had a number of things over the years happen, playing tricks on us, like a practical joke. So, yeah, that's my tale.
+And so the baby actually thought that it was its mother, and so he crawled to the door. I walked to the door, and two other children ran to the door. And she was nowhere to be seen. And we so subsequently, the little baby just started to cry. So I picked him up. Anyway, she turned up some 15 minutes later, and I said to her, "Were you here, you know, 15 minutes ago?" And she said, "No." And I said, "Are you sure?" She said, "Absolutely. I've only just arrived." And I said, "Okay," but she said, "Oh, he's crying." I said, "Yes, he's crying because he thought you were at the door 15 minutes ago, as we all did." And she has an actually quite a distinctive voice, so I don't know whether it was a time slip or a ghost because we have you know had a number of things over the years happen, playing tricks on us, like a practical joke. So, yeah, that's my tale.
 
 [01:48:52] Art Bell:  
 Okay. Well, here's a good question then for our guests, and that is, if you hear something in the audible range, if you actually hear it with your ear, I would assume, for example, that when you record it, if your ear was in the right place, listening carefully enough, you would hear it with your ear. Is that correct or not?
@@ -2386,19 +2395,19 @@ Yes, that's correct.
 So it-
 
 [01:51:15] Barbara McBeath:  
-And it was very confusing because I can remember the time that Brendan had had the earphones on, and we were talking, and he said, " I think I just heard an EVP." We were sitting around our table in our kitchen. Barry, were you there that night?
+And it was very confusing because I can remember the time that Brendan had had the earphones on, and we were talking, and he said, "I think I just heard an EVP." We were sitting around our table in our kitchen. Barry, were you there that night?
 
 [01:51:36] Barry Boris:  
 No, but I remember up in Montana another incident where he tried that out.
 
 [01:51:43] Art Bell:  
-Okay, you got to speak up, good and loud. We've got a very weak connection with you guys.
+Okay, you've got to speak up, good and loud. We've got a very weak connection with you guys.
 
 [01:51:47] Barry Boris:  
 We had another trip in Montana where Brendan was experimenting with that to actually audibly hear it.
 
 [01:51:55] Art Bell:  
-Real time.
+In real time.
 
 [01:51:56] Barry Boris:  
 In real time.
@@ -2417,16 +2426,16 @@ Well, you probably heard of all the lice, the mutant lice that has been going ar
 Here come some calls going to Sydney, I think, Nova Scotia. You are on the air with the GIS. Hi.
 
 [01:56:22] Caller 5:  
-Perfect. Hi. Great show. I'm really enjoying this topic. Question: One of your earlier tracks that you played was " Let Me Go."
+Perfect. Hi. Great show. I'm really enjoying this topic. Question: One of your earlier tracks that you played was "Let Me Go."
 
 [01:56:30] Art Bell:  
 Yes.
 
 [01:56:31] Caller 5:  
-Think it was. To me, it sounded almost like it was something being said backwards, like it was being played backwards. Have you ever received any noises that like- Have you ever played any of this backwards? Do you ever maybe inaudible noise maybe backwards because it just had that feel like playing a record backwards or something just for that particular one. So I was wondering.
+I think it was. To me, it sounded almost like it was something being said backwards, like it was being played backwards. Have you ever received any noises that like- Have you ever played any of this backwards? Do you ever maybe inaudible noise maybe backwards because it just had that feel like playing a record backwards or something just for that particular one. So I was wondering.
 
 [01:56:56] Barry Boris:  
-I'll take this one. We actually have. It isn't something that we did on a regular basis because we're trying to prove one thing, and by playing it reverse, we didn't want to take away from that. But we were at a local well, was a bookstore at one time, and they were doing new age stuff, and I actually recorded something that we couldn't audibly make out what it was saying, and when we played it in reverse, it said, " Now you can hear it."
+I'll take this one. We actually have. It isn't something that we did on a regular basis because we were trying to prove one thing, and by playing it reverse, we didn't want to take away from that. But we were at a local, well, it was a bookstore at one time, and they were doing new age stuff, and I actually recorded something that we couldn't audibly make out what it was saying, and when we played it in reverse, it said, "Now you can hear it."
 
 [01:57:27] Caller 5:  
 Wow. Okay. Did you have that one? Is there any way you can play that one for us tonight?
@@ -2693,7 +2702,7 @@ Yeah, you guys dead.
 It was a question, right?
 
 [02:06:59] Caller 10 (Jeremy):  
-Right, and yeah, that was it. And it sounded to me, and I'm on Twitter, and I was trying to find out if anybody else can confirm what I'm hearing. It sounded to me like she said, " You guys done." That's what it sounded like to me. If you could play that one more time for me,
+Right, and yeah, that was it. And it sounded to me, and I'm on Twitter, and I was trying to find out if anybody else can confirm what I'm hearing. It sounded to me like she said, "You guys done." That's what it sounded like to me. If you could play that one more time for me,
 
 [02:07:14] Art Bell:  
 I can't. It's buried in a computer right now. So
@@ -2717,7 +2726,7 @@ Hi, Art. Thanks for taking my call. Longtime listener, first time caller. Your g
 Really, really, really. How did you do?
 
 [02:07:53] Caller 11:  
-I'm still listening to all the data I recorded. I wanted. I went to a famous place that everybody, a lot of people have heard of. Your guests may have even went there. I went to Waverly Hills in Louisville, Kentucky. They said that's one of the most active places. I bought a Spirit Box 11, which I'm going to take my answer off the air. I wanted your guest's opinion of Spirit Box 7, Spirit Box 11. If somebody once told me that they're kind of like Ouija board, and if that's the case, I'm not going to be using it anymore.
+I'm still listening to all the data I recorded. I wanted. I went to a famous place that everybody, a lot of people have heard of. Your guests may have even went there. I went to Waverly Hills in Louisville, Kentucky. They said that's one of the most active places. I bought a Spirit Box 11, which I'm going to take my answer off the air. I wanted your guest's opinion of Spirit Box 7, Spirit Box 11. If somebody once told me that they're kind of like a Ouija board, and if that's the case, I'm not going to be using it anymore.
 
 [02:08:32] Art Bell:  
 All right, it's a good question. We're so short on- on spirit boxes, Barbara. Either one of you, actually.
@@ -2828,7 +2837,7 @@ Can you hear me?
 Thank you. Yes.
 
 [02:12:32] Caller 13:  
-All right. Well, I just got one quick question for you, Mr. Bell, and for your two guests there. If you were to take your EVP devices, your recording devices, out over the ocean, you know, like out on the sea, over say, like by the Bermuda Triangle, or over an old famous shipwreck or something.
+All right. Well, I've just got one quick question for you, Mr. Bell, and for your two guests there. If you were to take your EVP devices, your recording devices, out over the ocean, you know, like out on the sea, over say, like by the Bermuda Triangle, or over an old famous shipwreck or something.
 
 [02:12:52] Art Bell:  
 Right.
