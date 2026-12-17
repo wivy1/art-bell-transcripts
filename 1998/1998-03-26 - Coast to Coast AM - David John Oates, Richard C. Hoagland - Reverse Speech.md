@@ -5,7 +5,7 @@
 **Topic:** Reverse Speech  
 
 [00:00:00] Art Bell:  
-All right, Dan Rather announced, and I guess it is true. If Dan says that, it must be true, right? That the rotation of the Earth actually is slowing down due to the effects of El Nino. Now I don't know what any of this means. The Earth's rotation is slowing down. Excuse me. That's what they say. It's slowing down. And I honestly don't know what it means. I've got a fax here from Richard C. Hoagland who says, "Art, the rotation slowdown is not El Nino. It is directly due to hyperdimensional physics. Of course, it is. We'll explain during our segment later this morning." Okay. Well, it's occurring as El Nino is occurring, and then I also want to know if anybody can explain what it means that the Earth is slowing down. That's really weird, really, really weird. The other item is, and I'll leave it up there for about another half hour. I have received in today's mail the Stephen Gibbs time machine, the coils, the a giant electromagnets, the machine itself. I've got it all. The only question is now, oh, what to do? To try it, and already I get feedback here. Don't do it. You have an obligation not to use the time machine till after the cruise, especially since I just found out my mother and sister have signed on to go. That's one side of it. The other side is that it was that was from Elaine, and she's in Canada. Yeah, please take Ontario, Montreal. And then this art, please try the time machine. Let's do it while you're on the air with the studio cam on, so you can describe to us what you're doing and what you're feeling, and we can see you. It'll make for great radio. From David, the opera singer in Las Vegas. So on the heels of all this news about NASA and JPL, suddenly, and I'm telling you, I'm telling you, you can believe it. You are the ones who got that done. Now, what it means? It's like they're slowing down. Who knows? All right, just a brief intro. I have to do this, and I know it's tiresome to those of you who know David Oates so well. But David John Oates discovered reverse speech. He is the father of reverse speech. It is a process, a very simple process in which you simply tape somebody speaking, as I am now speaking, and then you reverse it and you look for relevant, coherent words and/or sentences in reverse, and these are from the other side of your brain and they definitely reflect the truth. That is what David says. If somebody is lying, it will be apparent they are lying in reverse. If they are telling the truth, they will be whatever they say in reverse will also come out the same way, and the truth is revealed. David has done all his life speech research. He has a bit of a speech impediment, although lately it seems like it's been going away to me, and that started him into the research of speech and led to this whole thing. He has been suggested to be nominated for a Nobel Prize for reverse speech. Here is David John Oates. David, welcome.
+All right, Dan Rather announced, and I guess it is true. If Dan says that, it must be true, right? That the rotation of the Earth actually is slowing down due to the effects of El Nino. Now I don't know what any of this means. The Earth's rotation is slowing down. Excuse me. That's what they say. It's slowing down. And I honestly don't know what it means. I've got a fax here from Richard C. Hoagland who says, "Art, the rotation slowdown is not El Nino. It is directly due to hyperdimensional physics. Of course, it is. We'll explain during our segment later this morning." Okay. Well, it's occurring as El Nino is occurring, and then I also want to know if anybody can explain what it means that the Earth is slowing down. That's really weird, really, really weird. The other item is, and I'll leave it up there for about another half hour. I have received in today's mail the Steven Gibbs time machine, the coils, the a giant electromagnets, the machine itself. I've got it all. The only question is now, oh, what to do? To try it, and already I get feedback here. Don't do it. You have an obligation not to use the time machine till after the cruise, especially since I just found out my mother and sister have signed on to go. That's one side of it. The other side is that it was that was from Elaine, and she's in Canada. Yeah, please take Ontario, Montreal. And then this art, please try the time machine. Let's do it while you're on the air with the studio cam on, so you can describe to us what you're doing and what you're feeling, and we can see you. It'll make for great radio. From David, the opera singer in Las Vegas. So on the heels of all this news about NASA and JPL, suddenly, and I'm telling you, I'm telling you, you can believe it. You are the ones who got that done. Now, what it means? It's like they're slowing down. Who knows? All right, just a brief intro. I have to do this, and I know it's tiresome to those of you who know David Oates so well. But David John Oates discovered reverse speech. He is the father of reverse speech. It is a process, a very simple process in which you simply tape somebody speaking, as I am now speaking, and then you reverse it and you look for relevant, coherent words and/or sentences in reverse, and these are from the other side of your brain and they definitely reflect the truth. That is what David says. If somebody is lying, it will be apparent they are lying in reverse. If they are telling the truth, they will be whatever they say in reverse will also come out the same way, and the truth is revealed. David has done all his life speech research. He has a bit of a speech impediment, although lately it seems like it's been going away to me, and that started him into the research of speech and led to this whole thing. He has been suggested to be nominated for a Nobel Prize for reverse speech. Here is David John Oates. David, welcome.
 
 [00:03:46] David John Oates:  
 Thank you very much for having me back again, Art.
@@ -1602,7 +1602,7 @@ That I got the picture, or that you see, I actually have to target the pictures.
 [01:46:31] David John Oates:  
 Okay. Now we got two reversals. First one says they shifted the rocket.
 
-[01:46:35] Michael Malin:  
+[01:46:35] Michael Malin (reversed recording):  
 That's my. Just a little, but it goes slowly.
 
 [01:46:37] David John Oates:  
@@ -1611,7 +1611,7 @@ I'm sorry, I deleted that one. We're going to do with this one. I found. Who hea
 [01:46:56] Art Bell:  
 I hear that.
 
-[01:46:57] Michael Malin:  
+[01:46:57] Michael Malin (reversed recording):  
 That's my. Just a little, but it goes slowly.
 
 [01:46:59] Art Bell:  
@@ -1879,7 +1879,7 @@ Okay. You doubt it.
 Very clearly, they make you doubt it.
 
 [02:00:27] David John Oates:  
-Which is a whole which is a whole public a demeanor and approach, at least on the official level, to the UFO field.
+Which is the whole public demeanor and approach, at least on the official level, to the UFO field.
 
 [02:00:35] Art Bell:  
 Right.
@@ -1960,7 +1960,7 @@ Okay. Now this one here, he's talking about if aliens. I think it was aliens, an
 And my nation was admitted to the United Nations. I would wear a suit and a tie, or at least learn how to use the devices that were present in the UN, the microphones and other things.
 
 [02:03:48] David John Oates:  
-Okay, and backwards he says, " Offer gunmen, are we in it?
+Okay, and backwards he says, "Offer gunmen, are we in it?"
 
 [02:03:54] Ed Dames (reversed recording):  
 Offer gunmen, are we in it? Offer gunmen, are we in it? Offer gunmen, are we in it?
@@ -2056,7 +2056,7 @@ Are we going to make it through it? I remember the last program. You said finall
 That was the solar event that we're perceiving in the future that annihilates a lot of life on Earth. Yes.
 
 [02:08:58] David John Oates:  
-Okay. Now this is actually a metaphor, but it's a very obvious metaphor. You're talking about annihilation. I think this is very important to play quickly. He says, " Never a loss at Eve's soul. Eve is new life, new beginning. This we will not lose through this. We will begin again.
+Okay. Now this is actually a metaphor, but it's a very obvious metaphor. You're talking about annihilation. I think this is very important to play quickly. He says, "Never a loss at Eve's soul." Eve is new life, new beginning. This we will not lose through this. We will begin again.
 
 [02:09:17] Ed Dames (reversed recording):  
 Never a loss at the soul. Never a loss at the soul.
@@ -2077,7 +2077,7 @@ Yes,
 That limits the geographical area to North America, and we know that when we perceive, let's say, Mammoth Mountain blowing its top, that that is the next volcanic eruption.
 
 [02:10:34] David John Oates:  
-Now, once again, we have the word " warn." Again, hope you know I warn you.
+Now, once again, we have the word "warn." Again, hope you know I warn you.
 
 [02:10:39] Ed Dames (reversed recording):  
 Hope you know I warn you. Hope you know I warn you.
@@ -2155,7 +2155,7 @@ Okay. Now we're getting onto. He's talking about a Stargate that he has found he
 There is a thing. There is a I'll call it a thing for all intents and purposes that's already in place and essentially has been waiting for waiting for someone to find it.
 
 [02:15:14] David John Oates:  
-He refers to a Stargate, I think he he said that, and then the back of it says that heals NASA.
+He refers to a Stargate, I think he said that, and then the back of it says that heals NASA.
 
 [02:15:20] Ed Dames (reversed recording):  
 The heals NASA.
@@ -2173,7 +2173,7 @@ Okay. So we're just looking at some very straightforward, simple reversals here.
 There are sanctuaries, evidently, that are places where that will be less affected by the Mad Max scenario. I've talked about these before too.
 
 [02:15:57] David John Oates:  
-And backwards, he says, "Damn the love," or it could be " Damn the love." I was hearing this one both ways. They have to sell. In other words, get out. You know, forget your attachment. Move, sell, get to a safe place. Damn the love. They have to sell.
+And backwards, he says, "Damn the love," or it could be "Damn the love." I was hearing this one both ways. They have to sell. In other words, get out. You know, forget your attachment. Move, sell, get to a safe place. Damn the love. They have to sell.
 
 [02:16:14] Ed Dames:  
 Damn the. That's the help. Damn the. That's the help. Damn the. That's the help. Okay. Yes.
@@ -2631,10 +2631,10 @@ If it works,
 Well, yeah.
 
 [02:43:01] Caller 10 (Mike):  
-Where will you be? And
+Where will you be?
 
 [02:43:03] Art Bell:  
-When will I be?
+And when will I be?
 
 [02:43:04] Caller 10 (Mike):  
 Oh, I also emailed James Redfield. You mentioned you might like to have him as a guest. Thank you. And mentioned that you'd like to have him on. He hasn't gotten back to me, but if he does, I'll email you and let you know.
@@ -2703,7 +2703,7 @@ Because I believe you said once. And it may not be Excalibur, but
 You've got a really it's just like Excalibur. You've got a good memory.
 
 [02:45:41] Caller 11 (Magic Christian):  
-And then the last one was sometime back here, pretty recently, within the last couple of months, I think. He said you got a crown.
+And then the last one was sometime back here, pretty recently, within the last couple of months, I think, you said you got a crown.
 
 [02:45:50] Art Bell:  
 That's true.
@@ -2730,7 +2730,7 @@ I believe in good and evil, whether they are represented by angels and devils or
 Okay.
 
 [02:46:30] Art Bell:  
-Well, I consider I consider it possible.
+Well, I consider it possible.
 
 [02:46:33] Caller 11 (Magic Christian):  
 I am a Bible believing Christian. Yep. Therefore, you know I do. And the thing that I want people to keep in mind when you're talking about this reverse speech, I believe that there is something to it, but I also believe that it can be misused by demons. And here's my background for it. Do you remember the movie The Exorcist?
@@ -2757,7 +2757,7 @@ Dural.
 Yes.
 
 [02:47:11] Caller 11 (Magic Christian):  
-And he was messing around with him, and he ended up playing them backward.
+And he was messing around with them, and he ended up playing them backward.
 
 [02:47:14] Art Bell:  
 Yep.
