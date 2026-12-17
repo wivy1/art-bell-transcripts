@@ -571,10 +571,10 @@ It was specifically written out in 500 and something at a council that took plac
 Sort of like the 16th Amendment, which a lot of people say never was ratified. All right, Doctor Snow, stay right there. Break time, bottom of the hour. From an area very near Dreamland, this is Dreamland.
 
 [00:53:14] Ross Mitchell:  
-Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:53:59] Art Bell:  
-It is indeed Dreamland underway. Doctor Chet Snow, just back from France, is my guest, a doctorate in sociology and history, and man who's talking to us about, well, this evening prophecy, which is a fascinating area, based on future life progression, and worryingly in agreement with a lot of other people who have recently predicted near-term events. And we'll get back to him just second. 
+It is indeed Dreamland underway. Doctor Chet Snow, just back from France, is my guest, a doctorate in sociology and history, and man who's talking to us about, well, this evening prophecy, which is a fascinating area, based on future life progression, and worryingly in agreement with a lot of other people who have recently predicted near-term events. And we'll get back to him in just a second. 
 
 Doctor Chet Snow. Doctor, are you there?
 
