@@ -692,7 +692,7 @@ Well, it is both because the proximity to the person is really what the factor i
 67%. Yes.
 
 [01:09:39] Joyce Riley:  
-You are not hearing that on CNN. You are not hearing that they have started a Gulf War baby registry because there are so many deformed babies. These babies are born with no arms, no legs. This is called Golden Har syndrome. You're not even hearing anything about this.
+You are not hearing that on CNN. You are not hearing that they have started a Gulf War baby registry because there are so many deformed babies. These babies are born with no arms, no legs. This is called Goldenhar syndrome. You're not even hearing anything about this.
 
 [01:09:54] Art Bell:  
 You're right. I haven't heard anything about it. How much is 67
@@ -1067,7 +1067,7 @@ Well, just like fifteen thousand can die, and no one knows that because they are
 But not at that rate, Joyce. Not at that rate, and that's that's easily documentable when you're talking about sick Gulf War vets and 67 percent. That's over two thirds having deformed children. That's that's incredible.
 
 [01:36:12] Joyce Riley:  
-Now we're not talking about massive deformities. We're talking of some type of a congenital deformity. It may be a urinary tract deformity. It may be a club foot. We're not talking about golden hair in every child. Please don't misunderstand that. But Dr. Betty McDece of Orlando, Florida, has started the Gulf War Baby Registry. There is a 1-800 number that exists. You can contact Dr. McDece about information on the Gulf War babies. The tragedy is Dan Rather is not telling you about it, so it doesn't exist to the American people.
+Now we're not talking about massive deformities. We're talking of some type of a congenital deformity. It may be a urinary tract deformity. It may be a club foot. We're not talking about Goldenhar in every child. Please don't misunderstand that. But Dr. Betty Mekdeci of Orlando, Florida, has started the Gulf War Baby Registry. There is a 1-800 number that exists. You can contact Dr. Mekdeci about information on the Gulf War babies. The tragedy is Dan Rather is not telling you about it, so it doesn't exist to the American people.
 
 [01:36:44] Art Bell:  
 Well, that's for sure. All right, hold on, Joyce. We'll be right back to you. My guest is Joyce Riley. If this one has not shaken you up, then you are unshakable. If you'd like a copy of this program, it's going to be a three-hour show. You can get it by calling beginning now 1-800-917-4278. Let me give you that number again 1-800-917-4278. This is CBC. Back now to Joyce Riley in Houston, Texas. Joyce, still there?
@@ -1250,13 +1250,13 @@ Yes.
 My husband was in Vietnam, and he has all the same problems that this man that called you has. And also, we just had a child that she's 15 months old now, and she only has one lung, and she she has pulmonary stenosis in her right lung, and she her one lung that is functioning is not functioning normally. It's got small airways and stuff. And my husband, I was wondering that this disease with the Gulf War veterans sounds to be like a lot like what the Vietnam veterans are experiencing. And if there's anything anywhere that I could get in touch with anyone. If Joyce knows of anyone that I can get in touch with, that could tell me a little more, or my daughter's doctor, a little more about her case, because she is the only child that has been born with this type of deformity in her in her lungs that they know of. They cannot, and she was was in Texas Children's Hospital. She's had the best doctors from Baylor College.
 
 [01:46:05] Joyce Riley:  
-Okay, I would tell you that you can call this one eight hundred number. It's the Go For Baby Registry one eight hundred three one three two two three two. That is in Florida.
+Okay, I would tell you that you can call this one eight hundred number. It's the Gulf War Baby Registry, 1-800-313-2232. That is in Florida.
 
 [01:46:18] Caller 12 (Lori):  
 Yes, yes, I already did that. Okay, she's been registered for months, ma'am.
 
 [01:46:22] Joyce Riley:  
-Okay, well, we're spying, and and if you will look in the special investigation that was done by Life Magazine, it tells about the Go For Babies that have been born deformed. It's a color picture on the front that shows a child with no arms, no legs, and in there they discuss the babies that were born with some of their organs in the wrong place and something's missing. So, other than that, I really can't say. But you know, this has got to stop. You know, the experimentation that has gone on with our military is costing lives and costing heartache that most Americans know nothing about.
+Okay, well, we're finding, and and if you will look in the special investigation that was done by Life Magazine, it tells about the Gulf War babies that have been born deformed. It's a color picture on the front that shows a child with no arms, no legs, and in there they discuss the babies that were born with some of their organs in the wrong place and something's missing. So, other than that, I really can't say. But you know, this has got to stop. You know, the experimentation that has gone on with our military is costing lives and costing heartache that most Americans know nothing about.
 
 [01:46:53] Caller 12 (Lori):  
 You're absolutely right, and I commend you for what you're doing. All right, thank you.
