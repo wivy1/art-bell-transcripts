@@ -601,7 +601,8 @@ Yes, of course.
 [00:46:51] Ingo Swann:  
 We were talking about the speed that these perceptions take place with. You know, they're really fast most of the time. And so he, I was saying, you know, who understands this kind of thing? And so he mentioned Dr. Harold Puthoff, whom I'd never heard of, who was interested, a physicist interested in tachyon theories. So I eventually wrote him a letter, and he called up right away and was interested because he had made a proposal to do to find new ways of looking at information transference among people and things, and I it just turned out that my letter sort of fell into that category, so that's how this began. And he was working at SRI, the Stanford Research Institute.
 
-[00:47:45] Art Bell:   Stanford. Mm-hmm.
+[00:47:45] Art Bell:  
+Stanford. Mm-hmm.
 
 [00:47:47] Ingo Swann:  
 Eventually invited me out there to talk and what we call play around, and that's how we came together.
