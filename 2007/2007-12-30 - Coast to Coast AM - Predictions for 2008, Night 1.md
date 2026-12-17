@@ -1972,7 +1972,13 @@ Some comet in the skies, some crash into Earth, that kind of thing.
 I don't know, but I think it'll be something as magical as stars lining up, or yeah, I would say let's go with the meteorite or a large object heading towards the Earth that could endanger all the human species, unless we put all of our heads together and all the sophisticated countries are able to get up there and try to move it.
 
 [01:52:03] Art Bell:  
-Okay, all right, got it down. Mayan calendar ends early, and some major event comes along with it. He thinks it's about to tick to an end. I always thought maybe just you know the Mayans just got sick of making calendars. You know, maybe something else came along and they just stopped. And they, you know, like many others, they thought, well, what the heck? We've gone far enough here. We're never going to live to see any of this anyway. Wildcard line, you're on the air. Hello. Hello. Yes, sir.
+Okay, all right, got it down. Mayan calendar ends early, and some major event comes along with it. He thinks it's about to tick to an end. I always thought maybe just you know the Mayans just got sick of making calendars. You know, maybe something else came along and they just stopped. And they, you know, like many others, they thought, well, what the heck? We've gone far enough here. We're never going to live to see any of this anyway. Wildcard line, you're on the air.
+
+[01:52:32] Caller 39:  
+Hello? Hello?
+
+[01:52:34] Art Bell:  
+Yes, sir.
 
 [01:52:35] Caller 39:  
 Yeah, I was trying to get Art Bell.
