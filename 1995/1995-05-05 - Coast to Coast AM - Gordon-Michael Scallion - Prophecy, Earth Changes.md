@@ -1500,10 +1500,10 @@ But that will be then, and that and this, of course, is is now. And right now, t
 That is what I see, and I see our subtle bodies being totally drained. They're just being drained from environmental and what I call, you know, just psychic pollution.
 
 [02:24:15] Art Bell:  
-All right. Very quickly, back to the phones. East of the Rockies, you're on the air with Gordon-Michael Scallion.
+All right. Very quickly, back to the phones. East of the Rockies, you're on the air with Gordon-Michael Scallion. Hello.
 
 [02:24:20] Caller 5 (Neil):  
-Hello. Yes. Hi. This is Neil from Springfield, Illinois.
+Yes. Hi. This is Neil from Springfield, Illinois.
 
 [02:24:23] Art Bell:  
 Yes, sir.
