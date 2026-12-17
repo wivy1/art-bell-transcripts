@@ -218,10 +218,10 @@ And I wanted to comment on the the Schiavo case.
 Yes, sir.
 
 [00:30:07] Caller 5:  
-I agree with your last caller. I believe that the the government, as well as members of Congress, have no say in our in our right to
+I agree with your last caller. I believe that the the government, as well as members of Congress, have no say in our in our right to live.
 
 [00:30:19] Art Bell:  
-Live. Okay, let's back up just a little bit. With respect to the decisions made by multiple courts in Florida, do you agree with those decisions?
+Okay, let's back up just a little bit. With respect to the decisions made by multiple courts in Florida, do you agree with those decisions?
 
 [00:30:30] Caller 5:  
 As far as
@@ -2280,10 +2280,10 @@ See sinusoidal is a regular curve, and this is very this is very asymmetrical. I
 But is it predictable, almost precisely, as in a kind
 
 [02:29:36] Peter Ward:  
-Of? You know, there's there's been some alterations, and it's really related back to the three aspects of of the Earth: its tilt, its obliquity, its eccentricities. It goes around the sun. Milutin Milankovitch years ago was the first to really figure out why there had been glaciations. It's all related to how much sunlight hits us and the distance from the
+Of? You know, there's there's been some alterations, and it's really related back to the three aspects of of the Earth: its tilt, its obliquity, its eccentricities. It goes around the sun. Milutin Milankovitch years ago was the first to really figure out why there had been glaciations. It's all related to how much sunlight hits us and the distance from the sun.
 
 [02:29:58] Art Bell:  
-Sun. And volcanoes seem to have a lot to do with this process, don't they?
+And volcanoes seem to have a lot to do with this process, don't they?
 
 [02:30:03] Peter Ward:  
 They do, but volcanoes again-the heat flow from the Earth is pretty constant over sort of million-year intervals. So we can almost, at least in terms of looking at the ice ages, it's pretty constant. You know, if you take it over year by year, say, " Hey, this year we have volcanoes, next year we don't," but taken over longer time cycles, heat flow is about the same.
