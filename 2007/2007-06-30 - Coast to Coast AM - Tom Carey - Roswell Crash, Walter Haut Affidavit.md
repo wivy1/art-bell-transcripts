@@ -956,7 +956,7 @@ And he was given the Roswell file and they back engineered, re-engineered some i
 All right, you're you're you you want to verify the crash itself?
 
 [01:46:27] Tom Carey:  
-Yes, the crash recovery, up that sort of thing.
+Yes, the crash recovery, cover-up, that sort of thing.
 
 [01:46:31] Art Bell:  
 Would you call this affidavit that I read a little while ago? Smoking gun.
