@@ -95,7 +95,13 @@ All right, I appreciate your call, sir. Thank you.
 Thank you.
 
 [00:24:50] Art Bell:  
-Yes, Mongolian dust, Mongolian dust, delivered by the jet stream and dumped right on us, just like- Well, now you don't suppose it was directed at us in some way, do you? You don't suppose the jet stream could be manipulated in some way by something like, with initials that start with an H? That could never happen. Wildcard line, you're on the air. Hello. Hello. Hello. Hello. Yes. Hello. Yes. Hello. All right. Shall we dance?
+Yes, Mongolian dust, Mongolian dust, delivered by the jet stream and dumped right on us, just like- Well, now you don't suppose it was directed at us in some way, do you? You don't suppose the jet stream could be manipulated in some way by something like, with initials that start with an H? That could never happen. Wildcard line, you're on the air. Hello. Hello. Hello. Hello. Yes. Hello. Yes. Hello.
+
+[00:25:24] Caller 2:  
+All right.
+
+[00:25:25] Art Bell:  
+Shall we dance?
 
 [00:25:26] Caller 2:  
 Hello. Hello. How are you doing?
