@@ -44,7 +44,7 @@ You ought to get them up on the website and let people take a look. And I said, 
 Well, David Barkasy and myself. David's in Florida. He came across these photographs through the sheriff's department down in Sarasota County.
 
 [00:12:23] Art Bell:  
-The sheriff's department, really.
+The sheriff's department, really?
 
 [00:12:25] Loren Coleman:  
 This woman had had visitations from this thing that her husband actually called an orangutan. He had come on her porch a couple times, ate some apples. The third night that it came back, she went out in the backyard, went near what she calls her hedgerow, just pointed her camera in that direction and took these two quick shots. And on December 22nd, she sent the letter to the sheriff's department. They were kind of joking around with it, and David, who's involved in animal welfare, has a snake shop down there, heard about this through the animal control folks and was able to get the photographs and sent them to me. And I had put them on my website a couple days before you, and I think that's where Mr. Aiken probably got.
@@ -59,13 +59,13 @@ Yeah. We've been doing different enhanced versions with some computer extra.
 All right. So everybody who wants to see the enhanced versions, go now up to my website. Just go to the program material for tonight. You'll see Loren Coleman's name and the website will be there. Go over and take a look at the enhanced versions of these. They're incredible photographs, Loren.
 
 [00:13:42] Loren Coleman:  
-Yes, they are. I mean, what really remarkable. And like I was telling you earlier today, when we talked about this, it's when I wrote the book *Mysterious America* and talked about how the really history of the skunk ape has changed in the last twenty years.
+Yes, they are. I mean, what's really remarkable, and like I was telling you earlier today, when we talked about this, is when I wrote the book *Mysterious America* and talked about how the really history of the skunk ape has changed in the last twenty years.
 
 [00:13:57] Art Bell:  
 Wait, slow down already. Okay. What the hell's a skunk ape?
 
 [00:14:00] Loren Coleman:  
-A skunk ape. For about 60 years in the Florida, southern United States, there's been, but what are really chimpanzee, orangutan-like creatures that have been reported? They're smaller than the Pacific Northwest Bigfoot. The Pacific Northwest Bigfoot is from 6 feet to 9 feet tall. These creatures are really in the range of 6.5 feet down to 3 feet. They go on all fours. They sometimes project themselves upward, but they leave a footprint and they look very much like anthropoids, like chimps, like greater apes, as opposed to the traditional Bigfoot, which is really very manlike, very humanoid. They leave a footprint that's with all five toes out straight forwards, the Bigfoot does. These skunk apes really leave footprints in which it looks much more like the human hand. They have a toe that's out to the side, very ape-like. So, but what unfortunately has happened with the kind of the globalization of Bigfoot, everybody you know in Malaysia uses the word Bigfoot to talk about the Yeti or the Yowie or the Skunk Ape. So since the Patterson film, which was filmed in 1967 in California, or Harry and the Henderson, everybody has this image in their head of this gigantic hair-colored, hair-covered creature.
+A skunk ape. For about 60 years in the Florida, southern United States, there's been what are really chimpanzee, orangutan-like creatures that have been reported. They're smaller than the Pacific Northwest Bigfoot. The Pacific Northwest Bigfoot is from 6 feet to 9 feet tall. These creatures are really in the range of 6.5 feet down to 3 feet. They go on all fours. They sometimes project themselves upward, but they leave a footprint and they look very much like anthropoids, like chimps, like greater apes, as opposed to the traditional Bigfoot, which is really very manlike, very humanoid. They leave a footprint that's with all five toes out straight forwards, the Bigfoot does. These skunk apes really leave footprints in which it looks much more like the human hand. They have a toe that's out to the side, very ape-like. So, but what unfortunately has happened with the kind of the globalization of Bigfoot, everybody you know in Malaysia uses the word Bigfoot to talk about the Yeti or the Yowie or the Skunk Ape. So since the Patterson film, which was filmed in 1967 in California, or Harry and the Henderson, everybody has this image in their head of this gigantic hair-colored, hair-covered creature.
 
 [00:15:30] Art Bell:  
 That's right.
@@ -131,13 +131,13 @@ And David Barkasy is an animal welfare person in Sarasota Springs. He had a frie
 Yep. Sorry about that. As I said, a fellow came on the air and said he had been sent this from a friend, right? Who got it from or from a source from a lady in Florida. So that much of it sort of tracked. I don't know whether his story will hold up or not, but he did give us his name, his real name, and so forth. So it is possible, I suppose, it leaked out.
 
 [00:20:14] Loren Coleman:  
-No, there was another. David had another researcher. I went around David's back and went to the sheriff's department, and the sheriff's department gave color Xerox, which came out that way.
+No, there was another. David had… another researcher went around David's back and went to the sheriff's department, and the sheriff's department gave him color Xerox, which came out that way.
 
 [00:20:27] Art Bell:  
 All right. When you first saw this, what was your first reaction? Did you go, "Oh my God, look at this," or "This is what I thought all along," or what?
 
 [00:20:38] Loren Coleman:  
-Well, my first reaction was, I have to be careful. I have to be cautious. These are not the first shots that I saw were not the clear photos, and so I was thinking, well, we've just got another thing that people's trying to get excited about. But the more the closer generation photographs that have been sent to me,
+Well, my first reaction was, I have to be careful. I have to be cautious. These are not… the first shots that I saw were not the clear photos, and so I was thinking, well, we've just got another thing that people's trying to get excited about. But the more the closer generation photographs that have been sent to me,
 
 [00:20:57] Art Bell:  
 Pretty good ones, yes,
@@ -368,13 +368,13 @@ Well, if it beat its chest or rushed toward me, I'd be going. It would work. Yes
 No, no. There's some wonderful pixel analysis people working around the country and in other countries on this photograph, looking at minute details of the fingernails, whether or not there's spaces in some of the teeth. It's getting down to a very fine point,
 
 [00:39:01] Art Bell:  
-And so far it's holding up.
+And so far it's holding up?
 
 [00:39:03] Loren Coleman:  
 So far it's holding up. People who have gone into this, looking at this picture very skeptically, are coming back to me on the third and fourth look, and they're saying, "You know, I'm getting down to the level that there's dimension here. It's not a cardboard cutout. We've got something here."
 
 [00:39:19] Art Bell:  
-This really is an exciting photograph. I thought so when I first saw it, but I've been dealing with the pixel people so long, and that I just I sort of reserve comment, and I say, "Go ahead, tear it apart. Have at it. Here are the photographs. See what you can do."
+This really is an exciting photograph. I thought so when I first saw it, but I've been dealing with the pixel people so long that I just… I sort of reserve comment, and I say, "Go ahead, tear it apart. Have at it. Here are the photographs. See what you can do."
 
 [00:39:33] Loren Coleman:  
 Exactly. We have to do that, and I've been real happy and surprised with what's what have been the initial results.
@@ -389,10 +389,10 @@ Well, I think that we have to look at the predominance of evidence. You know tha
 That is really then exciting stuff, Loren. Do you plan, by the way, to go to Florida at all? Or I suppose obviously if they suddenly were to capture one, I'm sure you'd be down there in a flash.
 
 [00:40:35] Loren Coleman:  
-Right. Well, yeah, I've been to Florida quite often since 1978 on various expeditions, and I plan to go down probably sometime this spring as soon as the there's no ice between here and there. So,
+Right. Well, yeah, I've been to Florida quite often since 1978 on various expeditions, and I plan to go down probably sometime this spring as soon as the… there's no ice between here and there. So,
 
 [00:40:49] Art Bell:  
-By the way, you brought up something else that I hadn't thought of. You're absolutely right. That poor lady who took this photograph, not for obvious reasons, you wouldn't want to give your name, but then to keep people out of your yard, to keep the bubbas out of your yard, you definitely wouldn't want to give your name.
+By the way, you brought up something else that I hadn't thought of. You're absolutely right. That poor lady who took this photograph, for obvious reasons, you wouldn't want to give your name, but then to keep people out of your yard, to keep the bubbas out of your yard, you definitely wouldn't want to give your name.
 
 [00:41:08] Loren Coleman:  
 Exactly. And I mean, it's kind of nice that the Tampa Tribune did publish an article today, and they mentioned David, and they you know did some quotes from experts and different things like that without naming the experts. But there's also this tinge of ridicule in the article.
