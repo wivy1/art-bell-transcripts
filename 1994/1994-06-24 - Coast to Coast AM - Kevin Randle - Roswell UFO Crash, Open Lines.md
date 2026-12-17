@@ -673,7 +673,13 @@ All right, back now to my guest, Kevin Randle, and your questions. Kevin, are yo
 Yes, I am.
 
 [00:56:11] Art Bell:  
-All right, let us go to the telephone, Kevin. On the first-time caller line, you're on the air. Good, good morning. Hello. Hello. Yes, sir.
+All right, let us go to the telephone, Kevin. On the first-time caller line, you're on the air. Good, good morning.
+
+[00:56:19] Caller 3:  
+Hello. Hello.
+
+[00:56:21] Art Bell:  
+Yes, sir.
 
 [00:56:22] Caller 3:  
 I like to be on the air.
