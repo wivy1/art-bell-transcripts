@@ -429,7 +429,7 @@ The archives. And he was predicting some time travel in fifty years.
 And what he said was- Yeah, that's right. I believe he was one, wasn't he, who said that? I asked him where, if time travel is real, where are all the time travelers? And he said, "You will see them at the moment that time travel is invented."
 
 [00:31:39] Caller 7 (GW):  
-Yeah, he was talking about Art's parts and them being from a time machine. That's right. Well, since his sort of his thing on I just gotta say he scared me the other day. But since his thing about the world coming to an end in '99.
+Yeah, he was talking about Art's Parts and them being from a time machine. That's right. Well, since his sort of his thing on I just gotta say he scared me the other day. But since his thing about the world coming to an end in '99.
 
 [00:32:00] Art Bell:  
 Yeah, he didn't quite say that.
