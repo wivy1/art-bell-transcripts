@@ -1544,7 +1544,7 @@ And that would would would they let that happen? Could they be so irresponsible 
 [01:47:28] Andrew Gause:  
 Well, yes. I mean,
 
-[01:47:30] Unknown Speaker 7:  
+[01:47:30] Andrew Gause:  
 Because
 
 [01:47:31] Art Bell:  
@@ -1952,7 +1952,7 @@ Yeah, we've got that tape. Okay. You can order the Al Bielek. Yeah. How
 [02:05:11] Caller 23 (Steve):  
 Do you spell his name? By by by right by the way. you know.
 
-[02:05:16] Unknown Speaker 8:  
+[02:05:16] Unknown Speaker 7:  
 No,
 
 [02:05:17] Art Bell:  
@@ -2146,7 +2146,7 @@ And you are so right, my friend. You brought joy and sunshine to a very sweet la
 [02:15:33] Art Bell:  
 Well, we check out our advertisers. It is it is a good deal.
 
-[02:15:36] Unknown Speaker 9:  
+[02:15:36] Unknown Speaker 8:  
 Yeah. It
 
 [02:15:37] Caller 26 (Tom):  
@@ -2518,7 +2518,7 @@ All right.
 [02:29:47] Caller 32:  
 One is the bumper music, and it goes something like Romeo and Juliet. I'm just wondering who sings that.
 
-[02:29:54] Unknown Speaker 10:  
+[02:29:54] Art Bell:  
 You're
 
 [02:29:54] Art Bell:  
@@ -2587,7 +2587,7 @@ Yes, I just had a quick question. If you had your choice, I think you might have
 [02:31:37] Art Bell:  
 What would you? All right, fine. Suppose God was there.
 
-[02:31:41] Unknown Speaker 11:  
+[02:31:41] Unknown Speaker 9:  
 Huh.
 
 [02:31:41] Art Bell:  
@@ -2686,7 +2686,7 @@ Well, sometimes power problems happen all on their own.
 [02:33:45] Caller 34 (Debbie):  
 Yeah, that's true. Okay. Also, since everybody's asking you questions here,
 
-[02:33:50] Unknown Speaker 12:  
+[02:33:50] Unknown Speaker 10:  
 If
 
 [02:33:50] Art Bell:  
