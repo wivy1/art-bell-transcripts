@@ -427,7 +427,7 @@ Oh yeah. Oh yeah. I'm not naming anybody. Don't worry. But somebody came immedia
 Well, at the same time, though, you have to take a step back and see. There's a lot of humans who are really weird, also. You know, I would say maybe is the statistics. Am I correct here? 99% of all humans are weird, something like that.
 
 [01:02:36] Art Bell:  
-Oh yeah, sure, easily. Stella says the following. Art, Dr. Jacobs, is this the way the good humans are to be saved? We seem hell-bent on self-destruction anyway. Is this really our descendants in effect coming back here from suns in the future to prevent that destruction?
+Oh yeah, sure, easily. Stella says the following. Art, Dr. Jacobs, is this the way the good humans are to be saved? We seem hell-bent on self-destruction anyway. Is this really our descendants in effect coming back here from sons in the future to prevent that destruction?
 
 [01:02:59] David Jacobs:  
 I love that question. I have a theory of coming back from the future, and it's probably wrong since what I know about science is less than what my cat knows about science. She's a whiz at it, and I'm not very good. So here's what I know about coming back from the future.
@@ -460,7 +460,7 @@ That's the problem.
 All right,
 
 [01:05:03] David Jacobs:  
-That's the problem. That's why physicists don't ever talk about coming back from the future because there's a paradox, and that's the paradox.
+That's the problem. That's why physicists don't ever talk about coming back in the future because there's a paradox, and that's the paradox.
 
 [01:05:11] Art Bell:  
 Got it. Got it. All right, Professor. If we're in the middle of the invasion you say we are, then an obvious question is, and one many are asking, what can we do about it? If we decided that we don't like what's going on and we wanted to fight this, how in the Lord's name do we do it?
@@ -865,7 +865,7 @@ Yeah, I once again, I don't know that because I don't know how many people they 
 Or how many they need.
 
 [01:48:33] David Jacobs:  
-Or how many they needed, but it is global. Yeah, that you have to keep that in your mind at all time.
+Or how many they needed, but it is global. Yeah, that you have to keep that in your mind at all times.
 
 [01:48:39] Art Bell:  
 I will. I will, professor. Also keep in mind, we've got people wanting to talk to you globally. Here's Johnny. Johnny, where are you?
@@ -1399,4 +1399,4 @@ You definitely need help, Professor, and I mean that in the most scientific of w
 Thanks for having me, Art. I really appreciate it.
 
 [02:20:55] Art Bell:  
-Good night, sir. Okay, that's it for tonight. We really could have gone on. God, what a program! So, good night, everybody. All the time zones around the world. It's been a pleasure being with you, and I've enjoyed serving man. I'm sorry, can't help it. Good night, everybody. See you tomorrow night.
+Good night, sir. Okay, that's it for tonight. We really could have gone on. God, what a program! So, good night, everybody. All the time zones around the world. It's been a pleasure being with you, and I've enjoyed serving man. I'm sorry. I can't help it. Good night, everybody. See you tomorrow night.
