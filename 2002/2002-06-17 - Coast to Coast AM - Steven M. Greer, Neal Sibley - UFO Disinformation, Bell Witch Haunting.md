@@ -1370,9 +1370,7 @@ Okay, so you that anyway, you found it there.
 Yeah, yeah. I went to I went across the library, and what's strange is when I I didn't I asked the little lady. She had this you know sweet little smile on her face, and I asked her if she'd ever heard of this book, and all of a sudden it's like, I mean this most pained look on her face, like well he's doomed. She said, I know all about it. She said, follow me.
 
 [01:49:18] Neal Sibley:  
-So
-
-She takes me around to the back of this little library in a corner, a dark corner. Reaches down under like this little hidden shelf somewhere, pulls this thing out and hands it to me. Says, Son, I don't know what you're doing with this, but you need to be really, really careful. She said I hear bad things happen to people who play with this, and she said I know that for a fact. And I said, but I'm doing it from. And she said, I don't want to know, I don't want to know, and she just went away. You know, she didn't want to talk anymore. She gave the warning that she was gone. I'm thinking, what have I got myself into? And you know, now keep in mind how this all came about. I asked the Lord to give me a script that had a, you know, a biblical theme commercial, something that would, something that had some punch to it because I kind of felt like we need it today. These kids today need something to kind of set them straight. You know what I'm saying? When I was a kid, everybody had some. You know, we didn't always act right, but we knew right from wrong, if you know what I mean.
+So she takes me around to the back of this little library in a corner, a dark corner. Reaches down under like this little hidden shelf somewhere, pulls this thing out and hands it to me. Says, Son, I don't know what you're doing with this, but you need to be really, really careful. She said I hear bad things happen to people who play with this, and she said I know that for a fact. And I said, but I'm doing it from. And she said, I don't want to know, I don't want to know, and she just went away. You know, she didn't want to talk anymore. She gave the warning that she was gone. I'm thinking, what have I got myself into? And you know, now keep in mind how this all came about. I asked the Lord to give me a script that had a, you know, a biblical theme commercial, something that would, something that had some punch to it because I kind of felt like we need it today. These kids today need something to kind of set them straight. You know what I'm saying? When I was a kid, everybody had some. You know, we didn't always act right, but we knew right from wrong, if you know what I mean.
 
 [01:50:17] Art Bell:  
 Different version of scared straight, huh?
@@ -1906,9 +1904,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. 
 Tonight you're hearing the story of the Bell Witch. Now, I'm not sure that the night on which my birthday occurs was the right time for me to do this, or maybe it was the only time for me to do it, and I don't want to really think that either. My guest is Neal Sibley, and we're going to tie up some loose ends for you coming up. If you'll just stay exactly where you are. Back now to Neal Sibley, and all right, Neal, We are drawing short on time, so let's finish.
 
 [02:26:18] Neal Sibley:  
-I
-
-Will sum this up. We'll get back to this spirit, the Bell Witch, and how that it sort of a all the pieces fit together in the biblical lesson that we're going to learn from this. This is your nightly Bible lesson.
+I will sum this up. We'll get back to this spirit, the Bell Witch, and how that it sort of a all the pieces fit together in the biblical lesson that we're going to learn from this. This is your nightly Bible lesson.
 
 [02:26:32] Art Bell:  
 Okay, but but to you, finish up with what happened to you.
