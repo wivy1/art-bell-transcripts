@@ -382,10 +382,10 @@ Yes.
 Discover magazine is talking about it. Scientific American in the March issue of 1994, where a published article which had a very interesting ending was called "The Quantum Physics of Time Travel," it ended with a paragraph that included the statement, basically, that said that if the Everett Wheeler hypothesis isn't true, then someone needs to come up with a reason to prove that it isn't true, which is really radical for a scientific publication to like take that position because of the fact that normally, if you make a statement about something, you have to prove that it's true. You know what I'm saying? It's not the reverse, and that was something that that the editors of Scientific American could have just clipped out very easily, but they allowed it to stay in there. So, you know,
 
 [00:41:08] Art Bell:  
-Well, all right, if you're pressed in the same way to prove that the Philadelphia experiment did occur, other than the experiments you've done with optical invisibility, I'll let you think of this during the news break. What things would you cite to say, look, this thing absolutely did happen, and here's my proof. Marshall, think about that one. We'll be back to you. My guest is Marshall Barnes. Subject: The Philadelphia Experiment. Don't move. The
+Well, all right, if you're pressed in the same way to prove that the Philadelphia experiment did occur, other than the experiments you've done with optical invisibility, I'll let you think of this during the news break. What things would you cite to say, look, this thing absolutely did happen, and here's my proof. Marshall, think about that one. We'll be back to you. My guest is Marshall Barnes. Subject: The Philadelphia Experiment. Don't move.
 
 [00:41:36] Unknown Speaker 6:  
-Trip back in time continues with Art Bell hosting Coast to Coast AM. More somewhere in time coming Premiere Networks presents Art Bell Somewhere in Time tonight, featuring Coast to Coast AM from April 30th, 1996.
+The trip back in time continues with Art Bell hosting Coast to Coast AM. More Somewhere in Time coming up. Premiere Networks presents Art Bell, Somewhere in Time. Tonight, featuring Coast to Coast AM from April 30th, 1996.
 
 [00:42:18] Art Bell:  
 And we've got Marshall Barnes, a man who has been investigating the Philadelphia Experiment for three years. He will address Columbus State Community College on this. Coming up May 2nd at 2:45 in the afternoon, we've got him just ahead of that, telling you what he's going to tell them. And he thinks the experiment did occur. And so, if you have questions, we're about to go to the phones here, and it's going to be very interesting. Back to Ohio now, and Marshall Barnes, who's been looking into the Philadelphia experiment for three years solid. Marshall, this fax. A quick comment from you, and then I'd like to go to the phones if we can. Hi, Art. I personally knew Carlos Alene, A L E N E, who was involved in the Philadelphia experiment. He studied with Einstein in preparation for the experiment. In fact, he showed me photos of him and Einstein together. His accounts of what happened during the experiment were incredible. Please ask your guest about Carlos. I wish I had more time to go into more detail. Do you know anything about that?
@@ -682,13 +682,13 @@ Oh, okay. No, I didn't hear him. No, I I can't get the show where I'm at, so I d
 Well, he he was on Art Show, and it was a magnificent show.
 
 [01:00:45] Art Bell:  
-I'm glad you enjoyed it, sir. But there's no reference for him since he didn't happen to hear it. Marshall, hold on. We'll do another 30 minutes of of calls and explanation. Marshall Barnes has been looking into the Philadelphia experiment for three solid years. He would like to repeat it. He believes it occurred, and is in the business of separating the myth of it from what he considers to be the reality. He will, as a matter of fact, give an address on this to Columbus State Community College on the second of May. He will say the U.S. Office of Naval Naval Research has been covering all this up for many many years. We'll be right back. This
+I'm glad you enjoyed it, sir. But there's no reference for him since he didn't happen to hear it. Marshall, hold on. We'll do another 30 minutes of of calls and explanation. Marshall Barnes has been looking into the Philadelphia experiment for three solid years. He would like to repeat it. He believes it occurred, and is in the business of separating the myth of it from what he considers to be the reality. He will, as a matter of fact, give an address on this to Columbus State Community College on the second of May. He will say the U.S. Office of Naval Naval Research has been covering all this up for many many years. We'll be right back.
 
 [01:01:28] Unknown Speaker 6:  
-Is Premiere Networks. That was Art Bell hosting Coast to Coast AM. On this, somewhere in time. Now we take you back to the past on Art
+This is Premiere Networks. That was Art Bell hosting Coast to Coast AM on this Somewhere in Time. Now we take you back to the past on Art Bell, Somewhere in Time.
 
 [01:02:01] Art Bell:  
-Bell, somewhere in time. My guest is Marshall Barnes, subject of the Philadelphia Experiment. Hello, Art. Please ask Marshall the following question. There was a supposedly prominent investigator into the Philadelphia experiment, maybe five or ten years after the experiment, who arranged an appointment with a reporter to release evidence regarding it? When the reporter arrived, he found the investigator dead for no apparent reason. No evidence around. Did Marshall ever come across this incident or hear about it?
+My guest is Marshall Barnes, subject of the Philadelphia Experiment. Hello, Art. Please ask Marshall the following question. There was a supposedly prominent investigator into the Philadelphia experiment, maybe five or ten years after the experiment, who arranged an appointment with a reporter to release evidence regarding it? When the reporter arrived, he found the investigator dead for no apparent reason. No evidence around. Did Marshall ever come across this incident or hear about it?
 
 [01:02:33] Marshall Barnes:  
 No. I'll bet sounds there's a the original researcher into the Philadelphia experiment was a gentleman by the name of M.K. Jessup, and Jessup was actually contacted by the Office of Naval Research, the two officers that worked for them that got the Office of Naval Research connection going in the first place, and they were asking him about this copy of his book that they received. They had these crazy annotations in it, and it was Jeffup who realized it came from Carlos Allende, who was the same guy who was talking about you know the boat disappearance. So I don't know if your the fact that you got was in reference to that, but that's the only thing I know about a gentleman who ended up dying because he did die of an apparent suicide. M.K. Jessup did, although some people believe he was murdered.
@@ -1135,7 +1135,7 @@ Please, I can't save my document. I need your help.
 Damn, I'll have to duck you down. You see the save icon? You have to click it once.
 
 [01:25:18] Unknown Speaker 13 (recording):  
-I I can't, I'm scared.
+I can't. I'm scared.
 
 [01:25:20] Unknown Speaker 12 (recording):  
 Damn it, woman! You've got to try.
