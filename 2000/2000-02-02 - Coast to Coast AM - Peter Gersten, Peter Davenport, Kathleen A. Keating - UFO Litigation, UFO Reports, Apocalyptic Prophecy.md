@@ -117,7 +117,7 @@ Congratulations, Peter.
 Thank you, my friend.
 
 [00:06:28] Art Bell:  
-And don't forget mine, my friend, David. Have it right, right there.
+And don't forget mine, my affidavit. Have it right, right there.
 
 [00:06:31] Peter Gersten:  
 I'm going to put your name in the record.
@@ -476,7 +476,7 @@ Not only is she credible, I've known this young woman for 25 years,
 Personal friend.
 
 [00:32:31] Peter Davenport:  
-Personal friend. She is as solid a person as you can imagine. We don't know what those objects were. May very well have been some kind of aircraft. I at first, after the first call, assumed that they were helicopters. Sand Point has some Coast Guard helicopters based there, and I presumed that that was what she was looking at. But she said no, she didn't think so. Then we started getting other calls, and people said no way were those helicopters. What if their aircraft are? What are they doing? And these, all of these people, emphasize just how closely positioned these two objects were, and how bizarre they were in appearance. What are two aircraft doing at apparently extremely low altitude, flying slowly in very close proximity, almost frighteningly close? One person described them as flying over a populated, densely populated area of Seattle, Washington.
+Personal friend. She is as solid a person as you can imagine. We don't know what those objects were. May very well have been some kind of aircraft. I at first, after the first call, assumed that they were helicopters. Sand Point has some Coast Guard helicopters based there, and I presumed that that was what she was looking at. But she said no, she didn't think so. Then we started getting other calls, and people said no way were those helicopters. What, if they're aircraft, Art, what are they doing? And these, all of these people, emphasize just how closely positioned these two objects were, and how bizarre they were in appearance. What are two aircraft doing at apparently extremely low altitude, flying slowly in very close proximity, almost frighteningly close? One person described them as flying over a populated, densely populated area of Seattle, Washington.
 
 [00:33:27] Art Bell:  
 No, unless there's an emergency of some kind, military aircraft don't do that over civilians. They don't do it.
@@ -1824,7 +1824,7 @@ Six two zero book book book
 Pretty good number one eight seven seven six two zero book
 
 [01:50:30] Kathleen A. Keating:  
-Book right it's Picasso Publications and I think they're letting all of your listeners have the book for ten ninety five that's my
+Book right it's Picasso Publications and I think they're letting all of your listeners have the book for $10.95 that's my
 
 [01:50:38] Art Bell:  
 Oh you're kidding
@@ -1833,10 +1833,10 @@ Oh you're kidding
 No
 
 [01:50:39] Art Bell:  
-I thought that was supposed to be like a twenty five dollar book
+I thought that was supposed to be like a $25 book
 
 [01:50:41] Kathleen A. Keating:  
-It is but they're letting your listeners have it for ten ninety five
+It is but they're letting your listeners have it for $10.95
 
 [01:50:45] Art Bell:  
 How long have you been working on this
@@ -2315,7 +2315,7 @@ Oh yeah,
 Craft that are absolutely, completely undeniable. Aircraft captains of large 747s have come on my program. Police officers, people of all kinds of high positions, have come on and told what they have seen. And you don't believe? I mean, when you look up in the night sky, in all of creation, if you want to think of it that way, it's reasonable, even probable, that there are others. Why could these not be others? Why are they, of necessity, evil?
 
 [02:19:20] Kathleen A. Keating:  
-I think their very nature appeals to people as being evil. When when they when they see them or have interaction with them, people don't get a good sense from them. And I think that has spread, impermeated into the sense that oh, they must be demons. I mentioned earlier that theologians believe they're demons, and that these spaceships are part of an illusion to keep us from the history of creation, that God stepped into civilization and created Adam and Eve. You're going to see a lot of debunking of creation,
+I think their very nature appeals to people as being evil. When when they when they see them or have interaction with them, people don't get a good sense from them. And I think that has spread and permeated into the sense that oh, they must be demons. I mentioned earlier that theologians believe they're demons, and that these spaceships are part of an illusion to keep us from the history of creation, that God stepped into civilization and created Adam and Eve. You're going to see a lot of debunking of creation,
 
 [02:19:52] Kathleen A. Keating:  
 That that perhaps life started on another planet and we were deposited here.
@@ -3288,7 +3288,7 @@ Good morning. Can you hear me?
 I hear you fine.
 
 [03:02:59] Caller 18 (Mark):  
-All right, this is Mark calling from Southern Maryland, listening to you on the big tower WPHT, twelve ten a.m. from Philadelphia.
+All right, this is Mark calling from Southern Maryland, listening to you on the Big Talker, WPHT, 1210 AM from Philadelphia.
 
 [03:03:05] Art Bell:  
 Yes, sir. It's a monster of a signal.
