@@ -353,13 +353,7 @@ Yeah, and I might say too that in many cases we're talking about two different t
 All right, gentlemen, we're at the top of the hour and we're going to break. When we come back, what I would like to ask you about is Europa. There was a Nightline program not long ago in which several of your fellow NASA people were on Nightline, virtually jumping up and down about the possibility of life life on Europa, and now we find that there is not to be a mission. So we will ask you about that when we come back. Don Savage and Ray Villard from NASA are my guests. I'm Art Bell, and from the High Desert, this is CBZ. It doesn't.
 
 [00:42:27] Ross Mitchell:  
-Call
-
-[00:42:31] Ross Mitchell:  
-Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at one eight hundred eight two five five zero three 1-800-825-5033. This is the CBC
-
-[00:42:52] Ross Mitchell:  
-Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:53] Art Bell:  
 That's what it is. I'm Art Bell. We have NASA with us, and the personages of Don Savage, who is the Public Affairs Officer of the Office of Space Science, Ray Villard, who is the Public Affairs Officer for Space Telescope Science Institute, and we'll get back to them in a moment. We're about to talk about Europa. Listen, if you own any stock, four three eight. Back now to Don Savage and Ray Villard. Ray, I think this one is for you. It has been said that Hubble's resolution is approximately one pixel at at the distance of Mars, or about one point five miles per pixel, is that about right, or is that wrong? For some reason, I'm not hearing you. Ray, are you there? you know, for some reason, I'm not hearing you. I don't know why. Let me try something here. Let me put you on hold. Don, are you hearing me?
