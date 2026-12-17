@@ -5,7 +5,7 @@
 **Topics:** Ufology, MJ-12 Papers, UFO Skepticism  
 
 [00:00:01] Art Bell:  
-Click on Art's webcam is, it's Dusty and Abby, and they're obviously fighting some evil paper towels, which no doubt, at least in their little feline brains, attacked them, and so they're having their revenge. That occurred. I think that was last night, and it was, God, it was funny. You just go out there and look, and you go, well, you can't say that on the radio. Speaking of radio, it is the hobby I indulge in much of the time when I'm not here, and you can get sort of a cute little sneak peek at ham radio by going to a place called `Smeter.net`. `www.smeter.net`, `smeter.net`. Now, we've indulged in several RV trips. We've gone up to Reno and went up to Idaho, and so we've been having fun, you know. In this sort of semi-retirement, we've been having a blast, actually. However, on the last trip, I seem to have acquired acute bronchitis, which I'm now on the better side of. But if it sounds like I've got a cold tonight, that's because I do. Ramona's cold, of course, turned into asthma, so we've had quite a time of it for the past week or so.
+Click on Art's webcam is, it's Dusty and Abby, and they're obviously fighting some evil paper towels, which no doubt, at least in their little feline brains, attacked them, and so they're having their revenge. That occurred. I think that was last night, and it was, God, it was funny. You just go out there and look, and you go, well, you can't say that on the radio. Speaking of radio, it is the hobby I indulge in much of the time when I'm not here, and you can get sort of a cute little sneak peek at ham radio by going to a place called `smeter.net`. `www.smeter.net`, `smeter.net`. Now, we've indulged in several RV trips. We've gone up to Reno and went up to Idaho, and so we've been having fun, you know. In this sort of semi-retirement, we've been having a blast, actually. However, on the last trip, I seem to have acquired acute bronchitis, which I'm now on the better side of. But if it sounds like I've got a cold tonight, that's because I do. Ramona's cold, of course, turned into asthma, so we've had quite a time of it for the past week or so.
 
 Tonight's program is going to center around UFOs, a very, very basic part of this program. Always, or no, you know what? That's not true. It has not always been, but for many, many years now, it certainly has been one of the mainstays of the program. And in that spirit, I have for you on the website tonight two interesting pictures, actually videos of recent UFOs. Now, the first one I found on the web, somebody sent me, and then I sent on to Lex to get it up there. It's from Bulgaria, and I think it's damn good, really good. And the reason I think it's so good is because it's an obvious UFO. In other words, it's not far away and fuzzy. It's close and very visible. And there are, you know, there's a field of reference there. There's a building in the forefront of this UFO. Therefore, you can assign to it some sort of scale, some sort of scale. And I tell you, it's pretty good. So you might want to take a look at that one. The second one, Lex found and put up. I don't think it's quite as good, only because it's taken from a pretty good distance. And I don't know about you, but I cannot make out the shape of the object in any detail. But it's still a good UFO photograph. The first one, though, the one from Bulgaria. I think that will knock your socks off a bit. It really is quite good. And tonight's guest, Stanton Friedman, of course, has been doing this as his life's work. That is to say, UFOs. So it's going to be a very interesting program tonight. And as a primer for it, I suggest you go to `coasttocoastam.com` and take a look at those and rate them if you will, as I did. Again, the first object is close. You have a frame of reference that is the building for its size and you know where it is relative to everything, and so you can make a judgment about its size. And it's pretty damn big. The second one farther away doing some aerobatic stuff and then, so I don't know that that one as Stanton would be quick to say would go in my gray box, but the first one, that's pretty good stuff, folks. So you might want to check it out `coasttocoastam.com`. It'll be right there, plastered upon the front page.
 
@@ -56,7 +56,7 @@ We were driving down the road, and it seemed to get larger and larger because it
 And it actually physically looked like the video we've got up there?
 
 [00:21:41] Caller 1 (Chris):  
-Yeah, completely like that. Except this happened to be at night, and you could
+Yeah, completely like that. Except this happened to be at night, and you could -
 
 [00:21:46] Art Bell:  
 Yeah, but you could make out enough detail to tell that it looked like this one because you can see detail in this.
@@ -116,13 +116,13 @@ I have many witnesses. My sister from my other another bedroom saw bright light 
 When you said summoned to look into the sky, you mean you had some sort of mental pressure to look up?
 
 [00:25:58] Caller 2:  
-Yeah, it's like look up, you know. And it's the same as when I was in my backyard in Fresno. It's like it- You know, sometimes I think it's like it monitors you. It has certain people that it's just keeping an eye on the world and making sure things are okay. And my son, we were driving through a valley. He was seventeen, very, very doesn't believe in anything, and he just suddenly said, "I just saw a flying saucer."
+Yeah, it's like look up, you know. And it's the same as when I was in my backyard in Fresno. It's like it - You know, sometimes I think it's like it monitors you. It has certain people that it's just keeping an eye on the world and making sure things are okay. And my son, we were driving through a valley. He was seventeen, very, very doesn't believe in anything, and he just suddenly said, "I just saw a flying saucer."
 
 [00:26:32] Art Bell:  
-Well, I guess it runs then in the family. Thank you very much. I, you know, I just never know what to say to these things, and I'd probably be laughing, except for the fact that I've seen two myself. You see, that changes you. As you know, and I'm not going to put you through the pain of repeating it, but my wife and I had a very, very close encounter, and when you've had that, after you've had it, there's simply no way to ignore, laugh at, or jest with regard to people who make claims like we're hearing tonight, simple as that. East of the Rockies, you're on the air.
+Well, I guess it runs then in the family. Thank you very much. I, you know, I just never know what to say to these things, and I'd probably be laughing, except for the fact that I've seen two myself. You see, that changes you. As you know, and I'm not going to put you through the pain of repeating it, but my wife and I had a very, very close encounter, and when you've had that, after you've had it, there's simply no way to ignore, laugh at, or jest with regard to people who make claims like we're hearing tonight, simple as that. East of the Rockies, you're on the air. Hi.
 
 [00:27:06] Caller 3:  
-Hi, hi. Good morning. Yeah, I had an experience. Well, my wife and I had an experience involving some other people, and it's ironic. I've shared this experience with a little bit of an ongoing communication I've had with Stan Friedman myself. Communication about my string theory that is consistent with biblical texts. But anyway, it occurred. Unfortunately, you know, I never wrote down the date, but it occurred around the year 2000. My wife and I were returning from a late dinner, and we were traveling north along the ocean, which was directly to our right side, of course, and that was in North Ormond Beach in the Tomoka Park area on a two-lane highway. And my first irritant was this continual brake lights of the cars in front of me, or the immediate car in front of me, and I would have to stop, reset cruise control, start again. And I was getting more and more irritated, but I was in a conversation with my wife at the time, and I started to notice the car in front of me. The driver was looking up out his driver's side window and looking upward. Well, at some point, I began to do the same,
+Hi. Good morning. Yeah, I had an experience. Well, my wife and I had an experience involving some other people, and it's ironic. I've shared this experience with a little bit of an ongoing communication I've had with Stan Friedman myself. Communication about my string theory that is consistent with biblical texts. But anyway, it occurred. Unfortunately, you know, I never wrote down the date, but it occurred around the year 2000. My wife and I were returning from a late dinner, and we were traveling north along the ocean, which was directly to our right side, of course, and that was in North Ormond Beach in the Tomoka Park area on a two-lane highway. And my first irritant was this continual brake lights of the cars in front of me, or the immediate car in front of me, and I would have to stop, reset cruise control, start again. And I was getting more and more irritated, but I was in a conversation with my wife at the time, and I started to notice the car in front of me. The driver was looking up out his driver's side window and looking upward. Well, at some point, I began to do the same.
 
 [00:28:26] Art Bell:  
 Sure, wondering what he was seeing.
@@ -146,7 +146,7 @@ Okay, so the car is finally almost slowed to a stop. Everybody was following sui
 I believe you believe all that. All right, let me pepper you with a couple of questions. What do you believe they're doing here?
 
 [00:31:08] Caller 3:  
-Well, first of all, I believe they're probably visiting their cousins. You see, because I have this string theory
+Well, first of all, I believe they're probably visiting their cousins. You see, because I have this string theory -
 
 [00:31:16] Art Bell:  
 Meaning us?
@@ -206,16 +206,16 @@ And at one point they started coming over to me. There were farm fields in betwe
 Was quite a sighting?
 
 [00:34:08] Caller 4 (Dan):  
-Yeah, and I jumped in my truck and I wrote it. I wrote a note down. I thought I was going to get you know taken away, and I turned around and they were headed back. And
+Yeah, and I jumped in my truck and I wrote it. I wrote a note down. I thought I was going to get, you know, taken away, and I turned around and they were headed back. And -
 
 [00:34:18] Art Bell:  
-I see you were going to sort of write a final
+I see. You were going to sort of write a final -
 
 [00:34:20] Caller 4 (Dan):  
 Yeah.
 
 [00:34:21] Art Bell:  
-Goodbye note.
+Goodbye note?
 
 [00:34:22] Caller 4 (Dan):  
 Yeah, yeah.
@@ -230,7 +230,7 @@ I wrote down. I still got the letter. I wrote down my name, south side Oatman Mo
 Wow!
 
 [00:34:35] Caller 4 (Dan):  
-And I just-I was on the back of a banking statement with a felt pen. I was just in a total panic.
+And I just - I was on the back of a banking statement with a felt pen. I was just in a total panic.
 
 [00:34:40] Art Bell:  
 I hear you. So you thought this was like your final note to the world?
@@ -245,19 +245,19 @@ You want to take a shot at telling me what you think was inside those craft? I m
 I've always tried to be really objective about it, and I honestly can't say one way or the other whether it was aliens or human something that we've developed that's hidden. But I do know, without a doubt, in my mind, that it was either the craft was driven by either anti gravity or what you've talked about on some of your other shows with turning it into zero mass.
 
 [00:35:48] Art Bell:  
-Yes,
+Yes.
 
 [00:35:48] Caller 4 (Dan):  
-Because just the g forces, like I was saying,
+Because just the g-forces, like I was saying,
 
 [00:35:52] Art Bell:  
-Would rip
+Would rip -
 
 [00:35:53] Caller 4 (Dan):  
-Without some way of controlling
+Without some way of controlling -
 
 [00:35:55] Art Bell:  
-Gravity or
+Gravity or -
 
 [00:35:55] Caller 4 (Dan):  
 Controlling mass.
@@ -302,13 +302,13 @@ Well, the where it was right to the south. I mean, where it was,
 Yes.
 
 [00:36:56] Caller 4 (Dan):  
-Was on the Gila River bed, and that was where there used to be old Indian villages there. And the mountain I was on, and a lot of the little mountains around there are covered with petroglyphs. So that's kind of what made me think it's like it was down there, hovering around where the old Indian villages used to be.
+Was on the Gila riverbed, and that was where there used to be old Indian villages there. And the mountain I was on, and a lot of the little mountains around there are covered with petroglyphs. So that's kind of what made me think it's like it was down there, hovering around where the old Indian villages used to be.
 
 [00:37:18] Art Bell:  
 Well, you're sure not the first person to drop that soul reference with regard to ufology.
 
 [00:37:25] Caller 4 (Dan):  
-Yeah,
+Yeah.
 
 [00:37:26] Art Bell:  
 That's something John Lear talked an awful lot about, disturbingly.
@@ -320,7 +320,7 @@ Yeah, and I thought of that before I'd ever even listened to your show or even k
 Maybe that's why. Thank you very much. There is so much interest from the religious world, the religious community, in ufology. Maybe that's why the Catholic Church ran over all kinds of obstacles. You know, people complaining about the environmental impact and so forth to get a telescope up in a mountain in Arizona to look for what? You've got to wonder what is the Catholic Church looking for, and what about this connection between the religious world and ufology?
 
 [00:38:14] Art Bell:  
-I don't know if anybody wants to be known as a grandfather of anything, but probably pretty close. I got a- First of all, Stanton. Welcome to the program.
+I don't know if anybody wants to be known as a grandfather of anything, but probably pretty close. I got a - First of all, Stanton, welcome to the program.
 
 [00:38:33] Stanton Friedman:  
 Glad to be on again, Art. It's been a while.
@@ -353,10 +353,10 @@ Well, okay. The head of the well, the Secretary of the Air Force, Donald Quarles
 So they were lying about the numbers to begin with.
 
 [00:42:25] Stanton Friedman:  
-Yeah, and when you look more carefully at the data, and they don't put didn't put it together in the same way I do, so that you could easily see when you look at the quality evaluation. This involved 3,201 sightings, so it's a good number. The work was done by Battelle Memorial Institute in Columbus, Ohio, under contract to the Air Force, not by a bunch of UFO nuts, you know. And when you look at the quality evaluation, for example, of every single sighting, they found that the better the quality of the sighting, the more likely to be unexplainable. The exact opposite of what the noisy negativists keep telling us. You found that the duration of observation was longer for the unknowns than for the knowns. They did a statistical cross comparison between unknowns, which are the only ones I'm interested in. That's why my lecture is "Flying Saucers Are Real" rather than "UFOs Are Real," because all flying saucers are UFOs. Very few UFOs are flying saucers, and I don't care about the IFOs, identifiable flying objects. What they found was that the probability that the unknowns were just misknowns was less than one percent.
+Yeah, and when you look more carefully at the data, and they don't put - didn't put it together in the same way I do, so that you could easily see when you look at the quality evaluation. This involved 3,201 sightings, so it's a good number. The work was done by Battelle Memorial Institute in Columbus, Ohio, under contract to the Air Force, not by a bunch of UFO nuts, you know. And when you look at the quality evaluation, for example, of every single sighting, they found that the better the quality of the sighting, the more likely to be unexplainable. The exact opposite of what the noisy negativists keep telling us. You found that the duration of observation was longer for the unknowns than for the knowns. They did a statistical cross comparison between unknowns, which are the only ones I'm interested in. That's why my lecture is "Flying Saucers Are Real" rather than "UFOs Are Real," because all flying saucers are UFOs. Very few UFOs are flying saucers, and I don't care about the IFOs, identifiable flying objects. What they found was that the probability that the unknowns were just misknowns was less than 1%.
 
 [00:43:37] Art Bell:  
-The probability that the unknowns were
+The probability that the unknowns were -
 
 [00:43:39] Stanton Friedman:  
 Misknowns.
@@ -398,7 +398,7 @@ Well, first of all, is it feasible? I mean, I don't even understand how the appl
 There were two different approaches being funded. Ours was the big one, maybe $100 million a year in 1958. This was not for professors and eight grad students who understand.
 
 [00:47:17] Art Bell:  
-Right,
+Right.
 
 [00:47:18] Stanton Friedman:  
 It's very straightforward. The air comes into the compressor of the big jet engine, and it goes through the reactor to be heated instead of burning fuel, and then goes out through the turbine at a very high temperature, like eighteen or nineteen hundred degrees, and creates thrust. You know, just by kicking the air out the back end. That's the direct cycle. There was an indirect cycle. Maybe reactors operated about a thousand degrees, so that gives you some idea. We were way up there with the technical difficulty of these things. The indirect cycle, Pratt & Whitney. I had the two jet engine companies. I was working for GE, and Pratt & Whitney was looking at. You'd have a liquid metal cooled reactor. Liquid metals are lousy in air and water. Oh boy, messy things. But you can make a much smaller reactor because it's a better heat transfer system. So the shielding, which is what I worked on, would be smaller. But then, at some point, you have to give the heat to the air to put it through the turbine.
@@ -494,7 +494,7 @@ Make a radioactive mess? Let's put it that way.
 Yeah, you'd make a radioactive mess, and you'd need special handling facilities at the base where you're going to. But remember, with unlimited range, and there was always discussion about why maybe we take off on chemical and land on chemical, a little extra chemical, but you don't need all that fuel. In other words, the fuel load of those big airplanes, the C-5A, 747 et cetera, is enormous. You know, you're using the fuel to lift the fuel to lift the fuel, just like in our big chemical rockets.
 
 [00:52:05] Art Bell:  
-That's right,
+That's right.
 
 [00:52:05] Stanton Friedman:  
 And that's not terribly efficient when you get down to it. So, but you might also use a small reactor to produce electricity for a magnetoaerodynamic propulsion system, which I like, sort of like the electromagnetic submarine, which was successfully tested in California back in the mid-'60s, where you ionize the air, interact with electric and magnetic fields with this now electrically conducting fluid, and you can control lift, drag, heating, sonic boom production, radar profile-all those good things. And that's kind of neat. The submarine worked. They only spent $2,000. It was a government program. It would have cost $200,000 and probably not worked.
@@ -548,10 +548,13 @@ And the weather changing before our eyes. All of these things from fossil fuels.
 Well, he's talked about nuclear power plants, and there is around the world. The price of uranium has gone up steadily the last two years, and that reflects the fact that people around the world are pushing nuclear power plants because of that $60 barrel of oil, among other things.
 
 [00:55:36] Art Bell:  
-Yes,
+Yes.
 
 [00:55:37] Stanton Friedman:  
-And so you know somebody's going to wake up and grab the ball and run with it. It takes money, it takes courage, and you know the money is around for people who want to make a fast buck, I guess. But the courage is short, shorter supply.
+And so you know somebody's going to wake up and grab the ball and run with it. It takes money, it takes courage, and you know the money is around for people who want to make a fast buck, I guess. But the courage is short -
+
+[00:55:54] Art Bell:  
+Shorter supply.
 
 [00:56:08] Art Bell:  
 Stanton Friedman just had an opportunity in September to go to China. That is a very, very sobering experience for any American. Believe me, it certainly hit me like a sledgehammer. Going to China just shocked the hell out of me, and I did it quite some number of years ago now. But the level of industrialization, the level of industry going on in China actually scared me. And since Stanton was there, just what September, I'm wondering what kind of impact it had on you.
@@ -569,7 +572,7 @@ And the Hong Kong UFO Society came along. I had met Moon Fong, who's the preside
 A lot of interest over there, then.
 
 [00:57:52] Stanton Friedman:  
-Oh yeah, and they even had to sell some standing room only seats. And the three of them, the people from Hong Kong, went with me then to the World Conference in Dalian, China, which is three and a half hours away.
+Oh yeah, and they even had to sell some standing-room-only seats. And the three of them, the people from Hong Kong, went with me then to the World Conference in Dalian, China, which is three and a half hours away.
 
 [00:58:04] Art Bell:  
 Mainland China.
@@ -587,7 +590,7 @@ Oh, mainland, yes, northeastern corner there, up toward Korea.
 Oh yes.
 
 [00:58:12] Stanton Friedman:  
-And so I wasn't taking the usual tours of China, but there was quite a contrast between Dalian, which is a big city, two to four million, you know, some which by Chinese standards isn't huge, but
+And so I wasn't taking the usual tours of China, but there was quite a contrast between Dalian, which is a big city, 2 to 4 million, you know, some which by Chinese standards isn't huge, but -
 
 [00:58:24] Art Bell:  
 No.
@@ -596,7 +599,7 @@ No.
 I was very impressed with Hong Kong, the airport, the new airport. I don't know whether you had to fly in alongside the building.
 
 [00:58:32] Art Bell:  
-I came in, yes, to the old landing strip, Stan. Downtown, and that by itself was an experience of a lifetime. Just scared the you know what out of you. Anyway,
+I came in, yes, to the old landing strip, Stan. Downtown, and that by itself was an experience of a lifetime. Just scared the you-know-what out of you. Anyway -
 
 [00:58:43] Stanton Friedman:  
 The new airport isn't like that, right?
@@ -632,7 +635,7 @@ A lot of bamboo too. Anyway, I'm interested. Your impression of Chinese ufology 
 Well, they seem to be open and free. I did seven interviews in Hong Kong. Some of them, I mean, they were all done in English, of course, because I don't speak Chinese. But some of them were for the Chinese press, and some for the English press, because Hong Kong, of course, still has a substantial English-speaking population.
 
 [01:00:20] Art Bell:  
-Yes,
+Yes.
 
 [01:00:20] Stanton Friedman:  
 And there wasn't the slightest hint of noisy negativism. None of the you know nasty cracks at the beginning. You don't really believe in this stuff and stuff like that. And I saw the press coverage, some of the English press coverage, and it was very friendly and straight. And in Dalian, China, where the world conference was, and I was the only North American there. There were some people there from Hungary and Israel and Australia and a lot of people from Taiwan and Japan and Korea. There were a couple of things. Now the accommodations weren't that fancy in Dalian, you know, but the level of the people-they all give you business cards over there.
@@ -698,7 +701,7 @@ Yes, they have said so.
 Yeah, and they've had manned flights, and more. How many? Two people in this last one, I guess. And they have so much energy when they decide to do something to push in that direction.
 
 [01:04:05] Art Bell:  
-Yes,
+Yes.
 
 [01:04:06] Stanton Friedman:  
 It's truly incredible, and I was very impressed. And some of the papers were technical, judging by the abstracts that I saw. And you know, there is some conspiracy theorists over there. Let me give you a strange example: people in Hong Kong who drive on the English side of the road, you know, thought that John Mack must have been assassinated. You know how could he get hit by a car?
@@ -791,7 +794,7 @@ So the first is ignorance. I've talked to as many as 2,000 people at once, thous
 Yes.
 
 [01:10:24] Stanton Friedman:  
-Yes. The second problem is the fear of ridicule, laughter curtain. I check all my audiences at the end of my lectures, never at the beginning, and find that about 10% believe they've seen a flying saucer. Then I ask how many of you reported what you saw. 90% of the hands go down. Biggest reason for not reporting: they think I was some kind of a nut.
+Yes. The second problem is the fear of ridicule, laughter curtain. I check all my audiences at the end of my lectures, never at the beginning, and find that about 10% believe they've seen a flying saucer. Then I ask how many of you reported what you saw. 90% of the hands go down. Biggest reason for not reporting: they'd think I was some kind of a nut.
 
 [01:10:45] Art Bell:  
 Absolutely.
@@ -839,7 +842,7 @@ Zeta 1 and Zeta 2 Reticuli, two stars 39 light years away, are a billion years o
 Well, one might even suggest that that hundred years is magnificently short, actually, for the amount of progress technically that we've made. In fact, suspicious, even suspiciously short.
 
 [01:12:45] Stanton Friedman:  
-Let's. I would agree. Let's agree on that. But the question is, where will we be a hundred years from now? And you know, we blast out radio signals. We were for a long time. Now it goes up to a satellite and comes back to Earth, doesn't it?
+Let's. I would agree. Let's agree on that. But the question is, where will we be 100 years from now? And you know, we blast out radio signals. We were for a long time. Now it goes up to a satellite and comes back to Earth, doesn't it?
 
 [01:12:58] Art Bell:  
 Yes.
@@ -866,7 +869,7 @@ If they're not there, then how can they be here?
 Yeah, but we won't. You won't know whether they're there or not by listening for signals that it seems almost certain would not be put out by an advanced civilization because they've gone past that, I don't use the slide rule anymore. Art, I did when I started work.
 
 [01:14:20] Art Bell:  
-Still, though, you've got to admit. Then, scientifically, it is possible that we could suddenly begin picking something up. It's not out of the realm.
+Still, though, you've got to admit, Stan, scientifically, it is possible that we could suddenly begin picking something up. It's not out of the realm.
 
 [01:14:28] Stanton Friedman:  
 Well, if we do,
@@ -902,7 +905,7 @@ Yes.
 When we each gave three lectures on the Queen Elizabeth II back a couple years ago. I listened carefully to his. He attended two of mine. I think he was signing books for the third one. When it came time to being on the program, was as if I hadn't said anything. You will if you read his. I read two of his books. He didn't read anything of mine. And if you look at the referencing at the back of his books and Jill Tarter and the other SETI people, you won't find any mention of the large-scale scientific studies. All they can say is there is no evidence.
 
 [01:18:19] Art Bell:  
-I must admit, having interviewed Seth many times, do you know
+I must admit, having interviewed Seth many times, do you know -
 
 [01:18:23] Stanton Friedman:  
 Anything about UFOs?
@@ -971,7 +974,7 @@ And what I said, I gave him compliments for being probably the most effective pr
 And is there going to be another Phil Klass?
 
 [01:21:23] Stanton Friedman:  
-Well, there already are some contenders for the throne. Joe Nickell is one, of course, and you know he's the scientific investigator for CSICOP, and his three degrees are in English, which is a discontinuity there someplace. But anyway, Robert Sheaffer wrote an appreciation of Phil in the current issue of the Skeptical Inquirer, and to illustrate the problems I have with these people, these nasty, noisy, negativists, he says in there that Phil, nobody paid Phil. There was an agreement; he was offering $10,000, and you'd put up a certain amount of money a year for so many years. If the government announced that indeed there were flying saucers, or the National Academy of Sciences, something like that, and he said nobody kept to the terms of the agreement, and Friedman made a few payments, but it would have to be $250 a year for twenty years. Well, the fact of the matter is that I did publicly make my first payment, and then made nine more payments of $100 a year, not $250, and it was for ten years. And I have a letter from Phil commenting about that. And you know what's the difference between $250 a year for twenty years versus $100 a year for ten? And I did make all ten payments.
+Well, there already are some contenders for the throne. Joe Nickell is one, of course, and you know he's the scientific investigator for CSICOP, and his three degrees are in English, which is a discontinuity there someplace. But anyway, Robert Sheaffer wrote an appreciation of Phil in the current issue of the Skeptical Inquirer, and to illustrate the problems I have with these people, these nasty, noisy, negativists, he says in there that Phil, nobody paid Phil. There was an agreement; he was offering $10,000, and you'd put up a certain amount of money a year for so many years. If the government announced that indeed there were flying saucers, or the National Academy of Sciences, something like that, and he said nobody kept to the terms of the agreement, and Friedman made a few payments, but it would have to be $250 a year for 20 years. Well, the fact of the matter is that I did publicly make my first payment, and then made nine more payments of $100 a year, not $250, and it was for 10 years. And I have a letter from Phil commenting about that. And you know what's the difference between $250 a year for 20 years versus $100 a year for 10? And I did make all ten payments.
 
 [01:22:51] Art Bell:  
 Okay.
@@ -1063,7 +1066,7 @@ Well, they're a corporate member of the American Nuclear Society. I'm a member o
 Oh well, I know, but in view of what you were going to, I presume, discuss.
 
 [01:30:11] Stanton Friedman:  
-They knew what I was. Management had heard me. One of the talks that made a big difference to me was to a combined meeting of the American Institute of Aeronautics and Astronautics.
+They knew what I was going to do. Management had heard me. One of the talks that made a big difference to me was to a combined meeting of the American Institute of Aeronautics and Astronautics.
 
 [01:30:20] Art Bell:  
 Okay, well then, this really begs a bigger question, Stanton, and I'll ask it. I've often wondered, you know, in my radio career, and I wonder if you've wondered if you were sort of an unintentional pawn that you were being used by certain people for certain purposes, and that occasionally things like this would happen that would seem unaccountably good luck. Let's put it that way.
@@ -1072,7 +1075,7 @@ Okay, well then, this really begs a bigger question, Stanton, and I'll ask it. I
 Well, I think, yeah, I have. I've told people. They, I've had a guy ask me first question on a talk show somewhere was, "How come you're still alive?"
 
 [01:30:58] Art Bell:  
-Well,
+Well -
 
 [01:30:59] Stanton Friedman:  
 And I tell people,
@@ -1102,19 +1105,19 @@ Oh, sure.
 You know.
 
 [01:31:54] Art Bell:  
-Yeah, it's not
+Yeah, it's not -
 
 [01:31:54] Stanton Friedman:  
-Anybody who thinks you're going to convince a hundred percent of the people of anything is wrong.
+Anybody who thinks you're going to convince 100% of the people of anything is wrong.
 
 [01:31:58] Art Bell:  
 It's not a bad record.
 
 [01:31:59] Stanton Friedman:  
-No, and so I find it rewarding. I've been back to some schools five times. I gave a talk to newspaper editors from all over Canada. Had a local meeting convention, I guess, and somebody knew somebody, and I got asked to speak to them. I got a wonderful letter back saying I really opened a lot of eyes by presenting facts and data that they weren't aware of. So, I've had people listen to my talk and then go on to teach a course about UFOs. So, it's been very rewarding in the sense of people I have to respect. I mentioned this meeting of the Joint AIAA and IEEE group in Pittsburgh.
+No, and so I find it rewarding. I've been back to some schools five times. I gave a talk to newspaper editors from all over Canada at a local meeting convention, I guess, and somebody knew somebody, and I got asked to speak to them. I got a wonderful letter back saying I really opened a lot of eyes by presenting facts and data that they weren't aware of. So, I've had people listen to my talk and then go on to teach a course about UFOs. So, it's been very rewarding in the sense of people I have to respect. I mentioned this meeting of the Joint AIAA and IEEE group in Pittsburgh.
 
 [01:32:41] Art Bell:  
-Right,
+Right.
 
 [01:32:41] Stanton Friedman:  
 And over 400 people packed house. Wasn't one negative question. They came at me with money to buy copies of this Blue Book Special Report 14. My boss's boss, three levels up, was there.
@@ -1174,7 +1177,7 @@ That's a lot.
 It is a lot.
 
 [01:37:58] Art Bell:  
-Yeah,
+Yeah.
 
 [01:37:59] Stanton Friedman:  
 And there were still I forget 40,000 at the Truman Library. So you know the notion. Anyway,
@@ -1186,7 +1189,7 @@ Bottom line: you consider this briefing business to be the real McCoy.
 Yeah, one of the biggest objections, incidentally, I'll just mention two. There are a bunch of others that I cover in this chapter in Top Secret/MAJIC Second Edition. But one of them, a military man, said, "Look, it says briefing officer Admiral Roscoe H. Hillenkoetter. He had been director of Central Intelligence in 1947 at the end, and he would never have called himself admiral because he was only a rear admiral in 1952. Ha ha! Obviously a fraud." Well, when I was at the Eisenhower Library, I had a bunch of memcons, memoranda of meetings, actually at the White House, written by first Colonel and then Brigadier General Goodpaster. And at the beginning of each of these memos, which often had a mix of civilians and military people, and some were had been top secret, some just plain secret, some confidential. He listed the attendees, and in every case, he used generic rank, including for himself, General Goodpaster. He didn't say Brigadier General; it signed Brigadier General. So I asked the archivist, I said, "What about this use of generic rank? You know, General to mean Lieutenant, Major, Brigadier, et cetera, Admiral to cover all the variations." I said, "Does that bother you?" And two different ones. I asked independently. No, that was standard practice. One of Ike's books, he uses generic ranks, and because I was at the Eisenhower Library, incidentally, they got big fat books that'll tell you who everybody was. So I could check to see whether General Jones was a one star, two star, or four star, and almost always he wasn't a four star.
 
 [01:39:58] Art Bell:  
-So in validating this material, it really does seem to come down to the minutia, really to the minutia of everything. Every little tiny
+So in validating this material, it really does seem to come down to the minutia, really to the minutiae of everything. Every little tiny -
 
 [01:40:07] Stanton Friedman:  
 Yes.
@@ -1201,7 +1204,7 @@ Well, the contrast between myself and the noisy negativists on this subject is t
 So it doesn't violate it.
 
 [01:40:39] Stanton Friedman:  
-No, it doesn't. There were a whole bunch of these minutiae. Is the right thing. There's no signature on the Cutler-Twining memo. Just the name Robert Cutler. He was Ike's national security.
+No, it doesn't. There were a whole bunch of these. Minutia is the right thing. There's no signature on the Cutler-Twining memo. Just the name Robert Cutler. He was Ike's national security advisor.
 
 [01:40:50] Art Bell:  
 How many more points like that are there in all of this? As points of contention, I guess I ought to ask. Are there many, many more?
@@ -1219,7 +1222,7 @@ I still haven't found any that is satisfactory. Now you got to probe. You got to
 And you haven't found any that made you go, really?
 
 [01:41:17] Stanton Friedman:  
-No, not about these three documents. Now, there's a whole bunch of other ones that I demonstrate again by finding the original. The technique that was used to create at least seven emulations-I call them-you find a real document in a book, for example. Found three of them in a book by General Albert C. Wedemeyer, *Wedemeyer Reports!* He was a China expert,
+No, not about these three documents. Now, there's a whole bunch of other ones that I demonstrate again by finding the original. The technique that was used to create at least seven emulations - I call them - you find a real document in a book, for example. Found three of them in a book by General Albert C. Wedemeyer, *Wedemeyer Reports!* He was a China expert,
 
 [01:41:42] Art Bell:  
 Right?
@@ -1258,7 +1261,7 @@ Ah, yeah, I know. We all are.
 Yeah, I just had an email about somebody who might be a Roswell witness.
 
 [01:43:39] Art Bell:  
-Therein lies. We'll get to the witness thing in a moment. But there's a good question, Stanton. You're getting old. How old are you now?
+Therein lies - We'll get to the witness thing in a moment. But there's a good question, Stanton. You're getting old. How old are you now?
 
 [01:43:45] Stanton Friedman:  
 Seventy-one.
@@ -1267,13 +1270,13 @@ Seventy-one.
 Seventy-one. Yeah.
 
 [01:43:48] Stanton Friedman:  
-Both parents lived to be eighty-nine.
+Both parents lived to be 89.
 
 [01:43:50] Art Bell:  
-That's good. But I mean, I'm already sixty, and many of us are getting on up there. Do you expect that anything headline breaking in this area will occur while you're still alive?
+That's good. But I mean, I'm already 60, and many of us are getting on up there. Do you expect that anything headline breaking in this area will occur while you're still alive?
 
 [01:44:08] Stanton Friedman:  
-I'm an optimist, and I say I will expect it. But of course, I could be hit by a truck tomorrow. You know. So yeah, I'm still optimistic. Art, we have a whole generation of people who are hooked on space, if you will. They don't have any problem. This new Australian survey: sixty percent of those eighty some percent thought there's life in outer space, and sixty percent say they've already come here. So we're getting rid of the old guys who aren't paying attention to the data. You know, a great German physicist Max Planck once said, "New ideas come to be accepted not because their opponents come to believe in them, but because their opponents die, and a new generation grows up that's accustomed to." Now, what I'm looking for is a reporter who wants a Pulitzer Prize, you know, like Woodward Bernstein kind of thing, and you know something else that's happening is relevant here: the people's trust in the government of the United States telling the truth has
+I'm an optimist, and I say I will expect it. But of course, I could be hit by a truck tomorrow. You know. So yeah, I'm still optimistic. Art, we have a whole generation of people who are hooked on space, if you will. They don't have any problem. This new Australian survey: 60% of those, 80-some percent thought there's life in outer space, and 60% say they've already come here. So we're getting rid of the old guys who aren't paying attention to the data. You know, a great German physicist Max Planck once said, "New ideas come to be accepted not because their opponents come to believe in them, but because their opponents die, and a new generation grows up that's accustomed to." Now, what I'm looking for is a reporter who wants a Pulitzer Prize, you know, like Woodward Bernstein kind of thing, and you know something else that's happening is relevant here: the people's trust in the government of the United States telling the truth has
 
 [01:45:12] Art Bell:  
 Eroded.
@@ -1285,7 +1288,7 @@ I think that's a fair word, wouldn't you say?
 An understatement, probably.
 
 [01:45:18] Stanton Friedman:  
-Yeah, and so they're questioning official pronouncements. They realize that they've been had in a number of instances, and that's a help in the direction of getting people to understand that there's more going on than they know about. Now, and I'm also, you know, pleased to see young people like John Greenwald with the Black Vault website, loaded with documents. We need more young people to get involved. Join MUFON, folks. Come on! But let me give out my toll free number for those people that I want to find before they die.
+Yeah, and so they're questioning official pronouncements. They realize that they've been had in a number of instances, and that's a help in the direction of getting people to understand that there's more going on than they know about. Now, and I'm also, you know, pleased to see young people like John Greenewald with the Black Vault website, loaded with documents. We need more young people to get involved. Join MUFON, folks. Come on! But let me give out my toll-free number for those people that I want to find before they die.
 
 [01:45:54] Art Bell:  
 Yeah, go ahead. He's still looking for Roswell witnesses, folks.
@@ -1294,25 +1297,25 @@ Yeah, go ahead. He's still looking for Roswell witnesses, folks.
 Well, not only Roswell. 877-457-0232. That's 877-457-0232.
 
 [01:46:11] Art Bell:  
-Toll free number.
+Toll-free number.
 
 [01:46:12] Stanton Friedman:  
-Yeah, don't call while I'm on the radio because it's the same phone line, and no, Art paid for the phone call to me, folks. If you're wondering about.
+Yeah, don't call while I'm on the radio because it's the same phone line, and no, Art paid for the phone call to me, folks. If you're wondering about -
 
 [01:46:22] Art Bell:  
-Yes, yes, indeed, we are paying. All right, but you- Do you want-
+Yes, yes, indeed, we are paying. All right, but you - Do you want -
 
 [01:46:26] Stanton Friedman:  
-I want
+I want -
 
 [01:46:27] Art Bell:  
 What category of people?
 
 [01:46:29] Stanton Friedman:  
-Okay, several. One of them is, of course, Roswell people-people who were there, people who know about MJ-12, people who, like General DuBose said to me when he was eighty, "What can they do to me now?" Somebody's already calling.
+Okay, several. One of them is, of course, Roswell people - people who were there, people who know about MJ-12, people who, like General DuBose said to me when he was eighty, "What can they do to me now?" Somebody's already calling.
 
 [01:46:42] Art Bell:  
-Oh, you should give that out till the end of the program.
+Oh, you shouldn't give that out till the end of the program.
 
 [01:46:47] Stanton Friedman:  
 Yeah, sorry about that, but anybody, don't call until later, please.
@@ -1471,16 +1474,16 @@ Gee, and Barry Bonds doesn't hit a home run every time he goes to bat either.
 Well, I guess the question is, what kind of numbers are we talking about here? Do you think percentages?
 
 [01:56:45] Stanton Friedman:  
-I have no idea about what percentage. All I know is that there's if you take what the work Budd Hopkins has done and David Jacobs,
+I have no idea about what percentage. All I know is that there's - if you take what the work Budd Hopkins has done and David Jacobs has done.
 
 [01:56:53] Art Bell:  
-Oh, of course, yes, of course,
+Oh, of course, yes, of course.
 
 [01:56:55] Stanton Friedman:  
-We're talking over a thousand people that they have looked at very carefully, and the problem with the new book by Dr. Clancy is she hasn't done her homework. I mean, we the taxpayers funded that work because it was research grants at Harvard. But her bias shows up so clearly right at the beginning. She does mention a few cases, gets the facts wrong in all of them. And let me quote right from the book. She is talking about she'd been working with false memories of sexual abuse victims.
+We're talking over 1,000 people that they have looked at very carefully, and the problem with the new book by Dr. Clancy is she hasn't done her homework. I mean, we the taxpayers funded that work because it was research grants at Harvard. But her bias shows up so clearly right at the beginning. She does mention a few cases, gets the facts wrong in all of them. And let me quote right from the book. She is talking about she'd been working with false memories of sexual abuse victims.
 
 [01:57:27] Art Bell:  
-Yes,
+Yes.
 
 [01:57:28] Stanton Friedman:  
 And of course there's a problem. You don't know whether the abuse actually happened, you know, umpteen years before or not.
@@ -1504,7 +1507,7 @@ Well, okay. So the whole basic premise of her study was that these things just f
 Yeah, there was no evidence aliens don't exist.
 
 [01:58:47] Art Bell:  
-Yes,
+Yes.
 
 [01:58:47] Stanton Friedman:  
 And she-
@@ -1519,7 +1522,7 @@ She doesn't get things right. For example, she talks about the Allagash case. Sh
 I want to ask you about one. I spent a great deal of time and effort interviewing Travis Walton and his boss, as you know, Mike Rogers.
 
 [01:59:47] Stanton Friedman:  
-Yes,
+Yes.
 
 [01:59:47] Art Bell:  
 At that time, Mike Rogers, and I buy their stories, Stanton. Then and now,
@@ -1540,7 +1543,7 @@ Yeah, there were too many witnesses. It happened.
 I'm fully convinced that it happened. And all she says about that is she makes a quick comment, and then he wrote a book, and then there was a movie, and he wrote another book, and you know, like there's something wrong with writing books. She says in a book that she has written based on work that was done under government research contract.
 
 [02:00:46] Art Bell:  
-Yes,
+Yes.
 
 [02:00:47] Stanton Friedman:  
 I mean, think about that for a minute. Wait a minute, what's going on here?
@@ -1558,7 +1561,7 @@ Oh no,
 The Hills weren't sleeping. Her comment about the Hills, she uses a real UFO expert. She quotes Seth Shostak as saying, "Oh, the reason they were believed is they were Mr. and Mrs. Front Porch." We have a mixed racial couple in New Hampshire in 1961, and this is your average American couple. I mean, come on.
 
 [02:01:51] Art Bell:  
-Well,
+Well -
 
 [02:01:52] Stanton Friedman:  
 You'd think, and she never mentions the star map work. Of course, she never mentions physical trace cases. She keeps saying UFOs don't exist, aliens don't exist, but she doesn't refer to any of those large-scale scientific studies that I talked about. So, if it was an honest attempt, you'd think she'd look at the overall phenomena.
@@ -1573,7 +1576,7 @@ You know, they used to say priests didn't attack young boys too. Remember, it wa
 Yeah.
 
 [02:02:41] Stanton Friedman:  
-Well, we don't believe that anymore. Now we know that some- Were there false accusations? I'm sure there were. I wouldn't doubt that at all. Hey, get on the bandwagon.
+Well, we don't believe that anymore. Now we know that some - Were there false accusations? I'm sure there were. I wouldn't doubt that at all. Hey, get on the bandwagon.
 
 [02:02:51] Art Bell:  
 Well, but again, the question is, what do you think she would conclude, or do you conclude about the percentage of real versus apparent other problems?
@@ -1657,7 +1660,7 @@ A mere 39 light years.
 39 light years.
 
 [02:06:52] Stanton Friedman:  
-From each other, those two stars are only an eighth of a light year apart. That's thirty-five times closer than the sun is to the next star over. They got next door neighbors, and much more important, they're a cool billion years older than the sun. You expect they know some things we don't know. I'm not saying everybody's from there. I say we have one case that points to them.
+From each other, those two stars are only an eighth of a light year apart. That's 35 times closer than the sun is to the next star over. They got next-door neighbors, and much more important, they're a cool billion years older than the sun. You expect they know some things we don't know. I'm not saying everybody's from there. I say we have one case that points to them.
 
 [02:07:11] Art Bell:  
 Okay. What do they want? In other words, they tease us with appearances.
@@ -1672,7 +1675,7 @@ They're doing their thing. They're not teasing us.
 They're doing their thing. Okay. What is their thing?
 
 [02:07:25] Stanton Friedman:  
-I have a list of twenty-six reasons in one of my paper. They're graduate students doing their thesis work on the development of a primitive society, they're radio broadcasters with a weekly show, Idiocy and the Boondocks. They're mining the heavy metals here. Earth is the densest planet in the solar system, not the people-probably true too. But more heavy metals like iridium and platinum and rhodium and tungsten and gold and uranium, which rhenium-one of my favorites-which have very high density and very special properties-and ain't going to find a lot of them around any place.
+I have a list of 26 reasons in one of my paper. They're graduate students doing their thesis work on the development of a primitive society, they're radio broadcasters with a weekly show, Idiocy and the Boondocks. They're mining the heavy metals here. Earth is the densest planet in the solar system, not the people-probably true too. But more heavy metals like iridium and platinum and rhodium and tungsten and gold and uranium, which rhenium-one of my favorites-which have very high density and very special properties-and ain't going to find a lot of them around any place.
 
 [02:07:57] Art Bell:  
 So you're saying Earth has minerals that make it worth their while?
@@ -1720,7 +1723,7 @@ I think you're right.
 Again, you know we're getting there, Stanton. Do you expect in your life that some major breakthrough is going to occur, some major knowledge announcement, whatever?
 
 [02:10:51] Stanton Friedman:  
-I'm optimistic. Maybe somebody who's listening to the show tonight has a piece of wreckage in his drawer, and will talk to me at my toll free number, which we'll give at the end of the-
+I'm optimistic. Maybe somebody who's listening to the show tonight has a piece of wreckage in his drawer, and will talk to me at my toll-free number, which we'll give at the end of the -
 
 [02:11:16] Art Bell:  
 Please recall that if you want to get hold of me by email, I am `artbell@aol.com` or `artbell@mindspring.com`. Once again, A R T B E L L all together at `aol.com` or `mindspring.com`. Here is Stanton Friedman. And Stanton, just one question before we proceed toward the telephones. There was there have been a number of polls in America about UFOs and what people believe and think. Recently, there apparently was one in Australia. Can you tell us about that?
@@ -1750,16 +1753,16 @@ Yeah, but it was a relatively small sample. We like to see sample size of 2,000 
 Yes, well, we're America, many more people.
 
 [02:12:58] Stanton Friedman:  
-Well, yeah, but still, in terms of your statistics, they're not very accurate. You know, with smaller numbers, but so I found that interesting. And look, there have been polls for thirty years showing that people in engineering and scientific work, two thirds of them who expressed an opinion said they thought UFOs are real.
+Well, yeah, but still, in terms of your statistics, they're not very accurate. You know, with smaller numbers, but so I found that interesting. And look, there have been polls for 30 years showing that people in engineering and scientific work, two thirds of them who expressed an opinion said they thought UFOs are real.
 
 [02:13:20] Art Bell:  
-All right. A lot of people want to talk to you. Here we go. First time caller line. Your turn with Stanton Friedman. Hi.
+All right. A lot of people want to talk to you. Here we go. First-time caller line. Your turn with Stanton Friedman. Hi.
 
 [02:13:26] Caller 5:  
 Hi. Good evening, gentlemen.
 
 [02:13:28] Stanton Friedman:  
-Hi,
+Hi.
 
 [02:13:28] Caller 5:  
 Mr. Friedman, my question is about the Chernobyl incident. I heard that there was a lot more uranium that could have melted down, and there were UFOs sighted after the incident. I was wanting to know if you were wanting to hear from these individuals. I'll take your answer off air.
@@ -1816,10 +1819,10 @@ Well, no, but that needs to come out. And I've had UFOs following me all my life
 Falling on you?
 
 [02:15:20] Caller 6 (Carolyn):  
-Following,
+Following.
 
 [02:15:21] Art Bell:  
-Following you? Oh, follow. Okay, you're you know you're one of many, many who actually say that UFOs follow them. It's quite common.
+Following you? Oh, follow. Okay, you're, you know, you're one of many, many who actually say that UFOs follow them. It's quite common.
 
 [02:15:29] Caller 6 (Carolyn):  
 It's protection. And excuse me, there was a UFO over Phoenix the day my father was injured. I've just had UFOs, and then on October 6, 1985, after coming from the World Trade Centers in Japan and making a speech, I was up at the city towers on Laguna Mountain, and what came down to meet me, and I know now that I have been getting information from the what the fire department here calls the mothership, the Holy City. Revelations 21 came down and crystallized. I was with someone. Those towers, the city towers, there are three big bubbles, as Stan probably knows, turned colors, and this bright cobalt blue light was bouncing around in the cloud. And as it came closer to the earth, it crystallized into the holy city as John describes in Revelation 21.
@@ -1855,13 +1858,13 @@ But on the other hand, again, I pointed this out to somebody in the first hour, 
 Well, the Catholic Church has been saying some interesting things about alien life,
 
 [02:18:12] Art Bell:  
-And they're not ruling. That's right. They have.
+And they're not ruling - That's right. They have.
 
 [02:18:15] Stanton Friedman:  
-They're not ruling it out. They leave plenty of room. I heard Father Balducci
+They're not ruling it out. They leave plenty of room. I heard Father Balducci -
 
 [02:18:20] Art Bell:  
-Right,
+Right.
 
 [02:18:20] Stanton Friedman:  
 Balducci, at a conference, and just recently another thing came out. There's nothing that violates the spirit of Catholicism with the notion of aliens.
@@ -1876,7 +1879,7 @@ Yep, getting ready.
 You think so?
 
 [02:18:39] Stanton Friedman:  
-I agree. Yeah, I do think so. The same thing happened when we first put when the space age started, suddenly all the churches were saying, "Well, that doesn't interfere with our view of the universe." You know, they hadn't heard word about it beforehand.
+I agree. Yeah, I do think so. The same thing happened when we first put - when the space age started, suddenly all the churches were saying, "Well, that doesn't interfere with our view of the universe." You know, they hadn't heard word about it beforehand.
 
 [02:18:55] Art Bell:  
 Well, it may well depend upon what ultimately happens. In other words, perhaps the word they're expecting will be not what they're expecting.
@@ -1885,7 +1888,7 @@ Well, it may well depend upon what ultimately happens. In other words, perhaps t
 Yeah, you could say if these guys are really nasty,
 
 [02:19:11] Art Bell:  
-And then you got trouble. Really,
+And then you got trouble. Really.
 
 [02:19:13] Stanton Friedman:  
 If they're devilish, but then why haven't they taken care of us already? You know, they've had fifty some years.
@@ -1954,7 +1957,7 @@ Yeah.
 I mean, it's utter nonsense.
 
 [02:20:45] Caller 7 (Glenn):  
-You lectured here in the Rio Grande Valley back in the '90s. I was just wondering if that was a pleasurable experience. If you
+You lectured here in the Rio Grande Valley back in the '90s. I was just wondering if that was a pleasurable experience. If you -
 
 [02:20:55] Stanton Friedman:  
 Yes, it was, as a matter of fact, and I heard some very interesting stories. That's where I heard about the Cuban MiG case, where two planes went up and one came back, and
@@ -1999,7 +2002,7 @@ And I happened to be in Brazil when the first public discussion of that took pla
 That's right.
 
 [02:24:34] Stanton Friedman:  
-And so I think I'm totally convinced that that really happened. And as you know, Leonard Stringfield collected a whole bunch of cases, over sixty, and Dr. Robert M. Wood looked at those and concluded that a significant number of those were probably genuine cases. Len was more a collector than an investigator, unfortunately. But still, look, the government has recovery teams. People forget this: if an airplane with classified systems on board crashes, we don't, you know, set up here's a tour, folks, come and see the wrecked aircraft. We send people out to secure the area and put out whatever kind of story we want to put out. They were up after that Cosmos 954 very quickly.
+And so I think I'm totally convinced that that really happened. And as you know, Leonard Stringfield collected a whole bunch of cases, over 60, and Dr. Robert M. Wood looked at those and concluded that a significant number of those were probably genuine cases. Len was more a collector than an investigator, unfortunately. But still, look, the government has recovery teams. People forget this: if an airplane with classified systems on board crashes, we don't, you know, set up here's a tour, folks, come and see the wrecked aircraft. We send people out to secure the area and put out whatever kind of story we want to put out. They were up after that Cosmos 954 very quickly.
 
 [02:25:20] Art Bell:  
 They sure were,
@@ -2050,7 +2053,7 @@ Sorry about that.
 That's all right.
 
 [02:26:34] Stanton Friedman:  
-I'm four hours ahead of the West Coast, so I should warn anybody. It's my toll free number is 877-457-0232. That's 877-457-0232.
+I'm four hours ahead of the West Coast, so I should warn anybody. It's my toll-free number is 877-457-0232. That's 877-457-0232.
 
 [02:26:50] Art Bell:  
 Right.
@@ -2059,22 +2062,22 @@ Right.
 I want to hear from people who know about the time sightings about the Hill case, West Virginia, Flatwoods, the shoot down, the airplanes case and Roswell, of course. My website is `www.friedman.com`. My email address is fs as in flying saucer, phys as in physicist dot com.
 
 [02:27:16] Art Bell:  
-And now you're going to have to repeat that because you gave out that phone number. Yeah, you're being interrupted. So the email again,
+And now you're going to have to repeat that because you gave out that phone number. Yeah, you're being interrupted. So the email again?
 
 [02:27:24] Stanton Friedman:  
-Fsphys, flying saucer physicist that stands for, at Rogers, R-O-G-E-R-S dot com.
+F-S-P-H-Y-S, flying saucer physicist that stands for, at Rogers, R-O-G-E-R-S dot com.
 
 [02:27:34] Art Bell:  
 And of course you offer your book, and you're willing to sign copies of your book. People, of course, love that.
 
 [02:27:42] Stanton Friedman:  
-Yeah, I sign, and the $17 at Post Office Box 958, Houlton H O U L T O N Maine ME 04730-0958.
+Yeah, I sign, and the $17 at Post Office Box 958, Houlton, H-O-U-L-T-O-N, Maine, M-E 04730-0958.
 
 [02:27:58] Art Bell:  
 All right, give it again quickly.
 
 [02:28:00] Stanton Friedman:  
-A Post Office Box 958, Houlton H O U L T O N Maine M E. That's Maine ME 04730-0958.
+A Post Office Box 958, Houlton, H-O-U-L-T-O-N, Maine, M-E. That's Maine, M-E 04730-0958.
 
 [02:28:14] Art Bell:  
 I'm curious. Typically, after a program like this, obviously your phone rings off the hook.
