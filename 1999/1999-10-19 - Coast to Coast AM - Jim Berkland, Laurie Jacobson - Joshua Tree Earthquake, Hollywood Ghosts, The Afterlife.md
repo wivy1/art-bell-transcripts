@@ -1739,7 +1739,7 @@ Well, you're in Pahrump too.
 Yes, sir. I am and loving it. We're really new here.
 
 [02:31:22] Art Bell:  
-Tell people, wanted something?
+Tell people. Wasn't it something?
 
 [02:31:25] Caller 14 (Carolyn):  
 Oh my God. That was amazing. I just thought. I mean, it just never would stop. The water in our pool was going slippity-slop all over the place.
