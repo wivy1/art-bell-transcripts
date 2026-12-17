@@ -5,19 +5,19 @@
 **Topics:** Near-Death Experiences, Hellish NDE, Open Lines  
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening and or good morning across this great land of ours. From the island of Guam, the Rock, way out across the date line, way out there, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Good morning, everybody. Welcome to KEWS FM in Riverside, California. Riverside? How about that? 99.3 on the dial, on the FM dial. Welcome to the program. Glad to have you along. Been through Riverside many, many, many times. Well, it's going to be an interesting night tonight because we're all going to go to hell. At least those of us who stick around for the next hour. A man who was an atheist, a real atheist, I guess. He's now a reverend, but he was an atheist. Had a near-death experience and went to hell, and he's got an extensive description for you of what hell is like. I've never heard anybody tell me that before. Maybe a little glimpse with Sarah of what might be, but this will be a trip all the way to the real place. That's coming up next hour. This hour, quite a few things for you actually. The whole thing over Tito is getting a little ridiculous. From MSNBC, let me read you a little of this May 3. The U.S.-Russian rhetorical duel over space tourist Dennis Tito's multi-million dollar ride to the International Space Station, has flared again. NASA's chief says the trip has put "incredible stress" on the agency, and that the Russians will be getting a babysitting bill. But Russia said Tito's presence hasn't influenced space station operations at all, and a top Russian space executive said Goldin's comments demonstrated incompetence. As a matter of fact, NASA officials, as you well know, have grumbled for weeks about Tito's trip to the space station aboard a Soyuz spacecraft. In March, the agency barred the space engineer-turned-financier from training sessions at the Johnson Space Center, sparking a one-day walkout by his two Russian shipmates, NASA and the other station partners didn't give Tito's flight their original go-ahead until four days before launch last Saturday, and on the day before the mission, NASA tried to get the Russians to delay liftoff due to computer problems on the International Space Station. During testimony before the House Subcommittee on Space and Aeronautics on Wednesday, NASA Administrator Dan Goldin indicated that the frictions haven't been smoothed over. Quote: "The current situation has put an incredible stress on the men and women of NASA," Goldin said. "They're dedicated to safety, and Mr. Tito does not realize the efforts of thousands of people in the U.S. and Russia that are working to protect his safety and the safety of everyone else, taking extraordinary means. After Tito's return to Earth, NASA will seek reimbursement from the Russians for any costs caused by construction delays or lost working hours on the station. You know, this is just absolutely-it's getting absolutely ridiculous. This is an American up there, an American with a past with NASA, the early days of NASA. What the hell are we doing? I mean, really, what are we doing? I let me remember. I told you I was going to, on somebody's suggestion, Richards or somebody's, that I would try and get hold of Tito and see if we could do an interview. And I knew it was going to be a low probability thing, and sure enough, it has been. We contacted Tito's representative first, and he said you'll have to talk to NASA. So we talked to NASA, and NASA said you're going to have to call the Russians, and they gave us the number in Russia, and we'll follow up with that, you know. But what's going on here? This man goes a long way back with NASA himself. He is an American. We have the biggest monetary investment in the International Space Station as Americans. We do. So what the hell's wrong with an American going up to the space station? I don't get it. I just don't get it. And to me, it's an embarrassment that, in a request to try and talk to an American on the International Space Station, NASA just says you're going to have to talk to the Russians. I mean, what kind of attitude is that, really? What an embarrassment for NASA, as far as I mean, what a real embarrassment for NASA, in my opinion. Sure, Grumblies up there, I guess, but he's there. I mean, we put an American schoolteacher up there, remember, or we tried, blew up. But it's not as though occasionally a civilian shouldn't be allowed on the space station. It's a lot of taxpayer money up there. What's wrong with having a civilian up there? I mean, particularly if he pays his own way, and he has to go to our prior enemies, the Russians, to buy his way up there, and then after that, it's nothing but trouble. And an American broadcasting network wants to talk to an American, and so the American agency NASA said, "No, you'll have to talk to the Russians." I think that's embarrassing for us. Just downright embarrassing. Several people suggested, "Well, I could do it by ham radio," and that's absolutely correct. I could do it by ham radio, but it would be not legal. You cannot use ham radio for commercial purpose, and so yeah, it was a good idea, except the law doesn't allow it. I'm kind of angry with NASA. I think that's a really terrible attitude to take, and I don't know why they're taking it. As they pointed out in the article, they actually tried to delay the launch, saying it was computers. You know, there's something wrong with this. What is wrong with the whole picture, huh? An American has to go to our former enemies to buy his way up to a space place that we own more of than anybody else. I mean, if you really want to break it down that way, I think that sucks. And then an American broadcasting company. Granted, NASA may not. I may not have great favor at NASA. I understand that, but you would think they'd want to think really hard, wouldn't you, before they say, "Oh no, you'll have to go talk to the Russians." I mean, we can't allow you to talk to an American over American communications equipment. Ah, come on, that just really sucks. There's something else going on here that has to do with I don't know what ego, security, something they're not telling us, or arrogance, maybe arrogance, huh? Are we so arrogant that we can't imagine somebody with Mr. Tito's background being in our precious space station? Only thoroughly and carefully trained NASA astronauts can do it. Hogwash. Old guys can go to the look. Look, John Glenn. He went to the space station. Why not? Why not have a little democracy in space? What the hell's wrong with NASA? Sure is getting to me. And then here's something else getting to me too. As you know, China announced that because of the airplane incident, they were going to have a week of let's hack American government sites. And I think last night I said, or was it the night before? Recently, that all things considered, if there's going to be a war, which they're the ones who they've declared it, that I think that they've made a very bad decision because I know our hackers. We have really good hackers in America, and as far as I'm concerned, screw them. I got this today from somebody, Mr. Bell. I was disappointed to hear the comments you made on the air, the morning of May 3rd. Well, there you go, May 3rd. You were discussing computer attacks made by Chinese hackers on American websites. You warned the Chinese that if they wanted to start a war, that American hackers are much better than Chinese hackers, then you advise the Chinese to go right ahead and hack away. Well, of course they're doing that. I just added that the connotation was that American hackers would do much worse to the Chinese. First of all, I was very disappointed in the intolerant, war mongering attitude you displayed. Must you step right up to assume the typical American king of the world posture that is despised around the world? You need to step down from your ivory tower for a few moments and consider how this superior, holier than thou position makes you look to others. I'm sure you would not like to see the `ArtBell.com` site hacked into. I'll bet other website operators in the U.S. feel the same way. Well, look. First of all, this is from Thane in London, Canada. Well, Thane, I think you've got it all wrong, buddy. We didn't start it, but in American fashion, I was simply suggesting we can finish it. As far as hackers into our site, I've had plenty of hackers, some of the best hackers in the U.S. on the air. I think they're not very likely to hack away at my site, although it's hacked at all the time. That's the nature of big sites on the internet, they get hacked, or let me put it this way: it's a there. There is certainly attempted to be hacked. It's not something we put up with all the time. But we're talking about government sites here, for the most part. Far as I know, U.S. government sites being hacked and civilian sites, I guess, by the Chinese. And so I say again, if they want to hack us, then fine. Let's hack the hell out of them. Let's take their sites down the best way we can, and we've got some really good people at it. I know I've talked to them. So from my perspective, screw the Chinese. They began the war. I'm of the view that you know, leave somebody else alone, and leave them alone, and let us all coexist and do our own thing and go our own way. But when somebody comes and kicks you in the shins, I'm all for kicking back, and I think we can kick back better. Yeah, there may be more Chinese, but trust me when I tell you, our hackers are the most sophisticated hackers in the world. And I say, go get ' em. To hell with ' em. They started hacking us several days ago. Let's get ' em. Simple as that. They want a hacking war. They'll get a hacking war. So for whoever this is, Thane in London, Canada, you're just going to have to go on and be disappointed. I'm afraid. We'll be right back. Stay right where you are.
+From the High Desert and the Great American Southwest, I bid you all good evening and/or good morning across this great land of ours. From the island of Guam, the Rock, way out across the date line, way out there, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Good morning, everybody. Welcome to KEWS FM in Riverside, California. Riverside? How about that? 99.3 on the dial, on the FM dial. Welcome to the program. Glad to have you along. Been through Riverside many, many, many times. Well, it's going to be an interesting night tonight because we're all going to go to hell. At least those of us who stick around for the next hour. A man who was an atheist, a real atheist, I guess. He's now a reverend, but he was an atheist. Had a near-death experience and went to hell, and he's got an extensive description for you of what hell is like. I've never heard anybody tell me that before. Maybe a little glimpse with Sarah of what might be, but this will be a trip all the way to the real place. That's coming up next hour. This hour, quite a few things for you actually. The whole thing over Tito is getting a little ridiculous. From MSNBC, let me read you a little of this May 3. The U.S.-Russian rhetorical duel over space tourist Dennis Tito's multimillion-dollar ride to the International Space Station has flared again. NASA's chief says the trip has put, quote, "incredible stress," end quote, on the agency, and that the Russians will be getting a babysitting bill. But Russia said Tito's presence hasn't influenced space station operations at all, and a top Russian space executive said Goldin's comments demonstrated incompetence. As a matter of fact, NASA officials, as you well know, have grumbled for weeks about Tito's trip to the space station aboard a Soyuz spacecraft. In March, the agency barred the space engineer-turned-financier from training sessions at the Johnson Space Center, sparking a one-day walkout by his two Russian shipmates. NASA and the other station partners didn't give Tito's flight their original go-ahead until four days before launch last Saturday, and on the day before the mission, NASA tried to get the Russians to delay liftoff due to computer problems on the International Space Station. During testimony before the House Subcommittee on Space and Aeronautics on Wednesday, NASA Administrator Dan Goldin indicated that the frictions haven't been smoothed over. Quote: "The current situation has put an incredible stress on the men and women of NASA," Goldin said. "They're dedicated to safety, and Mr. Tito does not realize the efforts of thousands of people in the U.S. and Russia that are working to protect his safety and the safety of everyone else, taking extraordinary means." After Tito's return to Earth, NASA will seek reimbursement from the Russians for any costs caused by construction delays or lost working hours on the station. You know, this is just absolutely- it's getting absolutely ridiculous. This is an American up there, an American with a past with NASA, the early days of NASA. What the hell are we doing? I mean, really, what are we doing? I let me remember. I told you I was going to, on somebody's suggestion, Richard's or somebody's, that I would try and get hold of Tito and see if we could do an interview. And I knew it was going to be a low-probability thing, and sure enough, it has been. We contacted Tito's representative first, and he said, "You'll have to talk to NASA." So we talked to NASA, and NASA said, "You're going to have to call the Russians," and they gave us the number in Russia, and we'll follow up with that, you know. But what's going on here? This man goes a long way back with NASA himself. He is an American. We have the biggest monetary investment in the International Space Station as Americans. We do. So what the hell's wrong with an American going up to the space station? I don't get it. I just don't get it. And to me, it's an embarrassment that, in a request to try and talk to an American on the International Space Station, NASA just says, "You're going to have to talk to the Russians." I mean, what kind of attitude is that, really? What an embarrassment for NASA, as far as- I mean, what a real embarrassment for NASA, in my opinion. Sure, Grumblies up there, I guess, but he's there. I mean, we put an American schoolteacher up there, remember, or we tried, blew up. But it's not as though occasionally a civilian shouldn't be allowed on the space station. It's a lot of taxpayer money up there. What's wrong with having a civilian up there? I mean, particularly if he pays his own way, and he has to go to our prior enemies, the Russians, to buy his way up there, and then after that, it's nothing but trouble. And an American broadcasting network wants to talk to an American, and so the American agency NASA said, "No, you'll have to talk to the Russians." I think that's embarrassing for us. Just downright embarrassing. Several people suggested, "Well, I could do it by ham radio," and that's absolutely correct. I could do it by ham radio, but it would be not legal. You cannot use ham radio for commercial purpose, and so yeah, it was a good idea, except the law doesn't allow it. I'm kind of angry with NASA. I think that's a really terrible attitude to take, and I don't know why they're taking it. As they pointed out in the article, they actually tried to delay the launch, saying it was computers. You know, there's something wrong with this. What is wrong with the whole picture, huh? An American has to go to our former enemies to buy his way up to a space place that we own more of than anybody else. I mean, if you really want to break it down that way, I think that sucks. And then an American broadcasting company. Granted, NASA may not. I may not have great favor at NASA. I understand that, but you would think they'd want to think really hard, wouldn't you, before they say, "Oh no, you'll have to go talk to the Russians." I mean, we can't allow you to talk to an American over American communications equipment. Ah, come on, that just really sucks. There's something else going on here that has to do with, I don't know what, ego, security, something they're not telling us, or arrogance, maybe arrogance, huh? Are we so arrogant that we can't imagine somebody with Mr. Tito's background being in our precious space station? Only thoroughly and carefully trained NASA astronauts can do it? Hogwash. Old guys can go to the- look. Look at John Glenn. He went to the space station. Why not? Why not have a little democracy in space? What the hell's wrong with NASA? Sure is getting to me. And then here's something else getting to me too. As you know, China announced that because of the airplane incident, they were going to have a week of let's hack American government sites. And I think last night I said, or was it the night before? Recently, that all things considered, if there's going to be a war, which they're the ones who- they've declared it, that I think that they've made a very bad decision because I know our hackers. We have really good hackers in America, and as far as I'm concerned, screw them. I got this today from somebody, Mr. Bell. I was disappointed to hear the comments you made on the air, the morning of May 3rd. Well, there you go, May 3rd. You were discussing computer attacks made by Chinese hackers on American websites. You warned the Chinese that if they wanted to start a war, that American hackers are much better than Chinese hackers, then you advise the Chinese to go right ahead and hack away. Well, of course they're doing that. I just added that the connotation was that American hackers would do much worse to the Chinese. First of all, I was very disappointed in the intolerant, war mongering attitude you displayed. Must you step right up to assume the typical American king of the world posture that is despised around the world? You need to step down from your ivory tower for a few moments and consider how this superior, holier than thou position makes you look to others. I'm sure you would not like to see the `artbell.com` site hacked into. I'll bet other website operators in the U.S. feel the same way. Well, look. First of all, this is from Thane in London, Canada. Well, Thane, I think you've got it all wrong, buddy. We didn't start it, but in American fashion, I was simply suggesting we can finish it. As far as hackers into our site, I've had plenty of hackers, some of the best hackers in the U.S. on the air. I think they're not very likely to hack away at my site, although it's hacked at all the time. That's the nature of big sites on the internet, they get hacked, or let me put it this way: it's a there. There is certainly attempted to be hacked. It's not something we put up with all the time. But we're talking about government sites here, for the most part. Far as I know, U.S. government sites being hacked and civilian sites, I guess, by the Chinese. And so I say again, if they want to hack us, then fine. Let's hack the hell out of them. Let's take their sites down the best way we can, and we've got some really good people at it. I know. I've talked to them. So from my perspective, screw the Chinese. They began the war. I'm of the view that you know, leave somebody else alone, and leave them alone, and let us all coexist and do our own thing and go our own way. But when somebody comes and kicks you in the shins, I'm all for kicking back, and I think we can kick back better. Yeah, there may be more Chinese, but trust me when I tell you, our hackers are the most sophisticated hackers in the world. And I say, go get 'em. To hell with 'em. They started hacking us several days ago. Let's get 'em. Simple as that. They want a hacking war. They'll get a hacking war. So for whoever this is, Thane in London, Canada, you're just going to have to go on and be disappointed. I'm afraid. We'll be right back. Stay right where you are.
 
 [00:14:05] Art Bell:  
-Now here's another story from the BBC on a mad deer disease in Colorado, the disease which began in the wild, now is spreading to the farms. So the elk at Steve Wolcott's farm are at risk. It may be a problem when infected carcasses are brought back across the country, he said. I think that we have to be concerned about this material being able to infect other wild deer populations in other parts of the country. The disease is identical to BSE in the way it attacks the brain and nervous system of the deer. It cannot be detected until shortly before death. And now the threat to humans. There is an additional cause for concern. The article goes on. Laboratory tests have shown that humans could contract this illness in the same way as BSE, although we have no cases thus far. From the Colorado Health Department's point of view, at this point, the answers to these questions are unknown because of the BSE experience. It is theoretically possible, and based on that, there are some precautions that hunters may want to take. A farm in the mountains of Nevada may hold the key to the puzzle of mad deer disease. Gee, here in Nevada, great. A farm's owner, a cowboy called Jim Kopacky, I believe it is, died suddenly from CJD, an illness very similar to both BSE and mad deer variant. Brenda, Jim's widow, admits that he loved to hunt, and it is possible he may have died from eating infected deer meat. As she said, I couldn't comprehend that a cowboy in the middle of farming Nevada could get such a horrendous disease. She said, so I dragged the poor man to many other doctors, looking for something that made just any sense at all. He was the third deer hunter to die in the last two years from CJD. So far, the evidence suggests it is simply a coincidence. Do you all believe it is a coincidence? Interesting story. 60 pregnant cows with human genes. Do you remember that experiment, putting human genes into cows? Well, now the story is they may be slaughtered after a high court ruling has thrown one of the country's best-known genetic experiments into doubt. Scientists at Hamilton's Ruakura Research Centre have inserted a synthetic basic human protein into cattle fetuses in an experiment to improve the treatment of multiple sclerosis, an incurable neurological condition affecting coordination. The experiment was approved by the Environmental Risk Management Authority. The Environmental Risk Management Authority. So apparently, these are the people that decide what sort of genetic experiments we're going to be allowed to do and/or not allowed to do. Anyway, they approved this one, and now it may end in disaster for the animals. They're saying that it'd be more humane to kill a pregnant cow now than wait until it gave birth and then kill the mother and the baby. Maybe it wasn't such a good idea to do this experiment in the first place. Maybe a number of the genetic experiments that we are considering right now not such a smart idea. I mean, as I interview people here on the air, and you know, I have interviewed people in these areas recently, I think that we're on a very, very, very slippery slope with just about all of the genetic manipulation that we're beginning to engage in, from the level of plants, to animals, to humans. I know it's well intentioned. At least I pray so, and I imagine so that it is well intentioned, trying to learn something about some disease. But if the risk, if the other side of the equation, is that some gene is going to, as we heard last night, jump from some newly created strain of wheat that keeps the bugs away, and it's going to jump to an animal, and then ultimately to a human, then we're going to eventually have some kind of disaster. And so I would hope that before approving the next experiment, and I'm anything but anti-science. Whoever these risk assessment people are, they will assess more carefully and consider what we're doing. And I'm not against advancing science. I just don't want to end up with a moral dilemma. I don't want to end up with monsters, and I certainly don't want some worldwide disaster occurring because some scientist goes, "Oops, oops, drop the vial." Isn't that the whole way the Captain Trips thing began? Good morning. We'll take a break and then we'll do open lines at the top of the next hour. We're all going to take a trip to hell, a real trip to hell. I'm Art Bell, and this is Coast to Coast AM.
+Now here's another story from the BBC on a mad deer disease in Colorado, the disease which began in the wild, now is spreading to the farms. So the elk at Steve Wolcott's farm are at risk. It may be a problem when infected carcasses are brought back across the country, he said. I think that we have to be concerned about this material being able to infect other wild deer populations in other parts of the country. The disease is identical to BSE in the way it attacks the brain and nervous system of the deer. It cannot be detected until shortly before death. And now the threat to humans. There is an additional cause for concern. The article goes on. Laboratory tests have shown that humans could contract this illness in the same way as BSE, although we have no cases thus far. From the Colorado Health Department's point of view, at this point, the answers to these questions are unknown because of the BSE experience. It is theoretically possible, and based on that, there are some precautions that hunters may want to take. A farm in the mountains of Nevada may hold the key to the puzzle of mad deer disease. Gee, here in Nevada, great. A farm's owner, a cowboy called Jim Kopacky, I believe it is, died suddenly from CJD, an illness very similar to both BSE and mad deer variant. Brenda, Jim's widow, admits that he loved to hunt, and it is possible he may have died from eating infected deer meat. As she said, I couldn't comprehend that a cowboy in the middle of farming Nevada could get such a horrendous disease. She said, so I dragged the poor man to many other doctors, looking for something that made just any sense at all. He was the third deer hunter to die in the last two years from CJD. So far, the evidence suggests it is simply a coincidence. Do you all believe it is a coincidence? Interesting story. 60 pregnant cows with human genes. Do you remember that experiment, putting human genes into cows? Well, now the story is they may be slaughtered after a high court ruling has thrown one of the country's best-known genetic experiments into doubt. Scientists at Hamilton's Ruakura Research Centre have inserted a synthetic basic human protein into cattle fetuses in an experiment to improve the treatment of multiple sclerosis, an incurable neurological condition affecting coordination. The experiment was approved by the Environmental Risk Management Authority. The Environmental Risk Management Authority. So apparently, these are the people that decide what sort of genetic experiments we're going to be allowed to do and/or not allowed to do. Anyway, they approved this one, and now it may end in disaster for the animals. They're saying that it'd be more humane to kill a pregnant cow now than wait until it gave birth and then kill the mother and the baby. Maybe it wasn't such a good idea to do this experiment in the first place. Maybe a number of the genetic experiments that we are considering right now not such a smart idea. I mean, as I interview people here on the air, and you know, I have interviewed people in these areas recently, I think that we're on a very, very, very slippery slope with just about all of the genetic manipulation that we're beginning to engage in, from the level of plants, to animals, to humans. I know it's well intentioned. At least I pray so, and I imagine so that it is well intentioned, trying to learn something about some disease. But if the risk, if the other side of the equation, is that some gene is going to, as we heard last night, jump from some newly created strain of wheat that keeps the bugs away, and it's going to jump to an animal, and then ultimately to a human, then we're going to eventually have some kind of disaster. And so I would hope that before approving the next experiment, and I'm anything but anti-science, whoever these risk assessment people are, they will assess more carefully and consider what we're doing. And I'm not against advancing science. I just don't want to end up with a moral dilemma. I don't want to end up with monsters, and I certainly don't want some worldwide disaster occurring because some scientist goes, "Oops, oops, drop the vial." Isn't that the whole way the Captain Trips thing began? Good morning. We'll take a break and then we'll do open lines. At the top of the next hour, we're all going to take a trip to hell, a real trip to hell. I'm Art Bell, and this is Coast to Coast AM.
 
 [00:22:58] Art Bell:  
-Good morning, everybody, and I've got something very interesting for you this morning. I try to always have that, but if you'll go to my website in the What's News section of my website, the first item is the disclosure conference notice about what Stephen Greer is going to be doing, Doctor Greer, and he'll be here tomorrow night to give you kind of a preview of an incredibly important event in Washington. So that's tomorrow night. But the second item down, I think you should take a look at. It says "Weird Whirlpool" story on links page. Click on that and go down to the second set of links and click on "Weird Whirlpool." And this really is pretty bizarre stuff. And I'd love to have your opinion of what we're seeing here. A strange phenomena spinning off the coast of San Diego. Some say it comes from out of this world, and there's a picture of it there. It can be best described as a giant whirlpool caught on videotape off Black's Beach. A camera flying in a biplane shot the footage with his home video camera, and it is extraordinary, to say the least. And I guess you can get the actual video that he shot on the site. Oceanographers say they've never seen anything like it, but at least one expert says an unidentified underwater object might have caused the weird whirlpool. And then they go on to talk about flying saucers, UFOs, strange lights, and so forth, and so on, that people have seen in the area. But you've really got to see this. There's nothing on this Earth short of a waterspout that could do this. And obviously, there is no weather anywhere close that would indicate there's a waterspout going on. So we've got this swirling going on in the water, this unaccountable swirling, and I'm wondering about all kinds of things. I'm wondering about an energy that could cause this. I'm wondering about the power that makes crop circles, which we found on dirt and in dust and all kinds of things, and if there could be some relationship to what we're seeing here. Oh, about a big whirlpool in the ocean, for no apparent scientific discernible reason. Now that bears some study, and I'd suggest you go read the article, take a look at the video. It's again under what's new, and then it will take you to our links page, and you can go from there. But there's lots to wonder about with regard to this whirlpool. What would do that to the ocean? I mean, completely defeating the wave action, and it looks like a black hole in the water. Damndest thing you ever saw. What would cause that? So I've got a link up there. Keith got that up there a little earlier today, but that's really got me thinking.
+Good morning, everybody, and I've got something very interesting for you this morning. I try to always have that, but if you'll go to my website in the What's New section of my website, the first item is the disclosure conference notice about what Stephen Greer is going to be doing, Doctor Greer, and he'll be here tomorrow night to give you kind of a preview of an incredibly important event in Washington. So that's tomorrow night. But the second item down, I think you should take a look at. It says "Weird Whirlpool" story on links page. Click on that and go down to the second set of links and click on "Weird Whirlpool." And this really is pretty bizarre stuff. And I'd love to have your opinion of what we're seeing here. A strange phenomenon spinning off the coast of San Diego. Some say it comes from out of this world, and there's a picture of it there. It can be best described as a giant whirlpool caught on videotape off Black's Beach. A camera flying in a biplane shot the footage with his home video camera, and it is extraordinary, to say the least. And I guess you can get the actual video that he shot on the site. Oceanographers say they've never seen anything like it, but at least one expert says an unidentified underwater object might have caused the weird whirlpool. And then they go on to talk about flying saucers, UFOs, strange lights, and so forth, and so on, that people have seen in the area. But you've really got to see this. There's nothing on this Earth short of a waterspout that could do this. And obviously, there is no weather anywhere close that would indicate there's a waterspout going on. So we've got this swirling going on in the water, this unaccountable swirling, and I'm wondering about all kinds of things. I'm wondering about an energy that could cause this. I'm wondering about the power that makes crop circles, which we found on dirt and in dust and all kinds of things, and if there could be some relationship to what we're seeing here. Oh, about a big whirlpool in the ocean, for no apparent scientific discernible reason. Now that bears some study, and I'd suggest you go read the article, take a look at the video. It's again under What's New, and then it will take you to our links page, and you can go from there. But there's lots to wonder about with regard to this whirlpool. What would do that to the ocean? I mean, completely defeating the wave action, and it looks like a black hole in the water. Damndest thing you ever saw. What would cause that? So I've got a link up there. Keith got that up there a little earlier today, but that's really got me thinking.
 
 [00:26:46] Art Bell:  
 First time caller line, you're on the air. Good morning.
 
 [00:26:48] Caller 1 (Sean):  
-Good morning, Ark. How are you?
+Good morning, Art. How are you?
 
 [00:26:50] Art Bell:  
 I'm pretty good.
@@ -29,7 +29,7 @@ Good. This is Sean, Western New York.
 Yes, Sean.
 
 [00:26:54] Caller 1 (Sean):  
-A few brief things about your little story there on NASA. I'm not. I haven't even hit thirty yet, and I thought about maybe dabbling in a little bit of politics. Okay, and of course the delusions of grandeur and the daydream brought me up. It's like, wow, what if I could actually sit into a position that would help me push for more space exploration? You know, thinking more money for NASA.
+A few brief things about your little story there on NASA. I'm not- I haven't even hit 30 yet, and I thought about maybe dabbling in a little bit of politics, okay? And of course the delusions of grandeur and the daydream brought me up. It's like, wow, what if I could actually sit into a position that would help me push for more space exploration? You know, thinking more money for NASA.
 
 [00:27:24] Art Bell:  
 Sure.
@@ -38,52 +38,58 @@ Sure.
 And then you come on the air tonight, and I thought, boy, if this is really how it is, you know, what would be the point?
 
 [00:27:33] Art Bell:  
-I mean, isn't it kind of stupid? The whole thing. This is an American who's up there, and to me, maybe there's something I really don't know. But we're acting like asses, and the space station there, you know.
+I mean, isn't it kind of stupid? The whole thing. This is an American who's up there, and to me, maybe there's something I really don't know. But we're acting like asses.
 
 [00:27:46] Caller 1 (Sean):  
-I said to myself when I when they when I heard they were going to put it up and do it in a joint effort, thinking now this is the way the world should be, and here we go, politics and money and everything. Exactly, gotta screw it up. So that's about it.
+And the space station there, you know, I said to myself when I- when they- when I heard they were going to put it up and do it in a joint effort, thinking now this is the way the world should be, and here we go, politics and money and everything. Exactly, gotta screw it up. So that's about it.
 
 [00:28:04] Art Bell:  
-Oh, that'll do. Thank you very much. I could not agree with you more. I mean, it's just it's really we're acting like asses. Now maybe we're not properly telling our side of the story. Maybe there's some side of the story that I just haven't heard. I don't know. But the whole attitude about this is all wrong. All wrong. Tito, as I said, of you know, he's not exactly just a civilian with money. He had a lot of training with NASA. He goes way back with NASA, and he had to go to our former enemy, and that galls me to buy his way up to a place where we are. And then once there, NASA can't see its way to let us use a channel of communication to communicate with him. They've got to send us to Russia to do that. I think it's embarrassing for us, really embarrassing. That's what we got told by NASA earlier. They gave us the phone number to the Russians. Doesn't that kind of stink? I mean, I will. East of the Rockies, you're on the air. Hi,
+Oh, that'll do. Thank you very much. I could not agree with you more. I mean, it's just- it's really- we're acting like asses. Now maybe we're not properly telling our side of the story. Maybe there's some side of the story that I just haven't heard. I don't know. But the whole attitude about this is all wrong. All wrong. Tito, as I said, you know, he's not exactly just a civilian with money. He had a lot of training with NASA. He goes way back with NASA, and he had to go to our former enemy, and that galls me, to buy his way up to a place where we are. And then once there, NASA can't see its way to let us use a channel of communication to communicate with him. They've got to send us to Russia to do that. I think it's embarrassing for us, really embarrassing. That's what we got told by NASA earlier. They gave us the phone number to the Russians. Doesn't that kind of stink? I mean, well. East of the Rockies, you're on the air. Hi.
 
 [00:29:08] Caller 2 (Caleb):  
-Mr. Bell.
+Mr. Bell?
 
 [00:29:08] Art Bell:  
 Yes, hi.
 
 [00:29:09] Caller 2 (Caleb):  
-Oh, hey, hello. This is I'm Caleb, and I'm calling from Birmingham, WERC 960. Yes, sir. I had a couple of ideas that may interest you. One is about the location of the actual hell, and I am a Christian myself, and I heard this from a very reliable source, and from a doctor. Well, I think he's a doctor, anyway. You know about the black holes in space, right?
+Oh, hey, hello. This is- I'm Caleb, and I'm calling from Birmingham, WERC 960.
+
+[00:29:14] Art Bell:  
+Yes, sir.
+
+[00:29:15] Caller 2 (Caleb):  
+I had a couple of ideas that may interest you. One is about the location of the actual hell, and I am a Christian myself, and I heard this from a very reliable source, and from a doctor. Well, I think he's a doctor, anyway. You know about the black holes in space, right?
 
 [00:29:38] Art Bell:  
 Sure.
 
 [00:29:38] Caller 2 (Caleb):  
-All right. Well, you know how like they can suck up suns, you know, and well, they
+All right. Well, you know how like they can suck up suns, you know, and well, they can absorb-
 
 [00:29:44] Art Bell:  
-Can absorb. Yeah, they can eat suns. They can absorb light, bend light toward them. A lot of things.
+Yeah, they can eat suns. They can absorb light, bend light toward them. A lot of things.
 
 [00:29:49] Caller 2 (Caleb):  
-Yes, sir. And see, the sun's inside. There's no way that the heat can escape, so it grows hotter and hotter in there, and so that's thus millions, millions of.
+Yes, sir. And see, the suns inside, there's no way that the heat can escape, so it grows hotter and hotter in there, and so that's thus millions, millions of-
 
 [00:29:59] Art Bell:  
-So you're thinking hell's in a black hole, maybe.
+So you're thinking hell's in a black hole, maybe?
 
 [00:30:02] Caller 2 (Caleb):  
-Well, yeah, because the Bible does say that it'll be eternal darkness, and that it'll be like some-I can't remember the number-but some number of times hotter than the sun, than our like the sun, our sun, and that-that's a very interesting idea, I think. And I, but I also had another interesting idea a while ago when I was listening to you on while I was calling you whenever you mentioned the thing about Tito in space and how the computers, like they had a computer problem before he went up to space and they had to delay it. They asked him to delay it, you know.
+Well, yeah, because the Bible does say that it'll be eternal darkness, and that it'll be like some- I can't remember the number- but some number of times hotter than the sun, than our like the sun, our sun, and that-that's a very interesting idea, I think. And I, but I also had another interesting idea a while ago when I was listening to you on while I was calling you whenever you mentioned the thing about Tito in space and how the computers, like they had a computer problem before he went up to space and they had to delay it. They asked him to delay it, you know.
 
 [00:30:32] Art Bell:  
 Yes, and the Russians said no one launched.
 
 [00:30:34] Caller 2 (Caleb):  
-Well, then you mentioned the 1986 explosion of the teeth, where the teacher was on board.
+Well, then you mentioned the 1986 explosion of the tea- where the teacher was on board.
 
 [00:30:40] Art Bell:  
 And the Challenger, yes.
 
 [00:30:41] Caller 2 (Caleb):  
-Yeah, I was only two when that happened. But a few years ago, I finally, you know, I learned a little bit about. I don't know too much about it, but what this is. I'm not trying to be paranoid. Anything here, but what do you think the possibilities of that? Maybe someone at NASA or some heads of NASA maybe has staged that explosion because of a civilian.
+Yeah, I was only two when that happened. But a few years ago, I finally, you know, I learned a little bit about it. I don't know too much about it, but what this is- I'm not trying to be paranoid or anything here, but what do you think the possibilities of that maybe someone at NASA or some heads of NASA maybe has staged that explosion because of a civilian?
 
 [00:31:01] Art Bell:  
 No.
@@ -95,10 +101,10 @@ Yeah. Yeah.
 I don't buy into that.
 
 [00:31:04] Caller 2 (Caleb):  
-Yeah, but that was just a thought that came to mind. I mean, you know, you can't.
+Yeah, but that was just a thought that came to mind. I mean, you know, you can't-
 
 [00:31:09] Art Bell:  
-Okay, let me just put it to you out straight. NASA is doing some stuff that's pretty screwed up, but they're not murderers. I know there are people that have said such things, but I'm not one of them. No, not a chance. Not in my mind. However, this attitude that they have right now is just ridiculous. It's embarrassing for the United States in every way, every step of the way. Here, it's embarrassing. To me, it's embarrassing that one of our own has to go to a former enemy, buy his way up there, then essentially get snubbed up there with Goldin making all kinds of catty remarks, and then we're pretty damn big broadcasting concern, I can tell you. And so we began to make some inquiries today, and we talked to Tito's rep, who said, "No, you'll have to talk to NASA." Okay, fair enough. So we talked to NASA, and they give us the phone number of a Russian guy. Now, we might be able to do it that way, although I'm hearing rumors now that there may be something in his contract saying he can't do anything commercial from the space station. Now I don't know what that means. Does that mean he can't endorse Wheaties or something, or does that mean that he can't do an interview with a broadcast concern? I don't know. So maybe contractually he can't do it. Who knows? But if we did ever pull it off, we would have to. It would be almost like an email conversation. I mean, you'd have to have a landline from here to Russia, probably satellite, actually, with all the lag time, and then of course up to space again. And the question arrives, and they answer, and then it goes back down again, back up to another satellite, back down to the U.S., and we get the answer. It almost there'd be such a delay having to go through Russia, it would be kind of annoying. But I would go ahead and, of course, take the opportunity and do it anyway. But it could be so much easier if our own organization, supported by taxpayers, NASA, would allow it to occur. But not to Tito, only to approved astronauts, not to Tito, an American citizen who's up there. West of the Rockies, you're on the air. Hi. Oh, push the button. West of the Rockies, you're on the air. Good morning.
+Okay, let me just put it to you out straight. NASA is doing some stuff that's pretty screwed up, but they're not murderers. I know there are people that have said such things, but I'm not one of them. No, not a chance. Not in my mind. However, this attitude that they have right now is just ridiculous. It's embarrassing for the United States in every way, every step of the way here. It's embarrassing. To me, it's embarrassing that one of our own has to go to a former enemy, buy his way up there, then essentially get snubbed up there with Goldin making all kinds of catty remarks, and then we're a pretty damn big broadcasting concern, I can tell you. And so we began to make some inquiries today, and we talked to Tito's rep, who said, "No, you'll have to talk to NASA." Okay, fair enough. So we talked to NASA, and they give us the phone number of a Russian guy. Now, we might be able to do it that way, although I'm hearing rumors now that there may be something in his contract saying he can't do anything commercial from the space station. Now I don't know what that means. Does that mean he can't endorse Wheaties or something, or does that mean that he can't do an interview with a broadcast concern? I don't know. So maybe contractually he can't do it. Who knows? But if we did ever pull it off, we would have to- it would be almost like an email conversation. I mean, you'd have to have a landline from here to Russia, probably satellite, actually, with all the lag time, and then of course up to space again. And the question arrives, and they answer, and then it goes back down again, back up to another satellite, back down to the U.S., and we get the answer. It almost- there'd be such a delay having to go through Russia, it would be kind of annoying. But I would go ahead and, of course, take the opportunity and do it anyway. But it could be so much easier if our own organization, supported by taxpayers, NASA, would allow it to occur. But not to Tito, only to approved astronauts, not to Tito, an American citizen who's up there. West of the Rockies, you're on the air. Hi. Oh, push the button. West of the Rockies, you're on the air. Good morning.
 
 [00:33:46] Caller 3 (Mark):  
 Hello, this is Mark in Newport, Oregon.
@@ -107,13 +113,13 @@ Hello, this is Mark in Newport, Oregon.
 Hello, Mark.
 
 [00:33:49] Caller 3 (Mark):  
-And I bounced around on about five or six channels here on the coast trying to keep up with your show. I was watching News World International about an hour and a half ago, and there was a report on a company called I think Nexus out of New York, and they were saying that they've already cloned goats with spiders.
+And I bounced around on about five or six channels here on the coast trying to keep up with your show. I was watching Newsworld International about an hour and a half ago, and there was a report on a company called, I think, Nexia out of New York, and they were saying that they've already cloned goats with spiders.
 
 [00:34:04] Art Bell:  
 Yeah, you know, I read that on the internet earlier that they were about to. Why would they want to clone a goat and a spider?
 
 [00:34:12] Caller 3 (Mark):  
-There, the milk has the spider silk properties, and it's they're looking at making bulletproof vests. They say it's meteor proof for spacecraft.
+There, the milk has the spider silk properties, and it's- they're looking at making bulletproof vests. They say it's meteor-proof for spacecraft.
 
 [00:34:21] Art Bell:  
 Oh my God! Really?
@@ -128,7 +134,7 @@ A spider.
 Glad you're back, man.
 
 [00:34:35] Art Bell:  
-I appreciate your call, sir. Thank you. Good night. I, you know, we're headed down some strange places with all of this. That's a. You've got to admit that's a pretty strange combination. First time caller line, you're on the air. Hi.
+I appreciate your call, sir. Thank you. Good night. I, you know, we're headed down some strange places with all of this. That's a- you've got to admit that's a pretty strange combination. First time caller line, you're on the air. Hi.
 
 [00:34:52] Caller 4:  
 Yes.
@@ -152,13 +158,13 @@ Oh, no doubt. I'm sure we will. Yes.
 Well, you know the particular person, and I know you've asked not to say it, and I won't. But the particular person is becoming very active.
 
 [00:36:10] Art Bell:  
-Oh, that person, she is named as the Antichrist.
+Oh, that person she has named as the Antichrist.
 
 [00:36:14] Caller 4:  
-Yes, that's correct. But you would ask not.
+Yes, that's correct. But you would ask not to say that name.
 
 [00:36:16] Art Bell:  
-Yes, and I still.
+Yes, and I still-
 
 [00:36:17] Caller 4:  
 And I won't.
@@ -170,13 +176,13 @@ I still would rather not. Yes.
 Right, and out of respect for that, I won't.
 
 [00:36:22] Art Bell:  
-Thank you.
+Thank you. It's not hard to find. Look, people won't find it. They go on the internet; they'll figure it out.
 
 [00:36:22] Caller 4:  
-It's not hard to find. Look, people won't find. They go on the internet; they'll figure it out. But it's very interesting that not only is it just this particular person that you had talked to before, but now there's actual ambassadors that are talking about him too.
+But it's very interesting that not only is it just this particular person that you had talked to before, but now there's actual ambassadors that are talking about him too.
 
 [00:36:39] Art Bell:  
-Oh, I'm well aware. Thank you very much. That this person is very real, and the claims made by this person, oh yes, I'm very aware of it. And yes, of course, we'll have Kathleen on again. Wildcard line, you're on the air. Hello.
+Oh, I'm well aware, thank you very much, that this person is very real, and the claims made by this person, oh yes, I'm very aware of it. And yes, of course, we'll have Kathleen on again. Wildcard line, you're on the air. Hello.
 
 [00:36:55] Caller 5 (Roger):  
 Hello, Art. This is Roger. Listen to you via the internet.
@@ -221,7 +227,7 @@ Have a good show.
 Thank you. East of the Rockies, you're on the air.
 
 [00:37:37] Caller 6:  
-On May.
+On May?
 
 [00:37:40] Art Bell:  
 Yes, on you. Turn your radio off, please, dear.
@@ -239,7 +245,7 @@ On May 1, you had someone by the name of Alan. I didn't get the last name.
 Mesher.
 
 [00:37:53] Caller 6:  
-Mesher.
+Mesher?
 
 [00:37:53] Art Bell:  
 Yes.
@@ -251,7 +257,7 @@ And I didn't get all his number. I got 3100, but I didn't get the first two numb
 Oh, I'm terribly sorry. I don't have that info here. Your best shot is the website. It'll still have all the information on it.
 
 [00:38:08] Caller 6:  
-And as far I heard, somebody speaking about the Challenger.
+And as far as I heard somebody speaking about the Challenger.
 
 [00:38:12] Art Bell:  
 Ah, yes.
@@ -260,7 +266,7 @@ Ah, yes.
 There was a young man who was doing research on the Challenger before it went up, and he told all the powers that be that not to send up the Challenger because the rings could not withstand the cold temperature.
 
 [00:38:28] Art Bell:  
-Oh, I know there was a great big investigation about the whole thing. I'm very very well aware of it. Obviously, a poor decision, and there were a lot of meetings about that at NASA. And you know, it's funny. I've watched a lot of launches since, and a lot of them have scared me because if you remember the video of the Challenger and you remember the flames that were licking around, do you remember that? I've seen that on subsequent flights, and I've gone, "Oh man." But I guess it's okay, and you know, people see things. But it very much looked like the same sort of flame to me that was certainly the problem, and they showed in great detail in the Challenger footage just prior to the explosion. West of the Rockies, you're on the air. Hello.
+Oh, I know. There was a great big investigation about the whole thing. I'm very, very well aware of it. Obviously, a poor decision, and there were a lot of meetings about that at NASA. And you know, it's funny. I've watched a lot of launches since, and a lot of them have scared me because if you remember the video of the Challenger and you remember the flames that were licking around, do you remember that? I've seen that on subsequent flights, and I've gone, "Oh man." But I guess it's okay, and you know, people see things. But it very much looked like the same sort of flame to me that was certainly the problem, and they showed in great detail in the Challenger footage just prior to the explosion. West of the Rockies, you're on the air. Hello.
 
 [00:39:19] Caller 7 (Reba):  
 Yes. Hi, Art.
@@ -278,13 +284,13 @@ Hi there.
 Well, since you're talking about the Challenger, I thought I'd add something here. Dick Scobee, when he was very young, taught me how to ride a bike.
 
 [00:39:32] Art Bell:  
-No kidding.
+No kidding?
 
 [00:39:33] Caller 7 (Reba):  
 Yes. When I was living up in Martin, and his grandfather was on the section crew for the railroad.
 
 [00:39:41] Art Bell:  
-Well, riding bikes is the first time is a very serious matter indeed.
+Well, riding bikes is- the first time is a very serious matter indeed.
 
 [00:39:46] Caller 7 (Reba):  
 Oh, it was.
@@ -308,7 +314,7 @@ Well, I don't know. I actually haven't tried yet.
 Oh.
 
 [00:39:57] Art Bell:  
-Okay. But I'm sure we'll get her on. I mean, I think she was on. Not too long before I left.
+Okay. But I'm sure we'll get her on. I mean, I think she was on not too long before I left.
 
 [00:40:04] Caller 7 (Reba):  
 Yes, she was.
@@ -320,7 +326,7 @@ So we'll get her on again.
 And be sure to ask her about her saving seeds, please.
 
 [00:40:11] Art Bell:  
-Saving seeds. All right.
+Saving seeds? All right.
 
 [00:40:12] Caller 7 (Reba):  
 Yes. Thank you.
@@ -329,28 +335,28 @@ Yes. Thank you.
 You bet. First time caller line. You're on the air. Hello.
 
 [00:40:17] Caller 8 (Al):  
-Yeah. Hi. My name's Al, truck driver, new listener, and a new caller, first time caller. Wanted to ask you questions about the chemtrails and ever caught the tail end about it, and I've been noticing them also myself.
+Yeah. Hi. My name's Al. I'm a truck driver, a new listener, and a new caller, first-time caller. Wanted to ask you questions about the chemtrails and never caught the tail end about it, and I've been noticing them also myself.
 
 [00:40:29] Art Bell:  
 Well, what kind of question would you ask?
 
 [00:40:33] Caller 8 (Al):  
-Well, I barely got turned on to your show, maybe about a couple of months, maybe, and the I never caught the tail end of the chemtrails, other than I started looking out for them. I live up in Hesperia by Victorville. I'm a truck driver. I travel all around, and I did notice them. I in Hesperia we have clean, nice air up there, and just like you mentioned, the your callers mentioned that the next by the afternoon it's real gloomy out there and horrible.
+Well, I barely got turned on to your show, maybe about a couple of months, maybe, and the- I never caught the tail end of the chemtrails, other than I started looking out for them. I live up in Hesperia by Victorville. I'm a truck driver. I travel all around, and I did notice them. I- in Hesperia, we have clean, nice air up there, and just like you mentioned, the- your callers mentioned that the next- by the afternoon it's real gloomy out there and horrible looking.
 
 [00:41:03] Art Bell:  
 Gloomy and hazy, right after. Yeah. Yep.
 
 [00:41:05] Caller 8 (Al):  
-Yeah. And then one time I was up in Hayward, California, and I was up there for about five hours, and I noticed it was a clean sky in the morning, and then by the mid afternoon it was. I saw all the chemtrails up there, and then it started getting really ugly looking. And as I drove away, I'm coming down the five, and I could. I stopped and I looked, and you could just see overhead just this horrible gloom over the skies. Have you found out what's going on yet?
+Yeah. And then one time I was up in Hayward, California, and I was up there for about five hours, and I noticed it was a clean sky in the morning, and then by the mid-afternoon it was- I saw all the chemtrails up there, and then it started getting really ugly looking. And as I drove away, I'm coming down the Five, and I could- I stopped and I looked, and you could just see overhead just this horrible gloom over the skies. Have you found out what's going on yet?
 
 [00:41:32] Art Bell:  
-No, absolutely not. The latest theory, I think the most accepted present theory is that there's weather control. That they're trying to do something to correct what they see as a deteriorating situation with the weather.
+No, absolutely not. The latest theory, I think the most accepted present theory is that there's weather control, that they're trying to do something to correct what they see as a deteriorating situation with the weather.
 
 [00:41:46] Caller 8 (Al):  
-I see now three things I did notice. One time I was coming back from San Diego and going up there by Temecula, and it was at night, and I started noticing these chemtrails, and it was a clear night. Now, the three occasions that the next in Hayward, I noticed that the following day it was rain there.
+I see. Now, three things I did notice. One time I was coming back from San Diego and going up there by Temecula, and it was at night, and I started noticing these chemtrails, and it was a clear night. Now, the three occasions that the next- in Hayward, I noticed that the following day there was rain there.
 
 [00:42:07] Art Bell:  
-Sir, I'm we're coming to the end of the show here. Okay. Anyway, the first hour of the show, so I've got to scoot.
+Sir, I'm- we're coming to the end of the show here. Okay. Anyway, the first hour of the show, so I've got to scoot.
 
 [00:42:14] Caller 8 (Al):  
 Okay. All right. Well, anyways, I did notice rain after the following day out of those three occurrences. I just wanted to let you know that.
@@ -365,43 +371,43 @@ It's a great show. Thank you.
 Take care, my friend. We're going to hell next.
 
 [00:44:39] Art Bell:  
-The Reverend Howard Storm is up and coming. He's back in Kentucky. He's Reverend for the Zion United Church of Christ. I will tell you more about him in a moment, but basically, he went to hell. He was an atheist, and he went to hell. And you just don't get here very many descriptions of what hell is like, ever. I don't think we ever have, not really. Well, he says he's got one.
+The Reverend Howard Storm is up and coming. He's back in Kentucky. He's Reverend for the Zion United Church of Christ. I will tell you more about him in a moment, but basically, he went to hell. He was an atheist, and he went to hell. And you just don't get to hear very many descriptions of what hell is like, ever. I don't think we ever have, not really. Well, he says he's got one.
 
 [00:45:32] Art Bell:  
-Well, in a way, I've been waiting to do this interview for a long time, maybe all my life. I've never had anybody describe hell to me, and that's what Reverend Storm says he can do. Again, he is reverend for the Zion United Church of Christ in Norwood, Ohio. He has a BFA from San Francisco Art Institute in 1969, an MA from the University of California at Berkeley in 1970, MFA University of California Berkeley '72, MDIV United Theological Seminary 1992. So that was the MFA in '72 and the theological seminary in '92. Ordination June 14th of '92, United Church of Christ. Was employed by the Northern Kentucky University as a professor of art, 1972 to '92. So has a long career, coordinator or chairperson of art department for seven and one half years, and then the Zion United Church of Christ pastoring from 1992 to present. He's made all kinds of television appearances and radio, I would presume. He was an art professor and an atheist. And welcome, Reverend.
+Well, in a way, I've been waiting to do this interview for a long time, maybe all my life. I've never had anybody describe hell to me, and that's what Reverend Storm says he can do. Again, he is reverend for the Zion United Church of Christ in Norwood, Ohio. He has a BFA from San Francisco Art Institute in 1969, an MA from the University of California at Berkeley in 1970, MFA, University of California, Berkeley, '72, MDiv, United Theological Seminary, 1992. So that was the MFA in '72 and the theological seminary in '92. Ordination, June 14th of '92, United Church of Christ. Was employed by the Northern Kentucky University as a professor of art, 1972 to '92. So has a long career, coordinator or chairperson of art department for seven and one-half years, and then the Zion United Church of Christ pastoring from 1992 to present. He's made all kinds of television appearances and radio, I would presume. He was an art professor and an atheist. And welcome, Reverend.
 
 [00:46:59] Howard Storm:  
 Thank you.
 
 [00:47:00] Art Bell:  
-Good to have you on the air with us. I guess I would just have you tell your story. You were an atheist in the purest sense of the word at one time.
+Good to have you on the air with us. I guess I would just have you tell your story. You were an atheist in the purest sense of the word at one time?
 
 [00:47:13] Howard Storm:  
-Yeah, I, probably around 16 or 17 years old, gave up on religion, completely gave up on it, and when I went to college,
+Yeah, I, probably around 16 or 17 years old, gave up on religion, completely gave up on it, and when I went to college-
 
 [00:47:24] Art Bell:  
 Any reason why?
 
 [00:47:26] Howard Storm:  
-It seemed pointless. That you know they talked about being good all the time, and
+It seemed pointless that, you know, they talked about being good all the time, and-
 
 [00:47:35] Art Bell:  
 You couldn't be good all the time.
 
 [00:47:37] Howard Storm:  
-Well, none of us did. That was you know. Well, actually, that was a kind of a problem. You know, when you're 16 and raging hormones and stuff, I was my interests were a lot different than singing church, singing hymns.
+Well, none of us did. That was, you know- well, actually, that was a kind of a problem. You know, when you're 16 and raging hormones and stuff, I was- my interests were a lot different than sitting in church singing hymns.
 
 [00:47:48] Art Bell:  
 I understand.
 
 [00:47:48] Howard Storm:  
-Found it boring.
+I found it boring.
 
 [00:47:49] Art Bell:  
 Right. Right.
 
 [00:47:50] Howard Storm:  
-And silly, and then I just as I went to college and stuff, came to realize at the time from that point of view that I was being deceived that there was no afterlife, there was no heaven or hell, there was no God, and the stories in the Bible were all
+And silly, and then I just as I went to college and stuff, came to realize at the time from that point of view that I was being deceived that there was no afterlife, there was no heaven or hell, there was no God, and the stories in the Bible were all-
 
 [00:48:09] Art Bell:  
 Stories.
@@ -413,7 +419,7 @@ Yeah, just stories. I mean, and that the reality was the scientific truth of the
 Which I guess you were endeavoring to do, huh?
 
 [00:48:30] Howard Storm:  
-Yes. So I was in San Francisco in the from '67 to '72, the Bay Area. That seemed to be like the right place to be at the right time.
+Yes. So I was in San Francisco in the- from '67 to '72, in the Bay Area. That seemed to be like the right place to be at the right time.
 
 [00:48:40] Art Bell:  
 Oh, it was.
@@ -422,16 +428,16 @@ Oh, it was.
 So I was fairly experienced.
 
 [00:48:46] Art Bell:  
-You were you had a long career in art, didn't you?
+You were- you had a long career in art, didn't you?
 
 [00:48:52] Howard Storm:  
 Yes.
 
 [00:48:53] Art Bell:  
-What sort of you were a professor of art, so you taught art, right? Well, that's a whole that's a world away from where you are right now, that's for sure. So, something really big obviously occurred to you. When did this happen?
+What sort of- you were a professor of art, so you taught art, right? Well, that's a whole- that's a world away from where you are right now, that's for sure. So, something really big obviously occurred to you. When did this happen?
 
 [00:49:16] Howard Storm:  
-On June 1, 1985, I was taking a group of students around Europe, and my wife was along, and we had gone all over Germany and Amsterdam, Sweden, and now we're in France. And it was the last day of the trip. And on that Saturday morning, I was in the hotel talking to a student, and I had a acute pain in my stomach, which I found out later was a hole had broken through my small stomach, and the stomach acid and digestive juices was leaking into my abdominal cavity. Felt like I'd been shot when I when it happened. I went right down to the ground, just sort of crumpled up in extreme pain and terror. And I thought that I should see glass breaking from the window because I thought that was the only place that a shot could have come from. It was from outside.
+On June 1, 1985, I was taking a group of students around Europe, and my wife was along, and we had gone all over Germany and Amsterdam, Sweden, and now we're in France. And it was the last day of the trip. And on that Saturday morning, I was in the hotel talking to a student, and I had an acute pain in my stomach, which I found out later was a hole had broken through my small stomach, and the stomach acid and digestive juices was leaking into my abdominal cavity. It felt like I'd been shot. When I- when it happened, I went right down to the ground, just sort of crumpled up in extreme pain and terror. And I thought that I should see glass breaking from the window because I thought that was the only place that a shot could have come from. It was from outside.
 
 [00:50:21] Art Bell:  
 You really thought you were shot?
@@ -443,7 +449,7 @@ Yeah, and I just had the most intense pain in the center of my abdomen. I didn't
 And he was able to figure that out right on the spot, huh?
 
 [00:50:52] Howard Storm:  
-Yeah, it was very evident to him. And they put me in an ambulance and took me probably eight miles or so across Paris to a emergency hospital, right? Where I was taken into, examined by two doctors in the emergency room, and X-rayed, and the situation was explained to me that this was a fairly grave situation, and that if they attended to it right away, if I had surgery immediately, that I would be in the hospital for three or four weeks, and I would have maybe four weeks of recovery, and I'd be all better. And if we didn't do the surgery right away, I would die very soon.
+Yeah, it was very evident to him. And they put me in an ambulance and took me probably eight miles or so across Paris to an emergency hospital, right? Where I was taken into, examined by two doctors in the emergency room, and X-rayed, and the situation was explained to me that this was a fairly grave situation, and that if they attended to it right away, if I had surgery immediately, that I would be in the hospital for three or four weeks, and I would have maybe four weeks of recovery, and I'd be all better. And if we didn't do the surgery right away, I would die very soon.
 
 [00:51:35] Art Bell:  
 Wow!
@@ -455,7 +461,7 @@ So this was a no-brainer, you know? Like, okay, let's do the surgery.
 Sure.
 
 [00:51:40] Howard Storm:  
-So they took me from that hospital, which was a public hospital, to a few blocks away, to another building, which was a surgical hospital, and put me in a room on the third floor of that building to have the surgery, as they had told me immediately. They kept saying, "You know, now immediately, urgent."
+So they took me from that hospital, which was a public hospital, to a few blocks away, to another building, which was a surgical hospital, and put me in a room on the third floor of that building to have the surgery, as they had told me, immediately. They kept saying, "You know, now immediately, urgent."
 
 [00:52:06] Art Bell:  
 Yeah.
@@ -464,7 +470,7 @@ Yeah.
 Unbeknownst to my wife and I, there wasn't a surgeon in that hospital available to do the surgery.
 
 [00:52:16] Art Bell:  
-Oh,
+Oh.
 
 [00:52:16] Howard Storm:  
 We didn't know that. So I was parked.
@@ -479,7 +485,7 @@ Yeah, and the pain, which had taken me to the ground screaming, was just gradual
 Yeah, I don't know what happens when your stomach acids begin to go into the rest of your body, but it must be horrible.
 
 [00:52:46] Howard Storm:  
-Well, it feels like having a red hot coal in the middle of you.
+Well, it feels like having a red-hot coal in the middle of you.
 
 [00:52:52] Art Bell:  
 Sure.
@@ -494,7 +500,7 @@ So it was obvious to you, physically, just lying there, that it was spreading an
 Yeah, and it was so bad that a number of times I told my wife to get me a knife because I was going to cut it out, you know, and I would have cut it. She wouldn't, of course, but I would have done it.
 
 [00:53:22] Art Bell:  
-You really would have done it.
+You really would have done it?
 
 [00:53:24] Howard Storm:  
 Yeah, because it would have been preferable to what I was experiencing. Of course, it would have been a disaster if I'd done that. But it would have been preferable to what I was experiencing.
@@ -503,25 +509,25 @@ Yeah, because it would have been preferable to what I was experiencing. Of cours
 So, still no doctor, and you're just laying there.
 
 [00:53:36] Howard Storm:  
-Yeah, and people who are so used to American medicine find this part of the story incredible. But unfortunately, a lot of Americans who've had healthcare in other countries have a whole new appreciation for how good we have it in this country with American medicine. But I was
+Yeah, and people who are so used to American medicine find this part of the story incredible. But unfortunately, a lot of Americans who've had healthcare in other countries have a whole new appreciation for how good we have it in this country with American medicine. But I was-
 
 [00:53:55] Art Bell:  
-Usually,
+Usually.
 
 [00:53:56] Howard Storm:  
-Yeah, usually. But I was just left alone, I was never examined by a doctor. I had never received any medication or any treatment. Matter of fact, there was to give an idea of how stark it was. There was no pillow on the bed. There was no top sheet.
+Yeah, usually. But I was just left alone. I was never examined by a doctor. I had never received any medication or any treatment. Matter of fact, there was- to give an idea of how stark it was, there was no pillow on the bed. There was no top sheet.
 
 [00:54:10] Art Bell:  
-They weren't even giving you anything for pain.
+They weren't even giving you anything for pain?
 
 [00:54:12] Howard Storm:  
-No. And I've had some people say, "Well, you must have been on drugs when this happened." The irony was is that I'm the few times that the nurse came into the room or an orderly or something, I begged them for you know some drugs. Nobody could do anything.
+No. And I've had some people say, "Well, you must have been on drugs when this happened." The irony was is that I'm- the few times that the nurse came into the room or an orderly or something, I begged them for, you know, some drugs. Nobody could do anything.
 
 [00:54:28] Art Bell:  
 Let's have drugs.
 
 [00:54:29] Howard Storm:  
-Yeah, there was nobody, no doctor to prescribe it. So none of the nurses or other attendants.
+Yeah, there was nobody, no doctor to prescribe it. So none of the nurses or other attendants could.
 
 [00:54:38] Art Bell:  
 Well, that's right. Without a doctor to order a strong pain reliever, there wouldn't be one. That's right.
@@ -533,19 +539,19 @@ Yeah. So minutes turned to hours, and hours went by, and I was getting weaker an
 Holy smokes!
 
 [00:55:04] Howard Storm:  
-This started at almost exactly eleven o'clock, and by five o'clock in the afternoon, I was beginning to think I wasn't going to make it.
+This started at almost exactly 11 o'clock, and by 5 o'clock in the afternoon, I was beginning to think I wasn't going to make it.
 
 [00:55:16] Art Bell:  
-Well, according to the doctors, you technically shouldn't have at that point. One, two, three, four, five-that's five hours. That's five hours right there. Yeah.
+Well, according to the doctors, you technically shouldn't have at that point. One, two, three, four, five- that's five hours. That's five hours right there. Yeah.
 
 [00:55:26] Howard Storm:  
-So then, by 8:30 that night. I was hanging on to life, with like my fingernails slipping off the cliff.
+So then, by 8:30 that night, I was hanging on to life, with like my fingernails slipping off the cliff.
 
 [00:55:39] Art Bell:  
-There was still no doctor there.
+There was still no doctor there?
 
 [00:55:41] Howard Storm:  
-No, and I had never been seen by a doctor. Nobody taken my tension, temperature, blood pressure. I mean, zip, nothing.
+No, and I had never been seen by a doctor. Nobody had taken my tension- temperature, blood pressure. I mean, zip, nothing.
 
 [00:55:47] Art Bell:  
 Oh my God! What? Oh, okay.
@@ -557,19 +563,19 @@ I wouldn't recommend this hospital.
 Yeah, apparently, obviously not.
 
 [00:55:53] Howard Storm:  
-I would. I would recommend to avoid this place at all costs. But anyways, so a nurse came into the room at 8:30, and said to me and my wife that she said exactly, "We're very sorry, but we're unable to find a doctor, and we'll try and get one tomorrow."
+I would. I would recommend to avoid this place at all costs. But anyways, so a nurse came into the room at 8:30, and said to me and my wife that- she said exactly, "We're very sorry, but we're unable to find a doctor, and we'll try and get one tomorrow."
 
 [00:56:11] Art Bell:  
-What? What? I say again, what? Didn't you consider leaving for calling another hospital, or I don't know what the options would have been?
+What? What? I say again, what? Didn't you consider leaving for calling another hospital, or- I don't know what the options would have been.
 
 [00:56:26] Howard Storm:  
-Of course, I couldn't. Well, earlier in an emergency, I had asked if this was the right place for me to be because I was an American, and they said, "Well, there is an American hospital in Paris, but there's no time to get you there because you're going to have the surgery right away." Now, at this point, I was way too weak to even contemplate, you know, doing anything.
+Of course, I couldn't. Well, earlier in emergency, I had asked if this was the right place for me to be because I was an American, and they said, "Well, there is an American hospital in Paris, but there's no time to get you there because you're going to have the surgery right away." Now, at this point, I was way too weak to even contemplate, you know, doing anything.
 
 [00:56:50] Art Bell:  
 All right.
 
 [00:56:51] Howard Storm:  
-So when the nurse told me that there was no doctor available, I figured it was it. This was it was over, and there was no point in trying to hang on to life anymore. And the pain was so extreme that all I wanted to do was to be out of it. I mean, I want out of the world, out of this life. And I knew that when you died, it was, you know, the lights off, you know, curtain down. It's over. It's finished.
+So when the nurse told me that there was no doctor available, I figured it was it. This was- it was over, and there was no point in trying to hang on to life anymore. And the pain was so extreme that all I wanted to do was to be out of it. I mean, I wanted out of the world, out of this life. And I knew that when you died, it was, you know, the lights off, you know, curtain down. It's over. It's finished.
 
 [00:57:21] Art Bell:  
 Right.
@@ -581,19 +587,19 @@ And that was preferable to hanging on any longer, because I'd been struggling fo
 Yeah, of course.
 
 [00:57:59] Howard Storm:  
-And she was crying so hard. She sat back down in the chair and I was watching her cry her heart out because here she was watching her husband just
+And she was crying so hard. She sat back down in the chair and I was watching her cry her heart out because here she was watching her husband just-
 
 [00:58:12] Art Bell:  
 Die.
 
 [00:58:13] Howard Storm:  
-Yeah, fade away from her before her very eyes, and there wasn't anything she could do about it. And I closed my eyes and hoped to die and no desire to live anymore, and I went unconscious. And I don't know how long I was unconscious. Probably a few minutes at the most. When I was conscious again, and I was standing next to the bed, and I felt really good. I was very aware of the situation. I knew that I was very sick and I need to have an operation. But and I was aware that I had a stomach problem. But I really didn't have the pain. Instead, I felt very alive.
+Yeah, fade away from her before her very eyes, and there wasn't anything she could do about it. And I closed my eyes and hoped to die and no desire to live anymore, and I went unconscious. And I don't know how long I was unconscious. Probably a few minutes at the most. When I was conscious again, and I was standing next to the bed, and I felt really good. I was very aware of the situation. I knew that I was very sick and I needed to have an operation. But- and I was aware that I had a stomach problem. But I really didn't have the pain. Instead, I felt very alive.
 
 [00:58:55] Art Bell:  
-No, you were in what kind of state when you? People frequently have told me stories, just like you are telling me now, of being outside your body, and or hovering over operating tables. And I'm sure you've heard all the stories. So I'm always curious. What kind of presence did you have outside your body? I mean, could you see your own hand? Could you see yourself?
+No, you were in what kind of state when you- people frequently have told me stories, just like you are telling me now, of being outside your body, and/or hovering over operating tables. And I'm sure you've heard all the stories. So I'm always curious. What kind of presence did you have outside your body? I mean, could you see your own hand? Could you see yourself?
 
 [00:59:18] Howard Storm:  
-Yeah, I felt. Not only did I feel real. I. This is weird, but I felt more real than what would be normal. In other words, my more real bottoms of my feet. I'm trying to explain this. The bottoms of my feet were very sensitive to the texture and the temperature of the linoleum floor.
+Yeah, I felt- not only did I feel real. I- this is weird, but I felt more real than what would be normal. In other words, my more real bottoms of my feet. I'm trying to explain this. The bottoms of my feet were very sensitive to the texture and the temperature of the linoleum floor.
 
 [00:59:39] Art Bell:  
 Huh.
@@ -608,34 +614,34 @@ So all your senses were way up there.
 Yeah, it was like everything was on overdrive, and I just thought this was like so bizarre, but I was really happy that I didn't have the pain anymore and that I was alive because the last thing I remembered was dying. Yeah.
 
 [01:00:10] Art Bell:  
-Well, what about the mental concept though of intellectually of standing there looking at yourself? Now that's got to be that's got to have some impact.
+Well, what about the mental concept, though, of intellectually, of standing there looking at yourself? Now that's got to be- that's got to have some impact.
 
 [01:00:21] Howard Storm:  
-That I found that very disturbing. So the only thing that I could think of was that the body in the bed wasn't real, and that I was trying to figure out how this could be. So I decided that what they had done was while I was unconscious, they had made a wax duplicate of me and put it in the bed. The thing I couldn't explain was why they would do that, because you know it would have been quite a bit of work to bring in the people from Madame Tussauds Wax Museum and make this wax replica of me.
+That- I found that very disturbing. So the only thing that I could think of was that the body in the bed wasn't real, and that I was trying to figure out how this could be. So I decided that what they had done was while I was unconscious, they had made a wax duplicate of me and put it in the bed. The thing I couldn't explain was why they would do that, because you know it would have been quite a bit of work to bring in the people from Madame Tussauds Wax Museum and make this wax replica of me.
 
 [01:00:54] Art Bell:  
-Sure,
+Sure.
 
 [01:00:55] Howard Storm:  
-But I was so mad at the hospital that I thought, well, you know, they're just messing with me. They're doing this just to mess with me. You know, yeah. But then I couldn't figure out why my wife would participate in this, you know, deception. So I started yelling and screaming at her, you know, what's going on here, using some pretty strong language. And she didn't move. She didn't blink. She didn't respond.
+But I was so mad at the hospital that I thought, "Well, you know, they're just messing with me. They're doing this just to mess with me." You know, yeah. But then I couldn't figure out why my wife would participate in this, you know, deception. So I started yelling and screaming at her, you know, "What's going on here?" using some pretty strong language. And she didn't move. She didn't blink. She didn't respond.
 
 [01:01:21] Art Bell:  
 Ah.
 
 [01:01:22] Howard Storm:  
-So I became really angry at her because now, in addition to this very disturbing thing in the bed that looked like me. She was pretending that she couldn't see me or hear me. Of course, she wasn't pretending because she, of course, didn't see me or hear me.
+So I became really angry at her because now, in addition to this very disturbing thing in the bed that looked like me, she was pretending that she couldn't see me or hear me. Of course, she wasn't pretending because she, of course, didn't see me or hear me.
 
 [01:01:39] Art Bell:  
-Right. Oh no. And so you were angry, frustrated.
+Right. Oh no. And so you were angry, frustrated?
 
 [01:01:42] Howard Storm:  
-Yeah. And so I, there was I had a roommate who was a 68 year old Frenchman who spoke English and very nice man. And I turned to him and I was screaming and yelling in his face, "What's going on here? You know, why are they doing this? What's that in the bed and stuff like that?" And he stared through me, from my point of view, pretending that he couldn't see me or hear me.
+Yeah. And so I, there was- I had a roommate who was a 68-year-old Frenchman who spoke English and was a very nice man. And I turned to him and I was screaming and yelling in his face, "What's going on here? You know, why are they doing this? What's that in the bed?" and stuff like that. And he stared through me, from my point of view, pretending that he couldn't see me or hear me.
 
 [01:02:05] Art Bell:  
 Uh-huh.
 
 [01:02:06] Howard Storm:  
-So I was just getting into a rage about you know this, and I kept thinking this whole thing's crazy.
+So I was just getting into a rage about, you know, this, and I kept thinking, "This whole thing's crazy."
 
 [01:02:14] Art Bell:  
 And it had not yet occurred to you that you couldn't be seen.
@@ -647,25 +653,25 @@ No, not at all, because I felt so real.
 Sure.
 
 [01:02:21] Howard Storm:  
-And I could touch things and feel things. I was completely
+And I could touch things and feel things. I was completely-
 
 [01:02:25] Art Bell:  
 Gotcha.
 
 [01:02:26] Howard Storm:  
-Corporeal, whatever. And I heard people outside the room, and they were calling me by name in English, saying, "Howard, you've got to come with us now. Hurry up, we've been waiting for you. It's time to go. Let's go." So I went over the doorway to the room, and there were people out in the hallway.
+Corporeal, whatever. And I heard people outside the room, and they were calling me by name in English, saying, "Howard, you've got to come with us now. Hurry up, we've been waiting for you. It's time to go. Let's go." So I went over to the doorway to the room, and there were people out in the hallway.
 
 [01:02:43] Art Bell:  
-People.
+People?
 
 [01:02:45] Howard Storm:  
-Yeah. And they were very. This is a small number of them, men and women. And it was very dim out in the hallway. The room was bright and well lit, but the hallway was very gray and indistinct, like a really bad TV picture.
+Yeah. And they were very- this is a small number of them, men and women. And it was very dim out in the hallway. The room was bright and well lit, but the hallway was very gray and indistinct, like a really bad TV picture.
 
 [01:02:59] Art Bell:  
 Right.
 
 [01:03:00] Howard Storm:  
-And I said, "Are you from the surgeon?" I said, "I'm really sick. I'm supposed to have surgery. I've been waiting for hours, and you know, and I need to have this operation." And has the doctor come to the hospital? And I said, "Hurry up! We've been waiting a long time for you. We've got to go now. Let's go."
+And I said, "Are you from the surgeon?" I said, "I'm really sick. I'm supposed to have surgery. I've been waiting for hours, and you know, and I need to have this operation. And has the doctor come to the hospital?" And I said, "Hurry up! We've been waiting a long time for you. We've got to go now. Let's go."
 
 [01:03:15] Art Bell:  
 Did you recognize these people at all?
@@ -680,7 +686,7 @@ You say indistinct. That's interesting. You mean indistinct in form?
 Yeah, yeah, shadowy.
 
 [01:03:29] Art Bell:  
-Shadowy. Very interesting way to put it, Reverend. Hold on, we'll be right back. There is a journey that lies directly ahead. My guest is the Reverend Howard Storm. I'm Art Bell. This is Coast to Coast AM.
+Shadowy? Very interesting way to put it, Reverend. Hold on, we'll be right back. There is a journey that lies directly ahead. My guest is the Reverend Howard Storm. I'm Art Bell. This is Coast to Coast AM.
 
 [01:05:59] Art Bell:  
 My guest is Reverend Howard Storm, and we're actually at the very beginning of a journey to hell. If you think you can handle it, fascinating stuff. We'll get right back to it.
