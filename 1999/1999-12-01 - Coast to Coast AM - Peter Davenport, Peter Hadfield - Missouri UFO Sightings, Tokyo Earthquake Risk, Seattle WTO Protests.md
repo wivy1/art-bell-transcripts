@@ -721,7 +721,7 @@ I hear you. All right, Peter, hold on. We're going to break here again at the to
 [unclear: When you]
 
 [01:17:09] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255 east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:17:44] Art Bell:  
 Indeed so, and my guest is Peter Hadfield, who wrote sixty seconds that will change the world. He's in Tokyo, Japan, and he's talking about Tokyo. And I have a few more questions, and then for the balance of the hour, I'd like turn the microphone over to you. Let you ask him questions. He's been in Tokyo, I guess, for some time now. I will find out. I've got a couple of more, but if you have a question, those are the phone numbers. Feel free to call in, and I'll get you on the air with Peter in Tokyo. In the meantime, we'll do this. Okay, we are going to, in a moment, open the phone lines for Peter Hadfield in Tokyo and allow you to ask whatever you would like to ask. But it should be obvious from what he has said that even today, with our market sort of in a present at least up condition, and the Japanese economy in recession. That should there be an earthquake, the economic devastation would not be only in Japan by a large degree. It could send the entire world into a tailspin economically. And we're on pretty shaky ground as it as it is anyway. Peter, a couple of questions for you. One is, somebody writes: Since Mount Fuji is so near the expected epicenter of this quake, is it not possible there could be a major eruption of that mountain? In other words, if you've got geology moving like crazy under the earth, would that be something to be concerned about.
@@ -793,13 +793,7 @@ Yes, or whichever dateline you you care to pick. With all these islands that are
 Us.
 
 [01:25:59] Peter Hadfield:  
-But then Tokyo will be next, and it'll be very interesting to see,
-
-[01:26:05] Unknown Speaker 3:  
-You know, what happens here.
-
-[01:26:06] Peter Hadfield:  
-I'll tell you one thing, Art. I don't know. You know, people have the impression this is a very technologically advanced country, and I hate to disillusion you, but it ain't. They are very ill prepared, or they were very ill prepared for Y2K, along the lines that I mentioned. But there is also, you know, a lack of computerisation in this country, which is quite frightening.
+But then Tokyo will be next, and it'll be very interesting to see, you know, what happens here. I'll tell you one thing, Art. I don't know. You know, people have the impression this is a very technologically advanced country, and I hate to disillusion you, but it ain't. They are very ill prepared, or they were very ill prepared for Y2K, along the lines that I mentioned. But there is also, you know, a lack of computerisation in this country, which is quite frightening.
 
 [01:26:27] Art Bell:  
 Well, let me try and understand something. Although they they use dates, as you suggested, by the length of the last emperor's reign or whatever, actually their PCs aren't any different than ours, really, are they? In other words, they still keep dates in PCs the way we do.
@@ -816,11 +810,11 @@ They've got three different types. They've got hiragana and katakana, which is t
 [01:27:41] Art Bell:  
 That's right. That's right. I remember I learned out of necessity because I would have starved to death and had a burst bladder had I not begun to learn. All right, I want to put you on the line with a couple of people from this country.
 
-[01:27:54] Unknown Speaker 4:  
+[01:27:54] Unknown Speaker 3:  
 Right.
 
 [01:27:54] Art Bell:  
-So let's try it. Bear in mind, folks, there is a delay between here in Japan, obviously. So you need to sort of ask your question, and then we'll get the answer from Peter. Wildcard line, you're on the air with Peter Hadfield in Tokyo. Hello,
+So let's try it. Bear in mind, folks, there is a delay between here and Japan, obviously. So you need to sort of ask your question, and then we'll get the answer from Peter. Wildcard line, you're on the air with Peter Hadfield in Tokyo. Hello,
 
 [01:28:07] Caller 1 (Tim):  
 Peter Art. How do you do? Tim from Cold Lake, Canada. My favorite subject: earthquakes. Been listening to Art Bell for four years, and got turned on to all the links on earthquake sites, and I've been monitoring them closely the last four years, and just amazed at the frequency of activity that's been going on in the last, well, maybe three, four months, and especially Japan, that region, that's just like it's filling the charts with all these small ones and the occasional larger one. You were talking earlier, Peter, about subduction and subversion zones.
@@ -831,7 +825,7 @@ Yeah, subduction zone.
 [01:28:44] Caller 1 (Tim):  
 That's right, subduction. Okay, I was born and raised in Vancouver Island, and that's that's another one. As a matter of fact, 300 years ago, Japan's rice crop was totally taken out one bright morning when a tsunami rolled in from the west coast United States and British Columbia that suffered a major earthquake. That snapped large trees. All the big trees on the west coast snapped them off at levels of four or five feet high. There's a documentary now that's out by the Canadian Broadcasting Corporation. The Witness Program is called Vancouver.
 
-[01:29:16] Unknown Speaker 5:  
+[01:29:16] Unknown Speaker 4:  
 I don't know it. What's it called?
 
 [01:29:17] Caller 1 (Tim):  
@@ -1124,11 +1118,8 @@ Yep,
 [02:11:20] Caller 5:  
 And this is before anything started, sir. The people that they first fired tear gas on and rubber bullets on were seated in the middle of an intersection, peacefully. Everybody was being told through bullhorns by the march bosses, " It is a peaceful protest. Do not resist if you are arrested." And I'm telling you this: this is the god honest truth.
 
-[02:11:39] Unknown Speaker 6:  
-Oh,
-
 [02:11:39] Art Bell:  
-I believe you.
+Oh, I believe you.
 
 [02:11:40] Caller 5:  
 I'm telling you that the WTO came to this town, and they have talked about on our news stations about the right of the WTO to have free speech. Excuse me, but the WTO are they're not citizens of this country? Our
@@ -1506,7 +1497,7 @@ I think I like this song because it's so uplifting. Just to listen to it is upli
 [unclear: Yeah.]
 
 [02:36:11] Art Bell:  
-Way, I'm in a new song. I just discovered it. Anybody hear of a group called Dementia? It's a rock group called Dementia, and they've got a new new song called Millennium Girl. And I'm in the third verse. This is a part I like, by the way. Anyway, in the third verse of Millennium Girl, words and music by M. Kahn and Dementia. Dementia. It says, " So I got me a bunker deep down in the ground. withdrew all the money from my bank account. ordered a survival kit from Art Bell. bottled all the water from a wishing well. Now all I need is my Millennium Girl." So I have yet to hear it. I haven't heard the song, but somebody emailed me the words to the song. So now I guess I'm immortalized by dementia. I knew that was always going to be my fate. Hey, listen, tomorrow night Steven Seagal is going to be here. Now I'm sure you've seen him in a million movies, and he's kind of an enigma because the kind of movies he does and what he's going to come and I would bet wager with you talk about tomorrow night or tonight technically are very different things. He's a very different person than you might assume he is from his screen presence, you know, based on the kind of movies he's done. So it should be an interesting interview. Probably not really a long interview, as most of these sorts of interviews are not. But one never knows. In the first hour, Linda Moulton Howe is going to be here, and boy, does she have news for you. And so, between all that, we'll continue with open lines as we are right now. Anything you want to talk about is basically fair game. West of the Rockies, you're on the air. Hello.
+By the way, I'm in a new song. I just discovered it. Anybody hear of a group called Dementia? It's a rock group called Dementia, and they've got a new new song called Millennium Girl. And I'm in the third verse. This is a part I like, by the way. Anyway, in the third verse of Millennium Girl, words and music by M. Kahn and Dementia. Dementia. It says, " So I got me a bunker deep down in the ground. withdrew all the money from my bank account. ordered a survival kit from Art Bell. bottled all the water from a wishing well. Now all I need is my Millennium Girl." So I have yet to hear it. I haven't heard the song, but somebody emailed me the words to the song. So now I guess I'm immortalized by dementia. I knew that was always going to be my fate. Hey, listen, tomorrow night Steven Seagal is going to be here. Now I'm sure you've seen him in a million movies, and he's kind of an enigma because the kind of movies he does and what he's going to come and I would bet wager with you talk about tomorrow night or tonight technically are very different things. He's a very different person than you might assume he is from his screen presence, you know, based on the kind of movies he's done. So it should be an interesting interview. Probably not really a long interview, as most of these sorts of interviews are not. But one never knows. In the first hour, Linda Moulton Howe is going to be here, and boy, does she have news for you. And so, between all that, we'll continue with open lines as we are right now. Anything you want to talk about is basically fair game. West of the Rockies, you're on the air. Hello.
 
 [02:38:41] Caller 10 (Debbie):  
 Ah, yeah. Hi, this is Debbie calling from Seattle.
@@ -1744,7 +1735,7 @@ Yes.
 [02:51:39] Caller 15 (Ken):  
 Yeah, this is Ken. I actually live in Phoenix, Arizona. My wife and I listen to you a lot, and I just wanted to ask you, did you ever get that big Harley?
 
-[02:51:50] Unknown Speaker 7:  
+[02:51:50] Art Bell:  
 Harley?
 
 [02:51:51] Caller 15 (Ken):  
@@ -1823,9 +1814,9 @@ We got a lot of people like that in town. Listen, now you want to hold on throug
 Yeah, I would.
 
 [02:54:40] Art Bell:  
-Please. All right, stay right there. We'll be right back. When we come back, I've got a little WTO. bumper music for you. Stay right there.
+Please. All right, stay right there. We'll be right back. When we come back, I've got a little WTO bumper music for you. Stay right there.
 
-[02:54:48] Unknown Speaker 8:  
+[02:54:48] C. W. McCall (recording):  
 Yeah, it's only going to be about an hour or so.
 
 [02:55:40] Ross Mitchell:  
@@ -1835,7 +1826,7 @@ Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-825
 This is a fairly rare record, actually. [unclear: my friends up them yeah it's only going to be about a second or]
 
 [02:56:59] Art Bell:  
-Anybody out there remember this? man who did it was C. W. McCall, and I thought it fit rather well. What do you think? We'll be right back.
+Anybody out there remember this? The man who did it was C. W. McCall, and I thought it fit rather well. What do you think? We'll be right back.
 
 [02:58:01] Art Bell:  
 All right, back to my caller here in Pahrump of all things, right here in my own little town. Hi, sir.
