@@ -1283,7 +1283,7 @@ Now, when you use a compass in either of these two locations, the compass will b
 Well, I've heard that in these areas, certainly in the Bermuda Triangle, compasses spin or have been known to spin, right?
 
 [01:30:34] David Wilcock:  
-Yes. Yeah, and that ultimately has to do with the fact that there is a higher level of energy that streams through the planet at these points. I'm going to try to move quickly through some of this stuff so we can get to The Time of Global Shift and tie this all into the big picture here. These are only two points, and there was a researcher by the name of Ivan T. Sanderson, who in the early 1970s did a massive, massive, massive compilation of data regarding marine and aircraft losses and disappearances. In other words, he compiled this incredible amount of data worldwide for as long as he could find, and tried to determine with a map and with little tags that he put on the map or some such thing, tried to determine where these points were. And he discovered that there were actually 12 points distributed evenly across the Earth's surface. They were all perfectly positioned one from the other. Now, when you connect 12 points that are equidistant from each other together, you're going to get something that looks a little bit like one of those mirror balls that you see on the disco dance floor, if any of us go back that far.
+Yes. Yeah, and that ultimately has to do with the fact that there is a higher level of energy that streams through the planet at these points. I'm going to try to move quickly through some of this stuff so we can get to The Time of Global Shift and tie this all into the big picture here. These are only two points, and there was a researcher by the name of Ivan T. Sanderson, who in the early 1970s did a massive, massive, massive compilation of data regarding marine and aircraft losses and disappearances. In other words, he compiled this incredible amount of data worldwide for as long as he could find, and tried to determine with a map and with little tacks that he put on the map or some such thing, tried to determine where these points were. And he discovered that there were actually 12 points distributed evenly across the Earth's surface. They were all perfectly positioned one from the other. Now, when you connect 12 points that are equidistant from each other together, you're going to get something that looks a little bit like one of those mirror balls that you see on the disco dance floor, if any of us go back that far.
 
 [01:31:57] Art Bell:  
 Please. I don't. You know, I was born in 1973. You're talking about one of those things that casts little blurbs of light all around the walls and the floor and everywhere, right?
@@ -1451,7 +1451,7 @@ Calculated by Doctor Alexey Dmitriev, a Russian astrophysicist, shows that betwe
 That's the quickening.
 
 [01:44:04] David Wilcock:  
-That's the quickening in a nutshell. However, it's not just these. It's not just the Earth and the Sun.
+That's the quickening in a nutshell. However, it's not just these... It's not just the Earth and the Sun.
 
 [01:44:11] Art Bell:  
 Actually, that's just a part of the- that's the Earth changes part of the quickening. The quickening is a broader thing than that.
@@ -1487,7 +1487,7 @@ The first comment I just want to say is that you know we talk about quickening a
 Yes.
 
 [01:47:54] Scott Mandelker:  
-The quickening of form we see in this increased energetic phenomena within the solar system and the changes of the planets and the Earth changes. The quickening of consciousness is actually what we see happening in the community of humanity. In that, many on the positive side, we see more and more people aware of global matters and wanting to help other people, help the world, and you know the resurgence of interest in spiritual phenomena.
+The quickening of form we see in this increased energetic phenomenon within the solar system and the changes of the planets and the Earth changes. The quickening of consciousness is actually what we see happening in the community of humanity. In that, many on the positive side, we see more and more people aware of global matters and wanting to help other people, help the world, and you know the resurgence of interest in spiritual phenomena.
 
 [01:48:26] Art Bell:  
 But, Doctor, both of these things- the physical that David has talked about and the metaphysical that you're talking about- really, it's the same force.
@@ -1724,7 +1724,7 @@ Absolutely.
 I mean, they were in Area 51 before it was ever a big thing over here.
 
 [02:10:50] Art Bell:  
-That is absolutely correct. They had camera crews over here, and I met with some of them, so I know it's true.
+And that is absolutely correct. They had camera crews over here, and I met with some of them, so I know it's true.
 
 [02:10:55] Scott Mandelker:  
 Exactly, and it's that, you know, they hold the religion Buddhism very lightly in a sense, while other groups are much stronger, like in Thailand or something.
@@ -1739,7 +1739,7 @@ They're a little more conservative or orthodoxical. The Japanese, you know, as t
 Indeed.
 
 [02:11:29] Scott Mandelker:  
-And quite difficult for the elders over there to figure out or kind of integrate into their old culture. But let me get back. The Buddhist view is really that, you know, enlightenment is the only thing that's really important. However, in Buddhism, just as in Hinduism, there's a notion of positive and negative spirits or gods. On the positive side, they're called devas, or "shining ones." That's the Sanskrit word deva. On the negative side, or on the side of what we could call service self, or what's called asuras. Asuras are considered- that the title- the term means "fighting god," "jealous god," "angry god," and it correlates very well with an understanding of sort of benevolent and non-benevolent extraterrestrials. Without getting into it too much, to me this is the only paradigm that really does justice to and explains the full range of human ET contacts that are happening globally. Some are so, you know, incredibly uplifting. There are books, you know, ET healing and the crop circle phenomenon, and people getting very positive messages. And on the other side, you have abductions and some very scary, unpleasant things.
+And quite difficult for the elders over there to figure out or kind of integrate into their old culture. But let me get back. The Buddhist view is really that, you know, enlightenment is the only thing that's really important. However, in Buddhism, just as in Hinduism, there's a notion of positive and negative spirits or gods. On the positive side, they're called devas, or "shining ones." That's the Sanskrit word deva. On the negative side, or on the side of what we could call service to self, are what's called asuras. Asuras are considered- that the title- the term means "fighting god," "jealous god," "angry god," and it correlates very well with an understanding of sort of benevolent and non-benevolent extraterrestrials. Without getting into it too much, to me this is the only paradigm that really does justice to and explains the full range of human ET contacts that are happening globally. Some are so, you know, incredibly uplifting. There are books, you know, ET healing and the crop circle phenomenon, and people getting very positive messages. And on the other side, you have abductions and some very scary, unpleasant things.
 
 [02:12:41] Art Bell:  
 By the way, so that I'm comfortable in my mind about this, it might bring David back. I'm not sure, but with regard to crop circles, would either one of you be suggesting that these are from ETs or that these are messages from the living Earth that we have been discussing? Or-
