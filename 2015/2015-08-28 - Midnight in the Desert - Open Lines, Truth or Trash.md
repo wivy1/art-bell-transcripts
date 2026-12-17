@@ -82,7 +82,7 @@ No more than two drinks.
 Yes, sir.
 
 [00:03:43] Art Bell:  
-Okay. All right. Dino, you're number two. If Michael calls back, he's going to be a juror number one. Now watch how I do this. Think. Let's see, Michael, are you there? Come on now, add. This won't work if I can't add. I'm trying. Add to contact. Add to group call. Well, I tried, and it doesn't. Oh, if this doesn't work, that's going to mess up my whole scheme. It should be adding. I should be able to add, and I'm not able to add. Let me try again. Okay, John, are you there? No. And if I answer it like that, it knocks off Dino. This is just not good. Now Jack is there, right, Jack?
+Okay. All right. Dino, you're number two. If Michael calls back, he's going to be a juror number one. Now watch how I do this. I think. Let's see, Michael, are you there? Come on now, add. This won't work if I can't add. I'm trying. Add to contact. Add to group call. Well, I tried, and it doesn't. Oh, if this doesn't work, that's going to mess up my whole scheme. It should be adding. I should be able to add, and I'm not able to add. Let me try again. Okay, John, are you there? No. And if I answer it like that, it knocks off Dino. This is just not good. Now Jack is there, right, Jack?
 
 [00:04:34] Caller 3 (Jack):  
 Yes, sir.
@@ -214,7 +214,7 @@ Hi, Jason. Where are you?
 I am in North Carolina, Greensboro.
 
 [00:08:18] Art Bell:  
-Okay, two drinks or less, right? Jason, turn off your device. You've had two drinks or less, right, Jason? Jason, Jason, I'm going to have to dump you off if you don't speak. Hello, Jason. Okay, well, unfortunately, we're going to have to knock him off. End the call. Okay, there we go. Jason should be gone. And should be gone. Okay, there he goes. Let's continue on, Lewis. We have two jurors so far. We need four. Lewis.
+Okay, two drinks or less, right? Jason, turn off your device. You've had two drinks or less, right, Jason? Jason, Jason, I'm going to have to dump you off if you don't speak. Hello, Jason. Okay, well, unfortunately, we're going to have to knock him off. End the call. Okay, there we go. Jason should be gone. And he should be gone. Okay, there he goes. Let's continue on, Lewis. We have two jurors so far. We need four. Lewis.
 
 [00:09:06] Caller 7 (Lewis):  
 Yes.
@@ -232,7 +232,7 @@ Okay. Can you stay on for an hour at least?
 I can stay on for an hour.
 
 [00:09:17] Art Bell:  
-Okay. All right. Excellent. All jurors have to be quiet, by the way. We have Kaal, Matthew. We had to eject Jason, and we have Lewis, so we need one more. Let's make it Brian, maybe. Hello, Brian. I guess not. You keep trying here. Let's see. We've got an Adam. Hello, Adam. Are you there? No, I haven't done it yet. Come on, Skype. Do your thing. I'm trying to add to group call here, and it's not letting me. So I've only got three jurors. That's really strange. Now this Skype is going nuts on me. All right, well, it's too bad because I this was okay. Now I'm ah no. You know what? Hello. We've got three jurors. We've got Kaal, I believe Kurt, and Matthew. Is that right?
+Okay. All right. Excellent. All jurors have to be quiet, by the way. We have Kaal, Matthew. We had to eject Jason, and we have Lewis, so we need one more. Let's make it Brian, maybe. Hello, Brian. No, I guess not. You keep trying here. Let's see. We've got an Adam. Hello, Adam. Are you there? No, I haven't done it yet. Come on, Skype. Do your thing. I'm trying to add to group call here, and it's not letting me. So I've only got three jurors. That's really strange. Now this Skype is going nuts on me. All right, well, it's too bad because I this was okay. Now I'm ah no. You know what? Hello. We've got three jurors. We've got Kaal, I believe Kurt, and Matthew. Is that right?
 
 [00:10:26] Caller 5 (Matthew):  
 I'm here.
@@ -247,7 +247,7 @@ Yeah, you're all there. I'm trying really hard to add one more. I need one more,
 What are we going to be the juror of?
 
 [00:10:41] Art Bell:  
-Yeah, you were going to judge the stories, and it's not going to work. I all right, jurors, I thank you. We're going to have to. I'm not going to spend all night trying to make what work, make this work when it won't work. So, I'll just say thank you all for trying, and we'll do this a different way. Looks like I cannot impanel jurors on Skype because Skype won't let me add that many people. So I tried. All right, so here is what we're going to do. I'll allow my Skype people tonight only to call MITD51 or MITD55. We have to adjust as we go here. And here's what we're going to do: we're going to take stories from callers on the phone. Now, there are some rules. The rules are as follows: they must be, or they should be, real live stories, if possible. No UFO sightings because a jury can't possibly decide on UFO sightings, and no ghost sightings because, again, a jury can't really decide on those. Now, if you were physically abducted, okay, I'll go along with that. So I'm going to be the judge. If the story is really terrible, then I'm not even going to turn it over to a jury. If the story is interesting, compelling, fascinating, scary, whatever, I will turn it over to a jury that I will simply pick, and we'll ask truth or trash. We're going to let the people. Let's see, what am I going to do? I guess I should pick my stories from Skype. You think? See, I'm all messed up now. I had I really had a plan tonight, and that was to put my jury together by Skype. But apparently, when this many people call Skype at one time, it loses its brain, and I don't know what it does. Anyway, so I want stories. I want good stories, and then I'm going to allow people to judge. All right. And so I'm gonna. I guess I'll take some stories. I know that people are listening on the phone. I'm going to now take stories.
+Yeah, you're going to judge the stories, and it's not going to work. I all right, jurors, I thank you. We're going to have to. I'm not going to spend all night trying to make what work, make this work when it won't work. So, I'll just say thank you all for trying, and we'll do this a different way. Looks like I cannot impanel jurors on Skype because Skype won't let me add that many people. So I tried. All right, so here is what we're going to do. I'll allow my Skype people tonight only to call MITD51 or MITD55. We have to adjust as we go here. And here's what we're going to do: we're going to take stories from callers on the phone. Now, there are some rules. The rules are as follows: they must be, or they should be, real life stories, if possible. No UFO sightings because a jury can't possibly decide on UFO sightings, and no ghost sightings because, again, a jury can't really decide on those. Now, if you were physically abducted, okay, I'll go along with that. So I'm going to be the judge. If the story is really terrible, then I'm not even going to turn it over to a jury. If the story is interesting, compelling, fascinating, scary, whatever, I will turn it over to a jury that I will simply pick, and we'll ask truth or trash. We're going to let the people. Let's see, what am I going to do? I guess I should pick my stories from Skype. You think? See, I'm all messed up now. I had I really had a plan tonight, and that was to put my jury together by Skype. But apparently, when this many people call Skype at one time, it loses its brain, and I don't know what it does. Anyway, so I want stories. I want good stories, and then I'm going to allow people to judge. All right. And so I'm gonna. I guess I'll take some stories. I know that people are listening on the phone. I'm going to now take stories.
 
 So forget the jury idea. If you have a story, a compelling, interesting story, then I want to hear about it. Now here's my. Everybody can groan. My big speech about Skype. I shouldn't even be using it. Seeing what it did to me tonight. You should actually be able to, you know, add an endless number of people. So here is my Skype deal, anyway. Tonight only, everybody can call either one of those Skypes. I don't care, MITD51 or MITD55. If you have a story you want to submit to the jury, and I have a jury sitting here on the phone, all the phone lines are full. So I've got what can be a jury. Maybe I should do a little voir dire there. Very quickly, we'll have to do this somewhat backwards. Hello, in Allentown. Hello.
 
@@ -333,7 +333,7 @@ Okay, no more than two drinks, right, Howard?
 Right on the margin, two.
 
 [00:15:07] Art Bell:  
-Yeah. All right, right on the margin. That's fair. All right, you're on hold. And let's go to New Jersey for juror number four, maybe. Hello. Hello, New Jersey. Going once.
+Yeah. All right, right on the margin. That's fair. All right, you're on hold. And let's go to New Jersey for juror number four, maybe. Hello. Hello in New Jersey. Going once.
 
 [00:15:22] Caller 11:  
 Yes, hello.
@@ -630,7 +630,7 @@ All right. So back about probably about twelve, thirteen years ago, my girlfrien
 What?
 
 [00:27:48] Caller 15 (Pete):  
-And yeah, when it was a kitten, would bark like a dog. So we kind of jokingly named the kitten the name retard. And I hope I don't offend anybody by this, but you know,
+And yeah, when it was a kitten, it would bark like a dog. So we kind of jokingly named the kitten the name retard. And I hope I don't offend anybody by this, but you know,
 
 [00:28:00] Art Bell:  
 Already a little offended, but go ahead.
@@ -660,7 +660,7 @@ Yelling his name, obviously.
 We've got to get to the end of the story. Calling him retard, yes.
 
 [00:29:10] Caller 15 (Pete):  
-That's it. That well, that's pretty much it. Three days. I'm up looking up at the tree, yelling " retard."
+That's it. That well, that's pretty much it. Three days. I'm up looking up at the tree, yelling "retard."
 
 [00:29:17] Art Bell:  
 I understand.
@@ -678,7 +678,7 @@ And as soon as the lightning flash, I saw him.
 Retard.
 
 [00:29:49] Caller 15 (Pete):  
-He was hanging. Yes, retard, hanging from the limb, and then lightning flash, and he boom, gone, and then he fell into the basket. The basket fell out of my hand, and then the funny part of the story is that I heard later that the neighbors were saying, " Hey, look, the neighbor boy's drunk again. He's out there yelling at the tree, retard." So that's the story.
+He was hanging. Yes, retard, hanging from the limb, and then lightning flash, and he boom, gone, and then he fell into the basket. The basket fell out of my hand, and then the funny part of the story is that I heard later that the neighbors were saying, "Hey, look, the neighbor boy's drunk again. He's out there yelling at the tree, retard." So that's the story.
 
 [00:30:13] Art Bell:  
 And you swear that this lightning went and the cat came flying down, landed in what you had there waiting for it.
@@ -840,7 +840,7 @@ Yes. So you have to imagine.
 No, no, wait a minute. You were on an airplane, right?
 
 [00:35:33] Caller 17 (Sandra):  
-Well, it didn't happen on the airplane, but it was my first jet.
+Well, it didn't happen on the airplane, but it was my first jet plane.
 
 [00:35:36] Art Bell:  
 But when you were okay, let me get it straight. On the airplane, you concentrated on meeting David Bowie.
@@ -885,7 +885,7 @@ And there was David Bowie.
 With his bodyguards.
 
 [00:37:00] Art Bell:  
-With his bodyguard, and you did what? You said, " Oh my God, David."
+With his bodyguard, and you did what? You said, "Oh my God, David."
 
 [00:37:04] Caller 17 (Sandra):  
 I actually sort of nodded and curtsied. It was a really bizarre experience, but it was the most amazing thing I have ever experienced. And it's a-I have a photographic memory with things like this, so I can picture it right now.
@@ -951,7 +951,7 @@ Truth. Wow. And Patrick.
 I'll say truth because of the curtsy detail.
 
 [00:38:13] Art Bell:  
-Yeah, that was kind of a cute little detail. All right, all right. So Sandra, now you got to own up. Is that story true or trash? Truth or trash? Sandra,
+Yeah, that was kind of a cute little detail. All right, all right. So Sandra, now you've got to own up. Is that story true or trash? Truth or trash? Sandra,
 
 [00:38:27] Caller 17 (Sandra):  
 There's nothing I could make up about it.
@@ -1179,7 +1179,7 @@ Like that.
 I have, yes.
 
 [00:45:32] Caller 20 (Ron):  
-Okay, so it was like that, and I'm driving, and as I'm driving, this keeps on occurring at random, seems like random times, and then all of a sudden, well, before I get to it, I'm looking and I see all the houses' lights as I'm driving through this little farm area. They all like turned off every time the light shone in the sky. And so then I just kept driving. I looked over to my left and I saw this farmer's field, and there was this massive dome of light. It was like a half was half of a sphere right in the farm land. And I looked over there and I was like, " What the heck is that?" And I kind of like forgot about it for a while, or I just talked myself out of it.
+Okay, so it was like that, and I'm driving, and as I'm driving, this keeps on occurring at random, seems like random times, and then all of a sudden, well, before I get to it, I'm looking and I see all the houses' lights as I'm driving through this little farm area. They all like turned off every time the light shone in the sky. And so then I just kept driving. I looked over to my left and I saw this farmer's field, and there was this massive dome of light. It was like a half was half of a sphere right in the farm land. And I looked over there and I was like, "What the heck is that?" And I kind of like forgot about it for a while, or I just talked myself out of it.
 
 [00:46:24] Art Bell:  
 Remember now, we're not doing UFO sightings.
@@ -1200,13 +1200,13 @@ See, but there's no way a jury can judge that story.
 Ah.
 
 [00:46:42] Art Bell:  
-Not really. That's why I said no UFO sightings, no ghost sightings, because how is a jury going to know? Now, if you were abducted, taken by a spacecraft, we'll take that kind of story. Otherwise, real life stories. This is Midnight in the desert.
+Not really. That's why I said no UFO sightings, no ghost sightings, because how is a jury going to know? Now, if you were abducted, taken by a spacecraft, we'll take that kind of story. Otherwise, real life stories. This is Midnight in the Desert.
 
 [00:47:25] Ross Mitchell:  
-It's not radio, but it is what's next, exclusively on the Dark Matter Digital Network. Midnight in the Desert with Art Bell's. Now, here's Art.
+It's not radio, but it is what's next, exclusively on the Dark Matter Digital Network. Midnight in the Desert with Art Bell. Now, here's Art.
 
 [00:47:34] Art Bell:  
-Here I am. All right. Here's what we're going to do. We're going to very quickly, I think, thank our jurors. They have been wonderful, and we're going to empanel another jury. So let me this, this, this, this. And I want to say thank you, jurors. You have been all wonderful, and I appreciate your having. Well, sat in judgment.
+Here I am. All right. Here's what we're going to do. We're going to very quickly, I think, thank our jurors. They have been wonderful, and we're going to empanel another jury. So let me do this, this, this, this. And I want to say thank you, jurors. You have been all wonderful, and I appreciate your having. Well, sat in judgment.
 
 [00:48:03] Caller 9 (Tom):  
 Thanks, Art. It was awesome.
@@ -1308,7 +1308,7 @@ Lewis?
 Hey, yes.
 
 [00:49:49] Art Bell:  
-You going to be a juror, Lewis?
+You're going to be a juror, Lewis?
 
 [00:49:51] Caller 23 (Lewis):  
 Yes.
@@ -1371,7 +1371,7 @@ Very good. Good evening, everybody.
 Evening.
 
 [00:52:02] Caller 25 (Jim):  
-Here's my story. This happened. It's been quite a few years now since this happened, but it was quite a remarkable evening. I was living with a gal at the time, and it was just a normal summer evening. I was lying on the bed, and she was going back and forth between the bathroom and the entrance to the room, and we were having conversation. And so she was leaning against the door, and we were talking about nothing in particular. And all of a sudden, out of this corner of my eye, I see this ball of light. It's about was about the size of a between the size of a marble and a golf ball. It was brilliant, and it was it looked like a miniature sun. It came streaming in through the window. It slammed into the wand of the mini blind, which was the mini blind on the window, and sent it flying up. And then it ricocheted a couple of times. It disappeared into the floor. Meanwhile, the mini blind was just left swinging back and forth. So there was a literal physical effect from this ball of light. Mind you, there was no-I know about ball lightning. There was no weather in the area that night. It was a clear night.
+Here's my story. This happened. It's been quite a few years now since this happened, but it was quite a remarkable evening. I was living with a gal at the time, and it was just a normal summer evening. I was lying on the bed, and she was going back and forth between the bathroom and the entrance to the room, and we were having a conversation. And so she was leaning against the door, and we were talking about nothing in particular. And all of a sudden, out of this corner of my eye, I see this ball of light. It's about was about the size of a between the size of a marble and a golf ball. It was brilliant, and it was it looked like a miniature sun. It came streaming in through the window. It slammed into the wand of the mini blind, which was the mini blind on the window, and sent it flying up. And then it ricocheted a couple of times. It disappeared into the floor. Meanwhile, the mini blind was just left swinging back and forth. So there was a literal physical effect from this ball of light. Mind you, there was no-I know about ball lightning. There was no weather in the area that night. It was a clear night.
 
 [00:53:23] Art Bell:  
 Okay. Did your girlfriend see all this?
@@ -1467,7 +1467,7 @@ Hey, Art.
 Oh my God! Now you've got a lot of noise.
 
 [00:55:29] Caller 26 (Richard):  
-Yeah, driving a truck in Montana. If it's not good, I'll let you go.
+Yeah, I'm driving a truck in Montana. If it's not good, I'll let you go.
 
 [00:55:33] Art Bell:  
 Well, how good is your story, Richard?
@@ -1539,7 +1539,7 @@ Give him the benefit of the doubt.
 Okay, well there you have it. All right, thank you, jury. It's a split decision, my friend. Two say truth, two say trash. What in fact is the truth?
 
 [00:57:35] Caller 26 (Richard):  
-It's absolutely true. And my bosses were scared the BLM guy was going to find out, run us off.
+It's absolutely true. And my bosses were scared the BLM guy was going to find out and run us off.
 
 [00:57:41] Art Bell:  
 Oh man, what a story. All right, Richard, you're really in a truck.
@@ -1587,7 +1587,7 @@ But we're walking. It's you know moonlit night, and we're just kind of you know 
 From tree to tree?
 
 [00:59:13] Caller 27 (Tyler):  
-Kind of like when you see one of those monkeys and National Geographic just launching back and forth.
+Kind of like when you see one of those monkeys in National Geographic just launching back and forth.
 
 [00:59:18] Art Bell:  
 Right.
@@ -1605,7 +1605,7 @@ Yeah, I tell you, I'm there with you, buddy. And it just started emitting some k
 I'm glad that they weren't remains of your buddies.
 
 [01:00:35] Caller 27 (Tyler):  
-Yeah, yeah, myself included as well. But that's my story. I mean, I've been out in the wilderness before. I know what a cougar sounds like, because we have a lot of them in our area, and I can tell you for sure that was not a cougar at all.
+Yeah, yeah, myself included as well. But that's my story. I mean, I've been out in the wilderness before. I know what a cougar sounds like, because we have a lot of them in our area, and I can tell you for sure, Art, that was not a cougar at all.
 
 [01:00:51] Art Bell:  
 Okay. All right. No, it's a good story, actually. All right, jury. Sharon, what did you think of that? Truth or trash?
@@ -1686,7 +1686,7 @@ I sure do.
 All right. Let her rip.
 
 [01:02:52] Caller 28 (Manila Thrilla):  
-Story. It's a true story. You guys are going to hear the truth tonight.
+It's a true story. You guys are going to hear the truth tonight.
 
 [01:02:55] Art Bell:  
 All right. Well.
@@ -1734,7 +1734,7 @@ You know, we're just looking to have a good time. It's a long time ago.
 I get it.
 
 [01:03:45] Caller 28 (Manila Thrilla):  
-And so, you know, they were actually business people, you know, business ladies. So I got my choice. So I picked Portia, and Portia took me over to her part of the room, and we did our thing. And you know, I felt really good about myself. I was like, I, you know, I was like, wow, this is, you know, I mean, she's gorgeous, like being with a Playboy bunny. And I was like, dang, I felt good. So then, you know, I went and waited in the living room, and you know, we're all a few hours went by. We're drinking with these girls and stuff, and all of a sudden, the other girl started going, " Oh my gosh! Oh my gosh! Oh my gosh! I can't believe it! I can't believe it!" And I was like, got kind of concerned. I'm like, what? What? She's like, I can't believe it! I can't believe it! I've known her forever. I can't. I said what? She goes. I can't tell you. I can't tell you. And I'm like, what is it? She goes. It's a man. And I'm like, oh my gosh.
+And so, you know, they were actually business people, you know, business ladies. So I got my choice. So I picked Portia, and Portia took me over to her part of the room, and we did our thing. And you know, I felt really good about myself. I was like, I, you know, I was like, wow, this is, you know, I mean, she's gorgeous, like being with a Playboy bunny. And I was like, dang, I felt good. So then, you know, I went and waited in the living room, and you know, we're all a few hours went by. We're drinking with these girls and stuff, and all of a sudden, the other girl started going, "Oh my gosh! Oh my gosh! Oh my gosh! I can't believe it! I can't believe it!" And I was like, got kind of concerned. I'm like, what? What? She's like, I can't believe it! I can't believe it! I've known her forever. I can't. I said what? She goes. I can't tell you. I can't tell you. And I'm like, what is it? She goes. It's a man. And I'm like, oh my gosh.
 
 [01:04:38] Art Bell:  
 Wait, wait, wait, wait, wait.
@@ -1833,7 +1833,7 @@ Yeah, apparently so.
 Got the good thing.
 
 [01:06:44] Art Bell:  
-Yeah, yeah. All right. I, you know, don't know what to do with that. Oh God. Let's go on to the next storyteller. This would be, well, looks like a ham radio call letters or something. Hello. Are you there? Hello. Well, whatever you are, you have no audio, so I can't talk to you. Let's go to Ralph and say hello, Ralph.
+Yeah, yeah. All right. I, you know, don't know what to do with that. Oh God. Let's go on to the next storyteller. This would be, well, it looks like a ham radio call letters or something. Hello. Are you there? Hello. Well, whatever you are, you have no audio, so I can't talk to you. Let's go to Ralph and say hello, Ralph.
 
 [01:07:16] Caller 29 (Ralph):  
 Hello.
@@ -1872,7 +1872,7 @@ And it was a manual shift car.
 Right.
 
 [01:07:56] Caller 29 (Ralph):  
-And on the way there, it started to have problems. The clutch was giving me problems. I pulled off the side of the road. And I just passed a town about oh maybe a mile or so back. So I got out the car and figured, well, I'll walk back.
+And on the way there, it started to have problems. The clutch was giving me problems. So I pulled off the side of the road. And I just passed a town about oh maybe a mile or so back. So I got out of the car and figured, well, I'll walk back.
 
 [01:08:09] Art Bell:  
 Sure.
@@ -1884,7 +1884,7 @@ Towards that town because I knew something was behind me.
 Right.
 
 [01:08:13] Caller 29 (Ralph):  
-So anyways, all of a sudden, I some reason I turn around and here's the car rolling down towards me.
+So anyways, all of a sudden, I, some reason, I turned around and here's the car rolling down towards me.
 
 [01:08:20] Art Bell:  
 Oh my God!
@@ -1965,7 +1965,7 @@ Extinguish your device.
 Oh, I have.
 
 [01:10:27] Art Bell:  
-I have. Thank you. Somebody wrote a poem up on the website called " Extinguish Your Device," I think. Anyway, do you?
+I have. Thank you. Somebody wrote a poem up on the website called "Extinguish Your Device," I think. Anyway, do you?
 
 [01:10:33] Caller 30 (John):  
 Yeah, I saw it.
@@ -2121,7 +2121,7 @@ Well, that's what you should expect when you call.
 Here's my story.
 
 [01:15:27] Art Bell:  
-Well, okay. You got to get good and close to your microphone, Chris. Look for it on the computer. It'll be a little round hole there. You need to get right up to it.
+Well, okay. You've got to get good and close to your microphone, Chris. Look for it on the computer. It'll be a little round hole there. You need to get right up to it.
 
 [01:15:34] Caller 32 (Chris):  
 I'm not using the computer. I'm using my Android.
@@ -2232,7 +2232,7 @@ Yeah, my story is about my cat.
 Okay.
 
 [01:17:45] Caller 35 (Mike):  
-It was many, many years ago, and I woke up crying, and my wife asked me, " What's wrong? " And I said, " My cat Kicker, Kicker, as in punch and kick. "
+It was many, many years ago, and I woke up crying, and my wife asked me, "What's wrong?" And I said, "My cat Kicker, Kicker, as in punch and kick."
 
 [01:17:59] Art Bell:  
 Mm-hmm.
@@ -2346,13 +2346,13 @@ Yes, this is an actual one from me.
 Okay.
 
 [01:20:58] Caller 4 (Kaal):  
-All right. Happened about 15, 20 years ago. I was staying with a friend in another town. Yeah, stayed there for a year. It was nice with me. I managed to get some money, and then eventually I got my money, and I said, " All right, now I'm going to go to the bar. I'm going to buy a beer." And so I went. I walked because I didn't have a car then. I walked about 15 minutes to get there, just before the bar closed. I went in. I asked them for a beer. I was ready to buy, and then the manager turned around to me and said, " Sorry, we are closed. We just closed."
+All right. Happened about 15, 20 years ago. I was staying with a friend in another town. Yeah, stayed there for a year. It was nice with me. I managed to get some money, and then eventually I got my money, and I said, "All right, now I'm going to go to the bar. I'm going to buy a beer." And so I went. I walked because I didn't have a car then. I walked about 15 minutes to get there, just before the bar closed. I went in. I asked them for a beer. I was ready to buy, and then the manager turned around to me and said, "Sorry, we are closed. We just closed."
 
 [01:21:41] Art Bell:  
 Yeah.
 
 [01:21:42] Caller 4 (Kaal):  
-And then I got so angry. And I turned around to everyone and said, " Come on, how can it be? I walked 30 minutes to get here.
+And then I got so angry. And I turned around to everyone and said, "Come on, how can it be? I walked 30 minutes to get here.
 
 [01:21:53] Art Bell:  
 Yes.
@@ -2364,10 +2364,10 @@ I've got the bucks. Please give me a beer."
 Yes.
 
 [01:21:57] Caller 4 (Kaal):  
-And again, the guy turned around to me and he smiled a little macho smile at me and he said, " Sorry, we are closed." And then I got angry. Then I got out. I walked.
+And again, the guy turned around to me and he smiled a little macho smile at me and he said, "Sorry, we are closed." And then I got angry. Then I got out. I walked.
 
 [01:22:10] Art Bell:  
-Okay, we're short on time now, so we got to get to the end of this.
+Okay, we're short on time now, so we've got to get to the end of this.
 
 [01:22:14] Caller 4 (Kaal):  
 I walked outside of the bar.
@@ -2376,7 +2376,7 @@ I walked outside of the bar.
 Yes.
 
 [01:22:17] Caller 4 (Kaal):  
-I walked to the corner of the streets. I turned around the bar, and I screamed at the top of my lungs.
+I walked to the corner of the streets. I turned around at the bar, and I screamed at the top of my lungs.
 
 [01:22:26] Art Bell:  
 Yeah.
@@ -2448,7 +2448,7 @@ Ah, let's go with Ankh. I've got a story I've been trying to tell you for about 
 Okay.
 
 [01:24:35] Caller 36 (Ankh):  
-So first an A L M A O to some of my friends out there, and about March this year, I was walking outside of where I work, and I just look up in the sky and it's kind of dark over in the distance. And you know I'm out there for a bit waiting for my bus, so I make a couple calls. And I turn back around and there's this huge beam of light just coming down over this building in the distance. So you know it's weird, but I don't think anything of it because you know weather's weird, stuff happens like that. But about every two weeks since then, I've been having these visions at night, and it's nothing big and fantastic. It's just like I'm sitting in my room in the vision, watching the TV.
+So first an A L M A O to some of my friends out there, and about March of this year, I was walking outside of where I work, and I just look up in the sky and it's kind of dark over in the distance. And you know I'm out there for a bit waiting for my bus, so I make a couple calls. And I turn back around and there's this huge beam of light just coming down over this building in the distance. So you know it's weird, but I don't think anything of it because you know weather's weird, stuff happens like that. But about every two weeks since then, I've been having these visions at night, and it's nothing big and fantastic. It's just like I'm sitting in my room in the vision, watching the TV.
 
 [01:25:19] Art Bell:  
 Sir, how can a jury judge this?
@@ -2562,7 +2562,7 @@ I think it's a true story. She sounds like a groupie.
 Ah, it's a cruel jury, Diane.
 
 [01:28:31] Caller 31 (Diane):  
-Think it's a true story, and I hope you let us tell a story at the end as well.
+I think it's a true story, and I hope you let us tell a story at the end as well.
 
 [01:28:35] Art Bell:  
 Okay, Ed.
@@ -2598,7 +2598,7 @@ Hi. Yes. We're using his computer.
 Okay.
 
 [01:29:06] Caller 38 (Peter and Sherry):  
-Okay. So a number of years ago, when I was at work, I had a lady come in off the street, and I don't know if you've ever experienced that, or those that worked in an office, and somebody comes in and tries to sell you things off the street. So I ended up buying this cute little farm duck, and it was a stuffed animal. And when you tapped it on its head, it would play or quack out three different songs right in a row, like quack quack quack quack quack quack quack quack quack quack quack quack. And then Frère Jacques quack quack quack quack quack quack. Anyway, so the whole idea was this stuffed animal would only quack out like three songs without separate notes. So I took this thing home for my children. I raised two boys, and they were teenage boys. And one day, I had this thing in my son's room, my younger son's room, and I was vacuuming while the kids were at school, and this thing started quacking at me, separate notes, while I was about ten feet away. So that kind of freaked me out. I shut the vacuum cleaner off, ran downstairs, and the boys came home, and I was still shaking. And I said, " This is what happened." We all went upstairs, and they were, of course, laughing and quite cynical about it. And we started asking questions. And I said, " Okay, if this is for real, one quack for yes, two quacks for no." And the boys, of course, are laughing hysterically. And sure enough, within about ten seconds of me asking the first question, " Are you related to one of our family members that has passed?" And about ten seconds later, through their hysteria and laughing, it quacked once for yes.
+Okay. So a number of years ago, when I was at work, I had a lady come in off the street, and I don't know if you've ever experienced that, or those that have worked in an office, and somebody comes in and tries to sell you things off the street. So I ended up buying this cute little farm duck, and it was a stuffed animal. And when you tapped it on its head, it would play or quack out three different songs right in a row, like quack quack quack quack quack quack quack quack quack quack quack quack. And then Frère Jacques quack quack quack quack quack quack. Anyway, so the whole idea was this stuffed animal would only quack out like three songs without separate notes. So I took this thing home for my children. I raised two boys, and they were teenage boys. And one day, I had this thing in my son's room, my younger son's room, and I was vacuuming while the kids were at school, and this thing started quacking at me, separate notes, while I was about ten feet away. So that kind of freaked me out. I shut the vacuum cleaner off, ran downstairs, and the boys came home, and I was still shaking. And I said, "This is what happened." We all went upstairs, and they were, of course, laughing and quite cynical about it. And we started asking questions. And I said, "Okay, if this is for real, one quack for yes, two quacks for no." And the boys, of course, are laughing hysterically. And sure enough, within about ten seconds of me asking the first question, "Are you related to one of our family members that has passed?" And about ten seconds later, through their hysteria and laughing, it quacked once for yes.
 
 [01:30:42] Art Bell:  
 Wow.
@@ -2694,7 +2694,7 @@ A family trip, and when I was out there, my parents decided to stay in this old 
 Wow, and what 90 now?
 
 [01:33:24] Caller 39 (Frank):  
-So I'm there at the hotel, and my, you know, I'm underage, so my parents go gambling, and they're like, " Well, you can go on up to the hotel and wait for us up there." So give me the key. I go up to the hotel, and our room's at the very end of this long hallway. And I'm walking down the hallway, have the key in my hand, find the door. The key number matches the door, so I start to put the key into the door, turn it. It won't go in. And at the very same time,
+So I'm there at the hotel, and my, you know, I'm underage, so my parents go gambling, and they're like, "Well, you can go on up to the hotel and wait for us up there." So give me the key. I go up to the hotel, and our room's at the very end of this long hallway. And I'm walking down the hallway, have the key in my hand, and find the door. The key number matches the door, so I start to put the key into the door, turn it. It won't go in. And at the very same time,
 
 [01:33:54] Art Bell:  
 All right, that's where you've got to stop your story. I've got a break, which I have to do.
@@ -2706,7 +2706,7 @@ Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA.
 Well, there you have it. All right, let us bring back our caller. Hi there. You had a key in your hand, I believe, and were headed for the door.
 
 [01:34:32] Caller 39 (Frank):  
-Yes, Art Bell. Really quick, in case anyone's just now tuning in. Very short recap. I was out in Deadwood, stayed in an old hotel. I'm on a family vacation with my parents, so yes, I'm in an old casino hotel. You know, my parents are gambling. They give me the key and they say, " Hey, go on up to the room. You know, we'll be up there later." So, I find the room number. It's at the very end of a very long hallway, and you know, I have the key in my hand. It matches the room number, so I'm there with the key and I insert it into the door. It's not going in, and at the same time, you know, I'm struggling trying to get it in. It's not going in. At the very end of the hallway, I look to my right at the very end of the hallway, and I see a bluish orb floating mid in the air, just kind of floating there, kind of moving almost like in a circular, but kind of like in a random type of way.
+Yes, Art Bell. Really quick, in case anyone's just now tuning in. Very short recap. I was out in Deadwood, stayed in an old hotel. I'm on a family vacation with my parents, so yes, I'm in an old casino hotel. You know, my parents are gambling. They give me the key and they say, "Hey, go on up to the room. You know, we'll be up there later." So, I find the room number. It's at the very end of a very long hallway, and you know, I have the key in my hand. It matches the room number, so I'm there with the key and I insert it into the door. It's not going in, and at the same time, you know, I'm struggling trying to get it in. It's not going in. At the very end of the hallway, I look to my right at the very end of the hallway, and I see a bluish orb floating mid in the air, just kind of floating there, kind of moving almost like in a circular, but kind of like in a random type of way.
 
 [01:35:27] Art Bell:  
 Yeah.
@@ -2820,7 +2820,7 @@ But there is a real living element to it.
 All right.
 
 [01:39:01] Caller 41 (Marvin):  
-And what happened was, is I saw strange robed figures, very tall, but they didn't really seem human. And they were playing some kind of game using stones with symbols carved on them. And there was a giant octagonal kind of, I guess, board on the floor wherever they were at. And they were playing this game, and I was watching them do it. And they were moving these stones, but gradually the symbols on them turned to characters I could recognize, just plain English text. And it said, " You shall not die here." And I woke up from that dream, and I wasn't really sure what it was about. But the next day, I almost got worse, and my parents actually drove me to the hospital. And I was at Beaumont Hospital, and the lobby in that hospital. When I looked up at the ceiling from the wheelchair they had me in, that ceiling, and I'd never been there before, but that ceiling was the room was roughly octagonally shaped, and had black and white tiles. And looking up at that, I felt a lot better. I felt like I was in the right place, and I was in that hospital for actually a whole month, and actually underwent a lung surgery there, which still frightened me nonetheless. But I felt that I had something going for me, and I actually pulled through.
+And what happened was, is I saw strange robed figures, very tall, but they didn't really seem human. And they were playing some kind of game using stones with symbols carved on them. And there was a giant octagonal kind of, I guess, board on the floor wherever they were at. And they were playing this game, and I was watching them do it. And they were moving these stones, but gradually the symbols on them turned to characters I could recognize, just plain English text. And it said, "You shall not die here." And I woke up from that dream, and I wasn't really sure what it was about. But the next day, my illness got worse, and my parents actually drove me to the hospital. And it was at Beaumont Hospital, and the lobby in that hospital. When I looked up at the ceiling from the wheelchair they had me in, that ceiling, and I'd never been there before, but that ceiling was the room was roughly octagonally shaped, and had black and white tiles. And looking up at that, I felt a lot better. I felt like I was in the right place, and I was in that hospital for actually a whole month, and actually underwent a lung surgery there, which still frightened me nonetheless. But I felt that I had something going for me, and I actually pulled through.
 
 [01:40:37] Art Bell:  
 What was wrong with you? Why did you need lung surgery?
@@ -2850,7 +2850,7 @@ And I connected what I saw in that dream with what I saw in that lobby on the ce
 Okay. All right, jury. Any questions?
 
 [01:41:03] Caller 21 (Sharon):  
-Well, it's me, Sharon. I'm getting a little bit of static, Art, but I was going to say I've had pneumonia myself, but haven't had that. I'm glad that you're with us still. I'm I don't know what to say. I'll just say I'm sure it's true.
+Well, it's me, Sharon. I'm getting a little bit of static, Art, but I was going to say I've had pneumonia myself, but I haven't had that. I'm glad that you're with us still. I'm I don't know what to say. I'll just say I'm sure it's true.
 
 [01:41:20] Art Bell:  
 Okay, Lewis.
@@ -2988,7 +2988,7 @@ The clock strikes twelve, and Midnight in the Desert is pounding packets your wa
 By the way, I'm sorry, we lost one of our jury members earlier. She wanted to tell a story, so she probably split. I think it was Diane to try and tell a story instead. So if I see Diane calling, I'll try and get her as quickly as I can. In the meantime, let's give a shot. Let's try Jim. Hello, Jim.
 
 [01:46:22] Caller 43 (Jim):  
-Hey, Art. I'm calling from Washington D.C. I got a story for you.
+Hey, Art. I'm calling from Washington D.C. I've got a story for you.
 
 [01:46:25] Art Bell:  
 Absolutely, go ahead.
@@ -3012,7 +3012,7 @@ So that evening, I'd been reading a book that offered techniques for protecting 
 Heard about that? Yep.
 
 [01:47:17] Caller 43 (Jim):  
-So I closed my eyes and I started the process. I started to visualize the white light, and when I felt that I was surrounded with that, I expanded it to surround the entire bed. Then I further increased it to engulf the entire house, and it was at precisely this point she turns at me and grabs my arm and yells, " What did you do?". I said, " What do you mean?". She said, " You put something around the house!".
+So I closed my eyes and I started the process. I started to visualize the white light, and when I felt that I was surrounded with that, I expanded it to surround the entire bed. Then I further increased it to engulf the entire house, and it was at precisely this point she turns at me and grabs my arm and yells, "What did you do?". I said, "What do you mean?". She said, "You put something around the house!".
 
 [01:47:43] Art Bell:  
 Really?
@@ -3084,7 +3084,7 @@ Yep. And my story is this. So when I was 16 or 17, I lived with my mom and dad a
 Right.
 
 [01:49:43] Caller 44 (Rob):  
-She would have dreams that she was at work. And she would act out her work. She was even like a pirate queen one time, and she was shouting, " Burn them all!" and laughing maniacally. But one night, she was on a love seat, crouching because we were trying to get her to, you know, calm down. And she jumped 20 feet from the middle of the room up onto this professional speaker system that we had.
+She would have dreams that she was at work. And she would act out her work. She was even like a pirate queen one time, and she was shouting, "Burn them all!" and laughing maniacally. But one night, she was on a love seat, crouching because we were trying to get her to, you know, calm down. And she jumped 20 feet from the middle of the room up onto this professional speaker system that we had.
 
 [01:50:13] Art Bell:  
 20 feet.
@@ -3237,7 +3237,7 @@ I couldn't sit down. I couldn't sleep, and I went and had it removed.
 Uh huh.
 
 [01:53:58] Caller 45 (Mike):  
-I woke up from anesthesia. And the doctor came in and said, " Well, we got some news for you." He said they got it all, and all was good, but they found teeth, hair,
+I woke up from anesthesia. And the doctor came in and said, "Well, we got some news for you." He said they got it all, and all was good, but they found teeth, hair,
 
 [01:54:12] Art Bell:  
 My God!
@@ -3381,13 +3381,13 @@ I'm in Mount Pleasant, North Carolina.
 Excellent. Okay. Well, the jury listens.
 
 [01:56:51] Caller 46 (Ryan):  
-Okay. About 20 years ago, I lived in Raleigh, North Carolina, and I'm a musician, but I was working in a sign shop at the time, and this guy walked in one day, and he asked, " How big can you make signs?" And I mean, that's a really general question. I'm like, " Well, I don't know how big you need to make it." And he's like, " Well, I've got kind of an odd request." I said, " Okay, well, what is it?" He says, " I want to communicate with aliens, and I want to make some symbols that'll go on the side of a mountain." And he had my attention immediately.
+Okay. About 20 years ago, I lived in Raleigh, North Carolina, and I'm a musician, but I was working in a sign shop at the time, and this guy walked in one day, and he asked, "How big can you make signs?" And I mean, that's a really general question. I'm like, "Well, I don't know how big you need to make it." And he's like, "Well, I've got kind of an odd request." I said, "Okay, well, what is it?" He says, "I want to communicate with aliens, and I want to make some symbols that'll go on the side of a mountain." And he had my attention immediately.
 
 [01:57:37] Art Bell:  
 I'm sure.
 
 [01:57:37] Caller 46 (Ryan):  
-And I'm like, " Okay, well, I gave him a couple of suggestions. I was like, ' Look, man, you know, if you're you know really wanting to do this, we can come up with a way to make it happen. How big do you want to go? And he's like, well, I was thinking 100, 150 feet per character.
+And I'm like, "Okay, well, I gave him a couple of suggestions. I was like, ' Look, man, you know, if you're you know really wanting to do this, we can come up with a way to make it happen. How big do you want to go? And he's like, well, I was thinking 100, 150 feet per character.
 
 [01:57:56] Art Bell:  
 Right.
@@ -3456,7 +3456,7 @@ Technology. Okay, so unfortunately, unless he calls back, we lost Ryan. I'm sorr
 I'm back.
 
 [02:00:40] Art Bell:  
-Okay, good, good, good. All right, judgment time. And it's pretty cool story, actually, Sharon, what do you think? Could that have been the real thing?
+Okay, good, good, good. All right, judgment time. And it's a pretty cool story, actually, Sharon, what do you think? Could that have been the real thing?
 
 [02:00:50] Caller 21 (Sharon):  
 Well, I think, Art, by your response. I'm gauging. I'm going by what how you responded with almost delight, learning who this person was.
@@ -3552,7 +3552,7 @@ I yes, I do. I wow, I get really nervous thinking about this story because it ha
 Okay.
 
 [02:02:48] Caller 47 (Amy):  
-I was out on a road trip with my girlfriend. We were doing this great American road trip through the Southwest. It was wonderful, brilliant. But we were on our way back home and we were taking this route through West Texas and we had some car trouble, so it was getting like it was really late in the day, and as you probably know, it's like there's no cellular reception out there in West Texas in a lot of places. It's really spotty.
+I was out on a road trip with my girlfriend. We were doing this great American road trip through the Southwest. It was wonderful, brilliant. But we were on our way back home and we were taking this route through West Texas and we had some car trouble, so it was getting late, it was really late in the day, and as you probably know, it's like there's no cellular reception out there in West Texas in a lot of places. It's really spotty.
 
 [02:03:12] Art Bell:  
 Right, every time, even in movies, when people get in trouble and monsters and bad people come, there's never cell reception, never.
@@ -3563,16 +3563,16 @@ I know, right? Well, I've driven plenty of places. I am a road trip queen. I lov
 So it was getting late, but he said that we could go ahead and stay overnight. And he promised to drive us to the nearest town the next morning, which was probably about maybe 50 miles away. So what could we do? We said okay, it was better than sleeping in the car. So it was totally weird though. The guy had like no food. We just sat there maybe for the better part of an hour and he just stared at us, like before he offered to let us go ahead and sleep in like one of the guest rooms or something, and so I decided. Okay, well, I'm getting tired. I don't want to just sit there and stare at this guy anymore for the rest of the night. So I went off to get changed, and I had this really funny feeling. And I just kind of out of the corner of my eye, I glanced out the window, and I noticed the guy was peeking in on me from the outside. And I did not want to say anything. I didn't want to act startled or anything. I just kind of turned around slowly. I was going to go and get my girlfriend. I think she was like outside looking for a dog or something. She'd let her dog out because we'd had it on the trip too. But then I turned around, and like there he was. He was right there in front of my face. And so I was thinking, how in the world is this possible? And then he started Talking like really nice to me, and so I just kind of pushed past him, and I decided, okay, well, I'm going to go and find my girlfriend. And so she's probably outside with her dog. And
 
 [02:05:27] Art Bell:  
-What was he saying? Like, I really like you. You're really nice girl.
+What was he saying? Like, I really like you. You're a really nice girl.
 
 [02:05:34] Caller 47 (Amy):  
 You know, it was actually kind of like that. I mean, he was talking about my hair and everything, and it was just, it was really weird.
 
 [02:05:41] Art Bell:  
-Okay, so we got to get to the end of it. So what happened?
+Okay, so we've got to get to the end of it. So what happened?
 
 [02:05:44] Caller 47 (Amy):  
-Okay, so getting to the end of it, I went outside and I was looking for my girlfriend. I see this light kind of out in this field back behind the house, and I don't see her anywhere. Don't hear the dog. So I decided, okay, well, maybe there's like another house or something over there. Maybe she went to go and talk to somebody else for the phone. So I walked toward this light, and turns out it's like this giant bonfire. And so I approach like this area, this whole area, and I just see nothing but like maybe it was like maybe eight women out there fighting in nightgowns. It was just so strange. It was the strangest thing. It was like they were in some sort of makeshift temple or something.
+Okay, so getting to the end of it, I went outside and I was looking for my girlfriend. I see this light kind of out in this field back behind the house, and I don't see her anywhere. I don't hear the dog. So I decided, okay, well, maybe there's like another house or something over there. Maybe she went to go and talk to somebody else for the phone. So I walked toward this light, and turns out it's like this giant bonfire. And so I approach like this area, this whole area, and I just see nothing but like maybe it was like maybe eight women out there fighting in nightgowns. It was just so strange. It was the strangest thing. It was like they were in some sort of makeshift temple or something.
 
 [02:06:21] Art Bell:  
 Got it.
@@ -3584,7 +3584,7 @@ And then I heard this really loud growl. It's like nothing I have ever heard in 
 Yes.
 
 [02:06:28] Caller 47 (Amy):  
-And then I turned around again, and I saw this guy. He was this really dark figure. He was really tall, dark figure. He was dressed in these robes, these black robes. And I was just really freaked out about that. And so I ran straight back to the house. I found my girlfriend. She was there. She had not found her dog yet. But she told me, yeah, that she had met the women out there, and they said that they were like the wives of like this guy. And I was like, wives? So this is like some strange like polygamous cult thing going on? I don't know. I have no idea. We decided that we were just going to get out of there, and we thought we'd heard her dog like a little bit further down the road.
+And then I turned around again, and I saw this guy. He was this really dark figure. He was a really tall, dark figure. He was dressed in these robes, these black robes. And I was just really freaked out about that. And so I ran straight back to the house. I found my girlfriend. She was there. She had not found her dog yet. But she told me, yeah, that she had met the women out there, and they said that they were like the wives of like this guy. And I was like, wives? So this is like some strange like polygamous cult thing going on? I don't know. I have no idea. We decided that we were just going to get out of there, and we thought we'd heard her dog like a little bit further down the road.
 
 [02:07:11] Art Bell:  
 Okay, we're about out of time here, so real quick.
@@ -3686,13 +3686,13 @@ And everyone here who is not a Time Traveler, please sign up. It will cost you t
 All right, thank you. It's very kind, Richard. Now your story.
 
 [02:10:15] Caller 48 (Richard):  
-Well, Art, here's the story. Until I was fourteen, I did not realise that my parents weren't my parents. They were my grandparents. So, a lot of your people won't know who this person even is, but back in the day, I was terrified by a guy called Frankenstein in the old black and white movies, and a guy called Boris Karloff. So I used to go to England from Northern Ireland, and I used to go to England, and I used to see a man who I thought was my brother, but he wasn't my brother. He was actually my father. I didn't realise this, but my father had been a stage hypnotist. And one day he said to me, " Let's go. We're going to go and have lunch with a man, and his name is Bill Pratt, and we're going to go and have lunch with -" And we went out and we had lunch. And I'll never forget the woman that served me the what he called. She wasn't. She was the most beautiful of women, not in a Playboy sense, but her skin was perfection, Art. Never forget it. I never forget the smell. She served us a little trays of fish pie.
+Well, Art, here's the story. Until I was fourteen, I did not realise that my parents weren't my parents. They were my grandparents. So, a lot of your people won't know who this person even is, but back in the day, I was terrified by a guy called Frankenstein in the old black and white movies, and a guy called Boris Karloff. So I used to go to England from Northern Ireland, and I used to go to England, and I used to see a man who I thought was my brother, but he wasn't my brother. He was actually my father. I didn't realise this, but my father had been a stage hypnotist. And one day he said to me, "Let's go. We're going to go and have lunch with a man, and his name is Bill Pratt, and we're going to go and have lunch with -" And we went out and we had lunch. And I'll never forget the woman that served me the what he called. She wasn't. She was the most beautiful of women, not in a Playboy sense, but her skin was perfection, Art. Never forget it. I never forget the smell. She served us a little trays of fish pie.
 
 [02:11:43] Art Bell:  
 Okay, and the story is.
 
 [02:11:46] Caller 48 (Richard):  
-Well, I was terrified by this guy called Frankenstein. And he says to me, he says, Richard, this is Bill. This is Bill. And I says, " Oh, I says, hello, Bill." And I shook his hand. I never forget it. And he took me out into his room. He says, " Come on," he says, " Bill's going to show you who he is." Bill Pratt was Boris Karloff. It was Boris Karloff.
+Well, I was terrified by this guy called Frankenstein. And he says to me, he says, Richard, this is Bill. This is Bill. And I says, "Oh, I says, hello, Bill." And I shook his hand. I never forget it. And he took me out into his room. He says, "Come on," he says, "Bill's going to show you who he is." Bill Pratt was Boris Karloff. It was Boris Karloff.
 
 [02:12:20] Art Bell:  
 It was real Boris Karloff.
@@ -3716,7 +3716,7 @@ And I thought, ah, that's fantastic.
 All right. True story, jury. What do you think?
 
 [02:12:56] Caller 21 (Sharon):  
-You soften my heart. It's that. I think it's that Irish accent.
+You softened my heart. It's that. I think it's that Irish accent.
 
 [02:13:00] Art Bell:  
 Yes.
@@ -3788,7 +3788,7 @@ Oh, sorry. Is that better?
 What are you using?
 
 [02:14:38] Caller 50 (Jacob):  
-It's my webcam, but it's
+It's on my webcam, but it's
 
 [02:14:41] Art Bell:  
 Okay. Here's what you do. Here's what you do, and everybody hear this. Pick the webcam up with your hand and talk into it like a mic.
@@ -3860,7 +3860,7 @@ Okay. Yeah, back in 2001, I was working at a photomat in North Carolina, inside 
 Right.
 
 [02:16:23] Caller 51 (Joe):  
-And there would be this arson investigator that would come in, and you know, maybe couple times a week, he would have photos developed of different fire scenes he was investigating.
+And there would be this arson investigator that would come in, and you know, maybe a couple times a week, he would have photos developed of different fire scenes he was investigating.
 
 [02:16:35] Art Bell:  
 Right.
