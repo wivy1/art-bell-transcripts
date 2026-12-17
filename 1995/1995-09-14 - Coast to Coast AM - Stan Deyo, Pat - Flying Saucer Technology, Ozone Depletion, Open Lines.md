@@ -829,13 +829,13 @@ You may begin to learn that I'm not like other talk show hosts. I do things that
 No.
 
 [01:26:35] Art Bell:  
-No, you're you're in New Orleans, right?
+No, you're in New Orleans, right?
 
 [01:26:36] Pat:  
-Yeah,
+Yeah.
 
 [01:26:39] Art Bell:  
-W O D T. W O who who dat?
+W-O-D-T. W-O, Who Dat?
 
 [01:26:40] Pat:  
 That's right.
