@@ -1645,7 +1645,7 @@ May I just interrupt briefly to ask Peter? Can you confirm that chase aircraft w
 [01:59:22] Peter Davenport:  
 Yeah, isn't that an interesting aspect of all of this?
 
-[01:59:25] Unknown Speaker 3:  
+[01:59:25] Art Bell:  
 Well,
 
 [01:59:26] Art Bell:  
