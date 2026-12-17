@@ -35,7 +35,7 @@ I do indeed.
 I'm happy to be here.
 
 [00:10:10] Art Bell:  
-Okay, Richard, I'm going to let you lead the parade here. NASA, certainly you had it right when you came on the air the other day and said tomorrow there'll be something from NASA. Well, there certainly was. Big surprise, boom! There was photo. You may want to give a little history on how it happened.
+Okay, Richard, I'm going to let you lead the parade here. NASA, certainly you had it right when you came on the air the other day and said, "Tomorrow there'll be something from NASA." Well, there certainly was. Big surprise, boom! There was photo. You may want to give a little history on how it happened.
 
 [00:10:28] Richard C. Hoagland:  
 Well, first of all, in homage to my political friend who has been giving me insights as to how the Bush White House is proceeding on this new course, I tawt I taw a puddy tat, and I did.
@@ -65,7 +65,7 @@ Right.
 I said, no, it is a fusion of two different species.
 
 [00:11:41] Art Bell:  
-Remarkable call, but for that long ago.
+Remarkable call for that long ago.
 
 [00:11:43] Richard C. Hoagland:  
 And I said that it is hominid on the left, looking down from orbit.
@@ -134,7 +134,7 @@ Okay, now when you look closely, because this is a high resolution photo, so tak
 Well, it's pretty hard, Kynthia, because the right side of the face, certainly, you're right, the texture is absolutely different. However, so is the geography.
 
 [00:17:15] Kynthia:  
-Well, now take a and I don't know if you can blow it up there, but when you blow it up, what you will see is on the left side, on the city side, you will see it's granular, like-
+Well, now take a- and I don't know if you can blow it up there, but when you blow it up, what you will see is on the left side, on the city side, you will see it's granular, like-
 
 [00:17:27] Art Bell:  
 I agree,
@@ -161,7 +161,7 @@ In the geological terminology, it's called mass wasting. Right.
 Okay. I'll buy that.
 
 [00:17:46] Kynthia:  
-Okay. So what you've got here is you've got one side where it was probably at one time fuller. It may have been even when I say fuller. Imagine, you know how the face now looks very gaunt on the city side. On the humanoid side, it looks very lean. Now imagine at one time it was full, like a pharaoh sculpture.
+Okay. So what you've got here is you've got one side where it was probably at one time fuller. It may have been even- when I say fuller, imagine, you know how the face now looks very gaunt on the city side. On the humanoid side, it looks very lean. Now imagine at one time it was full, like a pharaoh sculpture.
 
 [00:18:13] Art Bell:  
 Okay.
@@ -176,7 +176,7 @@ I don't know what the teardrop is.
 Okay.
 
 [00:18:40] Richard C. Hoagland:  
-Under the left hand eye, there's a feature that was seen on the Viking data.
+Under the left-hand eye, there's a feature that was seen on the Viking data.
 
 [00:18:44] Art Bell:  
 Ah, yes.
@@ -185,10 +185,10 @@ Ah, yes.
 And DiPietro and Molenaar called it a teardrop.
 
 [00:18:47] Art Bell:  
-I see it there now.
+I see it there now, yes.
 
 [00:18:47] Richard C. Hoagland:  
-Yes. And in the very high res, you know, MGS shots, it now is definitely a rectangular, rectilinear, almost tent-like. It definitely has structure. It has geometric structure, but it looks like it's been very greatly eroded.
+And in the very high res, you know, MGS shots, it now is definitely a rectangular, rectilinear, almost tent-like. It definitely has structure. It has geometric structure, but it looks like it's been very greatly eroded.
 
 [00:19:06] Art Bell:  
 Yes.
