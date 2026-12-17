@@ -2440,7 +2440,7 @@ Uh huh.
 [02:43:35] Malachi Martin:  
 The sign of Satan is the serpent.
 
-[02:43:37] Unknown Speaker 13:  
+[02:43:37] Caller 13 (Joe):  
 Okay.
 
 [02:43:38] Malachi Martin:  
