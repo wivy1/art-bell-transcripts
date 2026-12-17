@@ -16,7 +16,7 @@ Turn your radio off, dear.
 Okay. Just a moment.
 
 [00:03:07] Ramona Bell:  
-All right. Oh.
+All right. First-time caller line, you're on the air. Oh.
 
 [00:03:13] Caller 1 (Paulette):  
 Okay.
@@ -67,16 +67,16 @@ But I had originally tried to call to talk about the fact that they should have 
 All right. Well, I appreciate that call too. Well, if you want it taught all year round, then I suggest that you talk to your congressperson. Wildcard line, you're on the air.
 
 [00:06:00] Caller 2 (Michael):  
-Hi, Ramona. I'm Michael. Good morning. I've often wondered if you were, if you're aware of a song by Bob Dylan called "To Ramona."
+Hi, Ramona. My name is Michael. Good morning. I've often wondered if you were aware of a song by Bob Dylan called "To Ramona."
 
 [00:06:09] Ramona Bell:  
 By Bob Dylan.
 
 [00:06:11] Caller 2 (Michael):  
-Mm-hmm. One of the fun one is very early. I think maybe a second, third album. It's a beautiful song.
+Mm-hmm. One of his very early, I think maybe his second or third album. It's a beautiful song.
 
 [00:06:16] Ramona Bell:  
-Oh no, I have. I'm not familiar with it.
+Oh, no. I'm not familiar with it.
 
 [00:06:18] Caller 2 (Michael):  
 Maybe I'll try and type out the lyrics and send them to you.
@@ -91,7 +91,7 @@ This is literally "To." The title is "To Ramona."
 Oh well.
 
 [00:06:29] Caller 2 (Michael):  
-But it's the lyrics. I often looked at them and thought of that juvenile art that referenced to you. But anyway, I was just going to say on behalf of Christianity that just that day, that if all the people that believed in books would just take the life of Jesus as an example and try and emulate it rather than try and follow it because I think we're all supposed to grow up as children of God and become Godlike.
+But it's the lyrics. I often looked at them and thought about you when they had reference to you. But anyway, I was just going to say on behalf of Christianity that just that day, that if all the people that believed in books would just take the life of Jesus as an example and try and emulate it rather than try and follow it because I think we're all supposed to grow up as children of God and become Godlike.
 
 [00:06:59] Ramona Bell:  
 Mm-hmm.
@@ -127,7 +127,7 @@ Yeah, I have a message for your husband.
 Well, he's listening too.
 
 [00:07:35] Caller 3 (Ben):  
-Okay. I have. See, it's hard to describe what I do. I believe that I should be called. Well, I call myself amateur remote viewer. Okay. Are you familiar with that?
+Okay. I have, let's see, it's hard to describe what I do. I believe that I should be called. Well, I call myself amateur remote viewer. Okay. Are you familiar with that?
 
 [00:07:51] Ramona Bell:  
 Well, I'm not sure. I am familiar with remote viewing. Yes.
