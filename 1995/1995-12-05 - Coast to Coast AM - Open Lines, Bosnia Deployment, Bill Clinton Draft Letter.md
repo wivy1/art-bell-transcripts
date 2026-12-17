@@ -1785,7 +1785,13 @@ Would you know any reason why WKY 930 would pull you off the air?
 No, except things happen.
 
 [01:56:45] Caller 25 (John):  
-You're not on the air tonight. Well, that happens. I'm trying to pull you in on what is that? WJR.
+You're not on the air tonight.
+
+[01:56:47] Art Bell:  
+Well, that happens.
+
+[01:56:48] Caller 25 (John):  
+I'm trying to pull you in on what is that? WJR.
 
 [01:56:52] Art Bell:  
 Ah, Detroit.
@@ -1794,10 +1800,10 @@ Ah, Detroit.
 Yeah, I kind of get a faint. I can hear you a little bit up there. It kind of fades in and out. But
 
 [01:56:58] Art Bell:  
-I would think WOI A I down in San Antonio be blasting in there. It
+I would think WOAI down in San Antonio be blasting in there.
 
 [01:57:02] Caller 25 (John):  
-Page just as much.
+It fades just as much.
 
 [01:57:03] Art Bell:  
 Does it?
@@ -1812,25 +1818,31 @@ That's amazing. Well, you can get it from both ways. No, you know things happen 
 Well, it's a rebroadcast of some daytime talk show from back during the bombing.
 
 [01:57:16] Art Bell:  
-Yeah. Oh, really? Well, you know what happens is they they have satellite troubles on some nights, and so they have to do something.
+Yeah. Oh, really? Well, you know what happens is they have satellite troubles on some nights, and so they have to do something.
 
 [01:57:24] Caller 25 (John):  
-I hope this this ain't nothing permanent, though, is it?
+I hope this ain't nothing permanent, though, is it?
 
 [01:57:26] Art Bell:  
 I don't think this ain't nothing permanent.
 
 [01:57:28] Caller 25 (John):  
-That's good. Hey, I got a a question for you. Yes. You've made your point that you're not going to write another book, and that you don't have much worth for the television media.
+That's good. Hey, I got a question for you.
+
+[01:57:31] Art Bell:  
+Yes?
+
+[01:57:33] Caller 25 (John):  
+You've made your point that you're not going to write another book, and that you don't have much worth for the television media.
 
 [01:57:40] Art Bell:  
 No, I don't.
 
 [01:57:41] Caller 25 (John):  
-But I got I got a
+But I got a scenario for you.
 
 [01:57:43] Art Bell:  
-Scenario for you. No, no, no, no, no, no. Wait, I I want to qualify that. Okay. I watch TV, so I don't say I don't. The television doesn't have worth. I say that I don't like TV for me.
+No, no, no, no, no, no. Wait, I want to qualify that. Okay. I watch TV, so I don't say I don't. The television doesn't have worth. I say that I don't like TV for me.
 
 [01:57:54] Caller 25 (John):  
 Mm-hmm.
@@ -1866,25 +1878,22 @@ Yeah, it'd be a way for people to get to know you. The book's better though.
 See, books are always better. Yeah. Everybody who reads a book and then sees the movie, they're always disappointed anyway.
 
 [01:58:29] Caller 25 (John):  
-Yeah, but then you can always get some some sexy movie star to play your part. Well,
+Yeah, but then you can always get some sexy movie star to play your part.
 
 [01:58:37] Art Bell:  
-The only person could really do it be Danielle Ortega, and he's involved in other things.
+Well, the only person who could really do it would be Daniel Ortega, and he's involved in other things.
 
 [01:58:41] Caller 25 (John):  
-Yeah. Well, anyway, I hope I hope they get you back on the air.
-
-[01:58:45] Art Bell:  
-Well, I'm
+Yeah. Well, anyway, I hope they get you back on the air.
 
 [01:58:45] Caller 25 (John):  
-About to lose you here.
+Well, I'm about to lose you here.
 
 [01:58:47] Art Bell:  
 Well, all right, you give them a call.
 
 [01:58:48] Caller 25 (John):  
-I'm about to lose you in about ten minutes because they WAI and I think WJR both go off the air. Take you off the air four o'clock, I think.
+I'm about to lose you in about ten minutes because WOAI and I think WJR both go off the air. Take you off the air four o'clock, I think.
 
 [01:58:57] Art Bell:  
 Well, WJR is on East Coast time. You see, so it's five o'clock almost back there, and yes, that's when they begin their morning show.
@@ -1893,19 +1902,19 @@ Well, WJR is on East Coast time. You see, so it's five o'clock almost back there
 Yeah, it's it. They're an hour ahead of me,
 
 [01:59:07] Art Bell:  
-And and I don't know what it is OAI does it for you know good morning somebody or another something. So yeah, give give them a call. I'm sure they've got satellite trouble.
+And I don't know what it is WOAI does it for you know good morning somebody or another something. So yeah, give them a call. I'm sure they've got satellite trouble.
 
 [01:59:16] Caller 25 (John):  
 Yeah, I'm just I I just got a little paranoid. I like your show. I've been listening to you now for a couple years, and I'd hate to. I don't know what I'd do without you on at late night.
 
 [01:59:26] Art Bell:  
-Thank you. Well, as the bumper sticker says, stuff happens. Thanks for the call, sir. All
+Thank you. Well, as the bumper sticker says, stuff happens. Thanks for the call, sir.
 
 [01:59:32] Caller 25 (John):  
-Right.
+All right, bye bye.
 
 [01:59:32] Art Bell:  
-Bye bye. Bye bye. With 241 affiliates, there are. Do you realize what it takes to get a program from point A to point B, which in this case is from my little radio room here to all these radio stations all over the country? If I were to explain it, your eyes would glaze over, or you would be amazed, or you wouldn't believe it. All the satellite hops and technology and digital transmission and all the rest of it-it is nothing short of amazing. But it does work. And again, you know, you hear Rush say all the time, "It doesn't matter where here is." You know, as long as I'm here on the radio, right? So you've got to wonder if that's really true. Then why is he in Manhattan? Wildcard line, you're on the air.
+Bye bye. With 241 affiliates, there are. Do you realize what it takes to get a program from point A to point B, which in this case is from my little radio room here to all these radio stations all over the country? If I were to explain it, your eyes would glaze over, or you would be amazed, or you wouldn't believe it. All the satellite hops and technology and digital transmission and all the rest of it-it is nothing short of amazing. But it does work. And again, you know, you hear Rush say all the time, "It doesn't matter where here is." You know, as long as I'm here on the radio, right? So you've got to wonder if that's really true. Then why is he in Manhattan? Wildcard line, you're on the air.
 
 [02:00:37] Caller 26 (Mike):  
 Yeah, let me turn my radio down here.
