@@ -274,7 +274,7 @@ Okay, just have one more quick question here. I called on prediction night. That
 Ding, ding, ding,
 
 [00:29:42] Caller 8 (John):  
-Much happening?
+Is pretty much happening?
 
 [00:29:43] Art Bell:  
 Yes, sir.
@@ -516,10 +516,10 @@ It's going to be much worse, and people are going to see their mortgages adjusti
 Yes, I do.
 
 [00:48:37] Evelyn Paglini:  
-Well, didn't Bernanke, okay, and Greenspan mention recession as a possibility?
+Well, didn't Bernanke, okay, and Greenspan mention recession?
 
 [00:48:43] Art Bell:  
-Yes.
+As a possibility, yes.
 
 [00:48:44] Evelyn Paglini:  
 And by the end of this year, we will be really talking about it because the slowing of this economy is going to happen, and people are going to be being laid off. They're going to be losing their jobs by the thousands. And by the time we get into the third quarter, recession will be in full swing, and the dollar is going to continue to weaken, and inflation is going to continue to rise by year's end.
@@ -552,7 +552,7 @@ It's beginning to realize that because mankind's soul, it's his level of awarene
 Father Martin talked about the perfectly possessed. Now those are people who have already made their pact with the dark side, and I guess they're enjoying whatever benefits in the short life they're getting from that. But you're talking about the fact that more people around the world are getting a higher level of consciousness, which makes them, I guess, more subject to all kinds of things, including the dark side.
 
 [00:52:17] Evelyn Paglini:  
-That is correct. They're going to be more tempted only because their knowledge is being advanced, their awareness, their powers are being increased, and as that happens, the dark forces come to seduce. That's why always in magic we teach you to remain in balance, because they know that as you gain knowledge, you're going to be tested. But the average person out there, the layman out there, who is just now having heightened awareness and experiences of different abilities of the mind, does not know that they're going to be tested by evil beings and forces, and so they must be made aware. They has to be vigilant.
+That is correct. They're going to be more tempted only because their knowledge is being advanced, their awareness, their powers are being increased, and as that happens, the dark forces come to seduce. That's why always in magic we teach you to remain in balance, because they know that as you gain knowledge, you're going to be tested. But the average person out there, the layman out there, who is just now having heightened awareness and experiences of different abilities of the mind, does not know that they're going to be tested by evil beings and forces, and so they must be made aware. They have to be vigilant.
 
 [00:52:58] Art Bell:  
 How do you know? How does the average person know, Evelyn, when they're beginning to be influenced by these darker forces? How do they know?
@@ -1434,7 +1434,7 @@ Hi, how are you doing? It's an honor to speak to both of you. I was wondering. I
 Well, babe, I have again to design a ritual. There is a way that you can put some kind of a light or exposure on an emotional basis, and you would have to be using the elements, okay, especially of water, in order to make the necessary authorities bend to give that kind of permission. It is an involved ritual, sir, and if you are not a practitioner, it's going to take you a little time. I'm sorry.
 
 [02:07:27] Caller 18 (Daryl):  
-Well, could I talk? Could I call you up sometime and talk to you about
+Well, could I talk? Could I call you up sometime and talk to you about that?
 
 [02:07:30] Evelyn Paglini:  
 Absolutely, absolutely, sir.
@@ -1848,7 +1848,7 @@ All right, sir. Thank you. Thank you very much. All right, take care, Evelyn. In
 Yes,
 
 [02:30:07] Art Bell:  
-Inevitably, whether it's a French study or other countries, you know, you'll hear that 75, and that's a generous figure, or a realistic figure of the people that see these things. These can be explained away as weather phenomena, other very, I don't know, earthly phenomena that can be explained, and 25 anywhere between 1% and 25% simply cannot be explained. Now, in your world, in this world that we're talking about tonight, how many of these people that we've been listening to that think they may be getting attacked really are being attacked versus just a rough life?
+Inevitably, whether it's a French study or other countries, you know, you'll hear that 75%, and that's a generous figure, or a realistic figure of the people that see these things. These can be explained away as weather phenomena, other very, I don't know, earthly phenomena that can be explained, and 25 anywhere between 1% and 25% simply cannot be explained. Now, in your world, in this world that we're talking about tonight, how many of these people that we've been listening to that think they may be getting attacked really are being attacked versus just a rough life?
 
 [02:30:55] Evelyn Paglini:  
 I would have to say that there may be some people that are being attacked or visited by extraterrestrial beings, and there are also those that are being attacked by either those who have called upon spirits, entities, or beings and sent them forth as a spell or a curse onto a victim.
