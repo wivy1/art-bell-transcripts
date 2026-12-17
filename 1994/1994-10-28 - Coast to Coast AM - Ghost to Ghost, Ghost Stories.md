@@ -759,11 +759,8 @@ All right, good. Thank you. Stay- stand by, stay right there.
 
 And this is perhaps yet the best example of what I was telling you about. If this kind of thing scares you unreasonably, then my suggestion is to tune out because it sounds like it's well underway. This is Ghost to Ghost AM.
 
-[00:59:14] Ross Mitchell:  
-From
-
 [00:59:41] Ross Mitchell:  
-The Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [00:59:48] Art Bell:  
 Good morning. Welcome back. This is the best talk radio in the nighttime, the largest, fastest-growing nighttime talk radio program. And this morning, we're talking about ghosts. If you have a story, we'd love to hear it. If not, sit back, dim the lights, and prepare yourself.
