@@ -3162,7 +3162,13 @@ There we are. A lot of support, Madman. Are you surprised?
 I don't have quite a bit last time. After well, when I was on the show last time, the first call was like, well, basically somebody thought I was going to write the Antarctica cookbook or something. But
 
 [01:55:02] Art Bell:  
-Yeah, well, they know better than that now. But I mean, there's a lot of support. I'm amazed. First time caller line, you're on the air with Madman Marcum. Hello. Hello. Yes, sir. Where are you?
+Yeah, well, they know better than that now. But I mean, there's a lot of support. I'm amazed. First time caller line, you're on the air with Madman Marcum.
+
+[01:55:11] Caller 23:  
+Hello?
+
+[01:55:12] Art Bell:  
+Hello. Yes, sir. Where are you?
 
 [01:55:14] Caller 23:  
 Sacramento, California.
