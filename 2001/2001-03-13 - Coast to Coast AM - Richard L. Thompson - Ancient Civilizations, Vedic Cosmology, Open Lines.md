@@ -75,10 +75,10 @@ Right. How could they have known that? Either it's all a coincidence, just the n
 What are the odds? You're a mathematician.
 
 [00:08:29] Richard L. Thompson:  
-Well, the odds are very small. We can talk more about the whole topic of coincidence in these kinds of studies too. But just briefly, the odds I calculated about one in twenty thousand.
+Well, the odds are very small. We can talk more about the whole topic of coincidence in these kinds of studies too. But just briefly, the odds I calculated about 1 in 20,000.
 
 [00:08:43] Art Bell:  
-About one in twenty thousand that they would match.
+About 1 in 20,000 that they would match.
 
 [00:08:46] Richard L. Thompson:  
 That things would match as closely as they did.
@@ -241,7 +241,7 @@ Well, there's a lot of interlocking evidence. The evidence that I'm focusing on 
 What did you say? One in twenty thousand.
 
 [00:27:22] Richard L. Thompson:  
-Yeah, for this solar system map, I came up with an estimate about one in twenty thousand that the match would be that good.
+Yeah, for this solar system map, I came up with an estimate about 1 in 20,000 that the match would be that good.
 
 [00:27:35] Art Bell:  
 How? Of course, we sit here and we say how could they have known all of this then how?
@@ -383,7 +383,7 @@ So if you if you had to lean toward one explanation or the other between the pla
 [00:38:46] Richard L. Thompson:  
 Well, I would lean towards the historical explanation, namely saying that we're dealing with a tradition actually coming down from that time period, and there's a number of reasons for that. Basically, the way all the evidence fits together suggests to me that there's something historical.
 
-Now, one thing I mentioned in the book is this align this solar system map. Going back to that topic, that involves a unit of length. It's called the yojana, but it's about eight miles, and all the distances are given in terms of that unit. The interesting thing is that the this map of the orbits tells you exactly how long the yojana should be. The traditional information that I started out with said the yojana should be eight miles, and it actually comes out exactly to about eight point five, eight point four nine something miles. Well, the interesting thing is that this opened up a whole avenue of exploration, because I asked, well, is there any historical evidence for the use of a unit of that length? And it turns out there's a lot of it, in fact, and that points towards ancient Egypt, as it turns out.
+Now, one thing I mentioned in the book is this align this solar system map. Going back to that topic, that involves a unit of length. It's called the yojana, but it's about eight miles, and all the distances are given in terms of that unit. The interesting thing is that the this map of the orbits tells you exactly how long the yojana should be. The traditional information that I started out with said the yojana should be eight miles, and it actually comes out exactly to about 8.5, 8.49-something miles. Well, the interesting thing is that this opened up a whole avenue of exploration, because I asked, well, is there any historical evidence for the use of a unit of that length? And it turns out there's a lot of it, in fact, and that points towards ancient Egypt, as it turns out.
 
 [00:40:22] Art Bell:  
 Egypt. Here we go again.
