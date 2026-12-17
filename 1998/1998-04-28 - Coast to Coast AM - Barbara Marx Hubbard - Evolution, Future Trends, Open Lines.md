@@ -931,7 +931,7 @@ I'll take another half hour. Then I need to go to sleep.
 [01:20:31] Art Bell:  
 You got it. Thirty minutes of more call, more calls coming up. Thank you. Stay right there. Barbara Marx Hubbard is my guest. Fascinating woman. Fascinating discussion. You put us both in the same category. All right, this is Coast to Coast AM. I'm Art Bell.
 
-[01:21:05] Ross Mitchell:  
+[01:21:05] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [01:21:50] Art Bell:  
