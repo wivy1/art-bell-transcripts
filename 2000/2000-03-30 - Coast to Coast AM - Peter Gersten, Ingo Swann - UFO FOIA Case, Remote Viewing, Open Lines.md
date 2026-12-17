@@ -754,7 +754,7 @@ Okay.
 [00:56:56] Art Bell:  
 All right, Ingo Swann, the father of remote viewing and so much more to say, is my guest. A rare opportunity. He'll be right back.
 
-[00:58:04] Ross Mitchell:  
+[00:58:04] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell. From west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:58:40] Art Bell:  
@@ -979,7 +979,7 @@ Gotcha. Hold on, Ingo. We're at the top of the hour break. Ingo Swann, the fathe
 [01:17:59] Art Bell:  
 Would our government lie to us, lack telling us the truth, deceive us, feed us disinformation? Our government.
 
-[01:18:16] Ross Mitchell:  
+[01:18:16] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:18:52] Art Bell:  
@@ -2143,7 +2143,7 @@ All right. Good night.
 [02:38:36] Art Bell:  
 We'll be right back with open lines, unscreened calls.
 
-[02:40:00] Ross Mitchell:  
+[02:40:00] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:40:37] Art Bell:  
