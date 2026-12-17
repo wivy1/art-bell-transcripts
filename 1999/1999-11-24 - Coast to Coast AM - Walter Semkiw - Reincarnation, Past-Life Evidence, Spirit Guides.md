@@ -438,10 +438,10 @@ Okay. And as I'm going down the highway on going north in the right hand lane, j
 Yeah.
 
 [00:36:53] Caller 5 (Roger):  
-Okay. Now this happened to me about I'd say a dozen times in the end of January, first part of February. At one point I was thinking, wow, this is kind of a weird coincidence, you know. I
+Okay. Now this happened to me about I'd say a dozen times in the end of January, first part of February. At one point I was thinking, wow, this is kind of a weird coincidence, you know.
 
 [00:37:09] Art Bell:  
-Thought you were burning the lights out.
+I thought you were burning the lights out.
 
 [00:37:11] Caller 5 (Roger):  
 That really, I don't. I didn't know what was was happening, you know. So I came home from work one day and I'm in the passing lane, thinking, oh, let's let's see, you know, what happens.
@@ -1812,10 +1812,10 @@ Yes. All right. This is Gina from Las Vegas.
 Yes.
 
 [02:29:57] Caller 11 (Gina):  
-You know, before I told you, I was the reincarnation of Kufu's daughter. You
+You know, before I told you, I was the reincarnation of Kufu's daughter.
 
 [02:30:04] Art Bell:  
-May have mentioned that. It may have slipped my mind.
+You may have mentioned that. It may have slipped my mind.
 
 [02:30:06] Caller 11 (Gina):  
 Yes, I wanted to tell you something. I've tried several times to tell you, but it seems like I always get cut off.
