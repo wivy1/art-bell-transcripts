@@ -533,7 +533,7 @@ So we got in the truck and we drove to find the closest rancher, and we went dow
 So we went on our way, and Linda contacted a veterinary friend of hers and said, no, that's not possible. If that disease, those cows had died from that disease, there would have been a quarantine within a hundred miles of there. He said, and I haven't heard of that, so we never did find out what the story was or whoever removed the cattle.
 
 [00:54:11] Art Bell:  
-Wow, that's some story though. I interviewed a couple of weeks ago Budd Hopkins, and Bud, of course, is looks into these abduction cases very closely, and he said for a lot of years he was very fascinated with the UFO phenomenon. But as far as he was concerned, that's old news. In other words, he has simply come to the point where he's absolutely convinced. Yes, we're being visited, and the only remaining area of interest is not whether to try to prove the saucers are out there, but figure out why these aliens are interested in human beings and why they're taking them.
+Wow, that's some story though. I interviewed a couple of weeks ago Budd Hopkins, and Budd, of course, is looks into these abduction cases very closely, and he said for a lot of years he was very fascinated with the UFO phenomenon. But as far as he was concerned, that's old news. In other words, he has simply come to the point where he's absolutely convinced. Yes, we're being visited, and the only remaining area of interest is not whether to try to prove the saucers are out there, but figure out why these aliens are interested in human beings and why they're taking them.
 
 [00:54:50] John Lear:  
 Well, let me tell you something about Budd Hopkins. When I first read "Missing Time," which was his first book about this, I was really intrigued. Somewhere, something inside me told me this stuff is true. And at the time, I worked for this major charter company that I eventually got fired from, and I was running, I was flying flights from Las Vegas to Cleveland.
@@ -544,7 +544,7 @@ And when I got to Cleveland, I started reading this thing, and I'm telling you, 
 
 So at that time, I was based in New York. I called him; he's in the phone book, and set up a meeting. I went down to Manhattan where he lives, and spent maybe four or five hours with him. He shared some tapes of some of the abductees with me, and I'm telling you, it was it was frightening.
 
-We stopped about halfway through. I said, Bud, how do you live with this? And he said, Well, he said you just get used to it, and I'm telling you, some of those abductee stories were were absolutely horrifying, and that's what really got my interest.
+We stopped about halfway through. I said, Budd, how do you live with this? And he said, Well, he said you just get used to it, and I'm telling you, some of those abductee stories were were absolutely horrifying, and that's what really got my interest.
 
 [00:56:25] Art Bell:  
 Well, all right, then the same question applies that that did to the cattle mutilations, John. Any idea what is your best guess as to why they are taking people? Why they are interested in us? What is it?
