@@ -5,7 +5,7 @@
 **Topics:** HAARP, Solar Flares  
 
 [00:00:08] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From the island of Guam, commercially, good morning on the Rock, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. I would like to welcome in the first hour of the show now, first time tonight, WABC Radio in New York. Thank you, Phil Boyce. I grew up with WABC. I nursed with WABC, and I rocked and I rolled with WABC. So it's great to be on there. Also, WBHP in Decatur, Alabama. WBHP, they're 1230 on the dial in Decatur, Alabama. Glad to have you on board. In addition, WHOS in Huntsville, Alabama, 800 on the dial, Huntsville, Alabama. All right, welcome. As the network continues to rocket toward 500 affiliates nationwide. Now remember, everybody, we are sending prefeeds now. The show actually begins. We begin feeding on the network at 7 o'clock in the evening Pacific time, 10 o'clock back east. So if your radio station should so desire, there are three hours prior to the beginning of the live show each night available, which happen to be the last hours of the previous night. Kind of a good service to listeners if you're able to do it out there. All right, I have so much, so much for you tonight. Right now, let us begin this way. As you know, I'm a ham operator, and so I watch the sun very carefully. And there has been a gigantic event on the sun. We have when things are lowly in the sun cycle B flares, sometimes C flares. We have M flares which cause disruption to radio, depending on the class of the M flare. Then we have X flares which are really big, and they produce disruption. They produce aurora, sometimes the way we had last week. Boy, that was incredible! Red skies. And then there is this scale that's above an X flare. See, each one of these scales is, you know, is graduated. And then above the X flare, there is another scale on the X-ray flux scale, and they don't even give it a name. Earlier today, at about 4:30, a friend called and said, "Hey, guess what? We just had a mega flare." And I said, "What?" He said a mega flare, and I checked it out immediately, and oh my God, it was a mega flare. That's the scale above an X flare. It's called a mega flare. I've never seen one, but they have happened. So I immediately got on the phone and began calling about trying to figure out what the heck was going on and whether we were in the line. That is to say, whether it was pointed at us. Well, I found Bill Marquette. I talked to Mount Wilson National Solar Observatory, and I found Bill Marquette, who is the guy at the telescope. He is site director and chief observer at Big Bear Solar Observatory, and here he is, and we'll talk to him about exactly what happened today. Bill, welcome to the program.
+From the High Desert and the Great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From the island of Guam, commercially, good morning on the Rock, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. I would like to welcome in the first hour of the show now, first time tonight, WABC Radio in New York. Thank you, Phil Boyce. I grew up with WABC. I nursed with WABC, and I rocked and I rolled with WABC. So it's great to be on there. Also, WBHP in Decatur, Alabama. WBHP, they're 1230 on the dial in Decatur, Alabama. Glad to have you on board. In addition, WHOS in Huntsville, Alabama, 800 on the dial, Huntsville, Alabama. All right, welcome. As the network continues to rocket toward 500 affiliates nationwide. Now remember, everybody, we are sending prefeeds now. The show actually begins- we begin feeding on the network at 7 o'clock in the evening Pacific time, 10 o'clock back east. So if your radio station should so desire, there are three hours prior to the beginning of the live show each night available, which happen to be the last hours of the previous night. Kind of a good service to listeners if you're able to do it out there. All right, I have so much, so much for you tonight. Right now, let us begin this way. As you know, I'm a ham operator, and so I watch the sun very carefully. And there has been a gigantic event on the sun. We have when things are lowly in the sun cycle B flares, sometimes C flares. We have M flares which cause disruption to radio, depending on the class of the M flare. Then we have X flares which are really big, and they produce disruption. They produce aurora, sometimes the way we had last week. Boy, that was incredible! Red skies. And then there is this scale that's above an X flare. See, each one of these scales is, you know, is graduated. And then above the X flare, there is another scale on the X-ray flux scale, and they don't even give it a name. Earlier today, at about 4:30, a friend called and said, "Hey, guess what? We just had a mega flare." And I said, "What?" He said a mega flare, and I checked it out immediately, and oh my God, it was a mega flare. That's the scale above an X flare. It's called a mega flare. I've never seen one, but they have happened. So I immediately got on the phone and began calling about trying to figure out what the heck was going on and whether we were in the line. That is to say, whether it was pointed at us. Well, I found Bill Marquette. I talked to Mount Wilson National Solar Observatory, and I found Bill Marquette, who is the guy at the telescope. He is site director and chief observer at Big Bear Solar Observatory, and here he is, and we'll talk to him about exactly what happened today. Bill, welcome to the program.
 
 [00:03:50] Bill Marquette:  
 Oh, glad to be here. Thank you.
@@ -20,13 +20,13 @@ Well, that's- I've been in the business for 33 years, and basically as a solar o
 Actually, that's not such a bad job, huh?
 
 [00:04:07] Bill Marquette:  
-That is a wonderful job. I look forward to it. I've worked. It's been an exciting last eight days. I've worked every day in the last eight days looking at this giant sunspot group.
+That is a wonderful job. I look forward to it. I've worked- it's been an exciting last eight days. I've worked every day in the last eight days looking at this giant sunspot group.
 
 [00:04:18] Art Bell:  
 All right, this would be what they call, I think, 9393, which is the one that everybody was talking that if you did it the right way and didn't go blind, you could look at it. You know, using a pin in a box or something or another, and you could actually, it's so big you could actually see it with a naked eye.
 
 [00:04:35] Bill Marquette:  
-Right. It was at its maximum development on March 29th, and at that time it was 14 times the area of the Earth. So that's pretty big. That's the fun thing about this job is it just about everything I look at is bigger than the Earth, and I keep, even though I've been here for a long time, I keep thinking about that.
+Right. It was at its maximum development on March 29th, and at that time it was 14 times the area of the Earth. So that's pretty big. That's the fun thing about this job, is it- just about everything I look at is bigger than the Earth, and I keep, even though I've been here for a long time, I keep thinking about that.
 
 [00:04:57] Art Bell:  
 That doesn't do a lot for Earthman egos.
@@ -41,7 +41,7 @@ Everything you look at is bigger than the Earth.
 Just about everything. That's right.
 
 [00:05:05] Art Bell:  
-All right. Well, we had, of course, on Friday, an incredible display of aurora that came from a lesser event than apparently has just occurred this afternoon, it was amazing. We had blood red skies here in the desert. In fact, do you know how far is it? I had emails from people who said they saw it in Puerto Rico, the U.S. Virgin Islands,
+All right. Well, we had, of course, on Friday, an incredible display of aurora that came from a lesser event than apparently has just occurred this afternoon. It was amazing. We had blood red skies here in the desert. In fact, do you know how far is it? I had emails from people who said they saw it in Puerto Rico, the U.S. Virgin Islands,
 
 [00:05:30] Bill Marquette:  
 Mexico.
@@ -80,7 +80,7 @@ Depending on how old you are.
 Yes. Yes. I expect it to be perhaps my last. Although you never know. After all, this spot, this 9393, is now going around sun, right? So in 30 days, potentially, it'll come back around.
 
 [00:06:30] Bill Marquette:  
-Yeah. Most likely, it'll come back much decayed. That's usually the pattern. These things usually use up their energy, and the evolution is such that it'll be much weaker. Although sometimes we have things called favored longitudes, and that's where there'll be a brand new eruption of magnetic flux coming up very near to this one. So it may not be 9393, but it may be a related to 9393 in some way.
+Yeah. Most likely, it'll come back much decayed. That's usually the pattern. These things usually use up their energy, and the evolution is such that it'll be much weaker. Although sometimes we have things called favored longitudes, and that's where there'll be a brand new eruption of magnetic flux coming up very near to this one. So it may not be 9393, but it may be related to 9393 in some way.
 
 [00:07:01] Art Bell:  
 Indeed, there's quite a few up there right now, actually, aren't there?
@@ -92,13 +92,13 @@ Yeah, this is a little bit surprising to some of us the way this region develope
 Well, I had heard from various sources that we were past the peak of the sun cycle.
 
 [00:07:19] Bill Marquette:  
-That's exactly right. And now, if you look at from places that measure very accurately sunspot total sunspot area, right now it's at a higher level than when it was at solar maximum, this little spike, due to 9393 plus a bunch of other spots, more minor.
+That's exactly right. And now, if you look at- from places that measure very accurately sunspot- total sunspot area, right now it's at a higher level than when it was at solar maximum, this little spike, due to 9393 plus a bunch of other spots, more minor.
 
 [00:07:38] Art Bell:  
 Could they be wrong about the peak, Bill?
 
 [00:07:41] Bill Marquette:  
-Well, probably not. It's common for the descending branch of a solar cycle to have these last big shocks, and most often these on the descending branch when we're going down towards minimum again are the stronger terrestrial have stronger terrestrial effects.
+Well, probably not. It's common for the descending branch of a solar cycle to have these last big shots, and most often these on the descending branch when we're going down towards minimum again are the stronger terrestrial- have stronger terrestrial effects.
 
 [00:07:59] Art Bell:  
 Well, how strong was the one today?
