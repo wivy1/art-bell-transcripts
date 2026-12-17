@@ -443,10 +443,10 @@ Everything Everything changed in 1991. All right, we're very nearly at the top o
 I think that first of all, I believe that there are there are many highly qualified senses and intuitives out there, and business people in particular just naturally have high level of ESP and intuition. I think that because of the experience that I had, it was so traumatic in my life, and, and, and, and in what I saw, I think I was I I reached a place a point and place in my life where I was willing to to risk and put it on the line. I've received literally hundreds if not thousands of letters from from other futurists and and geologists.
 
 [00:39:38] Art Bell:  
-All right, we've got to hold it there. We'll be right back. Gordon-Michael Scallion is my-
+All right, we've got to hold it there. We'll be right back. Gordon-Michael Scallion is my guest.
 
 [00:39:44] Ross Mitchell:  
-West of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:40:39] Art Bell:  
 It is. My guest is Gordon-Michael Scallion. He is to me the most credible person doing the kinds of things that he does. And by the way, his his hit record, his accuracy record, I think backs up that contention. We're still in the middle of finding out how he does what he does, and we'll do a bit more of that.
@@ -647,13 +647,10 @@ Yes, sir.
 We find that out of every hundred, between anywhere between seventy-nine and eighty-seven out of hundred occur.
 
 [00:58:31] Art Bell:  
-All right, that's exactly where we're going to stop, and that will set up what you're about to hear. Good morning, Gordon-Michael Scallion is here. This
-
-[00:58:46] Unknown Speaker 2:  
-Is CBC.
+All right, that's exactly where we're going to stop, and that will set up what you're about to hear. Good morning, Gordon-Michael Scallion is here. This is CBC.
 
 [00:59:01] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:59:27] Art Bell:  
 What you're about to hear may scare you. If if it's going to scare you, if you think it's going to scare you, now would be the time to turn off the radio. You're listening to prophecy. I think he's the best. He's Gordon-Michael Scallion. Now, Gordon, I'm going to take you off course for just a moment because there's a little bit of breaking news.
@@ -856,7 +853,7 @@ It's just the beginning. It's, it's, you know, it's, it's like, you know, the 32
 The beginning is now. Gordon, stay there. We'll be right back to you. This is CBC.
 
 [01:19:18] Ross Mitchell:  
-Call Art Bell the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:19:49] Art Bell:  
 That is exactly what it is. My name is Art Bell. This is Coast to Coast AM. My guest is Gordon-Michael Scallion. If you have missed the previous two hours, you've missed something very important, and I can only hope that you have one of those radio stations that at the end of the program will repeat the first hour or two, because it was a very important two hours of groundwork for what we are now going to begin to explore, which is indeed very frightening. If this kind of thing bothers you, please take this opportunity to turn your radio off. Please keep children out of the room.
@@ -1062,7 +1059,7 @@ And so I think as I develop and I get more more background information and more 
 All right, Gordon, that's a good place to hold it. Hold it right there. Gordon-Michael Scallion is my guest. You can order a copy of this program beginning now by calling 1-800-917-4278. That's 1-800-917-4278. We'll be right back.
 
 [01:41:00] Ross Mitchell:  
-Card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:41:22] Art Bell:  
 Here again, I am, and there's more breaking news. You're just not going to believe this. You're just not going to believe it. I'm getting faxes from Denver, actually from all parts of the country right now. They're just lashing in.
@@ -1141,7 +1138,7 @@ Yeah, that that that occurs before the year 2012. I think the inauguration of th
 [01:49:15] Art Bell:  
 Underwater.
 
-[01:49:15] Unknown Speaker 3:  
+[01:49:15] Unknown Speaker 2:  
 Underwater.
 
 [01:49:16] Gordon-Michael Scallion:  
@@ -1228,8 +1225,8 @@ The southeast portion of the United States is excellent, some of the best portio
 [01:57:37] Art Bell:  
 Gordon, you can almost close your eyes, and as you picture the fracture you talk about in the big one in the center of the United States, you can easily see why what you're saying would occur to the coasts would occur. I can picture that in my mind. Gordon, stay right where you are. Gordon-Michael Scallion is my guest. It's a rough message. If you want more, there'll be more in a moment.
 
-[01:58:09] Unknown Speaker 4:  
-A.M. with Art Bell, live on the CBC Radio Network. To call the show toll free from across the nation, dial 1-800-618-8255. That's 1-800-618-8255. The Wildcard Direct Lines are area code 702-727-1295. That's 702-727-1295. And if you've never called the show, try the first-time caller line at 702-727-1222. Anybody east of the Rocky Mountains can use the first-time caller line at 702-727-1222.
+[01:58:09] Unknown Speaker 3:  
+You're listening to Coast to Coast A.M. with Art Bell, live on the CBC Radio Network. To call the show toll free from across the nation, dial 1-800-618-8255. That's 1-800-618-8255. The Wildcard Direct Lines are area code 702-727-1295. That's 702-727-1295. And if you've never called the show, try the first-time caller line at 702-727-1222. Anybody east of the Rocky Mountains can use the first-time caller line at 702-727-1222.
 
 When your call is answered, please turn your radio down. Each caller will be allowed up to three minutes, giving more listeners a chance to join in. And now, enjoy Coast to Coast AM with Art Bell.
 
@@ -1463,7 +1460,7 @@ Do you? Can you? Can excuse me. Can you tell us where?
 [02:18:44] Gordon-Michael Scallion:  
 I don't know. The only thing I saw in the vision is that I was on the other side of the Rockies. In fact, I was at the foothills of the Rockies, looking east. So the only thing that I that I knew from the vision was that it was somewhere east of the Rockies.
 
-[02:18:57] Unknown Speaker 5:  
+[02:18:57] Unknown Speaker 4:  
 Okay.
 
 [02:18:59] Gordon-Michael Scallion:  
