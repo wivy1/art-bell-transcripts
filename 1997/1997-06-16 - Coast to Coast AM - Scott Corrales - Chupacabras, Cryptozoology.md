@@ -692,7 +692,7 @@ I think what people are hearing on the media and the press is usually the humoro
 Okay, all right. Wildcard line, you're on the air with Scott Corrales. Hi.
 
 [01:11:30] Caller 2:  
-Yeah. All right.
+Yeah, Art?
 
 [01:11:31] Art Bell:  
 Yes.
@@ -710,7 +710,7 @@ I can take it down a little bit further south. I used to live with the Quileute 
 Yes.
 
 [01:11:42] Caller 2:  
-I'm a trucker and I hauled their fish. Their fishing village, and I asked one time about Bigfoot down in that area, and they said, "Yeah, we have sightings all the time, but we just don't noise it around, retired to being laughed at."
+I'm a trucker and I hauled their fish. They're a fishing village, and I asked one time about Bigfoot down in that area, and they said, "Yeah, we have sightings all the time, but we just don't noise it around. We're tired of being laughed at."
 
 [01:11:53] Art Bell:  
 Right.
