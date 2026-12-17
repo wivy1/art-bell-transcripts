@@ -697,10 +697,10 @@ Okay. So, again, asking: time came into existence, you believe, as the Big Bang 
 Well, yes, there could have. So according to the conventional story, the answer would be no. There could not have. But we know for sure the conventional story is incomplete. So if I only speak within the world of what we already understand, there's no way that there could have been something before the Big Bang. But we also know that we don't understand the Big Bang. So if we're more honest, we have to say, well, we have alternatives. Maybe there was something before the Big Bang or maybe there wasn't. Both of those are perfectly plausible. We cannot use pure reason at this point in our intellectual development to decide between them. We have to keep both options open and try to see whether or not we can reason from what we do observe in the observable universe to what kind of story would make sense for what happened before the Big Bang. Was there a universe before the Big Bang, or did everything come into existence? And both alternatives are very energetically pursued right now and very passionately championed by people who like one or the other.
 
 [01:11:49] Art Bell:  
-So there could have been just empty space prior to the Big Bang,
+So there could have been just empty space prior to the Big Bang, right?
 
 [01:11:53] Sean Carroll:  
-Right? There could have been empty space. There could have been a pre-existing universe with intelligent life in it, or there could have been nothing at all. These are all on the table in terms of the possibilities.
+There could have been empty space. There could have been a pre-existing universe with intelligent life in it, or there could have been nothing at all. These are all on the table in terms of the possibilities.
 
 [01:12:06] Art Bell:  
 Is there anything that explains how something the magnitude of a Big Bang could actually even occur? Anything that doesn't, or even does, include a maker, a God?
