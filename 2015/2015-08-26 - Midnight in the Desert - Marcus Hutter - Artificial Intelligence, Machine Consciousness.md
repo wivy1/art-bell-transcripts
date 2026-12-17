@@ -194,7 +194,7 @@ So what we do is right. We interact with other humans because they behave simila
 No, but it's very interesting.
 
 [00:21:50] Marcus Hutter:  
-One example a couple of years ago, when in Japan and then around the world, the Tamagotchi, you know, these very primitive, simple device where you had to raise, you know, some virtual creature, just a display on a black and white thing, and people got very attached to it.
+One example a couple of years ago, when in Japan and then around the world, the Tamagotchi, you know, this very primitive, simple device where you had to raise, you know, some virtual creature, just a display on a black and white thing, and people got very attached to it.
 
 [00:22:08] Art Bell:  
 Yeah.
@@ -434,7 +434,7 @@ So I mean, as you know, with the Asimov's law of robotics, I mean, most of his s
 Not generally.
 
 [00:52:33] Marcus Hutter:  
-Because they have some develop some attachment to the parents.
+Because they have some, develop some attachments to the parents.
 
 [00:52:36] Art Bell:  
 Hopefully, yes. Well, you mentioned a dog, and you know, positive reinforcement and negative reaction in order to slowly teach. But you know, every now and then, you still get a bite.
