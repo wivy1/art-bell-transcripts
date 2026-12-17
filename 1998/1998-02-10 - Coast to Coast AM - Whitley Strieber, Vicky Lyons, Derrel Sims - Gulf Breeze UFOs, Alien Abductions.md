@@ -224,7 +224,7 @@ And I think that's what this is all about.
 All right, Whitley, Vicky, hold on a moment. We'll be right back to you. Once you've had your own experience, then you go from being objective to becoming an advocate because you've seen, you've been there, you know. I'm Art Bell. This is Coast to Coast AM.
 
 [00:18:45] Ross Mitchell:  
-The Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here's Art.
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. Now, here's Art.
 
 [00:18:54] Art Bell:  
 Once again, here I am. Are we being visited? Can you believe your own eyes? I have Whitley Strieber and Vicky Lyons with me this evening in the first hour, and they've got a photograph on the website you have got to see. It was taken at Gulf Breeze. It is a daylight photograph. It is a quickly grabbed image, and we'll get an improvement from a video camera. And I don't know. You tell me. Your eyes, their photograph, their story. What do you think? All right. Once again, best-selling author Whitley Strieber, communion, so much more, and Vicky Lyons. And for the two of you, I am long past the " are they here" kind of question anymore regarding sightings. I mean, I just I that that threshold was passed a long time ago. Now we're getting more and more hard, photographic evidence of these, whatever they are. And so you've got to kind of wonder. And I guess I would ask you both, what for the ufology community and for the world in general is going to be the next step?
