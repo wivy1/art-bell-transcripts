@@ -626,7 +626,13 @@ All right. Phone number two is area code six zero two, four zero four, eight zer
 That's correct.
 
 [01:33:32] Art Bell:  
-All right. Thank you, sir. Thank you very much. You bet. Wildcard line, you're on the air with Robert Morning Sky. Hello.
+All right.
+
+[01:33:32] Robert Morning Sky:  
+Thank you, sir. Thank you very much.
+
+[01:33:33] Art Bell:  
+You bet. Wildcard line, you're on the air with Robert Morning Sky. Hello.
 
 [01:33:38] Caller 2 (Eric):  
 Hello. This is Eric calling from Los Angeles. Good to hear you. Very very fascinating stuff. I'm sure you. It really is. just about everyone else out there does. A couple of comments, culminating in a question. Before I get to that, like to touch on Egypt for a second. I was recently at a Graham Hancock lecture in L.A., and Graham gave an update saying that he was aware. He had mentioned that, from what I remember, that some people from a university in the eastern part of the United States,
