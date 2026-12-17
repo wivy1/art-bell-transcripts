@@ -3227,7 +3227,7 @@ Wouldn't it be cool to have some sort of contest or some sort of way to have sor
 Yeah, I've thought of doing that.
 
 [02:59:54] Caller 47:  
-I think that'd be really cool. Also, through the use of of Vidian, and wouldn't it be neat to tie that into like amateur television, and kind of transmit something that way, or like?
+I think that'd be really cool. Also, through the use of Vidian, and wouldn't it be neat to tie that into like amateur television, and kind of transmit something that way, or like?
 
 [03:00:05] Art Bell:  
 Well, that's where the law gets kind of strange.
@@ -3236,13 +3236,13 @@ Well, that's where the law gets kind of strange.
 Does it really?
 
 [03:00:09] Art Bell:  
-Yes, it does. I I've been trying to get a ruling from the FCC on whether I could put amateur radio on, you know, on on the commercial broadcast band. I've got my ham set right here, and I could actually wire it in, and I could bring it in, and I could do it. I could do it. Talk about a pileup! Oh man, we'd have a blast, but I you know I just can't get the FCC to say whether it's okay or not.
+Yes, it does. I've been trying to get a ruling from the FCC on whether I could put amateur radio on, you know, on the commercial broadcast band. I've got my ham set right here, and I could actually wire it in, and I could bring it in, and I could do it. I could do it. Talk about a pileup! Oh man, we'd have a blast, but I you know I just can't get the FCC to say whether it's okay or not.
 
 [03:00:33] Caller 47:  
 I don't think anyone's ever asked them that.
 
 [03:00:35] Art Bell:  
-Well, that's right, and they they just don't want to answer that, so I'm afraid to try it.
+Well, that's right, and they just don't want to answer that, so I'm afraid to try it.
 
 [03:00:41] Caller 47:  
 Absolutely. The other thing that I wanted to leave you with is don't believe polls. You have polls. You can have a poll say anything you wanted to say if you fund it just right. The polls that are saying that Clinton is popular, he is or he's not, or whatever. Polls is debunked. I wouldn't.
@@ -3251,7 +3251,7 @@ Absolutely. The other thing that I wanted to leave you with is don't believe pol
 Well, it's going to be a whole lot closer right now. They're saying Clinton's 31 points ahead. Now, that's ridiculous. Or maybe it's true now, but it will not be true at election time. It'll be a close election, but I'm afraid Clinton's going to win.
 
 [03:01:10] Caller 47:  
-And also, have you ever thought of having anybody on from what is it? Dog on it. It's like one of these militia. They're on shortwave, and I can't think of the name of the the group off the top of my head right now because I'm a little bit nervous, and I shouldn't be. I've been on the air before, but shucks, Radio Free America.
+And also, have you ever thought of having anybody on from what is it? Doggone it. It's like one of these militia. They're on shortwave, and I can't think of the name of the group off the top of my head right now because I'm a little bit nervous, and I shouldn't be. I've been on the air before, but shucks, Radio Free America.
 
 [03:01:26] Art Bell:  
 Listen, I've got a question for you.
@@ -3260,7 +3260,7 @@ Listen, I've got a question for you.
 Yes, sir.
 
 [03:01:28] Art Bell:  
-If I were to have some listener, not as a co-host, but just let him, like for an hour, run the show or something. Who would you have?
+If I were to have some listener, not as a co-host, but just let him, like for an hour, run the show or something, who would you have?
 
 [03:01:36] Caller 47:  
 Me.
@@ -3278,7 +3278,7 @@ Well, I know it was your idea, but if it had to be somebody other than yourself,
 Oh, I think it'd be fun to have one of the liberal callers do it for a little bit.
 
 [03:01:51] Art Bell:  
-Charlie, maybe.
+Charlie, maybe?
 
 [03:01:53] Caller 47:  
 Mm-hmm.
@@ -3308,10 +3308,10 @@ Just wanted to say hi to you from the Grassy Knoll. I figured I'd leave the inte
 Call the wildcard lines area 702-727-1295.
 
 [03:02:35] Caller 48 (Sampson):  
-Couldn't I didn't get in when she said I missed her. Let's
+Couldn't I didn't get in when she said I missed her.
 
 [03:02:37] Art Bell:  
-Rephrase that. You were messing around.
+Let's rephrase that. You were messing around.
 
 [03:02:40] Caller 48 (Sampson):  
 Yeah. Okay. Good choice of words, Art.
@@ -3326,7 +3326,7 @@ Listen, the interview that I enjoyed today was with Doctor Pournelle. I thought 
 Wasn't that super?
 
 [03:02:49] Caller 48 (Sampson):  
-Yeah, it sure was. In fact, I was so impressed, I I even emailed him, you know, and let him know.
+Yeah, it sure was. In fact, I was so impressed, I even emailed him, you know, and let him know.
 
 [03:02:54] Art Bell:  
 Great.
@@ -3341,10 +3341,10 @@ Well, hey, I don't do that. Listen, what do you think about? What do you think? 
 Well, to be honest with you, Art, I'm not quite the Hoagland fan that you are, but
 
 [03:03:18] Art Bell:  
-That doesn't matter. I'm asking you what the outcome will will be.
+That doesn't matter. I'm asking you what the outcome will be.
 
 [03:03:22] Caller 48 (Sampson):  
-Well, personally, I I really I really personally think that Hoagland is going to lose any side of any credible argument.
+Well, personally, I really personally think that Hoagland is going to lose any side of any credible argument.
 
 [03:03:30] Art Bell:  
 It is going to be hard for him.
@@ -3365,16 +3365,16 @@ Yeah, I know. So do I.
 Yeah.
 
 [03:03:39] Art Bell:  
-So do I. And and let me tell you, Hoagland is sending the photographs to Doctor Mitchell, so we're all going to be on the same page, and Hoagland can say, "Now take a look at that. What's that? You know." Yeah. So.
+So do I. And let me tell you, Hoagland is sending the photographs to Doctor Mitchell, so we're all going to be on the same page, and Hoagland can say, "Now take a look at that. What's that? You know." Yeah. So.
 
 [03:03:52] Caller 48 (Sampson):  
-Yeah, that's. Believe me, I'll be. I'll be listening. What day is that going to be on, anyway?
+Yeah, that's. Believe me, I'll be listening. What day is that going to be on, anyway?
 
 [03:03:55] Art Bell:  
 Wednesday at one a.m.
 
 [03:03:57] Caller 48 (Sampson):  
-Wednesday. Well, I'll be where I'll have to tape it. But listen, one. You know what was interesting? The information I wanted to get was in Doctor Pournelle's. He mentioned the that craft that their their his prototype that he's testing.
+Wednesday. Well, I'll be where I'll have to tape it. But listen, one. You know what was interesting? The information I wanted to get was in Doctor Pournelle's. He mentioned the that craft that their his prototype that he's testing.
 
 [03:04:08] Art Bell:  
 Yes.
@@ -3386,16 +3386,13 @@ Huh.
 They were going to launch that. Is there any info or anything where we can get?
 
 [03:04:13] Art Bell:  
-I'll see what I can find out. All right. Okay, great. And we'll get it on the web page soon as we can. And by the way, the cat, my famous cat, Screech, is up there as a wave file for those of you that wanted. It's on the internet. Also, the story I told about the Chevy that should be up there tomorrow. Along with the Chupacabra, the Chupa, the little Chupa creature that you can get. I read a story about that yesterday. That'll be on the internet tomorrow as well. If you have not visited my internet site, it is a wealth of information and fun. If you've got a computer, go to `www.artbell.com`. It's kind of fun. There's a very great deal of stuff up there for you, and stuff that if you like this show, you will be very interested
-
-[03:05:07] Caller 48 (Sampson):  
-In.
+I'll see what I can find out. All right. Okay, great. And we'll get it on the web page soon as we can. And by the way, the cat, my famous cat screech, is up there as a WAV file for those of you that wanted. It's on the internet. Also, the story I told about the Chevy that should be up there tomorrow. Along with the Chupacabra, the Chupa, the little Chupa creature that you can get. I read a story about that yesterday. That'll be on the internet tomorrow as well. If you have not visited my internet site, it is a wealth of information and fun. If you've got a computer, go to `www.artbell.com`. It's kind of fun. There's a very great deal of stuff up there for you, and stuff that if you like this show, you will be very interested in.
 
 [03:05:08] Art Bell:  
-`www.artbell.com`. It's easy. First time caller line. You're on the air.
+`www.artbell.com`. It's easy. First-time caller line, you're on the air.
 
 [03:05:13] Caller 49:  
-Hey Art, I was just calling to make a mention about all these liberals that keep calling in.
+Hey, Art, I was just calling to make a mention about all these liberals that keep calling in.
 
 [03:05:18] Art Bell:  
 Yeah,
@@ -3422,25 +3419,19 @@ So
 Even you said it yourself. You said you're sick of politicians.
 
 [03:06:03] Art Bell:  
-I I'm sick of the whole thing right now. I'm just not engaged, and I I think I'm not unusual. I think most of the American public is either fed up or simply not engaged, not even interested.
+I'm sick of the whole thing right now. I'm just not engaged, and I think I'm not unusual. I think most of the American public is either fed up or simply not engaged, not even interested.
 
 [03:06:14] Caller 49:  
-Yeah, yeah. I see a lot of that. I mean, one of the one of the biggest things you need in a democracy is an educated public, and if you look at what the public school systems are turning out nowadays, they're
-
-[03:06:24] Art Bell:  
-Getting
-
-[03:06:24] Caller 49:  
-A lot of people that believe anything they see on TV or hear on the radio. It's
+Yeah, yeah. I see a lot of that. I mean, one of the biggest things you need in a democracy is an educated public, and if you look at what the public school systems are turning out nowadays, they're getting a lot of people that believe anything they see on TV or hear on the radio.
 
 [03:06:28] Art Bell:  
-True.
+It's true.
 
 [03:06:29] Caller 49:  
 That really makes for smoggy voting.
 
 [03:06:31] Art Bell:  
-No, you're absolutely correct. Thank you. There will come a time closer to the election when people will, I hope, begin to get engaged. If Bob Dole ever mounts a real campaign, But I don't know when that's going to be, and I do know right now they certainly are not. People are exasperated, frustrated, but not and not engaged. East of the Rockies, you're on the air.
+No, you're absolutely correct. Thank you. There will come a time closer to the election when people will, I hope, begin to get engaged. If Bob Dole ever mounts a real campaign, but I don't know when that's going to be, and I do know right now they certainly are not. People are exasperated, frustrated, but not and not engaged. East of the Rockies, you're on the air.
 
 [03:06:55] Caller 50:  
 Good morning, Art. I'm in Wichita.
@@ -3461,13 +3452,13 @@ Yeah, it's pretty cool.
 But it is a reflection of what I've been talking about here for the last hour. People are sick of the same old junk.
 
 [03:07:14] Caller 50:  
-Absolutely. It's much more exciting to hear about things like chupacabra and and crystals on the moon versus green cheese and bologna and five foot eight. I'm really looking forward to that debate Wednesday night.
+Absolutely. It's much more exciting to hear about things like chupacabra and crystals on the moon versus green cheese and bologna and five-foot egg. I'm really looking forward to that debate Wednesday night.
 
 [03:07:29] Art Bell:  
 That ought to be something.
 
 [03:07:30] Caller 50:  
-Unfortunately, that's the last hour we get you here. But I intend to listen at least for that time. Whatever time they they last, I guess.
+Unfortunately, that's the last hour we get you here. But I intend to listen at least for that time. Whatever time they last, I guess.
 
 [03:07:37] Art Bell:  
 Oh, now there's hum on your telephone.
@@ -3497,7 +3488,7 @@ And to me, it sort of looked like if you've ever seen the movie Gremlins.
 Yes, I have.
 
 [03:08:05] Caller 50:  
-When when they got I forget they got West anyway when they got sort of oh looking like lizards and stuff. It sort of looked like that to me.
+When they got, I forget, they got wet anyway, when they got sort of, oh, looking like lizards and stuff. It sort of looked like that to me.
 
 [03:08:13] Art Bell:  
 Right.
@@ -3521,7 +3512,7 @@ Yeah,
 Yeah, or whether it's real. I mean, the reports, my God, they're coming from everywhere.
 
 [03:08:48] Caller 50:  
-I know it. It's amazing what can happen when you just, you know, say one little thing, and oh boy, I don't know. And last of all, I've got to know how's Comet doing.
+I know it. It's amazing what can happen when you just, you know, say one little thing, and oh boy, I don't know. And last of all, I've got to know, how's Comet doing?
 
 [03:08:57] Art Bell:  
 Comet is doing better every day.
@@ -3530,7 +3521,7 @@ Comet is doing better every day.
 Good.
 
 [03:09:01] Art Bell:  
-Every day, and he's shown signs of wanting to walk up to me. hasn't quite done it yet.
+Every day, and he's shown signs of wanting to walk up to me. Hasn't quite done it yet.
 
 [03:09:06] Caller 50:  
 That's improvement.
@@ -3554,7 +3545,7 @@ All right. Thanks for the call.
 Thank you. Have a good morning.
 
 [03:09:21] Art Bell:  
-Take care. He's still residing in our chest of drawers. That's his safe place. He has made a nest in our in our chest of drawers, and he can somehow crawl behind it and go into any one of the drawers. There are six. And when you want to roust him, you've got to pull each drawer open a little bit at a time, And when you finally get to the drawer where he's located, he slinks out the back and comes out the bottom. It's the damnedest thing you ever saw. First time caller line, you're on the air.
+Take care. He's still residing in our chest of drawers. That's his safe place. He has made a nest in our chest of drawers, and he can somehow crawl behind it and go into any one of the drawers. There are six. And when you want to roust him, you've got to pull each drawer open a little bit at a time, and when you finally get to the drawer where he's located, he slinks out the back and comes out the bottom. It's the damnedest thing you ever saw. First-time caller line, you're on the air.
 
 [03:09:55] Caller 51:  
 Well, hi, Art Bell.
@@ -3569,10 +3560,10 @@ Amazing. I'm interested also in Roswell, but I take I've got a completely differ
 What is yours?
 
 [03:10:09] Caller 51:  
-I think that most of the UFO people have got it so far off that it's incredible. They don't understand how big space is, and how easily it is to move through time as opposed to move through space. Star Trek has warp drive, but reality tells you that space is a very big place. And why would anyone want to come here? I mean, we're talking about desert,
+I think that most of the UFO people have got it so far off that it's incredible. They don't understand how big space is, and how easily it is to move through time as opposed to move through space. Star Trek has warp drive, but reality tells you that space is a very big place. And why would anyone want to come here? I mean, we're talking about desert, which is space.
 
 [03:10:46] Art Bell:  
-Which is space. Well, then we would be like an oasis in the desert. So you're answering your own question. If you look, if you were moving through space and you looked at various planets, very inhospitable with either no atmosphere or poisonous atmospheres, and if you look at Earth compared to all the others, we are green, we are blue, we are inviting, we have life. Oh, wait, wait. So what do you mean? Why would they want to come here?
+Well, then we would be like an oasis in the desert. So you're answering your own question. If you look, if you were moving through space and you looked at various planets, very inhospitable with either no atmosphere or poisonous atmospheres, and if you look at Earth compared to all the others, we are green, we are blue, we are inviting, we have life. Oh, wait, wait. So what do you mean? Why would they want to come here?
 
 [03:11:11] Caller 51:  
 Wait, you misunderstand. Oxygen is toxin.
@@ -3584,22 +3575,22 @@ Okay,
 Rust.
 
 [03:11:18] Art Bell:  
-Not not to us. Okay, well, not to us because we're native. Well, I mean, if you're talking about a metallic being, then maybe yeah, they'd come and
+Not to us. Okay, well, not to us because we're native. Well, I mean, if you're talking about a metallic being, then maybe yeah, they'd come and rust.
 
 [03:11:27] Caller 51:  
-Rust. Oh well, no. Let's
+Oh well, no. Let's
 
 [03:11:28] Art Bell:  
 Let's back way up.
 
 [03:11:30] Caller 51:  
-Okay, first of all, let's let's think about Roswell and what your reporter suggested, the information you got. They were using fiber optics, which is is the direction that communication was heading anyway.
+Okay, first of all, let's think about Roswell and what your reporter suggested, the information you got. They were using fiber optics, which is the direction that communication was heading anyway.
 
 [03:11:50] Art Bell:  
 That's true.
 
 [03:11:51] Caller 51:  
-Okay, then you take then you take the images of the people that they say you know they You have these abduction types. Yes. Okay. No. If you were from the future, and you were not human, but you were a machine intelligence or a superhuman machine intelligence, and you wanted to manipulate now time to to accelerate your existence, because space is a very big place, and they've learned from us that I want mine now, and everybody gets theirs later. They've learned from us because we've taught them. We are ATM machines, are computers, are communication networks.
+Okay, then you take the images of the people that they say, you know, they... You have these abduction types. Yes. Okay. No. If you were from the future, and you were not human, but you were a machine intelligence or a superhuman machine intelligence, and you wanted to manipulate now time to accelerate your existence, because space is a very big place, and they've learned from us that I want mine now, and everybody gets theirs later. They've learned from us because we've taught them. We are ATM machines, are computers, are communication networks.
 
 [03:12:47] Art Bell:  
 Well, that's all true, sir. I suppose an alien might, unfortunately, come down in the middle of the night in a city, wander around a little bit, come to an ATM machine, and conclude that that ATM machine is, in fact, the life such as it is on this planet. It's a horrible thought, isn't it? I mean, some of the ATM machines talk to you. West of the Rockies, you're on the air. Hi.
@@ -3623,13 +3614,13 @@ Calling forever.
 Well, anyway, you're on.
 
 [03:13:39] Caller 52:  
-Okay. Well, this five foot egg thing has just got me on the edge of my seat here.
+Okay. Well, this five-foot egg thing has just got me on the edge of my seat here.
 
 [03:13:43] Art Bell:  
 Isn't that cool?
 
 [03:13:44] Caller 52:  
-Yeah. what I think it is is a lake monster egg, like the Loch Ness monster.
+Yeah. What I think it is is a lake monster egg, like the Loch Ness Monster.
 
 [03:13:52] Art Bell:  
 That'd be cool.
@@ -3659,13 +3650,7 @@ Well, especially since my grandparents bought a cabin on the Lake Okanagan in BC
 Yes.
 
 [03:14:14] Caller 52:  
-Where there's
-
-[03:14:14] Art Bell:  
-Supposed to be a
-
-[03:14:14] Caller 52:  
-Lake monster
+Where there's supposed to be a lake monster.
 
 [03:14:15] Art Bell:  
 There, right?
@@ -3680,16 +3665,16 @@ Yep.
 So I think that would be like, if they did detect a heartbeat, it's got to be something very strange.
 
 [03:14:33] Art Bell:  
-Well, look now, you be careful because we have no confirmation of this story. You know, we've just got it from a couple of callers now. Right. But it is intriguing, and maybe it is. Maybe you're right, and maybe it's a lake monster. I don't know. The hell would come out of a five foot egg? And how many zoologists would required be required to sit on it to hatch it.
+Well, look now, you be careful because we have no confirmation of this story. You know, we've just got it from a couple of callers now. Right. But it is intriguing, and maybe it is. Maybe you're right, and maybe it's a lake monster. I don't know. The hell would come out of a five-foot egg? And how many zoologists would required be required to sit on it to hatch it?
 
 [03:15:03] Caller 52:  
-Five foot eight.
+Five-foot egg.
 
 [03:15:06] Art Bell:  
-Only here. First time caller line. You're on the air.
+Only here. First-time caller line, you're on the air.
 
 [03:15:10] Caller 53 (Greg):  
-Hey Art, this is Greg from Tangent, Oregon.
+Hey, Art, this is Greg from Tangent, Oregon.
 
 [03:15:12] Art Bell:  
 Yes, sir.
@@ -3731,7 +3716,7 @@ Yeah. Yeah. Huh. Okay. Well, that's about all I had. I was just curious about th
 All right. Well, stay close to home and watch your neck.
 
 [03:16:23] Caller 53 (Greg):  
-Yeah, I'm out in the I'm out in the boonies. But you know, I'm not. I'm not too worried about it.
+Yeah, I'm out in the boonies. But you know, I'm not. I'm not too worried about it.
 
 [03:16:30] Art Bell:  
 All right.
@@ -3740,13 +3725,13 @@ All right.
 I'd probably just
 
 [03:16:33] Art Bell:  
-Famous last words. Remember that. Want me worry? Huh? I said famous last words. Want me worry?
+Famous last words. Remember that. "What, me worry?" Huh? I said famous last words. "What, me worry?"
 
 [03:16:39] Caller 53 (Greg):  
 Yeah, that's right. Mm-hmm. Okay. Thanks.
 
 [03:16:42] Art Bell:  
-All right. Take care. West of the Rockies. You're on the air.
+All right. Take care. West of the Rockies, you're on the air.
 
 [03:16:49] Caller 54:  
 Morning, Art.
@@ -3761,10 +3746,10 @@ I have a statement and an inquiry.
 All right.
 
 [03:16:55] Caller 54:  
-One thing I don't think I'd get pregnant for a million dollars. And another thing is, I was curious about that man that that stole all those transformers. And mad man,
+One thing I don't think I'd get pregnant for $1 million. And another thing is, I was curious about that man that stole all those transformers. And Madman,
 
 [03:17:05] Art Bell:  
-Mad man, Markham.
+Madman Marcum.
 
 [03:17:06] Caller 54:  
 I wonder whatever happened to him. Haven't heard anything in a long time.
@@ -3809,7 +3794,7 @@ Yeah, okay. He said here some cowboy over in Mexico killed one of those chupacab
 That's right.
 
 [03:17:42] Caller 55 (Mike):  
-Did Did you ever get? Hello.
+Did you ever get... Hello?
 
 [03:17:45] Art Bell:  
 Hello.
@@ -3821,7 +3806,7 @@ Did you ever get any more information on that?
 No, except tonight we heard that there is a chupacabra that may have drowned, and they've got the body, and they've got photographs of it that have appeared now in Mexican newspapers. That's all I know.
 
 [03:18:02] Caller 55 (Mike):  
-Oh, well, that would be proof. All, all these stories have one thing in common: no proof, no evidence.
+Oh, well, that would be proof. All these stories have one thing in common: no proof, no evidence.
 
 [03:18:10] Art Bell:  
 Well, what about a photograph? I mean, that's not exactly chicken feed.
@@ -3830,10 +3815,10 @@ Well, what about a photograph? I mean, that's not exactly chicken feed.
 Well, I don't know about that. But
 
 [03:18:16] Art Bell:  
-Listen, listen. My program is over, so you get the opportunity to say, Aloha, America.
+Listen, listen. My program is over, so you get the opportunity to say, "Aloha, America."
 
 [03:18:24] Caller 55 (Mike):  
 Aloha, America.
 
 [03:18:25] Art Bell:  
-That's it, folks. We're out of time. Dreamland Sunday. Maybe a report on the Roswell pieces or its parts. Back with the syndicated show Monday night, Tuesday morning. Good night, America.
+That's it, folks. We're out of time. Dreamland Sunday. Maybe a report on the Roswell pieces or Art's Parts. Back with the syndicated show Monday night, Tuesday morning. Good night, America.
