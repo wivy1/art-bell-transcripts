@@ -446,7 +446,7 @@ Singularism, the seeming polarity of approaches to it. Would you care to try to 
 What do you mean by singularism?
 
 [00:45:19] Art Bell:  
-Well, what does the fax mean? I don't know. I guess maybe we move on to part two, or maybe it's the way they explain it. In other words, the two possible paths that we can take. How people seem to be on path one.
+Well, what does the fax mean? I don't know. I guess maybe we move on to part two, or maybe it's the way they explain it. In other words, the two possible paths that we can take. How many people seem to be on path one?
 
 [00:45:32] Barbara Marx Hubbard:  
 Oh, I see.
@@ -1370,10 +1370,10 @@ Ah, it sure would. That would be crazy.
 I don't think it could. You absolutely scared the life out of me when I turned the radio on and there you were reading about that story.
 
 [01:50:31] Art Bell:  
-Well, so then that portion of that fax, then I think at this point can be revealed, or at least Keith can untake the black away from just that portion. My God, we've had that posted up on the website now. Well,
+Well, so then that portion of that fax, then I think at this point can be revealed, or at least Keith can untake the black away from just that portion. My God, we've had that posted up on the website now.
 
 [01:50:49] Caller 11 (Joe):  
-I was the one that at his request actually went someplace and faxed it off to you.
+Well, I was the one that at his request actually went someplace and faxed it off to you.
 
 [01:50:53] Art Bell:  
 Do you recall the date that you faxed that?
