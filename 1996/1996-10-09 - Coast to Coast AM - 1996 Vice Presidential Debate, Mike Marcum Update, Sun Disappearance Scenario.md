@@ -1053,7 +1053,7 @@ Well, he got matching funds.
 [01:21:43] Caller 15:  
 Ah, well, then we should have at least heard him. Then I guess.
 
-[01:21:46] Unknown Speaker 9:  
+[01:21:46] Art Bell:  
 See,
 
 [01:21:46] Art Bell:  
@@ -1461,19 +1461,19 @@ Yeah. Well, there you go. What do you think?
 [01:40:36] Caller 20:  
 I'm wondering if it has something to do with black budget stuff. I'm wondering if it has something to do with this human genome thing and testing things and animals and who's messing with this and why.
 
-[01:40:48] Unknown Speaker 10:  
+[01:40:48] Unknown Speaker 9:  
 So
 
 [01:40:48] Art Bell:  
 You think
 
-[01:40:48] Unknown Speaker 10:  
+[01:40:48] Unknown Speaker 9:  
 The government's?
 
 [01:40:49] Caller 20:  
 I'm beginning to think there aren't that we do have one party.
 
-[01:40:51] Unknown Speaker 10:  
+[01:40:51] Unknown Speaker 9:  
 Oh
 
 [01:40:51] Caller 20:  
@@ -1700,7 +1700,7 @@ Hey, I was I was thinking that maybe these these frogs are evolving into the chu
 [01:53:03] Art Bell:  
 Well, you know what you say has actually some value. They're not evolving into chupacabras, but if there are deformed frogs, then why should we not believe there are chupas?
 
-[01:53:17] Unknown Speaker 11:  
+[01:53:17] Unknown Speaker 10:  
 That's right.
 
 [01:53:18] Art Bell:  
@@ -1727,7 +1727,7 @@ God, scared me. Yeah, I'm in Houston, Texas here, and we have a problem here tha
 [01:53:46] Art Bell:  
 Yes, sir.
 
-[01:53:47] Unknown Speaker 12:  
+[01:53:47] Unknown Speaker 11:  
 Now.
 
 [01:53:47] Caller 24:  
@@ -2096,7 +2096,7 @@ Dan Quayle has matured a great deal.
 [02:11:55] Caller 29:  
 Yeah, I think he would have done really good, and not only that, Americans shouldn't be surprised that economy's doing really good and everything like that. That's
 
-[02:12:03] Unknown Speaker 13:  
+[02:12:03] Unknown Speaker 12:  
 Right.
 
 [02:12:03] Caller 29:  
@@ -2459,7 +2459,7 @@ Sorry. Number one, always number one.
 [02:26:43] Caller 34:  
 And then I remembered something that my dad had told me about. Now they live back in Northern Indiana, and if there's ever an expert on fishing, it's my dad.
 
-[02:26:52] Unknown Speaker 14:  
+[02:26:52] Unknown Speaker 13:  
 Mm-hmm.
 
 [02:26:54] Caller 34:  
@@ -2780,7 +2780,7 @@ It's the revenge of the frogs.
 [02:39:35] Caller 39:  
 No, not the revenge of frogs. No, no, no,
 
-[02:39:38] Unknown Speaker 15:  
+[02:39:38] Unknown Speaker 14:  
 No, no.
 
 [02:39:38] Art Bell:  
