@@ -1070,7 +1070,7 @@ In the classical theory of parallel universes, each of these worlds is dynamic. 
 Yep, like in Frequency, where he died any number of ways, but finally they of course found one in which he didn't, and he walked right into the scene live.
 
 [01:36:39] M. R. Franks:  
-Right now, my postulate differs, and it's only a hypothesis. It differs from that thinking is that here each of the universes is static, frozen, and unchanging, and only slightly different from the contiguous universes that differ from it only in the nth degree.
+Right now, my postulate differs, and it's only a hypothesis. It differs from that thinking in that here each of the universes is static, frozen, and unchanging, and only slightly different from the contiguous universes that differ from it only in the nth degree.
 
 [01:36:57] Art Bell:  
 Okay, you've lost me again.
