@@ -5,7 +5,7 @@
 **Topics:** Nanotechnology, Nanomedicine  
 
 [00:00:15] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good afternoon, good morning, whatever the case may be, in all 25 world time zones, each and every one covered by this program. Midnight in the Desert. I'm Art Bell. Two simple rules for our program: no bad language, and one call per show. Well, all right. So I know everybody must know what happened last night, and what happened last night is as described. Well, with a little bit of an update. About I don't know. To me, it seemed like 10:30. I guess that's when it actually occurred. My most immediate neighbor sent me a text saying there had been four or five shots fired real fast, over near my studio. And of course that freaked everybody out, including my wife, my child. Then a second text came in from a nice lady down the street who said, "Art? Somebody was up in front of your studio, on the circle." Where you know, which is idiotic, because we're on a dead end street here. What fool would do that on a dead end street? Dumb, right? So, I finally got to talk to her at about two or so in the morning, and she said, "Look, I saw someone up there with a rifle by your studio, and they snapped off about four or five rounds" - what everybody says - "and took off." And she described for the police as best she could their vehicle. And so naturally, everybody was freaked out. Certainly me, but the show went on, nevertheless. And then, of course, we had what two separate visits, actually from the Nye County Sheriff. Thank you very much, Sheriff's Office. And gave them some information, and that's all I'm going to say about that. Then a little later, I was going to visit my tax lady, who lives yet another house down. And I called her and I said, Listen, I want to push our appointment a day because, well, frankly, somebody kind of shot toward me last night. She said, Oh, I heard him too. So that's three neighbors. This is a very, very alert neighborhood. That I will say, very alert.
+From the high desert and the great American Southwest, I bid you all good evening, good afternoon, good morning, whatever the case may be, in all 25 world time zones, each and every one covered by this program. Midnight in the Desert. I'm Art Bell. Two simple rules for our program: no bad language, and one call per show. Well, all right. So I know everybody wants to know what happened last night, and what happened last night is as described. Well, with a little bit of an update. About I don't know. To me, it seemed like 10:30. I guess that's when it actually occurred. My most immediate neighbor sent me a text saying there had been four or five shots fired real fast, over near my studio. And of course that freaked everybody out, including my wife, my child. Then a second text came in from a nice lady down the street who said, "Art? Somebody was up in front of your studio, on the circle." Where you know, which is idiotic, because we're on a dead end street here. What fool would do that on a dead end street? Dumb, right? So, I finally got to talk to her at about two or so in the morning, and she said, "Look, I saw someone up there with a rifle by your studio, and they snapped off about four or five rounds" - what everybody says - "and took off." And she described for the police as best she could their vehicle. And so naturally, everybody was freaked out. Certainly me, but the show went on, nevertheless. And then, of course, we had what two separate visits, actually from the Nye County Sheriff. Thank you very much, Sheriff's Office. And gave them some information, and that's all I'm going to say about that. Then a little later, I was going to visit my tax lady, who lives yet another house down. And I called her and I said, Listen, I want to push our appointment a day because, well, frankly, somebody kind of shot toward me last night. She said, Oh, I heard him too. So that's three neighbors. This is a very, very alert neighborhood. That I will say, very alert.
 
 Then all of that and that trauma was followed by, and this morning our website went down. It was a specific denial of service attack at `artbell.com`. Keith talked to me. I guess it was down for about three or four hours, and it was specifically at `artbell.com`. Once he was able to separate `artbell.com` from Dark Matter and everything else, it turned out to be directed at `artbell.com` only. So somebody obviously is after us, and that's where I'll leave that. It's in the hands of the sheriff department here, and perhaps soon the FBI. So, that's it.
 
@@ -620,7 +620,7 @@ Car tires-
 You live in a nice neighborhood.
 
 [01:11:50] Douglas Mulhall:  
-Well, it's kind of like you know one of these neighborhoods that's halfway between the farm and the city. But in Germany, the strength of Germany is that in these small communities you have very very sophisticated industries, so they're called the Mittelstand, and they you know they are the strength. That's why Germany is the only country that has trade surplus with China.
+Well, it's kind of like you know one of these neighborhoods that's halfway between the farm and the city. But in Germany, the strength of Germany is that in these small communities you have very very sophisticated industries, so they're called the Mittelstand, and they you know they are the strength of Germany. That's why Germany is the only country that has trade surplus with China.
 
 [01:12:13] Art Bell:  
 Yeah, that was an economic comment.
@@ -707,7 +707,7 @@ Unfortunately, Douglas, you've got to hold it there. We've got a break. Midnight
 Want to take a ride? Your conductor Art Bell will punch your ticket when you call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:16:07] Art Bell:  
-That's it, all right. Douglas Mulhall is my guest, all the way from Germany. We're talking about nanotechnology, and to move this along a little bit, I'm curious, Douglas. You write about possibility of smart dust. Now that's something my wife would like to be involved with, if possible, because all our dust is dumb and just lays around on the table. So, what's smart dust?
+That's it, all right. Douglas Mulhall is my guest, all the way from Germany. We're talking about nanotechnology, and to move this along a little bit, I'm curious, Douglas. You write about the possibility of smart dust. Now that's something my wife would like to be involved with, if possible, because all our dust is dumb and just lays around on the table. So, what's smart dust?
 
 [01:16:37] Douglas Mulhall:  
 Ah, yes, smart dust. We talked about this ten years ago as well. I want to come back to your sponsor in a minute, but I'm going to talk about smart dust right now because your sponsor actually is involved in natural nanotech. So, smart dust is basically drones on steroids.
@@ -1120,7 +1120,7 @@ Now that Islamists are taking over the entire world, and they've already down Eu
 Okay. So your stuff.
 
 [01:48:14] Douglas Mulhall:  
-Yeah, Art and I talked about this earlier on the show. One of the things that we outlined in the book was that it's not just Islam, but there is basic religious backlash against the onslaught of technology. So Islam, and we have to be careful when we talk about Islam because there's Islam and there's radicalized Islam, and we also have to be careful when we talk about what's going on because actually I'm right in the middle of it here because the refugees are streaming past our place on the trains on their way to Munich in the thousands. So we're at ground zero in this area. But the reason that this is happening is a confluence of at least two things. Number one is what the caller just described, and that is the radicalization of people in response against technology. And the next one is, and this is no secret, that the United States and Russia are still fighting in the Middle East over oil. And this is, and Putin's regime has made a decision to turn to Asia and turn away from Europe. They've made a strategic decision to do that. And so one of the ways to do that is to weaken Europe by forcing thousands and thousands of refugees into the country.
+Yeah, Art, you and I talked about this earlier on the show. One of the things that we outlined in the book was that it's not just Islam, but there is basic religious backlash against the onslaught of technology. So Islam, and we have to be careful when we talk about Islam because there's Islam and there's radicalized Islam, and we also have to be careful when we talk about what's going on because actually I'm right in the middle of it here because the refugees are streaming past our place on the trains on their way to Munich in the thousands. So we're at ground zero in this area. But the reason that this is happening is a confluence of at least two things. Number one is what the caller just described, and that is the radicalization of people in response against technology. And the next one is, and this is no secret, that the United States and Russia are still fighting in the Middle East over oil. And this is, and Putin's regime has made a decision to turn to Asia and turn away from Europe. They've made a strategic decision to do that. And so one of the ways to do that is to weaken Europe by forcing thousands and thousands of refugees into the country.
 
 [01:49:34] Art Bell:  
 Right, Douglas, I do have a question for you. Since you're in this area, why has Germany been so welcoming to refugees, which are, I think, arguably going to be a mix of both good and bad? While other countries have been trying to put up barriers, close borders, otherwise slow them down and stop them, and yet Germany welcomes with open arms.
@@ -1153,7 +1153,7 @@ All right, you can argue however you want with the climate, but it does seem to 
 I'm so happy you asked me that question.
 
 [01:51:39] Art Bell:  
-Happy you're happy.
+I'm happy you're happy.
 
 [01:51:40] Douglas Mulhall:  
 The answer is yes. Our institute is working on it, but there are two areas of significance. I have to tell you a story that a colleague of mine, ten years ago, who is an owner of one of the companies that manufactures the machines that make nanotechnology possible, said to us in a lecture that about twenty years from now, the environmentalists are going to be complaining because we're taking too much CO2 out of the atmosphere to manufacture products.
@@ -1354,7 +1354,7 @@ Well, a friend of mine actually met Patrick Flanagan, who wrote the Pyramid Powe
 Yeah.
 
 [02:02:53] Caller 7 (Mike):  
-And he had a small singularity in his basement apparently, and they put their hand in it and pulled out whatever they wanted to. They wanted an orange, they'd grab an orange and pull it out of there.
+And he had a small singularity in his basement apparently, and they put their hand in it and pulled out whatever they wanted to. If they wanted an orange, they'd grab an orange and pull it out of there.
 
 [02:03:09] Art Bell:  
 Sounds like something from Star Trek.
@@ -1429,7 +1429,7 @@ You know, I know some people that are already what I consider toxic waste, and t
 It's exactly so. But in nature, if you look at the way that nature invented the seed, that's basically what seeds are. What seeds are are time packages that last over, in some cases, you know, hundreds of years that allow biological systems to replicate from degraded matter. So, what would be new about having nanobots in people that suddenly spring out many years later? You know, plants that grow into coffins that implant themselves in biologically dead matter do exactly that.
 
 [02:10:39] Art Bell:  
-Yes. Well, I think what this caller has in mind are nanobots that begin to be active after we're dead and buried, and then cause us to rise, as in the Walking Dead show, you may or may not get to see in Germany, and you know, take after us.
+Yes. Well, I think what this caller has in mind are nanobots that begin to be active after we're dead and buried, and then cause us to rise, as in The Walking Dead, a show you may or may not get to see in Germany, and you know, take after us.
 
 [02:10:57] Douglas Mulhall:  
 Yeah, but why bother when you can actually have real live robots walking around doing the same thing? So why go to all that trouble?
