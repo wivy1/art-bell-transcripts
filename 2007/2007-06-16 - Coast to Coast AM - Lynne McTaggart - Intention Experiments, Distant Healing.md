@@ -5,7 +5,7 @@
 **Topics:** Intention Experiments, Distant Healing  
 
 [00:00:01] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's prolific time zones. Each and every one covered by this program, Coast to Coast AM-the very largest program of its type in the world-and that's no small claim. My name's Art Bell. I'm here to escort you through the weekend. It will be my honor and privilege to do so. The webcam photograph, of course, again Asia, fairly recent photograph. That's a smile, folks, or it's gas, depending on how you look at very early smiles. I think it's a smile. It's kind of my crooked smile. So, a lot of people saying she takes after me in that photograph. Airyn is doing great, new mama, C-section. Remember, that's pretty major operation. I don't know if you have ever observed a C-section, but wow, they it's like cleaning a fish. I guess that's a poor analogy, but they really, you know, they just sort of take everything out, and then out comes Asia, eight pounds five ounces, and so it's a you know it's a bit of a recovery for her to be sure, and we're sort of exchanging parenting duties, and what I'm doing is what comes natural for me. I'm kind of staying up late, and I'm trying to get Airyn to bed a little bit early, and so that's how we're kind of getting through this part of it: feeding, diaper changing, doing all of those things. Okay, let's look at the world. Never a totally pleasant duty. Security forces in Baghdad have full control now of only 40 percent of the capital city, five months into the pacification campaign, according to a top American general. Troops began an offensive on two Al Qaeda strongholds on the capital's southern outskirts. Military, meanwhile, reports that paratroopers had found ID cards of two missing U.S. soldiers at an Al Qaeda safe house, not safe anymore, seventy-five miles north of where they were captured last month, no sign of the men. The house contained computers, video equipment, and weapons. District Attorney Mike Nifong was disbarred Saturday for his selfish-that's in quotes-rape prosecution of three Duke University lacrosse players. A politically motivated act, said the judge. Well, actually, judges in this case for disbarment that he inexplicably allowed to fester for months after it was clear the defendants were in fact innocent. " Quote this matter has been a fiasco," end quote. There's no doubt about it. That's F. Lane Williamson, chairman of the three-member disciplinary committee that stripped the veteran prosecutor of his New State Law license. Mahmoud Abbas got a major boost in his increasingly bellicose showdown with Hamas on Saturday, with a U.S. diplomat saying he expects a crippling embargo to be lifted once the Palestinian president appoints a government without the Islamic militants. But the money is unlikely to reach Gaza, certainly now, since it's controlled by Hamas and cut off from the rest of the world. Atlantis cleared Saturday to return to Earth this coming week after the space shuttle's heat shield was judged capable of surviving intense heat-the kind you get on re-entry-and a U.S. astronaut reached a milestone with the longest single space flight by any woman. Atlantis is set to land at Cape Canaveral, Florida, Thursday. Though NASA officials were still deciding whether to keep the shuttle at the International Space Station an extra day because of the failure of computers that control the station's orientation and oxygen production. It's my understanding that if those computers, Russian computers, are not fixed, it could lose 37 miles in altitude over the next months. A dog racing vehicle lost-dog racing, a drag racing vehicle. How about that? Lost control during a parade, spun into a crowd of bystanders on Saturday night, it killed four adults, injured up to 15. Investigators trying to determine what caused the vehicle to careen into the crowd at the Cars for Kids charity event in Selmer, located about 80 miles east of Memphis. Filmmaker Michael Moore gave people in the rural county where he lives an early look at his new film *Sicko* on Saturday. Had some harsh words for critics of the documentary that launched his career, *Manufacturing Dissent*, a film that accuses Moore of dishonesty in the making of his politically charged documentaries alleges that he interviewed then General Motors Corporation Chairman Roger Smith, the elusive subject of Moore's 1989 debut " Roger and Me," but left all the footage on the cutting room floor. Well, okay, that's the world quickly and depressingly. In a moment, we'll be back with some more news. Well, first it's the bees, now the birds. So the birds and bees, the population of 20 common American birds. This is from ABC, by the way. From the fence-sitting meadowlark to the whippoorwill, with its haunting call, are get this, folks, half what they were 40 years ago, according to an analysis released on Thursday, why? Suburban sprawl, climate change, and other invasive species largely to blame. That's according to the Audubon Society. Here's a quote: "Most of these we really don't expect will go extinct," he said. "But we reflect other things that are happening. It does reflect other things that are happening in the environment that we all ought to be worried about." Last month, a different group of researchers reported that seven species had dramatically declined because of West Nile virus. Species harmed by West Nile are different from those listed in the new study, except for the little chickadee, and that one's hard hit on both lists. Many of the species listed as declining in the new study depend on open grassy habitats that are disappearing. They're simply going away. Some of the birds, like the evening grosbeak, used to be so plentiful that people would actually complain about how crowded bird feeders were. How they could finish off fifty-pound sacks of sunflower seeds in about two days. But the colorful and gregarious grosbeaks number have plummeted seventy-eight percent, seventy-eight percent in the last forty years. Quote: It was an amazing phenomenon all through the ' 70s. Simply has just disappeared. It's really a dramatic thing. It was in people's backyards, and now it's not anymore. For the study, researchers looked at bird populations of more than a half million, which covered a wide range. They compared databases for 550 species from two different bird surveys: the Audubon's own Christmas Bird Count and the U.S. Geological Survey's Breeding Bird Survey in June. The numbers of 20 different birds were at least half of what they were in 1967. Wow! Today, there are 432 million fewer of these bird species, including the northern pintail, greater scaup, boreal chickadee, common tern, loggerhead shrike, field sparrow, grasshopper sparrows, snow bunting, black-throated sparrow, lark sparrow, common grackle, American bittern, horned lark, little blue heron, and ruffed grouse. So, in other words, with all of those birds, they're down by at least half, some as much as sixty-seven percent from forty years ago. Now, it occurs to me we're beginning to measure an awful lot of things in forty-year increments. In forty years, the North Pole has virtually been better than cut in half in terms of the amount of ice. In 40 years, the amount of CO2 has risen X number. In 40 years, the birds have their number has been cut in half. We shouldn't be, as human beings, it seems to me, measuring things in 40 year increments at all. These kinds of things should be measured in, at the very least, centuries, millennia, not single lifetimes. It should bother us greatly that these things are being measured in single lifetimes. I know it bothers me. And should you? All right, look, I'm going to open up the lines for unscreened open line radio. Now here's the deal. I'm about to give you the numbers. When you call, when you get a ring, just let it ring, and ring and ring. I will come to you eventually. And when I do, there is no screener in betwixt you and myself. Boom, you'll be on the air like that. So please turn your radio off immediately, right away. First thing you do is reach over and go click, because we have a delay system. And if you have it on, it will make you sound confused on the air, because you will be confused, and you don't want that. So that's number one. Number two, try to have something of general interest for all of the audience. So here are the numbers. West of the Rockies, out here in the Great Wild West, the number is eight hundred six one eight eight two five five. That's 1-800-618-8255. Anything you want to talk about? Fair game. East of the Rockies, many of you at eight hundred eight two five five zero three three. First time callers, those who have never ventured forth before, we have a special line for you at area code eight one eight five zero one four seven two one. Eight one eight five zero one four seven two one wildcard lines, and there are many of those. Area code eight one eight five zero one four one zero nine, and finally, internationally, if you're outside the country, we have a portal, a free one for you. Get hold of your operator, and have her call toll free eight hundred eight nine three zero nine zero three. That's eight hundred eight nine three zero nine zero three. All right, let's rock. Wildcard line, you are on the air. Hi.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's prolific time zones. Each and every one covered by this program, Coast to Coast AM-the very largest program of its type in the world-and that's no small claim. My name's Art Bell. I'm here to escort you through the weekend. It will be my honor and privilege to do so. The webcam photograph, of course, again Asia, fairly recent photograph. That's a smile, folks, or it's gas, depending on how you look at very early smiles. I think it's a smile. It's kind of my crooked smile. So, a lot of people saying she takes after me in that photograph. Airyn is doing great, new mama, C-section. Remember, that's pretty major operation. I don't know if you have ever observed a C-section, but wow, they it's like cleaning a fish. I guess that's a poor analogy, but they really, you know, they just sort of take everything out, and then out comes Asia, eight pounds five ounces, and so it's a you know it's a bit of a recovery for her to be sure, and we're sort of exchanging parenting duties, and what I'm doing is what comes natural for me. I'm kind of staying up late, and I'm trying to get Airyn to bed a little bit early, and so that's how we're kind of getting through this part of it: feeding, diaper changing, doing all of those things. Okay, let's look at the world. Never a totally pleasant duty. Security forces in Baghdad have full control now of only 40 percent of the capital city, five months into the pacification campaign, according to a top American general. Troops began an offensive on two Al Qaeda strongholds on the capital's southern outskirts. Military, meanwhile, reports that paratroopers had found ID cards of two missing U.S. soldiers at an Al Qaeda safe house, not safe anymore, seventy-five miles north of where they were captured last month, no sign of the men. The house contained computers, video equipment, and weapons. District Attorney Mike Nifong was disbarred Saturday for his selfish-that's in quotes-rape prosecution of three Duke University lacrosse players. A politically motivated act, said the judge. Well, actually, judges in this case for disbarment that he inexplicably allowed to fester for months after it was clear the defendants were in fact innocent. "Quote this matter has been a fiasco," end quote. There's no doubt about it. That's F. Lane Williamson, chairman of the three-member disciplinary committee that stripped the veteran prosecutor of his New State Law license. Mahmoud Abbas got a major boost in his increasingly bellicose showdown with Hamas on Saturday, with a U.S. diplomat saying he expects a crippling embargo to be lifted once the Palestinian president appoints a government without the Islamic militants. But the money is unlikely to reach Gaza, certainly now, since it's controlled by Hamas and cut off from the rest of the world. Atlantis cleared Saturday to return to Earth this coming week after the space shuttle's heat shield was judged capable of surviving intense heat-the kind you get on re-entry-and a U.S. astronaut reached a milestone with the longest single space flight by any woman. Atlantis is set to land at Cape Canaveral, Florida, Thursday. Though NASA officials were still deciding whether to keep the shuttle at the International Space Station an extra day because of the failure of computers that control the station's orientation and oxygen production. It's my understanding that if those computers, Russian computers, are not fixed, it could lose 37 miles in altitude over the next months. A dog racing vehicle lost-dog racing, a drag racing vehicle. How about that? Lost control during a parade, spun into a crowd of bystanders on Saturday night, it killed four adults, injured up to 15. Investigators trying to determine what caused the vehicle to careen into the crowd at the Cars for Kids charity event in Selmer, located about 80 miles east of Memphis. Filmmaker Michael Moore gave people in the rural county where he lives an early look at his new film *Sicko* on Saturday. Had some harsh words for critics of the documentary that launched his career, *Manufacturing Dissent*, a film that accuses Moore of dishonesty in the making of his politically charged documentaries alleges that he interviewed then General Motors Corporation Chairman Roger Smith, the elusive subject of Moore's 1989 debut "Roger and Me," but left all the footage on the cutting room floor. Well, okay, that's the world quickly and depressingly. In a moment, we'll be back with some more news. Well, first it's the bees, now the birds. So the birds and bees, the population of 20 common American birds. This is from ABC, by the way. From the fence-sitting meadowlark to the whippoorwill, with its haunting call, are get this, folks, half what they were 40 years ago, according to an analysis released on Thursday, why? Suburban sprawl, climate change, and other invasive species largely to blame. That's according to the Audubon Society. Here's a quote: "Most of these we really don't expect will go extinct," he said. "But we reflect other things that are happening. It does reflect other things that are happening in the environment that we all ought to be worried about." Last month, a different group of researchers reported that seven species had dramatically declined because of West Nile virus. Species harmed by West Nile are different from those listed in the new study, except for the little chickadee, and that one's hard hit on both lists. Many of the species listed as declining in the new study depend on open grassy habitats that are disappearing. They're simply going away. Some of the birds, like the evening grosbeak, used to be so plentiful that people would actually complain about how crowded bird feeders were. How they could finish off fifty-pound sacks of sunflower seeds in about two days. But the colorful and gregarious grosbeaks number have plummeted seventy-eight percent, seventy-eight percent in the last forty years. Quote: It was an amazing phenomenon all through the ' 70s. Simply has just disappeared. It's really a dramatic thing. It was in people's backyards, and now it's not anymore. For the study, researchers looked at bird populations of more than a half million, which covered a wide range. They compared databases for 550 species from two different bird surveys: the Audubon's own Christmas Bird Count and the U.S. Geological Survey's Breeding Bird Survey in June. The numbers of 20 different birds were at least half of what they were in 1967. Wow! Today, there are 432 million fewer of these bird species, including the northern pintail, greater scaup, boreal chickadee, common tern, loggerhead shrike, field sparrow, grasshopper sparrows, snow bunting, black-throated sparrow, lark sparrow, common grackle, American bittern, horned lark, little blue heron, and ruffed grouse. So, in other words, with all of those birds, they're down by at least half, some as much as sixty-seven percent from forty years ago. Now, it occurs to me we're beginning to measure an awful lot of things in forty-year increments. In forty years, the North Pole has virtually been better than cut in half in terms of the amount of ice. In 40 years, the amount of CO2 has risen X number. In 40 years, the birds have their number has been cut in half. We shouldn't be, as human beings, it seems to me, measuring things in 40 year increments at all. These kinds of things should be measured in, at the very least, centuries, millennia, not single lifetimes. It should bother us greatly that these things are being measured in single lifetimes. I know it bothers me. And should you? All right, look, I'm going to open up the lines for unscreened open line radio. Now here's the deal. I'm about to give you the numbers. When you call, when you get a ring, just let it ring, and ring and ring. I will come to you eventually. And when I do, there is no screener in betwixt you and myself. Boom, you'll be on the air like that. So please turn your radio off immediately, right away. First thing you do is reach over and go click, because we have a delay system. And if you have it on, it will make you sound confused on the air, because you will be confused, and you don't want that. So that's number one. Number two, try to have something of general interest for all of the audience. So here are the numbers. West of the Rockies, out here in the Great Wild West, the number is 800-618-8255. That's 1-800-618-8255. Anything you want to talk about? Fair game. East of the Rockies, many of you at 800-825-5033. First time callers, those who have never ventured forth before, we have a special line for you at area code 818-501-4721. 818-501-4721. Wildcard lines, and there are many of those. Area code 818-501-4109, and finally, internationally, if you're outside the country, we have a portal, a free one for you. Get hold of your operator, and have her call toll free 800-893-0903. That's 800-893-0903. All right, let's rock. Wildcard line, you are on the air. Hi.
 
 [00:11:35] Caller 1 (Treetop):  
 Hey Art, how you doing? This is Treetop.
@@ -16,8 +16,8 @@ Yes, sir.
 [00:11:40] Caller 1 (Treetop):  
 Yes, I live in Lower Alabama, just north of Pensacola.
 
-[00:11:44] Unknown Speaker 1:  
-Huh.
+[00:11:44] Art Bell:  
+Uh-huh.
 
 [00:11:45] Caller 1 (Treetop):  
 And I was just going to give you an update on the bee situation down there.
@@ -41,7 +41,7 @@ Yeah, that's right, birds and bees. All right, what about the bees?
 Well, I haven't found any shortage of bees where I've normally seen them from year to year down in that area. We're a high agricultural area, you know. You would think that if it had anything to do with biological farming or pesticides, you know, we would be in grave danger of less bees. But we seem to be flourishing down there. Just don't give you enough.
 
 [00:12:25] Art Bell:  
-Well, I guess there are there are certain areas where the bees remain, but the areas where they're hard hit, and that now includes I don't know what the last I heard was twenty three states or more. They're virtually gone. Just gone. And as far as I know, I have heard no. Now somebody out there may update me, but I've I've heard no update. I've heard a lot of guesses, educated guesses by educated people, but nothing nailed down as to why they're gone and where they are. Wildcard line, you're on the air.
+Well, I guess there are certain areas where the bees remain, but the areas where they're hard hit, and that now includes I don't know what the last I heard was twenty three states or more. They're virtually gone. Just gone. And as far as I know, I have heard no. Now somebody out there may update me, but I've heard no update. I've heard a lot of guesses, educated guesses by educated people, but nothing nailed down as to why they're gone and where they are. Wildcard line, you're on the air.
 
 [00:13:01] Caller 2:  
 Oh, hello, Art.
@@ -92,16 +92,16 @@ Art, this is the first time I'm talking to you, and I know you don't like to hea
 Well, thank you.
 
 [00:16:43] Caller 4 (Terry):  
-And and I want to know, it's a question. What when do you think? Do you think in our lifetime that it will come out that aliens have been here and they know it?
+And I want to know, it's a question. What when do you think? Do you think in our lifetime that it will come out that aliens have been here and they know it?
 
 [00:16:54] Art Bell:  
-I think there's a good chance. Yes, I do. I really, I really do. I think there's a a fair-to-middling chance that in our lifetimes. How old are you?
+I think there's a good chance. Yes, I do. I really, I really do. I think there's a fair-to-middling chance that in our lifetimes. How old are you?
 
 [00:17:05] Caller 4 (Terry):  
 I'm 44.
 
 [00:17:06] Art Bell:  
-44\. I think pretty good chance that in your lifetime, or perhaps even mine, we may get evidence that they they are here.
+44\. I think pretty good chance that in your lifetime, or perhaps even mine, we may get evidence that they are here.
 
 [00:17:15] Caller 4 (Terry):  
 But do you think they'll come out with evidence that they already have?
@@ -119,13 +119,13 @@ Would you panic?
 No.
 
 [00:17:45] Art Bell:  
-What What religion are you?
+What religion are you?
 
 [00:17:47] Caller 4 (Terry):  
 Catholic.
 
 [00:17:48] Art Bell:  
-Catholic. If you if you received incontrovertible evidence that not only had aliens been here on the planet, but in fact were our progenitors. Had, in fact, created us. Then, then, how would it hit you?
+Catholic. If you received incontrovertible evidence that not only had aliens been here on the planet, but in fact were our progenitors. Had, in fact, created us. Then, then, how would it hit you?
 
 [00:18:09] Caller 4 (Terry):  
 I really wouldn't be surprised because you know when I'm seeing things here and there on TV, your show, when they're finding those hieroglyphic numbers on these, like Roswell, craft.
@@ -143,7 +143,7 @@ But
 Already thinking things.
 
 [00:18:28] Art Bell:  
-I know, but you you believe firmly, don't you, that God created us?
+I know, but you believe firmly, don't you, that God created us?
 
 [00:18:33] Caller 4 (Terry):  
 Yeah, true. But.
@@ -173,7 +173,7 @@ Certainly not.
 Yes, you try to trick me into thinking you're retiring, but you're not. Listen, I'm going to tell you about the birds and the bees.
 
 [00:23:48] Art Bell:  
-Oh yes, by all means, the the person I would look to first for the the birds and the bees would be you. Where are they?
+Oh yes, by all means, the person I would look to first for the birds and the bees would be you. Where are they?
 
 [00:23:55] Caller 5 (J.C.):  
 I have the Lord's advice. Let me tell you what's happening with the bees. They're pollinating pot plants and the pot plants are poisoning them and killing them. And the
@@ -224,7 +224,7 @@ No, we're on. We're tracking her down, and we're going to very soon, Mister Bell
 The J.C. interview line.
 
 [00:25:51] Caller 5 (J.C.):  
-Yes, the interview line, so that you can have your listeners call and talk to me. I mean, you do it for for degenerate authors like Tess Gerritsen and and and and no goods like Stephen Hawking.
+Yes, the interview line, so that you can have your listeners call and talk to me. I mean, you do it for degenerate authors like Tess Gerritsen and and no goods like Stephen Hawking.
 
 [00:26:01] Art Bell:  
 That would be Tess Gerritsen and Stephen Hawking. I don't think we've had him on the show yet, J.C. And actually, actually, J.C., I've done it for you on a number of occasions.
@@ -251,22 +251,22 @@ That is a thought. What if he had the whole program?
 I would.
 
 [00:26:39] Art Bell:  
-What would you do, J.C. If you had the whole program, what would you do?
+What would you do, J.C.? If you had the whole program, what would you do?
 
 [00:26:43] Caller 5 (J.C.):  
-Well, first I would start, and I agree with J.C. line and tell people to email me at blowingpitsofsewage dot com.
+Well, first I would start an "I agree with J.C." line and tell people to email me at boilingpitsofsewage.com.
 
 [00:26:49] Art Bell:  
-The I agree. I agree with J.C. line. J.C. Even I don't have a line like that. I don't. I'd rather have somebody disagree with me than agree with me. And you would have an I agree with J.C. line.
+The "I agree." "I agree with J.C." line. J.C., even I don't have a line like that. I don't. I'd rather have somebody disagree with me than agree with me. And you would have an "I agree with J.C." line.
 
 [00:27:01] Caller 5 (J.C.):  
-Yes, and we have people who call to disagree with me as well, so that I can tell them how wrong they are. Everybody's entitled to their opinion, and even if it is wrong,
+Yes, and we have people who call to disagree with me as well, so that I can tell them how wrong they are. Everybody's entitled to their opinion, and even if it is wrong.
 
 [00:27:09] Art Bell:  
-Isn't that a little self-serving? I agree with J.C. Line.
+Isn't that a little self-serving? "I agree with J.C." line?
 
 [00:27:14] Caller 5 (J.C.):  
-Not only do I agree with J.C. Line, but I think that J.C. is a great and wonderful person. Line, the J.C. is absolutely correct. Line, the I will do J.C.'s will. Line, I will obey J.C. Line. Yes, I could have as many lines as I wanted to to glorify me because I glorify God, and God has chosen me to be His ten star general, not you.
+Not only the "I agree with J.C." line, but I think the "J.C. is a great and wonderful person" line, the "J.C. is absolutely correct" line, the "I will do J.C.'s will" line, "I will obey J.C." line. Yes, I could have as many lines as I wanted to to glorify me because I glorify God, and God has chosen me to be His ten-star general, not you.
 
 [00:27:35] Art Bell:  
 Actually, if we were doing some sort of donation work for Mental Health Week, you'd be just my guy.
@@ -275,46 +275,46 @@ Actually, if we were doing some sort of donation work for Mental Health Week, yo
 Listen, people, I can take donations for the Lord. I'm willing to accept any kind of monetary compensation for my work. I mean, I'm doing this because God wants me to, but God also wants me to have a steady income. Yes,
 
 [00:27:56] Art Bell:  
-I see. How many people have sent donations into what is it? Clamp is that your organization? Clamp.
+I see. How many people have sent donations into what is it, CLAMP? Is that your organization? CLAMP?
 
 [00:28:02] Caller 5 (J.C.):  
 I do not disclose my personal financial matters with infidels like you.
 
 [00:28:08] Art Bell:  
-Infidel. Clamp is Clamp a 501(c)(3) setup? I mean, is it tax exempt or what's the deal?
+Infidel. CLAMP, is CLAMP a 501(c)(3) setup? I mean, is it tax exempt or what's the deal?
 
 [00:28:14] Caller 5 (J.C.):  
-Again, we're not discussing that with you. There's a fraudulator out there who is impersonating Clamp, and I'm not going to say who she is, but she knows who she is, and I'm ordering her to stop. She's not Clamp. I have no official web presence besides walling pits of sewage at yahoo. dot com, so people out there be warned, fraudulators on the web.
+Again, we're not discussing that with you. There's a fraudulator out there who is impersonating CLAMP, and I'm not going to say who she is, but she knows who she is, and I'm ordering her to stop. She's not CLAMP. I have no official web presence besides boilingpitsofsewage at yahoo.com, so people out there be warned, fraudulators on the web.
 
 [00:28:35] Art Bell:  
-I didn't know you had that. You know, wait a minute. I want to be sure of this. You you have boiling pits of sewage. dot com. That's your website. You're
+I didn't know you had that. You know, wait a minute. I want to be sure of this. You have boilingpitsofsewage.com. That's your website? You're
 
 [00:28:42] Caller 5 (J.C.):  
-Not boiling pits of sewage at yahoo. dot com
+No, boilingpitsofsewage at yahoo.com.
 
 [00:28:44] Art Bell:  
-At yahoo.
+At Yahoo.
 
 [00:28:45] Caller 5 (J.C.):  
 Dot com.
 
 [00:28:46] Art Bell:  
-I I'm a surprised yahoo. I'm surprised yahoo would allow something like boiling pits of sewage at yahoo.
+I'm a surprised Yahoo. I'm surprised Yahoo would allow something like boiling pits of sewage at Yahoo.
 
 [00:28:53] Caller 5 (J.C.):  
-Boiling pits of sewage at yahoo. dot com, and they deleted the original Edna Pringle email. I think the devil did it. I know the devil did it himself. He went and clipped the wires and and destroyed that account.
+Boilingpitsofsewage at yahoo.com, and they deleted the original Edna Pringle email. I think the devil did it. I know the devil did it himself. He went and clipped the wires and destroyed that account.
 
 [00:29:07] Art Bell:  
 Yeah.
 
 [00:29:07] Caller 5 (J.C.):  
-He created boiling pits of sewage at yahoo. dot com, and then so people can get in contact with me because very soon God is going to rise up an army of Christian martyrs and soldiers. And
+He created boilingpitsofsewage at yahoo.com, and then so people can get in contact with me because very soon God is going to rise up an army of Christian martyrs and soldiers. And
 
 [00:29:19] Art Bell:  
 I, J.C., how do you feel when you close your eyes and you think about Edna zipping along at about eighty miles an hour on a Harley somewhere?
 
 [00:29:27] Caller 5 (J.C.):  
-I feel nothing but pure rage and anger that one so close to me and so close to Jesus could be ripped away and and and pornographed by your listeners. I feel anger and I feel rage and I feel I feel hatred of the devil. I wanted to step on them and say, "Get behind me, Satan! You are you are a defeated foe."
+I feel nothing but pure rage and anger that one so close to me and so close to Jesus could be ripped away and pornographed by your listeners. I feel anger and I feel rage and I feel hatred of the devil. I wanted to step on them and say, "Get behind me, Satan! You are you are a defeated foe."
 
 [00:29:49] Art Bell:  
 What if it's what? What J.C.? What if God is the one who released Edna from your evil hold?
@@ -329,7 +329,7 @@ Yes,
 He would have told me if he allowed her to leave. She, I am not evil for one thing. The only someone as corrupt as you can call one as anointed as I evil.
 
 [00:30:11] Art Bell:  
-So you you speak personally with God, do you?
+So you speak personally with God, do you?
 
 [00:30:15] Caller 5 (J.C.):  
 Yes, we there's briefings daily.
@@ -350,10 +350,10 @@ Yes.
 You must have some sort of direct communication.
 
 [00:30:24] Caller 5 (J.C.):  
-He reveals to me the new revelation, which which like Mr. Falwell refused to accept it, so he's in hell. Pat Robertson's a good guy. I'm working on him, but he's going to go to hell, and so Brother Michael Diamond's going to go to hell. Everybody who doesn't accept my new revelation because I talk directly with the Lord, our God.
+He reveals to me the new revelation, which like Mr. Falwell refused to accept it, so he's in hell. Pat Robertson's a good guy. I'm working on him, but he's going to go to hell, and so Brother Michael Dimond's going to go to hell. Everybody who doesn't accept my new revelation because I talk directly with the Lord, our God.
 
 [00:30:47] Art Bell:  
-I'm. You were, you were, you were, hey, J.C., you were really wearing out your fingers trying to get on with Brother Diamond, weren't you?
+I'm. You were, you were, you were, hey, J.C., you were really wearing out your fingers trying to get on with Brother Dimond, weren't you?
 
 [00:30:53] Caller 5 (J.C.):  
 You know I was. That blasphemer, heretic, no good, flea bitten mongrel. I was. I had to speak to him again. I had to put him in his place.
@@ -392,10 +392,10 @@ Thankfully, we were past. Interesting. I was actually. I'm surprised to get thro
 I see. But now, now you're through. So, so go right ahead.
 
 [00:31:48] Caller 6 (Phil):  
-Yeah. Well, I I haven't even really heard much of what your program was talking about. I was calling to really test to see if the number would work. So here I am. My name's Phil.
+Yeah. Well, I haven't even really heard much of what your program was talking about. I was calling to really test to see if the number would work. So here I am. My name's Phil.
 
 [00:32:01] Art Bell:  
-Phil, the number works. You know, one eight hundred boiling pits of sewage.
+Phil, the number works. You know, 1-800 boiling pits of sewage.
 
 [00:32:06] Caller 6 (Phil):  
 Yes.
@@ -416,7 +416,7 @@ You have me. Yes, I just wanted to compliment you on your show. It's really fair
 Yes,
 
 [00:32:42] Caller 6 (Phil):  
-Even tolerating that is is really wonderful thing.
+Even tolerating that is really wonderful thing.
 
 [00:32:46] Art Bell:  
 Well, for a long time, thank you. People have thought J.C. was a put on. You know, for all I know, he might be. But I mean, he's not an intentional put on. In other words, there's there's no setup about it. There never has been. I don't. Well, as you can clearly see, and he he just clear that last caller actually proved we don't. At least I don't screen calls, and so you're just boom, you're on the air, and it's kind of like a giant crapshoot. We have actually how many lines? We count them: one, two, three, four, five, six, seven, eight, nine, nine real lines, ten total, but nine nine calling lines. So with millions of people out there, it's a giant crapshoot. And I suppose somebody's got to be on J.C.'s side so so you can get in like that. International line, you are on the air. Good morning.
@@ -524,19 +524,19 @@ It sounds terrible.
 Yeah,
 
 [00:37:35] Caller 8:  
-And I think that it's possible that the the the negative the negative source in the wavelength in digital is part of the reason that maybe record sales have gone down. Maybe the sense of euphoria and the magic, so to speak, in the music has been lost. Because I'm only 30 years old, but when I listen to analog recordings from the past, I always sort of get lost, and they seem more magical. And it always sort of my mind fills in more information.
+And I think that it's possible that the negative source in the wavelength in digital is part of the reason that maybe record sales have gone down. Maybe the sense of euphoria and the magic, so to speak, in the music has been lost. Because I'm only 30 years old, but when I listen to analog recordings from the past, I always sort of get lost, and they seem more magical. And it always sort of my mind fills in more information.
 
 [00:38:03] Art Bell:  
 Okay, you and I are talking about different things, but I don't dismiss at all what you're saying. There was a warmth to analog recordings, even a little bit of a lot of musicians, for example, still love to use the old tube amplifiers because they get a sort of a warm distortion from them that you don't get from a new digital amp.
 
 [00:38:27] Caller 8:  
-Art, do you think? I I agree with you. Do you do you think that digital recording has actually hurt the the art form? Do you think it's hurt people's sense of euphoria when listening to a record? Do you think a classic record could be made on digital?
+Art, do you think? I agree with you. Do you think that digital recording has actually hurt the art form? Do you think it's hurt people's sense of euphoria when listening to a record? Do you think a classic record could be made on digital?
 
 [00:38:44] Art Bell:  
-I I take nothing away from what you're saying. I think what you're saying has merit. That's it. But you and I are talking about different things. It's the amount of bandwidth. If they would give more bandwidth space to and and get a higher digital rate,
+I take nothing away from what you're saying. I think what you're saying has merit. That's it. But you and I are talking about different things. It's the amount of bandwidth. If they would give more bandwidth space to and get a higher digital rate,
 
 [00:38:59] Caller 8:  
-And that's the reason why I mentioned it because someone explained to me recently that analog can record more information than digital can at this time, and so you got me thinking about what I do with my living, and I just wanted to know what your opinion was because I know that you've been around analog for so many years, and and I'd like to know, are do you, is there, are there digital recordings that you enjoy?
+And that's the reason why I mentioned it because someone explained to me recently that analog can record more information than digital can at this time, and so you got me thinking about what I do with my living, and I just wanted to know what your opinion was because I know that you've been around analog for so many years, and I'd like to know, are do you, is there, are there digital recordings that you enjoy?
 
 [00:39:19] Art Bell:  
 Yes, but but but they're at a much higher bit rate. What I what I'm trying to explain is that, for example, on a cell phone, the bit rate is so damn low because the space available for each phone conversation is so small, yeah, and the the companies are so damn stingy with their bandwidth that it all sounds like crap.
@@ -545,7 +545,7 @@ Yes, but but but they're at a much higher bit rate. What I what I'm trying to ex
 Yeah, I never like being on the cell phone too much, even though I'm on it every day because it seems so impersonal. I just the amount of information that you can hear alone is just so minimal. It's hard for me to have a real conversation on something unless I hear some kind of body in the actual conversation.
 
 [00:39:53] Art Bell:  
-Thank you, thank you so very much. I couldn't agree more with you. You've got a good point with what you're saying, and of course, I do with the bandwidth. And if they would correct both of those, it'd be like the good old days, which probably are never going to come again. Goodbye, birds, bees, and whatever all else. I'm Art Bell. Yoho, Lynne McTaggart, coming forward, award-winning author of five books, including the recently released best-selling " The Intention Experiment" and " The Field." She is an internationally recognized spokesperson on the science of spirituality, and also co-executive director of Conatus. I guess that's it, which publishes the UK's most well-respected health and spiritual newsletters and online information, including What Doctors Don't Tell You. Recently, Lynne started starred rather in the cult movie What the Bleep? Actually, the full version Down the Rabbit Hole. She also runs worldwide Living the Field masterclasses and groups designed to help people adapt the ideas of the new scientific paradigm into their everyday lives. As co-executive director of Conatus PLC, the UK's most successful publisher of health newsletters, `www.wddty.com`. An editor of What Doctors Don't Tell You, she has become an international spokesperson on alternatives to conventional medicine. So coming up in a moment on one of my favorite subjects, a tempting subject for me, Lynne McTaggart, all the way from Great Britain. Here comes Lynne McTaggart. Welcome, Lynne.
+Thank you, thank you so very much. I couldn't agree more with you. You've got a good point with what you're saying, and of course, I do with the bandwidth. And if they would correct both of those, it'd be like the good old days, which probably are never going to come again. Goodbye, birds, bees, and whatever all else. I'm Art Bell. Yoho, Lynne McTaggart, coming forward, award-winning author of five books, including the recently released best-selling "The Intention Experiment" and "The Field." She is an internationally recognized spokesperson on the science of spirituality, and also co-executive director of Conatus. I guess that's it, which publishes the UK's most well-respected health and spiritual newsletters and online information, including What Doctors Don't Tell You. Recently, Lynne started starred rather in the cult movie What the Bleep? Actually, the full version Down the Rabbit Hole. She also runs worldwide Living the Field masterclasses and groups designed to help people adapt the ideas of the new scientific paradigm into their everyday lives. As co-executive director of Conatus PLC, the UK's most successful publisher of health newsletters, `www.wddty.com`. An editor of What Doctors Don't Tell You, she has become an international spokesperson on alternatives to conventional medicine. So coming up in a moment on one of my favorite subjects, a tempting subject for me, Lynne McTaggart, all the way from Great Britain. Here comes Lynne McTaggart. Welcome, Lynne.
 
 [00:41:41] Lynne McTaggart:  
 Hi, how you doing, Art?
@@ -569,7 +569,7 @@ Okay, let's let's break it up a little bit. Excuse me for interrupting, but you 
 Okay, when I say I was seeing stuff about the stuff working, I meant actual randomized double-blind trials. Because of my work with with the medical newsletter, What Doctors Don't Tell You, I study medical literature every week. I study scientific, you know, studies of what works and what doesn't, and I look very critically at alternative and conventional medicine when it doesn't work. But there were a lot of good studies, particularly of spiritual healing. I'm completely convinced it works because there's 150 good studies showing that, and even skeptics who have studied and done reviews of the reviews have to admit that there's you know a wealth of evidence demonstrating this stuff works.
 
 [00:44:13] Art Bell:  
-Okay, well I've I've heard some critics of it saying the experiments were not as controlled as the people who were criticizing them would have had them be.
+Okay, well I've heard some critics of it saying the experiments were not as controlled as the people who were criticizing them would have had them be.
 
 [00:44:25] Lynne McTaggart:  
 Well, I as I say, there was one review, what they call a meta-analysis of all the big studies of spiritual healing, and they found they felt that fifty-seven percent were were actually you know effective and well done, and so that was and these are real skeptics looking at this, so that meant that the bulk of the evidence was right. So I think that if you look at something like that, the sheer number certainly suggests that spiritual healing works, and there have been some good studies that I've looked at individual studies that are very very compelling.
@@ -581,13 +581,13 @@ All right, can you quote perhaps some of your favorite studies and tell us how t
 Okay, my favorite study of all is Elisabeth Targ's study of AIDS patients, and the reason I like this one is, and this is one of the ones that's been criticized, but I personally like it because she had healers all across America, so it wasn't just one group of healers. She had terminal AIDS patients in the 80s before protease inhibitors, you know, the life-saving drugs, and so these were people who had a death sentence basically, and she divided them in half and had the half prayed for by different healers. Well, healers sent healing intention, and as I say, each patient was was moved along every week to another healer, so you couldn't say it was just one healer. But all at the end of it, all of the patients who were sent healing intention were far far better off, and the mortality rates were much better off than the ones who were not sent intention. And she did it again; she replicated her own study and got good results again. So I think that's a really interesting one because the healers weren't even in the same room. All they had of the patients was their their name, their picture, and their T cell counts, and there still was very interesting results. So I think it's you know it's very compelling the evidence. Having said that, I still think there's a lot more we need to know, and that's one of the reasons why I'm doing these intention experiments.
 
 [00:46:37] Art Bell:  
-Okay, what what is it that you have done?
+Okay, what is it that you have done?
 
 [00:46:42] Lynne McTaggart:  
-Well, when in looking at when I finished my book, The Field, there was a lot of interesting, sort of, there was some unfinished business, and the main unfinished business was this whole idea of mind affecting physical matter. You know, that certainly seemed to be the suggestion from a lot of studies of people like Robert Jahn and many of the other kinds of people, Dean Radin, that you featured on your shows over the years. But I kept thinking, well, okay, how much can we use this for? What can we use this for? How far can we go? You know, can I stand in the middle of of a train track and stop a train with my thoughts, and also is there a sort of threshold effect? Is there, you know, if lots of minds are thinking the same thing at the same time, does that increase the effect?
+Well, when in looking at when I finished my book, The Field, there was a lot of interesting, sort of, there was some unfinished business, and the main unfinished business was this whole idea of mind affecting physical matter. You know, that certainly seemed to be the suggestion from a lot of studies of people like Robert Jahn and many of the other kinds of people, Dean Radin, that you featured on your shows over the years. But I kept thinking, well, okay, how much can we use this for? What can we use this for? How far can we go? You know, can I stand in the middle of a train track and stop a train with my thoughts, and also is there a sort of threshold effect? Is there, you know, if lots of minds are thinking the same thing at the same time, does that increase the effect?
 
 [00:47:27] Art Bell:  
-I'd I'd like to know that myself. Have you tried the train experiment?
+I'd like to know that myself. Have you tried the train experiment?
 
 [00:47:32] Lynne McTaggart:  
 No, not yet. We're going to start with the ground floor, Art.
@@ -602,7 +602,7 @@ You know, a little bit easier than that, but maybe that will be on the agenda at
 Have you come to any conclusion about that yet?
 
 [00:47:56] Lynne McTaggart:  
-Well, we've had some interesting preliminary conclusions. One is we've had the same experiment done by a group of 400 people who had spent, you know, who were conference attendees and had spent the weekend together, and so they were kind of a focused and coherent group. And we also had one experiment with more than seven thousand people all over the world from 30 countries, focusing on the same thing. And we had a similar we had a similar reaction, you know, we had a similar response.
+Well, we've had some interesting preliminary conclusions. One is we've had the same experiment done by a group of 400 people who had spent, you know, who were conference attendees and had spent the weekend together, and so they were kind of a focused and coherent group. And we also had one experiment with more than seven thousand people all over the world from 30 countries, focusing on the same thing. And we had a similar reaction, you know, we had a similar response.
 
 [00:48:27] Art Bell:  
 What were you trying to do?
@@ -650,7 +650,7 @@ We did, I think, nine of them.
 Nine.
 
 [00:54:00] Lynne McTaggart:  
-Yeah, we had to take half-hour breaks because of his equipment. So, from the half an hour to the hour, we were never sending intention. We were always sending it over the over the half hour to the the hour to the half hour. So within that six-hour period, we sent. I think we sent it four times. Actually, it's it was it was two on one off within each half-hour period.
+Yeah, we had to take half-hour breaks because of his equipment. So, from the half an hour to the hour, we were never sending intention. We were always sending it over the half hour to the hour to the half hour. So within that six-hour period, we sent. I think we sent it four times. Actually, it's it was two on one off within each half-hour period.
 
 [00:54:29] Art Bell:  
 Right.
@@ -659,7 +659,7 @@ Right.
 So I guess that's six. We did six.
 
 [00:54:32] Art Bell:  
-Yeah, and then so you and then when you went back, you you matched them up precisely. And did he give you any any concept of how much change he was able to measure?
+Yeah, and then so you and then when you went back, you matched them up precisely. And did he give you any concept of how much change he was able to measure?
 
 [00:54:48] Lynne McTaggart:  
 What he found, what he said, was there was a significant difference, and that there was a change in the light. In it's not like there were more photons or there were fewer photons. The change was different from what occurred, significantly different from what occurred, what occurs normally. You know, with something that is stressed and when it and how it calms down, it had changed, and I guess it was quicker. He also said that there was a different in the difference in the quality of the light when you mapped it on his sort of statistical analysis. Something had altered, and as I say, it was it's hard to explain this for a for a layperson. It's what they call the skewness of the data. It, the bell curves had shifted significantly, and there were differences in the way it was it was being sent. So that he saw that the light had changed significantly; that there was something different in the kinds, in the number, and in the kind of light, basically. And as I say, what was very interesting to to the scientists is that it was it was absolutely similar to the kinds of changes they had witnessed when they were measuring light coming from a healer to a patient, and that in the same room.
@@ -674,10 +674,10 @@ It was pretty remarkable when you think about. You know, we were 300 miles away,
 Lynne, we are talking about the quantum world here, right?
 
 [00:56:51] Lynne McTaggart:  
-Well, we're talking about the quantum world. We're talking about very subtle effects that occur in the quantum world with from all living things, but we're not going to just do this. You know, we're working on other ideas with our experiments, but we have to, as as all the scientists tell me, start with the ground floor first. You have to show an effect, any effect, and then you can work up from there and start working, trying to change temperature or try to change. I mean, that's one of our ideas is is to try to create a little mini world, little mini Gaia, you know, like a little terrarium, and raise the temperature and see if our collective intention can lower the temperature because that would have a lot of implications for something like global warming.
+Well, we're talking about the quantum world. We're talking about very subtle effects that occur in the quantum world with from all living things, but we're not going to just do this. You know, we're working on other ideas with our experiments, but we have to, as all the scientists tell me, start with the ground floor first. You have to show an effect, any effect, and then you can work up from there and start working, trying to change temperature or try to change. I mean, that's one of our ideas is to try to create a little mini world, little mini Gaia, you know, like a little terrarium, and raise the temperature and see if our collective intention can lower the temperature because that would have a lot of implications for something like global warming.
 
 [00:57:37] Art Bell:  
-It certainly would. Boy, it sure would. You know, it's incredibly tempting, Lynne, to try something in that arena, but you know, I think we've talked before about my reservations on this in this whole area, and and I only have reservations, Lynne, because I know it works. You know, the experiments I've done, perhaps foolishly at first, worked really well, and and that caused me to to pause. This is real. There's no question about it. It's real, but I don't know enough about it yet. Do you?
+It certainly would. Boy, it sure would. You know, it's incredibly tempting, Lynne, to try something in that arena, but you know, I think we've talked before about my reservations on this in this whole area, and I only have reservations, Lynne, because I know it works. You know, the experiments I've done, perhaps foolishly at first, worked really well, and that caused me to pause. This is real. There's no question about it. It's real, but I don't know enough about it yet. Do you?
 
 [00:58:15] Lynne McTaggart:  
 Well, that's why we're doing very simple targets. Exactly. I don't want to. You know, I would love to heal cancer victims, but I don't know what the effect is of having a million people send an intention all at the same time.
@@ -704,13 +704,13 @@ We went on from algae. I mean, we've gone up a step, and we. I decided to work w
 Tell you what, hold that, hold that. We're at the bottom of the hour already. By the way, I was very sorry to hear PEAR at Princeton closed doors, but I guess they did as much as they could do. Lynne McTaggart, hold tight. We're talking this night about intention, maybe one of the most powerful, if not the most powerful, force in the world. Here I am, Lynne McTaggart, all the way from London, England. Her book is The Intention Experiment: Using Your Thoughts to Change Your Life and the World. Maybe that is what can be done with intention, and maybe we better hope so. Her experiment was what did she say, three or four hundred miles away in Germany. I I don't think distance is a factor, but that's an awfully good question one will ask in a moment. Well, all right. Lynne was about to describe the next experiment, but before that, you mentioned three hundred miles. Lynne, is there any indication at all that the number of miles, the distance, makes any difference at all?
 
 [01:00:32] Lynne McTaggart:  
-Absolutely not. Absolutely not. That's the interesting thing about some of these experiments so far. Not only does distance not matter; it doesn't matter whether people are the people doing the intention are all sitting in the same room, or whether they're scattered all around, and that's what we're looking at, and we'll be testing in in all kinds of ways. But the experiments we've done so far certainly show that.
+Absolutely not. Absolutely not. That's the interesting thing about some of these experiments so far. Not only does distance not matter; it doesn't matter whether people are the people doing the intention are all sitting in the same room, or whether they're scattered all around, and that's what we're looking at, and we'll be testing in all kinds of ways. But the experiments we've done so far certainly show that.
 
 [01:00:57] Art Bell:  
 Okay, all right. The next one you did.
 
 [01:01:00] Lynne McTaggart:  
-Okay. Well, the next one we did. We wanted to try again a group in a room, so we decided to use the attendees of one of our conferences in London. We had four hundred people there, and this time I wanted to work with Gary Schwartz. And Gary, once again, you know, he keeps quoting the movie Contact at me, and he keeps saying " baby steps, Ellie, baby steps," and by and by that he means, you know, we, you know, as I say, I want to have great big targets, and he says, "No, we got to start with the ground floor. We got to do stuff that are really simple and replicate them, and then we will convince the scientific community."
+Okay. Well, the next one we did. We wanted to try again a group in a room, so we decided to use the attendees of one of our conferences in London. We had four hundred people there, and this time I wanted to work with Gary Schwartz. And Gary, once again, you know, he keeps quoting the movie Contact at me, and he keeps saying "baby steps, Ellie, baby steps," and by and by that he means, you know, we, you know, as I say, I want to have great big targets, and he says, "No, we got to start with the ground floor. We got to do stuff that are really simple and replicate them, and then we will convince the scientific community."
 
 [01:01:40] Art Bell:  
 I agree.
@@ -722,13 +722,13 @@ So what he decided to do was just take two geranium leaves. He wanted to to do s
 Okay.
 
 [01:03:27] Lynne McTaggart:  
-So that was our instructions. We told the audience we want you to make this leaf glow and glow, and that's what they sent sent the intentions to. And then afterward, Gary's interesting because Gary's got CCD cameras, which are these the kinds of cameras that record very, very faint light coming from outer space-highly, highly sensitive cameras. So he then put the two leaves under, you know, the two cameras, still not knowing which one we did, and took readings and also could photograph the light. So this equipment is so great; it can count photon by photon, but it can also create photographs, images of, you know, of the of of the the biophoton emissions coming out of these leaves.
+So that was our instructions. We told the audience we want you to make this leaf glow and glow, and that's what they sent the intentions to. And then afterward, Gary's interesting because Gary's got CCD cameras, which are these the kinds of cameras that record very, very faint light coming from outer space-highly, highly sensitive cameras. So he then put the two leaves under, you know, the two cameras, still not knowing which one we did, and took readings and also could photograph the light. So this equipment is so great; it can count photon by photon, but it can also create photographs, images of, you know, of the of of the biophoton emissions coming out of these leaves.
 
 [01:04:15] Art Bell:  
 Got it.
 
 [01:04:15] Lynne McTaggart:  
-And Schwartz has done lots and lots of studies showing that. Afterward, he called me up excitedly. I broke the code and told him which leaf we'd chosen. I think it was leaf one. He calls me up. He says, "You won't believe this." The there has been there's such a significant difference between the two leaves. There's almost a neglect effect with the control leaf. The leaf sent intention is truly glowing. You can see it. So that the the holes and I'm saying you can see it not with the naked eye but with the imaging equipment. The holes that we punched in are actually glowing with light. The ones the punched holes in the control leaf are black. So there was that kind of a difference between the two leaves.
+And Schwartz has done lots and lots of studies showing that. Afterward, he called me up excitedly. I broke the code and told him which leaf we'd chosen. I think it was leaf one. He calls me up. He says, "You won't believe this." The there has been there's such a significant difference between the two leaves. There's almost a neglect effect with the control leaf. The leaf sent intention is truly glowing. You can see it. So that the holes and I'm saying you can see it not with the naked eye but with the imaging equipment. The holes that we punched in are actually glowing with light. The ones the punched holes in the control leaf are black. So there was that kind of a difference between the two leaves.
 
 [01:05:01] Art Bell:  
 That's big.
@@ -773,7 +773,7 @@ Okay. Suppose, and we can probably muster several, many million people here.
 Right.
 
 [01:10:44] Art Bell:  
-But what if, what if instead of changing the pH in the target water, we change the pH in in the ocean? I mean, those are the kinds of things I worry about.
+But what if, what if instead of changing the pH in the target water, we change the pH in the ocean? I mean, those are the kinds of things I worry about.
 
 [01:10:57] Lynne McTaggart:  
 Yes. Well, we would have to. I agree. We would have to be very careful in how we, you know, how we specify what what where the intention is. We'd have to let everybody know. I mean, what we tend to do is we ask people to go through a set of of you know of exercises, so that I get people who are very very motivated. What we could do is actually have people sign up and not get the target. They have to come through your website, so they have to know a little bit more about it, and it's not just people sort of sending intention willy nilly. That's one idea. That's what we do. So people have to be highly motivated. They have to read the instructions, and the other thing that's been very complicated is getting over the technological stuff. One of our biggest challenges is not proving intention, but working on a computer system that is powerful enough to have thousands of people looking at the same image on screen all at the same time. I mean, that's been our biggest challenge. So you'd want to work on something where people could stare at the same image, and have your millions of people stare at a picture, or even have a situation where you've downloaded it onto their phone, or downloaded it to their computer. That's another way of doing it too, because the scientists so far have wanted them to look at some sort of image, and all be looking at it at exactly the same moment.
@@ -785,7 +785,7 @@ Why do you think they want that?
 Well, they're operating from certain hypotheses, Art, and one of them, I mean, what we had to do with our leaf one, and we tried when the the one we did on the web had to do with little seeds. We did seeds instead of a leaf. And we had a live image refreshing all the time because Dr. Schwartz's hypothesis was that people had to connect with something live, you know, a live image of that. They're now wondering whether or not just a photo of it will work just as well. And certainly, that was the case with us sending intention from London.
 
 [01:13:08] Art Bell:  
-I'm not sure you you need even that, Lynne. I'm not sure you need that. You you may be able to just. It may be a lot like remote viewing, in the sense that I believe remote viewers can assign a random number, and as long as as the control knows what the target is, it's all okay.
+I'm not sure you need even that, Lynne. I'm not sure you need that. You may be able to just. It may be a lot like remote viewing, in the sense that I believe remote viewers can assign a random number, and as long as the control knows what the target is, it's all okay.
 
 [01:13:30] Lynne McTaggart:  
 Well, I think that's I think that's true too. I mean, with algae, the our target with Germany, the algae. I took a photo of the when I went to Germany. I took a photo of algae in in Dr. Popp's office, and I took a photo of the plant, the actual jade plant, and I had a photo of the woman we sent the intention to too. But when I showed this to my my meditators when we were doing our experiment, I didn't have the algae. I only had algae, that you know, algae in his office, and I also in his lab. I had a picture of his lab. So in a sense, they had a place to zoom in on because they had a photo of his lab and a photo of where of where he was, and a photo of algae in his lab, so it may well be that the mind uses that as a coordinate.
@@ -809,7 +809,7 @@ Doesn't surprise me.
 No,
 
 [01:15:37] Art Bell:  
-No, no, not at all. And I'm not sure that we're not chipping and working away at the at the basis of, for example, voodoo.
+No, no, not at all. And I'm not sure that we're not chipping and working away at the basis of, for example, voodoo.
 
 [01:15:50] Lynne McTaggart:  
 Yes, yes, yes, absolutely. I mean, when those you know vodous do things like point the bone, you know, that's in negative intention.
@@ -842,7 +842,7 @@ Absolutely, I mean the one the one thing that is I think a bit of comfort for us
 What do we know about what intention actually is?
 
 [01:18:42] Lynne McTaggart:  
-You know, that's another great question because I started out thinking you know it's such a buzzword now. Now even Jane Fonda talks about mothering with intention. Everybody talks about intention. So that was one of the questions I wanted to ask, and I started out thinking of it as a kind of mental oomph, you know the kind of intention when you're you know I've got I've got two daughters and when I watch my youngest who's very sporty playing it's like my mind is on the ball.
+You know, that's another great question because I started out thinking you know it's such a buzzword now. Now even Jane Fonda talks about mothering with intention. Everybody talks about intention. So that was one of the questions I wanted to ask, and I started out thinking of it as a kind of mental oomph, you know the kind of intention when you're you know I've got two daughters and when I watch my youngest who's very sporty playing it's like my mind is on the ball.
 
 [01:19:11] Art Bell:  
 All right, I've asked you a very big question with very little time, so hold tight, Lynne. We're already at the top of the hour, and when we get back we will explore what we think intention actually is. This is just one of my favorite topics in all the world because I have a feeling this is a power beyond all imagination. We'll be right back. What is intention? Actually, it's a very good question. I'm not sure myself. I've experimented personally with a little bit of what I think intention is, and I'll talk more about that in a moment. But from Lynne, I'd like to get the explanation of what she believes it is, and that's coming up next. Well, all right, Lynne, back to it. The question is, what is intention?
@@ -860,7 +860,7 @@ And that's certainly what we're doing in these intention experiments, but on a b
 Well, that's a very broad view. Yes.
 
 [01:20:47] Lynne McTaggart:  
-Well, it is, and I think that's. I think the reason I think that is because we certainly know. You know, we talked before about these biophoton emissions. We know we're beaming out light all the time. We're a bit like a television transmission center or a radio transmission, you know, station and a radio all at the same time. We are beaming out little particles of light. We're also picking up from our environment at every moment. There have been a lot of studies showing that living things are sending and receiving light all the time in a synchronicity fashion. So we're we're picking up all the time. We're picking up and we're receiving. And so if we are walking down the street and we're thinking to ourselves and we're thinking negative thoughts and we're making judgments, etc., etc., people around us are picking up that stuff.
+Well, it is, and I think that's. I think the reason I think that is because we certainly know. You know, we talked before about these biophoton emissions. We know we're beaming out light all the time. We're a bit like a television transmission center or a radio transmission, you know, station and a radio all at the same time. We are beaming out little particles of light. We're also picking up from our environment at every moment. There have been a lot of studies showing that living things are sending and receiving light all the time in a synchronicity fashion. So we're picking up all the time. We're picking up and we're receiving. And so if we are walking down the street and we're thinking to ourselves and we're thinking negative thoughts and we're making judgments, etc., etc., people around us are picking up that stuff.
 
 [01:21:40] Art Bell:  
 Okay, here's something I tried, Lynne. See if this falls into the right category.
@@ -869,7 +869,7 @@ Okay, here's something I tried, Lynne. See if this falls into the right category
 Yeah,
 
 [01:21:46] Art Bell:  
-I can't remember what guest it was, Lynne, but somebody told me when you go to bed at night, when you are lying in bed before you go to sleep, just imagine white light washing down over your body from head to toe. I mean, really concentrate on. You can almost see it actually, and and you sort of immerse yourself in this white light. And by God, Lynne, I've tried it, and now I've tried it many times, and it really does work. Now I am not sure what I am doing. I think it's intention at work. I am working on myself.
+I can't remember what guest it was, Lynne, but somebody told me when you go to bed at night, when you are lying in bed before you go to sleep, just imagine white light washing down over your body from head to toe. I mean, really concentrate on. You can almost see it actually, and you sort of immerse yourself in this white light. And by God, Lynne, I've tried it, and now I've tried it many times, and it really does work. Now I am not sure what I am doing. I think it's intention at work. I am working on myself.
 
 [01:22:27] Lynne McTaggart:  
 Do you feel better from it?
@@ -881,13 +881,13 @@ Yes.
 Okay. Okay. Well, that is like a. I mean, many many healers talk about imagining that kind of white light as a healing light, and you know, oftentimes talk to people about targeting it if they have something, you know, if they have something physically wrong with them, or they have some sort of disease, or something hurts, or whatever. And that's a very fundamental and basic, you know, healing effect. And I think you know, it's an example of the mind's power to focus, and that's also a great focusing technique to just imagine one thing. You know, lots of healers talk about, or intention masters talk about using an anchor for your mind, and that anchor can be a mantra, like they use in transcend, Transcendental Meditation, or it can be a sound, or it can be your breathing, or it can be an image like white light. Anything like that is great mind focus, and that's part of the thing we're talking about. When I say, you know, you really have to kind of power up with intention. You have to create a huge stillness through meditation, but then high degree of focus and just thinking about one thing, whether it's white light or a tone or whatever, is really one of the ways to do that.
 
 [01:23:44] Art Bell:  
-I've got a really really bad back, and it just occurred to me I should be trying it on that. I I just did it sort of as a general, you know, washing it over my body, and got a definite well a sense of well being, and it made me feel good, so it it sort of worked, or it was my own mind. You know, who knows? But it it seemed to work, Lynne.
+I've got a really really bad back, and it just occurred to me I should be trying it on that. I just did it sort of as a general, you know, washing it over my body, and got a definite well a sense of well being, and it made me feel good, so it sort of worked, or it was my own mind. You know, who knows? But it seemed to work, Lynne.
 
 [01:24:08] Lynne McTaggart:  
-Definitely. No, you know, another interesting thing, Art, is that I've been asking for a lot of feedback from the readers when they've sent these on online intention experiments. You know, when they've all got together doing it as a group, and there are amazing responses about what's going on with them physically when they're working with a group to send intention, even though the group's scattered around the world. They've said they felt amazing things in their body. They felt a kind of tingling. They felt a connection and identification with the target. But there've been amazing effects, and so it's just one other example of just this kind of focus or feeling other people's energy too, and how you can sense that. So I think you know any kind of intention like this can end up having this kind of physical effect. You you felt.
+Definitely. No, you know, another interesting thing, Art, is that I've been asking for a lot of feedback from the readers when they've sent these on online intention experiments. You know, when they've all got together doing it as a group, and there are amazing responses about what's going on with them physically when they're working with a group to send intention, even though the group's scattered around the world. They've said they felt amazing things in their body. They felt a kind of tingling. They felt a connection and identification with the target. But there've been amazing effects, and so it's just one other example of just this kind of focus or feeling other people's energy too, and how you can sense that. So I think you know any kind of intention like this can end up having this kind of physical effect. You felt.
 
 [01:25:00] Art Bell:  
-I know that a lot of people listen to this, and if they're if they're just kind of listening casually, Lynne, they think it it it sounds like a bunch of new age foo foo, but it's not. I mean, there really is something to this, and I I really want to be able to nail it down, and obviously you do too, and that's why you're doing real scientific experiments now.
+I know that a lot of people listen to this, and if they're just kind of listening casually, Lynne, they think it sounds like a bunch of new age foo foo, but it's not. I mean, there really is something to this, and I really want to be able to nail it down, and obviously you do too, and that's why you're doing real scientific experiments now.
 
 [01:25:19] Lynne McTaggart:  
 I you know I want to just put up the flag too, Art, and say there's nothing much woo woo about me. I you know I've spent my life looking at evidence for medicine, what works and what doesn't work in conventional and alternative medicine, and people certainly know me as somebody who is can be highly skeptical if I don't see the proof. And that was really what I was looking for with intention. Is I actually don't like the kind of fuzzy and wooey, woo wooey way of dealing with intention and using it as a buzzword. I wanted to really nail it down too, and that's why I want to do these intention experiments. We want to find out. You know, there's so much compelling evidence. You know, and I and I've looked at this and I've reported on this in my book. There's so much compelling evidence that intention is an actual power we can measure, and it's been measured in the lab. It's got, you know, it's an energy, and there's no doubt in my mind from this evidence that a thought is not only a thing, as everybody says, but a thing that it can affect other things. And there's huge amounts of evidence for it.
@@ -896,7 +896,7 @@ I you know I want to just put up the flag too, Art, and say there's nothing much
 Okay, what is Dean Radin doing now? I mean, PEAR has closed down, right?
 
 [01:26:34] Lynne McTaggart:  
-PEAR has closed down really because Robert Jahn and Brenda Dunne, who ran it for twenty five thirty years, just wanted to retire, not because of you know lack of funding. They felt they had done their work,
+PEAR has closed down really because Robert Jahn and Brenda Dunne, who ran it for 25, 30 years, just wanted to retire, not because of you know lack of funding. They felt they had done their work,
 
 [01:26:47] Art Bell:  
 Right?
@@ -920,7 +920,7 @@ Well, that was one other reason I wanted to try it. That was done with 48 cities
 Well, the way the natural world is going right now, it's going to need some change.
 
 [01:29:54] Lynne McTaggart:  
-Yeah, I mean that's ultimately our our interest in target. I've got a lot of ecological plans. As I say, we might start with our little mini ecosphere and just see if we can do some slight climate change with it, with our thoughts. If I, if we ask our, you know, if our readers to send intention. But as you said, you want to be careful about it because you know if you've got millions of people on the air trying to do that, you know we don't know what effect it we're going to have yet. So we have to test it in a really controlled way with an ecosphere. Now we could try all of your readers with the ecosphere. We just have to make sure that they focus there.
+Yeah, I mean that's ultimately our interest in target. I've got a lot of ecological plans. As I say, we might start with our little mini ecosphere and just see if we can do some slight climate change with it, with our thoughts. If I, if we ask our, you know, if our readers to send intention. But as you said, you want to be careful about it because you know if you've got millions of people on the air trying to do that, you know we don't know what effect it we're going to have yet. So we have to test it in a really controlled way with an ecosphere. Now we could try all of your readers with the ecosphere. We just have to make sure that they focus there.
 
 [01:30:35] Art Bell:  
 I think we could. That's something I think we could do. I really like that idea. The ecosphere idea is a good one.
@@ -944,7 +944,7 @@ Okay.
 We could do an experiment, and I don't think we'd need a picture for people to look at. We could simply tell them what it is, where it is, describe it, and in my opinion, direct intention with millions of minds, and I think we could knock your socks off, Lynne.
 
 [01:32:25] Lynne McTaggart:  
-I think it's an absolutely brilliant idea, Art, and I think I think we could, you know, we could approach the person who's doing the ecosphere is Gary Schwartz. Oh, we could talk to him about it, and just you know, I think he would be delighted, and I think it would be fascinating because we could compare the results of the millions who are participating from your show to the the readers who are doing it via you know my internet site to a a group that's just our one of our conference attendees, so that's maybe five hundred, six hundred people, and see if there's a bigger effect.
+I think it's an absolutely brilliant idea, Art, and I think we could, you know, we could approach the person who's doing the ecosphere is Gary Schwartz. Oh, we could talk to him about it, and just you know, I think he would be delighted, and I think it would be fascinating because we could compare the results of the millions who are participating from your show to the readers who are doing it via you know my internet site to a group that's just our one of our conference attendees, so that's maybe 500, 600 people, and see if there's a bigger effect.
 
 [01:33:02] Art Bell:  
 All right, tell Gary I am interested.
@@ -956,7 +956,7 @@ Wonderful. I think that's a fantastic idea.
 At least that's a good controlled experiment. And you know, if necessary, we could put a picture of the Ecosphere up on the website for anybody and everybody to see. But I'm not convinced it's important.
 
 [01:33:20] Lynne McTaggart:  
-Okay. Well, we might just need. They may just need on your site and on my site a a picture of Gary's lab. We could have the site. The only problem is it's not a problem of them seeing the Ecosphere. It's a problem of them having to stare at the same image at the same time. But we could work out all kinds of ways where, as I say, instead of having them come to the website, we can have the stuff go to them, so they just click on a on a on something, and the image gets downloaded down to their computer.
+Okay. Well, we might just need. They may just need on your site and on my site a picture of Gary's lab. We could have the site. The only problem is it's not a problem of them seeing the Ecosphere. It's a problem of them having to stare at the same image at the same time. But we could work out all kinds of ways where, as I say, instead of having them come to the website, we can have the stuff go to them, so they just click on a on something, and the image gets downloaded down to their computer.
 
 [01:33:53] Art Bell:  
 Right, right, right. We can do that. Yeah,
@@ -986,7 +986,7 @@ Exactly. But then I started looking into it, and I found a whole bunch of studie
 Six years later. God, really?
 
 [01:36:11] Lynne McTaggart:  
-And now he published this, and there was a huge, huge furor because what they what it was universally interpreted to mean that we can go back and change the past. So I was really interested in this, and I started looking at a lot of studies like this. And people like Dean Radin and many others have have run all kinds of studies. There have been all those REG experiments too, where they've used they've done things where they've run the equipment, and in in this case, audio equipment, and they've asked people to listen to the tapes after they've been run, and then they've measured the effects and found that the people listening to them had an effect, had some sort of retro effect in changing them.
+And now he published this, and there was a huge, huge furor because what they what it was universally interpreted to mean that we can go back and change the past. So I was really interested in this, and I started looking at a lot of studies like this. And people like Dean Radin and many others have run all kinds of studies. There have been all those REG experiments too, where they've used they've done things where they've run the equipment, and in this case, audio equipment, and they've asked people to listen to the tapes after they've been run, and then they've measured the effects and found that the people listening to them had an effect, had some sort of retro effect in changing them.
 
 [01:37:01] Lynne McTaggart:  
 And I kept wondering about the mechanism for this. This is just really strange. And actually, Dean Radin and he has a counterpart in Holland, a guy called Dick Bierman, who have done a lot of interesting stuff about this. And what he's found is that they've done they've done he did a thing called a Markov chain looking at REG studies. He wanted to he wanted to see whether or not this mind influence is operating back backward, and what he did was he ran a bunch of REG studies, and then he did a thing called a Markov chain, which is a mathematical analysis of how its output changes over time. And he found he tried three different models of intention. You know, first one was like forward time, like the mind pushes the REG in one direction. The second was as a what he called a precognitive influence, which is the mind works out the precise moment to hit the REG and it's you know to to get a certain effect.
@@ -995,19 +995,19 @@ And I kept wondering about the mechanism for this. This is just really strange. 
 Right.
 
 [01:38:09] Lynne McTaggart:  
-And the third one was that the that the mind looks into the future and brings back this information to the present, or finally, that the mind sets the future outcome and implies all the chain of events that will produce it backward in time.
+And the third one was that the mind looks into the future and brings back this information to the present, or finally, that the mind sets the future outcome and implies all the chain of events that will produce it backward in time.
 
 [01:38:27] Art Bell:  
 God, all right, listen, Lynne, hold tight. We're at the bottom of the hour. I wonder, folks, what would happen if millions of minds began to concentrate on giving Lee Harvey Oswald an unsteady hand? If we millions of us caused Lee Harvey Oswald to miss, maybe it would all change, and we wouldn't even know it. We'll be right back. Boy, I love that song. I really do. Good morning, everybody. Lynne McTaggart is my guest. We're talking about intention, and I said, and actually retro intention. And I said, well, how about giving Lee Harvey Oswald a shaky hand or causing him to miss an error in Salt Lake City, Utah? I said, hey, Art, maybe we did make Oswald miss his shot. That's why they sent back the man on the grassy knoll. We'll be right back. Lynne, how much do intention and remote viewing have in common?
 
 [01:39:35] Lynne McTaggart:  
-I think it's I think it's probably a mechanism where we are in both cases tapping into the quantum energy field, I call the field that unites all of us in its invisible web. And what's interesting to me is that remote viewers like Ingo Swann, who I've interviewed, probably the greatest remote viewer in the world,
+I think it's probably a mechanism where we are in both cases tapping into the quantum energy field, I call the field that unites all of us in its invisible web. And what's interesting to me is that remote viewers like Ingo Swann, who I've interviewed, probably the greatest remote viewer in the world,
 
 [01:40:00] Art Bell:  
 As have I, by the way.
 
 [01:40:01] Lynne McTaggart:  
-Ah, great! And he's he's said that he's been wired up while he's been doing his remote viewing. You know, they've been looking at it; they've looked at his brainwaves. And the scientist who did, Michael Persinger in in Canada, discovered that when Swann is doing a remote view, his brain is not slowing down; it's speeding up to a gamma state. This very, very you know, the state of rapt attention I talked about earlier,
+Ah, great! And he's said that he's been wired up while he's been doing his remote viewing. You know, they've been looking at it; they've looked at his brainwaves. And the scientist who did, Michael Persinger in Canada, discovered that when Swann is doing a remote view, his brain is not slowing down; it's speeding up to a gamma state. This very, very you know, the state of rapt attention I talked about earlier,
 
 [01:40:28] Art Bell:  
 Right?
@@ -1034,10 +1034,10 @@ Yeah, but when you've got millions of people, you're bound to run into a small b
 This really occurred to us. We wondered, for instance, with our conference, we had such a strong effect on that leaf, that little leaf that glowed, that we wondered, well, is it because we have a couple of real virtuosos in the audience, or is it just the group effect? And that's something we have to test too. Let's say we do this experiment with you, and we do the millions. Then we've got to take about three great healers and see if they have the exact same effect. Doing it just those three as your millions, and that will answer the question. You know, but this is this is just what science is. It's about asking all of these question questions, and once you get an answer, then that that produces a new question to ask.
 
 [01:43:13] Art Bell:  
-How is your book and the book's central thesis? I guess is that consciousness can affect matter. Is this being accepted by? I mean, it's been I'm sure reviewed. What what what kind of response are you getting?
+How is your book and the book's central thesis? I guess is that consciousness can affect matter. Is this being accepted by? I mean, it's been I'm sure reviewed. What kind of response are you getting?
 
 [01:43:28] Lynne McTaggart:  
-Well, I get you know I get two kinds of responses. I think among frontier physicists and the people who are really on the cutting edge of research, they think the book is pretty good because it looks at a lot of what's been happening in in these little frontier pockets of science around the world and says this what's coming out there is so amazing that it is completely changing our view of reality and that our a view of what we thought the way the world works, you know, the science of what the way we thought life works is crumbling before our very eyes, basically. And those scientists understand that, but you know, you also have a bunch of scientific fundamentalists who believe that, you know, the story is finally written. The scientific story is finally written, and that everything we know, we know most of it. We're going to just about crack the human genome, and life as we know it is is right there out there. But what they're discovering in quant in these quantum circles are it's just mind boggling. They're finding, for instance, that all those strange quantum effects that people believed were only the realm of the very the science of the very small, you know, the quantum science, actually occur in the world at large, and that means, you know, that has huge huge implications for the way the world works and our understanding of it, and also how we work-that we're much greater than than we've been told.
+Well, I get you know I get two kinds of responses. I think among frontier physicists and the people who are really on the cutting edge of research, they think the book is pretty good because it looks at a lot of what's been happening in these little frontier pockets of science around the world and says this what's coming out there is so amazing that it is completely changing our view of reality and that our a view of what we thought the way the world works, you know, the science of what the way we thought life works is crumbling before our very eyes, basically. And those scientists understand that, but you know, you also have a bunch of scientific fundamentalists who believe that, you know, the story is finally written. The scientific story is finally written, and that everything we know, we know most of it. We're going to just about crack the human genome, and life as we know it is right there out there. But what they're discovering in quant in these quantum circles are it's just mind boggling. They're finding, for instance, that all those strange quantum effects that people believed were only the realm of the very the science of the very small, you know, the quantum science, actually occur in the world at large, and that means, you know, that has huge huge implications for the way the world works and our understanding of it, and also how we work-that we're much greater than we've been told.
 
 [01:45:03] Art Bell:  
 Let me ask you a question that you don't have to answer, but if we were to take two groups and two sick plants, and we had one group just, oh, perhaps with masters, let's say, at meditation and so forth, concentrate on healing plant A, while plant B, given the same degree of illness or whatever degradation, was prayed for by a group of fundamentalist Christians and praying that this plant would be healed in the name of Jesus. What would you expect the results to be? You want to even put your hand in that water?
@@ -1049,7 +1049,7 @@ Okay, I might get a bit off. I would probably say that the people who are the ma
 Well, but sometimes we are talking about prayer. Many of the studies,
 
 [01:46:15] Lynne McTaggart:  
-In my sense, I'm talking about a something originating from man. And what I would say is that what I've learned from my research is that the most powerful effects occur from people sending intention who have who have learned a lot and are highly controlled, and they're using certain mind states, et cetera, et cetera. So now, in the other sense, though, depending on your beliefs, and if you believe that there is a higher force and the force is is is going to help, then you could say that you know that that Jesus is the more powerful force.
+In my sense, I'm talking about a something originating from man. And what I would say is that what I've learned from my research is that the most powerful effects occur from people sending intention who have learned a lot and are highly controlled, and they're using certain mind states, et cetera, et cetera. So now, in the other sense, though, depending on your beliefs, and if you believe that there is a higher force and the force is going to help, then you could say that you know that Jesus is the more powerful force.
 
 [01:46:59] Art Bell:  
 Maybe I can mitigate this for you by simply saying God helps those who help themselves.
@@ -1064,7 +1064,7 @@ Maybe, maybe. Where are you going? Other than the experiment that you might do w
 I keep working on the experiments, and as I say, I'm, I am, I'm working with a bunch of computer companies to ask for sponsorship, so we can have loads and loads of servers, so we can have invite millions of people online. Each of our experiments is going to move up the ladder a little bit more too. We're looking at our ecosphere. We're looking at our water experiments. We're looking at human ones. Once we find out a little bit more about what the effect is on someone, you know, as I say, first we want to measure and find out what happens in their body when thousands of people send an intention, maybe millions of people. Then, if we have a positive effect as opposed to a negative effect, then we may try doing some healing stuff. We may try, as I say, working with children with attention deficit, Alzheimer's patients, lowering mortality in a hospital, lowering the crime rate. Always philanthropic targets, as I say. We're not. I've had many people write to me and say, "Okay, let's all collectively win the lottery," and that I'm not interested in that. You know, there's been a lot of discussion of manifesting wealth, et cetera, et cetera, and I'm not against that. But I think that there are other places. There's a lot of, you know, there's a lot that we need to do with the world right now. The world's in a pretty bad state.
 
 [01:48:59] Art Bell:  
-If I had the guts, Lynne, I'd I'd propose an experiment lowering the parts per million of CO2 in the atmosphere.
+If I had the guts, Lynne, I'd propose an experiment lowering the parts per million of CO2 in the atmosphere.
 
 [01:49:06] Lynne McTaggart:  
 Well, we can try that in the ecosphere first. Art, let's try it in a controlled place.
@@ -1073,10 +1073,10 @@ Well, we can try that in the ecosphere first. Art, let's try it in a controlled 
 Exactly.
 
 [01:49:13] Lynne McTaggart:  
-You know, in our in our in our lab, and then we can move on from there if we have a positive effect.
+You know, in our lab, and then we can move on from there if we have a positive effect.
 
 [01:49:21] Art Bell:  
-Yeah, you're right. You're absolutely right. I'm just I'm worried that things are appear to be deteriorating so quickly. In fact, I was in the first hour reading a little bit about that. They now are saying that about forty percent, no, fifty percent or better of many of the common birds that were here are no longer here by actual count. And of course, you know the trouble going on with the bees right now.
+Yeah, you're right. You're absolutely right. I'm just I'm worried that things are appear to be deteriorating so quickly. In fact, I was in the first hour reading a little bit about that. They now are saying that about 40%, no, 50% or better of many of the common birds that were here are no longer here by actual count. And of course, you know the trouble going on with the bees right now.
 
 [01:49:47] Lynne McTaggart:  
 Yes,
@@ -1097,7 +1097,7 @@ Well, you can learn pretty quickly about things. If you know, if I get a situati
 Right.
 
 [01:50:36] Lynne McTaggart:  
-But but there's loads. There's no shortage of scientists who want to do this, and they all have very different labs, and they all have very different targets that they're planning. And with each experiment, we learn a lot, and so we can actually do this quite quickly. But I think what would be dangerous is just to jump out there and just try, because you know, just try a great big target like
+But there's loads. There's no shortage of scientists who want to do this, and they all have very different labs, and they all have very different targets that they're planning. And with each experiment, we learn a lot, and so we can actually do this quite quickly. But I think what would be dangerous is just to jump out there and just try, because you know, just try a great big target like
 
 [01:51:00] Art Bell:  
 I notice you say here that
@@ -1109,7 +1109,7 @@ Global warming now.
 Yeah, I notice you say here there are good days and bad days for intention. Science hates that. They hate it.
 
 [01:51:11] Lynne McTaggart:  
-Science does hate it, but luckily we can actually quantify it, and I'll tell you why. The big change, the big thing that seems to affect intention, is geomagnetic influence, and that for people don't understand this is just about what happens when the you know the sun is a furious star. The sun is constantly throwing solar flares and and and coronal mass ejections and all kinds of things at the Earth.
+Science does hate it, but luckily we can actually quantify it, and I'll tell you why. The big change, the big thing that seems to affect intention, is geomagnetic influence, and that for people don't understand this is just about what happens when the you know the sun is a furious star. The sun is constantly throwing solar flares and coronal mass ejections and all kinds of things at the Earth.
 
 [01:51:36] Art Bell:  
 Right.
@@ -1121,7 +1121,7 @@ And this affects our geomagnetic shield, and that in turn affects us profoundly.
 Well, between now and 2012, it's going to get wild, Lynne.
 
 [01:52:19] Lynne McTaggart:  
-Well, so they say. So they say a lot of people are are expecting that and think that that's going to mean that we are going to have a lot more intention power. Then you know we may be developing a lot more if we are so tied into these big Earth energies that we're going to be able to, you know, use this power of intention much more profoundly. Then
+Well, so they say. So they say a lot of people are expecting that and think that that's going to mean that we are going to have a lot more intention power. Then you know we may be developing a lot more if we are so tied into these big Earth energies that we're going to be able to, you know, use this power of intention much more profoundly. Then
 
 [01:52:42] Art Bell:  
 We may need it just about then.
@@ -1136,10 +1136,10 @@ And you can absolutely correlate that with the success or lack thereof of any gi
 Well, you can say maybe this has an effect. I mean, certainly there have been lots of studies showing this that there it affects intention or not. I mean, they've done a lot of the scientists involved in consciousness research have looked at geomagnetic effects and found it even affects you know dogs. Rupert Sheldrake and Dean Radin looked at some of the you know psychic effects of dogs and whether or not it was affected by geomagnetic activity, and they found that that there were good days and bad days as that that result too. So you know you can measure this to some degree. I mean, it was I was very interested when we did our German study. It was the the weather over here that night was so bad it was hailing, and I thought to myself, this is great because if there's this bad weather, it probably has some sort of geomagnetic component. It probably means it's unsettled, and that's going to help our experiment. And it was true. I looked on. I checked with the, you know, the geomagnetic readings, and it was quite, it was quite unsettled that night. So that was good. So you can, you know, you can look at it. That's one of those conditions I was talking about that actually aids mind over matter or intention.
 
 [01:54:21] Art Bell:  
-Well, I find that really odd because, really, we've all looked for any geomagnetic, not geomagnetic, any, any, any sort of, in other words, radio signals, television signals. We know how they propagate. We know how they move. We can't measure anything that seems to have to do with human intention and ascribe it to anywhere in the geomagnetic spectrum, and so why is geomagnetic activity affecting it? That's that's a really open question.
+Well, I find that really odd because, really, we've all looked for any geomagnetic, not geomagnetic, any, any, any sort of, in other words, radio signals, television signals. We know how they propagate. We know how they move. We can't measure anything that seems to have to do with human intention and ascribe it to anywhere in the geomagnetic spectrum, and so why is geomagnetic activity affecting it? That's a really open question.
 
 [01:54:52] Lynne McTaggart:  
-How come we don't have so much effect with like radio waves and all of those that that stuff we can measure, but geomagnetics, which are much more subtle, how come they have such a big effect?
+How come we don't have so much effect with like radio waves and all of those that stuff we can measure, but geomagnetics, which are much more subtle, how come they have such a big effect?
 
 [01:55:03] Art Bell:  
 Yeah.
@@ -1165,19 +1165,19 @@ And to some degree the other planets.
 All right, intention. What does it have to do with Muhammad Ali?
 
 [01:57:23] Lynne McTaggart:  
-I wanted to look at intention and and you know how it's used in real life and whether it's used in real life. And this, my investigation, really brought me to sport because sports elite athletes these days are using mental rehearsal great effect. There, you know, any any professional athlete worth his salt realizes that physically he's completely equivalent to you know the people he's going to be against. But what he has to do is have the mental edge, and so they tend to go through exquisite intentions, sending intentions, and go through exquisite mental rehearsal.
+I wanted to look at intention and you know how it's used in real life and whether it's used in real life. And this, my investigation, really brought me to sport because sports elite athletes these days are using mental rehearsal great effect. There, you know, any professional athlete worth his salt realizes that physically he's completely equivalent to you know the people he's going to be against. But what he has to do is have the mental edge, and so they tend to go through exquisite intentions, sending intentions, and go through exquisite mental rehearsal.
 
 [01:58:07] Art Bell:  
 Oh, Muhammad did that,
 
 [01:58:08] Lynne McTaggart:  
-And Muhammad Ali was the the master of that. I mean, think about it.
+And Muhammad Ali was the master of that. I mean, think about it.
 
 [01:58:14] Art Bell:  
 Maybe the greatest ever
 
 [01:58:16] Lynne McTaggart:  
-Used. I am the greatest.
+Used. "I am the greatest."
 
 [01:58:18] Art Bell:  
 Yeah, Lynne. Lynne,
@@ -1204,7 +1204,7 @@ Absolutely. I mean, that is, you know, whether you want to call it the law of at
 What was he doing this? Was he doing this for himself? Was he doing this to screw up his opponent, which he probably did, or was he doing this to create a reality?
 
 [02:00:33] Lynne McTaggart:  
-He was doing it to create a reality, and he has admitted now that he did use these kinds of visualization and mind techniques. But when you think about, you know, those little innocent rhymes that he used to do all the time, you know. If you look at them, they were highly specific intentions in disguise. Like Archie Moore is sure to hug the floor at four, you know. And and if you look at that fight, Archie Moore went down on the four in the fourth round.
+He was doing it to create a reality, and he has admitted now that he did use these kinds of visualization and mind techniques. But when you think about, you know, those little innocent rhymes that he used to do all the time, you know. If you look at them, they were highly specific intentions in disguise. Like Archie Moore is sure to hug the floor at four, you know. And if you look at that fight, Archie Moore went down on the four in the fourth round.
 
 [02:01:00] Art Bell:  
 That's right.
@@ -1224,17 +1224,17 @@ Thank you.
 [02:02:07] Caller 9 (James):  
 I had a question about intent with your guest. I know that there's a a big group growing right now to try and do some healing here on July seventeenth at eleven eleven Greenwich Mean Time.
 
-[02:02:20] Unknown Speaker 2:  
+[02:02:20] Unknown Speaker 1:  
 Yeah,
 
 [02:02:20] Caller 9 (James):  
 And I wanted to get her her take on that. It's becoming quite a global effort, I believe, right now, and I just wanted to get her her beliefs on that and to find out if there's any way that we could track some global statistics on. Oh, I don't know, deaths around that time, maybe within three days before and three days after.
 
 [02:02:38] Lynne McTaggart:  
-I think it's a wonderful event, and we support it too. We'll be supporting it on our website, and I mean, there's several things we can do. We can track it first of all with the Global Consciousness Project, which has got those REG machines around the world. We can see what happens there if they get slightly knocked off their random course. That will demonstrate there's some sort of collective effect. There's also a very similar thing, the Global Resonance Project, and I can speak to them. They're tracking any geomagnetic effects, and we can see whether or not all of this conscious intent has an effect on on geomagnetics too. And there might be some way to look at some statistics. I can talk with some of our scientists. I think that's a wonderful idea.
+I think it's a wonderful event, and we support it too. We'll be supporting it on our website, and I mean, there's several things we can do. We can track it first of all with the Global Consciousness Project, which has got those REG machines around the world. We can see what happens there if they get slightly knocked off their random course. That will demonstrate there's some sort of collective effect. There's also a very similar thing, the Global Resonance Project, and I can speak to them. They're tracking any geomagnetic effects, and we can see whether or not all of this conscious intent has an effect on geomagnetics too. And there might be some way to look at some statistics. I can talk with some of our scientists. I think that's a wonderful idea.
 
 [02:03:29] Caller 9 (James):  
-Okay, well, that that definitely sounds like it's on the right track. Then, well, thank you very much for your time, and I'll look forward to listening to the rest of the show.
+Okay, well, that definitely sounds like it's on the right track. Then, well, thank you very much for your time, and I'll look forward to listening to the rest of the show.
 
 [02:03:37] Art Bell:  
 Okay, thank you, caller. I didn't know about that one. Eleven Eleven, huh?
@@ -1305,12 +1305,12 @@ And can you describe that a bit more? What kind of what kind of focus?
 It's a mixed martial art. It involves boxing, kickboxing, and judo, and like wrestling, all in one event.
 
 [02:07:26] Art Bell:  
-No, she's asking what kind of focus you you offensive
+No, she's asking what kind of focus you offensive
 
 [02:07:29] Caller 11 (Sam):  
 Mindset. An offensive mindset is like to where you're really pumping yourself up to bring your your mental skills right up to where your athletic skills are within your within your sport itself.
 
-[02:07:43] Unknown Speaker 3:  
+[02:07:43] Art Bell:  
 Right.
 
 [02:07:44] Caller 11 (Sam):  
@@ -1329,7 +1329,7 @@ Mm-hmm. Mm-hmm. Found another study. I don't know about that one. I found a very
 Isn't that something? Isn't that something? Yeah.
 
 [02:09:00] Lynne McTaggart:  
-So I thought that was really interesting. It was all about all about being, you know, all about sort of a coherence of an energy coherence, basically with the whole with the whole community. I did want to say something about this sort of mental rehearsal. What's interesting to me is that it seems in sport the brain is a little bit dumb, if you will. I mean, it's an amazing organism, but it can't distinguish between action and thought. And so they found in studies that when somebody has a mental rehearsal of something, that signals the same muscles in the body as if you were actually carrying out the sport itself. And so that's why that's why these sports champions do this because it's like they lay down the tracks ahead of time. They lay down the neuronets ahead of time, and that their their body works faster then when they're actually going through the sport.
+So I thought that was really interesting. It was all about being, you know, all about sort of a coherence of an energy coherence, basically with the whole community. I did want to say something about this sort of mental rehearsal. What's interesting to me is that it seems in sport the brain is a little bit dumb, if you will. I mean, it's an amazing organism, but it can't distinguish between action and thought. And so they found in studies that when somebody has a mental rehearsal of something, that signals the same muscles in the body as if you were actually carrying out the sport itself. And so that's why these sports champions do this because it's like they lay down the tracks ahead of time. They lay down the neuronets ahead of time, and that their body works faster then when they're actually going through the sport.
 
 [02:09:57] Art Bell:  
 Make makes absolute sense to me, Bob in California. You're on with Lynne McTaggart. Good morning.
@@ -1362,7 +1362,7 @@ It seems like there's some sort of connection I have with this show in a way too
 Wow, Bob, I don't know what that says. You're on the west of the Rockies line. A lot of people trying to get through on that line, so I have no idea.
 
 [02:11:58] Caller 12 (Bob):  
-Twice, amazing. Okay,
+I did it twice. Amazing. Okay,
 
 [02:12:00] Art Bell:  
 You have a good night.
@@ -1425,7 +1425,7 @@ All right. Well, listen, what a call. Thank you very much. He's got a good point
 I mean it's you know we we know this with the placebo effect. I mean the placebo effect works sixty to seventy percent of the time. You just give somebody a thought that something is healing or negative that it's going to hurt them, and we know this is true even with operations of you know where they've had placebo operations for arthritis patients and they've told people that they had you know that they fixed their arthritis. The people that this was a study in Houston, people for three years after were healed and they had just a sham operation; nothing actually happened. So this we see this over and over and over with the placebo effect. It's not far fetched to think that the same thing could occur on a mass scale,
 
 [02:16:40] Art Bell:  
-Right? But is is this telling us something about intention, Lynne, or is it telling us something about the power of the mind with the placebo effect?
+Right? But is this telling us something about intention, Lynne, or is it telling us something about the power of the mind with the placebo effect?
 
 [02:16:50] Lynne McTaggart:  
 Well, I think the placebo effect is a case of intention trickery. It's telling the body that it's healed, so that's an intention.
@@ -1458,7 +1458,7 @@ Just since January, Art.
 January, so brand new.
 
 [02:18:31] Lynne McTaggart:  
-Brand new, yeah. It's really the you know it was the it was the unfinished business from The Field, as I say before, that I really wanted to investigate. I wanted to find out about the science of intention and also what are the best conditions for using intention? You know, what are the best times and places? What kind of mindsets? What kind of emotional states? All of that, because I think most people think of intention just as having happy thoughts or positive thoughts. And I wanted to find out from the masters themselves how they actually can do things like, you know, like a yogi sitting on nails. That's in a sense an act of intention.
+Brand new, yeah. It's really the you know it was the unfinished business from The Field, as I say before, that I really wanted to investigate. I wanted to find out about the science of intention and also what are the best conditions for using intention? You know, what are the best times and places? What kind of mindsets? What kind of emotional states? All of that, because I think most people think of intention just as having happy thoughts or positive thoughts. And I wanted to find out from the masters themselves how they actually can do things like, you know, like a yogi sitting on nails. That's in a sense an act of intention.
 
 [02:19:13] Art Bell:  
 Well, and from my point of view, insanity. But I guess if you want to sit on nails, you prove something.
@@ -1479,7 +1479,7 @@ Sure.
 Is if we can figure out how to do that, extrapolate from what they do, we can then learn to use intention in a better way in our lives too.
 
 [02:19:39] Art Bell:  
-All right, Josh in in Georgia, you're on with Lynne McTaggart.
+All right, Josh in Georgia, you're on with Lynne McTaggart.
 
 [02:19:43] Caller 14 (Josh):  
 Mr. Bell, Miss McTaggart, is that it? Am I right?
@@ -1494,10 +1494,10 @@ Hi.
 Hi. I'm sorry. Good evening to you both. My story is kind of complicated. I don't really know where to start, but I had a recent incident of intention that involves paganism slash Wiccan faith, and where to start? All right. Well, I'm I'm 35 years old. I've been studying religion since I was twelve, like studying, trying to find the the true path, and I I pretty much decided on like the mother type religions, like paganism, Wicca, Indian shamanism, and Taoism, and as those being my faith, and but I never really had faith in it. It was just kind of like you know that was what I most truly believed. And here, when I was in ' 93, when I was a young Marine, a Hopi Indian told me in a peyote trance that he saw the spirit of the grizzly bear as my animal spirit guardian, and I took that as the absolute truth. And this guy did not lie about that. He said he saw it, and a couple of people have seen it since then, and I've carried that with me since ' 92. And then here a month ago, a guy who was very, very involved with Wicca and and Paganism. He he was he's able he's he's done things. He's actually cleansed a house of this this friend of his had this woman had had four miscarriages and had terrible terrible just attacks on her in the middle of the night. They cleansed the house and she finally had a child right after that. It's okay.
 
 [02:21:29] Art Bell:  
-What? How did he affect you, or what what happened?
+What? How did he affect you, or what happened?
 
 [02:21:31] Caller 14 (Josh):  
-Okay, now here's here's where he affected me. I'm sorry to be so long on this. Like I said, a month ago, my girlfriend is a she's from Ireland and she's pagan very heavily pagan, and she's an air sign. I'm a Scorpio born on November ninth, which is smack dab in middle, and I'm heavily water sign. And I talked to this guy, and he saw me, this friend that had cleansed his house, and he he said that he not only saw the warrior in me, which I thought was obvious. You know, I was like, okay, yeah, whatever.
+Okay, now here's where he affected me. I'm sorry to be so long on this. Like I said, a month ago, my girlfriend is a she's from Ireland and she's pagan very heavily pagan, and she's an air sign. I'm a Scorpio born on November ninth, which is smack dab in middle, and I'm heavily water sign. And I talked to this guy, and he saw me, this friend that had cleansed his house, and he said that he not only saw the warrior in me, which I thought was obvious. You know, I was like, okay, yeah, whatever.
 
 [02:22:05] Art Bell:  
 Okay, we're a real short on time caller, so you're gonna have to get to here.
@@ -1506,7 +1506,7 @@ Okay, we're a real short on time caller, so you're gonna have to get to here.
 And he also saw the shaman, and then as soon as he saw this, he's very very sensitive. This he was attacked by an entity, and he didn't tell me how I could you know invoke my shaman. I got right next to him and invoked a a whirlpool water, and it was and it washed away his attack, which was attacking his stomach. And he lifted up his shirt and had two big, huge welts on the stomach that you know is only caused by that. But he he stood in wonder, and and so he never felt any energy like that. My question is this: you know, the power of many over the internet to change some physical aspect of something is one thing, but this is very new to me, and I would love to be able to measure. You know, if if you need someone like me to measure, but if you could, if you could measure what I could do, you know, some kind of you know,
 
 [02:23:04] Art Bell:  
-Volunteer to be measured. Okay, I get it. Well, Lynne, that is our problem all along, and this whole thing is trying to scientifically establish the kind of power that he talked about, or that many many others claim.
+Volunteer to be measured. Okay, I get it. Well, Lynne, that is our problem all along, and this whole thing is trying to scientifically establish the kind of power that he talked about, or that many others claim.
 
 [02:23:19] Lynne McTaggart:  
 Well, if he or anybody else has, it is is a master, you know, has special powers like that, and wants to be measured. There may be some ways we can do that. They can write to us, you know, they can write to us via our website and just indicate that, and we can look into it. We're looking into measuring some individuals too, both people who have the power to do that, but also people who are target, you know, individual targets. I've been using individual intention of the week, where we have people who are ill, and we ask our audience to send an intention to make them better. Now that is just an informal, in a sense, healing intention, but some of my scientists would like to track some of the individuals too to see if we have some healing intentions. So we can also use individual stuff to track individuals and their powers. And there's a number of ways to measure it. So I'm interested in that too. It's just something down the line.
@@ -1545,13 +1545,13 @@ Did you mention that you were going to be doing this experiment on eleven eleven
 No,
 
 [02:25:31] Lynne McTaggart:  
-No, that is a worldwide effort to send peace, and it's just something I really encourage everybody to be involved in. It's not originating from me. What we'd like to do, because I'm always coming in from wanting to measure this stuff a little bit scientifically, give it more validation, convince the world about it, and and understand more about intention. So I'd be very interested in in that 11:11 actually doing some measurements and finding out what we're you know what's happening when all these minds send send an intention for peace.
+No, that is a worldwide effort to send peace, and it's just something I really encourage everybody to be involved in. It's not originating from me. What we'd like to do, because I'm always coming in from wanting to measure this stuff a little bit scientifically, give it more validation, convince the world about it, and understand more about intention. So I'd be very interested in that 11:11 actually doing some measurements and finding out what we're you know what's happening when all these minds send an intention for peace.
 
 [02:26:10] Art Bell:  
 Well, I'm a little concerned that it's so broad. You know, it's just so broad that it's going to be so difficult to measure.
 
 [02:26:16] Lynne McTaggart:  
-That's, I mean, that's my my own concern as well, Art, in the sense that we could measure some general things about whether there's a change in the ambient field using REG machines, you know, in their measurements with the Global Consciousness Project. One of the things we try to do with our intention experiments is make them highly specific. This is why we're trying to do things like, you know, create one variable in like a little ecosphere or with a leaf or whatever, and measure that change because then we get a lot of information about whether or not and how intention works.
+That's, I mean, that's my own concern as well, Art, in the sense that we could measure some general things about whether there's a change in the ambient field using REG machines, you know, in their measurements with the Global Consciousness Project. One of the things we try to do with our intention experiments is make them highly specific. This is why we're trying to do things like, you know, create one variable in like a little ecosphere or with a leaf or whatever, and measure that change because then we get a lot of information about whether or not and how intention works.
 
 [02:26:51] Art Bell:  
 Well, I'm definitely up for that experiment. So see if you can arrange it, and away we'll go, Sean in Hawaii. You're on with Lynne McTaggart.
@@ -1566,16 +1566,16 @@ Thank you.
 Great.
 
 [02:27:02] Caller 16 (Sean):  
-I I teach tantra, and one of the main keys of tantra is intention, and actually sits in the third eye or the sixth chakra. And after years of teaching tantra and and bringing forth the idea of intention, I noticed in the West the Western mind carries with it a whole bunch of of weight towards goals. And Lynne, my question to you was: Have you seen any in any conflicts between people who who believe they're holding intentions, but actually they're they're setting goals?
+I teach tantra, and one of the main keys of tantra is intention, and actually sits in the third eye or the sixth chakra. And after years of teaching tantra and bringing forth the idea of intention, I noticed in the West the Western mind carries with it a whole bunch of weight towards goals. And Lynne, my question to you was: Have you seen any in any conflicts between people who believe they're holding intentions, but actually they're setting goals?
 
 [02:27:34] Lynne McTaggart:  
-Oh, huge amounts. And I mean, what we what I've tried to say in the book is very much about letting go, moving aside, getting out of your own ego, and that's what all of the intention masters I talked to, interviewed, questioned, you know, sent questions to, all talked about this idea of set a highly focused intention, and then move aside. They work on that mind state. They work on initially is about getting out of that ego, you know, getting out of your, you know, getting out of the the frontal lobes of your brain, basically. Getting out your way, moving into a larger space, and then setting your intention, and then moving aside. It's almost like you know you you connect or hook up with the the field, in my view, and then you you let that greater power take over.
+Oh, huge amounts. And I mean, what we what I've tried to say in the book is very much about letting go, moving aside, getting out of your own ego, and that's what all of the intention masters I talked to, interviewed, questioned, you know, sent questions to, all talked about this idea of set a highly focused intention, and then move aside. They work on that mind state. They work on initially is about getting out of that ego, you know, getting out of your, you know, getting out of the frontal lobes of your brain, basically. Getting out your way, moving into a larger space, and then setting your intention, and then moving aside. It's almost like you know you connect or hook up with the field, in my view, and then you let that greater power take over.
 
 [02:28:26] Caller 16 (Sean):  
-Yeah, fantastic. That's great because I think that's where a lot of people miss their intention, power is is by by focusing on a result, and this is maybe where a problem with the scientific tangibility of an intention comes into. But I think it's so amazing that you're doing this work, and I so support it.
+Yeah, fantastic. That's great because I think that's where a lot of people miss their intention, power is by focusing on a result, and this is maybe where a problem with the scientific tangibility of an intention comes into. But I think it's so amazing that you're doing this work, and I so support it.
 
 [02:28:44] Lynne McTaggart:  
-Okay, thank you. I mean, we still have the result. You know, people are told, as I say, the the participants. I give them a program and basically saying the last thing I tell them is move aside, let go of the outcome. You know, you put out your intention and ask that it be filled, basically.
+Okay, thank you. I mean, we still have the result. You know, people are told, as I say, the participants. I give them a program and basically saying the last thing I tell them is move aside, let go of the outcome. You know, you put out your intention and ask that it be filled, basically.
 
 [02:29:03] Art Bell:  
 Okay,
@@ -1608,7 +1608,7 @@ Yeah,
 And they went at the wall.
 
 [02:30:07] Lynne McTaggart:  
-You know, it's a really interesting idea. It's impossible to really say definitely yes or no. I'd like to think that that was the case. But the reason that I'm doing these experiments is to is to demonstrate without doubt that it's the case.
+You know, it's a really interesting idea. It's impossible to really say definitely yes or no. I'd like to think that that was the case. But the reason that I'm doing these experiments is to demonstrate without doubt that it's the case.
 
 [02:30:22] Caller 17 (Dante):  
 I think it's a fantastic idea. You do that.
@@ -1620,7 +1620,7 @@ Thank you.
 And I'm sure all the listeners to our show would participate, even the wackos.
 
 [02:30:29] Art Bell:  
-Oh, I I agree. And you never know what a person you might call a wacko might be one of those magically gifted people that would make the experiment work. When I engage millions of minds, I have no way of knowing if it's millions of minds doing the job, or as I said earlier in the show, whether we're just lucky in having so many that obviously we're going to we're going to corral in a few of the really truly great natural gifted minds that get the job done. Who knows?
+Oh, I agree. And you never know what a person you might call a wacko might be one of those magically gifted people that would make the experiment work. When I engage millions of minds, I have no way of knowing if it's millions of minds doing the job, or as I said earlier in the show, whether we're just lucky in having so many that obviously we're going to corral in a few of the really truly great natural gifted minds that get the job done. Who knows?
 
 [02:31:01] Lynne McTaggart:  
 I mean, the interesting thing, Art, that as I say, what we can do, we'll find out. We can do one with your audience. We can do one with my audience. We can do one with you know with where people are coming on via our website. We can do one with three gifted healers, and we find out whether or not there's a bigger effect with the more people there are, or whether it's just as powerful if you've got three really powerful healers. We don't know. We'll find out.
@@ -1650,10 +1650,10 @@ Okay, let's see. Let's try Wade in Minnesota. All the way up in Minnesota, you'r
 Hello. Hi. I'd kind of like to connect two things and ask what both of you think about whether or not, if everyone were to learn how to communicate with their minds, would we run out of bandwidth like the cell phones?
 
 [02:33:13] Lynne McTaggart:  
-What a question! You know, we can't tell until we try that. But I mean, scientifically, it would suggest not because if we are communicating, as I think we are, if we're sending and receiving all the time through light emissions, and we're we're sending and receiving through quantum waves and through the zero point field and through the field, then you know, waves have an infinite capacity for getting and and sending information, and so I would say no.
+What a question! You know, we can't tell until we try that. But I mean, scientifically, it would suggest not because if we are communicating, as I think we are, if we're sending and receiving all the time through light emissions, and we're sending and receiving through quantum waves and through the zero point field and through the field, then you know, waves have an infinite capacity for getting and sending information, and so I would say no.
 
 [02:33:51] Art Bell:  
-I I would tend to say no too because I don't think that what's going on here has anything to do with the electromagnetic spectrum, which runs into the face of what you said earlier about the electromagnetic spectrum affecting the ability to project intention. So I'm not sure, but it doesn't seem like we can measure anything in the electromagnetic spectrum that emanates from a mind, or at least we haven't been able to yet. So I don't.
+I would tend to say no too because I don't think that what's going on here has anything to do with the electromagnetic spectrum, which runs into the face of what you said earlier about the electromagnetic spectrum affecting the ability to project intention. So I'm not sure, but it doesn't seem like we can measure anything in the electromagnetic spectrum that emanates from a mind, or at least we haven't been able to yet. So I don't know.
 
 [02:34:16] Lynne McTaggart:  
 No, no. I mean, we know that intention has certain components in that we know intention has a magnetic component, it has an electrostatic component, but that is probably not the whole story.
@@ -1662,7 +1662,7 @@ No, no. I mean, we know that intention has certain components in that we know in
 Okay,
 
 [02:34:29] Lynne McTaggart:  
-Not what kinds of kinds of effects we see.
+Not what kinds of effects we see.
 
 [02:34:31] Art Bell:  
 Here is Mary in Canada. Mary, you're on the air.
