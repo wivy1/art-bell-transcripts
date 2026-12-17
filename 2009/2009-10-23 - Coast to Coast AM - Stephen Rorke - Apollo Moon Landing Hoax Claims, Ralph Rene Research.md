@@ -752,7 +752,7 @@ Yeah. Well, there's two reasons, two possibilities. One, you know, if Rene were 
 Thank you both.
 
 [01:51:51] Art Bell:  
-Okay, thank you, and take care. Lots of good questions, many good answers. The whole thing is has actually bothered me for a long time, all the way. Well, I shouldn't say all the way. It's a close neighbor of mine, Australia. Samuel, welcome to the show.
+Okay, thank you, and take care. Lots of good questions, many good answers. The whole thing has actually bothered me for a long time, all the way. Well, I shouldn't say all the way. It's a close neighbor of mine, Australia. Samuel, welcome to the show.
 
 [01:52:10] Caller 8 (Samuel):  
 Hello, Art. Hello, Doctor. How are you going today?
