@@ -191,7 +191,7 @@ Do you subscribe to that?
 [00:19:31] Zecharia Sitchin:  
 Based on what I read, because I'm not an astrophysicist, but this, but on what I read, it does make sense.
 
-The question is, of course, what made that nucleus explode and does bring about our present the universe. And some of the mysteries in the universe are that earlier discoveries this year show that some components of our universe are older than the universe. So where did they come from? So this really, Art, leads us to not to astrophysics, but to philosophy and to the concept of God. And again, this is a sub- the subject I deal with in my new book Divine Encounters.
+The question is, of course, what made that nucleus explode and thus bring about our present universe? And some of the mysteries in the universe are that earlier discoveries this year show that some components of our universe are older than the universe. So where did they come from? So this really, Art, leads us to not to astrophysics, but to philosophy and to the concept of God. And again, this is a sub- the subject I deal with in my new book Divine Encounters.
 
 God, God. As a matter of fact, if those and I know that you and your lovely wife have read my books from the very first one, The 12th Planet, you may recall that I end that book with the question: If the Anunnaki who came to Earth from Nibiru created, in quotation marks, created us through genetic intervention in the process of evolution, if they created us on Earth, us meaning Homo sapiens, who created them on their planet?
 
@@ -199,9 +199,9 @@ God, God. As a matter of fact, if those and I know that you and your lovely wife
 Yes.
 
 [00:20:57] Zecharia Sitchin:  
-I asked many times if those visitors to Earth were considered by the ancient peoples as the as gods with a small G, did they have a religion? Did they have gods? So these discoveries in space, the discoveries of the universe, really lead us, or should lead us, in my opinion, into looking at where we are in the heavens, where we are in the chain of life, not from a chauvinistic point of view.
+I'm asked many times if those visitors to Earth were considered by the ancient peoples as the as gods with a small G, did they have a religion? Did they have gods? So these discoveries in space, the discoveries of the universe, really lead us, or should lead us, in my opinion, into looking at where we are in the heavens, where we are in the chain of life, not from a chauvinistic point of view.
 
-For example, I ask many times, how could others like us, similar to us, live on a planet that goes out into space, Nibiru, goes out into space where it's so extremely cold and everything is frozen, and then comes near us and etc. How could life exist there? So the- my counterquestion is sometimes is I wonder what the people from Nibiru thought about us or earlier, more primitive hominid when they came here 450,000 years ago. Did they wonder how could life evolve on a planet so close to the sun?
+For example, I'm asked many times, how could others like us, similar to us, live on a planet that goes out into space, Nibiru, goes out into space where it's so extremely cold and everything is frozen, and then comes near us and etc. How could life exist there? So the- my counterquestion is sometimes is I wonder what the people from Nibiru thought about us or earlier, more primitive hominid when they came here 450,000 years ago. Did they wonder how could life evolve on a planet so close to the sun?
 
 So the whole notion that that life intelligent life can exist only on a planet our size, which precisely our chemical components of oxygen and nitrogen, etc., and only at the distance from the sun of about 94 million miles that Earth is, that only here, and not in the immense universe with its diversity of galaxies and stars, and each star has planets, or most stars have planets. So we have to stop thinking in terms of those what I call chauvinistic terms.
 
