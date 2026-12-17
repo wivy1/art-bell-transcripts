@@ -1370,7 +1370,7 @@ And when it could not enter, the being moved away, from my view or feelings or n
 Oh well, great. Dan, hold on. We're at the bottom of the hour. A crystal city, hoops of flames. That's where we are, and that's where we'll pick it up. I've got Dannion Brinkley on the line. It's been a long time, and he's in rare form. So stay right where you are. You'll hear details tonight. I think you've never heard before.
 
 [01:44:41] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:45:17] Art Bell:  
 Good morning, Dannion Brinkley is here, and we're right at the literally at the doors of the Crystal City. Being with him wouldn't progress, wouldn't go on. It was obvious he was supposed to, and I presume did. That's where we're going. Terra in Oregon. That's a nice name, Terra. Writes there is only forgiveness in the end. Forgiveness of the self is key to understanding this event. The two selves are real, but meshed within the space that belongs everywhere. I thought that sounded about right, Dan.
