@@ -17,7 +17,7 @@ In California, in fact, elsewhere, there are shocking increases in autism. Do yo
 
 Scientists do have an answer to a puzzling, a dead zone found this summer off the ocean, off the central Oregon coast. Karina Nielsen, an Oregon State University zoology researcher, said the area became so low in oxygen that fish and crab couldn't survive. Let's think about that. So low in oxygen that they could no longer live. Now, if that were ever happened to the air, why we'd be in deep doo-doo real quick, wouldn't we? We must have oxygen, right? She said the why part, though, is what we're still working on. In other words, they don't know. Scientists had found ocean dead zones before, but had never documented one on the west coast of the U.S. Here, an investigation was begun in July after crab fishermen started to pull up pots containing dead crab. Then crab and fish began washing up on the beaches in unusual numbers. Video from a remotely operated undersea vehicle showed only dead fish remaining in the entire area. So, only dead fish, and this is in a pretty good area of the Pacific off the coast of the U.S. And before we had no idea why they died. Now we know why. Well, or at least we know what killed them. What killed them was they couldn't breathe. Fish have gills, right? We have lungs. In water, those gills are used process oxygen into fish bodies, so the fish may live, right? When the gills can't find any oxygen, it's exactly like you and I trying to take a breath, only to find there is no oxygen to breathe. Well, we wouldn't last very long, would we? And these fish have not lasted very long in the ocean. They're simply all dead, and it happened very, very, very quickly. So it seems to me, when you're looking at rates of autism, you know, birth defects among human children, shocking, shocking, shocking, I think. And you combine it with stories like this about a dead part of our entire ocean, then you should begin to think real hard about what's in the air and what's in the water and what's in the food chain. Real hard. Let's break here at the bottom of the hour. Open lines coming up. So if you've got something to say, here I am.
 
-[00:19:39] Ross Mitchell:  
+[00:19:39] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:15] Art Bell:  
@@ -383,7 +383,7 @@ I know you have. Well, we're sure going to miss you when come retirement. But th
 [00:39:12] Art Bell:  
 I'm going to have to cut you off at that point because we're coming up to the top of the hour and we've got perhaps some intractable electronic problems waiting for the times to get better. Yeah, me too. This is the pits. I'm Art Bell from the high desert with phone troubles. This is Coast to Coast AM.
 
-[00:40:31] Ross Mitchell:  
+[00:40:31] Ross Mitchell (recording):  
 Reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:41:07] Art Bell:  
