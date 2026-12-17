@@ -1323,7 +1323,19 @@ He was quite specific with Pinatubo. Yeah, you're saying back, hogwash. No, it's
 As far as I know, that's correct.
 
 [02:15:46] Art Bell:  
-All right, here we go. First time caller line. You're on the air with Peter Ward. Hi. Hello. Hello. Yes.
+All right, here we go. First time caller line. You're on the air with Peter Ward.
+
+[02:15:50] Caller 8:  
+Hi.
+
+[02:15:52] Art Bell:  
+Hello?
+
+[02:15:53] Caller 8:  
+Hello.
+
+[02:15:53] Art Bell:  
+Yes.
 
 [02:15:54] Caller 8:  
 My question related back to life in the universe. I realize that my view may be a bit ahead of time, but with just our galaxy alone, approximately a hundred like million light years across, and there's billions of galaxies in our known universe. Doesn't it seem kind of a small mindset to think that there isn't or was not some form of life out there at one point, if not right now?
