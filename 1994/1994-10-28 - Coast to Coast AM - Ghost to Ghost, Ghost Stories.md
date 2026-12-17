@@ -987,7 +987,13 @@ And again, it's the sense or the feeling, and another story with regard to a dog
 
 Haven't you ever felt something that your dog first felt? It'll it'll get up and start to bark, or your cat will totally freak out, or whatever animal you have around, and then you'll feel it. Something's close. Something's near. There's a presence. Maybe nothing more than that. They feel it first, usually.
 
-On the toll-free line, you're on the air. Good morning. Hello. Hello. Yes, ma'am. Turn your radio off, please. And tell us where you're calling from.
+On the toll-free line, you're on the air. Good morning.
+
+[01:12:07] Caller 15:  
+Hello? Hello?
+
+[01:12:09] Art Bell:  
+Yes, ma'am. Turn your radio off, please. And tell us where you're calling from.
 
 [01:12:15] Caller 15:  
 Granite City, Illinois.
