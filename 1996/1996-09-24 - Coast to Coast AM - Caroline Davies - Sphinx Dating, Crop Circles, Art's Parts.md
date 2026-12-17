@@ -746,19 +746,19 @@ I just had one kind of...
 I'm going to crush my last caller.
 
 [00:56:03] Caller 14:  
-There you go. Hey, I was just wondering about the comment. That's is that ' 97 the Hale-Bopp comet?
+There you go. Hey, I was just wondering about the comet. That's is that '97 the Hale-Bopp comet?
 
 [00:56:09] Art Bell:  
-Hale-Bopp, yes. Hale
+Hale-Bopp, yes.
 
 [00:56:10] Caller 14:  
-Bopp, I'm sorry.
+Hale-Bopp, I'm sorry.
 
 [00:56:11] Art Bell:  
-Spring of ' 97.
+Spring of '97.
 
 [00:56:13] Caller 14:  
-Spring of ' 97. I guess I was wondering. that I think there's a conspiracy or anything-but I was just wondering why do you think? Well, I guess from what your program-I guess I heard that you were saying that it was going to possibly like light up like half the night sky, or you should be able to see it pretty well.
+Spring of '97. I guess I was wondering. that I think there's a conspiracy or anything-but I was just wondering why do you think? Well, I guess from what your program-I guess I heard that you were saying that it was going to possibly like light up like half the night sky, or you should be able to see it pretty well.
 
 [00:56:30] Art Bell:  
 Well, a quarter to a half the sky is what they're telling me.
@@ -773,7 +773,7 @@ The oil companies?
 There they go. Look out for your toes.
 
 [00:56:44] Art Bell:  
-You know what do I know? I know it will get to be news as it gets closer. I mean, the news media in America has the attention of a gnat. Yeah. If it's going to happen tomorrow or the next day, they are interested. If it's a year from now, You know.
+You know what do I know? I know it will get to be news as it gets closer. I mean, the news media in America has the attention of a gnat. Yeah. If it's going to happen tomorrow or the next day, they are interested. If it's a year from now, you know.
 
 [00:57:01] Caller 14:  
 Hey, there you go.
@@ -782,10 +782,10 @@ Hey, there you go.
 No big deal.
 
 [00:57:02] Caller 14:  
-All
+All right.
 
 [00:57:02] Art Bell:  
-Right. I really think that is the answer.
+I really think that is the answer.
 
 [00:57:04] Caller 14:  
 Yeah.
@@ -1055,16 +1055,16 @@ Why do you like that stuff?
 It's cool.
 
 [01:09:35] Art Bell:  
-Why? It's fake. Get
+Why? It's fake.
 
 [01:09:36] Caller 17 (Mark):  
-To see somebody get their butt kicked
+Get to see somebody get their butt kicked every day.
 
 [01:09:38] Art Bell:  
-Every day. It's fake. It's fake.
+It's fake. It's fake. You're watching an act.
 
 [01:09:42] Caller 17 (Mark):  
-You're watching an act. No, it's not.
+No, it's not.
 
 [01:09:44] Art Bell:  
 Yes, it is.
@@ -1806,19 +1806,10 @@ All right. As I said, I got a kind of a strange call from Robert Bauval. You kno
 Right?
 
 [01:44:18] Art Bell:  
-But I was already aware of that, so there there's something else that they're on to
-
-[01:44:22] Caroline Davies:  
-That
-
-[01:44:23] Art Bell:  
-That he didn't tell me about. Do you have any idea what that
+But I was already aware of that, so there's something else that they're on to that he didn't tell me about. Do you have any idea what that might?
 
 [01:44:25] Caroline Davies:  
-Might? No, I don't. And you know, I've not met Robert Duvall at all.
-
-[01:44:28] Art Bell:  
-I
+No, I don't. And you know, I've not met Robert Bauval at all.
 
 [01:44:29] Caroline Davies:  
 I'm wondering if you know they have a conference and symposium this weekend dealing with these subject matters. That's right. Wondering if they're saving it for that.
@@ -1830,7 +1821,7 @@ I I suppose they are, and that's probably why he wouldn't tell me. So I'll hear 
 Have a piece of candy, but no, you can't eat it.
 
 [01:44:46] Art Bell:  
-Yeah, there you are. All right, I just got a fact. Somebody said, " Hey, Art, in this Sunday's Seattle Times, there was an interesting story about the age of man in Australia. Scientists claim to have found evidence of modern man. they were estimated to be about a hundred and seventy-six thousand years old. Now that shouldn't be, just as the Sphinx and the pyramids shouldn't, according to traditional conventional science, be as old as you say. We keep finding things older and older and older. How science going to deal with this?
+Yeah, there you are. All right, I just got a fact. Somebody said, "Hey, Art, in this Sunday's Seattle Times, there was an interesting story about the age of man in Australia. Scientists claim to have found evidence of modern man. They were estimated to be about 176,000 years old." Now that shouldn't be, just as the Sphinx and the pyramids shouldn't, according to traditional conventional science, be as old as you say. We keep finding things older and older and older. How's science going to deal with this?
 
 [01:45:20] Caroline Davies:  
 That's going to be very interesting. Well, right now they're not dealing with it. Well, they're dealing with it, but how can I say this? Let's see,
@@ -1851,10 +1842,10 @@ You know, where it's just going to be too much, and and we'll have. I think I wa
 Well, I I try to look at both, and while Graham's work and Robert Bauval's very interesting, very interesting.
 
 [01:46:53] Caroline Davies:  
-Yes, it
+Yes.
 
 [01:46:54] Art Bell:  
-Is on the mechanical kind of side of things. There is another side to these. You know, what are they, Caroline? Are these monuments? Are these? I mean, the old idea was that the the pyramids were burial places for pharaohs and kings and such.
+It is on the mechanical kind of side of things. There is another side to these. You know, what are they, Caroline? Are these monuments? Are these? I mean, the old idea was that the the pyramids were burial places for pharaohs and kings and such.
 
 [01:47:13] Caroline Davies:  
 I don't personally believe that. I'm not saying that's not the truth.
@@ -2109,28 +2100,25 @@ Certainly is. I've got Caroline Davies on the phone with me. She's done document
 Yes.
 
 [02:06:27] Art Bell:  
-All right. You intrigued me. Crop circles. I am fascinated with crop circles. You mentioned Stonehenge. There's 191 circles at Stonehenge. Obviously, not done by a human being. What have you? You you you actually walked in the Stonehenge?
+All right. You intrigued me. Crop circles. I am fascinated with crop circles. You mentioned Stonehenge. There's 191 circles at Stonehenge. Obviously, not done by a human being. What have you? You actually walked in the Stonehenge?
 
 [02:06:44] Caroline Davies:  
-I I did. I I flew over that one and did aerial shots of that one, and went inside and did some interior shots of it. And that was one glyph that actually my camera equipment just died within quite a few minutes. You know, absolutely dead.
+I did. I flew over that one and did aerial shots of that one, and went inside and did some interior shots of it. And that was one glyph that actually my camera equipment just died within quite a few minutes. You know, absolutely dead.
 
 [02:07:00] Art Bell:  
 Well, I've got a wonderful aerial photograph of it. I mean, really wonderful, including the circle area and then Stonehenge in the background up on my website. It's really incredible. What do you think these things are?
 
 [02:07:11] Caroline Davies:  
-Well, that's another interesting question, isn't it? And the possibilities of what they are until we really know what they are are very intriguing as well. I think that they are an expression from our extraterrestrial friends, perhaps interdimensional friends, and and perhaps in combination with the energetics of the planet or Gaia herself. That's
+Well, that's another interesting question, isn't it? And the possibilities of what they are until we really know what they are are very intriguing as well. I think that they are an expression from our extraterrestrial friends, perhaps interdimensional friends, and and perhaps in combination with the energetics of the planet or Gaia herself.
 
 [02:07:39] Art Bell:  
-Interesting.
+That's interesting.
 
 [02:07:40] Caroline Davies:  
 Yeah, I, I, the the work, the the personal internal work that I've done, the shamanic work that I've done. Once we're out of this particular realm of reality, it seems as though if I can be very broad here, you know, we we come into these bodies, and we we seem to lose a memory and and a realization that there is so much more to existence than what we can touch with our hands or see with our, you know, with our eyes. And once you are out of that particular realm of reality or existence, from my experience, it seems that we are so connected. And whether it's the energetic of the planet itself, or whether it's extraterrestrials or interdimensional beings, it really doesn't make that much difference.
 
-[02:08:26] Unassigned speaker:  
-Well...
-
 [02:08:26] Art Bell:  
-It doesn't in the sense that it's obviously very important.
+Well, it doesn't in the sense that it's obviously very important.
 
 [02:08:30] Caroline Davies:  
 Mm-hmm.
@@ -2660,7 +2648,7 @@ Yes, sir.
 [02:34:51] Caller 38:  
 The, your guest is very interesting, and my question to her would be: Are you, or even you, are you familiar with any of the teachings of the Nation of Islam?
 
-[02:35:04] Unassigned speaker:  
+[02:35:04] Caroline Davies:  
 No.
 
 [02:35:04] Art Bell:  
