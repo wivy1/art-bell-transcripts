@@ -182,7 +182,13 @@ Yes, right.
 Well, listen, hey, it's good to talk to you.
 
 [00:13:08] Art Bell:  
-Okay, my friend, take care in that wind out there. You take care. Okay, bye-bye. There's another Pahrumpian, and so the lines I have open for Pahrump right now, and I might just fool around with it a little bit this hour, are 727-1222 and 727-1295. And on that line, you're on the air. Hello,
+Okay, my friend, take care in that wind out there.
+
+[00:13:10] Caller 2:  
+You take care.
+
+[00:13:10] Art Bell:  
+Okay, bye-bye. There's another Pahrumpian, and so the lines I have open for Pahrump right now, and I might just fool around with it a little bit this hour, are 727-1222 and 727-1295. And on that line, you're on the air. Hello,
 
 [00:13:28] Caller 3 (Mark):  
 Hey, Art. This is Mark. Not too far from here in Pahrump.
