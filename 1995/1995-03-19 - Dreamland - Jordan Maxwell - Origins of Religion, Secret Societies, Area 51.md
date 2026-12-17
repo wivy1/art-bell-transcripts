@@ -162,10 +162,10 @@ Oh, that's a much better phone, Jordan. Whatever it was you were using, don't us
 Okay.
 
 [00:14:28] Art Bell:  
-This is much better. Okay.
+This is much better.
 
 [00:14:29] Jordan Maxwell:  
-Very good. Now, back to what I was saying. Occult symbols and emblems and how they have been used in the ancient world is very important to understand because these same symbols and emblems are being used today. And it's a fascinating study when you get into the secret societies and the fraternal orders, and that has been the one place where I have always been fascinated.
+Okay. Very good. Now, back to what I was saying. Occult symbols and emblems and how they have been used in the ancient world is very important to understand because these same symbols and emblems are being used today. And it's a fascinating study when you get into the secret societies and the fraternal orders, and that has been the one place where I have always been fascinated.
 
 [00:14:55] Art Bell:  
 All right, give us an example.
