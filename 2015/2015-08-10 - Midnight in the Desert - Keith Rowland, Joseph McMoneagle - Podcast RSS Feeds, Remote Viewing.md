@@ -74,7 +74,7 @@ Ah, correct. But it should launch it because it's got to pass that URL. If not, 
 And you're going to be saying bad words by then.
 
 [00:06:46] Keith Rowland:  
-But again, only one. Only this is only the one time you have to do that. Okay. So then, once you entered in, it'll say, "Do you want to subscribe?" Yes. What's your username, password? Da da da da da. Okay. Then give it about oh, 5, 10 seconds because now it's going off and going to grab a list of all the files that are in the RSS feed.
+Yep. But again, this is only the one time you have to do that. Okay. So then, once you entered in, it'll say, "Do you want to subscribe?" Yes. What's your username, password? Da da da da da. Okay. Then give it about oh, 5, 10 seconds because now it's going off and going to grab a list of all the files that are in the RSS feed.
 
 [00:07:01] Art Bell:  
 All the shows that we've done.
@@ -642,7 +642,7 @@ That's what I call the designer god problem.
 Would it be fair, Joe, to call what you felt during that time as heaven or heavenly? Is that?
 
 [00:55:56] Joseph McMoneagle:  
-Yeah, I like to think of it as the totality of being. It's everything that you can wrap up in a in what we call the human experience from a multitude of lifetimes. Certainly a very small fragment or image of what the supreme being might be.
+Yeah, I like to think of it as the totality of being. It's everything that you can wrap up in what we call the human experience from a multitude of lifetimes. It's certainly a very small fragment or image of what the supreme being might be.
 
 [00:56:22] Art Bell:  
 Right.
@@ -988,7 +988,7 @@ What I would call normal summer storms.
 Right,
 
 [01:26:01] Joseph McMoneagle:  
-The size of grapefruits - that has never occurred in my history, and so if this is a common occurrence, I'd like somebody explain to me why that's happening. The same with gust of wind and exceeding 75 miles per hour in normal summer storms. That is just freaky, and it's creating a huge amount of damage. And we're having flooding everywhere and it's just not normal. And anybody that stands back and says, "Oh no, don't worry about it, it'll go away," I think is burying their head in the sand.
+The size of grapefruits - that has never occurred in my history, and so if this is a common occurrence, I'd like somebody to explain to me why that's happening. The same with gust of wind and exceeding 75 miles per hour in normal summer storms. That is just freaky, and it's creating a huge amount of damage. And we're having flooding everywhere and it's just not normal. And anybody that stands back and says, "Oh no, don't worry about it, it'll go away," I think is burying their head in the sand.
 
 [01:26:37] Art Bell:  
 So do I. Not to mention the strength of typhoons and science has been looking at some of them that hit my wife's home country the Philippines,
@@ -1306,7 +1306,7 @@ Hello.
 Two quick questions. One is this an appropriate NDE story time? And if so, if not, when will we be doing an NDE show?
 
 [01:50:38] Art Bell:  
-Well, I'll do lots open lines, so don't worry about that.
+Well, I'll do lots of open lines, so don't worry about that.
 
 [01:50:42] Caller 4 (Trey):  
 Excellent. Now for the real question.
@@ -1509,7 +1509,7 @@ Yeah, I apologize. I'm on Highway 5 driving down the road.
 Oh, okay.
 
 [02:04:03] Caller 7 (Renee):  
-I got a question for your guest, Joe. Joe, you said you mentioned that you remote viewed them building the pyramids. Did you see how they move those stones?
+I got a question for your guest, Joe. Joe, you said you mentioned that you remote viewed them building the pyramids. Did you see how they moved those stones?
 
 [02:04:20] Art Bell:  
 Okay. Thank you. He's obviously in and out of cell service.
@@ -1734,7 +1734,7 @@ And when to come back to it, and I do that quite frequently. And usually, what I
 All right, Joe. The program is ending. I can't control it. We're out of time. I can't believe it. I could go on and on and on and on. So, do you have a website? Anything you'd like to promote? Do it.
 
 [02:16:24] Joseph McMoneagle:  
-Yeah, I really like to promote the Monroe Institute. I teach remote viewing here. It's one of the best places in the world to come learn about remote viewing. Not just learning about monitoring, viewing, and analysis, and that sort of thing, judging, but actually knowing when you walk away that you have actually remote viewed. So,
+Yeah, I'd really like to promote the Monroe Institute. I teach remote viewing here. It's one of the best places in the world to come learn about remote viewing. Not just learning about monitoring, viewing, and analysis, and that sort of thing, judging, but actually knowing when you walk away that you have actually remote viewed. So,
 
 [02:16:47] Art Bell:  
 In other words, if they're interested, Joe, they can get hold of the Monroe Institute and they can begin following up themselves.
