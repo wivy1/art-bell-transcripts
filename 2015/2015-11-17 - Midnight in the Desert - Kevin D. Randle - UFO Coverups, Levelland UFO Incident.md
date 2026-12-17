@@ -1540,55 +1540,55 @@ I know, but there's one of those things we were talking about the technological 
 [02:20:45] Art Bell:  
 They didn't at all. Hello there, in Vancouver, you're on the air with Kevin. Vancouver, going once.
 
-[02:20:55] Caller 15:  
+[02:20:55] Caller 15 (Howard):  
 Art?
 
 [02:20:56] Art Bell:  
 Yes, there you are.
 
-[02:20:58] Caller 15:  
+[02:20:58] Caller 15 (Howard):  
 I am listening to you on KXL 101 out of Portland, Oregon.
 
 [02:21:04] Art Bell:  
 That's the way to do it. Thank you.
 
-[02:21:06] Caller 15:  
+[02:21:06] Caller 15 (Howard):  
 I have a question for Kevin there.
 
 [02:21:11] Art Bell:  
 Sure.
 
-[02:21:12] Caller 15:  
+[02:21:12] Caller 15 (Howard):  
 I'd like to talk to him about the Maury Island incident in 1947. It occurred about a week before the Kenneth Arnold sighting.
 
 [02:21:21] Kevin D. Randle:  
 Allegedly occurred before the Kenneth Arnold sighting.
 
-[02:21:24] Caller 15:  
+[02:21:24] Caller 15 (Howard):  
 I know a lot of researchers seem to dismiss this. There were a few you know shady characters involved in that investigation. But I do know that two Air Force officers died in that investigation.
 
 [02:21:39] Kevin D. Randle:  
 Well, actually, they died as a result of an aircraft accident, and it was only coincidental that they had been to Oregon to meet with Kenneth Arnold and E. J. Smith, who was the airline captain, who had seen a number of UFOs on July fourth, and they met with Crisman and Dahl in Arnold's hotel room. So I'm very familiar with the case, and I am among those who dismisses it.
 
-[02:22:07] Caller 15:  
+[02:22:07] Caller 15 (Howard):  
 Okay. Well, I do know this. I know that in Kelso, Washington, where that B-25 crashed, there is a museum there today, and you know a little city museum, and they have parts of that aircraft that crashed, and they also have pieces of the slag that dropped from one of those UFOs. There were six donut shaped craft that appeared over Harold Dahl's boat, and you know they one of them rained down this material that ended up damaging his boat. It killed their dog. It badly burned his son. And
 
 [02:22:50] Kevin D. Randle:  
 You're aware, of course, the son denies this.
 
-[02:22:54] Caller 15:  
+[02:22:54] Caller 15 (Howard):  
 No, I wasn't aware of that, but I do know that to this day they still have pieces of that slag, and there's still a ton of it on the bottom of the Puget Sound.
 
 [02:23:04] Kevin D. Randle:  
 Well, George Earley, who lives in Oregon, has done a did a great deal of work and investigation on this case, and so I would think of him as the authority on it, and he did a number of articles for the old UFO magazine. If you can dig those up, that would be a good place to take a look for information on that case. I did something in I think the book Alien Mysteries and Coverups that came out a couple of years ago about the Maury Island case, based on a lot of what George Earley had found and other information. Interestingly enough, I think it was Crisman who had written a letter to Ray Palmer, who was the editor of Science Fiction magazine and started the Shaver mystery stuff. And Crisman claimed that he had been in the caves where the Deros lived in when he served in the military during the Second World War.
 
-[02:23:59] Caller 15:  
+[02:23:59] Caller 15 (Howard):  
 That was kind of the problem. That was what I think discredited the entire thing.
 
 [02:24:07] Kevin D. Randle:  
 That helped discredit it. But if I would bow to George Earley's expertise on this case because he spent a lot of time looking into it.
 
-[02:24:17] Caller 15:  
+[02:24:17] Caller 15 (Howard):  
 Okay, well I certainly thank you for your opinion.
 
 [02:24:19] Art Bell:  
