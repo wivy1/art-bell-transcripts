@@ -2513,4 +2513,4 @@ All right, we're out of time, David. That's it.
 Well, thank you, Art. I appreciate it. I wish you. I wish you good luck in Egypt when you go. And thank you for bearing with me with my audio problem.
 
 [02:42:01] Art Bell:  
-Have a safe trip back, David. Okay, take care. All right, that's it, folks. From the High Desert tomorrow night, Professor Michio Kaku from New York University, a theoretical physicist. It'll be a good night.
+Have a safe trip back, David. Okay, take care. All right, that's it, folks, from the High Desert. Tomorrow night, Professor Michio Kaku from New York University, a theoretical physicist. It'll be a good night.
