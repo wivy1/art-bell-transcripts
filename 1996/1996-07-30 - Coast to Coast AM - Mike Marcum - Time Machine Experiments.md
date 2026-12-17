@@ -1233,7 +1233,7 @@ My guest is Madman Marcum. His plans have increased exponentially. In fact, a lo
 [00:40:41] Unknown Speaker 1:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[00:42:06] Ross Mitchell:  
+[00:42:06] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:31] Art Bell:  
@@ -2352,7 +2352,7 @@ Now, Michael, you listen to this. You're listening to the CBC Radio Network. Sta
 [01:21:50] Unknown Speaker 4:  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
-[01:22:31] Ross Mitchell:  
+[01:22:31] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 one eight hundred six one eight two five five east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:23:28] Art Bell:  
@@ -2774,7 +2774,7 @@ Okay.
 [01:41:12] Art Bell:  
 Madman Marcum is my guest. We will be back.
 
-[01:41:25] Ross Mitchell:  
+[01:41:25] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [01:42:10] Art Bell:  
