@@ -629,7 +629,7 @@ Okay, and you mean by the glyphic symbols that would be found in Mesoamerican py
 Mm-hmm.
 
 [00:50:23] Linda Moulton Howe (recording):  
-And that's where that cross that's made of ovals crossing each other. That would be an example.
+And that's where that cross that's made of ovals crossing each other... that would be an example?
 
 [00:50:31] Paulina Zelitsky (recording):  
 That's an example. That's correct. And this type of cross is called American cross. And we find it in Cuba in a variety of caves all around the island. They are very ancient. They are pre-Columbian, thousands of years before Columbus. And so, though, you know, Cuba has submerged three times. Cuba. History of formation of island.
@@ -644,7 +644,7 @@ Yes,
 And in caves under water around the island, the American cross has been found carved.
 
 [00:51:11] Paulina Zelitsky (recording):  
-Yes, another symbol, the other cosmic type depiction. Yes, and you find it in Cuban caves around the island. Really, not only in the south, but also in the north. And those caves are underwater caves. Yes, and just one cave I know of, an Isle of Youth, is on land that has this type of symbol as well.
+Yes, another symbol, the other cosmic type depiction. Yes, and you find it in Cuban caves around the island. Really, not only in the south, but also in the north. And those caves are underwater caves. Yes, and just one cave I know of in Isle of Youth is on land that has this type of symbol as well.
 
 [00:51:40] Linda Moulton Howe (recording):  
 And when archaeologists have studied the carvings in the caves on Cuba, have they been able to match those symbols and those glyphs to any other pre-existing known language?
@@ -659,7 +659,7 @@ Now, after hearing about the symbol of crossed ovals and mysterious lettering, I
 We've got a link up right now.
 
 [00:53:21] Linda Moulton Howe:  
-Go to the headlines page and scroll down to the top story, and there you will also see some photographs that Paulina Zelitsky sent me. Now I also found a more complicated cross oval symbol in Assyrian hieroglyphics. That's there, and I sent both of those symbols to Paulina Zelitsky for comment, and she emailed back two color photographs that she had taken inside a Cuban cave, that included yet a different cross symbol, which you can see in my `Earthfiles.com` report. She said that her photographs are from Cuban caves that scientific community people believe belong to what they call the Sea People. Now, how would an ancient Minoan symbol end up a half mile down amid other apparent megalithic structures off the western tip of Cuba? I took that question to the editor in chief of Ancient American magazine, Frank Joseph. Frank has studied the end of the Bronze Age, around 1200 BC, which is 3,200 years ago. And after we come back from this upcoming break, Art, we will learn why he thinks that the oval cross could link to Atlantis and astonishing new scientific evidence that a global catastrophe did happen in 1200 BC.
+Go to the headlines page and scroll down to the top story, and there you will also see some photographs that Paulina Zelitsky sent me. Now I also found a more complicated crossed oval symbol in Assyrian hieroglyphics. That's there, and I sent both of those symbols to Paulina Zelitsky for comment, and she emailed back two color photographs that she had taken inside a Cuban cave, that included yet a different cross symbol, which you can see in my `Earthfiles.com` report. She said that her photographs are from Cuban caves that scientific community people believe belong to what they call the Sea People. Now, how would an ancient Minoan symbol end up a half mile down amid other apparent megalithic structures off the western tip of Cuba? I took that question to the editor in chief of Ancient American magazine, Frank Joseph. Frank has studied the end of the Bronze Age, around 1200 BC, which is 3,200 years ago. And after we come back from this upcoming break, Art, we will learn why he thinks that the oval cross could link to Atlantis and astonishing new scientific evidence that a global catastrophe did happen in 1200 BC.
 
 [00:54:53] Art Bell:  
 Oh man, here we go. All right. Oh my God, what a story, Linda. All right, stay right there. So Greek-like hieroglyphics, Greek-like hieroglyphics underwater inscriptions underwater on the stuff we've been talking about. They've got it with cameras. That's the big news. We'll be right back.
