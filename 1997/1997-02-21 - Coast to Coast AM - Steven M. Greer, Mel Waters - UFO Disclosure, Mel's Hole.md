@@ -2953,9 +2953,7 @@ Yeah. Right. Well, I was wondering about how much does 15 miles of fishing line 
 I have no idea. I'm just letting that sucker go down. I have not.
 
 [02:41:44] Caller 36 (Terry):  
-What
-
-If you've already hit the bottom and you got a pound of fishing line on it?
+What if you've already hit the bottom and you got a pound of fishing line on it?
 
 [02:41:48] Mel Waters:  
 That's right.
