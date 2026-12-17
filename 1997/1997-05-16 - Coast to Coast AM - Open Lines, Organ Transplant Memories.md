@@ -40,7 +40,7 @@ All right, Mark. Mark, I hear your radio on again.
 Honey, turn it down, please.
 
 [00:15:44] Art Bell:  
-Must have a little rubber or thing on it where it bounces back there.
+Must have a little rubber thing on it where it bounces back there.
 
 [00:15:47] Caller 1 (Mark):  
 I just handed my wife the radio. I can't believe I got through to you. I wanted her to hear it.
@@ -1074,7 +1074,7 @@ Oh yeah, it's not impossible, but it's too too. Well, what's the right word is f
 Oh, exactly. Too brought of it, you know, a thing to happen.
 
 [01:13:07] Art Bell:  
-I don't believe in those kinds of coincidences. Thank you very much. Yes. Oh, exactly. This is such an incredible story, and what it suggests really has got to rock you back for a couple of minutes and make you begin to think about about what might be, as opposed to. what we have traditionally believed, right? Wildcard note: First-time caller line. You're on the air. Hi.
+I don't believe in those kinds of coincidences. Thank you very much. Yes. Oh, exactly. This is such an incredible story, and what it suggests really has got to rock you back for a couple of minutes and make you begin to think about about what might be, as opposed to. what we have traditionally believed, right? Wildcard line. No, first-time caller line. You're on the air. Hi.
 
 [01:13:40] Caller 15:  
 Hi, Art. I'm calling from Las Vegas.
