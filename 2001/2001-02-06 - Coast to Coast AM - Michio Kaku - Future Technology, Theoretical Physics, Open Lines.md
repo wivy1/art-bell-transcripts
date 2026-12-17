@@ -572,19 +572,19 @@ Well, listen, another gentleman called from Australia just prior to yourself, an
 Well, I think Australia is a very big continent island, and there's very few people here. The chances of Mir hitting someone is less remote than being bitten by a mosquito.
 
 [00:40:24] Art Bell:  
-Are you? Yes, true. Are you familiar with our series, our reality TV series, Survivor?
+Are you... That's true. Are you familiar with our series, our reality TV series, *Survivor*?
 
 [00:40:31] Caller 8 (Ross):  
-Yes, apparently it's going. It went to air last night or the night before in the United States.
+Yes, apparently it's going... It went to air last night or the night before in the United States.
 
 [00:40:36] Art Bell:  
-Oh no! Is it? We're down into I think week three almost here. Coming up on week three, but it was done there in your Australian outback. Are you far from that?
+Oh no! Is it? We're down into, I think, week three almost here. Coming up on week three, but it was done there in your Australian Outback. Are you far from that?
 
 [00:40:45] Caller 8 (Ross):  
 Well, probably about 2,000 miles.
 
 [00:40:47] Art Bell:  
-2,000 miles. That really looks like a an interesting, beautiful, dangerous area.
+2,000 miles. That really looks like a... an interesting, beautiful, dangerous area.
 
 [00:40:53] Caller 8 (Ross):  
 Well, 90% of Australia is really like that.
@@ -593,13 +593,13 @@ Well, 90% of Australia is really like that.
 Is it really?
 
 [00:40:59] Caller 8 (Ross):  
-Yes, there's only about 8 to 10% of arable land, and that's mainly along the coast and on the eastern side in particular. I don't know what your area is, but I understand you're in the desert yourself.
+Yes, there's only about 8 to 10% of arable land. And that's mainly along the coast and on the eastern side in particular. I don't know what your area is, but I understand you're in the desert yourself.
 
 [00:41:13] Art Bell:  
 Well, I am. We don't have a lot of crocodiles here, for example.
 
 [00:41:16] Caller 8 (Ross):  
-Well, up north, when you get to more to the tropics, it becomes sort of like a savanna. Very hot. When it's hot, you just you can hardly breathe, and then you become crocodile bait, I suppose.
+Well, up north, when you get to more to the tropics, it becomes sort of like a savanna, very hot. When it's hot, you just... you can hardly breathe, and then you become crocodile bait, I suppose.
 
 [00:41:28] Art Bell:  
 I think I'll be. Well, I guess that old thing of Crocodile Dundee and so forth is fairly accurate. There really are people like that there, huh?
@@ -617,7 +617,7 @@ Well, that's right. The theory goes, that if they get through the croc, the shar
 All right. Well, listen, I'm going to depend on you for reliable reports on what's going on in Australia, and if Mir does come down there, I want you to talk it down for me. All right?
 
 [00:42:05] Caller 8 (Ross):  
-I certainly will, lad.
+I certainly will, Art.
 
 [00:42:07] Art Bell:  
 All right. Thanks for the call.
