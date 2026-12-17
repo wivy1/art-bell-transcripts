@@ -2065,4 +2065,4 @@ All right. Congratulations, Richard. See you in New York. All right. Good night.
 Bye, Richard. Good night, Art.
 
 [02:51:06] Art Bell:  
-Good night. Richard C. Hoagland, David Wilcock, and there you have it. Well, everybody, see you tomorrow night. And tomorrow night, another advocate of multiple dimensions, the incredible Dr. Michio Kaku. For me, and for all those who help bring this program to you from the High Desert Night Hall.
+Good night. Richard C. Hoagland, David Wilcock, and there you have it. Well, everybody, see you tomorrow night. And tomorrow night, another advocate of multiple dimensions, the incredible Dr. Michio Kaku. For me, and for all those who help bring this program to you, from the High Desert, good night, all.
