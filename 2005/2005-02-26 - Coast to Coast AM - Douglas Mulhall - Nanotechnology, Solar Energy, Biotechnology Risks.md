@@ -22,7 +22,7 @@ Good morning, Art. How you doing, sir?
 Fine.
 
 [00:14:36] Caller 1:  
-At least we got to see what you and Ramona look like. Hey, you got a pretty exotic looking wife.
+At least we got to see what you and Ramona look like. Hey, you got a pretty exotic-looking wife.
 
 [00:14:42] Art Bell:  
 I do indeed.
@@ -55,7 +55,7 @@ It really is.
 And but I really didn't, you know, the Roswell thing. They could have gone. At least their investigators could have gone to the GAO or some place like that.
 
 [00:15:49] Art Bell:  
-Well, they missed so many. Well, they look-they screwed up the Roswell thing. I'm not going to try and apologize for that. They screwed it up. Yeah.
+Well, they missed so many. Well, they look- they screwed up the Roswell thing. I'm not going to try and apologize for that. They screwed it up. Yeah.
 
 [00:15:57] Caller 1:  
 But anyway, at least now when we're talking to you, we get to know your studio. Hey, you got a pretty nice spread there, Jack. You really do.
@@ -148,7 +148,7 @@ My only thing is, I thought it was great. I agree with what you said, and but my
 Well, scientists are kind of close-minded, sir. As a general rule, a lot of them I interview right here are very close-minded about a lot of things. But then, of course, they also put Michio Kaku on, so and he was very good. So I don't know. They put a pretty good mix in there. What do you think? Caller? I guess he's gone. He thought that's all the time I had, but we could have trailed out. Yes, Michio was in there, and he was absolutely excellent. So listen, folks. Again, I beseech those of you who have rained it down with criticism from your informed points of view. Remember, to whom this show was primarily aimed. That would be the great unwashed, who now are a little washed, little at a time, from the high desert. This is Coast to Coast AM. Y'all, listen very carefully now. Our phone numbers are just ever so slightly different for the weekend, and here they are.
 
 [00:23:11] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:53] Art Bell:  
 That's how you do it, folks. Good morning. How you doing? We're talking about the ABC special because that's kind of on everybody's mind, and I definitely had a few things I wanted to say about it. I hope I was clear. And once again, I think the criticism of it is, with the exception of the Roswell piece, totally unfounded. And the people, the informed people who are making that criticism, really should think very hard about who that show was aimed at and count their blessings. Incidentally, top of the hour, Douglas Mulhall will be here, and we'll be talking about nanotechnology and robots. I dearly love the subject of both, as you know, nanotechnology, which seems to be involved in almost everything that is futuristic. Have you noticed that? Most of the scientists that we have on, and many of the, you know, the future tech kind of guys, are all talking about nanotechnology because it relates to so many of their fields, including, of course, robotics. Wildcard line, you're on the air. Top of the morning.
@@ -202,7 +202,7 @@ Yeah, yeah. It was not. It was not something for the hardcore UFO experts who kn
 No, this is the program for them.
 
 [00:26:33] Caller 5:  
-Yeah,
+Yeah.
 
 [00:26:33] Art Bell:  
 And programs like it that are dedicated to this kind of thing. Sure. No, you've hit it exactly.
@@ -256,13 +256,13 @@ Nano needles.
 You know, let me ask him about that. Nano needles. I like the expression, or not like it. Let's see, nano needles. All right, that's good. I'll be sure and ask.
 
 [00:30:12] Caller 6 (Steve):  
-I'm afraid that if that could be done, because I don't know the size of an atom. You know, if
+I'm afraid that if that could be done, because I don't know the size of an atom. You know, if -
 
 [00:30:18] Art Bell:  
 Small.
 
 [00:30:18] Caller 6 (Steve):  
-In relation to
+In relation to -
 
 [00:30:20] Art Bell:  
 Definitely small.
@@ -286,7 +286,7 @@ I'm not familiar with that.
 Oh, you're not. Oh, how could you know about nanotechnology and not gray goo? Shall I explain gray goo to you?
 
 [00:30:44] Caller 6 (Steve):  
-Would you please? I did say
+Would you please? I did say -
 
 [00:30:44] Art Bell:  
 Okay, so-
@@ -307,7 +307,7 @@ Now, do you get it?
 I get it.
 
 [00:31:25] Art Bell:  
-Not only is it. Yeah, there you go. That's scary stuff when it comes to nanotechnology. Just instructed to do two things: reproduce and use everything that you encounter to reproduce with. In other words, consume everything in your path. West of the Rockies, top of the day. Hello. I guess I gave up. First time caller line. You're on the air. Hi.
+Not only is it. Yeah, there you go. That's scary stuff when it comes to nanotechnology. Just instructed to do two things: reproduce and use everything that you encounter to reproduce with. In other words, consume everything in your path. West of the Rockies, top of the day. Hello. I guess I gave up. First-time caller line. You're on the air. Hi.
 
 [00:31:55] Caller 7 (Andrew):  
 Hi, Art. This is Andrew from Wichita, and I had a little bit of information on BTK for you.
@@ -379,13 +379,13 @@ I'm quite well, thank you.
 Just want to take a brief moment and let you know that it's wonderful to have someone on the air who has the fortitude and the strength to endure all the years you have? And about the show, it was superb. It was we couldn't have asked for anything better. It was boldly done, very imaginative. The stories, especially about the B-52 pilots, were superb.
 
 [00:34:04] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:34:05] Caller 8:  
-And along with Dr. Michio Kaku,
+And along with Dr. Michio Kaku -
 
 [00:34:10] Art Bell:  
-You're. I mean, sir, you are so correct. And yet, you should have seen the avalanche of complaints. Many of them, I might add, from people in ufology about how the program was shallow and it. And damn it, I didn't learn one new thing. And as though it was going to be revelatory to a ufologist. None of them, it seems like, understood who this was aimed at and what you could deliver to these folks at any given time. They did a wonderful job. All the things you just talked about, and so much more.
+You're - I mean, sir, you are so correct. And yet, you should have seen the avalanche of complaints. Many of them, I might add, from people in ufology about how the program was shallow and it. And damn it, I didn't learn one new thing. And as though it was going to be revelatory to a ufologist. None of them, it seems like, understood who this was aimed at and what you could deliver to these folks at any given time. They did a wonderful job. All the things you just talked about, and so much more.
 
 [00:34:43] Caller 8:  
 Oh yes, I was listening to a radio program here locally back in 1976, or actually 1976. It was Ed Busch, and he had a scientist from NASA at that time by the name of Alan Schuessler, who made an example of the very thing Dr. Michio Kaku did as well, and that was 30 years ago. So can you imagine someone who's been listening to this and following this for over 30 years, for 30 years later, to hear a scientist in today's world from a university in New York who's teaching these theories to a class 30 years later, Alan Schuessler said, "Not only did they know that the shortest distance between two points was a warped line, but also that they had on their drawing boards a craft that could take us to the nearest star and back on one cabin supply of air." And that was in 1976. About fell out of the chair when I heard that.
@@ -394,7 +394,7 @@ Oh yes, I was listening to a radio program here locally back in 1976, or actuall
 I appreciate your call, sir. Thank you.
 
 [00:35:48] Caller 8:  
-Have a wonderful evening,
+Have a wonderful evening.
 
 [00:35:49] Art Bell:  
 And you too. So there you go. Some people apparently waiting in the wings to at least agree with that. I was really astounded at the short-sightedness of some people in just heaping the criticism on that, and believe me, most of it came from inside ufology, as you might expect, and for the reasons that I just articulated. What I'm surprised about is that some of those in the discipline weren't smart enough to know. I don't know what the network was doing. What it meant that it was a first step. That it was going to the general public, not a symposium of people they stand in front of and talk about the latest UFO news. East of the Rockies, you're on the air. Hi.
@@ -451,7 +451,7 @@ We'll shorten it and call it the pound.
 Okay. All right.
 
 [00:37:35] Art Bell:  
-Well,
+Well -
 
 [00:37:35] Caller 9 (Dane):  
 You got cats.
@@ -517,7 +517,7 @@ Yes.
 I didn't see a bit of aluminum in them weather balloons floating up there.
 
 [00:38:42] Art Bell:  
-Well, I've had you're right. I've had the opportunity, thank you, to interview Jesse Marcel Jr. And he described a lot of things that he was able to touch pieces that his dad brought home and all the rest of it, and again, you know, here's what I've sort of always considered. Jesse Marcel, senior, was a man who knew what he was seeing. He wasn't a one of the unwashed. He was a military officer who would know exactly what he was seeing, and he said it was a UFO. And I believe there was a general who, at first, said indeed they had captured a flying disc. Right, that was the headline, and that in fact was the press release. Only later was it turned into a weather balloon or whatever, Project Mogul or you know, in later years, whatever. But two men who would have known what they were seeing said that they had a UFO. No, I thought the program dismissed the whole Roswell thing entirely too quickly. First time caller line, you're on the air. Hi.
+Well, I've had you're right. I've had the opportunity, thank you, to interview Jesse Marcel Jr. And he described a lot of things that he was able to touch pieces that his dad brought home and all the rest of it, and again, you know, here's what I've sort of always considered. Jesse Marcel, senior, was a man who knew what he was seeing. He wasn't a one of the unwashed. He was a military officer who would know exactly what he was seeing, and he said it was a UFO. And I believe there was a general who, at first, said indeed they had captured a flying disc. Right, that was the headline, and that in fact was the press release. Only later was it turned into a weather balloon or whatever, Project Mogul or you know, in later years, whatever. But two men who would have known what they were seeing said that they had a UFO. No, I thought the program dismissed the whole Roswell thing entirely too quickly. First-time caller line, you're on the air. Hi.
 
 [00:39:51] Caller 11:  
 Hi there, Art. How you doing today?
@@ -538,16 +538,16 @@ Good morning to you.
 Good morning.
 
 [00:41:19] Caller 12 (Sharon):  
-I'm a first time caller, and I've been listening to your show, and I really like it.
+I'm a first-time caller, and I've been listening to your show, and I really like it.
 
 [00:41:24] Art Bell:  
 Well, thank you.
 
 [00:41:25] Caller 12 (Sharon):  
-And
+And -
 
 [00:41:26] Art Bell:  
-No, turn your radio off. That's a first time caller.
+No, turn your radio off. That's a first-time caller.
 
 [00:41:29] Caller 12 (Sharon):  
 Turn my radio off.
@@ -634,7 +634,7 @@ Yeah, something like that.
 Well, maybe there's not as much difference between you and your son as you think. What he refers to as the force may well be the same God you've served all these years. Who knows? Speaking of forces, coming up in a moment, we're going to talk about the newest, the latest, perhaps the most dangerous, or the most helpful force in the entire world. That would be nanotechnology. If you're new to it, if you haven't heard about it, then stay right where you are because it'll be very informative. It's not science fiction, but it's science, and it's beginning to unfold right in front of our eyes. You'll learn all about it in a moment.
 
 [00:44:51] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:32] Art Bell:  
 Rocking the night away. My guest coming up in a moment is Douglas Mulhall. He's going to be talking about nanotechnology. He sent an article along, published in the Seattle Post February 24th. So, a brand new article, and I'm going to read it to you because it should frame the discussion tonight perfectly. It says, as in medicine, our skill at creating technology is outpacing our ability to grasp its ethical application. This time, the gap between ingenuity and morality is on the battlefield. We are all but ready now to build robots to fight our wars, but far from prepared to resolve the cadre of attendant ethical questions. Science fiction has a way of becoming more science than fiction. Decades ago, Isaac Asimov wrote, "I, Robot." Today, the Pentagon's Future Combat Systems project is spending, get this, folks, $127 billion to create artificial intelligence warriors. According to a recent New York Times study, these silicon soldiers will at first be remote controlled, but over time they'll be endowed with increasing autonomy. It's perfectly logical to put machines at risk before humans, clearing minefields, performing guard duty in hostile locales. But if war can be fought virtually without loss of human soldiers' lives, it could jumble the entire strategic and political calculus of war. After all, the cataclysms at Hiroshima, Nagasaki, not long ago, establish the acceptable cost in enemy lives, even enemy civilians, to be paid for sparing the lives of American troops. Won't wars without casualties, at least on our side, be more alluring? Or will the chilling prospects of automated legions of fearless, bloodless, soulless killing machines have the same sobering effect that the devastation of Hiroshima and Nagasaki had, driving us to pursue peace in the face of a new kind of unacceptable war? In a moment, Douglas Mulhall, stay right there. Douglas Mulhall is a leading nanotechnology journalist, an award-winning documentary filmmaker, and broadcast executive. Douglas has also led at least one other life as a pioneer in scientific research.
@@ -666,7 +666,7 @@ And we'd better wake up and smell the coffee. And now we have the conservative e
 Well, this program tends to lead, you know, in a lot of areas.
 
 [00:51:05] Douglas Mulhall:  
-Exactly,
+Exactly.
 
 [00:51:05] Art Bell:  
 To find out about things years before they appear in mainstream press. But that's that almost goes back to last hour in a way.
@@ -753,7 +753,7 @@ Douglas, what is it that's allowing all of this to begin taking off the way it i
 Right. Well, Art, it comes back to this thing of convergence. What it started out with was something known as the scanning electron microscope that has actually been around for decades, and it was really one of the first things that allowed us to see down to the molecular level by bombarding an object with electrons and then basically taking a picture of those electrons and translating that into a television image. So that's what let us actually see, but what it didn't really let us do too much was to push things around. And then someone came along with an invention known as the atomic force microscope. And the atomic force microscope, and some people, I even find this hard to believe myself, even though I've said it so many times. They actually have a cantilever on them that is a physical thing that bounces along a surface and is so sensitive that it can sense something as small as a single atom when it goes over it. Now what happens is when that cantilever moves up and down, a laser reflects off the top of it and records those movements, and you can then translate those movements into a picture. It's basically it's that simple. I mean, it's a lot more complicated than that because then it has to be translated by software into a real picture that we can understand. So here you have this convergence of first of all being able to cut something small enough, this cantilever that can actually go over a single atom, then the laser being sensitive enough to you know actually figure out how much it's moving, and then translating all of that into a television picture. That took a whole bunch of technologies coming together.
 
 [01:04:14] Art Bell:  
-Okay,
+Okay.
 
 [01:04:15] Douglas Mulhall:  
 And that's what happened.
@@ -774,7 +774,7 @@ That is correct.
 Douglas, hold it right there. We're at the bottom of the hour. This is your world ahead, folks. You do well to listen very carefully to this morning's show. I'm Art Bell.
 
 [01:06:52] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:34] Art Bell:  
 Actually, it's very difficult to overstate the case for nanotechnology and how it will affect our lives. Really is. If you were to be able to see the full effect of a matured nanotechnological world, it would have perhaps very little resemblance to what's around you right now. Very little indeed. This is something you really might want to read more about, since it's right in front of all of us. Our Molecular Future is one of the books. Our Molecular Future: How Nanotechnology, Robotics, Genetics, and Artificial Intelligence Will Transform Our World, and also The Calcium Bomb: The Nanobacteria Link to Heart Disease and Cancer. Now, once again, Douglas, welcome back. Maybe we should understand as a technology how quickly nanotechnology is now advancing. Are there any obvious barriers or walls? I'm sure there are some ahead, but any that seem impossible from today's point of view?
@@ -921,7 +921,7 @@ Well, let's say that you had a house painted with solar paint. How would you col
 And that comes into the power management aspect because
 
 [01:20:20] Art Bell:  
-Yes,
+Yes.
 
 [01:20:21] Douglas Mulhall:  
 That has been one of the big problems. And the nice thing about nanoscale these nanoscale crystals that they're using is that they can not only absorb the energy, but they can also transmit it universally across each other.
@@ -938,7 +938,7 @@ But interestingly enough, one of the things that has come along is called the in
 I'm not clear on how the decentralized management works yet.
 
 [01:23:03] Douglas Mulhall:  
-Right. Well, one of the problems is
+Right. Well, one of the problems is -
 
 [01:23:05] Art Bell:  
 Unless you know, I mean, the sun is always shining somewhere in the world.
@@ -965,13 +965,13 @@ Do you have any idea of the dollars that we're talking about?
 Well, that's one of the huge advantages. As this, and by the way, people will become more and more independent of the grid. The grid will be used for certain energy-intensive uses, but more and more people will start to become independent. I'll give you a concrete example of that. If you have a car that's painted with solar cells,
 
 [01:25:10] Art Bell:  
-Yes,
+Yes.
 
 [01:25:10] Douglas Mulhall:  
 And those solar cells can recharge the fuel cells,
 
 [01:25:14] Art Bell:  
-Yes,
+Yes.
 
 [01:25:14] Douglas Mulhall:  
 Then your service station just wave it goodbye because you're not going to need it anymore. So that's an example of going off the grid.
@@ -995,7 +995,7 @@ That's incredible.
 Because nanotechnology is making all of the appliances in the houses, all the computers and televisions and everything else, super efficient. It's what Amory Lovins has been talking about for the last 20 years. So you have, and you see it happening with flat screen televisions as opposed to these big, you know, VCRs that we've got all. Sorry, all these cathode ray tubes that we have all over the place. So you're seeing exponential increases in energy efficiency.
 
 [01:26:11] Art Bell:  
-There is no question about it. I operate here in a very small room, and I originally had three monitors in here-you know, regular old monitors-and you could put your hand on top of them. Try it at home if you have a monitor, folks. And I'll tell you right now,
+There is no question about it. I operate here in a very small room, and I originally had three monitors in here - you know, regular old monitors - and you could put your hand on top of them. Try it at home if you have a monitor, folks. And I'll tell you right now -
 
 [01:26:27] Douglas Mulhall:  
 Fry an egg.
@@ -1004,7 +1004,7 @@ Fry an egg.
 Ah, you could fry an egg. Yeah, all that heat coming up, and it used to make this room so hot I just couldn't stand it. I replaced it with flat screens, with LCD flat screens, and you can put your hand above those, and you can barely feel just a little bit of warmth. The difference is incredible. All right, Douglas, hold on-we're at the top of the hour. You're listening to the world that is directly ahead, everybody. This is for real. This is not science fiction. This is science that's right in front of us, and it will change the world. I'm Art Bell.
 
 [01:28:38] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:20] Art Bell:  
 Imaginary lovers, they're like, well, more flexible imaginary friends.  That's quite an announcement here on Coast to Coast AM. First time, here it comes: nanotechnology paint or a new kind of solar collection. This is a big announcement, Douglas. When might the commercial product actually become available, or is it already?
@@ -1034,7 +1034,7 @@ Well, we are here, and I think the more people that know about this and the dema
 God, that is really exciting.
 
 [01:31:00] Douglas Mulhall:  
-It is
+It is.
 
 [01:31:01] Art Bell:  
 That is exciting, and not in the far distant future, but you know, like next year.
@@ -1055,13 +1055,13 @@ It's actually- it's just unbelievable news. Are you sure?
 You mean, am I sure that I'm reading it?
 
 [01:31:20] Art Bell:  
-Are you- Well, yes. Well, I'm sure you're reading.
+Are you- Well, yes. Well, I'm sure you're reading it.
 
 [01:31:23] Douglas Mulhall:  
-No, that's exactly why I phoned up the company because when I read this in one newspaper coming out of India, I thought, wait a minute.
+I know. That's exactly why I phoned up the company because when I read this in one newspaper coming out of India, I thought, wait a minute.
 
 [01:31:32] Art Bell:  
-Yeah,
+Yeah.
 
 [01:31:32] Douglas Mulhall:  
 And so I phoned them up, and the you know the president got on the line with me, and he said, yes, everything in the article is accurate. We haven't released the information yet in our own news release, but it is there. And then, of course, I came across the announcement from the University of Toronto that actually came out in January about the solar paint plastics, which, as I mentioned, both of these are based on a very similar technology, which is quantum dots. But so there's already competition going on. And by the way, it's not just these two groups that are involved. I mean, Oxford University in the UK and Berkeley has been working on organic plastics and solar paint for some time now, so this is really breaking out all over the place. But it's wonderful to see the commercial applications, you know, coming to the fore so quickly. And you know, it's like sometimes the night is darkest before the dawn because here we have all of this militarism going on over oil around the world.
@@ -1109,7 +1109,7 @@ Douglas, patents, for example. I mean, is anybody locking down this technology? 
 Yeah, on the contrary, it's burying the patent office. It's interesting. You- It's interesting you should bring this up.
 
 [01:35:29] Art Bell:  
-That's great. Yes,
+That's great. Yes.
 
 [01:35:30] Douglas Mulhall:  
 Because what is happening, and there was just actually an article published on this recently in Forbes, I believe, that the patent office is now falling years behind on processing patent applications, and it's nanotechnology that is driving this flood that is basically drowning the patent office. What we are seeing here, Art, is in front of us a potential collapse of the conventional patents regime on which the industrialized world has based its superiority over the rest of the world, patents have been the foundation on which drug companies, all the high technology companies, have based their dominance. But now we're getting to a situation where not only are there so many inventions coming forward from people, but also artificially intelligent systems are beginning to design machinery that is patentable, and so all of these patents are being thrown into the system. And guess what? All the people who have the intelligence to assess this certainly aren't working for the patent office because they're getting paid a bundle of money to work for the company.
@@ -1118,7 +1118,7 @@ Because what is happening, and there was just actually an article published on t
 I don't even know where to start. When an artificially intelligent idea is patentable, whose name is put on it?
 
 [01:36:47] Douglas Mulhall:  
-Well, probably the guy that invented the
+Well, probably the guy that invented the -
 
 [01:36:51] Art Bell:  
 The artificial intelligence?
@@ -1133,13 +1133,13 @@ Yes, I know, but you can't have the whole patent system collapse, or then you th
 And there is a huge conflict going on right now in the intellectual property community over this. It's called open source, and of course, the best example of that that most people have heard of is what was invented by Linus Torvalds is Linux.
 
 [01:37:20] Art Bell:  
-Yes,
+Yes.
 
 [01:37:20] Douglas Mulhall:  
 Which is one of the big competitors to Microsoft.
 
 [01:37:24] Art Bell:  
-Yes,
+Yes.
 
 [01:37:24] Douglas Mulhall:  
 And what you see there is an open source type of software going out there in the marketplace, and by the way, countries like the all of the municipalities in Germany, or many of them at least, and the whole country of China have basically started kicking out Microsoft and said, "No, thank you. We're going to use this open source stuff because it's so much cheaper." And here's the important thing: when you talk about can benefits still accrue to individual inventors, here's the dividing line.
@@ -1151,19 +1151,19 @@ Well, is the person who invented Linux rich and comfortable in a big mansion som
 Not at all. Torvalds gave it away.
 
 [01:38:00] Art Bell:  
-Well, see now,
+Well, see now -
 
 [01:38:01] Douglas Mulhall:  
 He gets paid as a consultant to help develop it in a way that it serves as the platform.
 
 [01:38:09] Art Bell:  
-Oh, I understand that. I was just wondering if
+Oh, I understand that. I was just wondering if -
 
 [01:38:12] Douglas Mulhall:  
 No, Torvalds isn't rich at all.
 
 [01:38:13] Art Bell:  
-No,
+No.
 
 [01:38:14] Douglas Mulhall:  
 No, he's not, and he just decided that this was a worthwhile thing to do. It's like the guy who invented.
@@ -1217,7 +1217,7 @@ What do you mean borrowing?
 Borrowing means that basically, for example, in software, a lot of lines of software are being taken out of you know programs that have so called patent pending, and are being used in other programs, and so you're getting this huge mix. And if anyone could ever apply patent limitations to every single line of software that had been borrowed and put into another piece of software, the whole system would just collapse on itself because you'd be paralyzed by lawsuits preventing all this software from working.
 
 [01:41:36] Art Bell:  
-Exactly,
+Exactly.
 
 [01:41:37] Douglas Mulhall:  
 It's already becoming unmanageable in a lot of these areas.
@@ -1247,7 +1247,7 @@ Well, though, Douglas, if you were an inventor, and you had just stumbled into s
 But here's the advantage.
 
 [01:44:00] Art Bell:  
-Yeah,
+Yeah.
 
 [01:44:00] Douglas Mulhall:  
 Nanotechnology is going to give the individual inventor, with nanotechnology and artificial intelligence, will be able to bring things to market themselves.
@@ -1265,7 +1265,7 @@ That's true.
 It's in these small industries, and what's happening is that nanotechnology and artificial intelligence and these other technologies that we've been talking about are empowering small guys to compete with the big guys on level ground, and that is good news.
 
 [01:45:13] Art Bell:  
-Well, so I mean that is good news if it is sort of generally true. But
+Well, so I mean that is good news if it is sort of generally true. But -
 
 [01:45:16] Douglas Mulhall:  
 Well, it is happening because look at the number of people that. Yeah, I mean it's not it's no longer the big companies that are employing everybody. Everybody's becoming a contractor. I mean that's where employment generation is happening in America today, and that's being enabled by these kinds of technologies.
@@ -1298,7 +1298,7 @@ I think you're right, Art. I think that we're going to run into a robber baron s
 Douglas, how quickly will the problem begin in earnest?
 
 [01:47:47] Douglas Mulhall:  
-Well, I think that you know you're already seeing it because
+Well, I think that you know you're already seeing it because -
 
 [01:47:50] Art Bell:  
 Oh no, I knew you were going to say that, but I meant really in earnest. In other words, if we're on the cusp, apparently of this giant cliff that most people don't even see coming, called nanotechnology.
@@ -1307,22 +1307,22 @@ Oh no, I knew you were going to say that, but I meant really in earnest. In othe
 Well, here's what the forecasts have been from people like Eric Drexler and Ray Kurzweil and Vernor Vinge and other people who are really into creating this stuff.
 
 [01:48:12] Art Bell:  
-Yes,
+Yes.
 
 [01:48:12] Douglas Mulhall:  
 Basically, definitely within 30 years, we're going to see a major, major change, and a lot of people have said anywhere starting from 10 years to 30 years. So there's that argument, but it's not a hundred years.
 
 [01:48:27] Art Bell:  
-Well, but then there’s the announcement about next year too. Next year,
+Well, but then there’s the announcement about next year too. Next year -
 
 [01:48:31] Douglas Mulhall:  
-Exactly
+Exactly.
 
 [01:48:31] Art Bell:  
 For the paint or whatever. All right, hold it right there. We're at a break point. Douglas Mulhall is here, and we're discussing the next world in a way. I'm Art Bell, and this is Coast to Coast AM.
 
 [01:50:48] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:30] Art Bell:  
 The night is not as it would seem. Some music just fits me like a blanket. Good morning, everybody. Douglas Mulhall is here, and we're talking about a whole new world, nanotechnology, and it really is that. This is astounding, and you must admit that we have covered the positive side of nanotechnology almost to a joyful point. In fact, conversion of our entire electric system in America, an announcement made just now on this program about a product developed that will make the current solar panels look like brutish monsters. Now, I do have a rather inexplicable affinity for the dark side, as you know. I admit that, and I have withheld any questions that might take one to the dark side. But every power that exists on the face of the Earth, nuclear power, well, any kind of power you want to talk about, any big power, has a very positive side and a very negative side. We can cure cancer with some kinds of radiation, and we can kill people with some kinds of radiation. And so it shall be, no doubt, with this incredible science that's now upon us, coming upon us right now. Nanotechnology. It will have a bright side, and it will have a negative side. In a moment, I'm going to ask about the other side. I think Douglas has done a spectacular, spectacular job of addressing the upside of nanotechnology, the potential benefits. Some of them just maybe a year away. I mean, there's no question about it. It's got a gigantic upside. But something as powerful as the rearrangement of molecules and machines, that duplicate machines and things so small you can't even. I mean, that's gigantic power, a monstrous power. It's like nuclear power, and nuclear power has you know a plus side and a negative side. And what is the negative side of nanotechnology?
@@ -1373,7 +1373,7 @@ Douglas, why did they drop dead?
 They suffocated. Now, I have to really emphasize something here.
 
 [01:55:45] Art Bell:  
-Yes,
+Yes.
 
 [01:55:45] Douglas Mulhall:  
 This was a huge number of nanotubes that was put in this room, and you would never see that in any manufacturing facility or in real life. But what they were trying to do-
@@ -1466,7 +1466,7 @@ And get energy.
 That's right.
 
 [02:00:50] Douglas Mulhall:  
-Okay,
+Okay.
 
 [02:00:50] Art Bell:  
 Well, and so gray goo would do what?
@@ -1484,7 +1484,7 @@ Nanobots.
 Nanobots, a gray goo things in his hand. And oops, dropping it, and then I picture the floor in front of him slowly radiating out, turning gray, and until it's enveloping first his house, then the city, then the state, then the world.
 
 [02:01:35] Douglas Mulhall:  
-Yeah,
+Yeah.
 
 [02:01:35] Art Bell:  
 Okay.
@@ -1499,7 +1499,7 @@ We do.
 Yeah, you get all these infestations. You get grasshopper invasions and all kinds of things with these hugely rapid developments of very nasty things.
 
 [02:01:51] Art Bell:  
-Yes,
+Yes.
 
 [02:01:52] Douglas Mulhall:  
 AIDS is another example.
@@ -1520,7 +1520,7 @@ Yeah, but the technologists are arguing that that simply is not feasible.
 Why not?
 
 [02:02:14] Douglas Mulhall:  
-Actually,
+Actually -
 
 [02:02:14] Art Bell:  
 In other words, why? How would it burn out?
@@ -1541,7 +1541,7 @@ Does he explain why?
 Well, basically, I think he does a very good job of saying, for the same reason that it hasn't happened in nature, because you always get these counterbalancing forces that come up as a sort of environmental immunity to these things before they get totally out of control. But before they get totally out of control, they can still do a lot of damage, and there is no understating the risk from that type of thing. And in the short term, that risk is translated into another kind of gray goo, and that kind of gray goo is what Ray Kurzweil has been talking about as the main risk, and that is engineered viruses.
 
 [02:03:29] Art Bell:  
-Yeah,
+Yeah.
 
 [02:03:30] Douglas Mulhall:  
 Engineered viruses we think pose one of the greatest risks long before gray goo ever comes along in the form that you've just been talking about, because engineered viruses can be done by small numbers of individuals with relatively primitive technologies, and that's where the short-term risk really lies.
@@ -1565,7 +1565,7 @@ Surely you're not in favor of no controls and no oversight.
 Oh, on the contrary, I think we're going to have to develop a very, very powerful regime that operates quite broadly, and the problem that you run into with that immediately is the Big Brother syndrome.
 
 [02:05:24] Art Bell:  
-Yes,
+Yes.
 
 [02:05:24] Douglas Mulhall:  
 Do we have to have a completely militarized, controlled society in order to prevent this kind of thing from happening?
@@ -1583,7 +1583,7 @@ What are their basic positions and the differences?
 Bill Joy came out with this famous article several years ago now that was one of the most replicated articles in the history of humanity, which is called "Why the Future Doesn't Need Us." And Bill basically said that gray goo is a risk, and there are certain technologies that we just shouldn't go there.
 
 [02:06:35] Art Bell:  
-Yes,
+Yes.
 
 [02:06:35] Douglas Mulhall:  
 That's all there is to it. And Kurzweil is basically saying, should have, could have, would have, ain't going to work because it's going to be done, and we have to learn how to cope with it because somewhere on the planet it's going to happen. And personally, I think that actually Kurzweil's opinion is the realistic outlook on this. And I think that you know he and Bill Joy or the Bill Joys of the world are coming to more and more agreement that it's going to happen, and we've got to have some way to manage the risk. But I don't hear personally, and I've been to the World Futurist Congress. I've heard these guys speak. I've been on the platform with them.
@@ -1595,13 +1595,13 @@ Yes.
 I have yet to hear a cohesive, cogent strategy, especially in the current political situation that we have for actually getting a hold of this, but that brings us around to what I suggested might be a direction in this book, Our Molecular Future, and that is, and it's almost an unthinkable thing because it takes us to a level that we can hardly imagine right now.
 
 [02:07:44] Art Bell:  
-Try me,
+Try me.
 
 [02:07:44] Douglas Mulhall:  
 But I'll just try you out on it. Basically, one of the great things that's coming out of nanotechnology is this self-instructing software that basically is called genetic algorithms, and they operate on a very simple basis. It's called trial and error, and the more fast computing you have,
 
 [02:08:04] Art Bell:  
-Yeah,
+Yeah.
 
 [02:08:04] Douglas Mulhall:  
 The faster you can do trial and error, and eventually you have self-learning systems, and that's what this software is beginning to do today, and that is what is called artificial intelligence, or at least the beginnings of it. It is not self-aware yet, but is certainly learning how to teach itself. Now, the issue becomes:
@@ -1652,7 +1652,7 @@ Well, we explain it more in the book in some depth because I want to emphasize I
 All right, that's exactly what we'll do. Hold on, because it is that time from the High Desert. Instructively, I'm Art Bell.
 
 [02:11:55] Ross Mitchell:  
-Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:37] Art Bell:  
 To the phones we go with Douglas Mulhall in a moment. Guest is Douglas Mulhall, and we're at an interesting juncture here. We are about to take calls for Douglas, and I know there are going to be many. It's been a very serious night of revelations and announcements, and the latest, if I think and I think I understood it correctly, was it to combat the possible oops factor involved in nanotechnology, or even more so, the on-purpose sort of terrorist approach to nanotechnology. In order to combat that, we virtually are going to have to become ourselves part machine. Perhaps eyesight that would see at the molecular level. Perhaps, well, who knows what? All kinds of things, enhancements, as it were, to the human being. Of somebody, unlikely enough, named Smith. That's all I get. Smith in Portland says, "Hey, Art. Oh, I totally volunteer to be enhanced by nano chip implantation now. Better now. Better memory. Better eyesight. Better everything. I'm faster. I'll be more complex. Yes, I want it now." Well, that'll be one, perhaps, person. One person's reaction, but another's might be, if the only defense we have ultimately against the negative side of nanotechnology is becoming ourselves part machine, then well, I know you've read the Bible, Douglas, and I know you know about the beast and 666. What if we are the beast? What if we are the beast?
@@ -1667,7 +1667,7 @@ Stay good and close to the phone for me.
 Has been Stephen J. Gould.
 
 [02:14:57] Art Bell:  
-Yes,
+Yes.
 
 [02:14:58] Douglas Mulhall:  
 And he came up with something known as the theory of punctuated equilibrium, which basically stated that natural systems actually do not evolve slowly, but in fact go through these violent, occasional upheavals that then are followed by long periods of gradual development. But that it is in fact these punctuations in evolution that cause the real changes. And there is a very substantial body of thought being gathered right now that says that we are the next punctuated equilibrium. That this change is not going to occur from an outside so-called natural source, but that we are actually this time the continuation of this natural process by another means. That technology is in fact evolution by other means, and so that this great upheaval that we're in the process of experiencing and causing right now is going to be the Homo sapiens upheaval that causes us to go to the next level. And Art, I just want to say here because I think it's very important, I totally agree with you about the downside risks and the negative problems here. And when we finished Our Molecular Future, we looked at that problem very deeply and said, "How can we help people make this transition from being afraid and not understanding this technology and what it might do to us on the nasty side?"
@@ -1679,7 +1679,7 @@ Yes.
 To the biggest number of people having the broadest possible benefit from it in the shortest possible time, and that is the question that we asked ourselves when we came out of finishing that book, and that took us to this book, The Calcium Bomb, because what we did was we looked across the whole spectrum and we said, "Okay, what is it that has not been solved right now that has been looked at for years and years and years, and that if it was solved could produce the greatest possible benefit for the greatest number of people?" And what we came across was this condition that cuts across almost every major chronic disease on the leading causes of death list.
 
 [02:17:29] Art Bell:  
-Oh yes,
+Oh yes.
 
 [02:17:30] Douglas Mulhall:  
 And that also is endemic in almost everyone who is older, and it is known as calcification. And in really simple terms, it is these calcium phosphate deposits that instead of forming in our bones and teeth, form in all the wrong places in our arteries, in kidney stones, in arthritic joints. It's in a dozen different illnesses, and here's the interesting thing about it: 23,000 research papers in the National Library of Medicine have been written about it. 100 million X-rays and scans are done every year that come across it, and $100 billion is spent on scanning and X-rays that actually find this stuff. The numbers are astonishing, and guess what? For the last 150 years, they've been staring at this stuff. Radiologists stare at it every day on X-rays, and no one has known where it comes from or how to get rid of it. And yet, it cuts across all of these illnesses. And we realized when we saw this and started talking to cardiologists and urologists and radiologists about it, that this was the monster in the closet of modern medicine, because these calcium deposits don't just sit there and clog up your arteries.
@@ -1727,7 +1727,7 @@ So I might have missed. Might have missed that.
 So the long and short of it is this: when they were characterizing this little nanocritter, and by the way, this is an example of a nanoparticle that exists in nature that does a whole lot of harm to us. It does it more slowly,
 
 [02:21:55] Art Bell:  
-Yes,
+Yes.
 
 [02:21:56] Douglas Mulhall:  
 But it still, you know, eventually really gets us.
@@ -1745,7 +1745,7 @@ All right, listen. We need to pepper this with calls. We have people waiting.
 All right, fire away.
 
 [02:22:44] Art Bell:  
-Patiently, first time caller line. You're on the air with Douglas Mulhall. Hello.
+Patiently, first-time caller line. You're on the air with Douglas Mulhall. Hello.
 
 [02:22:48] Caller 13:  
 Yes, Art.
@@ -1757,7 +1757,7 @@ Yes.
 Yeah, you mentioned something earlier about the Borg from Star Trek, and unfortunately, I see that this is the way things would have to move because you couldn't have any free thinking individual controlling the power of nanobots.
 
 [02:23:09] Art Bell:  
-That's an extremely
+That's an extremely -
 
 [02:23:11] Douglas Mulhall:  
 Good question.
@@ -1766,13 +1766,13 @@ Good question.
 Good question.
 
 [02:23:12] Douglas Mulhall:  
-Absolutely,
+Absolutely.
 
 [02:23:13] Caller 13:  
 And what I wanted to bring up is because, you know, you'd have to control everybody's thoughts and actions, and with
 
 [02:23:22] Art Bell:  
-Right, we've got it, sir. We've got it. Hold on and listen. All right,
+Right, we've got it, sir. We've got it. Hold on and listen. All right.
 
 [02:23:26] Douglas Mulhall:  
 And there are two different visions of how this will unfold. One is the Borg total control of everybody, and the other is the rapid branching out of the human species into other species that have varying combinations of this artificial intelligence and human intelligence.
@@ -1805,7 +1805,7 @@ Exactly.
 Yes.
 
 [02:24:44] Douglas Mulhall:  
-You hit the nail on the head,
+You hit the nail on the head.
 
 [02:24:45] Art Bell:  
 Yes.
@@ -1814,7 +1814,7 @@ Yes.
 And so that starts to redefine what we mean by intelligence-by being in one place at the same time, or fifty places at the same time. It's an enormously complex and scary world that we're entering into. But all I'm saying is this:
 
 [02:25:06] Art Bell:  
-Do you
+Do you -
 
 [02:25:07] Douglas Mulhall:  
 You better get ready for it.
@@ -1823,7 +1823,7 @@ You better get ready for it.
 Do you personally look forward to this world?
 
 [02:25:11] Douglas Mulhall:  
-You know,
+You know -
 
 [02:25:11] Art Bell:  
 I think you do.
@@ -1838,7 +1838,7 @@ I hear it in your voice.
 I wake up in the middle of the night.
 
 [02:25:16] Art Bell:  
-Yes,
+Yes.
 
 [02:25:16] Douglas Mulhall:  
 And half of the time I'm thinking, "Oh, this is going to be great," and the other half of the time I'm thinking, "Oh, God, what are we doing?"
@@ -1919,10 +1919,10 @@ That's right, and not only that, but until now, despite all of the problems, we 
 Hey, Douglas. Douglas, look: What happens if we don't move as you've suggested and become, in part, machines ourselves, but instead end up creating a nanotechnological brain superior to the human brain without improving ourselves? What's the likely outcome of that scenario?
 
 [02:28:26] Douglas Mulhall:  
-Well, the likely outcome of that scenario, as Vernor Vinge said, was as soon as we create something that is smarter than ourselves,
+Well, the likely outcome of that scenario, as Vernor Vinge said, was as soon as we create something that is smarter than ourselves -
 
 [02:28:35] Art Bell:  
-Yes,
+Yes.
 
 [02:28:36] Douglas Mulhall:  
 The human era will end. That's what he said. A few.
@@ -1976,7 +1976,7 @@ Have the inventors of this new technology wondered about their safety in the nig
 Good question.
 
 [02:31:09] Art Bell:  
-Well, actually,
+Well, actually -
 
 [02:31:10] Douglas Mulhall:  
 I would.
@@ -1991,7 +1991,7 @@ But here's an example. I think of what we were talking about earlier, Art. This 
 Okay, so you agree the gray goo is technically plausible, right?
 
 [02:31:49] Douglas Mulhall:  
-Well, Eric Drexler would disagree with
+Well, Eric Drexler would disagree with -
 
 [02:31:50] Art Bell:  
 All we need now is somebody willing to give their life to kill a lot of people. It's a good thing we don't have people like that around. Yeah, right.
@@ -2003,7 +2003,7 @@ Well, none of those around, are there?
 Well, I liked your chuckle. It was sort of a resigned, knowing chuckle. Upgrade or die. That's your slogan, Douglas. Hold on, we're at the bottom of the hour. From the high desert, this is Coast to Coast AM. How about it, folks? You ready for Human 4.5? No? Oh, then we'll have to take you over to the trash can. There you go.
 
 [02:34:08] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:34:49] Art Bell:  
 It is, you know, the enormity of the subject and the way it was explained in this morning's program was so elegant that I think a lot of you should make copies of this program and give it to your friends. It would be improper not to understand the magnitude of what's coming directly in front of us, in my opinion. And so this show kind of explains it to my mind in my way of thinking, and in such a way that the average person really can grasp how big this is, how important this is, and what kind of world we have directly ahead of us. It explain. It seemed to explain enough of all that that this would be a prized possession. This program with Douglas, and you would pass it on to your friends so they might understand what's coming. A lot of guests come on, and all they do is plug their book all the way through the program. Douglas hadn't done that, so I'm doing it for him. I can't imagine that you would be hearing this tonight and not need to know more. And obviously, the way to do that would be his books-a couple of really big ones, actually. First one: Our Molecular Future-how nanotechnology, robotics, genetics, and artificial intelligence will transform our world-and The Calcium Bomb: The Nanobacteria Link to heart disease and cancer. These are big ones, and this is a real science. This is not a science fiction. This is science underway now. I guess that's the important thing to understand. Douglas, welcome back. Those books available `Amazon.com` probably and
@@ -2012,7 +2012,7 @@ It is, you know, the enormity of the subject and the way it was explained in thi
 Yeah, you can get them at all the bookstores and also you go to our website. It's `calcify.com`, C-A-L-C-I-F-Y. It's on your site, Art, so people can just click onto it.
 
 [02:36:59] Art Bell:  
-All right,
+All right.
 
 [02:36:59] Douglas Mulhall:  
 And they can go to all those. And just wanted to say just one word about your upgrade or die thing because I thought it was great. You know, in the last hundred years, we've doubled lifespan. It's a phenomenal achievement when you think about it, but we're running up against a wall, and that wall is calcification. Because until we get rid of that, as we age, we're just the body is getting worn out and brittle and breaking up because of these calcium deposits that form, and that's why we targeted that in our latest work because we realize that this is really the thing that cuts across everything else. So for that, that upgrade or die applies very directly to the limitations on our current lifespan as well. The other thing that I wanted to mention is that there are a number of organizations working on this problem that you and I have been talking about tonight about how to handle the downsides and benefit from the upsides. And I just want to mention a few of them. They're all nonprofit organizations. One is the Foresight Institute that does great work. Has been recommended by the New York Times as one of the leading nanotechnology think tanks in the United States. Eric Drexler is the co-founder, along with Christine Peterson. They do great work. I would advise going to their website at `foresight.org`. The other one is the Institute for Accelerating Change, and they have a great conference coming up in September about artificial intelligence and human enhancement. And I would strongly recommend that people pay attention to that because some of the greatest thinkers in this area, talking about the upsides and downsides, are going to be there. And there's also a couple of other organizations that talk about the managing these risks. For example, the Center for Responsible Nanotechnology. So there you have three organizations that are working on these problems that you have very well brought up as serious risks, and what we need is we need people to pay attention to what those organizations are talking about in terms of real ways of managing those risks.
@@ -2030,7 +2030,7 @@ Yes. All right. Let's cover.
 Yeah. Is engineer a virus. I think this is really the area that is the most potentially destructive, and all you need to do is look what we're doing by accident with chickens in Asia to understand that we're even doing it accidentally ourselves without anybody's help.
 
 [02:39:58] Art Bell:  
-Yes,
+Yes.
 
 [02:39:58] Douglas Mulhall:  
 And because these bio labs on a chip are being developed, where you basically have the capability to measure and combine DNA in completely new combinations in very small spaces. You just you know need someone who has the requisite intelligence, and you know you can potentially create a lot of trouble. There's no question about it.
@@ -2048,19 +2048,19 @@ But you understand it with such a cheerful damn voice.
 Well, you know, I mean, what am I going to do, right? Here's another thing, though, Art. You know, when we talk about the risks that humanity poses to itself,
 
 [02:41:22] Art Bell:  
-Yes,
+Yes.
 
 [02:41:23] Douglas Mulhall:  
 We don't very often, you know, talk about the risk from asteroids, or as one of your former guests put it, that we're actually going to be hit by a parallel universe and it's not going to matter anyways. These seem to people to be existential risks, but in fact, they are not. In fact, the more that scientists are looking at these larger natural risks that until now we have not been able to do anything about, the more they realize that the danger, for example, of getting hit by a planet-killing asteroid are a lot better than we originally thought they were as we learn more about what's out there, so the question becomes: Are we going to risk doing ourselves in, or are we just going to sit around and do the same thing and wait until something else does?
 
 [02:42:08] Art Bell:  
-All right, first time caller line, you're on the air with Douglas Mulhall. Hi.
+All right, first-time caller line, you're on the air with Douglas Mulhall. Hi.
 
 [02:42:13] Caller 16 (Jim):  
 Hello.
 
 [02:42:14] Art Bell:  
-Hi,
+Hi.
 
 [02:42:15] Caller 16 (Jim):  
 Jim from Los Angeles on KFI.
@@ -2087,7 +2087,7 @@ Or you would assume the opposite.
 No, there's going to be, and there always has been, inertia resistance to the introduction of new technologies. But here, as you and I talked about earlier in the show, is this fantastic dichotomy where you've actually got the military funding what could end up being the downfall of the oil industry, which is a rather interesting dynamic.
 
 [02:44:16] Art Bell:  
-It is,
+It is.
 
 [02:44:17] Douglas Mulhall:  
 And it's never happened before. But the problem is, as you and I have been discussing, they have no choice because they have to keep up with everybody else. China's doing the same thing.
@@ -2111,7 +2111,7 @@ Welcome, Sadie.
 Thank you. I have a question. Douglas mentioned something in the beginning about nanotechnology redefining what we think about UFOs, and that got me started thinking about what the implications might be for space travel, time travel, especially if physics, the normal laws of physics, don't apply at the nano level.
 
 [02:45:05] Art Bell:  
-But
+But -
 
 [02:45:05] Douglas Mulhall:  
 But the normal laws of physics do apply at the nano level.
@@ -2123,7 +2123,7 @@ There you go.
 But they are different from the laws that govern macro materials. So you have these laws of physics that are the same. But to answer your question, I think that one of the things that nanotechnology may enable us to do is at least get to places like Mars a whole lot faster, and that will be you know the beginning of our capability to really begin to explore the galaxy. So because of these incredibly compact and powerful fuels and new ways of using energy, it can open up a tremendous new era in space travel and really get us away from having to go around the planet in these rapidly outdated space stations,
 
 [02:45:55] Art Bell:  
-Or
+Or -
 
 [02:45:56] Douglas Mulhall:  
 Actually go somewhere.
@@ -2135,13 +2135,13 @@ Or Douglas, if human behavior does not largely change, it might give us a chance
 Well, I've always argued that you know we're really taking a big shot putting everything in one basket, and that's where we are right now.
 
 [02:46:16] Art Bell:  
-Yes,
+Yes.
 
 [02:46:16] Douglas Mulhall:  
 And the sooner that we get away from that, the better off we're going to be.
 
 [02:46:20] Art Bell:  
-All right,
+All right.
 
 [02:46:21] Douglas Mulhall:  
 I agree with you.
@@ -2153,7 +2153,7 @@ East of the Rockies, you're on the air with Douglas Mulhall. Hi,
 Hi. This is Corey calling out of Cincinnati.
 
 [02:46:27] Art Bell:  
-Corey,
+Corey.
 
 [02:46:28] Caller 18 (Corey):  
 And I was just wondering what Douglas thought of how far off we are from seeing nanotechnology used in maybe like browsing the internet in our mind's eye or like
@@ -2231,13 +2231,13 @@ Stole my thunder, but I wonder maybe you'd answer that question. As are you doin
 It's a very interesting point that you brought up because the approach in the United States and the approach in Europe have been completely different. In Europe, what you're seeing with new technologies is the implementation of something called the precautionary principle, and basically, the precautionary principle states: if you can't prove that it isn't really harmful, then you're not going to be able to do it until you can.
 
 [02:49:18] Art Bell:  
-Oh,
+Oh.
 
 [02:49:19] Douglas Mulhall:  
 This has absolutely horrified all of the industries in the United States who have said, "No way, Jose! We're not putting up with that stuff. We're just going to go ahead and do it and see what happens."
 
 [02:49:29] Art Bell:  
-Well, that is what's doing otherwise, isn't it?
+Well, that is what you're doing otherwise, isn't it?
 
 [02:49:33] Douglas Mulhall:  
 So there's been a very radical departure between the U.S. and Europe on how to approach this type of thing, and that's one reason why I just mentioned Art earlier on the program that the U.K. government has turned down the funding for one of these centers because it's starting to become an issue.
@@ -2261,7 +2261,7 @@ Oh, you know what we need? We need a one world control, Douglas.
 Well, on the other hand, Art, let's look at what happened as a concrete example with SARS and the World Health Organization, which I don't think anyone would say that the World Health Organization is a one world mind control organization.
 
 [02:50:48] Art Bell:  
-No,
+No.
 
 [02:50:49] Douglas Mulhall:  
 But they were very effective at getting everyone around the planet to get onto this thing, and they forced the Chinese to open up their system and make it more transparent to tell the world what was really happening there. So that is a good concrete example, and I think that the WHO system bears examination for controlling some of these risks.
@@ -2294,7 +2294,7 @@ In the Middle Ages. It was a very large number. It's not like it hasn't happened
 These things happen. All right, listen, Douglas, buddy. It has been such a pleasure to have you on the air.
 
 [02:52:55] Douglas Mulhall:  
-Well,
+Well -
 
 [02:52:55] Art Bell:  
 You really are. You're something else.
