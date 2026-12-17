@@ -158,7 +158,7 @@ And to you know get to come to this place where very few people that have ever b
 Indeed, I'm looking at McMurdo, and it looks like it's very close to the ocean. How close are you?
 
 [00:13:23] Mike:  
-Ah, not quite spit in distance, but I can see the open water from where I'm speaking to you right now,
+Ah, not quite spitting distance, but I can see the open water from where I'm speaking to you right now,
 
 [00:13:31] Art Bell:  
 You can see the open water.
@@ -1670,7 +1670,7 @@ Yeah, to see if you get any more explosive stories like that.
 It's only funny, believe me. In retrospect.
 
 [02:10:49] Caller 1:  
-I'm sure it is. I just couldn't believe it. I thought, you know, this man's not very bright. I don't think taking all that stuff on top of that. What is it with him? And then it was like you were a whole different person. Want to listen to more? I think he's just human. Must be what it is.
+I'm sure it is. I just couldn't believe it. I thought, you know, this man's not very bright. I don't think taking all that stuff on top of that. What is it with him? And then it was like you were a whole different person when I listened to more. I was like, I think he's just human. Must be what it is.
 
 [02:11:06] Art Bell:  
 I felt like a whole new person. Not much of what was in me anyway. Enough of you. I anything else of great substance?
@@ -2327,7 +2327,7 @@ As does the source of evil in men.
 Well, that's what that free will piece was. But look around you for signs. I mean, flex your hand. How can you do that? Isn't that cool? Is that a miracle?
 
 [02:39:24] Art Bell:  
-Well, I'm too used to it to think of it as a miracle. Now my hand had been unflexible for all my life, and suddenly I could flex it. That would be a miracle.
+Well, I'm too used to it to think of it as a miracle. Now, if my hand had been unflexible for all my life, and suddenly I could flex it. That would be a miracle.
 
 [02:39:34] Caller 10:  
 See, that's the thing. God has put signs all around you. There's signs everywhere. So this sign is. Look, take a look around. And the thing is, I got to throw in one more thing here.
