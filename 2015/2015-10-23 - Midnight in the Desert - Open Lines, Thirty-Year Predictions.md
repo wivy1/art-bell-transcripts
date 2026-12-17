@@ -938,7 +938,7 @@ Well, I'm actually a computer programmer. I'm actually I code at night. Listen t
 You are?
 
 [00:58:57] Caller 10 (Vidiot):  
-I see technology is just a tool like a shovel or a pair of gloves that you know when you apply it can be very effective and change our lives.
+I see technology as just a tool like a shovel or a pair of gloves that you know when you apply it, it can be very effective and change our lives.
 
 [00:59:08] Art Bell:  
 All right,
@@ -1226,13 +1226,13 @@ Take away YouTube ads in between music. Oh, I hate that! Oh my goodness, that'll
 Well, something has to pay for the music, sir.
 
 [01:12:27] Caller 14 (Kurt):  
-Oh, please! Everything going to be free in 30 years? You don't have to pay for nothing.
+Oh, please! Everything's going to be free in 30 years? You don't have to pay for nothing.
 
 [01:12:32] Art Bell:  
 Oh, now I'm going to be the one to say, "Oh, please! Everything's going to be free in 30 years." You don't really believe that, do you?
 
 [01:12:37] Caller 14 (Kurt):  
-Jesus wants everything free. Why you have to pay for anything? The sun free, solar energy, even APS and SRP and Phoenix Electric Company found out about solar. They're trying to charge people that are putting solar panels on the roof. Going to try to charge them for free sun. It's a shame. Everything going to be free.
+Jesus wants everything free. Why do you have to pay for anything? The sun free, solar energy, even APS and SRP and Phoenix Electric Company found out about solar. They're trying to charge people that are putting solar panels on the roof. Going to try to charge them for free sun. It's a shame. Everything going to be free.
 
 [01:12:58] Art Bell:  
 No, no, no, wait, wait, wait, wait, wait, wait.
@@ -1369,7 +1369,7 @@ Holy smokes! Wow. Anyway, my prediction is whether it comes through or not. Mayb
 Right.
 
 [01:23:24] Caller 17 (Lino):  
-And I'd like to see a modern-day KITT. As a blind person, I think that'd be a great thing to have. A Google car? Not so much. I don't know. I don't know if I would trust something like that in ten, fifteen years. Not even. I mean, I don't know. Might get better, or I don't know.
+And I'd like to see a modern-day KITT. As a blind person, I think that'd be a great thing to have. A Google car? Not so much. I don't know. I don't know if I would trust something like that in 10, 15 years. Not even. I mean, I don't know. It might get better, or I don't know.
 
 [01:23:37] Art Bell:  
 You are completely blind.
@@ -1792,7 +1792,7 @@ Lazar, John Lear.
 It would have been December of 2000 when I heard the show with Bob Lazar.
 
 [01:38:14] Art Bell:  
-Yeah, Bob Lazar. People are always asking Bob Lazar on again, but you know he always tells exactly the same story, which is to his credit, and he doesn't add to it. He doesn't embellish it. It's always exactly the same, and I believe every word of it.
+Yeah, Bob Lazar. People are always asking to have Bob Lazar on again, but you know he always tells exactly the same story, which is to his credit, and he doesn't add to it. He doesn't embellish it. It's always exactly the same, and I believe every word of it.
 
 [01:38:32] Caller 21 (Dave):  
 Well, I do, and you know, often times I hear some of the episodes that or some of the shit you had out there, and some of the guys you had on there weren't credible. In fact, there was one that reminds through West Virginia. I was listening to on the radio, and there's a guy that decided he was going to take a helicopter and go down in the middle of the earth, and it just got out. In fact, you get pretty angry when I think with producer put that guy on in place. Although I remember that show, and that was pretty funny.
@@ -1933,7 +1933,7 @@ I'd like to know if you can get Ian Punnett on that on as a guest.
 Ian Punnett is a host.
 
 [01:45:25] Caller 24 (Damon):  
-No, he's not on the show anymore. So I'd like to know if you can get him on as a guest. Ian Punnett.
+No, he's not on the other show anymore. So I'd like to know if you can get him on as a guest. Ian Punnett.
 
 [01:45:31] Art Bell:  
 You know, I kind of doubt it, and I'm going to tell you why, Damon. He left the show because he suffers from tinnitus, rather severe tinnitus, I believe, more commonly known as ringing of the ears, and so I doubt that he would do something like that. But you never know. I mean, something like that is-you know-people are always asking me to be a guest on their show, and I never know how to respond. And I also don't know how to be a guest. In fact, generally, when I have buckled and I've agreed to be somebody's guest, I end up interviewing them as much as they do me because I don't know how to be a guest. Other than the few things that have occurred to me that are supernatural, perhaps in my life, I don't know what to say, and so I end up turning it around and interviewing them, which is really weird. Hello there, you're on the air. It's our first time caller line. Yes. Hello.
@@ -2532,7 +2532,7 @@ Well, you know, we definitely do appreciate running the show. I have been a very
 Have you?
 
 [02:21:13] Caller 35:  
-And I do the best that I can in here for you.
+And I'd do the best that I can in here for you.
 
 [02:21:17] Art Bell:  
 All right, brother. Thank you, and thank you for the call.
@@ -2631,4 +2631,4 @@ It sure will. All right, sir. I'm. You know what? It's unbelievable to me. But t
 All right. Thank you.
 
 [02:25:07] Art Bell:  
-Right. Take care. I don't know what happens to three hours when we do open. When I have a guest, it seems longer. When we do open lines, it's like it's over before it begins. I don't know what to say. All right. Well, everybody in all twenty-five time zones. I hope you have a wonderful weekend, and I hope I do too. A nice, quiet, drama-free weekend is what I'm looking forward to. From the high desert to the world, night all.
+Right. Take care. I don't know what happens to three hours when we do open. When I have a guest, it seems longer. When we do open lines, it's like it's over before it begins. I don't know what to say. All right. Well, everybody in all 25 time zones. I hope you have a wonderful weekend, and I hope I do too. A nice, quiet, drama-free weekend is what I'm looking forward to. From the high desert to the world, night all.
