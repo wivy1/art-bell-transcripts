@@ -50,7 +50,13 @@ You did?
 Yeah.
 
 [00:24:16] Art Bell:  
-Uh-huh. I mean, saying stuff like, "Hey, can you hear this cinder block drop?" Exactly. Nice. I can't. Anyway, what's up, sir?
+Uh-huh. I mean, saying stuff like, "Hey, can you hear this cinder block drop?"
+
+[00:24:21] Caller 1:  
+Exactly.
+
+[00:24:22] Art Bell:  
+Nice. I can't hear you. Anyway, what's up, sir?
 
 [00:24:25] Caller 1:  
 Anyway, I was just getting back to what you're saying about the creation of life. The full story on that, I don't know if you read into it further, but if you were to imagine, basically, there is no stars in the universe, no light. There's just pitch black, and then somebody invents the flashlight. Well, there you go. You can find things. The whole secret behind this inventing life is they want to create a new life form to detect biological warfare agents that have been released onto us.
@@ -116,7 +122,7 @@ Yeah, we've got the doctor cloning in Italy. We've got these scientists making n
 That's right. Yeah, we may have you know interesting things going on, but as long as we're ahead of the other guy, that's all right.
 
 [00:27:02] Art Bell:  
-Yeah, that's right. Thank you. We've got to stay ahead of the Iraqis, right, and the Russians, I guess, and the Chinese, and whoever might do something like this. I really liked Charlie's question here. Life created in a petri dish. He thinks of the entire earth as a petri dish, and all of us as little creations, right? And that we were hobbled so that we wouldn't go traipsing about escaping. How do you hobble us? Well, you take away all the air. That's pretty good, right? After you go up so far, there's no more air, and maybe the good Lord wasn't thinking about rocket ships when he humbled us. I don't know. Interesting stuff, Charlie. East of the Rockies, you're on the air.
+Yeah, that's right. Thank you. We've got to stay ahead of the Iraqis, right, and the Russians, I guess, and the Chinese, and whoever might do something like this. I really liked Charlie's question here. Life created in a petri dish. He thinks of the entire earth as a petri dish, and all of us as little creations, right? And that we were hobbled so that we wouldn't go traipsing about escaping. How do you hobble us? Well, you take away all the air. That's pretty good, right? After you go up so far, there's no more air, and maybe the good Lord wasn't thinking about rocket ships when he hobbled us. I don't know. Interesting stuff, Charlie. East of the Rockies, you're on the air.
 
 [00:27:54] Caller 2:  
 Hello. Hello.
@@ -137,7 +143,7 @@ No, no, no, not a Kissinger. No, not at all.
 Oh.
 
 [00:28:07] Caller 2:  
-Kissinger is not a person, in my opinion, to be trusted because he's the one who brought us détente, which the Soviets own press says was a strategic retreat for the West.
+Kissinger is not a person, in my opinion, to be trusted because he's the one who brought us détente, which the Soviets' own press says was a strategic retreat for the West.
 
 [00:28:17] Art Bell:  
 Yeah.
@@ -191,10 +197,16 @@ Yeah, don't make it past grade A if they're graded.
 What do you think of Charlie's theory that as these scientists claim, they're going to hobble this cell, hobble it so that if it escapes, it dies. So Charlie thinks God hobbled us here on Earth. In other words, we're here, but we can't go out there because there's no air out there, and we don't function well without air.
 
 [00:31:08] Caller 3 (Richard):  
-Well, I'm not sure about air, but we only use ten percent of our brain power, so we may be hobbling ourselves.
+Well, I'm not sure about air, but we only use 10% of our brain power, so we may be hobbling ourselves.
 
 [00:31:16] Art Bell:  
-We're all hobbled. We're a ninety hobbling mess. Ninety percent hobbled, right?
+We're all hobbled.
+
+[00:31:17] Caller 3 (Richard):  
+We're a hobbling mess.
+
+[00:31:19] Art Bell:  
+90% hobbled, right?
 
 [00:31:21] Caller 3 (Richard):  
 That's about it. However, I have a question for you.
@@ -215,7 +227,7 @@ Yes, I do, and that is, you know, there could be ways with intercutting and all 
 Yeah, if they find flag, then what?
 
 [00:32:06] Caller 3 (Richard):  
-Well, there's a better chance, at least maybe ten percent or ninety percent. I'm not sure that man may have been there because yeah.
+Well, there's a better chance, at least maybe 10% or 90%. I'm not sure that man may have been there because yeah.
 
 [00:32:17] Art Bell:  
 But if the smart cells, or combination of cells of those who fake this, taking that side for just a second, thought real hard about it, they'd have just spit out a flag, right? And be lying there on the moon's surface in case anybody looked later.
@@ -320,7 +332,7 @@ Yeah.
 And I'm waiting for him to call, George.
 
 [00:37:24] Art Bell:  
-Oh, gee, me, me, me too. I just can't wait till he calls, sir. I literally count the moments from call to call.
+Oh, gee, me too. I just can't wait till he calls, sir. I literally count the moments from call to call.
 
 [00:37:31] Caller 5 (Carter):  
 It's only I broke the time we had him on for a whole hour. That was one of the all-time classics.
@@ -443,7 +455,7 @@ Had you heard that the tail section was found seven miles away?
 No, I didn't hear that, and I would be happy to look into that. Believe me, I'm sorry. We're out of time. I would be more than happy to look into that. The tail section found seven miles away. Let's talk about the plane that was brought down by the passengers in Pennsylvania. The patriotic people who took that plane down in Pennsylvania, who in my mind will always be as heroic as you can be in this country. They said, "Well, maybe we're going to die, but we're not going to die your way, buddy." And that plane went down, and they did it. All right, we're going to pause at the top of the hour. We're going to be talking about the moon and whether we really went there or not, and we're going to get the perspective from over there, way on the other side of the ocean in Great Britain. I'm Art Bell from the High Desert. This is Coast to Coast.
 
 [00:44:48] Art Bell:  
-Question is more like, did we take a ride, huh? Or were we on their ride, which wasn't to the moon? Who could be talking about that? I've got this very interesting article, and then the one man mentioned in here, Marcus Allen. I've got him from Great Britain. Marcus Allen actually is the British distributor and publisher of the UK edition of Nexus Magazine. Nexus, you probably all know about it, originates from Australia, deals with news and information overlooked, unreported, or even ignored by the mainstream media. Gee, would they do that? Things like hidden history, future science, alternative health issues, conspiracies, and of course UFOs. Marcus has been involved with Nexus in the UK for the past eight years, and Nexus is widely available throughout the USA and Canada. Like so many others, Marcus watched the Apollo moon landings live on TV, and at the time, applauded the apparent success of those missions. It was seven years later, after he had attended a lecture in which he questioned, in which rather, I guess, during the lecture was the whole question was questioned. The question was questioned: validity of the moon landings. Did we or did we not? He decided to carry out his own research and find out. Having worked as a photographer in London in the 1960s, Marcus was able to examine the well-known photographs issued from NASA from a professional viewpoint. He's also researched many other aspects of Apollo, as well as giving public presentations on the subject. Of which he always asks for someone to prove him wrong. To date, he says no one has. He's reluctantly come to the conclusion that it is doubt, some manipulation of the Apollo record, indeed, has taken place.
+Question is more like, did we take a ride, huh? Or were we on their ride, which wasn't to the moon? Who could be talking about that? I've got this very interesting article, and then the one man mentioned in here, Marcus Allen. I've got him from Great Britain. Marcus Allen actually is the British distributor and publisher of the UK edition of Nexus Magazine. Nexus, you probably all know about it, originates from Australia, deals with news and information overlooked, unreported, or even ignored by the mainstream media. Gee, would they do that? Things like hidden history, future science, alternative health issues, conspiracies, and of course UFOs. Marcus has been involved with Nexus in the UK for the past eight years, and Nexus is widely available throughout the USA and Canada. Like so many others, Marcus watched the Apollo moon landings live on TV, and at the time, applauded the apparent success of those missions. It was seven years later, after he had attended a lecture in which he questioned, in which rather, I guess, during the lecture was the whole question was questioned. The question was questioned: validity of the moon landings. Did we or did we not? He decided to carry out his own research and find out. Having worked as a photographer in London in the 1960s, Marcus was able to examine the well-known photographs issued from NASA from a professional viewpoint. He's also researched many other aspects of Apollo, as well as giving public presentations on the subject. Of which he always asks for someone to prove him wrong. To date, he says no one has. He's reluctantly come to the conclusion that it is beyond reasonable doubt some manipulation of the Apollo record, indeed, has taken place.
 
 [00:47:01] Art Bell:  
 Well, all right. I read it to you earlier, but once again from the London Telegraph, that's what got Marcus Allen here tonight. From the London Telegraph, we've got this story, which I think is very, very good. It indicates that a very large telescope in Chile is going to point itself toward the moon, and they're going to actually look for the artifacts that man is said to have left when he quested on the moon, courtesy of NASA. If that really happened, if it really happened as they say, as we saw, I too saw on television man step on the moon. I saw that the way everybody else did. Marcus Allen, not the football guy. Welcome.
@@ -470,7 +482,19 @@ Where are you? London?
 Just south of London, about thirty miles south of London.
 
 [00:48:10] Art Bell:  
-Another wonderful, actually, it's wonderful day like that in British Isles. Most people like days like that in British Isles. Do you? Always good. I see. We get used to it. Dreary, foggy, rainy. It's a wonderful day.
+Another wonderful, actually, it's wonderful day like that in British Isles. Most people like days like that in British Isles. Do you?
+
+[00:48:18] Marcus Allen:  
+Always good.
+
+[00:48:19] Art Bell:  
+I see.
+
+[00:48:21] Marcus Allen:  
+We get used to it.
+
+[00:48:22] Art Bell:  
+Dreary, foggy, rainy. It's a wonderful day.
 
 [00:48:26] Marcus Allen:  
 Well, basically, if you can't take a joke, you shouldn't be living here.
@@ -503,13 +527,13 @@ Well, one of the reasons is that NASA recently announced that it was going to co
 Yes.
 
 [00:49:42] Marcus Allen:  
-To finally put to rest these strange rumors that NASA had not been one hundred percent truthful about its Apollo moon landing program.
+To finally put to rest these strange rumors that NASA had not been 100% truthful about its Apollo moon landing program.
 
 [00:49:55] Art Bell:  
-Yeah, I laughed a lot about that actually, and
+Yeah, I laughed a lot about that actually.
 
 [00:49:57] Marcus Allen:  
-We all fell about.
+And we all fell about it.
 
 [00:49:58] Art Bell:  
 Oh, of course, yeah.
@@ -545,10 +569,10 @@ Now at that point, quite a lot of school teachers started to contact NASA and sa
 Now, right now in this generation, we know, for example, it would be nothing to fake that. I mean, it would be nothing to fake it. I mean, Hollywood these days could make a moon landing, frankly, look more real than what you and I saw on television. They could do that today, no sweat at all.
 
 [00:52:26] Marcus Allen:  
-Well, in fact, Hollywood have done exactly that. They can make it
+Well, in fact, Hollywood have done exactly that.
 
 [00:52:29] Art Bell:  
-Look better.
+They could make it look better.
 
 [00:52:30] Marcus Allen:  
 Yeah, it's called Apollo 13, and we all know that was done in Hollywood. In fact, Ron Howard, the director, said it was all made in Hollywood. Now, if anybody has seen that film, that's the one with starring Tom Hanks.
@@ -656,10 +680,10 @@ Balloon-like,
 Sort of balloon. Well, that's how they would appear.
 
 [00:55:42] Art Bell:  
-They appear that way,
+They appear that way, yes.
 
 [00:55:43] Marcus Allen:  
-Yes. Yeah, if they weren't made of basically fiberglass, if you can imagine a fiberglass shell fitting over you, that's what the spacesuit is. So it's not very flexible. Oh no, you can make joints that move. Yes.
+Yeah, if they weren't made of basically fiberglass, if you can imagine a fiberglass shell fitting over you, that's what the spacesuit is. So it's not very flexible. Oh no, you can make joints that move. Yes.
 
 [00:56:00] Art Bell:  
 So that's why they have such a hard time with construction up there.
@@ -692,16 +716,22 @@ So the only question is, did we get men there or not?
 That's that. That's the key question.
 
 [00:58:56] Art Bell:  
-All right. Then
+All right, then.
 
 [00:58:56] Marcus Allen:  
-We get men to the moon now. Yes, physically you could put a man. Maybe they weigh 150 pounds. It's not particularly heavy. Yeah, physically they could be got there. The point is, could they get there and come back alive?
+Could we get men to the moon? Now, yes, physically you could put a man. Maybe they weigh 150 pounds. It's not particularly heavy. Yeah, physically they could be got there. The point is, could they get there and come back alive?
 
 [00:59:14] Art Bell:  
 Yeah, that is the question.
 
 [00:59:15] Marcus Allen:  
-Okay, what is the showstopper of space? What will prevent this happening? And this is possibly the key to it all: radiation. Okay. Now, radiation, we know, is lethal. At certain types of radiation, are lethal to humans.
+Okay, what is the showstopper of space? What will prevent this happening? And this is possibly the key to it all: radiation.
+
+[00:59:26] Art Bell:  
+Okay.
+
+[00:59:27] Marcus Allen:  
+Now, radiation, we know, is lethal. At certain types of radiation, are lethal to humans.
 
 [00:59:36] Art Bell:  
 Correct.
@@ -1330,10 +1360,10 @@ Yes, indeed. But that was with Earth gravity. Yes. In other words, on the moon, 
 One sixth is the usual figure.
 
 [01:32:49] Art Bell:  
-One sixth the gravity. So their presumption was that the craft would be very much more controllable in one sixth the gravity than it was on Earth.
+One sixth the gravity. So their presumption was that the craft would be very much more controllable in one sixth the gravity than it was on Earth. I got that right?
 
 [01:32:58] Marcus Allen:  
-I guess right. Certainly, mean, one-sixth gravity would not have nearly as much of an impact as Earth gravity does. But in order to practice that, because this is something else, one has to take into account that all the known activities, everything that was going to happen on any part of the mission, would have been practiced well in advance. Like today, if you're going to fly in your jumbo jet, you're going to hope that the pilot of your jumbo jet has practiced in his simulator what he does when all four engines cut out at 30,000 feet.
+Certainly, yes. I mean, one-sixth gravity would not have nearly as much of an impact as Earth gravity does. But in order to practice that, because this is something else, one has to take into account that all the known activities, everything that was going to happen on any part of the mission, would have been practiced well in advance. Like today, if you're going to fly in your jumbo jet, you're going to hope that the pilot of your jumbo jet has practiced in his simulator what he does when all four engines cut out at 30,000 feet.
 
 [01:33:30] Art Bell:  
 I always hope that.
@@ -1510,7 +1540,13 @@ The moon rocks.
 The moon rocks. Yeah. The astronauts.
 
 [01:42:41] Art Bell:  
-Yeah. The moon rocks. Let's talk about the moon rocks. Okay. Moon rocks. Brought back moon rocks. How many pounds?
+Yeah. The moon rocks. Let's talk about the moon rocks.
+
+[01:42:43] Marcus Allen:  
+Okay. Moon rocks.
+
+[01:42:44] Art Bell:  
+Brought back moon rocks. How many pounds?
 
 [01:42:46] Marcus Allen:  
 840 pounds.
@@ -1552,10 +1588,10 @@ It's kind of strange. You didn't ever hear much about that.
 Well, no, we didn't. There's an interesting story behind that, actually. Well, first of all, yes, 840 pounds of moon rocks. That is what we are told has been returned from the moon.
 
 [01:43:22] Art Bell:  
-Yeah.
+Yeah. Where is it?
 
 [01:43:22] Marcus Allen:  
-Where is it? Where are these moon rocks?
+Where are these moon rocks?
 
 [01:43:26] Art Bell:  
 That's a lot of rocks.
@@ -1603,10 +1639,10 @@ And the answers were, to be honest, they were ambiguous. Now, what happened was 
 Grams.
 
 [01:45:13] Marcus Allen:  
-Crushed rock. Yes. Grams of crushed rock.
+Crushed rock. Yes.
 
 [01:45:16] Art Bell:  
-Now wait a minute. I remember seeing the astronauts picking up objects and putting them in little carriers. Remember that in the video?
+Grams of crushed rock. Now wait a minute. I remember seeing the astronauts picking up objects and putting them in little carriers. Remember that in the video?
 
 [01:45:26] Marcus Allen:  
 Absolutely. Absolutely. Yes, I remember that. And there was one rock that was supposed to be. I think it was Apollo 17. It was called the Genesis Rock. This is what we came for. As Schmitt picks up this rock off the ground,
@@ -1615,10 +1651,10 @@ Absolutely. Absolutely. Yes, I remember that. And there was one rock that was su
 I recall that utterance. Yes.
 
 [01:45:43] Marcus Allen:  
-And yes, they got large lumps of rock. Now, so 840 pounds is the total allegedly returned on these six Apollo missions. So,
+And yes, they got large lumps of rock. Now, so 840 pounds is the total allegedly returned on these six Apollo missions.
 
 [01:45:51] Art Bell:  
-Where are the rocks?
+So where are the rocks?
 
 [01:45:53] Marcus Allen:  
 At Houston.
@@ -1780,10 +1816,10 @@ It would be the same as Earth.
 As an Earth rock.
 
 [01:57:14] Marcus Allen:  
-Then you go back
+Then you go back to the ancient moon.
 
 [01:57:15] Art Bell:  
-To the ancient moon. I always wondered. I always wondered about that, Marcus, and that's the only difference they could find.
+I always wondered. I always wondered about that, Marcus, and that's the only difference they could find?
 
 [01:57:21] Marcus Allen:  
 It's the only one I've ever been able to identify or read about, which indicates that maybe they came from another planet. But there are so many other areas around which indicate that we can find things on this planet, ten billions of years old. I mean, rocks in Greenland are billions of years old.
@@ -1798,7 +1834,7 @@ And they're on the surface. You can go and hack them off with your little archae
 I suppose
 
 [01:58:08] Marcus Allen:  
-It's not really answering the point that are the rocks from the moon vastly different, and are the rocks that have been examined actually from another planetary body, I.e., the moon? It's in dispute. It's not 100 percent, and which is one of the reasons I say I don't think the rocks prove it, because one has to take into account one other factor: the Russians. We all know were trying to get to the moon, and they did with unmanned craft.
+It's not really answering the point that are the rocks from the moon vastly different, and are the rocks that have been examined actually from another planetary body, i.e., the moon? It's in dispute. It's not 100%, and which is one of the reasons I say I don't think the rocks prove it, because one has to take into account one other factor: the Russians, we all know, were trying to get to the moon, and they did with unmanned craft.
 
 [01:58:39] Art Bell:  
 Correct.
@@ -1981,7 +2017,7 @@ If you ever tried getting back into your car when it's been parked in hot sun fo
 Oh yeah.
 
 [02:13:12] Marcus Allen:  
-You switch on the air conditioning, and after a few minutes, it's comfortable, and you can go about your business. In space, naturally, you your spacecraft has an atmosphere inside it. It's very nice atmosphere, so you can breathe. Or you're wearing a spacesuit. But most of the time, if you're traveling to the moon, you're going to be traveling in what's called the shirt-sleeved environment of the CSM, the Command Service Module, but that is affected by the sun, and we have heard the phrase "barbecue mode," whereby the spacecraft is rolled continuously, so it's heated evenly on all sides, just like a barbecue spit would do.
+You switch on the air conditioning, and after a few minutes, it's comfortable, and you can go about your business. In space, naturally, your spacecraft has an atmosphere inside it. It's very nice atmosphere, so you can breathe. Or you're wearing a spacesuit. But most of the time, if you're traveling to the moon, you're going to be traveling in what's called the shirt-sleeved environment of the CSM, the Command Service Module, but that is affected by the sun, and we have heard the phrase "barbecue mode," whereby the spacecraft is rolled continuously, so it's heated evenly on all sides, just like a barbecue spit would do.
 
 [02:13:50] Art Bell:  
 Yes.
@@ -2011,7 +2047,13 @@ Well, that would be the obvious solution, but because space is a vacuum, the hea
 Well, okay. So where does the heat go?
 
 [02:15:20] Marcus Allen:  
-I don't know. Oh. Now, the answer in terms of how one can anticipate it is that the heat is dumped into a water reservoir. And if you
+I don't know.
+
+[02:15:21] Art Bell:  
+Oh.
+
+[02:15:22] Marcus Allen:  
+Now, the answer in terms of how one can anticipate it is that the heat is dumped into a water reservoir. And if you
 
 [02:15:35] Art Bell:  
 Yeah, but the water then would get warmer and warmer to the point where it gets warmer and warmer to the point where there was no longer any heat exchange, and then you'd cook.
@@ -2089,7 +2131,7 @@ Yeah.
 What did you think about that?
 
 [02:18:24] Marcus Allen:  
-My immediate reaction was the headline, but the fist has landed. I'm thinking, okay, guys. Yes, if you go poking somebody with a Bible, which is a holy book, either you're going to respect it, and you're going to, you know, if somebody says, "Would you swear on the Bible? That's what we have to do when we go to court. We swear we will tell the whole truth, etc., etc. And we swear on the Bible because it is believed that we will tell the truth if we do so. Maybe the astronaut in question, Buzz Aldrin, objected to this. Maybe. Decided that.
+My immediate reaction was the headline, but the fist has landed. I'm thinking, okay, guys. Yes, if you go poking somebody with a Bible, which is a holy book, either you're going to respect it, and you're going to, you know, if somebody says, "Would you swear on the Bible?" That's what we have to do when we go to court. We swear we will tell the whole truth, etc., etc. And we swear on the Bible because it is believed that we will tell the truth if we do so. Maybe the astronaut in question, Buzz Aldrin, objected to this. Maybe. Decided that.
 
 [02:19:03] Art Bell:  
 Maybe. Maybe a lot of other things too. You know, a lot of the astronauts who've come back have had real serious problems-problems with their marriages, problems with drinking, problems with-I mean, real problems in life. Yeah. You know, everybody else problems, but they've had a disproportionate number of these problems, and a lot of people think that it's because they've had to live the lie.
@@ -2221,10 +2263,10 @@ That is correct. When I was asked by the journalist who wrote the article, Rober
 Absolutely.
 
 [02:25:01] Marcus Allen:  
-So, to take a photograph of a lander on the moon, at some point, I'm going to have to say, "Okay, what I'm looking at is what is real, or what I'm looking at is not real." If we can show a photograph taken on the moon, whether it's by an Earth-based telescope, as this article was talking about, one in
+So, to take a photograph of a lander on the moon, at some point, I'm going to have to say, "Okay, what I'm looking at is what is real, or what I'm looking at is not real." If we can show a photograph taken on the moon, whether it's by an Earth-based telescope, as this article was talking about-
 
 [02:25:21] Art Bell:  
-Chile,
+One in Chile.
 
 [02:25:22] Marcus Allen:  
 In Chile, it's a fairly new telescope, or it was taken, or a picture taken from an orbiting unmanned craft. Now, there's an interesting point here because in 1994, NASA launched the Clementine satellite,
@@ -2233,10 +2275,10 @@ In Chile, it's a fairly new telescope, or it was taken, or a picture taken from 
 Right,
 
 [02:25:38] Marcus Allen:  
-And that contained 1990s technology. It was part, actually, of the Star Wars program
+And that contained 1990s technology. It was part, actually, of the Star Wars program development.
 
 [02:25:45] Art Bell:  
-Development, right? Cheaper, faster, all that stuff.
+Right? Cheaper, faster, all that stuff.
 
 [02:25:47] Marcus Allen:  
 Cheaper, faster, brilliant bullets, all those things. And it was sent to the moon, and it was supposedly rephotographing the lunar surface in visible light, infrared, ultraviolet light, and we've seen some of the images from it. And I thought, oh goody, you know, 1990s technology. Yeah, we can probably see something pretty small on the lunar surface because spy satellites can pick out human beings on Earth from space.
@@ -2479,10 +2521,10 @@ Therefore, you would expect to see damage on the film, and you don't. And the ot
 Almost none.
 
 [02:40:51] Marcus Allen:  
-Well, most professional photographers might say 75, 80 percent.
+Well, most professional photographers might say 75%, 80%. I would say no.
 
 [02:40:56] Art Bell:  
-I say no. Oh, you mean really? Under those conditions, I would say almost none.
+Oh, you mean really? Under those conditions, I would say almost none.
 
 [02:41:02] Marcus Allen:  
 Well, this is what we're expected to believe occurred on the lunar surface with the Apollo astronauts. They had a camera with those limitations, and they took brilliant photographs. I contend those photographs were taken on the training and simulation exercises on Earth.
@@ -2554,10 +2596,10 @@ And so it has caused them. I mean, nobody would argue with that. We all know wha
 Yeah, it all sort of.
 
 [02:44:05] Art Bell:  
-You know, that's wrong. It wasn't even hush hush. It was just not there. It was
+You know, that's wrong. It wasn't even hush hush. It was just not there.
 
 [02:44:08] Marcus Allen:  
-Not talked about.
+It was not talked about.
 
 [02:44:09] Art Bell:  
 Yeah, it was not talked about. Now you're quite correct. West of the Rockies, you're on the air with Marcus Allen in Great Britain. Hello,
@@ -2599,10 +2641,10 @@ Went around right in near Earth orbit.
 Yep.
 
 [02:45:06] Caller 12 (Tom):  
-Needless to say, with eight Earth stations, somewhere in Spain, Azores, Arizona, Australia, it would mean that all eight stations-and there were civilians that work at these stations-not
+Needless to say, with eight Earth stations, somewhere in Spain, Azores, Arizona, Australia, it would mean that all eight stations-and there were civilians that work at these stations-
 
 [02:45:20] Art Bell:  
-Even to mention the Russian.
+Not even to mention the Russian observations.
 
 [02:45:21] Caller 12 (Tom):  
 Right, and they would all have to be involved. And then, even more importantly, in 1968, I was at a communication base in Italy, outside of Pisa, called Coltano. It's a communication. I was installing a communication system, and that's when they landed. If you remember, August of '68. There were communication, and by the way, we were able to pick up the direct feed from NASA. There were no delays; it was the actual feed, and we had communication specs. There were maybe three, four of them who taped every second of that actual launch. And in fact,
