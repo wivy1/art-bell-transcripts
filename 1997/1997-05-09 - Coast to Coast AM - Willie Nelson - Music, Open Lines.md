@@ -203,7 +203,7 @@ Yeah.
 What do you think about that? I mean, how do you feel about that?
 
 [00:16:39] Willie Nelson:  
-Do you? Well, I I believe in that a hundred percent. I think that's the only thing that makes sense. The, you know, we all go into school out here. This is a university, and we're in we're in a rather low grade at the moment. Hopefully, we'll graduate to higher grades. But right now, everyone is going to, and everyone is in a different grade. So as you progress and as you learn your lessons, I think you progress and you go on to other and do other things and become a better person or a better spirit wherever. But I do believe in reincarnation.
+Do you? Well, I I believe in that a hundred percent. I think that's the only thing that makes sense. The, you know, we all are going to school out here. This is a university, and we're in we're in a rather low grade at the moment. Hopefully, we'll graduate to higher grades. But right now, everyone is going through, and everyone is in a different grade. So as you progress and as you learn your lessons, I think you progress and you go on to other and do other things and become a better person or a better spirit wherever. But I do believe in reincarnation.
 
 [00:17:13] Art Bell:  
 I thought you might. I do too. I'm real concerned about the level of the grade level, as you pointed out, that we're at right now. You know, there's a lot of. Seems like there's not much reverence for life out there anymore, and it's getting to be less, not more. A lot of blank-eyed kids out there committing crimes, and you know, one of my favorite examples is when somebody used to go in to rob a Seven Eleven or something. They'd go in with a gun, say, "Give me your money," and the guy'd give him the money and put in a bag. He'd go run, get a car, and take off. Now they go in with a gun to rob Seven Eleven, say, "Give me your money," and they get the money and shoot the guy in the head as an afterthought and get in car and drive away.
@@ -1002,7 +1002,7 @@ It is my home, but it's a
 Bus. Ah ha! Here's a question for you by fax. Please ask Willie what drew him to the part in the film made about the American skydiving champion stranded in Russia. Did you do a movie about that? Something called Coming Out of the Ice.
 
 [00:59:49] Willie Nelson:  
-Yeah, with John Savage. It was a movie for I think CBS Television, and it was several years ago. And did that up in Finland.
+Yeah, with John Savage. It was a movie for I think CBS Television, and it was several years ago. And we did that up in Finland.
 
 [01:00:01] Art Bell:  
 Finland,
@@ -1011,7 +1011,7 @@ Finland,
 Yeah.
 
 [01:00:03] Art Bell:  
-That's I was in Finland about a year ago. That's a really interesting part. What was your impression of that part of the world?
+That's I was in Finland about a year ago. That's a really interesting part. What's your impression of that part of the world?
 
 [01:00:11] Willie Nelson:  
 Oh, I love it. It's beautiful. I like all of that area up there.
@@ -1518,7 +1518,7 @@ Well, here's what I think. I we agree the change is going on, but I don't know i
 Well, I agree. I would agree with that a hundred percent. But I think what we were doing is a natural reaction. So the world, the earth itself, is taking a natural reaction to us. I think every few million years, the world has to, you know, to get rid of the folks and start all over again because we don't know how to handle it. Yeah. We haven't we haven't figured out how to treat the earth as a living entity, and we keep treating it like it was a you know piece of dead meat that you can do whatever you want to do to. And the earth is a big living thing, and all it has to do is belch a couple of times, and yeah, there's eight million people gone.
 
 [01:18:06] Art Bell:  
-Yeah, and we're gone. That's right. No, that's exactly right. And I'm afraid some of it might come from organized religion, you know, because some people interpret the Bible to mean that we can do whatever we want, that we have dominion over everything, and if we feel like concreting over everything around, no problem. Go ahead and and concrete and do whatever you want to do, and that's that's our right somehow or another. And I think that's just a sort of a misinterpretation. So I think you're right. I think we probably been around a few times before and booted away. Look, we're coming to the top of the hour, Willie. I got a five hour show, but it's four o'clock in the morning back there.
+Yeah, and we're gone. That's right. No, that's exactly right. And I'm afraid some of it might come from organized religion, you know, because some people interpret the Bible to mean that we can do whatever we want, that we have dominion over everything, and if we feel like concreting over everything around, no problem. Go ahead and and concrete and do whatever you want to do, and that's that's our right somehow or another. And I think that's just a sort of a misinterpretation. So I think you're right. I think we've probably been around a few times before and booted away. Look, we're coming to the top of the hour, Willie. I got a five hour show, but it's four o'clock in the morning back there.
 
 [01:18:46] Willie Nelson:  
 So
