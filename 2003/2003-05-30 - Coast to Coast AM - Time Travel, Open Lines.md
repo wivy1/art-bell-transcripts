@@ -455,7 +455,7 @@ That doesn't sound too good.
 No, it's not. It's not fun.
 
 [00:39:41] Art Bell:  
-All right. So the next time somebody out there wishes for an abduction, they should remember this lady's story. A lot of people have called up saying, " Oh, I wish I'd be abducted. I wish they'd take me. Let them take me." Well, how'd you like to end up with a couple of bright spots in your brain and constant headaches? From you, might want to be very careful about that. Wildcard line, you're on the air. Good morning.
+All right. So the next time somebody out there wishes for an abduction, they should remember this lady's story. A lot of people have called up saying, "Oh, I wish I'd be abducted. I wish they'd take me. Let them take me." Well, how'd you like to end up with a couple of bright spots in your brain and constant headaches? From you, might want to be very careful about that. Wildcard line, you're on the air. Good morning.
 
 [00:40:07] Caller 5 (Charlie):  
 Hello, Art.
@@ -738,7 +738,7 @@ Oh, I most certainly did.
 What were the results?
 
 [00:51:52] Art Bell:  
-The results were very specific. In other words, well, the actual results were not specific, and that it is not yet found. However, Ed Dames told me where the cane was. It was in a Footlocker, and actually, it's entirely possible we're looking for an aunt of mine who may have received a Footlocker after my father's passing, in which it is said that cane is contained. Now, we're searching for her now to have her look for exactly that. So there's no end result yet. In other words, we haven't reached her, and we don't know. But it's very much pointing in that direction. And when I told my mother about the remote viewing, she said, " Oh, contact Aunt." I won't give her name. And so that's the stage we're at now. We haven't found it yet because we haven't found her. But we're looking.
+The results were very specific. In other words, well, the actual results were not specific, and that it is not yet found. However, Ed Dames told me where the cane was. It was in a Footlocker, and actually, it's entirely possible we're looking for an aunt of mine who may have received a Footlocker after my father's passing, in which it is said that cane is contained. Now, we're searching for her now to have her look for exactly that. So there's no end result yet. In other words, we haven't reached her, and we don't know. But it's very much pointing in that direction. And when I told my mother about the remote viewing, she said, "Oh, contact Aunt." I won't give her name. And so that's the stage we're at now. We haven't found it yet because we haven't found her. But we're looking.
 
 [00:52:47] Caller 7 (Joe):  
 Well, it sounds like it may work.
@@ -768,7 +768,7 @@ I would agree exactly with that sentiment. His what he was discussing was so int
 Yeah.
 
 [00:55:00] Art Bell:  
-I and and but yet he was, I, I'm going to just say what I think. I think that he really wanted to say all this and explain it to us as his belief system, which would have been a much more interesting way to do it. Instead, he sort of presented a never-ending series of quotes from researchers and so forth to sort of lead us down that path without saying, " Here's what I believe."
+I and and but yet he was, I, I'm going to just say what I think. I think that he really wanted to say all this and explain it to us as his belief system, which would have been a much more interesting way to do it. Instead, he sort of presented a never-ending series of quotes from researchers and so forth to sort of lead us down that path without saying, "Here's what I believe."
 
 [00:55:24] Caller 8 (Michael):  
 Right. Right.
@@ -786,7 +786,7 @@ What about you? Well, what criterion would you lay down to say, aha, the hand of
 Well, first of all, I wouldn't start at the other end of the macrocosmic. universal scale on the origin of the universe to do it. I would do as we do in science. We take the Einsteins of science. We key in on them, and we see what we can learn from them.
 
 [00:56:32] Art Bell:  
-Yeah, but there's always this possibility of terrible error. I mean, hindsight is 2020. As we look back at giant events in the world, it's very easy to say God intervened. You know, after Ronald Reagan said, " Tear down that wall," or any other major event in history. It's you know 2020 hindsight, right?
+Yeah, but there's always this possibility of terrible error. I mean, hindsight is 2020. As we look back at giant events in the world, it's very easy to say God intervened. You know, after Ronald Reagan said, "Tear down that wall," or any other major event in history. It's you know 2020 hindsight, right?
 
 [00:56:52] Caller 8 (Michael):  
 No, no, no. Here's my point. If we look at the methodology, for example, Noah, Abraham, Moses, Elijah, and Jesus Christ. Okay, you got five big ones. You got about the same thing on the scientific side. How do these men differ in their approach to God than the average theologian or professional preacher? Very, very different. They were in no sense professional theologians, and it's like asking an electrician to critique the Einstein's two theories of relativity.
@@ -1115,7 +1115,7 @@ Well, I'm a first time caller, and I've been waiting so.
 Well, I don't want to. Here you are. You're on the air. So now's the time.
 
 [01:16:26] Caller 12:  
-Okay. Well, I want to address the question that you posed to the guest that was on last night. You asked him, " Did time exist before the Big Bang?"
+Okay. Well, I want to address the question that you posed to the guest that was on last night. You asked him, "Did time exist before the Big Bang?"
 
 [01:16:38] Art Bell:  
 Right.
@@ -1130,7 +1130,7 @@ Right.
 And I think we can answer that by you know using inductive and deductive logic. If you imagine pure empty space in a vacuum, the kind that you'd find like in your TV set, the tube of it, and if you add now the element of time, this space will start to curve, and before it reaches the point of infinite curvature, it will start to break up like foam. This occurs around ten the minus thirty-first power.
 
 [01:17:18] Art Bell:  
-But wait, in empty space, if we are to imagine before there was anything before God or whoever they were produced as Big Bang, there's only space. There is no objects. Right. Therefore, there is no ability for man or alien or anybody to measure time. So there couldn't really be time. The only way you could have time is if you have at least two objects that are moving with respect and relationship to each other. So you could measure that movement and say, " Aha, time passes. Things change."
+But wait, in empty space, if we are to imagine before there was anything before God or whoever they were produced as Big Bang, there's only space. There is no objects. Right. Therefore, there is no ability for man or alien or anybody to measure time. So there couldn't really be time. The only way you could have time is if you have at least two objects that are moving with respect and relationship to each other. So you could measure that movement and say, "Aha, time passes. Things change."
 
 [01:17:51] Caller 12:  
 Well, see, you're absolutely right. But now we're just going to assume that the element of time exists, and if we do allow this, then that space will start to curve, and it'll start to curve in on itself. Before it reaches the point of infinite curvature, it will start breaking up.
@@ -1700,7 +1700,7 @@ Well, that you no more suspicious than I was. Believe me, I thought I was gettin
 Well, yeah.
 
 [01:49:35] Caller 18 (Steve):  
-I'm not. I'm not a far out character, you know. At any rate, they told me that these people have been in communication with me since I was five years old. And I, they asked me if I had any recollection of anything like that, and I told them that I used to go out at night, in the middle of the night, and just stare at the stars when I was a little boy, and I would see myself traveling amongst the stars. And the girl looked at me and said, " Your dream is going to come true." And when she looked at me and said that, her eyes got five times as big as they were before, and they were this green colored, like a cat's eye. And at the moment I saw those eyes, she said to me, " If you could only see your eyes right now, you would understand."
+I'm not. I'm not a far out character, you know. At any rate, they told me that these people have been in communication with me since I was five years old. And I, they asked me if I had any recollection of anything like that, and I told them that I used to go out at night, in the middle of the night, and just stare at the stars when I was a little boy, and I would see myself traveling amongst the stars. And the girl looked at me and said, "Your dream is going to come true." And when she looked at me and said that, her eyes got five times as big as they were before, and they were this green colored, like a cat's eye. And at the moment I saw those eyes, she said to me, "If you could only see your eyes right now, you would understand."
 
 [01:50:22] Art Bell:  
 Bette Davis eyes.
@@ -1712,7 +1712,7 @@ I know about that, but anyway,
 Great big eyes.
 
 [01:50:29] Caller 18 (Steve):  
-They took me out and asked me if I was interested, and of course I was. And they took me out in the middle of the night into fields with the cameras, and they put a camera on my chest, and they said, " We don't care what you see, but if you feel like you feel anything, snap some pictures."
+They took me out and asked me if I was interested, and of course I was. And they took me out in the middle of the night into fields with the cameras, and they put a camera on my chest, and they said, "We don't care what you see, but if you feel like you feel anything, snap some pictures."
 
 [01:50:47] Art Bell:  
 Generous offer.
@@ -1760,7 +1760,7 @@ And right in the middle of the field, I was standing there, and I saw a little g
 Bette Davis, yeah,
 
 [01:52:12] Caller 18 (Steve):  
-Bette Davis, yeah. So, I went home and I called this person on the phone and I said, " Where were you just now?" And she says, " You know darn well where I was."
+Bette Davis, yeah. So, I went home and I called this person on the phone and I said, "Where were you just now?" And she says, "You know darn well where I was."
 
 [01:52:24] Art Bell:  
 And that was your trip on the ship?
@@ -1802,7 +1802,7 @@ Yeah, yeah. Well, anyway, you know, it was very tedious to go frame by frame. I 
 Yes.
 
 [01:55:08] Caller 19 (John):  
-Yeah, and then we went frame by frame, and I'm like, " Oh my gosh, this is just ghastly boring. This is ridiculous." Well, I just so happened to come across some strange imagery, and I collected these pictures or what looked like forms and figures, and I put them in the computer and brought up the resolution. Yes. And the one that I kept was a very distinct outline of a forties. It looks like a forties portrait, kind of looking up like a Greta Garbo.
+Yeah, and then we went frame by frame, and I'm like, "Oh my gosh, this is just ghastly boring. This is ridiculous." Well, I just so happened to come across some strange imagery, and I collected these pictures or what looked like forms and figures, and I put them in the computer and brought up the resolution. Yes. And the one that I kept was a very distinct outline of a forties. It looks like a forties portrait, kind of looking up like a Greta Garbo.
 
 [01:55:41] Art Bell:  
 Oh God, that is fascinating.
@@ -2060,7 +2060,7 @@ From this time to some type of start of creation. I'm not sure, but what had hap
 All right. No, don't. We don't need the name. It's not important.
 
 [02:11:03] Caller 22:  
-All right. And he invited us to a barbecue as a housewarming, and he had dozens of birds and whatnot in his garage, and I thought nothing of this, and my wife and I-we had a great time. We were, you know, joking and laughing, and there were several other neighbors. And he came up with a, with a, for instance, of, have you ever gone back in time? And you know, after the dinner and everything, you know, I thought it was a joke. And he pulled out a contraption and put it in the backyard, and it was about the size of a, a small triangular phone booth. And I laughed. I thought it was ridiculous. And I said, " How can you travel in time back on that?" And he said, " Well, let me show you."
+All right. And he invited us to a barbecue as a housewarming, and he had dozens of birds and whatnot in his garage, and I thought nothing of this, and my wife and I-we had a great time. We were, you know, joking and laughing, and there were several other neighbors. And he came up with a, with a, for instance, of, have you ever gone back in time? And you know, after the dinner and everything, you know, I thought it was a joke. And he pulled out a contraption and put it in the backyard, and it was about the size of a, a small triangular phone booth. And I laughed. I thought it was ridiculous. And I said, "How can you travel in time back on that?" And he said, "Well, let me show you."
 
 [02:11:51] Caller 22:  
 And he put two or three birds. I think it was three birds actually in the contraption.
@@ -2087,7 +2087,7 @@ Huh. And I thought it was a trick. I thought it was a magic trick, and I laughed
 Right. And probably what I think too.
 
 [02:12:39] Caller 22:  
-Well, about ten minutes later, he said, " No, watch it. It'll return." And with almost the same energy, not quite as much, it did return. There was a flash, and the birds were back.
+Well, about ten minutes later, he said, "No, watch it. It'll return." And with almost the same energy, not quite as much, it did return. There was a flash, and the birds were back.
 
 [02:12:55] Caller 22:  
 The birds were back, and I thought it was absolutely ridiculous.
@@ -2132,7 +2132,7 @@ And he energized it, and he did it again for a second time.
 Dog goeth and cometh.
 
 [02:13:50] Caller 22:  
-Now the dog has gone. Approximately ten minutes later, he makes the dog return. Now he asks, " Do I have any volunteers?" Now again, I think this is a magic trick.
+Now the dog has gone. Approximately ten minutes later, he makes the dog return. Now he asks, "Do I have any volunteers?" Now again, I think this is a magic trick.
 
 [02:14:04] Art Bell:  
 Uh huh. And so
@@ -2306,7 +2306,7 @@ It's a possibility, but
 And maybe he's now elsewhere, and what they think the body, they think they loaded in is just the one they happened to load in in this dimension.
 
 [02:19:37] Caller 22:  
-It's a possibility, but after the fact, that when I came back and you know we were talking later, and as the party you know broke up and whatnot, I said exactly what happened, and he said, " Well, I've discovered a generating system that, to put it in layman's terms, will transport you back and forth into time." And I said, " That's absolutely ludicrous. I've never heard of such a thing." And he said, " Well, that's why I had you do it first to experience it, because otherwise you'd never believe me." And I looked at him, and I said, you know, I started thinking maybe he was crazy. But then I'm thinking, where was I? Where did I go?
+It's a possibility, but after the fact, that when I came back and you know we were talking later, and as the party you know broke up and whatnot, I said exactly what happened, and he said, "Well, I've discovered a generating system that, to put it in layman's terms, will transport you back and forth into time." And I said, "That's absolutely ludicrous. I've never heard of such a thing." And he said, "Well, that's why I had you do it first to experience it, because otherwise you'd never believe me." And I looked at him, and I said, you know, I started thinking maybe he was crazy. But then I'm thinking, where was I? Where did I go?
 
 [02:20:22] Art Bell:  
 Sure.
@@ -2606,7 +2606,7 @@ So we sat, you know, some in one booth and some at the booth behind, and then th
 You bet.
 
 [02:34:56] Caller 26 (Kathleen):  
-But I thought it was just me, and I just kind of turned and looked back at the people in the booth where I was sitting, which included my sister, and several of the people had an odd look on their face. And I turned and looked at the people behind me, and several of them had an odd look, and we were all like, " Did you just have a sense of déjà vu?"
+But I thought it was just me, and I just kind of turned and looked back at the people in the booth where I was sitting, which included my sister, and several of the people had an odd look on their face. And I turned and looked at the people behind me, and several of them had an odd look, and we were all like, "Did you just have a sense of déjà vu?"
 
 [02:35:11] Art Bell:  
 Oh, isn't that interesting?
@@ -2630,7 +2630,7 @@ Yes, it was, and I mean, it wasn't like there was a significant thing happening.
 Oh no, that's an extremely interesting observation.
 
 [02:35:51] Caller 26 (Kathleen):  
-But it was almost like it didn't get. There was two people in the booth behind me that didn't get it at all. One person in the booth where I was sitting that didn't get it at all, and then there was a couple people at the other table that didn't get it. I think there was twelve of us all together, but the people who didn't get it did observe that we all had a funny look on our face, and they were like, " What's going on?" But those of us who did get it, it wasn't just a little light sense of déjà vu, you know, where you kind of like look at something, shake your head, and go on. It was a strong feeling of déjà vu.
+But it was almost like it didn't get. There was two people in the booth behind me that didn't get it at all. One person in the booth where I was sitting that didn't get it at all, and then there was a couple people at the other table that didn't get it. I think there was twelve of us all together, but the people who didn't get it did observe that we all had a funny look on our face, and they were like, "What's going on?" But those of us who did get it, it wasn't just a little light sense of déjà vu, you know, where you kind of like look at something, shake your head, and go on. It was a strong feeling of déjà vu.
 
 [02:36:23] Art Bell:  
 A seven-point Richter déjà vu. Yeah, no, I'm with you, and that would occur to many people at one time. Isn't that intriguing?
@@ -2705,7 +2705,7 @@ Right.
 Well, my father believes that the UFOs that we see are actually ourselves from the future coming back, checking up on us or whatever you, however you want to put that one.
 
 [02:39:13] Art Bell:  
-That's as good a way to put it as any. I can imagine that there might be reasons why a future us would be back here, perhaps observing, if not attempting to affect things. But you know that that has to make you wonder. I had the experience during the time I was doing talk radio. The best example I can give you is that Nelson Mandela, instead of being freed in South Africa, many people wrote to me and said, you know, I have in my memory. my memory is that Nelson Mandela was killed. That Nelson Mandela is dead, and that's what I remember. But of course, that's not what occurred. Nelson Mandela, as we all know, was freed and went on to lead South Africa. But you know, people had a different memory of it. And I got an awful lot of emails like that. After one person said, " I just had a flood of emails. I had the same memory." So, you know, maybe occasionally something gets changed in the time stream, and we all have vague recollections of the way it would have been had there not been that change, if you follow me.
+That's as good a way to put it as any. I can imagine that there might be reasons why a future us would be back here, perhaps observing, if not attempting to affect things. But you know that that has to make you wonder. I had the experience during the time I was doing talk radio. The best example I can give you is that Nelson Mandela, instead of being freed in South Africa, many people wrote to me and said, you know, I have in my memory. my memory is that Nelson Mandela was killed. That Nelson Mandela is dead, and that's what I remember. But of course, that's not what occurred. Nelson Mandela, as we all know, was freed and went on to lead South Africa. But you know, people had a different memory of it. And I got an awful lot of emails like that. After one person said, "I just had a flood of emails. I had the same memory." So, you know, maybe occasionally something gets changed in the time stream, and we all have vague recollections of the way it would have been had there not been that change, if you follow me.
 
 [02:40:30] Caller 27 (Mark):  
 That could also explain déjà vu.
@@ -2762,7 +2762,7 @@ Yeah, you asked your guest a question last night about what is consciousness.
 Oh yes.
 
 [02:41:17] Caller 28 (Jay):  
-He stumbled around and didn't give you an answer, and you said, " Is it conscious awareness?" And he stumbled around.
+He stumbled around and didn't give you an answer, and you said, "Is it conscious awareness?" And he stumbled around.
 
 [02:41:23] Art Bell:  
 Self-awareness. Self-awareness. Self-awareness. Yeah.

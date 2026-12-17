@@ -116,7 +116,7 @@ This Colonel is the kind of thing that today you would see somebody walk in and 
 Well, it was sort of, but this was a basis for policy, and later would become national policy.
 
 [00:19:45] John B. Alexander:  
-I might add, Art, these are very comprehensive reports. These are based on long-term projections. A number of people look at them, and they are the intelligence community gets together and say, " This is our best estimate."
+I might add, Art, these are very comprehensive reports. These are based on long-term projections. A number of people look at them, and they are the intelligence community gets together and say, "This is our best estimate."
 
 [00:19:59] Art Bell:  
 So, are these in effect not daily intelligence reports?
@@ -164,19 +164,19 @@ This was a general that took his helmet off with two stars. He was a division co
 And so naturally, as he came back, so did you with him.
 
 [00:24:38] Philip J. Corso:  
-Well, I came back from Germany, and when he found out I was back, he sent for me, and I walked in his office. And I saluted him, and he said, " You're bored, Phil." I told him, " Yes, sir." He said, " And the only order he ever gave me was, Phil, watch things for me. The rest don't understand." And what he meant, the inside workings of the government. So that was a story on the general.
+Well, I came back from Germany, and when he found out I was back, he sent for me, and I walked in his office. And I saluted him, and he said, "You're bored, Phil." I told him, "Yes, sir." He said, "And the only order he ever gave me was, Phil, watch things for me. The rest don't understand." And what he meant, the inside workings of the government. So that was a story on the general.
 
 [00:25:03] Art Bell:  
 Okay.
 
 [00:25:03] Philip J. Corso:  
-Because he challenged the estimates, which were a danger to us, because the Soviet Union at the time had said, " We will bury you."
+Because he challenged the estimates, which were a danger to us, because the Soviet Union at the time had said, "We will bury you."
 
 [00:25:10] Art Bell:  
 I recall. So.
 
 [00:25:14] Philip J. Corso:  
-By the way, a defector told me that he was talking to Brezhnev in Germany and Russia, as a defector from Poland named Goleniewski, and I asked him if he ever heard the truth. Though he thought he said, " Oh yes," he said Brezhnev told me, and Brezhnev was premier then. He said that this is the most dangerous general in the U.S. Army. A defector actually told me that Michael Goleniewski.
+By the way, a defector told me that he was talking to Brezhnev in Germany and Russia, as a defector from Poland named Goleniewski, and I asked him if he ever heard the truth. Though he thought he said, "Oh yes," he said Brezhnev told me, and Brezhnev was premier then. He said that this is the most dangerous general in the U.S. Army. A defector actually told me that Michael Goleniewski.
 
 [00:25:37] Art Bell:  
 And from what point of view do you think he meant that the most dangerous man?
@@ -275,7 +275,7 @@ All right. Since you're an eyewitness to this, and you're now eighty-two years o
 Eighty-two.
 
 [00:29:50] Art Bell:  
-Ah, it's very, very important that we be very clear about what you saw there. This is a very key point, I believe, the Air Force, as you well know, had a news conference and said, " Well, they were dummies." Now, is there any chance that what you saw, and in fact, as you know, the Air Force at their news conference showed these dummies that they dropped in later years, 1953, actually. But even if they had dropped them in 1947, they might have. Could you have been looking at a dummy, a non-being? You know,
+Ah, it's very, very important that we be very clear about what you saw there. This is a very key point, I believe, the Air Force, as you well know, had a news conference and said, "Well, they were dummies." Now, is there any chance that what you saw, and in fact, as you know, the Air Force at their news conference showed these dummies that they dropped in later years, 1953, actually. But even if they had dropped them in 1947, they might have. Could you have been looking at a dummy, a non-being? You know,
 
 [00:30:25] Philip J. Corso:  
 I told people in late interviews, I will not criticize the service, and I won't. There, I because I fought in Korea with them, and I have a lot of friends in the Air Force. But their superiors, I will criticize. There was no question in my mind what it was. I know the difference between a body like that that I saw there and a dummy, or even a monkey, like some said. And then they've even come forward and said maybe it was Japanese in that balloon. I don't know where they get these stories or why they make them up. It's beyond comprehension to me. They don't have to do this.
@@ -374,7 +374,7 @@ Then I just I sort of forgot about it, and then when I became the missile comman
 They didn't want to be informed.
 
 [00:33:16] Philip J. Corso:  
-No, I send one forward. See, on the Nike system, I had tapes. They looked like a lie detector thing, and that that gave the entire firing sequence. So when one of these events happened, I would call the battery and said, " Send me the tapes," and this showed if it was true or not, and they actually were accurate. And later I discussed this with the radar people, and then when I went to Germany, I was picking up every once in a while. Pick up an object over there, going three, four thousand miles an hour,
+No, I send one forward. See, on the Nike system, I had tapes. They looked like a lie detector thing, and that that gave the entire firing sequence. So when one of these events happened, I would call the battery and said, "Send me the tapes," and this showed if it was true or not, and they actually were accurate. And later I discussed this with the radar people, and then when I went to Germany, I was picking up every once in a while. Pick up an object over there, going three, four thousand miles an hour,
 
 [00:33:49] Art Bell:  
 And nobody wanted to hear about it.
@@ -479,7 +479,7 @@ And this was highly classified at the time, and we were flying that over there. 
 Colonel, how many aircraft and aircrew are you aware of that we lost during those kinds of operations?
 
 [00:41:55] Philip J. Corso:  
-I don't have the number, Art, but this went on for quite a few years, and it was a constant battle, and we lost a lot of men. In fact, I had a situation where, when I testified in missing prisoners of war, a woman came up to me with her daughter, and they gave me the name of Lieutenant Colonel. I said, " Oh yes, I remember him. He's a technical advisor on one of these airplanes with a hundred-inch camera, and I used to receive the reports or the photos." Little girl got over and kissed me on the cheek. She said, " Finally, we didn't know what our father did when he got killed because the Pentagon told us he was joyriding." I told him he was not joyriding; he was a technical observer. Now these things happened, you know. And Chris Wallace and we walked in front of the White House. He took some photographs. He had his cameraman there, and he stopped. He said, Colonel, I understand. After all, you people are responsible security of the nation. So, Chris, I'm glad to hear that that you understand what we were doing.
+I don't have the number, Art, but this went on for quite a few years, and it was a constant battle, and we lost a lot of men. In fact, I had a situation where, when I testified in missing prisoners of war, a woman came up to me with her daughter, and they gave me the name of Lieutenant Colonel. I said, "Oh yes, I remember him. He's a technical advisor on one of these airplanes with a hundred-inch camera, and I used to receive the reports or the photos." Little girl got over and kissed me on the cheek. She said, "Finally, we didn't know what our father did when he got killed because the Pentagon told us he was joyriding." I told him he was not joyriding; he was a technical observer. Now these things happened, you know. And Chris Wallace and we walked in front of the White House. He took some photographs. He had his cameraman there, and he stopped. He said, Colonel, I understand. After all, you people are responsible security of the nation. So, Chris, I'm glad to hear that that you understand what we were doing.
 
 [00:42:54] Art Bell:  
 Well, I understand that it had to be done. It is a little difficult for the American people to understand that when these air crews went down, even if they lived, they were basically abandoned.
@@ -713,7 +713,7 @@ All of that is true,
 And the brain is affected too.
 
 [00:57:51] Art Bell:  
-As a matter of fact, there are some very interesting developments with regard to Mir and other space flights in which the crews have begun to get out of control, and I think we are not hearing all about Mir right now. This crew is not in control. They've been basically told, " Stop what you're doing. Just rest. We're going to get you out of there and get a new crew up there." So obviously, this crew is barely fit to be sitting where they're sitting inside Mir right now. So what you're saying does make sense. All right, both of you, hold on. We're at a break point. It's interesting to contemplate, isn't it, that even we, when we finally achieve long spaceflight, may have to create the kind of creatures, the colonel says, we dissected, and they may be the ones who may have to fly in space, because over a long period of time we can't. This is CBC.
+As a matter of fact, there are some very interesting developments with regard to Mir and other space flights in which the crews have begun to get out of control, and I think we are not hearing all about Mir right now. This crew is not in control. They've been basically told, "Stop what you're doing. Just rest. We're going to get you out of there and get a new crew up there." So obviously, this crew is barely fit to be sitting where they're sitting inside Mir right now. So what you're saying does make sense. All right, both of you, hold on. We're at a break point. It's interesting to contemplate, isn't it, that even we, when we finally achieve long spaceflight, may have to create the kind of creatures, the colonel says, we dissected, and they may be the ones who may have to fly in space, because over a long period of time we can't. This is CBC.
 
 [00:59:21] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
@@ -770,7 +770,7 @@ Yeah. Well, I had three drawer cabinet, Mosler safe, and the top drawer was I us
 Yeah.
 
 [01:02:58] Philip J. Corso:  
-And the UFOs fly in and out of that drawer, and because when I lay these artifacts on the table, they look like junk. So he took he laughed about that and said, " Of course, it's junk pile."
+And the UFOs fly in and out of that drawer, and because when I lay these artifacts on the table, they look like junk. So he took he laughed about that and said, "Of course, it's junk pile."
 
 [01:03:12] Art Bell:  
 What was in your junk pile, Colonel?
@@ -800,7 +800,7 @@ Well, Lincoln Lab up at MIT analyzed it for us.
 Well, they did.
 
 [01:04:36] Philip J. Corso:  
-Yeah, the atoms were lined up in it. I wrote them a letter, and I also wrote Walter Reed a letter. Walter Reed said started some interesting discussion there, and my co-author has the letter. Then I wrote the Livermore, and I asked them the question whether they could supply these. They said, " Do you remember the contract I hot read? That we would send all copies back to you and keep nothing here." And they were right. I did that
+Yeah, the atoms were lined up in it. I wrote them a letter, and I also wrote Walter Reed a letter. Walter Reed said started some interesting discussion there, and my co-author has the letter. Then I wrote the Livermore, and I asked them the question whether they could supply these. They said, "Do you remember the contract I hot read? That we would send all copies back to you and keep nothing here." And they were right. I did that
 
 [01:05:02] John B. Alexander:  
 Correction, by the way. That's Lincoln Lab.
@@ -881,7 +881,7 @@ Now we also gave out RDT&E contracts, research, development, test and evaluation
 So what, Colonel? What aspect of this were you overseeing? In other words, once you gave somebody a piece of this technology and a budget, what did you then do?
 
 [01:09:10] Philip J. Corso:  
-Well, I was supposed to keep track of it, how it was coming along. For example, I went down to the night viewing device lab one day, and I had their budget in my pocket. And the general told me, " Go down see how they're getting along." And I took one of the German scientists with me and two army engineers. We looked it over, and the commander there told me he had misgivings when he heard I was coming. I told him, " Is my reputation that bad?" And then I told him that in this case it's a little different. Look at my German friend. He smiles. He usually doesn't smile, and not only that, but since you're doing such a good job, here's your budget. And I handed him the envelope I had in my pocket. And I thought, but there's a hint to that. The war is heating up in Vietnam. We need this viewing device for the troops with three to six months. They did it. And John knows he had one of the weapons or one of the range finders.
+Well, I was supposed to keep track of it, how it was coming along. For example, I went down to the night viewing device lab one day, and I had their budget in my pocket. And the general told me, "Go down see how they're getting along." And I took one of the German scientists with me and two army engineers. We looked it over, and the commander there told me he had misgivings when he heard I was coming. I told him, "Is my reputation that bad?" And then I told him that in this case it's a little different. Look at my German friend. He smiles. He usually doesn't smile, and not only that, but since you're doing such a good job, here's your budget. And I handed him the envelope I had in my pocket. And I thought, but there's a hint to that. The war is heating up in Vietnam. We need this viewing device for the troops with three to six months. They did it. And John knows he had one of the weapons or one of the range finders.
 
 [01:10:08] Art Bell:  
 Well, as a matter of fact, Doctor John Alexander has been. Would it be fair to say, Doctor, a developer of non-lethal technologies for years?
@@ -968,7 +968,7 @@ Yeah, the Sumerians called them Igigis.
 I g i s. And then you had a report on the craft itself. Now you said there were no facilities, and what you've told me of the extraterrestrial biological entities, it makes sense. They wouldn't need all that, would they?
 
 [01:14:15] Philip J. Corso:  
-No, they wouldn't. And also, when a general asked me, " What do you think is how do they survive?" Well, I have Tesla's reports. And Tesla, you know, he was the genius, and New York, and then went out to New Mexico. He actually set up his generator right up there at Colorado Springs.
+No, they wouldn't. And also, when a general asked me, "What do you think is how do they survive?" Well, I have Tesla's reports. And Tesla, you know, he was the genius, and New York, and then went out to New Mexico. He actually set up his generator right up there at Colorado Springs.
 
 [01:14:36] Art Bell:  
 Yes, sir.
@@ -1178,7 +1178,7 @@ Well, at that time, and I'm just saying what I believe. Our technological advanc
 Yes, in most areas, some they weren't. Yeah, that was not across the board. I mean, there were areas that the Soviets had done some work that exceeded our capabilities.
 
 [01:27:54] Philip J. Corso:  
-In fact, I we were really one day. I went to the general. See, I was the first project officer on anti missile. Then I recommended the colonel, a friend of mine. He came to me one day and he said, " Phil, I got something very serious. The Soviets can take their ICBMs and change trajectory in the air." That was a very serious thing. That left us almost without any defenses.
+In fact, I we were really one day. I went to the general. See, I was the first project officer on anti missile. Then I recommended the colonel, a friend of mine. He came to me one day and he said, "Phil, I got something very serious. The Soviets can take their ICBMs and change trajectory in the air." That was a very serious thing. That left us almost without any defenses.
 
 [01:28:21] Art Bell:  
 In other words, it is not a ballistic missile in the sense that you fire it and it has a specific trajectory and it goes up and comes right back down.
@@ -1262,7 +1262,7 @@ He told me. He said, Phil. He said some of the at Roswell. He said that he said,
 That's right. That's how. That's how you know you begin to get attacked. Do you believe, Colonel, that foreign technology, the foreign technology division, may still be involved in seeding this technology into industry because we didn't figure it all out back then?
 
 [01:33:42] Philip J. Corso:  
-I really, I can't say. I'm not clear anymore, and I haven't been in contact for a while. Or do people tell me, like these people in uniform just told me a week ago, is still going on. So I hope it is because it's important enough to keep on going. And I think some of these developments. I surprised my son one day because we build airplanes, these Rutan type airplanes, and a B two came over at their show, and I told him what to do, and he called me. He said, " On North Canada." Then he called me up and he said it came over and it flew like a little airplane. It held near impossible for a big airplane like that. That means some of the developments are going into that craft. It has to be.
+I really, I can't say. I'm not clear anymore, and I haven't been in contact for a while. Or do people tell me, like these people in uniform just told me a week ago, is still going on. So I hope it is because it's important enough to keep on going. And I think some of these developments. I surprised my son one day because we build airplanes, these Rutan type airplanes, and a B two came over at their show, and I told him what to do, and he called me. He said, "On North Canada." Then he called me up and he said it came over and it flew like a little airplane. It held near impossible for a big airplane like that. That means some of the developments are going into that craft. It has to be.
 
 [01:34:27] John B. Alexander:  
 Say, Art.
@@ -1307,7 +1307,7 @@ Sure. At one time, Barry Goldwater asked General LeMay about seeing the secret r
 Yeah.
 
 [01:37:19] Art Bell:  
-LeMay told Goldwater actually cussed at him and said, " Never ask me about it again."
+LeMay told Goldwater actually cussed at him and said, "Never ask me about it again."
 
 [01:37:25] Philip J. Corso:  
 Yeah.
@@ -1544,7 +1544,7 @@ And the man told a true story, and I confirmed what he said. It was true because
 Yeah, there's one thing Dornan has. It's that kind of tenacity.
 
 [01:54:15] Philip J. Corso:  
-Yeah, and so it needs that kind of tenacity and somebody that will take it in spite of criticism, because it's very simple. A newspaper reporter will say, " Well, this congressman is getting into kooky subject." All right, some people maybe in his area where he gets votes will believe that. So why should they take the chance? I wish they would, but I doubt it. I know nothing.
+Yeah, and so it needs that kind of tenacity and somebody that will take it in spite of criticism, because it's very simple. A newspaper reporter will say, "Well, this congressman is getting into kooky subject." All right, some people maybe in his area where he gets votes will believe that. So why should they take the chance? I wish they would, but I doubt it. I know nothing.
 
 [01:54:37] John B. Alexander:  
 Remember, Art, there's a huge political downside. While Phil says he has not had lot of overt criticism. That's because the book, I think, is fairly new, and people aren't not directly threatened. If you elevate this to congressional hearings, you're now a direct threat. You know,
@@ -1673,7 +1673,7 @@ All right, folks. Stand by. All right.
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:01:42] Art Bell:  
-The American CBC Radio Network. My guests are Doctor John Alexander and Colonel Philip J Corso retired. Back to them in a moment. All right, we thought we were done, but Colonel Corso said, " Gotta tell you about Albuquerque."
+The American CBC Radio Network. My guests are Doctor John Alexander and Colonel Philip J Corso retired. Back to them in a moment. All right, we thought we were done, but Colonel Corso said, "Gotta tell you about Albuquerque."
 
 [02:02:05] Philip J. Corso:  
 All right, this concerns you.
@@ -2032,7 +2032,7 @@ All right.
 All right.
 
 [02:27:37] Art Bell:  
-Thank you for the call. Richard is going to be here Friday night, Saturday morning, and tomorrow night. Tomorrow night. I think you're going to find to be fascinating. Tomorrow night, we're going to discuss a very, very unusual topic that I have never heard discussed on the radio for real. My guest is Jim Keith tomorrow night. He wrote a book called " Casebook: Men in Black," a casebook, actual cases of the Men in Black. In my mind, I think that I probably placed the Men in Black business pretty much with the Black Helicopter business. However, it is reasonable to conclude, if you believe what the Colonel had to say over the last several hours, and I do, that on occasions when evidence manifested itself that would have blown all this wide open, those who would keep it secret would send their agents to confiscate or discredit witnesses, and those would be what we know as the men in black. So, if what Colonel Corso said is true, then the men in black may be true, or perhaps there is a germ of truth that has grown into a myth that we now know as the men in black. West of the Rockies, you're on the
+Thank you for the call. Richard is going to be here Friday night, Saturday morning, and tomorrow night. Tomorrow night. I think you're going to find to be fascinating. Tomorrow night, we're going to discuss a very, very unusual topic that I have never heard discussed on the radio for real. My guest is Jim Keith tomorrow night. He wrote a book called "Casebook: Men in Black," a casebook, actual cases of the Men in Black. In my mind, I think that I probably placed the Men in Black business pretty much with the Black Helicopter business. However, it is reasonable to conclude, if you believe what the Colonel had to say over the last several hours, and I do, that on occasions when evidence manifested itself that would have blown all this wide open, those who would keep it secret would send their agents to confiscate or discredit witnesses, and those would be what we know as the men in black. So, if what Colonel Corso said is true, then the men in black may be true, or perhaps there is a germ of truth that has grown into a myth that we now know as the men in black. West of the Rockies, you're on the
 
 [02:29:15] Caller 8:  
 Yes, I had a comment about tonight's show. Okay. Yes, I didn't hear all of it, but I'd heard the previous interview on Dreamland with Colonel Corso. Right, which was essentially it was a little different than tonight, but essentially the same information. Yes, and I haven't read the book. I'd be very interested in doing so. But I've got to say, firstly, I'm a big fan of your show, but I'm very skeptical about this, and I think that people shouldn't get too excited too quickly. There are a number of things that concern me here. You know, firstly, if you think about the technology involved in fiber optics, integrated circuits, and such, this is really most of this was a logical extension of existing technology, not
@@ -2254,7 +2254,7 @@ Twenty. So you really don't remember a lot of the Reagan administration, do you?
 No.
 
 [02:39:59] Art Bell:  
-There were many times when Ronald Reagan made reference to exactly what you're suggesting. He said, " If there are others, then we would unite as a world to fight them." Ronald Reagan said that again and again, at least four or five times during his presidency.
+There were many times when Ronald Reagan made reference to exactly what you're suggesting. He said, "If there are others, then we would unite as a world to fight them." Ronald Reagan said that again and again, at least four or five times during his presidency.
 
 [02:40:15] Caller 11:  
 Okay.

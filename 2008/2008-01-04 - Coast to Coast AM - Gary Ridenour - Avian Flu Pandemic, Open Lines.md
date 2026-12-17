@@ -167,7 +167,7 @@ No, I don't think I did that. But people want to boycott. You know, they want to
 Okay, okay. I was just wondering because if Coast listeners boycott Fox will panic. Honestly, you know, I'm
 
 [00:17:43] Art Bell:  
-Not. I've never been big on boycotts. You know, I just write them an email and say, " You guys suck."
+Not. I've never been big on boycotts. You know, I just write them an email and say, "You guys suck."
 
 [00:17:47] Caller 4 (Tim):  
 Okay. My second question is: You know, when Doctor Ridenour calls in, or when he comes on the next hour,
@@ -572,7 +572,7 @@ Your immune system kills you. That's true, and for that reason, the death rate i
 Oh my God! So those with compromised normally, you hear people with compromised immune systems, the young and the old need to get flu shots because they are the most vulnerable.
 
 [00:46:31] Gary C. Ridenour:  
-Well, that was true. You know, CDC last year came out and made a statement that that after 20 years of handing out the flu vaccine, they hadn't reduced the death rate for people over 55, and they said maybe we should be giving it to the children so that they won't spread it on to other people. And then they backtrack this year and said, " Down, oh, it cut down the number of people that were admitted to hospitals in a 55 and older, so we should still be giving it." So there was quite a bit of hocus pocus about you know our current vaccine. Plus, the current vaccine is always a year behind what the current virus is.
+Well, that was true. You know, CDC last year came out and made a statement that that after 20 years of handing out the flu vaccine, they hadn't reduced the death rate for people over 55, and they said maybe we should be giving it to the children so that they won't spread it on to other people. And then they backtrack this year and said, "Down, oh, it cut down the number of people that were admitted to hospitals in a 55 and older, so we should still be giving it." So there was quite a bit of hocus pocus about you know our current vaccine. Plus, the current vaccine is always a year behind what the current virus is.
 
 [00:47:10] Art Bell:  
 Okay, that you know that doesn't make any sense to me. If the flu vaccine works, then it should cut down the numbers for people above age fifty-five or sixty-five or whatever, as it would for others, right?
@@ -680,7 +680,7 @@ Yeah, burns itself out right away. I mean, you're sick in the morning and you're
 Are there any indications of that yet?
 
 [00:55:27] Gary C. Ridenour:  
-Yeah, there's a couple of cases. I believe in Turkey, Afghanistan, and somewhere else where they believe that it hit families, and in the family, let's say there was about six people, and only two out of six died. And they went like, " Ooh, theoretically, you know, there should have been a lot more dead. Maybe this flu has mutated." And so, you know, they've looked at that one, those cases, and you know, they're starting to get a feeling that it may start to mutate down.
+Yeah, there's a couple of cases. I believe in Turkey, Afghanistan, and somewhere else where they believe that it hit families, and in the family, let's say there was about six people, and only two out of six died. And they went like, "Ooh, theoretically, you know, there should have been a lot more dead. Maybe this flu has mutated." And so, you know, they've looked at that one, those cases, and you know, they're starting to get a feeling that it may start to mutate down.
 
 [00:56:00] Art Bell:  
 A pandemic, by definition, is what?
@@ -752,13 +752,13 @@ Well, the they've said by the numbers, by the time, like I said, they get there.
 You're saying the pandemic, bird flu pandemic, is inevitable, not a matter of if, but a matter of when. Why? Why do you say that?
 
 [01:01:29] Gary C. Ridenour:  
-Well, it's because of the ability of this virus to mutate and the way it goes about killing people. They compare it to the 1918 avian flu pandemic. Look at this one and said, you know, it's no longer an if; it's now a when. One other group has quoted that the probability is one chance in three of it becoming a pandemic. It's just that it doesn't stop; it just keeps coming. It doesn't. It does. It's not seasonal anymore. At first, they thought it was going to go with the migratory bird patterns. That's not happening anymore. It's moving with commerce. A form of the bird flu appeared in England earlier this year, and they shut it, and actually went human to human, and but it just made the people you know sick with like flu symptoms, and they thought they had it completely contained, and said, " Wow, we've done it." The next thing you know, it's in West Virginia, and then Virginia, and then now it's in Canada. So it's moving with commerce. We also have problems with there's a lot of people in the world who smuggle birds,
+Well, it's because of the ability of this virus to mutate and the way it goes about killing people. They compare it to the 1918 avian flu pandemic. Look at this one and said, you know, it's no longer an if; it's now a when. One other group has quoted that the probability is one chance in three of it becoming a pandemic. It's just that it doesn't stop; it just keeps coming. It doesn't. It does. It's not seasonal anymore. At first, they thought it was going to go with the migratory bird patterns. That's not happening anymore. It's moving with commerce. A form of the bird flu appeared in England earlier this year, and they shut it, and actually went human to human, and but it just made the people you know sick with like flu symptoms, and they thought they had it completely contained, and said, "Wow, we've done it." The next thing you know, it's in West Virginia, and then Virginia, and then now it's in Canada. So it's moving with commerce. We also have problems with there's a lot of people in the world who smuggle birds,
 
 [01:02:40] Art Bell:  
 Right?
 
 [01:02:41] Gary C. Ridenour:  
-And bird smuggling, a lot of these birds are sick, so they smuggle them around, and we have no way of controlling that either. But yeah, all the experts, especially Dr. Michael Osterholm, who if you go on the internet and look up CIDRAP, C I D R A P. very, very closely. The University of Minnesota, and he's kind of the prophet. Four or five years ago, he was saying, " This is bad. This is not good." A year or so on the news, they had somebody from WHO and somebody from the CDC, and they quoted Osterholm and Osterholm. They said, " You know, two years ago we thought this guy was crazy. Now we look to him as being the prophet that he was on target a number of years ago."
+And bird smuggling, a lot of these birds are sick, so they smuggle them around, and we have no way of controlling that either. But yeah, all the experts, especially Dr. Michael Osterholm, who if you go on the internet and look up CIDRAP, C I D R A P. very, very closely. The University of Minnesota, and he's kind of the prophet. Four or five years ago, he was saying, "This is bad. This is not good." A year or so on the news, they had somebody from WHO and somebody from the CDC, and they quoted Osterholm and Osterholm. They said, "You know, two years ago we thought this guy was crazy. Now we look to him as being the prophet that he was on target a number of years ago."
 
 [01:03:33] Art Bell:  
 Well, for the CDC to quote it as the biggest threat to mankind, I guess in history, that's just an amazing statement to make.
@@ -830,7 +830,7 @@ Right now, the answer is no, and we've got Flumadine, which is another one, and 
 Oh yes,
 
 [01:09:11] Gary C. Ridenour:  
-And it's you know the Tamiflu manufacturers are in Europe, and they pulled back delivering Tamiflu to the United States for a while, and said we're going to keep it all in one big pile, and when the flu breaks out, then we're going to send all that antiviral medicine to that one country to control it. That would be complete chaos. I mean, you'd be paying two hundred dollars for a Tamiflu tablet because you know it would be hijacked right away, and only the rich would get the medication. And currently, it's not the drug of choice. Even on your website today, you had a mention of a new vaccine that's coming out, and that new vaccine is see, I think it's AccuFlu A. I think it is by Aventis Corporation. And you look around on this one, and you go, " Whoa, new flu vaccine that could be good against A and B." And you read the results, and I read four or five different articles, and they've only used it on seventy-two people, and said, " Oh wow, looks pretty good." And then I found that it has a safe harbor statement with it now that says that forward-looking statements like may, will, could, forecasts, expects, predicts, so on and so forth, are really not fair because further research may be unpredictable. In other words, don't really put too much weight into what we're talking about right now.
+And it's you know the Tamiflu manufacturers are in Europe, and they pulled back delivering Tamiflu to the United States for a while, and said we're going to keep it all in one big pile, and when the flu breaks out, then we're going to send all that antiviral medicine to that one country to control it. That would be complete chaos. I mean, you'd be paying two hundred dollars for a Tamiflu tablet because you know it would be hijacked right away, and only the rich would get the medication. And currently, it's not the drug of choice. Even on your website today, you had a mention of a new vaccine that's coming out, and that new vaccine is see, I think it's AccuFlu A. I think it is by Aventis Corporation. And you look around on this one, and you go, "Whoa, new flu vaccine that could be good against A and B." And you read the results, and I read four or five different articles, and they've only used it on seventy-two people, and said, "Oh wow, looks pretty good." And then I found that it has a safe harbor statement with it now that says that forward-looking statements like may, will, could, forecasts, expects, predicts, so on and so forth, are really not fair because further research may be unpredictable. In other words, don't really put too much weight into what we're talking about right now.
 
 [01:10:49] Art Bell:  
 From the time you're exposed to H5N1 to the moment you begin getting sick, it would be how long?
@@ -1082,7 +1082,7 @@ You're the third person that's told me that. That and in fact, in the last two m
 Yes, well,
 
 [01:33:42] Gary C. Ridenour:  
-Before they got on the plane, and they're saying, " Oh, we have no problems over here."
+Before they got on the plane, and they're saying, "Oh, we have no problems over here."
 
 [01:33:45] Art Bell:  
 Well, what happens if you do have a fever?
@@ -1100,7 +1100,7 @@ Now you'd be off to quarantine until they could find out what's going on. And th
 Right.
 
 [01:34:16] Gary C. Ridenour:  
-For a while in Vietnam, they kept saying, " Well, the bird flu is not present here, and it's not present there." And the testing kit they had was defective, and they got new testing kits and found out the bird flu was in other areas that they did that they thought were clear. So, and the other thing is that once they, you know, let's say that they find a virus, the virus, and they think it's gone human to human, then you have to pack it in some sort of a bomb-proof, crash-proof container to fly it back to the United States or somewhere to look at it. Because one of the fears is is that you're taking this thing on an airplane, the plane goes down, and the virus gets out.
+For a while in Vietnam, they kept saying, "Well, the bird flu is not present here, and it's not present there." And the testing kit they had was defective, and they got new testing kits and found out the bird flu was in other areas that they did that they thought were clear. So, and the other thing is that once they, you know, let's say that they find a virus, the virus, and they think it's gone human to human, then you have to pack it in some sort of a bomb-proof, crash-proof container to fly it back to the United States or somewhere to look at it. Because one of the fears is is that you're taking this thing on an airplane, the plane goes down, and the virus gets out.
 
 [01:34:55] Art Bell:  
 Sure.
@@ -1184,7 +1184,7 @@ With what? Yeah, and not only that, they think the vaccine will require one inje
 What's this can of beans
 
 [01:42:33] Gary C. Ridenour:  
-Theory? Well, we're so used of today of just going to a store and you go to pick up your favorite can of beans and it's not there, and you talk to someone, and they say, " No problem, we'll be here tomorrow." And you go back in; your beans are there.
+Theory? Well, we're so used of today of just going to a store and you go to pick up your favorite can of beans and it's not there, and you talk to someone, and they say, "No problem, we'll be here tomorrow." And you go back in; your beans are there.
 
 [01:42:51] Art Bell:  
 That's right.
@@ -1211,7 +1211,7 @@ Week or two.
 A week or two. Once the pandemic hits us. The look at for New York City four days without power, the entire subway system is flooded. They pump thirteen million, thirty million gallons, sorry, of water out of the subway system a day to keep it dry. And four days, the subway system is flooded. Four days without electrical power in New York, it'll take them a year to put the fires out. And
 
 [01:44:41] Art Bell:  
-What do you say to people who say, " Look, this book, the whole bird flu thing, it's scaremongering. It's just not real."
+What do you say to people who say, "Look, this book, the whole bird flu thing, it's scaremongering. It's just not real."
 
 [01:44:49] Gary C. Ridenour:  
 Well, it's the worst case scenario. The thing of it is, is that we have to be prepared for it because it has happened before. In the in my book, I mentioned that 75,000 years ago, a volcano blew up in Indonesia, and the population of the humans on this planet dropped down to just a few thousand because of about a five-year winter.
@@ -1226,7 +1226,7 @@ And so it's happened before, and it's going to happen again. And so being prepar
 And nobody's really prepared for this. I mean, how do you prepare for this?
 
 [01:45:36] Gary C. Ridenour:  
-Well, I've taught survival classes, and you know, people go like, " What I need to? What will I need to survive?" And the question is very easy. You're sitting in your house. You have no heat. You have no electricity. What are you going to need to survive?
+Well, I've taught survival classes, and you know, people go like, "What I need to? What will I need to survive?" And the question is very easy. You're sitting in your house. You have no heat. You have no electricity. What are you going to need to survive?
 
 [01:45:52] Art Bell:  
 Heat, electricity. All the things you don't have. Food.
@@ -1250,7 +1250,7 @@ Because they got double A's in them. So I'm basing my electrical power on double
 Well, I was about to say. You said earlier that you know, if you're the one with the solar power, you're the one with the stock of food. Somebody's going to come and take it away from you or try to.
 
 [01:47:00] Gary C. Ridenour:  
-Well, that's why you have to be a black hole in the night. Okay. In other words, you're there, but no one can see you. I mean, you got the windows covered up and things so that no light gets out there, so it looks like you're not even home, and that's the problem. Is that you just have to hide? I remember one time here we were talking about a flood happening, and we were talking to a couple of our friends that were Mormons, and they said, " Well, we have all the food." And my friend was the other doctor here in town said, " Yeah, but we got all the guns." And they went, " Yeah, we know that. That's that seems to be a problem." So, so
+Well, that's why you have to be a black hole in the night. Okay. In other words, you're there, but no one can see you. I mean, you got the windows covered up and things so that no light gets out there, so it looks like you're not even home, and that's the problem. Is that you just have to hide? I remember one time here we were talking about a flood happening, and we were talking to a couple of our friends that were Mormons, and they said, "Well, we have all the food." And my friend was the other doctor here in town said, "Yeah, but we got all the guns." And they went, "Yeah, we know that. That's that seems to be a problem." So, so
 
 [01:47:43] Art Bell:  
 You personally, doctor, would you protect yourself with you know lethal weapons?
@@ -1286,7 +1286,7 @@ And left my mother as an orphan. And they had they never talked much about it af
 Doctor, was the 1918 flu the same in this in the storm that would hit the lungs? Is that same way? Yes.
 
 [01:51:57] Gary C. Ridenour:  
-It was exactly, and that for a long time they could they didn't understand why it was happening, and when they got to the Inuits up in Canada, up in Alaska, and dug them up and got to look at the lung tissue, they went, " Son of a gun! This is the same mechanism."
+It was exactly, and that for a long time they could they didn't understand why it was happening, and when they got to the Inuits up in Canada, up in Alaska, and dug them up and got to look at the lung tissue, they went, "Son of a gun! This is the same mechanism."
 
 [01:52:12] Art Bell:  
 That's certainly frightening.
@@ -1298,7 +1298,7 @@ It is the it's you know it's just amazing that it's coming back again, and the y
 Sixteen million people in one year.
 
 [01:52:32] Gary C. Ridenour:  
-One year, because what their problem was that the doctors that they had were British trained. They were all at the front in the war. Our problem here is is that let's say you're in New York City and you've lost power because of the flu and you've got rioting. You have to get on the telephone and call up Afghanistan and say, " Can I have the New York National Guard back, please?" Because all of our guard and everybody's over, you know, out of the country.
+One year, because what their problem was that the doctors that they had were British trained. They were all at the front in the war. Our problem here is is that let's say you're in New York City and you've lost power because of the flu and you've got rioting. You have to get on the telephone and call up Afghanistan and say, "Can I have the New York National Guard back, please?" Because all of our guard and everybody's over, you know, out of the country.
 
 [01:53:04] Art Bell:  
 Well, maybe it'll end the Iraq War.
@@ -1328,13 +1328,13 @@ And they think that unfortunately, this one now H five N one is not doesn't have
 That's amazing. H one n one mutated in some way that simply meant that humans don't get it anymore. What about poultry?
 
 [01:54:39] Gary C. Ridenour:  
-No, it's I mean it just went away. It just disappeared, and you know they said as fast as it came, it was gone. And the so until just recently, when we got the tissue from Alaska, no one had ever seen the virus or knew anything about its structure. Once they got the virus and looked at the genetic structure of this virus, they went, " This is different than the virus that we're looking at today." All viruses do is that they melt into your cell, and then they drop off their genetic message that hijacks a little bit of your DNA and makes your own DNA replicate more virus, exact copies.
+No, it's I mean it just went away. It just disappeared, and you know they said as fast as it came, it was gone. And the so until just recently, when we got the tissue from Alaska, no one had ever seen the virus or knew anything about its structure. Once they got the virus and looked at the genetic structure of this virus, they went, "This is different than the virus that we're looking at today." All viruses do is that they melt into your cell, and then they drop off their genetic message that hijacks a little bit of your DNA and makes your own DNA replicate more virus, exact copies.
 
 [01:55:22] Art Bell:  
 I remember the great controversy when they went up north to get those bodies and those samples. Were you against that?
 
 [01:55:33] Gary C. Ridenour:  
-Well, yeah. The you know, I think it's NAGPRA, the Native American Act about and repatriation of bodies. I don't think it was right to go up and do that. The biggest problem I think is is that when they got the virus back and said, " Oh wow, it's an avian flu virus." About six months after that, a German researcher said that they thawed out some frozen chickens that had you know died from the flu, and when they thawed them out, the virus was still alive.
+Well, yeah. The you know, I think it's NAGPRA, the Native American Act about and repatriation of bodies. I don't think it was right to go up and do that. The biggest problem I think is is that when they got the virus back and said, "Oh wow, it's an avian flu virus." About six months after that, a German researcher said that they thawed out some frozen chickens that had you know died from the flu, and when they thawed them out, the virus was still alive.
 
 [01:56:05] Art Bell:  
 Oh my God!
@@ -1448,7 +1448,7 @@ And basically, that's about it.
 You know, doctor, I take quite a number of international flights between Southeast Asia and the U S. Between Europe and the U S. And I've sort of come to the conclusion that it's impossible to take these flights without coming down with something fairly serious. What would you do on an? I've actually thought about wearing a mask on the plane, but then of course everybody's going to be looking at you with a sort of a an eye, like what does he have? So you tend not to do that. I mean, what would you do?
 
 [02:04:05] Gary C. Ridenour:  
-Well, you know, it's going to get. I believe it's going to get the point where people are going to start wearing like the N95 masks on these flights. The when people used to smoke on flights, the plane circulated the air, you know, quickly because they wanted to get the smoke out of the plane and through the filters and things. When they stopped people from smoking on the flights, they save money because they didn't have to run their air circulators as much. So you're kind of saying, " My goodness, yeah, that was a cost saving adventure."
+Well, you know, it's going to get. I believe it's going to get the point where people are going to start wearing like the N95 masks on these flights. The when people used to smoke on flights, the plane circulated the air, you know, quickly because they wanted to get the smoke out of the plane and through the filters and things. When they stopped people from smoking on the flights, they save money because they didn't have to run their air circulators as much. So you're kind of saying, "My goodness, yeah, that was a cost saving adventure."
 
 [02:04:39] Art Bell:  
 By you're saying the air was better when they smoked?
@@ -1550,7 +1550,7 @@ I mean, there'd be a buck in it, and so you know, you hear about a lot of things
 You said twelve years.
 
 [02:11:00] Gary C. Ridenour:  
-Yeah, but they've claimed that they've got a vaccine that may be good. They've only used it on seventy five people, and then there's a big disclaimer that says, " Don't get all excited about this vaccine." So, and it's just it's the mendacity of the problem. I mean, they we hear things and then they disappear.
+Yeah, but they've claimed that they've got a vaccine that may be good. They've only used it on seventy five people, and then there's a big disclaimer that says, "Don't get all excited about this vaccine." So, and it's just it's the mendacity of the problem. I mean, they we hear things and then they disappear.
 
 [02:11:18] Art Bell:  
 Well, the only thing I've heard you say, medicine wise, that you've had you would have on hand would be Relenza or Tamiflu.
@@ -1580,7 +1580,7 @@ Oh, okay.
 Okay, he's commenting. He's here to come in on the bird flu, the avian flu. Yeah. And you know, none of us really understands what the implications of these things crisscrossing our skies would be. So, I mean, that's kind of out left field for what we're doing.
 
 [02:13:01] Caller 20 (Diane):  
-Well, you know, what's interesting is I did say that on the air a couple years ago, and ironically, the following day when I was driving to work, and my husband has even said this to me. He said, " You know, every time you tell this story, it's like throwing the baby out with the bathwater." But I would like to say this because it's kind of scary, even being on the phone and saying it again. The next day, I was driving to work. There was a black SUV following me, and I had said this on the air, and Diane,
+Well, you know, what's interesting is I did say that on the air a couple years ago, and ironically, the following day when I was driving to work, and my husband has even said this to me. He said, "You know, every time you tell this story, it's like throwing the baby out with the bathwater." But I would like to say this because it's kind of scary, even being on the phone and saying it again. The next day, I was driving to work. There was a black SUV following me, and I had said this on the air, and Diane,
 
 [02:13:29] Art Bell:  
 We're going to have to leave it at that. I understand black SUVs and other things that you might see or imagine, but again, it's kind of off topic for us right now. I think it's Margot. Is it in California? Yes,

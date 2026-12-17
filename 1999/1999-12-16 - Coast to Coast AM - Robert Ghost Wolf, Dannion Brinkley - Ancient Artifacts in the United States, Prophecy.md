@@ -77,7 +77,7 @@ And let me first say how I got into this.
 Good. Yeah,
 
 [00:04:37] Dannion Brinkley:  
-I'm going back and forth to Egypt and always looking at these kinds of things. And Cayce, and because after you have two or three near-death experiences, you know you don't die, so you just wonder about everything else. Ronnie Mound, Compassion in Action in Spokane, working her tail off in VAs. She came and she said, " Do you know Robert?" And I said, " Sure." She means talking, casual friends. Right. And she said, " You know, he's going through a lot of stuff in his life." And she said, " Would you talk to him?" Sure. And as we talked to him, you know, everybody goes through those kinds of things. Good and bad times. And as I talked to him, I was watching him, and what he was doing with this dig was amazing. So as I said, " Listen, if it is this, and it's this possibility, there are ways to check this thing out." And so through Compassion in Action and what his wife does and helps in the VA's, and she said I really trust all this stuff. So I read everything on the internet. Then I called him and I talked to him. I spent a little time with him, and then he trusted me enough to show me two things. And it was just little artifacts and details about the place. And I felt it move through me, and I didn't know what it was at that point. So I started talking to him time with it, and that's how I came into this.
+I'm going back and forth to Egypt and always looking at these kinds of things. And Cayce, and because after you have two or three near-death experiences, you know you don't die, so you just wonder about everything else. Ronnie Mound, Compassion in Action in Spokane, working her tail off in VAs. She came and she said, "Do you know Robert?" And I said, "Sure." She means talking, casual friends. Right. And she said, "You know, he's going through a lot of stuff in his life." And she said, "Would you talk to him?" Sure. And as we talked to him, you know, everybody goes through those kinds of things. Good and bad times. And as I talked to him, I was watching him, and what he was doing with this dig was amazing. So as I said, "Listen, if it is this, and it's this possibility, there are ways to check this thing out." And so through Compassion in Action and what his wife does and helps in the VA's, and she said I really trust all this stuff. So I read everything on the internet. Then I called him and I talked to him. I spent a little time with him, and then he trusted me enough to show me two things. And it was just little artifacts and details about the place. And I felt it move through me, and I didn't know what it was at that point. So I started talking to him time with it, and that's how I came into this.
 
 [00:06:06] Art Bell:  
 Well, I've got photographs in front of me that are on the website. I guess mine and on Robert's. We're going to try to get as many people to see it as we can. And what I'm looking at, if you're telling me this came from the United States, it's impossible. It's impossible. These artifacts, and I'm just a layman, but you know I've been to Egypt, as you all know, Dan.
@@ -185,7 +185,7 @@ It's a good grade, wouldn't it?
 It means we were lied to, or I guess maybe not intentionally lied to. Maybe the lie occurred a long time ago and it's just been perpetuated by the educational system. But I'm with you, 1492.
 
 [00:15:17] Dannion Brinkley:  
-And so for me, when I watched it is transforming this man. And when I watched it, I said, " Well, let me see." And I just looked at it. I was going to Egypt, and a lot of those things I don't know anything about the Egyptians. I know, and if I can find out where it came from, what age it is, and what dynasty, knowing it's from the time Greeks occupied, and I can prove that it before 1492 geologically, that is the wildest stuff in the world.
+And so for me, when I watched it is transforming this man. And when I watched it, I said, "Well, let me see." And I just looked at it. I was going to Egypt, and a lot of those things I don't know anything about the Egyptians. I know, and if I can find out where it came from, what age it is, and what dynasty, knowing it's from the time Greeks occupied, and I can prove that it before 1492 geologically, that is the wildest stuff in the world.
 
 [00:15:49] Art Bell:  
 I hear you, man. All right, everybody hold on, and I recommend if you want to know, if you really want to know what we're talking about here, go to my website or the `wolflodge.net` website. And all right, for those of you trying to get to the photographs, even our website, which has tremendous amount of bandwidth, is being completely bogged down right now with people trying to see the photographs, so they're loading slowly. Bear with us. You can see them on one of two websites, mine or the Ghost Wolf Lodge dot net. Is that right, Robert?
@@ -242,7 +242,7 @@ Whoever this dastardly person is.
 Yeah, it's probably been dead 400 years.
 
 [00:17:14] Art Bell:  
-Zahi, who is a brilliant man, looked at all these and said, " What?"
+Zahi, who is a brilliant man, looked at all these and said, "What?"
 
 [00:17:20] Dannion Brinkley:  
 He says, " I can tell you which period it is, and
@@ -281,7 +281,7 @@ These are impossible. Even some of the ones, even some of the other photographs.
 I know a bunch of what those pictures are and their time periods because I love to study that kind of stuff. But art, I watch this discovery, look at all that stuff. Watch Robert change, and all of a sudden, when you look all your life for something, and maybe in a little cynical way, you all of a sudden begin to find there is a basic truth to the native traditions and what they believed and knew over here. What I love about it, the most part, is this discovery is in the United States. All these things are here. Yeah, they can be tested at the universities, controlled and looked at, done step by step, not sensationalized, verified and reported step by step to you.
 
 [00:20:49] Art Bell:  
-All right, Bill, this is the report on it. When may I ask, Robert? When you began this to dig for this, actually physically putting a shovel in the ground and beginning to dig finding these artifacts when the late spring of this year ninety nine. This particular. When you began finding these things, Robert, what did you? You must have done a backflip. I mean, you must have said, " What in the hell?" Or drank a
+All right, Bill, this is the report on it. When may I ask, Robert? When you began this to dig for this, actually physically putting a shovel in the ground and beginning to dig finding these artifacts when the late spring of this year ninety nine. This particular. When you began finding these things, Robert, what did you? You must have done a backflip. I mean, you must have said, "What in the hell?" Or drank a
 
 [00:21:16] Dannion Brinkley:  
 Lot of liquor.
@@ -398,7 +398,7 @@ Oh, you didn't tell me that.
 Oh, you didn't tell me that either.
 
 [00:25:54] Robert Ghost Wolf:  
-Till just now, they were given to me by an old Indian man who said to me, " Take care of these because one day they'll show you where they came from." There's the key, and I said they'll show me where they came from, and I was in the middle of Indiana in the cornfields. I wish you were there now. I hate to hear me and said, " Hey, look, we found this. We heard you on our show. We know you know what you're involved in. We know about these things. Take a look at these." And I started to take a look at it, and I realized that it was a connection to everything that I had been working on. It was like pieces of a jigsaw puzzle, yeah, being brought back. And but the amazing thing here was when I looked at these things, and I first came up and said, " Well, where did they come from? Yeah, did you get it from Greece? Right. Did you get it from Egypt? Where did they come from? Right." And they said, " No, we got them from right here." I've never seen such a collection of different writings different cultures in one place here I've never seen and they're from different periods of time. Mm-hmm.
+Till just now, they were given to me by an old Indian man who said to me, "Take care of these because one day they'll show you where they came from." There's the key, and I said they'll show me where they came from, and I was in the middle of Indiana in the cornfields. I wish you were there now. I hate to hear me and said, "Hey, look, we found this. We heard you on our show. We know you know what you're involved in. We know about these things. Take a look at these." And I started to take a look at it, and I realized that it was a connection to everything that I had been working on. It was like pieces of a jigsaw puzzle, yeah, being brought back. And but the amazing thing here was when I looked at these things, and I first came up and said, "Well, where did they come from? Yeah, did you get it from Greece? Right. Did you get it from Egypt? Where did they come from? Right." And they said, "No, we got them from right here." I've never seen such a collection of different writings different cultures in one place here I've never seen and they're from different periods of time. Mm-hmm.
 
 [00:27:09] Dannion Brinkley:  
 There's some stuff that is Greek. Literally, you can look at it. Then it's Ruskin. Then there's Celtic stuff. Has to be maybe 900 years old. Looking at the lettering, so someone gathered this from all over the world and put it in one place.
@@ -512,7 +512,7 @@ What you've got right here is going to blow everything up.
 What I think about it, Art, I don't know. Atlantis had to go in this last day, at least twenty five thousand years ago. None of the artifacts that I have seen date back that far.
 
 [00:38:41] Art Bell:  
-Well, if we were asking our friend in Egypt, he would say, " Of course not."
+Well, if we were asking our friend in Egypt, he would say, "Of course not."
 
 [00:38:51] Dannion Brinkley:  
 Yeah, I mean, we're going to have to go find somebody that's been dead for a thousand years to lock him up for stealing that artifact. Yeah, and he's going to prove that is one piece that is it's Greek. There's almost Mesopotamian, and the inscription in it is Assyrian.
@@ -563,10 +563,10 @@ So you are in the midst of uncovering not just this ancient site, but looking fo
 Well, if I can verify what I, Dannion Brinkley, know, like in Egypt, and then this Equestrian, and then this Irish piece, and the ways that I can in my own self know exactly this, then I know there's one. And if I can get the capstone on, and I know from looking at don't bring this awareness and keep it alive. We're in trouble. And I'd rather people.
 
 [00:43:38] Art Bell:  
-Well, if all of this is true, we may be in trouble socially because I'm not sure that many people are going to be ready to accept this. I mean, they're going to look at this and they're going to go, " This, you know, everything I know and everything I believe, my faith tells me this must be a hoax." Because if it's not a hoax, then what I thought was true isn't true. What about everybody else, right? What about everybody else
+Well, if all of this is true, we may be in trouble socially because I'm not sure that many people are going to be ready to accept this. I mean, they're going to look at this and they're going to go, "This, you know, everything I know and everything I believe, my faith tells me this must be a hoax." Because if it's not a hoax, then what I thought was true isn't true. What about everybody else, right? What about everybody else
 
 [00:44:08] Robert Ghost Wolf:  
-Who, when they look at this, will go, " I knew it."
+Who, when they look at this, will go, "I knew it."
 
 [00:44:11] Art Bell:  
 Oh,
@@ -578,7 +578,7 @@ They'll be sure. Sure. Sure. See, whole new
 Beautiful world that dawned the millennium. Anything is possible. Institutions, religions, and governments are liars. To control us, I mean, I watch that stuff. But all of a sudden, here's this event. Yeah, and here's an opportunity to be able to look at it, and for all of us. I mean, I want there's things I want to know about art. It's like just to explore it, and for all of us, maybe, just maybe, just maybe, we don't know everything. God, isn't that terrible?
 
 [00:44:53] Art Bell:  
-Ah, there's going to be a lot of people very upset about this. Though, nevertheless, I know there, as you point out, there are going to be a lot of people who will say, " I knew it." It doesn't surprise me. I always believe this was true. Sure, there will be those people, but there's going to be a lot of other people who are going to be really, really, really upset.
+Ah, there's going to be a lot of people very upset about this. Though, nevertheless, I know there, as you point out, there are going to be a lot of people who will say, "I knew it." It doesn't surprise me. I always believe this was true. Sure, there will be those people, but there's going to be a lot of other people who are going to be really, really, really upset.
 
 [00:45:16] Dannion Brinkley:  
 Give them my phone number, Art, and tell them to call me just after I drink that bottle of wine on the full moon. Uh huh. Let me at them. Huh. Because I'm going to look at it like you see me doing Egypt and everywhere else, Compassion in Action, hospice work, and taking a near-death experience to a place that it can be used in service and helping soldiers. But I also know it. What I've been through in the spiritual places that I'm learning about, that as I go and look at this is important.
@@ -812,7 +812,7 @@ All right, we're about to end the segment, and Dan is going to go to bed and try
 Thank you, I really appreciate.
 
 [01:05:52] Robert Ghost Wolf:  
-Like Dannion said, you know, when I brought it to him, I said, " Look at this jigsaw puzzle. What are we looking at?" And we realized we have to do this one at it.
+Like Dannion said, you know, when I brought it to him, I said, "Look at this jigsaw puzzle. What are we looking at?" And we realized we have to do this one at it.
 
 [01:06:31] Dannion Brinkley:  
 It is absolutely phenomenal, and to do it a little at a time. I don't want to do it, but I know if it's as powerful as it is, every control system would be put in place. A university would put it in some shelf somewhere or shut it out, or a company would play it off as something, or they would be limited in being able to use it. But I don't think they can do that, Art Bell. No, not I. I think that it can be streamed on as good as digital could be, or some way radio to your the cameras that you have. I mean, my mind doesn't move all into that kind of stuff. I do television, and I write stuff with them, and I help create the Egyptian thing. And you know, I'm always in the background trying to create spiritual awareness. But I think that there is a way to do that, just step by step at a time. Yeah, because I think it's the most fantastic thing I've ever seen. And it's here. And each time I look at it, and I go and look and do my research, because I'm, you know, reasonably knowledgeable, and I've been in 81 countries, and I can see and identify it as soon as Robert showed it. He said, how do you know each of the languages and where it came from in Trushkin? Well, I pay attention to that stuff. I know. And here comes the chance to go step by step and to look at as grown men.
@@ -893,7 +893,7 @@ Well, that was Dannion.
 Dan thought you should.
 
 [01:13:52] Robert Ghost Wolf:  
-Dannion said, " He said Robert, it's time to come out with this." And when he was in Egypt, and he called me back, and I think that's when he contacted you. And then he got the affirmations that he needed from Zahi, who's probably looking for me at this very moment,
+Dannion said, "He said Robert, it's time to come out with this." And when he was in Egypt, and he called me back, and I think that's when he contacted you. And then he got the affirmations that he needed from Zahi, who's probably looking for me at this very moment,
 
 [01:14:12] Art Bell:  
 Figuring that you're a thief.
@@ -1322,7 +1322,7 @@ There's a map.
 Really?
 
 [01:47:32] Robert Ghost Wolf:  
-Well, it needs to have it's verbal. Although some indications in some of the locations that we went to verify the message, the written message which we had to translate from Spanish originally, the in certain locations there were maps that indicated where the other location was. Am I being clear with that? Yes. In other words, if I if we found out that one location was in place, and we would go there. It would tell us that there was another place here, and it all worked out with the written message. So it affirmed what was being said in verse, and usually this was carved in stone, and the native people would say, " Carved in the living rock." That's where the message is put.
+Well, it needs to have it's verbal. Although some indications in some of the locations that we went to verify the message, the written message which we had to translate from Spanish originally, the in certain locations there were maps that indicated where the other location was. Am I being clear with that? Yes. In other words, if I if we found out that one location was in place, and we would go there. It would tell us that there was another place here, and it all worked out with the written message. So it affirmed what was being said in verse, and usually this was carved in stone, and the native people would say, "Carved in the living rock." That's where the message is put.
 
 [01:48:20] Caller 7:  
 I see. So well,
@@ -1589,7 +1589,7 @@ And the point was, it has to come out now. And what is the difference if we brin
 Yeah.
 
 [02:01:17] Robert Ghost Wolf:  
-I think the message has to get out. If it's in the consciousness, then maybe the people will say, " No, you won't let this happen." It's the same kind of thing that happened with the Miami Circle. People got up and they put their voice out and it was not buried. That's right. They said, " Oh no, you don't." And I think that's part of what we're trying to accomplish is please wake up and please say, " No, you cannot do this."
+I think the message has to get out. If it's in the consciousness, then maybe the people will say, "No, you won't let this happen." It's the same kind of thing that happened with the Miami Circle. People got up and they put their voice out and it was not buried. That's right. They said, "Oh no, you don't." And I think that's part of what we're trying to accomplish is please wake up and please say, "No, you cannot do this."
 
 [02:01:40] Caller 14 (Marcus):  
 You mentioned Roswell too as another odd connection, other symbology which is cropped up in more than one place. I think that given the government's track record on its suppression of evidence from Roswell through the Marslanders to the archaeological ruins that they buried, there's a pattern of misinformation and disinformation that somebody on top and in some sort of a cabal or secret government somewhere has a vested interest in perpetuating, and that is the real enemy. The truth will out, hopefully, in time. And gentlemen, I congratulate you both in your commitment to doing exactly that.

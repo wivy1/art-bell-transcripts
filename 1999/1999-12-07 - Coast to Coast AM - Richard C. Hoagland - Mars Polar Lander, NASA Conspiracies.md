@@ -119,7 +119,7 @@ So in those days, you know, you had to literally-it wasn't alphanumeric. It just
 I remember.
 
 [00:10:02] Richard C. Hoagland:  
-So he went, yeah, the good old days. So he went to find a phone, and he came back, and his ash, his face was like ash, and he says, " They've lost it. We got to get the hell out of here. We got to get back." So we all punted the bottle in the car, raced back around to JPL, up, you know, that that little road that goes past the the horse farm, screeched to a halt in front of the Von Karman Auditorium, and dashed inside. And sure enough, Mariner Six, which was trundling in toward Mars, following by about several million miles, Mariner Seven had gone off the air; had just disappeared.
+So he went, yeah, the good old days. So he went to find a phone, and he came back, and his ash, his face was like ash, and he says, "They've lost it. We got to get the hell out of here. We got to get back." So we all punted the bottle in the car, raced back around to JPL, up, you know, that that little road that goes past the the horse farm, screeched to a halt in front of the Von Karman Auditorium, and dashed inside. And sure enough, Mariner Six, which was trundling in toward Mars, following by about several million miles, Mariner Seven had gone off the air; had just disappeared.
 
 [00:10:34] Art Bell:  
 Poof!
@@ -191,7 +191,7 @@ They would get a signal because they have these huge hundred two hundred foot di
 Sure,
 
 [00:13:45] Richard C. Hoagland:  
-What the voltages are, what the roll rates are, what the little gyros are telling us about pitch and roll and y'all. And within half a day, they had electronically, from a hundred and some million miles away, diagnosed what was wrong, had sent corrective commands, had reestablished lock, which is the attitude control, and then switched back to the high gain antenna. And the mission was even reprogrammed based on data they got from Mariner Seven. They'd send up a new set of picture commands to take close-ups of things they wouldn't. They did all this in less than a week. I'm watching this travesty, this fantasy, being played out on CNN with this Mars Polar Lander, and I'm saying this is this just sucks. This is this is nonsense. This is not what real people would really be doing to find a real lost spacecraft. Because Cook, who was the project manager, said two nights ago, he said, " We're going to save the best for last. We're going to use this wide-angle antenna and try on Tuesday morning to hear it." And I'm thinking, wait, wait, wait, wait, why not cut to the chase? You got a mission which is in trouble. Every moment that goes by, you don't know if other problems will be compounded.
+What the voltages are, what the roll rates are, what the little gyros are telling us about pitch and roll and y'all. And within half a day, they had electronically, from a hundred and some million miles away, diagnosed what was wrong, had sent corrective commands, had reestablished lock, which is the attitude control, and then switched back to the high gain antenna. And the mission was even reprogrammed based on data they got from Mariner Seven. They'd send up a new set of picture commands to take close-ups of things they wouldn't. They did all this in less than a week. I'm watching this travesty, this fantasy, being played out on CNN with this Mars Polar Lander, and I'm saying this is this just sucks. This is this is nonsense. This is not what real people would really be doing to find a real lost spacecraft. Because Cook, who was the project manager, said two nights ago, he said, "We're going to save the best for last. We're going to use this wide-angle antenna and try on Tuesday morning to hear it." And I'm thinking, wait, wait, wait, wait, why not cut to the chase? You got a mission which is in trouble. Every moment that goes by, you don't know if other problems will be compounded.
 
 [00:14:53] Art Bell:  
 Of course,
@@ -215,7 +215,7 @@ And he said in the press conference on Friday afternoon, after they had not hear
 Right.
 
 [00:15:51] Richard C. Hoagland:  
-He said, " Mr. Cook, he says, don't get me wrong, but are you in the next pass going to send all those people home and give up again like you did about an hour ago?" And I went, " What?" He said, " I noticed that after about ten minutes, he says you seemed to give up and you told them all to just go home."
+He said, "Mr. Cook, he says, don't get me wrong, but are you in the next pass going to send all those people home and give up again like you did about an hour ago?" And I went, "What?" He said, "I noticed that after about ten minutes, he says you seemed to give up and you told them all to just go home."
 
 [00:16:10] Art Bell:  
 Yes.
@@ -227,7 +227,7 @@ And and it was absolutely true.
 As I recall, having a phone conversation with you because I called you when it happened, and you said it's the damnedest thing. They've sent everybody home.
 
 [00:16:21] Richard C. Hoagland:  
-Now think about this. I mean, I have lived these missions. When I was with Cronkite and with CBS, I was young and I was enthusiastic and I was gung ho and I had stars in my eyes, and I believed that NASA was mankind's last best hope because we've got to diversify and get our eggs out of one basket. And I still believe all that. I still believe that ninety percent of NASA people are the same people that I knew and loved when I worked with them and covered them and all that. But I know that you could not have pried me out of that control room at JPL on Friday afternoon with no information as to what was happening with my baby that I spent five years building and nursing and sending and praying would get there to a totally new terrain, the South Pole of Mars. You couldn't have gotten me out of there with a nuclear weapon. And we're supposed to believe these people simply got up and walked out because somebody says, " Okay, lunch."
+Now think about this. I mean, I have lived these missions. When I was with Cronkite and with CBS, I was young and I was enthusiastic and I was gung ho and I had stars in my eyes, and I believed that NASA was mankind's last best hope because we've got to diversify and get our eggs out of one basket. And I still believe all that. I still believe that ninety percent of NASA people are the same people that I knew and loved when I worked with them and covered them and all that. But I know that you could not have pried me out of that control room at JPL on Friday afternoon with no information as to what was happening with my baby that I spent five years building and nursing and sending and praying would get there to a totally new terrain, the South Pole of Mars. You couldn't have gotten me out of there with a nuclear weapon. And we're supposed to believe these people simply got up and walked out because somebody says, "Okay, lunch."
 
 [00:17:13] Art Bell:  
 Yeah, I. I mean, how do you explain that?
@@ -493,7 +493,7 @@ Well, you know,
 Very happy camper,
 
 [00:45:41] Art Bell:  
-Richard. You know what was really telling to me after all the face on Mars bruhaha! It was when they began to release the pictures of the happy face and all that kind of crap. I said to myself, " Boy, there's some people with real attitudes at JPL or Malin or whoever did it. They've really got an attitude, and it's like they're snubbing this whole thing." And I kind of internalized that, and I went, " Man, there's probably something to this. Otherwise, why are they doing that?"
+Richard. You know what was really telling to me after all the face on Mars bruhaha! It was when they began to release the pictures of the happy face and all that kind of crap. I said to myself, "Boy, there's some people with real attitudes at JPL or Malin or whoever did it. They've really got an attitude, and it's like they're snubbing this whole thing." And I kind of internalized that, and I went, "Man, there's probably something to this. Otherwise, why are they doing that?"
 
 [00:46:15] Richard C. Hoagland:  
 Well, again, it's your back to if it didn't count, if it was trivial, if it was not interesting, if it was it was not it was wrong. Why would they bother?
@@ -502,7 +502,7 @@ Well, again, it's your back to if it didn't count, if it was trivial, if it was 
 Yeah,
 
 [00:46:24] Richard C. Hoagland:  
-The disproportionate response. There, I have a little thing that just came in that I'll read right from the computer. Here, someone sent me this little saying, which says, " There is a principle which is a bar against all information, which is proof against all argument, and which cannot fail to keep a man in everlasting ignorance." That principle is contempt prior to investigation.
+The disproportionate response. There, I have a little thing that just came in that I'll read right from the computer. Here, someone sent me this little saying, which says, "There is a principle which is a bar against all information, which is proof against all argument, and which cannot fail to keep a man in everlasting ignorance." That principle is contempt prior to investigation.
 
 [00:46:48] Art Bell:  
 Right,
@@ -514,7 +514,7 @@ And that's what we've seen, and what McDaniel documented before he turned weird 
 Yeah.
 
 [00:47:17] Richard C. Hoagland:  
-So the goal card is a specious argument. The stick is in. If it had been honest, this would have been the opening gambit to more money, more probes, building toward a manned mission. You start small. You say, " Yo, we got to do the science," but you don't try to build these things in some Radio Shack garage. You put the proper teams on. You put the proper amount of money, and you actually go and you look.
+So the goal card is a specious argument. The stick is in. If it had been honest, this would have been the opening gambit to more money, more probes, building toward a manned mission. You start small. You say, "Yo, we got to do the science," but you don't try to build these things in some Radio Shack garage. You put the proper teams on. You put the proper amount of money, and you actually go and you look.
 
 [00:47:40] Art Bell:  
 But I've still got to ask you to be somewhat speculative with regard to motive. Is it religion?
@@ -637,7 +637,7 @@ So obviously, there is an emotional, subjective, psychological, qualitative comp
 Right?
 
 [01:00:37] Richard C. Hoagland:  
-And we'll all make our own decisions. And we walk out of the studio, obviously with ABC, you know, in our corner because the the host at one point said, " Look, Dr. French, why don't you just do what these guys wanted? They're all crazy. We'll all go home."
+And we'll all make our own decisions. And we walk out of the studio, obviously with ABC, you know, in our corner because the the host at one point said, "Look, Dr. French, why don't you just do what these guys wanted? They're all crazy. We'll all go home."
 
 [01:00:50] Art Bell:  
 Yeah,
@@ -713,7 +713,7 @@ Of course not.
 Of course not.
 
 [01:04:58] Richard C. Hoagland:  
-Let's look at this from a human perspective. That telling question from our friend at Irish Television was the answer to what we've all been asking for the last week. The fix is in, and somebody at JPL knows it and is part of it, and a lot of other people know it and are not part of it, but they don't know what to do either. It's like, what was it, Edmund Burke, who said, " All it takes for evil to triumph is for good men to do nothing." All right,
+Let's look at this from a human perspective. That telling question from our friend at Irish Television was the answer to what we've all been asking for the last week. The fix is in, and somebody at JPL knows it and is part of it, and a lot of other people know it and are not part of it, but they don't know what to do either. It's like, what was it, Edmund Burke, who said, "All it takes for evil to triumph is for good men to do nothing." All right,
 
 [01:05:24] Art Bell:  
 Let me pick up on exactly that point. You and I both know there are a lot of good people at NASA. You've said it again and again and again. Do you think, Richard, that a lot of these good people that we're talking about know that something is rotten in Denmark or Pasadena or Houston or where you know wherever? Do you think they suspect that something is going on? Do you think they have come to the point where even the good people at NASA are beginning to wonder?
@@ -725,7 +725,7 @@ Yes, but I also think they have any clues to where it came from, where it starte
 Yes,
 
 [01:06:12] Richard C. Hoagland:  
-He said I I cannot believe what I am hearing. It's that outrageous. It's that over the top. It's that beyond the edge of the papers. So tonight, I think finally we're seeing a lot of people inside NASA looking around and saying, " What the hell is going on?"
+He said I I cannot believe what I am hearing. It's that outrageous. It's that over the top. It's that beyond the edge of the papers. So tonight, I think finally we're seeing a lot of people inside NASA looking around and saying, "What the hell is going on?"
 
 [01:06:30] Art Bell:  
 Yeah, they must.
@@ -785,7 +785,7 @@ With the proper links and the pro. I mean, we have spent a fortune sending resea
 But Richard, if we're murdering the space program, or the failures are murdering the space program, we can't get a robot to Mars, much less get a man or men or many men and women to Mars.
 
 [01:10:20] Richard C. Hoagland:  
-But you're presuming that that's the only space program in town. Remember, we're also discussing what we have seen on the shuttle videos, which is that somebody upstairs is operating extraordinary electrogravitic spacecraft, and they're probably from here. They are probably part of the same rogue group, and the NASA we see is window dressing. It's magician stuff. It's left hand right hand stuff. And before everybody says, " Oh my God, we're spending billions," you know, but it's not their money; it's our money. They don't care that it's spending billions. Remember, the name of the game here, if we're correct, if we extrapolate this curve far enough, is the survival of a few at the expense of the many, and those few happen to have the power and the knowledge that we don't tonight. We have bits and pieces. We also outnumber them, and part of the reason for secrecy is if it became known how few they are and how many we are, the game would be over. That's why we need the honest folks in NASA who are the only ones really who can make a short-term difference. If those folks really understand what's at stake, that they have to clean house, they have to come forward, they have to provide us, if not with names, at least with with clues and directions to look, then the you know the whole game really is over.
+But you're presuming that that's the only space program in town. Remember, we're also discussing what we have seen on the shuttle videos, which is that somebody upstairs is operating extraordinary electrogravitic spacecraft, and they're probably from here. They are probably part of the same rogue group, and the NASA we see is window dressing. It's magician stuff. It's left hand right hand stuff. And before everybody says, "Oh my God, we're spending billions," you know, but it's not their money; it's our money. They don't care that it's spending billions. Remember, the name of the game here, if we're correct, if we extrapolate this curve far enough, is the survival of a few at the expense of the many, and those few happen to have the power and the knowledge that we don't tonight. We have bits and pieces. We also outnumber them, and part of the reason for secrecy is if it became known how few they are and how many we are, the game would be over. That's why we need the honest folks in NASA who are the only ones really who can make a short-term difference. If those folks really understand what's at stake, that they have to clean house, they have to come forward, they have to provide us, if not with names, at least with with clues and directions to look, then the you know the whole game really is over.
 
 [01:11:42] Art Bell:  
 All right, Richard, hold it right there. We're at the top of the hour. I would like to remind people I also have a fax number. If you are a NASA person you would like to get on the air with Richard, pro or con, fax me. Send me a number. Tell me who you are, and maybe I'll call you. That number is one, area code seven seven five seven two seven eight four nine nine. Let me give that to you again. Area code seven seven five seven two seven eight four nine nine. Or of course you can directly fax Richard C. Hoagland at area code five zero five seven seven one zero eight two zero. That's five zero five seven seven one zero eight two zero. We'll be right back. Good morning, Richard C. Hoagland is here, and we are talking about the latest loss, very serious loss by NASA of the Mars Polar Lander. It's gone. Even NASA is now saying it's not going to phone home. They don't expect to hear from it. They're giving up. So, unless we get a sudden SOS from space, rather unlikely right now, we've got to contemplate what all of this means, and it may be a bit darker than what you thought. Got a couple of interesting facts here. Art on Sunday's Dreamland. Whitley Strieber said to us there is a rumor, and he stressed it was only a rumor that we've received a contact signal from SETI. Whitley told us the star this was coming from. He named it. The signal was in the process of being confirmed. please ask Richard. Well, I will, but of course, I know I know Seth Shostak. Of course, is a friend, and he is pretty well convinced me that he would get me word if such a thing were occurring, right, Seth? So we'll ask Richard. But those are consistently on the internet; those rumors are constantly going around. But here's the one that I really want to lay on Richard, dear Art. It is evident that Richard believes in the super secret inside cabal at NASA. However, Richard must be aware that the European Space Agency, Japan, United Kingdom, Russia, and also China, who yesterday placed their first astronaut in space, have all announced space exploration mission to Mars within the next number of years. Please ask Richard how this insider NASA cabal could possibly control all of these governments and corresponding missions, space explorations to Mars, and hide any information from the global community. Pretty good question, Richard.
@@ -818,7 +818,7 @@ Okay,
 That's the story we have been told. What is not known is that these people that were brought over, deliberately placed in the army, in the CIA, and in NASA as part of Operation Paperclip, had some pretty crazy and strange and bizarre credentials, Because in addition to being good rocket engineers and scientists, it turns out that they also were card-carrying members of the Nazi Party, who had these extraordinary beliefs. Particularly, some of them sharing the beliefs of Heinrich Himmler in the destiny of the Aryan race, in the progenitor of the Aryan race on the planet Mars, and in the destiny of the Nazis to rule the world for the next thousand years and return to that planet. And as recently as 1984, it turns out from documents I am sitting here tonight looking at, which will be published on the web in the next few days, there has been under FOIA, the Freedom of Information Act, the most interesting set of paper trails as to who we actually brought over and what they did.
 
 [01:18:55] Art Bell:  
-Well, you know what? All of this argument works rather well if you're talking about Europe or North America, but when you begin to talk about the Chinese getting into space and or the Japanese, then you know you've got to make a different argument because I don't think they would have the same religious cultural restrictions about saying, " Hey, look, an ancient civilization. Maybe, maybe we did come from Mars. Maybe we were Martian."
+Well, you know what? All of this argument works rather well if you're talking about Europe or North America, but when you begin to talk about the Chinese getting into space and or the Japanese, then you know you've got to make a different argument because I don't think they would have the same religious cultural restrictions about saying, "Hey, look, an ancient civilization. Maybe, maybe we did come from Mars. Maybe we were Martian."
 
 [01:19:27] Richard C. Hoagland:  
 Let me stop you there. Today, well, actually, yesterday, but today, kind of, is an anniversary. It's December seventh.
@@ -965,10 +965,10 @@ And we have been following this trail and expanding the database and trying to i
 Yeah, she's willing to come on the air, isn't she?
 
 [01:30:02] Richard C. Hoagland:  
-She is absolutely willing to come on the air. In fact, she's in Texas tonight, probably listening to us, because when she heard I was going to be on, she called me up and she said, " Art wouldn't want to have me on tomorrow night. I can't do it for another couple of days. I have some family business to attend to." And I said, " No," I said we were going to go through this tonight, but I would make well mention of her paper because she has been joined now by an economist from Britain.
+She is absolutely willing to come on the air. In fact, she's in Texas tonight, probably listening to us, because when she heard I was going to be on, she called me up and she said, "Art wouldn't want to have me on tomorrow night. I can't do it for another couple of days. I have some family business to attend to." And I said, "No," I said we were going to go through this tonight, but I would make well mention of her paper because she has been joined now by an economist from Britain.
 
 [01:30:24] Art Bell:  
-All right, we will pick up on this when we get back. We're near the bottom of the hour. I'm Art Bell. How many trillion to one? Are you listening out there? I'm Art Bell. By the way, this from Florida today. Space Online, dated December seventh, yesterday, entitled " By the Light of a Communist Moon: Landmark Launch Shakes the World." Indulging in a bit of jingoistic hyperbole, the China Daily headline proudly proclaims launch and recovery of the Shenzhou spacecraft, China's entry into the exclusive club of human spaceflight. While few governments or scholars were actually shaken by this great leap forward, the launch of this manned precursor has positioned China to become a major player in space as the 21st century dawns. and while not an event of Sputnik-like proportions, despite Chinese boast to the contrary, the flight of Shenzhou or the vessel of the gods demonstrates China's willingness to make a substantial investment required to use space achievements as a projection of national power and prestige. Goals very similar, of course, to those of the U.S. and the Soviet Union during the heated years of the space race. So there's the story on the on the Chinese, Richard.
+All right, we will pick up on this when we get back. We're near the bottom of the hour. I'm Art Bell. How many trillion to one? Are you listening out there? I'm Art Bell. By the way, this from Florida today. Space Online, dated December seventh, yesterday, entitled "By the Light of a Communist Moon: Landmark Launch Shakes the World." Indulging in a bit of jingoistic hyperbole, the China Daily headline proudly proclaims launch and recovery of the Shenzhou spacecraft, China's entry into the exclusive club of human spaceflight. While few governments or scholars were actually shaken by this great leap forward, the launch of this manned precursor has positioned China to become a major player in space as the 21st century dawns. and while not an event of Sputnik-like proportions, despite Chinese boast to the contrary, the flight of Shenzhou or the vessel of the gods demonstrates China's willingness to make a substantial investment required to use space achievements as a projection of national power and prestige. Goals very similar, of course, to those of the U.S. and the Soviet Union during the heated years of the space race. So there's the story on the on the Chinese, Richard.
 
 [01:32:01] Richard C. Hoagland:  
 I just got an interesting fact myself, and I think it deserves reading because people, you know, they they look to what are called opinion makers to make up their minds.
@@ -1139,7 +1139,7 @@ Oh, they're extraordinary.
 Yeah.
 
 [01:42:23] Richard C. Hoagland:  
-If I was in Vegas over the weekend, and I said to my audience, " Look, you give me odds like this, and I will own the world by tomorrow night going down down the strip." There is no way these odds are not compelling evidence of a reality. Now, you may not want to go there. You may not want to believe there are Nazis running things behind our back that have quietly been planning for 40 or 50 years to get back at you know who for killing and and and and defeating you know what what they have and they are and the numbers prove it and the bizarreness of things not getting where they're supposed to go at the end of the process as opposed to the beginning have got to tell every honest person there's something wrong here and want to help us figure it out.
+If I was in Vegas over the weekend, and I said to my audience, "Look, you give me odds like this, and I will own the world by tomorrow night going down down the strip." There is no way these odds are not compelling evidence of a reality. Now, you may not want to go there. You may not want to believe there are Nazis running things behind our back that have quietly been planning for 40 or 50 years to get back at you know who for killing and and and and defeating you know what what they have and they are and the numbers prove it and the bizarreness of things not getting where they're supposed to go at the end of the process as opposed to the beginning have got to tell every honest person there's something wrong here and want to help us figure it out.
 
 [01:43:12] Art Bell:  
 All right, well you've given people plenty of numbers and contacts and things they can go do, so hopefully they will do that. In the meantime, I'm rather interested now in what the audience has to say to you. So in the next hour, let's turn our attention a little bit to the phones and see what questions people have for you. That be all right?
@@ -1202,7 +1202,7 @@ Amazing. The other one I got here is from another Boeing engineer. You know, we 
 Oh yes.
 
 [01:45:14] Richard C. Hoagland:  
-He says, " Art, I have more photos and technical drawings of Nazi special equipment. There is more to this than Hoagland realizes." Well, I, with all due respect, sir, I doubt it because he has a photo and a and a seal, a patch from the German Antarctic expeditions of 1938.
+He says, "Art, I have more photos and technical drawings of Nazi special equipment. There is more to this than Hoagland realizes." Well, I, with all due respect, sir, I doubt it because he has a photo and a and a seal, a patch from the German Antarctic expeditions of 1938.
 
 [01:45:33] Art Bell:  
 Oh yes.
@@ -1241,7 +1241,7 @@ You know, you really are summarizing the last four hours very appropriately.
 You really are. You're almost saying exactly some some just very disturbing things. Things that I've heard on our Bell show. I've heard you guys talking about it a lot, and it's just all starting to tie together. This new world order.
 
 [01:46:59] Richard C. Hoagland:  
-The good news is the good news is that we have a forensic tool, which I've been talking about since '96. We've now got independent studies that demonstrate overwhelmingly it's real. I'm calling it our ritual fingerprint tool, and whenever you see a crime, the first thing that the the cops or the FBI or whatever agency is in charge of investigating looks for is a modus operandi, a kind of a pattern of behavior. Sure. And when they see that pattern attached to a particular event, they say, " Oh, it's probable that so and so did it." We now have this extraordinary tool, and you don't have to believe what these guys believe to apply the tool.
+The good news is the good news is that we have a forensic tool, which I've been talking about since '96. We've now got independent studies that demonstrate overwhelmingly it's real. I'm calling it our ritual fingerprint tool, and whenever you see a crime, the first thing that the the cops or the FBI or whatever agency is in charge of investigating looks for is a modus operandi, a kind of a pattern of behavior. Sure. And when they see that pattern attached to a particular event, they say, "Oh, it's probable that so and so did it." We now have this extraordinary tool, and you don't have to believe what these guys believe to apply the tool.
 
 [01:47:41] Caller 1:  
 Well,
@@ -1469,7 +1469,7 @@ Yeah,
 Makes no sense, everybody.
 
 [01:59:37] Art Bell:  
-You know, the other thing they were saying that I don't understand how they were saying was that when they thought it was down, they were saying, " God, it's wonderful! We came down within a couple of kilometers of where we wanted to come down." How the hell would they have known that?
+You know, the other thing they were saying that I don't understand how they were saying was that when they thought it was down, they were saying, "God, it's wonderful! We came down within a couple of kilometers of where we wanted to come down." How the hell would they have known that?
 
 [01:59:53] Richard C. Hoagland:  
 They can't.
@@ -1706,7 +1706,7 @@ Yep.
 What you may not know is it took me two years, but through one of our aerospace contacts, we got a copy of the flight plan, the revised flight plan of STS 80, which, as you also may remember, was delayed and delayed, and was the one where the astronauts couldn't get the hatch open to go outside and play with their tools in the cargo bay.
 
 [02:10:00] Art Bell:  
-I'm going to really introduce you to somebody, Richard. I had somebody at the house, and I showed them that video. I think I told you this before. Yes, you have. And this person said, " Oh my God, I worked on that." Yep. I mean, that was the exact immediate comment.
+I'm going to really introduce you to somebody, Richard. I had somebody at the house, and I showed them that video. I think I told you this before. Yes, you have. And this person said, "Oh my God, I worked on that." Yep. I mean, that was the exact immediate comment.
 
 [02:10:13] Richard C. Hoagland:  
 Anyway, that flight was delayed, and here's the punchline: so that all of these events took place exactly according to this flight plan on orbit one nine five. When this pattern is is realized fully realized as a as a forensic tool, we have a mechanism to nail who these guys are and what they're up to. We just have to apply it. And what I've said in in Las Vegas, and I'll say tonight on the air, is the more of you people who use Redshift and begin to look at this separately and come up with your own analyses and follow them to us through the web to Enterprise and to Lunar Anomalies and to Art, the better it is. Because ultimately, with all these eyes watching, nothing will happen that doesn't ring a bell in terms of this pattern. If the pattern is there.

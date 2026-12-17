@@ -356,7 +356,7 @@ You know, like flat screen TVs, handheld. I was at my girlfriend's high school d
 You're talking about Palm Pilot.
 
 [00:39:18] Caller 3 (Jason):  
-I guess I think that's what it was, and I just couldn't help but think it's like, and I pointed at my girlfriend and said, Autumn, now look at that. Can you honestly think that there's not people out there that are holding things from us? Now I made her watch that movie with me, that sixth The Sixth Day, because she's like, that's stupid. I don't want to watch anything like that. Now I after the movie, I'm like, now are you telling me that there's not anything that's clicking and saying, " We'll all be damned." Maybe that could be. I mean, like you said, they are already saying they can bring back the bugs. Let me.
+I guess I think that's what it was, and I just couldn't help but think it's like, and I pointed at my girlfriend and said, Autumn, now look at that. Can you honestly think that there's not people out there that are holding things from us? Now I made her watch that movie with me, that sixth The Sixth Day, because she's like, that's stupid. I don't want to watch anything like that. Now I after the movie, I'm like, now are you telling me that there's not anything that's clicking and saying, "We'll all be damned." Maybe that could be. I mean, like you said, they are already saying they can bring back the bugs. Let me.
 
 [00:39:50] Art Bell:  
 I'll tell you something interesting about the cell phone you're on. CNN reported earlier today that cell phones require some rare mineral only available in one place in Africa, and so of course we're over there mining it like there's no tomorrow.
@@ -425,7 +425,7 @@ Thank you, my friend, and good night. Mike Heiser coming up next. I'm Art Bell.
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:43:41] Art Bell:  
-Indeed, that's who we are. Good morning, everybody. I had originally scheduled Mike Heiser shortly after my return to the air, and I promptly caught the devil's flu and turned Mike over to Ian Punnett, who did is eminently more qualified than I am certainly to interview Mike Heiser on this subject. Mike Heiser is currently writing his Ph.D. dissertation entitled " Divine Beings in Jewish Literature Written Between the Old and New Testament Periods." He is an expert on angels and divine beings in ancient Semitic texts. Besides his formal academic training, Mike has had a lifelong interest in the paranormal, particularly the UFO phenomenon. He's uniquely qualified to write on the intersection of ufology with ancient texts and mainstream Western religions. And he's also going to do something tonight that you don't know anything about yet. But he's got a book coming on the Bible Code. And now, ladies and gentlemen, here is Mike Heiser. Mike, welcome to the program.
+Indeed, that's who we are. Good morning, everybody. I had originally scheduled Mike Heiser shortly after my return to the air, and I promptly caught the devil's flu and turned Mike over to Ian Punnett, who did is eminently more qualified than I am certainly to interview Mike Heiser on this subject. Mike Heiser is currently writing his Ph.D. dissertation entitled "Divine Beings in Jewish Literature Written Between the Old and New Testament Periods." He is an expert on angels and divine beings in ancient Semitic texts. Besides his formal academic training, Mike has had a lifelong interest in the paranormal, particularly the UFO phenomenon. He's uniquely qualified to write on the intersection of ufology with ancient texts and mainstream Western religions. And he's also going to do something tonight that you don't know anything about yet. But he's got a book coming on the Bible Code. And now, ladies and gentlemen, here is Mike Heiser. Mike, welcome to the program.
 
 [00:44:54] Michael Heiser:  
 Art, thank you for having me on. What a thrill!
@@ -488,7 +488,7 @@ All right, your listeners can reference pretty much everything we'll talk about 
 And we've got that link.
 
 [00:49:23] Michael Heiser:  
-Right. If they go up there, they should look for the link that says position papers. And when they go to that, they need for this question that you just asked me go to the file. I have a PDF file there entitled " The Image of God," and that is the issue that's been understood. The reason Christians, in particular, have been shook up by this whole question of extraterrestriality is that they have mistakenly concluded that the image of God means intelligence or rationality or the ability to communicate on a higher brain activity level. That is a mistake. That is not what the text says. My position is articulated on the website, and I have a specific point of Hebrew grammar to defend this. The image of God is that which makes humankind unique. So if it's intelligence and we run into an intelligent extraterrestrial,
+Right. If they go up there, they should look for the link that says position papers. And when they go to that, they need for this question that you just asked me go to the file. I have a PDF file there entitled "The Image of God," and that is the issue that's been understood. The reason Christians, in particular, have been shook up by this whole question of extraterrestriality is that they have mistakenly concluded that the image of God means intelligence or rationality or the ability to communicate on a higher brain activity level. That is a mistake. That is not what the text says. My position is articulated on the website, and I have a specific point of Hebrew grammar to defend this. The image of God is that which makes humankind unique. So if it's intelligence and we run into an intelligent extraterrestrial,
 
 [00:50:12] Art Bell:  
 Yes,
@@ -869,10 +869,10 @@ Well, you know, if all of this is correct, Mike, it seems to me then, in the pre
 Well, they're there to help.
 
 [01:31:16] Art Bell:  
-Then you should be able to say, " Be gone in the name of Christ," and they should wisp away. Yes.
+Then you should be able to say, "Be gone in the name of Christ," and they should wisp away. Yes.
 
 [01:31:23] Michael Heiser:  
-Here's another thing that makes me popular with again people of faith. If that's the case, why can't we just say to any human attacker, any human evil, " Begone in the name of Christ"?
+Here's another thing that makes me popular with again people of faith. If that's the case, why can't we just say to any human attacker, any human evil, "Begone in the name of Christ"?
 
 [01:31:37] Art Bell:  
 Well, because humans are not humans are human, right?
@@ -1061,7 +1061,7 @@ Okay, all right, hold it right there. But such errors could also apply to the ca
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, but wildcard line is open at 1-775-727-1295, and to call it on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:51] Art Bell:  
-Indeed, it is. Good morning, everybody. Ananda from Kapaa, Hawaii. I'm sure I slaughtered that. Says to Michael, " How dare you absurd the sacred cow of The Twelfth Planet?" Ha. We'll just let that one sit where it is. We should have had that about forty five minutes ago. We're on to the Bible Code right now. I never, never usurped the sacred cow of the sacks. I love this thing. We'll be right back. All right, back now to Michael Heiser. His new book is The Bible Code Myth. Nothing at all vague about that book title. I actually agree with you on this one, Mike. And I think I disagree with you on The Facade, and I agree with you on The Bible Code Myth. And the reason I agree with you on The Bible Code Myth is because number one, I wouldn't. I've never thought that God would intend for there to be a secret code. Number one, it's seems quite literal. Number two, any error at all would throw the entire, the whole thing off. I mean, it would just make the whole thing invalid. And at the further in you go, the higher probability there is of an error, any error, and then everything else after that has to be the hundred monkeys.
+Indeed, it is. Good morning, everybody. Ananda from Kapaa, Hawaii. I'm sure I slaughtered that. Says to Michael, "How dare you absurd the sacred cow of The Twelfth Planet?" Ha. We'll just let that one sit where it is. We should have had that about forty five minutes ago. We're on to the Bible Code right now. I never, never usurped the sacred cow of the sacks. I love this thing. We'll be right back. All right, back now to Michael Heiser. His new book is The Bible Code Myth. Nothing at all vague about that book title. I actually agree with you on this one, Mike. And I think I disagree with you on The Facade, and I agree with you on The Bible Code Myth. And the reason I agree with you on The Bible Code Myth is because number one, I wouldn't. I've never thought that God would intend for there to be a secret code. Number one, it's seems quite literal. Number two, any error at all would throw the entire, the whole thing off. I mean, it would just make the whole thing invalid. And at the further in you go, the higher probability there is of an error, any error, and then everything else after that has to be the hundred monkeys.
 
 [01:48:28] Michael Heiser:  
 Right, right. Well, you asked an excellent question just before the break.
@@ -1106,7 +1106,7 @@ Now, I know this is going to sound trite, but I'll say two things. Number one, t
 Yes.
 
 [01:53:33] Michael Heiser:  
-He his dissertation is just a wonderful illustration. He did it on scribal practices in the Dead Sea Scrolls. Now he did it in the fifties when they didn't have as much material that was public, but it's a massive two volume work. I actually thought when I was trying to pick a dissertation, oh maybe I can do Father Martin's work over now that we have more material. I went and looked it up in the library and thought, you know, there are just some things that can't be improved on. This is one of them. Okay, he is he was the real deal. He's a fellow Semitist, and you know, up until his death, he was my favorite guest that you had on. I just really, really loved to listen to him. But his book documents scribal practices. The scribes would note in the margin, " Hey, we're suspicious of this reading, but it might be sacred, so we're going to leave it in." Or here's one I found over here. We'll put them both in, just to you know, cover all our bases. The Bible Code accounts for none of this. It accounts for none of the notes that the scribes themselves, who transmitted the text, put in there to draw attention to problems. What they did was they just picked the text, the 1966 Koren edition, and said, " Oh, we'll go with this one." Well, what about the thousands of manuscripts? At back at Qumran, for instance, the Dead Sea period.
+He his dissertation is just a wonderful illustration. He did it on scribal practices in the Dead Sea Scrolls. Now he did it in the fifties when they didn't have as much material that was public, but it's a massive two volume work. I actually thought when I was trying to pick a dissertation, oh maybe I can do Father Martin's work over now that we have more material. I went and looked it up in the library and thought, you know, there are just some things that can't be improved on. This is one of them. Okay, he is he was the real deal. He's a fellow Semitist, and you know, up until his death, he was my favorite guest that you had on. I just really, really loved to listen to him. But his book documents scribal practices. The scribes would note in the margin, "Hey, we're suspicious of this reading, but it might be sacred, so we're going to leave it in." Or here's one I found over here. We'll put them both in, just to you know, cover all our bases. The Bible Code accounts for none of this. It accounts for none of the notes that the scribes themselves, who transmitted the text, put in there to draw attention to problems. What they did was they just picked the text, the 1966 Koren edition, and said, "Oh, we'll go with this one." Well, what about the thousands of manuscripts? At back at Qumran, for instance, the Dead Sea period.
 
 [01:54:46] Art Bell:  
 I really have the same problems.
@@ -1124,7 +1124,7 @@ Okay, you would have to be omniscient on the one hand, and you have to deliberat
 I wonder what happens if you take some of the one of the other texts.
 
 [01:56:40] Michael Heiser:  
-Well, it throws the sequence off, as you pointed out. Now, after the Bible Code book, the original book came out. There was another. There was a follow-up book by a guy named Jeff Satinover, Doctor Satinover. He's an MD called " Cracking the Bible Code," and in this book, which is I think is a better book than the original Bible Code book, which is really badly written. But this one just reads more nicely. But in this book, he does a lot of work with the statistics and the history of this idea. And he says in the book that if you found 77 letters in the code in the text that they used, and those letters were incorrect, that they had to be removed from the code would statistically fail at that point. So what I did, what I did in the book in The Bible Code Myth was I said, okay, Doctor Satinover, I'll do that and one better. I went through and I use only examples from the Torah, and I double the number. In just you know a few pages. I mean, you could go on and on, and just come up with letters. And I'm not saying that these are just readings I don't like. I'm saying okay, this letter's wrong because grammatically the subject is feminine and the verb is masculine. Okay, that's an incongruity. If you take this other reading of the manuscript, they have two masculines there. So obviously this reading is correct. The other one is not. We must remove that word and put the other one in to be grammatically correct.
+Well, it throws the sequence off, as you pointed out. Now, after the Bible Code book, the original book came out. There was another. There was a follow-up book by a guy named Jeff Satinover, Doctor Satinover. He's an MD called "Cracking the Bible Code," and in this book, which is I think is a better book than the original Bible Code book, which is really badly written. But this one just reads more nicely. But in this book, he does a lot of work with the statistics and the history of this idea. And he says in the book that if you found 77 letters in the code in the text that they used, and those letters were incorrect, that they had to be removed from the code would statistically fail at that point. So what I did, what I did in the book in The Bible Code Myth was I said, okay, Doctor Satinover, I'll do that and one better. I went through and I use only examples from the Torah, and I double the number. In just you know a few pages. I mean, you could go on and on, and just come up with letters. And I'm not saying that these are just readings I don't like. I'm saying okay, this letter's wrong because grammatically the subject is feminine and the verb is masculine. Okay, that's an incongruity. If you take this other reading of the manuscript, they have two masculines there. So obviously this reading is correct. The other one is not. We must remove that word and put the other one in to be grammatically correct.
 
 [01:58:16] Art Bell:  
 And kaboom.
@@ -1220,7 +1220,7 @@ Okay, Mike. I read the Bible Code, Michael Heiser's book.
 Right.
 
 [02:09:37] Caller 5 (Mike):  
-And I went through the codes, and I came the conclusion of the book, as I recall, and I want you to agree because you read the book several times, I'm sure. Correct. Correct. You did. Right. Book several times. Okay. The thesis on that book, the main code, the main code that was explained through their research, was the phrase, " The Bible Code will save." Correct.
+And I went through the codes, and I came the conclusion of the book, as I recall, and I want you to agree because you read the book several times, I'm sure. Correct. Correct. You did. Right. Book several times. Okay. The thesis on that book, the main code, the main code that was explained through their research, was the phrase, "The Bible Code will save." Correct.
 
 [02:10:01] Michael Heiser:  
 Yeah. Yeah.
@@ -1265,7 +1265,7 @@ Say that.
 Wasn't there something about all these golden idols being destroyed to send you that little message not to go whoring after other gods?
 
 [02:11:08] Caller 5 (Mike):  
-Right. The Jews are going to be deceived by Antichrist when he comes by an idol, and we're some of us are, you know, we have the god of money and lust and all this. You know, I mean, God's trying to guess. He says, " I am the Lord your God of Israel and Isaac and Jacob."
+Right. The Jews are going to be deceived by Antichrist when he comes by an idol, and we're some of us are, you know, we have the god of money and lust and all this. You know, I mean, God's trying to guess. He says, "I am the Lord your God of Israel and Isaac and Jacob."
 
 [02:11:23] Michael Heiser:  
 And you don't think the New Testament is sufficient for that? You need
@@ -1601,7 +1601,7 @@ Mm-hmm. But you would only know. Think of it like if you were a lawyer. Let's sa
 Right.
 
 [02:38:13] Michael Heiser:  
-And that put that gives me an alibi, and the prosecution says, " No, you didn't." And you say, " Well, no, wait a minute. You know, I know I made that call, and somebody deleted, you know, this reference to this call, or somebody changed a few numbers, and it looks like I was calling from somewhere else." Now, how would you be able to back up your claim? You would have to come across an earlier copy of that phone record,
+And that put that gives me an alibi, and the prosecution says, "No, you didn't." And you say, "Well, no, wait a minute. You know, I know I made that call, and somebody deleted, you know, this reference to this call, or somebody changed a few numbers, and it looks like I was calling from somewhere else." Now, how would you be able to back up your claim? You would have to come across an earlier copy of that phone record,
 
 [02:38:38] Art Bell:  
 Mike,
@@ -1673,7 +1673,7 @@ You're too easily impressed.
 Not no, listen. Not too many people have figured out that Daniel is the key to understanding Revelation. You got it when you said, you know, the man with the white hair-that's God the Father. Jesus is in the sanctuary as well. He's sitting on a judgment throne. I thought that was brilliant. That's not too many people have figured that one out.
 
 [02:43:02] Michael Heiser:  
-You know, the key to what you said is the predication. Elohim with the singular verb grammatically-you know-it's singular. Now, let's just take God the Father or the God of Israel out of the picture. In First Kings thirty-three, let me give you another example. There's a list of foreign pagan gods, and it says, " Chemosh, the Elohim of the Moabites." Okay. There's only one name listed there. Elohim clearly is singular, so that that's a contextual clue. You were bringing up the predicate.
+You know, the key to what you said is the predication. Elohim with the singular verb grammatically-you know-it's singular. Now, let's just take God the Father or the God of Israel out of the picture. In First Kings thirty-three, let me give you another example. There's a list of foreign pagan gods, and it says, "Chemosh, the Elohim of the Moabites." Okay. There's only one name listed there. Elohim clearly is singular, so that that's a contextual clue. You were bringing up the predicate.
 
 [02:43:36] Caller 14:  
 Except that the Moabites were pagan; they had multiple gods.
@@ -1754,7 +1754,7 @@ Good night. All right, coming up, we've got an hour of open lines directly ahead
 Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach our at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call it on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:50:47] Art Bell:  
-It is indeed. Good morning, everybody. Mike Heiser was here for three hours. We're going into a segment of open lines now. Anything you want to talk about is essentially fair game. So, if you'll get ready, I'll get set, and we'll go. Well, I'm really surprised. All day today, I was sent-I bet fifty of these-sending me this thing on KFMB about the whirlpool, and I called that to your attention quite a number of days ago. But it's as though suddenly all of you out there discovered this whirlpool business. Now, how do you find it on my website? Now, you go to what's new, and just scroll down to what's older, and take a look, and you will see on the list weird whirlpool story on links page. Go over to the links page. There you scroll down to weird whirlpool, and there you will see on the Channel Eight KFMB website this incredible story. And I'm I just I also cannot get it out of my mind. I haven't been able to for a long time. The whirlpool appears to be rotating clockwise, which in itself is wrong. It appears to be defying ocean currents. It's in the Black's Beach area. Actually, Black's Beach used to be might still be for all I know a nude beach, but off Black's Beach, this man took this videotape footage of this incredible whirlpool. There is no answer for it. Scientists have no answer. Oceanographers have no answer. They have no idea how such a thing could form. And I think you ought to take a look. So, if you want to see it on the website, if you're one of those just discovering this story and it's kind of going around the web right now, I suspect it began with us, of course, originally KFMB, but we got it up on the web and now it's coming back to me. People saying, " Art, you got to see this." Well, we originally had it up there, and you're welcome to take a look. In the meantime, to the phones. First time caller line, you're on the air. Hi. Hello.
+It is indeed. Good morning, everybody. Mike Heiser was here for three hours. We're going into a segment of open lines now. Anything you want to talk about is essentially fair game. So, if you'll get ready, I'll get set, and we'll go. Well, I'm really surprised. All day today, I was sent-I bet fifty of these-sending me this thing on KFMB about the whirlpool, and I called that to your attention quite a number of days ago. But it's as though suddenly all of you out there discovered this whirlpool business. Now, how do you find it on my website? Now, you go to what's new, and just scroll down to what's older, and take a look, and you will see on the list weird whirlpool story on links page. Go over to the links page. There you scroll down to weird whirlpool, and there you will see on the Channel Eight KFMB website this incredible story. And I'm I just I also cannot get it out of my mind. I haven't been able to for a long time. The whirlpool appears to be rotating clockwise, which in itself is wrong. It appears to be defying ocean currents. It's in the Black's Beach area. Actually, Black's Beach used to be might still be for all I know a nude beach, but off Black's Beach, this man took this videotape footage of this incredible whirlpool. There is no answer for it. Scientists have no answer. Oceanographers have no answer. They have no idea how such a thing could form. And I think you ought to take a look. So, if you want to see it on the website, if you're one of those just discovering this story and it's kind of going around the web right now, I suspect it began with us, of course, originally KFMB, but we got it up on the web and now it's coming back to me. People saying, "Art, you got to see this." Well, we originally had it up there, and you're welcome to take a look. In the meantime, to the phones. First time caller line, you're on the air. Hi. Hello.
 
 [02:53:10] Caller 15 (Paul):  
 Hello, Art.
@@ -1955,7 +1955,7 @@ Yeah. Very interesting.
 Or Gray is trying to abduct you.
 
 [03:01:04] Caller 17 (Kathy):  
-Right. A funny story. There was a man following the Apostle Paul around in the Book of Acts, and he was watching Paul cast demons out of people in the name of Jesus. So he decided he was going to try to do it. So he tried to. He go. He told the guy, " You know, I cast you out in the name of Jesus, whom Paul teaches." And the demon goes, " Jesus, I know, and Paul, I know, but who are you?" And he beats him up. And another one, I have not heard this anywhere else. A couple months ago, right before your show started, there was a story about this older black couple down in the south, and they had cooked chicken for dinner. And when they were done eating, they threw the bones out in the backyard for the dogs.
+Right. A funny story. There was a man following the Apostle Paul around in the Book of Acts, and he was watching Paul cast demons out of people in the name of Jesus. So he decided he was going to try to do it. So he tried to. He go. He told the guy, "You know, I cast you out in the name of Jesus, whom Paul teaches." And the demon goes, "Jesus, I know, and Paul, I know, but who are you?" And he beats him up. And another one, I have not heard this anywhere else. A couple months ago, right before your show started, there was a story about this older black couple down in the south, and they had cooked chicken for dinner. And when they were done eating, they threw the bones out in the backyard for the dogs.
 
 [03:01:45] Art Bell:  
 Yes.
@@ -2012,7 +2012,7 @@ Ah, thank you.
 I have to say, I was a translator for a long time, and his points about little grammatical points and nuances of words are very important. I've spent 20 minutes explaining a page of my own translation to people just because stuff was lost and I couldn't do any better.
 
 [03:03:30] Art Bell:  
-Anyway, I agree, and the only place that I had a problem was that the very obvious points that you can pick apart with regard to the Bible Code. In other words, you can say, " Look, just one mistake, just one space or letter that shouldn't have been there, or whatever, blows the whole scheme up."
+Anyway, I agree, and the only place that I had a problem was that the very obvious points that you can pick apart with regard to the Bible Code. In other words, you can say, "Look, just one mistake, just one space or letter that shouldn't have been there, or whatever, blows the whole scheme up."
 
 [03:03:55] Caller 18:  
 Oh, exactly. I looked at codes before too, and the same thing occurred to me as soon as I heard about the Bible Code and checked out the pages on it.
@@ -2054,7 +2054,7 @@ To the Christian community. Believe me,
 Exactly. I'm just saying she doesn't come across like she's really, really trying to get attention. Doesn't dress really odd. She doesn't do things that spook people. A lot of times, I see people on shows, and I'm actually kind of embarrassed these people are up here because most of the Wiccans are pretty much normal. They walk right past you don't even know them. But the people that get on television interview.
 
 [03:05:46] Art Bell:  
-Oh, I can tell. I mean, I can go down the street and people pass me by, and I'll go, " Ah, Wiccan."
+Oh, I can tell. I mean, I can go down the street and people pass me by, and I'll go, "Ah, Wiccan."
 
 [03:05:53] Caller 18:  
 Well, sometimes, yeah, if you're exposed to it for a while, you sort of can.
@@ -2492,7 +2492,7 @@ Have you ever noticed that you can literally set yourself to get up at an exact 
 That it. I think you can do a lot of that kind of stuff.
 
 [03:22:43] Art Bell:  
-Well, if you can, and then you're looking for patterns. In other words, in your brain is saying, " Boy, I've been seeing a lot of eleven-elevens, a lot of three-thirty-threes, whatever." Your brain will actually cause you to check your watch at one of those times.
+Well, if you can, and then you're looking for patterns. In other words, in your brain is saying, "Boy, I've been seeing a lot of eleven-elevens, a lot of three-thirty-threes, whatever." Your brain will actually cause you to check your watch at one of those times.
 
 [03:23:01] Caller 22:  
 That's true. Now this gets a step better though. On the way home, you know, I've got the digital clock on the dashboard.
@@ -2513,7 +2513,7 @@ And you came back on the air, and I'm driving along, you know, and I'm just thin
 Okay, now listen, honestly, here's what I'd say about it. If you take the news into account, and the commercial set that I generally do at the beginning after a little teaser, by the time I come back on the radio, it's eleven minutes after the hour. So if it was in the one o'clock hour, it would be 1:11.
 
 [03:24:10] Caller 22:  
-But this is perfect because as soon as I had that thought, and I kid you not, as soon as I had that thought, you said, " Did you ever think about synchronicity?" No. Okay. Now here's the best part of the twist.
+But this is perfect because as soon as I had that thought, and I kid you not, as soon as I had that thought, you said, "Did you ever think about synchronicity?" No. Okay. Now here's the best part of the twist.
 
 [03:24:24] Art Bell:  
 Yes.
@@ -2588,7 +2588,7 @@ Well, he believes in it. He just thinks it's going to take a lot more power than
 Yeah, and next time you have him on, I'm wondering if you could ask him about the breaking of the speed of light barrier that we did a few months ago.
 
 [03:27:02] Art Bell:  
-Ah, we did ask him about that, sir, and he said, " We didn't break it. With regard to slowing down light, we didn't really slow it down." So, that's his position, as I last recall it. Wildcard line, you're on the air.
+Ah, we did ask him about that, sir, and he said, "We didn't break it. With regard to slowing down light, we didn't really slow it down." So, that's his position, as I last recall it. Wildcard line, you're on the air.
 
 [03:27:23] Caller 24:  
 Hi, Art. Hello. Two quick questions, please.
@@ -2705,7 +2705,7 @@ From what I understand, it was almost reversed. Instead of saying that the relig
 Militant governments.
 
 [03:29:45] Caller 26 (David):  
-Yes, and that it would be least impact on religion. It is not just a study, by the way. It was said to be a literal disclosure, and this document is said to be available in the Library of Congress, entitled " Impact on Civilization in the Event of Alien Contact."
+Yes, and that it would be least impact on religion. It is not just a study, by the way. It was said to be a literal disclosure, and this document is said to be available in the Library of Congress, entitled "Impact on Civilization in the Event of Alien Contact."
 
 [03:29:59] Art Bell:  
 Have you seen it?

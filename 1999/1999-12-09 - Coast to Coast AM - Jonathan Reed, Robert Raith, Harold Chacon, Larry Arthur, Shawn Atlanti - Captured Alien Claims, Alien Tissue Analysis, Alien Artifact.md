@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to call it on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:16] Art Bell:  
-I tell you, Curtis! Before you mess with me, you better know you're dealing with a man who can suck the dust, the toner dust right out of a fax machine. Been in use has thirty or forty thousand faxes that have already gone through it. If you don't want to mess with somebody, you can do something like that and live. And I'm also decided that this ring, the one I now wear, is not the one he'll kiss. this is a sacred ring. My wife has one identical. It's our special ring. So I need a new ring. What I really need is a ring shaped to resemble the human buttocks, prominent buttocks, and then I I need to probably put I need to coat it with something, so that when he gives it the big, he'll he'll remember what he did. Now earlier today, I was freaked out. I was watching CNN headline news, and and you know how at the bottom of CNN headline news, they run sort of semi-headlines, things that are are not quite big enough, I guess, to do a video story on, but they run them at the bottom of the screen. And I saw this thing about a bank limiting withdrawals to $3,000. I went, what the hell? And it wouldn't repeat. I sat there and I waited and I waited and I waited, you know, for it to come back up again. It wouldn't come back up. So I picked up the phone. I called Atlanta. I called CNN. They were very nice, and they sent me the story. It comes from Lincoln, Nebraska, Associated Press, as a matter of fact. A policy to reassure Martell State Bank customers in Lincoln, Nebraska, their money would be safe during the year 2000 changeover, may just have sent the wrong signal. You see, signs posted by Martell's parent company in not one but four Lincoln branches and other Security First banks told customers, get this, cash withdrawals would be limited to $3,000 between December 15th and January 10th. Banks nationwide do not fear the Y2K bug nearly as much as customer panic caused by a run on banks. So that's what the banks, I guess, are scared of. Now, when contacted, I guess by the Associated Press and a million other people, the bank took down the signs, saying there'll be no limitation. And a spokesman for the company said the posted signs may have sent the wrong message. Now, I always thought I could be wrong that the Federal Reserve was the only one who could do something like that, but maybe other maybe banks on their own can. Anyway, they definitely had that sign up: $3,000. That's it. Most banks would say, " Look, it's your money. If you want it, you can have it." But as we all know, that if everybody goes to get it, it's not you know, it's not enough money there. Even with the additional money they have printed up, so I I blew a gasket when I saw that, and thank you CNN for sending me this story. So has it begun, or was that sort of you wouldn't think that kind of a thing would be just sort of a casual mistake, would you? I mean, whoever printed up that sign in the bank had to know it would totally freak people out. And what are most people going to do when they see a sign like that? They're going to go get their money, and they're going to sit there in front of the teller saying, " By God, you better give me my money. It's my money, damn it, give it to me." That's the reaction they're going to get. It's going to be the opposite of what they want. So, you know, I know this is a very, very touchy subject, but I think until the banks really see trouble, if there's going to be trouble, they sure as hell don't want to bring it on by putting up signs like this, suggesting you can only get so much money out of the bank. That'll start it. And that's why I came straight up to attention when I saw this running on CNN headline news. Amazing story, and in fact a true story from the Associated Press. So I thought I would pass that along. Okay, I've got a lot more, but I can see I've already. Oh, there is one more thing. This is the last time, the last night. As you know, we've got a new big, big, big book coming out. Really big book. Maybe too big, maybe too scary, about the coming global superstorm. But I have authored two other books that I would like you to consider because tonight is the last night. We've got this special going on. Book number one is the Art of Talk. It's an autobiographical thing that I did. It's hardcover, 260 pages, has 60 photographs of me from the time I was in my mama's tummy until, well, until recently actually, and a lot of behind-the-scenes radio stuff and a lot of things about my life. Some embarrassing. It was pretty brutal, the art of talk. I thought if I was going to write something about my own life, I was going to tell the, the raw truth, and I did. No, I've had a lot of static about that since I wrote that book, but that's okay. I don't care. I'm not sorry. I'm glad I did it the way I wanted to do it. And then, of course, the quickening, which we're now in the middle of, which documents weather changes, world government changes in our society, volcanoes, earthquakes, tornadoes. tornadoes-you know, Earth changes-and really, as a companion and a precursor to the global superstorm, which is a result of the quickening. At any rate, there's a last time for everything, and I've been telling you that I-if you would like autographed copies of these books-then this would be the last year. I am never going to offer this Christmas special again, ever. The last opportunity to get autographed copies. So, not only is it the last time that I'm offering this, the last year, but it's the last night tonight. this is it. The art of talk, the quickening. Both of them signed, autographed copies by available by calling 1-800-864-7991. That's a twenty-four hour number, and I would assume, as long as you're calling, they'll take your order. But this is my last night of the offer. This is it. So if you want them, eventually they'll be, believe me, collectors' items. Maybe reference books, along with a new one. The number again is 800-864-7991. You can call it right now, if you wish. So that should catch you up with the major stuff. And I see I've slaughtered most of the hour. Wildcard line, you're on the air. Hello.
+I tell you, Curtis! Before you mess with me, you better know you're dealing with a man who can suck the dust, the toner dust right out of a fax machine. Been in use has thirty or forty thousand faxes that have already gone through it. If you don't want to mess with somebody, you can do something like that and live. And I'm also decided that this ring, the one I now wear, is not the one he'll kiss. this is a sacred ring. My wife has one identical. It's our special ring. So I need a new ring. What I really need is a ring shaped to resemble the human buttocks, prominent buttocks, and then I I need to probably put I need to coat it with something, so that when he gives it the big, he'll he'll remember what he did. Now earlier today, I was freaked out. I was watching CNN headline news, and and you know how at the bottom of CNN headline news, they run sort of semi-headlines, things that are are not quite big enough, I guess, to do a video story on, but they run them at the bottom of the screen. And I saw this thing about a bank limiting withdrawals to $3,000. I went, what the hell? And it wouldn't repeat. I sat there and I waited and I waited and I waited, you know, for it to come back up again. It wouldn't come back up. So I picked up the phone. I called Atlanta. I called CNN. They were very nice, and they sent me the story. It comes from Lincoln, Nebraska, Associated Press, as a matter of fact. A policy to reassure Martell State Bank customers in Lincoln, Nebraska, their money would be safe during the year 2000 changeover, may just have sent the wrong signal. You see, signs posted by Martell's parent company in not one but four Lincoln branches and other Security First banks told customers, get this, cash withdrawals would be limited to $3,000 between December 15th and January 10th. Banks nationwide do not fear the Y2K bug nearly as much as customer panic caused by a run on banks. So that's what the banks, I guess, are scared of. Now, when contacted, I guess by the Associated Press and a million other people, the bank took down the signs, saying there'll be no limitation. And a spokesman for the company said the posted signs may have sent the wrong message. Now, I always thought I could be wrong that the Federal Reserve was the only one who could do something like that, but maybe other maybe banks on their own can. Anyway, they definitely had that sign up: $3,000. That's it. Most banks would say, "Look, it's your money. If you want it, you can have it." But as we all know, that if everybody goes to get it, it's not you know, it's not enough money there. Even with the additional money they have printed up, so I I blew a gasket when I saw that, and thank you CNN for sending me this story. So has it begun, or was that sort of you wouldn't think that kind of a thing would be just sort of a casual mistake, would you? I mean, whoever printed up that sign in the bank had to know it would totally freak people out. And what are most people going to do when they see a sign like that? They're going to go get their money, and they're going to sit there in front of the teller saying, "By God, you better give me my money. It's my money, damn it, give it to me." That's the reaction they're going to get. It's going to be the opposite of what they want. So, you know, I know this is a very, very touchy subject, but I think until the banks really see trouble, if there's going to be trouble, they sure as hell don't want to bring it on by putting up signs like this, suggesting you can only get so much money out of the bank. That'll start it. And that's why I came straight up to attention when I saw this running on CNN headline news. Amazing story, and in fact a true story from the Associated Press. So I thought I would pass that along. Okay, I've got a lot more, but I can see I've already. Oh, there is one more thing. This is the last time, the last night. As you know, we've got a new big, big, big book coming out. Really big book. Maybe too big, maybe too scary, about the coming global superstorm. But I have authored two other books that I would like you to consider because tonight is the last night. We've got this special going on. Book number one is the Art of Talk. It's an autobiographical thing that I did. It's hardcover, 260 pages, has 60 photographs of me from the time I was in my mama's tummy until, well, until recently actually, and a lot of behind-the-scenes radio stuff and a lot of things about my life. Some embarrassing. It was pretty brutal, the art of talk. I thought if I was going to write something about my own life, I was going to tell the, the raw truth, and I did. No, I've had a lot of static about that since I wrote that book, but that's okay. I don't care. I'm not sorry. I'm glad I did it the way I wanted to do it. And then, of course, the quickening, which we're now in the middle of, which documents weather changes, world government changes in our society, volcanoes, earthquakes, tornadoes. tornadoes-you know, Earth changes-and really, as a companion and a precursor to the global superstorm, which is a result of the quickening. At any rate, there's a last time for everything, and I've been telling you that I-if you would like autographed copies of these books-then this would be the last year. I am never going to offer this Christmas special again, ever. The last opportunity to get autographed copies. So, not only is it the last time that I'm offering this, the last year, but it's the last night tonight. this is it. The art of talk, the quickening. Both of them signed, autographed copies by available by calling 1-800-864-7991. That's a twenty-four hour number, and I would assume, as long as you're calling, they'll take your order. But this is my last night of the offer. This is it. So if you want them, eventually they'll be, believe me, collectors' items. Maybe reference books, along with a new one. The number again is 800-864-7991. You can call it right now, if you wish. So that should catch you up with the major stuff. And I see I've slaughtered most of the hour. Wildcard line, you're on the air. Hello.
 
 [00:31:45] Caller 1:  
 Hello, Art.
@@ -266,7 +266,7 @@ I wonder if they’re Y2K compliant. What's going to happen to them?
 Give me a big toot on that horn. All right. Later. It's a good question, isn't it? They've got the little record and little stick people and humans and DNA and all the rest of it. I wonder if that's Y2K compliant. If not, what does it do? Just stop. I'm Art Bell and this is Coast to Coast AM.
 
 [00:42:45] Art Bell:  
-Isn't it? Because this began it all. The first fax I ever got from Robert Raith and Dr. Jonathan Reed said, " Hey, hey Art, wanna take a ride?" That reminded me of the movie, which reminded me of the show, which reminded me to remind my announcer Ross Mitchell to do this.
+Isn't it? Because this began it all. The first fax I ever got from Robert Raith and Dr. Jonathan Reed said, "Hey, hey Art, wanna take a ride?" That reminded me of the movie, which reminded me of the show, which reminded me to remind my announcer Ross Mitchell to do this.
 
 [00:43:12] Ross Mitchell:  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
@@ -529,7 +529,7 @@ It was quite a process with these individuals because they were concerned about 
 Understand.
 
 [01:00:56] Jonathan Reed:  
-We made the contact. It was Gary. We did verify this. I made arrangements to go to him, which was a great distance away, and in fact reunited with my old friend. Now, many people have said, " Well, you sent samples to a university to have studied, and then I lost those samples because I went back to find them, and there was no sign that they had ever been there."
+We made the contact. It was Gary. We did verify this. I made arrangements to go to him, which was a great distance away, and in fact reunited with my old friend. Now, many people have said, "Well, you sent samples to a university to have studied, and then I lost those samples because I went back to find them, and there was no sign that they had ever been there."
 
 [01:01:25] Art Bell:  
 Right.
@@ -886,7 +886,7 @@ You had been his landlord for how long?
 Well, about five years.
 
 [01:32:07] Art Bell:  
-Five years. All right. So he called you up and probably said, " God, you've got to get over here and see this. Some something awful's happened, or something like that."
+Five years. All right. So he called you up and probably said, "God, you've got to get over here and see this. Some something awful's happened, or something like that."
 
 [01:32:13] Larry Arthur:  
 Well, didn't provide too many details over the phone, but he didn't sound like his usual self. And I must admit, in the 15 years that I've been a landlord, this was certainly the most bizarre thing I've ever come across.
@@ -934,7 +934,7 @@ Oh my! Yeah. You, as a landlord, you probably went. Good lord, doctor! What have
 Well, I was kind of dumbfounded, really.
 
 [01:34:52] Art Bell:  
-No. Doctor Reed obviously was there, and how did he explain this to you? Did he say, " I came home and I found this"?
+No. Doctor Reed obviously was there, and how did he explain this to you? Did he say, "I came home and I found this"?
 
 [01:35:01] Larry Arthur:  
 Well, I know Jonathan to be probably one of the most steady and dependable people I've ever known, and he was pretty shook, and he had explained to me that something had happened recently on one of his weekend outings in the woods that his dog Susie had been killed by something in the woods.
@@ -982,7 +982,7 @@ Holy smokes!
 Yeah, really.
 
 [01:37:20] Art Bell:  
-Now, what were you saying to Dr. Reed during all of this? You must have been saying, " Did you do this? Do you know who did it? How did this happen?"
+Now, what were you saying to Dr. Reed during all of this? You must have been saying, "Did you do this? Do you know who did it? How did this happen?"
 
 [01:37:28] Larry Arthur:  
 I don't know if we say that on the radio.
@@ -1351,7 +1351,7 @@ And we will be showing the videos there.
 No kidding.
 
 [01:54:06] Robert Raith:  
-But we are not going to sell the videos. People say, " Well, this could be about money." Well, if it's about money, my friend, there were a lot of offers for this video for an awful lot of money.
+But we are not going to sell the videos. People say, "Well, this could be about money." Well, if it's about money, my friend, there were a lot of offers for this video for an awful lot of money.
 
 [01:54:18] Jonathan Reed:  
 And I haven't made a dime for three years.
@@ -1375,7 +1375,7 @@ Well, I could add a couple more things. Sure, I I I do know that Jonathan goes t
 Some paranoia is justified, and with what he's been through.
 
 [01:55:44] Shawn Atlanti:  
-And and he he he mentioned, you know, when he when he got to the lecture hall, and he says, " Well, I hope I don't get shot." And I says, " You're not going to get shot in front of you know all these witnesses, or you know." So I assured him, and you know, just just so people out there think this isn't a big act, you know, when he was on the lecture stand, you know, he he he was nervous and stressed, and you could see that, you know, although everything came off fine, and you know, afterwards, you know, he says, " Man, is my stomach going?" You know, wow, you know, like those are all like, but those are emotional reactions that are important, though. Okay, to me as as a researcher.
+And and he he he mentioned, you know, when he when he got to the lecture hall, and he says, "Well, I hope I don't get shot." And I says, "You're not going to get shot in front of you know all these witnesses, or you know." So I assured him, and you know, just just so people out there think this isn't a big act, you know, when he was on the lecture stand, you know, he he he was nervous and stressed, and you could see that, you know, although everything came off fine, and you know, afterwards, you know, he says, "Man, is my stomach going?" You know, wow, you know, like those are all like, but those are emotional reactions that are important, though. Okay, to me as as a researcher.
 
 [01:56:20] Art Bell:  
 I understand, and and and these reactions were pretty much shared by the other MUFON members that saw it.
@@ -1549,7 +1549,7 @@ And what did Eastman say to you?
 They are real. They are there's a real three dimensional object you're looking at. There's been no digital tampering of any kind.
 
 [02:11:44] Art Bell:  
-Okay, tell you what I've done, and I want to get your permission before we do it. I took the two negatives and put them side by side. I've got a good Hewlett-Packard scanner, and I I scan them, the negatives, and I increase them by 400 percent, so they'd be bigger. But I did not tamper with color or resolution or anything. I just simply scanned negatives. I didn't even know you could do it, but I did it. And I fired them off to Keith, and I told Keith, " I'm going to ask when I get back on the air if we can put that up on the website, the negatives."
+Okay, tell you what I've done, and I want to get your permission before we do it. I took the two negatives and put them side by side. I've got a good Hewlett-Packard scanner, and I I scan them, the negatives, and I increase them by 400 percent, so they'd be bigger. But I did not tamper with color or resolution or anything. I just simply scanned negatives. I didn't even know you could do it, but I did it. And I fired them off to Keith, and I told Keith, "I'm going to ask when I get back on the air if we can put that up on the website, the negatives."
 
 [02:12:21] Robert Raith:  
 Do it. Do it. Do it.
@@ -1591,7 +1591,7 @@ All right, 1-800-905-8367.
 Eight three six seven.
 
 [02:17:17] Art Bell:  
-Now people are going to say, " Aha! Now they're going to make money. They wrote a book and they're going to make money."
+Now people are going to say, "Aha! Now they're going to make money. They wrote a book and they're going to make money."
 
 [02:17:21] Jonathan Reed:  
 It's about time.
@@ -2249,7 +2249,7 @@ It screamed like I've never heard a sound before, except similar to what it did 
 It was moving. It was moving.
 
 [02:47:25] Jonathan Reed:  
-And like I said, I went in the house. I called my friend Gary, who had helped me through all of this. He had seen it. He had been there. I mean, we had handled this thing. And he, you know, I got a hold of him. He came over. I said, " Look, we have a bigger problem." And I said, " It's alive." And he thought, you know, I was losing my mind, and he thought I was pulling a joke on him. And I said, " I'm not kidding you." And I took him out and I showed it to him. And I opened the lid, and it sat up and moved and screamed again.
+And like I said, I went in the house. I called my friend Gary, who had helped me through all of this. He had seen it. He had been there. I mean, we had handled this thing. And he, you know, I got a hold of him. He came over. I said, "Look, we have a bigger problem." And I said, "It's alive." And he thought, you know, I was losing my mind, and he thought I was pulling a joke on him. And I said, "I'm not kidding you." And I took him out and I showed it to him. And I opened the lid, and it sat up and moved and screamed again.
 
 [02:48:02] Art Bell:  
 What kind of? May I ask what kind of scream it was, or what what it sounded like to you, or?
@@ -2472,13 +2472,13 @@ And then stood back up very calmly and very slowly, looked around, took the gun,
 So, but yes, but here you are shot.
 
 [03:01:40] Jonathan Reed:  
-I'm laying against the car. A guy came over. A man kind of came running over and said, " What happened? You know, did you get robbed? What's going on?"
+I'm laying against the car. A guy came over. A man kind of came running over and said, "What happened? You know, did you get robbed? What's going on?"
 
 [03:01:49] Art Bell:  
 Right.
 
 [03:01:50] Jonathan Reed:  
-And I said, " No, I think I'm okay. I'm okay." He says, " No, you're not. There's blood all over your arm." And I-that's the first time I realized that I had gotten shot.
+And I said, "No, I think I'm okay. I'm okay." He says, "No, you're not. There's blood all over your arm." And I-that's the first time I realized that I had gotten shot.
 
 [03:01:59] Art Bell:  
 Mm-hmm. That happens to a lot of people. They-they really don't realize at first they've been shot.
@@ -2615,7 +2615,7 @@ All right. We also lost pictures off of the website. Now something to note here:
 Right.
 
 [03:06:23] Jonathan Reed:  
-It is done by another gentleman who is just a fabulous computer guy. We call him the web author. Call the web author. Without him, we would not be worldwide, just like yourself, Art. But this website has has told people this story. The whole story is up there of what happened in chronological order, but we had pictures. Similar pictures to what you have, but different pictures, more pictures. People took them and stole them off the web, reproduced them, and somebody called me who was visiting Italy and said, " Did you know these pictures are being distributed in a in a booklet?"
+It is done by another gentleman who is just a fabulous computer guy. We call him the web author. Call the web author. Without him, we would not be worldwide, just like yourself, Art. But this website has has told people this story. The whole story is up there of what happened in chronological order, but we had pictures. Similar pictures to what you have, but different pictures, more pictures. People took them and stole them off the web, reproduced them, and somebody called me who was visiting Italy and said, "Did you know these pictures are being distributed in a in a booklet?"
 
 [03:07:07] Art Bell:  
 Oh my!
@@ -2660,7 +2660,7 @@ This has this has definitely been an ongoing situation. Jonathan has been abduct
 Shot.
 
 [03:08:16] Robert Raith:  
-He's been shot. All all manner of of terroristic activities. And people say, " Well, why didn't you just run down to the police department and and turn in a report?"
+He's been shot. All all manner of of terroristic activities. And people say, "Well, why didn't you just run down to the police department and and turn in a report?"
 
 [03:08:28] Art Bell:  
 Yeah, right.
@@ -2678,7 +2678,7 @@ You know what that's like.
 I do indeed.
 
 [03:08:40] Robert Raith:  
-And that's exactly what we have here. Another case where, and people say, " Well, Art, and well, Doctor Reed, why don't you do this? Why don't you do that?" It's not that simple. It's never that simple. And in a case as serious as this one, it's impossible. One of the things help.
+And that's exactly what we have here. Another case where, and people say, "Well, Art, and well, Doctor Reed, why don't you do this? Why don't you do that?" It's not that simple. It's never that simple. And in a case as serious as this one, it's impossible. One of the things help.
 
 [03:08:59] Art Bell:  
 Well, I think let me tell you two something. I I think one of the reasons you get a very angry reaction to your story is because it's so well documented. In other words, most stories of this kind are just sort of told, and you you've got to believe this, you've got to believe a description, you've got to believe this or that. With your story, you've got photographs, you've got physical evidence, you've got witnesses, you've got a lot, and and and so it's such a strong story that for those who don't believe in this sort of thing, they get angry.
@@ -3116,7 +3116,7 @@ Hello, Art Bell.
 Hi.
 
 [03:29:34] Caller 9:  
-Actually, listening to this is kind of making me angry because you know you have had people on like Stephen Greer, Steve Bassett, Peter Gersten, so many of your guests, including Whitley Strieber, that have said, " Give us some concrete evidence." My word, you got it, gentlemen. Are are you working with any of these guys? Are these guys working with you? Are you sharing this information? If you're ever going to have anything to break this open, don't you have it now?
+Actually, listening to this is kind of making me angry because you know you have had people on like Stephen Greer, Steve Bassett, Peter Gersten, so many of your guests, including Whitley Strieber, that have said, "Give us some concrete evidence." My word, you got it, gentlemen. Are are you working with any of these guys? Are these guys working with you? Are you sharing this information? If you're ever going to have anything to break this open, don't you have it now?
 
 [03:30:08] Jonathan Reed:  
 That's right. Well, we're trying to share it with the world, and unfortunately, and again, we have a problem. The problem is some organizations are not as legitimate as what they want us all to believe. Now, I won't mention any names or throw any mud.

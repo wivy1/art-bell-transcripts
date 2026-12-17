@@ -191,7 +191,7 @@ Just listening to your theory there from the high tech guy.
 Yes.
 
 [00:31:44] Caller 2 (Stephen):  
-The whole thing crystallizes because in the early days, in fact, when I speak to people about this, the first thing they say is, " Oh yeah, I see those out of the corner of my eye all the time."
+The whole thing crystallizes because in the early days, in fact, when I speak to people about this, the first thing they say is, "Oh yeah, I see those out of the corner of my eye all the time."
 
 [00:31:52] Art Bell:  
 Uh huh.
@@ -335,7 +335,7 @@ It's really weird, and I even hate to bring it up, but I haven't heard you menti
 You are correct.
 
 [00:37:15] Caller 4 (Ruth):  
-I live alone, and I have about three or four locks on my front door. It's only one door out because I'm in an apartment. And I went to bed. I usually read before I turn off the light, but I have a nightlight on. I turn the light off, and as I turn it off, I heard something kind of in my living room, and I thought, " Oh, gee, what's that?" And I'm laying there with the light, a nightlight on. It shadows my hallway. I look up and I see this black shadow of a man, and it seemed like he was coming real fast in the hall. Then, when he looks up and sees me, he comes towards me. I threw the sheet over my head. I said, " Ah!" And he leaned over me and said, " Boo."
+I live alone, and I have about three or four locks on my front door. It's only one door out because I'm in an apartment. And I went to bed. I usually read before I turn off the light, but I have a nightlight on. I turn the light off, and as I turn it off, I heard something kind of in my living room, and I thought, "Oh, gee, what's that?" And I'm laying there with the light, a nightlight on. It shadows my hallway. I look up and I see this black shadow of a man, and it seemed like he was coming real fast in the hall. Then, when he looks up and sees me, he comes towards me. I threw the sheet over my head. I said, "Ah!" And he leaned over me and said, "Boo."
 
 [00:37:56] Art Bell:  
 Once.
@@ -596,7 +596,7 @@ That's right.
 And so, what we do is, is we learn that oh, we don't talk about these sorts of things, and then we sort of sublimate them, and we no longer pay attention, or if we do, we feel shame, and we sort of grow up with a sense that we're alone and we're isolated, and we can't, you know, alienated from everyone else.
 
 [00:52:05] Art Bell:  
-Well, then, really, it's a conditioning process to not see them. In other words, if it's a borderline thing anyway, and it has something to do with frequency, then once we're conditioned, it's nothing, dear. Great imagination, as you said, whatever it is, some sort of little subtle, " Hey, dummy, it's not real" type comment will cause you eventually to not see them.
+Well, then, really, it's a conditioning process to not see them. In other words, if it's a borderline thing anyway, and it has something to do with frequency, then once we're conditioned, it's nothing, dear. Great imagination, as you said, whatever it is, some sort of little subtle, "Hey, dummy, it's not real" type comment will cause you eventually to not see them.
 
 [00:52:30] Morgan Spence:  
 You know it's quite interesting because psychiatry and psychology are, I believe, like many areas of science, rife with delusions. And the problem is that the delusional person is usually the so-called professional. There are many cases, numerous cases of people who had cancer and were in the early stages of cancer were sent to therapists because nothing could be found wrong with them. And three years later, it turns out that they did have cancer, but in the meantime, they were sort of brainwashed out of it and believed that they weren't sick and that it was in their mind.
@@ -605,7 +605,7 @@ You know it's quite interesting because psychiatry and psychology are, I believe
 Right.
 
 [00:53:03] Morgan Spence:  
-And what happens is you go, you know, you might go to a therapist because they can't find anything wrong with you, and they might tell you that you know there's nothing wrong with you and sort of condition you, and then suddenly you believe it. And they say, " Aha! You see, it was simply nothing more than you. It was in your mind, and you had anxiety disorder or something like that." And the truth is, cancer is in your body ten years before typically it's diagnosed because it takes that long for one cancer cell that develops to split and divide and grow into a tumour. And so many of these people are sort of taught to ignore their symptoms, and I believe that's the real reason people aren't getting diagnosed with cancer soon enough because they're told it's in the minds, and our diagnosis processes are really sort of fragmented. They use a lot of flawed logic in order to get diagnoses, and so it's the same thing with this sort of phenomenon. People are sort of trained and brainwashed out of it. You can be trained. You can be brainwashed into believing that you're sick when you're not. Certainly, but it also works the other way around. You can be sick and be brainwashed into believing that you're not.
+And what happens is you go, you know, you might go to a therapist because they can't find anything wrong with you, and they might tell you that you know there's nothing wrong with you and sort of condition you, and then suddenly you believe it. And they say, "Aha! You see, it was simply nothing more than you. It was in your mind, and you had anxiety disorder or something like that." And the truth is, cancer is in your body ten years before typically it's diagnosed because it takes that long for one cancer cell that develops to split and divide and grow into a tumour. And so many of these people are sort of taught to ignore their symptoms, and I believe that's the real reason people aren't getting diagnosed with cancer soon enough because they're told it's in the minds, and our diagnosis processes are really sort of fragmented. They use a lot of flawed logic in order to get diagnoses, and so it's the same thing with this sort of phenomenon. People are sort of trained and brainwashed out of it. You can be trained. You can be brainwashed into believing that you're sick when you're not. Certainly, but it also works the other way around. You can be sick and be brainwashed into believing that you're not.
 
 [00:54:09] Art Bell:  
 Absolutely.
@@ -710,7 +710,7 @@ Correct.
 And even if the other person on the other side isn't really a danger to you, if suddenly they can see you suddenly feel vulnerable.
 
 [00:58:13] Art Bell:  
-I'll tell you what else will do it. If they get up from their chair and go on the window and say, " Hey, you in there?"
+I'll tell you what else will do it. If they get up from their chair and go on the window and say, "Hey, you in there?"
 
 [00:58:20] Morgan Spence:  
 Exactly, exactly. It's just sort of a you know thinking that you're undetected, and then realizing that you are detected is unnerving. That's just a normal response of any sort of being, I would think.
@@ -728,7 +728,7 @@ Well, you know, if that's it, I should be seeing armies of them. I have more ele
 Well, my question would be: Are the windows and doors open frequently in that dwelling.
 
 [01:00:02] Art Bell:  
-No, no, they're not. Well, we open windows for fresh air here in the desert at night in the summer. Let me qualify what I said. Here's how all of this began, and I actually have seen something in my peripheral vision. In fact, when I began the program Dreamland many years ago, I wrote an intro to Dreamland which said, " Seeing a thing seen from the corner of your eye in a flash, or something like that." I'm paraphrasing what I said, but something like that. Things seen just at the very edge of vision in your peripheral vision. Now I've seen things move like that, but I have never seen anything dead on. What I would describe as a just sort of a quick movement out of corner of my eye that I've seen.
+No, no, they're not. Well, we open windows for fresh air here in the desert at night in the summer. Let me qualify what I said. Here's how all of this began, and I actually have seen something in my peripheral vision. In fact, when I began the program Dreamland many years ago, I wrote an intro to Dreamland which said, "Seeing a thing seen from the corner of your eye in a flash, or something like that." I'm paraphrasing what I said, but something like that. Things seen just at the very edge of vision in your peripheral vision. Now I've seen things move like that, but I have never seen anything dead on. What I would describe as a just sort of a quick movement out of corner of my eye that I've seen.
 
 [01:00:49] Morgan Spence:  
 True. Well, here's something to consider. You're well. You're aware as a technical person what occurs when there's a certain sort of light. Like if you're looking up at the night sky, there are certain star systems or arrangements of stars that can only be seen out of peripheral vision.
@@ -767,7 +767,7 @@ Not only is it in the air, but even if you've never seen one of these beings, I'
 All right, Keith has done it along with ZZ Top's Vomit Comet ride, which I am going to do. I see it in my future. Along with that comes now another shadow being story at the top of what's new. That's what it says. Another shadow being story. It is in fact a copy of the email that I read in the first hour. I would suggest that as many of you who think you know what you're doing as possible read that and render an opinion to me on what you think with regard to the phenomena. I think the man may have it nailed down, or at least to some degree. Certainly, the reason we're beginning to see these beings in such large numbers. In the meantime, let's go back now to my guest, Dr. Morgan Spence, and discuss what they're not. You are beginning to say that they are not certain things based on what we know so far.
 
 [01:08:51] Morgan Spence:  
-Well, I believe they're probably not certain things. First, let me qualify everything and say that my first, my favorite three words are " I don't know," because I believe the moment we begin to believe we know something, that's the moment when we begin to be wrong. And with linear logic, which is quite limited in many ways, frequently what will happen is we'll be right on, except for one tiny detail, and then the rest of the direction of our linear logic, the line of our linear logic, is completely off track, and it just gets worse and worse as you go along. That's why, actually, my colleague Dr. Reed, who co-wrote the book with me, which by the way is called " Shadow Beings: Reality Unveiled," she developed a method of logic that she calls spherical logic, which makes more sense to me because we live in a spherical world, and it doesn't make much sense to try completely apply, inflict lineal logic on a spherical world, you're going to miss a lot of the aspects. And yet, lineal logic can be necessary in order to understand pieces of a puzzle. But if you're not able to,
+Well, I believe they're probably not certain things. First, let me qualify everything and say that my first, my favorite three words are " I don't know," because I believe the moment we begin to believe we know something, that's the moment when we begin to be wrong. And with linear logic, which is quite limited in many ways, frequently what will happen is we'll be right on, except for one tiny detail, and then the rest of the direction of our linear logic, the line of our linear logic, is completely off track, and it just gets worse and worse as you go along. That's why, actually, my colleague Dr. Reed, who co-wrote the book with me, which by the way is called "Shadow Beings: Reality Unveiled," she developed a method of logic that she calls spherical logic, which makes more sense to me because we live in a spherical world, and it doesn't make much sense to try completely apply, inflict lineal logic on a spherical world, you're going to miss a lot of the aspects. And yet, lineal logic can be necessary in order to understand pieces of a puzzle. But if you're not able to,
 
 [01:09:58] Art Bell:  
 Well, you're talking to a linear audience for the most part. So if you want to talk about spherical logic, you're going to have to explain to us what it is.
@@ -854,7 +854,7 @@ You're doing quite well under the circumstances.
 Well, thank you. But if I were to go with my initial instinct, it would be fight or flight. Well, I can't very well fight you or the phone, which is
 
 [01:14:09] Art Bell:  
-Now. I understand that if we really wanted to hear fight or flight, you would just simply hand the phone Doctor Reed right now and say, " You're on. Go."
+Now. I understand that if we really wanted to hear fight or flight, you would just simply hand the phone Doctor Reed right now and say, "You're on. Go."
 
 [01:14:18] Morgan Spence:  
 Right and run away, but I'm not going to do that.
@@ -1151,7 +1151,7 @@ That you know there isn't anything there. So that gives you a clue to not only o
 Nor do I. And that's not too agey for me. A door opening, a veil dropping. How it is? These are just words meaning roughly what you just suggested. That's a very good analogy. You know, the metal sort of wearing away, but you know if it really was that, then you would think that. No, but that is what we're getting. I, I'm quite puzzled by it all and troubled by it all too, because I don't want to think that when I die, that's what I'm going to be.
 
 [01:40:07] Morgan Spence:  
-Well, I don't think that. First of all, I think we have a narrow view of what these things are, and we don't know that every soul stays in that form. It could be that they choose to be in that form, or that it's sort of an entertainment. You know, if you were a movie screen, and all you saw all day were people that come in and watch the movies, and you were told that when you die, you were going to become a person. You might say, " I don't want to be a person." All they do is they sit and they watch movies all day.
+Well, I don't think that. First of all, I think we have a narrow view of what these things are, and we don't know that every soul stays in that form. It could be that they choose to be in that form, or that it's sort of an entertainment. You know, if you were a movie screen, and all you saw all day were people that come in and watch the movies, and you were told that when you die, you were going to become a person. You might say, "I don't want to be a person." All they do is they sit and they watch movies all day.
 
 [01:40:34] Art Bell:  
 Yes.
@@ -1208,13 +1208,13 @@ One night, I don't know, about a year ago, I had a dream that I was in a fight. 
 Of course.
 
 [01:45:20] Art Bell:  
-Who knows what they mean? Dream interpreters, I suppose, could tell you, but it was a fight dream, and in this dream, I was punching this guy in the neck, boom, and that and I woke up and my wife said, " What the hell was that for?" And I had punched her in the back of the head.
+Who knows what they mean? Dream interpreters, I suppose, could tell you, but it was a fight dream, and in this dream, I was punching this guy in the neck, boom, and that and I woke up and my wife said, "What the hell was that for?" And I had punched her in the back of the head.
 
 [01:45:39] Morgan Spence:  
 Ouch.
 
 [01:45:39] Art Bell:  
-Ouch is right, and I said, " Oh my God, honey, I'm so sorry." I was in a dream. I was having a fight. Did I hit you? Yes, she said. So, but that's the only time that I can think of that's ever happened to me, ever. You know, every other time a dream has been a dream has been a dream, and you wake up and you either remember it and it was profound or it was silly or whatever. But I've never had a you know coming out of a dream and in middle of a physical reaction was really freaky.
+Ouch is right, and I said, "Oh my God, honey, I'm so sorry." I was in a dream. I was having a fight. Did I hit you? Yes, she said. So, but that's the only time that I can think of that's ever happened to me, ever. You know, every other time a dream has been a dream has been a dream, and you wake up and you either remember it and it was profound or it was silly or whatever. But I've never had a you know coming out of a dream and in middle of a physical reaction was really freaky.
 
 [01:46:14] Morgan Spence:  
 Well, that's a common occurrence. You know, not necessarily for you. You say you've only experienced it once, but many people have the problem. Sometimes only once or twice, and other times it becomes an ongoing problem. There are actually relationships, marriages that break up because of this. Because
@@ -1223,7 +1223,7 @@ Well, that's a common occurrence. You know, not necessarily for you. You say you
 Really?
 
 [01:46:30] Morgan Spence:  
-Yes, the person will get extremely violent, so violent that they're actually beating the person and hurting them and almost killing them. And then what happens after that is the wife says, " Why are you doing this to me?" And he says, " Well, I'm sorry, I can't help it. I'm not aware I'm doing it. I was asleep." And she doesn't believe him. And then you go back and forth. And then it becomes a question of, well, do we arrest this person because you know he's beating his wife, but then he's sleeping. And it is a very real occurrence. Now, extreme cases like that aren't as common, but they do happen. And it is a sleep disorder. And when you have such a strange sleep habit that is sort of necessitated by your line of work and even by my line of work. What happens is your brain has to get into REM mode very quickly because you're sort of conditioned to do that. Because you, if you don't have your REM, your body cannot release the melatonin that's required in order to repair damage to your cell structures.
+Yes, the person will get extremely violent, so violent that they're actually beating the person and hurting them and almost killing them. And then what happens after that is the wife says, "Why are you doing this to me?" And he says, "Well, I'm sorry, I can't help it. I'm not aware I'm doing it. I was asleep." And she doesn't believe him. And then you go back and forth. And then it becomes a question of, well, do we arrest this person because you know he's beating his wife, but then he's sleeping. And it is a very real occurrence. Now, extreme cases like that aren't as common, but they do happen. And it is a sleep disorder. And when you have such a strange sleep habit that is sort of necessitated by your line of work and even by my line of work. What happens is your brain has to get into REM mode very quickly because you're sort of conditioned to do that. Because you, if you don't have your REM, your body cannot release the melatonin that's required in order to repair damage to your cell structures.
 
 [01:47:35] Art Bell:  
 Yes.
@@ -1298,7 +1298,7 @@ Of course, well, but it's not wanting to ask for directions because it's a thing
 I believe that, and again, I think we shouldn't assign values to the sexes. I think that some sexes cross over and have different attributes from what's considered the something from the other sex. You know, it's not an either or situation. But I do believe that sometimes what happens is very similar to that that scenario. Is that we have a certain vibration that keeps us on a certain plane or in a certain dimension, and we're traveling on this journey. But what can happen, and it could be anything from energy disturbances, time disturbances, vibration disturbances. Who knows? That could suddenly sort of throw us, throw our awareness or something over to a parallel universe, if you will, that would be contained within the same sphere that the rest of the time timelines are contained in. In other words, you know, the rest of the universes are contained in.
 
 [01:58:33] Art Bell:  
-Well, try this out. Zach from Citrus Heights says, " Hey, what if these shadow people are actually time travelers from the future and are in effect cloaking themselves from us because they don't want to change something in this timeline?" Hey, not a bad guess in a lot of ways.
+Well, try this out. Zach from Citrus Heights says, "Hey, what if these shadow people are actually time travelers from the future and are in effect cloaking themselves from us because they don't want to change something in this timeline?" Hey, not a bad guess in a lot of ways.
 
 [01:58:53] Morgan Spence:  
 Well, I believe half of that is true. I believe that many of the shadow people are time travelers.
@@ -1418,7 +1418,7 @@ Really?
 Yes, and so training actually is quite important if you're going to research some of these things because you are getting into some dangerous areas, even if only with regard to how the physiology of the brain works. And you know, again, we're talking about neurotransmitters and firing back and forth in the brain.
 
 [02:09:21] Art Bell:  
-Well, you will before the night is over get some calls that will say, " You bet you're in a dangerous area," and you know what it is.
+Well, you will before the night is over get some calls that will say, "You bet you're in a dangerous area," and you know what it is.
 
 [02:09:28] Morgan Spence:  
 Yes. Right.
@@ -1433,7 +1433,7 @@ Now here I want to address one thing. As far as this thing goes about evil,
 Yes,
 
 [02:09:36] Morgan Spence:  
-There are people who claim that they say, " Oh, be gone in the name of Jesus," and this being disappears.
+There are people who claim that they say, "Oh, be gone in the name of Jesus," and this being disappears.
 
 [02:09:40] Art Bell:  
 Yes.
@@ -1454,7 +1454,7 @@ That's right. Or they're conning themselves. Either way, it's gone. So good for 
 Remember Jose Escamilla and rods. Ever wonder if they might be on the same frequency as the shadow beings, or perhaps a higher frequency. And so, you've got to wonder if the rods can't see us all, human beings, shadow beings, and all. Or can the shadow beings see the rods? I have a feeling it's all connected.
 
 [02:13:49] Art Bell:  
-Back into the night with my guest, Doctor Morgan Spence, and Doctor Spence. Before we launch any telephones and pogo jump around on topics, which is what it'll do, Karen in Sioux Falls sends the following, talking about sleep disorders. Maybe you don't want to answer this. She says, " With regard to doing things in sleep, my husband will have sex with me while he is sleeping and thinks he is dreaming it as he is doing it. Is this normal?"
+Back into the night with my guest, Doctor Morgan Spence, and Doctor Spence. Before we launch any telephones and pogo jump around on topics, which is what it'll do, Karen in Sioux Falls sends the following, talking about sleep disorders. Maybe you don't want to answer this. She says, "With regard to doing things in sleep, my husband will have sex with me while he is sleeping and thinks he is dreaming it as he is doing it. Is this normal?"
 
 [02:14:43] Morgan Spence:  
 Well, normal is such a subjective term.
@@ -1676,7 +1676,7 @@ Exactly, exactly. Pinch me, I'm dreaming, or hum something. I'm afraid. I'm havi
 Yeah, but there's at least an even chance that what happened to her was real.
 
 [02:30:18] Morgan Spence:  
-I believe so. I believe you know perception is something that is very unreliable, and so we may perceive that things are dreams. You know, I have friends who say, " Well, why do you insist this was just a dream? Why don't you just go ahead and say you've been abducted?" Well, first of all, I don't like to be judged, and those people will judge you if you say that. And secondly, to be honest, I honestly don't know that it wasn't a dream. I have no idea. I it felt real. I could feel pain. I had changes occurring in my body that were evident the next day, and so on. But I just don't know. I don't know if it was a dream or not. And yet, at some point, it becomes a question of does it really matter? The brain doesn't know the difference between a dream and reality. This is a fact. We really don't. That's why we respond the way we do when we're having a terrible nightmare or a great dream, so to speak. You know, a wet dream. So who really knows? And doesn't matter whether it's just a dream or not. That doesn't mean that there isn't an entity that's communicating something to us or studying us.
+I believe so. I believe you know perception is something that is very unreliable, and so we may perceive that things are dreams. You know, I have friends who say, "Well, why do you insist this was just a dream? Why don't you just go ahead and say you've been abducted?" Well, first of all, I don't like to be judged, and those people will judge you if you say that. And secondly, to be honest, I honestly don't know that it wasn't a dream. I have no idea. I it felt real. I could feel pain. I had changes occurring in my body that were evident the next day, and so on. But I just don't know. I don't know if it was a dream or not. And yet, at some point, it becomes a question of does it really matter? The brain doesn't know the difference between a dream and reality. This is a fact. We really don't. That's why we respond the way we do when we're having a terrible nightmare or a great dream, so to speak. You know, a wet dream. So who really knows? And doesn't matter whether it's just a dream or not. That doesn't mean that there isn't an entity that's communicating something to us or studying us.
 
 [02:31:19] Art Bell:  
 Yeah. Well, the kind of communication that went on there, we can all do without. Anything else, ma'am?
@@ -1754,7 +1754,7 @@ Good morning. This is Dan in Eugene.
 Hi, Dan. How you doing?
 
 [02:37:35] Caller 10 (Dan):  
-Okay. I've been into the José Argüelles and The Mayan Factor and that sort of thing. And he puts out the concept of the morphogenic field where there's a planet mind, and the like the native Aboriginal Australians. They've been living in the Dreamtime and a close experience with a friend who actually had a dream that he was climbing on a limb, felt was going to fall off on a picnic table. He dreamed this, and he told me about the next day he went to the picnic. He was up on a limb and he went, " Oh my gosh, I'm about to fall off!" I remember this dream. So this close experience made me really believe the trust between us made me believe the experience that he had, and then Jose the planet mind with all of our minds creating electromagnetic impulses. It seems like they're in with all the frequencies. If you kind of start weaving these things together, and you read a little Stephen Hawkins' Brief History of Time.
+Okay. I've been into the José Argüelles and The Mayan Factor and that sort of thing. And he puts out the concept of the morphogenic field where there's a planet mind, and the like the native Aboriginal Australians. They've been living in the Dreamtime and a close experience with a friend who actually had a dream that he was climbing on a limb, felt was going to fall off on a picnic table. He dreamed this, and he told me about the next day he went to the picnic. He was up on a limb and he went, "Oh my gosh, I'm about to fall off!" I remember this dream. So this close experience made me really believe the trust between us made me believe the experience that he had, and then Jose the planet mind with all of our minds creating electromagnetic impulses. It seems like they're in with all the frequencies. If you kind of start weaving these things together, and you read a little Stephen Hawkins' Brief History of Time.
 
 [02:38:30] Art Bell:  
 Yes.
@@ -1823,7 +1823,7 @@ Yeah, and that's where remote viewing. And there are times where I've astral pro
 Doctor, that's an interesting concept.
 
 [02:44:04] Morgan Spence:  
-Yes, actually it is, and I cover that in the book as well that that we're going to release on in ebook form on the 18th of this month, and then in August in paper form. But it's Yes, he's correct. That I believe that is one form of shadow person. I don't believe it explains all of the manifestations. Again, it's sort of like if you discovered a mirror for the first time, and you might say, " Oh, when you look into the mirror, you see yourself." And someone else might say, " Well, no, when you look into the mirror, you see a car." Well, it all depends on what's in front of that mirror. And so it could be. I do believe it's many different things. It's not as simple as any one thing. But I do believe that. And again, it talks about this more in the book. But I do believe that when we go to sleep, you know, we're constantly all the time we're shedding hairs and skin cells. And I do believe that when we go to sleep frequently, it's possible that certain energy vibrations get old and sort of dissipate, and we shed possibly an energy shell, if you will, and this energy shell could be capable of traveling on its own and having sort of a mini consciousness until it sort of maybe dissipates into nothingness.
+Yes, actually it is, and I cover that in the book as well that that we're going to release on in ebook form on the 18th of this month, and then in August in paper form. But it's Yes, he's correct. That I believe that is one form of shadow person. I don't believe it explains all of the manifestations. Again, it's sort of like if you discovered a mirror for the first time, and you might say, "Oh, when you look into the mirror, you see yourself." And someone else might say, "Well, no, when you look into the mirror, you see a car." Well, it all depends on what's in front of that mirror. And so it could be. I do believe it's many different things. It's not as simple as any one thing. But I do believe that. And again, it talks about this more in the book. But I do believe that when we go to sleep, you know, we're constantly all the time we're shedding hairs and skin cells. And I do believe that when we go to sleep frequently, it's possible that certain energy vibrations get old and sort of dissipate, and we shed possibly an energy shell, if you will, and this energy shell could be capable of traveling on its own and having sort of a mini consciousness until it sort of maybe dissipates into nothingness.
 
 [02:45:17] Art Bell:  
 That's interesting. A mini consciousness until it dissipates.

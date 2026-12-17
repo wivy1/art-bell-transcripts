@@ -177,7 +177,7 @@ Yeah.
 Once you get through the blast doors, you come to a control center with bulletproof glass.
 
 [00:11:39] Art Bell:  
-Wait a minute, Philip. Now I've really got to get this straight in my mind. You just walk in. A guy pushes the button. He walks in. The door is still open. So you walk in behind him, and nobody says, " Excuse me, sir," or anything else?
+Wait a minute, Philip. Now I've really got to get this straight in my mind. You just walk in. A guy pushes the button. He walks in. The door is still open. So you walk in behind him, and nobody says, "Excuse me, sir," or anything else?
 
 [00:11:55] Philip Hoag:  
 Well, well, wait a minute. Wait a minute. I'll give you the rest of the story here. So we go up to this control center and we say- There's this guy in there, and he's balding, and he's got these real thick glasses, and he's wearing a guard uniform, you know, and he's obviously on the verge of retirement, and he's got all of these security monitors up around him behind a bulletproof glass, and we're looking at him, and we can see these culvert tunnels running out with people walking up and down them, and it's really neat, you know, you can see parts of the place that, you know, through his camera monitors that we couldn't see otherwise.
@@ -186,13 +186,13 @@ Well, well, wait a minute. Wait a minute. I'll give you the rest of the story he
 Gotcha.
 
 [00:12:25] Philip Hoag:  
-We're saying, well, hello, we would like some civil defense literature, and this guy looks at us and he starts da da da da, you know, how did you get in here? Well, we just want some civil defense literature, and this guy's wetting his pants, you know, he's picking up the phone and calling different extensions, and he's trying to get somebody to come out and get rid of us. In the meantime, we're scoping this place out, looking at his, you know, his security monitors and looking at the hinges on his blast door and scoping things out. And it took him about ten minutes to get somebody to come out, you know, in a nice suit and tie. And he brings us out an application for literature. And he said, " Take this back to your state FEMA director, and if he gives signs an authorization, then we can give you some literature."
+We're saying, well, hello, we would like some civil defense literature, and this guy looks at us and he starts da da da da, you know, how did you get in here? Well, we just want some civil defense literature, and this guy's wetting his pants, you know, he's picking up the phone and calling different extensions, and he's trying to get somebody to come out and get rid of us. In the meantime, we're scoping this place out, looking at his, you know, his security monitors and looking at the hinges on his blast door and scoping things out. And it took him about ten minutes to get somebody to come out, you know, in a nice suit and tie. And he brings us out an application for literature. And he said, "Take this back to your state FEMA director, and if he gives signs an authorization, then we can give you some literature."
 
 [00:13:13] Art Bell:  
 What the hell? Since when do you fill out applications for-
 
 [00:13:18] Philip Hoag:  
-Application for literature. I mean, there was some really interesting stuff listed on that. He had this list of potential literature, you know, and but you know we had to have the state FEMA director authorize you know our access to literature. So we said thank you, and we went back out and we proceeded to take a closer look at their exhaust manifolds on their. It's some huge diesel generators in there. You could tell by the diameter; it was about a ten-inch diameter exhaust stack on it. You know, and you know people are looking at us like, " What are you doing? What are you doing here?" You know, and so finally we decided we better clear out.
+Application for literature. I mean, there was some really interesting stuff listed on that. He had this list of potential literature, you know, and but you know we had to have the state FEMA director authorize you know our access to literature. So we said thank you, and we went back out and we proceeded to take a closer look at their exhaust manifolds on their. It's some huge diesel generators in there. You could tell by the diameter; it was about a ten-inch diameter exhaust stack on it. You know, and you know people are looking at us like, "What are you doing? What are you doing here?" You know, and so finally we decided we better clear out.
 
 [00:13:57] Art Bell:  
 Well, Philip, gee, what's next for you? One of our nuclear labs? Hold on, stay right there. We're at the bottom of the hour. My guest is Philip Hoag. His book is No Such Thing as Doomsday. You know, it's true. As long as you look like you know what you're doing, you can go nearly anywhere.
@@ -303,7 +303,7 @@ He says in recent months, the eyes of the world have rightly focused on the thre
 Right.
 
 [00:22:17] Philip Hoag:  
-The United States now faces something of a superpower paradox. Our supremacy in the conventional arena is prompting adversaries to seek unconventional means to strike our Achilles' heel. At least 25 countries, including Iraq, North Korea, and so on, have developed the weapons of mass destruction. Then he goes on to say, " Also looming is the chance that these terror weapons will find their way into the hands of individuals and independent groups, fanatical terrorists and religious zealots, and so on within our borders." And he goes on to say, " What would the day look like? A biological agent would sink into the respiratory and nervous systems of the afflicted. The speed and scope of modern air travel would carry this highly contagious virus across the hemisphere in hours. Indeed, the invisible contagion would be neither geographically nor numerically limited, infecting unsuspecting thousands, with many in turn communicating the virus to whomever they touch." He goes on here real quickly.
+The United States now faces something of a superpower paradox. Our supremacy in the conventional arena is prompting adversaries to seek unconventional means to strike our Achilles' heel. At least 25 countries, including Iraq, North Korea, and so on, have developed the weapons of mass destruction. Then he goes on to say, "Also looming is the chance that these terror weapons will find their way into the hands of individuals and independent groups, fanatical terrorists and religious zealots, and so on within our borders." And he goes on to say, "What would the day look like? A biological agent would sink into the respiratory and nervous systems of the afflicted. The speed and scope of modern air travel would carry this highly contagious virus across the hemisphere in hours. Indeed, the invisible contagion would be neither geographically nor numerically limited, infecting unsuspecting thousands, with many in turn communicating the virus to whomever they touch." He goes on here real quickly.
 
 [00:23:34] Art Bell:  
 Boy, he does. He does make me pale by comparison. Who was that again, please?
@@ -442,7 +442,7 @@ Praise the Lord. And pass the helmet.
 And pass the fractional reserve banking.
 
 [00:34:34] Art Bell:  
-Look, let me at least get your best guess. I ask all my guests this because Y2K could be everything from nothing at all, and everybody going, " Oh man, what a total non-event," to a crippling event at the other end. Now, what do you think it's going to be?
+Look, let me at least get your best guess. I ask all my guests this because Y2K could be everything from nothing at all, and everybody going, "Oh man, what a total non-event," to a crippling event at the other end. Now, what do you think it's going to be?
 
 [00:34:59] Philip Hoag:  
 Well, okay, I'll give you my best shot at it.
@@ -505,7 +505,7 @@ I mean, people aren't going to sit home and stay hungry.
 No.
 
 [00:39:07] Philip Hoag:  
-We kind of degrade to primal type nature when things like that happen. But nonetheless, what would happen would you would have disorder in the major cities, and the governors would be screaming to the president, " You've got to do something, comrade."
+We kind of degrade to primal type nature when things like that happen. But nonetheless, what would happen would you would have disorder in the major cities, and the governors would be screaming to the president, "You've got to do something, comrade."
 
 [00:39:25] Art Bell:  
 Well, comrade, I think-
@@ -559,7 +559,7 @@ Right, a gun confiscation program.
 Yeah, absolutely. The people that have been trampled all over the world, example after example after example, just mowed down or macheted down are people who have had their weapons taken away.
 
 [00:42:00] Philip Hoag:  
-So, you know, I don't want to sound like a paranoid right-wing extremist, but I think that we kind of have to go back to basics here a little bit and put our eyes open. One of my big concerns is that a lot of people hash around this problem. That it's a real difficult situation to try and disarm the American public. Number one, you're not going to get National Guard guys. I mean, half to one third of those guys are red-blooded Americans, and you know they're not so young and punkish that they're just going to take straight orders and say, you know, fire on or shoot at American citizens. But it's the trend we're seeing where our military is being gutted, and the trend toward UN peacekeepers. You know, it wouldn't surprise me in a martial law scenario to see foreign troops here helping to maintain order in the major cities. Now, people say, " Well, this is far-fetched. It couldn't happen in the United States." But people don't understand. We signed a thing called the Partnership for Peace, and they don't realize that that was a revolving door. It wasn't just a one-way thing where we would send our troops over to Eastern Bloc countries and help maintain order.
+So, you know, I don't want to sound like a paranoid right-wing extremist, but I think that we kind of have to go back to basics here a little bit and put our eyes open. One of my big concerns is that a lot of people hash around this problem. That it's a real difficult situation to try and disarm the American public. Number one, you're not going to get National Guard guys. I mean, half to one third of those guys are red-blooded Americans, and you know they're not so young and punkish that they're just going to take straight orders and say, you know, fire on or shoot at American citizens. But it's the trend we're seeing where our military is being gutted, and the trend toward UN peacekeepers. You know, it wouldn't surprise me in a martial law scenario to see foreign troops here helping to maintain order in the major cities. Now, people say, "Well, this is far-fetched. It couldn't happen in the United States." But people don't understand. We signed a thing called the Partnership for Peace, and they don't realize that that was a revolving door. It wasn't just a one-way thing where we would send our troops over to Eastern Bloc countries and help maintain order.
 
 [00:43:11] Art Bell:  
 The opposite could occur.
@@ -685,7 +685,7 @@ Wow.
 And it's all hardened in a Faraday cage, and all of the antennas and power supplies are protected by gas tubes and MOVs. For those that are familiar with electromagnetic pulse protection, did the same thing with our engine room. We've got three diesel generators in it. We've got inverters and batteries in there, and it's in a steel tank, and it's protected. All the incoming and outgoing penetrations.
 
 [00:50:23] Art Bell:  
-You know, for somebody who wrote a book called " No Such Thing as Doomsday," why some people might consider there to be a slight gap here between the title of the book and your actions?
+You know, for somebody who wrote a book called "No Such Thing as Doomsday," why some people might consider there to be a slight gap here between the title of the book and your actions?
 
 [00:50:36] Philip Hoag:  
 Well, there's no doomsday for me because I'm prepared.
@@ -697,7 +697,7 @@ So-
 There may be doomsday for somebody else out there that's got their head in the sand.
 
 [00:50:43] Art Bell:  
-So then I'll say, " No such thing as doomsday for me and my friends." Okay, I've got it.
+So then I'll say, "No such thing as doomsday for me and my friends." Okay, I've got it.
 
 [00:50:51] Philip Hoag:  
 But anyhow-
@@ -742,7 +742,7 @@ Water is number one.
 So what the hell do all the people? I mean, they're listening to you now in Chicago and Los Angeles, New York, and every major city in the U.S. And if the water goes off, and you're 30 floors up in an apartment building, in a high-rise, and the water goes off, what do you do?
 
 [00:53:34] Philip Hoag:  
-Okay, simple. It's not that difficult. It's the cheapest thing you can deal with. All right. I mean, there's a lot of people out there selling these water barrels and whatnot, and I'm not too hyped up on the idea of storing water because water doesn't generally store that well or taste that good after it's been stored in plastic containers for a year. And it's hard to find space to store it. But generally, if you're in Chicago, there's water all over the place. Now let's just think about the scenario. Say that the governor of Chicago comes out and he says, " We've got evidence that there's been a biological attack against the municipal water system."
+Okay, simple. It's not that difficult. It's the cheapest thing you can deal with. All right. I mean, there's a lot of people out there selling these water barrels and whatnot, and I'm not too hyped up on the idea of storing water because water doesn't generally store that well or taste that good after it's been stored in plastic containers for a year. And it's hard to find space to store it. But generally, if you're in Chicago, there's water all over the place. Now let's just think about the scenario. Say that the governor of Chicago comes out and he says, "We've got evidence that there's been a biological attack against the municipal water system."
 
 [00:54:07] Art Bell:  
 You mean the mayor?
@@ -1093,19 +1093,19 @@ He told me something interesting. He said that if the power goes out, that the p
 Supposedly.
 
 [01:08:16] Caller 1 (Greg):  
-I asked them, and I said, " Well, how do they charge, recharge the generators?" He said, " Well, of course they use power to do that." I said, " Well, what would happen if there was power outages for a substantial amount of time?" They said, " Well, usually when the power goes out, everybody wants to get on the phone and call."
+I asked them, and I said, "Well, how do they charge, recharge the generators?" He said, "Well, of course they use power to do that." I said, "Well, what would happen if there was power outages for a substantial amount of time?" They said, "Well, usually when the power goes out, everybody wants to get on the phone and call."
 
 [01:08:34] Art Bell:  
 Yeah.
 
 [01:08:34] Caller 1 (Greg):  
-And that's a problem because it drains from the generators. And he said, " If it happens for a substantial amount of time, they have to cut off the phones completely and go to emergency service lines only because those are the important lines that they must maintain."
+And that's a problem because it drains from the generators. And he said, "If it happens for a substantial amount of time, they have to cut off the phones completely and go to emergency service lines only because those are the important lines that they must maintain."
 
 [01:08:50] Art Bell:  
 Well, that's really interesting.
 
 [01:08:52] Caller 1 (Greg):  
-And I said, " So what do you mean? You're saying if the power goes out?" He said, " Yeah, if the power goes out and a bunch of people get on the phone and call, you might not be able to call 911 anyway because they're going to have to save the power that they have for the EMS line."
+And I said, "So what do you mean? You're saying if the power goes out?" He said, "Yeah, if the power goes out and a bunch of people get on the phone and call, you might not be able to call 911 anyway because they're going to have to save the power that they have for the EMS line."
 
 [01:09:09] Art Bell:  
 No, that makes all the sense in the world. I know they've got backup because power has gone out here. You know, we're out in the boondocks here, and it goes out, and the phone is still working. So I know that is true. But for a protracted period of time, I wonder how long they are prepared to go before they would have to begin cutting the phones off. Did he-
@@ -1579,7 +1579,7 @@ Well, there's a. This is going on all over the country, and they're training the
 Are we going to think of these as the good old days?
 
 [01:32:03] Philip Hoag:  
-Well, you know, George Washington had some interesting statements about government, the founding fathers had some attitudes about government, and things seem to have mutated to an inverted situation. And he said, George Washington said, " Government is not reason. Government is not eloquence. It is force, and like fire, it is a dangerous servant and a fearful master." The way things started out was the whole idea was you and I. We had rights. We had inalienable rights granted to us by the Creator, and that government was our servant, which we delegated limited and enumerated powers to.
+Well, you know, George Washington had some interesting statements about government, the founding fathers had some attitudes about government, and things seem to have mutated to an inverted situation. And he said, George Washington said, "Government is not reason. Government is not eloquence. It is force, and like fire, it is a dangerous servant and a fearful master." The way things started out was the whole idea was you and I. We had rights. We had inalienable rights granted to us by the Creator, and that government was our servant, which we delegated limited and enumerated powers to.
 
 [01:32:54] Art Bell:  
 And we formed our government so that we actually could convey all of those absolute rights to the citizens of this country, and as it became bigger and bigger and bigger and bigger, which inevitably it does, it changed. It turned around 180 degrees, and we've turned so far now that we look like Linda Blair on a bad day.
@@ -2044,7 +2044,7 @@ Well-
 You're telling me that we've broken- they've broken- People have broken that treaty and have nuclear weapons in orbit?
 
 [01:52:38] Philip Hoag:  
-That's correct. They also have. I have pictures in my book, illustrations from the Defense Department of their satellite kill weapons. And the first thing they'll do is go after our reconnaissance satellites. And you know, and I've got a scenario in my book, a chapter on a, you know, an attack on the U.S., a nuclear attack on the U.S. How, you know, I speculate that you know the Yeltsin would call up and said, " Oh, there's been a terrible disaster in space. This space station has exploded. Please bear with us." You know, and that's after they detonate a device over the North American continent about 100 to 200 miles up, and it blankets the entire North American continent with electromagnetic pulse. It burns out all unprotected electronics, creates mass confusion.
+That's correct. They also have. I have pictures in my book, illustrations from the Defense Department of their satellite kill weapons. And the first thing they'll do is go after our reconnaissance satellites. And you know, and I've got a scenario in my book, a chapter on a, you know, an attack on the U.S., a nuclear attack on the U.S. How, you know, I speculate that you know the Yeltsin would call up and said, "Oh, there's been a terrible disaster in space. This space station has exploded. Please bear with us." You know, and that's after they detonate a device over the North American continent about 100 to 200 miles up, and it blankets the entire North American continent with electromagnetic pulse. It burns out all unprotected electronics, creates mass confusion.
 
 [01:53:29] Art Bell:  
 Well, you know, I'll tell you, your garbage can idea is the best damn thing I've heard in a long time. I mean, really, putting a radio in a garbage can would indeed protect it from an EMP pulse. That's really a new one on me, and I'm gonna file that one away.
@@ -2080,7 +2080,7 @@ It's an excellent story on it.
 No, no, you're dead right.
 
 [01:54:27] Caller 12:  
-Yeah, and another thing is when next year, sometime in the future, someone's going to come up and say, you know, the worst thing about it is that we didn't appreciate what we had. And so, what everyone should do now is give thanks. Like on Thanksgiving, you can go out and buy an ice cream when you want. You can get gasoline when you want at a decent price. You can turn the flick of a switch and you got electricity. Everything. Appreciate everything that we have right now, so that next year sometimes someone's going to say, " Oh yeah, I listened to Art Bell show and this man said, ' Hey, appreciate it now.'" And so we did. We are appreciating it while we have it. And the other thing is, the first battle of the American Revolution was fought when the British came after the Americans' guns and ammunition at Lexington-Concord. And that is what's going to happen here. That there, you know, I and a whole lot of other people are going to fight if they come after my guns and ammo now.
+Yeah, and another thing is when next year, sometime in the future, someone's going to come up and say, you know, the worst thing about it is that we didn't appreciate what we had. And so, what everyone should do now is give thanks. Like on Thanksgiving, you can go out and buy an ice cream when you want. You can get gasoline when you want at a decent price. You can turn the flick of a switch and you got electricity. Everything. Appreciate everything that we have right now, so that next year sometimes someone's going to say, "Oh yeah, I listened to Art Bell show and this man said, ' Hey, appreciate it now.'" And so we did. We are appreciating it while we have it. And the other thing is, the first battle of the American Revolution was fought when the British came after the Americans' guns and ammunition at Lexington-Concord. And that is what's going to happen here. That there, you know, I and a whole lot of other people are going to fight if they come after my guns and ammo now.
 
 [01:55:24] Art Bell:  
 Well, you said it. We're gonna-
@@ -2092,7 +2092,7 @@ There's no choice. There's no choice.
 I understand, sir. I appreciate your call. Thank you very much. We're going to take a break here.
 
 [01:55:33] Art Bell:  
-Now I feel it too. Philip Hoag. Philip, there are a lot of people out there, you know, who you know. I remember the old days of the Cold War, and we were all contemplating the possibility of the planet destroying itself. And a lot of people said, " Look, I wouldn't want to live through that." You know, if I knew it was coming, I'd go outside, make peace with myself, throw my arms into the air, and say, " Here I am." Kaboom! And they'd be out of it. But you don't have that mentality. Nevertheless, a lot of people do. What do you say to them?
+Now I feel it too. Philip Hoag. Philip, there are a lot of people out there, you know, who you know. I remember the old days of the Cold War, and we were all contemplating the possibility of the planet destroying itself. And a lot of people said, "Look, I wouldn't want to live through that." You know, if I knew it was coming, I'd go outside, make peace with myself, throw my arms into the air, and say, "Here I am." Kaboom! And they'd be out of it. But you don't have that mentality. Nevertheless, a lot of people do. What do you say to them?
 
 [01:56:04] Philip Hoag:  
 Well, I think number one, we need to have a will to be. It's the basic instinct of life, and it's the true sign of a disintegrating society when people lose the will to be. I think the other thing too is if we look at bad experiences in our own personal lives. I know in my own personal experience, in the long run, most of these bad experiences turned out to be some of the most spiritually benefiting experiences in my life. That you know, it happened in situations when I was going in the wrong direction, and it stopped me and turned me around and put me in a positive course. And I think we need to look at our country in the same way. You know, we're definitely going in the wrong track in the wrong direction. You just look at the crime rate. You look at teen suicide. You look at abortion. We've got enough problems that the natural course of spiritual evolution is going to run us into some rough water here. That's in my personal belief and experience. Life is going to bring us to the point that we're going to have to confront our problems, and it may not be comfortable.
