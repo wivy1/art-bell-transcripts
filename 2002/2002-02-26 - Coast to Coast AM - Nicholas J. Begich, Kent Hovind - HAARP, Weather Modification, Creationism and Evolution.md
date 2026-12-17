@@ -404,7 +404,7 @@ Yes. I don't want to get a little. That's what I heard. Now, I've had many repor
 Never heard this around here. And I'll tell you what. The thing is, it laid a five foot tree across the high voltage lines, and I sat here. Thank God I have a generator because you know I got a lot of refrigeration stuff. And for that to so you lost power. Well, I lost power for three days. It took them three days before they could get to it. There was that much. There was areas up in the hills.
 
 [00:38:27] Art Bell:  
-All right, listen, I got no choice. I've got to go there. I appreciate it. We'll be hot on the tail of this story. You can depend on it. Thought you all just might want to know out there. We'll see. Ah, you bet. You bet. Good morning, everybody. Coming up should be interesting and educational and wild. I'm sure. Doctor Kent Hovind is coming up. He's considered by many to be one of the leading authorities on science and the Bible. You know, we're going to be talking about creation versus evolution. He's a 15-year veteran high school science teacher. His love for science sparked his interest in creation versus evolution. He saw the tremendous need for exposing evolution as a listen to this dangerous religious world view, and for arming Christians with scientific evidence that there are no contradictions between true science and the Bible. In response to those needs, shortly after finishing his Ph.D. in education, he began the full-time ministry of creation science evangelism. Since its beginning in 1989, his ministry continues to grow as Dr. Hovind speaks to over 700 groups each year. Ay-yi-yi, in public and private schools, churches, university debates, and on radio and television broadcasts. 700 times a year, huh? His seminars, so he does it very well. His seminars provide documented evidence against the scientific theory of evolution. The information presented concerning dinosaurs in the Bible and the few that are still alive today reflects his extensive study in the field of cryptozoology. Doctor Hovind offers two. This is your night, folks. You say you didn't hit your state lottery. Well, tonight's your night. Doctor Hovind offers a cool quarter million dollars, two hundred and fifty thousand dollars, to anyone out there with real scientific evidence for evolution. That's a lot of money. That is a lot of money. All you need is real scientific evidence for evolution. That that's the way it happened, and he will give you a quarter million dollars. That's really some offer. Anyway, that's all. That's all coming up next. Dr. Kent Hovind, welcome back to the program.
+All right, listen, I got no choice. I've got to go, sir. I appreciate it. We'll be hot on the tail of this story. You can depend on it. Thought you all just might want to know out there. We'll see. Ah, you bet. You bet. Good morning, everybody. Coming up should be interesting and educational and wild. I'm sure. Doctor Kent Hovind is coming up. He's considered by many to be one of the leading authorities on science and the Bible. You know, we're going to be talking about creation versus evolution. He's a 15-year veteran high school science teacher. His love for science sparked his interest in creation versus evolution. He saw the tremendous need for exposing evolution as a listen to this dangerous religious world view, and for arming Christians with scientific evidence that there are no contradictions between true science and the Bible. In response to those needs, shortly after finishing his Ph.D. in education, he began the full-time ministry of creation science evangelism. Since its beginning in 1989, his ministry continues to grow as Dr. Hovind speaks to over 700 groups each year. Ay-yi-yi, in public and private schools, churches, university debates, and on radio and television broadcasts. 700 times a year, huh? His seminars, so he does it very well. His seminars provide documented evidence against the scientific theory of evolution. The information presented concerning dinosaurs in the Bible and the few that are still alive today reflects his extensive study in the field of cryptozoology. Doctor Hovind offers two. This is your night, folks. You say you didn't hit your state lottery. Well, tonight's your night. Doctor Hovind offers a cool quarter million dollars, two hundred and fifty thousand dollars, to anyone out there with real scientific evidence for evolution. That's a lot of money. That is a lot of money. All you need is real scientific evidence for evolution. That that's the way it happened, and he will give you a quarter million dollars. That's really some offer. Anyway, that's all. That's all coming up next. Dr. Kent Hovind, welcome back to the program.
 
 [00:41:23] Kent Hovind:  
 Well, thank you, sir. It's good to be with you.
@@ -692,7 +692,7 @@ Well, then you know, as I listen to you, you know, there's not a lot of differen
 Correct. Tell them to call in. I'll straighten them out on the timeline. That will not be a problem.
 
 [00:55:33] Art Bell:  
-Is there any margin in your own mind for the possibility that you could be wrong about the timeline?
+Well, is there any margin in your own mind for the possibility that you could be wrong about the timeline?
 
 [00:55:41] Kent Hovind:  
 Oh, certainly. Yeah. I mean, any scientist has to keep his eyes open and say, you know, maybe I'm wrong, and it's a theory. And so far, it's been thirty some years for me studying this avidly, and I see nothing in science to contradict the clear, obvious teaching of Scripture that the Earth is six or seven thousand years old, and there was a flood about forty-five hundred years ago,
@@ -824,7 +824,7 @@ Sure. Click on that.
 All right. Clicking. We'll see. Now, as we do this, of course, you know, five million people are doing it along with me here. So it's now. It always happens. It's now causing your website to go into brain lock.
 
 [01:01:54] Kent Hovind:  
-Okay, we have a T1 line and it takes quite a few calls at a time, but there is a limit. Everything.
+Okay, we have a T1 line and it takes quite a few calls at a time, but there is a limit to everything.
 
 [01:01:59] Art Bell:  
 Yeah, well, it just found it. I'll get there eventually. I've got the hourglass. It'll probably be there for a while. Okay. I should have done this privately. Oh, wait a minute! Here it is, finally. It came up. I've got a T1 here too. I'll be damned. What the hell is that?
@@ -1643,7 +1643,7 @@ Okay. Well, my point for the evolution of going backwards. Yeah. Look at America
 Yes, Canadian. Right. Well, onward. Wildcard line. You're on the air with Doctor Kent Hovind. Hello.
 
 [01:44:49] Caller 10:  
-Yes. Good evening, Art. Good evening, Doctor. Good evening. First of all, I have a scientific explanation for the gentleman that called about Joshua. It's called a pole shift. Speaking of shifting, which could certainly cause the sun to appear to be standing still in the sky, and incidentally, on the other side of the world, the new world, the animals of their history talk about a night that never ended, or that lasted a long time.
+Yes. Good evening, Art. Good evening, Doctor. Good evening. First of all, I have a scientific explanation for the gentleman that called about Joshua. It's called a pole shift. Speaking of shifting, which could certainly cause the sun to appear to be standing still in the sky, and incidentally, on the other side of the world, the new world, the annals of their history talk about a night that never ended, or that lasted a long time.
 
 [01:45:11] Art Bell:  
 Yeah, pole shift might do that.
@@ -1793,7 +1793,7 @@ Okay. Now these are just called out of place artifacts, and there's lots of thes
 Yeah, more and more of these things are being found.
 
 [01:55:35] Kent Hovind:  
-But you're still missing the fact that you have an assumption that because they found this in a lump of coal, and the textbook tells us coal formed during the Carboniferous period, 225 million years ago. Therefore, man's been here 225 million years. That's where the problem.
+But you're still missing the fact that you have an assumption that because they found this in a lump of coal, and the textbook tells us coal formed during the Carboniferous period, 225 million years ago. Therefore, man's been here 225 million years. That's where the problem is.
 
 [01:55:48] Art Bell:  
 Well, but see, a lot of people are arguing that their as of yet anecdotal evidence is probably as good as your or what they would consider anecdotal evidence. That the two arguments are both compelling.
