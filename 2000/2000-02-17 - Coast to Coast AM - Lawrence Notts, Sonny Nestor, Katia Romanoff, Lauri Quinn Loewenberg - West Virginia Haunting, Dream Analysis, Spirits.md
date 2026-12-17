@@ -47,7 +47,7 @@ True.
 You can't sleep.
 
 [00:03:29] Lawrence Notts:  
-The signal's only occasional. My my location.
+The signal's only occasional at my location.
 
 [00:03:34] Art Bell:  
 You told me, things, entities, something even would go so far as to gouge at your eyes.
@@ -314,10 +314,10 @@ And and he showed me the first one was and these are lengthy, and and they're ve
 Well, he was probably videotaping himself in bed.
 
 [00:12:53] Sonny Nestor:  
-Yes, he was. That's very boring to watch.
+Yes, he was.
 
 [00:12:55] Art Bell:  
-That.
+It was very boring to watch that.
 
 [00:12:55] Sonny Nestor:  
 Yeah. Yeah. And the first one, I watched the bed move up and down, and I said, "Hey, that's a that's the auto focus doing that." Trouble was, the only portion of the bed would move slowly up and down, and nothing was causing the focus to move. Nothing else you could. Usually, you can hear the mechanical part of the camera doing that.
@@ -440,7 +440,10 @@ All right.
 Good night. And Lawrence, you stay on the line. We'll be right back. Three years. I don't know if I'd stay in that for three years. How about you?
 
 [00:21:12] Art Bell:  
-And Lawrence Notts in West Virginia, who lives now alone in a home where he's lost everything because of an entity, because of a ghost, because of I don't know what it is. But I am sufficiently convinced that his friend examined physical evidence that obviously we're going to ask for a copy of Yukinbed, and we're going to now hear the rest of the story from Lawrence, or in a moment. So stay right there. right, back now to my guest Lawrence in West Virginia. Okay, Lawrence, we're back on the air again.
+And Lawrence Notts in West Virginia, who lives now alone in a home where he's lost everything because of an entity, because of a ghost, because of I don't know what it is. But I am sufficiently convinced that his friend examined physical evidence that obviously we're going to ask for a copy of Yukinbed, and we're going to now hear the rest of the story from Lawrence in a moment. So stay right there.
+
+[00:22:03] Art Bell:  
+All right, back now to my guest Lawrence in West Virginia. Okay, Lawrence, we're back on the air again.
 
 [00:22:10] Lawrence Notts:  
 Okay.
@@ -866,7 +869,7 @@ Yeah, right.
 What what kind of background?
 
 [00:48:28] Lawrence Notts:  
-Oh, was brother and I switched over to Pentecostal.
+Oh, Brethren, and I switched over to Pentecostal.
 
 [00:48:33] Art Bell:  
 Pentecostal.
@@ -1379,7 +1382,7 @@ He sounded so sincere.
 Yeah, I don't think I. I'm. I'm almost personally ruling that out. Just.
 
 [01:18:50] Katia Romanoff:  
-But you know what the skeptics will say, Art. They'll look at that video. They'll go over it with a fine tooth comb. But in a way, that's good. You're a. You're a healthy skeptic yourself. And that's that. Your skepticism helps you. Keep in touch. Keep a little down to earth. Well. You filter things that come your way. You filter stories. You put it. You put it through your. I've. I've listened to you many times. And that's good, but you. You don't go as far as being a naysayer. You are open to these possibilities.
+But you know what the skeptics will say, Art. They'll look at that video. They'll go over it with a fine tooth comb. But in a way, that's good. You're a. You're a healthy skeptic yourself. And that's that. Your skepticism helps you keep in touch, keep a little down to earth. Well. You filter things that come your way. You filter stories. You put it. You put it through your. I've. I've listened to you many times. And that's good, but you. You don't go as far as being a naysayer. You are open to these possibilities.
 
 [01:19:22] Art Bell:  
 Oh yes. Well, look. When these things have happened to you. Your life changes. I mean, when when you see certain things and certain things occur to you, which they have to me in my life. If you ignore them, you're an idiot.
@@ -1628,7 +1631,7 @@ Right. That's that. You're still within the criteria. What's the next one, Lauri
 Now you've had these recently, so this one might not fit you just yet. But is the dream so vivid that you can describe the slightest detail even years later?
 
 [01:36:31] Art Bell:  
-Yes. The reason for that is because it was so shocking to me that, of course, I when I awakened, I spoke to my wife about it and I relate a lot of the detail to her, and in doing that, it caused me to remember it in great detail. I think that'd be way to put it.
+Yes. The reason for that is because it was so shocking to me that, of course, I when I awakened, I spoke to my wife about it and I relayed a lot of the detail to her, and in doing that, it caused me to remember it in great detail. I think that'd be way to put it.
 
 [01:36:53] Katia Romanoff:  
 Right. It's always good to discuss a dream with someone. If you if you're not keeping a dream journal, it's good to discuss even not non paranormal dreams. Your normal, run of the mill dreams aren't run of the mill. Every dream has a message. But in your case, you're dealing with past lives here, the whole reincarnation issue. Have you whatever your spiritual tradition is, Art? Have you believed in reincarnation, or are you a disbeliever? So now perhaps these dreams are coming to you to say, "Hey, this is true." I mean, how personally? You know, I told you personally. I I really struggle with reincarnation.
@@ -1997,7 +2000,7 @@ Yes.
 And it's the same. It's the same.
 
 [01:58:25] Art Bell:  
-Yeah. Well, I wanted to mention the happy part of it to you, and this is not so unhappy. But she also tells me that I moan and that sometimes I cry.
+Yeah. Well, I wanted to mention the happy part of it to you, and this is not necessarily unhappy, but she also tells me that I moan and that sometimes I cry.
 
 [01:58:36] Katia Romanoff:  
 Right,
