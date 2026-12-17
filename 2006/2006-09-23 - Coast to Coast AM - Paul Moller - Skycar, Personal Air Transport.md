@@ -1489,4 +1489,4 @@ Yeah, yeah, it's kind of like a permanent residence card, and so I can come and 
 Okay, great. I appreciate it.
 
 [02:36:25] Art Bell:  
-All right, take care, friend, and take care, all of you. I will see you tomorrow, same time, same station. Is how I think the expression goes, and we're going to have a very, very, very good program for you tomorrow night. It's going to be a blast. So I suggest that you stay right where you are. We're going to be talking about what happens to people who commit suicide? You know, in the afterlife. That'll be tomorrow night from Manila in the Philippines. I'm Art Bell. Have a good night. Good night, all.
+All right, take care, friend, and take care, all of you. I will see you tomorrow, same time, same station. Is how I think the expression goes, and we're going to have a very, very, very good program for you tomorrow night. It's going to be a blast. So I suggest that you stay right where you are. We're going to be talking about what happens to people who commit suicide? You know, in the afterlife. That'll be tomorrow night. From Manila in the Philippines, I'm Art Bell. Have a good night. Good night, all.
