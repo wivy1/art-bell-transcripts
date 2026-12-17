@@ -578,13 +578,13 @@ That we're not yet able to explain. I believe that probably most people are hopi
 Okay, I'm sure not. Did you perchance hear the email that I read from the technical fellow in the first hour?
 
 [00:50:35] Morgan Spence:  
-Yes, I did, and would you believe that that was something I tried to tell my father when I was about three years old? I tried to tell my father when I was three years old that I saw these shadow people, these shadow shapes, and I told him. I said, Daddy, I think that this has something to do with the television because when the television turns off, there's sort of this thing that floats in the air, and I can see all these shapes, and sometimes they don't go away.
+Yes, I did, and would you believe that that was something I tried to tell my father when I was about three years old? I tried to tell my father when I was three years old that I saw these shadow people, these shadow shapes, and I told him, I said, "Daddy, I think that this has something to do with the television because when the television turns off, there's sort of this thing that floats in the air, and I can see all these shapes, and sometimes they don't go away."
 
 [00:51:06] Art Bell:  
 Yes.
 
 [00:51:07] Morgan Spence:  
-And they're my friends, and this sort of takes you back and makes you remember when you were a child.
+"And they're my friends." And this sort of takes you back and makes you remember when you were a child.
 
 [00:51:11] Art Bell:  
 And they're my friends?
@@ -1121,7 +1121,7 @@ So then, there's this quickening. The societal impact then will be sort of the s
 Sure, exactly.
 
 [01:34:58] Art Bell:  
-But I don't know. At some point, there's going to be a realization that enough people are seeing these things and telling these stories, and more and more, it's happening more and more. And if it does go that way, since we don't fully really understand what the force behind this, getting us to see these things. The letter is a pretty good hint. It's just a really good guess, I think. A really good shot at. But we don't know. We really don't know. So it could be something regarding the Earth's frequency itself, and we're just sort of along for the ride. I mean, there are a lot of answers to what could be causing this, and how quickly it's going to happen.
+But I don't know. At some point, there's going to be a realization that enough people are seeing these things and telling these stories, and more and more, it's happening more and more. And if it does go that way, since we don't fully really understand what the force is behind this, getting us to see these things, the letter is a pretty good hint. It's just a really good guess, I think. A really good shot at. But we don't know. We really don't know. So it could be something regarding the Earth's frequency itself, and we're just sort of along for the ride. I mean, there are a lot of answers to what could be causing this, and how quickly it's going to happen.
 
 [01:35:38] Morgan Spence:  
 Absolutely, there could be many things, and anything from solar flares, which happen every 11 years,
@@ -1136,10 +1136,10 @@ And to any sort of change, you know, a change in polarity, the polar shift, and 
 So then we can't exactly know how quickly it's going to increase.
 
 [01:36:03] Morgan Spence:  
-Exactly, and I feel that this is why it's so important that we begin to talk about it from a psychological perspective.
+Exactly, and I feel that this is why it's so important that we begin to talk about it from a psychological perspective even.
 
 [01:36:09] Art Bell:  
-Well, that's what we're doing. So you tell me, if there was a fairly rapid realization that, by God, we're sharing this planet with things that until now we haven't seen, but now we're beginning to see. If that actually became realized publicly, how do you think it would change things, institutions, science, religion, on and on, everything?
+Well, that's what we're doing. So you tell me, if there was a fairly rapid realization that, by God, we're sharing this planet with things that until now we haven't seen, but now we're beginning to see, if that actually became realized publicly, how do you think it would change things? Institutions, science, religion, on and on, everything?
 
 [01:36:33] Morgan Spence:  
 It would turn everything on its ear, like has already happened many times through history. You know, churches have gotten actually very upset with astronomers as they've discovered things and uncovered things, and actually, many have been threatened with death and tortured in you know distant past in order to try and keep things secret so that things aren't proven wrong. And I think that we'll probably continue to see something of that, but it's going to be difficult for those sorts of people to continue to get away with that sort of behaviour because too many of us are aware of the reality. And I believe that it's like most things with our existence is that we live in denial. And so I also think perhaps there's a protection built in through that denial that we won't even when we know for 100% true fact that this is so, I don't believe we're all going to admit it to ourselves at the same time. So I don't necessarily think we're all going to have the realization, at least on all on the same level at the same time, which may help in some respects. So maybe it is a good thing to have a little bit of, you know, denial.
@@ -1832,7 +1832,7 @@ Yeah, and that's where remote viewing. And there are times where I've astral pro
 Doctor, that's an interesting concept.
 
 [02:44:04] Morgan Spence:  
-Yes, actually it is, and I cover that in the book as well that that we're going to release on in ebook form on the 18th of this month, and then in August in paper form. But it's Yes, he's correct. That I believe that is one form of shadow person. I don't believe it explains all of the manifestations. Again, it's sort of like if you discovered a mirror for the first time, and you might say, "Oh, when you look into the mirror, you see yourself." And someone else might say, "Well, no, when you look into the mirror, you see a car." Well, it all depends on what's in front of that mirror. And so it could be. I do believe it's many different things. It's not as simple as any one thing. But I do believe that. And again, it talks about this more in the book. But I do believe that when we go to sleep, you know, we're constantly all the time we're shedding hairs and skin cells. And I do believe that when we go to sleep frequently, it's possible that certain energy vibrations get old and sort of dissipate, and we shed possibly an energy shell, if you will, and this energy shell could be capable of traveling on its own and having sort of a mini consciousness until it sort of maybe dissipates into nothingness.
+Yes, actually it is, and I cover that in the book as well that that we're going to release on- in e-book form on the 18th of this month, and then in August in paper form. But it's Yes, he's correct. That I believe that is one form of shadow person. I don't believe it explains all of the manifestations. Again, it's sort of like if you discovered a mirror for the first time, and you might say, "Oh, when you look into the mirror, you see yourself." And someone else might say, "Well, no, when you look into the mirror, you see a car." Well, it all depends on what's in front of that mirror. And so it could be. I do believe it's many different things. It's not as simple as any one thing. But I do believe that. And again, it talks about this more in the book. But I do believe that when we go to sleep, you know, we're constantly all the time we're shedding hairs and skin cells. And I do believe that when we go to sleep frequently, it's possible that certain energy vibrations get old and sort of dissipate, and we shed possibly an energy shell, if you will, and this energy shell could be capable of traveling on its own and having sort of a mini consciousness until it sort of maybe dissipates into nothingness.
 
 [02:45:17] Art Bell:  
 That's interesting. A mini consciousness until it dissipates.
@@ -1841,10 +1841,10 @@ That's interesting. A mini consciousness until it dissipates.
 Exactly. Right. So I do believe that a certain percentage of this phenomenon has to do with the fact that some of ourselves we may have sort of been letting go of old parts of ourselves, and this may be a regular thing. And then
 
 [02:45:34] Art Bell:  
-Projections spinning off.
+It's sort of projections spinning off.
 
 [02:45:37] Morgan Spence:  
-Right. Exactly. And then I also believe that thoughts are things, and when you are thinking about someone, you are sending energy in that direction, and it thought being an incredibly light form of energy that we haven't even been able to really define or see yet. Then I think it follows that it could travel extremely fast, and it could travel in a way that we don't understand, and that possibly we are, in a sense, projecting ourselves there before we get there in order to get there.
+Right. Exactly. And then I also believe that thoughts are things, and when you are thinking about someone, you are sending energy in that direction, and thought being an incredibly light form of energy that we haven't even been able to really define or see yet, then I think it follows that it could travel extremely fast, and it could travel in a way that we don't understand, and that possibly we are, in a sense, projecting ourselves there before we get there in order to get there.
 
 [02:46:10] Art Bell:  
 Doctor, I get thousands of emails on this subject. How would you like a few?
