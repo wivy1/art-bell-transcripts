@@ -5,7 +5,7 @@
 **Topics:** Art Bell's Move to the Philippines, Remote Viewing Targets  
 
 [00:00:01] Art Bell:  
-What I said last night just rocked a lot of people right down to their very bones. Sorry about that. That's just the way it goes sometimes. I'm definitely a risk taker, and I've done this before in my life. Many of you must remember, or should remember, from my book or things I've said on the radio, that I lived on the island of Okinawa, very similar climate for ten years. So this is not exactly alien to me. In addition, I've made decisions like this in my life before. It's just one of those things, and that's just me. Always expect the unexpected from me. I expect the unexpected from me. Now, a lot of people have asked about my kitty cats, and believe me, it's a gigantic issue. What I'm going to do is I'm going to attempt to take Yeti and Abydos with me to the Philippines. Now there is all kinds of opinions about quarantines, whether they have them or not. Some say 30 days, others say nada. Now I have all the up-to-date shot records and everything, but we'll see. So I'll try and take Yeti and Abydos. In the case of Shadow, she is of course with my now brother-in-law. Dusty and Comet. I've got to find new homes for Dusty and Comet. Comet, of course, is a wild one, but he's now gentle as a lamb. Although shy, Dusty is the most beautiful cat in the whole world, so I've got to find homes for those two. And then two, I shall, I shall take to the other side of the world. Let's briefly look at world news, what there is of it. Not good news from Iraq. Never is. Efforts to form a unity government suffered a big setback Sunday when Iraqi leaders postponed a parliament session after failing to agree on a prime minister. Bombs, of course, targeted Shiites near a mosque, and as well on a bus, as attacks nationwide killed 35 people. Four more Marines dead in fighting west of Baghdad, bringing the U.S. death toll for this month to 47, compared to 31 for all of March. Iran's former president accused the United States Sunday of waging a psychological war against Iran, said that American strikes against Islamic republics would not be in Washington's best interests. Former Iranian President Rafsanjani, who heads the Expediency Council, I like that name, the Expediency Council, a very powerful body that mediates between Iran's parliament and clerical hierarchy, and yes, that would be quite powerful. They said that Western nations' attempts to block Iran's nuclear program were, in quotes, unjust. an announcement that police made an arrest in the disappearance of teenager Natalee Holloway. This is a big one, left many islanders wondering Sunday who exactly the suspect is now, and whether the arrest marked a real actual breakthrough in the almost year-old case. Aruban authorities would only say late Saturday that the person arrested is 19 years of age, and has the initials GVC. In Aruba, when an arrest is announced, officials usually release only a suspect's initials. That's interesting. I'm a little hoarse. I may be getting a cold. I've had two 14-hour plane flights recently. Looking forward to more, and so I may be getting a cold. I'm a little hoarse because I've been talking on the phone all day long, as you might suspect after what I announced last night. In Oklahoma, the man accused of killing a ten-year-old neighbor girl for an elaborate plan-he had some elaborate plan to eat human flesh. He joked about cannibalism, apparently, on his online diary discussing the effects of not taking his antidepressant medication, and mentioned dangerously weird fantasies. All he wanted in life, said Kevin Ray Underwood in his blog, was to be able to live like a normal person. Well, Kevin, most of us don't fantasize about eating human flesh. Two registered sex offenders fatally shot in their central Maine home early Sunday, and a Canadian man sought in connection with the slayings apparently shot himself. Kyle McDonald has a red paper clip, and a dream. Could he use the community power of the internet to barter that paper clip for something better, a trade, for a trade, for a trade, for you know, and so on and so forth until, finally, he would end up with a house. So you start with a paper clip, you end up with a house, and so on. Anyway, after a cross-continental trading trek involving a fish-shaped pen, a town named Yank, and the web's astonishing ability to bestow celebrity. Apparently, McDonald is getting closer. He's now up to one year's free rent on a house in Phoenix. Isn't the web wonderful? We'll be right back. In the next hour, Major Ed Dames, the world's foremost remote viewing teacher, and indeed a remote viewer himself. I want to get a lot of calls in this hour. Unscreened, let ’er rip kind of call, so we'll get to that in a moment. I want to make note of this, dear Art. It's an email. You need to go back to the March twelfth interview with Evelyn Paglini and listen to hour two. I just did the podcast, and it blew me away. The accuracies in her dire predictions. I'm amazed by the things that she was foreseeing. Well, they're already coming to fruition. She talked about floods in California, levees breaking, and the governor declaring states of emergency repeatedly. She was predicting civil unrest. We're certainly seeing that. She mentioned terrible tornadoes and storms already going on. Huge hurricanes for the upcoming season. All I can say is wow, she's amazing. Yes, I don't know how many people have been keeping track of Evelyn's predictions over the last several shows, but she's been spot on, as they say. I thought this an amazing story. You might have already heard it, but it's absolutely amazing. From the crests of the Cascades to the Puget Sound, where people in the Pacific Northwest can expect to experience changes driven by global warming. Well, it's not amazing. The next story is amazing. This one, this one is just a sort of a warning, I guess, of what's going to happen. Expect more winter flooding, more summer water shortages, more destructive wildfires, more troubled salmon runs. On average, shorter ski seasons. Not all bad though. Maybe some of you will not have to chain up going over the pass, you know, so frequently. Won't be as cold on average in the winter. Many years, you'll be able to get away with starting your spring garden earlier. So there is an upside to global warming in the short run for some people. But I would have a big caution about these kinds of stories about how you know in some slightly cooler climates it's going to get nicer. Well, maybe, but the overall change is not necessarily a good thing for the poles where we have lots of snow presently and won't soon. This one is amazing. Missouri teen survives ride in tornado. Every time a late night freight train thunders past, Mr. Suter, that's his name, wakes up, remembers the vicious twister that pulled him from his home March 12th, then somehow, incredibly, landed him in a pasture about a quarter mile away. Suter's harrowing encounter had brought him sudden fame with national news media coverage. One tornado expert said he knew of no one, who has traveled as far as Suter did in a tornado and lived to tell about it, save Dorothy. It's a pretty awkward record to have, he said. He doesn't really like any of the publicity at all. On the night of the tornado, he said he was watching TV news, in his boxer shorts. Hear a jet-like roar approaching the trailer. He shared with his grandmother and uncle his concern. He was trying to shut a window in the living room. His grandmother was in the kitchen. The tornado apparently struck. The window broke. Door got sucked out. I looked at my grandmother. The walls were like jello. The trailer rolling back and forth. I jumped between the coffee table and couch, and I remember the trailer tipping. His grandmother, Linda Kelly, said Suter had hollered at her in the trailer, and when she came into the kitchen, quote, I turned around to look at where he was, and that whole end of the trailer was simply gone. A large, heavy glass lamp struck Suter on the top of his head, knocked him unconscious. When he came to, he was in a grass pasture. Global positioning satellites used by the National Weather Service measured the distance at 1,307 feet from the trailer site. He said, when I woke up in the field, I didn't know I was how long I'd been lying there. Probably thought he was dead. He ran finally in bare feet on a gravel road, to the residence of a neighbor, reported what had happened. Said the storm blew him out into the field. Didn't know if his grandma and uncle were alive at the time. The neighbor called 911. Ambulances responded. He apparently suffered a cut on his head that required five staples. His feet were badly bruised from running on the gravel, and he still limps from the pain. But his doctor said his lack of serious inner injuries indeed rule out any other possibility other than his account. In other words, he was picked up by this tornado, and then apparently somewhat, somewhat gently, deposited on the ground a quarter of a mile away. So save the fictional Dorothy. I think that would certainly be the record, and he doesn't really want it. I can understand that, but can you imagine being picked up by a tornado, and then more or less gently deposited on the ground? That's absolutely amazing. As are many things in life. You know that was the the one thing that the coroner impressed upon me after my late wife Ramona died. He said life is short. He really, really impressed that upon me, and actually had a little list that he had made up. And life is very short, ladies and gentlemen. So, if my example of pulling up stakes and turning my life upside down does anything at all, I hope it will encourage some of you who are tempted to crawl under a rock or sort of stop living to not do that, and instead move forward and create a new chapter in your life, as I have done. And I've done this many times in my life. I'm a risk taker. You only live once, and as the coroner said, life is really short. So I hope some of you who are out there, sort of on the cusp of a decision, you know, a life-altering decision. Yes, you have to think it over well and thoroughly, and be sure of what you're doing, which, by the way, I am completely sure. But don't be afraid of change. Too many people are afraid to simply, I don't know, turn around the direction of their life, whatever direction it it's in, and completely do something else. First time caller line. I think you're on the air. Hello.
+What I said last night just rocked a lot of people right down to their very bones. Sorry about that. That's just the way it goes sometimes. I'm definitely a risk taker, and I've done this before in my life. Many of you must remember, or should remember, from my book or things I've said on the radio, that I lived on the island of Okinawa, very similar climate for ten years. So this is not exactly alien to me. In addition, I've made decisions like this in my life before. It's just one of those things, and that's just me. Always expect the unexpected from me. I expect the unexpected from me. Now, a lot of people have asked about my kitty cats, and believe me, it's a gigantic issue. What I'm going to do is I'm going to attempt to take Yeti and Abydos with me to the Philippines. Now there is all kinds of opinions about quarantines, whether they have them or not. Some say 30 days, others say nada. Now I have all the up-to-date shot records and everything, but we'll see. So I'll try and take Yeti and Abydos. In the case of Shadow, she is of course with my now brother-in-law. Dusty and Comet. I've got to find new homes for Dusty and Comet. Comet, of course, is a wild one, but he's now gentle as a lamb. Although shy, Dusty is the most beautiful cat in the whole world, so I've got to find homes for those two. And then two, I shall, I shall take to the other side of the world. Let's briefly look at world news, what there is of it. Not good news from Iraq. Never is. Efforts to form a unity government suffered a big setback Sunday when Iraqi leaders postponed a parliament session after failing to agree on a prime minister. Bombs, of course, targeted Shiites near a mosque, and as well on a bus, as attacks nationwide killed 35 people. Four more Marines dead in fighting west of Baghdad, bringing the U.S. death toll for this month to 47, compared to 31 for all of March. Iran's former president accused the United States Sunday of waging a psychological war against Iran, said that American strikes against Islamic republics would not be in Washington's best interests. Former Iranian President Rafsanjani, who heads the Expediency Council, I like that name, the Expediency Council, a very powerful body that mediates between Iran's parliament and clerical hierarchy, and yes, that would be quite powerful. They said that Western nations' attempts to block Iran's nuclear program were, in quotes, unjust. an announcement that police made an arrest in the disappearance of teenager Natalee Holloway. This is a big one, left many islanders wondering Sunday who exactly the suspect is now, and whether the arrest marked a real actual breakthrough in the almost year-old case. Aruban authorities would only say late Saturday that the person arrested is 19 years of age, and has the initials GVC. In Aruba, when an arrest is announced, officials usually release only a suspect's initials. That's interesting. I'm a little hoarse. I may be getting a cold. I've had two 14-hour plane flights recently. Looking forward to more, and so I may be getting a cold. I'm a little hoarse because I've been talking on the phone all day long, as you might suspect after what I announced last night. In Oklahoma, the man accused of killing a ten-year-old neighbor girl for an elaborate plan-he had some elaborate plan to eat human flesh. He joked about cannibalism, apparently, on his online diary discussing the effects of not taking his antidepressant medication, and mentioned dangerously weird fantasies. All he wanted in life, said Kevin Ray Underwood in his blog, was to be able to live like a normal person. Well, Kevin, most of us don't fantasize about eating human flesh. Two registered sex offenders fatally shot in their central Maine home early Sunday, and a Canadian man sought in connection with the slayings apparently shot himself. Kyle McDonald has a red paper clip, and a dream. Could he use the community power of the internet to barter that paper clip for something better, a trade, for a trade, for a trade, for you know, and so on and so forth until, finally, he would end up with a house. So you start with a paper clip, you end up with a house, and so on. Anyway, after a cross-continental trading trek involving a fish-shaped pen, a town named Yank, and the web's astonishing ability to bestow celebrity. Apparently, McDonald is getting closer. He's now up to one year's free rent on a house in Phoenix. Isn't the web wonderful? We'll be right back. In the next hour, Major Ed Dames, the world's foremost remote viewing teacher, and indeed a remote viewer himself. I want to get a lot of calls in this hour. Unscreened, let ’er rip kind of call, so we'll get to that in a moment. I want to make note of this, dear Art. It's an email. You need to go back to the March twelfth interview with Evelyn Paglini and listen to hour two. I just did the podcast, and it blew me away. The accuracies in her dire predictions. I'm amazed by the things that she was foreseeing. Well, they're already coming to fruition. She talked about floods in California, levees breaking, and the governor declaring states of emergency repeatedly. She was predicting civil unrest. We're certainly seeing that. She mentioned terrible tornadoes and storms already going on. Huge hurricanes for the upcoming season. All I can say is wow, she's amazing. Yes, I don't know how many people have been keeping track of Evelyn's predictions over the last several shows, but she's been spot on, as they say. I thought this an amazing story. You might have already heard it, but it's absolutely amazing. From the crests of the Cascades to the Puget Sound, where people in the Pacific Northwest can expect to experience changes driven by global warming. Well, it's not amazing. The next story is amazing. This one, this one is just a sort of a warning, I guess, of what's going to happen. Expect more winter flooding, more summer water shortages, more destructive wildfires, more troubled salmon runs. On average, shorter ski seasons. Not all bad though. Maybe some of you will not have to chain up going over the pass, you know, so frequently. Won't be as cold on average in the winter. Many years, you'll be able to get away with starting your spring garden earlier. So there is an upside to global warming in the short run for some people. But I would have a big caution about these kinds of stories about how you know in some slightly cooler climates it's going to get nicer. Well, maybe, but the overall change is not necessarily a good thing for the poles where we have lots of snow presently and won't soon. This one is amazing. Missouri teen survives ride in tornado. Every time a late night freight train thunders past, Mr. Suter, that's his name, wakes up, remembers the vicious twister that pulled him from his home March 12th, then somehow, incredibly, landed him in a pasture about a quarter mile away. Suter's harrowing encounter had brought him sudden fame with national news media coverage. One tornado expert said he knew of no one, who has traveled as far as Suter did in a tornado and lived to tell about it, save Dorothy. It's a pretty awkward record to have, he said. He doesn't really like any of the publicity at all. On the night of the tornado, he said he was watching TV news, in his boxer shorts. Hear a jet-like roar approaching the trailer. He shared with his grandmother and uncle his concern. He was trying to shut a window in the living room. His grandmother was in the kitchen. The tornado apparently struck. The window broke. Door got sucked out. I looked at my grandmother. The walls were like jello. The trailer rolling back and forth. I jumped between the coffee table and couch, and I remember the trailer tipping. His grandmother, Linda Kelly, said Suter had hollered at her in the trailer, and when she came into the kitchen, quote, I turned around to look at where he was, and that whole end of the trailer was simply gone. A large, heavy glass lamp struck Suter on the top of his head, knocked him unconscious. When he came to, he was in a grass pasture. Global positioning satellites used by the National Weather Service measured the distance at 1,307 feet from the trailer site. He said, when I woke up in the field, I didn't know I was how long I'd been lying there. Probably thought he was dead. He ran finally in bare feet on a gravel road, to the residence of a neighbor, reported what had happened. Said the storm blew him out into the field. Didn't know if his grandma and uncle were alive at the time. The neighbor called 911. Ambulances responded. He apparently suffered a cut on his head that required five staples. His feet were badly bruised from running on the gravel, and he still limps from the pain. But his doctor said his lack of serious inner injuries indeed rule out any other possibility other than his account. In other words, he was picked up by this tornado, and then apparently somewhat, somewhat gently, deposited on the ground a quarter of a mile away. So save the fictional Dorothy. I think that would certainly be the record, and he doesn't really want it. I can understand that, but can you imagine being picked up by a tornado, and then more or less gently deposited on the ground? That's absolutely amazing. As are many things in life. You know that was the one thing that the coroner impressed upon me after my late wife Ramona died. He said life is short. He really, really impressed that upon me, and actually had a little list that he had made up. And life is very short, ladies and gentlemen. So, if my example of pulling up stakes and turning my life upside down does anything at all, I hope it will encourage some of you who are tempted to crawl under a rock or sort of stop living to not do that, and instead move forward and create a new chapter in your life, as I have done. And I've done this many times in my life. I'm a risk taker. You only live once, and as the coroner said, life is really short. So I hope some of you who are out there, sort of on the cusp of a decision, you know, a life-altering decision. Yes, you have to think it over well and thoroughly, and be sure of what you're doing, which, by the way, I am completely sure. But don't be afraid of change. Too many people are afraid to simply, I don't know, turn around the direction of their life, whatever direction it it's in, and completely do something else. First time caller line. I think you're on the air. Hello.
 
 [00:12:21] Caller 1 (Ray):  
 Well, hi, Art.
@@ -74,19 +74,19 @@ Fine. I'm in L.A. God, I saw your pictures last night. You look like a happy guy
 Well, that's cause I am.
 
 [00:15:44] Caller 2:  
-Yeah. Well, you really made transition there. You went from hell to fantasy to you're living in paradise right now. At least you will be soon.
+Yeah. Well, you really made a big transition there. You went from hell to fantasy to you're living in paradise right now. At least you will be soon.
 
 [00:15:51] Art Bell:  
 Well, isn't it strange what life has in store for people?
 
 [00:15:55] Caller 2:  
-Yeah, a lot of people can learn a lot from what you've done. Most people, if you look at statistics, most people who've been in the situation you have just they sit and everything around them reminds them of their their past, and they just you know after a few years their health dwindles and then they die. And you really are inspiring to a lot of people out there. You've actually done what it takes to get away from negativity and put yourself in a positive life.
+Yeah, a lot of people can learn a lot from what you've done. Most people, if you look at statistics, most people who've been in the situation you have just they sit and everything around them reminds them of their past, and they just you know after a few years their health dwindles and then they die. And you really are inspiring to a lot of people out there. You've actually done what it takes to get away from negativity and put yourself in a positive life.
 
 [00:16:15] Art Bell:  
 Let me tell you, my friend, you've exactly nailed it. Sitting around alone in the house with everything that reminds you of what was, and then dwelling on what was without a future. Is sort of I don't know, opting for death, opting for the negative. And what I'm doing instead is turning everything upside down and starting a new life. I've done it before, and and so I'm not surprised at myself. That is to say, that I'm doing it again. So you're dead on, spot on.
 
 [00:16:56] Caller 2:  
-Yeah, I wrote a little essay in college, you know, about the exact same situation that you're in. A lot of people actually, not only in their personal lives and relationships, most people make their jobs their life. And once they retire, they die because you have to make your job your hobby. And once you retire, that you could take your hobby, your I mean, your job into you know being a hobby, and if you continue, a lot of people just end their lives with they get attached to their environment, and you know they just went away. And it's amazing how you made the transition. Actually, are are a survivor in a way. You know, you really you put yourself in a wonderful situation, and you're married to an angel. She looks like the sweetest person in the world.
+Yeah, I wrote a little essay in college, you know, about the exact same situation that you're in. A lot of people actually, not only in their personal lives and relationships, most people make their jobs their life. And once they retire, they die because you have to make your job your hobby. And once you retire, that you could take your hobby, your I mean, your job into you know being a hobby, and if you continue, a lot of people just end their lives with they get attached to their environment, and you know they just went away. And it's amazing how you made the transition. Actually, are a survivor in a way. You know, you really you put yourself in a wonderful situation, and you're married to an angel. She looks like the sweetest person in the world.
 
 [00:17:38] Art Bell:  
 She is, she is, sir. She is exactly as she looks.
@@ -101,7 +101,7 @@ Ramona was with me all the way on this. Trust me. In fact, her guiding hand was 
 I was thinking about that. I was thinking about, God, you're probably like you're thinking about, you know, communicating with her on your decisions, you know, you know, through your mind, basically, you know, when you lose somebody you're close to, I've, you know, too, I've had a girlfriend that, that's when you think in your mind what they would think of what you're doing, the things that you're doing.
 
 [00:18:13] Art Bell:  
-Yeah, many people also wrote to me. You know, I got about five million emails. I've been trying to go through them. That many times when men lose their wives, come out of very, very good marriages, and man, mine was the best. They they tend to remarry very quickly, and I guess that's because your experience with marriage was very, very, very good, and of course the separation from it is gigantic. I mean, it's just monstrous. So there's a tendency for men who lose their wives like that to remarry fairly quickly, so I guess I'm in the you know the majority there.
+Yeah, many people also wrote to me. You know, I got about five million emails. I've been trying to go through them. That many times when men lose their wives, come out of very, very good marriages, and man, mine was the best. They tend to remarry very quickly, and I guess that's because your experience with marriage was very, very, very good, and of course the separation from it is gigantic. I mean, it's just monstrous. So there's a tendency for men who lose their wives like that to remarry fairly quickly, so I guess I'm in the you know the majority there.
 
 [00:18:50] Caller 2:  
 Yeah, it's like almost losing a twin when you're that close. Because from what I hear, you guys were with each other all the time. You never separated.
@@ -110,7 +110,7 @@ Yeah, it's like almost losing a twin when you're that close. Because from what I
 Never, sir, never for a day. So trust me when I tell you. And I asked a million times. I think I said it last night. I told Ramona a million times. Kick me in the ass if I'm doing the wrong thing here. No kicks ever came. Quite to the contrary, everything went boom, boom, boom, boom, boom. And then when I actually went there, it was better than I could have ever hoped for.
 
 [00:19:18] Caller 2:  
-Oh God, it's almost it's almost like surreal. I'm sure your life here in completely different environment.
+Oh God, it's almost like surreal. I'm sure your life here in completely different environment.
 
 [00:19:24] Art Bell:  
 It is
@@ -119,7 +119,7 @@ It is
 The air, the food, the people. It's almost like you died and went to heaven.
 
 [00:19:30] Art Bell:  
-Like another dimension, and you know. Again, put the capper on this one. You're really right. It's a choice of life. It's a it's choosing life instead of a road that's eventually just going to lead to a slow erosion. Is just one of those choices. That's why I said to people who are on the cusp of a life-altering decision out there. Yes, think it over carefully, but don't be afraid to change and make your life better suddenly, if that's what you want to do. You you have a good night, sir, and thank you. It's interesting. A lot of people have written and said, "Well, how can you how can you get rid of all that stuff?" It's easy. It's just stuff, you know. Stuff doesn't mean that much. And if you don't know that now, then you will as you get older. That, and you certainly will if you suffer a great big loss. It's just stuff, albeit real nice stuff. I've got a lot of really nice stuff, and some of it is certainly for sale. Now I'm giving a very good friend of mine, Paul, here in town, a power of attorney, and he will sell some of this stuff. But that's all it is-stuff. And as I mentioned last night, if you're interested in stuff, you can give. Actually, you can send Paul a fax. So what I'm doing is giving out Paul's fax number for that purpose, and that purpose only, which is area code seven seven five five eight two one three one zero. Let me repeat: area code seven seven five five eight two one three one zero. One last time. Assuming you might have run for a pen, it's a fax number, and Paul will be handling all this for me. Area code seven seven five five eight two one three one zero. With regard to the properties, again, it's just yes, it's five beautiful acres here with the biggest amateur radio antenna ever built. If a ham were to buy this place, I might be tempted to sell it. Otherwise, I'm not in a position where I need to at all, so I may well hang on to it. But you know, if a ham operator came along, this location should not remain idle. This antenna is killer class, not to mention the hundred-foot tower and all the rest of it. So, and you know, two houses, a main house and a guest house, each equally large. So and racquetball courts, indoor racquetball courts, and solar power, and oh my God, there's so much at these residences. If a good ham came along, I'd probably sell it to him, just and give him a good buy, just because it's a ham radio operator. But otherwise, I'll hold on to the properties. So, no big deal, either way. All right, back to the lines. First time caller, line. You are on the air. Good morning.
+Like another dimension, and you know. Again, put the capper on this one. You're really right. It's a choice of life. It's a it's choosing life instead of a road that's eventually just going to lead to a slow erosion. Is just one of those choices. That's why I said to people who are on the cusp of a life-altering decision out there. Yes, think it over carefully, but don't be afraid to change and make your life better suddenly, if that's what you want to do. You have a good night, sir, and thank you. It's interesting. A lot of people have written and said, "Well, how can you get rid of all that stuff?" It's easy. It's just stuff, you know. Stuff doesn't mean that much. And if you don't know that now, then you will as you get older. That, and you certainly will if you suffer a great big loss. It's just stuff, albeit real nice stuff. I've got a lot of really nice stuff, and some of it is certainly for sale. Now I'm giving a very good friend of mine, Paul, here in town, a power of attorney, and he will sell some of this stuff. But that's all it is - stuff. And as I mentioned last night, if you're interested in stuff, you can give. Actually, you can send Paul a fax. So what I'm doing is giving out Paul's fax number for that purpose, and that purpose only, which is area code 775-582-1310. Let me repeat: area code 775-582-1310. One last time. Assuming you might have run for a pen, it's a fax number, and Paul will be handling all this for me. Area code 775-582-1310. With regard to the properties, again, it's just yes, it's five beautiful acres here with the biggest amateur radio antenna ever built. If a ham were to buy this place, I might be tempted to sell it. Otherwise, I'm not in a position where I need to at all, so I may well hang on to it. But you know, if a ham operator came along, this location should not remain idle. This antenna is killer class, not to mention the hundred-foot tower and all the rest of it. So, and you know, two houses, a main house and a guest house, each equally large. So and racquetball courts, indoor racquetball courts, and solar power, and oh my God, there's so much at these residences. If a good ham came along, I'd probably sell it to him, just and give him a good buy, just because it's a ham radio operator. But otherwise, I'll hold on to the properties. So, no big deal, either way. All right, back to the lines. First-time caller line. You are on the air. Good morning.
 
 [00:22:33] Caller 3:  
 Good morning. Hi, Art. I’ve been listening to you since 1995.
@@ -149,13 +149,13 @@ Well, would you like to try and explain to the audience something that is very d
 Oh, absolutely.
 
 [00:23:20] Art Bell:  
-Let's let's hear it.
+Let's hear it.
 
 [00:23:22] Caller 3:  
 First of all, we were not allowed to be alone, unchaperoned at any case until after we said I do.
 
 [00:23:32] Art Bell:  
-Actually, I think it's I will is a tradition in the Philippines. Anyway, yes. So there's that. It's very strict, and of course, the country's mostly Catholic. As I said last night, in in our country, we separate religion from government, and in the Philippines, religion essentially runs government.
+Actually, I think it's "I will" is a tradition in the Philippines. Anyway, yes. So there's that. It's very strict, and of course, the country's mostly Catholic. As I said last night, in our country, we separate religion from government, and in the Philippines, religion essentially runs government.
 
 [00:23:53] Caller 3:  
 It sure does. Yeah. And I finally a few days before I was ready to leave, I went over and asked my father-in-law, whose primary language is Chinese, and I asked my wife to interpret. And then her big brother jumped in and interpreted, and I asked for his daughter's hand in marriage. And this turned out to be my best friend. He's the one that introduced us because he had married her sister a year and a half before.
@@ -164,13 +164,13 @@ It sure does. Yeah. And I finally a few days before I was ready to leave, I went
 I see.
 
 [00:24:25] Caller 3:  
-And when I saw the videotape of their wedding, and I saw this woman who was just so angelic and beautiful, and had a heart as big as the moon, and loves me more than a thousand women could love me," I said. " This is the woman for me. I just hope she'll take me."
+And when I saw the videotape of their wedding, and I saw this woman who was just so angelic and beautiful, and had a heart as big as the moon, and loves me more than a thousand women could love me, I said, "This is the woman for me. I just hope she'll take me."
 
 [00:24:51] Art Bell:  
-Well, I'm glad she did, sir, and I'm happy for you. It is, and I guess we didn't get into it enough. But there is just gigantic. It's as though you're going. The only way I can think to put it is, it's like you're going into another dimension. And I just don't mean the senses now, but in terms of the cultural differences, they're very drastic. Filipinos are very close family-wise. Family is everything. When you marry a Filipina, you really marry the family. Do a little reading. There's really no way in short moments or even longer moments to explain it all. Wildcard line, you're on the air. Hi,
+Well, I'm glad she did, sir, and I'm happy for you. It is, and I guess we didn't get into it enough. But there is just gigantic. It's as though you're going. The only way I can think to put it is, it's like you're going into another dimension. And I just don't mean the senses now, but in terms of the cultural differences, they're very drastic. Filipinos are very close family-wise. Family is everything. When you marry a Filipina, you really marry the family. Do a little reading. There's really no way in short moments or even longer moments to explain it all. Wildcard line, you're on the air. Hi.
 
 [00:25:29] Caller 4:  
-Hey Art, how you doing? I want to congratulate you.
+Hey, Art, how you doing? I want to congratulate you.
 
 [00:25:31] Art Bell:  
 Thank you.
@@ -185,7 +185,7 @@ Well, I'm not, sir.
 Are you giving them?
 
 [00:25:37] Art Bell:  
-I I can't take five cats to the Philippines.
+I can't take five cats to the Philippines.
 
 [00:25:40] Caller 4:  
 Can you take three?
@@ -197,16 +197,16 @@ I'm going to be. I'm going to take two. I'm going to take a Yeti and Abydos.
 Yep.
 
 [00:25:47] Art Bell:  
-And of course, Shadow's already gone with my new brother-in-law. And as for the other two, Comet is going to be rough to find a home for. So it's somebody you know. He's wild. I mean, there there's a limit. I I'm going to a a condo kind of situation.
+And of course, Shadow's already gone with my new brother-in-law. And as for the other two, Comet is going to be rough to find a home for. So it's somebody you know. He's wild. I mean, there's a limit. I'm going to a condo kind of situation.
 
 [00:26:04] Caller 4:  
-Oh, you're not going to. I I thought you were going to get a prop piece of property over there. We get all that solar power because I says he's so used to living in the country. What's he going
+Oh, you're not going to. I thought you were going to get a prop piece of property over there. We get all that solar power because I says he's so used to living in the country. What's he going to do?
 
 [00:26:13] Art Bell:  
-To do? I may do that eventually, but I'm going to begin with a condo for a lot of practical reasons. One having to do with communication because I want to keep doing this radio program. So, I'm in a communications center in the in the Manila area.
+I may do that eventually, but I'm going to begin with a condo for a lot of practical reasons. One having to do with communication because I want to keep doing this radio program. So, I'm in a communications center in the Manila area.
 
 [00:26:28] Caller 4:  
-Okay. Can you tell us what the personalities are like of the people? All the years of Imelda Marcos and all those. I mean, if there's a disagreement, there's a disagreement.
+Okay. Can you tell us what the personalities are like of the people? Over all the years of Imelda Marcos and all those. I mean, if there's a disagreement, there's a disagreement.
 
 [00:26:37] Art Bell:  
 Okay. I. You know, I can try. This is what I've been trying to do: is impart to you the cultural differences, and it's not easy. You can do some reading on the net and sort of catch up on it, but it's very drastically different. They still have bridges. I went sailing under the Marcos Bridge, for example. And while he was a dictator, many people in the Philippines feel still feel that that Marcos was an okay guy, and not everything he did was bad. He created a great deal of infrastructure. For those of you who are cell phone fanatics, they're actually ahead of us over there. They've got 3G deployed all over the country, even even the most remote province you could go to, way out in the middle of nowhere. You've got 3G technology, and I guess they've done that because they sort of waited and deployed all their technology a little later than we did. We put a lot of copper up east of the Rockies. You're on the air. Hi.
@@ -218,7 +218,7 @@ Hello.
 Hello.
 
 [00:27:35] Caller 5:  
-How you doing? And congratulations.
+How are you doing? And congratulations.
 
 [00:27:37] Art Bell:  
 Thank you.
@@ -230,7 +230,7 @@ Actually, I was on the phone to the Philippines when you announced.
 You're kidding.
 
 [00:27:44] Caller 5:  
-No, I I have a lady over there. She's in, and I'm going to butcher this, okay? Matan City.
+No, I have a lady over there. She's in, and I'm going to butcher this, okay? Matan City.
 
 [00:27:50] Art Bell:  
 Okay.
@@ -239,7 +239,7 @@ Okay.
 You think you know? Okay, it's around Davao.
 
 [00:27:54] Art Bell:  
-Oh, in in the Davao area, okay. I that's one area that I have not yet been to, but I hear it's beautiful.
+Oh, in the Davao area, okay. I that's one area that I have not yet been to, but I hear it's beautiful.
 
 [00:28:01] Caller 5:  
 Well, it's on the other side of the island, up towards Manila.
@@ -248,10 +248,10 @@ Well, it's on the other side of the island, up towards Manila.
 Right.
 
 [00:28:04] Caller 5:  
-But I was on the phone to her, and I heard you know I would just
+But I was on the phone to her, and I heard you know I would just -
 
 [00:28:07] Art Bell:  
-No no no wait I think Davao is actually south, isn't it? Yeah, it's south. Even further south.
+No, no, no, wait. I think Davao is actually south, isn't it? Yeah, it's south. Even further south.
 
 [00:28:12] Caller 5:  
 Yeah.
@@ -263,31 +263,31 @@ Than Mindanao.
 Yeah.
 
 [00:28:15] Art Bell:  
-My my, you know, geographic knowledge of the area area is somewhat limited, but I think Davao was the most southern of the major islands.
+My my, you know, geographic knowledge of the area is somewhat limited, but I think Davao was the most southern of the major islands.
 
 [00:28:24] Caller 5:  
 Yes, it is.
 
 [00:28:25] Art Bell:  
-Philippines is made up of over seven thousand islands.
+Philippines is made up of over 7,000 islands.
 
 [00:28:27] Caller 5:  
-Seventy-one hundred, yeah.
+7,100, yeah.
 
 [00:28:28] Art Bell:  
 There you go.
 
 [00:28:30] Caller 5:  
-But I was on the phone to her and I heard you announce that you went to the Philippines and I I was in the middle of speaking to her and I just stopped and she's like, "Well, what's wrong?" I said, "You got to listen to this." So I put the phone up to the radio and as you was announcing it, she's like, "Oh, that's great, that's lovely. You got to call him and tell him congratulations." And I'm like, "Well, he's you know, he runs a major radio program. He can't just call him up, you know." Well,
+But I was on the phone to her and I heard you announce that you went to the Philippines and I was in the middle of speaking to her and I just stopped and she's like, "Well, what's wrong?" I said, "You got to listen to this." So I put the phone up to the radio and as you was announcing it, she's like, "Oh, that's great, that's lovely. You got to call him and tell him congratulations." And I'm like, "Well, he's you know, he runs a major radio program. He can't just call him up, you know." Well,
 
 [00:28:56] Art Bell:  
 You just did.
 
 [00:28:57] Caller 5:  
-Well, that's true. I told her that I was by force of will I was going to get a hold of you
+Well, that's true. I told her that I was by force of will I was going to get a hold of you today.
 
 [00:29:00] Art Bell:  
-Today. By force of will, you have done so.
+By force of will, you have done so.
 
 [00:29:02] Caller 5:  
 Okay, but she says congratulations too.
@@ -317,10 +317,10 @@ Hey there.
 Hey, listen, you're going to miss the dry heat, though. You got a little humidity going back there.
 
 [00:29:33] Art Bell:  
-A little. My
+A little?
 
 [00:29:37] Caller 6 (Blair):  
-Only connection to the Philippines was a leading petty officer in the Navy, DK1 Culoon. What a sweetheart! He took me over to his family and fed me and stuff, and he protected me from the executive officer. God bless him.
+My only connection to the Philippines was a leading petty officer in the Navy, DK1 Culoon. What a sweetheart! He took me over to his family and fed me and stuff, and he protected me from the executive officer. God bless him.
 
 [00:29:49] Art Bell:  
 I see.
@@ -332,19 +332,19 @@ But you know, without movement, there's death, and you're moving on. And if I ma
 I guess that's fair.
 
 [00:30:12] Caller 6 (Blair):  
-Yeah, but listen, I wanted to reiterate. I made a prediction on your show on New Year's Eve about losing communication temporarily with satellites disappearing. It's going to happen. I think between May fifteenth and May seventeenth, maybe even May sixteenth.
+Yeah, but listen, I wanted to reiterate. I made a prediction on your show on New Year's Eve about losing communication temporarily with satellites disappearing. It's going to happen. I think between May 15th and May 17th, maybe even May 16th.
 
 [00:30:27] Art Bell:  
 And you think this will be due to what? Some sort of solar activity?
 
 [00:30:30] Caller 6 (Blair):  
-Solar activities, and and I think Doctor McCanney talked about some comet fragments coming back. You know, coming through here, but also we got a big mess up there. I think pretty soon we're going to have to organize our, you know, putting up our satellites and stuff because we might just have some basic collisions. You know, you're right.
+Solar activities, and I think Doctor McCanney talked about some comet fragments coming back. You know, coming through here, but also we got a big mess up there. I think pretty soon we're going to have to organize our, you know, putting up our satellites and stuff because we might just have some basic collisions. You know, you're right.
 
 [00:30:48] Art Bell:  
 You're right about that. It is trash alley up there.
 
 [00:30:52] Caller 6 (Blair):  
-Yeah,
+Yeah.
 
 [00:30:52] Art Bell:  
 And it's not the kind of deal where you can get a bunch of inmates out picking up space junk.
@@ -353,7 +353,7 @@ And it's not the kind of deal where you can get a bunch of inmates out picking u
 Yeah, but you know, I think it's going to come back, and we might have a little more appreciation for our communication. Maybe a few hours and stuff, and the landlines will pick up. But then, you know, hopefully it'll be back up for when you do your show from the Philippines. You know,
 
 [00:31:09] Art Bell:  
-I sure hope so, sir. Thank you. We're not going to be necessarily dependent on on satellite, although that might be one way we'll go. It looks like it'll be ISDN from the Manila area back to Los Angeles, and then, I mean, contemplating how all of this happens, the magic of radio, anyway, is just amazing to me. Always has been. It has never worn off. Radio is simply magical. The voice, the theater of the mind, the fact that it's through the air-the magic of that has never, ever changed for me since the first moment I realized what radio was. And I-I mean more than just the technical aspect of it, but the fact that a voice travels through the air through the night to you from any side or any place. Rush is famous, I think, for saying it doesn't matter where I am, and he's certainly right about that. It absolutely doesn't. I simply am taking it out to the limit of that statement. First time caller line, you're on the air.
+I sure hope so, sir. Thank you. We're not going to be necessarily dependent on satellite, although that might be one way we'll go. It looks like it'll be ISDN from the Manila area back to Los Angeles, and then, I mean, contemplating how all of this happens, the magic of radio, anyway, is just amazing to me. Always has been. It has never worn off. Radio is simply magical. The voice, the theater of the mind, the fact that it's through the air - the magic of that has never, ever changed for me since the first moment I realized what radio was. And I mean more than just the technical aspect of it, but the fact that a voice travels through the air through the night to you from any side or any place. Rush is famous, I think, for saying it doesn't matter where I am, and he's certainly right about that. It absolutely doesn't. I simply am taking it out to the limit of that statement. First-time caller line, you're on the air.
 
 [00:32:13] Caller 7:  
 Yes, just wanted to congratulate you on going to the Philippines.
@@ -374,7 +374,7 @@ Yeah.
 And I care about going there, so it's worked out quite well. Thank you.
 
 [00:32:44] Caller 7:  
-Yeah. I I I really admire what you're doing. That's a it's a it's a really cool place. There's no place like the Philippines anywhere, you know.
+Yeah. I really admire what you're doing. That's a it's a really cool place. There's no place like the Philippines anywhere, you know.
 
 [00:32:55] Art Bell:  
 It's absolutely beautiful. Yeah,
@@ -383,7 +383,7 @@ It's absolutely beautiful. Yeah,
 It really is.
 
 [00:32:58] Art Bell:  
-That's why I suggested that everybody. Thank you very much. Take a and and congrats. Take a look at the the webcam shot I've got up tonight. It's like that all over. It's the most amazing place you've ever seen. Wildcard line, you're on the air. Hi.
+That's why I suggested that everybody. Thank you very much. Take a and congrats. Take a look at the webcam shot I've got up tonight. It's like that all over. It's the most amazing place you've ever seen. Wildcard line, you're on the air. Hi.
 
 [00:33:15] Caller 8 (Chris):  
 Hello.
@@ -395,7 +395,7 @@ Hello.
 Hey, how's it going?
 
 [00:33:17] Art Bell:  
-It's going fine. Turn your radio off, please.
+Hey, it's going fine. Turn your radio off, please.
 
 [00:33:20] Caller 8 (Chris):  
 Sorry about that.
@@ -410,22 +410,22 @@ My name is Chris. I'm calling from Lakewood, Washington.
 Yes, sir.
 
 [00:33:28] Caller 8 (Chris):  
-And I just wanted to share a story about my my my animal that I had for about nine years.
+And I just wanted to share a story about my animal that I had for about nine years.
 
 [00:33:34] Art Bell:  
 Right.
 
 [00:33:36] Caller 8 (Chris):  
-It was a dog. I got one. It was my very first animal. I got one when I was nine years old. I'm 19 right now. Been listening to your show for about a year now. I mean, I've been working as a security guard for almost a year, and I stumbled upon it one night when I was doing my my rounds. I guess one of the security guards before me had left your station on, so pretty good. I was pretty lucky, and you keep me going through the night. So
+It was a dog. I got one. It was my very first animal. I got one when I was nine years old. I'm 19 right now. Been listening to your show for about a year now. I mean, I've been working as a security guard for almost a year, and I stumbled upon it one night when I was doing my rounds. I guess one of the security guards before me had left your station on, so pretty good. I was pretty lucky, and you keep me going through the night. So
 
 [00:34:03] Art Bell:  
 Yeah, it really does make time fly, doesn't it?
 
 [00:34:05] Caller 8 (Chris):  
-Yeah, it does. Well, anyway, I had my dog for about nine years. It was my very first pet. Loved it to death, and I just wanted to say the way the way he died. He died about eight months ago, and it was on a Sunday. We were going to church, and he'd been acting a little funny when we left, and I always pet my dog and I say goodbye to it every time I leave, and when we came back, it was about twelve o'clock. He was sitting on the on our porch in the front of the of the door, and he was looking at me. So I I walked up to it and it was whimpering. So I was I was I asked it what was wrong and it put its hand out. You know how dogs put their hands out to to shake your hand. Of
+Yeah, it does. Well, anyway, I had my dog for about nine years. It was my very first pet. Loved it to death, and I just wanted to say the way he died. He died about eight months ago, and it was on a Sunday. We were going to church, and he'd been acting a little funny when we left, and I always pet my dog and I say goodbye to it every time I leave, and when we came back, it was about twelve o'clock. He was sitting on the on our porch in the front of the door, and he was looking at me. So I walked up to it and it was whimpering. So I was I asked it what was wrong and it put its hand out. You know how dogs put their hands out to shake your hand?
 
 [00:34:54] Art Bell:  
-Course.
+Of course.
 
 [00:34:55] Caller 8 (Chris):  
 And I said what was wrong and he just fell over.
@@ -452,34 +452,34 @@ I wanted to wish you the best on this Easter, and that you know that your karma 
 Yeah, that's exactly how it feels.
 
 [00:36:52] Caller 9:  
-Well, I had a story. If I know, it's almost the end of the hour, so I'll make it as fast as I can. November this year, last year, I'd been speaking with a friend about a situation that happened May ninth of two thousand four. His wife had died. I'd known them for twenty five years, and we had practiced metaphysics and cold magic in the white arena together for many years. And by May ninth, two thousand five, on the evening of that night at about midnight, I'd been meditating for three hours, and his wife had told me something very strange. She appeared in audio voice, like your couple last night, who was speaking on the terms of recording
+Well, I had a story. If I know, it's almost the end of the hour, so I'll make it as fast as I can. November of this year, last year, I'd been speaking with a friend about a situation that happened May 9th of 2004. His wife had died. I'd known them for 25 years, and we had practiced metaphysics and cold magic in the white arena together for many years. And by May 9th, 2005, on the evening of that night at about midnight, I'd been meditating for three hours, and his wife had told me something very strange. She appeared in audio voice, like your couple last night, who was speaking on the terms of recording
 
 [00:37:31] Art Bell:  
-Yes
+Yes.
 
 [00:37:31] Caller 9:  
-Audios
+Audios.
 
 [00:37:32] Art Bell:  
-EVP of
+EVP.
 
 [00:37:32] Caller 9:  
-The dead
+Of the dead.
 
 [00:37:33] Art Bell:  
-Yes,
+Yes.
 
 [00:37:34] Caller 9:  
-And the thing is right before midnight his wife told me tell Douglas to stay with Shelley who had just met his new girlfriend that he just met two weeks before, and I didn't have anything to know about her knowledge about who she was or what she had come to be in his life for except his wife Kathy told me to tell him and I called him up directly immediately right at midnight and I said Doug you wouldn't believe what just happened, and I told him and he said you're not going to believe what I'm going to tell you sit down and he said she died exactly at this time one year ago
+And the thing is, right before midnight his wife told me, "Tell Douglas to stay with Shelley," who had just met his new girlfriend that he just met two weeks before, and I didn't have anything to know about her knowledge about who she was or what she had come to be in his life for, except his wife Kathy told me to tell him. And I called him up directly, immediately, right at midnight, and I said, "Doug, you wouldn't believe what just happened." And I told him, and he said, "You're not going to believe what I'm going to tell you. Sit down." And he said, "She died exactly at this time one year ago."
 
 [00:38:08] Art Bell:  
-Really
+Really?
 
 [00:38:09] Caller 9:  
-On May ninth, and this is a validation of what is that spirit essence that still is qualifiably living in the concrete, but in the next definitive dimensional level.
+On May 9th, and this is a validation of what is that spirit essence that still is qualifiably living in the concrete, but in the next definitive dimensional level.
 
 [00:38:20] Art Bell:  
-I totally believe it,
+I totally believe it.
 
 [00:38:22] Caller 9:  
 And I think your wife in the past knows it too. Right now, she's watching, and she's very happy in a spiritual sense.
@@ -488,13 +488,13 @@ And I think your wife in the past knows it too. Right now, she's watching, and s
 I'm very well aware of that, sir. Easily the most hated and loved guest that I ever have on this program, and I mean it-hated and loved. He's a decorated military intelligence officer, an original member of the now famous, or is it infamous, U.S. Army prototype remote viewing training program. I've read his entire military record, beginning to end. It's a long one, and everything in there is true. He served as the training and operations officer for the Defense Intelligence Agency's psychic intelligence collection unit. Currently serves as executive director for the Matrix Intelligence Agency, which is a private consulting group. The technical consultant for the feature film *Suspect Zero*. I love that movie, by the way. It was a Tom Cruise, Paula Wagner production. Ed actually coached Sir Ben Kingsley, had a little part himself in the movie, and played the role of an FBI remote viewing instructor as well. Now, it was really a good movie. I've got to say, of this movie, that it was-you know-I watched it with a judgmental eye, I would say, and I really, at the end, I thought that was excellent. So, if you get a chance, see it. Suspect Zero. In a moment, the man who, well, say it again, is the most loved and hated. That's that's quite a title to have. Guest that I ever have on the radio, Major Ed Dames, coming right up. It is a curious thing. It really is. The people who dislike Ed Dames continually mention his misses or what they consider to be his misses. the people who dislike him. Sort of concentrate only on that and never on what he hit, and he had quite a few hits over the years. And it's been a lot of years now that Ed's been on the show; he's had a lot of hits. And then there's that other timeline thing. Ladies and gentlemen, here he is. First of all, Ed, welcome back to the program.
 
 [00:40:54] Edward A. Dames:  
-Happy Easter! I'm sure it's happy for you.
+Happy Easter, Art! I'm sure it's happy for you.
 
 [00:40:56] Art Bell:  
 Thank you. It is indeed a happy Easter for me. I am so in love, Ed. Anyway, I guess we share something somewhat in common. You're marrying a woman from the Ukraine. Is that correct?
 
 [00:41:09] Edward A. Dames:  
-From Ukraine, yes. In fact, I'm moving to, as I mentioned on a couple of shows ago, I'm moving to Ukraine to be with her. She doesn't want to come to the states. I can understand.
+From Ukraine, yes. In fact, I'm moving to, as I mentioned on a couple of shows ago, I'm moving to Ukraine to be with her. She doesn't want to come to the States. I can understand that.
 
 [00:41:18] Art Bell:  
 Nor does my bride. Isn't that it's rather interesting and statistically unusual?
@@ -512,7 +512,7 @@ I agree.
 And that's how they form their opinion of what all of America is like by watching movies, and so, of course, in many cases, it's simply not accurate.
 
 [00:42:07] Edward A. Dames:  
-No, no, but they do form their opinion on what they see, and and they do in Ukraine. Unfortunately, now with the advent of television, about ten or fifteen years ago, TV became very popular, and there's a lot. Instead of reading books, they're now plopped in front of the TV. Soon, that will be the internet, of course.
+No, no, but they do form their opinion on what they see, and they do in Ukraine. Unfortunately, now with the advent of television, about ten or fifteen years ago, TV became very popular, and there's a lot. Instead of reading books, they're now plopped in front of the TV. Soon, that will be the internet, of course.
 
 [00:42:24] Art Bell:  
 So you fluently speak Chinese, and you're now you're going to have to go learn Russian.
@@ -521,7 +521,7 @@ So you fluently speak Chinese, and you're now you're going to have to go learn R
 I'm enjoying learning Russian. Yeah, see, Chesie, I'm in no particular hurry to speak. I only speak a little now, but I'm learning fast.
 
 [00:42:36] Art Bell:  
-Well, I guess you're a fast learner if you if you're fluent in Chinese. Anyway, it's certainly good to have you back. When when are you going to the Ukraine?
+Well, I guess you're a fast learner if you're fluent in Chinese. Anyway, it's certainly good to have you back. When are you going to the Ukraine?
 
 [00:42:47] Edward A. Dames:  
 I'll go to Ukraine hopefully next month for a short period of time, and then a longer time in July. I'm aiming toward a late autumn or winter marriage.
@@ -533,7 +533,7 @@ Okay, well, congratulations.
 Thank you.
 
 [00:43:00] Art Bell:  
-And same to you. Thank you. Now, I mentioned at the top of the show here that those who dislike you, and there are many, you have a lot of fans, Ed. I mean, you really, really have a lot of fans, and even a lot of the people that hate you wouldn't miss a word you say. They wouldn't miss a word you say. They point out what they consider to be your failures. Do you do you have any failures you would like to document and say, Yeah, I screwed up absolutely on that one?
+And same to you. Thank you. Now, I mentioned at the top of the show here that those who dislike you, and there are many, you have a lot of fans, Ed. I mean, you really, really have a lot of fans, and even a lot of the people that hate you wouldn't miss a word you say. They wouldn't miss a word you say. They point out what they consider to be your failures. Do you have any failures you would like to document and say, Yeah, I screwed up absolutely on that one?
 
 [00:43:28] Edward A. Dames:  
 Oh yes, I'll talk about one big one tonight. In fact, I did an interview for May, the May issue of After Dark, and I almost talked about my failure. I almost said it, but but that everything changed last week in terms of those failures. There won't be any more failures after last week.
@@ -683,7 +683,7 @@ Can't.
 That was a promise; I've got to keep it.
 
 [00:58:03] Art Bell:  
-Well, good for you. Will that be from the states, or will that be from Ukraine?
+Well, good for you. Will that be from the States, or will that be from Ukraine?
 
 [00:58:08] Edward A. Dames:  
 God only knows. From Ukraine, I think it's equidistant, but either way, through China, you know, maybe through China because I speak the language.
@@ -692,19 +692,19 @@ God only knows. From Ukraine, I think it's equidistant, but either way, through 
 Yes. All right, so I can look forward to your eager little. Well, actually, to get into the building I'm in, you've got to have some ID. You've got plenty of that, so I'll hear a and get a call saying there's this man down here who's got gold for you, sir? That's assuming you make it to my door alive.
 
 [00:58:34] Edward A. Dames:  
-I'll give you a heads up. If I had a, I had an international group, a group of international lawyers that I did a contract for once, and they they they called themselves the SHIT group, the Search for Hidden International Treasure. That was no, I'm serious about this.
+I'll give you a heads up. If I had a, I had an international group, a group of international lawyers that I did a contract for once, and they called themselves the SHIT group, the Search for Hidden International Treasure. That was no, I'm serious about this.
 
 [00:58:50] Art Bell:  
-Great acronym. Yeah,
+Great acronym. Yeah.
 
 [00:58:51] Edward A. Dames:  
-Yeah, in Scottsdale. And their their target was General Yamashita's General Yamashita's treasure, which was the biggest treasure, one of the biggest treasures in the world, and hidden somewhere on the island of Luzon. And that was a fascinating contract.
+Yeah, in Scottsdale. And their target was General Yamashita's treasure, which was the biggest treasure, one of the biggest treasures in the world, and hidden somewhere on the island of Luzon. And that was a fascinating contract.
 
 [00:59:08] Art Bell:  
 Is there anything spiritually wrong with seeking targets of rich,
 
 [00:59:16] Edward A. Dames:  
-I think there's nothing spiritual about remote viewing. Remote viewing is all.
+I think there's nothing spiritual about remote viewing. Remote viewing is all -
 
 [00:59:21] Art Bell:  
 Oh, are you? Oh no, wait a minute. Are you really sure?
@@ -716,16 +716,16 @@ Ah, yes. Remote viewing is a mind tool. It's a mind process. It's a mind skill. 
 Well, no, actually, I did mean. Are there spiritual aspects to it? And you know what? Yes, there are, Ed. By your own declarations, for example, you have encountered non-human entities.
 
 [00:59:53] Edward A. Dames:  
-But that I
+But that I -
 
 [00:59:54] Art Bell:  
-And that is the spiritual a spiritual aspect of it. In my way of thinking,
+And that is the spiritual - a spiritual aspect of it, in my way of thinking.
 
 [01:00:00] Edward A. Dames:  
-Well, everything in our world, and as a remote viewer, everything exists as a pattern of information, and as things in other dimensions, spiritual entities, you and I, the television set-it's all information. So we're going to this information registry to download information, and that's the skill I'm talking
+Well, everything in our world, and as a remote viewer, everything exists as a pattern of information, and as things in other dimensions, spiritual entities, you and I, the television set - it's all information. So we're going to this information registry to download information, and that's the skill I'm talking about.
 
 [01:00:19] Art Bell:  
-About. Well, yes, but if some of that information detected is clear evidence of spiritual existence beyond human-sorry, I mean that qualifies.
+Well, yes, but if some of that information detected is clear evidence of spiritual existence beyond human - sorry, I mean that qualifies.
 
 [01:00:29] Edward A. Dames:  
 If you say so.
@@ -734,7 +734,7 @@ If you say so.
 I guess I do.
 
 [01:00:31] Edward A. Dames:  
-I wouldn't call evidence. We already have seen what the problem we have with evidence, which we're about to fix. In fact, if I'm going to furnish that map to Dave Holloway, to Natalee's father, but I'm also going to give it Lex Lonehood, your your webmaster, to post on your your page.
+I wouldn't call evidence. We already have seen what the problem we have with evidence, which we're about to fix. In fact, if I'm going to furnish that map to Dave Holloway, to Natalee's father, but I'm also going to give it to Lex Lonehood, your webmaster, to post on your page.
 
 [01:00:49] Art Bell:  
 That's what you need to do.
@@ -953,7 +953,7 @@ I I know, I know. It's not an easy job that you do. You know, it's interesting t
 I want to plug my teaching products and my workshop.
 
 [01:16:52] Art Bell:  
-Okay,
+Okay.
 
 [01:16:52] Edward A. Dames:  
 That's how we make a living. And but treasure hunting's a nice moonlight job.
@@ -986,7 +986,7 @@ Negative.
 It's not. Okay, 1-866-607-8439. And at that number, you'll be able to either order DVDs, inquire about workshops, the workshops, or get involved in any way you want.
 
 [01:18:21] Edward A. Dames:  
-And if you if you want to take your time and do some research, go to `learnrv.com`. Go go to my teaching forum. That's free. I teach advanced skills on to all of my students, and that training is free. And I'm there all the time.
+And if you want to take your time and do some research, go to `learnrv.com`. Go go to my teaching forum. That's free. I teach advanced skills on to all of my students, and that training is free. And I'm there all the time.
 
 [01:18:34] Art Bell:  
 All right, as close as the net. So being in Ukraine won't change a thing.
@@ -995,7 +995,7 @@ All right, as close as the net. So being in Ukraine won't change a thing.
 Negative. Nor has it.
 
 [01:18:40] Art Bell:  
-All right. So one more time, folks: 866-607-8439. Crop circles. Now, one one way you're claiming in here, it seems like that you're going to say when one is going to form, which means people could set up ringside seats and actually watch a crop circle form.
+All right. So one more time, folks: 866-607-8439. Crop circles. Now, one way you're claiming in here, it seems like that you're going to say when one is going to form, which means people could set up ringside seats and actually watch a crop circle form.
 
 [01:19:01] Edward A. Dames:  
 Correct.
@@ -1007,22 +1007,22 @@ Now,
 There's more to it than that.
 
 [01:19:04] Art Bell:  
-Well, that's that's quite enough. You're sticking your neck out pretty far on that. X marks the spot, huh? So, what about the timeline part of this? I mean, suppose you get a big crowd out there waiting, and
+Well, that's quite enough. You're sticking your neck out pretty far on that. X marks the spot, huh? So, what about the timeline part of this? I mean, suppose you get a big crowd out there waiting, and -
 
 [01:19:15] Edward A. Dames:  
-Well, actually, we don't have that down. We just have the next down, and you can average if one averages the the time, the average time between one circle and another. It's usually no more than in North America. It's usually no more than let's say weeks or a month. Now, many times there are crop circles formed, but the farmers don't want their their crops trampled down, so they they never say anything about that.
+Well, actually, we don't have that down. We just have the next down, and you can average if one averages the time, the average time between one circle and another. It's usually no more than in North America. It's usually no more than, let's say, three weeks or a month. Now, many times there are crop circles formed, but the farmers don't want their crops trampled down, so they never say anything about that.
 
 [01:19:38] Art Bell:  
 That's right. Yes, I do.
 
 [01:19:40] Edward A. Dames:  
-And other times the crops aren't just simply not found. The circles are not found. But let me let me give you my my modus modus operandi behind this. It's really important, instead of just for a cute, entertaining thing.
+And other times the crops aren't just simply not found. The circles are not found. But let me give you my modus operandi behind this. It's really important, instead of just for a cute, entertaining thing.
 
 [01:19:54] Art Bell:  
 All right.
 
 [01:19:55] Edward A. Dames:  
-All right. First of all, I think the SETI program is looking in the wrong direction. I I really do. And and I believe that the crop circles are ETI calling cards. That they're here. Extraterrestrial intelligence is here, and these circles are their calling cards.
+All right. First of all, I think the SETI program is looking in the wrong direction. I really do. And I believe that the crop circles are ETI calling cards. That they're here. Extraterrestrial intelligence is here, and these circles are their calling cards.
 
 [01:20:09] Art Bell:  
 Well, we know some of them are bogus.
@@ -1031,10 +1031,13 @@ Well, we know some of them are bogus.
 Of course.
 
 [01:20:11] Art Bell:  
-We know that. And how do we discern between the bogus and the the non-bogus.
+We know that. And how do we discern between the bogus and the non-bogus?
 
 [01:20:15] Edward A. Dames:  
-Well, if you do some research on the web, you can see the differences between a man-made and a non-man-made crop circle, especially in the nodes. Yeah, the nodes. That's right.
+Well, if you do some research on the web, you can see the differences between a man-made and a non-man-made crop circle, especially in the nodes.
+
+[01:20:25] Art Bell:  
+Yeah, the nodes. That's right.
 
 [01:20:26] Art Bell:  
 Is it a molecular change that actually occurs?
@@ -1046,19 +1049,22 @@ There is, and in fact, remote viewing teams have actually tried to study and und
 I remember once you said you thought crop circles were markers, time markers, wasn't it?
 
 [01:20:41] Edward A. Dames:  
-Yes. Years ago, we thought that they were that they were being used as reference points, but I don't think that's the case anymore. We we we were really interested in how they were produced and what system was producing them, whether it was plate tectonic movement or whatever. That's that's why we first started studying, and then I got more interested. Here's why. First of all, when you have a circle, it the next crop circle, for instance, next it refers to our moving time, the way the human mind manages reality. We perceive time flowing, and most of us know that that's just an illusion. That these circles, as well as you at home in your condo in the Philippines, is a reality that remote viewers know. You're already there, but you're over there. We can look at you there, and because mind is outside of time, mind, the universal mind, just looks down on this broad planet, planet B of events, and there it exists. So the crop circles are already there. We just have to turn our attention as remote viewers to them, and then do our job. So the next circle, to some people, is no more than that. Oh, you know, they're right. Here's the circle. And by the way, I think that Lex, your your webmaster has probably put by now a map of where the next circle will be in North America.
+Yes. Years ago, we thought that they were being used as reference points, but I don't think that's the case anymore. We were really interested in how they were produced and what system was producing them, whether it was plate tectonic movement or whatever. That's why we first started studying, and then I got more interested. Here's why. First of all, when you have a circle, it the next crop circle, for instance, next it refers to our moving time, the way the human mind manages reality. We perceive time flowing, and most of us know that that's just an illusion. That these circles, as well as you at home in your condo in the Philippines, is a reality that remote viewers know. You're already there, but you're over there. We can look at you there, and because mind is outside of time, mind, the universal mind, just looks down on this broad planet, planet B of events, and there it exists. So the crop circles are already there. We just have to turn our attention as remote viewers to them, and then do our job. So the next circle, to some people, is no more than that. Oh, you know, they're right. Here's the circle. And by the way, I think that Lex, your webmaster, has probably put by now a map of where the next circle will be in North America.
 
 [01:22:02] Art Bell:  
 Really?
 
 [01:22:03] Edward A. Dames:  
-Yes, and and the it's down to a ten kilometer radius. The reason we didn't get it any closer, we didn't have time enough. It would have taken another half day to pinpoint it down to within five hundred meters, say, and we didn't have time to do that
+Yes, and the it's down to a 10-kilometer radius. The reason we didn't get it any closer, we didn't have time enough. It would have taken another half day to pinpoint it down to within 500 meters, say, and we didn't have time to do that.
 
 [01:22:16] Art Bell:  
-Again using the new process. Roger. No,
+Again using the new process?
+
+[01:22:18] Edward A. Dames:  
+Roger.
 
 [01:22:19] Edward A. Dames:  
-We used the new process for this as well.
+No, we used the new process for this as well.
 
 [01:22:21] Art Bell:  
 Yep, that's what I'm saying.
@@ -1070,7 +1076,7 @@ Yeah, and that circle will appear in northern Alberta near the British Columbia 
 And you're saying this will be the next North American circle?
 
 [01:22:37] Edward A. Dames:  
-Yes, the next the next non-man made circle.
+Yes, the next non-man made circle.
 
 [01:22:41] Art Bell:  
 Okay.
@@ -1082,10 +1088,10 @@ Okay. So that red ring is 10 kilometers in radius. If you if you go to your webs
 And on the timeline?
 
 [01:22:48] Edward A. Dames:  
-We we don't know. We again we haven't solved that problem. Let's do.
+We don't know. We again we haven't solved that problem. Let's do.
 
 [01:22:52] Art Bell:  
-Well, you have in a way. I mean, you've said next. Well, you know, there's going to be North American crop circles. That's for damn sure. So I guess I guess any that that appear prior to this one will have to be regarded in your mind as frauds. I mean, they're not real, right?
+Well, you have in a way. I mean, you've said next. Well, you know, there's going to be North American crop circles. That's for damn sure. So I guess any that appear prior to this one will have to be regarded in your mind as frauds. I mean, they're not real, right?
 
 [01:23:10] Edward A. Dames:  
 Either that, or it's a miss on our part, which we don't.
@@ -1094,19 +1100,19 @@ Either that, or it's a miss on our part, which we don't.
 Oh, a miss? Could it be?
 
 [01:23:15] Edward A. Dames:  
-I don't think so. But that's what it would have to be-one or the other. We either have to miss it, or it's a.
+I don't think so. But that's what it would have to be - one or the other. We either have to miss it, or it's a.
 
 [01:23:21] Art Bell:  
 Yeah. Well, you got your neck pretty far out this morning.
 
 [01:23:23] Edward A. Dames:  
-That's that's okay. I'll stick it out even further. But but here's why I think this is so important. So important. If we can start forecasting the next circles and have people waiting for the formation.
+That's okay. I'll stick it out even further. But here's why I think this is so important. So important. If we can start forecasting the next circles and have people waiting for the formation.
 
 [01:23:35] Art Bell:  
 Oh yes.
 
 [01:23:36] Edward A. Dames:  
-That will mean to this higher intelligence, which is forming the circles, and we believe it's a higher intelligence that's already here. SETI's looking out at the stars; they're here. This higher intelligence, this system that creates the circles, will will see, will know that we're there and that we had foreknowledge of this particular circle creation, the formation of that. They will know that we've mastered the ability to use focused consciousness, and in so doing, I think that we demonstrate a higher level of intelligence ourselves, which may mean to them that we've evolved, and we turn these tools towards discovering our place in the universe. But so, what I'm saying is, by anticipating and being present at the crop circle crop circle formation event,
+That will mean to this higher intelligence, which is forming the circles, and we believe it's a higher intelligence that's already here. SETI's looking out at the stars; they're here. This higher intelligence, this system that creates the circles, will see, will know that we're there and that we had foreknowledge of this particular circle creation, the formation of that. They will know that we've mastered the ability to use focused consciousness, and in so doing, I think that we demonstrate a higher level of intelligence ourselves, which may mean to them that we've evolved, and we turn these tools towards discovering our place in the universe. But so, what I'm saying is, by anticipating and being present at the crop circle formation event,
 
 [01:24:18] Art Bell:  
 We will show them something.
@@ -1118,7 +1124,7 @@ It may very well be the equivalent of warp drive in the context of Star Trek in 
 I doubt it. Yeah,
 
 [01:24:26] Edward A. Dames:  
-And and result in contact, and and that's I really believe that that's what may happen.
+And result in contact, and that's I really believe that that's what may happen.
 
 [01:24:32] Art Bell:  
 So then, then what, Ed? Crop circles are a measure of our intelligence. In other words, when we can finally predetermine where one is going to appear, that will be a communication to them that we have arrived.
@@ -1130,22 +1136,22 @@ At that's right, that we've arrived at a level of consciousness that's required 
 I believe that
 
 [01:24:59] Edward A. Dames:  
-Really does it. Doesn't evolve. It's evolution's up there, and I think that that that those acts by by doing that will result in in contact. And I I really hope when that happens that they are not the Ferengi. I
+Really does it. Doesn't evolve. It's evolution's up there, and I think that those acts by doing that will result in contact. And I really hope when that happens that they are not the Ferengi.
 
 [01:25:15] Art Bell:  
-Hope they're not too. Yes, they are. And I I consider it about a fifty fifty proposition. Why should we imagine that they would have our best interests in mind? Now that means they could either actively be not our friends, or they could be so superior to us that they simply would not notice us any more than we notice, you know, the ant hill.
+I hope they're not too. Yes, they are. And I consider it about a 50-50 proposition. Why should we imagine that they would have our best interests in mind? Now that means they could either actively be not our friends, or they could be so superior to us that they simply would not notice us any more than we notice, you know, the ant hill.
 
 [01:25:33] Edward A. Dames:  
-I don't. I don't think those circles are for them. I think they're for us, and we need their their conundrum.
+I don't. I don't think those circles are for them. I think they're for us, and we need their conundrum.
 
 [01:25:39] Art Bell:  
 I hope you're right. I hope you're correct.
 
 [01:25:41] Edward A. Dames:  
-And if they are Ferengi, then I'm going to trade them. I plan on trading them some Earth women, probably American women, for some of their advanced technology. And Lex Luthor ain't got nothing
+And if they are Ferengi, then I'm going to trade them. I plan on trading them some Earth women, probably American women, for some of their advanced technology. And Lex Luthor ain't got nothing on you.
 
 [01:25:51] Art Bell:  
-On you. Okay, well, there's always ways to make money out of whatever it is that happens, even if it's the Ferengi. I guess. all right.
+Okay, well, there's always ways to make money out of whatever it is that happens, even if it's the Ferengi. I guess. All right.
 
 [01:26:05] Edward A. Dames:  
 You asked about the Grays, Art.
@@ -1154,13 +1160,13 @@ You asked about the Grays, Art.
 I certainly did. The Grays, everything you can tell us about their motives, about what they really are, about those who drive them, what they look like, whatever.
 
 [01:26:17] Edward A. Dames:  
-I will tell you the only thing that I know about the Grays, and that that I that my research has led me to believe, based upon some solid remote viewing data, and and I don't know a lot about them. I don't understand them, but I will tell you this: the the incident with Travis Walton, the Travis Walton abduction, which is a pretty famous case in ufology.
+I will tell you the only thing that I know about the Grays, and that that I that my research has led me to believe, based upon some solid remote viewing data, and I don't know a lot about them. I don't understand them, but I will tell you this: the incident with Travis Walton, the Travis Walton abduction, which is a pretty famous case in ufology.
 
 [01:26:42] Art Bell:  
-Yes, it is
+Yes, it is.
 
 [01:26:44] Edward A. Dames:  
-That case when when when we put ourselves where he went, and he and was a physical event. He wasn't lying; he really was beamed up into something somewhere. That somewhere had five Grays. Five. entities that exactly, almost exactly match the description that people have given them.
+That case when we put ourselves where he went, and he and was a physical event. He wasn't lying; he really was beamed up into something somewhere. That somewhere had five Grays. Five entities that exactly, almost exactly match the description that people have given them.
 
 [01:27:05] Art Bell:  
 Oh, I completely believe Travis. I've interviewed him several times.
@@ -1178,13 +1184,13 @@ That well,
 I interviewed Travis, and I interviewed his boss, and several others. And the whole story is just incredible and obviously true. That that would be my judgment.
 
 [01:27:27] Edward A. Dames:  
-Well, as remote viewers, we we are not biased by reports. We we prefer to do the work in the because we have direct access to the truth, and that's that's what why I'm in this business. But his,
+Well, as remote viewers, we are not biased by reports. We prefer to do the work in the because we have direct access to the truth, and that's what why I'm in this business. But his,
 
 [01:27:39] Art Bell:  
-Well, you you seem to have direct access to information. Whether or not it's always the truth, I don't know.
+Well, you seem to have direct access to information. Whether or not it's always the truth, I don't know.
 
 [01:27:44] Edward A. Dames:  
-Remote viewers, when they access the universal mind, when they're in, when their minds connect with that, with what we call the matrix, that's what we call them. It's facts. Let's let's let's drop the word truth. The facts, just the facts, ma'am. The facts in the Travis Walton case are that his report about what these entities look like is basically correct. They do look like the the the heretofore described grays. The description of these things,
+Remote viewers, when they access the universal mind, when they're in, when their minds connect with that, with what we call the matrix, that's what we call them. It's facts. Let's drop the word truth. The facts, just the facts, ma'am. The facts in the Travis Walton case are that his report about what these entities look like is basically correct. They do look like the heretofore described grays. The description of these things,
 
 [01:28:12] Art Bell:  
 Right?
@@ -1310,10 +1316,10 @@ Good morning.
 Yes, sir.
 
 [01:38:12] Caller 10:  
-Hello, Art. Hello, Ed. Hi. I am so blessed to be on the line after nine years of listening to coast to coast art in in following your show and your
+Hello, Art. Hello, Ed. Hi. I am so blessed to be on the line after nine years of listening to Coast to Coast, Art, and following your show and your personality.
 
 [01:38:28] Art Bell:  
-Appreciate all that, sir. Do you have a question for Ed?
+I appreciate all that, sir. Do you have a question for Ed?
 
 [01:38:30] Caller 10:  
 Ed, yes, I do.
@@ -1325,7 +1331,7 @@ Okay, go ahead.
 I had got on the computer and checked out the remote viewing. You talk about natural remote viewers?
 
 [01:38:42] Edward A. Dames:  
-No, I don't talk about. I do not talk, sir, about natural remote viewers.
+No, I don't talk about natural remote viewers. I do not talk, sir, about natural remote viewers.
 
 [01:38:46] Caller 10:  
 All right, all right. Well, I became very excited when I heard what was going on here several years ago, and I got scared. I'm a person that has stage fright, and I, I was very interested in what you were doing, very excited about what you're doing, and it's a very good thing what you are doing, and it's the beginning of something very large, I believe.
@@ -1340,13 +1346,13 @@ I, the money issue, and the travel issue, has turned me off, and I'd like to get
 All right, we can arrange that for you, Ed. Go ahead and give your plug again.
 
 [01:39:45] Edward A. Dames:  
-Well, the DVD sets-if you have a DVD player and you're not a technophobe-that's the best way to go. It's superb instruction, step-by-step instruction, and learn more about that at `learnrv.com`, where I teach, or you can call and order the DVDs at that toll-free number, 866-607-8439.
+Well, the DVD sets-if you have a DVD player and you're not a technophobe - that's the best way to go. It's superb instruction, step-by-step instruction, and learn more about that at `learnrv.com`, where I teach, or you can call and order the DVDs at that toll-free number, 866-607-8439.
 
 [01:40:04] Art Bell:  
 All right, learn RV, which is easy, `learnrv.com`, or the toll-free number 866-607-8439.
 
 [01:40:15] Edward A. Dames:  
-And if you-I have a workshop in May, a beginner's workshop in Las Vegas, and if you want to come to that, I'll make sure that you learn.
+And if you - I have a workshop in May, a beginner's workshop in Las Vegas, and if you want to come to that, I'll make sure that you learn.
 
 [01:40:22] Art Bell:  
 East of the Rockies, you're on the air with Major Ed Dames. Good morning.
@@ -1364,22 +1370,22 @@ My name is Casey, and I'm calling from WGOW, Talk Monster in Chattanooga, Tennes
 Yes, sir.
 
 [01:40:33] Caller 11 (Casey):  
-Well, I just had a quick question for Ed, and it relates to you as well, Mr. Bell. Okay. I think the mass consciousness experiments-that not really experiments, but somewhat the feeling out of the mass consciousness experiments that have that have been conducted somewhat through your program have are rather powerful, and I think that possibly that's tapping onto something. But my question is to Ed: Is does he know of any kind of organization that is currently investigating the promise and potential of using the mass consciousness, say, national radio broadcast, getting people? And I know some people compare it to praying, but I mean, I'm not trying to say it's praying or if it is or isn't. But I'm just saying, is there any organizations investigating this actively? And Mr. Bell, if you are able to broadcast directly to me whenever you go over there, instead of going through the web, if you will, then that would be great too. But anyway, that's all I have.
+Well, I just had a quick question for Ed, and it relates to you as well, Mr. Bell. Okay. I think the mass consciousness experiments - that not really experiments, but somewhat the feeling out of the mass consciousness experiments that have been conducted somewhat through your program have are rather powerful, and I think that possibly that's tapping onto something. But my question is to Ed: Is does he know of any kind of organization that is currently investigating the promise and potential of using the mass consciousness, say, national radio broadcast, getting people? And I know some people compare it to praying, but I mean, I'm not trying to say it's praying or if it is or isn't. But I'm just saying, is there any organizations investigating this actively? And Mr. Bell, if you are able to broadcast directly to me whenever you go over there, instead of going through the web, if you will, then that would be great too. But anyway, that's all I have.
 
 [01:41:31] Art Bell:  
 All right. All right. So yes, Ed, the mass consciousness thing is to me fascinating. It worked. I have no doubt in my mind it worked to the point where it scared me because I didn't know what I was toying with. And of course, Princeton is pursuing it. I don't know of any other mass experiments that are going on presently, nationally, media wise. But what do you think about it all, Ed?
 
 [01:41:58] Edward A. Dames:  
-Well, actually, I think Maharishi University or something like Maharishi University. They they have one of the premises, operating premises there is that they're trying to affect the world by by using mass consciousness, projections.
+Well, actually, I think Maharishi University or something like Maharishi University. They have one of the premises, operating premises there is that they're trying to affect the world by using mass consciousness, projections.
 
 [01:42:16] Art Bell:  
 Do you think they could conceivably be successful?
 
 [01:42:21] Edward A. Dames:  
-I think when there is a threshold number of people, I believe when there's a threshold number of people that that really can be focused and directed, that yes, a mountain might be be movable.
+I think when there is a threshold number of people, I believe when there's a threshold number of people that really can be focused and directed, that yes, a mountain might be movable.
 
 [01:42:34] Art Bell:  
-Yeah,
+Yeah.
 
 [01:42:34] Edward A. Dames:  
 I really believe that.
@@ -1388,13 +1394,13 @@ I really believe that.
 I really believe that too, Ed. It's just that I'm very tentative. In other words, I guess I reached and passed the bar on this one in the sense that I conducted the experiments, and it worked so well it scared the hell out of me. I thought, what am I doing? And I thought, well, I don't know what I'm doing, so I'm going to stop until I can figure this out a little bit, or try and figure it out a little bit.
 
 [01:43:01] Edward A. Dames:  
-Well, we we we know in in my business what we can get away with, and but there's a there's a whole a gray zone out there, a no man's man's land where we kind of stay away from because we we don't have any control. We have control within our little within our little the boundaries of our little compound. For instance, we can slow your clock down and those kinds of things. We've seen that, but when you get outside, when you get into to that outside the gates of the compound, allegorically speaking. Katy, bar the door. We don't know. We don't understand the the dynamics. We're just now beginning to gain some insight into remote viewing, which is a relatively passive act. And I don't think I'm ready to step too far away from that compound. And
+Well, we know in my business what we can get away with, and but there's a whole a gray zone out there, a no man's land where we kind of stay away from because we don't have any control. We have control within our little the boundaries of our little compound. For instance, we can slow your clock down and those kinds of things. We've seen that, but when you get outside, when you get into to that outside the gates of the compound, allegorically speaking. Katy, bar the door. We don't know. We don't understand the dynamics. We're just now beginning to gain some insight into remote viewing, which is a relatively passive act. And I don't think I'm ready to step too far away from that compound. And -
 
 [01:43:47] Art Bell:  
 All right, West of the Rockies, you're on the air with Major Ed Dames. Good morning. Okay, I've got to cut that out. Only first names.
 
 [01:43:55] Caller 12 (Martin):  
-Oh,
+Oh.
 
 [01:43:55] Art Bell:  
 Okay. On the program. So your first name is?
@@ -1418,7 +1424,7 @@ Yeah, so I realize I kind of realized that. Anyway, my questions for two questio
 All right, all right, that's a good one. They're both good ones, Ed. On on the others that may be out there, any of them close to us in body style? Any Earth-like beings out there?
 
 [01:45:22] Edward A. Dames:  
-There, there is, there is a there. I won't call them a race. There are some individuals who actually use physical craft. Now, not all UFOs are physical; they're just lights in the sky, and people arbitrarily call it a craft. I hate that word, vehicle or craft, and it just may be a window, a portal. We've talked about these kinds of things before. Kind of an eyeball projection from another part of the galaxy, but there is another race that is observing us, and and or a group of individuals observing us that look very much like us, a little bit more hardier build than we are. They're sort of squared off, but they do look very much like us. However, we suspect and have suspected for quite some time that they're homegrown humans, that they were actually raised on another planet to be a sort of aid group, to as intermediaries. That they're actually raised on another planet by another race, so that we won't get scared. À la the Arthur C. Clarke Childhood's End idea, where you know the higher race looks like devils, and we that kind of thing. That's what we think about this race. Other than that, I don't know of any other humanoid. I know some things that look like newts that are really, you know, four foot, three and a half, four foot high newts that are very high technology. But
+There, there is, there is a there. I won't call them a race. There are some individuals who actually use physical craft. Now, not all UFOs are physical; they're just lights in the sky, and people arbitrarily call it a craft. I hate that word, vehicle or craft, and it just may be a window, a portal. We've talked about these kinds of things before. Kind of an eyeball projection from another part of the galaxy, but there is another race that is observing us, and or a group of individuals observing us that look very much like us, a little bit more hardier build than we are. They're sort of squared off, but they do look very much like us. However, we suspect and have suspected for quite some time that they're homegrown humans, that they were actually raised on another planet to be a sort of aid group, to as intermediaries. That they're actually raised on another planet by another race, so that we won't get scared. À la the Arthur C. Clarke Childhood's End idea, where you know the higher race looks like devils, and we that kind of thing. That's what we think about this race. Other than that, I don't know of any other humanoid. I know some things that look like newts that are really, you know, four foot, three and a half, four foot high newts that are very high technology. But
 
 [01:46:41] Art Bell:  
 All right, and he also asked about viewing yourself earlier in life.
@@ -1427,16 +1433,16 @@ All right, and he also asked about viewing yourself earlier in life.
 I've never done that. It's very, you know, that's a very neat thing. That's why I like to teach.
 
 [01:46:50] Art Bell:  
-Usually, I assume one proceeds forward to see the future because you already know what went on in the past. But
+Usually, I assume one proceeds forward to see the future because you already know what went on in the past. But -
 
 [01:46:56] Edward A. Dames:  
-Yeah, that's how I found my fiance. I actually
+Yeah, that's how I found my fiancée. I actually -
 
 [01:46:58] Art Bell:  
-Really,
+Really?
 
 [01:46:59] Edward A. Dames:  
-Yeah, I was lonely and and I I used RV to to find her.
+Yeah, I was lonely and I used RV to find her.
 
 [01:47:04] Art Bell:  
 Yeah, did you now?
@@ -1448,10 +1454,10 @@ I did. I did.
 How did that work?
 
 [01:47:07] Edward A. Dames:  
-Well, I I I looked. I was I looked at my next mate, Ed's next mate, that kind of thing. I actually didn't use it to find a perfect mate or any of that kind of stuff. I just wanted to know what my
+Well, I looked. I was I looked at my next mate, Ed's next mate, that kind of thing. I actually didn't use it to find a perfect mate or any of that kind of stuff. I just wanted to know what my next mate -
 
 [01:47:19] Art Bell:  
-Next next one. Who's the next one? Huh?
+Next one. Who's the next one? Huh?
 
 [01:47:21] Edward A. Dames:  
 Roger.
@@ -1460,19 +1466,19 @@ Roger.
 Huh. And then, then you would have had to have virtually been able to identify her physically, I guess, and then know where she was, and then somehow communicate with her. A lot to ask for.
 
 [01:47:39] Edward A. Dames:  
-Go there, yeah. Go there and find her. That's not as difficult as you think, pro. My pros know this. Many of my students.
+Go there, yeah. Go there and find her. That's not as difficult as you think for a pro. My pros know this. Many of my students.
 
 [01:47:45] Art Bell:  
 Were you at all concerned when you narrowed it down and said, "Ooh, Ukraine"?
 
 [01:47:50] Edward A. Dames:  
-Yeah, was concerned, but not
+Yeah, was concerned, but -
 
 [01:47:54] Art Bell:  
-Wichita, Ukraine.
+Not Wichita, Ukraine.
 
 [01:47:55] Edward A. Dames:  
-Right now, remember, I did not. Yeah, and there's kind of a paradox there, because now that I now, what does that mean? How why is this my next mate? Did I did I cause that? Was I remote viewing something I would have done anyway? You get the picture here.
+Right. Now, remember, I did not. Yeah, and there's kind of a paradox there, because now that I now, what does that mean? How why is this my next mate? Did I cause that? Was I remote viewing something I would have done anyway? You get the picture here.
 
 [01:48:11] Art Bell:  
 I do.
@@ -1487,7 +1493,7 @@ You're blonde.
 And she's kind of beautiful.
 
 [01:48:26] Art Bell:  
-A blonde remote viewer, first time caller line. You're on the air with the blonde. Hello. Hello. Yes.
+A blonde remote viewer, first-time caller line. You're on the air with the blonde. Hello. Hello. Yes.
 
 [01:48:32] Caller 13:  
 Oh, hi! Congratulations on your new bride.
@@ -1517,7 +1523,7 @@ Donahue was very eminently trainable, but his ego. He self-destructed because of
 Sure, did go into an interesting direction, didn't he?
 
 [01:49:52] Edward A. Dames:  
-He did. He was, but he was very. He was a very good student, and his his work was excellent. I put him in front of a camera too much, though. So his ego, his head exploded.
+He did. He was, but he was very. He was a very good student, and his work was excellent. I put him in front of a camera too much, though. So his ego, his head exploded.
 
 [01:50:00] Art Bell:  
 Okay. Well, anyway, caller. So there you have it. Yeah, there can be total failures. Okay. Okay. Good luck. Hope you're not one of them. Wildcard line, you're on the air with Ed Dames. Good morning.
@@ -1526,16 +1532,16 @@ Okay. Well, anyway, caller. So there you have it. Yeah, there can be total failu
 Yeah, Art. I need to talk to him and get him to either call me on the phone. Well,
 
 [01:50:18] Art Bell:  
-I I don't know if he makes out calls.
+I don't know if he makes out calls.
 
 [01:50:20] Caller 14:  
 Well, Ed, do you something about the Holloway case?
 
 [01:50:23] Art Bell:  
-I see. Well, my advice would be to email him. Yeah. And and Ed, toward that end, why don't you give out? You want to give out an email address directly? Why not?
+I see. Well, my advice would be to email him. Yeah. And Ed, toward that end, why don't you give out? You want to give out an email address directly? Why not?
 
 [01:50:34] Edward A. Dames:  
-Yeah. If you go to my RV forum and you look at my profile, the the email is there, or you can directly just
+Yeah. If you go to my RV forum and you look at my profile, the email is there, or you can directly just
 
 [01:50:40] Art Bell:  
 Tell us what it is.
@@ -1544,31 +1550,37 @@ Tell us what it is.
 `eddames@psispymaster.com`.
 
 [01:50:44] Art Bell:  
-Wait a minute. Ed Dames at psi psi. Roger. Do it all.
+Wait a minute. Ed Dames at psi, P-S-I?
+
+[01:50:47] Edward A. Dames:  
+Roger.
+
+[01:50:48] Art Bell:  
+Do it all.
 
 [01:50:49] Edward A. Dames:  
 Ed Dames, two Ds. `eddames@psispymaster.com`.
 
 [01:50:56] Art Bell:  
-Okay. And psi is psi.
+Okay. And psi is P-S-I.
 
 [01:50:58] Edward A. Dames:  
-Right. Yeah. That's a romanization of the
+Right. Yeah. That's a romanization of the word.
 
 [01:51:00] Art Bell:  
 Ought to be able to.
 
 [01:51:01] Edward A. Dames:  
-Psi is a romanization of the Greek letter Psi, which was commonly known in the West and in Europe as being being related to parapsychology and paranormal things.
+Psi is a romanization of the Greek letter Psi, which was commonly known in the West and in Europe as being related to parapsychology and paranormal things.
 
 [01:51:14] Art Bell:  
 And you would declare that the average person, or a very high percentage of the average population, would be trainable in RV. So it'd be a very small percentage that would be total flops.
 
 [01:51:27] Edward A. Dames:  
-Very small, very small indeed. And my my natural abilities were very average, extremely average. It was only by dint of a whole lot of labor was I able to become good at what I do. You know, I wanted the job.
+Very small, very small indeed. And my natural abilities were very average, extremely average. It was only by dint of a whole lot of labor was I able to become good at what I do. You know, I wanted the job.
 
 [01:51:41] Art Bell:  
-Yeah, I would think that people who fork out money for something like this. I mean, they already sort of passed the first bar. That means they want to do it.
+Yeah, I would think, Ed, that people who fork out money for something like this. I mean, they already sort of passed the first bar. That means they want to do it.
 
 [01:51:51] Edward A. Dames:  
 It's a commitment, yes.
@@ -1577,13 +1589,13 @@ It's a commitment, yes.
 So I would think you'd have a very high success rate. You've got people who really want to learn, really want a remote view. Otherwise, they wouldn't fork over the bucks.
 
 [01:52:01] Edward A. Dames:  
-Right, and I and I work hard at my job. I fail if they don't learn. It's the teacher's fault. It's not their fault.
+Right, and I work hard at my job. I fail if they don't learn. It's the teacher's fault. It's not their fault.
 
 [01:52:06] Art Bell:  
 Do you hear from a lot of former students?
 
 [01:52:10] Edward A. Dames:  
-I have most, many of the former students have become not only my close friends, but the the people on my team are my former students.
+I have most, many of the former students have become not only my close friends, but the people on my team are my former students.
 
 [01:52:30] Art Bell:  
 Once again, Major Ed Dames. Ed, welcome back.
@@ -1592,13 +1604,13 @@ Once again, Major Ed Dames. Ed, welcome back.
 Thank you again.
 
 [01:52:34] Art Bell:  
-Anything that we've missed in the show so far? Before I go back to the lines that you want to get to,
+Anything that we've missed in the show so far before I go back to the lines that you want to get to?
 
 [01:52:40] Edward A. Dames:  
-Nothing that I can think of. I just realized that I've done Easter shows with you, Christmas, New Year's, Halloween, and Father's Day. Over
+Nothing that I can think of. I just realized that I've done Easter shows with you, Christmas, New Year's, Halloween, and Father's Day. Over the last -
 
 [01:52:47] Art Bell:  
-The last, that's amazing. We've just about run the gamut.
+That's amazing. We've just about run the gamut.
 
 [01:52:49] Edward A. Dames:  
 Well, nine and a half years.
@@ -1637,10 +1649,10 @@ The CIA will do that. They'll use it. What did happen? They'll use a cutout, som
 Wildcard line, you're on the air with Major Ed Dames.
 
 [01:54:51] Caller 16:  
-Hey, good morning. I tell you, I really enjoy your show. Your your show really helps me through the night working. Now, Major, so I have a question, and and hopefully I can I have a comment after you give me your answer. I am calling from New Orleans, so you can imagine being a victim of Katrina and everything we've been through. Early, I was listening, and there was some mention of you know if possible you can help for this hurricane season. Could you give me your answer? How you know some encouragement would would really help. So if you can tell me, I'd like you to give me that answer, and I'd really have a comment afterwards.
+Hey, good morning. I tell you, I really enjoy your show. Your show really helps me through the night working. Now, Major, so I have a question, and hopefully I can I have a comment after you give me your answer. I am calling from New Orleans, so you can imagine being a victim of Katrina and everything we've been through. Early, I was listening, and there was some mention of you know if possible you can help for this hurricane season. Could you give me your answer? How you know some encouragement would really help. So if you can tell me, I'd like you to give me that answer, and I'd really have a comment afterwards.
 
 [01:55:31] Edward A. Dames:  
-Okay, the the answer is Art's suggestion, is where where will the the where will hurricane actually hit landfall? Where will the landfall be? And that is something that I and my team can now do quite accurately.
+Okay, the answer is, per Art's suggestion, is where will the where will hurricane actually hit landfall? Where will the landfall be? And that is something that I and my team can now do quite accurately.
 
 [01:55:46] Art Bell:  
 So expect a prediction from Ed as the season progresses, sir. Your comment.
@@ -1655,7 +1667,7 @@ Yeah, that's right.
 And the last thing we really need right now is another hurricane.
 
 [01:56:12] Caller 16:  
-So I mean, you know, I appreciate you you know, letting me get through. And it's my first time calling. I really enjoy your show, but it's something that's really important.
+So I mean, you know, I appreciate you, you know, letting me get through. And it's my first time calling. I really enjoy your show, but it's something that's really important.
 
 [01:56:20] Art Bell:  
 I understand. I appreciate your call, sir, from New Orleans. And yeah, I had.
@@ -1814,7 +1826,7 @@ Fine.
 My name's Bobblehead from Downingtown,
 
 [02:04:09] Art Bell:  
-Okay,
+Okay.
 
 [02:04:09] Caller 20 (Bobblehead):  
 Pennsylvania.
@@ -1823,22 +1835,22 @@ Pennsylvania.
 Yes, sir.
 
 [02:04:11] Caller 20 (Bobblehead):  
-Yeah, I had a question about for to for this guy. I I don't know if I really like him. He won't he won't tell us how exactly it works, and if it's a spiritual thing.
+Yeah, I had a question about for to for this guy. I don't know if I really like him. He won't tell us how exactly it works, and if it's a spiritual thing.
 
 [02:04:23] Edward A. Dames:  
-It's okay that you don't like me. That's that's fine. It's not a spiritual thing. I'm telling you over and over again, there is nothing spiritual about remote viewing. It is a mind tool, as much as learning mathematics or number theory or something else like that. Period. Spiritual stuff is is that's what you when you you can't I can't tell you about spiritual stuff because when you deal with the spirit, there are no words. There's no way to communicate. There's thoughts. There is no way to communicate spiritual experiences to another human being because spiritual experiences are not in the mind.
+It's okay that you don't like me. That's fine. It's not a spiritual thing. I'm telling you over and over again, there is nothing spiritual about remote viewing. It is a mind tool, as much as learning mathematics or number theory or something else like that. Period. Spiritual stuff is is that's what you when you can't I can't tell you about spiritual stuff because when you deal with the spirit, there are no words. There's no way to communicate. There's thoughts. There is no way to communicate spiritual experiences to another human being because spiritual experiences are not in the mind.
 
 [02:04:55] Caller 20 (Bobblehead):  
 I don't know. I mean, how do you know that?
 
 [02:05:00] Edward A. Dames:  
-Try it. Try you. You tell me about your experiences and try to get me to to understand that because you can't understand it.
+Try it. Try you. You tell me about your experiences and try to get me to understand that because you can't understand it.
 
 [02:05:08] Caller 20 (Bobblehead):  
-Oh, I've definitely had a lot of experience, and it's not
+Oh, I've definitely had a lot of experience, and it's not -
 
 [02:05:12] Art Bell:  
-Yeah. But make him make him make him understand it. Is what he's saying.
+Yeah. But make him make him make him understand it, is what he's saying.
 
 [02:05:15] Caller 20 (Bobblehead):  
 Okay. Well, over the last year, you know, I had an instance where I stayed in a graveyard for four days without sleeping or eating, and I was in touch with a lot of spirits.
@@ -1847,7 +1859,7 @@ Okay. Well, over the last year, you know, I had an instance where I stayed in a 
 Well, I bet you were. You're probably hallucinating your tail end off by the third day.
 
 [02:05:32] Caller 20 (Bobblehead):  
-No, I'm not. I spent I spent a week and a half in a mental hospital too.
+No, I'm not. I spent a week and a half in a mental hospital too.
 
 [02:05:36] Art Bell:  
 Uh huh.
@@ -1877,22 +1889,22 @@ Well, because my parents wanted to make sure I was all right. Well,
 Then so they were concerned.
 
 [02:05:51] Caller 20 (Bobblehead):  
-Well, yeah, they were concerned because I was over over Christmas holiday. I wasn't home. I I went from work, and I ended up staying there. But actually, there's a story behind that.
+Well, yeah, they were concerned because I was over Christmas holiday. I wasn't home. I went from work, and I ended up staying there. But actually, there's a story behind that.
 
 [02:06:02] Art Bell:  
 Okay, well, I'll forego that story. Ed, any further comments to add to the end of that call?
 
 [02:06:08] Edward A. Dames:  
-It's a the call brings up a really important point, regardless of other things. That the point again is, remote viewing is a mind tool. It's just as much a mind tool as even though it uses a modality that's not not very comfortable because we don't understand consciousness and we only have working hypotheses about how we're doing what we do. It's still in the mind. When you drop down into core, your essence, that thing that's harvested when you die, what the only thing that's left that leaves, that's spiritual. That's the spirit, and what that does.
+It's a - the caller brings up a really important point, regardless of other things. That the point again is, remote viewing is a mind tool. It's just as much a mind tool as even though it uses a modality that's not not very comfortable because we don't understand consciousness and we only have working hypotheses about how we're doing what we do. It's still in the mind. When you drop down into core, your essence, that thing that's harvested when you die, what the only thing that's left that leaves, that's spiritual. That's the spirit, and what that does -
 
 [02:06:42] Art Bell:  
-But I'm not sure, and I challenged this earlier, and I do again that there's not that you're not rubbing rubbing up right against the spiritual aspect of our.
+But I'm not sure, and I challenged this earlier, and I do again that there's not that you're not rubbing up right against the spiritual aspect of our spirituality.
 
 [02:06:52] Edward A. Dames:  
 Maybe you're right. Maybe you're right. I don't know. I've been in this business for 22 years, and I I do not know. I'm a mechanic. I'm a technician. I'm an app. I don't write books. I go out in the field and put this to use where the rubber meets the road. I don't talk about the philosophy of remote viewing, all of that.
 
 [02:07:11] Art Bell:  
-All right,
+All right.
 
 [02:07:11] Edward A. Dames:  
 That's what I do.
@@ -1955,10 +1967,10 @@ Yeah. Well, some mess with the clock once, mess with the clock twice, from my po
 Yeah.
 
 [02:09:36] Art Bell:  
-I I want to know too. Ed, many of my friends, many of acquaintances, have heard about the kill shot, and it scares the hell out of them. Is it still on?
+I want to know too. Ed, many of my friends, many of acquaintances, have heard about the kill shot, and it scares the hell out of them. Is it still on?
 
 [02:09:51] Edward A. Dames:  
-It's on more than ever. Look at the recent recent announcements by NOAA. Solar physicists realize that the sun is acting in a way that is totally unpredictable, in a way that they could have never predicted or even described. And it just all you have to do is monitor the news, and you see that they're not they're extremely concerned. And and the most recent announcement two weeks ago was expect the worst. They don't know what the worst is.
+It's on more than ever. Look at the recent announcements by NOAA. Solar physicists realize that the sun is acting in a way that is totally unpredictable, in a way that they could have never predicted or even described. And it just all you have to do is monitor the news, and you see that they're not they're extremely concerned. And the most recent announcement two weeks ago was expect the worst. They don't know what the worst is.
 
 [02:10:15] Art Bell:  
 I have been seeing those stories, Ed.
@@ -1967,7 +1979,7 @@ I have been seeing those stories, Ed.
 Yeah, the story is that the likelihood that a single event latch up that satellites will be put out of commission and the grids will go down are much higher than they've ever expected based upon Studying the interior of the sun, and they do not know what is going on. This is supposed to be a solar minimum.
 
 [02:10:34] Art Bell:  
-Okay,
+Okay.
 
 [02:10:35] Edward A. Dames:  
 That's the power of remote viewing.
@@ -1979,13 +1991,13 @@ Caller, does that answer your question?
 Yeah, I actually had a second part question, very quick part of it that kind of relates very well. It's just, I suppose it's something that stood out of my mind a lot. That Ed was speaking about a couple years back. It was about, in regards to the kill shot, where I don't know if it was a remote viewing description, but it just really stands out in my mind. But it's just, it was a description of looking up in the sky, and something happens. I guess there's a lot of fighting.
 
 [02:11:09] Edward A. Dames:  
-Three, three warring parties. Remote viewers have described three warring parties on the ground fighting, and then all this. Everybody looks up in the sky and sees a physical thing. This is not an allegorical picture. They see something physical in the sky, and and it's so impactful that they they forget about the fighting and go home to their families. Their priorities change by something in the sky, physically in the sky, in the atmosphere.
+Three, three warring parties. Remote viewers have described three warring parties on the ground fighting, and then all this. Everybody looks up in the sky and sees a physical thing. This is not an allegorical picture. They see something physical in the sky, and it's so impactful that they forget about the fighting and go home to their families. Their priorities change by something in the sky, physically in the sky, in the atmosphere.
 
 [02:11:34] Art Bell:  
 And you still stand by that occurrence?
 
 [02:11:36] Edward A. Dames:  
-Oh yes, yes. What I think is happening is what, and this is my best guess about what that is, is that there is an effect because of of a solar storm, because of an very extreme X ray activity, very extreme proton flares, that something happens in Earth's atmosphere that is unprecedented. That we've never seen before. Whether and it would be the equivalent of combining, for the first time, let's say, two elements or two gases, and then creating a whole new state of matter that nobody's ever seen before. It's something like that. The physics don't exist to describe what what what they will see in the air because we haven't. Remote viewers can't describe it. It's something like a mass or a flowing, flowing mass in the atmosphere. But it's really spooky and scary.
+Oh yes, yes. What I think is happening is what, and this is my best guess about what that is, is that there is an effect because of a solar storm, because of an very extreme X ray activity, very extreme proton flares, that something happens in Earth's atmosphere that is unprecedented. That we've never seen before. Whether and it would be the equivalent of combining, for the first time, let's say, two elements or two gases, and then creating a whole new state of matter that nobody's ever seen before. It's something like that. The physics don't exist to describe what they will see in the air because we haven't. Remote viewers can't describe it. It's something like a mass or a flowing, flowing mass in the atmosphere. But it's really spooky and scary.
 
 [02:12:28] Art Bell:  
 Yeah, well, maybe you're getting closer to the spiritual world by the minute. West of the Rockies, you're on the air with Mr. Spiritual.
@@ -2104,10 +2116,10 @@ Targeted specific buildings they were in. I've never heard this guest on the pro
 Okay. Instead of your greatest success, Ed.
 
 [02:16:43] Edward A. Dames:  
-Mine or or the units
+Mine or the unit's?
 
 [02:16:45] Art Bell:  
-Or or either one.
+Or either one.
 
 [02:16:47] Edward A. Dames:  
 There's a there's a number there's a number of operations in the unit that will never be made public because it gives away operatives. But I think let me give you one of my favorite. It's one of my favorite, and it's attributable really to Mel Riley and to Joe McMoneagle. They they could not we could not figure out how a certain KGB agent we knew he was KGB, but we needed the goods on on this guy operating out of a certain country's embassy. How he was communicating with Moscow, we couldn't figure it out. Nobody, CIA couldn't do it, so they gave the task to the remote viewing unit, the psychic spy unit.
@@ -2139,10 +2151,10 @@ Yeah. Yep. Okay, I remember. Wildcard line, you're on the air with Major Ed Dame
 Hi, Art. God bless you. Major Dames, I have a question. It's not so much about politics, but more about science. Because whenever we find, for example, something like another creature, other than our own species, able to communicate in a sophisticated way, this is a thing of interest, and it adds to our understanding of the diversity and beauty, and as well as just our understanding about the universe. And when I was 15, I discovered a kind of communication in yellow jackets in which one of them knows where the nest is, but the other ones don't because the nest has been illuminated at night by artificial light or it's been moved by the experimenter or something like this. And they're all searching for it, and then one finds it, and then she needs to tell the other ones where it is. And the the method that they use there are two possible interpretations of what I saw, and there's an ambiguity between the two. And I want to see if you have the insight, either with or without remote viewing, to figure out which of these two possibilities is the real one. I can't find out because this species is almost extinct. It's been replaced by a European one that's been introduced here.
 
 [02:19:25] Edward A. Dames:  
-You're talking about the actual transmission of information that that modality, yes. Well, what happened? Perhaps several modalities.
+You're talking about the actual transmission of information that modality, yes. Well, what happened? Perhaps several modalities.
 
 [02:19:31] Caller 25:  
-Well, I'll tell you what actually-it's a visual modality, but the the way it the way it works.
+Well, I'll tell you what actually - it's a visual modality, but the way it the way it works.
 
 [02:19:35] Edward A. Dames:  
 Oh, excuse me, sir.
@@ -2166,13 +2178,13 @@ Yeah, I'll try to be very concise. So then I'll tell you the difference between 
 Just go ahead and do it, sir.
 
 [02:19:56] Caller 25:  
-Okay. If let's say I wanted to show you where something is, but I couldn't point because I was in the airplane, I'm a pilot, and I want to show you as another pilot where the missing airport is. I could fly in a circle around it and take you in tow, and then you could look at the part of your screen that isn't blurring, that isn't moving, and that would be the center of the circle that I'm circling. So, if I intentionally circle the target, I've shown you where the target is, and I don't have to take you in tow for very long to show you that. And then, having shown you, I am then free to show someone else, and so is, so are you, because we now both have the information. Now, in the case of these yellow jackets, they're not clever enough when they see one taking another one in tow to know where it was. They actually have to be taken in tow to get the information, and they probably do it by looking at the part of their screen that isn't moving at the moment. They don't actually go in a circle, but a figure eight on the surface of a sphere, which does the same thing for three-dimensional environments. All right. Now, what the question is: Does one? They only are informed. Two of them are only being informed at a time, while the other ones are waiting their turn. And the question is: Does one yellow jacket take all the other ones in tow, each in turn, to show them where the nest is, or does or does one show the other one, then go into the nest, and then let the
+Okay. If let's say I wanted to show you where something is, but I couldn't point because I was in the airplane, I'm a pilot, and I want to show you as another pilot where the missing airport is. I could fly in a circle around it and take you in tow, and then you could look at the part of your screen that isn't blurring, that isn't moving, and that would be the center of the circle that I'm circling. So, if I intentionally circle the target, I've shown you where the target is, and I don't have to take you in tow for very long to show you that. And then, having shown you, I am then free to show someone else, and so is, so are you, because we now both have the information. Now, in the case of these yellow jackets, they're not clever enough when they see one taking another one in tow to know where it was. They actually have to be taken in tow to get the information, and they probably do it by looking at the part of their screen that isn't moving at the moment. They don't actually go in a circle, but a figure eight on the surface of a sphere, which does the same thing for three-dimensional environments. All right. Now, what the question is: Does one? They only are informed. Two of them are only being informed at a time, while the other ones are waiting their turn. And the question is: Does one yellow jacket take all the other ones in tow, each in turn, to show them where the nest is, or does one show the other one, then go into the nest, and then let the -
 
 [02:21:16] Art Bell:  
 All right, all right, we get it. Ed, how would you answer that?
 
 [02:21:19] Edward A. Dames:  
-I would set the. We take the the question, the the problem set, and what we do is we all and all remote remote viewers and students know this. We have to we have to engineer a cue, a matrix search term, just like you would engineer an internet database search. So we take that problem set, and we turn that into a search term that that collective unconscious can recognize. And sometimes it's several different search terms. We turn this into a problem set, and we research how that particular communication is being affected. But it's important that the that the the caller realize that we do not we do not use preconceived notions. In in this case, he was talking about visuals because after all, it's an unknown. We're solving for an unknown, so we go into a problem set like this clean. We want to first reestablish, recreate how one insect is communicating with one or more, and we do, and it may or may not be visuals, or maybe a complex of things. So that's what we have to do first, and then by doing that, we we we produce what's called a site template or an idea template, and this is a sketch, a schematic diagram of all the essential elements of information in the problem and in the solution. And the next step is analysis. We have to be able to identify each one of those things in the diagram and know what's going on. I'll give you another example too. Let's let's say that we want to know how telepathy works, or let's say let's say healing. Suppose there's a healer who heals a bunch of people in a room. While a remote viewer might be interested in the mechanics and the dynamics of how that process happened, the healer, he his his or herself may not understand how they're doing
+I would set the problem. We take the question, the problem set, and what we do is we all and all remote viewers and students know this. We have to engineer a cue, a matrix search term, just like you would engineer an internet database search. So we take that problem set, and we turn that into a search term that that collective unconscious can recognize. And sometimes it's several different search terms. We turn this into a problem set, and we research how that particular communication is being affected. But it's important that the caller realize that we do not use preconceived notions. In in this case, he was talking about visuals because after all, it's an unknown. We're solving for an unknown, so we go into a problem set like this clean. We want to first reestablish, recreate how one insect is communicating with one or more, and we do, and it may or may not be visuals, or maybe a complex of things. So that's what we have to do first, and then by doing that, we produce what's called a site template or an idea template, and this is a sketch, a schematic diagram of all the essential elements of information in the problem and in the solution. And the next step is analysis. We have to be able to identify each one of those things in the diagram and know what's going on. I'll give you another example too. Let's say that we want to know how telepathy works, or let's say healing. Suppose there's a healer who heals a bunch of people in a room. While a remote viewer might be interested in the mechanics and the dynamics of how that process happened, the healer, he his or herself may not understand how they're doing it.
 
 [02:23:05] Art Bell:  
 Or even care.
@@ -2235,7 +2247,7 @@ West of the Rockies, you might be the last caller for Major Ed Dames. Hello.
 Hello, Art. This is Mike calling from Auburn, Washington. Hello, Major Dames. Hi. Yes, I had a question for you. You had mentioned last summer on this program that you had remote viewed some type of new humanoids that were some kind of hybrids of humans that were probably being experimented with by a lot of these abductions, that kind of thing, and that they would show up after the kill shot to help with the reconstruction of the planet.
 
 [02:25:49] Edward A. Dames:  
-No, no, no, no, no. That's not what I said. I said that over the after this Mad Max scenario, that that succeeds that the the kill shots, there would be another race that actually lands and they do look like us. But I said I did not connect them with with any dots that dealt with hybrids or things like that. I said perhaps I said what I think these are are not. I didn't say hybrids. I said that they looked like they were raised off planet. You might assume they're hybrids, but these look like humans that were actually raised somewhere else and are used to facilitate repair, damage, reconstruction on on our planet after the Mad Max scenario is over.
+No, no, no, no, no. That's not what I said. I said that over the after this Mad Max scenario, that that succeeds that the kill shots, there would be another race that actually lands and they do look like us. But I said I did not connect them with any dots that dealt with hybrids or things like that. I said perhaps I said what I think these are are not. I didn't say hybrids. I said that they looked like they were raised off planet. You might assume they're hybrids, but these look like humans that were actually raised somewhere else and are used to facilitate repair, damage, reconstruction on our planet after the Mad Max scenario is over.
 
 [02:26:32] Caller 27 (Mike):  
 And would they be coexisting with us humans while they're doing this?
@@ -2244,7 +2256,7 @@ And would they be coexisting with us humans while they're doing this?
 No, not now, but later. Yes, they'll be here with us.
 
 [02:26:40] Caller 27 (Mike):  
-Will we actually be us? Say interbreeding and marrying with these?
+Will we actually be us? Say interbreeding and marrying with these humans?
 
 [02:26:44] Art Bell:  
 All right, they'll have to hold it right there.
