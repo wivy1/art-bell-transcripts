@@ -1649,10 +1649,10 @@ Sure thing.
 All right, stand by. Very interesting. Closed with what target? With what results? All right, we're going to take a break here at the bottom of the hour. Derrel Sims is my guest. The topic by now should be obvious. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:20:40] Ross Mitchell:  
-Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
+Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [02:20:57] Art Bell:  
-It is good morning, everybody. My guest is Derrel Sims. The topic: alien implants, alien contact, alien abduction. It's on the wild side, but it's real. Real as a heart attack. Good morning. Actually, a remarkable program, reminiscent of the Manchurian Candidate. Back now to Derrel Sims. Derrel?
+It is. Good morning, everybody. My guest is Derrel Sims. The topic: alien implants, alien contact, alien abduction. It's on the wild side, but it's real. Real as a heart attack. Good morning. Actually, a remarkable program, reminiscent of the Manchurian Candidate. Back now to Derrel Sims. Derrel?
 
 [02:21:40] Derrel Sims:  
 Yes, sir.
