@@ -351,7 +351,7 @@ No, but he is not in Area 51 anymore. He has -
 [00:41:42] Art Bell:  
 No, no, he isn't. Would I like to have a new source, somebody who's been inside Area 51? You bet I would. So, if there's anybody else out there who would like to spill their guts, who has been in Area 51, worked in Area 51, has knowledge of Area 51, the mysterious Area 51, very close by. In fact, you know, I'm within scanner range of Area 51, meaning I can hear a lot of the security radios and some of the stuff that's unencrypted that goes on at Area 51. But yes, I would love to have some new inside info. So, if you have worked in Area 51 or have information that I would like with regard to Area 51, please send me an email. You can find me. I'm Art Bell at `aol.com` or Art Bell at `mindspring.com`. That's A R T B E L L, all in lowercase, of course, at `aol.com` or Art Bell at `mindspring.com`. All right, coming up in just a moment, the GIS, and if you wish to believe it, voices from the other side. I think that's what they are, and we'll discuss what other, what alternative explanations there could be for what you're about to hear. I'm warning you ahead of time, some of what you're about to hear is going to be very disturbing indeed. But it's a fascinating adventure we're about to have. So, I don't know. Turn up if you've got the nerve. Turn up the volume on the radio, and with the rest of us, prepare to be a little chilled as we move to the other side from the high desert, in the middle of the night. This, of course, is Coast to Coast AM.
 
-[00:45:19] Ross Mitchell:  
+[00:45:19] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:46:00] Art Bell:  
@@ -1410,7 +1410,7 @@ No, no, I mean nothing like that. I really can't think of anything that you coul
 [01:48:29] Art Bell:  
 Is there ever an opportunity for you to take something that one of them said and prove it? In other words, go to somebody who knew that person or that they say something that can be that that can be proven that did happen, cases like that. I'm very curious. Hold, we'll come back to that when we get back, and then when we get back, we're going to begin recordings. Very troublesome recordings made in a mental hospital. You can imagine those would be troubled, and sure enough, they are. From the High Desert, I'm Art Bell.
 
-[01:51:15] Ross Mitchell:  
+[01:51:15] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:51:56] Art Bell:  
@@ -2105,7 +2105,7 @@ Falling in love was the last thing I
 [02:33:34] Unknown Speaker 5:  
 Had on my mind. Holding you is the warmth that I've Falling
 
-[02:34:53] Ross Mitchell:  
+[02:34:53] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:35] Art Bell:  
