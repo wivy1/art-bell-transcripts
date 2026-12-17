@@ -338,7 +338,7 @@ Yes, well, when this was a NASA program, that's where we began observations was 
 Right.
 
 [00:26:57] Seth Shostak:  
-So it's not the first time this equipment has been there. It's first time.
+So it's not the first time this equipment has been there. It's the first time it's all...
 
 [00:27:01] Art Bell:  
 Oh, I understand. What? How in the world have you suddenly regained access to Arecibo?
@@ -371,7 +371,7 @@ Wow.
 Depending on what you think ET is doing, give you some idea.
 
 [00:28:22] Art Bell:  
-God, you that's remarkable. All right, now I'm going to try to keep it technical but non technical because I am familiar with the field. Now, remember, I asked you, could you look at a specific star system?
+Got you. That's remarkable. All right, now I'm going to try to keep it technical but non technical because I am familiar with the field. Now, remember, I asked you, could you look at a specific star system?
 
 [00:28:36] Seth Shostak:  
 Yeah.
@@ -1418,7 +1418,7 @@ Okay. Okay. Sorry about that.
 Do you have a question?
 
 [01:42:41] Caller 4:  
-Yeah. Hey, Seth. Back in the '70s, we that as the Voyager series spacecraft. There,
+Yeah. Hey, Seth. Back in the '70s, we had the Voyager series, the spacecraft there.
 
 [01:42:48] Art Bell:  
 Okay. I'm going to have to take your question. Can you hear him, Seth?
