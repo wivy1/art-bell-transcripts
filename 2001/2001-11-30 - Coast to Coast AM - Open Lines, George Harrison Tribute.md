@@ -1626,7 +1626,7 @@ Sure.
 [01:43:18] Art Bell:  
 All right. Hold on. Hold on to what shot? I just want to talk to David Blaine. You know, it just looks to me like he's levitating. Maybe it's a trick.
 
-[01:45:07] Ross Mitchell:  
+[01:45:07] Ross Mitchell (recording):  
 ...18-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:46:02] Art Bell:  
