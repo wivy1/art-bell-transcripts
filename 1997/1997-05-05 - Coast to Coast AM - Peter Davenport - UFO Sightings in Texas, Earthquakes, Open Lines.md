@@ -2265,13 +2265,19 @@ We don't get Philadelphia here in Omaha.
 Finally. Yeah. All right. Thank you. Thanks. Take care. Of course you don't. West of the Rockies, you're on the air. Hi.
 
 [02:19:56] Caller 44 (Damon):  
-Hello. Hello. Hi, this is Damon from San Diego. Yes, sir. Just calling to say that I'm 20. I'm a little bit younger than most of your listeners, probably, but I'm going to let you know that out here we do have a group of us that like listen. I was just calling because the other night I heard you talking about Like what people thought about the quickening, as you call it, or
+Hello. Hello. Hi, this is Damon from San Diego.
+
+[02:20:00] Art Bell:  
+Yes, sir.
+
+[02:20:01] Caller 44 (Damon):  
+Just calling to say that I'm 20. I'm a little bit younger than most of your listeners, probably, but I'm going to let you know that out here we do have a group of us that like listen. I was just calling because the other night I heard you talking about like what people thought about the quickening, as you call it, or
 
 [02:20:19] Art Bell:  
 Yes.
 
 [02:20:19] Caller 44 (Damon):  
-I heard you talking about the environment tonight. I just want to say, like, I was listening to. I think it's eighty nine point five here. I don't know what it would be called anywhere, you know, anywhere else. But
+I heard you talking about the environment tonight. I just want to say, like, I was listening to. I think it's 89.5 here. I don't know what it would be called anywhere, you know, anywhere else. But
 
 [02:20:30] Art Bell:  
 Right,
@@ -2370,7 +2376,19 @@ Austin. All right.
 Turn your radio off, please.
 
 [02:23:50] Caller 46:  
-Hello. Hello. Hi. I'm calling from Austin. KJFK in in Austin, ninety-eight point nine. Yes, sir. FM. I was just calling in reference. You were you were talking to people in Philadelphia earlier. Yes, I was. Yes. Well, I was stationed in Philadelphia for two years, and we were the last ship to go through Philadelphia Naval Shipyard.
+Hello. Hello. Hi. I'm calling from Austin. KJFK in in Austin, 98.9.
+
+[02:23:58] Art Bell:  
+Yes, sir.
+
+[02:23:58] Caller 46:  
+FM. I was just calling in reference. You were you were talking to people in Philadelphia earlier.
+
+[02:24:05] Art Bell:  
+Yes, I was.
+
+[02:24:06] Caller 46:  
+Yes. Well, I was stationed in Philadelphia for two years, and we were the last ship to go through Philadelphia Naval Shipyard.
 
 [02:24:14] Art Bell:  
 Ah.
