@@ -1373,7 +1373,7 @@ ArtistFirst?
 Okay. How much?
 
 [02:07:44] Robert W. Morgan:  
-Those are boy. You would ask me that. I believe they're $25 for the set. Boy, I'm not in on the marketing, and I was just.
+Those are- boy, you would ask me that. I believe they're $25 for the set. Boy, I'm not in on the marketing, and I was just-
 
 [02:07:53] Art Bell:  
 That's right. You did them all right. So these CDs, if you studied them, if you followed the advice given on the CDs, what are your odds of meeting a Bigfoot?
@@ -1391,7 +1391,7 @@ You want the CDs?
 Yeah.
 
 [02:08:37] Robert W. Morgan:  
-You mean I don't understand.
+You mean- I don't understand that.
 
 [02:08:38] Art Bell:  
 Well, to produce them, to put it all together. How big a project was it?
@@ -1403,13 +1403,13 @@ Oh well, for me to write it, it took 29 years to learn it, and one year to actua
 Well, that's a big project.
 
 [02:09:10] Robert W. Morgan:  
-Yes, it was. Well, the ultimate adventure, which is this companion. I met the recording engineer to that when I was on my way to Moscow, Russia, and I met him in Frankfurt, and I heard these people whispering behind me, "That's the Bigfoot guy." And I thought, "Oh Lord, mother, fuck! I can't even go to Russia, you know." And he was a supreme engineer. He'd worked with Rod Stewart and Cher and the Jacksons and all this stuff. And he told me, he said, "When we get back, if you want to do something, I will do it." Well, he did. He came to my home, built a recording studio, and spent nine months. And nothing on that recording is canned. And the only thing is, he didn't have a sense of humor. Art, he would not let me sing.
+Yes, it was. Well, *The Ultimate Adventure*, which is its companion- I met the recording engineer to that when I was on my way to Moscow, Russia, and I met him in Frankfurt, and I heard these people whispering behind me, "That's the Bigfoot guy." And I thought, "Oh Lord, mother, fuck! I can't even go to Russia, you know." And he was a supreme engineer. He'd worked with Rod Stewart and Cher and the Jacksons and all this stuff. And he told me, he said, "When we get back, if you want to do something, I will do it." Well, he did. He came to my home, built a recording studio, and spent nine months. And nothing on that recording is canned. And the only thing is, he didn't have a sense of humor, Art. He would not let me sing.
 
 [02:09:57] Art Bell:  
 He wouldn't let you sing.
 
 [02:09:58] Robert W. Morgan:  
-He wouldn't let me.
+He wouldn't let me sing.
 
 [02:09:59] Art Bell:  
 All right. Well, that'll add to the attraction of the buy, I guess. I don't sing either, Robert. I just don't do that. If you really want to meet Bigfoot, the website is `artistfirst.com`. `artistfirst.com`.
