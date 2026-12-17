@@ -94,7 +94,7 @@ Know, you can. I can pick up K. I think you have a station in Minneapolis, and I
 That's a big signal. Yes, sir. It depends, of course, on conditions. Thank you very much for the call. On a night when radio conditions are favorable, why you can hear us just about anywhere, and that's why we have our new international eight hundred number. And I'll tell you about that as we come back, which we will do in just a moment.
 
 [00:22:53] Art Bell:  
-It is indeed that good to be here. We can go any direction you want. Open lines, unscreened, unpredictable, spontaneous, sometimes very weird. Talk radio. Listen, we've got an international line, so anybody out there outside of Canada, the U.S., and Mexico who would like to call us can do it absolutely toll free; won't cost you one penny. And here's how you do it: you call the AT&T USA direct number, access number for your country, whatever that is, and then 800-893-0903 again. And sometimes you can't get a direct access number, so just get the AT&T operator on the line and ask her to dial 800-893-0903 from anywhere in the world. It's toll free. That's amazing. And for Mike, who asked me my greatest fear, I don't mind telling you, it's always been of the earth opening up. I've had nightmares about that. You know, earthquake time, big hole opens in the ground and swallows me up. I've had nightmares about that. That probably is my biggest fear. And if things began to rumble seriously and I saw a crack open in the ground, boy, I'd be gone. East of the Rockies, you're on the air. Hello.
+It is indeed that good to be here. We can go any direction you want. Open lines, unscreened, unpredictable, spontaneous, sometimes very weird. Talk radio. Listen, we've got an international line, so anybody out there outside of Canada, the U.S., and Mexico who would like to call us can do it absolutely toll free. It won't cost you one penny. And here's how you do it: you call the AT&T USA direct number, access number for your country, whatever that is, and then 800-893-0903 again. And sometimes you can't get a direct access number, so just get the AT&T operator on the line and ask her to dial 800-893-0903 from anywhere in the world. It's toll free. That's amazing. And for Mike, who asked me my greatest fear, I don't mind telling you, it's always been of the earth opening up. I've had nightmares about that. You know, earthquake time, big hole opens in the ground and swallows me up. I've had nightmares about that. That probably is my biggest fear. And if things began to rumble seriously and I saw a crack open in the ground, boy, I'd be gone. East of the Rockies, you're on the air. Hello.
 
 [00:24:30] Caller 2:  
 Hello.
@@ -322,7 +322,7 @@ Hey, I had another question about something. All right. The other night, I think
 Phobos, yes.
 
 [00:30:07] Caller 5:  
-Yes, man, I tried all night to get in touch with you. I was trying to call him for the very same reason. I remember that mentioning that comet.
+Yes, man, I tried all night to get in touch with you. I was trying to call in for the very same reason. I remember that mentioning that comet.
 
 [00:30:17] Art Bell:  
 Well, I'm going to get hold of him soon, but Gordon-Michael Scallion has made a prediction that Phobos, the moon of Mars, one of the moons of Mars, will break from its orbit, which is in fact fairly tenuously tied to Mars, and head toward Earth's atmosphere. That would not be good.
@@ -337,16 +337,16 @@ Oh yes.
 Didn't he make some predictions about something in the Indian Ocean-a comet or a large asteroid, an explosion in the Indian Ocean?
 
 [00:30:57] Art Bell:  
-I'm not really sure. That's one I'm not familiar with. It's
+I'm not really sure. That's one I'm not familiar with.
 
 [00:31:01] Caller 5:  
-Been a long time. About I'd say about eight years ago, I read two books, and some of the books were contradictory to each other. Though the it's some of his, I guess they call them quatrains.
+It's been a long time. About I'd say about eight years ago, I read two books, and some of the books were contradictory to each other. Though the it's some of his, I guess they call them quatrains.
 
 [00:31:15] Art Bell:  
 Yes.
 
 [00:31:16] Caller 5:  
-Yeah, the
+Yeah, the quatrains.
 
 [00:31:17] Art Bell:  
 Well, they're like everything else, subject to interpretation.
@@ -1259,10 +1259,10 @@ I'm okay.
 I got a little complaint here. I don't think you was on Sunday night here. I'm in Seattle. This is Jim.
 
 [01:18:03] Art Bell:  
-Well, Jim, when they have sports or something else, it offsets it. So that
+Well, Jim, when they have sports or something else, it offsets it. So that happens.
 
 [01:18:08] Caller 17 (Jim):  
-Happens. You was on here, but it was a record rerun.
+You was on here, but it was a record rerun.
 
 [01:18:12] Art Bell:  
 A rerun of what?
@@ -1537,7 +1537,7 @@ I tuned in after the show was on about 12:40. Was when I tuned in, but I had an 
 Well, briefly, yeah, sure.
 
 [01:33:24] Caller 23:  
-Okay, well, we were on our way to Reno. We're up by Mount Shasta, about 25 miles out in the woods. By the way, I contacted Ray Crowe and told him my story, and he believed me. And we stopped to rest, and we got out and started to walk around, looking around in the forest and stuff. And there was a like an old fence up there. We saw a long strand of hair; it's probably two feet long, and we took that and said, "Oh, this must be an elk or something like that, up here, horse or something like that." And so we discarded it, and we went back into Mount Chasta to talk to some people at the store and get some groceries and things. And they told us that there was no elk, and up that area, there's no horses or anything that are ridden up there. There's a real, real dense forest up there, and we wish we could have kept that hair, and we just, you know, threw it out the window as we were going back to Mount Chasta, laughing about, thought it was probably just horse hair. And they said, "No, but there have been sightings of Bigfoot up there," and we heard some noises down in the brush, so we went down to investigate. during that time, and it was like a grunting sound. And we went down in there, and it would move away from us. And when we come back up to the car, just before we left, we it was right back in the same area, making sort sort of like big heavy grunt noises. And by that time, we said we're just going to get in the car and get out of here. This is too weird. But that's only encounter I've ever had with something that could have been Bigfoot.
+Okay, well, we were on our way to Reno. We're up by Mount Shasta, about 25 miles out in the woods. By the way, I contacted Ray Crowe and told him my story, and he believed me. And we stopped to rest, and we got out and started to walk around, looking around in the forest and stuff. And there was a like an old fence up there. We saw a long strand of hair; it's probably two feet long, and we took that and said, "Oh, this must be an elk or something like that, up here, horse or something like that." And so we discarded it, and we went back into Mount Shasta to talk to some people at the store and get some groceries and things. And they told us that there was no elk, and up that area, there's no horses or anything that are ridden up there. There's a real, real dense forest up there, and we wish we could have kept that hair, and we just, you know, threw it out the window as we were going back to Mount Shasta, laughing about it, thought it was probably just horse hair. And they said, "No, but there have been sightings of Bigfoot up there," and we heard some noises down in the brush, so we went down to investigate. during that time, and it was like a grunting sound. And we went down in there, and it would move away from us. And when we come back up to the car, just before we left, we it was right back in the same area, making sort sort of like big heavy grunt noises. And by that time, we said we're just going to get in the car and get out of here. This is too weird. But that's only encounter I've ever had with something that could have been Bigfoot.
 
 [01:34:54] Art Bell:  
 Well, what did you think? Oh, you say you didn't hear the story?
