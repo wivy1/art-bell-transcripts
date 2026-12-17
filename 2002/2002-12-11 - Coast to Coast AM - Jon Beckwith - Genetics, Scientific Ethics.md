@@ -836,7 +836,7 @@ But of course, the human genome was sequence was just the beginning. It didn't t
 All right, professor, hold on. We're at the bottom of the hour. Information that would be very suitable
 
 [01:47:35] Ross Mitchell:  
-From west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:09] Art Bell:  
 Harvard professor Dr. Jon Beckwith is my guest. We're talking about genetics because that's where his research is, and he's got some reservations about some areas of this research, and for very good reasons, I think. But he's one of the men who made the original one of the original discoveries about us. We'll be right back. Once again, Professor Beckwith, Professor, would it be possible to create perhaps a clone, a human being that had was brain challenged. In other words, through genetic manipulation, could you create a human that essentially was a vegetable, but otherwise progress along just fine, bringing with it these wonderful collection of organs that would be so suitable for transplant if you needed them.
