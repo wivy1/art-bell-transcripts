@@ -187,7 +187,7 @@ That's what we deal here. With we deal with religious issues here.
 The new version of Windows that's coming out next year is really spectacular. I had a chance to to see some of it while I was still at the company, and I think people will be very pleasantly surprised by the the quality of the product.
 
 [00:20:15] Art Bell:  
-Well, I hope it shuts them up, Brian. I hope it shuts them up. It really it drives me nuts. They, you you know they they they do. They scoff at it as though why? What a wimp to work in Windows. I I really love it. I find it handy, and I think most people getting into computers for the first time would be well advised to work with Windows. Would you agree with that?
+Well, I hope it shuts them up, Brian. I hope it shuts them up. It really it drives me nuts. They, you you know they do. They scoff at it as though why? What a wimp to work in Windows. I I really love it. I find it handy, and I think most people getting into computers for the first time would be well advised to work with Windows. Would you agree with that?
 
 [00:20:36] Brian Hammerstein:  
 Well, it is the most popular operating environment, and so many companies and institutions have standardized on it. If you do learn it, then it can be very comfortable for you to go into a company that's already standardized on it.
@@ -628,7 +628,7 @@ Yes,
 Yes.
 
 [00:43:39] Caller 8 (Dan):  
-And I'm wondering what might be the the the number of that or description and and its source.
+And I'm wondering what might be the number of that or description and and its source.
 
 [00:43:48] Brian Hammerstein:  
 Oh, I don't know offhand, but I'm sure that if you you went to a dealer, they could possibly tell you, or even better, a local Macintosh Users Group.
@@ -803,7 +803,7 @@ And just glad to get through. I listen to you. I do security work at night, so y
 Oh well, good.
 
 [01:03:49] Caller 10:  
-I just want to. I I I agree. In my work, I'm a retired police officer. Also, the crime in this country is getting way out of hand. It is, yes. And our police are, in most cases, don't want to do anything about it. And I hate to say that as a retired police officer.
+I just want to. I agree. In my work, I'm a retired police officer. Also, the crime in this country is getting way out of hand. It is, yes. And our police are, in most cases, don't want to do anything about it. And I hate to say that as a retired police officer.
 
 [01:04:04] Art Bell:  
 Well, why why do you say that as a retired police officer? I mean, most cops are out there trying to do the best they can, anyway.
@@ -845,7 +845,7 @@ There was. So I happened to be there this time when they said, you know, there's
 On what basis?
 
 [01:06:56] Caller 10:  
-They wouldn't. The judge wouldn't say. We have to go back to the DA. Well, of course, this is telling. And and and the the lady doesn't even show up in court, and they won't even issue a warrant for her for failure to appear.
+They wouldn't. The judge wouldn't say. We have to go back to the DA. Well, of course, this is telling. And the the lady doesn't even show up in court, and they won't even issue a warrant for her for failure to appear.
 
 [01:07:06] Art Bell:  
 Well, that's ridiculous.
@@ -1139,7 +1139,7 @@ Oh, absolutely, absolutely. I mean, well, you know, you had Ted Turner and and J
 You mark my words. And if I if I bet man, and under some circumstances I might be, I would bet money, perhaps a pretty good chunk, that this man will get us involved in a terrible war before it's over. If he stays in office long enough, he will stumble and bumble away our way into a war. You mark my words.
 
 [01:17:55] Caller 13 (Pagan Plinton):  
-Yeah, I I I sense it. You know, I we we keep every time North Korea comes up on the table, it seems like we back away from it, and then like you're saying about Haiti and and these other issues, he's he can't put his foot down anywhere and and state his case on anything. But the the issue on
+Yeah, I sense it. You know, I we we keep every time North Korea comes up on the table, it seems like we back away from it, and then like you're saying about Haiti and and these other issues, he's he can't put his foot down anywhere and and state his case on anything. But the the issue on
 
 [01:18:18] Art Bell:  
 It is what I worry about most with this president. Not not his not his moral history, not his domestic policy, because the United States will survive Bill Clinton.
@@ -3890,7 +3890,7 @@ I tell you what, I can't believe I'm saying this, but I think Dole Democrat won 
 Doc Democrat.
 
 [03:14:28] Caller 54:  
-Well, yeah, Dole is what I call him, but this time he he he did win. He he he made his point. You know, they're not going to solve any crime problem with that.
+Well, yeah, Dole is what I call him, but this time he did win. He made his point. You know, they're not going to solve any crime problem with that.
 
 [03:14:39] Art Bell:  
 If he'd just stayed on the line, if I'd have kept him on two minutes longer, I'd have heard about the caning of Michael, and I would have.
