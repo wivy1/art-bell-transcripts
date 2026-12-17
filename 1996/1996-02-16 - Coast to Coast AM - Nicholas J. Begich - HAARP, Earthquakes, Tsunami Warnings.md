@@ -157,7 +157,7 @@ Yes, and and where we drew this from is from the this technical memorandum 195. 
 [00:37:52] Art Bell:  
 Doctor, hold that. It's a good hold point. Anyway, we're at the top of the hour. Relax for a few minutes. We'll be right back to you. Doctor Nick Begich is my guest. Angels do not play this
 
-[00:38:14] Ross Mitchell:  
+[00:38:14] Ross Mitchell (recording):  
 Wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:38:58] Art Bell:  
