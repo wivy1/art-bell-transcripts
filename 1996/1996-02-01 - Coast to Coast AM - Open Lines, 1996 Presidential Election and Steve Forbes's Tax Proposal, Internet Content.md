@@ -2489,7 +2489,7 @@ And and and so, as far as I'm concerned, in every other place but here, it's imm
 Ah, it's good to be here. It's a fine morning in the desert. The rain has kind of cleared out. We're hoping to have a nice sunny day today. I was hoping for a little desert sun for my mom, who's here from the northeast, which is preparing to get hit again. Thought before she goes, hopefully today and the weekend will be that west of the Rockies. You're on the air. Hi.
 
 [02:01:05] Caller 26 (Barb):  
-Hi, Barb. It's Barb from Bellevue, Como Country.
+Hi, Barb. It's Barb from Bellevue, KOMO Country.
 
 [02:01:08] Art Bell:  
 Hello, Barb.
