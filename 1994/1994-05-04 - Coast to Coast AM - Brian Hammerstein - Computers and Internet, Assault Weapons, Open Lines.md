@@ -370,7 +370,7 @@ All right, back to the line. First time callers, area 702-727-1222. Two on the t
 Hello. Yes, I was calling to find out the eight hundred number you'd given earlier on the independent contractors for the modems. I didn't catch that.
 
 [00:33:41] Art Bell:  
-Oh, I'm sorry. See if I have it right, Brian. One eight hundred four four four, four three four five.
+Oh, I'm sorry. See if I have it right, Brian. 1-800-444-4345.
 
 [00:33:49] Brian Hammerstein:  
 That's it.
