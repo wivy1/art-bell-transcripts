@@ -105,10 +105,10 @@ Yeah, I was calling to say something about a parallel dimension.
 Okay.
 
 [00:15:26] Caller 2:  
-I'd like to say that I think there's a little space thing here about the story of Jesus and God. We know that they they figured out how to do parallel dimension because you know they're supposed to be able to snap their fingers and they can have a brand new Earth of their own at any time. Okay, one. Well,
+I'd like to say that I think there's a little space thing here about the story of Jesus and God. We know that they they figured out how to do parallel dimension because you know they're supposed to be able to snap their fingers and they can have a brand new Earth of their own at any time. Okay, one.
 
 [00:15:43] Art Bell:  
-I know, but that doesn't necessarily require a parallel dimension. No, simply all that all that all that requires is godlike power.
+Well, I know, but that doesn't necessarily require a parallel dimension. No, simply all that all that all that requires is godlike power.
 
 [00:15:50] Caller 2:  
 The science of how he did it.
@@ -1661,7 +1661,7 @@ Yeah. Hi. Or how you doing?
 I'm okay.
 
 [01:34:10] Caller 27:  
-Yeah. This call. I'm calling from Kodiak, Alaska.
+Yeah. This is Carl. I'm calling from Kodiak, Alaska.
 
 [01:34:13] Art Bell:  
 Oh, Kodiak Island, Alaska. All right. Well, welcome.
@@ -2408,7 +2408,7 @@ All right.
 Thanks.
 
 [01:58:58] Art Bell:  
-Thank you. I see. I get so much stuff like that, so many goodies, that it's literally impossible to keep them all. Rules for tents. That's a pretty good one. Somebody should resend that one to me, I suppose, because I don't immediately see it. All right, East of the Rockies, you're on the air. Good morning.
+Thank you. I see. I get so much stuff like that, so many goodies, that it's literally impossible to keep them all. Rules for cats. That's a pretty good one. Somebody should resend that one to me, I suppose, because I don't immediately see it. All right, East of the Rockies, you're on the air. Good morning.
 
 [01:59:17] Caller 38 (Jeff):  
 Hi, Art. Good morning.
@@ -3979,7 +3979,7 @@ Well, I appreciate your calling. Thank you.
 Okay, thank you.
 
 [02:51:20] Art Bell:  
-See you later. Ah, did you hear that? That sweet little deceptive voice that applies barcodes on a daily basis. Easton Rockies, you're on the air. Hello. Hello, hello. Going once, twice, three times. Gone. Wildcard line, you're on the air. Hi.
+See you later. Ah, did you hear that? That sweet little deceptive voice that applies barcodes on a daily basis. East of the Rockies, you're on the air. Hello. Hello, hello. Going once, twice, three times. Gone. Wildcard line, you're on the air. Hi.
 
 [02:51:39] Caller 60 (Jan):  
 Hey Art, how you doing? This is Jan, Las Vegas.
@@ -4965,7 +4965,7 @@ Yeah, yeah, boy, I sure like to know what if there's anything to it. I don't kno
 I really like. I got a fax from a guy in Washington D.C. who said he's got a hole there too. Ah. Except he he keeps having things pop out of it. Dead cows, refrigerators, monofilament line. Oh God,
 
 [03:17:50] Caller 70 (Dan):  
-I love your show. There's nothing like it, man. It's like every night we get to go on this big adventure. All of us.
+I love your show. There's nothing like it, man. It's like every night we get to go on this big adventure, all of us together.
 
 [03:17:57] Art Bell:  
 I know, and it's never quite the same, is it?
@@ -5061,7 +5061,7 @@ The FBI and the DEA. If you don't have any information on it, yeah, that's that'
 I give up. I I appreciate that. Goodbye. I give up. Get a new phone. East of the Rockies, you're on the air. Hello.
 
 [03:20:34] Caller 72 (Kate):  
-Hi. All right. This is Kate from Dallas.
+Hi, Art. This is Kate from Dallas.
 
 [03:20:36] Art Bell:  
 Hi, Kate.
@@ -5073,7 +5073,7 @@ And well, I think that Perfect Ten.
 Yes.
 
 [03:20:41] Caller 72 (Kate):  
-I think that I might have a solution to your problem. Well, you said that you want to like rent out the uplink room or whatever, however you said it. Well, what I think you ought to do is invite her and just pay her way to go up there and stay with y'all for a night or two, and that would increase the value of that blank room, and you can have a big picture in there. And I mean, surely that would increase it.
+I think that I might have a solution to your problem. Well, you said that you want to like rent out the uplink room or whatever, however you said it. Well, what I think you ought to do is invite her and just pay her way to go up there and stay with y'all for a night or two, and that would increase the value of the uplink room, and you can have a big picture in there. And I mean, surely that would increase it.
 
 [03:21:04] Art Bell:  
 Oh, it's so bored.
