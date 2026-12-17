@@ -281,7 +281,7 @@ Country is great. It's very cool stuff. You know, you get to express yourself a 
 How many with most of these records? How many takes does it usually get a take to get it done? Does it ever just pop out the first time and everybody said, "Okay, let's go"?
 
 [00:21:13] Nancy Sinatra:  
-That happened on this album on California Man we and Cuando Calienta el Sol both of them we did them live. I was in the booth with the engineer. And the band was in the studio. And that's not a good way to record a vocal because you hear you pick up all of the sounds in the booth.
+That happened on this album, on "California Man" and "Cuando Calienta El Sol." Both of them, we did them live. I was in the booth with the engineer. And the band was in the studio. And that's not a good way to record a vocal because you hear you pick up all of the sounds in the booth.
 
 [00:21:35] Art Bell:  
 Right.
@@ -386,7 +386,7 @@ That's sweet. It's going to be fun two days because Tom Jones is working that ni
 I live out here in the desert, so not very far away. We're kind of like Palm Springs here. It's a beautiful place. So how was it being the daughter of Frank Sinatra? I mean, is there? Can you see the parallel? What I wanted to ask is, can you see the parallels now in your children, With your experience, you know, being the daughter of Frank.
 
 [00:35:19] Nancy Sinatra:  
-I think I do in some ways. I think being a famous man's daughter is being is different from being a famous woman's daughter.
+I think I do in some ways. I think being a famous man's daughter is different from being a famous woman's daughter.
 
 [00:35:31] Art Bell:  
 Really.
@@ -656,7 +656,7 @@ No, I have to do my show on two shows on the 31st.
 As we all get older, doing shows is a little tougher than it used to be. Or is it? What is it? Once you're up there and magic starts, it becomes easy.
 
 [00:50:07] Nancy Sinatra:  
-Yeah, it's the hard part is the it takes longer to get ready now.
+Yeah, it's the hard part is it takes longer to get ready now.
 
 [00:50:14] Art Bell:  
 Yeah, that's right.
@@ -1208,13 +1208,13 @@ Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rocki
 Good morning. Strange doings in my little town this last day, and I imagine many of your little towns as well. Maybe it all means something. If you're listening carefully, it obviously does.
 
 [02:32:19] Art Bell:  
-You definitely might want religious or not. You might want to call and get series of tapes Hal's talking about. The number again is 1-800-TITUS-35. 1-800-T-I-T-U-S-3-5. That's a good number. It's easy to remember. I think 1-800-TITUS-35. Do you know what the actual numbers are to that?
+You definitely might want to, religious or not, you might want to call and get a series of tapes Hal's talking about. The number again is 1-800-TITUS-35. 1-800-T-I-T-U-S-3-5. That's a good number. It's easy to remember. I think 1-800-TITUS-35. Do you know what the actual numbers are to that?
 
 [02:32:39] Hal Lindsey:  
 Yes, I do. It's 1-800-848-8735.
 
 [02:32:45] Art Bell:  
-Thank you. Somebody, some people are not good that way, and they like the numbers. Listen, somebody reminds me. It's Anthony in Phoenix who said says I get these computer messages while we're doing the show. Hello, Mr. Bell. Would you please ask Hal if he knows any has any idea why you saw this huge zodiac in that church you visited in Rome? Oh, I was in the Vatican and came out of the Sistine Chapel right as you come out. Here's this gigantic globe in the Sistine Chapel, and the globe is divided into the twelve signs of the zodiac. And I looked at that, and I realized I was in the Vatican, and I said, "What? What's this doing in the Sistine Chapel?" There were apparently some old influences in the church that somehow or another I never thought were there. It really shocked me.
+Thank you. Somebody, some people are not good that way, and they like the numbers. Listen, somebody reminds me. It's Anthony in Phoenix who says- I get these computer messages while we're doing the show- "Hello, Mr. Bell. Would you please ask Hal if he knows any has any idea why you saw this huge zodiac in that church you visited in Rome?" Oh, I was in the Vatican and came out of the Sistine Chapel right as you come out. Here's this gigantic globe in the Sistine Chapel, and the globe is divided into the twelve signs of the zodiac. And I looked at that, and I realized I was in the Vatican, and I said, "What? What's this doing in the Sistine Chapel?" There were apparently some old influences in the church that somehow or another I never thought were there. It really shocked me.
 
 [02:33:42] Hal Lindsey:  
 Yes, and this may be why the Book of Revelation calls it Mystery Babylon?
@@ -1634,10 +1634,10 @@ Yeah, deceit. Yeah, I think the departure from truth, the you know, going toward
 Wow! Wow! We're right on schedule then.
 
 [03:21:10] Hal Lindsey:  
-Yes,
+Yes, I think so.
 
 [03:21:11] Caller 4:  
-I think so. Okay, thanks a lot, Art.
+Okay, thanks a lot, Art.
 
 [03:21:12] Art Bell:  
 Thank you very much. Eric in Edmonton, Canada, simply says, "What would make me take the chip?" My answer would be, "Well, hey, how about eating?"
@@ -1910,10 +1910,10 @@ Hello.
 Hi.
 
 [03:48:16] Caller 8:  
-Hi. Thanks for taking my call. Sure.
+Hi. Thanks for taking my call.
 
 [03:48:18] Art Bell:  
-Where are you?
+Sure. Where are you?
 
 [03:48:19] Caller 8:  
 I'm outside Chicago in a suburb.
