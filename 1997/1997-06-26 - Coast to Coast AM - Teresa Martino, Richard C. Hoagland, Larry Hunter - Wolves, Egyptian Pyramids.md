@@ -1268,10 +1268,13 @@ All right.
 Ken Johnston, Junior, Senior, will be with us. Ken, of course, is a NASA veteran, test astronaut with over three thousand hours in the lunar module. You know, taught Buzz and Neil everything they know, and has also the expertise of being a 32nd degree Mason. And we're finding such stunning Masonic correlations between Phoenix, the program, the NASA program we've been laying out, Egypt, and the administrations of past years' efforts to incorporate Phoenix in a very special way that we felt he would be important to have on the program, and finally a former NSA data analysis, National Security Agency, has a lot of people who do nothing but data analysis. We have the good services of one of those who is in Phoenix, lives in Phoenix, runs a company called Historical Data Retrieval, and who is avidly now involved in digging up all of the arcane history that we can find on this very interesting town.
 
 [01:38:01] Art Bell:  
-All right, hold it right there. We'll be right back, and when we get back, folks, we're going to be talking about Egypt. So buckle your breath away. This is CBC. The talk station, AM 1500, KSTP.
+All right, hold it right there. We'll be right back, and when we get back, folks, we're going to be talking about Egypt. So buckle down. Trust me, it will take your breath away. This is CBC.
 
-[01:39:26] Ross Mitchell:  
-Is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+[01:38:33] KSTP Station ID:  
+The talk station, AM 1500, KSTP.
+
+[01:39:21] Ross Mitchell:  
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:39:46] Art Bell:  
 Once again, here I am, top of the morning, everybody. My guest is Richard C. Hoagland and Company, Agent Provocateur. We just got back from Egypt, and in a moment, that's what we're going to launch. So get ready.  All right, from Carol in Mesa, Arizona, and I don't want to dwell on this because as Richard has told you, there's going to be a big confab in Phoenix. But according to Carol in Phoenix, yes, Senator McCain is indeed calling for an investigation with regard to what occurred above the city of Phoenix on March thirteenth. Continues that one of KFYI's daytime talk show hosts has been ridiculing people about all of this, including Jim Dilettoso, and calling people nitwits and so forth, and calling for people in Phoenix to get their feet back on the ground. Interesting, and I wonder how he imagines that this incident did not occur, and I wonder why whoever it is thinks that people who want to know what's going on are nitwits. That's a word that I probably would not choose to use with regard to those who want investigation of what occurred over Phoenix, or for that matter, what occurred over the skies recently of an area right next to me, Vegas. As a matter of fact, we had Mr. Dilettoso, who's been on CNN repeatedly on this program, along with an Arizona MoveOn member, and I rather thought the Arizona MoveOn member did not much have his act together in trying to challenge Mr. Dilettoso, but that's another story. Richard,
