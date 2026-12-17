@@ -77,10 +77,10 @@ Right.
 And gave him about eight of my songs that I'd written, and maybe I'll do some good. I don't know, but I sure loved his performance. His last song he sang was that "Okie from Muskogee." Right. And I'm just crazy about Merle Haggard. Well, I hope you have a nice Thanksgiving. I know I'm going to have a good one, and I hope everybody in this land has a good one.
 
 [00:21:35] Art Bell:  
-Well, I have a very special Thanksgiving. Thank you so very much for the call. My Thanksgiving, I should say that our Thanksgiving, because of the hours that I work, you know what I'm going to celebrate Thanksgiving. You know what I'm going to have Thanksgiving dinner at four o'clock in the morning, one hour after I get off the air from doing this program. I will sit down to a somewhat non-typical turkey dinner. In other words, I'm not going to have turkey. I'm going to have a roast. Heard a little story about tainted turkeys in California that scared the stuffing out of me. So we're going for a roast this year. But yes, my Thanksgiving is just hours ahead. I'm Art Bell, and this is Coast to Coast AM. Good morning. Don't touch that
+Well, I have a very special Thanksgiving. Thank you so very much for the call. My Thanksgiving, I should say that our Thanksgiving, because of the hours that I work, you know what I'm going to celebrate Thanksgiving. You know what I'm going to have Thanksgiving dinner at four o'clock in the morning, one hour after I get off the air from doing this program. I will sit down to a somewhat non-typical turkey dinner. In other words, I'm not going to have turkey. I'm going to have a roast. Heard a little story about tainted turkeys in California that scared the stuffing out of me. So we're going for a roast this year. But yes, my Thanksgiving is just hours ahead. I'm Art Bell, and this is Coast to Coast AM. Good morning. Don't touch that dial.
 
 [00:22:38] Ross Mitchell:  
-Is taking your calls on the Wild Card area code 702-727-1295. That's 702-727-1295.
+Art Bell is taking your calls on the Wild Card Line at area code 702-727-1295. That's 702-727-1295.
 
 [00:23:22] Art Bell:  
 Ah man, you got to check out this guy. This guy's just wailing, isn't he? Good morning, everybody. This is Coast to Coast AM. Free form for the next half hour. Then Joyce Riley and the Gulf War Syndrome and much more. That is Thomas.
