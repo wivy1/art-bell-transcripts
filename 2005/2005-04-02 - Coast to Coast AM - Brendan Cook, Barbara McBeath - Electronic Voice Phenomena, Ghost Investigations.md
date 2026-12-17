@@ -955,10 +955,10 @@ All right, this was recorded in our house. We were sitting around our kitchen ta
 In your house.
 
 [01:21:54] Barbara McBeath:  
-Yes, and you're going to hear a a friend of ours say, "You know, that's the one place I have not been to, Northern California. I would not mind that at all." And then we recorded this voice. They're throwing it, and I have no idea what that means, what it's referring
+Yes, and you're going to hear a a friend of ours say, "You know, that's the one place I have not been to, Northern California. I would not mind that at all." And then we recorded this voice. They're throwing it, and I have no idea what that means, what it's referring to.
 
 [01:22:15] Brendan Cook:  
-To. It's interesting. This lady, you can hear almost an English accent. I mean, it's very. It definitely doesn't sound like any of us.
+It's interesting. This lady, you can hear almost an English accent. I mean, it's very. It definitely doesn't sound like any of us.
 
 [01:22:25] Art Bell:  
 Really? Okay, here it comes.
@@ -1117,7 +1117,7 @@ It's not something that bothers me. I think it's a normal part of our world. It'
 It bothers me that it doesn't bother you. All right, all right. Let us move forward. Number four.
 
 [01:32:04] Barbara McBeath:  
-All right. This was around our kitchen table, also, and you're going to hear Jenny say, " Did you hear about that girl in Texas? That Walmart girl, and she's referring to the girl that was murdered, kidnapped out of the parking lot there.
+All right. This was around our kitchen table, also, and you're going to hear Jenny say, "Did you hear about that girl in Texas? That Walmart girl," and she's referring to the girl that was murdered, kidnapped out of the parking lot there.
 
 [01:32:20] Art Bell:  
 Uh huh.
@@ -1129,19 +1129,22 @@ And Roger answers, "Yep." And then this voice-it sounds to me like it's a kind o
 Let's take a listen. He cut. What did he cut? All right, here we go.
 
 [01:32:40] Jenny (recording):  
-Did you hear about that girl in
+Did you hear about that girl in Texas? That Walmart girl.
 
-[01:32:41] Jenny (recording):  
-Texas? That Walmart girl.
+[01:32:45] Roger (recording):  
+Yeah.
 
-[01:32:45] Art Bell:  
-Yeah. Hardly. I'm not. That one's hard to hear. Again, supposedly he's saying he cut. What did he cut? Now these these are only the guesses of the GIS about what's being said. And you're welcome to make your own. But again, what you're listening for is he cut. What did he cut? If you don't think it's that, what do you think it is?
+[01:32:49] Art Bell:  
+Hardly. I'm not. That one's hard to hear. Again, supposedly he's saying he cut. What did he cut? Now these these are only the guesses of the GIS about what's being said. And you're welcome to make your own. But again, what you're listening for is he cut. What did he cut? If you don't think it's that, what do you think it is?
 
 [01:33:16] Jenny (recording):  
 Did you hear about that girl in Texas? That Walmart girl.
 
-[01:33:20] Unknown Speaker 4 (recording):  
-Yeah. Yeah.
+[01:33:20] Roger (recording):  
+Yeah.
+
+[01:33:24] Unknown Speaker 4 (recording):  
+Yeah.
 
 [01:33:27] Art Bell:  
 Okay. Yeah, that seems like that's what it's saying. All right, he cut. What did he cut?
@@ -1729,13 +1732,13 @@ Right.
 All right. So again, no, you're in the bank right now. You're in customer service, and then.
 
 [02:18:34] Barbara McBeath:  
-Then this voice was recorded. It says, " He's been cut open.
+Then this voice was recorded. It says, "He's been cut open."
 
 [02:18:40] Art Bell:  
-He's been cut open. All right. You're in the bank
+He's been cut open. All right.
 
-[02:18:44] Unknown Speaker 11:  
-Right
+[02:18:44] Unknown Speaker 11 (recording):  
+You're in the bank right now. You're in customer service.
 
 [02:18:57] Art Bell:  
 Wait a minute. That's a woman's voice, isn't it?
@@ -1746,8 +1749,8 @@ Yes.
 [02:19:02] Art Bell:  
 Oh, okay. You agree with that? I thought you were saying it was a man's voice. No, it's a woman's voice. He's cut off. Let's one more time.
 
-[02:19:09] Unknown Speaker 4 (recording):  
-You're in the bank. You're in customer service.
+[02:19:09] Unknown Speaker 11 (recording):  
+You're in the bank right now. You're in customer service.
 
 [02:19:15] Unknown Speaker 5 (recording):  
 You enter. You enter. You enter.
@@ -1798,22 +1801,13 @@ All right. Now, this one, I had set the laptop up again to record, and I was act
 Really? Here we go.
 
 [02:21:30] Brendan Cook (recording):  
-Yeah. When you go in that room, that laptop's
-
-[02:21:33] Brendan Cook (recording):  
-Sitting on the shelf, so be careful. The mic's kind of sticking out of that little wooden thing, also.
+Yeah. When you go in that room, that laptop's sitting on the shelf, so be careful. The mic's kind of sticking out of that little wooden thing, also.
 
 [02:21:39] Art Bell:  
 Oh. All right, no question about it. That was a child's voice, and I guess we're going to have to talk about that again. A lot of recordings of children-very disturbing, but but it's what it is.
 
 [02:22:00] Brendan Cook (recording):  
-Yeah, when you go in that room, that laptop sitting on the shelf. So be careful. The mic's kind of sticking out of that little
-
-[02:22:06] Brendan Cook (recording):  
-Wooden thing,
-
-[02:22:14] Brendan Cook (recording):  
-Also.
+Yeah, when you go in that room, that laptop sitting on the shelf. So be careful. The mic's kind of sticking out of that little wooden thing, also.
 
 [02:22:17] Unknown Speaker 5 (recording):  
 I'm
@@ -1861,7 +1855,7 @@ Oh.
 This voice was recorded. It says, "Be careful."
 
 [02:23:59] Brendan Cook:  
-Okay. This another child.
+Okay. This is another child.
 
 [02:24:01] Art Bell:  
 Oh, again! All right.
@@ -1960,13 +1954,16 @@ All right. This one, you're going to hear Brendan say, "All right, let's go on,"
 Meaning, fine for them? Do you think?
 
 [02:28:27] Brendan Cook:  
-I don't
+I don't know.
 
 [02:28:28] Art Bell:  
-Know. Let's play it and see.
+Let's play it and see.
 
-[02:28:30] Unknown Speaker 4 (recording):  
-Right, let's go. Walls.
+[02:28:30] Brendan Cook (recording):  
+Right, let's go.
+
+[02:28:34] Unknown Speaker 4 (recording):  
+Walls.
 
 [02:28:46] Art Bell:  
 Walls. Walls. Huh? I didn't get that out of that at all. It sounded like one word that was being said there.
@@ -1992,7 +1989,7 @@ It will be for us.
 [02:29:05] Art Bell:  
 Really? All right. I'm listening again. We all are. See what you all think.
 
-[02:29:11] Unknown Speaker 4 (recording):  
+[02:29:11] Brendan Cook (recording):  
 All right, let's go.
 
 [02:29:25] Art Bell:  
@@ -2419,20 +2416,32 @@ It just came across so clear to me. But of course, I'm on kind of you know AM ra
 [02:47:56] Art Bell:  
 All right, here. Listen carefully.
 
-[02:47:59] Caller 13 (Laurie):  
-Here, yes.
+[02:47:59] Brendan Cook (recording):  
+Hey, Rog.
 
-[02:47:59] Unknown Speaker 15:  
+[02:47:59] Roger (recording):  
 Yes.
 
-[02:48:00] Unknown Speaker 4 (recording):  
-Say something. Just talk. Hello. Do it again. Hello.
+[02:48:00] Brendan Cook (recording):  
+Say something. Just talk.
 
-[02:48:06] Unknown Speaker 5 (recording):  
+[02:48:02] Roger (recording):  
+Hello.
+
+[02:48:04] Brendan Cook (recording):  
+Do it again.
+
+[02:48:04] Roger (recording):  
+Hello.
+
+[02:48:06] Brendan Cook (recording):  
 Okay.
 
+[02:48:09] Brendan Cook (recording):  
+Thank you.
+
 [02:48:09] Unknown Speaker 4 (recording):  
-Thank you. Okay. Okay.
+Okay. Okay.
 
 [02:48:18] Caller 13 (Laurie):  
 That sounded a bit different that time because I'm on the phone, I guess.
@@ -2551,7 +2560,7 @@ Oh yeah, we've we've definitely heard of that, and you know I really think that 
 [02:52:02] Art Bell:  
 That the location retains. Well, is there any way of going back to find out if there ever was a bathtub in that room, a pool in that room, some something?
 
-[02:52:12] Unknown Speaker 16:  
+[02:52:12] Unknown Speaker 15:  
 I'm researching that now.
 
 [02:52:14] Art Bell:  
