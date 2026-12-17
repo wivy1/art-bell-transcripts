@@ -425,10 +425,16 @@ It's four eight zero six zero nine ninety one twenty.
 That's your home phone number?
 
 [00:34:54] Peter Gersten:  
-Well, it's the cause office. Let's put it that way. The phone's in the office.
+Well, it's the CAUS office. Let's put it that way. The phone's in the office.
 
 [00:34:58] Art Bell:  
-Okay, R. J. Reynolds. Call 480-609-9120. Peter, thank you for being on the air with me tonight. Anytime, officer. It has been a pleasure. And when we get R. J. Reynolds, I beg him to come on the show and explain this ad. I will immediately call you and we will interview them together.
+Okay, R. J. Reynolds. Call 480-609-9120. Peter, thank you for being on the air with me tonight.
+
+[00:35:12] Peter Gersten:  
+Anytime, Arthur.
+
+[00:35:13] Art Bell:  
+It has been a pleasure. And when we get R. J. Reynolds, I beg him to come on the show and explain this ad. I will immediately call you and we will interview them together.
 
 [00:35:24] Peter Gersten:  
 Great. And you put in a good word with Phil for me, won't you?
@@ -1178,7 +1184,7 @@ Two one two seven.
 And they can on the web. They can look it up. We're about forty to forty five weeks out of the year. We're in a different church, different state each week, and people can look and see where we're going to be, and maybe come out and see us, or give us a call, or email, or whatever, and see a lot of the evidence that's out there.
 
 [01:29:22] Art Bell:  
-Did you remember Brother Love's Traveling and Salvation Show when I played that?
+Did you remember Brother Love's Traveling Salvation Show when I played that?
 
 [01:29:25] Steve Grohman:  
 I did.
@@ -1199,7 +1205,7 @@ Okay.
 I may seem a bit sporadic. In the King James version, it states that in the beginning, God created heaven and earth. Each of us cannot be gotten through space travel, et cetera, et cetera. But you must be born again. I know I'm a little bit dogmatic by saying this, but do you agree that the New Jerusalem is coming down from heaven to earth?
 
 [01:30:04] Art Bell:  
-By the way, let me only just stop you long enough to say yes. You are an example of what I've been complaining about on my telephone lines now for days. There's a kind of a crackle with your voice.
+By the way, let me only just stop you long enough to say you are an example of what I've been complaining about on my telephone lines now for days. There's a kind of a crackle with your voice.
 
 [01:30:14] Caller 1 (Ed):  
 I'll talk a little bit louder.
@@ -1409,7 +1415,7 @@ That's right. You're going to have a lot of messages. All right.
 We have a lot of resource materials that can help folks, you know, scoffers and believers, either way. And
 
 [01:42:52] Art Bell:  
-Now I'm not a scientist, but I know a lot of scientists, and I would what I would like to do is perhaps arrange a show with scientists of some sort and yourself.
+Now I'm not a scientist, but I know a lot of scientists, and what I would like to do is perhaps arrange a show with scientists of some sort and yourself.
 
 [01:43:02] Steve Grohman:  
 That would be fun.
@@ -2042,7 +2048,7 @@ What kind of antenna?
 A fixed shortwave listening antenna that where I don't have to string a long wire or dipole.
 
 [02:11:16] Art Bell:  
-Yes, there are several very good ones on the market. They're generally expensive. The disadvantage or downside to an amplified antenna is that you get a much much higher noise level than you would otherwise. But it does allow you to hear things that you would not hear otherwise. So if you live in an apartment or something, yes, Bob Crane has some really good amplified antennas that work really well.
+Yes, there are several very good ones on the market. They're generally expensive. The disadvantage or downside to an amplified antenna is that you get a much much higher noise level than you would otherwise. But it does allow you to hear things that you would not hear otherwise. So if you live in an apartment or something, yes, Bob Crane has some really good amplified antennas that will work really well.
 
 [02:11:39] Caller 10 (Ed):  
 Does he?
