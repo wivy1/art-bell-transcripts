@@ -1896,17 +1896,17 @@ I am convinced that we are undergoing a change. I realize that anything in any g
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at seven zero two- 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:27:08] Art Bell:  
-Tally Ho from the High Desert, from Green Marie in San Francisco, a KSFO-er. I read something yesterday that floored me. Every time you throw away one of those musical birthday cards, you know the ones, you're getting rid of more computer technology than existed on the entire Earth in 1949.
+Tally Ho from the High Desert, from Bryn Marie in San Francisco, a KSFO-er. "I read something yesterday that floored me. Every time you throw away one of those musical birthday cards, you know the ones, you're getting rid of more computer technology than existed on the entire Earth in 1949.
 
-Speaking of technology, my darling Twinkle Toes of a husband broke the remote control to our VCR last week. So this week John went out and bought one of those smart universal remotes. I've been having a lot of fun finding out how smart those things are. Earlier tonight, the scene here was interesting when John would turn up the volume on the stereo receiver, with the receiver remote sitting over on the desk. That's where he was working, and bit by bit throughout the evening, I sneaked the volume back down again with a new remote. He caught me though. I remember when Pong was fascinating. What do you imagine for the next twenty years?
+Speaking of technology, my darling Twinkle Toes of a husband broke the remote control to our VCR last week. So this week John went out and bought one of those smart universal remotes. I've been having a lot of fun finding out how smart those things are. Earlier tonight, the scene here was interesting when John would turn up the volume on the stereo receiver, with the receiver remote sitting over on the desk. That's where he was working, and bit by bit throughout the evening, I sneaked the volume back down again with a new remote. He caught me though. I remember when Pong was fascinating. What do you imagine for the next twenty years?"
 
 Well, I'll tell you, it's hard.
 
-Mr. Bell, I tried calling you all night. I could not get through. Please fax me your BBS number at such and such. Well, I can't do that. I will give you the bulletin board number. It has the Roswell photographs on it, and it's got Max the incredible crystal skull. And that number is area code seven o two seven two seven one seven zero nine. Seven o two seven two seven one seven zero nine.
+"Mr. Bell, I tried calling you all night. I could not get through. Please fax me your BBS number at such and such." Well, I can't do that. I will give you the bulletin board number. It has the Roswell photographs on it, and it's got Max the incredible crystal skull. And that number is area code 702-727-1709. 702-727-1709.
 
 Art Bell and guests. Very interesting. Doc Democrat is due to be very disappointed eventually. The German fellow's first statements are painfully accurate. Great show, Dave from Redwood City.
 
-East of the Rockies. You're on the air. Good morning.
+East of the Rockies, you're on the air. Good morning.
 
 [02:29:11] Caller 18 (Libertarian Nationalist):  
 Good morning, Art, Libertarian Nationalist, Aurora, Colorado.
