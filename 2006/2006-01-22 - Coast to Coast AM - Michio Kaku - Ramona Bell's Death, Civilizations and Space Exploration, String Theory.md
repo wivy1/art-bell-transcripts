@@ -81,7 +81,7 @@ Ah, recap for me. It would be your position, then, Professor, that everything th
 Well, that is sort of the essence of the anthropic principle, which is gaining a lot of credibility among string theorists, for example. Which simply says that perhaps the universe was tuned, tuned very precisely, to make us possible. Now, when I was a kid in second grade, my second grade teacher told me that God so loved the earth that He put the earth just right from the sun, not too close, not too far.
 
 [00:49:20] Art Bell:  
-Right,
+Right.
 
 [00:49:20] Michio Kaku:  
 If the earth were too close, the oceans would have boiled. If the earth were too far, the oceans would have frozen. Well, I was quite shocked being in second grade because that was the first time I'd ever heard of this principle, that life is just right to make us all possible. The Earth, the formation of the Sun, the solar system is tuned just right to make life possible.
@@ -99,16 +99,16 @@ Yes.
 The nuclear force, the electromagnetic force, the gravitational force, all of them are just right to make life possible.
 
 [00:50:17] Art Bell:  
-Tuned by intelligence, professor, or tuned by winning the lottery, the cosmic lottery, and everything-
+Tuned by intelligence, professor, or tuned by winning the lottery, the cosmic lottery, and everything -
 
 [00:50:24] Michio Kaku:  
 That's the whole ball of wax, isn't it? Either there is a God who loved our universe so much that He put our universe just right so that we have mild temperatures and a universe that is long enough to create DNA and so on and so forth, or there are other universes, or there are dead universes where the sun never ignited, or universes where the stars burn out very rapidly, universes where the universe expands so rapidly that everything gets cold, or universes where the universe collapses to a big crunch, everything dies in fire. So, in my book, Parallel Worlds, I lay out the fact that in string theory, the theory that I work on, we have a problem that we have many solutions of string theory. All of them seem to be self-consistent mathematically, and so we have this problem. Perhaps the way to choose our universe is that our universe is the only one that allows for life. All the other ones are dead universes, universes that consist of lightning bolts, universes that consist of photons, light beams, but no DNA, no living matter. So, in other words, our universe could be quite special among all possible universes. We now believe in something called a multiverse. A multiverse is an ocean of parallel universes. Think of soap bubbles.
 
 [00:51:52] Art Bell:  
-All right, but again, Professor, back to the question that you agreed was the whole ball of wax. And I'm-I guess I just want to know what you believe. Do you? Is it your belief that everything, in fact, is so perfect because it had to be because we won the cosmic lottery? Do you believe that, or do you believe that there is a God's hand in the formation of everything that is admittedly so perfect?
+All right, but again, Professor, back to the question that you agreed was the whole ball of wax. And I'm - I guess I just want to know what you believe. Do you? Is it your belief that everything, in fact, is so perfect because it had to be because we won the cosmic lottery? Do you believe that, or do you believe that there is a God's hand in the formation of everything that is admittedly so perfect?
 
 [00:52:20] Michio Kaku:  
-Well, right now I'm an agnostic on that question, but I kind of lean toward the idea of a cosmic lottery. That
+Well, right now I'm an agnostic on that question, but I kind of lean toward the idea of a cosmic lottery. That -
 
 [00:52:30] Art Bell:  
 I had a feeling.
@@ -120,7 +120,7 @@ The universe is tuned very precisely. Didn't have to be this way. The universe c
 Well, you keep using that word, and the implication of that word is that there was a hand doing the tuning.
 
 [00:53:03] Michio Kaku:  
-Well,
+Well -
 
 [00:53:04] Art Bell:  
 But that isn't what you believe, is it? You seem to believe the cosmic lottery theory that it just all turned out right, and therefore here we are.
@@ -129,7 +129,7 @@ But that isn't what you believe, is it? You seem to believe the cosmic lottery t
 That's right, because if it didn't turn out right, we wouldn't be here to talk about it to begin with. There may be dead universes, universes consisting of dead matter and no life. However, if this theory is correct, it also means that there are other universes that are just like ours, except for one cosmic tiny difference, one cosmic ray that separates us from another universe. If a cosmic ray went through Hitler's mother, for example, then Hitler may never have been born. The mother may have had a miscarriage. It only takes one cosmic ray to create a miscarriage. Or what happens if that cosmic ray went through Churchill's mother?
 
 [00:53:53] Art Bell:  
-How convinced are you? How convinced are you there are other universes where there are subtle but important differences in the way we the way the world is proceeding?
+How convinced are you? How convinced are you there are other universes where there are subtle but important differences in the way we - the way the world is proceeding?
 
 [00:54:06] Michio Kaku:  
 Well, this gets us into what is called many worlds, many worlds theory in quantum theory, which of course is the architecture for all of our existence. All of electronics is made possible by the quantum theory. In the quantum theory, we have this bizarre paradox that cats can be dead and alive simultaneously, both dead and alive simultaneously.
@@ -225,7 +225,7 @@ Here, but wouldn't you also have that the moment you left the atmosphere? I mean
 That's right. You could put this satellite pretty much on any platform up there, out of space. But the Kepler is one that specifically designed, specifically designed to scan 100,000 stars, and hopefully it'll get about 600 Earth-like planets identified in outer space.
 
 [00:59:27] Art Bell:  
-God, that would be exciting,
+God, that would be exciting.
 
 [00:59:28] Michio Kaku:  
 And that'll cause an existential shock when people look up at the night sky and feel very romantic and feel very cosmic, realizing that here, here, over there, over here, over here, all of them may have twins, virtual twins of the Earth, perhaps with liquid oceans because they are in the Goldilocks zone, which is just right to have liquid water. Liquid water, in turn, is the universal solvent in which DNA gets off the ground, and so we may have an existential shock realizing that there are twins, and that when we look in the sky at night, somebody else could be looking back at us.
@@ -237,10 +237,10 @@ Well, I'm not going to be shocked at all. But there are a lot of people who thin
 Yeah, I don't believe that. If you have a bunch of ants in the country, and they're trying to observe workers building a ten lane super highway next door.
 
 [01:00:51] Art Bell:  
-Yes,
+Yes.
 
 [01:00:51] Michio Kaku:  
-The ants wouldn't have the foggiest clue as to which frequencies, with modes by which to analyze the presence of workers working right next to their ant hill.
+The ants wouldn't have the foggiest clue as to which frequencies, what modes by which to analyze the presence of workers working right next to their anthill.
 
 [01:01:03] Art Bell:  
 Well, SETI says, "Look, it'll be near hydrogen. That's a marker."
@@ -255,7 +255,7 @@ Well, sure, but still, isn't it a logical assumption for them to be making that 
 I think it's logical for a primitive civilization like ours to look that way.
 
 [01:01:51] Art Bell:  
-Really,
+Really?
 
 [01:01:52] Michio Kaku:  
 I think it's quite logical. But I think an advanced civilization would just have a big laugh, thinking that oh my God, they're so primitive they have to communicate at the hydrogen frequencies.
@@ -309,7 +309,7 @@ Oh, but I'm not giggling. I doubt many are giggling about this. It's almost like
 Oh yeah, definitely, it's up there, Marka. One of the biggest turning points, since we left the forest, but you know, you talk to a person in Congress, and they're just gonna, you know, their eyes are gonna glaze over, which is you know very sad. The SETI budget, if anything, you know, they depend on handouts, handouts. So of course they haven't found anything yet. I mean, their budget is so limited, and you know, as I also mentioned, any intelligent species is going to change the frequencies, spread their signal out over many frequencies. You know, the universe is quite noisy, and they would have spread signal technology, whereby they would spread the signal over many frequencies.
 
 [01:04:24] Art Bell:  
-Sure,
+Sure.
 
 [01:04:24] Michio Kaku:  
 And then assemble it, reassemble it at the other end, and that's what your email does. Your email is split into many pieces. It is reassembled at the other end.
@@ -345,13 +345,13 @@ Okay, you've described many times different forms of civilization. One, two, thr
 We're type zero.
 
 [01:05:56] Art Bell:  
-Okay, type zero. So, is it or is it not reasonable? I mean, you've already sort of jumped to the proposition that there probably are many instances of life out there. Isn't it probable they would, some of them certainly, be ahead of us and a type one or two, even?
+Okay, type zero. So, is it or is it not reasonable? I mean, you've already sort of jumped to the proposition that there probably are many instances of life out there. Isn't it probable they would, some of them certainly, be ahead of us and a Type One or two, even?
 
 [01:06:15] Michio Kaku:  
-Well, I think the chances are that they're not going to be exactly at our level, like in Star Trek, for example. All civilizations are within about a hundred years of each other. The probability of that happening is astronomically small.
+Well, I think the chances are that they're not going to be exactly at our level, like in Star Trek, for example. All civilizations are within about 100 years of each other. The probability of that happening is astronomically small.
 
 [01:06:30] Art Bell:  
-Well, except for Q,
+Well, except for Q.
 
 [01:06:32] Michio Kaku:  
 They're almost exactly technologically advanced.
@@ -360,16 +360,16 @@ They're almost exactly technologically advanced.
 Well, don't forget Q. You can't throw out Q.
 
 [01:06:38] Michio Kaku:  
-Yeah. Well, Q would be type four, I think.
+Yeah. Well, Q would be Type Four, I think.
 
 [01:06:39] Art Bell:  
-Right. He's way out there. So they-they did. I mean, not everything was within a hundred years of them, but for the most part, you're correct.
+Right. He's way out there. So they did. I mean, not everything was within 100 years of them, but for the most part, you're correct.
 
 [01:06:48] Michio Kaku:  
 Yeah, the only thing separating these species is a cloaking device. Otherwise, they're all identical.
 
 [01:06:53] Art Bell:  
-Yes,
+Yes.
 
 [01:06:54] Michio Kaku:  
 They all have different nose makeup.
@@ -384,13 +384,13 @@ That are separated by millions of years in technology.
 Certainly, certainly, but some of them with quite a bit of technology, probably more than ours, as many with less than ours, as just as many more than ours, and some of them much more than ours. And so, I guess I'm working up to this kind of question. We see so much in our skies. Do you give a little bit of credence to the possibility that, well, yes, they're out there, and yes, they're monitoring us for some reason?
 
 [01:07:30] Michio Kaku:  
-Well, you can't dismiss it. I've looked at a lot of UFO stuff. People email me stuff. Oh, and by the way, I should mention that my website contains my email address. It's `mkaku.org`, `m-k-a-k-u.org`, and we're also setting up a online journal. My webmaster Corey is setting up an online journal where people can subscribe and get the very latest information about these kinds of things.
+Well, you can't dismiss it. I've looked at a lot of UFO stuff. People email me stuff. Oh, and by the way, I should mention that my website contains my email address. It's `mkaku.org`, m k a k u dot org, and we're also setting up a online journal. My webmaster Corey is setting up an online journal where people can subscribe and get the very latest information about these kinds of things.
 
 [01:07:58] Art Bell:  
-Okay. So anyway,
+Okay.
 
 [01:07:59] Michio Kaku:  
-It is certainly possible that an intelligent species could be monitoring us, and it's certainly you know you can't. There's nothing in the laws of physics that says that it's impossible that we're being observed.
+So anyway, it is certainly possible that an intelligent species could be monitoring us, and it's certainly, you know, you can't - There's nothing in the laws of physics that says that it's impossible that we're being observed.
 
 [01:08:09] Art Bell:  
 All right. Well, then here's a kind of a casual observation for you: modern ufology really began about when we exploded the atomic bomb. Now that could be, of course, just simple, pure coincidence. But I don't much believe in coincidences of that magnitude, particularly. And gee, we exploded an atomic bomb, and then we started seeing these things. So, sound logical?
@@ -477,10 +477,10 @@ I'll say.
 A Type One civilization, by definition, utilizes all the light coming from the sun. And if you think about it, we're about 100, 200 years away from being able to produce energy on that scale-that is, the scale of all the light that hits your planet. And so, on that scale, Carl Sagan calculated we're about a 0.7.
 
 [01:16:21] Art Bell:  
-Acknowledging that English is used by flight controllers, you know, all aircraft are directed in English all around the world. A given. However, Rob in Atlanta, Georgia, says, "I, you know, I agree with most of what Dr. Kaku says, except English being the dominant language a hundred years hence. In fact, all indications point now to some form of Chinese," and you know that's pretty powerful stuff. What do you think, Professor?
+Acknowledging that English is used by flight controllers, you know, all aircraft are directed in English all around the world. A given. However, Rob in Atlanta, Georgia, says, "I, you know, I agree with most of what Dr. Kaku says, except English being the dominant language 100 years hence. In fact, all indications point now to some form of Chinese," and you know that's pretty powerful stuff. What do you think, Professor?
 
 [01:16:55] Michio Kaku:  
-Well, I think that we are fairly close to becoming a Type One civilization within about a hundred years, but already English is the number one second language on the planet Earth. All elites, business elites, entertainment elites, scientific elites around the world speak English. And I think the momentum is pretty much unstoppable now.
+Well, I think that we are fairly close to becoming a Type One civilization within about 100 years, but already English is the number one second language on the planet Earth. All elites, business elites, entertainment elites, scientific elites around the world speak English. And I think the momentum is pretty much unstoppable now.
 
 [01:17:19] Art Bell:  
 Even by the Chinese, who are-you've got to admit-they're going to be-they're probably going to pass us some time inevitably. I was in China, and I was terribly alarmed by what I saw. The pace going on over there is frightening, and they're going to be big.
@@ -492,16 +492,16 @@ Well, I think by mid-century and later, there'll probably be two and a half supe
 Think so?
 
 [01:17:46] Michio Kaku:  
-The United States, China, and perhaps India. But you realize that even though China has access to vast resources and human resources, you know, in its people,
+The United States, China, and perhaps India. But you realize that even though China has access to vast resources and human resources, you know, in its people -
 
 [01:17:58] Art Bell:  
-Yes,
+Yes.
 
 [01:17:58] Michio Kaku:  
-That it has problems. First of all, innovation. Innovation in the West is much more prized. Creativity, being the maverick,
+That it has problems. First of all, innovation. Innovation in the West is much more prized. Creativity, being the maverick -
 
 [01:18:09] Art Bell:  
-True,
+True.
 
 [01:18:10] Michio Kaku:  
 Is much more prized than in Asian cultures. In Asian cultures, they have the expression, "The nail that sticks out gets hammered down."
@@ -537,10 +537,10 @@ Well, yes.
 Now we see the fact that its population is aging very rapidly, and that young people, a lot of them are punk rockers, and a lot of them are just as silly as American youth.
 
 [01:20:11] Art Bell:  
-Yes,
+Yes.
 
 [01:20:11] Michio Kaku:  
-And I think in China it'll take another.
+And I think in China it'll take another -
 
 [01:20:13] Art Bell:  
 Yeah, but that's making my point. In other words, that change is well underway in Japan, and yeah, China's ruled by an iron hand right now. But those changes are inevitable.
@@ -555,7 +555,7 @@ You bet.
 Tapered off.
 
 [01:20:36] Art Bell:  
-Well,
+Well -
 
 [01:20:36] Michio Kaku:  
 Gradually tapered. People got, you know, people became middle class, demanded more consumer goods, and the rate of economic growth began to slow down. Same thing will happen in China. Its rate of economic growth will also gradually slow down.
@@ -585,10 +585,10 @@ Oh, God! You hear terrible stories about little girls being drowned like puppies
 Oh, yeah, and so there are a lot of structural problems. So, of course, in the United States, it's always hysteria always sells newspapers, right? So, people want to get into this hysterical mode. But Japan did not take over the world 15 years ago.
 
 [01:21:41] Art Bell:  
-True,
+True.
 
 [01:21:41] Michio Kaku:  
-And I think that as long as the West maintains its competitive, innovative, creative spirit. That'll be the engine of prosperity.
+And I think that as long as the West maintains its competitive, innovative, creative spirit, that'll be the engine of prosperity.
 
 [01:21:52] Art Bell:  
 Well, you're certainly bullish on America. I'm glad to hear that.
@@ -633,13 +633,13 @@ I guess it is. Yeah.
 We attract these people from around the world. They are innovative. They're not welcome in their home country because they are considered oddballs in their country, but in this country they're called geniuses, and so we prize them. And you know these people start entire industries. These people don't take away jobs from American citizens. They create entire industries.
 
 [01:24:37] Art Bell:  
-Well,
+Well -
 
 [01:24:37] Michio Kaku:  
-They're the engine.
+They're the engine -
 
 [01:24:38] Art Bell:  
-They're-
+They're -
 
 [01:24:38] Michio Kaku:  
 Of high tech.
@@ -651,7 +651,7 @@ There is a fear, and I do know that a lot of ideas, inventions, and new things c
 Producing in the sense of producing like steel and things? We're entering a post-industrial society where value is more and more intellectual capital rather than commodity capital, and nations that stick with commodity capital that produce agricultural products and steel and tin, commodity prices have been dropping for 150 years, and that's not where wealth of the future is going to be. Those nations that have quote lots of factories and produce lots of things, yeah, they'll have an industrial revolution. They have their first industrial revolution, but they're not going to be competitive in the future because it's intellectual capital that's going to be worth a lot.
 
 [01:25:57] Art Bell:  
-So, in other words, you're saying we'll win by being smarter,
+So, in other words, you're saying we'll win by being smarter?
 
 [01:26:01] Michio Kaku:  
 Smarter and more creative. You realize that Hollywood is this tremendous intellectual capital engine. The internet, web designers, all that is creative intellectual capital. Intellectual capital is not just being a software programmer at some high tech firm.
@@ -669,7 +669,7 @@ And you think that there's an economic model that makes all of this work and mak
 Well, you know, I do a lot of traveling, and when I go into Europe, all the people in Europe are envious, just tremendously envious of the United States because it is this creative engine. Now, in the United States, we like to bellyache. Everyone bellyaches in the United States until you go overseas, and when you go overseas, you realize that most people think of the United States as this creative juggernaut.
 
 [01:27:32] Art Bell:  
-Well,
+Well -
 
 [01:27:32] Michio Kaku:  
 That all the software, all the Hollywood movies, all the songs.
@@ -681,10 +681,16 @@ Yeah. Oh, yeah.
 Everything comes from here.
 
 [01:27:38] Art Bell:  
-Oh, in fact, in Japan, for example, all of their advertisements on television and billboards include English words, Professor. They are fascinated, absolutely fascinated with America, and it's almost some sort of compulsion. It's a high-class thing in Japan to include English words in advertisements. I mean, that's they do look at us that way.
+Oh, in fact, in Japan, for example, all of their advertisements on television and billboards include English words, Professor. They are fascinated, absolutely fascinated with America, and it's almost some sort of compulsion. It's a high-class thing in Japan to include English words in advertisements. I mean, that's - they do look at us that way.
 
 [01:28:06] Michio Kaku:  
-That's right, and that's another reason for believing that English will be the type one language. Because if you're in China, what language do the educated people in China speak? English. If you're Tibetan, Mongolian, Japanese, Thai, Cambodian, you have a conference in China. What language do they speak? English. You realize that when I go to Europe and there's French, German, Italians in the audience, what language do we speak to each other? English. English. In Asia, if you're Cambodian, Vietnamese, and Thai, and you get together, what language do you speak in? English. It's in some sense it already is the type one language. Okay. And all the elites already speak it, and in the future we'll have even the middle class of these countries speak English.
+That's right, and that's another reason for believing that English will be the Type One language. Because if you're in China, what language do the educated people in China speak? English. If you're Tibetan, Mongolian, Japanese, Thai, Cambodian, you have a conference in China. What language do they speak? English. You realize that when I go to Europe and there's French, German, Italians in the audience, what language do we speak to each other?
+
+[01:28:36] Art Bell:  
+English.
+
+[01:28:36] Michio Kaku:  
+English. In Asia, if you're Cambodian, Vietnamese, and Thai, and you get together, what language do you speak in? English. It's - in some sense it already is the Type One language. Okay. And all the elites already speak it, and in the future we'll have even the middle class of these countries speak English.
 
 [01:28:55] Art Bell:  
 All right. Let's switch subjects for a second. You believe in string theory?
@@ -702,7 +708,7 @@ Oh, right. Larry's a friend of mine.
 Is he?
 
 [01:29:10] Michio Kaku:  
-Yeah, I've had him on my radio show, and
+Yeah, I've had him on my radio show, and -
 
 [01:29:13] Art Bell:  
 Even after some of what he said about string theory?
@@ -744,10 +750,10 @@ He's an outsider. Okay, now we live in a free country, so outsiders are you know
 Why do you think he has this attitude about string theory? I mean, it must be based on something.
 
 [01:31:41] Michio Kaku:  
-Well, what happens is every ten years in string theory, there is a revolution as we peel away one more layer to get to the essence of what's happening. String theory is evolving backwards, but after about ten years, you know, the well runs dry before the next big revolution, and then you have people, you know, harping that, you know, gee, you know, we don't have any more big revolutions anymore. I mean, what have you done for me lately?
+Well, what happens is every 10 years in string theory, there is a revolution as we peel away one more layer to get to the essence of what's happening. String theory is evolving backwards, but after about 10 years, you know, the well runs dry before the next big revolution, and then you have people, you know, harping that, you know, gee, you know, we don't have any more big revolutions anymore. I mean, what have you done for me lately?
 
 [01:32:06] Art Bell:  
-Yeah,
+Yeah.
 
 [01:32:07] Michio Kaku:  
 You know, it's human nature. It's human nature to say that well, you had your glory days, but what have you done for me recently? Right, and again, we've every ten years or so we've had these monumental sea changes in our understanding of string theory because it's evolving backwards. We discovered it by accident in 1968, totally by accident. We were not meant to see this theory really for another hundred years.
@@ -786,7 +792,7 @@ Well, the only consistent theory of sparticles is string theory.
 And I read from his book in the first part of the program, at least the beginning of his guest appearance, and it's fascinating. I mean, if you want a good book to read, I'm an avid reader. Parallel Worlds: A Journey Through Creation, Either Dimensions, Higher Dimensions, rather, and the Future of the Cosmos is a total must. You're absolutely going to love it. That's all there is to it. Now, if you hear some meows in the background, the two newest members of the Bell household, both of them kittens, don't like having the door closed at all. So that will be the sound you hear in the background. Hopefully, it won't penetrate. But they are out there making their case. God, you know, I hope string theory is real. I really hope you're right, Professor, because string theory allows, in some instances, for time travel. And boy, I'm a big fan of time travel. Maybe bigger now than ever. And anyway, so I hope you're right. I really hope you're right. But suppose this collider does its thing, and string theory gets blown out of the water. I mean, there's some sort of conclusive thing that really does blow it out of the water. I mean, you're kind of tied to string theory. How would you take it, professor?
 
 [01:36:54] Michio Kaku:  
-Well, first of all, I don't think that's going to happen. But if there is a piece of evidence that is totally inconsistent with string theory,
+Well, first of all, I don't think that's going to happen. But if there is a piece of evidence that is totally inconsistent with string theory -
 
 [01:37:03] Art Bell:  
 Right?
@@ -813,7 +819,7 @@ Yes.
 But string theory predicts a multiverse, millions and millions of parallel worlds. That's why that's the title of my book, Parallel Worlds. If we have this multiverse of universes, and like I said, if the Large Hadron Collider comes out with data that doesn't fit one bubble, then perhaps, well, we don't live in that bubble. We live in this other bubble there. So this, of course, drives Larry Krauss crazy.
 
 [01:38:50] Art Bell:  
-Because you could just say, well, okay, these laws don't apply in this bubble. Doesn't mean they don't apply elsewhere. And
+Because you could just say, well, okay, these laws don't apply in this bubble. Doesn't mean they don't apply elsewhere. And -
 
 [01:38:57] Michio Kaku:  
 Right, and our universe just happens to be this other bubble. Sorry about that. Right now, this, in some sense, means that string theory does not have that much predictive power because, in some sense, it predicts all universes, and this, of course, drives Larry Krauss crazy. My attitude is different. My attitude is that we haven't found the final version of the theory. The theory was discovered by accident, and when we find the final version of this theory, this one-inch equation that gets you all of string theory, then we'll be able to settle the question once and for all of all these bubbles: which one is our bubble? Which one is our home?
@@ -822,7 +828,7 @@ Right, and our universe just happens to be this other bubble. Sorry about that. 
 I can understand why Mr. Krauss goes nuts on this one because he can't win.
 
 [01:39:39] Michio Kaku:  
-He can't win, and on the other hand, it is a weakness of string theory that it doesn't have the predictive power that we once thought it-
+He can't win, and on the other hand, it is a weakness of string theory that it doesn't have the predictive power that we once thought it -
 
 [01:39:45] Art Bell:  
 Yes, you said it was discovered by accident. There must be a story there. How was it discovered?
@@ -846,7 +852,7 @@ Well, in reality, it's never done that way. Just a lot of accidents.
 Go back for a moment and explain to me. You just said several things that I don't understand. What was discovered, please?
 
 [01:40:32] Michio Kaku:  
-A formula, a pure mathematical formula
+A formula, a pure mathematical formula -
 
 [01:40:35] Art Bell:  
 That explained?
@@ -867,7 +873,7 @@ My bad.
 And you know, people at that point had to discover what was making it vibrate and how what happens when these strings collide. In fact, my PhD thesis was to calculate all the possible interaction of these colliding strings when they collide and form all sorts of different kinds of bizarre diagrams. That was my PhD thesis to catalog all these things. And then we needed an equation one inch long that summarizes the entire theory, and that's string field theory. That's what I did.
 
 [01:42:46] Art Bell:  
-Okay, so everything is vibrating. Everything-the desk, the chair, the floor, the earth, us-everything. Everything.
+Okay, so everything is vibrating. Everything - the desk, the chair, the floor, the earth, us - everything. Everything.
 
 [01:42:57] Michio Kaku:  
 Everything is based on music. That's correct.
@@ -924,10 +930,10 @@ It's taken everybody by surprise. Like I said, we were not supposed to see this 
 Is there some of string theory that would suggest that perhaps before contact with another dimension or anything else, there will be something in string theory that will allow some crude beginning form of communication?
 
 [01:46:37] Michio Kaku:  
-Communication. Yes, communication.
+Communication?
 
 [01:46:40] Art Bell:  
-For example, with another dimension, communication using some science within string theory. To in other words, if time travel is possible, if there are multiverses, if there are other universes out there, who's to say we might not be able to contact them?
+Yes, communication, for example, with another dimension, communication using some science within string theory. To - in other words, if time travel is possible, if there are multiverses, if there are other universes out there, who's to say we might not be able to contact them?
 
 [01:46:58] Michio Kaku:  
 Well, the first signal that we may get from another dimension may come from the next generation of microwave satellites. We have a satellite up there called the WMAP, which is revolutionizing all of cosmology. It picks up the echo of the Big Bang itself. We have essentially baby pictures of the Big Bang.
@@ -939,7 +945,7 @@ Yes, I think the first chapter is something about baby pictures, right? Baby pic
 That's right. We have gorgeous photographs of the infant universe.
 
 [01:47:31] Art Bell:  
-How sure are we that?
+How sure are we that -
 
 [01:47:33] Michio Kaku:  
 Thousands of years of age.
@@ -987,7 +993,7 @@ Wow.
 We hope to pick up the signs of an umbilical cord. The umbilical cord, perhaps that connected our bubble universe to perhaps a parent bubble universe, and the radiation should give us the first signal from another dimension. That if our universe was created in this fashion, you know, one soap bubble peeling off another soap bubble.
 
 [01:49:44] Art Bell:  
-Yes,
+Yes.
 
 [01:49:45] Michio Kaku:  
 The radiation has certain predicted frequency. LISA should be able to get this frequency and check it against the data and rule in or out some theories. String theory makes some predictions about what this frequency should look like because the universe came from a parent universe.
@@ -996,7 +1002,7 @@ The radiation has certain predicted frequency. LISA should be able to get this f
 Well, that's really astounding.
 
 [01:50:08] Michio Kaku:  
-And this again, within you know five six seven years, depending upon when they finally get the satellite launched, measurable results that should tell us about the pre Big Bang universe.
+And this again, within, you know, five, six, seven years, depending upon when they finally get the satellite launched, measurable results that should tell us about the pre-Big Bang universe.
 
 [01:50:21] Art Bell:  
 Professor, would there be any paradoxical problems at all in communicating with another universe? Are there? Is there anything within string theory that says, "Look, there's a paradox here that isn't going to allow it to happen"?
@@ -1005,7 +1011,7 @@ Professor, would there be any paradoxical problems at all in communicating with 
 Well, in the end of my book, Parallel Worlds, I speculate, and I say this is strict speculation now, about what an advanced civilization will do as our universe dies. Our universe is dying; it's accelerating out of control.
 
 [01:50:53] Art Bell:  
-It's an extremely depressing chapter in your book,
+It's an extremely depressing chapter in your book.
 
 [01:50:56] Michio Kaku:  
 But it ends on a very uplifting note.
@@ -1020,7 +1026,7 @@ Yeah, but even you know, even in the 1800s, Charles Darwin realized the laws of 
 Okay, I guess some of the audience might not know what we're talking about, and it's this, folks, that the end will not be necessarily quick unless we bump into a black hole or something. Otherwise, the end will be a very lonely, empty sky with everything having separated us from us at such a distance that we are all alone, and I suppose the sun finally blinks out, and it's a pretty dismal ending, all things considered.
 
 [01:51:52] Michio Kaku:  
-Yes, right. See, the philosophers asked a question: Are we going to end in fire or ice? And we can answer these questions. The Earth will end in fire, because we'll be eaten up by the sun about five billion years from now. The sun will end in ice; it will turn into a small black dwarf star billions of years from now. And the universe, we once debated whether it will end in fire, like a big crunch, or ice, like a big freeze. And all the data indicates that we're headed for a big freeze, much faster than anyone thought. The universe is accelerating; it's not slowing down at all.
+Yes, right. See, the philosophers asked a question: Are we going to end in fire or ice? And we can answer these questions. The Earth will end in fire, because we'll be eaten up by the sun about 5 billion years from now. The sun will end in ice; it will turn into a small black dwarf star billions of years from now. And the universe, we once debated whether it will end in fire, like a big crunch, or ice, like a big freeze. And all the data indicates that we're headed for a big freeze, much faster than anyone thought. The universe is accelerating; it's not slowing down at all.
 
 [01:52:30] Art Bell:  
 Should be concerning us. I take it, you know, personally. I mean, personally.
@@ -1032,19 +1038,19 @@ Yeah, you don't have to take insurance on this. This is going to happen billions
 It does seem that way.
 
 [01:53:09] Michio Kaku:  
-But there's only one escape. If the universe is dying, then the only escape is to leave the universe. In evolution, if the weather changes, either you adapt, change, or die. That's it, folks. I mean, there's no other alternative than that, says evolution. And our universe is getting awfully cold in the future. And at that point, you know, if we're type four, type five, we may have to leave our universe because there's no other choice.
+But there's only one escape. If the universe is dying, then the only escape is to leave the universe. In evolution, if the weather changes, either you adapt, change, or die. That's it, folks. I mean, there's no other alternative than that, says evolution. And our universe is getting awfully cold in the future. And at that point, you know, if we're Type Four, type five, we may have to leave our universe because there's no other choice.
 
 [01:53:39] Art Bell:  
 I'm curious what leaving our universe would entail. Can you even imagine?
 
 [01:53:47] Michio Kaku:  
-Okay, in the last chapter of the book, I give you a hypothetical blueprint of a machine that may be capable. A type three civilization may be able to put together most of it of what it would take to leave a dying universe and to go through hyperspace,
+Okay, in the last chapter of the book, I give you a hypothetical blueprint of a machine that may be capable. A Type Three civilization may be able to put together most of it of what it would take to leave a dying universe and to go through hyperspace.
 
 [01:54:03] Art Bell:  
 And you're saying it would take a machine?
 
 [01:54:06] Michio Kaku:  
-A huge machine, much bigger than the-
+A huge machine, much bigger than the -
 
 [01:54:09] Art Bell:  
 Hold it right there.
@@ -1065,7 +1071,7 @@ Now the machine is designed to reach the Planck energy. The Planck energy is the
 How big?
 
 [01:56:59] Michio Kaku:  
-Well, probably about ten light years across.
+Well, probably about 10 light-years across.
 
 [01:57:03] Art Bell:  
 Oh my God!
@@ -1122,7 +1128,7 @@ Professor, then why isn't it possible that's how we got here? That somebody did 
 Well, it's possible that a neighboring soap bubble next to ours is very old and it is experiencing a de Sitter expansion.
 
 [02:00:31] Art Bell:  
-Yes,
+Yes.
 
 [02:00:31] Michio Kaku:  
 And perhaps they left their universe to go to a warmer one, and we by comparison are much warmer than a universe where all the black holes are blinking out and there's nothing but Hawking radiation left. So it's conceivable that they would probably want to enter our universe, much like our universe, which is, you know, still relatively young.
@@ -1143,13 +1149,13 @@ That's right.
 And that could easily be how we got here, and it would explain an awful lot of things, wouldn't it?
 
 [02:01:20] Michio Kaku:  
-Well, it would. You would have to be at least type three to even begin to create a machine that is several light years across, and you know, preferably type four to have all the energy necessary to play with these things. But again, there's nothing in the laws of physics.
+Well, it would. You would have to be at least Type Three to even begin to create a machine that is several light years across, and you know, preferably Type Four to have all the energy necessary to play with these things. But again, there's nothing in the laws of physics.
 
 [02:01:36] Art Bell:  
 But there are things in the laws of math that say, according I believe to your theory, that there must be type ones, twos, threes, and maybe even fours out there right now.
 
 [02:01:49] Michio Kaku:  
-Right, highly likely that if you have a type zero civilization, you know, getting off the ground, that unless it self destructs, it'll go through this sequence and eventually become type three, and eventually become galactic. In fact, you know, Carl Sagan used to wonder if there was a type three civilization in our backyard, would we be intelligent enough to even know it? And he came to the conclusion: No, we are so stupid in our technology, we wouldn't even be able to know that we're in the middle of a type three civilization.
+Right, highly likely that if you have a type zero civilization, you know, getting off the ground, that unless it self destructs, it'll go through this sequence and eventually become Type Three, and eventually become galactic. In fact, you know, Carl Sagan used to wonder if there was a Type Three civilization in our backyard, would we be intelligent enough to even know it? And he came to the conclusion: No, we are so stupid in our technology, we wouldn't even be able to know that we're in the middle of a Type Three civilization.
 
 [02:02:20] Art Bell:  
 But we could have been seeded.
@@ -1194,13 +1200,13 @@ How much concern do you have that contact? Certainly, our military has a lot of 
 Yeah, it's possible. I mean, you know, if you're ants confronting workers building a ten lane superhighway, your concern is not that you're going to be invaded, not that you're going to be experimented with. Your concern is that you're going to get in the way.
 
 [02:06:52] Art Bell:  
-Yeah,
+Yeah.
 
 [02:06:53] Michio Kaku:  
 You're going to get paved over.
 
 [02:06:54] Art Bell:  
-Yeah,
+Yeah.
 
 [02:06:55] Michio Kaku:  
 That's the big concern that they are so advanced that they just may plow you under and not even know it.
@@ -1239,7 +1245,7 @@ Because by the time you're Type Three, you are immortal. Nothing known to scienc
 Take our women. So here's a question for you, Professor: Is there any rationale for that you could imagine for a civilization to commit suicide?
 
 [02:09:30] Michio Kaku:  
-Yes, there are. I mean,
+Yes, there are. I mean -
 
 [02:09:32] Art Bell:  
 Oh really?
@@ -1254,7 +1260,7 @@ You have learned all there is to learn.
 Yeah, this actually happened in human history in the 1400s. The Chinese assembled the largest fleet known to humanity to sail around the world, and the emperor wanted to know what was out there. This is way before Columbus. The fleet was huge compared to Columbus's fleet. You know, a few decades later, and the fleet brought back you know lions and tigers and elephants, and there are engravings of elephants.
 
 [02:10:16] Art Bell:  
-Yes,
+Yes.
 
 [02:10:16] Michio Kaku:  
 In Beijing as a consequence of this. But the emperor's attitude was, "Is that all?" And as a consequence, he burned the boats, and that's why China was set back 500 years. That's why the West overtook China, in some sense, because they burned the boats. They ceased to be curious about the outside world. They thought that we're number one. In fact, that what does China mean, right? Central country. So they thought they were number one, and therefore there was no need. There was no need to explore the rest of the world, and that's how the West overtook China.
@@ -1269,7 +1275,7 @@ That's conceivable. Again, I don't think it's the most likely avenue. You know, 
 In the end, you're actually a very optimistic person, aren't you?
 
 [02:11:58] Michio Kaku:  
-Well, optimistic in the sense that I think the if life is a crapshoot, then the odds favor an optimistic type three civilization.
+Well, optimistic in the sense that I think the if life is a crapshoot, then the odds favor an optimistic Type Three civilization.
 
 [02:12:20] Art Bell:  
 All right, I've got to do this. I mean, it's ridiculous. I got off track with Professor Kaku, which is easy to do. And so let's roll through these very quickly. We just captured dust from a comet. Now I kind of thought maybe it was dangerous. I guess it's important, and I'm worried that it's dangerous, Professor.
@@ -1293,7 +1299,7 @@ But Halley's comet, the famous Halley's comet.
 Yes.
 
 [02:15:10] Michio Kaku:  
-It's about 20 miles across, about the size of Manhattan. So if Halley's comet were ever to hit the Earth,
+It's about 20 miles across, about the size of Manhattan. So if Halley's Comet were ever to hit the Earth -
 
 [02:15:17] Art Bell:  
 Yes.
@@ -1404,7 +1410,7 @@ I seem to recall something with nuclear materials coming down in Canada, wasn't 
 Cosmos 954 plowed into the northern territories of Canada, spewed out 100 pounds of enriched uranium over several hundred miles.
 
 [02:22:20] Art Bell:  
-Really,
+Really?
 
 [02:22:21] Michio Kaku:  
 And the contamination was enormous. They had to, of course, you know, try to pack the ice so they wouldn't contaminate the surrounding environment with enriched uranium, but if that thing had hit London or Moscow or a populated area, again, that would have been the end of the space program. People would say it's simply too dangerous to put, you know, radioactive materials in space.
@@ -1440,7 +1446,7 @@ Okay. Interest of time here. Stephen Hawking is beginning to back off recent sta
 He made the front page of the New York Times last year when he backed off by saying that black holes will eat up information forever. If you throw the Encyclopedia Britannica into a black hole, that information is gone forever. It's never retrievable again. Well, that violates string theory. String theory is a quantum theory, and as such, the radiation should slowly seep out again. Encoded in the radiation seeping out of a black hole should be the Encyclopedia Britannica's information. So he admitted he was wrong last year.
 
 [02:25:11] Art Bell:  
-I see,
+I see.
 
 [02:25:11] Michio Kaku:  
 And he has at least the guts to admit that. But he's also beginning to back off on the theory of everything. He was one of the early people to push the idea of a theory of everything. Supersymmetry, supergravity, superstrings-all excited his imagination. So he said, "We're nearing the end of physics." So now we have not hit the end of physics, and the naysayers are coming out, and he's beginning to say, "Well, you know, maybe we were premature in saying that you know it's around the corner." But again, my attitude is I have a longer-term perspective. We'd all like to have the theory of everything in our lifetime, but maybe it's not going to happen in our lifetime. But that doesn't mean it doesn't exist. It just means we're not smart enough. The equations are well known and well defined. By the way, I wrote many of them myself. Any young kid listening to this program can read my book, Introduction to Superstrings and M-Theory, learn the equations, and finish off the theory. The theory is unfinished at the present time.
@@ -1449,7 +1455,7 @@ And he has at least the guts to admit that. But he's also beginning to back off 
 And it probably will take a young, brilliant person, wouldn't it?
 
 [02:26:16] Michio Kaku:  
-Maybe listening to this program. Maybe inspired to, you know, get a copy of my book or other books, learn string theory, and finish it once and for all. And then we'll know for sure whether it's a theory of nothing or a theory of everything. So that's it's a decidable question.
+Maybe listening to this program. Maybe inspired to, you know, get a copy of my book or other books, learn string theory, and finish it once and for all. And then we'll know for sure whether it's a theory of nothing or a theory of everything. So that's - it's a decidable question.
 
 [02:26:33] Art Bell:  
 Do we have our current quota of Hawkings? Do we have? Are we producing as many Hawkings and Kakus as we should?
@@ -1479,10 +1485,10 @@ It could happen that way. Like I said, it took about 200 years before black hole
 Well, so on the other hand, somebody could come along, as you mentioned, tomorrow, and suddenly solve it all. And I remember asking you once if we solved it, if we came up with that equation that literally explained everything, it really wouldn't mean all that much in practical terms to us right away, would it?
 
 [02:28:41] Michio Kaku:  
-Right. If you're looking at a chess game, it would take you a while to figure out the rules of chess, right? How pawns move, but that does not mean you're a grandmaster. Once we figure out the chess game of life, the chess game of the Big Bang, the chess game of physics,
+Right. If you're looking at a chess game, it would take you a while to figure out the rules of chess, right? How pawns move, but that does not mean you're a grandmaster. Once we figure out the chess game of life, the chess game of the Big Bang, the chess game of physics -
 
 [02:28:56] Art Bell:  
-Yes,
+Yes.
 
 [02:28:57] Michio Kaku:  
 It doesn't mean that we're grandmasters that will be able to manipulate and create wondrous things. It just means we figure out how pawns move and how kings move and the rules of the game. So that's where we are today. We think we're very close now to figuring out the rules of the game. The game being the universe.
@@ -1497,7 +1503,7 @@ That's right. Go to my website `mkaku.org`, m k a k u dot org, and you know it t
 Congratulations!
 
 [02:29:45] Michio Kaku:  
-So I was my British publisher were just elated that
+So I was - my British publisher were just elated that -
 
 [02:29:50] Art Bell:  
 I'm sure they were.
