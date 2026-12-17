@@ -780,13 +780,10 @@ What kind of breakthrough were you on the verge of?
 The breakthrough we were on the verge of was getting finally published in some scientific journals, and being invited to some more serious. We were invited to conferences before. We were getting invited to more serious conferences and things, and also, things were just coming along where it looked like some other, not grant money necessarily, but some other groups were going to work on trying to replicate our experiments, things like that.
 
 [01:35:57] Art Bell:  
-Okay, so the breakthrough you're talking about is a realization by the mainstream, or at least some part of the mainstream scientific community, that you had something valid, something scientific, fringe of the mainstream, and you're about to get published as well. All,
+Okay, so the breakthrough you're talking about is a realization by the mainstream, or at least some part of the mainstream scientific community, that you had something valid, something scientific, fringe of the mainstream, and you're about to get published as well.
 
-[01:36:15] Bill Sweet:  
-All
-
-[01:36:16] Art Bell:  
-Right, all right then. Look again. Stop me if you don't want to tell, but I. It's almost integral, it seems to me, to the story to understand, and apparently it was explained in suicide notes that were left why the act was done.
+[01:36:15] Art Bell:  
+All right, all right then. Look again. Stop me if you don't want to tell, but I. It's almost integral, it seems to me, to the story to understand, and apparently it was explained in suicide notes that were left why the act was done.
 
 [01:36:31] Bill Sweet:  
 Yes, I have a whole chapter with all the details, and I got everybody to write something down.
