@@ -83,10 +83,10 @@ And the reason it was interesting to me is because I have a young man in Los Ang
 Right.
 
 [00:09:35] Robert Morning Sky:  
-And I thought, well, that's interesting. You know, it's going to be. Let's see what happens today. And wouldn't you know? I mean, what an interesting. I
+And I thought, well, that's interesting. You know, it's going to be. Let's see what happens today. And wouldn't you know? I mean, what an interesting.
 
 [00:09:45] Art Bell:  
-Got a lot of calls about six six six on that day. So you're right. For you, anyway, it certainly was a very momentous day. And so after this occurred, or immediately afterward, you couldn't have known. I mean, you must have assumed the at least the possibility that somebody was trying to kill you. So, what did you do? Did you gather your family and get the hell out of Dodge? Did you go to the hospital? Did you lay low for a while? What's the deal?
+I got a lot of calls about six six six on that day. So you're right. For you, anyway, it certainly was a very momentous day. And so after this occurred, or immediately afterward, you couldn't have known. I mean, you must have assumed the at least the possibility that somebody was trying to kill you. So, what did you do? Did you gather your family and get the hell out of Dodge? Did you go to the hospital? Did you lay low for a while? What's the deal?
 
 [00:10:13] Robert Morning Sky:  
 I did exactly, you know, as you started out. I got my family and I said, okay, well, you know, we just can't take a chance here. So, where I used to live, where I used to reside, I'm no longer there. And we called a private physician, someone that I've known for years, and I said, "Look, I'm pretty sure I can get through the night." We moved the family essentially to safety, and I went to go see him in the morning. He encouraged me, of course, to file a police report, but it's like, you know, what what's the point? What am I going to do here? I was much more concerned with staying out of the pictures, keeping my family together, and if in fact, you know, it happened as I think it happened, that it was a deliberate warning. I'd like to look at it that way, as opposed to a deliberate attempt to take me out. I'd let's just look at it as a warning, and we need to think about what we're going to do next. And
