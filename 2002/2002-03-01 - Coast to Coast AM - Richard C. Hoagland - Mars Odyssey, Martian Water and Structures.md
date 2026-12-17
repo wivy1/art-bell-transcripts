@@ -13,7 +13,7 @@ So you know, could that really be? Could there be that much water on Mars? If th
 [00:26:53] Art Bell:  
 The March issue of the After Dark newsletter is like nothing you've ever seen. We've included images of some of the most dramatic before and after healing photos you've ever seen. Find out about the miraculous treatment that's saving lives and limbs from infection and gangrene. Plus, do you have a root canal? Read about the dentist who thinks root canals could be destroying your health. Plus, find out who my favorite guest from the last few years is. It's not who you may think. And of course, there's the evil Mothman. See the 9/11 photo that could be the Mothman at the World Trade Center tragedy. What an issue this is! It's all in the March issue of the After Dark newsletter. Call right now, 1-888-727-5505 for only $39.95. You get two free issues, 14 for the price of 12. The number to subscribe: 1-888-727-5505. Or log on to `artbell.com`, hit the library link to the secure server to order. Call now: 1-888-727-5505.
 
-[00:29:26] Ross Mitchell:  
+[00:29:26] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:30:02] Art Bell:  
@@ -595,7 +595,7 @@ The March issue of After Dark is not for the faint of heart. If you're the least
 [01:00:46] Art Bell:  
 Want to talk about heart and hearts. You got to see this has blast. Says, forget NASA. Let's build more bombs. Do you all want a space program? Maybe we'll be asking that later in the program. Do you really want a space program? You want to go to Mars and beyond? Is that something you want the U.S. to do or not? It's really a good question. We're going to make a pretty good case for Mars here, I think. Coming right up.
 
-[01:01:14] Ross Mitchell:  
+[01:01:14] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:01:51] Art Bell:  
@@ -1123,7 +1123,7 @@ Hold on, Richard. All right, here we are at the bottom of the hour. That's a lot
 [01:26:55] Art Bell:  
 The After Dark newsletter has been reporting subjects that we talk about right here on the show. And just like the show, After Dark has been evolving and changing and keeping folks guessing. You never know what you're going to get next, but it's always a lot of fun. Give yourself a treat and subscribe. Just log on to my website `artbell.com`. Go to the library link on the left. You'll find the After Dark link in the menu there. Click and you can subscribe on the secure server, or call any time of the day or night toll free 1-888-727-5505. That's 1-888-727-5505 for only $39.95. You'll receive this four-color magazine every month for a year. Subscribe right now and you'll get two free issues. 14 for the price of 12. Subscribe online at `artbell.com` or call right now, 1-888-727-5505. That's 1-888-727-5505.
 
-[01:29:38] Ross Mitchell:  
+[01:29:38] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [01:30:09] Art Bell:  
@@ -1723,7 +1723,7 @@ The bulls run a rampage as investors sent the Dow Jones Industrial Average to it
 [01:59:02] Art Bell:  
 The March issue of the After Dark newsletter is like nothing you've ever seen. We've included images of some of the most dramatic before and after healing photos you've ever seen. Find out about the miraculous treatment that's saving lives and limbs from infection and gangrene. Plus, do you have a root canal? Read about the dentist who thinks root canals could be destroying your health. Plus, find out who my favorite guest from the last few years is. It's not who you may think. And of course, there's the evil Mothman. See the 9/11 photo that could be the Mothman at the World Trade Center tragedy. What an issue this is! It's all in the March issue of the After Dark newsletter. Call right now: 1-888-727-5505 for only $39.95. You get two free issues, 14 for the price of 12. The number to subscribe: 1-888-727-5505, or log on to `artbell.com`, hit the library link to the secure server to order. Call now: 1-888-727-5505.
 
-[02:01:03] Ross Mitchell:  
+[02:01:03] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:01:40] Art Bell:  
@@ -2245,7 +2245,7 @@ All right. Open lines straight ahead.
 [02:26:46] Art Bell:  
 The March issue of the After Dark newsletter is like nothing you've ever seen. We've included images of some of the most dramatic before and after healing photos you've ever seen. Find out about the miraculous treatment that's saving lives and limbs from infection and gangrene. Plus, do you have a root canal? Read about the dentist who thinks root canals could be destroying your health. Plus, find out who my favorite guest from the last few years is. It's not who you may think. And of course, there's the evil Mothman. See the 9/11 photo that could be the Mothman at the World Trade Center tragedy. What an issue this is! It's all in the March issue of the After Dark newsletter. Call right now 1-888-727-5505 for only $39.95. You get two free issues, 14 for the price of 12. The number to subscribe: 1-888-727-5505. Or log on to `artbell.com`, hit the library link to the secure server to order. Call now: 1-888-727-5505.
 
-[02:28:53] Ross Mitchell:  
+[02:28:53] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:29:28] Art Bell:  
