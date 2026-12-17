@@ -2715,16 +2715,16 @@ So so to contact you, I assume the email address to contact you is on the websit
 You can hold me up.
 
 [02:54:04] Art Bell:  
-So one way or the other, whatever people are interested in, your website, which is linked on our page tonight, and boy, what a pleasure having you on. Really has been nice. You
+So one way or the other, whatever people are interested in, your website, which is linked on our page tonight, and boy, what a pleasure having you on. Really has been nice.
 
 [02:54:14] Ky Michaelson:  
-Know, I've really enjoyed this show. And you know, anytime if you'd like me to come back, I would love to do that.
+You know, I've really enjoyed this show. And you know, anytime if you'd like me to come back, I would love to do that.
 
 [02:54:21] Art Bell:  
-Okay. Why don't we do it after the launch? That'd
+Okay. Why don't we do it after the launch?
 
 [02:54:23] Ky Michaelson:  
-Be great.
+That'd be great.
 
 [02:54:25] Art Bell:  
 Done deal. See you up there at Black Rock. All right.
