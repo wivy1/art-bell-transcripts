@@ -2223,7 +2223,7 @@ East of the Rockies, you're on the air. Hello.
 [02:32:38] Caller 28 (Stephen):  
 Yeah, Art.
 
-[02:32:41] Unknown Speaker 4:  
+[02:32:41] Caller 28 (Stephen):  
 Hello.
 
 [02:32:41] Caller 28 (Stephen):  
@@ -2232,7 +2232,7 @@ Yeah, Art.
 [02:32:42] Art Bell:  
 Hello.
 
-[02:32:42] Unknown Speaker 5:  
+[02:32:42] Unknown Speaker 4:  
 Hello.
 
 [02:32:43] Caller 28 (Stephen):  
