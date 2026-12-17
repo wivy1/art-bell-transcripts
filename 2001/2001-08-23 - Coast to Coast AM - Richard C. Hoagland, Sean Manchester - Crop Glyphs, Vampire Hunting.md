@@ -335,7 +335,7 @@ And then you've got above that the DNA double helix, number of nucleic acids, et
 Right.
 
 [00:17:07] Richard C. Hoagland:  
-And then there's a solar system thingy down at the underneath the little hominid figure.
+And then there's a solar system thingy down underneath the little hominid figure.
 
 [00:17:13] Art Bell:  
 Right.
@@ -347,7 +347,7 @@ Okay. If you go. Let's go back up. Let's go up to image number four, and you loo
 But Richard, put simply, I think you have just proven to me that either one of two things: either somebody incredibly technical is driving these two guys with boards and chains, or we have just been answered.
 
 [00:18:09] Richard C. Hoagland:  
-Yes, it could look. We just got an answer. Like we've got an answer, and what's very sophisticated about this is that it's differences in the DNA, differences in the sending solar system, differences in the figure. Now let me cluster on the figure. We've got, what, 30 seconds to the bottom of the hour.
+Yeah, it could look very much like we've got an answer. And what's very sophisticated about this is that it's differences in the DNA, differences in the sending solar system, differences in the figure. Now let me cluster on the figure. We've got, what, 30 seconds to the bottom of the hour.
 
 [00:18:27] Art Bell:  
 Yeah.
@@ -374,7 +374,7 @@ Yes,
 The intelligence of your aliens is measured by the size of their heads.
 
 [00:18:55] Art Bell:  
-All right, listen, hold it, hold it right there, Richard. We'll come back and talk about the size of heads in a moment. Richard C. Hoagland is my guest. Good morning, everybody. Image four will cause little tingly feelings to go down your spine. The right hand image is the one we sent. The message we sent from Arecibo. The left hand, whatever it is, appeared in a crop circle few days ago in England. It would be an answer, wouldn't it?
+All right, listen, hold it, hold it right there, Richard. We'll come back and talk about the size of heads in a moment. Richard C. Hoagland is my guest. Good morning, everybody. Image four will cause little tingly feelings to go down your spine. The right hand image is the one we sent. The message we sent from Arecibo. The left hand, whatever it is, appeared in a crop circle a few days ago in England. It would be an answer, wouldn't it?
 
 [00:19:39] Art Bell:  
 Again, Richard C. Hoagland. Richard, welcome back.
@@ -746,7 +746,7 @@ Since so much of this is been a mystery, there is a really snazzy Italian crop c
 All right, Richard, is there any way that the evidence that you've seen you presented to us all tonight doesn't mean contact?
 
 [00:36:35] Richard C. Hoagland:  
-Unless we're looking at a hoax, all right, an outright.
+Unless we're looking at a hoax. All right, an outright hoax.
 
 [00:36:39] Art Bell:  
 Well, I refuse. Richard, I refuse to believe that somebody could be technically minded enough to drive people forth and chance to do this, I don't believe it.
