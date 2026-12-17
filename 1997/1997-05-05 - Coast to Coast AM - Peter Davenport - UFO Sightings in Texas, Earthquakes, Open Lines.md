@@ -2394,7 +2394,7 @@ Okay, just caught that strange woman with the. I mean, kept finding it somewhere
 I got you. All right, thank you. Take care. Wildcard line, you are on the air. Good morning.
 
 [02:25:03] Caller 47:  
-Hello, this is Art Bell.
+Hello, this is Art Bell?
 
 [02:25:04] Art Bell:  
 It is.
@@ -2412,7 +2412,7 @@ Oh well, I emailed you because I've been trying to get through and couldn't get 
 Yes, sir. You're through now.
 
 [02:25:20] Caller 47:  
-All right. Calling from Kentucky. Yes, sir. And had a couple of little observations I wanted to bounce off of you. I was thinking about the technology bit. Do you remember the book Megatrends by Naisbitt? Yes, sir. Fifteen or twenty years ago. Yes, I do. He he said that there was a compensatory reaction that humans have to high technology, and he called it high touch. That we we spend a lot of time on computers and whatnot, but to make up for that, we go and do the primal sort of thing like gardening and whatnot.
+All right. Calling from Kentucky. Yes, sir. And had a couple of little observations I wanted to bounce off of you. I was thinking about the technology bit. Do you remember the book Megatrends by Naisbitt? Yes, sir. Fifteen or twenty years ago. Yes, I do. He said that there was a compensatory reaction that humans have to high technology, and he called it high touch. That we spend a lot of time on computers and whatnot, but to make up for that, we go and do the primal sort of thing like gardening and whatnot.
 
 [02:25:57] Art Bell:  
 There are some who counter react in that way. You're right, but I think that there is a race on, and that it's being lost in terms of those who counter react in that way, and more and more people are becoming immersed in and lost in technology from television, even to what I do here, radio, the internet, cellular capability, and on and on and on. I could go. Sure. And so I think that I think it's a race, and I think that Mother Earth is losing it right now.
