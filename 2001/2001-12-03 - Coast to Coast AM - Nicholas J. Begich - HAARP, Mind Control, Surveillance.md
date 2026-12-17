@@ -1640,7 +1640,7 @@ It is amazing how much is coming to pass. You know, the future is going to be a 
 All right, Doctor Begich, thank you so much.
 
 [02:29:46] Nicholas J. Begich:  
-Thanks for having me again. Good night.
+Thanks for having me again.
 
 [02:29:49] Art Bell:  
-That's Doctor Nick Begich in Alaska. And I know a lot of what you heard sounds like science fiction, but as I tried to point out to you. I really tried to point out to you earlier in the show, much of what we have discussed on this program, now well over a decade old nationally, has come to pass. So you should be careful about what you adore and dismiss as poppycock, 'cause it's not. From the high desert, I'm Art Bell. Tata.
+Good night. That's Doctor Nick Begich in Alaska. And I know a lot of what you heard sounds like science fiction, but as I tried to point out to you. I really tried to point out to you earlier in the show, much of what we have discussed on this program, now well over a decade old nationally, has come to pass. So you should be careful about what you adore and dismiss as poppycock, 'cause it's not. From the high desert, I'm Art Bell. Tata.
