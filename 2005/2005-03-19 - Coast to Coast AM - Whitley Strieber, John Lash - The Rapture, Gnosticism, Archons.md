@@ -1836,11 +1836,8 @@ That's exactly what I've been saying. And if you read certain passages on in `me
 [02:41:11] Art Bell:  
 Is there Gnostic talk of of the creation of the instant of creation. Do they deal with that?
 
-[02:41:21] Unknown Speaker 23:  
-Yes,
-
-[02:41:22] John Lash:  
-They do. But here I'm going to have to throw you a really strange one, because you see, creation. When we Westerners use the word creation, we tend to rely on a paradigm, which is something deeply buried buried in our minds. And you know what a paradigm is, Art. It's something that allows us to think in a certain way.
+[02:41:21] John Lash:  
+Yes, they do. But here I'm going to have to throw you a really strange one, because you see, creation. When we Westerners use the word creation, we tend to rely on a paradigm, which is something deeply buried buried in our minds. And you know what a paradigm is, Art. It's something that allows us to think in a certain way.
 
 [02:41:42] Art Bell:  
 Absolutely.
