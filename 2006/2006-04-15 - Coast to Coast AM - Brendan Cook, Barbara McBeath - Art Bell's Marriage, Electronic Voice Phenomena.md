@@ -2415,7 +2415,7 @@ Well, really, I'm not really quite sure what it is. I mean, I believe in it and 
 [02:14:02] Art Bell:  
 All right, very good. Thank you. You two, do you ever get voices of people who have, in your opinion, committed suicide?
 
-[02:14:12] Unknown Speaker 10:  
+[02:14:12] Barbara McBeath:  
 Yes.
 
 [02:14:13] Art Bell:  
