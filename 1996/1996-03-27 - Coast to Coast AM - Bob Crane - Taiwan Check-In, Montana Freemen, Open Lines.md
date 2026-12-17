@@ -92,26 +92,26 @@ Okay, goodbye.
 Bye-bye. That's Bob Crane in Taipei, Taiwan, and I'm sort of jealous. It'd be a lot of fun to be there, but now I guess they can only do that kind of a thing from a factory. That's amazing.
 
 [00:10:08] Art Bell:  
-Last night we devoted, I would say, the greater part of the entire program to what's going on in Montana, and incredibly, it has moved to the top of the news calendar today with a vengeance. As a matter of fact, NBC did the first ten or minutes of their entire evening newscast on the standoff now in Montana. It consumed the first good 10 minutes, and and here's why. Let me quote NBC in their evening news. Quote tonight the standoff between federal agents and a militia group. Check that out. A militia group called the Free Men continues, and today an NBC camera crew was caught in the middle. What appeared to be members of that militia confiscated a camera and videotape at gunpoint. Nobody was hurt, but the situation, which has been festering for months, is moving to a new and possibly more dangerous level. The freemen are heavily armed, and outspoken about their hatred for all recognized legal forms of authority - local, state, and federal. End quote. NBC suggested the freemen had some pretty hefty shotguns with them, and their words appeared prepared to use them. NBC reports the following: This will clear something up. Ten to twelve people are believed to be inside the compound, including, they believe, women and children. I repeat, including, according to NBC, women and children. Tonight, or beginning this last evening, there began to be what are called rolling roadblocks. Now, that's I guess not where they, you know, throw something up across the road and stop you. It's where they roll up behind you, I suppose, and tell you you ought not be there. However, cars have been seen driving by. Local residents in Montana, in the area, are divided, but the great majority seem very happy that the FBI is finally there and prepared to do something.
+Last night we devoted, I would say, the greater part of the entire program to what's going on in Montana, and incredibly, it has moved to the top of the news calendar today with a vengeance. As a matter of fact, NBC did the first 10 or 12 minutes of their entire evening newscast on the standoff now in Montana. It consumed the first good 10 minutes, and here's why. Let me quote NBC in their evening news. Quote, "Tonight the standoff between federal agents and a militia group." Check that out. "A militia group called the Freemen continues, and today an NBC camera crew was caught in the middle. What appeared to be members of that militia confiscated a camera and videotape at gunpoint. Nobody was hurt, but the situation, which has been festering for months, is moving to a new and possibly more dangerous level. The Freemen are heavily armed, and outspoken about their hatred for all recognized legal forms of authority - local, state, and federal." End quote. NBC suggested the Freemen had some pretty hefty shotguns with them, and their words appeared prepared to use them. NBC reports the following: This will clear something up. Ten to twelve people are believed to be inside the compound, including, they believe, women and children. I repeat, including, according to NBC, women and children. Tonight, or beginning this last evening, there began to be what are called rolling roadblocks. Now, that's I guess not where they, you know, throw something up across the road and stop you. It's where they roll up behind you, I suppose, and tell you you ought not be there. However, cars have been seen driving by. Local residents in Montana, in the area, are divided, but the great majority seem very happy that the FBI is finally there and prepared to do something.
 
-Now the Freemen have been creating, according to NBC, havoc for two years. The local prosecutor there, believe this or not, has been threatened, including a million-dollar bounty if somebody will bring him in to the freemen for trial on their property in what they consider to be their sovereign nation. I guess within a nation. It is not known yet whether negotiations with the FBI have begun. They've got a sign up at the edge of their property that says Justice Township. Then there's a little picture of a hangman's noose there, and it says no trespassing. This means you. There is presently a news blackout over the whole thing. Janet Reno says the FBI will not storm the compound, but will wait them out. 
+Now the Freemen have been creating, according to NBC, havoc for two years. The local prosecutor there, believe this or not, has been threatened, including a million-dollar bounty if somebody will bring him in to the Freemen for trial on their property in what they consider to be their sovereign nation. I guess within a nation. It is not known yet whether negotiations with the FBI have begun. They've got a sign up at the edge of their property that says Justus Township. Then there's a little picture of a hangman's noose there, and it says no trespassing. This means you. There is presently a news blackout over the whole thing. Janet Reno says the FBI will not storm the compound, but will wait them out. 
 
 Now, this is the same language that I recall prior to Waco. We'll wait. I think the guy said the FBI spokesman on the scene till hell freezes over. Is that what he said? And I thought they were going to, but as you recall, they didn't. 
 
 Now, Montana senator, I believe it's Max Baucus. Baucus was on NBC and interviewed, and he said, "Look, these are very dangerous men, and frankly, I'm glad, and the people in the area are glad that the FBI is there and beginning to take charge." Now they asked the senator whether Montanans have been too indulgent of this activity, and I would ask you in Montana the same question: Do you think that the Montanans, people in the area, have been too indulgent, allowing all of this to go on for too long unchecked? 
 
-Now NBC repeatedly used the phrase or the word militia. It was my clear understanding that this was not a militia. That the freemen, so-called, are a at best a splinter group. May have been in a militia at one time, but are not a militia. Now maybe NBC used that word because they lacked any other to describe the freemen. I don't know. Or maybe they are a militia, and I was unaware. My guess is they are not. Should not be called a militia, and NBC had it wrong. But that's just my guess. Now, I have lots of questions. The first is, bearing in mind there are women and children reportedly there, and I said that the other night. Somebody called up and said, "No, why don't you get your facts straight? There are no women and children." Well, NBC says they are, but that doesn't mean there are. But we have reports there are, so I think you almost have to assume, until you know otherwise, that there would be women and children there. Now, if there are, this certainly bears, I think, on how most people would judge the situation ought to be handled. And I would really, really like to know from you in Montana and elsewhere how you think this one ought to be handled. 
+Now NBC repeatedly used the phrase or the word militia. It was my clear understanding that this was not a militia. That the Freemen, so-called, are a at best a splinter group. May have been in a militia at one time, but are not a militia. Now maybe NBC used that word because they lacked any other to describe the Freemen. I don't know. Or maybe they are a militia, and I was unaware. My guess is they are not. Should not be called a militia, and NBC had it wrong. But that's just my guess. Now, I have lots of questions. The first is, bearing in mind there are women and children reportedly there, and I said that the other night. Somebody called up and said, "No, why don't you get your facts straight? There are no women and children." Well, NBC says they are, but that doesn't mean there are. But we have reports there are, so I think you almost have to assume, until you know otherwise, that there would be women and children there. Now, if there are, this certainly bears, I think, on how most people would judge the situation ought to be handled. And I would really, really like to know from you in Montana and elsewhere how you think this one ought to be handled. 
 
 Now, the Freemen are claiming a great deal of support. In other words, that there are a lot of people out there that are going to rush to their aid. I haven't heard that yet. However, if the federal authorities are going to do as I say and wait until essentially hell freezes over once again, they didn't say hell freezing over, but said they will wait. It seems to me very likely that the situation is going to become infinitely more dangerous because inevitably, even if the mainstream militias do not come to their aid, there is plenty of those hot dogs that I've talked to you about on the fringe or outside militias or militia wannabes, or militia claim to bees, or people that are in fact going to grab guns and go to their aid. Now that will occur as more time and publicity ensues. And now that it's broken nationally, I mean, you take the first quarter of a national newscast and devoted to this, and say it's coming to a head. And even if it wasn't, it will. 
 
-So, what do you think about waiting? In other words, as you consider how you're going to handle this, you've got to factor in that wait. Yes, women and children. Yes, wait. But on the other hand, if you begin to get information, as we heard, you remember the the congressional hearings on Waco. They said there that one factor that caused them to move, if you recall, was that they had word that other militias or that militias and groups were headed down toward Waco, and that is what caused them to move. Is there justification in your mind for these actions, the ones being taken now by the FBI? And yes, I would like to hear from people in Montana. 
+So, what do you think about waiting? In other words, as you consider how you're going to handle this, you've got to factor in that wait. Yes, women and children. Yes, wait. But on the other hand, if you begin to get information, as we heard, you remember the congressional hearings on Waco. They said there that one factor that caused them to move, if you recall, was that they had word that other militias or that militias and groups were headed down toward Waco, and that is what caused them to move. Is there justification in your mind for these actions, the ones being taken now by the FBI? And yes, I would like to hear from people in Montana. 
 
-And in a lot of ways, I feel very sorry for the people in Montana that they have to suffer the reputation that's no doubt going to be enhanced or foisted off upon them as a result of the standoff that is now occurring up there, and for some time Montana, for a long time, Montana, Idaho, even my state, to some degree, Nevada, have all suffered a kind of reputation of lots of fatigue-clad gun nut types that are running around claiming autonomy and sovereignty, and the federal government can't come here, can't do that, can't do this, and we've been regarded as kind of rebellious. I suppose in Montana right now is going to certainly suffer that reputation. I wonder how people in Montana feel about it. And so I'm going to open my line, my West of the Rockies line, to people in Montana. No, are you glad the FBI is there? Now you see, that's the image the media, the national media, right now, is painting that the people of Montana and the area surrounding Justice J U S T U S Township are pleased. The FBI is finally taking some action. And I thought it might be entirely worthwhile to actually take sort of a survey of the people involved right there in Montana and find out if you guys are glad and gals. I've got some more I can tell you about the free men, and I will in a moment. We're at the bottom of the hour, so here we shall pause and invite Montana callers only. This is
+And in a lot of ways, I feel very sorry for the people in Montana that they have to suffer the reputation that's no doubt going to be enhanced or foisted off upon them as a result of the standoff that is now occurring up there, and for some time Montana, for a long time, Montana, Idaho, even my state, to some degree, Nevada, have all suffered a kind of reputation of lots of fatigue-clad gun nut types that are running around claiming autonomy and sovereignty, and the federal government can't come here, can't do that, can't do this, and we've been regarded as kind of rebellious. I suppose in Montana right now is going to certainly suffer that reputation. I wonder how people in Montana feel about it. And so I'm going to open my line, my West of the Rockies line, to people in Montana. No, are you glad the FBI is there? Now you see, that's the image the media, the national media, right now, is painting that the people of Montana and the area surrounding Justus, J-U-S-T-U-S, Township are pleased the FBI is finally taking some action. And I thought it might be entirely worthwhile to actually take sort of a survey of the people involved right there in Montana and find out if you guys are glad and gals. I've got some more I can tell you about the Freemen, and I will in a moment. We're at the bottom of the hour, so here we shall pause and invite Montana callers only.
 
 [00:22:46] Art Bell:  
-Howdy, everybody! Good to be here. We're going to no doubt talk about the free men in Montana. It's turning into a suddenly very large story. Listen, a side note before we get into things here: there is a new Vidian demo up. As you know, Bob Crane's been doing a Vidian demo. I'm doing a Vidian demo, and now the man who runs my bulletin board, John, here in Pahrump, is also doing a Vidian demo and it's up and running 24 hours a day now. And I'm going to give you the phone number. So if you've got the Vidian program, I mean, obviously the only only reason to call this number is if you've got the Vidian program. Otherwise, it's going to be meaningless and a waste of money. But if you've got the Vidian demo program and you want to see yet a third demo, it's kind of neat because John has his camera focused on the bulletin board system. 
+Howdy, everybody! Good to be here. We're going to no doubt talk about the Freemen in Montana. It's turning into a suddenly very large story. Listen, a side note before we get into things here: there is a new Vidian demo up. As you know, Bob Crane's been doing a Vidian demo. I'm doing a Vidian demo, and now the man who runs my bulletin board, John, here in Pahrump, is also doing a Vidian demo and it's up and running 24 hours a day now. And I'm going to give you the phone number. So if you've got the Vidian program, I mean, obviously the only reason to call this number is if you've got the Vidian program. Otherwise, it's going to be meaningless and a waste of money. But if you've got the Vidian demo program and you want to see yet a third demo, it's kind of neat because John has his camera focused on the bulletin board system.
 
-With respect to the ongoing topic, Art, from your board op at 1120, KPNW Eugene. These people who think they shouldn't have to pay taxes are crazy. We have the best military in the world. We pay less in taxes than other countries that have less security. We don't pay taxes on the use of our TV. We don't pay taxes on the use of our garden hoses. We don't pay tax for every screen we have on our windows. In summary, if these men don't want to pay taxes, they don't deserve to live in the best and most secure country in the world. Love it. Pay your dues, or get out. Darren, that actually came through last night, as a flood of faxes on this topic have all day long. 
+"With respect to the ongoing topic, Art, from your board op at 1120, KPNW Eugene. These people who think they shouldn't have to pay taxes are crazy. We have the best military in the world. We pay less in taxes than other countries that have less security. We don't pay taxes on the use of our TV. We don't pay taxes on the use of our garden hoses. We don't pay tax for every screen we have on our windows. In summary, if these men don't want to pay taxes, they don't deserve to live in the best and most secure country in the world. Love it. Pay your dues, or get out." Darren. That actually came through last night, as a flood of faxes on this topic have all day long.
 
 Now to Montana, I believe Bozeman, Montana. You're on the air. Good morning.
 
@@ -119,19 +119,19 @@ Now to Montana, I believe Bozeman, Montana. You're on the air. Good morning.
 Thank you, Art. I guess I've been in the middle of this whole thing for about a year. I was there yesterday in the arraignment, they physically attacked me as I was talking to some of the reporters there and hauled me to jail.
 
 [00:24:54] Art Bell:  
-Who who physically attacked you? Oh,
+Who physically attacked you?
 
 [00:24:57] Caller 1:  
-The deputy sheriffs, U.S. marshals. I know there was about ten
+Oh, the deputy sheriffs, U.S. marshals. I know there was about 10 of them.
 
 [00:25:02] Art Bell:  
-Of them. Why did they attack you?
+Why did they attack you?
 
 [00:25:04] Caller 1:  
 Well, they said that there was a warrant for my arrest out of Bozeman, which there had not been one because I've been fighting
 
 [00:25:13] Art Bell:  
-On on on what charge?
+On what charge?
 
 [00:25:16] Caller 1:  
 Leaving the county.
@@ -140,16 +140,16 @@ Leaving the county.
 Leaving the county? Yeah. No, that's not against the law. No, I know. Well, no, no. And wait, come on now! Don't just fluff over this. People don't issue warrants for no reason. Now, were you ordered to stay in the county because of some prior offense?
 
 [00:25:32] Caller 1:  
-Well, they were-they were trying to say that yes, there there was an order. That order, if if you get into the situation of the emergency war powers act, I don't know if you're familiar with.
+Well, they were trying to say that yes, there was an order. That order, if you get into the situation of the Emergency War Powers Act, I don't know if you're familiar with.
 
 [00:25:47] Art Bell:  
 No, don't hit me with emergency war powers.
 
 [00:25:50] Caller 1:  
-Yeah, tell me. Well, it all ties into
+Yeah, tell me. Well, it all ties into that.
 
 [00:25:52] Art Bell:  
-That. Well, all right, fine, but let's let's keep it so that we can all understand it. Why was there an order for you to remain in the county, or why did they say there was one? For on what grounds?
+Well, all right, fine, but let's keep it so that we can all understand it. Why was there an order for you to remain in the county, or why did they say there was one? For on what grounds?
 
 [00:26:04] Caller 1:  
 Well, on and I've been in contact with the Freeman fighting, I guess unlawful acts. What I would consider from you know agents, county government, basically on the right to travel, and I.
@@ -164,7 +164,7 @@ Yes, well they do.
 No, they don't. Now, now come on, you're not leveling with me. Why was there an order restricting you to remain within the county? There had to be a reason for that.
 
 [00:26:39] Caller 1:  
-Well, probably because they didn't want me talking to the freedmen.
+Well, probably because they didn't want me talking to the Freemen.
 
 [00:26:44] Art Bell:  
 Okay. No, that's not legal either.
@@ -176,10 +176,10 @@ Well, I know it's not legal, but we have a saying up here.
 Yes.
 
 [00:26:49] Caller 1:  
-That is, they can't do that, can they? And they do it, and they do it, and they do it. And anyway, that's kind of what what drove LeRoy? LeRoy Schweitzer came from the same area, went through the same battles that I've been going through for a year on
+That is, they can't do that, can they? And they do it, and they do it, and they do it. And anyway, that's kind of what drove LeRoy? LeRoy Schweitzer came from the same area, went through the same battles that I've been going through for a year on the right to travel.
 
 [00:27:12] Art Bell:  
-The right to travel. No, no, no. See, again, you're being very at the moment disingenuous with us because you're not telling us what this is really about.
+No, no, no. See, again, you're being very at the moment disingenuous with us because you're not telling us what this is really about.
 
 [00:27:23] Caller 1:  
 Well,
@@ -188,22 +188,22 @@ Well,
 Nobody-they can't order me to not leave the county unless I have done something to justify it. The order has to be based on something that I've done. Maybe I'm charged or I've been convicted of something, or for a specific legal reason. Lay that out for us, sir. What is it?
 
 [00:27:44] Caller 1:  
-Well, I don't know. You know, I guess I don't know what you're asking for. I'm trying to explain it as good as I as
+Well, I don't know. You know, I guess I don't know what you're asking for. I'm trying to explain it as good as I can.
 
 [00:27:52] Art Bell:  
-I can. Well, I'm sorry, but you're going to have to do better. Now there is a specific. Let me lay it out slowly and easily so you can understand. There has to be a specific reason for any court order that would limit your travel. In other words, you would have had to have been convicted of something.
+Well, I'm sorry, but you're going to have to do better. Now there is a specific. Let me lay it out slowly and easily so you can understand. There has to be a specific reason for any court order that would limit your travel. In other words, you would have had to have been convicted of something.
 
 [00:28:10] Caller 1:  
-I was not convicted of
+I was not convicted of anything.
 
 [00:28:12] Art Bell:  
-Anything. You were not convicted of anything.
+You were not convicted of anything?
 
 [00:28:14] Caller 1:  
-No. What what was what did what did happen? Yeah. Was it stemmed from an issue of a no driver's license?
+No. What was what did happen? Yeah. Was it stemmed from an issue of a no driver's license?
 
 [00:28:24] Art Bell:  
-Aha! So you had no driver's license.
+Aha! So you had no driver's license?
 
 [00:28:27] Caller 1:  
 Well, I did. Yes, I did have. I mean, not at the time. I've been fighting this thing for a year. Finally, I decided. All right, I have. There are literally hundreds of different Supreme Court cases and other cases that says that we have the right to travel without a license.
@@ -221,13 +221,13 @@ Nobody's restricting, nobody's restricting your right to walk anywhere you want.
 Well, that was that is correct. I have, like I just said, there are literally hundreds of different law cases going back to, well, I guess since we had automobiles and before that, that we could travel, we could use the with the right of ways for our travel without license. Do you? No. Okay, sir.
 
 [00:29:43] Art Bell:  
-One quick question for you. Do you do you pay income tax, or do you believe that that is also unconstitutional and illegal? Well,
+One quick question for you. Do you pay income tax, or do you believe that that is also unconstitutional and illegal?
 
 [00:29:50] Caller 1:  
-Article One, Section Nine says there will be no direct tax.
+Well, Article 1, Section 9 says there will be no direct tax.
 
 [00:29:55] Art Bell:  
-Uh huh. So
+Uh huh. So?
 
 [00:29:57] Caller 1:  
 Now, now, but let's wait a minute here. You're lumping taxes.
@@ -236,16 +236,16 @@ Now, now, but let's wait a minute here. You're lumping taxes.
 Well, I'll tell you why. Because how do you think the roads get there?
 
 [00:30:06] Caller 1:  
-Do you? Well, in this state, we pay fifty-two cents a gallon for every gallon of gas or diesel fuel that we put into our automobiles. I don't know what it is in your state.
+Do you? Well, in this state, we pay 52 cents a gallon for every gallon of gas or diesel fuel that we put into our automobiles. I don't know what it is in your state.
 
 [00:30:17] Art Bell:  
 Well, in every state, sir, and I presume in Montana, you do have interstate highways, do you not?
 
 [00:30:22] Caller 1:  
-Yes, we
+Yes, we do.
 
 [00:30:23] Art Bell:  
-Do. You do. How do you think those get there?
+You do. How do you think those get there?
 
 [00:30:26] Caller 1:  
 What did I just say?
@@ -254,10 +254,16 @@ What did I just say?
 You said there was a tax on gasoline, but not all of the money to build those roads, sir, nor many other roads, comes from only that tax. It comes from general revenues and the highway appropriations bill.
 
 [00:30:41] Caller 1:  
-Do you pay a tax on every battery, on every belt that you put on your car, on every tire, on every car, on every truck, on every trailer, it could go on and on. There are excise taxes; those are lawful, legitimate taxes. In fact, if you read the Constitution, it says that the lawful taxes are excise taxes, import taxes, and impost duties. Now we ran this country for 100, basically 50 years without income taxes, and it says specifically in the Constitution, in Article One, Section Nine, I think, that there will be no direct tax. Now they tried back in the early, late 1800s, 1900s to to get an income tax.
+Do you pay a tax on every battery, on every belt that you put on your car, on every tire, on every car, on every truck, on every trailer, it could go on and on. There are excise taxes; those are lawful, legitimate taxes. In fact, if you read the Constitution, it says that the lawful taxes are excise taxes, import taxes, and impost duties. Now we ran this country for 100, basically 50 years without income taxes, and it says specifically in the Constitution, in Article 1, Section 9, I think, that there will be no direct tax. Now they tried back in the early, late 1800s, 1900s to get an income tax.
 
 [00:31:36] Art Bell:  
-All right, I am familiar with the arguments against income tax. Are you? Do you consider yourself a free man? Yeah, you do.
+All right, I am familiar with the arguments against income tax. Are you? Do you consider yourself a free man?
+
+[00:31:43] Caller 1:  
+Yeah.
+
+[00:31:43] Art Bell:  
+You do.
 
 [00:31:44] Caller 1:  
 Now, in conjunction with that, I would like to read a couple of definitions here.
