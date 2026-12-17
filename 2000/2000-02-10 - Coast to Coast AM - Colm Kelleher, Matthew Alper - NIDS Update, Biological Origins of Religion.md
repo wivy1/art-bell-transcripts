@@ -1229,7 +1229,7 @@ You mean the thing I signed last month?
 [01:49:28] Art Bell:  
 Huh? Oh,
 
-[01:49:29] Unknown Speaker 5:  
+[01:49:29] Matthew Alper:  
 Oh,
 
 [01:49:30] Matthew Alper:  
@@ -1763,7 +1763,7 @@ I've
 [02:26:05] Matthew Alper:  
 Been thrown a crumb.
 
-[02:26:08] Unknown Speaker 6:  
+[02:26:08] Art Bell:  
 Yeah.
 
 [02:26:10] Art Bell:  
