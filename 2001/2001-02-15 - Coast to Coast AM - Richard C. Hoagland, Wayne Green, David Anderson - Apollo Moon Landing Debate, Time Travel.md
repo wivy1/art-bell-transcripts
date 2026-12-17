@@ -2041,7 +2041,7 @@ All right, what about transportation from one physical location to another, not 
 Well, what's interesting is, and people are surprised by this comment. The approach of our technology today, as we understand it, does not allow that. And many people that puts a contradiction in their mind, but
 
 [02:18:01] Art Bell:  
-Well, a lot of people say here. Here is something a lot of people say. They say, look, the Earth moves in an orbit around the sun. The Earth rotates, right?
+Well, a lot of people say... Here is something a lot of people say. They say, "Look, the Earth moves in an orbit around the sun. The Earth rotates," right?
 
 [02:18:12] David Anderson:  
 Yes.
@@ -2074,13 +2074,13 @@ Hey, Dr. Anderson, how are you doing?
 I'm doing fine tonight. How about yourself?
 
 [02:19:35] Caller 4:  
-Thank you. Oh, not bad. Yeah, I wonder if you could explain to me. Physics just fascinates me, and this program is pretty interesting. I just wanted to know if how you could explain how time two thousand years ago is like the time present today, or did I misunderstand that?
+Thank you. Oh, not bad. Yeah, I wonder if you could explain to me... Physics just fascinates me, and this program is pretty interesting. I just wanted to know if how you could explain how time two thousand years ago is like the time present today, or did I misunderstand that?
 
 [02:20:04] Art Bell:  
 I'm not sure of what you just said.
 
 [02:20:06] Caller 4:  
-Okay, he said that the explanation for time that there was no explanation for time as far as. Some parts of physics,
+Okay, he said that the explanation for time... that there was no explanation for time as far as some parts of physics.
 
 [02:20:18] Art Bell:  
 Yes.
@@ -2089,16 +2089,16 @@ Yes.
 Could you explain that to me?
 
 [02:20:21] Art Bell:  
-Well, if he could, he would have answered the question when I asked him. The answer is, I think that he cannot adequately explain that, and I don't really know anybody who can.
+Well, if he could, he would have answered the question when I asked him. The answer is, I think, that he cannot adequately explain that, and I don't really know anybody who can.
 
 [02:20:29] David Anderson:  
 Yeah,
 
 [02:20:31] Caller 4:  
-It fascinates because I mean, it goes on. The day goes, you know, and so time must be happening as far as the sun rises and it goes down in the west.
+It fascinates because, I mean, it goes on. The day goes, the day goes, you know, and so time must be happening as far as the sun rises and it goes down in the west.
 
 [02:20:42] Art Bell:  
-Yeah, very good. That's exactly how we measured how we measure time, right, doctor?
+Yeah, very good. That's exactly how we measured... how we measure time, right, Doctor?
 
 [02:20:47] David Anderson:  
 Yes, that's a good question. But I guess I would challenge your listener to put him to the test. Okay, so we all know what time is. We see it every day, so we understand it. So, what is it? What is time itself?
@@ -2107,7 +2107,7 @@ Yes, that's a good question. But I guess I would challenge your listener to put 
 It's got to be just a day to day thing.
 
 [02:21:03] Art Bell:  
-Well, but that's insufficient. It is day to day. Yes, the sun we go round. Sun comes up, sun goes down, and we measure. But is that the totality of time, or is that just sort of our understanding of it as we physically tool around on the planet here?
+Well, yeah, but that's insufficient. It is day to day. Yes, the sun, we go round, we go round. Sun comes up, sun goes down, and we measure. But is that the totality of time, or is that just sort of our understanding of it as we physically tool around on the planet here?
 
 [02:21:20] Caller 4:  
 Well, well, thank you very much for enlightening me on that.
