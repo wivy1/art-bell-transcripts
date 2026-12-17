@@ -55,7 +55,7 @@ Actually, I was sitting next to poolside, and when he dropped into the pool, he 
 So something put you in there,
 
 [00:25:42] Caller 1 (Dean):  
-Yes, sir, exactly. And suddenly, the last thing I remember is I was going down because I can remember lifting him up, but as I was going down, something else was reaching below. And at that time, it was just me and the little boy in the water. And yet, shortly thereafter, it was six months later, sir, that I can remember I was swimming out on a rocky reef, and this was in the same part of Florida. And my father and another friend of his were out; they were scuba diving. And at the time, sir, I was-I mean, I was the boy from the-I was the man from Atlantis. I mean, I lived in the water; I loved it. I-I remember going off about a hundred yards off the water, and suddenly I remember just feeling a fiercer that I've never felt before in the water. Suddenly I was seized, and I just remember dropping straight like a rock. And the last thing I see is something almost light, almost something reaching down towards me. And at the time, there was nobody around. And the next thing I remember, I'm laying there on the beach, and I'm like literally 100 yards away from where I was, and I'm just laying there going, "All right, all right."
+Yes, sir, exactly. And suddenly, the last thing I remember is I was going down because I can remember lifting him up, but as I was going down, something else was reaching below. And at that time, it was just me and the little boy in the water. And yet, shortly thereafter, it was six months later, sir, that I can remember I was swimming out on a rocky reef, and this was in the same part of Florida. And my father and another friend of his were out; they were scuba diving. And at the time, sir, I was-I mean, I was the boy from the-I was the man from Atlantis. I mean, I lived in the water; I loved it. I-I remember going off about a hundred yards off the water, and suddenly I remember just feeling a fear, sir, that I've never felt before in the water. Suddenly I was seized, and I just remember dropping straight like a rock. And the last thing I see is something almost light, almost something reaching down towards me. And at the time, there was nobody around. And the next thing I remember, I'm laying there on the beach, and I'm like literally 100 yards away from where I was, and I'm just laying there going, "All right, all right."
 
 [00:26:35] Art Bell:  
 So, so in a way, then you're thinking you are unbreakable, but by virtue of something that's watching over you.
@@ -556,7 +556,7 @@ Aye aye aye.
 I survived with minimal scratches.
 
 [00:53:08] Art Bell:  
-Now that's impossible. 110 miles.
+Now that's impossible. 110 miles an hour.
 
 [00:53:10] Caller 7 (Anne):  
 110 miles an hour. And I can email you the accident report. It was awesome.
@@ -631,7 +631,7 @@ Not unbreakable, but a few accidents.
 But how about lucky to be alive?
 
 [00:55:20] Caller 8 (Connor):  
-How about lucky to be alive and a few accidents before that, and I was number one in the nation in martial arts before that, and had lived through a few. A small guy, super lightweight fighter, and fought a lot of the bigger guys that should have like knocked me through the walls, shall we say, and survived many of those punches.
+How about lucky to be alive and a few accidents before that, and I was number one in the nation in martial arts before that, and had lived through a few. I'm a small guy, super lightweight fighter, and fought a lot of the bigger guys that should have like knocked me through the walls, shall we say, and survived many of those punches.
 
 [00:55:46] Art Bell:  
 Well, there's a lot of work going on right now on the kind of injury you have, and maybe your function will be delivered back to you soon.
@@ -901,7 +901,7 @@ Sure.
 All right. Well, then stay right where you are. Yes. Note that little kitty. Look in its eyes. I think we've still got story up there. I'm not sure. Blank little carbon copied eyes. Oh, this cloning thing, folks. It is a plus. I'm Art Bell, and this, of course, is Coast to Coast AM. Belated Valentine's for my dear wife. That's what this song is.
 
 [01:06:20] Art Bell:  
-Well, we're kind of kicking around the concept of unbreakability and immortality, and anything else you want to do. Open lines Friday night, Saturday morning. Have a laid-back end of the week. Field, what a week today! This weekly Friday, and will be no slack either. Boy, if we got some stuff coming up for you, don't forget around the twenty-first. On the twenty-first, actually, Eric Burdon is going to be here. That should be very, very interesting. He knows a whole lot about what happened to Jimi Hendrix. You don't want to miss that one. By the way, if you miss the beginning of the program, the U.S. is dropping envelopes on southern Afghanistan, and I might add some areas of Pakistan where they're carried. The envelopes contain hundred-dollar bills or two hundred-dollar bills. I'm not sure; it says both, and a picture of George Bush. Now, for those who just refuse to believe that we're doing such a thing, I told you I sent this to Keith. And if you go to my web page under What's New and just go up instead of down and click on News and Other Websites, the very first thing that will strike you is a story entitled "U.S. Planes Rain Dollars on Afghanistan." Our dollars. They're bombing Afghanistan with hundred-dollar and pictures of the president of the United States. I'm trying to think of why we're doing that, and I it hasn't yet occurred to me why we would do that. Hundred dollars, George Bush. Hundred dollars, George Bush. Hundred dollars, George Bush. Wildcard line, you're on the air. Hello.
+Well, we're kind of kicking around the concept of unbreakability and immortality, and anything else you want to do. Open lines Friday night, Saturday morning. Have a laid-back end of the week. Field, what a week today! This weekly Friday, and will be no slack either. Boy, if we got some stuff coming up for you, don't forget around the twenty-first. On the twenty-first, actually, Eric Burdon is going to be here. That should be very, very interesting. He knows a whole lot about what happened to Jimi Hendrix. You don't want to miss that one. By the way, if you miss the beginning of the program, the U.S. is dropping envelopes on southern Afghanistan, and I might add some areas of Pakistan where they're carried. The envelopes contain hundred-dollar bills or two hundred-dollar bills. I'm not sure; it says both, and a picture of George Bush. Now, for those who just refuse to believe that we're doing such a thing, I told you I sent this to Keith. And if you go to my web page under What's New and just go up instead of down and click on News and Other Websites, the very first thing that will strike you is a story entitled "U.S. Planes Rain Dollars on Afghanistan." Our dollars. They're bombing Afghanistan with $100 bills and pictures of the president of the United States. I'm trying to think of why we're doing that, and I it hasn't yet occurred to me why we would do that. Hundred dollars, George Bush. Hundred dollars, George Bush. Hundred dollars, George Bush. Wildcard line, you're on the air. Hello.
 
 [01:08:42] Caller 11 (Susan):  
 Hi, Art. This is Susan.
@@ -2059,7 +2059,7 @@ Good morning, Art. How are you?
 I'm okay, sir.
 
 [02:02:34] Caller 26:  
-I wanted to address the immortality.
+I wanted to address the immortality subject.
 
 [02:02:38] Art Bell:  
 Yes.
@@ -2887,7 +2887,7 @@ English backwards.
 Oh,
 
 [02:46:16] Caller 39 (Jim):  
-Had many experiences of out-of-body experiences, and I first learned that by writing what these people said down backwards. I could pronounce it in
+Had many experiences of out-of-body experiences, and I first learned that by writing what these people said down backwards. I could pronounce it in English.
 
 [02:46:29] Art Bell:  
 I wonder. You know, we talk frequently about different dimensions and that sort of thing.
@@ -2914,7 +2914,7 @@ You're a pilot, right?
 I also fly.
 
 [02:47:14] Art Bell:  
-Wait a- Didn't you tell me you've been in five air crashes?
+Wait a minute. Didn't you tell me you've been in five air crashes?
 
 [02:47:17] Caller 39 (Jim):  
 Yes, in Southeast Asia.
