@@ -945,7 +945,7 @@ Professor, hold on. I'm going to open the phone lines. So, call.
 Remember, when calling Midnight in the Desert, let the phone ring until answered. These calls are unscreened for your listening pleasure. Call 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:39:24] Art Bell:  
-Professor David Pares is my guest. He is building a warp drive, and he really is building a warp drive. Incredible stuff. So if you have questions, the public number nine five two two two five five two seven eight, and you know about Skype, MIT D five North America, MITD55 Worldwide. Professor, welcome back. Are you willing to take a few calls and questions?
+Professor David Pares is my guest. He is building a warp drive, and he really is building a warp drive. Incredible stuff. So if you have questions, the public number 952-225-5278, and you know about Skype, MIT D five North America, MITD55 Worldwide. Professor, welcome back. Are you willing to take a few calls and questions?
 
 [01:39:53] David Pares:  
 Sure.
