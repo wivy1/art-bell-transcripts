@@ -761,7 +761,7 @@ I've heard that, and I've been reading this same research with close by.
 I'm sure.
 
 [01:10:54] John Shepherd:  
-I think since it stays centered on that frequency too, may may be a cumulative effect. Whereas this sweeps, the frequency keeps changing with the signal modulating it. It doesn't stay fixed on a given frequency.
+I think since it stays centered on that frequency too, may be a cumulative effect. Whereas this sweeps, the frequency keeps changing with the signal modulating it. It doesn't stay fixed on a given frequency.
 
 [01:11:08] Art Bell:  
 True.
@@ -794,7 +794,7 @@ Well, then, what
 A lot about electricity.
 
 [01:12:17] Art Bell:  
-Uh huh. All right. Well, I appreciate your call, then. If you have nothing to comment on, east of the Rockies, you're on the air with John Shepherd. Hello.
+Uh huh. All right. Well, I appreciate your call, then, if you have nothing to comment on. East of the Rockies, you're on the air with John Shepherd. Hello.
 
 [01:12:24] Caller 4 (Martin):  
 Hi, Art. It's Martin calling from just south of LA, Lower Akron.
@@ -803,7 +803,7 @@ Hi, Art. It's Martin calling from just south of LA, Lower Akron.
 Hello, Martin.
 
 [01:12:29] Caller 4 (Martin):  
-And I got two questions about the UFO phenomenon for John. But first off, his life sort of reminds me a lot of my own, and I noticed he mentioned he was into that. Sounds like a prog rock, yet progressive rock and alternative music. Can you tell me, elaborate on some of the stuff that influenced him in his music.
+And I got two questions about the UFO phenomenon for John. But first off, his life sort of reminds me a lot of my own, and I noticed he mentioned he was into what sounds like a prog rock, yet progressive rock and alternative music. Can you tell me, elaborate on some of the stuff that influenced him in his music?
 
 [01:12:46] John Shepherd:  
 Yeah, as a matter of fact, I can. Starting out early, a lot of the music was things like. You mentioned
@@ -824,7 +824,7 @@ Tangerine Dream, the German Dream School kind of group. Mm-hmm. Faust.
 Oh yeah.
 
 [01:13:06] John Shepherd:  
-Yeah, a lot of this sort of music, and jazz. Jazz has become very strong along with this in my in my life. And my this Mike, who I mentioned earlier on the program, is influencing me a lot. Has put out a couple of CDs with his group, Northwest Improvisers, and their music is everything from Eastern ethnic and space to pure, powerful, moving jazz. I mean, it's hard to describe because, again, it's like like describing this lab. You can't describe it in pictures. Are the only nearest thing that helps you?
+Yeah, a lot of this sort of music, and jazz. Jazz has become very strong along with this in my life. And my this Mike, who I mentioned earlier on the program, is influencing me a lot. Has put out a couple of CDs with his group, Northwoods Improvisers, and their music is everything from Eastern ethnic and space to pure, powerful, moving jazz. I mean, it's hard to describe because, again, it's like describing this lab. You can't describe it, and pictures are the only nearest thing that helps you.
 
 [01:13:41] Caller 4 (Martin):  
 Is his music available?
@@ -833,7 +833,7 @@ Is his music available?
 Yeah, yes, it is. It's out on the ARC label out of Canada.
 
 [01:13:48] Caller 4 (Martin):  
-Well, two quick questions. one, could you comment on how you would chronicle or record the activity and events you're involved with? And number two, probably you and Art are familiar with John Keel, the author.
+Well, two quick questions. One, could you comment on how you would chronicle or record the activity and events you're involved with? And number two, probably you and Art are familiar with John Keel, the author.
 
 [01:14:01] John Shepherd:  
 Ah, yes.
@@ -845,13 +845,13 @@ And he had in Operation Trojan Horse mentioned something about being able to pic
 All right.
 
 [01:14:15] John Shepherd:  
-Yes, those are both good questions. I have heard about that, although I haven't read in depth all the details of that particular Wednesday signal phenomena. But it's interesting. I do remember hearing about this or reading about it in brief brief mention of his. And more to more to follow certainly. And as far as recording the signals, I set up a system where I can log on tape a signal when a signal is detected. Now, oftentimes you detect other phenomena too, like lightning, things like this. If a signal is that quick, you usually get a large pulse. The recorder starts and then stops. Well, now
+Yes, those are both good questions. I have heard about that, although I haven't read in depth all the details of that particular Wednesday signal phenomena. But it's interesting. I do remember hearing about this or reading about it in brief mention of his. And more to follow certainly. And as far as recording the signals, I set up a system where I can log on tape a signal when a signal is detected. Now, oftentimes you detect other phenomena too, like lightning, things like this. If a signal is that quick, you usually get a large pulse. The recorder starts and then stops.
 
 [01:14:56] Art Bell:  
-Now now, John, do you pause your transmission to listen on the same group of frequencies that you are transmitting on.
+Well, now, John, do you pause your transmission to listen on the same group of frequencies that you are transmitting on?
 
 [01:15:03] John Shepherd:  
-That's correct. I have to. Matter of fact, that's why we're working with a four to six hour, maybe eight hour maximum transmission period for the big transmitter, the one that sends out the cultural program.
+That's correct. I have to. Matter of fact, that's why we're working with a 4- to 6-hour, maybe 8-hour maximum transmission period for the big transmitter, the one that sends out the cultural program.
 
 [01:15:15] Art Bell:  
 Right.
@@ -860,16 +860,16 @@ Right.
 Because the signal is obviously so present that it would override the very receiving equipment at that frequency.
 
 [01:15:21] Art Bell:  
-Of course. So, do you have do you have any recordings of what you would consider to be some sort of intelligent response?
+Of course. So, do you have any recordings of what you would consider to be some sort of intelligent response?
 
 [01:15:32] John Shepherd:  
-Not, not necessarily an intelligent response. All all I've got over the years that I've done this is unusual electromagnetic interference or noise. Now, when I say noise, I'm talking about during the eclipse, one of the recent eclipses, eclipses, I picked up some kind of electromagnetic interference, possibly related solar activity or atmospheric disturbances caused by that. That created a lot of a lot of unusual signal noise, but it wasn't it was random. It wasn't patterned in any particular form.
+Not necessarily an intelligent response. All I've got over the years that I've done this is unusual electromagnetic interference or noise. Now, when I say noise, I'm talking about during the eclipse, one of the recent eclipses, I picked up some kind of electromagnetic interference, possibly related to solar activity or atmospheric disturbances caused by that. That created a lot of unusual signal noise, but it wasn't... it was random. It wasn't patterned in any particular form.
 
 [01:16:04] Art Bell:  
-All right, but but I guess my question then would be, John, after spending all of these years and the better part of your adult life building and operating this incredible setup and not getting anything tangible back in terms of a signal or an absolute UFO visit, other than perhaps the one you described, why do you continue?
+All right, but I guess my question then would be, John, after spending all of these years and the better part of your adult life building and operating this incredible setup and not getting anything tangible back in terms of a signal or an absolute UFO visit, other than perhaps the one you described, why do you continue?
 
 [01:16:30] John Shepherd:  
-Well, it's best described as when you're really you're like an artist, or you you create. You have a creative inspiration based on an experience. You continue to want to create. You continue to want to build these enormous things and reach out and continue reaching. No, I just simply never gave up. I
+Well, it's best described as when you're really you're like an artist, or you create. You have a creative inspiration based on an experience. You continue to want to create. You continue to want to build these enormous things and reach out and continue reaching. No, I just simply never gave up. I...
 
 [01:16:53] Art Bell:  
 Maybe like a gold prospector who never strikes his big vein, but he's always out there looking for it.
@@ -878,7 +878,7 @@ Maybe like a gold prospector who never strikes his big vein, but he's always out
 That's it. That's precisely it. There's that one in a million, or one in a thousand, or one in ten million chance that maybe someday within your lifetime you're going to find that big vein, that mother lode.
 
 [01:17:12] Art Bell:  
-Yeah. Well, maybe west of the Rockies. You're on the air with John Shepherd. Hello.
+Yeah. Well, maybe. West of the Rockies, you're on the air with John Shepherd. Hello.
 
 [01:17:18] Caller 5 (Abe):  
 Hello. This Abe from Seattle.
@@ -893,7 +893,7 @@ Had a couple questions for John and one for you, Art.
 All right.
 
 [01:17:23] Caller 5 (Abe):  
-First of all, I have some interest in electromagnetic detection, and I was wondering, does he have any ideas for wide field, deep space tracking for electromagnetic detection? And it says here that you picked up some electromagnetic disturbances, and I was wondering if he had any ideas on that. And I know that you know, like Bob Lazar, he talked about A and B gravity waves, and I was wondering, you know, there's any way to detect that in, in the, you know, out there in, in the space, and to you, Art. Did you get that back today from me about the pit?
+First of all, I have some interest in electromagnetic detection, and I was wondering, does he have any ideas for wide field, deep space tracking for electromagnetic detection? And it says here that you picked up some electromagnetic disturbances, and I was wondering if he had any ideas on that. And I know that you know, like Bob Lazar, he talked about A and B gravity waves, and I was wondering, you know, there's any way to detect that in the, you know, out there in the space, and to you, Art. Did you get that back today from me about the pit?
 
 [01:18:06] Art Bell:  
 Ah, yes, I did.
@@ -905,10 +905,10 @@ Okay, I'll hang up and listen.
 All right, all right, thank you.
 
 [01:18:11] John Shepherd:  
-Okay, on that question, yes. The there's a couple of instruments that I use. The primary instrument being the one we build ourselves using the 741 dual op amp circuit, and the it's got a speaker in it. It's got a meter. It's got a readout. You can record from it, etc., and so on. And it's and the 741 has a very wide operating frequency range as long as you don't insert capacitors or inductors in the circuit. They have a tremendous gain. You can crank them way up. I use that in conjunction with different pickups, everything from magnetic coils that are hand wound. Some of them are I've had them as big as eight feet in diameter with many turns of telephone wire on them, and set them up on the yard, and then listened to see what I could pick up. And you hear all kinds of things. You hear AM stations. You hear a lot of Earthside stuff, but you also hear whistlers and things in the atmosphere caused by electrostatic disruption, like from lightning and things like that. They're almost like an echo. They're really interesting. And you can on clear nights you can also hear clicking and popping. You can hear noise that just fades in and out. You can't really pinpoint where it's coming from. It could be anywhere, anything.
+Okay, on that question, yes. There's a couple of instruments that I use. The primary instrument being the one we built ourselves using the 741 dual op amp circuit, and the it's got a speaker in it. It's got a meter. It's got a readout. You can record from it, etc., and so on. And it's and the 741 has a very wide operating frequency range as long as you don't insert capacitors or inductors in the circuit. They have a tremendous gain. You can crank them way up. I use that in conjunction with different pickups, everything from magnetic coils that are hand wound. Some of them are I've had them as big as 8 feet in diameter with many turns of telephone wire on them, and set them up on the yard, and then listened to see what I could pick up. And you hear all kinds of things. You hear AM stations. You hear a lot of Earthside stuff, but you also hear whistlers and things in the atmosphere caused by electrostatic disruption, like from lightning and things like that. They're almost like an echo. They're really interesting. And you can on clear nights you can also hear clicking and popping. You can hear noise that just fades in and out. You can't really pinpoint where it's coming from. It could be anywhere, anything.
 
 [01:19:28] Art Bell:  
-Have you ever, John? and I don't know how you're set up there, but have you ever heard an echo of your own transmitter immediately after you shut it down?
+Have you ever, John... and I don't know how you're set up there, but have you ever heard an echo of your own transmitter immediately after you shut it down?
 
 [01:19:40] John Shepherd:  
 Not immediately. Matter of fact, there was one case where it was more than immediate. It was well, it was within microseconds. It was so quick you really you would almost say it was a reflection off the ionosphere or something.
@@ -929,10 +929,10 @@ Yeah, there's that sort of thing. I have picked that up, but say an echo at a gr
 All right, so your house, the entire apparatus, the whole thing, lock, stock, and barrel, is on the market.
 
 [01:20:24] John Shepherd:  
-Yes, that's correct. It's now I'm not getting out of the business completely. I'm recapitalizing. I'm needing because of the economics of this, I need to recapitalize what I'm doing. I need to start over, and and refocus this effort even more, and work on some new designs and new concepts that are along similar lines but more refined. And in order to do that, I've got to do something pretty drastic to raise the money. There's, quite frankly, there's no way to do this. You can't borrow this money from a bank to do it. Really. No, that'd
+Yes, that's correct. It's now I'm not getting out of the business completely. I'm recapitalizing. I'm needing because of the economics of this, I need to recapitalize what I'm doing. I need to start over, and refocus this effort even more, and work on some new designs and new concepts that are along similar lines but more refined. And in order to do that, I've got to do something pretty drastic to raise the money. There's, quite frankly, there's no way to do this. You can't borrow this money from a bank to do it. Really.
 
 [01:20:57] Art Bell:  
-Be a tough one to sit down and try to talk to a banker about this. No kidding. But I can imagine that a movie company, some kind of company that wants an incredible background, would would purchase all of this for exactly that reason.
+No, that'd be a tough one to sit down and try to talk to a banker about this. No kidding. But I can imagine that a movie company, some kind of company that wants an incredible background, would purchase all of this for exactly that reason.
 
 [01:21:14] John Shepherd:  
 Yep, and or possibly lease the space and do a location contract or something of this sort. That's another option that may even save it from having to be sold.
@@ -953,7 +953,7 @@ Art, that's very kind of you. And I guess for now, I would say feel free to pass
 All right. Well, Strange Universe talks to me almost daily. I got two calls from them earlier in the day. So my guess is, if they go up and they look at all this, they will be contacting you, and I certainly will pass on your information to them because this ought to be seen. This really needs to be seen, and I guess I would hope that somebody would purchase what you've got there, and make it into some kind of museum.
 
 [01:23:23] John Shepherd:  
-That's what I'd like to see, ideally, to see it, you know, maintained. That that's it. That would fulfill a deep wish in my inside my heart. And I'd like to say too that for your listeners, they'll get a really good look at this, if not sooner, when that program on TBS comes up, produced by Gary Drex. Rush, I talked with Rush today, and he he said that they tentatively were scheduling it for a Sunday in June 29th, Sunday.
+That's what I'd like to see, ideally, to see it, you know, maintained. That's it. That would fulfill a deep wish in my inside my heart. And I'd like to say too that for your listeners, they'll get a really good look at this, if not sooner, when that program on TBS comes up, produced by Varied Directions. Rush, I talked with Rush today, and he said that they tentatively were scheduling it for a Sunday in June 29th, Sunday.
 
 [01:23:52] Art Bell:  
 All right, we'll watch for that. And in the meantime, your stuff is up on my website. They can get a look there, and there is an email address to contact you there as well, John.
@@ -968,16 +968,16 @@ All right, John Shepherd. His life devoted to Project S.T.R.A.T. John, thank you
 You bet, Art. Thank you.
 
 [01:24:13] Art Bell:  
-Take care, my friend. That is John Shepherd. And if you want to see Project S.T.R.A.T., which is candy for the eyes, take a look at my website www.artbell.com. Coming up, open lines.
+Take care, my friend. That is John Shepherd. And if you want to see Project S.T.R.A.T., which is candy for the eyes, take a look at my website `www.artbell.com`. Coming up, open lines.
 
 [01:24:41] Ross Mitchell:  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:26:01] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:26:24] Art Bell:  
-We are about to get into open lines, and I'm going to give you a Mel's Hole update, the final chapter in a moment. I received this just before airtime, and the story of another mystery hole that somebody sent me earlier in the day. Actually, a couple of them. All right, we'll get to all of that and a lot more in open lines coming up. We've been telling you the story over the last two hours of Project S.T.R.A.T. and a very, very, very unusual man named John Shepherd in Michigan, and it's best told visually. There are a few stories that are best told visually. It's on the website. Take a look. You've got to see it. I in all my life have never seen anything like it. He has devoted his entire adult life to it. All right, here we go. I received this literally a couple of minutes ahead of airtime, and it has to do with Mel's Hole. "First of all, I want to thank you, your listeners, and your callers. I particularly want to thank the skeptics because they are the ones that really helped me. I have decided to take the money and run. I have made a lease arrangement in with regard to my land. The lease is to provide me with a sum of money to be deposited into an account in Australia, the money in Australia would allow me to immigrate to Australia, because I would normally be unable to do so because of my age. Australia, unlike the U.S., has very strict rules regarding immigration." Huh? So I guess if you're older, you've got to have money. Interesting. Anyway, he goes on. "The balance of the mortgage on the land will be paid off by the leasing party. I will be paid a sum of money each month for the next 100 years. Should I predecease," or die, "the term of the lease, the money is then to go to my estate. If it is feasible based on the leasing party's use of the land, I am to have my remains upon my demise returned to the U.S. and be disposed of in the hole. This last item is based on the future use of the hole." This is incredible. He goes on: "If any commercial use of the land is made by the leasing party, their agents, or any other entity, I am to receive 5% of the gross revenues generated by the land. This would be in addition to the monthly lease amount. The lease can be renewed at the end of the term by request of the leasing party. I will be indemnified against any damage to the land or environment based on actions of the leasing party, etc. I'll be indemnified against any damage to the land or environment." He goes on to say, this is a little hard to read. "There will be no charges of drug manufacturing against me. I will not be charged with the importation and propagation of non-native plants. Any materials regarding my research will be returned to me. Any personal items remaining on the property will be returned to me so long as they do not compromise the security of the property. In return, I am not to release any photographs, written or oral descriptions as to location, or any information that would compromise the security of the property. I do not wish to talk to the press. In my opinion, there is no press other than Art Bell. If you want to be on the cutting edge," he says, "Art Bell is the guy sharpening the knife. Though things were pretty scary at times, everything worked out well. I'm certain that if I never contacted you to begin with, I would not have been as fortunate as I am today. It is amazing what can happen over the span of a few days. Since Friday, I'm just trying to make it to the end of the month. Now money will not be a problem for me ever. Thank you all, and let Mel's hole enter into that murky territory of urban mythology or conspiracy theory. This is the end of the trail, Mel. P.S. Yes, they will tell me about the true nature of the hole. No, you will not hear it from me." So this appears to be the swan song of Mel. Maybe. That came about two minutes prior to airtime. I received a very cryptic, strange message from my affiliate. I think it's KXLE, up in Washington. Earlier today, it's on my answering service. I'm still not sure what that was all about. So I, but it had to do with Mel's hole. Then somebody sent me the following: "James Johnson told a very strange story to the Seattle Post-Intelligencer back in June of '74. The Johnson family had just purchased a new home in Tacoma when their Saint Bernard began sniffing around what seemed to be a small hole in the backyard. Thinking he had moles, Johnson ran a 50-foot-long sewer snake down the hole, but he never hit the bottom. Perplexed, he called a city manager who pronounced the opening to be 31 feet deep. By this time, the hole had widened, and he could see the first few feet were lined with bricks. The engineer suggested the family fill it with gravel. To avoid the $500 cost of filling the hole with gravel, Johnson bought," get this, "164 tires from the local Saint Vincent de Paul thrift store, and tossed them into the hole. He added an old rug, some boxes, several dog bones to the mix, and covered it with a wooden plank, given to him by the city. A year passed without further incident," but get this, folks. "When Johnson decided to install a sun deck, which would have to be built over the hole, he lifted the plank, and much to his surprise, he found the hole had sucked up all the tires. Johnson decided to research his house's history, and he learned that in the 1920s, the owners had also had a problem with the hole. They had thrown a large quantity of marble and assorted junk down into it. Apparently, this show of disrespect angered the hole, for an explosion literally blew everything out-marble and everything else. The lady living in the house was too frightened to remain and soon moved out. Another former resident stopped by the house, and told Johnson his father had lowered him by rope down the hole in 1922. While in the hole, something pulled a bucket out of his hands. The tale of the Tacoma mystery hole quickly spread. Johnson was inundated with offers from people to explore it. Finally, he gave permission to one. They found some strange egg-shaped objects." On and on it goes with various theories then about the mystery hole in Tacoma. So, Mel's hole is not the first mystery hole of this sort, apparently. Now another. Art this may or may not be related to the hole found in Washington, but I want to share nonetheless. Back in the spring of 1986, I was stationed in Germany with the U.S. Army. A fellow soldier, who'd been to Germany before, took me and one or two other friends castle hunting. His teenage daughter had a German boyfriend, who went with us a lot on these hunts. Boyfriend, about 15, time, told us as we were going to the castle, pronounced like Cologne, that a weird well was nearby. Explained that the man who owned the large land, that the hole was in had lost some livestock mysteriously, not lost as in where did they go, but as in how did they die. Apparently the man owned the land for years, never gave much thought to this. Well on his land he covered it with a wooden lid surrounded by a stone wall. Sound familiar? So his livestock wouldn't fall in. However, livestock still were dying. Though he explained it was sporadic, that it didn't kill every time they got near it. Long and shorter is this. I saw it. It drained this hole, drained every single flashlight we ever pointed into it. The dogs check this refused to get near it, and somehow did something to a sheep or goats, I forget which, that killed them. I don't know if the owner ever looked into animal autopsies or not, find out what killed them. But there were no dead animals while I was there, so I can't comment on that personally. I thought the man was drinking too much and had made most of it up. I mean, the only thing that struck me out at the time was that our flashlights always drained quickly when we pointed them inside the well. So there you go, another apparent bottomless pit, and I'm getting a lot of these kinds of stories now. So there it is, the story of Mel's Hole. Somebody has sent me. By the way, Daryl in Rancho Mirage says, "Good for Mel and Art Bell. For Art, he had the courage to talk. For Mel, he was smart enough to listen. But wouldn't you love to hear the whole story? Art, you didn't make his day. You made his life. Therefore, you now don't have to feel guilty." That's true. I was feeling a little guilty because Mel was in so much apparent trouble. But it does look as though it has worked out well for Mel. Now there are those who are saying he has sold out. This taking the money and running business. I don't know that I feel that way, and I know it's easy to sit there as an armchair general and say, "What a sellout to take the money and to run," but the alternative might have been to lose his land, end up in jail, or worse. And so I can't, you know, I'm not going to make the judgment that he has done the wrong thing because, to be frank, I can't tell you in that situation what I would have done. I can't tell you, but it has certainly been a fascinating episode. Somebody has sent me a list now of 39 reasons why cats are better than men. This list is an apparent retaliation for a list I read yesterday of actually, 40 reasons. 39 were airable. 39 reasons why dogs are better than women. So this list obviously is in retaliation for that. I will get to it. Meantime, open lines, and I'll sort of drop a lot of items I've got here, Ian, as we go along. West of the Rockies, you're on the air. Hello. Hello there.
+We are about to get into open lines, and I'm going to give you a Mel's Hole update, the final chapter in a moment. I received this just before airtime, and the story of another mystery hole that somebody sent me earlier in the day. Actually, a couple of them. All right, we'll get to all of that and a lot more in open lines coming up. We've been telling you the story over the last two hours of Project S.T.R.A.T. and a very, very, very unusual man named John Shepherd in Michigan, and it's best told visually. There are a few stories that are best told visually. It's on the website. Take a look. You've got to see it. I in all my life have never seen anything like it. He has devoted his entire adult life to it. All right, here we go. I received this literally a couple of minutes ahead of airtime, and it has to do with Mel's Hole. "First of all, I want to thank you, your listeners, and your callers. I particularly want to thank the skeptics because they are the ones that really helped me. I have decided to take the money and run. I have made a lease arrangement in with regard to my land. The lease is to provide me with a sum of money to be deposited into an account in Australia, the money in Australia would allow me to immigrate to Australia, because I would normally be unable to do so because of my age. Australia, unlike the U.S., has very strict rules regarding immigration." Huh? So I guess if you're older, you've got to have money. Interesting. Anyway, he goes on. "The balance of the mortgage on the land will be paid off by the leasing party. I will be paid a sum of money each month for the next 100 years. Should I predecease," or die, "the term of the lease, the money is then to go to my estate. If it is feasible based on the leasing party's use of the land, I am to have my remains upon my demise returned to the U.S. and be disposed of in the hole. This last item is based on the future use of the hole." This is incredible. He goes on: "If any commercial use of the land is made by the leasing party, their agents, or any other entity, I am to receive 5% of the gross revenues generated by the land. This would be in addition to the monthly lease amount. The lease can be renewed at the end of the term by request of the leasing party. I will be indemnified against any damage to the land or environment based on actions of the leasing party, etc. I'll be indemnified against any damage to the land or environment." He goes on to say, this is a little hard to read. "There will be no charges of drug manufacturing against me. I will not be charged with the importation and propagation of non-native plants. Any materials regarding my research will be returned to me. Any personal items remaining on the property will be returned to me so long as they do not compromise the security of the property. In return, I am not to release any photographs, written or oral descriptions as to location, or any information that would compromise the security of the property. I do not wish to talk to the press. In my opinion, there is no press other than Art Bell. If you want to be on the cutting edge," he says, "Art Bell is the guy sharpening the knife. Though things were pretty scary at times, everything worked out well. I'm certain that if I never contacted you to begin with, I would not have been as fortunate as I am today. It is amazing what can happen over the span of a few days. Since Friday, I'm just trying to make it to the end of the month. Now money will not be a problem for me ever. Thank you all, and let Mel's Hole enter into that murky territory of urban mythology or conspiracy theory. This is the end of the trail, Mel. P.S. Yes, they will tell me about the true nature of the hole. No, you will not hear it from me." So this appears to be the swan song of Mel. Maybe. That came about two minutes prior to airtime. I received a very cryptic, strange message from my affiliate. I think it's KXLE, up in Washington earlier today. It's on my answering service. I'm still not sure what that was all about. So I, but it had to do with Mel's Hole. Then somebody sent me the following: "James Johnson told a very strange story to the Seattle Post-Intelligencer back in June of '74. The Johnson family had just purchased a new home in Tacoma when their Saint Bernard began sniffing around what seemed to be a small hole in the backyard. Thinking he had moles, Johnson ran a 50-foot-long sewer snake down the hole, but he never hit the bottom. Perplexed, he called a city manager who pronounced the opening to be 31 feet deep. By this time, the hole had widened, and he could see the first few feet were lined with bricks. The engineer suggested the family fill it with gravel. To avoid the $500 cost of filling the hole with gravel, Johnson bought," get this, "164 tires from the local Saint Vincent de Paul thrift store, and tossed them into the hole. He added an old rug, some boxes, several dog bones to the mix, and covered it with a wooden plank, given to him by the city. A year passed without further incident," but get this, folks. "When Johnson decided to install a sun deck, which would have to be built over the hole, he lifted the plank, and much to his surprise, he found the hole had sucked up all the tires. Johnson decided to research his house's history, and he learned that in the 1920s, the owners had also had a problem with the hole. They had thrown a large quantity of marble and assorted junk down into it. Apparently, this show of disrespect angered the hole, for an explosion literally blew everything out-marble and everything else. The lady living in the house was too frightened to remain and soon moved out. Another former resident stopped by the house, and told Johnson his father had lowered him by rope down the hole in 1922. While in the hole, something pulled a bucket out of his hands. The tale of the Tacoma mystery hole quickly spread. Johnson was inundated with offers from people to explore it. Finally, he gave permission to one. They found some strange egg-shaped objects." On and on it goes with various theories then about the mystery hole in Tacoma. So, Mel's Hole is not the first mystery hole of this sort, apparently. Now another. Art, this may or may not be related to the hole found in Washington, but I want to share nonetheless. Back in the spring of 1986, I was stationed in Germany with the U.S. Army. A fellow soldier, who'd been to Germany before, took me and one or two other friends castle hunting. His teenage daughter had a German boyfriend, who went with us a lot on these hunts. Boyfriend, about 15, time, told us as we were going to the castle, pronounced like Cologne, that a weird well was nearby. Explained that the man who owned the large land, that the hole was in had lost some livestock mysteriously, not lost as in where did they go, but as in how did they die. Apparently the man owned the land for years, never gave much thought to this. Well on his land he covered it with a wooden lid surrounded by a stone wall. Sound familiar? So his livestock wouldn't fall in. However, livestock still were dying. Though he explained it was sporadic, that it didn't kill every time they got near it. Long and shorter is this. I saw it. It drained this hole, drained every single flashlight we ever pointed into it. The dogs check this refused to get near it, and somehow did something to a sheep or goats, I forget which, that killed them. I don't know if the owner ever looked into animal autopsies or not, find out what killed them. But there were no dead animals while I was there, so I can't comment on that personally. I thought the man was drinking too much and had made most of it up. I mean, the only thing that struck me out at the time was that our flashlights always drained quickly when we pointed them inside the well. So there you go, another apparent bottomless pit, and I'm getting a lot of these kinds of stories now. So there it is, the story of Mel's Hole. Somebody has sent me. By the way, Daryl in Rancho Mirage says, "Good for Mel and Art Bell. For Art, he had the courage to talk. For Mel, he was smart enough to listen. But wouldn't you love to hear the whole story? Art, you didn't make his day. You made his life. Therefore, you now don't have to feel guilty." That's true. I was feeling a little guilty because Mel was in so much apparent trouble. But it does look as though it has worked out well for Mel. Now there are those who are saying he has sold out. This taking the money and running business. I don't know that I feel that way, and I know it's easy to sit there as an armchair general and say, "What a sellout to take the money and to run," but the alternative might have been to lose his land, end up in jail, or worse. And so I can't, you know, I'm not going to make the judgment that he has done the wrong thing because, to be frank, I can't tell you in that situation what I would have done. I can't tell you, but it has certainly been a fascinating episode. Somebody has sent me a list now of 39 reasons why cats are better than men. This list is an apparent retaliation for a list I read yesterday of actually, 40 reasons. 39 were airable. 39 reasons why dogs are better than women. So this list obviously is in retaliation for that. I will get to it. Meantime, open lines, and I'll sort of drop a lot of items I've got here, Ian, as we go along. West of the Rockies, you're on the air. Hello. Hello there.
 
 [01:38:40] Caller 6:  
 Is this Art Bell?
@@ -995,7 +995,7 @@ Put him on. All right. Now the radio's got to be turned off.
 All righty. All righty.
 
 [01:38:52] Art Bell:  
-Turn that radio off. All righty. All right.
+Turn that radio off, please. All righty. All right.
 
 [01:38:55] Caller 6:  
 You know, I really believe. I really think that there's some. I know that there's some odd stuff out there. Why? Because it's God's land. I've seen this. I've seen no. I've seen a lot of weird stuff before, and I believe this story.
@@ -1007,22 +1007,22 @@ You mean Mel's story?
 Yeah, I sure do.
 
 [01:39:17] Art Bell:  
-Okay, well, I appreciate that point of view. I guess. I mean, half the people are going to believe it, and half the people are going to think it's baloney. Half the people are going to be angry at Mel for taking the money and running, and I imagine the other half are going to consider that they might have done the same thing. I don't know. We'll see. First time caller line. You're on the air.
+Okay, well, I appreciate that point of view. I guess. I mean, half the people are going to believe it, and half the people are going to think it's baloney. Half the people are going to be angry at Mel for taking the money and running, and I imagine the other half are going to consider that they might have done the same thing. I don't know. We'll see. First-time caller line, you're on the air. Hi.
 
 [01:39:43] Caller 7:  
-Hi. Hi.
+Hi.
 
 [01:39:44] Art Bell:  
 Hello.
 
 [01:39:46] Caller 7:  
-This Art Bell?
+Hi. Is this Art Bell?
 
 [01:39:47] Art Bell:  
-Yes. Turn your radio off, please. Okay. Why do I have this problem? Now he turned it up.
+Yes. Turn your radio off, please. Okay. Why do I have this problem? Now he turned it up. Thank you.
 
 [01:39:58] Caller 7:  
-Thank you. Art Bell.
+Art Bell?
 
 [01:40:00] Art Bell:  
 Yes.
@@ -1039,17 +1039,14 @@ About five minutes from Manastash Ridge.
 [01:40:07] Art Bell:  
 All right.
 
-[01:40:08] Caller 7:  
-And.
-
-[01:40:09] Art Bell:  
-I understand it was pronounced Manastash.
+[01:40:08] Art Bell:  
+And I understand it was pronounced Manastash.
 
 [01:40:12] Caller 7:  
 Manastash.
 
 [01:40:12] Art Bell:  
-Yes,
+Yes.
 
 [01:40:13] Caller 7:  
 Manastash Ridge.
@@ -1058,7 +1055,7 @@ Manastash Ridge.
 All right.
 
 [01:40:16] Art Bell:  
-All right. I'm leaving the line. His radio went back up again. Now look, I'm going to lecture on this for a second. When you get on the radio, when you get on the air, turn down your radio. That doesn't mean turn it down and then turn it back up a minute later. That means turn your radio down, off, offski until you until you're off the air. All right. Lecture ended. West of the Rockies, you're on the air.
+All right. I'm leaving the line. His radio went back up again. Now look, I'm going to lecture on this for a second. When you get on the radio, when you get on the air, turn down your radio. That doesn't mean turn it down and then turn it back up a minute later. That means turn your radio down, off, offski until you're off the air. All right. Lecture ended. West of the Rockies, you're on the air.
 
 [01:40:46] Caller 8 (Jason):  
 Hi, this is Jason from Joshua Tree.
@@ -1067,13 +1064,13 @@ Hi, this is Jason from Joshua Tree.
 Hello, Jason.
 
 [01:40:49] Caller 8 (Jason):  
-Yeah, we're in the high desert too, you know, about sixty miles from Victorville.
+Yeah, we're in the high desert too, you know, about 60 miles from Victorville.
 
 [01:40:54] Art Bell:  
 Yes.
 
 [01:40:54] Caller 8 (Jason):  
-That's about a two-day walk or two-hour super run. What I wanted to comment on was I don't too much understand why he's going through all of this trouble to contact the UFOs. Why doesn't he try a flashlight?
+That's about a two-day walk or a two-hour chupa run. What I wanted to comment on was I don't too much understand why he's going through all of this trouble to contact the UFOs. Why doesn't he try a flashlight?
 
 [01:41:09] Art Bell:  
 You mean John?
@@ -1088,10 +1085,10 @@ Well, that's good. I mean, people walk on different treks in their life, and tha
 Yeah.
 
 [01:41:25] Art Bell:  
-You with you, it's a flashlight.
+You... with you, it's a flashlight.
 
 [01:41:27] Caller 8 (Jason):  
-Yeah, yeah. I just go out the same time, same place, same code on the flashlight, and then contact, and I see him right away. I've gotten him within fifteen feet of him.
+Yeah, yeah. I just go out the same time, same place, same code on the flashlight, and they contact, and I see them right away. I've gotten them within 15 feet of me.
 
 [01:41:39] Art Bell:  
 Huh?
@@ -1103,13 +1100,13 @@ That's a tribute to Eveready.
 Yeah. Anyway, go out in the field and try that.
 
 [01:41:44] Art Bell:  
-All right, thank you. I. As you know, my wife and I had a UFO sighting, one very serious, close UFO sighting, and we will frequently go on walks. You know, we have what we call our little walking road here. We're way out in the country, and I will play that game sometimes. You know, flashing a light up into the sky. You know, while we're walking, she doesn't like. Stop doing that! Stop it! I, I'll tell her. You know, hon, this is just the kind of night where we're liable to see something like we saw before. I understand they respond to signals, so I begin, you know, torching the light up there a little bit, and she doesn't like it. She makes me turn it off. She had a very different reaction to seeing what we saw than I did. First time caller line, you're on the air. Hello. Hello there. Going once, going twice. Gone like the wind, east of the Rockies. You're on the air. Good morning.
+All right, thank you. I... As you know, my wife and I had a UFO sighting, one very serious, close UFO sighting, and we will frequently go on walks. You know, we have what we call our little walking road here. We're way out in the country, and I will play that game sometimes. You know, flashing a light up into the sky. You know, while we're walking, she doesn't like... "Stop doing that! Stop it!" I'll tell her, "You know, hon, this is just the kind of night where we're liable to see something like we saw before." I understand they respond to signals, so I begin, you know, torching the light up there a little bit, and she doesn't like it. She makes me turn it off. She had a very different reaction to seeing what we saw than I did. First-time caller line, you're on the air. Hello. Hello there. Going once, going twice. Gone like the wind. East of the Rockies, you're on the air. Good morning.
 
 [01:42:46] Caller 9 (Lauren):  
 Good morning.
 
 [01:42:46] Art Bell:  
-Hi,
+Hi.
 
 [01:42:47] Caller 9 (Lauren):  
 This is Lauren from St. Paul, Minnesota.
@@ -1160,13 +1157,13 @@ Not really, no. I don't think so.
 Okay, I can tell where we're headed. I've got news for you on cloning and a guest coming up Friday night, Saturday morning, coming up right after the break.
 
 [01:43:56] Ross Mitchell:  
-This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
+This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:44:29] Ross Mitchell:  
-Call Art Bell, toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:44:52] Art Bell:  
-Unscreened live open line talk radio. Just ahead, and all right, coming up Friday night, Saturday morning. I think that this cloning story is, in its own way, ultimately as big as the splitting of the atom. That big, and I've been trying to figure out the truly appropriate way to approach it. And it's not easy to find a guest qualified to speak on cloning. But I found one. He is a university professor at Loyola, Dr. Kevin FitzGerald, and his background includes the following: He is a fully qualified geneticist. He is brace yourself now. Also a Jesuit priest and a bioethicist. And he will be here Friday night, Saturday morning, and he will talk about this new discovery with regard to the cloning of a lamb, which of course is the same technology that would allow the cloning of a human being. And so here, in one person, one university professor, we have all of the disciplines required to address the various aspects of this amazing story. That'll be Friday night, Saturday morning. It took me some time to find Professor Fitzgerald and to to pursue him. And I want to thank Michael Lindemann at the Twenty Twenty Group. And I called Michael and I said, Michael, this is a monster of a story, but I want to I want to find a good guest, somebody who would be really qualified. And that's no easy job. And Michael Lindemann led me toward Dr. FitzGerald, and then I pursued it from there. So that's coming up Friday night, Saturday morning. For now, back to the phones, west of the Rockies. You're on the air. Hi.
+Unscreened live open line talk radio. Just ahead, and all right, coming up Friday night, Saturday morning. I think that this cloning story is, in its own way, ultimately as big as the splitting of the atom. That big, and I've been trying to figure out the truly appropriate way to approach it. And it's not easy to find a guest qualified to speak on cloning. But I found one. He is a university professor at Loyola, Dr. Kevin FitzGerald, and his background includes the following: He is a fully qualified geneticist. He is brace yourself now. Also a Jesuit priest and a bioethicist. And he will be here Friday night, Saturday morning, and he will talk about this new discovery with regard to the cloning of a lamb, which of course is the same technology that would allow the cloning of a human being. And so here, in one person, one university professor, we have all of the disciplines required to address the various aspects of this amazing story. That'll be Friday night, Saturday morning. It took me some time to find Professor FitzGerald and to pursue him. And I want to thank Michael Lindemann at the Twenty Twenty Group. And I called Michael and I said, Michael, this is a monster of a story, but I want to find a good guest, somebody who would be really qualified. And that's no easy job. And Michael Lindemann led me toward Dr. FitzGerald, and then I pursued it from there. So that's coming up Friday night, Saturday morning. For now, back to the phones, west of the Rockies. You're on the air. Hi.
 
 [01:47:13] Caller 10 (Ron):  
 Art Bell.
@@ -1193,7 +1190,7 @@ Okay. First of all, I have met a man here. I'm from Las Vegas. My name's Ron.
 Yes, Ron.
 
 [01:47:31] Caller 10 (Ron):  
-And there's a man named Stan Johnson, and he has a story out-the true story of Bigfoot and his UFO connection.
+And there's a man named Stan Johnson, and he has a story out, The True Story of Bigfoot and His UFO Connection.
 
 [01:47:38] Art Bell:  
 I interviewed Stan Johnson.
@@ -1216,14 +1213,11 @@ If you would be interested, I can pass it on to you later.
 [01:48:03] Art Bell:  
 All right. That's fine.
 
-[01:48:04] Caller 10 (Ron):  
-In fact,
-
-[01:48:05] Art Bell:  
-Send send me some email or something. Okay.
+[01:48:04] Art Bell:  
+In fact, send me some email or something.
 
 [01:48:08] Caller 10 (Ron):  
-Now I have one more thing.
+Okay. Now I have one more thing.
 
 [01:48:10] Art Bell:  
 Sure.
@@ -1235,7 +1229,7 @@ And this is probably the most incredible of all. But you've been talking for som
 Yes.
 
 [01:48:18] Caller 10 (Ron):  
-And there's no way of, oh, say, disrupting a 20 mile wide meteor. Well, I was listening to the reruns of the tapes you had by Al Bielek and Preston Nichols.
+And there's no way of, oh, say, disrupting a 20-mile-wide meteor. Well, I was listening to the reruns of the tapes you had by Al Bielek and Preston Nichols.
 
 [01:48:31] Art Bell:  
 Yes.
@@ -1256,7 +1250,7 @@ Yes.
 Let's go back in time and get that machine, and that could destroy a 20-mile meteor.
 
 [01:48:51] Art Bell:  
-Well, I guess that would do it. All right. That's true. I'm still trying to evaluate what I think about the Philadelphia experiment. And I think clearly something did occur way back when. I don't know if it is exactly as Al Bielek described, but I think it, at least a good portion of it, may have been. Al Bielek was able to describe technically things that made an awful lot of sense, and things that would probably produce the kind of results that early on they claimed they had. So something occurred, and I can well imagine the U.S. Navy's interest. In fact, the armed services' interest in invisibility, and that's what they were trying to do: is produce radar invisibility. In fact, optical invisibility. And to this very day, we continue to pursue the same thing with, of course, stealth technology. And at a time that our ships were being sunk by German U-boats on a regular basis, you can well imagine they would pursue that with vigor. So I do think something really did occur with regard to the Philadelphia experiment. Whether it was in totality as explained by Al Bielek, or not, in detail by Al Bielek, I don't know, but something happened. First time caller line, you're on the air, hi.
+Well, I guess that would do it. All right. That's true. I'm still trying to evaluate what I think about the Philadelphia experiment. And I think clearly something did occur way back when. I don't know if it is exactly as Al Bielek described, but I think it, at least a good portion of it, may have been. Al Bielek was able to describe technically things that made an awful lot of sense, and things that would probably produce the kind of results that early on they claimed they had. So something occurred, and I can well imagine the U.S. Navy's interest. In fact, the armed services' interest in invisibility, and that's what they were trying to do: is produce radar invisibility. In fact, optical invisibility. And to this very day, we continue to pursue the same thing with, of course, stealth technology. And at a time that our ships were being sunk by German U-boats on a regular basis, you can well imagine they would pursue that with vigor. So I do think something really did occur with regard to the Philadelphia experiment. Whether it was in totality as explained by Al Bielek, or not, in detail by Al Bielek, I don't know, but something happened. First-time caller line, you're on the air, hi.
 
 [01:50:26] Caller 11:  
 Art.
@@ -1271,7 +1265,7 @@ I have a call in reference to at the beginning of the show, your guest described
 One light that separated and then fell toward Earth. Yes.
 
 [01:50:42] Caller 11:  
-Yes, actually, what we saw was three lights, but they were. He described them as baseball size. Ours were a little larger. I described them as softball size. It was on a familiar road, and my wife pointed them out to me, and we went to them and.
+Yes, actually, what we saw was three lights, but they were... He described them as baseball size. Ours were a little larger. I described them as softball size. It was on a familiar road, and my wife pointed them out to me, and we went to them and...
 
 [01:50:59] Art Bell:  
 What do you mean? What do you mean? You went to them?
@@ -1283,7 +1277,7 @@ Well, we followed them, tried to get under them, as we were driving.
 Yes.
 
 [01:51:06] Caller 11:  
-And we lost them in the trees, and kept driving, and saw them again, and they fell to the ground, and we lost them again, and this went on for, I don't know. We probably traveled fifty miles, maybe an hour.
+And we lost them in the trees, and kept driving, and saw them again, and they fell to the ground, and we lost them again, and this went on for, I don't know. We probably traveled 50 miles, maybe an hour.
 
 [01:51:25] Art Bell:  
 Trying to catch these lights.
@@ -1295,7 +1289,7 @@ Trying to catch these lights. Yes.
 Uh huh. Then you never did.
 
 [01:51:31] Caller 11:  
-And no, we never did. We ended up parked on the highway, watching these lights appear and fall to the ground, and reappear again, and and we start going down the road.
+And no, we never did. We ended up parked on the highway, watching these lights appear and fall to the ground, and reappear again, and we start going down the road.
 
 [01:51:46] Art Bell:  
 I couldn't begin to tell you what it would be.
