@@ -467,7 +467,7 @@ It's fantastic, and the point is that the potential was there, and now that's on
 The numbers are changing quickly. Father, relax, take care. We'll be back to you after the top of the hour. My guest is Father Malachi Martin. Does it surprise you to know that exorcisms since 1970 are up 800 percent? Now, just what do you suppose that might mean?
 
 [00:42:44] Ross Mitchell:  
-Taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:43:33] Art Bell:  
 Once again, here I am. My guest is the exorcist. He is Father Malachi Martin. For thirty years, he did, and actually still occasionally does exorcisms. Can you imagine that? Try and imagine that since 1970 in America, the need for exorcisms has gone up 800 percent. Somebody's here, aren't they? We'll get back to Father Martin in a few moments. Again, I want to warn you that some of the material you're going to hear is going to be obviously disturbing. So bear that in mind and exercise your parental control, please. Give me a minute to tell you about GMX, and that's about all I need. So that's one eight hundred gold G O L D K R C one eight hundred gold K R C, or in numbers, it's actually one eight hundred four six five three five seven two. Now a man who has advised two popes has been performing exorcisms for thirty years. Father Malachi Martin, Father.
