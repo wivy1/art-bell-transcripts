@@ -299,7 +299,7 @@ Interesting as it would seem.
 Hank, Ellen, hold tight for a moment. We're at the bottom of the hour. Ellen Muth, star of Showtime's Dead Like Me. Hank Cohen, president of MGM Television. That's quite a duo to have on, huh? Of one of my favorite programs. I'm a giant fan.
 
 [00:21:05] Ross Mitchell:  
-Out more about tonight's guest. Log on to `coasttocoastam.com`.
+Find out more about tonight's guest. Log on to `coasttocoastam.com`.
 
 [00:21:44] Unknown Speaker 3:  
 Together
@@ -990,7 +990,7 @@ Yes, commercial heat pumps are used to replace, for example, electric heat in a 
 Yes.
 
 [01:02:39] Tom Kasmer:  
-Now, during a typical December in the Northeast, you might have a cost of about nine hundred dollars to heat the house.
+Now, during a typical December in the Northeast, you might have a cost of about $900 to heat the house.
 
 [01:02:46] Art Bell:  
 Uh huh.
@@ -1182,7 +1182,7 @@ So I was wondering, had you made it through all of Dad's QSL cards?
 Say that again.
 
 [01:18:21] Caller 4 (Nancy):  
-Ah, I sent you the package of Dad's old.
+Ah, I sent you the package of Dad's old cards.
 
 [01:18:24] Art Bell:  
 Oh my God, yes. Oh my God, yes. I've got them. They're incredible. And you know what? I'm not so sure that you should have let go of those. Some of those are historic, and I think they may belong. You know, like with the ARRL or some organization that would. You know, some of them are so old and so rare that they ought to be preserved by more than just an individual like me.
@@ -1332,7 +1332,7 @@ You mean out loud?
 Well, yeah. And if I don't think about it, it doesn't occur, but it's there.
 
 [01:22:44] Art Bell:  
-Your limit. Your thoughts are being verbalized outside your head, out loud. Does anybody hear them but you?
+Wait a minute. Your thoughts are being verbalized outside your head, out loud. Does anybody hear them but you?
 
 [01:22:52] Caller 5:  
 Well, no, of course not. I don't have speakers attached to my head. If that's what you mean.
@@ -2117,7 +2117,7 @@ I'm a truck driver driving through Nebraska.
 Through Nebraska, okay. What's up?
 
 [02:04:37] Caller 15 (Chad):  
-Well, I was wondering, has anybody reported any UFO sightings by the I-84 or last week?
+Well, I was wondering, has anybody reported any UFO sightings by the I-80 corridor last week?
 
 [02:04:46] Art Bell:  
 Now you see, I know you're not just asking that out of the blue, so it must mean that you saw something.
@@ -2420,7 +2420,7 @@ Yes.
 Just very quickly. Some years ago, you had a guest on, and it caught the butt end of it. I'm interested in tomb raiding. Well, just the game and the idea. I don't know if I'm sure you remember some guy about tomb raiding that he would be very well armed and so on.
 
 [02:23:20] Art Bell:  
-Tomb raiding the game, the video game tomb.
+Tomb raiding the game, the video game Tomb Raider.
 
 [02:23:22] Caller 21 (Joe):  
 Well, the game, but this other person that you had on, which I caught just the last part of it.
