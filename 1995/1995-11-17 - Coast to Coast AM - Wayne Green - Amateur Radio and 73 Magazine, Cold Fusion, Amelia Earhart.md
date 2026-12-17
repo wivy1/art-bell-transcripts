@@ -1191,10 +1191,10 @@ First off, this is John from Wood River, Illinois.
 John, John, John. I'm trying to get my guest back.
 
 [01:21:18] Caller 2 (John):  
-Okay, I'm sorry. I
+Okay, I'm sorry.
 
 [01:21:20] Art Bell:  
-Gotta go, John. Thank you very much. Have a good morning. I'm trying to get my guest back online. Is what I'm trying to do. Wayne, are you there?
+I've got to go, John. Thank you very much. Have a good morning. I'm trying to get my guest back online. Is what I'm trying to do. Wayne, are you there?
 
 [01:21:27] Wayne Green:  
 I am here.
