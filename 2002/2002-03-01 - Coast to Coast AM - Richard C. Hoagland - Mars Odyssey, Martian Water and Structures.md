@@ -565,13 +565,13 @@ Do we really want to do this? That yeah, good question. Hold on, Richard. We're 
 [00:54:05] LP Phillips:  
 USA Radio Network News. I'm LP Phillips. NASA officials decided to continue the mission of the Space Shuttle Columbia despite problems with the cooling system.
 
-[00:54:14] Ron Dittemore:  
+[00:54:14] Ron Dittemore (recording):  
 Our MMT meeting that we just concluded agreed that we would continue the mission for the next 24 hours while we continued to review data and look at our processing records and our workmanship or modification records to see if there was anything that we can determine might be unusual.
 
 [00:54:30] LP Phillips:  
 Shuttle Program Manager Ron Dittemore says depending on the condition of one of the freon loops in the shuttle's cooling system, the mission may have to be terminated early and the shuttle brought home on Saturday. Columbia is on a mission to repair the Hubble Space Telescope. Former Enron president Jeffrey Skilling uses the forum of Larry King Show Friday night to sound off against his treatment by members of Congress. Lawmakers have grilled him about the energy trading giant's collapse. Skilling issued an accusation of his own.
 
-[00:54:59] Jeffrey Skilling:  
+[00:54:59] Jeffrey Skilling (recording):  
 Well, I think you know, I certainly think that the Congress was acting as judge and jury. I don't think the Congress was acting as a fact finding entity trying to figure out what happened, which is the reason I was trying to help fill in the missing pieces.
 
 [00:55:13] LP Phillips:  
@@ -2653,13 +2653,13 @@ All right, I'll buy that as a motive. Okay, if that were true, yes, that would b
 [02:54:05] LP Phillips:  
 USA Radio Network News. I'm LP Phillips. They flew to repair the Hubble telescope, but now the Space Shuttle Columbia's mission is under the microscope. Columbia will stay in space for at least another 24 hours after mission control engineers notice a problem with the cooling system shortly after takeoff. Shuttle program manager Ron Dittemore says the problem is a freon line.
 
-[02:54:25] Ron Dittemore:  
+[02:54:25] Ron Dittemore (recording):  
 According to our flight rules, we look at this degradation as being near our limits, where we would decide whether we continue to fly the flight for the full mission or not.
 
 [02:54:33] LP Phillips:  
 Dittemore says the shuttle would be able to find a way to finish the whole mission, but a final decision won't be made until this afternoon. We may just be learning about it, but evidently the Pentagon is claiming the idea of a shadow government is nothing new at all. Its operations are appropriate after the events of September 11th. Spokeswoman Victoria Clarke says such government backup systems have been around for decades.
 
-[02:54:55] Victoria Clarke:  
+[02:54:55] Victoria Clarke (recording):  
 It is absolute common sense. It is absolutely appropriate that the government should have all the parts and all the pieces in place, so in case of a crisis, in case of an emergency, the government can and will continue to function. This has been in place for years, for decades. I think probably since the earliest days of the Cold War. So that's been in place for some time, and everyone in the government is doing what's absolutely appropriate.
 
 [02:55:19] LP Phillips:  
