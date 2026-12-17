@@ -320,10 +320,10 @@ My mailbox is bigger there. Okay. All right.
 Thank you.
 
 [00:33:45] Art Bell:  
-All right. Thank you, and we'll proceed from there. Somebody will look at these, whatever they are, and they'll be able to tell us, I'm sure, what they are. So you'll have to get a pretty good close up of them, I suppose. Get a close up of one, and then get all of them in the photo if you can. Wildcard. Here we go. Wildcard line. You're on the air. Hello.
+All right. Thank you, and we'll proceed from there. Somebody will look at these, whatever they are, and they'll be able to tell us, I'm sure, what they are. So you'll have to get a pretty good close up of them, I suppose. Get a close up of one, and then get all of them in the photo if you can. Wildcard. Here we go. Wildcard line. You're on the air.
 
 [00:34:03] Caller 5:  
-Art.
+Hello. Art?
 
 [00:34:04] Art Bell:  
 Yes. Turn your radio off, please.
