@@ -391,7 +391,7 @@ Yeah, it was kind of like a double explosion. Because I'm just pre-puberty at th
 All right.
 
 [00:47:42] Fred Alan Wolf:  
-And so it really was a very stimulating event, and it just from that moment on, I was in a rapture with physics, or just I wanted to be a physicist. I just was I thought anybody they can handle that kind of power must have some unusual abilities.
+And so it really was a very stimulating event, and it just from that moment on, I was in a rapture with physics, or just I wanted to be a physicist. I just was I thought anybody that can handle that kind of power must have some unusual abilities.
 
 [00:48:01] Art Bell:  
 Yes, unusual abilities indeed. And you now actually, I guess, possess those abilities. If you had to make an atomic weapon, would you be able to do it?
@@ -832,7 +832,7 @@ But the machine has to be built. So the reason we may not be seeing time travele
 Nobody's done it yet.
 
 [01:20:23] Fred Alan Wolf:  
-He hasn't built one yet. Certainly not on Earth.
+They haven't built one yet. Certainly not on Earth.
 
 [01:20:26] Art Bell:  
 But isn't that discouraging from the point of view that if the future is out there to be traveled into, then at some future point, what you're talking about should have already been invented?
@@ -922,7 +922,7 @@ How do you do that? How do you do that? Well, this guy David Deutsch came up wit
 Okay.
 
 [01:24:58] Fred Alan Wolf:  
-So people can read more about it and read about. I explain in a simple language.
+So people can read more about it and read about it. I explain in a simple language.
 
 [01:25:03] Art Bell:  
 Don't worry, we're going to get great plugs in for your book.
@@ -961,10 +961,10 @@ Oh, you haven't seen this. All right. Well, I read it.
 I know the double slit experiment, so I can certainly explain it to anybody.
 
 [01:31:36] Art Bell:  
-Oh, wonderful. All right. Well, yes. Common sense says it would project two slits, send light through two slits, you get two slits on the screen, but you don't. Any obviously. So why not?
+Oh, wonderful. All right. Well, yes. Common sense says it would project two slits, send light through two slits, you get two slits on the screen, but you don't, obviously. So why not?
 
 [01:31:53] Fred Alan Wolf:  
-Well, here's the story. It is maybe even more bizarre than we even might even imagine it. Because when we start looking at what actually hits that screen, when we turn the light intensity way, way, way down, so that we're really getting very weak light through it, we're getting what are called photons, particles of light, little bits of light that is traveling, and what's weird is that they, you know, you turn the crank down and you get one photon leaves and it goes through these double slits and then it hits the screen, your television screen and makes a small spot, and then another one comes and makes a spot and then another one and another one and finally when you get a billion upon billions of these spots all going through one at a time, then you see this Venetian blind effect and now you start thinking, huh, huh, how could that be? Why are there spaces? Why are there so many blinds? Why are there spaces where the thing doesn't go? Now you close one of the slits, you close it down, and I do the same experiment all over again and suddenly the Venetian blinds completely disappear. How did you get those vanishing blinds on the screen? Where did all that pattern come from? The only way that makes any sense is to say somehow the fact that there were two possibilities for each particle of light to travel from where it started to where it finally ended the two slits in the screen somehow had an effect upon the way that particle traveled.
+Well, here's the story. It is maybe even more bizarre than we even might even imagine it. Because when we start looking at what actually hits that screen, when we turn the light intensity way, way, way down, so that we're really getting very weak light through it, we're getting what are called photons, particles of light, little bits of light that is traveling, and what's weird is that they, you know, you turn the crank down and you get one photon leaves and it goes through these double slits and then it hits the screen, your television screen and makes a small spot, and then another one comes and makes a spot and then another one and another one and finally when you get a billion upon billions of these spots all going through one at a time, then you see this Venetian blind effect and now you start thinking, huh, huh, how could that be? Why are there spaces? Why are there so many blinds? Why are there spaces where the thing doesn't go? Now you close one of the slits, you close it down, and I do the same experiment all over again and suddenly the Venetian blinds completely disappear. How did you get those Venetian blinds on the screen? Where did all that pattern come from? The only way that makes any sense is to say somehow the fact that there were two possibilities for each particle of light to travel from where it started to where it finally ended the two slits in the screen somehow had an effect upon the way that particle traveled.
 
 [01:33:25] Art Bell:  
 So you're telling me you don't get that effect if you take one of the slits away?
@@ -1012,7 +1012,7 @@ Well,
 It's going to bump right into this whole quantum thing, right?
 
 [01:34:54] Fred Alan Wolf:  
-This is where this whole thing about probabilities and the parallel universes and parallel worlds and interference between one world and another and all that kind of stuff that drives most people a little bit mad, but is a delight to any quantum physicist because he realizes is really the key to quantum physics. What Richard Feynman would say is the only mystery there is.
+This is where this whole thing about probabilities and the parallel universes and parallel worlds and interference between one world and another and all that kind of stuff that drives most people a little bit mad, but is a delight to any quantum physicist because you realize this is really the key to quantum physics. What Richard Feynman would say is the only mystery there is.
 
 [01:35:20] Art Bell:  
 So then you're telling me what I'm looking at here right now in this simple experiment is in fact proof of other universes?
@@ -1150,7 +1150,7 @@ We're getting on the brink of making a HAL. Artificial intelligence now, with th
 How close do you think we are to what we classically understand? Is in fact, what's the definition of artificial intelligence?
 
 [01:43:42] Fred Alan Wolf:  
-Well, it- I would use what has been popularly called the test that was designed by a guy that first came up with artificial intelligent definitions. I can't think of his name right now.
+Well, it- I would use what has been popularly called the test that was designed by a guy that first came up with artificial intelligence definitions. I can't think of his name right now.
 
 [01:44:00] Art Bell:  
 Doesn't matter. What was the test?
@@ -1198,7 +1198,7 @@ Because you can ask more refined questions and it wouldn't be able to answer. At
 Okay, so then you're saying once we get a machine which cannot be stumped.
 
 [01:45:29] Fred Alan Wolf:  
-That's right. Yes. In the same way that I ask you questions and you respond to me in surprising ways, I can't predict what you're going to say. And the computer would have to respond similar ways in such a way that there would be a novelty or
+That's right. Yes. In the same way that I ask you questions and you respond to me in surprising ways, I can't predict what you're going to say. And the computer would have to respond in similar ways in such a way that there would be a novelty or
 
 [01:45:42] Art Bell:  
 Novelty.
@@ -1213,7 +1213,7 @@ So really refined. How far away are we from what you would consider real artific
 No,
 
 [01:46:32] Art Bell:  
-No, we're not there. No, how far away are we?
+No, we're not there now. How far away are we?
 
 [01:46:35] Fred Alan Wolf:  
 I would say that we're within five years of when the first practical quantum computer gets built.
@@ -1264,7 +1264,7 @@ The kids.
 Yes.
 
 [01:52:18] Fred Alan Wolf:  
-Kids sometimes are smarter than we are. So parents have to say, "Wait a minute, you know." I mean, I'm probably smarter than my parents were, mainly because I had maybe a better education they have, or maybe because I just got the best of both of them. Sure, we're going to be confronting machines that are smarter than us, because if they work properly, they're probably going to do things that we can't even do.
+Kids sometimes are smarter than we are. So parents have to say, "Wait a minute, you know." I mean, I'm probably smarter than my parents were, mainly because I had maybe a better education than they have, or maybe because I just got the best of both of them. Sure, we're going to be confronting machines that are smarter than us, because if they work properly, they're probably going to do things that we can't even do.
 
 [01:52:42] Art Bell:  
 Or might not.
@@ -1294,7 +1294,7 @@ No harm to humans, exactly. So there's all this ethical stuff. By the way, is ha
 Okay, well here's the thing. In my mind, I can imagine an artificial form of consciousness or machine, which gets control of a great deal of our world in the modern connected, ever more connected world. This living computer gets control of everything, more or less. Stick with me for a second here. It's firmly implanted, deeply implanted, with the concept you mentioned from science fiction. But you know, it sounds logical. There shall be no harm to man. Its number one most important directive: no harm to man. Okay, let's say a machine like that existed right now. Well, gee, it might look at the bigger picture, perhaps a bigger picture than we intended, since it's a smarter device than we are, and it might take a gander at its sensors, telling it the North Pole is melting and the Antarctic is breaking off and also more or less disintegrating. These are really major things going on in the world: North Pole melting, South Pole dilapidating, and this machine might look at that and take its number one directive and do something. Well, that just wouldn't please us at all for our own good and safety. What about that?
 
 [01:54:54] Fred Alan Wolf:  
-Anything's possible, but let me certainly this scenario nightmare scenarios are definitely within the mainstream, and boy, Hollywood writers out there, pay attention to what Art's saying. But listen to this: as we move into this next period of technology, as we begin to understand what it means to have artificial intelligence, we're going to beginning to look at what I might call mechanics of self or self-organizational abilities, and we're going to be looking at what's involved in that. Now, if what I am discovering from the work that I've done over the last 40 years in quantum physics and time with shamans in various parts of the world and some of the spiritual teachings that I've been reading about, if that makes any sense to me, and I think it does, if it makes any sense to anybody else, and I think it will, you're going to find that there's a spiritual basis that also, and this may sound even farther out to people that are just technocrats, there's a spiritual basis to this whole thing. It's not just going to be them versus us. It's going to be a new vision of what we are.
+Anything's possible, but let me certainly this scenario nightmare scenarios are definitely within the mainstream, and boy, Hollywood writers out there, pay attention to what Art's saying. But listen to this: as we move into this next period of technology, as we begin to understand what it means to have artificial intelligence, we're going to beginning to look at what I might call the mechanics of self or self-organizational abilities, and we're going to be looking at what's involved in that. Now, if what I am discovering from the work that I've done over the last 40 years in quantum physics and time with shamans in various parts of the world and some of the spiritual teachings that I've been reading about, if that makes any sense to me, and I think it does, if it makes any sense to anybody else, and I think it will, you're going to find that there's a spiritual basis that also, and this may sound even farther out to people that are just technocrats, there's a spiritual basis to this whole thing. It's not just going to be them versus us. It's going to be a new vision of what we are.
 
 [01:56:08] Art Bell:  
 I think, Professor, that I agree with you. And so my question would be, when do you think that science, physics, as it were, you know, hardcore physics is going to meet up with metaphysics at some point? If what you're saying is true, the two are going to discover each other.
@@ -1312,7 +1312,7 @@ There has been. I'm not sure what's going on right now. I haven't kept up.
 Whatever. Anyway, they had or have computers scattered around the globe. They call eggs that report back to Mama Computer, Princeton, and they've discovered this correlation between world events like 9/11 and these sudden spikes in non-random activity of these so-called eggs, computers planted in different physical locations, and that would seem to me a place where physics and science and metaphysics are colliding and discovering each other, perhaps.
 
 [01:58:51] Fred Alan Wolf:  
-Well, there is certainly some indication that if you get something complex enough, it begins to exhibit some of the elements of what we would call conscious behavior. So that fits in very well with many of the current biodiversity type guys, the evolutionary biologists, that if things are complex enough, then they will begin show intelligence. I'm saying there's something more that's still needed here. That's not enough. There's something else that's needed, and that is the ability to form pictures that we call selves. Like I see myself as Fred Alan Wolf talking to Art Bell. How does- why does the- why isn't it just one man, one voice, one person, one entity, including all the listeners on millions of them out there? Why aren't we just one mind? Well, if we are just one mind, how do we get these different separate egos, selves that arise? To me, that is an interesting question. It's not immediately obvious. It was taken to be immediately obvious until we began looking at quantum physics and began realizing that the assumption of there being separate minds is really fraught with a number of paradoxes that cannot be explained until you begin to look at the idea of one mind which projects itself as separate minds rather than separate minds which have no relationship with each other at all.
+Well, there is certainly some indication that if you get something complex enough, it begins to exhibit some of the elements of what we would call conscious behavior. So that fits in very well with many of the current biodiversity type guys, the evolutionary biologists, that if things are complex enough, then they will begin to show intelligence. I'm saying there's something more that's still needed here. That's not enough. There's something else that's needed, and that is the ability to form pictures that we call selves. Like I see myself as Fred Alan Wolf talking to Art Bell. How does- why does the- why isn't it just one man, one voice, one person, one entity, including all the listeners on millions of them out there? Why aren't we just one mind? Well, if we are just one mind, how do we get these different separate egos, selves that arise? To me, that is an interesting question. It's not immediately obvious. It was taken to be immediately obvious until we began looking at quantum physics and began realizing that the assumption of there being separate minds is really fraught with a number of paradoxes that cannot be explained until you begin to look at the idea of one mind which projects itself as separate minds rather than separate minds which have no relationship with each other at all.
 
 [02:00:20] Art Bell:  
 Wait a minute! One mind that projects itself as many millions, even billions of separate minds.
@@ -1348,7 +1348,7 @@ Loneliness, boredom, whatever you want to call it-I don't know-desire, the first
 That sounds like Q from Star Trek, tinkering.
 
 [02:03:25] Fred Alan Wolf:  
-That's- it is Q. It's Q from the Star. It's Q from the word go. I'm going to tinker with this thing. And in tinkering with this thing, suddenly things are going to start structurized. That is, electrons are going to appear. Oh, now we're getting frutons. We're getting quarks coalescing. We're getting strings quark coalescing into quarks, we're getting particles, and now electrons and protons are beginning to form hydrogen atoms. And the electron, in order to form a hydrogen atom with a proton, has to go into a quantum cloud of possibility. And now we're getting to form helium atoms. And now helium and hydrogen are beginning to, wow, squeeze together under their own self-gravitating spacetime-distorting mechanisms, which are already inherent in the Big Bang itself, and are producing stellar materials which we call stars or suns. And some of them are big, and some of them are small. Some of them live for a short time. Some of them live a long time.
+That's- it is Q. It's Q from the Star. It's Q from the word go. I'm going to tinker with this thing. And in tinkering with this thing, suddenly things are going to start to structurize. That is, electrons are going to appear. Oh, now we're getting protons. We're getting quarks coalescing. We're getting strings coalescing into quarks, we're getting particles, and now electrons and protons are beginning to form hydrogen atoms. And the electron, in order to form a hydrogen atom with a proton, has to go into a quantum cloud of possibility. And now we're getting to form helium atoms. And now helium and hydrogen are beginning to, wow, squeeze together under their own self-gravitating spacetime-distorting mechanisms, which are already inherent in the Big Bang itself, and are producing stellar materials which we call stars or suns. And some of them are big, and some of them are small. Some of them live for a short time. Some of them live a long time.
 
 [02:04:25] Art Bell:  
 Sounds a lot more complicated than Let There Be Light.
@@ -1384,7 +1384,7 @@ That's where we get into trouble. You see, when we start looking at many of them
 Yes,
 
 [02:05:42] Fred Alan Wolf:  
-We come into certain kinds of conflicts, which result as which come about because of the disagreements which result from these things. Of course, there are disagreements. I'm not. Don't get me wrong, but there's no basis for any kind of agreement at all. In fact, there is conflicts about what is really an observation or a non-observation when you have multiple realities? This was pointed out, by the way, in a series of papers by Schrödinger, the guy who originally found quantum theory and the basic mathematics for it, and one of his students, Ludvik Bass, and he showed in a very, very interesting logical argument that there couldn't be more than one mind. There had to be just one mind because if there was more than one mind, certain kinds of paradoxes would result that are unresolvable by logic. They're just logically impossible. So I'm not going to take time to go through it.
+We come into certain kinds of conflicts, which result as which come about because of the disagreements which result from these things. Of course, there are disagreements. I'm not. Don't get me wrong, but there's no basis for any kind of agreement at all. In fact, there is conflicts about what is really an observation or a non-observation when you have multiple realities? This was pointed out, by the way, in a series of papers by Schrödinger, the guy who originally founded quantum theory and the basic mathematics for it, and one of his students, Ludvik Bass, and he showed in a very, very interesting logical argument that there couldn't be more than one mind. There had to be just one mind because if there was more than one mind, certain kinds of paradoxes would result that are unresolvable by logic. They're just logically impossible. So I'm not going to take time to go through it.
 
 [02:06:39] Art Bell:  
 So, professor, does that make God possible and Lucifer not?
@@ -1687,7 +1687,7 @@ Living in the past, perhaps one day we're all going to be able to do exactly tha
 Once again, Doctor Fred Alan Wolf. Doctor Wolf, your two books: Taking the Quantum Leap and The Yoga of Time Travel. Both available, I presume, `Amazon.com` bookstores, that kind of thing.
 
 [02:34:21] Fred Alan Wolf:  
-Actually, there's 11 of them, and about six or seven of them are still available at `Amazon.com`. Some of them have gone out of print, but yes, the Taking the Quantum Leap is still available. The Yoga of Time Travel is available. Mind into Matter is available. Matter into Feeling is just go to my website.
+Actually, there's 11 of them, and about six or seven of them are still available at `Amazon.com`. Some of them have gone out of print, but yes, the Taking the Quantum Leap is still available. The Yoga of Time Travel is available. Mind into Matter is available. Matter into Feeling. Just go to my website.
 
 [02:34:39] Art Bell:  
 Your favorite book so far?
@@ -1717,7 +1717,7 @@ That's a good question.
 That's why I asked it.
 
 [02:35:16] Fred Alan Wolf:  
-And I'm not really sure this answer right now. It seems to me we're going to need a machine back there, and that's the current thinking.
+And I'm not really sure of this answer right now. It seems to me we're going to need a machine back there, and that's the current thinking.
 
 [02:35:26] Art Bell:  
 Gotcha.
