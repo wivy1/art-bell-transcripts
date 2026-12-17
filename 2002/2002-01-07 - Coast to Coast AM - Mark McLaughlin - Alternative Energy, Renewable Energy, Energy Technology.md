@@ -2167,7 +2167,7 @@ I'm Cheri Preston.
 [02:13:41] WPRO Announcer:  
 This is Coast to Coast with Art Bell.
 
-[02:14:12] Ross Mitchell:  
+[02:14:12] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1- Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:15:01] Art Bell:  
