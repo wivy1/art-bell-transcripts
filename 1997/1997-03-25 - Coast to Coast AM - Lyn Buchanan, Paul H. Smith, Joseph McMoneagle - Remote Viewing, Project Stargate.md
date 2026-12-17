@@ -232,7 +232,7 @@ So all moments in Stargate were not serious, dire moments. You guys had some fun
 [00:34:07] Paul H. Smith:  
 That's
 
-[00:34:07] Unknown Speaker 3:  
+[00:34:07] Paul H. Smith:  
 Right.
 
 [00:34:07] Art Bell:  
@@ -346,7 +346,7 @@ Good morning, everybody. If you are just joining us, you're not going to believe
 [00:45:32] Art Bell:  
 Once again, all three gentlemen gathered around their old home within miles of Washington D.C. One way or the other, Lyn Buchanan, Joe McMoneagle, and Paul Smith, gentlemen, welcome back. to try and describe the difference, if possible, between technical remote viewing, so-called, and controlled remote viewing?
 
-[00:45:55] Unknown Speaker 4:  
+[00:45:55] Unknown Speaker 3:  
 I.
 
 [00:45:58] Lyn Buchanan:  
@@ -412,7 +412,7 @@ Okay, Paul.
 [00:49:59] Paul H. Smith:  
 That's actually not completely correct, and it's no fault of Joe's because they didn't overlap. Ed came in on the scene long after Joe was gone. Ed actually did indeed do did participate in some operational remote viewing projects.
 
-[00:50:15] Unknown Speaker 5:  
+[00:50:15] Unknown Speaker 4:  
 Okay.
 
 [00:50:16] Paul H. Smith:  
@@ -424,7 +424,7 @@ I got that he did one, didn't he? Oh,
 [00:50:41] Paul H. Smith:  
 No,
 
-[00:50:41] Unknown Speaker 6:  
+[00:50:41] Unknown Speaker 5:  
 He
 
 [00:50:41] Lyn Buchanan:  
@@ -607,7 +607,7 @@ Yeah, I I'm actually a Mormon, and some people ask, well, has this affected your
 [01:14:02] Art Bell:  
 You know. It's eerie listening to the three of you agree like this. All right,
 
-[01:14:07] Unknown Speaker 7:  
+[01:14:07] Unknown Speaker 6:  
 It happens so seldom.
 
 [01:14:10] Lyn Buchanan:  
@@ -904,7 +904,7 @@ Wouldn't either.
 [01:44:04] Paul H. Smith:  
 All
 
-[01:44:04] Unknown Speaker 8:  
+[01:44:04] Unknown Speaker 7:  
 Right. Well, then
 
 [01:44:05] Art Bell:  
@@ -985,7 +985,7 @@ I I will add to that. This is Joe. One one of the one of the normal procedures f
 [01:53:03] Paul H. Smith:  
 Yeah, I'd like to kind of weigh in a little bit on Ed's defense here. I think treason is too strong a term here. Treason implies that you're providing Damaging information to a known enemy. Ed didn't do that. He was, you know, in the various venues in which he released whatever information he did. He was, and perhaps you know, I don't know what his motivation was, but he didn't intend for that information necessarily to be used by an enemy or or or someone who wished to harm the United States. You know, of course, by releasing it publicly, you lose control of that information, and you don't know what use it will be put to. But that still doesn't constitute treason.
 
-[01:53:49] Unknown Speaker 9:  
+[01:53:49] Unknown Speaker 8:  
 In the
 
 [01:53:49] Lyn Buchanan:  
@@ -1548,7 +1548,7 @@ Yes. There are some things that people always ask about. You know, have you remo
 [02:41:18] Art Bell:  
 Personally, I think there'd be a lot more joy in remote viewing Marilyn Monroe's life. Right.
 
-[02:41:23] Unknown Speaker 10:  
+[02:41:23] Unknown Speaker 9:  
 Wildcard.
 
 [02:41:25] Lyn Buchanan:  
@@ -1596,7 +1596,7 @@ Damn! I hate that. I, you know, even though you feel the results will be differe
 [02:43:55] Lyn Buchanan:  
 It is to me too. In fact, one of the questions that I have on that subdirectory of your page, someone asked me about it, and I said that if it shows up on the internet, then these what's called open source intelligence gatherers-they gather intelligence from newspapers, magazines, the internet, and so on. They have search engines, and if I speak about this on the internet, I know that by the next morning, if I have said the word "Hussein," Arab country stuff like this, then that winds up in an intelligence database in a foreign country.
 
-[02:44:43] Unknown Speaker 11:  
+[02:44:43] Unknown Speaker 10:  
 Really?
 
 [02:44:44] Lyn Buchanan:  
