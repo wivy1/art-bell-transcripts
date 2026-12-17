@@ -157,7 +157,7 @@ Thank you.
 [00:18:47] Art Bell:  
 Take care. From the High Desert, this is Dreamland.
 
-[00:19:26] Ross Mitchell:  
+[00:19:26] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Dreamland with Art Bell,
 
 [00:19:31] Art Bell:  
@@ -359,7 +359,7 @@ There's no difference because it all hypnosis is is focused attention. Right, yo
 [00:39:56] Art Bell:  
 All right, we are at the top of the hour, so you've got several minutes to relax. Go ahead and relax, and I will certainly accept what you have said. That sitting in front of the television, or reading, or doing any concentrated work, will cause you to go into a kind of a trance state and a very receptive state, in general terms. And we'll pick up on it when we get back. I'm Art Bell. This is Dreamland.
 
-[00:40:29] Ross Mitchell:  
+[00:40:29] Ross Mitchell (recording):  
 Hearing Dreamland from the Kingdom of Nye with Art Bell.
 
 [00:40:52] Art Bell:  
@@ -623,7 +623,7 @@ Most definitely.
 [00:58:36] Art Bell:  
 All right, hold it right there. We're at the bottom of the hour. Steven Jacobson is my guest, and he'll be right back as we live from the High Desert in an area near Dreamland. This is Dreamland.
 
-[00:59:17] Ross Mitchell:  
+[00:59:17] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Dreamland with Art Bell.
 
 [00:59:27] Art Bell:  
@@ -791,7 +791,7 @@ That is. That's why economic warfare and psychological warfare always work toget
 [01:18:56] Art Bell:  
 All right, Steven. Listen, we've got a break here. We're at the top of the hour, and we'll be right back. Steven Jacobson is my guest. He's talking about mind control. I'm Art Bell, and this is Dreamland.
 
-[01:19:35] Ross Mitchell:  
+[01:19:35] Ross Mitchell (recording):  
 With Art Bell on Dreamland from the Kingdom of Nye, east of the Rockies, dial 1-800-825-5033. West of the Rockies, 1-800-618-8255, including Montana, Wyoming, Colorado, and New Mexico. First-time callers may reach Art at area code 702-727-1222, or call Art on the Wild Card Line at area code 702-727-1295. Now again, here's Art Bell.
 
 [01:20:03] Art Bell:  
@@ -985,7 +985,7 @@ Well, I think perhaps then you need to hear these audio cassettes because one, i
 [01:37:42] Art Bell:  
 All right, when we come back, we'll tell everybody how to get those audio cassettes, and we'll take some more calls. And we'll see how you feel about all of this out there. Good evening, everybody, from the High Desert, where it's very pleasant, finally, and actually warming up a few degrees. Boy, it's been strange weather, hasn't it? In an area near Dreamland, I'm Art Bell, and this is Dreamland.
 
-[01:38:14] Ross Mitchell:  
+[01:38:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. If you're a first-time caller to Dreamland, reach Art at area code 702-727-1222. This is Dreamland with Art Bell,
 
 [01:39:03] Art Bell:  
