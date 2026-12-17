@@ -8,7 +8,7 @@ From the High Desert and the Great American Southwest. I bid you all good evenin
 
 I've had an awful lot of politics. I don't know about you. Maybe enough, but of course there is a lot going on. The new front runner is Steve Forbes. He has more delegates than any of the other candidates. Bob Dole has more votes, but Steve Forbes has more delegates. South Carolina, a couple days away now. Dole is described as confident going into South Carolina, Buchanan planning another ambush. Alexander would just like to show up again, someplace or another. In Arizona, Mr. Forbes spent forty dollars per vote. Don't you feel flattered down there in Arizona? It costs forty dollars for you to go and vote for him. Bob Dole says that he's only got four million dollars left. Now this is a real problem. He's now saying he's got a very strong message for America. It's too bad he can't seem to articulate it to Americans. For him, South Carolina would be a must-win. Buchanan will go to South Carolina and appeal to the textile workers there, who have lost a lot of jobs, of course, overseas. Lamar Alexander is in friendly territory for him in the South, and so he's hoping for something better than has been. Now Jack Kemp and William Bennett were the were the people taking off after Buchanan yesterday. Subject immigration, Bennett called the plan to stop all legal immigration for five years a quote get this stinking rotten attitude about immigrants. As a child of immigrants, it's hypocritical and ungrateful. End quote, referring to Mr. Buchanan, who is a child indeed of immigrants. Stinking rotten attitude. And he also said, by the way, that if Buchanan is the nominee, there's going to be a third party. Now, isn't that interesting? If Buchanan is the nominee, there's going to be a third party. The rebel moderates-they could call themselves the rebel moderates. In other words, if Buchanan takes over, the moderates in the party are going to rebel and go elsewhere. On the other hand, if Mr. Buchanan doesn't get in because the moderates squeeze him out, then there will be a Pat Buchanan third party. Kemp said the Republican Party had better be awfully, awfully careful when it has the possibility of finally reaching out to men and women of color and minority status. And of course, by that he is referring to Buchanan as well. Buchanan called Bennett a Beltway blowhard, a Beltway blowhard. And Pat likes the term Beltway, and you know he should be careful as he slings it because he's been there all his life too. He went to school there, so I don't, you know. Anyway, I'm still thinking brokered convention, and I'm still wondering who could come along on a you know a a horse and save the Republican Party if it is to be saved from the current field of candidates. 
 
-Ah, here's a nice fax. Art, thanks for the entertainment during the night. First night you were on in Minneapolis, I called KSTP and said you've got to keep this new show. I had never heard of you before that night. And then he, oh, I don't need to read that. Self-serving. He says primary several months ago, I faxed you and encouraged you to keep an eye on Forbes. If we can catch the media's attention and his message gets out, he'll go all the way to the White House. Several years ago, Bennett, Kemp, and Vin Weber formed an organization to promote conservative politics. Though it looks like Forbes is an independent tycoon, I think what happened was that Bennett, Kemp, Weber, and Forbes and others went into the war room, said, "Okay, guys, which one of us is going to run?" They came up with Forbes. Kemp will not jump in the ring with Forbes because they are teammates. I could see Kemp perhaps as his vice president. 
+Ah, here's a nice fax. "Art, thanks for the entertainment during the night. First night you were on in Minneapolis, I called KSTP and said you've got to keep this new show. I had never heard of you before that night." And then he, oh, I don't need to read that. Self-serving. He says primary several months ago, I faxed you and encouraged you to keep an eye on Forbes. If we can catch the media's attention and his message gets out, he'll go all the way to the White House. Several years ago, Bennett, Kemp, and Vin Weber formed an organization to promote conservative politics. Though it looks like Forbes is an independent tycoon, I think what happened was that Bennett, Kemp, Weber, and Forbes and others went into the war room, said, "Okay, guys, which one of us is going to run?" They came up with Forbes. Kemp will not jump in the ring with Forbes because they are teammates. I could see Kemp perhaps as his vice president. 
 
 The Cuba story continues to be interesting. There are now more sanctions that we're going to pile on to Cuba and squeeze their economy a little harder and see if a bearded person pops out. Bring back teenage memories, does it? Now, get this: the pilot who defected to Cuba just before the shootdown, the FBI had to come out today and admit that that pilot had been on their payroll. The FBI payroll had received six thousand dollars, as a matter of fact. This guy is apparently a Cuban agent, right? Who, let me get this straight, belonged to the Brothers to the Rescue, reported to Fidel, and somehow got on our FBI payroll to the tune of six thousand dollars. What's wrong with this picture? I swear it's tragic, but it is it's almost funny. Anyway, Brothers to the Rescue, as you know, is headed back this Saturday, and I think the the president's going to have to put some airplanes in the area in the air. It is it's a pretty strange deal, frankly. 
 
@@ -18,14 +18,14 @@ Then there is television, and there is something kind of interesting going on he
 
 I have somebody who has written my epitaph, for which I am grateful, and in a moment I am going to read this person's version of my epitaph to you. And maybe we'll talk about epitaphs a little bit because this this person did a wonderful job on mine. Well, you know, my feeling tonight is that I've had enough politics. I suppose I'll be interested again by Saturday. I don't mind talking about it, but it's like I get a certain level with politics, and then I want to talk about something else. Saturday, I guess there'll be another reason to talk about it. But you know, really, my my attitude is the field of candidates out there is just not all that interesting. Pat Buchanan, of course, has put a little spice into the whole thing, but I frankly don't think he's going to be the candidate. And I'm not excited about any of the other candidates becoming the nominee. You know, I'm not jumping up and down right now for any of them. So, do you realize how much politics we're going to get? In other words, if we follow it all the way through the primary process, and then we'll get our nominee. That'll be exciting when it occurs. Then, though, there is the general election, and we're going to have to put up with all of that election stuff right up until election day, and then then then a new controversy will begin. But I mean, it's really going to be hot and heavy between now and election day. There's going to be so much politics. 
 
-Anyway, here it is. My epitaph. Dateline. It says Pahrump, Nevada, October twenty-first of forty-five. Oh, twenty. October twenty-one, forty-five. He doesn't give me an exact day. Well, no man shall know the day, right? It says beloved, ether talk show host Art Bell succumbs after all internal pig part organs fail, following a brief but futile battle with an Australian rabbit kiwi swine virus, and nearly two centuries of chain smoking. A large wake was held for Mr. Talk by his widow Ramona. Isn't it interesting that even in the future, after nearly two hundred years, the female still manages to outlive us? That was in print. The deceased was roasted at a lovely ceremony over Mount Vesuvius, only stopping once every hour to baste the guest of honor. The highlight being sweet and sour art. His few remaining unswine remains that were not consumed were promptly dipped in beautiful 24 karat gold by one of art's longtime sponsors, the Gold Rose and Body Parts Company, for only one hundred and thirty nine dollars and ninety five cents. The lovely tear filled event was followed by a nine point eight earthquake in Los Angeles in his honor. Guest eulogists G. Gordon Michael Scallion and Stan Deyo, even they are still alive, delivered eulogies filled with heartwarming memories of art and predictions for his future in the afterlife. Foot tapping music provided by Cusco and selected songs. "Don't Fear the Reaper," "In the Year 2525," and "Eve of Destruction," were all performed by Linda Moulton Howe and her 1,200 voice alien choir. Gee, it seems like everybody outlived you. The send off was attended by thousands of friends and fans, a myriad of aliens, a small tribe of Sasquatch, and 40 immortals. The latter group quickly changing their names and relocating to parts unknown following the ceremony, due to the impending threat of a raid by rogue IRS agents. After them, for several thousand years of unpaid back taxes. The only other incident marring the near flawless event was the issuance of a new traffic ticket to alien mourners for hovering their craft too close to a fire hydrant. Art's widow-he should have said Art's beautiful widow, Ramona-concluded the ceremony by unveiling a large memorial stone shaped like an ancient AM radio. The stone memorial was engraved with a fitting epitaph to the man that kept us up at night through so many, many, many years. Dear Lord, dear Lord, Art was all talk, but his talk was art, and that's it. And then at the bottom, there's a little asterisk, and it says, "You never know. You never know. It could happen. Yes, it could. We'll be right back.
+Anyway, here it is. My epitaph. Dateline. It says Pahrump, Nevada, October twenty-first of forty-five. Oh, twenty. October twenty-one, forty-five. He doesn't give me an exact day. Well, no man shall know the day, right? It says beloved, ether talk show host Art Bell succumbs after all internal pig part organs fail, following a brief but futile battle with an Australian rabbit kiwi swine virus, and nearly two centuries of chain smoking. A large wake was held for Mr. Talk by his widow Ramona. Isn't it interesting that even in the future, after nearly two hundred years, the female still manages to outlive us? That was in print. The deceased was roasted at a lovely ceremony over Mount Vesuvius, only stopping once every hour to baste the guest of honor. The highlight being sweet and sour Art. His few remaining unswine remains that were not consumed were promptly dipped in beautiful 24-karat gold by one of Art's longtime sponsors, the Gold Rose and Body Parts Company, for only $139.95. The lovely tear filled event was followed by a nine point eight earthquake in Los Angeles in his honor. Guest eulogists G. Gordon Michael Scallion and Stan Deyo, even they are still alive, delivered eulogies filled with heartwarming memories of Art and predictions for his future in the afterlife. Foot tapping music provided by Cusco and selected songs. "Don't Fear the Reaper," "In the Year 2525," and "Eve of Destruction," were all performed by Linda Moulton Howe and her 1,200-voice alien choir. Gee, it seems like everybody outlived you. The send off was attended by thousands of friends and fans, a myriad of aliens, a small tribe of Sasquatch, and 40 immortals. The latter group quickly changing their names and relocating to parts unknown following the ceremony, due to the impending threat of a raid by rogue IRS agents. After them, for several thousand years of unpaid back taxes. The only other incident marring the near flawless event was the issuance of a new traffic ticket to alien mourners for hovering their craft too close to a fire hydrant. Art's widow-he should have said Art's beautiful widow, Ramona-concluded the ceremony by unveiling a large memorial stone shaped like an ancient AM radio. The stone memorial was engraved with a fitting epitaph to the man that kept us up at night through so many, many, many years. Dear Lord, dear Lord, Art was all talk, but his talk was art, and that's it. And then at the bottom, there's a little asterisk, and it says, "You never know. You never know. It could happen." Yes, it could. We'll be right back.
 
 [00:20:23] Art Bell:  
-Hi, Art. I was just listening to the Los Angeles news. They said they were getting reports of an earthquake. They didn't know where it was located. I just found it on the net. Thought you might like to tell your LA listeners where it was located. I would, Ray, if you could tell me. So this is the first I'm getting of that. I will say this though. Oh wait a minute. Let's see where is it. 3.1. So it's not a big one. Not too big. Five miles northwest of Upland. Two miles northwest of the Sierra Madre fault zone. Well, good. Okay, so we do know where it is. I didn't look down far enough. 
+"Hi, Art. I was just listening to the Los Angeles news. They said they were getting reports of an earthquake. They didn't know where it was located. I just found it on the net. Thought you might like to tell your LA listeners where it was located." I would, Ray, if you could tell me. So this is the first I'm getting of that. I will say this though. Oh wait a minute. Let's see where is it. 3.1. So it's not a big one. Not too big. Five miles northwest of Upland. Two miles northwest of the Sierra Madre fault zone. Well, good. Okay, so we do know where it is. I didn't look down far enough. 
 
 I have a feeling earthquakes are on the way, folks. Just a feeling, very strong one, and it's backed up by a lot of others. I'm getting a ton of faxes. And if you have been tracing where they have been in the Western Pacific, moving then to South America and Mexico, then it's fairly obvious there's going to be one on the West Coast or on up through Alaska somewhere, and it's coming in the next pretty soon. That doesn't do you a bit of good, I'm sure. The next pretty soon. That's all I can feel, and I do feel there is going to be a pretty soon event. 
 
-Hey, Art, my vote is for Steve Forbes. He's a kind of '90s Dr. Strangelove, don't you think? I can just see him in a wheelchair smoking a cigarette with the other hand totally out of control. He also has the same wild look in his eye. Can't wait for the first presidential press conference. Forbes is interesting, but I I want to hear more of Forbes. In other words, if I hear him talk about the same one paragraph one more time on television, I'm going to throw up. Hope for America, positive message, blah blah blah. But you never get any of the details. You get that same little speech, and then, of course, given a second opportunity, immediately throws in the flat tax, and you don't hear anymore. That's it's sort of all he's about. I'm sure he's about more than that, but we're not getting it. Do any of you out there, other than an occasional debate, you don't get any more than the little paragraph Mr. Forbes has? He almost looks like a marionette sometimes when he says it. I'm just I'm not entranced with any of these candidates. I think that's what's wrong with me. I don't I I do occasionally get excited when a primary occurs, but this last primary just shuffled the cards. You know the same thing is going on. We'll see. Maybe South Carolina will somehow change it all, but I doubt it. On the first-time caller line, you're on the air. Hi.
+"Hey, Art, my vote is for Steve Forbes. He's a kind of '90s Dr. Strangelove, don't you think? I can just see him in a wheelchair smoking a cigarette with the other hand totally out of control. He also has the same wild look in his eye. Can't wait for the first presidential press conference." Forbes is interesting, but I want to hear more of Forbes. In other words, if I hear him talk about the same one paragraph one more time on television, I'm going to throw up. Hope for America, positive message, blah blah blah. But you never get any of the details. You get that same little speech, and then, of course, given a second opportunity, immediately throws in the flat tax, and you don't hear anymore. That's it's sort of all he's about. I'm sure he's about more than that, but we're not getting it. Do any of you out there, other than an occasional debate, you don't get any more than the little paragraph Mr. Forbes has? He almost looks like a marionette sometimes when he says it. I'm just I'm not entranced with any of these candidates. I think that's what's wrong with me. I don't I I do occasionally get excited when a primary occurs, but this last primary just shuffled the cards. You know the same thing is going on. We'll see. Maybe South Carolina will somehow change it all, but I doubt it. On the first-time caller line, you're on the air. Hi.
 
 [00:23:19] Caller 1:  
 Hi, Art.
@@ -61,10 +61,10 @@ High noon.
 Twelve o'clock. Okay. And it's March 16th, right?
 
 [00:23:44] Art Bell:  
-Correct, Mondo. Oh,
+Correct, Mondo.
 
 [00:23:45] Caller 1:  
-Wonderful. Okay, thanks, Art.
+Oh, wonderful. Okay, thanks, Art.
 
 [00:23:48] Art Bell:  
 All right, you're welcome. It's going to be interesting because I'm doing the show Friday night, Saturday. So we'll do the show Friday night, Saturday. Get on an airplane Saturday morning and go up and do a book signing all day. Then I suppose by late night they will pour me into bed. There's not going to be a lot of time. I will take that Sunday's Dreamland and do a repeat. But I'll tell you, you know, we've got years and years now of programs of wonderful Dreamland shows worthy of repeating that so many of you have never heard. East of the Rockies, you're on the air. Good morning,
@@ -106,10 +106,7 @@ Oh, you were live with KFRU when you were on the air, and it's the first time I 
 That was a very hard show.
 
 [00:24:55] Caller 2:  
-Yes, very
-
-[00:24:56] Art Bell:  
-Hard.
+Yes, very hard.
 
 [00:24:57] Caller 2:  
 You know, I've heard several times Simon and Mark referring to the morning. We've heard, we've heard, we've heard Art Bell in many different states on KFRU, but the most intense was when that was going on.
@@ -262,10 +259,10 @@ Yeah, hi, Art.
 Hi.
 
 [00:34:07] Caller 6:  
-Have my radio off in just one second. Hold
+Have my radio off in just one second. Hold on.
 
 [00:34:09] Art Bell:  
-On. All right. Strad. Get that radio.
+All right. Strad. Get that radio.
 
 [00:34:13] Caller 6:  
 Got it.
@@ -336,13 +333,13 @@ I I think you're wrong. Thank you very much for the call, but I think you're wro
 All right. How would you construct the perfect political candidate? Now, here I am talking about politics. He'd have the fire and conviction and plain-spoken ability of Pat Buchanan. He'd have the conservative calm wisdom of the William Bennett. He'd have the money of Steve Forbes, so he wouldn't have to use any public money. He'd have the tempered, easygoing nature of Lamar Alexander, would he? Now the only thing I don't-I guess he would have the the the the barbed wit of Bob Dole. I was trying to figure out what it was we could take from Bob Dole, and that's as hard as understanding why he's running for president. God, that's mean. But the barbed wit of Bob Dole, I think, works just fine. He does have that. Bob Dole actually has a very dry, funny sense of humor. If you let him go, I I'm kind of getting to the point where I would like to interview Bob Dole just to give him the time to relax, sit on the phone at home somewhere, and kind of get into a good discussion on radio. Not just a short appearance, but a good, deep discussion. Wouldn't that be fun? Well, I would hope it would be.
 
 [00:39:57] Art Bell:  
-This nice. Good morning, everybody. Good to be here. It is now morning. And as I told the audience last hour, though we did cover a lot of it, I'm kind of getting tired of politics again. I don't know why. The current field is kind of. Here's somebody apparently agreeing. Art, strap all the candidates down. Extract a bit of DNA from all of them. Combine all the samples together. Add a smidgen of frog DNA to fill in many blanks. Add a safety so the end result cannot breed on its own, and send the matured biopolitical animal to San Diego. That's pretty good, Stephen. I'm going to save that one. Shades of dinosaurs, huh? 
+This nice. Good morning, everybody. Good to be here. It is now morning. And as I told the audience last hour, though we did cover a lot of it, I'm kind of getting tired of politics again. I don't know why. The current field is kind of. Here's somebody apparently agreeing. "Art, strap all the candidates down. Extract a bit of DNA from all of them. Combine all the samples together. Add a smidgen of frog DNA to fill in many blanks. Add a safety so the end result cannot breed on its own, and send the matured biopolitical animal to San Diego." That's pretty good, Stephen. I'm going to save that one. Shades of dinosaurs, huh? 
 
 And this, hey Art, on CNN tonight, they had a segment on about this Cuban issue. Seems that Cuba says, and here's our answer: I told you so. Their airspace extends up to the 24th parallel. Now that's 12 to 15 miles north of the 12-mile international limit. I cannot see how there's not going to be a confrontation. Are they also reported on how the Cuban exiles went down in their boats last year. Their boats were rammed by Cuban boats. No one was killed, but a few people hurt. I think that Clinton ought to send air and sea forces to ensure the Cuban exiles do not stray into Cuban waters, and to protect if Cuba decides to attack these people. Bert in Houston. Saturday is likely to be a very eventful day, folks. So don't don't fade away when Saturday comes. There's going to be the primary. There'll be the primary, and then there'll be this. The Cuban crisis will be back on page one. And then this response. Somebody last hour sent a fax saying that if they do attack us, we should level Havana and turn it into a parking lot. And so here's a response. I thought that was a little radical. Reducing Havana to a parking lot seems somewhat extreme. Perhaps the Jewish-Christian-Islam admonition of sevenfold is a reasonable retaliation-seven planes and 28 lives. Two. If you wonder why you get all these pointless faxes, it's partly because we get a chance to see if our fax programs will send properly. Well, thank you for that. 
 
-Dear Art on the V chip. What happens if I remove it myself? Will I be subject to prosecution? I can hear it now. Man arrested for repairing his own TV. Film at 11. Long live the UFC. DJ in Phoenix. 
+"Dear Art, on the V-chip. What happens if I remove it myself? Will I be subject to prosecution? I can hear it now. Man arrested for repairing his own TV. Film at 11. Long live the UFC. DJ in Phoenix." 
 
-This is from Texas, Bob. Dear Art, I hope this message, as ever, finds you and your family healthy, wealthy. Well, it doesn't say wealthy, healthy. Rorschach test, and with peace of mind. Oh, by the way, did you see the Rorschach test they did for the political candidates? Here I go again, but it was pretty funny, really. They did it for Forbes, and everybody said money, money, money, money, money. In other words, respond with one word. And for Bob Dole, they came up with old, and too old. And for Pat Buchanan, naturally, the extremist, right winger, extreme right winger, that sort of thing. Lamar Alexander, they came up with nice guy, good guy, that kind of thing. So that was the political role. CNN was running that. It was kind of interesting. Would you respond roughly the same way? I suspect most people would. So what we need is sort of a mixture of all of these candidates' best qualities. And when I got Bob Dole, I was thinking real hard. I got stuck for a minute, but he does have a good quality. He's got a wonderful, truly a wonderful dry sense of humor. And I still would like to interview Bob Dole, just to do what I haven't seen anybody else do. I haven't seen him do it on Meet the Press. I haven't seen him do it on Brinkley, or any other show, or any CNN interview show, you know, they're always so stiff. It's like you never get to know the man. And a long radio interview would give you an opportunity to get to know the man. Wouldn't that be cool to have Bob Dole? I would think it would be. Either that, it would be horrible. I don't know which. But see, I believe there really is something to him. It's just the public. Somehow, it he can't translate it to the public. Not on TV. So I'll tell you, if you're in the Dole headquarters, somewhere out there, have him have him get in touch with me or my network, and and I'll put him on the air. And if he's got the time, we'll explore the real Bob Dole. And I'm willing to do that with the other, even even Forbes. Look at Forbes. It's like watching a marionette. The guy has a good message, but he repeats it incessantly, endlessly. Surely there must be more to Steve Forbes than the roughly one paragraph you see him say again and again, ad nauseum. There's got to be more to the guy. So I'd like to interview him. I know there's more to Pat Buchanan. I've interviewed Pat extensively and would again. You know, he's a real personality. No question about it. Lamar Alexander, he's a mystery. He's a nice guy. I don't know anything else. Wildcard line, you're on the air. Hi.
+This is from Texas, Bob. Dear Art, I hope this message, as ever, finds you and your family healthy, wealthy. Well, it doesn't say wealthy, healthy. Rorschach test, and with peace of mind. Oh, by the way, did you see the Rorschach test they did for the political candidates? Here I go again, but it was pretty funny, really. They did it for Forbes, and everybody said money, money, money, money, money. In other words, respond with one word. And for Bob Dole, they came up with old, and too old. And for Pat Buchanan, naturally, the extremist, right winger, extreme right winger, that sort of thing. Lamar Alexander, they came up with nice guy, good guy, that kind of thing. So that was the political role. CNN was running that. It was kind of interesting. Would you respond roughly the same way? I suspect most people would. So what we need is sort of a mixture of all of these candidates' best qualities. And when I got Bob Dole, I was thinking real hard. I got stuck for a minute, but he does have a good quality. He's got a wonderful, truly a wonderful dry sense of humor. And I still would like to interview Bob Dole, just to do what I haven't seen anybody else do. I haven't seen him do it on Meet the Press. I haven't seen him do it on Brinkley, or any other show, or any CNN interview show, you know, they're always so stiff. It's like you never get to know the man. And a long radio interview would give you an opportunity to get to know the man. Wouldn't that be cool to have Bob Dole? I would think it would be. Either that, it would be horrible. I don't know which. But see, I believe there really is something to him. It's just the public. Somehow, it he can't translate it to the public. Not on TV. So I'll tell you, if you're in the Dole headquarters, somewhere out there, have him get in touch with me or my network, and I'll put him on the air. And if he's got the time, we'll explore the real Bob Dole. And I'm willing to do that with the other, even even Forbes. Look at Forbes. It's like watching a marionette. The guy has a good message, but he repeats it incessantly, endlessly. Surely there must be more to Steve Forbes than the roughly one paragraph you see him say again and again, ad nauseum. There's got to be more to the guy. So I'd like to interview him. I know there's more to Pat Buchanan. I've interviewed Pat extensively and would again. You know, he's a real personality. No question about it. Lamar Alexander, he's a mystery. He's a nice guy. I don't know anything else. Wildcard line, you're on the air. Hi.
 
 [00:45:41] Caller 8 (Todd):  
 Yeah. Hey, Mr. Bell. This is Todd from Portland. Talked to you before. I love your show. I love everything about it.
@@ -351,13 +348,7 @@ Yeah. Hey, Mr. Bell. This is Todd from Portland. Talked to you before. I love yo
 Thank you.
 
 [00:45:46] Caller 8 (Todd):  
-You wanted to get off the subject of politics a bit, which
-
-[00:45:49] Art Bell:  
-I
-
-[00:45:49] Caller 8 (Todd):  
-Can't blame you.
+You wanted to get off the subject of politics a bit, which I can't blame you.
 
 [00:45:50] Art Bell:  
 Yeah.
@@ -369,10 +360,10 @@ Yeah. Hey, I got a buddy who was out looking outside. He is seeing a UFO right n
 Are you kidding?
 
 [00:45:58] Caller 8 (Todd):  
-No, I'm
+No, I'm not.
 
 [00:45:59] Art Bell:  
-Not. He is seeing a UFO right now. Let us all be calm before we before any of you run outside. Where is this UFO?
+He is seeing a UFO right now. Let us all be calm before we before any of you run outside. Where is this UFO?
 
 [00:46:08] Caller 8 (Todd):  
 Okay, it's about 30 to 40 degrees from the horizon in the western sky below the moon. When he first saw it, he noticed that is noticed it as a line, not a planet shape. He has a pair of, or I mean, excuse me, a telescope. He's looking at. He's saying it's rotating, and as it's a triangular shape, a two two-dimensional triangular shape, as it kind of like the rings of Saturn. As you know, Saturn changes; it looks like rings, or it looks like a line.
@@ -399,10 +390,10 @@ Okay, could that could Jupiter appear triangular at one point and
 Then it should not. No.
 
 [00:47:02] Caller 8 (Todd):  
-Okay, and then up and down straight line at
+Okay, and then up and down straight line at another point?
 
 [00:47:04] Art Bell:  
-Another point. It should not. It should not. No.
+It should not. It should not. No.
 
 [00:47:06] Caller 8 (Todd):  
 Okay, so well, everybody that's in Portland, Southwest Washington, probably not Eugene and Salem. They're kind of cloudy right now, but go on outside if they can handle the fifty mile an hour east winds.
@@ -642,7 +633,7 @@ Hi,
 How you doing, sir?
 
 [00:53:22] Caller 11:  
-Okay, sir. what was this?
+Okay, sir. What was this?
 
 [00:53:24] Art Bell:  
 A big pardon.
@@ -651,7 +642,7 @@ A big pardon.
 I think I have the wrong number.
 
 [00:53:26] Art Bell:  
-Oh, the wrong number. I don't get a lot of wrong numbers here. It's interesting. I bet he turned up his radio after he after he heard that. He said, "Oh my God, I was on." I said, "I had the wrong number." Wildcard line, you're on the air.
+Oh, the wrong number. I don't get a lot of wrong numbers here. It's interesting. I bet he turned up his radio after he heard that. He said, "Oh my God, I was on." I said, "I had the wrong number." Wildcard line, you're on the air.
 
 [00:53:51] Caller 12:  
 Is this Art?
@@ -666,10 +657,10 @@ Yes, Art. I'd like to say I was I was listening to you the other day about not t
 You want to go after Castro?
 
 [00:54:09] Caller 12:  
-No, I'm just saying that we, if we all powered our minds together and went after Castro, the problem is, is that I think that those people already are are super sorcerers in every part of their society. Do you know what I would like
+No, I'm just saying that we, if we all powered our minds together and went after Castro, the problem is, is that I think that those people already are are super sorcerers in every part of their society. Do you know what I would like to do, sir?
 
 [00:54:25] Art Bell:  
-To do, sir? Before you go any further, let me tell you something. Maybe you know something about this. I I opened a piece of mail earlier today.
+Before you go any further, let me tell you something. Maybe you know something about this. I I opened a piece of mail earlier today.
 
 [00:54:33] Caller 12:  
 Yes.
@@ -726,13 +717,13 @@ How are you this evening?
 I'm fine. Did you go outside to see if there was a UFO hanging there?
 
 [00:57:58] Caller 13:  
-No, I didn't. I I've seen UFOs in and around the Portland area
+No, I didn't. I've seen UFOs in and around the Portland area before.
 
 [00:58:02] Art Bell:  
-Before, so no big deal if one's out there. It's no
+So no big deal if one's out there. It's no big deal.
 
 [00:58:05] Caller 13:  
-Big deal. Yeah, but you know, I've seen photographs of areas around Forest Grove where they had as many as thirty or forty UFOs in the sky.
+Yeah, but you know, I've seen photographs of areas around Forest Grove where they had as many as thirty or forty UFOs in the sky.
 
 [00:58:15] Art Bell:  
 Well, I must say we're getting very blasé when notification of UFOs in the skies given, people don't go out take a look.
@@ -750,13 +741,7 @@ Oh yes, I did. I got a couple of things. This flat tax that Steve Forbes is supp
 Yeah.
 
 [00:58:39] Caller 13:  
-Well, you know, the way he's got it written, or the way I've heard it, heard about it earlier today, was that it protects capital gains, investments,
-
-[00:58:49] Art Bell:  
-And
-
-[00:58:49] Caller 13:  
-Retirement income.
+Well, you know, the way he's got it written, or the way I've heard it, heard about it earlier today, was that it protects capital gains, investments, and retirement income.
 
 [00:58:50] Art Bell:  
 Yep, yep, yep.
@@ -1069,7 +1054,7 @@ Are you handsome? Of course. Well, that's good because I'm going to lose my job 
 I'm no Steve Forbes. I'll put it that way.
 
 [01:16:02] Caller 17:  
-Oh no, not Steve Forbes, Alan.
+Oh no, not Steve Forbes, Allen.
 
 [01:16:05] Art Bell:  
 No, no, I. I look. I I can't describe myself. I'm about six feet tall, probably wear weigh about 200 pounds, maybe 195, something like that.
@@ -1086,11 +1071,8 @@ Me too.
 [01:16:22] Art Bell:  
 Are you too?
 
-[01:16:22] Caller 17:  
-I
-
 [01:16:23] Art Bell:  
-Stopped. I stopped for a week, and I wore the patch.
+I stopped. I stopped for a week, and I wore the patch.
 
 [01:16:26] Caller 17:  
 You were real bitchy too.
@@ -1102,25 +1084,22 @@ I was. I was real bitchy, and I felt weird. And then, when I finally decided I c
 I know it's really it sucks.
 
 [01:16:45] Art Bell:  
-It does, and you know, I I I still shake my head every time I see that videotape of the tobacco company execs sitting up there saying, "Oh no, no, no, nicotine is not addictive."
+It does, and you know, I still shake my head every time I see that videotape of the tobacco company execs sitting up there saying, "Oh no, no, no, nicotine is not addictive."
 
 [01:16:57] Caller 17:  
 Right.
 
-[01:16:57] Art Bell:  
-Well, I guess I'm gonna
-
 [01:16:58] Caller 17:  
-Have to drive to Portland to see you, Dan. Huh? I want find out what you look like really, huh? Or buy your book. Well,
+Well, I guess I'm gonna have to drive to Portland to see you, Dan. Huh? I want find out what you look like really, huh? Or buy your book. Well,
 
 [01:17:05] Art Bell:  
 I would recommend both. Actually, you'll find out when you get my book what I look like for sure. Right.
 
 [01:17:11] Caller 17:  
-The gold inscribed
+The gold-inscribed autograph.
 
 [01:17:13] Art Bell:  
-Autograph. That's right. That's I would love to see you in Portland. Thank you. Love to see you in Portland, where I will be signing books faithfully on March sixteenth. It is a Saturday, and we'll be there about noon time. That's a kind of an about time, you know. I mean, it might get started a little earlier, but basically, based on airplanes and that kind of thing, it'd be about noon. 
+That's right. That's I would love to see you in Portland. Thank you. Love to see you in Portland, where I will be signing books faithfully on March sixteenth. It is a Saturday, and we'll be there about noon time. That's a kind of an about time, you know. I mean, it might get started a little earlier, but basically, based on airplanes and that kind of thing, it'd be about noon. 
 
 Now, if you would like my book, he says, as he reaches for the information, I wrote a book which I consider to be a very good book. It is my legacy, as opposed to my epitaph, which I have here. I should read that one more time tonight. It's really funny. But I have written a book that summarizes my very weird, bizarre life. It also summarizes a lot of years behind the microphone, and I talked a lot about things that I can't talk about on the air, and I talked about a whole lot of very personal things. That's all in my book, and if you order now, and I am told now we are two thirds of the way through the special edition. That didn't last long, did it? If you order my hard edition, hardcover edition of The Art of Talk, or the audio version, which I did myself, I thought about that really hard, and then I thought, man, can I go through all this again? And I did. So there is now an audio version. If you order either one, you get the five by seven glossy photograph of me standing upon my porch, and you get to see my desert. I like the photo, and I signed it in a gold pen, as the lady said, and that goes free of charge with an order of either my regular hardcover book or the audio tape. But it's going to be exhausted soon, so you need to call and you know take the plunge. East of the Great Rockies, you're on the air. Hello.
 
@@ -1173,11 +1152,11 @@ Thank you, and have a wonderful evening.
 Thank you. You too. Tennessee, way across the country. Talk radio's a blast. This is Coast to Coast AM. I'm Art Bell. There's more. Stay right there.
 
 [01:21:41] Art Bell:  
-Once again, here I am. There's somebody on video right now that typed me out a message, watching me on video, and it's somebody named Christian. He says, "Art, I am an alien and I eat humans. Now I know what you look like. I've got to regard that last sentence as a threat in view of the first." Well, it's been that kind of day. I opened up a letter earlier today and outrolled some human or animal hair with ashes and a simple, a little piece of paper. It says, "I've been cursed, so I've got a curse on me tonight." For all I know, for all the rest of my life. And we're having a very strange conversation about all kinds of very strange things, including why the satellite snapped at the end of the tether, these shuttle and actually the tether, and I've got some faxes on that. It's a very interesting question, and we'll get to all of that a second. Politics-we're talking about that tonight, somehow, as little as possible. 
+Once again, here I am. There's somebody on video right now that typed me out a message, watching me on video, and it's somebody named Christian. He says, "Art, I am an alien and I eat humans. Now I know what you look like." I've got to regard that last sentence as a threat in view of the first. Well, it's been that kind of day. I opened up a letter earlier today and out rolled some human or animal hair with ashes and a simple, a little piece of paper. It says, "I've been cursed, so I've got a curse on me tonight." For all I know, for all the rest of my life. And we're having a very strange conversation about all kinds of very strange things, including why the satellite snapped at the end of the tether, these shuttle and actually the tether, and I've got some faxes on that. It's a very interesting question, and we'll get to all of that a second. Politics-we're talking about that tonight, somehow, as little as possible. 
 
-Ah, dear Art, I've worked closely with NASA and the Caltech Jet Propulsion Lab. My field is orbital mechanics. This is the guy I was looking for. The strain on the satellite tether was expected. The strain comes from the difference in orbital height, slim as it might be. See, that's what my guess was. Therefore, the velocity to maintain orbit is greater for the shuttle as opposed to the satellite. Remember, the further the object is from the center of the Earth's gravity, the less pull gravity has on it, the less pull equates to a slower velocity needed to keep it in orbit. One of the experiments would have tested the ability for raising the shuttle to a higher orbit by passing an electric current through the conducting tether. This current in the tether, which is passing through a magnetic field, in other words, the Earth's magnetic field, would exert a force or pull on that tether, raising the shuttle to a higher orbit. Obviously, the strain was too much. Sincerely, Dr. Warren. I won't give his last name. And Dr., that is a good explanation of how the tether had a strain. Now the part that I don't get, Dr., and you can put this in another fax if you would like. But, doctor, I saw the tether. That was a pretty big tether, doctor. That was a very strong tether, doctor. And the shuttle itself, it seems to me, a couple of things would have happened. In other words, where you've got a reaction, you should an action. You should have a reaction. Now, explain this to me, doctor. The shuttle should have been exerting a pull, a force, to maintain its position against the drag that you've described of the satellite. So, therefore, when it snapped, It should have had a rubber band kind of effect. The shuttle should have then moved higher in orbit. Orbit, I would presume. Yes, higher in orbit. Suddenly, it should have jerked. It should have begun to spin. In other words, the force exerted to actually snap that should have had an effect on the shuttle. I have heard nothing. So explain that one to me, doctor. 
+Ah, "Dear Art, I've worked closely with NASA and the Caltech Jet Propulsion Lab. My field is orbital mechanics." This is the guy I was looking for. "The strain on the satellite tether was expected. The strain comes from the difference in orbital height, slim as it might be." See, that's what my guess was. "Therefore, the velocity to maintain orbit is greater for the shuttle as opposed to the satellite. Remember, the further the object is from the center of the Earth's gravity, the less pull gravity has on it, the less pull equates to a slower velocity needed to keep it in orbit. One of the experiments would have tested the ability for raising the shuttle to a higher orbit by passing an electric current through the conducting tether. This current in the tether, which is passing through a magnetic field, in other words, the Earth's magnetic field, would exert a force or pull on that tether, raising the shuttle to a higher orbit. Obviously, the strain was too much. Sincerely, Dr. Warren." I won't give his last name. And Dr., that is a good explanation of how the tether had a strain. Now the part that I don't get, Dr., and you can put this in another fax if you would like. But, doctor, I saw the tether. That was a pretty big tether, doctor. That was a very strong tether, doctor. And the shuttle itself, it seems to me, a couple of things would have happened. In other words, where you've got a reaction, you should an action. You should have a reaction. Now, explain this to me, doctor. The shuttle should have been exerting a pull, a force, to maintain its position against the drag that you've described of the satellite. So, therefore, when it snapped, It should have had a rubber band kind of effect. The shuttle should have then moved higher in orbit. Orbit, I would presume. Yes, higher in orbit. Suddenly, it should have jerked. It should have begun to spin. In other words, the force exerted to actually snap that should have had an effect on the shuttle. I have heard nothing. So explain that one to me, doctor. 
 
-And then, this, dear Art, with respect to the question regarding the tethered satellite failure during deployment of the satellite, dry gas jets are used initially to maintain tension in the tether as it is reeled out. After the satellite reaches a sufficient distance, several hundred meters, gravity gradient differences between the satellite and the shuttle orbiter takes over, resulting in tension in the tether. In addition, the tether tension is maintained within prescribed limits by an active feedback control system located in the tether deployer within the payload bay. This control results in minute reeling out and reeling in of the tether. Hence, the tether is always in tension. Also, a very good explanation from Robert in Denver. Thank you. But again, for both of you, explain to me why there was not more of a reaction when the tether broke. There was obviously established then a pretty severe tension because that was a big mama of a tether. So when it broke, there should have been some kind of reaction. If the forces you describe were in place, then when they were instantly released, there certainly should have been some sort of reaction of the shuttle. Am I not right? I think I am. First time caller line, you're on the air. Hi.
+And then, this, "Dear Art, with respect to the question regarding the tethered satellite failure during deployment of the satellite, dry gas jets are used initially to maintain tension in the tether as it is reeled out. After the satellite reaches a sufficient distance, several hundred meters, gravity gradient differences between the satellite and the shuttle orbiter takes over, resulting in tension in the tether. In addition, the tether tension is maintained within prescribed limits by an active feedback control system located in the tether deployer within the payload bay. This control results in minute reeling out and reeling in of the tether. Hence, the tether is always in tension." Also, a very good explanation from Robert in Denver. Thank you. But again, for both of you, explain to me why there was not more of a reaction when the tether broke. There was obviously established then a pretty severe tension because that was a big mama of a tether. So when it broke, there should have been some kind of reaction. If the forces you describe were in place, then when they were instantly released, there certainly should have been some sort of reaction of the shuttle. Am I not right? I think I am. First time caller line, you're on the air. Hi.
 
 [01:26:44] Caller 19 (Dennis):  
 Well, hi, Earth. This is Dennis from Seattle.
@@ -1257,7 +1236,7 @@ All right,
 [01:28:58] Art Bell:  
 Thanks a lot. All right, take care.
 
-Art, I just went and looked at the UFO. Somebody called me and said there was a UFO in Portland. It's flickering, yellow and reddish, and appears stationary. We'll try to get a photo. Well, you know, I think it's probably Jupiter. That's just my guess. Jupiter does that; it blinks, and if you stare at it hard enough, it appears to move around too. P.S. Had a friend over to see you on Vidian. What a kick, Mike in Oregon. Vidian, of course, is a kick. And here's somebody else who's begging me. Says, "I'll send you ten dollars if you send me a copy of Vidian." No, there's no charge for the. I'm not going to do that. There's no charge to get Vidian, the demo. When you get it, you load it into your computer as instructed. Yes, read the read me, and then you can click, and it'll dial me up, and you'll see me sitting here doing my program. Or you can call C. Crane Company and get get a demo there, live in color with sound. It is amazing over a regular phone line, or you can go to my worldwide web page, and I understand it is available there as well. And that would be `www.artbell.com`. Can you remember that? Worldwide web `www.artbell.com`. And for those of you who don't know, you have to put http colon forward slash forward slash or something like that before it. But whatever it is, it's the same for all of them. So really, it's `www.artbell.com`, no spaces, and you can get it up there too. First time caller line, you're on the air. Hi. Hello. Hello. Hello. Goodbye. West of the Rockies, you're on the air. Good morning.
+"Art, I just went and looked at the UFO. Somebody called me and said there was a UFO in Portland. It's flickering, yellow and reddish, and appears stationary. We'll try to get a photo." Well, you know, I think it's probably Jupiter. That's just my guess. Jupiter does that; it blinks, and if you stare at it hard enough, it appears to move around too. "P.S. Had a friend over to see you on Vidian. What a kick, Mike in Oregon." Vidian, of course, is a kick. And here's somebody else who's begging me. Says, "I'll send you ten dollars if you send me a copy of Vidian." No, there's no charge for the. I'm not going to do that. There's no charge to get Vidian, the demo. When you get it, you load it into your computer as instructed. Yes, read the read me, and then you can click, and it'll dial me up, and you'll see me sitting here doing my program. Or you can call C. Crane Company and get get a demo there, live in color with sound. It is amazing over a regular phone line, or you can go to my worldwide web page, and I understand it is available there as well. And that would be `www.artbell.com`. Can you remember that? Worldwide web `www.artbell.com`. And for those of you who don't know, you have to put http colon forward slash forward slash or something like that before it. But whatever it is, it's the same for all of them. So really, it's `www.artbell.com`, no spaces, and you can get it up there too. First time caller line, you're on the air. Hi. Hello. Hello. Hello. Goodbye. West of the Rockies, you're on the air. Good morning.
 
 [01:30:53] Caller 20 (Chuck):  
 Hey, good morning, Art Bell, Chuck, Mike, Federal Way, Washington, listening to you on the mighty KOMO.
@@ -1293,16 +1272,16 @@ Yes, that's me. Turn your radio off.
 Oh.
 
 [01:33:43] Art Bell:  
-That's always very important. I thought I
+That's always very important.
 
 [01:33:45] Caller 21 (Randy):  
-Had you all figured out.
+I thought I had you all figured out.
 
 [01:33:46] Art Bell:  
-Nobody has me all figured out. This
+Nobody has me all figured out.
 
 [01:33:48] Caller 21 (Randy):  
-Is Randy in Omaha.
+This is Randy in Omaha.
 
 [01:33:51] Art Bell:  
 Yes, Omaha. Well,
@@ -1323,10 +1302,10 @@ Two to five. All right.
 And I heard you mentioned that you're going to pick up Dreamland here.
 
 [01:34:07] Art Bell:  
-Omaha is indeed going to pick up Dreamland sometime next month. Ah. And today is twenty ninth, right? Right. Leap year twenty ninth. So next month begins tomorrow. Now that doesn't mean they're going to start tomorrow or this Sunday, but sometime I forget during the month, around two thirds of the way through the month or something, they're going to start carrying Dreamland. Yes. That'll
+Omaha is indeed going to pick up Dreamland sometime next month. Ah. And today is twenty ninth, right? Right. Leap year twenty ninth. So next month begins tomorrow. Now that doesn't mean they're going to start tomorrow or this Sunday, but sometime I forget during the month, around two thirds of the way through the month or something, they're going to start carrying Dreamland. Yes.
 
 [01:34:27] Caller 21 (Randy):  
-Be great. Hey, I think you will enjoy that that third prophecy movie though, because they had a little segment on the Philadelphia experiment.
+That'll be great. Hey, I think you will enjoy that that third prophecy movie though, because they had a little segment on the Philadelphia experiment.
 
 [01:34:36] Art Bell:  
 Now that is one part I actually saw with Al Bielek.
@@ -1353,10 +1332,7 @@ Alpine, of course. I have it in my house. I wouldn't be without it.
 Well, the thing is, you don't advertise it anymore.
 
 [01:35:07] Art Bell:  
-Well, you know, it's funny you should say that because I think we're about to. We're
-
-[01:35:12] Caller 21 (Randy):  
-Going to start doing it again.
+Well, you know, it's funny you should say that because I think we're about to. We're going to start doing it again.
 
 [01:35:13] Art Bell:  
 Yeah, it's an amazing. You People think it is a filter. It isn't a filter, even though it does do some filtering. That is not the way it achieves what it does. It puts ions into the air.
@@ -1431,10 +1407,10 @@ Sure.
 You know, I I mean, I know Gordon Michael Scallion just like you know you do, and I heard him on TV. I saw him on TV tonight. Right. What's his percentage on his predictions? I never hear anybody say that.
 
 [01:37:08] Art Bell:  
-About
+About 87%.
 
 [01:37:09] Caller 21 (Randy):  
-87%. 87%. Yes, sir. That's pretty good.
+87%. Yes, sir. That's pretty good.
 
 [01:37:14] Art Bell:  
 Well, it's better than a sharp stick in the eye. Thank you very much for the call. And yeah, that phone sounded very good. Matter of fact, it's very rare. Most forty-nine megahertz phones really sound lousy. On the first time caller line, you're on the air. Hello.
@@ -1560,11 +1536,11 @@ Well, Dick, yeah, you may be right about Dick Clark. He very well could be immor
 Well, he could be. Thank you very much for the call. And you know, I think that they say his program is coming back, isn't it? Again, I used to live outside Philadelphia in a place called Media, Pennsylvania, and so I saw Bandstand from its very inception. We had it very early in Philadelphia. Anyway, Dick Clark, yeah, he may be an immortal, but I really do think that anybody who would really be immortal-and I'm not ruling it in or out-but if the answer is in, for the sake of our discussion, I do think that any person That the government actually decided was immortal would be in little bitty petri-sized dishes before you could say the next hundred years. I'm Art Bell and this is Coast to Coast AM.
 
 [01:42:58] Art Bell:  
-From the high desert, where finally it's kind of clear out there this morning. It's been very wet here. I'm getting the full range of response to the question about the shuttle. For example, Art, who the hell cares what went wrong with the shuttle? NASA screws up again. I, as a taxpayer, have had it. I want my money back. End the space program now. It's a pathetic joke. Dan, the future teller and Eugene, Dan and Eugene, actually. Gee, Dan, that's kind of a limited attitude there. As far as I'm concerned, I think it was a neat experiment. The idea was to create power by, I guess, creating a delta in the orbit between the tethered satellite and the shuttle, and then that friction would generate, which it did for a very short time until it broke. Would generate immense amounts of electrical power, making a lot of things easier in space. You've got to wonder if a version of a tethered something or another could be used for interplanetary travel, and I'm sure that's what they're thinking about when they try this experiment. You would think certainly so, wouldn't you? Although when you when you leave the orbit of a planet, then you don't have the dynamics necessary, perhaps, unless Richard C. Hoagland is right, and you know he might be, to generate the electricity needed. It's all very interesting. 
+From the high desert, where finally it's kind of clear out there this morning. It's been very wet here. I'm getting the full range of response to the question about the shuttle. For example, "Art, who the hell cares what went wrong with the shuttle? NASA screws up again. I, as a taxpayer, have had it. I want my money back. End the space program now. It's a pathetic joke." Dan, the future teller and Eugene, Dan and Eugene, actually. Gee, Dan, that's kind of a limited attitude there. As far as I'm concerned, I think it was a neat experiment. The idea was to create power by, I guess, creating a delta in the orbit between the tethered satellite and the shuttle, and then that friction would generate, which it did for a very short time until it broke. Would generate immense amounts of electrical power, making a lot of things easier in space. You've got to wonder if a version of a tethered something or another could be used for interplanetary travel, and I'm sure that's what they're thinking about when they try this experiment. You would think certainly so, wouldn't you? Although when you when you leave the orbit of a planet, then you don't have the dynamics necessary, perhaps, unless Richard C. Hoagland is right, and you know he might be, to generate the electricity needed. It's all very interesting. 
 
 Art, please call me Jim in Honolulu. This is from the NASA World Wide Web page. Notice there are gravitational forces, contact with the upper atmosphere, an electrical charge, and an admission that NASA doesn't yet know quite what they're doing. Or this, Art. The now This is from the doctor that called, faxed earlier, and he's probably right, dear Art. The reaction when the tether broke was minimal, due to the obviously much greater mass of the shuttle as compared to the satellite, on several orders of magnitude. As a matter of fact, no doubt the satellite experienced the brunt of the reaction. In other words, mv equals mv, or large mass times slow velocity must equal small mass times high velocity. Conservation of momentum. Sincerely, Doctor Warren, we will call him. 
 
-And then, so that we get the full range of response, this, Art, we've all been duped. NASA just launched a top-secret satellite that was reported as a failed scientific experiment. A bowling ball tied to the end of a tether would have worked just as well. But the experiment was not the only objective. For a moment, the 12-mile copper wire generated electricity, so the experiment worked. The fully operational satellite is now headed into space at 100 miles an hour. It'll take years for it to re-enter the Earth's atmosphere, giving it and its operators ample time to control its top-secret mission. That's James from Gardnerville, Nevada. Well, who knows? Maybe James is right. But that's the full range of response. East of the Rockies, you're on the air. Hello.
+And then, so that we get the full range of response, this, "Art, we've all been duped. NASA just launched a top-secret satellite that was reported as a failed scientific experiment. A bowling ball tied to the end of a tether would have worked just as well. But the experiment was not the only objective. For a moment, the 12-mile copper wire generated electricity, so the experiment worked. The fully operational satellite is now headed into space at 100 miles an hour. It'll take years for it to re-enter the Earth's atmosphere, giving it and its operators ample time to control its top-secret mission." That's James from Gardnerville, Nevada. Well, who knows? Maybe James is right. But that's the full range of response. East of the Rockies, you're on the air. Hello.
 
 [01:46:40] Caller 23 (Tom):  
 Hi, Art. Tom in Omaha.
@@ -1582,10 +1558,10 @@ Yes, I am a member of the Illuminati and a 99th degree Mason.
 No, there's a nonfiction companion to the fiction trilogy. It's a little interesting, though not real substantiated.
 
 [01:47:05] Art Bell:  
-So I've heard of it. Of course,
+So I've heard of it. Of course, I'm part of it.
 
 [01:47:06] Caller 23 (Tom):  
-I'm part of it. Yeah. I was just wondering.
+Yeah. I was just wondering.
 
 [01:47:10] Art Bell:  
 We we we rule, sir.
@@ -1835,10 +1811,10 @@ Well, Warren Christopher, I think, has been a very good Secretary of State. I th
 Well, what I want to know is how is this cautious nature you describe going to translate into the way he's going to handle the Cuban thing on the weekend?
 
 [01:59:26] Caller 27 (Charlie):  
-I think he won't make a big. See, the thing is, is that he plays his cards close to his chest. He doesn't. Oh, come
+I think he won't make a big. See, the thing is, is that he plays his cards close to his chest. He doesn't.
 
 [01:59:31] Art Bell:  
-On! Don't quit hitting me with that stuff. How do you think he's going to handle it?
+Oh, come on! Don't quit hitting me with that stuff. How do you think he's going to handle it?
 
 [01:59:34] Caller 27 (Charlie):  
 Well, I think he's. I think he's not going to do. I think he's not going to do anything militarily, and I think. I think basically he'll just go with the with the sanctions, and he'll get some complaints. He'll get some complaints about that, but it won't be a big enough story, and I don't think you're going to get a big enough incident out of it to hurt him politically.
@@ -1862,22 +1838,22 @@ But Charlie, Charlie, Charlie, the word is going to be. Now the president knew t
 Well, first of all, I do not think that Castro is that stupid. I'd be, I mean, Castro's been in office for thirty years, and you, you do not, you do not stay in power that long being that stupid.
 
 [02:00:32] Art Bell:  
-Oh
+Oh, come on!
 
 [02:00:32] Caller 27 (Charlie):  
-Come on! So I would be, I would be amazed if Castro would do something as dumb as that. I mean, he might, he might, but I would be amazed. Let me say quickly. The last note is: if I had to make a prediction right now, it does look like Bob Dole is going to wrap it up, and the reason I say that is Alexander appears to be becoming weaker and weaker.
+So I would be amazed if Castro would do something as dumb as that. I mean, he might, he might, but I would be amazed. Let me say quickly. The last note is: if I had to make a prediction right now, it does look like Bob Dole is going to wrap it up, and the reason I say that is Alexander appears to be becoming weaker and weaker.
 
 [02:00:51] Art Bell:  
-Well, now wait a minute. You'll have to see what he does in the South. That's
+Well, now wait a minute. You'll have to see what he does in the South.
 
 [02:00:54] Caller 27 (Charlie):  
-Absolutely correct. But right now, polls indicate that South Carolina is going to go to Dole big time. If that is if that is true, it means that Dole could be very strong in the South. He's going to do good and do well in the New England area. I honestly think there's an opening for him. I think he. I think by April 1st, I think that'll be the day. If we, if we're pretty sure he's has it wrapped up by April 1st, I think, I think he's going to be the nominee. And my guess is that he is going to be the nominee. And the good news for the Republicans is I don't think it's going to be a long drawn out battle. I think he's gonna he's gonna be in pretty good shape the next couple of months. So I think it's gonna be a tough I think it's gonna be a tougher campaign than what people think.
+That's absolutely correct. But right now, polls indicate that South Carolina is going to go to Dole big time. If that is if that is true, it means that Dole could be very strong in the South. He's going to do good and do well in the New England area. I honestly think there's an opening for him. I think he. I think by April 1st, I think that'll be the day. If we, if we're pretty sure he's has it wrapped up by April 1st, I think, I think he's going to be the nominee. And my guess is that he is going to be the nominee. And the good news for the Republicans is I don't think it's going to be a long drawn out battle. I think he's gonna he's gonna be in pretty good shape the next couple of months. So I think it's gonna be a tough I think it's gonna be a tougher campaign than what people think.
 
 [02:01:37] Art Bell:  
 All right, Charlie, thank you. Well, it may be, it may be. And as I've said earlier, I really would like to talk to Bob Dole, and I don't mean just a typical media kind of interview, but a talk radio kind of interview. I'd like to have him sit down. No, he doesn't have to be here. It's a nice thing about radio; doesn't make any difference. He can do it from wherever he is, but spend a little time and try to let the audience know what he's all about. Past the sound bites, past the flashes of anger, past a lot of what you see on TV. I would like to know what Bob Dole is all about, wouldn't you? Well, it's about news time again. We'll be right back.
 
 [02:02:57] Art Bell:  
-Ah, the last hour cometh. The last live hour, live all night talk radio, because this radio station cares enough to have it on instead of the others that repeat endlessly. We are here, actually here right now, flesh and blood. Have somebody named Jim on video, and I brought my 17 pound cat in, showed him to Jim here a few minutes ago. Aloha, Art. Did you ever stop to think that the cursed envelope you received yesterday contained the curse of immortality? That's Dean from Hawaii, the islands, where they know about these things. And the person who sent me this envelope curse should really, really be wary, because my wife is from the islands, and my wife, well, I, I hate. While I might be a 99th degree Mason, what arrived in that envelope is going to go powering its way back to the sender with with a lightning bolt delivered by my wife, who knows how to deliver these kinds of things. Dear Art, there have been a number of occurrences where young children have died of old age. This is really an interesting fact, and this person is correct. There have been a number of occurrences where young children have died of old age. There is a genetic foul up in their genes, causing them to age rapidly. That's absolutely correct. This same genetic anomaly could probably mutate in the opposite direction and cause longevity, if not immortality. Signed, Jim. Jim, you're exactly right. It is the argument that I have been making right along. We know that the aging process is keyed genetically, and as you point out, the aging children are evidence of that fact. And as I have tried to point out, there seems to be an exception to nearly any rule anybody talks about on the face of the globe. There are exceptions here and there. So why not in this area? It's entirely possible. Entirely possible. East of the Rockies, you're on the air. Hi. Hello. Goodbye. First time caller line. You're on the air. Hi.
+Ah, the last hour cometh. The last live hour, live all night talk radio, because this radio station cares enough to have it on instead of the others that repeat endlessly. We are here, actually here right now, flesh and blood. Have somebody named Jim on video, and I brought my 17-pound cat in, showed him to Jim here a few minutes ago. "Aloha, Art. Did you ever stop to think that the cursed envelope you received yesterday contained the curse of immortality?" That's Dean from Hawaii, the islands, where they know about these things. And the person who sent me this envelope curse should really, really be wary, because my wife is from the islands, and my wife, well, I, I hate. While I might be a 99th degree Mason, what arrived in that envelope is going to go powering its way back to the sender with a lightning bolt delivered by my wife, who knows how to deliver these kinds of things. "Dear Art, there have been a number of occurrences where young children have died of old age." This is really an interesting fact, and this person is correct. "There have been a number of occurrences where young children have died of old age. There is a genetic foul up in their genes, causing them to age rapidly." That's absolutely correct. "This same genetic anomaly could probably mutate in the opposite direction and cause longevity, if not immortality. Signed, Jim." Jim, you're exactly right. It is the argument that I have been making right along. We know that the aging process is keyed genetically, and as you point out, the aging children are evidence of that fact. And as I have tried to point out, there seems to be an exception to nearly any rule anybody talks about on the face of the globe. There are exceptions here and there. So why not in this area? It's entirely possible. Entirely possible. East of the Rockies, you're on the air. Hi. Hello. Goodbye. First time caller line. You're on the air. Hi.
 
 [02:05:22] Caller 28 (Jay):  
 Hi, my name is Jay, and I'm down here in Baton Rouge, Louisiana.
@@ -1901,13 +1877,13 @@ Now I did not know that. No, I got no report on that, sir.
 I got the coordinates wrote down here somewhere.
 
 [02:05:52] Art Bell:  
-How big of
+How big of an earthquake?
 
 [02:05:52] Caller 28 (Jay):  
-An earthquake? It was a 6.3, and I didn't quite get the location. I got it from a little hotline number I called, and it was near the center near 1.7 North and 125.9
+It was a 6.3, and I didn't quite get the location. I got it from a little hotline number I called, and it was near the center near 1.7 North and 125.9 East.
 
 [02:06:14] Art Bell:  
-East. That is totally bizarre.
+That is totally bizarre.
 
 [02:06:17] Caller 28 (Jay):  
 And it was a pretty strong quake for the North Pole, and I don't know.
@@ -2026,10 +2002,10 @@ Okay. This book is written by Doctor Irving Oyle.
 Yes.
 
 [02:13:14] Caller 30 (Reggie):  
-Would you by chance be mentioned on page 123? Would I
+Would you by chance be mentioned on page 123?
 
 [02:13:19] Art Bell:  
-Be mentioned?
+Would I be mentioned?
 
 [02:13:20] Caller 30 (Reggie):  
 Correct.
@@ -2080,13 +2056,7 @@ Could you explain to me what that is? I'm not familiar with that.
 No, I can't.
 
 [02:15:23] Caller 31 (Wally):  
-You
-
-[02:15:23] Art Bell:  
-Can't.
-
-[02:15:24] Caller 31 (Wally):  
-Okay.
+You can't? Okay.
 
 [02:15:25] Art Bell:  
 Well, I appreciate it. Something that secret, you know. You want to see me turned into dust? No,
@@ -2237,11 +2207,8 @@ We sent you kind of a silly one about the Leaning Tower of Pisa here. About
 [02:19:49] Art Bell:  
 I remember that one.
 
-[02:19:50] Caller 33 (Doug):  
-I
-
 [02:19:52] Art Bell:  
-Get a lot of silly email.
+I get a lot of silly email.
 
 [02:19:53] Caller 33 (Doug):  
 Yeah, that was one of my thoughts. But want to let you know that I hope I get a chance to come up and see you in Portland. There, could you make it?
@@ -2268,10 +2235,10 @@ Yeah. I know.
 Signing away.
 
 [02:20:29] Caller 33 (Doug):  
-Yeah, that's
+Yeah, that's great.
 
 [02:20:29] Art Bell:  
-Great. All right.
+All right.
 
 [02:20:31] Caller 33 (Doug):  
 Well. Well,
@@ -2315,11 +2282,8 @@ He's thirty third, I think.
 [02:21:09] Art Bell:  
 That's right.
 
-[02:21:10] Caller 34 (R. J.):  
-I'm
-
 [02:21:11] Art Bell:  
-Sixty six degrees above Dole.
+I'm 66 degrees above Dole.
 
 [02:21:16] Caller 34 (R. J.):  
 Huh. So you.
@@ -2430,13 +2394,7 @@ Oh, so good to have you on our our on coast to coast here Eugene. That's wonderf
 Ma'am. There has been strange weather here. It was snowing. There's been strange weather everywhere.
 
 [02:23:26] Caller 35 (Ann):  
-Yeah,
-
-[02:23:26] Art Bell:  
-You
-
-[02:23:26] Caller 35 (Ann):  
-Even got some, didn't you?
+Yeah, you even got some, didn't you?
 
 [02:23:28] Art Bell:  
 Oh, absolutely. No one's
@@ -2454,7 +2412,7 @@ Oh, sure.
 All right, sure. It's getting strange out there, and I'll bet you this coming hurricane season is yet bigger than the last one. Anybody want to take bets on that? And you say nothing's happening? Of course it is.
 
 [02:24:37] Art Bell:  
-This is from Mexico. Hello, Mr. Bell, Raúl from Tijuana. You've got a great show. I know why NASA lost their satellite. It's because someone forgot to tie down the cable to the rail on the shuttle. Kind of like losing a kite. That's why NASA says they don't know what could have happened. If I'm wrong, maybe some alien was playing target practice with the cable. Did you know there have been some small quakes near Ensenada in Mexicali? Remember the thermal vents? Something is going on. Yes, Raúl. Raúl, I know. I I know. There is something going on. Something is coming north, Raúl. On up through Mexico. It's coming this way. Something big, and something shaky. You don't have to be Gordon Michael Scallion to read the map and watch the march. West of the Rockies, you're back on the air again. Thank you for waiting.
+This is from Mexico. "Hello, Mr. Bell, Raúl from Tijuana. You've got a great show. I know why NASA lost their satellite. It's because someone forgot to tie down the cable to the rail on the shuttle. Kind of like losing a kite. That's why NASA says they don't know what could have happened. If I'm wrong, maybe some alien was playing target practice with the cable. Did you know there have been some small quakes near Ensenada in Mexicali? Remember the thermal vents? Something is going on." Yes, Raúl. Raúl, I know. I know. There is something going on. Something is coming north, Raúl. On up through Mexico. It's coming this way. Something big, and something shaky. You don't have to be Gordon Michael Scallion to read the map and watch the march. West of the Rockies, you're back on the air again. Thank you for waiting.
 
 [02:25:44] Caller 35 (Ann):  
 Oh, thank you for letting me stay on.
@@ -2466,13 +2424,13 @@ You bet.
 I watched the broadcast tonight of the prophecy thing.
 
 [02:25:55] Art Bell:  
-Oh yes, I have it on tape. I'm going to watch it
+Oh yes, I have it on tape. I'm going to watch it later.
 
 [02:25:58] Caller 35 (Ann):  
-Later. Good. It's pretty good. I missed the first part of it because I had it on the wrong station or on the wrong channel. Of course, naturally, if there's something I want to watch, I've always got it. Of course. Well, they
+Good. It's pretty good. I missed the first part of it because I had it on the wrong station or on the wrong channel. Of course, naturally, if there's something I want to watch, I've always got it. Of course.
 
 [02:26:09] Art Bell:  
-Usually hold the best for last, so I doubt you miss much.
+Well, they usually hold the best for last, so I doubt you miss much.
 
 [02:26:12] Caller 35 (Ann):  
 I was glad to see Scallion on it. That was great. I was wondering what he looked like. Was nice.
@@ -2484,10 +2442,10 @@ Does he look like you imagine him to be?
 Basically, yeah. Pretty basically.
 
 [02:26:24] Art Bell:  
-Does he have a pretty cool prophet look to
+Does he have a pretty cool prophet look to him?
 
 [02:26:27] Caller 35 (Ann):  
-Him? looks like a pretty ordinary man to me. What do I know?
+Looks like a pretty ordinary man to me. What do I know?
 
 [02:26:32] Art Bell:  
 Well, I think the outside is not what counts for a prophet. It seems so.
@@ -2632,10 +2590,10 @@ Mountain time.
 Mountain time. All right.
 
 [02:34:18] Caller 39 (Michael):  
-I took a break at four o'clock. I
+I took a break at four o'clock.
 
 [02:34:19] Art Bell:  
-See.
+I see.
 
 [02:34:20] Caller 39 (Michael):  
 Okay, three questions. I think I'm doing a research paper on the effects of talk. Oh, by the way, this is Michael. I'm calling from Nuttall Hall at Snow College in a little place called Ephraim, Utah. I was listening to you on KOB and switched over to KVEG when they.
@@ -2674,7 +2632,7 @@ Yeah. Okay. That's one. Another question.
 Yes. This would be two.
 
 [02:35:59] Caller 39 (Michael):  
-Yes. on your book, the audio version.
+Yes. On your book, the audio version.
 
 [02:36:03] Art Bell:  
 Yes, sir.
@@ -2689,19 +2647,13 @@ Oh yes. Well, actually, it's abridged from the full version of the book, but it'
 Oh, so you didn't just sit and read it?
 
 [02:36:26] Art Bell:  
-No.
-
-[02:36:26] Caller 39 (Michael):  
-Oh hell
-
-[02:36:27] Art Bell:  
-No! How could I do that?
+No. Oh hell no! How could I do that?
 
 [02:36:28] Caller 39 (Michael):  
-Okay, I'm just wondering because I'm totally blind and I just was
+Okay, I'm just wondering because I'm totally blind and I just was wondering.
 
 [02:36:32] Art Bell:  
-Wondering. I mean, I did I did a lot of that. Don't get me wrong. But then I kind of branched out too. It was inevitable.
+I mean, I did a lot of that. Don't get me wrong. But then I kind of branched out too. It was inevitable.
 
 [02:36:40] Caller 39 (Michael):  
 So I so I may want somebody to read me the regular book also.
@@ -2842,10 +2794,10 @@ Yeah, I I'm gonna get away from the president for this time and go to some of th
 What what president, Pete?
 
 [02:41:55] Caller 41 (Pete):  
-Well, I mean, they've been talking about these presidents. Not
+Well, I mean, they've been talking about these presidents.
 
 [02:41:59] Art Bell:  
-Me. I've been staying all away from it this morning.
+Not me. I've been staying all away from it this morning.
 
 [02:42:02] Caller 41 (Pete):  
 How
