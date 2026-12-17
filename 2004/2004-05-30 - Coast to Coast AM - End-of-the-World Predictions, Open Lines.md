@@ -4,7 +4,7 @@
 **Topics:** End-of-the-World Predictions, Open Lines  
 
 [00:00:31] Art Bell:  
-From the high desert and the Great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case may be, wherever you may be in the world's 25 time-informed time zones, all of them covered one way or the other by this program, Coast to Coast AM Weekend Version. Honored to be with you this night. Open lines all night long. Anything you want to talk about's fair game. I do have a question. In the middle of the program last night, it occurred to me: Why have I never asked the following question? Heaven knows, we've outlined the various ways that it may occur. I'm talking about the end of the world, and so the question is: How do you think the world will end? And we really have. I mean, over the years, we have outlined every conceivable way that the world might end. Everything generally has a beginning and an end, and so I thought all of it just hit me like a block. That's going to make a great question for everybody out there, and a good one for open line. So let that one caress your skull. Otherwise, anything of great interest to the audience would be appropriate. But if you have an answer to that question, then so be it. Let us look at the world. Oh, there is one thing: the weather. Oh my God! I'll tell you what: go to a place called `LightningStorm.com` and take a look at what's going on across the nation right now. In fact, let me look myself at the current map. It's totally incredible. I flipped on the radio and was talking to a few people just before airtime. The static levels were absolutely out of this world, and I, it's certainly understandable. I mean, when you take a look at the absolutely incredible line of storms that goes virtually from Texas, and I'm talking about supercell storms, that goes from Texas all the way up just about to the Canadian border, and maybe across the Canadian border, for all I know, certainly up to the Great Lakes. God help those of you who are at the leading edge of this. Now, there have been over the last day or so about 100 tornadoes, 100 tornadoes, and it looks like tonight is a continuation of this vicious front tearing across the midsection of the U.S. And so, if you're in the middle of that mess right now, or about to be, I would love to know what's going on and how you're faring. But it's going to be a night of terror for a lot of people. Already, is a night of terror for a lot of people in that part of the country. It has been awful. Let's see. It says tornado-laden storms continued battering the Midwest Sunday, destroying dozens of homes in this town, Marengo, Indiana, and tearing the roof off an Indianapolis nursing home, several people injured by the weekend's tornadoes, which killed, by the way, an elderly man in Marengo, and then three people in Missouri and ripped through parts of Nebraska and Kansas. High wind blamed for a fourth Missouri death, and then two in Kansas. And again, looking at the map tonight, yikes! In a moment, some more or the rest of the world news. All right, there was a lady that was on last night that was precious. I mean, she was all right, and she called, suggesting the way to save the world was to put grow lights on the moon. I don't know why it caught me as funny, but it did. It was a riot. And then, sure enough, today somebody sent me a picture. It's such. It's on my what? Go to `www.coasttocoastam.com`. Upper left hand side, Art's webcam. Click on that, and I forgot to save the email to give credit whoever did this. But here's a guy sitting on the beach on a rock, you know, just kind of passing the time of night, actually. And above him, here's the moon with grow lights. So if you wanted a visual for what the moon would look like with grow lights, baby, there it is, up on my webcam. Take a look. All right. The news, always bad. Saudi troops free hostages after attack at some cost. Helicopter-borne Saudi commandos drove Al Qaeda militants from an expatriate housing complex in the kingdom's oil hub Sunday, ending a shooting and hostage-taking spree that left 22 dead, most of them foreigners. Police were hunting for three assailants believed to have escaped after the attack, the worst terrorist attack on Saudi soil in a year. I wonder what the Saudis are doing to tick off Al Qaeda. It's an interesting question. Two killed in attack on convoy in Baghdad. The bad news continues from there. Of course, assailants ambushed a convoy of Brits on a northern Baghdad highway Sunday, killing one Iraqi security guard and a bystander. Officials and witnesses said U.S. soldiers came under fire in a Shiite holy city, as an agreement to halt fighting there obviously is unraveling. Two American soldiers wounded in clashes around the holy city Najaf. Fighting erupted Sunday night in Najaf's twin city Kufa, and Shiite militiamen accused the Americans of firing near the main mosque, damaging its outer wall. Oh, this is interesting. The speed with which U.S. ground forces captured Baghdad, and the prominent role played in Iraq by U.S. commandos, have led China to rethink how it might counteract the American military in the event of a confrontation over Taiwan, according to the Pentagon. The Chinese also believe, partly from its assessment of the Bush administration's declared war on terrorism, that the U.S. is increasingly likely to intervene in a conflict over Taiwan or other Chinese interests, according to Pentagon analysis. Well, listen to this: a vicious skin eruption resistant to all but the most powerful antibiotics has jumped out of New York City hospitals and onto the streets there. The superbug, as health officials call it, can cause anything from reddening of the skin to abscesses, tissue loss, amputation, or even death in severe cases. For decades, confined to hospitals where it preyed on patients and built up immunity to antibiotics, the bug known officially as methicillin-resistant staphylococcus or something like that has grown in strength, usually with infections, you need a break in the skin to pass it, according to the doctor, who has a private practice in Chelsea. Not with this, though, he says. It gets through unbroken skin with casual contact. Want to shake hands? The city Department of Health first detected the infections outside the hospital early last year, according to health officials there. Doctors at some clinics, such as the Callen-Lorde Community Health Center in Chelsea, are seeing one new case a week now, compared with one every two months when the infection first cropped up. Month, Stephen, who asked his name not be published, developed what he thought was a pimple on his leg. But soon it grew painful, and I might add quite some bit larger. Doctors lanced the boil that formed and began antibiotics. But the infection laughed at the antibiotics, failed to respond, and began growing towards Stephen's groin. "The fact it wasn't responding to drugs and it was moving up that way was terrifying," said he. "It was eating up tissue." After a lengthy hospital stay and five antibiotics, some administered intravenously and one administered orally at $100 per tablet, and I'm sure from Stephen's point of view, well worth every penny. The infection finally began to abate. New York gets everything, and then this from Columbia, Missouri. "Hey, Art, looks like the coming superstorm might already be here. I live in Kansas City. For the first 38 years of my life, and yesterday, they had what I believe to be the largest tornado in the area. Yesterday in Platte, that's Platte County, Missouri, near the city of Weatherby, they recorded a tornado over one and one half miles in diameter. Weatherby is slightly north and east of Kansas City proper. Art, since you're going to be on tonight, I'd be glad to provide confirmation concerning this tornado." You don't need to, buddy. I saw it on CNN. So the weather going on out there is absolutely incredible, just absolutely incredible. So I would obviously love to hear from some of you in the affected areas. Now, we've promised open lines, and we have a full night coming up. Exactly. Again, how do you think the world is going to end? Perhaps not by fire. Perhaps not by ice. Perhaps by rock, perhaps one of these little infections, like the one we just discussed in New York, will simply finally become immune, the last possible defense we have in the form of some sort of antibiotic, and just go raging across all our bodies. I don't know. There's a million different ways it might occur, and you don't want to miss the moon with grow lights. So, if you get a chance, go up there and take a look at that. I can't believe it. The picture is every bit as good as the words. That one about took me out last night. You try to remain fairly straight-faced, you know, as you take calls, but every now and then there's one that gets to you. The lady with the grow lights. First time caller line, you are on the air. Good evening.
+From the high desert and the Great American Southwest, I bid you all good evening, good morning, good afternoon, whatever the case may be, wherever you may be in the world's 25 time-informed time zones, all of them covered one way or the other by this program, Coast to Coast AM Weekend Version. Honored to be with you this night. Open lines all night long. Anything you want to talk about's fair game. I do have a question. In the middle of the program last night, it occurred to me: Why have I never asked the following question? Heaven knows, we've outlined the various ways that it may occur. I'm talking about the end of the world, and so the question is: How do you think the world will end? And we really have. I mean, over the years, we have outlined every conceivable way that the world might end. Everything generally has a beginning and an end, and so I thought all of it just hit me like a block. That's going to make a great question for everybody out there, and a good one for open line. So let that one caress your skull. Otherwise, anything of great interest to the audience would be appropriate. But if you have an answer to that question, then so be it. Let us look at the world. Oh, there is one thing: the weather. Oh my God! I'll tell you what: go to a place called `lightningstorm.com` and take a look at what's going on across the nation right now. In fact, let me look myself at the current map. It's totally incredible. I flipped on the radio and was talking to a few people just before airtime. The static levels were absolutely out of this world, and I, it's certainly understandable. I mean, when you take a look at the absolutely incredible line of storms that goes virtually from Texas, and I'm talking about supercell storms, that goes from Texas all the way up just about to the Canadian border, and maybe across the Canadian border, for all I know, certainly up to the Great Lakes. God help those of you who are at the leading edge of this. Now, there have been over the last day or so about 100 tornadoes, 100 tornadoes, and it looks like tonight is a continuation of this vicious front tearing across the midsection of the U.S. And so, if you're in the middle of that mess right now, or about to be, I would love to know what's going on and how you're faring. But it's going to be a night of terror for a lot of people. Already, is a night of terror for a lot of people in that part of the country. It has been awful. Let's see. It says tornado-laden storms continued battering the Midwest Sunday, destroying dozens of homes in this town, Marengo, Indiana, and tearing the roof off an Indianapolis nursing home, several people injured by the weekend's tornadoes, which killed, by the way, an elderly man in Marengo, and then three people in Missouri and ripped through parts of Nebraska and Kansas. High wind blamed for a fourth Missouri death, and then two in Kansas. And again, looking at the map tonight, yikes! In a moment, some more or the rest of the world news. All right, there was a lady that was on last night that was precious. I mean, she was all right, and she called, suggesting the way to save the world was to put grow lights on the moon. I don't know why it caught me as funny, but it did. It was a riot. And then, sure enough, today somebody sent me a picture. It's such. It's on my web. Go to `www.coasttocoastam.com`. Upper left-hand side, Art's webcam. Click on that, and I forgot to save the email to give credit whoever did this. But here's a guy sitting on the beach on a rock, you know, just kind of passing the time of night, actually. And above him, here's the moon with grow lights. So if you wanted a visual for what the moon would look like with grow lights, baby, there it is, up on my webcam. Take a look. All right. The news, always bad. Saudi troops free hostages after attack at some cost. Helicopter-borne Saudi commandos drove Al Qaeda militants from an expatriate housing complex in the kingdom's oil hub Sunday, ending a shooting and hostage-taking spree that left 22 dead, most of them foreigners. Police were hunting for three assailants believed to have escaped after the attack, the worst terrorist attack on Saudi soil in a year. I wonder what the Saudis are doing to tick off Al Qaeda. It's an interesting question. Two killed in attack on convoy in Baghdad. The bad news continues from there. Of course, assailants ambushed a convoy of Brits on a northern Baghdad highway Sunday, killing one Iraqi security guard and a bystander. Officials and witnesses said U.S. soldiers came under fire in a Shiite holy city, as an agreement to halt fighting there obviously is unraveling. Two American soldiers wounded in clashes around the holy city Najaf. Fighting erupted Sunday night in Najaf's twin city Kufa, and Shiite militiamen accused the Americans of firing near the main mosque, damaging its outer wall. Oh, this is interesting. The speed with which U.S. ground forces captured Baghdad, and the prominent role played in Iraq by U.S. commandos, have led China to rethink how it might counteract the American military in the event of a confrontation over Taiwan, according to the Pentagon. The Chinese also believe, partly from its assessment of the Bush administration's declared war on terrorism, that the U.S. is increasingly likely to intervene in a conflict over Taiwan or other Chinese interests, according to Pentagon analysis. Well, listen to this: a vicious skin eruption resistant to all but the most powerful antibiotics has jumped out of New York City hospitals and onto the streets there. The superbug, as health officials call it, can cause anything from reddening of the skin to abscesses, tissue loss, amputation, or even death in severe cases. For decades, confined to hospitals where it preyed on patients and built up immunity to antibiotics, the bug known officially as methicillin-resistant staphylococcus or something like that has grown in strength, usually with infections, you need a break in the skin to pass it, according to the doctor, who has a private practice in Chelsea. Not with this, though, he says. It gets through unbroken skin with casual contact. Want to shake hands? The city Department of Health first detected the infections outside the hospital early last year, according to health officials there. Doctors at some clinics, such as the Callen-Lorde Community Health Center in Chelsea, are seeing one new case a week now, compared with one every two months when the infection first cropped up. Month, Stephen, who asked his name not be published, developed what he thought was a pimple on his leg. But soon it grew painful, and I might add quite some bit larger. Doctors lanced the boil that formed and began antibiotics. But the infection laughed at the antibiotics, failed to respond, and began growing towards Stephen's groin. "The fact it wasn't responding to drugs and it was moving up that way was terrifying," said he. "It was eating up tissue." After a lengthy hospital stay and five antibiotics, some administered intravenously and one administered orally at $100 per tablet, and I'm sure from Stephen's point of view, well worth every penny. The infection finally began to abate. New York gets everything, and then this from Columbia, Missouri. "Hey, Art, looks like the coming superstorm might already be here. I live in Kansas City. For the first 38 years of my life, and yesterday, they had what I believe to be the largest tornado in the area. Yesterday in Platte, that's Platte County, Missouri, near the city of Weatherby, they recorded a tornado over one and one half miles in diameter. Weatherby is slightly north and east of Kansas City proper. Art, since you're going to be on tonight, I'd be glad to provide confirmation concerning this tornado." You don't need to, buddy. I saw it on CNN. So the weather going on out there is absolutely incredible, just absolutely incredible. So I would obviously love to hear from some of you in the affected areas. Now, we've promised open lines, and we have a full night coming up. Exactly. Again, how do you think the world is going to end? Perhaps not by fire. Perhaps not by ice. Perhaps by rock, perhaps one of these little infections, like the one we just discussed in New York, will simply finally become immune, the last possible defense we have in the form of some sort of antibiotic, and just go raging across all our bodies. I don't know. There's a million different ways it might occur, and you don't want to miss the moon with grow lights. So, if you get a chance, go up there and take a look at that. I can't believe it. The picture is every bit as good as the words. That one about took me out last night. You try to remain fairly straight-faced, you know, as you take calls, but every now and then there's one that gets to you. The lady with the grow lights. First-time caller line, you are on the air. Good evening.
 
 [00:12:03] Caller 1:  
 Yes, good evening.
@@ -43,7 +43,7 @@ We had them all over the place up here.
 Yeah. What's it been like, actually, where you are? I mean, did any of them, any of the ones that were down out of the clouds, actually get close?
 
 [00:12:57] Caller 1:  
-About oh, I'd say ten, fifteen miles from us.
+About, oh, I'd say 10, 15 miles from us.
 
 [00:13:01] Art Bell:  
 That's close enough.
@@ -52,13 +52,13 @@ That's close enough.
 Oh, I have been in several tornadoes.
 
 [00:13:07] Art Bell:  
-Can you imagine, though? I mean, a day or two with one hundred tornadoes, and I can assure you, looking at the map, you know what you had last night has now moved east, and those people are under some pretty terrifying weather.
+Can you imagine, though? I mean, a day or two with 100 tornadoes, and I can assure you, looking at the map, you know what you had last night has now moved east, and those people are under some pretty terrifying weather.
 
 [00:13:21] Caller 1:  
 Yes, I know. I am not a native Oklahoman. I'm originally from Western New York, and I never knew what a tornado was until I married my husband and lived here. Well, and I've gotten to the point where I know they are dangerous, but I'll tell you what-I don't get as excited now as I used to. It's beginning to be old hat.
 
 [00:13:46] Art Bell:  
-Old hat, huh? I'm not sure, thank you, that I would ever consider a tornado to be old hat. Perhaps as you discuss them while having a drink at a bar somewhere, or you know, yucking it up with a buddy. Oh, nothing to it. Well, there's a lot to it, and really, they never do get to be old hat. Not if one gets close to you. I, like an idiot, used to chase them in a Volkswagen with a good buddy of mine, Lyn Whitlake. Who's now a weatherman. He went on to be a weatherman. We were buddies in the Air Force at Amarillo Air Force Base in Texas. That's Tornado Alley, and we used to chase those cells all the way up into Oklahoma, and take a film of them and then peddle it to the local TV stations. But we did it just for fun in a Volkswagen. Pretty dumb, huh? Wildcard line, you are on the air. Good evening.
+Old hat, huh? I'm not sure, thank you, that I would ever consider a tornado to be old hat. Perhaps as you discuss them while having a drink at a bar somewhere, or you know, yucking it up with a buddy. Oh, nothing to it. Well, there's a lot to it, and really, they never do get to be old hat. Not if one gets close to you. I, like an idiot, used to chase them in a Volkswagen with a good buddy of mine, Lyn Whitlake, who's now a weatherman. He went on to be a weatherman. We were buddies in the Air Force at Amarillo Air Force Base in Texas. That's Tornado Alley, and we used to chase those cells all the way up into Oklahoma, and take a film of them and then peddle it to the local TV stations. But we did it just for fun in a Volkswagen. Pretty dumb, huh? Wildcard line, you are on the air. Good evening.
 
 [00:14:42] Caller 2 (Stephen):  
 How you doing, Art? This is Stephen calling you from WDAK News Sports Talk 540 in Columbus, Georgia.
@@ -88,7 +88,7 @@ And they didn't when they just don't go. How long do you wait before you go up a
 A long time. A long time. Yeah. No, but see, well, we fire these shells electrically, and you know the static electricity that's generated prior to a front coming through.
 
 [00:15:45] Art Bell:  
-Yes,
+Yes.
 
 [00:15:45] Caller 2 (Stephen):  
 It makes it real dicey. It really does.
@@ -109,13 +109,13 @@ You know, checking where everything was going.
 Sure.
 
 [00:15:58] Caller 2 (Stephen):  
-And this forecaster told me he had a they had over a hundred and sixty reported tornadoes today.
+And this forecaster told me he had a- they had over 160 reported tornadoes today.
 
 [00:16:05] Art Bell:  
 Wow.
 
 [00:16:06] Caller 2 (Stephen):  
-A hundred and sixty in the excuse me in the past two days, and this is just incredible because you know our weather is so screwed up now. Oh, by the way, I did see your movie on Friday.
+160 in the- excuse me, in the past two days, and this is just incredible because you know our weather is so screwed up now. Oh, by the way, I did see your movie on Friday.
 
 [00:16:17] Art Bell:  
 Oh, you did.
@@ -127,7 +127,7 @@ It was fantastic.
 Thank you.
 
 [00:16:19] Caller 2 (Stephen):  
-Yeah, it was my wife. It was my wife's anniversary on the twenty eighth, and we went to the 2:45 matinee here in Columbus.
+Yeah, it was my wife. It was my wife's anniversary on the 28th, and we went to the 2:45 matinee here in Columbus.
 
 [00:16:26] Art Bell:  
 Well, I'm glad you enjoyed it. You know, they're saying in the news it's on its way a one.
@@ -157,7 +157,7 @@ And it's crazy.
 Well, it's going to get crazier.
 
 [00:17:05] Caller 2 (Stephen):  
-Well, let me ask you. I've just bought a country home, and I hadn't put an antenna up yet. I was thinking about going with XM satellite radios. Are you guys still on the channel?
+Well, let me ask you. I've just bought a country home, and I hadn't put an antenna up yet. I was thinking about going with XM Satellite Radio. Are you guys still on the channel?
 
 [00:17:16] Art Bell:  
 You better believe it. The Ask. We're on the Ask channel.
@@ -202,7 +202,7 @@ That's all right. You'll be taking the ride anyway.
 Well, I know, I know, I know that the real one. Yeah, the reviews have not actually been too good for the movie, but I won't go.
 
 [00:18:41] Art Bell:  
-But see, the reviewers who cares? It's kicking butt it's going to do $100 million over the weekend. Reviewers have always done that. They say one thing, and the American public says something else with their dollars.
+But see, the reviewers, who cares? It's kicking butt. It's going to do $100 million over the weekend. Reviewers have always done that. They say one thing, and the American public says something else with their dollars.
 
 [00:18:53] Caller 3 (Bruce):  
 Oh, I know. It's only live theater reviews that people seem to pay any attention to. When it comes to movies, people just go and see, you know, whatever, and they don't care what the reviews are. But the end of the world. Yes. Now, are we talking literally about like the complete and total extinction of all life, or we?
@@ -223,7 +223,7 @@ Well, I would say literally and completely the end of all life on Earth. And if 
 Yes, sir, but that's billions of years away. So you don't think it will end until then?
 
 [00:20:07] Caller 3 (Bruce):  
-Not completely and totally. No, I mean we maybe get whacked by an asteroid, in which case you might lose about you know seventy, eighty percent of life on Earth, we may be gone before that ever happens. At the way we're going right now, it wouldn't surprise me if we disappeared. You know.
+Not completely and totally. No, I mean we maybe get whacked by an asteroid, in which case you might lose about, you know, 70%, 80% of life on Earth, we may be gone before that ever happens. At the way we're going right now, it wouldn't surprise me if we disappeared. You know.
 
 [00:20:22] Art Bell:  
 Well, if an asteroid could kill all of the dinosaurs, then it could kill all of us.
@@ -247,10 +247,10 @@ No, no. I think we'll probably get hit by an asteroid before the sun finally goe
 Gotcha. All right. So we're asking tonight, you folks, how you think the world will end if you think it will. From the high desert, the middle of the night. I'm Art Bell.
 
 [00:20:58] Ross Mitchell:  
-Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's show over and over and over. Talk with Art Bell, the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Sign up for StreamLink at `www.coasttocoastam.com`, and you can hear tonight's show over and over and over. To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:09] Art Bell:  
-We're saved. Grow lights on the moon. You gotta see this photograph. I couldn't resist, so it's up on my webcam pic right now. Coast to Coast AM dot com, and then upper left hand side, you'll see Art's webcam. Click on that. What a precious picture! Once again, how do you think the world will end? We have presented you with so many scenarios here on Coast to Coast AM that surely one of them you most like. International line, you're on the air. Hi.
+We're saved. Grow lights on the moon. You gotta see this photograph. I couldn't resist, so it's up on my webcam pic right now. `coasttocoastam.com`, and then upper left-hand side, you'll see Art's webcam. Click on that. What a precious picture! Once again, how do you think the world will end? We have presented you with so many scenarios here on Coast to Coast AM that surely one of them you most like. International line, you're on the air. Hi.
 
 [00:23:52] Caller 4 (Paul):  
 Hi, Art. Good evening. How's your back doing?
@@ -295,7 +295,7 @@ Well, sure, but I you know, I just hope it's not really a scare tactic.
 Yeah, well, I hope not too. They listen to the chatter, you know, various means. We have agents in the field, and they monitor electronically. And when the chatter level goes up, they issue warnings.
 
 [00:25:19] Caller 4 (Paul):  
-Yeah, what I heard something supposed to happen July fourth.
+Yeah, what I heard something supposed to happen July 4th.
 
 [00:25:22] Art Bell:  
 Did you?
@@ -376,7 +376,7 @@ Appreciate it. Thank you.
 Have a good night.
 
 [00:26:41] Art Bell:  
-Take care. Yeah, it's very satisfying that it's doing very well. I'm very pleased about that, and hopefully at the end of it all, it will cause some people to think about the effect that we may be having underline may on our own environment. You know, the water we drink, the air we breathe, where we live. First time caller line, you're on the air. Hi.
+Take care. Yeah, it's very satisfying that it's doing very well. I'm very pleased about that, and hopefully at the end of it all, it will cause some people to think about the effect that we may be having underline may on our own environment. You know, the water we drink, the air we breathe, where we live. First-time caller line, you're on the air. Hi.
 
 [00:27:04] Caller 5:  
 Hey, Art.
@@ -415,10 +415,10 @@ Yeah, for those of those people out there in radio land, you were mysteriously k
 Yes. Right in the middle of a man screaming about what he knew about Area 51, what was going to happen to us. Then he began screaming, "Boom!" We went off the air. The satellite flipped out, and yeah,
 
 [00:27:54] Caller 5:  
-Yeah. Basically, the disasters are coming. The government knows about them, and blah blah blah. So, you know, you never spoke publicly about the last thirty seconds of that call.
+Yeah. Basically, the disasters are coming. The government knows about them, and blah blah blah. So, you know, you never spoke publicly about the last 30 seconds of that call.
 
 [00:28:06] Art Bell:  
-Ah, well, the last thirty seconds of that call, and the part that you didn't hear, was simply filled with screaming at the very top of his lungs. He screamed in such a blood curdling way, and of course, at that point, I actually thought that was going over the air, but the satellite had done its thing, and it didn't. You only heard a little bit of it. The rest of it was all screaming, sir.
+Ah, well, the last 30 seconds of that call, and the part that you didn't hear, was simply filled with screaming at the very top of his lungs. He screamed in such a blood curdling way, and of course, at that point, I actually thought that was going over the air, but the satellite had done its thing, and it didn't. You only heard a little bit of it. The rest of it was all screaming, sir.
 
 [00:28:29] Caller 5:  
 Well, you know, let's draw the connection here. Synchronicity, Carl Jung. You know, I believe in it firmly, fully. I've seen it demonstrated on and on over the years. And for that to occur on September 11th, and then for September 11th to happen, coupled with the fact of the dream I had the morning of. The morning of, I'm prepared to fly. I'm going out to McCarran, going to San Francisco on business. I wake up. I'm having this dream. I'm like standing, like down at the bottom. I thought it was World Trade Center. There's this girl standing next to me. She keeps laughing. I said, "What's going on? What's going on?" There was a plane sticking out the building. Look, a cartoon. And she said, "Harry Houdini did it. Harry Houdini did it." You know, I hit snooze. I go back. Next thing you know, I'm on the top of the building. Same girl looking down, saying the same thing. Well, as we all know, Houdini like, symbolizes a trickster, a magician. Things are not as they seem. Things are just not as they seem.
@@ -451,7 +451,7 @@ Yep. I was at work when the storm hit this evening.
 About what time did they hit you?
 
 [00:31:07] Caller 6 (Jeff):  
-Around five ish.
+Around 5-ish.
 
 [00:31:09] Art Bell:  
 And how was it?
@@ -523,13 +523,13 @@ Hi. Hi, Art.
 Hello.
 
 [00:33:12] Caller 7 (Nancy):  
-This is Nancy from Worcester, miles high city.
+This is Nancy from Worcester, Mile High City.
 
 [00:33:15] Art Bell:  
 Yes, ma'am.
 
 [00:33:16] Caller 7 (Nancy):  
-Operator, call letters WW1LC, and I understand you raised your tower.
+My father's call letters were W1LC, and I understand you raised your tower.
 
 [00:33:23] Art Bell:  
 I beg your pardon?
@@ -637,7 +637,7 @@ That's the point I'm making.
 Ah, your point is well made.
 
 [00:36:44] Caller 8 (Jack):  
-Yeah, and the thing is, is on your.
+Yeah, and the thing is, is that on your perspective?
 
 [00:36:46] Art Bell:  
 So how are they going to get along with aliens?
@@ -661,7 +661,7 @@ Art Bell.
 Yes, indeed.
 
 [00:39:47] Caller 9 (Danny):  
-Oh man! First of all, I'd like to say that this is an honor to speak with you. I've been listening to your show since I was 14. And
+Oh man! First of all, I'd like to say that this is an honor to speak with you. I've been listening to your show since I was 14. And-
 
 [00:39:56] Art Bell:  
 Well, what is your first name?
@@ -715,10 +715,10 @@ Well, that certainly is a fascinating concept. However, I'm more inclined to rem
 It may well be, Danny, that all of the energy of the universe is at our disposal, and in the very way you described. And that would coincide with some of the experiments that I once did on this program regarding mass concentration and the power of the mind. Ultimately, that's where it all may be. From the high desert, in the middle of the night, which is our place. This is Coast to Coast AM.
 
 [00:43:47] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:28] Art Bell:  
-Open lines. Hey, remember last night we were talking about Yellowstone? Listen to this: Salt Lake City, magnitude 7.9 earthquake that rocked Alaska in 2002 changed the activity of geysers and hot springs more than 3,000 kilometers away. The Denali Fault earthquake on November 3, 2002, was one of the strongest of its type in North America in the last 150 years. Researchers said it triggered smaller quakes in Wyoming's Yellowstone National Park. Now researchers have found the quake also changed the timing and behavior of some of the geysers and hot springs at Yellowstone. Seismologist Robert Smith of the University of Utah and his colleagues monitored 22 of Yellowstone's 10,000 geysers during the winter of 2002 and 3. Several small hot springs, not known to have geysered before, suddenly surged into a heavy boil with eruptions as high as one meter. The temperature of one of them rose from 42 to 93 degrees centigrade and became much less acidic. Another hot spring that was usually clear became muddy. Smith suspects the quake's waves changed water pressure to the geysers, and I wonder what else. This program has laid out examples of how the world might end. Over the years, it has done it again and again and again. And so tonight's question is ever so simply: How do you think the world will end? And we've had a myriad of answers so far. Dominating thus far, though, would be man's own hand. You know, by throwing the switch. First-time caller line, you're on the air. Hi.
+Open lines. Hey, remember last night we were talking about Yellowstone? Listen to this: Salt Lake City, magnitude 7.9 earthquake that rocked Alaska in 2002 changed the activity of geysers and hot springs more than 3,000 kilometers away. The Denali Fault earthquake on November 3, 2002, was one of the strongest of its type in North America in the last 150 years. Researchers said it triggered smaller quakes in Wyoming's Yellowstone National Park. Now researchers have found the quake also changed the timing and behavior of some of the geysers and hot springs at Yellowstone. Seismologist Robert Smith of the University of Utah and his colleagues monitored 22 of Yellowstone's 10,000 geysers during the winter of 2002 and 2003. Several small hot springs, not known to have geysered before, suddenly surged into a heavy boil with eruptions as high as one meter. The temperature of one of them rose from 42 to 93 degrees centigrade and became much less acidic. Another hot spring that was usually clear became muddy. Smith suspects the quake's waves changed water pressure to the geysers, and I wonder what else. This program has laid out examples of how the world might end. Over the years, it has done it again and again and again. And so tonight's question is ever so simply: How do you think the world will end? And we've had a myriad of answers so far. Dominating thus far, though, would be man's own hand. You know, by throwing the switch. First-time caller line, you're on the air. Hi.
 
 [00:46:21] Caller 10:  
 Hi, Art. How are you?
@@ -766,7 +766,7 @@ Exactly. And so, if the sirens went off, I would not be inclined to go on as usu
 Yeah. Yeah. I wish we had one.
 
 [00:47:39] Art Bell:  
-Oh. Well. Ditch. You know, that's another good place. Being a tornadoes tend to skip over ditches, so if you're ever out there, jump in a ditch.
+Oh. Well. Ditch. You know, that's another good place to be in a tornado. Tornadoes tend to skip over ditches, so if you're ever out there, jump in a ditch.
 
 [00:47:50] Caller 10:  
 Yeah.
@@ -781,7 +781,7 @@ Oh, I gotta say. Oh, all right. That tape you played earlier.
 Ah, oh yes.
 
 [00:47:56] Caller 10:  
-Oh, that was that freaked me out.
+Oh, that was- that freaked me out.
 
 [00:47:58] Art Bell:  
 And if you had been the scientist who had just lowered that mic into the ground and received that.
@@ -862,13 +862,13 @@ Uh huh. And so it's just quarter mac as you quarter pounder or whatever as usual
 Yeah, it's just you know I think you get kind of used to it.
 
 [00:50:13] Art Bell:  
-Mm
+Mm.
 
 [00:50:14] Caller 11 (Jude):  
 You know, I mean, all I can see if it's going to really get bad, then I know what to do. You know.
 
 [00:50:18] Art Bell:  
-Well, I don't know. It's going to be then you're going to be found like by some archaeologist in the future, like ten thousand years from now, with a Big Mac hanging from your mouth. You know. All right. Well, listen. I appreciate your call. Thank you very much. Look, don't ignore sirens. I don't know about what's about these people. If sirens go off, that's a serious warning, folks. That means somebody has seen a tornado or they've spotted it on radar, and there's one out there. And so you don't just ignore and go on with whatever you're doing. West of the Rockies, you're on the air. Hello.
+Well, I don't know. It's going to be then you're going to be found like by some archaeologist in the future, like 10,000 years from now, with a Big Mac hanging from your mouth. You know. All right. Well, listen. I appreciate your call. Thank you very much. Look, don't ignore sirens. I don't know about what's about these people. If sirens go off, that's a serious warning, folks. That means somebody has seen a tornado or they've spotted it on radar, and there's one out there. And so you don't just ignore and go on with whatever you're doing. West of the Rockies, you're on the air. Hello.
 
 [00:50:55] Caller 12 (Jeff):  
 Hello, Art.
@@ -892,7 +892,7 @@ Howdy.
 First, I wanted to, before I give my end of the world scenario, pass on some solar observations I've had in the last few weeks.
 
 [00:51:13] Art Bell:  
-Solar observa- you've been looking at the sun. You're not supposed to do that, you know.
+Solar observation. You've been looking at the sun. You're not supposed to do that, you know.
 
 [00:51:17] Caller 12 (Jeff):  
 Well, I do have the telescope we're talking about in the radio and on my solar panels. Okay. I was doing some work on the solar panels, and I have a relatively small system. And I looked up, and I was reading over 500 watts more than I've ever seen before.
@@ -907,7 +907,7 @@ And I was just like, "Wow, that's really high."
 Where's this? Where's this coming from?
 
 [00:51:36] Caller 12 (Jeff):  
-And I ran down, and I went and flipped on the Moonbounce array on 432, and wheeled it around across the sun because we use that to check sun noise. Right our system
+And I ran down, and I went and flipped on the Moonbounce array on 432, and wheeled it around across the sun because we use that to check sun noise in our system.
 
 [00:51:46] Art Bell:  
 Sure.
@@ -925,19 +925,19 @@ And then it abruptly died off. And I came back down here, and I was back down 50
 Oh, that's fascinating.
 
 [00:52:11] Caller 12 (Jeff):  
-So it was a really interesting.
+So it was a really interesting output.
 
 [00:52:14] Art Bell:  
 Do me a favor. If that occurs again, get hold of me right away. I'd like to be able to cross check it. I can go out and check my own gauges and see what the output of my panels is doing. I'd love to see that.
 
 [00:52:26] Caller 12 (Jeff):  
-Yeah, it was real interesting. So anyway, end of the world. Yeah. This came to me a few weeks ago, or a few a month ago, or so. You had some guests on; they were talking politics, and they're talking about how George Bush is probably going to
+Yeah, it was real interesting. So anyway, end of the world. Yeah. This came to me a few weeks ago, or a few a month ago, or so. You had some guests on; they were talking politics, and they're talking about how George Bush is probably going to-
 
 [00:52:41] Art Bell:  
 Politics may end the world, sir. Anyway, go ahead.
 
 [00:52:45] Caller 12 (Jeff):  
-He would probably win the election, and then how Hillary Clinton was being propped up, possibly for a run in 2008. Well, you know that ancient Mayan calendar ends at 2012. You know, so
+He would probably win the election, and then how Hillary Clinton was being propped up, possibly for a run in 2008. Well, you know that ancient Mayan calendar ends at 2012. You know, so-
 
 [00:53:01] Art Bell:  
 So Hillary Clinton. Hillary Clinton may usher in the end of the world.
@@ -1000,7 +1000,7 @@ Well, I'm sure that would happen. I mean, you would be sorry if we were gone.
 Well, I would, as vexatious as you are, I would miss you very much, especially that liquid honey voice of yours. And my regards to Ramona. Thank you for taking my call.
 
 [00:55:02] Art Bell:  
-She's in the very next room. Thank you very much, and take care. Yes, there were a number of rather outspoken women that called during that program that, frankly, found the professor's scenario not only pleasing but not happening quick enough for their taste. First time caller line, you are on the air. Hello.
+She's in the very next room. Thank you very much, and take care. Yes, there were a number of rather outspoken women that called during that program that, frankly, found the professor's scenario not only pleasing but not happening quick enough for their taste. First-time caller line, you are on the air. Hello.
 
 [00:55:25] Caller 14 (Mike):  
 Hello. Mike, calling from Minneapolis. Hey. Hey, and I got some information. Some people might be interested in, excuse me, in here about the end of the world. Let's see. You're familiar with Michio Kaku?
@@ -1009,13 +1009,13 @@ Hello. Mike, calling from Minneapolis. Hey. Hey, and I got some information. Som
 Vaguely, yes, I've heard.
 
 [00:55:44] Caller 14 (Mike):  
-He's been on the show many times, and he has talked about in hyperspace, type one, type two, type three civilizations.
+He's been on the show many times, and he has talked about in Hyperspace, Type I, Type II, Type III civilizations.
 
 [00:55:51] Art Bell:  
-And as you know, we are type one now, on the cusp, but type one.
+And as you know, we are Type I now, on the cusp, but Type I.
 
 [00:55:55] Caller 14 (Mike):  
-Very close to type one, and the interesting thing about it is, if you get to type two, you're virtually immune to extinction. And if you can get to type two, or once technology starts, you can get to type two within a couple thousand years,
+Very close to Type I, and the interesting thing about it is, if you get to Type II, you're virtually immune to extinction. And if you can get to Type II, or once technology starts, you can get to Type II within a couple thousand years,
 
 [00:56:17] Art Bell:  
 But that's a big if.
@@ -1045,7 +1045,7 @@ Really?
 I can think of more.
 
 [00:56:37] Caller 14 (Mike):  
-Well, there's only four main ways. One is you stay in a type zero civilization, which means that you don't control the energy of the planet.
+Well, there's only four main ways. One is you stay in a Type 0 civilization, which means that you don't control the energy of the planet.
 
 [00:56:44] Art Bell:  
 Right.
@@ -1087,7 +1087,7 @@ Well, that's what I was getting to.
 You were.
 
 [00:57:33] Caller 14 (Mike):  
-You know, yes. If you get to if you get to a Type One civilization, you can only be destroyed by incoming asteroids because you control the whole planetary energy. So, Type one means you're only basically control the energy. You've got past the warfare part of it, and you can only be destroyed by asteroids. You get to type two, which is like a Star Trek, Star Wars civilization.
+You know, yes. If you get to a Type I civilization, you can only be destroyed by incoming asteroids because you control the whole planetary energy. So, Type I means you're only basically control the energy. You've got past the warfare part of it, and you can only be destroyed by asteroids. You get to Type II, which is like a Star Trek, Star Wars civilization.
 
 [00:57:56] Art Bell:  
 Yes.
@@ -1105,7 +1105,7 @@ Well, when the sun eventually burns out.
 Well, by then we ought to be a type, you know, like three.
 
 [00:58:23] Caller 14 (Mike):  
-Well, type three exactly. So we'll just move to a different sun. So in effect,
+Well, Type III exactly. So we'll just move to a different sun. So in effect-
 
 [00:58:28] Art Bell:  
 But see, you've left out a number of things here, like for example, so only four. Only you're four.
@@ -1117,7 +1117,7 @@ Oh, okay.
 What about a scientist screwing around with genetics and coming up with a virtual, a virtually indefensible, absolute killer bug?
 
 [00:58:47] Caller 14 (Mike):  
-Oh, that will that fall into type zero, where we destroy ourselves somehow?
+Oh, that- will that fall into Type 0, where we destroy ourselves somehow?
 
 [00:58:53] Art Bell:  
 Well, I guess it would fall into that category. All right, thank you very much. But I've always considered that to be of high probability, something that would get out, and you know they're working on that stuff, right? And if they're not, then they're derelict in a way because we've got to protect against what other scientists are doing elsewhere in that category. East of the Rockies, you're on the air.
@@ -1135,7 +1135,7 @@ Hi, my name is Carl. I'm calling from rural Pennsylvania, southwestern region.
 Yes, sir.
 
 [00:59:21] Caller 15 (Carl):  
-Well, by June seventeenth, I will be Doctor Sims.
+Well, by June 17th, I will be Doctor Sims.
 
 [00:59:28] Art Bell:  
 Congratulations.
@@ -1153,10 +1153,10 @@ Really?
 Yes.
 
 [01:00:01] Caller 15 (Carl):  
-Oh, geez. Okay. Well, I've enjoyed your show for a few years, and I haven't slept in twenty hours.
+Oh, geez. Okay. Well, I've enjoyed your show for a few years, and I haven't slept in 20 hours.
 
 [01:00:08] Art Bell:  
-And you haven't slept in twenty hours.
+And you haven't slept in 20 hours.
 
 [01:00:10] Caller 15 (Carl):  
 No, I apologize for this. I just went through my dissertation. In any case, I know you've talked about mind control over the weather.
@@ -1225,7 +1225,7 @@ I would have loved to have shaken your hand.
 I've got the pictures by the helicopters, standing right there, looking mean as hell. It was a lot of fun. All right, sir. Thank you very much. Yeah, that was me. All right, and Ramona was there as well. So we were probably the unknown intruders from the high desert in the middle of the night. I'm Art Bell.
 
 [01:06:01] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:42] Art Bell:  
 It is open lines, folks, with the question hanging out there, how do you think the world will end? That's it. How do you think the world will end? Right in the middle. Right in the middle of a long, long holiday weekend. International line, you're on the air. Hi. Hello. Hello.
@@ -1246,16 +1246,16 @@ According to last night's show, Seattle's in for it, buddy.
 I hope not while I'm here.
 
 [01:07:35] Art Bell:  
-So,
+So.
 
 [01:07:36] Caller 17 (Matthew):  
-Okay, my take on things. I used to subscribe to the idea of fire and ice and destruction and all that stuff, but recently I've come to a conclusion that there's going to be a shift in consciousness. I really am believe in that.
+Okay, my take on things. I used to subscribe to the idea of fire and ice and destruction and all that stuff, but recently I've come to a conclusion that there's going to be a shift in consciousness. I really am believing that.
 
 [01:07:54] Art Bell:  
 What kind of shift in consciousness? People talk about that all the time, and what do you mean by that? I mean, one day we're going to be doing all the normal fighting that we do as human beings, and the next day we'll all join hands and embrace each other and realize we love our fellow man and that kind of stuff, or what?
 
 [01:08:14] Caller 17 (Matthew):  
-I really think it depends on your state of mind. You know, what do you really believe? What do people really?
+I really think it depends on your state of mind. You know, what do you really believe? What do people really believe?
 
 [01:08:19] Art Bell:  
 Well, I mean, yes, but you're talking about a mass change in consciousness of what kind?
@@ -1279,10 +1279,10 @@ I don't know. I really I want to have hope and I want to hold out. I mean, withi
 Yes.
 
 [01:09:30] Caller 17 (Matthew):  
-And maybe that wasn't right. You know, maybe it was irresponsible. But why can't we use this media and this tool that we have, the internet and this consciousness that is growing? Why can't we use that to
+And maybe that wasn't right. You know, maybe it was irresponsible. But why can't we use this media and this tool that we have, the internet and this consciousness that is growing? Why can't we use that to-
 
 [01:09:43] Art Bell:  
-The tool we don't? The tool we don't understand well enough to use, in my opinion, yet. It's best for the moment left in the universities where it's being studied. That's not to say that backed up against the wall, and I've said this before. You know, if we were really backed up against the wall, and something was going to do away with us, well, I would not hesitate for one second. I mean, if a giant rock were said to be headed toward the Earth or something of that magnitude, I'd be on it like a cheap suit, all over it, and we'd have all of you pushing that rock as hard as we could because at that point, what the hell, right? Otherwise, though, short of that kind of catastrophic possibility, I think that the use of that is not well enough understood, and that there could be dire consequences. First time caller line, you are on the air. Hello.
+The tool we don't? The tool we don't understand well enough to use, in my opinion, yet. It's best for the moment left in the universities where it's being studied. That's not to say that backed up against the wall, and I've said this before. You know, if we were really backed up against the wall, and something was going to do away with us, well, I would not hesitate for one second. I mean, if a giant rock were said to be headed toward the Earth or something of that magnitude, I'd be on it like a cheap suit, all over it, and we'd have all of you pushing that rock as hard as we could because at that point, what the hell, right? Otherwise, though, short of that kind of catastrophic possibility, I think that the use of that is not well enough understood, and that there could be dire consequences. First-time caller line, you are on the air. Hello.
 
 [01:10:42] Caller 18 (Dennis):  
 Hello, Art.
@@ -1303,7 +1303,7 @@ Okay, calling from Livonia, Michigan, just a few miles away from George's hometo
 Oh yes.
 
 [01:10:57] Caller 18 (Dennis):  
-And I don't think it's going to be one thing that's going to end in the world. I think it's going to be like a ten round fight. It's going to be a series of jabs. I think it's going to be probably first weather, and then because of the weather, I think there's going to be famine, and then plagues. I think we're going to have our share of earthquakes and volcanoes going off, and I think the whole thing is going to end with a polar shift, and that's going to I think that's going to finalize it. That's going to
+And I don't think it's going to be one thing that's going to end in the world. I think it's going to be like a ten round fight. It's going to be a series of jabs. I think it's going to be probably first weather, and then because of the weather, I think there's going to be famine, and then plagues. I think we're going to have our share of earthquakes and volcanoes going off, and I think the whole thing is going to end with a polar shift, and that's going to I think that's going to finalize it. That's going to take a lot of time.
 
 [01:11:37] Art Bell:  
 That would finalize it.
@@ -1321,7 +1321,7 @@ Oh yeah, without a doubt.
 You really believe that strongly?
 
 [01:11:54] Caller 18 (Dennis):  
-Sure,
+Sure.
 
 [01:11:54] Art Bell:  
 Because and you must be conducting your life in some certain way. I mean, what you have just described is an abysmal, horrible, multiple punch kind of.
@@ -1336,16 +1336,16 @@ Well, it doesn't say anything about a polar flip.
 Well, what it does it describes the things that happen in the polar shift. And if you listen to the warnings that Garabandal, Spain, the three peasant girls, in the '60s that were given a vision of the Virgin Mary, she said to that there's going to be a warning, a miracle, and then a cataclysm or catastrophe, a cleansing.
 
 [01:12:43] Art Bell:  
-And so you just sort of attach that one on.
+And so you just sort of attached that one on.
 
 [01:12:46] Caller 18 (Dennis):  
 Pardon?
 
 [01:12:47] Art Bell:  
-You just sort of attach that one on the pole flip.
+You just sort of attached that one on, the pole flip.
 
 [01:12:50] Caller 18 (Dennis):  
-Well, no. In addition to that, they said that there's going to be a celestial event that's going to appear as two stars hitting each other, or a star hitting a planet. There's going to be a celestial collision, and I believe that the Nibiru or Planet X or whatever you want to call it is going to come flying by, and this is going to be the PS2 resist nonsense. This is going to end it all. It's going to come flying by,
+Well, no. In addition to that, they said that there's going to be a celestial event that's going to appear as two stars hitting each other, or a star hitting a planet. There's going to be a celestial collision, and I believe that the Nibiru or Planet X or whatever you want to call it is going to come flying by, and this is going to be the pièce de résistance. This is going to end it all. It's going to come flying by,
 
 [01:13:24] Art Bell:  
 And that'll cause the pole flip.
@@ -1354,7 +1354,7 @@ And that'll cause the pole flip.
 That? Oh yeah, without a doubt.
 
 [01:13:28] Art Bell:  
-Okay. All right. I've got it. Well, yes, you know, it kind of hit me during the program last night that these, all these various people we've had on, from scientists to people intuitives, to remote viewers, to archaeologists, to, well, like my guest last night, all of them talk about cycles in the same range, eleven, thirteen thousand years, right in there, cycles that sort of cleanse the planet and you know, like hitting a reset switch or something. Personally, I think it's going to be our own hand, a scientist inventing some new totally resistant bug. So the first sound of the end of the world might be. That could be it, the end of the world. Wildcard line, you're on the air.
+Okay. All right. I've got it. Well, yes, you know, it kind of hit me during the program last night that these, all these various people we've had on, from scientists to people intuitives, to remote viewers, to archaeologists, to, well, like my guest last night, all of them talk about cycles in the same range, 11,000, 13,000 years, right in there, cycles that sort of cleanse the planet and you know, like hitting a reset switch or something. Personally, I think it's going to be our own hand, a scientist inventing some new totally resistant bug. So the first sound of the end of the world might be. That could be it, the end of the world. Wildcard line, you're on the air.
 
 [01:14:26] Caller 19 (Robert):  
 Hello. Hello.
@@ -1414,7 +1414,7 @@ If somebody were to ask you your opinion of whether extraterrestrial craft have 
 Well, I'd say yes. And also, my grandfather, when he dealt with intelligence as a biomedical scientist during World War II, he actually told me when I was a child they exist. Thought he knew beforehand.
 
 [01:16:53] Art Bell:  
-Well, I guess again I was referring to your earlier stated the job that you just left. You know, retrieval
+Well, I guess again I was referring to your earlier stated the job that you just left. You know, retrieval-
 
 [01:17:04] Caller 19 (Robert):  
 Doesn't always have to be a crash.
@@ -1434,50 +1434,50 @@ And sometimes you have to abide by the other nation's agreements, and that's the
 [01:17:32] Art Bell:  
 Huh. Okay. Why don't you get in touch with me privately by email, and we'll have an ongoing discussion. Those are interesting people. East of the Rockies, you're on the air. Hello.
 
-[01:17:44] Caller 20 (Mark, Tab Webmaster):  
-Hi, Art. This is Mark, A.K.A. Tab Webmaster from Fantastic Forum.
+[01:17:44] Caller 20 (Mark, TABwebmaster):  
+Hi, Art. This is Mark, A.K.A. TABwebmaster from Fantastic Forum.
 
 [01:17:49] Art Bell:  
 Hey there, Mark. How you doing?
 
-[01:17:50] Caller 20 (Mark, Tab Webmaster):  
+[01:17:50] Caller 20 (Mark, TABwebmaster):  
 All right, calling from Lima, Ohio. I just had a follow-up for you on the on that show you did on broadband over power lines.
 
 [01:17:57] Art Bell:  
 Oh yes.
 
-[01:17:58] Caller 20 (Mark, Tab Webmaster):  
+[01:17:58] Caller 20 (Mark, TABwebmaster):  
 I wrote several emails to several different people, and I got one back from our state senator.
 
 [01:18:03] Art Bell:  
 And what did he say?
 
-[01:18:05] Caller 20 (Mark, Tab Webmaster):  
+[01:18:05] Caller 20 (Mark, TABwebmaster):  
 Well, he just basically said thanks for contacting me, and if the issue comes up on the Senate floor, that he would be sure to vote against it.
 
 [01:18:13] Art Bell:  
 Well, I wrote to Harry Reid, who is one of my senators here in Nevada, and I also got an answer. And Harry and I do know each other a little bit. I interviewed Harry on the air, and he gave me a pretty good answer. So I'm hoping, you know, it may be that BPL is inevitable, but it also may be that they will clean it up so that it doesn't clobber the public services that otherwise are going to be clobbered. So cross fingers, knock on wood, you know.
 
-[01:18:44] Caller 20 (Mark, Tab Webmaster):  
+[01:18:44] Caller 20 (Mark, TABwebmaster):  
 I just thought it was the stupidest thing I'd ever heard of.
 
 [01:18:47] Art Bell:  
-Well, it is stupid. It's absolutely idiotic. When you consider all of the possible ways that internet can be delivered, and what really should be going on, of course, is that we put fiber to people's homes, and then that's the end of the story. Period. Exactly. But no, and then there's microwave, and there's a cable will deliver internet, and there's a ISDN, and all these different ways you can get internet, and they've got to go radiated off the damn power lines. And destroy communications.
+Well, it is stupid. It's absolutely idiotic. When you consider all of the possible ways that internet can be delivered, and what really should be going on, of course, is that we put fiber to people's homes, and then that's the end of the story. Period. Exactly. But no, and then there's microwave, and there's a cable will deliver internet, and there's a ISDN, and all these different ways you can get internet, and they've got to go radiate it off the damn power lines and destroy communications.
 
-[01:19:17] Caller 20 (Mark, Tab Webmaster):  
+[01:19:17] Caller 20 (Mark, TABwebmaster):  
 Yes. Would it be possible to get Jim Haynie back on?
 
 [01:19:20] Art Bell:  
 Of course, it would be possible. Jim Haynie is president of the ARRL. We had him on once. We'll have him on again. We're trying to do whatever we can to get people to understand that other nations around the world have thrown this idiotic technology the hell out of their country, including the Japanese, who know what they're doing. They said it's ridiculous. It interferes with communications. It's just too much. We don't need it. Out, out. And we should do exactly the same thing, or tame it to the point that it does not destroy emergency communications across America. Come on, west of the Rockies, you're on the air.
 
 [01:20:01] Caller 21:  
-Hi. Yeah, I have a comment to make in regards to all the talk about the Gulf War that nobody seems to be talking about, and that is the economic arrangement Halliburton actually has, and the details behind that in regards to this war. Everybody talked about this war being a war that never ended because the war on terrorism is not actually a country, so there would be no way to determine when this war ended, and it's actually set up to where there's only like a 1.2 percent profit margin, but it's a guaranteed 1.2. So as much as they up the ante of the actual cost of the war, the more money they're making, which is guaranteed.
+Hi. Yeah, I have a comment to make in regards to all the talk about the Gulf War that nobody seems to be talking about, and that is the economic arrangement Halliburton actually has, and the details behind that in regards to this war. Everybody talked about this war being a war that never ended because the war on terrorism is not actually a country, so there would be no way to determine when this war ended, and it's actually set up to where there's only like a 1.2% profit margin, but it's a guaranteed 1.2. So as much as they up the ante of the actual cost of the war, the more money they're making, which is guaranteed.
 
 [01:20:35] Art Bell:  
 Well, I'm sure that's true, but you know, you brought up a very good point. How are we going to know when the war on terror is over? How are we going to know that we won? I mean, is it like cancer where five years have to go by and nothing happens, and then you say, "Well, probably we got it," or what?
 
 [01:20:53] Caller 21:  
-That's the way you have to see the way this economic arrangement is reflective and emblematic of what this war really means, that these kind of companies, these transnational corporations, are going to get set up with these and never-ending accounts. They're going to be low profit margins, so people aren't going to be very suspicious because 1.4 percent profit margin isn't very high unless it's guaranteed and it never ends, which it means it's a continuous cycle, which leads into slavery, as far as I'm concerned, in the final outcome.
+That's the way you have to see the way this economic arrangement is reflective and emblematic of what this war really means, that these kind of companies, these transnational corporations, are going to get set up with these and never-ending accounts. They're going to be low profit margins, so people aren't going to be very suspicious because 1.4% profit margin isn't very high unless it's guaranteed and it never ends, which it means it's a continuous cycle, which leads into slavery, as far as I'm concerned, in the final outcome.
 
 [01:21:24] Art Bell:  
 Well, even the New York Times recently admitted that they were deficient in the way they examined the evidence that they reported on with regard to the so-called weapons of mass destruction, which, of course, was the main stated reason for invading Iraq. That's the New York Times saying officially. Really, from their point of view, look, we didn't do our job. We didn't look at enough facts in our reporting of the whole thing. Pretty amazing, huh? New York Times. West of the Rockies, you're on the air. Hi. Hello. Hello, hello. Going once. Going twice. Gone. East of the Rockies, you're on the air.
@@ -1552,10 +1552,10 @@ No missiles that can go from China to the U.S. in seven seconds? Seven seconds? 
 And what about aliens? How do you think? How do you feel about aliens?
 
 [01:23:08] Art Bell:  
-Twenty-five, twenty-six minutes. Yeah.
+25, 26 minutes.
 
 [01:23:11] Caller 22:  
-In aliens, do you think they exist?
+Yeah. In aliens, do you think they exist?
 
 [01:23:14] Art Bell:  
 Do I think aliens exist? More than probably, yes.
@@ -1609,7 +1609,7 @@ Well, well, that's a good question. I think I guess it kind of gets back to what
 Oh. Oh, did you really?
 
 [01:25:42] Caller 23:  
-Yeah, I want to thank you for.
+Yeah, I want to thank you for helping me.
 
 [01:25:43] Art Bell:  
 And you got an A too.
@@ -1627,7 +1627,7 @@ Thank you, sir.
 We'll be right back from the high desert in the middle of the night. I'm Art Bell.
 
 [01:26:58] Ross Mitchell:  
-Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:39] Art Bell:  
 And it's incredible. I'm telling you, the storms raging through the middle west right now. Actually, they're moving kind of to the southeast. You can go to a place called `lightningstorm.com`. That's `lightningstorm.com`. You can get a map. It'll show you where the lightning strikes are, and there is an absolutely vicious. I mean, it just goes flying over so many states, getting ready to move actually out of the Midwest into some of the East Coast border states, right on the Virginia line, for example. And it extends virtually from Texas right on up to the border down below the Great Lakes. A great big, just take a look at it. It's all in red. You'll see the affected areas in red. Absolutely incredible. Becky from Boise, Idaho, suggests that the end of the world will come when terrorists, Becky says, plant nuclear bombs inside the geysers of the supervolcano throughout Idaho, Montana, and Wyoming. The nukes then would set off a cataclysmic eruption, destroying the entire world. And that's how Becky thinks it will happen. First-time caller line, you are on the air. Hi.
@@ -1648,7 +1648,7 @@ Thank you, sir.
 And I listened to you talk about the cadaver or whatever it is out in Yellowstone.
 
 [01:29:29] Art Bell:  
-Oh, the caldera,
+Oh, the caldera.
 
 [01:29:30] Caller 24 (Jim):  
 Yes. Caldera. I'm a little nervous.
@@ -1678,7 +1678,7 @@ Now maybe that's not true, but I did see an article.
 Now what? Now what's really another thing that ties it all in is that if it is something to do with terrorism that ever ends the world or begins the end of the world, whether it's with germ warfare or whatever or bombs or whatever, if they interfere with ham radio and short wave radio reception with that new high frequency use of power transmission lines,
 
 [01:30:41] Art Bell:  
-BPL,
+BPL-
 
 [01:30:42] Caller 24 (Jim):  
 The government will have an easier way. Our government, if there is any conspiracy theories that may be true, I don't know. I'd like not to think that they're true. I really do believe our government does not want us to know what they're trying to hide from us. You can-
@@ -1690,7 +1690,7 @@ Whatever it is they're hiding. You can be sure they don't want us to know it. Th
 And that's why they'll allow possibly to use the transmission lines because they want us not to be able to use shortwave and the other ways with ham radio. That's the best basics of all transmissions is ham, right?
 
 [01:31:19] Art Bell:  
-I'm not beyond considering that. Oh, sure. I mean, when look, when a hurricane happens or when something devastates any area and literally all communications are cut off. You will always hear the first reports coming out of any devastated area by amateur radio operators, hams. That's just fact. And I'm sure if you think back of the reports of the terrible hurricanes, where communications have totally gone down, everything has gone down. You'll frequently hear recordings from hams reporting on what's happened, because for whatever reason, it's the only communication available. So to take that resource and to squander it to get internet over the over you know electrical transmission lines borders on insanity. Unless they can come up with a way to do it that won't disrupt communications, out of their minds. Wildcard line, you're on the air. Hi.
+I'm not beyond considering that. Oh, sure. I mean, when look, when a hurricane happens or when something devastates any area and literally all communications are cut off. You will always hear the first reports coming out of any devastated area by amateur radio operators, hams. That's just fact. And I'm sure if you think back of the reports of the terrible hurricanes, where communications have totally gone down, everything has gone down. You'll frequently hear recordings from hams reporting on what's happened, because for whatever reason, it's the only communication available. So to take that resource and to squander it to get internet over the over you know electrical transmission lines borders on insanity. Unless they can come up with a way to do it that won't disrupt communications, they're out of their minds. Wildcard line, you're on the air. Hi.
 
 [01:32:20] Caller 25 (Mark):  
 Hello.
@@ -1717,7 +1717,7 @@ Yeah. I'm picking you up on WOAI out of San Antonio.
 That is a big one.
 
 [01:32:34] Caller 25 (Mark):  
-1200\.
+1,200.
 
 [01:32:35] Art Bell:  
 One of the biggest in the world.
@@ -1753,10 +1753,10 @@ Well, nature puts that there, and I think it's by design.
 It's like when someone stubs their toe, and really badly, and they're yelling and screaming. Ah, what reaction do you have? You laugh.
 
 [01:33:49] Caller 25 (Mark):  
-I understand what you're saying, but it isn't it
+I understand what you're saying, but it-
 
 [01:33:51] Art Bell:  
-The same thing?
+Isn't it the same thing?
 
 [01:33:53] Caller 25 (Mark):  
 Not exact. Well, not exactly. Well, sort of. Somebody hurt.
@@ -1765,10 +1765,10 @@ Not exact. Well, not exactly. Well, sort of. Somebody hurt.
 Yes, it is. Yes, it is the same thing. You are laughing at their hurt, and you can't help yourself.
 
 [01:34:03] Caller 25 (Mark):  
-Well, it's not. Well, not quite like that. But there's a sort of a thing. You know, it's like, for instance, giving example. You see, you hear these trials and like these celebrities that are being on trial. You know, there's a certain
+Well, it's not. Well, not quite like that. But there's a sort of a thing. You know, it's like, for instance, give you an example. You see, you hear these trials and like these celebrities that are being on trial. You know, there's a certain sense-
 
 [01:34:14] Art Bell:  
-Same thing
+Same thing.
 
 [01:34:16] Caller 25 (Mark):  
 Of envy.
@@ -1792,13 +1792,13 @@ Same thing, buddy. It's all the same thing. Other people's misery and pain. That
 Yeah. Anyway, but another thing that went, okay, the thing about the end of the world-I think what the deal is, realistically, if you look at nature, the natural thing is adversity is the fuel for change, and it strengthens. You know, if you challenge your immune system to you know to expose your immune system and temper it, it strengthens. And same thing when you break a bone. When you break a bone, well,
 
 [01:35:00] Art Bell:  
-Now that's a very controversial concept. I know doctors who say, you know, I took that to my doctor. I said to my doctor, "Doesn't it? When you get colds and flu, it really strengthens you." He said, "Bull." Actually, he said the rest of it too, because he said it's not true. You get a virus, you get a virus, you build immunities to that particular one, doesn't protect you against any others. So, and there's thousands of out there. He said you're much smarter to just stay the hell away from it.
+Now that's a very controversial concept. I know doctors who say, you know, I took that to my doctor. I said to my doctor, "Doesn't it? When you get colds and flu, it really strengthens you." He said, "Bull." Actually, he said the rest of it too, because he said it's not true. You get a virus, you get a virus, you build immunities to that particular one, doesn't protect you against any others. So, and there's thousands of them out there. He said you're much smarter to just stay the hell away from it.
 
 [01:35:29] Caller 25 (Mark):  
-Right. But if you look at it further, if you extend it out further, you know it's like forest fires. It's first forestation, and I think it's nature's design that we impact the environment, and then the environment reacts back towards us. It causes it strengthens our resolve to change. And it's like with the rise of fuel prices, for instance, over in the Middle East. You know, for the from them in decreasing production to increase demand to raise the prices, it forces us to be innovative and try to do something differently. Where otherwise, if we would be satisfied staying right where we're at, we would stagnate.
+Right. But if you look at it further, if you extend it out further, you know it's like forest fires. It spurs forestation, and I think it's nature's design that we impact the environment, and then the environment reacts back towards us. It causes- it strengthens our resolve to change. And it's like with the rise of fuel prices, for instance, over in the Middle East. You know, for the from them in decreasing production to increase demand to raise the prices, it forces us to be innovative and try to do something differently. Where otherwise, if we would be satisfied staying right where we're at, we would stagnate.
 
 [01:36:00] Art Bell:  
-I wonder if OPEC watches us. And by that, what do I mean? In other words, they raise the price of oil, right? And they sit back and they watch. What does America do? Well, look, oh, they're still all traveling on Memorial Day, so they're paying the price. But then they raise it a little higher and a little higher and a little higher, which is what we've been getting to the ridiculous point, right? And then Americans begin doing things like putting in bulbs that last three or four or five or six. We had one last six years, just finally burned out the other day. Special bulbs. They begin to save on gasoline. Begin to not take so many trips. Then I'm sure, at OPEC, they go, "We have gone too far," and then they back the price down a few cents to the point where we again relax. So they probably watch us very carefully, and when we begin to do energy efficient things, then they back down the price of oil a little bit to put us back to sleep, and then you know we go through another cycle. Well, the pendulum now has swung over to the we're starting to think real hard about getting smaller cars. We're starting to do a lot of things, so I'm sure OPEC is sitting there going, "Better cut it back a little." East of the Rockies, you're on the air.
+I wonder if OPEC watches us. And by that, what do I mean? In other words, they raise the price of oil, right? And they sit back and they watch. What does America do? Well, look, oh, they're still all traveling on Memorial Day, so they're paying the price. But then they raise it a little higher and a little higher and a little higher, which is what we've been getting to the ridiculous point, right? And then Americans begin doing things like putting in bulbs that last three or four or five or six years. We had one last six years, just finally burned out the other day. Special bulbs. They begin to save on gasoline. Begin to not take so many trips. Then I'm sure, at OPEC, they go, "We have gone too far," and then they back the price down a few cents to the point where we again relax. So they probably watch us very carefully, and when we begin to do energy efficient things, then they back down the price of oil a little bit to put us back to sleep, and then you know we go through another cycle. Well, the pendulum now has swung over to the we're starting to think real hard about getting smaller cars. We're starting to do a lot of things, so I'm sure OPEC is sitting there going, "Better cut it back a little." East of the Rockies, you're on the air.
 
 [01:37:24] Caller 26:  
 Hi, Art.
@@ -1909,7 +1909,7 @@ Just to put things into perspective.
 That doesn't that put it in perspective? $2.48 a gallon.
 
 [01:41:57] Caller 28:  
-We're paying a dollar a liter. There's four liters to a gallon, so we're paying roughly about $4 a-
+We're paying $1 a liter. There's 4 liters to a gallon, so we're paying roughly about $4 a gallon.
 
 [01:42:06] Art Bell:  
 Where'd you go?
@@ -1921,7 +1921,7 @@ I'm right here.
 All right, so you're paying. You're saying the equivalent in Canada of $4 a gallon.
 
 [01:42:15] Caller 28:  
-I just wanted to throw that out, but
+I just wanted to throw that out, but-
 
 [01:42:18] Art Bell:  
 How do you feel about paying $4 a gallon?
@@ -2023,7 +2023,7 @@ Well, you know, I'm not happy about that.
 You know, I mean, these guys are rolling over you in Canada like you're nothing. $4 a gallon. I mean, how can you even survive at $4 a gallon?
 
 [01:45:25] Caller 28:  
-Well, I think about there's a huge percentage. About 40 percent of what we pay in gas prices is tax.
+Well, I think about there's a huge percentage. About 40% of what we pay in gas prices is tax.
 
 [01:45:32] Art Bell:  
 Yes.
@@ -2080,10 +2080,10 @@ Well, that's what he's urging that people go out and do that research to find ou
 Well, and if there was alignment of the planets and whether it was worldwide or localized.
 
 [01:46:50] Art Bell:  
-Sure, look at everything and try and decide what might have been the cause. Because those who don't learn about the past are doomed to repeat it. Right. So whatever happened once or twice or ten times previously can happen again. And if it does turn out that you know every eleven to thirteen thousand years something mysterious comes along, whatever it may be, and utterly destroys every living thing on the planet. I mean, that's it, more or less.
+Sure, look at everything and try and decide what might have been the cause. Because those who don't learn about the past are doomed to repeat it. Right. So whatever happened once or twice or ten times previously can happen again. And if it does turn out that you know every 11,000 to 13,000 years something mysterious comes along, whatever it may be, and utterly destroys every living thing on the planet. I mean, that's it, more or less.
 
 [01:48:48] Ross Mitchell:  
-Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:30] Art Bell:  
 I'm beginning to get the sense that a lot of you are shocked that so many people readily have their view of how the world is going to end. Absolutely shocked, and yet it's true. Nearly everybody has something to say about how it's all going to end. Once again, we enter the world of the unknown. East of the Rockies, you're on the air. Hi.
@@ -2167,7 +2167,7 @@ I have to say, because I'm going to set you straight tonight. I have a few thing
 You know, I have a few things I want to say to you too. I've been hearing from your aunt or some relation of yours by email, and they've been downright, absolutely insulting emails.
 
 [01:52:17] Caller 31 (J.C. Webster III):  
-He is a disciple of mine, and I will not, since I will not dirty myself by getting on the devil's eye, the pornography machine.
+She is a disciple of mine, and I will not, since I will not dirty myself by getting on the devil's eye, the pornography machine.
 
 [01:52:25] Art Bell:  
 That's a disciple of yours.
@@ -2179,10 +2179,10 @@ She works for me.
 Yeah, I knew it.
 
 [01:52:29] Caller 31 (J.C. Webster III):  
-Is a disciple of me.
+She's a disciple of me.
 
 [01:52:30] Art Bell:  
-Yes,
+Yes.
 
 [01:52:31] Caller 31 (J.C. Webster III):  
 Edna Pringle.
@@ -2206,10 +2206,10 @@ And I do believe that I'm sure, and I'm sure that Edna is connected genetically 
 How dare you insult my family's genetic lineage? Well, you're trying to get me off on a Darwinianism path, and I'm not going there. I have a few things to set straight tonight, as the Lord has brought down to me the command to tell you a few things.
 
 [01:53:01] Art Bell:  
-Edna's just as-
+Edna's just as much-
 
 [01:53:02] Caller 31 (J.C. Webster III):  
-I want to start with that
+I want to start with that.
 
 [01:53:03] Art Bell:  
 Missing a card, as you are.
@@ -2266,7 +2266,7 @@ Somebody ought to hang you on a hook. You know what? Where do you come up with a
 Well, did you take a look at those pictures? Yeah. They looked pretty pornographic to me.
 
 [01:54:55] Art Bell:  
-Well, they
+Well, they-
 
 [01:54:56] Caller 31 (J.C. Webster III):  
 Look. I'm talking. I'm talking about the so-called abuses at the prison.
@@ -2284,7 +2284,7 @@ Well.
 And it's because the minds of our soldiers, our brave men and women, have been polluted by the Hollywood filth, the sewer that is Hollywood, which is pouring its pornography out into the culture with Marilyn Manson and all the other porno pornographers that are out there. That's the majority of my time is spent is fighting pornography.
 
 [01:55:27] Art Bell:  
-You know, as hyped up as you get about stuff, I'm frankly surprised you're still alive. I wondered what happened to you. Now I kept hearing from Edna really vicious emails. I might add again, but I mean here you are
+You know, as hyped up as you get about stuff, I'm frankly surprised you're still alive. I wondered what happened to you. Now I kept hearing from Edna really vicious emails. I might add again, but I mean here you are-
 
 [01:55:41] Caller 31 (J.C. Webster III):  
 Because your listeners have sent nothing but pornography to her email address.
@@ -2311,7 +2311,7 @@ Edna is in the other room, but she has been told. I have told her she is. In fac
 And when Edna is done with that, Edna is going to finish you up, J.C.
 
 [01:56:26] Caller 31 (J.C. Webster III):  
-What? I don't know what you are trying to insinuate there, but Edna is a godly woman. But I will not touch the filth, Internet filth, the filth, devil's eye computer. I allow her
+What? I don't know what you are trying to insinuate there, but Edna is a godly woman. But I will not touch the filth, Internet filth, the filth, devil's eye computer. I allow her-
 
 [01:56:38] Art Bell:  
 To do it for you.
@@ -2326,7 +2326,7 @@ So you direct her, one of your minion, to do your dirty work. That's nice.
 Listen, the Internet is basically a pornography machine. It's the devil's playground.
 
 [01:56:50] Art Bell:  
-Yeah,
+Yeah.
 
 [01:56:50] Caller 31 (J.C. Webster III):  
 Yeah, yeah. What we have to do is have to fight him on his own territory. But I'm not going to sully myself and dirty myself.
@@ -2362,7 +2362,7 @@ No, that was not advocating violence. That was being surprised that it hasn't oc
 What hasn't occurred?
 
 [01:57:53] Art Bell:  
-That Jim come in there and flat you with a frying pan.
+That Jim come in there and flatten you with a frying pan.
 
 [01:57:58] Caller 31 (J.C. Webster III):  
 Why would she want to do something like that?
@@ -2380,7 +2380,7 @@ Her wretched self.
 That's right. I saved her from the boiling pits of sewage, where all of your listeners are going. By the way, I wanted all your weak willed, degenerate, decadent European listeners.
 
 [01:58:16] Art Bell:  
-Oh, that does it. That's it. Well, there's a voice from the past. He hasn't been around in a while. Edna, he's all yours, baby. First time caller line, you're on the air.
+Oh, that does it. That's it. Well, there's a voice from the past. He hasn't been around in a while. Edna, he's all yours, baby. First-time caller line, you're on the air.
 
 [01:58:30] Caller 32:  
 Are you there?
@@ -2458,7 +2458,7 @@ You, we would go under.
 We couldn't afford to live. The price of getting products from point A to point B would rise so quickly. We, you would have such an economic disaster in this country. So.
 
 [02:01:05] Caller 32:  
-She thinks that the same thing has happened with the price of milk and the price of cheese and dairy products this summer. They say that a scoop of ice cream is going to cost $4 sometime this summer. So, I had a question for you. You were talking earlier about germs and about how you think that germs are going to be the end of us. How so? How specifically do you think that's going to happen?
+Don't you think the same thing has happened with the price of milk and the price of cheese and dairy products this summer? They say that a scoop of ice cream is going to cost $4 sometime this summer. So, I had a question for you. You were talking earlier about germs and about how you think that germs are going to be the end of us. How so? How specifically do you think that's going to happen?
 
 [02:01:26] Art Bell:  
 Well, I think that in level four and five. Level, what is it? Level four bio labs or five, whatever it is, the highest level, whatever high. Probably secret levels, you know, above five, whatever. Yeah, they're developing the very worst, and then trying to figure out ways to counter it. They'd almost be negligent if they were not doing that, since it's an enemy we're going to face. And one accident from that group, or maybe the other group, that you know, terrorists. I mean, think about it for a second. A lot of people have died trying to express their views as terrorists, right? And so, if they had it, would they use it? Answer in two seconds flat. Right. Right. So it's got to be something to think about.
@@ -2536,7 +2536,7 @@ I are a little nervous.
 I can tell. Just relax. Take a deep breath and think about what you wanted to say.
 
 [02:05:57] Caller 35 (Dave):  
-Okay. I want. I was calling that just on the end of the world, but on the end of America, the destruction of America. Do you remember when you had Kathleen Keating on?
+Okay. I want. I was calling not just on the end of the world, but on the end of America, the destruction of America. Do you remember when you had Kathleen Keating on?
 
 [02:06:10] Art Bell:  
 Yes, very well.
@@ -2596,22 +2596,22 @@ I mean, meaning that China will eventually be judged, but I believe we will be j
 I see.
 
 [02:08:13] Caller 35 (Dave):  
-So, but my question,
+So, but my question-
 
 [02:08:16] Art Bell:  
 Very quickly, because we're coming to the end of the-
 
 [02:08:18] Caller 35 (Dave):  
-Okay. My question, and I've thought about this a lot, is what if you're a born again Christian and you and you're trying to get America to not have abortion anymore? What's it going to take? What is it going to take in order for America to turn and say okay?
+Okay. My question, and I've thought about this a lot, is what if you're a born-again Christian and you're trying to get America to not have abortion anymore? What's it going to take? What is it going to take in order for America to turn and say okay?
 
 [02:08:39] Art Bell:  
 I don't know, but I'll tell you what won't do it: bombing abortion clinics and killing doctors and things like that. That won't do it. The only thing that will do it will be changing the hearts and the minds of Americans. And I can assure you, those kinds of acts don't change minds at all. In fact, what they probably do is harden hearts. So, depending upon what you want to get done, I suggest you think about that.
 
 [02:10:14] Ross Mitchell:  
-Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:55] Art Bell:  
-Top of the morning, open lines, unscreened, anything happens kind of talk radio. That's what we're all about on this very early what's Monday already? Actually, isn't it Monday morning? But that's all right because you've got this long weekend off. You know, it just occurred to me I should have asked him to see how he thought the world was going to end, whether it would be the porn industry, probably, huh? Or perhaps person more personally, Edna with the frying pan. Boing. First time caller line, you're on the air. Hello. Hello.
+Top of the morning, open lines, unscreened, anything happens kind of talk radio. That's what we're all about on this very early- It's Monday already, actually, isn't it? Monday morning. But that's all right because you've got this long weekend off. You know, it just occurred to me I should have asked J.C. how he thought the world was going to end, whether it would be the porn industry, probably, huh? Or perhaps person more personally, Edna with the frying pan. Boing. First-time caller line, you're on the air. Hello. Hello.
 
 [02:11:46] Caller 36:  
 I'm here.
@@ -2656,7 +2656,7 @@ Uh huh.
 If I had, you never would have got to the boiling pit of sewage.
 
 [02:12:11] Caller 36:  
-Well, as a matter of fact, that's my line of work. This was such a rehab. That's exactly what my line of work.
+Well, as a matter of fact, that's my line of work. Infrastructure rehab. That's exactly what my line of work.
 
 [02:12:19] Art Bell:  
 I see. All right. Already, I know more than I want to. So, the end of the world from your lower perspective.
@@ -2746,7 +2746,7 @@ A couple quick comments. One on the end of the earth. Uh huh. I think hopefully 
 It is, though, interesting that so many people have thoughts regarding the end of the world. I mean, there is no shortage of opinions. Oh no, the lines are just berserk.
 
 [02:16:02] Caller 38 (Sean):  
-Oh no, that, that's the thing about the same as like intrigue. Okay, I don't, I wouldn't say I'm exactly a religious aspect, but I can approach the earth from both the extremes. If you believe in the evolution of man, or if you believe in the other theory. Now, in either aspect, if you look at, we're still in the simplest forms. As to one of your callers a few hours ago, that was talking about you know the element of our beings being like of light. If you remember that call,
+Oh no, that, that's the thing about the same as like intrigue. Okay, I don't, I wouldn't say I'm exactly a religious aspect, but I can approach the earth from both the extremes. If you believe in the evolution of man, or if you believe in the other theory. Now, in either aspect, if you look at, we're still in the simplest forms. As to one of your callers a few hours ago, that was talking about you know the element of our beings being like of light. If you remember that call-
 
 [02:16:31] Art Bell:  
 I do.
@@ -2776,7 +2776,7 @@ Oh, exactly. That's the problem. We set limitations on ourselves being humans, w
 Having said all this, how do you think the world will end?
 
 [02:17:37] Caller 38 (Sean):  
-Personally,
+Personally-
 
 [02:17:37] Art Bell:  
 Yes.
@@ -2824,25 +2824,25 @@ Yeah, it's nice to speak to you. I'm calling from near Toronto, Canada.
 Yes, sir.
 
 [02:20:44] Caller 40:  
-On CKLW, and it just occurred to me as I was sitting listening that we're in the midst of it. I'm surprised no one's even thought of it. It just seems to me that the overpopulation that we're into is just, I don't know, it won't. It's not actually an end in itself, but it's the means, precarious to our
+On CKLW, and it just occurred to me as I was sitting listening that we're in the midst of it. I'm surprised no one's even thought of it. It just seems to me that the overpopulation that we're into is just, I don't know, it won't. It's not actually an end in itself, but it's the means that will carry us to our end.
 
 [02:21:01] Art Bell:  
-Well, we're coming what up on six billion, I believe.
+Well, we're coming, what, up on 6 billion, I believe.
 
 [02:21:04] Caller 40:  
-Well, past that now,
+We're well past that now.
 
 [02:21:05] Art Bell:  
 Maybe past it, yes.
 
 [02:21:07] Caller 40:  
-And I mean, you watch at the rate and how quickly it doubles. And apparently, we've moved around the water so much in this poor old Earth now that it is actually measurable in the orbit. You know, the things that we do just by our just how many six seven billion people just carrying on their little daily needs per day.
+And I mean, you watch at the rate and how quickly it doubles. And apparently, we've moved around the water so much in this poor old Earth now that it is actually measurable in the orbit. You know, the things that we do just by our just how many 6, 7 billion people just carrying on their little daily needs per day.
 
 [02:21:24] Art Bell:  
-Well, there are many people who say it is folly to suggest that even six billion people could affect the planet's environment in even the tiniest way. It's so, oh, what's the right word, egotistical of us to believe that we could affect something so gigantic. Well, see, I don't feel that way at all. I think six billion people can do a hell of a lot.
+Well, there are many people who say it is folly to suggest that even 6 billion people could affect the planet's environment in even the tiniest way. It's so, oh, what's the right word, egotistical of us to believe that we could affect something so gigantic. Well, see, I don't feel that way at all. I think 6 billion people can do a hell of a lot.
 
 [02:21:47] Caller 40:  
-Well, it's not that gigantic. It's just a ball, what four thousand miles across.
+Well, it's not that gigantic. It's just a ball, what, 4,000 miles across?
 
 [02:21:50] Art Bell:  
 Yeah, that's right.
@@ -2905,7 +2905,7 @@ It would sure do the trick. And it's happened. For example, it happened to Mars.
 Yeah, exactly.
 
 [02:23:49] Art Bell:  
-We don't know why. It may have been a pass of some planetary body or some other catastrophe. We can't even imagine. But whatever it was, it took the climate of Mars, and that's
+We don't know why. It may have been a pass of some planetary body or some other catastrophe. We can't even imagine. But whatever it was, it took the climate of Mars, and that's-
 
 [02:24:00] Caller 41 (Patrick):  
 That's why I get that.
@@ -2935,7 +2935,7 @@ Now we're getting there.
 Yeah, and then the last one I figure is Earth itself. I think the Earth itself would self destruct, such as a burnout or shutdown of the inner core, or combination of the three air, water, and fire elements, thus destroying the earth.
 
 [02:24:50] Art Bell:  
-Maybe the six billionth, five hundred forty-third millionth, six hundred forty-seven thousand four hundred thirty-first person gets here, and that's it.
+Maybe the 6,543,647,431st person gets here, and that's it.
 
 [02:25:00] Caller 41 (Patrick):  
 Yeah. Oh boy. We are. It was great talking to you.
@@ -3058,7 +3058,7 @@ And it's done by number. Census is by number.
 Yes.
 
 [02:27:38] Caller 43 (Mark):  
-And the library in Canada, the cataloguing publication has got it: ciphers in the Bible and numbers in the Bible. I've got it on a CD. I'd like to send you a copy. Would I be able to do that?
+And the library in Canada, the cataloguing in publication has got it: ciphers in the Bible and numbers in the Bible. I've got it on a CD. I'd like to send you a copy. Would I be able to do that?
 
 [02:27:48] Art Bell:  
 Well, you could, yes.
@@ -3088,7 +3088,7 @@ Do it a little what?
 A little faster.
 
 [02:28:36] Caller 43 (Mark):  
-The thousand-year cryptic millennium reign of Jesus Christ is 365,000 hours. The macrocosmic year flight of the phoenix, 500 years, is for the microcosm 500 months. It's a round number, 42 years. 41.666666 is a mathematical constant in the 365,000-hour number. So they're using these numbers. 500. I've done it. 777 is as well because.
+The thousand-year cryptic millennium reign of Jesus Christ is 365,000 hours. The macrocosmic year flight of the phoenix, 500 years, is for the microcosm 500 months. It's in round numbers, 42 years. 41.666666 is a mathematical constant in the 365,000-hour number. So they're using these numbers. 500. I've done it. 777 is as well because.
 
 [02:29:02] Art Bell:  
 You did do it.
@@ -3118,16 +3118,22 @@ How's it going?
 It's going.
 
 [02:29:22] Caller 44:  
-Right on. I was thinking here, all this theories and everything. I'm thinking, that the world will end, not the world, but our race, human race, as we know it, by the hands of ourselves, as it has in the past. This history will repeat itself, as legends say. Just prime example is how we, as a race, took out another race, is coming over and taking over America, and we have all this pride in doing it. All right.
+Right on. I was thinking here, all these theories and everything. I'm thinking, that the world will end, not the world, but our race, human race, as we know it, by the hands of ourselves, as it has in the past. This history will repeat itself, as legends say. Just prime example is how we, as a race, took out another race, is coming over and taking over America, and we have all this pride in doing it. All right.
 
 [02:29:53] Art Bell:  
-All right. I'll tell you what. I'm going to have to break it off here and go because we've got a break coming up. But I think I've got it. Right. Thank you very much. Have a good night. I have a good night. And no shortage of thoughts on how it's all going to end. We'll be right back.
+All right. I'll tell you what. I'm going to have to break it off here and go because we've got a break coming up. But I think I've got it. Right.
+
+[02:30:01] Caller 44:  
+All right. Thank you very much. Have a great night.
+
+[02:30:03] Art Bell:  
+Have a good night. And no shortage of thoughts on how it's all going to end. We'll be right back.
 
 [02:31:42] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:23] Art Bell:  
-Hey y'all, we're just kind of having a laid-back discussion this morning about how you think the world will end. No shortage of opinions on that subject, I can tell you. Somebody faxes me. No, of course not faxing, but somebody does fast blast me here on the computer about whether I've seen the movie called 28 Days. Yes, actually, I have, and it certainly depicts a very horrible end for the world. I wonder if you've seen that. I must admit, 28 Days rocked me back. If you want to see what would be a Mad Max scenario, believe me, 28 Days is the one. I think it's making the circuit right now on the various pay channels, that kind of thing. Wow. First time caller line, you're on the air. Hello.
+Hey y'all, we're just kind of having a laid-back discussion this morning about how you think the world will end. No shortage of opinions on that subject, I can tell you. Somebody faxes me. No, of course not faxing, but somebody does fast blast me here on the computer about whether I've seen the movie called 28 Days. Yes, actually, I have, and it certainly depicts a very horrible end for the world. I wonder if you've seen that. I must admit, 28 Days rocked me back. If you want to see what would be a Mad Max scenario, believe me, 28 Days is the one. I think it's making the circuit right now on the various pay channels, that kind of thing. Wow. First-time caller line, you're on the air. Hello.
 
 [02:33:22] Caller 45 (Kathy):  
 Hi, Art.
@@ -3190,7 +3196,7 @@ Yeah, and congratulations on The Day After Tomorrow.
 Thank you.
 
 [02:34:57] Caller 46 (Matt):  
-Yes. One thing I want to talk about was really bizarre. I was coming into work today. I drive from St. Pete to Tampa every day. It's about twenty miles. Uh huh. Huge cloud of black smoke, like probably a thousand feet up in the air. Obviously, a big petroleum fire.
+Yes. One thing I want to talk about was really bizarre. I was coming into work today. I drive from St. Pete to Tampa every day. It's about 20 miles. Uh huh. Huge cloud of black smoke, like probably 1,000 feet up in the air. Obviously, a big petroleum fire.
 
 [02:35:12] Art Bell:  
 Right.
@@ -3199,7 +3205,7 @@ Right.
 Nobody said a word, not the radio, not the TV.
 
 [02:35:18] Art Bell:  
-Yeah,
+Yeah.
 
 [02:35:20] Caller 46 (Matt):  
 I just thought that was kind of interesting.
@@ -3211,10 +3217,10 @@ It is interesting, and I wonder that we would be complacent about something like
 Or maybe they didn't want to report on it because tourist season starts down here.
 
 [02:35:36] Art Bell:  
-Yeah, well, those kind of pressures do exist, sir. It's kind of like you know the beach that finds you know some somebody sees a shark out in the waters or something, and you know the season's coming up for tourists. Do they all
+Yeah, well, those kind of pressures do exist, sir. It's kind of like you know the beach that finds you know some somebody sees a shark out in the waters or something, and you know the season's coming up for tourists. Do they-
 
 [02:35:53] Caller 46 (Matt):  
-Those movies?
+I saw those movies.
 
 [02:35:54] Art Bell:  
 Exactly. You know, do they put out the signs and say beach closed, or do they worry about commerce and hope for the best?
@@ -3271,10 +3277,10 @@ Right.
 This would have been about November 11th or 12th. We got caught up in a storm for a full day, and anyway, my best estimation was, waves were 150 feet high or better. And anyway, when we would get when we were at the crest of the wave,
 
 [02:38:29] Art Bell:  
-Yes, I keep losing you. The phone connection is sort of
+Yes, I keep losing you. The phone connection is sort of-
 
 [02:38:33] Caller 47 (Douglas):  
-Oh, I'm sorry,
+Oh, I'm sorry.
 
 [02:38:33] Art Bell:  
 Blinking out on us. So anyway,
@@ -3298,7 +3304,7 @@ But anyway, when we'd race down the to the trough of the waves, anyway, the wave
 Mm-hmm.
 
 [02:39:21] Caller 47 (Douglas):  
-And on board the ship, there was a hollow mast with a conning tower, sort of like a crow's nest that was all enclosed, and so I went up to the top of that, and I was 100 feet above the waterline, and I still had to look up to see the top of the waves, like at about 30 to 40 degrees. And
+And on board the ship, there was a hollow mast with a conning tower, sort of like a crow's nest that was all enclosed, and so I went up to the top of that, and I was 100 feet above the waterline, and I still had to look up to see the top of the waves, like at about 30 to 40 degrees. And-
 
 [02:39:43] Art Bell:  
 Okay, I've got all that.
@@ -3313,7 +3319,7 @@ Oh, I see.
 In other words, if there was ever a storm like that, it would just be pounded by waves for probably a day or better.
 
 [02:40:07] Art Bell:  
-Yes. Well, sure, but they had to show they had to show it as well. Again, you know, I'm not going to discuss. I've got to hold myself back from doing that. The plot of the movie, and so I guess I'm going to have to refrain even right now. But I've been not in quite the direst situation that man was in, but we were in the North Atlantic in conditions that were not too dissimilar, and I too went all the way up to the radar dome during this thing that was turning even the crew green. I mean, everybody's in their rooms getting sick, and but I it didn't bother me for some reasons. I just I went all the way up to the radar dome and opened the hatch and went through, and my glasses were immediately torn from my face and went scattering across the deck. And only the fact that it was probably 60, 70 mile an hour wind, and only the fact that there was you know something to stop them from going overboard did they stop. It was very enjoyable, however, being out in the middle of that raging wild sea, and when he describes waves the way he just did, you can only imagine what 100-foot waves would be like. West of the Rockies, you're on the air.
+Yes. Well, sure, but they had to show it as well. Again, you know, I'm not going to discuss. I've got to hold myself back from doing that. The plot of the movie, and so I guess I'm going to have to refrain even right now. But I've been not in quite the direst situation that man was in, but we were in the North Atlantic in conditions that were not too dissimilar, and I too went all the way up to the radar dome during this thing that was turning even the crew green. I mean, everybody's in their rooms getting sick, and but I it didn't bother me for some reason. So I just went all the way up to the radar dome and opened the hatch and went through, and my glasses were immediately torn from my face and went scattering across the deck. And only the fact that it was probably 60, 70 mile an hour wind, and only the fact that there was you know something to stop them from going overboard did they stop. It was very enjoyable, however, being out in the middle of that raging wild sea, and when he describes waves the way he just did, you can only imagine what 100-foot waves would be like. West of the Rockies, you're on the air.
 
 [02:41:26] Caller 48 (Joel):  
 Hi, Art.
@@ -3382,7 +3388,7 @@ And they were given specific instructions. That same thing will happen here to t
 Well, in the modern day, it'll probably be something like hang a an LED flashlight.
 
 [02:45:13] Caller 48 (Joel):  
-No, I tell you what. I think it's really going to be. I'm kind of reluctant to go into that area, but it's going to be as simple as something as simple as consecute. The Blessed Mother says in the books or in the messages to Father Gobbi in the Marian Movement of Priests, consecrate yourself to the Immaculate Heart of Mary. That you're going to, you know, go. You're going to be everything you can be for Jesus, so to speak.
+No, I tell you what. I think it's really going to be. I'm kind of reluctant to go into that area, but it's going to be as simple as something as simple as consecrate. The Blessed Mother says in the books or in the messages to Father Gobbi in the Marian Movement of Priests, consecrate yourself to the Immaculate Heart of Mary. That you're going to, you know, go. You're going to be everything you can be for Jesus, so to speak.
 
 [02:45:36] Art Bell:  
 All right. Well, listen. I'm this is kind of preaching, so I'm going to hold it here. But I understand the chastisement, and I still think there might be a more modern version of an otherwise a bloodied door in some way, perhaps a you know long lasting flashlight. International line, you're on the air. Hello.
@@ -3400,7 +3406,7 @@ I just wanted to clear up the misconception a fellow Canadian made earlier about
 Ah, yes, he said $4 a gallon.
 
 [02:46:06] Caller 49 (Kevin):  
-Yeah, first of all, four liters is a little bit more than a gallon, I believe. Also, the worst I've heard of across Canada is not even 95 cents, but let's say 95 cents for four liters or one liter. Four liters, I'd make it $3.80, but that's $3.80 Canadian, which works out to about $2.50, $2.60 American.
+Yeah, first of all, 4 liters is a little bit more than a gallon, I believe. Also, the worst I've heard of across Canada is not even $0.95, but let's say $0.95 for 4 liters or 1 liter. 4 liters, I'd make it $3.80, but that's $3.80 Canadian, which works out to about $2.50, $2.60 American.
 
 [02:46:23] Art Bell:  
 Does it really?
@@ -3535,7 +3541,7 @@ But isn't that though a terribly dangerous tenet to embrace? Embrace because if 
 That's true. But remember the other night, you said North Korea is insane. If they're insane, why haven't they used it? They've got it. Why don't they use it? And they're nuts. They have nothing to lose.
 
 [02:49:56] Art Bell:  
-Well, and
+Well, and-
 
 [02:49:57] Caller 50 (Joe):  
 They haven't.
