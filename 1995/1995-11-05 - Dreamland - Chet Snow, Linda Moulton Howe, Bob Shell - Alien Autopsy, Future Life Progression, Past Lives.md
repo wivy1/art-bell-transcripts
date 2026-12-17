@@ -11,7 +11,7 @@ Welcome to Dreamland, a program dedicated to an examination of areas in the huma
 Indeed,
 
 [00:00:36] Art Bell:  
-It is indeed. And I'm sure where my mic was there for a second. Hi everybody, welcome in. Good to have you. It is Sunday evening once again Dreamland underway. A couple of heads up items for you. I'm Art Bell. One heads up: we were going to have Zecharia Sitchin on a regular syndicated program, Coast to Coast AM, but Zecharia Sitchin, because of events in Israel, will not be with us this coming week, but rather the following week. So look for Zecharia Sitchin. A lot of people waiting for him. 1 a.m. on Thursday morning, the 15th. That'll be on Coast, and I'm looking forward to it.
+It is indeed. And I wasn't sure where my mic was there for a second. Hi everybody, welcome in. Good to have you. It is Sunday evening once again Dreamland underway. A couple of heads up items for you. I'm Art Bell. One heads up: we were going to have Zecharia Sitchin on a regular syndicated program, Coast to Coast AM, but Zecharia Sitchin, because of events in Israel, will not be with us this coming week, but rather the following week. So look for Zecharia Sitchin. A lot of people waiting for him. 1 a.m. on Thursday morning, the 15th. That'll be on Coast, and I'm looking forward to it.
 
 [00:01:23] Art Bell:  
 Coming up shortly, Linda Moulton Howe, and then Dr. Chet Snow back from France. We kind of get him once a year as he comes back from France, on past and future life progression and possibility of multiple lives.
