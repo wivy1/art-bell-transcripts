@@ -212,19 +212,19 @@ Okay. Let me. I'm glad you don't want to put me on the spot. Let me let me answe
 You know something? I'm curious about how the purifier is going to pull it off. And by that I mean a lot of the people that you would most complain about would be in some of the richest parts of the world, and yet any calamity that might be visited on Earth, Earth. would no doubt affect the poorest, the purest of those on the planet in third world countries. I can think of Bangladesh, I can think of Africa, I can think of a lot of third world countries that are impoverished, where really the kind of people you're talking about as being the problem are not, and yet they will be with any worldwide disaster the most affected. So I haven't worked that part of it out yet in my mind.
 
 [00:41:08] Robert Morning Sky:  
-Okay, I would suggest very quickly. I understand we're going to break, but I would suggest that that is in part, in part, the purpose of the crop circles. I am very fortunate to know Colin Andrews, and we've spoken several times. I I believe him to be an incredible researcher, and I am suggesting that the purpose of the crop
+Okay, I would suggest very quickly. I understand we're going to break, but I would suggest that that is in part, in part, the purpose of the crop circles. I am very fortunate to know Colin Andrews, and we've spoken several times. I believe him to be an incredible researcher, and I am suggesting that the purpose of the crop circles.
 
 [00:41:27] Art Bell:  
-Circles. All right, stop, stop, stop. I like cliffhangers, Robert.
+All right, stop, stop, stop. I like cliffhangers, Robert.
 
 [00:41:31] Robert Morning Sky:  
 You got it.
 
 [00:41:32] Art Bell:  
-And that's a good one. So hold it right there. That's the purpose of the crop circles. Ooh, how interesting! All right, we'll pick it up at the top of the hour from the high desert, where Hale-Bopp blazes. This is coast to coast AM. Art Bell
+And that's a good one. So hold it right there. That's the purpose of the crop circles. Ooh, how interesting! All right, we'll pick it up at the top of the hour from the high desert, where Hale-Bopp blazes. This is Coast to Coast AM.
 
 [00:42:16] Ross Mitchell:  
-Toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:42:37] Art Bell:  
 It is top of the morning. My guest is Robert Morning Sky, and I think you really, really, really are going to enjoy what's about to come. I will warn you that some of the prophecy you're going to hear is troubling. And so, as when we discuss this kind of material, I recommend children, young children, not listen. They shouldn't be up now anyway. They're going to school tomorrow. And even you, if you have a problem with hearing this sort of thing, you know, go listen to somebody bash Bill Clinton. There's plenty that's going on out there. Now, in a moment, it's back to Robert Morning Sky, and we're getting to a very interesting part. Don't move. All right, back now to Robert Morning Sky, Hopi and Apache, and we're talking about Prophecy, and what we've covered thus far is this comet in our sky. And a lot of people are going to ask, well, Art, when the comet passes and nothing happens, what are you going to have to say then? Well, that is not the way prophecy works. This comet has meaning. If it means what Robert Morning Sky believes it means, then we can tell you what is coming next. Now, one true scientific fact is that Comet Hale-Bopp is now producing two tails, one blue, and one white. That would possibly fulfill two prophecies. One of the blue-tailed star, or what we know as a comet, long-tailed star comet. I'm trying to translate sort of as we go, and then the other, the the white-tailed aspect of it would fulfill what aspect, Robert?
