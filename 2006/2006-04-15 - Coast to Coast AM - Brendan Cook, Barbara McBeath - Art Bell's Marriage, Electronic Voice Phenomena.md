@@ -1539,7 +1539,7 @@ Oh, that's an awfully good question. And is there much to suggest in all of your
 [01:30:52] Brendan Cook:  
 Yeah, there was there was a lady that said, "I'm completely dead."
 
-[01:30:56] Unknown Speaker 4:  
+[01:30:56] Art Bell:  
 Dead.
 
 [01:30:56] Art Bell:  
@@ -1614,7 +1614,7 @@ All right. Now this one, this gives you a comparison. This was actually recorded
 [01:35:24] Art Bell:  
 Okay, let's see.
 
-[01:35:25] Unknown Speaker 5:  
+[01:35:25] Unknown Speaker 4:  
 No, no,
 
 [01:35:32] Art Bell:  
@@ -1758,7 +1758,7 @@ All right, what I'll do is set this down in here. We'll move it.
 [01:44:11] Brendan Cook (recording):  
 Actually, before we do this, let's stop this, save the file, and start all over again.
 
-[01:44:15] Unknown Speaker 6 (recording):  
+[01:44:15] Unknown Speaker 5 (recording):  
 Wow.
 
 [01:44:25] Art Bell:  
@@ -1773,7 +1773,7 @@ All right. What I'll do is set this down here. We'll move it.
 [01:44:45] Brendan Cook (recording):  
 Actually, before we do this, let's stop this, save the file, and start all over again.
 
-[01:44:48] Unknown Speaker 6 (recording):  
+[01:44:48] Unknown Speaker 5 (recording):  
 Okay. Ah, I'll
 
 [01:44:54] Art Bell:  
@@ -2070,7 +2070,7 @@ And then I say, "Well, probably not," and then you're going to hear a woman in t
 [01:57:39] Art Bell:  
 Here we go.
 
-[01:57:46] Unknown Speaker 6 (recording):  
+[01:57:46] Unknown Speaker 5 (recording):  
 Oh.
 
 [01:57:47] Building owner (recording):  
@@ -2205,7 +2205,7 @@ Not yet.
 [02:04:53] Brendan Cook (recording):  
 Oh, God.
 
-[02:04:53] Unknown Speaker 7 (recording):  
+[02:04:53] Unknown Speaker 6 (recording):  
 You
 
 [02:04:59] Art Bell:  
@@ -2232,7 +2232,7 @@ Not yet.
 [02:05:37] Brendan Cook (recording):  
 Oh, okay.
 
-[02:05:38] Unknown Speaker 7 (recording):  
+[02:05:38] Unknown Speaker 6 (recording):  
 Oh
 
 [02:05:47] Art Bell:  
@@ -2271,7 +2271,7 @@ That this is bad. It's dead. In insert of a. I don't know. There's emotion behin
 [02:07:14] Brendan Cook (recording):  
 Okay, this is our second recording from the building. We are now getting ready to leave.
 
-[02:07:25] Unknown Speaker 8 (recording):  
+[02:07:25] Unknown Speaker 7 (recording):  
 It's dead.
 
 [02:07:26] Unknown Speaker 3 (recording):  
@@ -2379,7 +2379,7 @@ That allowed the voices to more easily modulate.
 [02:12:08] Brendan Cook:  
 And that's it. And we've never really gone to that point, I guess really because we've got such great results not doing it.
 
-[02:12:16] Unknown Speaker 9:  
+[02:12:16] Unknown Speaker 8:  
 Yeah.
 
 [02:12:17] Art Bell:  
@@ -2394,7 +2394,7 @@ Okay, sir.
 [02:12:23] Caller 13:  
 Hey, I wanted to ask them, have they ever, like, thought about putting, you know, taking the voices and interpreting them really interesting, like, to the concept of the information that was gathered about a certain place, like the children's voices? That was all in one spot, right?
 
-[02:12:41] Unknown Speaker 10:  
+[02:12:41] Unknown Speaker 9:  
 Yeah.
 
 [02:12:42] Caller 13:  
@@ -2415,7 +2415,7 @@ Well, really, I'm not really quite sure what it is. I mean, I believe in it and 
 [02:14:02] Art Bell:  
 All right, very good. Thank you. You two, do you ever get voices of people who have, in your opinion, committed suicide?
 
-[02:14:12] Unknown Speaker 11:  
+[02:14:12] Unknown Speaker 10:  
 Yes.
 
 [02:14:13] Art Bell:  
