@@ -11,9 +11,7 @@ From the high desert and the great American Southwest, which tonight is peaceful
 Midnight in the Desert spans the world. To call us from outside the U.S. and Canada only, use Skype with a headset mic if on a computer, and call MITD fifty-five. That's MITD fifty-five.
 
 [00:16:23] Art Bell:  
-That man's
-
-Voice is so intimidating. I'm surprised I use it. It's hard to come on after that, but that's what I have to do. All right, Midnight in the Desert is underway, and we're going to try a few calls and see what people think. Let's see, where should I go? All right, how about Michael? Hello, Michael on Skype.
+That man's voice is so intimidating. I'm surprised I use it. It's hard to come on after that, but that's what I have to do. All right, Midnight in the Desert is underway, and we're going to try a few calls and see what people think. Let's see, where should I go? All right, how about Michael? Hello, Michael on Skype.
 
 [00:16:49] Caller 1 (Michael):  
 Hey,
@@ -119,9 +117,7 @@ I'll tell you what. Get it off the camera, put it on audio, and call me back wit
 I sure will.
 
 [00:18:30] Art Bell:  
-All
-
-Right, not tonight, but another night. And by the way, what do you think about? I mean, 24 percent. He's leading the total pack. All the cameras are covering nothing but the Donald.
+All right, not tonight, but another night. And by the way, what do you think about? I mean, 24 percent. He's leading the total pack. All the cameras are covering nothing but the Donald.
 
 [00:18:42] Caller 1 (Michael):  
 I just hope he stays in it. That's my only thought. I think that I hope he doesn't just drop out after he's. He has the potential to maybe hurt.
