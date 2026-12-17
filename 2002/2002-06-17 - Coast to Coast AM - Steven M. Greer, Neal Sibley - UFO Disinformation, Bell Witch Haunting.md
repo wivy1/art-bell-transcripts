@@ -88,7 +88,7 @@ I have a witness, and it's in this book disclosure that we put together. And he'
 Well, a lot of people would say it's ridiculous to imagine the United States would either start something or stage something. But gee whiz, remember the Gulf of Tonkin?
 
 [00:19:18] Steven M. Greer:  
-Well, and I called this back in the early papers I wrote on our website, `DisclosureProject.org`. I've got a link to a paper called " When Disclosure Serves Secrecy," and it goes into this whole concept of sort of a cosmic Gulf of Tonkin, and it wouldn't be the U.S. government or the U.S. military as you and I think of it. I want to be very clear. Nine nine point nine percent. This is a very very clandestine rogue group that has been managing this issue.
+Well, and I called this back in the early papers I wrote on our website, `disclosureproject.org`. I've got a link to a paper called " When Disclosure Serves Secrecy," and it goes into this whole concept of sort of a cosmic Gulf of Tonkin, and it wouldn't be the U.S. government or the U.S. military as you and I think of it. I want to be very clear. Nine nine point nine percent. This is a very very clandestine rogue group that has been managing this issue.
 
 [00:19:45] Art Bell:  
 Doctor, we're at the bottom of the hour, so hold on. In other words, not the U.S. government as we know it and love it or hate it. Probably more of the latter. I'm Art Bell.
@@ -211,7 +211,7 @@ Yeah, very serious people and people whose credentials check. And like I said, w
 All right, we're about out of time. Last question: What would you want people to do?
 
 [00:40:49] Steven M. Greer:  
-A couple of things. First of all, just be aware they can be on your site and on our website, `DisclosureProject.org`. They can read this assessment. They can also read this other thing, the When Secrecy of Disclosure, sort of secrecy, which goes into greater detail on that. I think the other thing is that people can help us identify more of these direct witnesses to deception. We are actively looking to put under affidavit people who have knowledge of this scheme and who are willing to come forward, preferably identify, but if they are not identified, so long as we can have them vouch for, we will work with them. So people who can contact me at our website, `DisclosureProject.org`, and and get us those that information of those sorts of people, both victims of these events as well as people who were had firsthand knowledge.
+A couple of things. First of all, just be aware they can be on your site and on our website, `disclosureproject.org`. They can read this assessment. They can also read this other thing, the When Secrecy of Disclosure, sort of secrecy, which goes into greater detail on that. I think the other thing is that people can help us identify more of these direct witnesses to deception. We are actively looking to put under affidavit people who have knowledge of this scheme and who are willing to come forward, preferably identify, but if they are not identified, so long as we can have them vouch for, we will work with them. So people who can contact me at our website, `disclosureproject.org`, and and get us those that information of those sorts of people, both victims of these events as well as people who were had firsthand knowledge.
 
 [00:41:36] Art Bell:  
 You got it, doctor. We're out of time. Thank you. Great. Good night
@@ -268,16 +268,16 @@ Of course.
 And this animal looked like a dog, but evidently it was not a dog. Well, he fired his flintlock rifle at at the animal, and when he did, it simply disappeared into thin air.
 
 [00:49:33] Art Bell:  
-Uh huh. So. Okay. how old was Mr. Bell at that point?
+Uh huh. So. Okay. How old was Mr. Bell at that point?
 
 [00:49:40] Neal Sibley:  
-He was roughly sixty-five to seventy years old. So
+He was roughly sixty-five to seventy years old.
 
 [00:49:43] Art Bell:  
-He was an older fellow. An
+So he was an older fellow.
 
 [00:49:44] Neal Sibley:  
-Older fellow.
+An older fellow.
 
 [00:49:45] Art Bell:  
 And and it just disappeared. You know, I've had when when we do ghost nights, I have had people describe dogs that weren't dogs that disappeared and did other things as well. That's that's not so unusual.
@@ -307,7 +307,7 @@ When they would go to to investigate, there would be nobody there. And very brie
 Rather.
 
 [00:51:00] Neal Sibley:  
-Yeah, it it it began to escalate, and eventually it got to the point to where the children were being attacked. Their hair would be pulled. Their bed sheets would be pulled off the, you know, off of them during the night.
+Yeah, it began to escalate, and eventually it got to the point to where the children were being attacked. Their hair would be pulled. Their bed sheets would be pulled off the, you know, off of them during the night.
 
 [00:51:13] Art Bell:  
 That sounds like what people call a poltergeist.
@@ -325,13 +325,13 @@ Well, in this case,
 It didn't.
 
 [00:52:05] Neal Sibley:  
-In this case, is really in a class all by itself. It's I mean it's there is nothing that compares to this haunting. it eventually developed. Well, what what happened before it actually spoke? The the house would actually shake as if a clap of thunder went off in the house, and during the first year, John Bell did not want his wife or his. He had six or seven children living in the house at the time. None of them to speak of this to the neighbors for fear that they would think that they were practicing. Yeah, I was
+In this case, is really in a class all by itself. It's I mean it's there is nothing that compares to this haunting. It eventually developed. Well, what what happened before it actually spoke? The the house would actually shake as if a clap of thunder went off in the house, and during the first year, John Bell did not want his wife or his. He had six or seven children living in the house at the time. None of them to speak of this to the neighbors for fear that they would think that they were practicing.
 
 [00:52:39] Art Bell:  
-About to ask you how much all witchcraft. How how how much of a family he had? So he had a big family. A big
+Yeah, I was about to ask you how much, oh, witchcraft. How much of a family he had? So he had a big family.
 
 [00:52:45] Neal Sibley:  
-Family, and the main the main characters in this in this setting are you have of course John Bell, his wife Lucy Bell, and then you have the older son John Bell Jr. And you have Betsy Bell, and then you have three little brothers. Now they had some older children, but they had already moved out, married, and moved out of the house.
+A big family, and the main characters in this setting are you have of course John Bell, his wife Lucy Bell, and then you have the older son John Bell Jr. And you have Betsy Bell, and then you have three little brothers. Now they had some older children, but they had already moved out, married, and moved out of the house.
 
 [00:53:04] Art Bell:  
 But still, that's a lot of witnesses.
@@ -352,7 +352,7 @@ Four years.
 Yes, four years, and very shortly after the first year, it began. Well, at that point, John Bell began to come down with some some type of physical disorder. He had difficulty swallowing, and he had difficulty chewing. It was a nervous disorder. Of course, you can imagine one's nerves would start to.
 
 [00:53:35] Art Bell:  
-Yeah, you'd be an absolute wreck if if if this was escalating, and and when it began to attack your children.
+Yeah, you'd be an absolute wreck if this was escalating, and and when it began to attack your children.
 
 [00:53:42] Neal Sibley:  
 Yeah, that that would certainly make things intimidating. Of course, they they could not. You know, you couldn't just move away from it.
@@ -376,16 +376,16 @@ Really.
 And then and then it would just laugh. Okay, so it started, you know, laughing. Of course, this is you know really starting to get serious.
 
 [00:54:45] Art Bell:  
-Yeah. And
+Yeah.
 
 [00:54:46] Neal Sibley:  
-After a few nights, it actually developed a voice. And the first, the first actual thing that it spoke that you could actually understand what it was saying, it regurgitated the preacher's prayer in his voice. So accurate that you could not tell it was not
+And after a few nights, it actually developed a voice. And the first, the first actual thing that it spoke that you could actually understand what it was saying, it regurgitated the preacher's prayer in his voice. So accurate that you could not tell it was not the preacher.
 
 [00:55:02] Art Bell:  
-The preacher. Oh my God! You see, you see, I don't know about John Bell, and he may have been locked into the farm and couldn't leave, or you know, for
+Oh my God! You see, I don't know about John Bell, and he may have been locked into the farm and couldn't leave, or you know, for
 
 [00:55:10] Neal Sibley:  
-Well, the reason he didn't leave was when it started talking, it told him it was going to stay until it killed John Bell, and then it said, " You're not going to run. I can follow you all the way to hell. So don't even think about running.
+Well, the reason he didn't leave was when it started talking, it told him it was going to stay until it killed John Bell, and then it said, "You're not going to run. I can follow you all the way to hell. So don't even think about running.
 
 [00:55:23] Art Bell:  
 Oh.
@@ -394,7 +394,7 @@ Oh.
 So forget that. That's out of the. It's not an option.
 
 [00:55:27] Art Bell:  
-Oh. Oh God. God! So so by this time it was conversing in a voice that could be could be understood. It was heard.
+Oh. Oh God. God! So so by this time it was conversing in a voice that could be understood. It was heard.
 
 [00:55:36] Neal Sibley:  
 Right,
@@ -409,22 +409,22 @@ Everybody was in the house.
 Everybody in the house.
 
 [00:55:42] Neal Sibley:  
-It was it was very easy to understand. And when when it began talking, it it it made it very clear that it was going to stay until it killed John Bell. Would never say why, but it said the mother Lucy Bell was the best woman that ever lived, and it loved her, absolutely loved her, praised her, would sing songs in the voice of an angel.
+It was it was very easy to understand. And when when it began talking, it made it very clear that it was going to stay until it killed John Bell. Would never say why, but it said the mother Lucy Bell was the best woman that ever lived, and it loved her, absolutely loved her, praised her, would sing songs in the voice of an angel.
 
 [00:56:04] Art Bell:  
 Ah,
 
 [00:56:05] Neal Sibley:  
-This is really. I mean, let me just warn you, this is this is going to get weird before the night's over. There's two kinds of weird. There's weird, and then there's crazy weird.
+This is really. I mean, let me just warn you, this is going to get weird before the night's over. There's two kinds of weird. There's weird, and then there's crazy weird.
 
 [00:56:16] Art Bell:  
 Yeah.
 
 [00:56:16] Neal Sibley:  
-Regular weird is where you tell your story and people say that's weird. Crazy weird is where they say you're crazy. So I don't want to get too weird too fast, but it is going to get pretty strange. That's
+Regular weird is where you tell your story and people say that's weird. Crazy weird is where they say you're crazy. So I don't want to get too weird too fast, but it is going to get pretty strange.
 
 [00:56:25] Art Bell:  
-Quite all right. You pace yourself, Neal, the way you want. Look, obviously, at some point to get Andrew Jackson down there, at some point this hit the press even back then in the 1800s, huh?
+That's quite all right. You pace yourself, Neal, the way you want. Look, obviously, at some point to get Andrew Jackson down there, at some point this hit the press even back then in the 1800s, huh?
 
 [00:56:40] Neal Sibley:  
 Right, right. As soon as the community got involved, the word went out.
@@ -439,10 +439,10 @@ Andrew Jackson did not live that far away. It was 34, 30 or 40 miles away, and A
 Okay.
 
 [00:56:57] Neal Sibley:  
-So they were, you he was a General Jackson was friends with the family, so he did eventually come to the farm and he stayed one night. Now it did treat him with respect, but it but it attacked several of the men that came with him, and so you know they didn't. All
+So they were, you he was a General Jackson was friends with the family, so he did eventually come to the farm and he stayed one night. Now it did treat him with respect, but it but it attacked several of the men that came with him, and so you know they didn't.
 
 [00:57:17] Art Bell:  
-Of that's historically recorded.
+All of that's historically recorded?
 
 [00:57:19] Neal Sibley:  
 Yes, this is all historically recorded. I would think that you I know all about this. I know someone.
@@ -454,22 +454,22 @@ I know. Are you
 Really don't know this?
 
 [00:57:28] Art Bell:  
-No, I've heard. I
+No, I've heard.
 
 [00:57:29] Neal Sibley:  
-Just feel that we're going to trace your roots back to this farm. I just,
+I just feel that we're going to trace your roots back to this farm. I just,
 
 [00:57:32] Art Bell:  
 Ha ha. you know, I said no relation, but I I have no way of knowing that, of course, for sure, and frankly, I hope there is no relation based on what's happened to you. I I hope there's no relation. So this became
 
 [00:57:52] Neal Sibley:  
-It became nationwide known. It was
+It became nationwide known.
 
 [00:57:53] Art Bell:  
-National news. Yes,
+It was national news?
 
 [00:57:54] Neal Sibley:  
-National news. They had an open house policy; anybody could come that wanted to come, and and they would, you know, not charge them to stay at the house and try to figure out what this was. And of course, at the same time, it took pressure off of them. Now, when this thing started talking, it it and it would physically attack people. I mean, it would it would attack Betsy Bell, and it would hit her so hard, slap her face that you could see the marks. She was only 12 years old. You could see the marks on her face, and and to drag her across the floor by her hair. So it was hideous to some, but yet to others, it it it was nice and it tended to. It was, it you know, this doesn't make any sense. It's obviously, you know, I'm looking at this from a biblical perspective. It's obviously a demonic spirit.
+Yes, national news. They had an open house policy; anybody could come that wanted to come, and and they would, you know, not charge them to stay at the house and try to figure out what this was. And of course, at the same time, it took pressure off of them. Now, when this thing started talking, it it and it would physically attack people. I mean, it would attack Betsy Bell, and it would hit her so hard, slap her face that you could see the marks. She was only 12 years old. You could see the marks on her face, and and to drag her across the floor by her hair. So it was hideous to some, but yet to others, it was nice and it tended to. It was, it you know, this doesn't make any sense. It's obviously, you know, I'm looking at this from a biblical perspective. It's obviously a demonic spirit.
 
 [00:58:39] Art Bell:  
 Well,
@@ -478,10 +478,10 @@ Well,
 But yet its favorite topic is the Bible.
 
 [00:58:41] Art Bell:  
-Well, wait, you say obviously a demonic spirit? How do you know that? You say its favorite topic is the Bible? How do you know it's a demonic spirit? I mean, what are you? We're going
+Well, wait, you say obviously a demonic spirit? How do you know that? You say its favorite topic is the Bible? How do you know it's a demonic spirit? I mean, what are you?
 
 [00:58:50] Neal Sibley:  
-To get there before the night's over, and we're also going to reveal for the first time why this thing was allowed by God to do what it did. Now that's what it claimed.
+We're going to get there before the night's over, and we're also going to reveal for the first time why this thing was allowed by God to do what it did. Now that's what it claimed.
 
 [00:59:00] Art Bell:  
 Allowed.
@@ -496,10 +496,10 @@ So then,
 Future generations would benefit.
 
 [00:59:14] Art Bell:  
-Okay, so then that would account for why it could not be exorcised. A priest or priest would come and try exorcisms, and it
+Okay, so then that would account for why it could not be exorcised. A priest or priest would come and try exorcisms, and it would not.
 
 [00:59:22] Neal Sibley:  
-Would not. Well, that's a good point. I'm glad you brought that up. What, yeah, yeah. Let me explain this. According to the Bible, anybody that's you know right with the Lord essentially could exorcise a demonic entity. You simply call on the Lord.
+Well, that's a good point. I'm glad you brought that up. What, yeah, yeah. Let me explain this. According to the Bible, anybody that's you know right with the Lord essentially could exorcise a demonic entity. You simply call on the Lord.
 
 [00:59:38] Art Bell:  
 Yes.
@@ -537,28 +537,28 @@ Oh, great!
 Put that on me. A guy named Bell. Yeah, I wonder if I should be concerned. And you know, all the years that I've been doing this program, I've had references to the Bell Witch. People have mentioned it many times, but for some reason, I've never chosen to research what the Bell Witch really was all about. And and and I wonder why it's called Bell Witch.
 
 [01:01:11] Neal Sibley:  
-Well, this is why. When when it first appeared, or made its presence known, the the the the the slaves on the farm, the servants, they they labeled this a witch. Now I think that terminology is comparable to demon.
+Well, this is why. When when it first appeared, or made its presence known, the slaves on the farm, the servants, they they labeled this a witch. Now I think that terminology is comparable to demon.
 
 [01:01:28] Art Bell:  
 Well, that was the terminology of the day. You said they were afraid of of being called witches, right?
 
 [01:01:34] Neal Sibley:  
-Yeah. Well, these these were the slaves, though. When they no
+Yeah. Well, these were the slaves, though. When they-
 
 [01:01:37] Art Bell:  
-No no no, but I mean the the Bell family. Yeah, they were
+No, no, no, no, but I mean the Bell family.
 
 [01:01:40] Neal Sibley:  
-They were afraid that that the community would think they were practicing witchcraft.
+Yeah, they were afraid that the community would think they were practicing witchcraft.
 
 [01:01:43] Art Bell:  
 Exactly so.
 
 [01:01:44] Neal Sibley:  
-Now now we're gonna find out
+Now we're gonna find out later.
 
 [01:01:45] Art Bell:  
-Later. Hold on, Neal. Hold on. We're at the bottom of the hour. We'll be right back. Neal Sibley is my guest. Subject: the Bell witch.
+Hold on, Neal. Hold on. We're at the bottom of the hour. We'll be right back. Neal Sibley is my guest. Subject: the Bell witch.
 
 [01:03:06] Ross Mitchell:  
 Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -594,10 +594,10 @@ People have to remember, 1821. That was a different world. Don't relate what you
 No,
 
 [01:05:57] Art Bell:  
-No. And so you give it to a cat. The cat dies. Poison. Yeah, I understand. All right, so it killed him, which would mean to me, based on what it's. Well, first, let's talk a little bit about what it said. Do we understand? Do you understand at all, Neal? Why God would send something like this to kill somebody? We're
+No. And so you give it to a cat. The cat dies. Poison. Yeah, I understand. All right, so it killed him, which would mean to me, based on what it's. Well, first, let's talk a little bit about what it said. Do we understand? Do you understand at all, Neal? Why God would send something like this to kill somebody?
 
 [01:06:19] Neal Sibley:  
-Going to eventually reveal that, but I kind of have to need to kind of go through the story before all these pieces will begin to fit.
+We're going to eventually reveal that, but I kind of have to need to kind of go through the story before all these pieces will begin to fit.
 
 [01:06:27] Art Bell:  
 Do it your way.
@@ -617,29 +617,32 @@ Really.
 [01:07:18] Neal Sibley:  
 Now, now the older son, John Bell Jr., was highly intelligent, and he absolutely was was unafraid of this, and he called it a demon from hell, and that he even essentially said to its face, but it wasn't obviously. It didn't appear that it was so evil that its fellow demons couldn't get along with it. I mean, he took nothing from it, but it always professed to like him, even though they would get in in sharp verbal debates.
 
-[01:07:44] Art Bell:  
-And
-
 [01:07:44] Neal Sibley:  
-And even once it it even said, " I don't know why I don't strike you," you know what? But he was not afraid of it. It you know it. Whereas the mother always pandered to it. She would thank it after it would do something nice.
+And even once it even said, "I don't know why I don't strike you," you know what? But he was not afraid of it. It you know it. Whereas the mother always pandered to it. She would thank it after it would do something nice.
 
 [01:08:00] Art Bell:  
-Really, so so the family members were reacting to it in a very different way, weren't they? Right,
+Really, so so the family members were reacting to it in a very different way, weren't they?
 
 [01:08:05] Neal Sibley:  
-Right. The mother felt that if that you weren't going to do anything about it, so you might as well just go along. You know, maybe if you be nice to it, it would you know be nice back.
+Right, right. The mother felt that if that you weren't going to do anything about it, so you might as well just go along. You know, maybe if you be nice to it, it would, you know-
+
+[01:08:14] Art Bell:  
+Be nice back.
 
 [01:08:14] Neal Sibley:  
-Right?
+Right.
 
 [01:08:15] Art Bell:  
-All right, Betsy Bell. She was the daughter.
+All right, Betsy Bell. She was the daughter?
 
 [01:08:18] Neal Sibley:  
-She was a daughter. She was a daughter, and and
+She was a daughter.
+
+[01:08:19] Art Bell:  
+She was a daughter.
 
 [01:08:21] Neal Sibley:  
-She was about twelve years old when this thing first occurred. But it began to be nice to her. But Betsy would not respond to it. I mean, she you know once she had been attacked by this thing, you didn't want to talk to it.
+And she was about twelve years old when this thing first occurred. But it began to be nice to her. But Betsy would not respond to it. I mean, she you know once she had been attacked by this thing, you didn't want to talk to it.
 
 [01:08:31] Art Bell:  
 Uh huh.
@@ -651,7 +654,7 @@ And what's interesting about this thing, though, is during and this really it's 
 That's fine.
 
 [01:08:38] Neal Sibley:  
-It had a sense of humor. It loved to pull pranks. It loved jokes, but yet it loved to preach from the Bible. That was his favorite subject. It would it could it could quote the Bible faster than he could turn the pages.
+It had a sense of humor. It loved to pull pranks. It loved jokes, but yet it loved to preach from the Bible. That was his favorite subject. It would it could quote the Bible faster than he could turn the pages.
 
 [01:08:49] Art Bell:  
 Huh.
@@ -675,22 +678,16 @@ This is not feeding into the Bible the way it's supposed to fit.
 I tell you, I have interviewed people like the late Father Malachi Martin and other exorcists, and and this story does not fit into any of those molds at all.
 
 [01:09:27] Neal Sibley:  
-No. Now, now, interesting though, John Bell Jr. He's he felt that this was similar though to in the book of Job in the Old Testament where God did allow Satan to attack. Don't ask me why. I'm not a Bible scholar, and but he he allowed Satan himself to attack his servant Job, but Job, but he could not kill him. And Job, under this, you know, tremendous persecution, remained faithful to the Lord. Now, but anyhow, the only thing that they could they could parallel this to and make sense out of was for some reason God was allowing this to happen to this good man.
+No. Now, now, interesting though, John Bell Jr. He's he felt that this was similar though to in the book of Job in the Old Testament where God did allow Satan to attack. Don't ask me why. I'm not a Bible scholar, and but he he allowed Satan himself to attack his servant Job, but Job, but he could not kill him. And Job, under this, you know, tremendous persecution, remained faithful to the Lord. Now, but anyhow, the only thing that they could parallel this to and make sense out of was for some reason God was allowing this to happen to this good man.
 
 [01:10:09] Art Bell:  
 And and to Betsy, and and you say in here, and you say in here that it was being nice to Betsy, and yet there came a time when it would not allow Betsy Bell to marry her boyfriend.
 
 [01:10:22] Neal Sibley:  
-That's correct. That was its second agenda. What would not allow, and it would never say why. Now this is this just did not make sense to me at all when I was studying this. Yet, it demanded that she not marry, and this was a fine person, well respected, and he, you know, lived a good life and would have been a good husband. But for some reason, at the time, it demanded, and it and it it made it very clear that that it would see that you know they would never have a happy life, and it would see to it. So, what could she do? but renege on her promise to marry this boy.
+That's correct. That was its second agenda. What would not allow, and it would never say why. Now this is this just did not make sense to me at all when I was studying this. Yet, it demanded that she not marry, and this was a fine person, well respected, and he, you know, lived a good life and would have been a good husband. But for some reason, at the time, it demanded, and it and it it made it very clear that that it would see that you know they would never have a happy life, and it would see to it. So, what could she do but renege on her promise to marry this boy.
 
 [01:10:58] Art Bell:  
-Oh my God! So you know, I mean, was this thing talking to this family every
-
-[01:11:04] Neal Sibley:  
-Day individually and
-
-[01:11:05] Art Bell:  
-Collectively every day?
+Oh my God! So you know, I mean, was this thing talking to this family every day individually and collectively every day?
 
 [01:11:06] Neal Sibley:  
 Every day, it got to the point to where it wasn't just at night; it was during the daytime. Guests from all over the country would come and stay. You even had scientists from England come.
@@ -699,7 +696,7 @@ Every day, it got to the point to where it wasn't just at night; it was during t
 I I had heard that yes that that it was investigated.
 
 [01:11:18] Neal Sibley:  
-Now, it hated people that came. If you came to the, you had certain people that came and said they could exorcise it, but yet through sort of occult ways. And it would it would sort of let them get set up and get going, and then it would just raise hell. Certain people that it though it liked. Generally, if you were a Christian in good standing, now there's a big difference. You were
+Now, it hated people that came. If you came to the, you had certain people that came and said they could exorcise it, but yet through sort of occult ways. And it would sort of let them get set up and get going, and then it would just raise hell. Certain people that it though it liked. Generally, if you were a Christian in good standing, now there's a big difference. You were
 
 [01:11:42] Art Bell:  
 Yeah.
@@ -717,10 +714,10 @@ But you know it had a sense of humor, and
 He was good. Doesn't make sense. You know it just doesn't.
 
 [01:12:01] Neal Sibley:  
-Well, it will before the night,
+Well, it will before the night, though.
 
 [01:12:02] Art Bell:  
-Though. Okay. again, it it it it accompli. It said its mission was to kill John Bell.
+Okay. Again, it accompli- It said its mission was to kill John Bell.
 
 [01:12:10] Neal Sibley:  
 Right.
@@ -729,10 +726,10 @@ Right.
 Well, it did it. Right. It killed John Bell. You know that?
 
 [01:12:15] Neal Sibley:  
-He he killed him in December of eighteen twenty, and it left a few months afterwards. But it vowed it would return in seven years. It
+He he killed him in December of eighteen twenty, and it left a few months afterwards. But it vowed it would return in seven years.
 
 [01:12:26] Art Bell:  
-Said it would come back.
+It said it would come back.
 
 [01:12:27] Neal Sibley:  
 Yeah, I think I was selling farm at that time, but.
@@ -741,7 +738,7 @@ Yeah, I think I was selling farm at that time, but.
 Well, now that makes me begin to think that this has something to do with the Bell lineage. Why would it? Why would it? If it was on a mission from God, why would it?
 
 [01:12:43] Neal Sibley:  
-Now wait a minute. Let me let me say this much. it was, from a biblical perspective, this thing was simply the way I would explain this. It was a demon. It even acknowledged that it had it had it had it was doomed for eternity to live in misery. It it had no chance of happiness.
+Now wait a minute. Let me say this much. It was, from a biblical perspective, this thing was simply the way I would explain this. It was a demon. It even acknowledged that it had- it was doomed for eternity to live in misery. It it had no chance of happiness.
 
 [01:13:03] Art Bell:  
 Well, you would everybody would ask themselves why God would deal with a demon, but you know there are people in this country that believe that the U.S. government dealt with the mafia to to to get Castro. I'm not kidding. So dealing with the devil.
@@ -770,14 +767,11 @@ And of course they passed Back then, everybody in Tennessee, you had a still on 
 [01:14:31] Art Bell:  
 That's it.
 
-[01:14:32] Neal Sibley:  
-And this is
-
-[01:14:34] Art Bell:  
-All pretty well documented.
+[01:14:32] Art Bell:  
+And this is all pretty well documented.
 
 [01:14:36] Neal Sibley:  
-The documentation on it is what what what first just absolutely blew me away. Now, I've never heard of that.
+The documentation on it is what first just absolutely blew me away. Now, I've never heard of that.
 
 [01:14:42] Art Bell:  
 In what ways, Neal? I mean, were there extensive newspaper articles? Was it well? Was a lot of the documentation local? Obviously, it was a national story.
@@ -795,7 +789,7 @@ Yeah, it was in a Southern history book. I don't remember the title of the book,
 Yeah, it's really not at all in your.
 
 [01:15:54] Neal Sibley:  
-No, this is this is not my ball of wax. I've only seen two scary movies in my life: The Wizard of Oz and The Exorcist.
+No, this is not my ball of wax. I've only seen two scary movies in my life: The Wizard of Oz and The Exorcist.
 
 [01:16:01] Art Bell:  
 Oh, Wizard of Oz!
@@ -807,10 +801,10 @@ I was five years old. It scared the devil out of me.
 Well, I mean, well, all right.
 
 [01:16:07] Neal Sibley:  
-You know, they killed the witch, but they didn't. They didn't kill the flying monkeys. They left the flying monkeys out there. That's
+You know, they killed the witch, but they didn't. They didn't kill the flying monkeys. They left the flying monkeys out there.
 
 [01:16:11] Art Bell:  
-Right.
+That's right.
 
 [01:16:12] Neal Sibley:  
 That's right. They should have killed the flying monkeys.
@@ -840,10 +834,10 @@ Oh.
 And as a little kid, I always knew someday I would write movie scripts.
 
 [01:17:07] Art Bell:  
-Wouldn't? Wouldn't there have been living that close an awful lot? Well, I was three
+Wouldn't? Wouldn't there have been living that close an awful lot of people?
 
 [01:17:10] Neal Sibley:  
-Years old. I moved when I was three.
+Well, I was three years old. I moved when I was three.
 
 [01:17:13] Art Bell:  
 Good point.
@@ -870,10 +864,10 @@ Three months. Three months.
 Now he didn't tell his mother and his younger brothers and sisters because he didn't want to, you know, them to worry about it.
 
 [01:18:09] Art Bell:  
-Do we know what it was saying or
+Do we know what it was saying or doing?
 
 [01:18:12] Neal Sibley:  
-Doing? Yes, we do because it was that. That information was was released in 1935 by John Bell Jr.'s grandson. It was not released until then because the family wanted to distance themselves.
+Yes, we do because it was that. That information was released in 1935 by John Bell Jr.'s grandson. It was not released until then because the family wanted to distance themselves.
 
 [01:18:27] Art Bell:  
 Why? I bet. In what form did he?
@@ -885,7 +879,7 @@ In 1935, Doctor Bell, I think he was a neurosurgeon in Nashville.
 Yes, sir.
 
 [01:18:33] Neal Sibley:  
-Released his book, " The Bell Witch of Tennessee: A Mysterious Spirit." He released this or published this book, and it was really the first full account. Now, one of the younger sons, in about 1841 or two or something, wrote a manuscript " Our Family Trouble," and he was very young at the time, and he gave his account. But of course, he did not have a full account because
+Released his book, "The Bell Witch of Tennessee: A Mysterious Spirit." He released this or published this book, and it was really the first full account. Now, one of the younger sons, in about 1841 or two or something, wrote a manuscript "Our Family Trouble," and he was very young at the time, and he gave his account. But of course, he did not have a full account because
 
 [01:18:59] Art Bell:  
 Yeah, that's a simple, straightforward name somebody would give it. " Our Family Trouble."
@@ -918,7 +912,7 @@ Manifest
 Manifest what I'm trying to say manifest fruits that they could eat. Some of these fruits they had never seen before. They were from the tropics.
 
 [01:20:02] Art Bell:  
-Yeah, I had people fast blasting me saying, " Ask you about these fruits that would just suddenly appear out of nowhere."
+Yeah, I had people fast blasting me saying, "Ask you about these fruits that would just suddenly appear out of nowhere."
 
 [01:20:10] Neal Sibley:  
 Right. When Mrs. Bell would be having Bible studies at the house, and this thing would be singing along in the voice of an angel.
@@ -939,7 +933,7 @@ Many people. And they... Now, they said the first time it did that, everybody fr
 I'm sure.
 
 [01:20:29] Neal Sibley:  
-They say they they they went out of the house like a covey of quail. This was this was, I don't know why at that point you would think, you know, that nothing would surprise them. Now, but probably one of the most interesting things it did though was it had total knowledge. It could tell you everything in the past, future, and then present. It also could read your mind. And during the original four year haunting, it would go to church and it would tell on everybody.
+They say they went out of the house like a covey of quail. This was this was, I don't know why at that point you would think, you know, that nothing would surprise them. Now, but probably one of the most interesting things it did though was it had total knowledge. It could tell you everything in the past, future, and then present. It also could read your mind. And during the original four year haunting, it would go to church and it would tell on everybody.
 
 [01:20:51] Unknown Speaker 1:  
 What?
@@ -954,10 +948,10 @@ Oh boy, you know that fits into everything that I think I understand about the n
 Well, this thing certainly demonstrated that it had the power to do pretty much whatever it wanted to do, and of course, when it was telling on everybody, it said the preacher's doing the most preaching about drinking or doing the most drinking, and it was telling on everybody. if you beat your wife or your children, he would tell on you. They said when this thing left, it was a model community. So in one sense, it did seem to serve the community as far as it straightened everybody up, as you can imagine.
 
 [01:21:57] Art Bell:  
-Ah, yeah. I mean, what would you do if your deepest and darkest secrets were
+Ah, yeah. I mean, what would you do if your deepest and darkest secrets were revealed on Sunday morning at church?
 
 [01:22:02] Neal Sibley:  
-Revealed on Sunday morning at church? Yeah, that’s... You can imagine.
+Yeah, that’s... You can imagine.
 
 [01:22:09] Art Bell:  
 Yeah, you're supposed to go into a little booth. Oh, that’d be the Catholics, right?
@@ -969,7 +963,7 @@ Yeah.
 Confess it, not have it told. Oh my God.
 
 [01:22:15] Neal Sibley:  
-Now, probably the strangest and the most bizarre event, it, I think, and of course, it did just about everything. But there was a visitor from England. He was, was. They, they never gave his name because he didn't want to be revealed. But anyhow, he stayed for about three months, and this thing really seemed to like him. And it told him, it said, " You have a a mother and brother in England. Give me a message, and I will deliver it in your voice." And he said, " I'll be back in a few minutes." So, after a few minutes, it comes back and it gives a message to him in his mother's voice, basically said, " Son, we don't know what you're doing over there, but we just had the most disturbing incidents. Please come home or quit and come home."
+Now, probably the strangest and the most bizarre event, it, I think, and of course, it did just about everything. But there was a visitor from England. He was, was. They, they never gave his name because he didn't want to be revealed. But anyhow, he stayed for about three months, and this thing really seemed to like him. And it told him, it said, "You have a a mother and brother in England. Give me a message, and I will deliver it in your voice." And he said, "I'll be back in a few minutes." So, after a few minutes, it comes back and it gives a message to him in his mother's voice, basically said, "Son, we don't know what you're doing over there, but we just had the most disturbing incidents. Please come home or quit and come home."
 
 [01:22:56] Art Bell:  
 My God.
@@ -996,10 +990,10 @@ Boy, this is one scary cautionary tale indeed. Neal Sibley is my guest. We're ta
 Yes. Where were we?
 
 [01:26:05] Art Bell:  
-Well, there's so many places to go. You know, I guess, I guess We were at the end of the seven years. Right, when
+Well, there's so many places to go. You know, I guess, I guess We were at the end of the seven years.
 
 [01:26:18] Neal Sibley:  
-The when the spirit returned, seven years later, and it and it spent three months with John Bell Jr. And it simply was very civil with him. It wanted all it wanted to talk about was the Bible, things to come. It told him of future events like the Depression, World War One and Two. I told him when he would die.
+Right, when the spirit returned, seven years later, and it spent three months with John Bell Jr. And it simply was very civil with him. It wanted all it wanted to talk about was the Bible, things to come. It told him of future events like the Depression, World War One and Two. I told him when he would die.
 
 [01:26:35] Art Bell:  
 It accurately forecast all of that?
@@ -1065,7 +1059,7 @@ Now it it stated very clearly according to this thing said the dead do not talk,
 The dead do not.
 
 [01:29:03] Neal Sibley:  
-The dead do not talk to the living, and it said God could change that if He wanted to, but said I doubt He ever will because it surely it surely would cause a lot of confusion.
+The dead do not talk to the living, and it said God could change that if He wanted to, but said I doubt He ever will because it surely would cause a lot of confusion.
 
 [01:29:11] Art Bell:  
 It would indeed. On the other hand, there are many many, many believe me people, my friend, who believe that they have encountered their dead relatives. I have people coming on this program who make recordings in graveyards, Neal.
@@ -1089,7 +1083,7 @@ Now, the dead don't talk. It's a spirit. It's a demon spirit. Can deceive you, a
 Yeah.
 
 [01:30:03] Neal Sibley:  
-So anyhow, it it basically tries to win him over. and of course he John Bell Jr. absolutely wants nothing to do with this thing. Mm-hmm. And on the after three months, it finally invited his best friend to come over, and it told him essentially that it would it was going to depart, and that it would return in seven years, to which add a hundred. That would in nineteen thirty-five.
+So anyhow, it it basically tries to win him over. and of course he John Bell Jr. absolutely wants nothing to do with this thing. Mm-hmm. And on the after three months, it finally invited his best friend to come over, and it told him essentially that it would it was going to depart, and that it would return in seven years, to which add a hundred. That would have been 1935.
 
 [01:30:36] Art Bell:  
 Right.
@@ -1101,7 +1095,7 @@ Now it also mentioned that after it got back, if allowed by God,
 Yes,
 
 [01:30:45] Neal Sibley:  
-It would do something that would help the whole country, the entire country. In other words, it would it would do something big.
+It would do something that would help the whole country, the entire country. In other words, it would do something big.
 
 [01:30:53] Art Bell:  
 Oh, okay. So, did it?
@@ -1136,13 +1130,13 @@ That's correct.
 All right. I'm now going to direct everybody's attention to my website and under program and tonight's guest info. That's what you click on. You will see first Steven Greer's name, then Neal Sibley, and he is graciously. He wasn't sure he wanted to do it, but he brought a photograph. He sent me a photograph in a frame, in a glass frame. By the way, the the glass was shattered when it arrived here, but the photograph made it through, and we're going to tell you about this photograph. Now I've got it on the website right now. So under his name, you'll see a little link. If you click on that, you're going to see the photograph we're about to talk about. Just click on Our Family Trouble, and. this, please now tell us. I mean, here you are working on a screenplay. Tell me about this photograph, please.
 
 [01:33:08] Neal Sibley:  
-Okay, now let me clarify something first. My screenplay is a is a fictitious version of it coming back today. However, it did vow to come back. You know, in other words, it's really not. The premise is actually true.
+Okay, now let me clarify something first. My screenplay is a fictitious version of it coming back today. However, it did vow to come back. You know, in other words, it's really not. The premise is actually true.
 
 [01:33:21] Art Bell:  
-Your premise is that it comes back in your screenplay. Fine, okay. Right, and I've
+Your premise is that it comes back in your screenplay. Fine, okay.
 
 [01:33:26] Neal Sibley:  
-Got somebody like you that's buying the farm, going to move out and be alone. Okay, fine. So anyhow, I I had to tell you that because I finished the script and then I went to the farm to take a photograph after I had finished the script.
+Right, and I've got somebody like you that's buying the farm, going to move out and be alone. Okay, fine. So anyhow, I I had to tell you that because I finished the script and then I went to the farm to take a photograph after I had finished the script.
 
 [01:33:37] Art Bell:  
 Right.
@@ -1154,13 +1148,13 @@ And this scene that you're seeing was already in the script, which I took from t
 Ah.
 
 [01:34:27] Neal Sibley:  
-So anyhow, I go to the farm, and I know basically where the farm is because it's well, it's marked. But then the the border of the farm, the back border, was the Red River, which is basically a big creek. So I had a pretty good indication where Brazelion was. Well, when I got to the to the farm, I was going to take a photograph, and it was going to be of an empty field because I knew that they had torn down the original house. And my script does call for the original house to be there. That was the only thing I fudged
+So anyhow, I go to the farm, and I know basically where the farm is because it's well, it's marked. But then the the border of the farm, the back border, was the Red River, which is basically a big creek. So I had a pretty good indication where everything was. Well, when I got to the farm, I was going to take a photograph, and it was going to be of an empty field because I knew that they had torn down the original house. And my script does call for the original house to be there. That was the only thing I fudged out.
 
 [01:34:51] Art Bell:  
-Out. Well, you had to, okay.
+Well, you had to, okay.
 
 [01:34:53] Neal Sibley:  
-You're right. Yeah, you know. So anyhow, I get to the field, and I get ready to take the photograph, and it's just an empty field. And a little voice just said, " Don't do this. This just doesn't this doesn't feel right." And I had to take a photograph just over the hill of the Red River because there's a scene to be shot there. And when I just walked over the hill, basically, here is the adjoining farm, and there's a house. It's exactly the way I described in the script. It's abandoned. It's the exact distance from the road. And this is actually-I mean, this is picture perfect. And it's close enough. We're only a stone's throw from the original was. So for a photograph to send to Hollywood, you know, this is it.
+You're right. Yeah, you know. So anyhow, I get to the field, and I get ready to take the photograph, and it's just an empty field. And a little voice just said, "Don't do this. This just doesn't this doesn't feel right." And I had to take a photograph just over the hill of the Red River because there's a scene to be shot there. And when I just walked over the hill, basically, here is the adjoining farm, and there's a house. It's exactly the way I described in the script. It's abandoned. It's the exact distance from the road. And this is actually-I mean, this is picture perfect. And it's close enough. We're only a stone's throw from the original was. So for a photograph to send to Hollywood, you know, this is it.
 
 [01:35:29] Art Bell:  
 Sure.
@@ -1178,7 +1172,7 @@ No, no, no. So I, you know, I get it developed, and I say, man, this is this is 
 You mean these lights were?
 
 [01:35:49] Neal Sibley:  
-No, no, no, no. The lights are not on the on the on the photograph. So I give the negative back, and then you know, I have multiple copies made because I'm going to send them out to Hollywood with my, you know, synopsis or whatever. And this thing shows up on the second generation photographs. It's on all of them.
+No, no, no, no. The lights are not on the photograph. So I give the negative back, and then you know, I have multiple copies made because I'm going to send them out to Hollywood with my, you know, synopsis or whatever. And this thing shows up on the second generation photographs. It's on all of them.
 
 [01:36:11] Art Bell:  
 Really?
@@ -1214,10 +1208,10 @@ Well, you know, there's there's a small highway. I mean, it's a little two lane 
 See these lights.
 
 [01:37:47] Neal Sibley:  
-See these strange, they call them fleeting lights, and also it's very common for for this weird stuff to show up on photographs, particularly if you're in the Bell Witch
+See these strange, they call them fleeting lights, and also it's very common for for this weird stuff to show up on photographs, particularly if you're in the Bell Witch Cave.
 
 [01:37:56] Art Bell:  
-Cave. Bell Witch Cave.
+Bell Witch Cave?
 
 [01:37:57] Neal Sibley:  
 Right.
@@ -1235,10 +1229,10 @@ Really?
 And of course, we haven't got to the things that that I encountered. I encountered enough myself to know this thing is real. Forget the history books. What I encountered, it. It really, really is going to start getting weird here.
 
 [01:39:03] Art Bell:  
-All right, that's fine. I know that's. Well, we are the home of weird. You know, I'll tell you something though, Neal and I believe this is true, of Ouija boards, which I do not discuss, of other artifacts of the paranormal, even discussion of the paranormal and the kind of things we're talking about right now, and the and and therefore in the listening audience, the consideration of these these things, and I want to scare the hell out of my listeners, but I believe the consideration of these things, the mental processes that you go through as you're listening to the kind of story you're telling us right now, or or even being in the area and being involved directly in some way in this story, as in writing a screenplay, what it does, Neal, is it opens doors, like Ouija boards, like other things. I'm gonna
+All right, that's fine. I know that's. Well, we are the home of weird. You know, I'll tell you something though, Neal and I believe this is true, of Ouija boards, which I do not discuss, of other artifacts of the paranormal, even discussion of the paranormal and the kind of things we're talking about right now, and the and and therefore in the listening audience, the consideration of these these things, and I want to scare the hell out of my listeners, but I believe the consideration of these things, the mental processes that you go through as you're listening to the kind of story you're telling us right now, or or even being in the area and being involved directly in some way in this story, as in writing a screenplay, what it does, Neal, is it opens doors, like Ouija boards, like other things.
 
 [01:39:58] Neal Sibley:  
-Close that door for you.
+I'm gonna close that door for you.
 
 [01:39:59] Art Bell:  
 Yeah.
@@ -1250,31 +1244,31 @@ If you're right with the Lord, you don't have anything to worry about. Well, and
 Well, Neal, I'm concerned. You understand?
 
 [01:40:10] Neal Sibley:  
-Yeah, I've I've been concerned about myself. I don't want to sound too self righteous. I'm just saying the Lord may turn this thing loose on me. I've had enough of it. I don't want to see it deal with it anymore. but it's all going to make biblical sense. Oh, I'm I'm
+Yeah, I've I've been concerned about myself. I don't want to sound too self righteous. I'm just saying the Lord may turn this thing loose on me. I've had enough of it. I don't want to see it deal with it anymore. But it's all going to make biblical sense.
 
 [01:40:25] Art Bell:  
-Just I'm
+Oh, I'm just- I'm trying to- I'm saying don't fool with it.
 
 [01:40:26] Neal Sibley:  
-Trying to I'm saying don't fool with it. You do not. I know what you're saying. You do not want to toy with this thing. If you do, and I've had this happen time and time again to people that I've come in contact with, and this seems to be very common. You don't have to be on that farming to, you know, like you said, get this thing stirred up.
+You do not. I know what you're saying. You do not want to toy with this thing. If you do, and I've had this happen time and time again to people that I've come in contact with, and this seems to be very common. You don't have to be on that farming to, you know, like you said, get this thing stirred up.
 
 [01:40:44] Art Bell:  
 I think all you have to do is invite it.
 
 [01:40:46] Neal Sibley:  
-That's
+That's right.
 
 [01:40:46] Art Bell:  
-Right. That's right. If you invite it.
+That's right. If you invite it.
 
 [01:40:49] Neal Sibley:  
-That's right. And I and I and in fact, I had a friend who did this sort of inadvertently. He was a fellow that I told him this story, and he was really intrigued intrigued by it because he was he was just you know getting in the Bible and becoming a Christian or whatever, and he thought this was a good thing that he needed to talk to. This sounds ridiculous, but he actually did this. He wanted to talk to it. Well, he came back and he didn't tell me this until after it happened. He said it showed up, and he said it was like, and and this was telling the truth. He said it was as if something suddenly just knocked me on the floor, and he said I was paralyzed. And he said it was like a big white dog sitting on top of me. He said I could see my wife in the kitchen. I was trying to scream, nothing would come out. And but then he said when I finally got my wits about, he said I I called on Jesus Christ to remove it, and he said it was gone just like that.
+That's right. And I and I and in fact, I had a friend who did this sort of inadvertently. He was a fellow that I told him this story, and he was really intrigued intrigued by it because he was just you know getting in the Bible and becoming a Christian or whatever, and he thought this was a good thing that he needed to talk to. This sounds ridiculous, but he actually did this. He wanted to talk to it. Well, he came back and he didn't tell me this until after it happened. He said it showed up, and he said it was like, and and this was telling the truth. He said it was as if something suddenly just knocked me on the floor, and he said I was paralyzed. And he said it was like a big white dog sitting on top of me. He said I could see my wife in the kitchen. I was trying to scream, nothing would come out. And but then he said when I finally got my wits about, he said I I called on Jesus Christ to remove it, and he said it was gone just like that.
 
 [01:41:46] Art Bell:  
 But that's not like the Bell Witch.
 
 [01:41:49] Neal Sibley:  
-Well, that's we're gonna we're gonna slowly get there.
+Well, that's we're gonna slowly get there.
 
 [01:41:54] Art Bell:  
 All right.
@@ -1283,13 +1277,13 @@ All right.
 I can't believe this is in your family history and you don't know this story.
 
 [01:41:59] Art Bell:  
-Stop! Stop that, Neal. I'm serious. It's bad enough as it is talking about the Bell Witch on my birthday. It's bad enough. So is that
+Stop! Stop that, Neal. I'm serious. It's bad enough as it is talking about the Bell Witch on my birthday. It's bad enough. So-
 
 [01:42:09] Neal Sibley:  
-Not a
+Is that not a coincidence?
 
 [01:42:09] Art Bell:  
-Coincidence? Please don't. Just don't take me there. The fact of the matter is, this thing has come after you now, hasn't it?
+Please don't. Just don't take me there. The fact of the matter is, this thing has come after you now, hasn't it?
 
 [01:42:21] Neal Sibley:  
 Well, I had, shall we say, some disturbing experiences.
@@ -1325,22 +1319,22 @@ Yeah, and boom.
 Yeah, so
 
 [01:47:23] Art Bell:  
-Then you were you were so somehow meant to be on this trail, right? Exactly. Yeah, so then what?
+Then you were so somehow meant to be on this trail, right? Exactly. Yeah, so then what?
 
 [01:47:28] Neal Sibley:  
-So then I go back to Tennessee to do my research. So I go to a little bookstore. You know, I have to start somewhere. Asked the lady she'd ever heard anything about this, and she said if it was a snake it bites you. She said turn around. She said a new book, the first book, and since 1935 has come out by a local author had researched and put put all the well a lot of the relevant facts from the 1934 book 34 book,
+So then I go back to Tennessee to do my research. So I go to a little bookstore. You know, I have to start somewhere. Asked the lady she'd ever heard anything about this, and she said if it was a snake it bites you. She said turn around. She said a new book, the first book, and since 1935 has come out by a local author had researched and put put all the well a lot of the relevant facts from the 1934 book,
 
 [01:47:56] Art Bell:  
 Right?
 
 [01:47:56] Neal Sibley:  
-And then he added recent accounts from people that live in the area. It was a really interesting little book, but anyhow, it was it was a you know it was right there behind me on a on a display shelf, you know, like they have in the little in the bookstores or whatever. You know, they have multiple books.
+And then he added recent accounts from people that live in the area. It was a really interesting little book, but anyhow, it was it was a you know it was right there behind me on a display shelf, you know, like they have in the little in the bookstores or whatever. You know, they have multiple books.
 
 [01:48:14] Art Bell:  
-There was on display right
+There it was on display right behind me.
 
 [01:48:15] Neal Sibley:  
-Behind me, and I literally just turned around and took it. I didn't even have to take a step, and then put it on the counter.
+And I literally just turned around and took it. I didn't even have to take a step, and then put it on the counter.
 
 [01:48:22] Neal Sibley:  
 Huh. So and then told me what I need to get. I, you know, went across the street to the little branch library, and I really the lady thought, well, you won't. She told me that you'll have to go to the main library, go to Nashville, whatever to get this.
@@ -1378,7 +1372,7 @@ Yeah, yeah. I went to I went across the library, and what's strange is when I I 
 [01:49:18] Neal Sibley:  
 So
 
-She takes me around to the back of this little library in a corner, a dark corner. Reaches down under like this little hidden shelf somewhere, pulls this thing out and hands it to me. Says, Son, I don't know what you're doing with this, but you need to be really, really careful. She said I hear bad things happen to people who play with this, and she said I know that for a fact. And I said, but but but I'm doing it from. And she said, I don't want to know, I don't want to know, and she just went away. You know, she didn't want to talk anymore. She gave the warning that she was gone. I'm thinking, what have I got myself into? And you know, now keep in mind how this all came about. I asked the Lord to give me a script that had a, you know, a biblical theme commercial, something that would, something that had some punch to it because I kind of felt like we need it today. These kids today need something to kind of set them straight. You know what I'm saying? When I was a kid, everybody had some. You know, we didn't always act right, but we knew right from wrong, if you know what I mean.
+She takes me around to the back of this little library in a corner, a dark corner. Reaches down under like this little hidden shelf somewhere, pulls this thing out and hands it to me. Says, Son, I don't know what you're doing with this, but you need to be really, really careful. She said I hear bad things happen to people who play with this, and she said I know that for a fact. And I said, but I'm doing it from. And she said, I don't want to know, I don't want to know, and she just went away. You know, she didn't want to talk anymore. She gave the warning that she was gone. I'm thinking, what have I got myself into? And you know, now keep in mind how this all came about. I asked the Lord to give me a script that had a, you know, a biblical theme commercial, something that would, something that had some punch to it because I kind of felt like we need it today. These kids today need something to kind of set them straight. You know what I'm saying? When I was a kid, everybody had some. You know, we didn't always act right, but we knew right from wrong, if you know what I mean.
 
 [01:50:17] Art Bell:  
 Different version of scared straight, huh?
@@ -1411,13 +1405,13 @@ I've been sold some farms, believe me.
 Yeah.
 
 [01:51:48] Art Bell:  
-So anyway, this one's
+So anyway.
 
 [01:51:49] Neal Sibley:  
-Got your name on
+This one's got your name on it.
 
 [01:51:50] Art Bell:  
-It. Yeah, quit reminding me. Okay, so.
+Yeah, quit reminding me. Okay, so.
 
 [01:51:54] Neal Sibley:  
 So the point I'm getting at is, is that I have to. I realize when I'm starting to write my script, I cannot write my script because I don't know the motive. You see, I have to. I knew in my heart I had to parallel this with the original haunting.
@@ -1432,34 +1426,31 @@ No, I couldn't even write my script. I could not. I had to know the motive. It i
 All right. Pretty soon you got to give us a motive, or I'm coming through this phone line and strangle you myself.
 
 [01:52:27] Neal Sibley:  
-Okay, so, I said, Lord, I can't do this thing because I don't know. I said, somehow you're going to have to reveal this to me. It's been a mystery, a total, complete, probably the world's greatest mystery since 1818, and I have to know the answer, or you can just forget this script. Okay, now I'm starting to issue ultimatums. We
+Okay, so, I said, Lord, I can't do this thing because I don't know. I said, somehow you're going to have to reveal this to me. It's been a mystery, a total, complete, probably the world's greatest mystery since 1818, and I have to know the answer, or you can just forget this script. Okay, now I'm starting to issue ultimatums.
 
 [01:52:47] Art Bell:  
-Are not supposed to be threatening the Lord, but go right ahead.
+We are not supposed to be threatening the Lord, but go right ahead.
 
 [01:52:49] Neal Sibley:  
-It gets worse, and I learned my lesson the hard way. So anyhow, lo and behold, I'm with a lady at a bookstore here in Mississippi. You know, there's some kind of there's a local author who sold a screenplay, and you want to go see these guys see they really exist, you know. And I'm walking out, and I looked at this lady, and it was just a little voice in my head. Now this is in my head, not outside of my head. That's called schizophrenia. Okay, and it says, " Go back inside." There's a book on the Bell Witch that you need.
-
-[01:53:23] Art Bell:  
-So
+It gets worse, and I learned my lesson the hard way. So anyhow, lo and behold, I'm with a lady at a bookstore here in Mississippi. You know, there's some kind of there's a local author who sold a screenplay, and you want to go see these guys see they really exist, you know. And I'm walking out, and I looked at this lady, and it was just a little voice in my head. Now this is in my head, not outside of my head. That's called schizophrenia. Okay, and it says, "Go back inside." There's a book on the Bell Witch that you need.
 
 [01:53:23] Neal Sibley:  
-I just stopped in my tracks, and I told her, " I said I've got to go back inside. There's a book I need." What are you talking about? I said, " Just hold up. I go back inside. I ask the person at the desk. There's a book on the Bell Witch of Tennessee, a new book that just came out, and I need it." He said, " I don't know what you're talking about." I said, " Well, look in your computer." Lo and behold, he looks in the computer, and it's there in the system. It's the book is not-they don't have it in stock yet, but it's in the system.
+So I just stopped in my tracks, and I told her, I said, "I've got to go back inside. There's a book I need." "What are you talking about?" I said, "Just hold up." I go back inside. I ask the person at the desk, "There's a book on the Bell Witch of Tennessee, a new book that just came out, and I need it." He said, "I don't know what you're talking about." I said, "Well, look in your computer." Lo and behold, he looks in the computer, and it's there in the system. It's the book is not-they don't have it in stock yet, but it's in the system.
 
 [01:53:47] Art Bell:  
 I'm beginning to get very suspicious of what you're calling your little voice.
 
 [01:53:51] Neal Sibley:  
-Yeah, well, I was too. I mean, it's this is this is new for me. I'm gonna let me let me kind of give you a little background where I was coming from. I never really believed. To me, you know, I had a Christian background, but to me, the the what they call spiritual warfare and this, I kind of felt like things just kind of rock on, and when you die, the supernatural kicks in. You know what I'm saying? I did not believe in supernatural, but yet the Bible is supernatural, and the whole
+Yeah, well, I was too. I mean, it's- this is new for me. I'm gonna let me kind of give you a little background where I was coming from. I never really believed. To me, you know, I had a Christian background, but to me, the the what they call spiritual warfare and this, I kind of felt like things just kind of rock on, and when you die, the supernatural kicks in. You know what I'm saying? I did not believe in supernatural, but yet the Bible is supernatural, and the whole
 
 [01:54:18] Art Bell:  
 It is yes.
 
 [01:54:20] Neal Sibley:  
-And and and you can't if if you really believe the Bible, you've got to believe in spiritual warfare, the struggle between Satan and his demons and the Lord and
+And and and you can't if if you really believe the Bible, you've got to believe in spiritual warfare, the struggle between Satan and his demons and the Lord and good and evil angels.
 
 [01:54:30] Art Bell:  
-You know good news. All right, so what exactly happened to you?
+All right, so what exactly happened to you?
 
 [01:54:34] Neal Sibley:  
 Well, well, let me finish this here. I had to anyhow. This book came out, That I eventually got was a manuscript that had been sealed since 1841. That was written by the man who married Betsy Bell, the daughter.
@@ -1474,10 +1465,10 @@ Now it had been. Now this is. It's going to start getting weird here. It had bee
 No, no, wait, but this was okay. So this was the man who eventually did marry Betsy,
 
 [01:55:23] Neal Sibley:  
-Right? Right. This. I should have told you this. The spirit wanted wanted Betsy to marry this person, if
+Right? Right. This. I should have told you this. The spirit wanted Betsy to marry this person and not the other person.
 
 [01:55:29] Art Bell:  
-Not got it. Oh, oh! Now it comes together. In other words, the spirit had in mind who Betsy was going to marry.
+Got it. Oh, oh! Now it comes together. In other words, the spirit had in mind who Betsy was going to marry.
 
 [01:55:37] Neal Sibley:  
 Right, because they wanted this information to be revealed.
@@ -1498,7 +1489,7 @@ So, anyhow, in this man, what's really weird about this manuscript is it's disco
 Why was it sealed? I mean, was it hidden or just?
 
 [01:55:55] Neal Sibley:  
-Yeah, she found it in the attic of an old home. Okay, and she opened it for the first time, and it was it was written to their daughter, Betsy Bell's daughter. Okay, Richard Powell, Betsy Bell's daughter.
+Yeah, she found it in the attic of an old home. Okay, and she opened it for the first time, and it was written to their daughter, Betsy Bell's daughter. Okay, Richard Powell, Betsy Bell's daughter.
 
 [01:56:11] Art Bell:  
 Oh.
@@ -1591,19 +1582,19 @@ It revealed and it revealed even this. This in the manuscript, it revealed this 
 Oh yeah, the manuscript starts from. See, this man was at the house a lot during the haunting, so he gives a full account. He gives his his you know account, personal account of this haunting, but then he's able to conclude it. You see, nobody's ever been able to do that. But once it was his manuscript, even though it was sealed in 1841, it wasn't copyrighted until one month after I copyright my synopsis. I got January, and he's got February.
 
 [01:58:56] Art Bell:  
-Oh boy! Oh boy! Now
+Oh boy! Oh boy!
 
 [01:58:57] Neal Sibley:  
-It was discovered in Port Gibson, Mississippi, which is the setting of my previous script, which was a prototype for this script. It's sort of a training script, so I kind of pioneered a new story structure, and that previous script was all made possible by a fellow by the name of Bell, who came to me with his story, and I was able to incorporate his
+Now, it was discovered in Port Gibson, Mississippi, which is the setting of my previous script, which was a prototype for this script. It's sort of a training script, so I kind of pioneered a new story structure, and that previous script was all made possible by a fellow by the name of Bell, who came to me with his story, and I was able to incorporate his character.
 
 [01:59:19] Art Bell:  
-Character. A fellow named what?
+A fellow named what?
 
 [01:59:21] Neal Sibley:  
-He's a fellow by the last name of
+He's a fellow by the last name of Bell.
 
 [01:59:24] Art Bell:  
-Bell. You got a bit of a southern accent. Are you saying Bell?
+You got a bit of a southern accent. Are you saying Bell?
 
 [01:59:27] Neal Sibley:  
 Yes. This may get a little intimidating for you because this may start getting a little too close for home.
@@ -1621,10 +1612,10 @@ No, go ahead.
 Anyhow, so he's got this bizarre story, and he's hearing voices and whatever. And he eventually overcomes all this, and he's better now. And he's a super person. But he wanted me to do a, you know, a story on, you know, his personal story. And I told him, I said, I can't do yours because that's just not my thing. I do my own creative work. I said, but I can incorporate your character, fictionalize him, and put him in the script I'm working in now.
 
 [02:00:43] Neal Sibley:  
-But it turns out this fellow he had never heard of the Bell Witch, and I asked him, and I felt obligated to to work on the next script, which was the one on the Bell Witch. And of course, I wanted to know if he was related, and so he made some phone calls, and he calls this aunt who knew the full account, even had the 1934 book by Dr. Charles Bailey Bell, but she absolutely denied that they were related to those Bells, and she got very sensitive about it. So he began to believe that he was related, or he is related to those. So anyhow, it's you know I couldn't have done, you know that was a training script for this script, and it was all made possible by this fellow by the name of
+But it turns out this fellow he had never heard of the Bell Witch, and I asked him, and I felt obligated to to work on the next script, which was the one on the Bell Witch. And of course, I wanted to know if he was related, and so he made some phone calls, and he calls this aunt who knew the full account, even had the 1934 book by Dr. Charles Bailey Bell, but she absolutely denied that they were related to those Bells, and she got very sensitive about it. So he began to believe that he was related, or he is related to those. So anyhow, it's you know I couldn't have done, you know that was a training script for this script, and it was all made possible by this fellow by the name of Bell.
 
 [02:01:28] Art Bell:  
-Bell. Bell,
+Bell.
 
 [02:01:29] Neal Sibley:  
 I mean it's mean, it's you know. I'm starting to see a trend here.
@@ -1639,19 +1630,13 @@ So as I progress writing the script, I begin to things start getting stranger an
 No, specifically say. Since we're now getting to the first person stuff, in other words, stuff you experienced yourself.
 
 [02:01:56] Neal Sibley:  
-Yeah,
-
-[02:01:56] Art Bell:  
-This is really
-
-[02:01:57] Neal Sibley:  
-What this show is all about.
+Yeah, this is really what this show is all about.
 
 [02:01:58] Art Bell:  
-Yeah. Okay. So. While
+Yeah. Okay. So.
 
 [02:01:59] Neal Sibley:  
-To get there.
+It took a while to get there.
 
 [02:01:59] Art Bell:  
 Yeah. So we're there. So what have what what happened to you?
@@ -1669,10 +1654,10 @@ I thought that was cute. You know, Touched by an Angel, Touched by a Demon.
 Yep, yep, yep.
 
 [02:02:42] Neal Sibley:  
-And it's just like a voice spoke to me. The Holy Spirit just spoke to me just as before, telling me about the book that I needed, and said, " You don't need to go there. You're crossing a border. You know, you're trivializing the demon." And and I understand now what I was doing. You know, I'm taking the the you know the the edge off of this, and I can't believe I did this, but I said, " Loosen up, let's have fun with this." Well, a short time later, my tire went flat, and of course, you know, tires go flat. So I'm not, you know, this doesn't concern me at the time. I'm not getting paranoid.
+And it's just like a voice spoke to me. The Holy Spirit just spoke to me just as before, telling me about the book that I needed, and said, "You don't need to go there. You're crossing a border. You know, you're trivializing the demon." And and I understand now what I was doing. You know, I'm taking the the you know the the edge off of this, and I can't believe I did this, but I said, "Loosen up, let's have fun with this." Well, a short time later, my tire went flat, and of course, you know, tires go flat. So I'm not, you know, this doesn't concern me at the time. I'm not getting paranoid.
 
 [02:03:16] Neal Sibley:  
-The next day, I go to pick up the tire, and the man at the tire shop, I mean, this man is all shook up. He's like, " I've been in this business for 20 years. I've seen it all." And he goes into this long story about how things can end up in tires. He said, " But what happened, what you have, is physically impossible to happen." He said, " I want to know how you did this." He hands me a ratchet extension, six inches long, half inch ratchet extension that's inside the tire.
+The next day, I go to pick up the tire, and the man at the tire shop, I mean, this man is all shook up. He's like, "I've been in this business for 20 years. I've seen it all." And he goes into this long story about how things can end up in tires. He said, "But what happened, what you have, is physically impossible to happen." He said, "I want to know how you did this." He hands me a ratchet extension, six inches long, half inch ratchet extension that's inside the tire.
 
 [02:03:45] Art Bell:  
 That was inside the tire.
@@ -1722,11 +1707,8 @@ No, it it was supposed to be passed on to me, and you know, it. So, I don't know
 [02:09:31] Neal Sibley:  
 So you'll need to do a little research, but I know where it's going. Anyhow,
 
-[02:09:35] Art Bell:  
-Because
-
-[02:09:37] Neal Sibley:  
-You know, it will make sense later. You know, it all makes sense.
+[02:09:35] Neal Sibley:  
+Because, you know, it will make sense later. You know, it all makes sense.
 
 [02:09:40] Art Bell:  
 Yeah. Well, some of it makes sense to me now, and I'm just not willing to talk about it all. Anyway, go ahead.
@@ -1735,10 +1717,10 @@ Yeah. Well, some of it makes sense to me now, and I'm just not willing to talk a
 Well, okay. Now, look. Before, I'm bouncing around a lot. I'm like, I'm a writer. I'm not a speaker, so I'm hoping I'm not being too confusing.
 
 [02:09:51] Art Bell:  
-Well, I just want to keep you on track in terms of what happened to you. You already told me.
+Well, I just want to keep you on track in terms of what happened to you.
 
 [02:09:54] Neal Sibley:  
-Okay, but I'm want to say something though. Be sure and give me enough time, so I don't run out of time, so I can tie all the loose ends up.
+You already told me. Okay, but I want to say something though. Be sure and give me enough time, so I don't run out of time, so I can tie all the loose ends up.
 
 [02:10:01] Art Bell:  
 Yeah. Oh, yeah, both. If you don't, I'll like I said, I'm coming through the phone at you. So, so go ahead.
@@ -1750,7 +1732,7 @@ Okay. So we we were at the point to where this ratchet extension had gone throug
 It was fired out of a cannon.
 
 [02:10:15] Neal Sibley:  
-Yeah. After I was warned by, evidently the Lord, you know, to not change the title to Touched by a Demon because I was trivializing the demon. So anyhow, lesson learned. So it starts getting even stranger, but at this point I realize that this is this is really, you know, I'm on dangerous ground here, and I have to get the biblical elements of the script, or you know, in my script I've got a preacher who's giving you the backstory and then explaining all this for the, you know, because obviously, you know, we wouldn't know. The average churchgoer today doesn't read the Bible, so they wouldn't know, and I don't know anything about the Bible, so I'm in trouble right here. So I couldn't quote you a single verse at that time. Anyhow, I realized though that I was going to have to get help. Well, one night I get ready to go to bed, and I don't usually go to bed like two o'clock in the morning, and a little voice just said, " Go in and turn on this Christian radio station. There's a program on you need to hear. And I'm thinking, I'm tired. Again, I'm arguing with God. Evidently, I'm tired. I don't want to go. You know, I want to go to bed. Nope. So anyhow, I get up and go do it eventually because it will not let me sleep if I don't go. You know, turn on the radio, the station. As soon as I did, they had this. I guess he was a theologian with a PhD, and he was a very brilliant man, and he was explaining from a biblical perspective, ghosts and demons and all of that, clarifying all that. Okay, and he had just written a book, and I was able to go get his book the next day at a Christian bookstore, and it told me everything I need to know. So so right there, I had everything I need to know as far as to get, you know, that aspect of it right. Well, anyhow, it it starts getting a little stranger here when, as I get deeper and deeper into the script, and then I'm warned by the preacher. Now he really liked what I was doing, but he said he warned me that Satan is not going to tolerate this because if this movie gets made, this, if you reveal all this, you know, even though it's a the movie's a, you know, entertainment, these these true facts will be revealed, and it could have a profound effect. I mean, it could start a revival or something, and Satan just isn't going to stand for that. And he warned me said, now as long as you stay on, you know, you don't sell out and compromise the biblical integrity. You'll be okay. Now you'll see some weird stuff, but you'll be okay. Just you know, stay close to the Lord.
+Yeah. After I was warned by, evidently the Lord, you know, to not change the title to Touched by a Demon because I was trivializing the demon. So anyhow, lesson learned. So it starts getting even stranger, but at this point I realize that this is really, you know, I'm on dangerous ground here, and I have to get the biblical elements of the script, or you know, in my script I've got a preacher who's giving you the backstory and then explaining all this for the, you know, because obviously, you know, we wouldn't know. The average churchgoer today doesn't read the Bible, so they wouldn't know, and I don't know anything about the Bible, so I'm in trouble right here. So I couldn't quote you a single verse at that time. Anyhow, I realized though that I was going to have to get help. Well, one night I get ready to go to bed, and I don't usually go to bed like two o'clock in the morning, and a little voice just said, "Go in and turn on this Christian radio station. There's a program on you need to hear. And I'm thinking, I'm tired. Again, I'm arguing with God. Evidently, I'm tired. I don't want to go. You know, I want to go to bed. Nope. So anyhow, I get up and go do it eventually because it will not let me sleep if I don't go. You know, turn on the radio, the station. As soon as I did, they had this. I guess he was a theologian with a PhD, and he was a very brilliant man, and he was explaining from a biblical perspective, ghosts and demons and all of that, clarifying all that. Okay, and he had just written a book, and I was able to go get his book the next day at a Christian bookstore, and it told me everything I need to know. So so right there, I had everything I need to know as far as to get, you know, that aspect of it right. Well, anyhow, it it starts getting a little stranger here when, as I get deeper and deeper into the script, and then I'm warned by the preacher. Now he really liked what I was doing, but he said he warned me that Satan is not going to tolerate this because if this movie gets made, this, if you reveal all this, you know, even though it's a the movie's a, you know, entertainment, these these true facts will be revealed, and it could have a profound effect. I mean, it could start a revival or something, and Satan just isn't going to stand for that. And he warned me said, now as long as you stay on, you know, you don't sell out and compromise the biblical integrity. You'll be okay. Now you'll see some weird stuff, but you'll be okay. Just you know, stay close to the Lord.
 
 [02:12:53] Art Bell:  
 Sounds like some preacher would say, yeah.
@@ -1792,7 +1774,7 @@ You know, I was starting to get the big head again. So, my uncle had bought this
 Yeah.
 
 [02:15:40] Neal Sibley:  
-And he and I said, " Well, describe it." He said, " Well, it's like a sort sort of like a light that just sort of dances down the hall or in the room, and he, I really just wasn't, you know, comprehending this. And I'm gonna try to make this really short to get to the point. But so I go to their house, and I notice, you know, this is Easter, you know, all the family gets together and and the kids then all come into town. It's like, but nobody's before dark. Everybody seems to sort of clearing out, you know, like nobody was gonna stay there. Something was wrong. Well, why would why would they not stay at the house? So anyhow, I watch this. You know, it's Easter night, so I watch this Jesus film that my aunt had. And anyhow, they give me the bedroom. They're gonna there's countless bedrooms in this house. A beautiful old home, and I go. And for some reason, I'm not putting this all together. Is this stupid or what? You know, I'm giving this warning that I'm going to be, you know, encounter this entity, and then, you know, I'm staying in the house that I was told they're having troubles in. Which
+And he and I said, "Well, describe it." He said, "Well, it's like a sort sort of like a light that just sort of dances down the hall or in the room, and he, I really just wasn't, you know, comprehending this. And I'm gonna try to make this really short to get to the point. But so I go to their house, and I notice, you know, this is Easter, you know, all the family gets together and and the kids then all come into town. It's like, but nobody's before dark. Everybody seems to sort of clearing out, you know, like nobody was gonna stay there. Something was wrong. Well, why would they not stay at the house? So anyhow, I watch this. You know, it's Easter night, so I watch this Jesus film that my aunt had. And anyhow, they give me the bedroom. They're gonna there's countless bedrooms in this house. A beautiful old home, and I go. And for some reason, I'm not putting this all together. Is this stupid or what? You know, I'm giving this warning that I'm going to be, you know, encounter this entity, and then, you know, I'm staying in the house that I was told they're having troubles in. Which
 
 [02:16:47] Art Bell:  
 Yeah, right there, you ought to think.
@@ -1810,13 +1792,13 @@ Yeah. So I'm just. I was tired. I had been involved in a lot, and so when I get 
 That's what the brain tries do.
 
 [02:18:00] Neal Sibley:  
-Yeah, and then all of a sudden, I realized it was just like a voice. A voice just said, " That's the demon." Now all of that brave talk about take on the devil and all that went out. All I could think of was getting out of there. I wanted out of that room, and it was just like the people on the, you know, you hear all the these news reports after an accident or something. It's like you're moving in slow motion. I finally get to the door, which was just a few feet away. It seemed like it took me forever to get to that door, and it was like freedom. Like I'm, it's kind of like the sharks after you, and you get out of the water. You know, I'm home free.
+Yeah, and then all of a sudden, I realized it was just like a voice. A voice just said, "That's the demon." Now all of that brave talk about take on the devil and all that went out. All I could think of was getting out of there. I wanted out of that room, and it was just like the people on the, you know, you hear all the these news reports after an accident or something. It's like you're moving in slow motion. I finally get to the door, which was just a few feet away. It seemed like it took me forever to get to that door, and it was like freedom. Like I'm, it's kind of like the sharks after you, and you get out of the water. You know, I'm home free.
 
 [02:18:33] Art Bell:  
 Yeah.
 
 [02:18:34] Neal Sibley:  
-Well, as soon as I got to the door, it just something came over me. I guess it was just the Holy Spirit talking to me. Said, " No, you can't run from this. You have to deal with it." And so I'm thinking, I'm hoping this is a dream. I'm hoping I'm going to wake up, you know, and this is all going to be gone.
+Well, as soon as I got to the door, it just something came over me. I guess it was just the Holy Spirit talking to me. Said, "No, you can't run from this. You have to deal with it." And so I'm thinking, I'm hoping this is a dream. I'm hoping I'm going to wake up, you know, and this is all going to be gone.
 
 [02:18:54] Art Bell:  
 Yes.
@@ -1852,16 +1834,16 @@ Yeah.
 Okay.
 
 [02:19:58] Neal Sibley:  
-Okay, because my Bible school when I was a kid, they did not have you know exorcisms was not part of the training. So anyhow, I basically go through you know the name of Jesus Christ, you know, demand that you leave or whatever. Well, this thing got really excited when I did that. I mean it was obviously did not like that, and I remember thinking to myself, " Lord, don't let this thing get behind me, and don't let it, you know, morph into anything else, kind of like on the Exorcist. You know, I can deal with Tinker Bell here, but don't, you know." After a while, I started sort of gaining confidence.
+Okay, because my Bible school when I was a kid, they did not have you know exorcisms was not part of the training. So anyhow, I basically go through you know the name of Jesus Christ, you know, demand that you leave or whatever. Well, this thing got really excited when I did that. I mean it was obviously did not like that, and I remember thinking to myself, "Lord, don't let this thing get behind me, and don't let it, you know, morph into anything else, kind of like on the Exorcist. You know, I can deal with Tinker Bell here, but don't, you know." After a while, I started sort of gaining confidence.
 
 [02:20:32] Art Bell:  
 Tinker Bell.
 
 [02:20:32] Neal Sibley:  
-Yeah, I mean, you know, you remember the Exorcist. Remember how the thing sort of just turned into like a big dog-like
+Yeah, I mean, you know, you remember the Exorcist. Remember how the thing sort of just turned into like a big dog-like animal?
 
 [02:20:38] Art Bell:  
-Animal? I remember very well. Thank you.
+I remember very well. Thank you.
 
 [02:20:40] Neal Sibley:  
 Yeah, so you know, I you know I was what you know you can understand where I'm coming from.
@@ -1879,22 +1861,22 @@ Okay.
 But the the room came alive as if a bird had gotten into the room and was just bouncing off the walls. You know, you know what I'm saying? Like you heard a bird get in the house and it was just panic and.
 
 [02:21:16] Art Bell:  
-Yes, and and and boom, boom, boom, boom off all the walls. Yeah, right.
+Yes, and boom, boom, boom, boom off all the walls. Yeah, right.
 
 [02:21:20] Neal Sibley:  
-It was just and as soon as you would look, would see, and you turn, it was like tapping on the roof.
+It was just- and as soon as you would look, you wouldn't see anything. You'd turn, it was like tapping on the roof.
 
 [02:21:26] Art Bell:  
-But you could you could hear something bouncing off the walls.
+But you could hear something bouncing off the walls?
 
 [02:21:29] Neal Sibley:  
-Yeah, and the roof. You could feel
+Yeah, and the roof. You could feel it.
 
 [02:21:31] Art Bell:  
 As in it was frantic to get out.
 
 [02:21:33] Neal Sibley:  
-Well, as if it was messing with me. It's more like when I took it, it was this entity still in the room, this demonic entity, and you could feel it. I don't know how to explain it, but you could feel it. It was like this tension. Of course, I was pretty tense. Anyhow, so I go downstairs. I get the biggest Bible I can find. You need to always have one of those close on hand. And I come back and you know try everything I can do. Again, this is my first exorcism and my last, by the way, because I when the Lord and I had a little talk after this, you know, I reminded him I'm a screenplay writer. You know, this is not what I was bargaining for. So anyhow, I then said I realized I couldn't make any headway with this thing. And finally, I did what I should have done all along. I said something to this effect: " Lord, you know, I can't. I'll stay here and be your whatever. You know, servant or whatever. But I said I'm turning this over to you. I can't make. I can't do it. You know, I can't deal with this. I can't defeat this. And the moment I said that, it was just like you clicked your fingers, and it was gone.
+Well, as if it was messing with me. It's more like when I took it, it was this entity still in the room, this demonic entity, and you could feel it. I don't know how to explain it, but you could feel it. It was like this tension. Of course, I was pretty tense. Anyhow, so I go downstairs. I get the biggest Bible I can find. You need to always have one of those close on hand. And I come back and you know try everything I can do. Again, this is my first exorcism and my last, by the way, because I when the Lord and I had a little talk after this, you know, I reminded him I'm a screenplay writer. You know, this is not what I was bargaining for. So anyhow, I then said I realized I couldn't make any headway with this thing. And finally, I did what I should have done all along. I said something to this effect: "Lord, you know, I can't. I'll stay here and be your whatever. You know, servant or whatever. But I said I'm turning this over to you. I can't make. I can't do it. You know, I can't deal with this. I can't defeat this. And the moment I said that, it was just like you clicked your fingers, and it was gone.
 
 [02:22:37] Art Bell:  
 And it's never been back.
@@ -1941,13 +1923,7 @@ That stopped as as of.
 No, no, no, no.
 
 [02:26:44] Art Bell:  
-It.
-
-You
-
-Seem
-
-To indicate.
+It- you seem to indicate.
 
 [02:26:44] Neal Sibley:  
 Well, at that point, what I did was I basically issued an ultimatum. You know, I don't know if you're supposed to do this or not, but I said, Lord, I think I've got the hang of it. I've seen enough. Let's don't. I don't want to see any more of this stuff because I'll take this stuff and throw it in the trash, and you'll have to get somebody else crazy enough to do this. So, but at the same time, I was each one of these disturbing events was sort of a training lesson for me. I was being sort of a, I guess, trained the hard way. As far as how to information that I needed to sort of help convey this, you know, this difficult story.
@@ -1962,10 +1938,10 @@ No, no, it it didn't come.
 That's the way you're supposed to get it.
 
 [02:27:37] Neal Sibley:  
-But you know, I was also... I reached a point where I was very cautious. I knew. You know, I didn't. I didn't compromise. I was constantly being pulled by Hollywood to compromise the story, the biblical elements, and and I basically told them, " You people don't have enough money." Okay, it's going to be the
+But you know, I was also... I reached a point where I was very cautious. I knew. You know, I didn't. I didn't compromise. I was constantly being pulled by Hollywood to compromise the story, the biblical elements, and and I basically told them, "You people don't have enough money." Okay, it's going to be the way it is.
 
 [02:27:58] Art Bell:  
-Way it is. You were told it had to be that way.
+You were told it had to be that way.
 
 [02:28:01] Neal Sibley:  
 Excuse me.
@@ -1974,7 +1950,7 @@ Excuse me.
 You were told it had to be that way at at every turn when you tried to change it. Things didn't work out at all.
 
 [02:28:08] Neal Sibley:  
-Right, right. You could not compromise the biblical elements. You can see that that is inherent to this story, and it cannot. Obviously, this thing was set up by God to reveal something to today's generation. Now, to make a long story short, the problem, and I heard this from an intellectual preacher, and at first it didn't make sense. He said, " The problem today is it's not that people stop believing in God, and this isn't going to make sense at first. But he said they stop believing in demons, Satan, and hell.
+Right, right. You could not compromise the biblical elements. You can see that that is inherent to this story, and it cannot. Obviously, this thing was set up by God to reveal something to today's generation. Now, to make a long story short, the problem, and I heard this from an intellectual preacher, and at first it didn't make sense. He said, "The problem today is it's not that people stop believing in God, and this isn't going to make sense at first. But he said they stop believing in demons, Satan, and hell.
 
 [02:28:40] Art Bell:  
 You know what? I believe that. I really do believe that. In fact, in fact, nine out of ten New Age type people that I interview, Neal, do not believe in Satan. Do not believe in hell. They believe in various descriptions and levels of heaven and a spiritual world. And I could go on and on and on. But they don't believe in hell, and they don't believe in the devil.
@@ -1986,13 +1962,13 @@ It's worse than that. The church doesn't even believe anymore.
 That's the truth.
 
 [02:29:10] Neal Sibley:  
-He says, ' Here, I'm looking at this actual actual polling born again Christians who say that Satan is real forty one percent only forty one percent of born again Christians.
+He says, here, I'm looking at this actual polling results of born-again Christians who say that Satan is real, 41%. Only 41% of born-again Christians.
 
 [02:29:22] Art Bell:  
 Now that's amazing.
 
 [02:29:23] Neal Sibley:  
-Okay, you know it's mainline church attenders who say that Satan is real thirty three percent. Baptists who say that Satan is real thirty four up one. You know this.
+Okay, you know it's mainline church attenders who say that Satan is real, 33%. Baptists who say that Satan is real thirty four up one. You know this.
 
 [02:29:36] Art Bell:  
 So the Bell Witch.
@@ -2004,25 +1980,25 @@ The Bell Witch demonstrates first of all that demon spirits are real.
 The Bell Witch is not gone, is it? The Bell Witch will never be gone.
 
 [02:29:46] Neal Sibley:  
-This is the thing I figured this out. If it didn't act up, then many people you could never make believe this. It would always I don't care how much you dug out of history books it would never be real. but the fact that this thing is acting up, and I suspect when we shoot the movie, it will. Well, I know it will. It will show up, and it will impress some of these actors, and they'll say something like, " I didn't think this was real, but we experienced this and that."
+This is the thing I figured this out. If it didn't act up, then many people you could never make believe this. It would always I don't care how much you dug out of history books it would never be real. but the fact that this thing is acting up, and I suspect when we shoot the movie, it will. Well, I know it will. It will show up, and it will impress some of these actors, and they'll say something like, "I didn't think this was real, but we experienced this and that."
 
 [02:30:14] Art Bell:  
-Yeah, well, obviously it's real. Marcia in Spokane, Washington, asks a pretty good question. You know, there's a lot of molestations that go on around the world. Catholic Church is having its own problems right now, and and she and and Marcia says, " Look, God forgives people.
+Yeah, well, obviously it's real. Marcia in Spokane, Washington, asks a pretty good question. You know, there's a lot of molestations that go on around the world. Catholic Church is having its own problems right now, and and she and and Marcia says, "Look, God forgives people.
 
 [02:30:32] Neal Sibley:  
-That's
+That's right.
 
 [02:30:32] Art Bell:  
-Right. So why would this demon come because of this molestation?"
+So why would this demon come because of this molestation?"
 
 [02:30:39] Neal Sibley:  
-Okay, what what I'm saying is, this demon was allowed to man it. Now it didn't just come; it manifested itself in a way that was overt. I mean, it made itself known to the whole nation. This is very unusual that a demon like this would would actually talk to people. It was evidently allowed by God to demonstrate to make this demonstration so that it could be, you know, conveyed to the to the public in a believable manner. Yeah, I don't know if that's getting answering the question or not.
+Okay, what I'm saying is, this demon was allowed to manifest. Now it didn't just come; it manifested itself in a way that was overt. I mean, it made itself known to the whole nation. This is very unusual that a demon like this would would actually talk to people. It was evidently allowed by God to demonstrate to make this demonstration so that it could be, you know, conveyed to the public in a believable manner. Yeah, I don't know if that's getting answering the question or not.
 
 [02:31:18] Art Bell:  
 No, it is. It is.
 
 [02:31:21] Neal Sibley:  
-What I'm going to have to do is I'm going to have to read. Now here's, you know, we're running out of time, and I need to sort of cut to the chase here as far as how do we know spirit. The Bible tells us that that a demon could appear and deceive us. It could appear as the angel of light. How do you know whether or not? You know, there's a way you can test it. Now I'm going to read here. I have to read this Bible verse here real quickly. Dear friends, do not believe every spirit, but test the spirits to see whether they are from God, because many false spirits have gone out into the world. This is how you can recognize the spirit of God. Every spirit that acknowledges that Jesus Christ has come in the flesh is from God. But every spirit that does not acknowledge Jesus Christ is not from God. This is the spirit of the Antichrist, which you have heard is coming, and even now is already in the world. That's First John 4:1-3. Now, this was what was so confusing, According to the Bible, this thing was from God because it's acknowledging Jesus Christ. But this is, and I've checked this out with preachers. Okay, it was a demon, but God has the power. He could reach over literally and just take a demon and say, " You will do what I tell you to. I'm going to allow you. I'm going to allow you to manifest yourself, and I'm going to put restrictions. You're not going to harm my people, the people, you know, the Christians that are actually true Christians. But the fallen Christians and the phonies and the frauds are fair game. You see.
+What I'm going to have to do is I'm going to have to read. Now here's, you know, we're running out of time, and I need to sort of cut to the chase here as far as how do we know spirit. The Bible tells us that that a demon could appear and deceive us. It could appear as the angel of light. How do you know whether or not? You know, there's a way you can test it. Now I'm going to read here. I have to read this Bible verse here real quickly. Dear friends, do not believe every spirit, but test the spirits to see whether they are from God, because many false spirits have gone out into the world. This is how you can recognize the spirit of God. Every spirit that acknowledges that Jesus Christ has come in the flesh is from God. But every spirit that does not acknowledge Jesus Christ is not from God. This is the spirit of the Antichrist, which you have heard is coming, and even now is already in the world. That's First John 4:1-3. Now, this was what was so confusing, According to the Bible, this thing was from God because it's acknowledging Jesus Christ. But this is, and I've checked this out with preachers. Okay, it was a demon, but God has the power. He could reach over literally and just take a demon and say, "You will do what I tell you to. I'm going to allow you. I'm going to allow you to manifest yourself, and I'm going to put restrictions. You're not going to harm my people, the people, you know, the Christians that are actually true Christians. But the fallen Christians and the phonies and the frauds are fair game. You see.
 
 [02:32:50] Art Bell:  
 Uh huh. And and what percentage of the population would you estimate that to be?
@@ -2034,10 +2010,10 @@ Well, there's one less now after my experience. Tell you that. Okay, now, let me
 His grandson. Yes, sir.
 
 [02:33:17] Neal Sibley:  
-Okay. This is a quote now from this thing. A spirit such now it's going to explain what it is, and you know, we got to be careful with this thing because we, you know, I'm looking for this thing to deceive me, you know, at every bend, you know. But anyhow, I want to give you this. Go
+Okay. This is a quote now from this thing. A spirit such now it's going to explain what it is, and you know, we got to be careful with this thing because we, you know, I'm looking for this thing to deceive me, you know, at every bend, you know. But anyhow, I want to give you this.
 
 [02:33:33] Art Bell:  
-Ahead and read it.
+Go ahead and read it.
 
 [02:33:34] Neal Sibley:  
 Okay. A spirit such as you are listening to is a perpetual creation, not bonded by space or time, created by a power to whom this world must bow is an infinite being. This being must be accepted by faith. They can only be realized by a being being possessed of a soul, and that soul regenerated by the acceptance of Christ as the Savior of men. His spirit has endured and will endure for all times, even after this world has ceased to be. Now that's a pretty strong statement. Yep. Okay. Now it's now it goes on to say, and I'll give you two more quick statements. Do not think this presumptuous for such a spirit as I to be telling you of these things. The Creator has used the devil himself in his plans and can use anything he wishes. He may be using me. I do not know. But the time I am to be here, let us hope I may be used in a way that may help future generations. Strange.
@@ -2061,10 +2037,10 @@ And God's real,
 You fear offending God. You don't want to offend God because you want all the protection you can get, and you obviously don't want to go to hell after you die. But if you, if God, you see, if you were God, you really wanted to intimidate this generation, He could have used one of His angels. But if you were God, wouldn't you use a demon? It'd be more intimidating, right?
 
 [02:35:49] Art Bell:  
-Far. It
+Far.
 
 [02:35:50] Neal Sibley:  
-Certainly worked on me.
+It certainly worked on me.
 
 [02:35:53] Art Bell:  
 Ah.
@@ -2073,10 +2049,10 @@ Ah.
 So I, you know, this has been kind of confusing because I've jumped around, and I'm really not. This is all new to me. I'm a writer, not a speaker, so.
 
 [02:36:01] Art Bell:  
-You've done very well. Don't worry about it. Don't worry about it. So, any loose ends that. I'll
+You've done very well. Don't worry about it. Don't worry about it. So, any loose ends that-
 
 [02:36:08] Neal Sibley:  
-Be glad if anything you need, you just give me a call, and I'll be glad to try to help you out. But I want to find your family tree. I really believe, Art. I just feel like it. Look, what you need to do is a show on location. Okay.
+I'll be glad if anything you need, you just give me a call, and I'll be glad to try to help you out. But I want to find your family tree. I really believe, Art. I just feel like it. Look, what you need to do is a show on location. Okay.
 
 [02:36:21] Art Bell:  
 You know.
@@ -2085,10 +2061,10 @@ You know.
 Look, consider it a family reunion.
 
 [02:36:24] Art Bell:  
-Neal, we're going to the phones. Yeah, I just really need to go to the Bell Witch farm. Yeah, sure, you bet. You may
+Neal, we're going to the phones. Yeah, I just really need to go to the Bell Witch farm. Yeah, sure, you bet.
 
 [02:36:36] Neal Sibley:  
-Find your cane.
+You may find your cane.
 
 [02:36:37] Art Bell:  
 Next payday. Oh God! Wildcard line, you're on the air with Neal Sibley. Hello.
@@ -2115,10 +2091,10 @@ No, okay. He didn't send it. John Bell's sin is what brought this.
 Yes, and it came from God. And
 
 [02:37:02] Caller 1:  
-How does that happen? I don't. I don't believe in God. I'm a Satanist myself, and I don't think that's true because
+How does that happen? I don't. I don't believe in God. I'm a Satanist myself, and I don't think that's true because I think-
 
 [02:37:08] Art Bell:  
-I think. Wait, now that's interesting. You're a Satanist, so you believe in Satan, right?
+Wait, now that's interesting. You're a Satanist, so you believe in Satan, right?
 
 [02:37:12] Caller 1:  
 No, there's no such thing as Satan. There is no such.
@@ -2163,10 +2139,10 @@ Yes.
 I you know you see a lot of things going on today. That one guy, he's got a program where he speaks to the dead. It's a primetime program.
 
 [02:38:19] Art Bell:  
-John, I've
+John.
 
 [02:38:19] Caller 2:  
-Seen it. Yeah, yeah, I've seen that. And let me warn you right off the bat. I know, I know that they're they're demons that this guy's talking to.
+I've seen it. Yeah, yeah, I've seen that. And let me warn you right off the bat. I know, I know that they're they're demons that this guy's talking to.
 
 [02:38:28] Neal Sibley:  
 Yeah, and it’s strictly forbidden in the Bible.
@@ -2204,14 +2180,20 @@ Oh no, I'm not.
 [02:39:54] Neal Sibley:  
 I didn't know a single Bible verse until I started this thing. So I'm not the best person to ask about.
 
-[02:39:58] Art Bell:  
+[02:39:58] Caller 3:  
 I'm not involved in the Bible. I'm just involved in the art. Well, not the art, but the Bell family versus the Kennedys. I mean, you see the similarities there.
 
 [02:40:07] Neal Sibley:  
-Well, see that the Bell family, after this occurred, really has not been bothered by this. This entity. Yeah. So it did not carry down from generation to generation. Yes. Of course, they just haven't spoken of it. But keep in mind the reason it was there, and it actually served a
+Well, see that the Bell family, after this occurred, really has not been bothered by this. This entity. Yeah. So it did not carry down from generation to generation.
+
+[02:40:22] Caller 3:  
+Yes.
+
+[02:40:22] Neal Sibley:  
+Of course, they just haven't spoken of it. But keep in mind the reason it was there, and it actually served a purpose.
 
 [02:40:28] Art Bell:  
-Purpose. Neal.
+Neal?
 
 [02:40:29] Neal Sibley:  
 Yes.
@@ -2253,10 +2235,10 @@ Maybe your grandparents have been protecting you from this.
 Oh, please. I
 
 [02:41:32] Neal Sibley:  
-Don't. I just can't. For some reason, I know that it's all these pieces are going to fit together. You need to go. You need to do a show from live from the farm. I'm telling you, it would be a great show. Look, you could have a little campout around the fire there, in front of the Bell Witch Cave on the river. It's a beautiful. Might
+Don't. I just can't. For some reason, I know that it's all these pieces are going to fit together. You need to go. You need to do a show from live from the farm. I'm telling you, it would be a great show. Look, you could have a little campout around the fire there, in front of the Bell Witch Cave on the river. It's a beautiful spot.
 
 [02:41:47] Art Bell:  
-Be the great last show.
+It might be the great last show.
 
 [02:41:48] Neal Sibley:  
 Yeah, well, it could. But look, you could have the local people telling their stories.
@@ -2268,10 +2250,10 @@ Yeah, good for me. How you could write about it.
 And then look, you could go. You could have a preacher there to give you a quick course on exorcism, and then to give you one of those big on big black take on the devil bibles, and you could go into the cave by yourself and deal with this live.
 
 [02:42:06] Art Bell:  
-Yeah, oh fine, Neal. That would be a
+Yeah, oh fine, Neal.
 
 [02:42:08] Neal Sibley:  
-Great show.
+That would be a great show.
 
 [02:42:08] Art Bell:  
 Next payday.
@@ -2301,25 +2283,31 @@ Obvious. He gives extra information. He also has 22 references in here going bac
 Oh my God, is that true?
 
 [02:43:01] Caller 4 (Kyle):  
-Yes,
-
-[02:43:02] Art Bell:  
-It's in the book
-
-[02:43:03] Caller 4 (Kyle):  
-Penguin Books, The National Directory of Haunted Places. Dennis William Hauck gives 22 references, including a University of North Carolina.
+Yes, it's in the book. Penguin Books, The National Directory of Haunted Places. Dennis William Hauck gives 22 references, including a University of North Carolina.
 
 [02:43:09] Art Bell:  
-There's one you better. Beautiful, beautiful book. You needed art. Did you say North Carolina?
+There's one you better.
+
+[02:43:10] Caller 4 (Kyle):  
+Beautiful, beautiful book. You need it, Art.
+
+[02:43:12] Art Bell:  
+Did you say North Carolina?
 
 [02:43:14] Caller 4 (Kyle):  
-I believe either North or South Carolina, but art. There's a lot of times you have guests on and you say, " Oh, I didn't know about that. I didn't know about this." But this book is great. It covers about 90% of things that you've missed. Okay, the body, straight book,
+I believe either North or South Carolina, but Art, there's a lot of times you have guests on and you say, "Oh, I didn't know about that. I didn't know about this." But this book is great. It covers about 90% of things that you've missed.
 
 [02:43:24] Art Bell:  
-But the body in the well, Neal. I
+Okay, but it's a great book. But the body in the well, Neal.
 
 [02:43:27] Neal Sibley:  
-Don't know near the well. Near the well. The family left North Carolina. All I know is they moved to Tennessee. But as far as I know, they had a very good reputation, and that's why everybody was so. This was such a mystery.
+I don't know.
+
+[02:43:27] Caller 4 (Kyle):  
+Near the well. Near the well.
+
+[02:43:27] Neal Sibley:  
+The family left North Carolina. All I know is they moved to Tennessee. But as far as I know, they had a very good reputation, and that's why everybody was so. This was such a mystery.
 
 [02:43:38] Caller 4 (Kyle):  
 Okay. Well, they give actual directions to the place too, even to the Bell Witch Cave and everything.
@@ -2358,16 +2346,16 @@ Yeah.
 And I could put together a book myself of of incredible and evidently there's a lot of this going on now. And I heard a theologian say they're seeing more of the spiritual, both evil and good, in the last few years than they have in the last 75.
 
 [02:44:15] Art Bell:  
-I'm hearing that from everyone, Neal. There is something. But
+I'm hearing that from everyone, Neal. There is something.
 
 [02:44:19] Neal Sibley:  
-There's a lot of people being deceived. There's
+But there's a lot of people being deceived. They need to get the Bible out.
 
 [02:44:21] Art Bell:  
-Something going on. There's something. Trust me when I tell you, there really is something going on. There's a change going on in the world right now. There's no question about that. I may look at it and come at it from a slightly different place than you. No,
+There's something going on. There's something. Trust me when I tell you, there really is something going on. There's a change going on in the world right now. There's no question about that. I may look at it and come at it from a slightly different place than you.
 
 [02:44:35] Neal Sibley:  
-No, you won't. You know, you won't after you get to the farm. I promise you, you will get religion. I promise you.
+No, no, you won't. You know, you won't after you get to the farm. I promise you, you will get religion. I promise you.
 
 [02:44:40] Art Bell:  
 I probably won't even get out of there alive, Neal. Thank you for being here. Thank you for telling us the story. It truly is one I had never heard, and and now I'm not sure whether I happy. I'm happy I heard it, but but you did a wonderful job, Neal.
