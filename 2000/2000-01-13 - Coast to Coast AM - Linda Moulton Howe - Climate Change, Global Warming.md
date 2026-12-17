@@ -41,7 +41,7 @@ I don't know. Keith may or may not have audio for that on the website as well. A
 So I thought that the Fox studio main control room anyway was really interesting. It really looked cool. I mean there was just so much there. And so as we stood by the receptionist. I had my wife take a couple of photographs of me standing in front of the Fox stuff, so you all could see it. And the receptionist said, " No photographs. Put those cameras away. No photographs." I said, " What? Policy? No photographs." So I thought, " Huh." And I looked back there again, trying to see if there was something secret about this really well-assembled control room, and I saw no secrets. But I'm, you know, I'm a very-I I pay attention to rules, and so for whatever reason they had the rule and no photographs. Okay, so I put away all the cameras. I said, okay, put them all back into the, zip them up into the bag, and said, okay. And I turned around, and and the same lady said, no photographs. You can't take any photographs. I said, yes, ma'am. I you just told me that. Don't worry about it. Not taking any anymore. And so then we went to the makeup place. You know, they oh my god,
 
 [00:11:01] Art Bell:  
-Through that entire series of all the I don't know sixteen, seventeen interviews, whatever, I must have had two pounds of makeup on my face, and that stuff drives me nutty. Makes me break out After a while, I don't know. I have no idea how women can can wear makeup. No idea. Anyway, we came back from makeup, and we're ready to go on the air. And this time, as I go in, the lady and somebody else both say, " No photographs. You cannot take any pictures." I turn around and I I said, " Hey, folks, aren't you in the picture business?" I said, " You know, it's like I heard you the first two times, and you must have noticed I put away my cameras and I'm not taking any photographs." I said, " You're in the in the picture business, aren't you?" I said, " I'll tell you what. Let's do a trade No photographs. No photographs. And so, I didn't do that interview, and I walked right out of there. Flat, flat, almost said flat ass, and that's what I mean, flat ass. I'll just say flat ass walked out of there. Said fine, no photographs, a rivet itch.
+Through that entire series of all the I don't know sixteen, seventeen interviews, whatever, I must have had two pounds of makeup on my face, and that stuff drives me nutty. Makes me break out After a while, I don't know. I have no idea how women can can wear makeup. No idea. Anyway, we came back from makeup, and we're ready to go on the air. And this time, as I go in, the lady and somebody else both say, " No photographs. You cannot take any pictures." I turn around and I I said, " Hey, folks, aren't you in the picture business?" I said, " You know, it's like I heard you the first two times, and you must have noticed I put away my cameras and I'm not taking any photographs." I said, " You're in the in the picture business, aren't you?" I said, " I'll tell you what. Let's do a trade No photographs. No photographs. And so, I didn't do that interview, and I walked right out of there. Flat, flat, almost said flat ass, and that's what I mean, flat ass. I'll just say it. Flat ass walked out of there. I said fine, no photographs, arrivederci.
 
 So I, I left. The first time was fine. The second time was annoying. The third time was absolutely ridiculous. I have no idea why
 
@@ -367,7 +367,7 @@ On Honduras, imagine that happening. What would it create? And it's a pretty sca
 Well, you will find, you will find so much synchronicity in what you just said, and in our book that you call me when you're done.
 
 [00:35:36] Caller 3 (John):  
-Okay. All right. Some else, real quick. I just got the latest issue of Astronomy Magazine, and there's an article in there that that talked about the Little Ice Age. It happened back in the, I believe, 15th and 16th century.
+Okay. All right. Something else, real quick. I just got the latest issue of Astronomy Magazine, and there's an article in there that that talked about the Little Ice Age. It happened back in the, I believe, 15th and 16th century.
 
 [00:35:49] Art Bell:  
 Yes.
@@ -593,7 +593,7 @@ Well, faster would be better. There's no question about that.
 Okay, so there is the top U.S. meteorologist in concert with the top British meteorologist. While I am not one, they are.
 
 [01:07:52] Linda Moulton Howe:  
-Yes, and I think that they would agree that any of us journalists or others who will do some serious research about this should be communicating to the public at large that we are in a time of rapidly changing climate with implications. And in fact, in November 2000, the next big global climate conference will be the Framework Convention on Climate Change, which is coming up in The Hague in the Netherlands. That will be the major meeting this year, where countries come together from all over the world and ask what are the next steps that can be taken to work on issues of understanding, mitigating, and developing technologies related to climate change. I think that this entire interview that I did with Dr. Baker is important, and if listeners would like to see the entire transcript, you can see this whole interview and you can hear a real audio version that is a bit longer than the one tonight at my website, which is www. in the environment section. That's `www.earthfiles.com` for this story on the NOAA and UK joint letter on global warming. Now, what happens to global weather systems if the Earth warms up several more degrees Fahrenheit in the future? That's a question that the Pew Center on Global Climate Change in Arlington, Virginia, wanted to know. So they went to climate expert Dr. Tom Wigley at the National Center for Atmospheric Research in Boulder, Colorado. Dr. Wigley received his Ph.D. in theoretical physics from the University of Adelaide in Australia in 1967, and has become an expert in climate. The past six years, he has focused on computer models of Earth weather systems to project the effects of ever increasing greenhouse gases. Recently, Dr. Wigley’s computer research was released by the Pew Center. He presented two possible scenarios: one in which carbon dioxide emissions would remain high over the next hundred years; the other factored in cleaner energy technologies. The computer conclusions: well, in the higher CO2 emission scenario, the average surface temperature of the Earth increases about five degrees Fahrenheit, and the sea level rises about two feet. In the lower CO2 emission scenario, the average temperature increase is about 3.5 degrees, and sea level rises about one and a half feet. That's not much difference, actually. And the impact on temperatures and rainfall around the world can be summarized this way: heating would not be uniform. North America would warm more than the global average. Northern latitudes would heat up more than southern ones. Cities such as New York and Philadelphia would have climates more like North Carolina. Winters would become shorter. Northern growing seasons would lengthen, and more crops would thrive. But southern states might become so dry and hot that crops must be changed.
+Yes, and I think that they would agree that any of us journalists or others who will do some serious research about this should be communicating to the public at large that we are in a time of rapidly changing climate with implications. And in fact, in November 2000, the next big global climate conference will be the Framework Convention on Climate Change, which is coming up in The Hague in the Netherlands. That will be the major meeting this year, where countries come together from all over the world and ask what are the next steps that can be taken to work on issues of understanding, mitigating, and developing technologies related to climate change. I think that this entire interview that I did with Dr. Baker is important, and if listeners would like to see the entire transcript, you can see this whole interview and you can hear a real audio version that is a bit longer than the one tonight at my website, which is `www.earthfiles.com`, in the environment section. That's `www.earthfiles.com` for this story on the NOAA and UK joint letter on global warming. Now, what happens to global weather systems if the Earth warms up several more degrees Fahrenheit in the future? That's a question that the Pew Center on Global Climate Change in Arlington, Virginia, wanted to know. So they went to climate expert Dr. Tom Wigley at the National Center for Atmospheric Research in Boulder, Colorado. Dr. Wigley received his Ph.D. in theoretical physics from the University of Adelaide in Australia in 1967, and has become an expert in climate. The past six years, he has focused on computer models of Earth weather systems to project the effects of ever increasing greenhouse gases. Recently, Dr. Wigley’s computer research was released by the Pew Center. He presented two possible scenarios: one in which carbon dioxide emissions would remain high over the next hundred years; the other factored in cleaner energy technologies. The computer conclusions: well, in the higher CO2 emission scenario, the average surface temperature of the Earth increases about five degrees Fahrenheit, and the sea level rises about two feet. In the lower CO2 emission scenario, the average temperature increase is about 3.5 degrees, and sea level rises about one and a half feet. That's not much difference, actually. And the impact on temperatures and rainfall around the world can be summarized this way: heating would not be uniform. North America would warm more than the global average. Northern latitudes would heat up more than southern ones. Cities such as New York and Philadelphia would have climates more like North Carolina. Winters would become shorter. Northern growing seasons would lengthen, and more crops would thrive. But southern states might become so dry and hot that crops must be changed.
 
 [01:11:18] Art Bell:  
 Linda, may I ask you a quick question?
@@ -709,7 +709,7 @@ Yeah.
 To do any sort of scaling exercise, you'd have to look at weather now compared with the weather a hundred years ago. So then you say, well, are the winds much stronger now compared with what they were a hundred years ago? And the answer is not noticeably. You know, are hurricanes more intense now than they were a hundred years ago? And the answer is not noticeably.
 
 [01:23:58] Linda Moulton Howe:  
-And, Art, a sign of the times on January seventh, two thousand, the Waukegan News Sun in Illinois had this headline: " Quote, Nicor buys insurance against warm weather." Nycor is a natural gas company headquartered in West Chicago. The story went on: " Quote, for the first time, Nycor said it has purchased a weather insurance policy designed to protect the company from losses in the event of unusually warm weather. The one-year policy, which became effective January first, will pay Nycor when the weather is more than 6.5% warmer than normal.
+And, Art, a sign of the times on January seventh, two thousand, the Waukegan News Sun in Illinois had this headline: " Quote, Nicor buys insurance against warm weather." Nicor is a natural gas company headquartered in West Chicago. The story went on: " Quote, for the first time, Nicor said it has purchased a weather insurance policy designed to protect the company from losses in the event of unusually warm weather. The one-year policy, which became effective January first, will pay Nicor when the weather is more than 6.5% warmer than normal.
 
 [01:24:39] Art Bell:  
 Wow.
@@ -1236,7 +1236,7 @@ He actually came by. He lives about a about a block off Times Square.
 Mm-hmm.
 
 [02:06:40] Caller 11 (Steve):  
-So he said it wasn't too far for him, so he went over there and he sent me an email yesterday. Said he had it to mail, so ought to have it in a day or two.
+So he said it wasn't too far for him, so he went over there and he sent me an email yesterday. He said he had it in the mail, so I ought to have it in a day or two.
 
 [02:06:48] Art Bell:  
 So it's on the way, huh?
@@ -1245,7 +1245,7 @@ So it's on the way, huh?
 Well, that's going to be a very rare item because, of course, Whitley and myself are unable to get together to do signings. So you've got a one of a kind thing there.
 
 [02:06:59] Caller 11 (Steve):  
-Yep. Something I would have really loved to see y'all do when you were up there, and I guess it'd probably be a long time before you're back in New York. But I watch IMUS most of the time on MSNBC in the morning.
+Yep. Something I would have really loved to have seen y'all do when you were up there, and I guess it'd probably be a long time before you're back in New York. But I watch IMUS most of the time on MSNBC in the morning.
 
 [02:07:08] Unknown Speaker 4:  
 Right.
@@ -1476,7 +1476,7 @@ Hey, let's talk lighthouses.
 White houses?
 
 [02:14:04] Caller 14:  
-Yeah, lighthouses on the Oregon. I'm living here on the Oregon coast.
+Yeah, lighthouses on the Oregon coast. I'm living here on the Oregon coast.
 
 [02:14:07] Art Bell:  
 Oh, you're saying lighthouses?
@@ -1488,7 +1488,7 @@ Lighthouses, yeah. Okay. KTBR. I'm out here in Roseburg.
 Right.
 
 [02:14:14] Caller 14:  
-And I like to say, board lighthouses saved us thousands and thousands of lives. And over here we have a oh Heceta Head, and there's a ghost story there.
+And I like to say, boy, lighthouses saved us thousands and thousands of lives. And over here we have a oh Heceta Head, and there's a ghost story there.
 
 [02:14:27] Art Bell:  
 I wonder if lighthouses will ultimately be replaced by GPS.
