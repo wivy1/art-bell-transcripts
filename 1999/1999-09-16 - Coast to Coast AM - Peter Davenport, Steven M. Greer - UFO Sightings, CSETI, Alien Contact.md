@@ -1190,4 +1190,10 @@ Have a good morning, Doctor.
 You too.
 
 [02:54:39] Art Bell:  
-Good night. Bye. All right, there you have it, Doctor Steven Greer, and that was one hell of an interview, wasn't it? Well, good night, everybody, and blessed be.
+Good night.
+
+[02:54:40] Steven M. Greer:  
+Bye.
+
+[02:54:40] Art Bell:  
+All right, there you have it, Doctor Steven Greer, and that was one hell of an interview, wasn't it? Well, good night, everybody, and blessed be.
