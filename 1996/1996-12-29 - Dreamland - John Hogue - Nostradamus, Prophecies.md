@@ -435,7 +435,7 @@ Oh well. I mean, it's sticks and stones and cliche bones don't disturb me much. 
 You may indeed.
 
 [00:55:44] John Hogue:  
-All right, the new it is www dot laura lee dot com slash h o g u e dot h t m. And if people want to get my books, they can call the Radio Bookstore at one eight hundred two four three one four three eight.
+All right, the new it is www dot laura lee dot com slash h o g u e dot h t m. And if people want to get my books, they can call the Radio Bookstore at 1-800-243-1438.
 
 [00:56:10] Art Bell:  
 All right, your new book, the Millennium Book of Prophecy, it suggested, was not due out in a massive way until spring. People can get it now.
