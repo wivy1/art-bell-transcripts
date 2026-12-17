@@ -1064,7 +1064,7 @@ That's it. That's the whole thing. So far is absolutely remarkable. All right, D
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
 [01:26:24] Ross Mitchell:  
-Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:26:57] Art Bell:  
 No need to fear the ride. It's one we're all going to take. My guest is Dr. Allan Botkin. He is taking patients, many, many, many, through ADCs, communications with the dead. More in a moment. Dr. Botkin, for your own edification, have you ever attempted to acquire what would pass as proof that these communications are going on? Any sort of piece of contemporary information or anything that would set you on the trail of knowing this for sure?
