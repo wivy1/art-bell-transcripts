@@ -986,7 +986,7 @@ Yes, Ken.
 I love your show. It's better than watching TV.
 
 [01:49:41] Art Bell:  
-The ultimate compliment. All right, my friend. Thank you. I think it will be. If you want the newsletter, Art Bell After Dark, you can get it by calling one eight hundred nine one seven four two seven eight. And you know that's fact. Things that are that are published in the newsletter are things that come generally from the web page, and the reason for that is because the moment I get them, they go up on the web. publication obviously has a little bit of lag time, but of course then you get background you don't get otherwise. So to get the newsletter, it's one eight hundred nine one seven four two seven eight. East of the Rockies, you're on the air.
+The ultimate compliment. All right, my friend. Thank you. I think it will be. If you want the newsletter, Art Bell After Dark, you can get it by calling 1-800-917-4278. And you know that's fact. Things that are that are published in the newsletter are things that come generally from the web page, and the reason for that is because the moment I get them, they go up on the web. publication obviously has a little bit of lag time, but of course then you get background you don't get otherwise. So to get the newsletter, it's 1-800-917-4278. East of the Rockies, you're on the air.
 
 [01:50:31] Caller 10:  
 Hi. Yeah, I just wanted to bring up a question there on the you were talking about earlier, Madeleine Albright, and you know coming up with China and all. I just wanted to bring up there. I read several articles on that, and I don't think the United States would be in any position to start anything with China because
