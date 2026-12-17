@@ -617,7 +617,7 @@ After that first conversation that lasted maybe ten or fifteen minutes, he calle
 Sure.
 
 [01:25:37] Peter Davenport:  
-And I said, "What video?" And she said, "It was played on Texas television at about two o'clock in the morning. They built it up big, and I managed to get a copy of it off the television broadcast. And I said, Amy, what do I have to do to get a copy of that video?" She said, "Peter, I'll send it to you. She express mailed it to me, and I played it at the 1999 UFO symposium in Laughlin, Nevada.
+And I said, "What video?" And she said, "It was played on Texas television at about two o'clock in the morning. They built it up big, and I managed to get a copy of it off the television broadcast." And I said, "Amy, what do I have to do to get a copy of that video?" She said, "Peter, I'll send it to you." She express mailed it to me, and I played it at the 1999 UFO symposium in Laughlin, Nevada.
 
 [01:26:12] Art Bell:  
 Peter, what do we need to do to see the video?
