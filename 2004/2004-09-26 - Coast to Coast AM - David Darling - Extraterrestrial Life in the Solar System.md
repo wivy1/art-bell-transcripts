@@ -32,7 +32,7 @@ No TV, radio, no stove, no hot water, no lights, no refrigerator, washing machin
 Right. Well, because it's very humid, of course. With the fresh rain on the ground, that adds to it. It's already humid anyway in Florida. So yes, sir. Basically, we have big caskets when the power goes off because we depend everything in the house just about depends on power.
 
 [00:15:31] Caller 1 (Larry):  
-It's true. You start to feel like a fool when you start hitting light switches after the third day, and you start to think about all the shows and all the guests that you've had on, and you know, talk about sort of a doomsday scenario. And you start to look around a darkened home. There's some good parts. Everything is very quiet. There's no electromagnetic field, and you can pick up good radio stations, you know, AM far away. But other than that, there's nothing nice about it. It is hell, and you start to reflect on some of the guests that you've had that said, you know, we could be heading for that someday.
+It's true. You start to feel like a fool when you start hitting light switches after the third day, and you start to think about all the shows and all the guests that you've had on, and you know, talk about sort of a doomsday scenario. And you start to look around in a darkened home. There's some good parts. Everything is very quiet. There's no electromagnetic field, and you can pick up good radio stations, you know, AM far away. But other than that, there's nothing nice about it. It is hell, and you start to reflect on some of the guests that you've had that said, you know, we could be heading for that someday.
 
 [00:16:00] Art Bell:  
 Well, I too, sir. Thank you very much. I listened to my own guests on this subject, and I don't know. It was a few years ago. I one day I went and said, "Hun, I'm going to try something." I went out and threw off the master switch, came in the house, and I probably have more electronics than just about anybody you know, and so for me it was particularly dramatic. But I mean, even the things, the very basic things that he just mentioned. I mean, it's an eerie, strange, quiescent sort of-you know-stands the hair on the back of your neck up kind of feeling to go into a house like that. It's D E A D dead. West of the Rockies, you're on the air. Hi.
@@ -763,7 +763,7 @@ Okay.
 David, you are and have been an astronomer. Obviously, pretty impeccable credentials. For how long?
 
 [00:46:55] David Darling:  
-Well, I qualified in astronomy back in the 70s and did some research. And the past almost 30 years now, I've been actually writing on astronomy, so combining the two of freelance writer and working astronomy itself.
+Well, I qualified in astronomy back in the 70s and did some research. And for the past almost 30 years now, I've been actually writing on astronomy, so combining the two of freelance writer and working astronomy itself.
 
 [00:47:12] Art Bell:  
 When you say working astronomy, you mean behind a telescope, right?
@@ -805,7 +805,7 @@ On the one hand, and I do deal with people who explore, as I say, wider ideas on
 All right. A lot of times, I don't put much stock in the stock questions they send along, you know, to ask a guest. But these are really good ones tonight. I in the past, we've spent a lot of time looking for radio signals from other stars, and that's true. We have with SETI. Now, scientists are beginning to think there may be some better ways to search for signs of alien intelligence closer to home, here in the solar system, maybe even on Earth, and so the question written is: Are we about to come face to face with extraterrestrials on our own very doorstep?
 
 [00:49:44] David Darling:  
-Yeah, I think it's. I'm very positive about that. I think there's a very good chance somewhere within the solar system there is material evidence of other intelligence. You know, this is prime real estate for life, and any intelligence or you know civilization out there will have been watching us for a long period of time, be aware of what's happening here on the Earth, just as we're starting to discover other planets elsewhere.
+Yeah, I think it's. I'm very positive about that. I think there's a very good chance that somewhere within the solar system there is material evidence of other intelligence. You know, this is prime real estate for life, and any intelligence or you know civilization out there will have been watching us for a long period of time, be aware of what's happening here on the Earth, just as we're starting to discover other planets elsewhere.
 
 [00:50:11] Art Bell:  
 Well, that would mean though that they would have space travel and would have been either here or near, right? Because we've only been transmitting radio and television waves so long,
@@ -853,7 +853,7 @@ Yeah, within the planetary system around the sun. You know, which would obviousl
 All right. Well, we have been, except for some very recent excitement regarding the hydrogen frequency, which I'm still trying to find out about. There was a signal, they thought, but minus that and how that turns out-that's current news. We haven't heard anything from anybody else as of yet.
 
 [00:52:25] David Darling:  
-That's right. As far as the you know conventional SETI you know, looking for radio signals from other stars. It's been a long search. It's been going on since about 1960 now, so over 40 years, and there've been a few kind of promising signals. I guess the most exciting one was back in 1977. That was the so-called Wow signal, which was picked up by Ohio State, the Big Ear radio telescope. It was called, and that was kind of like a spike, you know, a localized frequency that, well, really is still unexplained. I mean, it could either be a natural radio source of which we don't understand, which is exciting in itself, or the other possibility is an artificial source outside the solar system, which is even more exciting. So either way, it's kind of neat.
+That's right. As far as the you know conventional SETI you know, looking for radio signals from other stars. It's been a long search. It's been going on since about 1960 now, so over 40 years, and there've been a few kind of promising signals. I guess the most exciting one was back in 1977. That was the so-called Wow signal, which was picked up by Ohio State, the Big Ear radio telescope, as it was called, and that was kind of like a spike, you know, a localized frequency that, well, really is still unexplained. I mean, it could either be a natural radio source of which we don't understand, which is exciting in itself, or the other possibility is an artificial source outside the solar system, which is even more exciting. So either way, it's kind of neat.
 
 [00:53:19] Art Bell:  
 Well, David, there's something to remember. We sent out a very, very, very short burst. We turned Arecibo from a receiver into a transmitter.
@@ -1045,7 +1045,7 @@ They... Well, you can never disprove a negative. You know, I mean, the thing is,
 Well, one thing I noted about the story, David, was that it broke. I mean, it was all the way back in February of two thousand and three, and then was just now reported, what, two, three weeks ago, right?
 
 [01:02:06] David Darling:  
-Yeah. Well, he was the reporter was picking through the data, and you know, it kind of noticed that there's been this repeat signal, and got excited about it and produced the story, without really consulting, you know, the scientists involved in the project.
+Yeah. Well, he was the reporter was picking through the data, and you know, it kind of noticed that there's been this repeat signal, and then got excited about it and produced the story, without really consulting, you know, the scientists involved in the project.
 
 [01:02:22] Art Bell:  
 So wait a minute now. The reporter noticed the reporter was going over the raw data and noticed the same signal repeating himself.
@@ -1081,7 +1081,7 @@ That's right. So you got to wait till the Earth kind of moved it back into posit
 Well, I wonder if they found it yet again, Doctor. Whether then would that be a time to begin jumping up and down?
 
 [01:03:33] David Darling:  
-Then they start to you know yeah then they start to get a little bit excited. I think one more time on that one that would really do.
+Then they start to you know yeah then they start to get a little bit excited. I think one more time on that one, that would really be good.
 
 [01:03:41] Art Bell:  
 You know anything of the nature of the signal that had been received at all. Why it was? I mean, was there something about the signal that was particularly interesting?
@@ -1294,7 +1294,7 @@ And that itself is baloney, and is dangerous thinking, and is delaying the remed
 It does seem as though some aspects of the environmental erosion, particularly at the north and south parts of the world, are accelerating, as though we've gone past a certain kind of a trip point or something, and there has been an acceleration. Because, man, I'll tell you, every week, Professor, I read more and more stories that are profoundly disturbing about what's falling apart and melting.
 
 [01:22:18] David Darling:  
-I am absolutely with you on that. It is, and it's incredible that not everybody is realizing. I personally think that most people are, and that they have other motivations for turning a blind eye to it, but it's happening. Absolutely, it's happening. Whether it's those or not is irrelevant. It's happening, you know, and we have to try and do something about it, or else we're destroying our habitat, basically, and the habitat of other species too.
+I am absolutely with you on that. It is, and it's incredible that not everybody is realizing this. I personally think that most people are, and that they have other motivations for turning a blind eye to it, but it's happening. Absolutely, it's happening. Whether it's those or not is irrelevant. It's happening, you know, and we have to try and do something about it, or else we're destroying our habitat, basically, and the habitat of other species too.
 
 [01:22:45] Art Bell:  
 You think then there might be some sort of intervention, and we might not be, but a couple of centuries from it at most, or even sooner.
@@ -1811,7 +1811,7 @@ That would kind of make it pleasant. But why should a person instead of suddenly
 I have wondered for a very long time if the what we call the metaphysical now, are the kind of thing we're talking about right now, and science will ever actually find a place where they meet.
 
 [02:05:55] David Darling:  
-Yeah, and I believe they will, but maybe we won't call it science, that we won't call it spirituality anymore. We will just call it knowledge, you know, because science is not really science these days. Science is kind of reducing things down to its nuts and bolts. It's a reductionist thing, and it misses the big picture, you know. Science cannot deal with issues like consciousness. It tends to try and analyze it in terms of little compartments in the brain, and it tries to you know take it to pieces, and it loses the big picture, you know.
+Yeah, and I believe they will, but maybe we won't call it science, or we won't call it spirituality anymore. We will just call it knowledge, you know, because science is not really science these days. Science is kind of reducing things down to its nuts and bolts. It's a reductionist thing, and it misses the big picture, you know. Science cannot deal with issues like consciousness. It tends to try and analyze it in terms of little compartments in the brain, and it tries to you know take it to pieces, and it loses the big picture, you know.
 
 [02:06:26] Art Bell:  
 Professor, you are aware there are some very serious experiments beginning to go on at places like Princeton and elsewhere with regard to consciousness.
@@ -2096,7 +2096,7 @@ Hi. Hi. Art.
 Yes.
 
 [02:25:35] Caller 14:  
-Oh, okay, great. I finally got through. A week ago, this night, I saw a craft way up in the well. Actually, I went my back porch just to look at the sky. It was clear and beautiful.
+Oh, okay, great. I finally got through. A week ago, this night, I saw a craft way up in the sky. Well, actually, I went my back porch just to look at the sky. It was clear and beautiful.
 
 [02:25:48] Art Bell:  
 Yes.
