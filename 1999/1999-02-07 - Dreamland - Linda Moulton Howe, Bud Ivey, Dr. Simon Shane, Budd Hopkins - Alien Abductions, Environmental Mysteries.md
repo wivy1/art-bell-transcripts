@@ -1021,4 +1021,4 @@ Okay, well, I appreciate that. We are doing our Intruders Foundation conference 
 Thank you, Budd. Good night. We'll do it again. Take care, my friend. That's Budd Hopkins, folks, at the top of his game. No question about it. I'm Art Bell, and for tonight. That's it. From an area near Dreamland, good night.
 
 [01:52:01] Art Bell:  
-This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not known. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
+This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not [mapped]. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
