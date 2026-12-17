@@ -361,7 +361,7 @@ Good night.
 [00:29:22] Art Bell:  
 Good night, my friend. All right, that's Kraig Kitchin, and I can't tell you folks over the period of time that all of this has been going on without dredging up those details. Kraig Kitchin has been by my side and has been a friend, and despite what a lot of you think, as I said a little while ago, never once, ever has anybody from that network told me what to say, or what topics to cover, or what not to cover. As a matter of fact, as I said to Kraig, if I were I in his position, I would be absolutely terrified on a nearly 24-hour basis, that any one of us might say something that would cause all kinds of problems. So it's kind of an interesting it's kind of interesting job to have to do to run a talk radio network, and that's what he does. It's a terrifying job, I think.
 
-[00:31:05] Ross Mitchell:  
+[00:31:05] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:31:41] Art Bell:  
@@ -739,7 +739,7 @@ I think there may be just a lag behind there. I think it probably is available a
 [01:07:20] Art Bell:  
 Yes. Well, okay then. Hold on, Brad. What I would like to do, let me instruct the audience now. Is I would like to do the same thing that we do when we do Ghost to Ghost AM. I would like those of you with really serious stories of the shadow world, ghost stories, stories of hauntings, stories of possession. Those of you, if you have a really do have a story, a serious story. Those of you in law enforcement, those of you not in law enforcement, but with serious stories, I would like you to go ahead and come on ahead and tell them, and then sort of get the opinion of one of the greatest experts we have on this sort of thing in this country, Brad Steiger. Sounds interesting, doesn't it? So that's what we're going to do next. A kind of a modified Ghost to Ghost AM, with my guest Brad Steiger. Actually, all over the world. Good evening, everybody. From the high desert, this is Coast to Coast AM, or is that Ghost to Ghost AM? Now we'll see. Phone lines are open.
 
-[01:09:20] Ross Mitchell:  
+[01:09:20] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:09:54] Art Bell:  
@@ -1069,7 +1069,7 @@ Goodbye.
 [01:27:14] Art Bell:  
 Brad, hold on, we'll be right back. We're telling ghost stories with an expert.
 
-[01:28:02] Ross Mitchell:  
+[01:28:02] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:28:38] Art Bell:  
@@ -2257,7 +2257,7 @@ It's kind of a spooky area there anyway.
 [02:43:19] Caller 16 (Mike):  
 Yeah, oh definitely. Well, I was just choosing to sit and thinking of getting high on a beautiful spring morning, and before I had really started my festivities, and I wasn't one to do hallucinogens or anything like that, and I hadn't really seen hallucinations or like that. As I was getting ready to get high, I just I started sobbing, realizing it's a beautiful day, and yet I'm totally miserable. And in my tears and in my cry, and I just remembered saying, I can't do this alone. And all of a sudden, my ears got plugged up, like when you're getting over a cold or something. So I'm trying to pop my ears and you know hear better. When I realize I can hear nothing but wind in the trees, but I can hear that perfectly clear. And then something happened. I don't know if it came in my ears or out of my ears or what, but I heard, Michael, I am here for you. And I was so incredibly ecstatic that I got thoroughly, thoroughly trashed, and went home and slept that off. And a little bit later on in the day, I had kind of forgotten about it, and I thought I would proceed to do what addicts do and change my mood again. And before I had the chance to do that, the sounds of the day, the people in the household, whatnot, faded away, and I heard the wind in the trees again clearly, and I remembered and just kind of what.
 
-[02:45:36] Ross Mitchell:  
+[02:45:36] Ross Mitchell (recording):  
 Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:46:11] Art Bell:  
