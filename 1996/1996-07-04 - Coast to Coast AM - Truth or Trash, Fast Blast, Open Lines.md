@@ -2101,31 +2101,31 @@ Really?
 The truth.
 
 [01:35:13] Art Bell:  
-Ah, and and so you got a you got a free TV a color TV from Mrs. Nat King Cole right for fixing a flat tire for
+Ah, and and so you got a you got a free TV, a color TV from Mrs. Nat King Cole, right? For fixing a flat tire?
 
 [01:35:22] Caller 61 (Ron):  
-Fixing the flat tire she wanted to give me $5 and we went through a big you know
+For fixing the flat tire. She wanted to give me $5, and we went through a big, you know...
 
 [01:35:26] Art Bell:  
-Yeah I understand Ron very cool story hold on we'll find out what the audience thinks pretty cool story could it be true Elvis used to give pink Cadillacs didn't he could be west of the Rockies Ron's a color TV story what do you think
+Yeah, I understand. Ron, very cool story. Hold on. We'll find out what the audience thinks. Pretty cool story. Could it be true? Elvis used to give pink Cadillacs, didn't he? Could be. West of the Rockies, Ron's a color TV story. What do you think?
 
 [01:35:46] Caller 62:  
-I think it's the truth
+I think it's the truth.
 
 [01:35:47] Art Bell:  
-You think it's the truth
+You think it's the truth?
 
 [01:35:49] Caller 62:  
-Yeah
+Yeah.
 
 [01:35:49] Art Bell:  
-You go for that one all right thank you he says it is the truth wild card line you're on the air Ron's story truth or trash
+You go for that one. All right, thank you. He says it is the truth. Wild card line, you're on the air. Ron's story, truth or trash?
 
 [01:35:56] Caller 63 (Brian):  
-This is Brian from Achille, Oklahoma. I say it is truth
+This is Brian from Achille, Oklahoma. I say it is truth.
 
 [01:35:59] Art Bell:  
-Truth you like that one, huh?
+Truth? You like that one, huh?
 
 [01:36:01] Caller 63 (Brian):  
 Yeah.
