@@ -95,10 +95,10 @@ Yeah.
 The alleged Siberian hole. Oh my God! Listen. You know, that sounds like a place to me, sir.
 
 [00:17:36] Caller 1 (Raymond):  
-Yeah, maybe I'm wrong. Maybe it does.
+Yeah, maybe I'm wrong. Maybe it doesn't.
 
 [00:17:38] Art Bell:  
-Sound like Grand Central Station, actually. Yep. So, with a lot of unhappy people waiting for trains or something, I don't know. It doesn't sound good. Sounds like a place.
+It sounds like Grand Central Station, actually. Yep. So, with a lot of unhappy people waiting for trains or something, I don't know. It doesn't sound good. Sounds like a place.
 
 [00:17:49] Caller 1 (Raymond):  
 Yeah, you may be right.
@@ -212,7 +212,7 @@ Oh my God!
 And walked away from that. I mean, and I mean, I've been in head-on collision accidents in cars, and one of my buddies, his girlfriend, she- I didn't know she was- you know, she-
 
 [00:27:08] Art Bell:  
-Wait a minute. Ghost is a- ghost is just a word. All right. I don't know that what you've got is a ghost. Maybe you've got a guardian angel. You've got some sort of something, perhaps watching over you in some way, and it may not be a ghost is just a word. I mean, there are millions of possibilities of entities that we are not aware of that are around us all the time, and so unless you specifically know, this is the spirit of a person who once was alive, and now is dead. Ghost might not be the right word.
+Wait a minute. Ghost is a- ghost is just a word. All right. I don't know that what you've got is a ghost. Maybe you've got a guardian angel. You've got some sort of something, perhaps watching over you in some way, and it may not be a ghost. A ghost is just a word. I mean, there are millions of possibilities of entities that we are not aware of that are around us all the time, and so unless you specifically know, this is the spirit of a person who once was alive, and now is dead. Ghost might not be the right word.
 
 [00:27:45] Caller 4:  
 Yeah, because when I was seven, I got set on fire.
@@ -479,7 +479,7 @@ Hi. I was wondering if you had ever heard about a piece of technology that the F
 Oh, they've got a lot of technology. What's the one you're talking about?
 
 [00:35:15] Caller 8:  
-It's a like a microchip they put on the vocal folds that is able to broadcast move into the vocal folds. But what happens is when somebody is thinking, they think in terms of words.
+It's a like a microchip they put on the vocal folds that is able to broadcast the movements of the vocal folds. But what happens is when somebody is thinking, they think in terms of words.
 
 [00:35:32] Art Bell:  
 Yes.
@@ -715,7 +715,7 @@ Is an amateur astronomer, and he had been in contact with Arthur C. Clarke, and 
 All right. Well, now I'm looking at the face, and I'm about to tell the audience how to go see the face. When you first see the face, you go, "Holy crap, it's that strong!" But what you have done here, I want to ask you about this. As I launch people towards seeing this, obviously there is not this natural color on Mars. I mean, when we look at this face that I'm about to tell people how to get to, you know, it's got pigment to it. It's got yeah.
 
 [00:48:24] Michael C. Luckman:  
-We've put the pigmentation in not to change any of the contouring at all, but simply to so that people could see exactly, you know, just purposes of making a little bit more dramatic. The black and white image, and all right.
+We've put the pigmentation in not to change any of the contouring at all, but simply to so that people could see exactly, you know, just for purposes of making it a little bit more dramatic. The black and white image, and all right.
 
 [00:48:39] Art Bell:  
 And now, what I want to ask you is the following: Other than the pigmentation which you've added, is there any other alteration in this photograph whatsoever?
@@ -736,7 +736,7 @@ Other than the addition of the pigmentation,
 That's correct.
 
 [00:48:58] Art Bell:  
-All right. This is astounding, folks. And the way to see it is to go to my website, `artbell.com`. When you do that, you see. Let me follow the path myself. Go to program tonight's guest info. All right. You'll see the name Michael C. Luckman there, and you'll see website `cosmicmajority.com`. Just click on that link, `cosmicmajority.com`. Then click on either one. Either you've got a choice, HTML, I think, or the Flash version. Just hit HTML. It's probably easier. Go to the O in com. It's Red Planet. You know, it says `cosmicmajority.com`. Click on the planet, the Red Planet in the middle. Go all the way to the bottom, and on the left hand side, it'll say the new face on Mars. Click on that. Go down, and there it will be in front of your eyes. And you go, oh my God, this doesn't just look like a face, Michael.
+All right. This is astounding, folks. And the way to see it is to go to my website, `artbell.com`. When you do that, let me see. Let me follow the path myself. Go to program tonight's guest info. All right. You'll see the name Michael C. Luckman there, and you'll see website `cosmicmajority.com`. Just click on that link, `cosmicmajority.com`. Then click on either one. Either you've got a choice, HTML, I think, or the Flash version. Just hit HTML. It's probably easier. Go to the O in com. It's Red Planet. You know, it says `cosmicmajority.com`. Click on the planet, the Red Planet in the middle. Go all the way to the bottom, and on the left hand side, it'll say the new face on Mars. Click on that. Go down, and there it will be in front of your eyes. And you go, oh my God, this doesn't just look like a face, Michael.
 
 [00:49:55] Michael C. Luckman:  
 Looks like your next door neighbor, right?
@@ -883,7 +883,7 @@ Yeah, well, they come up and they wind all over the planet. It seems,
 And this face that I'm looking at here. Well, my God, it's
 
 [00:57:51] Michael C. Luckman:  
-You know very you know we held a news conference in New York on this face, and the New York Post, for example, did run a almost a page on it, and they had a giant picture of it, and it did get picked up here around on some television, etc. But considering the import of what it is, this is why we decided to you know put together this videotape, which is getting great currency now. And if I may, I would just like to mention that people can go to `www.shopterra.com`, S-H-O-P-T-E-R-R-A dot com both to see the box art and the picture, as well as to you know order this tape, which has not only face on Mars but also pictures of the tunnels and all kinds of other things, including possibly what Arthur C. Clarke and others, Tom Van Flandern, myself feel might be some form of vegetation or even giant trees.
+You know very you know we held a news conference in New York on this face, and the New York Post, for example, did run a almost a page on it, and they had a giant picture of it, and it did get picked up here around on some television, etc. But considering the import of what it is, this is why we decided to you know put together this videotape, which is getting great currency now. And if I may, I would just like to mention that people can go to `www.shopterra.com`, S-H-O-P-T-E-R-R-A dot com both to see the box art and the picture, as well as to you know order this tape, which has not only face on Mars but also pictures of the tunnels and all kinds of other things, including possibly what Arthur C. Clarke and others, Tom Van Flandern and myself feel might be some form of vegetation or even giant trees.
 
 [00:58:52] Art Bell:  
 Yeah, we're going to get to that. Well, Arthur C. Clarke recently made a statement about large life on Mars.
@@ -1243,7 +1243,7 @@ Hopefully.
 There are many in the UFO community, Michael, that believe there are good guys and bad guys among the Heinz 57 aliens that are out there.
 
 [01:22:44] Michael C. Luckman:  
-Well, I do. I don't know about the variety, the number. You know, I don't know about that, but I do think that the majority of the beings out there are positive. But I also think there could be some absolutely vicious ones out there. You know, but on the other hand, I think that you know, looking at the overall situation that we find ourselves in, that it would make sense for us to you know attempt a contact as opposed to just not.
+Well, I do. I don't know about the variety, the number. You know, I don't know about that, but I do think that the majority of the beings out there are positive. But I also think there could be some absolutely vicious ones out there. You know, but on the other hand, I think that you know, looking at the overall situation that we find ourselves in, that it would make sense for us to you know attempt a contact as opposed to just not doing that.
 
 [01:23:11] Art Bell:  
 Maybe, maybe, Michael. But I mean, how do we look through the keyhole before we open the door?
@@ -1257,7 +1257,7 @@ Well, yeah, carefully is right. Hold on. We're at the top of the hour. I'm Art B
 [01:25:47] Art Bell:  
 Anybody who interprets my remark as a couple fast blasters did to mean that I agree with Ted Turner is out of your mind. I think that his statement is pure delunacy. The reason the World Trade Center got hit is because there are a lot of people living out there in abject poverty who don't have any hope for a better life. I don't know why they did it. They did it because of a clash of belief systems, and in their belief system, we're all a bunch of barbarians who have to die so that their belief system can spread, and so I don't agree with this at all. If you've got that impression, you're wrong.
 
-Anyway, we've got with us Michael C. Luckman. We're talking about a new face on Mars, and yes, this is one you've got to see. Other fast blasters are saying, "Lead me to it." I missed what you said. All right, last time I'm going to do this because you really do have to see this. So go to my website, `ArtBell.com`. Click on Program, or hold your cursor over Program. Just simply click on tonight's guest info. All right, Wednesday night, Thursday morning, Michael C. Luckman's name will appear. Click on his website. You get that, Cosmic Majority, like Moral Majority, and then click on either one of the choices, and then click on the red planet. When you do, go all the way to the bottom. Read what's there if you wish. Go all the way to the bottom, and on the left, at the very bottom, it'll say the new face on Mars. Click on that and go down, and there will be the face. Now, there's absolutely no doubt about it. Though the pigmentation has been added for effect, otherwise the photo is unretouched, and this is a human face. To me, it's a man's human face, human man's face. Very well, a very very well defined. Now, could this be the product of the hundred monkey syndrome? You know, look, zillions of strips dumped on us from NASA. Yeah, maybe. Could it be? It is indeed a human face. Could be. And then one more thing: a lot of people who are seeing this are seeing a second face. Lots and lots of fast blasters saying there is a second face there. And I'm not exactly sure that I've seen it yet. I'm looking. It's hard harder to see because you've got to ignore the pigmentation, what I should do is get this GIF and take the pigmentation out, and then look and see if the second face hits me hard, as it has some, and in quite a few fast blasting, there is a second face there. We'll talk about that in a moment. At any rate, whatever you do, you do really have to get over and see this. It may have very, very, very significant meaning.
+Anyway, we've got with us Michael C. Luckman. We're talking about a new face on Mars, and yes, this is one you've got to see. Other fast blasters are saying, "Lead me to it." I missed what you said. All right, last time I'm going to do this because you really do have to see this. So go to my website, `ArtBell.com`. Click on Program, or hold your cursor over Program. Just simply click on tonight's guest info. All right, Wednesday night, Thursday morning, Michael C. Luckman's name will appear. Click on his website. You get that, Cosmic Majority, like Moral Majority, and then click on either one of the choices, and then click on the red planet. When you do, go all the way to the bottom. Read what's there if you wish. Go all the way to the bottom, and on the left, at the very bottom, it'll say the new face on Mars. Click on that and go down, and there will be the face. Now, there's absolutely no doubt about it. Though the pigmentation has been added for effect, otherwise the photo is unretouched, and this is a human face. To me, it's a man's human face, human man's face. Very well, a very very well defined. Now, could this be the product of the hundred monkey syndrome? You know, look, zillions of strips dumped on us from NASA. Yeah, maybe. Could it be? It is indeed a human face. Could be. And then one more thing: a lot of people who are seeing this are seeing a second face. Lots and lots of fast blasters saying there is a second face there. And I'm not exactly sure that I've seen it yet. I'm looking. It's hard harder to see because you've got to ignore the pigmentation, what I should do is get this GIF and take the pigmentation out, and then look and see if the second face hits me hard, as it has some, and in quite a few Fast Blasts saying there is a second face there. We'll talk about that in a moment. At any rate, whatever you do, you do really have to get over and see this. It may have very, very, very significant meaning.
 
 [01:29:18] Art Bell:  
 Once again, here is Michael C. Luckman. Michael, I'm curious, why do they compare you, or does anybody compare you, or do you compare yourself to the character in Conspiracy Theory?
