@@ -1358,10 +1358,10 @@ Linda Godfrey 99 at `gmail.com`, or you can just go to `lindagodfrey.com`.
 All right.
 
 [02:11:13] Caller 11 (James):  
-Anyways, Bell Gab Roswell's
+Anyways, BellGab Roswells, Art.
 
 [02:11:16] Art Bell:  
-Art. Okay, thank you, Yo Bell Gab. Okay, let's go here to I think Kentucky on the phone. You're on the air,
+Okay, thank you. Yo, BellGab. Okay, let's go here to I think Kentucky on the phone. You're on the air,
 
 [02:11:26] Caller 12 (AR):  
 Mr. Bell.
