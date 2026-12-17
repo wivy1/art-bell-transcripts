@@ -79,7 +79,7 @@ There is that as well. There is that. All right, buddy. Thanks a million. I'm so
 I still think America is a beautiful country, and I still think Americans are the best friends Canada ever has. And I'm happy that we're friends.
 
 [00:29:12] Art Bell:  
-Take care. I'm happy we're friends too, or that you're friends, I guess, from over here, I've got to take that perspective. Let's go to oh, in Las Vegas. In Las Vegas is Richard. Hello, Richard.
+Take care. I'm happy we're friends too. Or that you're friends. I guess from over here, I've got to take that perspective, eh? Let's go to oh, in Las Vegas. In Las Vegas is Richard. Hello, Richard.
 
 [00:29:24] Caller 2 (Richard):  
 Hi, Art. It's good to hear your voice. I'm sorry you and your family going through this after all you've been through. But I have a couple points. Number one, I don't trust any mail people here in Las Vegas. I've lost a lot of things and a lot of people here in Las Vegas know you, which was just brought up, and I think that's you know that's a sad, sad state of affairs. But the other thing that really irks me is I don't understand if they say that they sent you the wrong information, the wrong form. That has to mean that they already got your stuff.
@@ -1190,4 +1190,4 @@ It is indeed, Doctor. We are out of time. Oh, what's that? We've just gone throu
 Thank you, Art. I really appreciate you. You're a wonderful fellow, and you're a great man. Take care.
 
 [02:38:12] Art Bell:  
-Thank you, and good night, Doctor. All right. Well, that's it. This-not the desert, but this part of Southeast Asia. Quite the opposite, as a matter of fact. Any of you have the opportunity to review what I have on the website `coasttocoastam.com`, I'd appreciate it. If you can jot off a note to the president after you've read it, I'd appreciate that. And I'll see you. I believe we're set up for a show on the 26th or so from Southeast Asia. Good night.
+Thank you, and good night, Doctor. All right. Well, that's it from this, not the desert, but this part of Southeast Asia. Quite the opposite, as a matter of fact. Any of you have the opportunity to review what I have on the website `coasttocoastam.com`, I'd appreciate it. If you can jot off a note to the president after you've read it, I'd appreciate that. And I'll see you. I believe we're set up for a show on the 26th or so from Southeast Asia. Good night.
