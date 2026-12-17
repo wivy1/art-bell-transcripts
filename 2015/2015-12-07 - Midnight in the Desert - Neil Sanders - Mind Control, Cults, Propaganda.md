@@ -84,7 +84,7 @@ Well, you know,
 But you never know. I mean, with the past lives-
 
 [00:14:32] Neil Sanders:  
-Come see me, Art. You know, We can sort something out.
+Come see me, Art. You know, we can sort something out.
 
 [00:14:34] Art Bell:  
 Yeah, yeah, yeah. Maybe we sort something out. Right. It's morning there, right, Neil?
@@ -580,7 +580,7 @@ The problem is that basically you're so embedded in something that any outside i
 Do you think this is out in left field that there is any subliminal messages going on in the ISIS propaganda?
 
 [01:02:35] Neil Sanders:  
-No, not really, because I don't think there's any need to do that. Because again, it it's based on more sort of tried and tested methods of disaffected people being sold an ideology, being sold a way out of their dismal lives, for want of a better expression. So I don't think there's any need for subliminals. Interestingly, Harvard has proved that subliminals do work, mostly if they're negative. There was a there was an experiment where people were told to complete a computer program, and unbeknownst to them, subliminal words were flashed up. Some were positive, like joyous, happy, handsome. Some were negative, like decrepit, old, diseased, that sort of thing. And it was discovered that if you flashed up the negative subliminals, the people found it incredibly difficult to actually get motivated and complete their task.
+No, not really, because I don't think there's any need to do that. Because again, it it's based on more sort of tried and tested methods of disaffected people being sold an ideology, being sold a way out of their dismal lives, for want of a better expression. So I don't think there's any need for subliminals. Interestingly, Harvard has proved that subliminals do work, mostly if they're negative. There was an experiment where people were told to complete a computer program, and unbeknownst to them, subliminal words were flashed up. Some were positive, like joyous, happy, handsome. Some were negative, like decrepit, old, diseased, that sort of thing. And it was discovered that if you flashed up the negative subliminals, the people found it incredibly difficult to actually get motivated and complete their task.
 
 [01:03:33] Art Bell:  
 As yes, as I listen to you, I detect. I don't want to say a sympathy for ISIS. I think what I want to say is
@@ -865,7 +865,7 @@ Uprising,
 Right.
 
 [01:34:45] Neil Sanders:  
-What actually happened was nothing of the sort. It basically, some people wandered into there. Everybody of any importance had already left. They got lost, and some of the servants actually helped them out of there. But a few years later, as part of Russian propaganda, they staged a theatrical re recreation of this event, and it was filmed by a gentleman called Sergei Eisenstein, and then this was published in a film called " Ten Days That Changed the World." Now, bizarrely, if you go to certain history books, not all history books, but they will show pictures, stills from the film, and proclaim them to be photos of the incident that never took place.
+What actually happened was nothing of the sort. It basically, some people wandered into there. Everybody of any importance had already left. They got lost, and some of the servants actually helped them out of there. But a few years later, as part of Russian propaganda, they staged a theatrical recreation of this event, and it was filmed by a gentleman called Sergei Eisenstein, and then this was published in a film called " Ten Days That Changed the World." Now, bizarrely, if you go to certain history books, not all history books, but they will show pictures, stills from the film, and proclaim them to be photos of the incident that never took place.
 
 [01:35:23] Art Bell:  
 Oh.
@@ -1201,7 +1201,7 @@ Well, I think that there are you know the media makes money, and I think that. W
 When you say unity sports, explain yourself. What do you mean by unity sports?
 
 [02:04:11] Caller 3 (Mark):  
-If you've ever gone to see Cirque du Soleil, one of the one of their incredible acts, there was a show called Quidam, and the ending was this. It's called the Banquet or Banquine, and so you have these big, huge guys, right? Who are the base of these pyramids, and they launch the little guys into the air.
+If you've ever gone to see Cirque du Soleil, one of their incredible acts, there was a show called Quidam, and the ending was this. It's called the Banquet or Banquine, and so you have these big, huge guys, right? Who are the base of these pyramids, and they launch the little guys into the air.
 
 [02:04:36] Art Bell:  
 Real quick- real quick. Unity sports. Real quick, 15 seconds. We've got a break coming. What does it mean? Nobody wins? It just - you play?
@@ -1226,7 +1226,7 @@ According to a retired NASA climate scientist, instead of just watching for risi
 Footage of a bizarre creature in a British cemetery has emerged. According to the Express, the footage, which was captured around ten years ago, claims to have spotted the humanoid-looking creature years after filming. In the video, the camera pans slowly around the cemetery. Upon slower replay, it reveals a large-headed, grayish-brown creature with large eye sockets and very long, thin arms. It peeks out from behind a headstone and then hides. What are we seeing here? Could it be a puppet? Someone in costume, or perhaps a cemetery haunting cryptid? Take a look for yourself over on Express.co.uk. This has been Amy Martin with Dark Matter Network News.
 
 [02:07:51] Art Bell:  
-Rob from Ottawa through the Wormhole says, " Art, the sound quality of this show is amazing. Love it." I beam when I see things like that. We're trying to bring you the next level in audio sound quality, both with the guests, with callers on the phones, all the way around. We're trying to bring you the next level of audio, and I think we're doing it. And then Mars Tracks says, " Oh, by the way, that pass by Aaron Rodgers was a Hail Mary, about as anti-Muslim as you can get in sports." And with that, back we go to my guest Neil Sanders, and we're talking about mind control. So, if you have a comment, feel free to join us. Neil, You've done a great job here. Here is Estus for you on Skype? Hello,
+Rob from Ottawa through the Wormhole says, " Art, the sound quality of this show is amazing. Love it." I beam when I see things like that. We're trying to bring you the next level in audio sound quality, both with the guests, with callers on the phones, all the way around. We're trying to bring you the next level of audio, and I think we're doing it. And then Mars Tracks says, " Oh, by the way, that pass by Aaron Rodgers was a Hail Mary, about as anti-Muslim as you can get in sports." And with that, back we go to my guest Neil Sanders, and we're talking about mind control. So, if you have a comment, feel free to join us. Neil, you've done a great job here. Here is Estus for you on Skype? Hello,
 
 [02:08:45] Caller 4 (Estus):  
 Hello, guys. Can you hear me?
@@ -1244,7 +1244,7 @@ Let him answer that one first. Go ahead.
 Yeah, I would hope so. I'm a big fan of action films and violent horrors and such like that. I yeah absolutely. You can just take it as entertainment and avoid the message. I mean, it's like an advertisement. You don't go out and buy every single product, particularly if you've seen through the advertisement. You know, if you sort of know that actually those Air Jordans aren't going to make me a better basketball player, and they're probably not going to make me any more successful with the ladies, then there's no point buying them. So in that sense, yeah, absolutely, you can watch them.
 
 [02:10:11] Caller 4 (Estus):  
-All right, fair enough. And my second question is, with that point you made about the show Narcos, how people can see that depiction of Pablo Escobar, and then they may cling to that. I find that in the internet age, certainly historical inaccuracies and stuff may come up in shows and movies, but they'll be divided, and that information can be spread online. Whether that's like the trivia page of IMDb, where they say, " Oh, this was historic, but inaccurate," or in the movie review or something. And I wonder, in the internet age, would it become that much more difficult to influence people's perceptions of those events, given how much more agency and access to information they have?
+All right, fair enough. And my second question is, with that point you made about the show Narcos, how people can see that depiction of Pablo Escobar, and then they may cling to that. I find that in the internet age, certainly historical inaccuracies and stuff may come up in shows and movies, but they'll be derided, and that information can be spread online. Whether that's like the trivia page of IMDb, where they say, " Oh, this was historically inaccurate," or in the movie review or something. And I wonder, in the internet age, would it become that much more difficult to influence people's perceptions of those events, given how much more agency and access to information they have?
 
 [02:10:50] Neil Sanders:  
 Well, I mean, this is an interesting thing about it, as you put it, the internet age, because obviously there is a lot of information out there. But because there's a lot of information, it doesn't necessarily mean that people are any better at deciphering it. What I've certainly seen with the internet is obviously you can go and find the truth behind it and the more complicated backstory to it. But also, what I've seen, particularly with the sort of advent of social media, is a rush to judgment. Is where people have got to solve this incident or have their opinion out as quickly as possible, and then people tend to start making statements and aligning themselves to positions where it's very, very difficult to sort of back out of it. So it's a strange one, really. But you've also got the sort of Mockingbird type stuff whereby the source of the information can seem like to be you know credible, but in actual fact it would be disinformation or something like that. So, the thing about the internet is it's increased a lot of things and it's decreased a lot of things. To be quite honest, the internet is just. There's no fact that's on the internet that you couldn't find in a book somewhere. It's just the ease with which you can access that information. But because of that, you can access lots and lots. So it's a bit of a double edged sword, to be quite honest. As you say, you can certainly find information, but that doesn't necessarily mean that people will be motivated to do that.
