@@ -135,7 +135,7 @@ I would have been doing something very important, absolutely, because you know t
 All right, all right, Rosalie, hold on. We've got plenty of time. We're at the bottom of the hour, and we will be back. Does anybody detect unreality here? This is the real thing. You know what? When you're hearing it, listen carefully. We'll be right back.
 
 [00:21:19] Art Bell:  
-Good morning, everybody. I'm Art Bell, and my guest is Rosalie Osias. And we are frantically searching for a place on the web right now, the World Wide Web, where we can get a photograph of Rosalie and get a link to it on our site. So we are frantically working on that. If anybody out there can help us, she's been associated with Nexus Lexis, and if you can find a link to a photograph of Rosalie, it's worth getting it up there. This woman is a knockout, and she knows how to use it. And she'll be right back.
+Good morning, everybody. I'm Art Bell, and my guest is Rosalie Osias. And we are frantically searching for a place on the web right now, the World Wide Web, where we can get a photograph of Rosalie and get a link to it on our site. So we are frantically working on that. If anybody out there can help us, she's been associated with Nexis Lexis, and if you can find a link to a photograph of Rosalie, it's worth getting it up there. This woman is a knockout, and she knows how to use it. And she'll be right back.
 
 [00:22:24] Art Bell:  
 All right, back now to Rosalie Osias. Rosalie, I have the first blistering fax in already, which says, "Art, I'll bet this woman has never been raped, or she wouldn't have such a perspective." Now, how do you address that? Comes from a guy, by the way, Dave in San Francisco.
@@ -262,10 +262,10 @@ So, so then their motivation in trying to change the whole way the workplace is 
 I think it's become a personal agenda because it's not run by the people that started it. It really isn't. It's become convoluted, and I wish women would wake up. You know, they're promoting this gender blind society within the corporate environment, and it's absolutely nonsense. And it goes to such an extreme that it can only bring women to failure. And women have to wake up and open their eyes and look around and see that nothing has happened. It's only gotten worse. And I don't know why women are fighting me so much, except that perhaps you know it's very hard to wake up and say, you know, something. I've just spent the last 20 years doing something that was totally wrong, and I don't want to wake up and I don't want to come to terms with it, and I don't want to change now because 20 years ago I changed and I did what I was supposed to, and now this woman is telling me I have to change again.
 
 [00:41:50] Art Bell:  
-I hear you. All right, Rosalie, you've got plenty of minutes to rest, grab some coffee, whatever you want to do, and we'll come back and do a little recap at the top of the hour, and then we're going to open the phone lines, and this going to be a lot of fun. I can tell it's going to be fun. All right, stay right where you are. Rosalie Osias, and we're going to see what we can do. If anybody has a photograph, modem it to me right away, and we'll get it up on the web.
+I hear you. All right, Rosalie, you've got plenty of minutes to rest, grab some coffee, whatever you want to do, and we'll come back and do a little recap at the top of the hour, and then we're going to open the phone lines, and this is going to be a lot of fun. I can tell it's going to be fun. All right, stay right where you are. Rosalie Osias, and we're going to see what we can do. If anybody has a photograph, modem it to me right away, and we'll get it up on the web.
 
 [00:43:39] Art Bell:  
-Well, good morning. Buckle in, everybody, because you're about to hear a different point of view. As you know, I specialize in different points of view. Gets me in trouble all the time. This is really different. My guest is Rosalie Osias. And by the way, anybody who's got a nice photograph of Rosalie Osias, please send it to me by email right now at `artbell@aol.com`. In the meantime, I have just scanned not a very good rendition sent to me by fax of Rosalie, and that's on the way to my webmaster, Keith Rowland. He will probably have it up there within the next half hour. But if anybody else has a photograph, and this is a worthy photograph to see, trust me, send it along, and we'll get that up. She'll be back in a moment. She has a different outlook on things than you might hear conventionally anywhere else right now. And the thing about Rosalie is, she's right. Anyway, back to her in a moment, and I'll catch you up. L.A., San Francisco joining at this hour.
+Well, good morning. Buckle in, everybody, because you're about to hear a different point of view. As you know, I specialize in different points of view. It gets me in trouble all the time. This is really different. My guest is Rosalie Osias. And by the way, anybody who's got a nice photograph of Rosalie Osias, please send it to me by email right now at `artbell@aol.com`. In the meantime, I have just scanned not a very good rendition sent to me by fax of Rosalie, and that's on the way to my webmaster, Keith Rowland. He will probably have it up there within the next half hour. But if anybody else has a photograph, and this is a worthy photograph to see, trust me, send it along, and we'll get that up. She'll be back in a moment. She has a different outlook on things than you might hear conventionally anywhere else right now. And the thing about Rosalie is, she's right. Anyway, back to her in a moment, and I'll catch you up. L.A., San Francisco joining at this hour.
 
 [00:45:49] Art Bell:  
 As you know, the U.S. Supreme Court, nine to zero, said that the sexual harassment case against the president may proceed, and that's pretty big news today. Just behind the tornadoes in Texas, and so we've got Rosalie Osias with us, and she has a very, very different way of looking at things, and she is suggesting that instead of the feminist position prevalent today in the workplace of well, of suppression of a woman's natural sexuality, that women are losing one of the most powerful tools they have: their sexuality, a little thigh, a little cleavage, and why? As I joked earlier, you get a thigh in the door. Now, look, she's an attorney, and make no mistake about it. She said it at the end of the day: you've got to be able to do your job. And she represents now about 40 banks, but she did it by getting a thigh in the door. You know, I mean, she just admits that by getting a thigh in the door. So, she has a very, very, very different view of things, and we were joking earlier, and I asked her, look, if you'd been in position of a young lady that was about to go up to see the president, what would you have done? And she essentially said, "Well, I would have gone in. I definitely would have gone up there, and I would have probably gone from a GS-4 to Secretary of State, maybe, or something like that." Anyway, you get the idea. Here she is once again, Rosalie.
@@ -349,10 +349,10 @@ I've been in the workplace for 12 years as a salesman, and I kind of agree with 
 All right, all right, all right. That's a good question, and I think when I made my rather caustic comment about the women's movement, very caustic, in fact. That's sort of what I was saying. That it has turned into, or from, an organization that really had a good beginning into an organization of women who are, frankly, not particularly good looking, and want the rest of the workplace and the rest of their gender reduced to the same playing field.
 
 [00:55:03] Caller 1 (Chris):  
-You know what? That's what another national talk show host said. I heard him say for the first time about a year ago, and I thought, "Oh boy, you've lost it." And actually, there's a little bit of truth.
+You know what? That's what another national talk show host said. I heard him say it for the first time about a year ago, and I thought, "Oh boy, you've lost it." And actually, there's a little bit of truth in it.
 
 [00:55:13] Art Bell:  
-Well, he may have lost. He may not still have his job. You know, no, he does.
+Well, he may have lost it. He may not still have his job. You know, no, he does.
 
 [00:55:16] Caller 1 (Chris):  
 He's the number one. I'm sure you know who I'm talking about.
@@ -370,7 +370,7 @@ You know, everything we're saying is not politically correct, but as you listen 
 In most cases, the only thing I don't like what I hear is that she keeps- she's got the same general idea that the other feminists do that all women are victims and all men are bad, and I don't agree with that.
 
 [00:55:55] Art Bell:  
-Well, no, wait a minute. I don't know. She said that. No, but all men are bad.
+Well, no, wait a minute. I don't know if she said that. No, but all men are bad.
 
 [00:55:59] Rosalie Osias:  
 Well, I didn't say men are bad at all. As a matter of fact, I adore men, and really, it's men who make me feel like a sexy woman, and I love men for making me feel that way, and I couldn't see a world without men. So no, I don't hate men, but I do think that the majority of women are on the lower economic rung. There is no doubt about that. That men control the world; they control the major corporations, the banks, countries. I mean, let's face it-that's the reality.
@@ -589,7 +589,7 @@ Well, you know something. You might have something. I may just expand into that 
 I understand. First-time caller line. You're on the air with Rosalie Osias.
 
 [01:15:09] Caller 4:  
-Hi. Hi. Hey, doing?
+Hi. Hi. How you doing?
 
 [01:15:10] Art Bell:  
 Oh well, I'm doing quite well. Turn your radio off. That's the first thing. Okay.
@@ -1348,7 +1348,7 @@ No.
 What kind of business, by the way, are you in?
 
 [01:58:43] Caller 12 (Catherine):  
-Advertising and public relations. And I mean, you know, more power to if you want to advertise yourself that way. But I'm telling you, you would be laughed out of this particular community. It wouldn't work here. So that's what I'm trying to figure out. Is this like-
+Advertising and public relations. And I mean, you know, more power to you if you want to advertise yourself that way. But I'm telling you, you would be laughed out of this particular community. It wouldn't work here. So that's what I'm trying to figure out. Is this like-
 
 [01:58:57] Art Bell:  
 Oh, advertising though is the very heart of the good old boy world, isn't it, Rosalie?
@@ -1690,7 +1690,7 @@ Let me tell you something.
 I have ever worked, it's been an open-door policy-
 
 [02:15:01] Art Bell:  
-Has it? Let me tell you both something that's true. Listen, me, Fressat, both of you, because it's true with men too. When I was younger, I was very talented in radio, very talented. I had wonderful ideas that absolutely would have made a number one show and would have worked. But you know, I was a nobody. Nobody listened to me. Only after I achieved some degree of success did the professional ears begin to listen. So you've got to achieve a certain position before people even begin to listen. That's true, even in the man's world.
+Has it? Let me tell you both something that's true. Listen to me for a sec, both of you, because it's true with men too. When I was younger, I was very talented in radio, very talented. I had wonderful ideas that absolutely would have made a number one show and would have worked. But you know, I was a nobody. Nobody listened to me. Only after I achieved some degree of success did the professional ears begin to listen. So you've got to achieve a certain position before people even begin to listen. That's true, even in the man's world.
 
 [02:15:34] Rosalie Osias:  
 Well, in a man's world, that's correct. You do have to achieve something in order to have some credibility and be heard. But as a woman, it doesn't matter how much you achieve.
@@ -2008,7 +2008,7 @@ Absolutely, and I'm glad you react that way to me.
 And I don't apologize for it either.
 
 [02:32:55] Rosalie Osias:  
-And why should you? And we've been on the phone for five hours, so obviously also know I can walk and talk and breathe at the same time.
+And why should you? And we've been on the phone for five hours, so obviously you also know I can walk and talk and breathe at the same time.
 
 [02:33:03] Art Bell:  
 Ah, and I bet you can. I bet you can breathe. All right, caller, you're back on the line.
