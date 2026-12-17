@@ -2500,7 +2500,7 @@ That's right. They'd go absolutely berserk. So I don't know that I'm surprised t
 Tell me, how intuitive are you? Actually, all you've got to do is listen carefully. That's all. I'm Art Bell, and we'll get back to open lines in one moment.
 
 [02:57:15] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:58:13] Art Bell:  
 I have intentionally altered my hours this week, my days actually, so that I might be with you tonight. So I will be here live tonight. I want to remind you of that. As a matter of fact, it's an important show. Richard Hoagland will be here in the first hour, followed by Major Ed Dames in the second hour, but it will be a very important program, and so in more ways than one, you don't want to miss tomorrow night. Sort of mark it off on a calendar or something. West of the Rockies, you're on the air. Good morning.
