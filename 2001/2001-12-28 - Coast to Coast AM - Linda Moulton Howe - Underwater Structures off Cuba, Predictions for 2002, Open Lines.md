@@ -155,13 +155,13 @@ We need. We have very hard time to get financing and to provide equipment and kn
 Now, for anybody listening who may be interested or know someone who might be in communicating with ADC about shares or partnership in this very interesting deep underwater research of the megalithic structures off the western tip of Cuba, Paulina Zelitsky and Paul Weinzweig have provided this address and fax number for communication. You can also read this at `EarthFiles.com`. My top headline story that includes also a map and the photograph of Paulina sitting at her computer with the pyramidal object. And tomorrow, perhaps, Art. If all goes well, I'd hope for tonight. But I may have some other images that I will be posting with this story that I might be getting that the scientists at the museum in Cuba have been examining.
 
 [00:16:29] Art Bell:  
-What is so exciting. Yeah, it's like a Mars lunar rover. What she's talking about to go down to this city-
+Well, this is so exciting. Yeah, it's like a Mars lunar rover. What she's talking about to go down to this city-
 
 [00:16:37] Linda Moulton Howe:  
-That's exactly right. That's what went into my mind when I said this is exciting because the idea that they could be able to be rolling around among the structures that you can see in the side scan sonar image that I've got right now will be really something. And because they are trying to do this now themselves, because of all of the legal complexities that they have run into in trying to put together all of the, they tried originally exclusive deals with some companies, and there's legal problems between Cuba and some of the work that they were trying in the United States,
+That's exactly right. That's what went into my mind when I said, "This is exciting," because the idea that they could be able to be rolling around among the structures that you can see in the side scan sonar image that I've got right now will be really something. And because they are trying to do this now themselves, because of all of the legal complexities that they have run into in trying to put together all of the... they tried originally exclusive deals with some companies, and there's legal problems between Cuba and some of the work that they were trying in the United States,
 
 [00:17:18] Art Bell:  
-You know, Linda, I'm looking at these side scans right. By God, it does look like a city. Isn't that something? Yeah, it looks like streets. It really is something.
+You know, Linda, I'm looking at these side scans right... by God, it does look like a city. Isn't that something? Yeah, it looks like streets. It really is something.
 
 [00:17:28] Linda Moulton Howe:  
 I know.
@@ -197,7 +197,7 @@ Okay.
 ADC, 242 Villa Tarara, T-A-R-A-R-A. The next line is Tarara repeated. The next line is Habana del Este, which is H-A-B-A-N-A, D-E-L E-S-T-E, and then finally Havana, Cuba. And their fax number is 53-7-971-690, and you have to go through operators to make those kinds of calls to Cuba.
 
 [00:18:30] Art Bell:  
-Well, that's the. I think that's the problem with this whole thing: is that of all places for this to be Cuba. Oh boy! Oh boy! You know, it could have been almost anywhere else, and we'd know so much more now. But because it is Cuba, and because we are the U.S.,
+Well, that's the... I think that's the problem with this whole thing, is that of all places for this to be, Cuba. Oh boy! Oh boy! You know, it could have been almost anywhere else, and we'd know so much more now. But because it is Cuba, and because we are the U.S.,
 
 [00:18:50] Linda Moulton Howe:  
 There is this problem.
@@ -206,10 +206,10 @@ There is this problem.
 This big problem.
 
 [00:18:52] Linda Moulton Howe:  
-But they really, really want the science of this to be emphasized, and they are working with scientists, even some in U.S. universities, privately. And I really think this has the potential to be a really big story if they can get this robot down there working.
+But they really, really want the science of this to be emphasized, and they are working with scientists (even some in U.S. universities) privately. And I really think this has the potential to be a really big story if they can get this robot down there working.
 
 [00:19:12] Art Bell:  
-Oh, monster! That really is extremely exciting.
+Oh, a monster. That really is extremely exciting.
 
 [00:19:16] Linda Moulton Howe:  
 So after the break, we will go to another area that's equally exciting, but in a completely different element.
