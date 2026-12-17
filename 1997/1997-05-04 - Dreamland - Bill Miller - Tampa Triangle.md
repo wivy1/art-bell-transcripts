@@ -5,7 +5,7 @@
 **Topic:** Tampa Triangle  
 
 [00:00:17] Art Bell:  
-I'm Art Bell. Good evening, Dreamland underway, where we do and talk about very strange things, and tonight is going definitely be no exception. First thing we're going to do is talk with a man named Robert Bodell, and this is something we kind of plucked from nowhere. Robert, where are you located?
+I'm Art Bell. Good evening, Dreamland underway, where we do and talk about very strange things, and tonight is going to definitely be no exception. First thing we're going to do is talk with a man named Robert Bodell, and this is something we kind of plucked from nowhere. Robert, where are you located?
 
 [00:00:37] Robert Bodell:  
 I'm in Ruskin, Florida.
