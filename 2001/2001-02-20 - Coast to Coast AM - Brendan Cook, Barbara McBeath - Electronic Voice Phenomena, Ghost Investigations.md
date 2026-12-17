@@ -1933,7 +1933,7 @@ That sounds good.
 [01:44:58] Art Bell:  
 All right, good. By now they've had a pretty good sampling of what you all do. Oh, graveyards! I don't spend a lot of time in graveyards. How about you? And think about it. I mean, really think about it. Would you go to a graveyard and spend time with a recorder trying to get recordings, the voices of the dead? Would you do that? Well, I guess they'd say somebody has to, and it's the Ghost Investigators Society that does it. I'm Art Bell. This is Coast to Coast AM.
 
-[01:46:44] Ross Mitchell:  
+[01:46:44] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:47:19] Art Bell:  
