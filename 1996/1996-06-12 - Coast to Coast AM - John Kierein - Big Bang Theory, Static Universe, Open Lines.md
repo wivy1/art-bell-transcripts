@@ -2148,7 +2148,7 @@ Gengelmeister, correct.
 [02:24:49] Caller 32 (Gerhardt):  
 There's, there's, there's, there's, you know, bigger, bigger fish to fry. Like, like one is named Clinton, you know. U.S. out of Bosnia, U.S. out of Haiti.
 
-[02:25:00] Unknown Speaker 10:  
+[02:25:00] Art Bell:  
 Wait
 
 [02:25:00] Art Bell:  
@@ -2166,7 +2166,7 @@ Well, that's why Rittmeister here voted for Pat Buchanan
 [02:25:25] Art Bell:  
 Because no, no, you, you, you have, you're not going to be able to vote for Pat Buchanan. I know.
 
-[02:25:29] Unknown Speaker 11:  
+[02:25:29] Unknown Speaker 10:  
 Be
 
 [02:25:30] Caller 32 (Gerhardt):  
@@ -2396,7 +2396,7 @@ Hi,
 [02:40:44] Caller 37:  
 Art. Hi.
 
-[02:40:44] Unknown Speaker 12:  
+[02:40:44] Unknown Speaker 11:  
 Hi.
 
 [02:40:44] Art Bell:  
@@ -2411,7 +2411,7 @@ No, I said that I didn't want people quoting verse.
 [02:41:10] Caller 37:  
 Scripture. Yeah. Well, there is a gentleman called Chuck Mess, who I've been listening to recently, who has an interesting perspective that kind of comes along with Richard Hoagland. A lot of them, but he it it goes along with Genesis, and it's fascinating. He talks about the hyperdimensional physics and everything, and how modern science is now finally catching up with some of the old Hebrew texts and what they talk about, which is physics and things like that. And he is, I mean, some of the things I was listening to tapes, and I thought, my gosh, this is some of the stuff that Hoagland's been talking about, but he's bringing it out of the Bible perspective. And I thought you might be interested in, in since he doesn't preach and things like that. But his, you know, you have so many people that call in that that you know, talk about the Bible and have biblical knowledge.
 
-[02:42:03] Unknown Speaker 13:  
+[02:42:03] Unknown Speaker 12:  
 Yeah,
 
 [02:42:03] Caller 37:  
@@ -2423,7 +2423,7 @@ Have no problem with that. We probably talk about religion more than anybody els
 [02:42:10] Caller 37:  
 You do. One other, a couple of comments I wanted to make to you is, you know, the lady that called in and talked about the fact that, oh, God had separated the races and everything, and a lot of people. Oh, you
 
-[02:42:22] Unknown Speaker 14:  
+[02:42:22] Unknown Speaker 13:  
 Mean
 
 [02:42:23] Art Bell:  
@@ -2666,7 +2666,7 @@ I don't know.
 [02:51:41] Caller 41 (Dan):  
 Yeah. Well, I'm glad that he missed a few on the. The.
 
-[02:51:44] Unknown Speaker 15:  
+[02:51:44] Unknown Speaker 14:  
 Didn't.
 
 [02:51:45] Caller 41 (Dan):  
@@ -2738,7 +2738,7 @@ The rubber tires of the years, Draf Pro
 [02:53:10] Art Bell:  
 Would would
 
-[02:53:10] Unknown Speaker 16:  
+[02:53:10] Unknown Speaker 15:  
 Run
 
 [02:53:11] Caller 42:  
