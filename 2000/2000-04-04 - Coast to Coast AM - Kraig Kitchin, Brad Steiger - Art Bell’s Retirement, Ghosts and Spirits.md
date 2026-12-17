@@ -35,7 +35,7 @@ Sure.
 And I know that there are a great number of listeners, and I can identify thousands of them that have emailed me or tried to be in touch with me via phone in the last four days alone, and that's as you say, just from your small corner of the world, which incidentally is not so small. But I know, on behalf of all of those folks, in light of the announcement that you made last Friday night, you know we are all really going to truly miss your inquisitiveness and your perspective and your guided tour of all those things that are unexplainable and maybe most of all your laugh. I'm not sure.
 
 [00:02:40] Art Bell:  
-Well, thanks, Kraig. By the way, everybody should. You know, there's been a lot of speculation about why I made the announcement on what appeared to be April Fool's Day. Well, it wasn't that so much as it was the first day of the last month that I was going to be on the air, and I knew full well. You know, I'm not doing any interviews, as you well know. Any at all, and so I knew full well that if I did it late on Friday, I would have at least until tonight before the real siege began. So it wasn't so much to do it on that day as it was to do it at the first of the month and the end of the week day and the beginning of the weekend to give myself the maximum amount of time press free time as possible.
+Well, thanks, Kraig. By the way, everybody should. You know, there's been a lot of speculation about why I made the announcement on what appeared to be April Fool's Day. Well, it wasn't that so much as it was the first day of the last month that I was going to be on the air, and I knew full well. You know, I'm not doing any interviews, as you well know. Any at all, and so I knew full well that if I did it late on Friday, I would have at least until tonight before the real siege began. So it wasn't so much to do it on that day as it was to do it at the first of the month and the end of the weekday and the beginning of the weekend to give myself the maximum amount of time, press-free time as possible.
 
 [00:03:26] Kraig Kitchin:  
 Sure. Well, and it also by sheer coincidence, Friday nights is typically one of the largest listening nights of your broadcast week. So, while I know you've really been able to focus on yourself on Monday and Fridays and being with the audience Tuesday, Wednesday, and Thursday, the fact that you could be on the air with us last Friday, in spite of the news, I think was good. And like you say, you could have the weekend to yourself to decompress a little after making such a very emotional announcement to so many people that I think kind of treats you like almost one of their best friends.
@@ -68,7 +68,7 @@ Yes,
 This is a very, very, very, very busy man, folks.
 
 [00:05:19] Kraig Kitchin:  
-Well, you are too, obviously, with the 480 or so affiliates. I did not realize how well your audience has become attuned to the internet and the means of it as a communication vehicle. I listened to you on Friday night, had a weekend with my family, and came to work on Monday, and saw thousands of emails, literally letters of support, of offering to help me, help you, and every anecdote in the world that might bring you back to a full time and then a lot of them that understood the gravity of your situation and does think that maybe it is time for you to be able to enjoy a little retirement and privacy in your own life.
+Well, you are too, obviously, with the 480 or so affiliates. I did not realize how well your audience has become attuned to the internet and the means of it as a communication vehicle. I listened to you on Friday night, had a weekend with my family, and came to work on Monday, and saw thousands of emails, literally letters of support, of offering to help me, help you, and every anecdote in the world that might bring you back to a full-time position. And then a lot of them that understood the gravity of your situation and does think that maybe it is time for you to be able to enjoy a little retirement and privacy in your own life.
 
 [00:06:06] Art Bell:  
 Well, that's evidenced by the fact that my webmaster, Keith Rowland, zeroed out at the moment of my announcement the 60 million visitor figure we had accumulated over the last couple of years, and since Friday night at 11 o'clock, we've now had 318,863 visitors. So that's how attuned to the internet they are.
@@ -92,7 +92,7 @@ We'll have to get used to somebody else's sense of humor, but you have my commit
 You know, before I began doing talk radio, I was an avid talk radio listener. I mean, avid. I would spend hours actually listening to talk radio. I loved it, Kraig. And now that I'm going to be leaving it as from this side of the microphone, I'll be listening to it again. There's no way I'll be gone. I'll be there listening, and I'll be listening to Coast.
 
 [00:09:42] Kraig Kitchin:  
-Now, you know, a lot of us have a very secret ambition that upon the first week of your retirement, you actually fall into a deep, deep sleep, maybe for 40 hours or so, and wake up one morning at eight a.m. and actually go through the course of a day until around eleven thirty when you and Ramona watch, you know, the Tonight Show or David Letterman, or and that of course is after listening to this program for an hour and a half, and then you fall asleep at about five minutes after midnight until eight a.m.
+Now, you know, a lot of us have a very secret ambition that upon the first week of your retirement, you actually fall into a deep, deep sleep, maybe for 40 hours or so, and wake up one morning at 8 a.m. and actually go through the course of a day until around 11:30 when you and Ramona watch, you know, the Tonight Show or David Letterman, or and that of course is after listening to this program for an hour and a half, and then you fall asleep at about five minutes after midnight until 8 a.m.
 
 [00:10:11] Art Bell:  
 It could happen.
@@ -107,7 +107,7 @@ It could happen, and then I might even hear a little of Rush.
 And we would encourage that too. We would encourage that too.
 
 [00:10:19] Art Bell:  
-So in other words, the news then is next week we're going to be announcing the heir apparent
+So in other words, the news then is next week we're going to be announcing the heir apparent?
 
 [00:10:28] Kraig Kitchin:  
 From your lips to your listeners' ears. Yes.
@@ -116,7 +116,7 @@ From your lips to your listeners' ears. Yes.
 Okay.
 
 [00:10:31] Kraig Kitchin:  
-And it will happen here, and we'll make sure that it happens exclusively here first before it happens anyplace else. And I think that we can have a very fast introduction and courting period. And I know that you've been involved in this process. And for those listeners who wonder what it is that you and I do, and the hours that you're not talking to your listeners, we obviously all spend hours and hours thinking about what's most appealing. And you've built up quite a legacy and quite a group of experts. And I am hoping that you'll allow us to share in all that research as you.
+And it will happen here, and we'll make sure that it happens exclusively here first before it happens anyplace else. And I think that we can have a very fast introduction and courting period. And I know that you've been involved in this process. And for those listeners who wonder what it is that you and I do, and the hours that you're not talking to your listeners, we obviously all spend hours and hours thinking about what's most appealing. And you've built up quite a legacy and quite a group of experts. And I am hoping that you'll allow us to share in all that research as you-
 
 [00:11:09] Art Bell:  
 You know, I will. Thank you. It's part of the program.
@@ -140,7 +140,7 @@ That one of the great things that we've discovered in the last several months wi
 Unbelievable.
 
 [00:11:57] Kraig Kitchin:  
-Yes, you know the issues, and there are just so many of them. I think there really is room for seven nights a week.
+Yes, you know all of the issues, and there are just so many of them. I think there really is room for seven nights a week.
 
 [00:12:06] Art Bell:  
 So do I. I think that's a wonderful idea, and people should understand that you know all of this has, I don't know, it's kind of been a, an ongoing thing. I mean, lots of ideas were kicked around, but in the end, I think all the right ideas have been settled upon, and that is to keep the show exactly the way it is. In fact, to actually expand the program, and so I think we're doing the right thing, Kraig. I and I'm so happy for the program, and I'm so happy that the right decisions were made, and I know you've been deeply involved in that process, probably grinding your teeth late at night.
@@ -158,10 +158,10 @@ Well, good. I hope that Keith can put that together. The and I know that over th
 I do, Kraig, and you're right. I, you know, I want to keep doing the show for the time that I have left. I want to spend my time as much as I'm able, doing the material that got me here, because that's what I love doing. So that's exactly what I am going to do, and I'm going to try to minimize the goodbyes. I know how everybody feels, and you know, I'm sure as we get down to the last day or so, we'll just open the lines and let her rip. But between now and then, we'll try and concentrate as much as possible on content. God knows there's enough content.
 
 [00:14:45] Kraig Kitchin:  
-There is certainly. So I should prepare myself for a very large phone bill this month.
+There is certainly enough. So I should prepare myself for a very large phone bill this month?
 
 [00:14:49] Art Bell:  
-I think you probably get a pretty large phone bill every month. Yeah. You know, if you can stick around for a couple of, that's actually a pretty good question. If you were to take all the programs that Premiere has, and you were to add up all the phone bills that you have every month, how much is that?
+I think you probably get a pretty large phone bill every month. Yeah. You know, if you can stick around for a couple of seconds. That's actually a pretty good question. If you were to take all the programs that Premiere has, and you were to add up all the phone bills that you have every month, how much is that?
 
 [00:15:10] Kraig Kitchin:  
 A little over $2.1 million.
@@ -185,7 +185,7 @@ Oh my God! You want to stick around a few minutes, Kraig? I've got a few more qu
 Absolutely.
 
 [00:15:34] Art Bell:  
-All right, stay right there. And Kraig Kitchin, who is the CEO of Premiere Radio Networks, which is part of that's a question I have actually is part of Clear Channel, owned I think by Clear Channel. I'm not sure these days who owns what, but it gets from here to there, and that's what counts. Is my guest, and we'll talk more about it in the future of Coast to Coast AM and my retirement and all that involved. I am Art Bell, and this is Coast to Coast AM. Don't touch that dial. Well, you know when I pick up the phone to interview somebody for a few hours in Hong Kong, I never thought a whole lot about it until just now.
+All right, stay right there. And Kraig Kitchin, who is the CEO of Premiere Radio Networks, which is part of that's a question I have actually is part of Clear Channel, owned I think by Clear Channel. I'm not sure these days who owns what, but it gets from here to there, and that's what counts. He's my guest, and we'll talk more about it in the future of Coast to Coast AM and my retirement and all that in a moment. I am Art Bell, and this is Coast to Coast AM. Don't touch that dial. Well, you know when I pick up the phone to interview somebody for a few hours in Hong Kong, I never thought a whole lot about it until just now.
 
 [00:16:20] Kraig Kitchin:  
 Well, that was a little too late.
@@ -230,13 +230,10 @@ Rush Limbaugh. He is a humorous, comedic, and I mean that in terms of having a w
 You don't happen to know offhand, do you? I was at WABC. Phil Boyce in New York, and he took me into Rush's studio. And in Rush's studio, Kraig, right next to his desk, there was this four foot tall, had to be four, maybe five foot tall, alien gray, sitting right there next to his desk. You don't have to know anything about that, do you?
 
 [00:19:37] Kraig Kitchin:  
-I can only assume one of two things has happened in the arrival of that that five foot gray. The it had to probably come from a listener as a gift, because the gifts do come in from all parts of the country. And I think at some point in time, that's got to be where it is. I have not seen Rush spend too many days on the air exploring the phenomenon of gray.
+I can only assume one of two things has happened in the arrival of that five-foot gray. The it had to probably come from a listener as a gift, because the gifts do come in from all parts of the country. And I think at some point in time, that's got to be where it is. I have not seen Rush spend too many days on the air exploring the phenomenon of gray.
 
 [00:20:02] Art Bell:  
-No,
-
-[00:20:03] Art Bell:  
-Oh no, no no. But I walked into that room, into a studio, and I saw it, and I went, what? What?
+No, oh no, no, no. But I walked into that room, into a studio, and I saw it, and I went, what? What?
 
 [00:20:11] Kraig Kitchin:  
 That would not be the first thing that you would expect.
@@ -263,7 +260,7 @@ Absolutely. Known probably as the host of the fastest growing radio program in t
 A lot of people, I think, Kraig, suspect that or think that when they first hear people nationally, that is where they began. But of course, that couldn't be further from the truth. Rush was in Sacramento radio and a lot of other radio long before he became national. Laura was. I spent about twenty plus twenty years in radio before I began to be syndicated. So, it you know, a lot of people just they think it began with the first day of syndication when it came on their radio station.
 
 [00:21:40] Kraig Kitchin:  
-Yeah, it is a it's a craft that really takes years and years. And you've know, obviously taught me a whole lot in terms of how to relate to one listener at a time, and I think you only learn through experience and through the ability to talk one on one with an individual. And it's just like I'm talking one on one right now with somebody who's listening to me in Boston there.
+Yeah, it is a it's a craft that really takes years and years. And you've obviously taught me a whole lot in terms of how to relate to one listener at a time, and I think you only learn through experience and through the ability to talk one on one with an individual. And it's just like I'm talking one on one right now with somebody who's listening to me in Boston there.
 
 [00:22:02] Art Bell:  
 Sure.
@@ -293,10 +290,10 @@ I have spent more than my fair share of time listening to you on the listening o
 Well, it must make for a lot of long days for you. I remember working, Kraig, for one station for 14 years, and the lady who ran it with an iron fist, I might add, to relate to me the terror that she would go through listening to her own radio station at night, wondering what kind of trouble she was going to get into. And so, talk radio is very, very different in its in programming and in the concerns versus music radio.
 
 [00:26:36] Kraig Kitchin:  
-Yes, it is. It's five hours of conversation. In your particular case, I think it's absolutely the most fascinating way that anybody can spend time with radio.
+Yes, it is. It's five hours of conversation. In your particular case, I think it's absolutely the most fascinating way that anybody can spend time with radio, though.
 
 [00:26:46] Art Bell:  
-Though I agree, and if you're driving across the country, music is great. So I wouldn't take anything away from Clear Channel's music stations. But if you want to stay awake while you're driving across the country, talk radio is where it's at.
+I agree, and if you're driving across the country, music is great. So I wouldn't take anything away from Clear Channel's music stations. But if you want to stay awake while you're driving across the country, talk radio is where it's at.
 
 [00:26:59] Kraig Kitchin:  
 Absolutely, and to be provoked and entertained and educated, and I think that you have probably been one of the absolute pioneers of making us all think out of the box, which I guess has become a politically correct phrase in the year 2000.
@@ -329,7 +326,7 @@ Whatever that is.
 From night to night, it's always different. Kraig, I've always wanted to do this, so I really, really, really appreciate your coming on the air with me tonight.
 
 [00:28:29] Kraig Kitchin:  
-It's been a pleasure. I have always wanted to spend a little time with you and your listeners as well, and now I can take the seat right next to Major Dames and Hoagland.
+It's been a pleasure. I have always wanted to spend a little time with you and your listeners as well, and now I can take the seat right next to Major Dames and Mr. Hoagland.
 
 [00:28:40] Art Bell:  
 And oh well, if you want to do that, any predictions?
@@ -344,7 +341,13 @@ Okay.
 I think that you are going to come into a long and prosperous and healthy and restful retirement, and I think one day you're going to look up and the clouds over Nevada are going to part and the sun is going to come out, and you and Ramona are going to be able to do that. Things will be better. You, I think you have a lot of good things to look forward to, and never forget us, and just tell me that you'll be one of the listeners just like myself in the month of May.
 
 [00:29:12] Art Bell:  
-Oh, absolutely. Depend on it. Absolutely, I'm stuck on talk radio one way as I am the other. Terrific, Kraig. Thank you.
+Oh, absolutely. Depend on it. Absolutely, I'm as stuck on talk radio one way as I am the other.
+
+[00:29:19] Kraig Kitchin:  
+Terrific.
+
+[00:29:19] Art Bell:  
+Kraig, thank you.
 
 [00:29:20] Kraig Kitchin:  
 Thank you.
@@ -368,7 +371,7 @@ It certainly is. Boy, they can build that out. Hey, good morning, everybody. In 
 Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [00:33:52] Art Bell:  
-All right, here he comes, the grandfather of the paranormal, the world. Brad, here's Brad Steiger. Hi, Brad.
+All right, here he comes, the grandfather of the paranormal, the world of Brad Steiger. Here's Brad Steiger. Hi, Brad.
 
 [00:33:59] Brad Steiger:  
 Hi, Art.
@@ -386,7 +389,7 @@ You have written. I always go for the grand total because I never know what it i
 I think what you hold in your hand is probably 149.
 
 [00:34:16] Art Bell:  
-149\. Wow, the latest book being a book called Welcome, well Shadow World actually. Is is is that fair? Shadow World.
+149\. Wow, the latest book being a book called Welcome, well Shadow World actually. Is that fair? Shadow World.
 
 [00:34:26] Brad Steiger:  
 Shadow World.
@@ -401,10 +404,10 @@ Well, over the years, I started pursuing paranormal quite young and professional
 Actually, it pursued you.
 
 [00:34:42] Brad Steiger:  
-Yeah, that's true. That's true. No, you're absolutely right. You're absolutely right. But then I started pursuing back, and going to different houses and apartment houses and office buildings and so forth for over 45 years now. In shadow world, I've collected what to me were some of the most baffling, intriguing, eerie, spooky, and yet somehow inspiring stories. In many cases, but I have come to the conclusion that whether we're talking about other dimensions, and I think we are, that the shadow world, as I call it, is just at the edge of our world, and we can cross into that world sometimes when we're in altered states, but sometimes for the many people when they least expect it, they suddenly have encountered something that previously was beyond their ken, beyond their definition, beyond their reality, beyond their world, and they have stepped into shadow world. Now, the entities there, again, I think we have a mixed bag. Now, some people have said, " Now, Brad, you're the one that you never categorize. You say, as we do in The Source, that you know it could all be one gray source, and it could.
+Yeah, that's true. That's true. No, you're absolutely right. You're absolutely right. But then I started pursuing back, and going to different houses and apartment houses and office buildings and so forth for over 45 years now. In shadow world, I've collected what to me were some of the most baffling, intriguing, eerie, spooky, and yet somehow inspiring stories. In many cases, but I have come to the conclusion that whether we're talking about other dimensions, and I think we are, that the shadow world, as I call it, is just at the edge of our world, and we can cross into that world sometimes when we're in altered states, but sometimes for the many people when they least expect it, they suddenly have encountered something that previously was beyond their ken, beyond their definition, beyond their reality, beyond their world, and they have stepped into shadow world. Now, the entities there, again, I think we have a mixed bag. Now, some people have said, " Now, Brad, you're the one that you never categorize. You say, as we do in The Source, that you know it could all be one gray source." And it could.
 
 [00:36:11] Art Bell:  
-Sure,
+Sure.
 
 [00:36:11] Brad Steiger:  
 But just as you know we're one species on this planet, one human species, we have all kinds of ethnic groups and other divisions, nationalities. It might be the same in shadow world.
@@ -431,10 +434,10 @@ Mm-hmm.
 And the results of it were really, I think, really, really interesting. How many people? You began back in 1967, and I guess you're still sending out. How many people do you think have responded to that by now?
 
 [00:37:08] Brad Steiger:  
-Well over thirty thousand, Art.
+Well over 30,000, Art.
 
 [00:37:10] Art Bell:  
-Thirty thousand.
+30,000?
 
 [00:37:11] Brad Steiger:  
 Yeah. And again, let me qualify. I don't pretend that this is strictly scientific because these are people who have written to me or have responded when Sherry and I have given a seminar or whatever. So again, these people are interested in the paranormal, so I'm not trying to say that this is the man in the street.
@@ -506,7 +509,7 @@ Well, is it possible that in a situation like that, or the one I spoke of, simpl
 I'm convinced of it. I've seen it happen just too often, and as I say, I've been called on the scene far too often with people who have been not judicious in opening up that doorway and have brought things into the this environment, this physical world that they can no longer handle, and that very often expresses itself in poltergeistic manifestations, things being thrown about, things broken, and sometimes in temporary possession of one or more of the people doing the amateur experimentation.
 
 [00:43:33] Art Bell:  
-Spirits of the dead. Now, there are. This is where it gets so hard to, I guess, to explain and delineate. But people who have died, particularly those who have recently died, for example, Terence McKenna, just within the last hour, has passed away.
+Spirits of the dead. Now, there are. This is where it gets so hard to, I guess, to explain and delineate. But people who have died, particularly those who have recently died, for example, Terence McKenna, who just within the last hour has passed away.
 
 [00:43:54] Brad Steiger:  
 Right.
@@ -515,10 +518,10 @@ Right.
 Would possibly still have a very strong attachment to the ones around them, to loved ones, to unfinished business, to something or another. Is that nothing but a sort of a left echo, and you really are convinced that there's no- or is there a short period of time there, where there is a continued consciousness that's trying to get a message across of some kind?
 
 [00:44:25] Brad Steiger:  
-Yeah, I again we can't be dogmatic in any of our answers, but at this point in my research, I have to give credence to the dozens of people who contact me, write to me every week with accounts of having made what they feel is verifiable contact with a loved one. That is recent.
+Yeah, I again we can't be dogmatic in any of our answers, but at this point in my research, I have to give credence to the dozens of people who contact me, write to me every week with accounts of having made what they feel is verifiable contact with a loved one.
 
 [00:44:49] Art Bell:  
-By the way, some things happened since we last talked. Did you see The Sixth Sense?
+That is recent. By the way, some things happened since we last talked. Did you see The Sixth Sense?
 
 [00:44:54] Brad Steiger:  
 Yes. For me, it was like seeing the story of my childhood, only I was never frightened. Well, I was at the beginning, but when I saw that they didn't hurt me, I mean, I really now that's not saying that I haven't had the hackles in the back of my neck rise more than once. I'm very whenever I go to investigate, I do not go alone. You know, I think when you're alone is when things can get out of hand.
@@ -533,13 +536,13 @@ I think if you have even one other person, or preferably two that are sensitive 
 They're smiling.
 
 [00:46:15] Brad Steiger:  
-Yeah. Well, they weren't really smiling. And when I saw a picture of them, they were kind of stern and you know, good hearty Scandinavian pioneer stock. So, but I felt they were smiling at me. I felt that there was benevolence, and I guess. I've always tried to maintain that positive attitude. Now, I've told the story on your program a number of times when I, you know, smart-mouthed that entity that knocked the door off and threw us up in the air.
+Yeah. Well, they weren't really smiling. And when I saw a picture of them, they were kind of stern and you know, good hardy Scandinavian pioneer stock. So, but I felt they were smiling at me. I felt that there was benevolence, and I guess. I've always tried to maintain that positive attitude. Now, I've told the story on your program a number of times when I, you know, smart-mouthed that entity that knocked the door off and threw us up in the air.
 
 [00:46:45] Art Bell:  
 Yeah, that was probably the scariest thing I ever heard.
 
 [00:46:47] Brad Steiger:  
-Yeah, well, that that really caused me to reassess a lot of things, Art. I at that point I was pretty smug and intellectual, and I had pretty much moved into intellectualizing and dismissing everything as misapprehensions or psychological aberrations of one sort or another. I was going through a pretty judgmental phase of my life, and at that point, boy, that just opened up the whole vista of shadow world for me.
+Yeah, well, that really caused me to reassess a lot of things, Art. I at that point I was pretty smug and intellectual, and I had pretty much moved into intellectualizing and dismissing everything as misapprehensions or psychological aberrations of one sort or another. I was going through a pretty judgmental phase of my life, and at that point, boy, that just opened up the whole vista of shadow world for me.
 
 [00:47:18] Art Bell:  
 What's it like to actually be raised off the ground?
@@ -563,13 +566,13 @@ Yeah, the situation there. I should have known better. I guess I was feeling my 
 Hold that, hold that thought. Violent murders in that house. Up off the floor you went, like the mountains high. I'm Art Bell. This, of course, is Coast to Coast AM with the Weird World of Brad Steiger. We'll be right back. Ghost stories lie ahead.
 
 [00:49:49] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye
+Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:50:23] Art Bell:  
 And of course the grandfather of the paranormal. Brad Steiger is here, who once in a place where there had been violent murders decided to challenge an entity, and for his trouble he was lifted from the ground. Something that gives me the chills just thinking about it. We'll be right back. Stay right where you are.
 
 [00:50:51] Ross Mitchell:  
-Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art,
+Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [00:51:00] Art Bell:  
 Once again, the granddaddy of the paranormal. Here is Brad Steiger. Okay, Brad. Here's something. Well, let's go ahead and pick up where we were. A home, a place where a number of murders had been committed.
@@ -599,7 +602,7 @@ But then we have to say, as Chief Seattle said, "There is no death. There's only
 All right. Well, in shadow world, what is poltergeist?
 
 [00:57:04] Brad Steiger:  
-Poltergeist again is that I think we have to look at it at least two ways. An adolescent, and most often a girl, undergoing psychic upheaval. This has also happened to young women on their honeymoons when they remain virginal, and this requires then a psychological and physical adjustment to now sexual intercourse. Poltergeistic phenomena has just burst around them. I've got so many accounts of haunted honeymoons I could write a book.
+Poltergeist again is that I think we have to look at it at least two ways. An adolescent, and most often a girl, undergoing psychic upheaval. This has also happened to young women on their honeymoons when they remain virginal, and this requires then a psychological and physical adjustment to now sexual intercourse. Poltergeistic phenomena has just burst around them. I've got so many accounts of haunted honeymoons I could write a book for that.
 
 [00:57:45] Art Bell:  
 Sexual energy,
@@ -623,7 +626,7 @@ Right.
 They have had, Brad, I'm telling you, more experience with the paranormal than any group I could name.
 
 [00:59:42] Brad Steiger:  
-The they police officers have been one of my essential sources ever since I got into investigating the paranormal. I have been brought to more haunting situations by police officers than anyone else. They have encountered something that just simply was not in the police manual, and they were open enough and big enough to ask for help, and just some extraordinary cases. And as I tell the one story, of course, where I had been brought to a situation by a police officer, who then at the last minute, who he was going to be with me, but his duty changed, and he had to have someone else fit in who did not accept the paranormal, did not accept ghosts. And again, the situation when the ghost he had been giving me such a bad time, and then when the ghost began to manifest and take form right in front of us. Then my my Mister Himself got a little revenge because when the police officer kept saying, "What's that? What's that? What's that?" I kept saying, "I don't see anything. I don't see anything." Until he was finally going for his police .38, and then I put my hand on his and I said, "No, no, no, I see it." And that was the time I actually stuck my hand inside a ghost. And that.
+The they police officers have been one of my essential sources ever since I got into investigating the paranormal. I have been brought to more haunting situations by police officers than anyone else. They have encountered something that just simply was not in the police manual, and they were open enough and big enough to ask for help, and just some extraordinary cases. And as I tell the one story, of course, where I had been brought to a situation by a police officer, who then at the last minute, who he was going to be with me, but his duty changed, and he had to have someone else fit in who did not accept the paranormal, did not accept ghosts. And again, the situation when the ghost he had been giving me such a bad time, and then when the ghost began to manifest and take form right in front of us. Then my mischievous self got a little revenge because when the police officer kept saying, "What's that? What's that? What's that?" I kept saying, "I don't see anything. I don't see anything." Until he was finally going for his police .38, and then I put my hand on his and I said, "No, no, no, I see it." And that was the time I actually stuck my hand inside a ghost. And that.
 
 [01:01:11] Art Bell:  
 Do you remember? Do you remember what you felt?
@@ -656,7 +659,7 @@ Man, I didn't see it coming at all. I didn't see it coming. I was, as a matter o
 Very good.
 
 [01:02:17] Art Bell:  
-But at the end, I couldn't speak. I'll tell you, was that serious? I really couldn't speak.
+But at the end, I couldn't speak. I told you, it was that serious. I really couldn't speak.
 
 [01:02:25] Brad Steiger:  
 I went through it again then with Sherry and showed her, "See how they didn't do this and they didn't do that," and you know pointed out different things.
@@ -701,7 +704,7 @@ Well, I don't know what they are, but I find them the most fascinating and the e
 Oh, you mean the place?
 
 [01:05:22] Brad Steiger:  
-Yeah, and it's not there, but you know exactly where it was. So
+Yeah, and it's not there, but you know exactly where it was. So-
 
 [01:05:29] Art Bell:  
 Oh, you'll get plenty of that. Believe me.
@@ -722,13 +725,13 @@ Oh, is it really?
 Just one thing too. Now, all the you know various electronic people have the book, but `amazon.com` they let you blow up the cover, and this I think has the most gorgeous cover.
 
 [01:06:48] Art Bell:  
-It is pretty,
+It is pretty.
 
 [01:06:50] Brad Steiger:  
 And the neat thing there.
 
 [01:06:52] Art Bell:  
-But it does still say not yet available. You're saying Shadow World is available.
+But it does still say "not yet available." You're saying Shadow World is available.
 
 [01:06:56] Brad Steiger:  
 I think there may be just a lag behind there. I think it probably is available and in the stores and is available now. But when you see that beautiful woman standing on the beach, there you kind of see the essence of Shadow World. Because as beautiful as she is and as beautiful as she is, gown is bowing. You also notice if you look closely, you can see through her.
@@ -785,7 +788,7 @@ Due to your marvelous program, and I like to think my marvelous books, and other
 You know, although waiting on the phone, but one thing to interject: if I'm a devout Catholic, for example, and I see a kind of a wispy, smoky, obvious apparition appear before me. I'm probably going to think it's a message from Mary, or it's a sign from God, or it's something to do with my deep faith. If I'm not a Catholic, I'm probably going to think it's some sort of ghost. If I'm not a believer at all, I'm probably going to think I didn't digest something properly and dismiss it.
 
 [01:14:05] Brad Steiger:  
-So the fascinating thing is that those messages from Mary or whomever are happening more to unchurched than church people, according to this survey, and I found that fascinating.
+So the fascinating thing is that those messages from Mary or whomever are happening more to unchurched than churched people, according to this survey, and I found that fascinating.
 
 [01:14:20] Art Bell:  
 All right, let's say hello to a few people. First time caller line, you're on the air with Brad Steiger. Good morning. Hello. Oh, I didn't push the button. First time caller line. Now you're on the air. Hi.
@@ -815,28 +818,22 @@ And one night I recall just as I'd laid down, I felt the, I heard the dog actual
 Right, right.
 
 [01:16:04] Caller 1 (John):  
-Well, I thought, "This is it. This is my chance to see a ghost, if there ever is such thing. This is it." So I made sure I moved very cautiously, and in an instant, opened my eyes. And when I did, I seen the dog, which appeared to be made of a dull light, if you will. As
+Well, I thought, "This is it. This is my chance to see a ghost, if there ever is such thing. This is it." So I made sure I moved very cautiously, and in an instant, opened my eyes. And when I did, I seen the dog, which appeared to be made of a dull light, if you will. As-
 
 [01:16:26] Art Bell:  
-Say that again of what?
+Say that again, of what?
 
 [01:16:27] Caller 1 (John):  
-Of let's say pixels, almost of a dull light.
+Of, let's say, pixels, almost of a dull light.
 
 [01:16:32] Art Bell:  
-A dull, dull light.
+A dull, dull light. Okay.
 
 [01:16:33] Caller 1 (John):  
-Okay.
-
-[01:16:33] Art Bell:  
-Yes,
-
-[01:16:34] Caller 1 (John):  
-And as soon as I looked at the dog, it lifted its head from its paws, looked me right in the eye with a very peaceful, calm look, and just faded within a second. It was completely disappeared.
+Yes. And as soon as I looked at the dog, it lifted its head from its paws, looked me right in the eye with a very peaceful, calm look, and just faded within a second. It was completely disappeared.
 
 [01:16:46] Art Bell:  
-Oh, gone. That's a that's an incredible story.
+Oh, God. That's an incredible story.
 
 [01:16:49] Caller 1 (John):  
 It is. It's changed my life as far as the way I perceive other life forms, such as the animal world. I used to be an avid hunter, and especially a varmint hunter.
@@ -866,7 +863,7 @@ I believe animals have souls, Brad.
 Oh, I do too.
 
 [01:17:59] Art Bell:  
-I have three cats, and they're all very individual souls, personalities, souls. Slash, welcome, hardline. You're on the air with Brad Steiger and Art Bell. Good morning. Hello. Going once. Hello.
+I have three cats, and they're all very individual souls, personalities, souls, slash. Wildcard line. You're on the air with Brad Steiger and Art Bell. Good morning. Hello. Going once. Hello.
 
 [01:18:14] Caller 2 (Bill):  
 Hello.
@@ -941,7 +938,7 @@ Here's a real quick fax from Hawaii. "When Brad Steiger comes on, Art, would you
 Well, that's a large part of the book too. And I should mention, I do have a chapter on animal spirits, just as we were discussing. But Bill, was it Bill your name?
 
 [01:21:51] Art Bell:  
-Yeah. Well, he's gone now, but
+Yeah. Well, he's gone now, but-
 
 [01:21:53] Brad Steiger:  
 Yeah. Oh, but I really appreciated his sharing that because that that is again some research, some solid research that demonstrates exactly what we're talking about.
@@ -1130,7 +1127,7 @@ Hello. Turn your radio off, please.
 Okay.
 
 [01:30:52] Art Bell:  
-Okay. She's going to have to go do that. Supposed to do that ahead of time, folks. When you get through, you have to be in. Have to be prepared to get that radio off right away, or it'll confuse you.
+Okay. She's going to have to go do that. You're supposed to do that ahead of time, folks. When you get through, you have to be in. Have to be prepared to get that radio off right away, or it'll confuse you.
 
 [01:31:01] Caller 4:  
 Hello.
@@ -1151,7 +1148,7 @@ Yeah.
 Okay.
 
 [01:31:07] Caller 4:  
-I think my father had a heart attack. He wasn't. He had. He wasn't bed and resting. My mother had gone out shopping, and there was nobody home in the house. When my mother came home, he said to my. He had dozed off in the meantime, and my mother came home, and he said to her, "Did you call my name? Were you calling me?" And she said, "No." She said, "I've been out, and I just came in." He said somebody was calling me in a whisper, whispering his name over and over, and I don't know what to make of it. My mother doesn't know what to make of it.
+I think my father had a heart attack. He was in- he had- he was in bed and resting. My mother had gone out shopping, and there was nobody home in the house. When my mother came home, he said to my mother. He had dozed off in the meantime, and my mother came home, and he said to her, "Did you call my name? Were you calling me?" And she said, "No." She said, "I've been out, and I just came in." He said, "Somebody was calling me in a whisper," whispering his name over and over, and I don't know what to make of it. My mother doesn't know what to make of it.
 
 [01:31:44] Brad Steiger:  
 This just recently happened.
@@ -1247,7 +1244,7 @@ They all well within like a second of each other. And we all stopped and just lo
 Playing?
 
 [01:36:54] Caller 5:  
-Dancing to a waltz, and that one just continued to keep doing that. I ended up selling all of them, and I wondered
+Dancing to a waltz, and that one just continued to keep doing that. I ended up selling all of them, and I wondered-
 
 [01:37:05] Brad Steiger:  
 Why did you sell them?
@@ -1337,7 +1334,7 @@ But if you have an accident with someone, and you get out and you talk and you e
 I am sure that some DMV people I've encountered seem somewhat soulless, but I think that's going a little far.
 
 [01:42:56] Caller 6:  
-Well, it's just a speculation. Well, no, it's not. It's not necessary for there to be six billion souls. So, and when he talked about
+Well, it's just a speculation. Well, no, it's not. It's not necessary for there to be six billion souls. So, and when he talked about-
 
 [01:43:04] Art Bell:  
 Now, if you want to talk about IRS people, well, yeah, we all know we're talking serious lack of souls here.
@@ -1391,7 +1388,7 @@ Maybe several times every day.
 Yes. Yeah.
 
 [01:46:26] Art Bell:  
-All right, Brad. Hold on. We'll be right back. From the high desert, this is Coast to Coast AM
+All right, Brad. Hold on. We'll be right back. From the high desert, this is Coast to Coast AM.
 
 [01:47:30] Ross Mitchell:  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
@@ -1514,13 +1511,13 @@ Well, because I stood up to him, and I knew he was there right away because he w
 Right. And similar story. I know the ghost would give them a hot foot during the night.
 
 [01:51:53] Caller 7:  
-Yeah, yeah. Like, but with him, he liked me, and I liked him. I didn't care if he pushed the mother-in-law down the stairs. I really didn't. And the boyfriend said, Oh, geez, I wish.
+Yeah, yeah. Like, but with him, he liked me, and I liked him. I didn't care if he pushed the mother-in-law down the stairs. I really didn't. And the boyfriend said, "Oh, geez, I wish you were."
 
 [01:52:04] Brad Steiger:  
 You mean you weren't being judgmental?
 
 [01:52:06] Caller 7:  
-No, she was her real love. Anyway, God bless her, though, you know. But I had a great relation. He took care of me. I was doing some farming, and I had a small hobby farm, and it was a wonderful time I spent there. And for example, when I did all my farm work and I would have a nap in the afternoon, he would tuck me in where the bedding would be. The bedding would be, you know, at your foot, and I could just see it rolling over.
+No, she was a real love. Anyway, God bless her, though, you know. But I had a great relation. He took care of me. I was doing some farming, and I had a small hobby farm, and it was a wonderful time I spent there. And for example, when I did all my farm work and I would have a nap in the afternoon, he would tuck me in where the bedding would be. The bedding would be, you know, at your foot, and I could just see it rolling over.
 
 [01:52:39] Brad Steiger:  
 Okay, you're a strong-willed, matter-of-fact person, and that worked for you. But I wouldn't advise people to try this at home.
@@ -1544,13 +1541,13 @@ Oh, out of control. But now I'm at a wonderful. I'm at the same plateau you're a
 And isn't that a wonderful feeling?
 
 [01:53:21] Caller 7:  
-It is,
+It is.
 
 [01:53:22] Brad Steiger:  
 And it's not to be smug.
 
 [01:53:24] Caller 7:  
-No, no, I
+No, no, I-
 
 [01:53:25] Brad Steiger:  
 Because it takes perpetual work at staying balanced.
@@ -1568,7 +1565,7 @@ You know, and I often think of you. Geez, I forget your name. Who hosts the show
 That's all right.
 
 [01:53:47] Caller 7:  
-Nervous when you were doing your astral projection in France.
+I was nervous when you were doing your astral projection in France.
 
 [01:53:51] Art Bell:  
 Yes.
@@ -1583,13 +1580,13 @@ It was weird. Well, yes, dear. It was nothing I volunteered for. It just happene
 That's the way it is. If you had been trying and trying over the years, or prior to that, you had expressed that you would be open if such a thing happened. But if you had been trying and trying,
 
 [01:54:26] Art Bell:  
-Actually, that's not even really true, Brad. What I had said is that there have been a few times when I've come to this point where I start to feel this vibratory nastiness that frankly makes me nauseous. I'm a control freak, and I don't like that kind of thing. It makes me feel like I'm going to lose consciousness or lose control. Or
+Actually, that's not even really true, Brad. What I had said is that there have been a few times when I've come to this point where I start to feel this vibratory nastiness that frankly makes me nauseous. I'm a control freak, and I don't like that kind of thing. It makes me feel like I'm going to lose consciousness or lose control. Or-
 
 [01:54:47] Brad Steiger:  
 I know exactly because I have the same aversion.
 
 [01:54:49] Art Bell:  
-And so I fight the hell out of it. And but what happened to me in France? There was no announcement. There was no precursor. There was nothing. It was just hello there.
+And so I fight the hell out of it. And but what happened to me in France, there was no announcement. There was no precursor. There was nothing. It was just hello there.
 
 [01:54:59] Brad Steiger:  
 Well, I stand corrected. But the point I was making is if I hear from so many people who are trying so hard to astral project, and I think that almost legislates against it.
@@ -1622,7 +1619,7 @@ Yeah, so I get you on 580 and 1430.
 All right.
 
 [01:55:31] Caller 8:  
-Well, anyway, on my way home, I listened to you, and then I get a switch station about halfway home, and I don't miss a bit. But anyway, my story is kind of secondhand because it did not happen to me, but it happened to my wife.
+Well, anyway, on my way home, I listened to you, and then I get to switch stations about halfway home, and I don't miss a bit. But anyway, my story is kind of secondhand because it did not happen to me, but it happened to my wife.
 
 [01:55:49] Art Bell:  
 All right.
@@ -1646,13 +1643,13 @@ No, the other person she didn't know who that was, and she ascribes that to bein
 Okay.
 
 [01:57:24] Caller 8:  
-She says that the person with her grandfather was an angel. And
+She says that the person with her grandfather was an angel. And-
 
 [01:57:28] Brad Steiger:  
 Okay.
 
 [01:57:28] Caller 8:  
-Anyway, the first time he said that this was going to be a short visit, and they walked off. Well, she followed, and they went into the men's room, and she wasn't paying attention to what room it was that they were going in, and she just walked on into the men's room, and there was nobody in there. When she you know she followed him on in. There was anybody there. The second time, she saw him, it was pretty much like the first visit. And but the but this time he said that when he was leaving he said you can't follow me, and so she didn't even try that time. And then they just walked off into the sanctuary, of the church, and she just stayed behind. The third time is the most interesting one, because
+Anyway, the first time he said that this was going to be a short visit, and they walked off. Well, she followed, and they went into the men's room, and she wasn't paying attention to what room it was that they were going in, and she just walked on into the men's room, and there was nobody in there. When she you know she followed him on in. There was anybody there. The second time, she saw him, it was pretty much like the first visit. And but the but this time he said that when he was leaving he said you can't follow me, and so she didn't even try that time. And then they just walked off into the sanctuary, of the church, and she just stayed behind. The third time is the most interesting one, because-
 
 [01:58:10] Brad Steiger:  
 The others have been pretty interesting to me. I want to hear you top them.
@@ -1664,7 +1661,7 @@ I'm sorry.
 I say that the it's been very interesting to me so far. I want to hear how you can top them.
 
 [01:58:20] Caller 8:  
-Well, this one it just gives me goosebumps when she tells it, and I kind of like you know are you telling me the truth here, but I believe her. She's my wife. Said the third time was there were two chairs near the front row or in the front row during the performance that were empty. And initially they were empty, and then she saw her grandfather. And just like I said, this was in a church, so you know the it wasn't on the she wasn't on stage. She was like in you know on the you know she was pretty close to the front row. And her grandfather introduced this time it was a different man that was with him, not the same one that was with him before. And her grandfather introduced him as this is saying this is the Alpha and the Omega. Listen to him. And then this other person started talking to her. Well, she perceived that to be Jesus. I mean, you know, the Alpha and Omega being Jesus, and she says he just spoke volumes in just, you know, what a what in reality was a short period of time, but matter of seconds, a lot of information hit her all at once. And other people saw a light. They said that you know they had said that they had seen a light, but they didn't see any people. And but that's what she saw. Saw. The part of the converse towards the end of the conversation, she asked. I made some notes here. Just give me a minute here. This is fine. She asked to not be visited like this, she didn't want to be one of those people that are frequently visited by angels or spirits or whatever.
+Well, this one it just gives me goosebumps when she tells it, and I kind of like you know are you telling me the truth here, but I believe her. She's my wife. She said the third time was there were two chairs near the front row or in the front row during the performance that were empty. And initially they were empty, and then she saw her grandfather. And just like I said, this was in a church, so you know the it wasn't on the she wasn't on stage. She was like in you know on the you know she was pretty close to the front row. And her grandfather introduced this time it was a different man that was with him, not the same one that was with him before. And her grandfather introduced him as this is saying, "This is the Alpha and the Omega. Listen to him." And then this other person started talking to her. Well, she perceived that to be Jesus. I mean, you know, the Alpha and Omega being Jesus, and she says he just spoke volumes in just, you know, what a what in reality was a short period of time, but matter of seconds, a lot of information hit her all at once. And other people saw a light. They said that you know they had said that they had seen a light, but they didn't see any people. And but that's what she saw. The part of the conversation, towards the end of the conversation, she asked. I made some notes here. Just give me a minute here. This is fine. She asked to not be visited like this, she didn't want to be one of those people that are frequently visited by angels or spirits or whatever.
 
 [02:00:05] Brad Steiger:  
 Okay,
@@ -1676,25 +1673,25 @@ This is kind of overwhelming for her, and she asked that she not be, you know, b
 That was the proper thing to say.
 
 [02:00:18] Caller 8:  
-In Christ, she said that the other person, which we perceive to be Christ, smiled at her and said, "You know, basically, you're right. My will will be done, but this will be the last time." Well, to follow that up, you know, she perceived, you know, because he said, you know, that would be the last time. She thought, you know, she wouldn't have to worry about ghosts anymore. Well, to drive that point home, a few years ago, she had a friend of hers that she worked with, that she had a she claimed that she had a haunted house. They were filled with friendly ghosts, and she really liked her ghosts.
+And Christ, she said that the other person, which we perceive to be Christ, smiled at her and said, "You know, basically, you're right. My will will be done, but this will be the last time." Well, to follow that up, you know, she perceived, you know, because he said, you know, that would be the last time. She thought, you know, she wouldn't have to worry about ghosts anymore. Well, to drive that point home, a few years ago, she had a friend of hers that she worked with, that she had a she claimed that she had a haunted house. They were filled with friendly ghosts, and she really liked her ghosts.
 
 [02:00:59] Brad Steiger:  
 A lot of people do,
 
 [02:01:00] Caller 8:  
-And liked the fact that she had a haunted house. And so she invited my wife over, to you know hopefully witness you know the ghost activity. Well, my wife went over, they had lunch, and then she left, not witnessing anything. And the lady, I don't know what time span you know whether it was the next day or several days later. I'm not sure, but said to her, " What did you do?" She said, " My ghosts are not active anymore.
+And she liked the fact that she had a haunted house. And so she invited my wife over, to you know hopefully witness you know the ghost activity. Well, my wife went over, they had lunch, and then she left, not witnessing anything. And the lady, I don't know what time span you know whether it was the next day or several days later. I'm not sure, but said to her, " What did you do?" She said, "My ghosts are not active anymore."
 
 [02:01:28] Brad Steiger:  
 Huh?
 
 [02:01:29] Caller 8:  
-They're not you know, they're just now slowly, you know, becoming more active. But the time you were there, nothing happened, and for hours or days later, nothing happened.
+"They're not, you know, they're just now slowly, you know, becoming more active. But for the time that you were there, nothing happened, and for hours or days later, nothing happened."
 
 [02:01:39] Art Bell:  
 I think I've got it. What do you make out of all that, Brad?
 
 [02:01:42] Brad Steiger:  
-I think what I make out of that again, the power that was with it, the energy that was with it, sort of defused the energy of the spirits that were normally there.
+I think what I make out of that again, the power that was with her, the energy that was with her, sort of defused the energy of the spirits that were normally there.
 
 [02:01:57] Art Bell:  
 God.
@@ -1703,7 +1700,7 @@ God.
 Well, you know, we have a book, He Walks With Me: True Encounters with Jesus, that Sherry and I did, and this here again, the promise of Jesus, where two or three are gathered together, and He said, I shall be always with you. So, again, the belief that one can see a form of Jesus, a facet of Jesus, an aspect of Jesus, is surely, I think, acceptable to most Christians.
 
 [02:02:28] Art Bell:  
-But that would suggest, though, that all of these things or those things were outside of God, or anti-God, or
+But that would suggest, though, that all of these things or those things were outside of God, or anti-God, or-
 
 [02:02:39] Brad Steiger:  
 Not necessarily. They may have only been quietly respectful while this energy was there.
@@ -1712,7 +1709,7 @@ Not necessarily. They may have only been quietly respectful while this energy wa
 Interesting. All right, West of the Rockies, you're on the air with Brad Steiger and Art Bell. Good morning.
 
 [02:02:50] Caller 9 (Tim):  
-Yeah, hi guys. Hi, Tim in Phoenix.
+Yeah, hi, guys. This is Tim in Phoenix.
 
 [02:02:52] Art Bell:  
 Tim, hi.
@@ -1736,10 +1733,16 @@ Okay. All right. That's buzzing. I get this buzzing whenever I call you. Anyways
 Just relax. Take a good deep breath.
 
 [02:03:59] Caller 9 (Tim):  
-There we go. Yeah, that's good. Anyways, so she was knocked out of her shoes, killed right in the parking lot, and she was there for the longest time. And you know, normally I would think that somebody gets killed in the street, they the guy with the chalk comes and outlines the body, and they take her up. But she was out there for a couple of hours. So I'm saying, man, with all these neighbors gawking around her, I'd be pissed off at them looking at me and out in the middle of the street. There I am, all over, you know, so to speak. And I was saying to myself, if I was her ghost, you know, hovering over that crowd, I'd come back and fool with the streetlights, you know, just to show my peak. Next night, I took a walk over to the convenience store to get a beer. Not like I'm a heavy drinker, mind you. But and these lights that I imagine just in that area, just this little grid section, were completely knocked out. I said, "What in David's name happened here?" So I went over to the Circle K, which is right next to where the lights and all this pizza place usually is lit up. But just this little grid was out. And they were talking about it. They said something messed up the timer for the lights, and just in that little area. So I don't know if I gave the ghost a good idea. Was it telekinesis on my part? Not sure either.
+There we go.
+
+[02:03:59] Art Bell:  
+Yeah, that's good.
+
+[02:04:00] Caller 9 (Tim):  
+Anyways, so she was knocked out of her shoes, killed right in the parking lot, and she was there for the longest time. And you know, normally I would think that somebody gets killed in the street, they the guy with the chalk comes and outlines the body, and they take her up. But she was out there for a couple of hours. So I'm saying, man, with all these neighbors gawking around her, I'd be pissed off at them looking at me and out in the middle of the street. There I am, all over, you know, so to speak. And I was saying to myself, if I was her ghost, you know, hovering over that crowd, I'd come back and fool with the streetlights, you know, just to show my peak. Next night, I took a walk over to the convenience store to get a beer. Not like I'm a heavy drinker, mind you. But and these lights that I imagine just in that area, just this little grid section, were completely knocked out. I said, "What in David's name happened here?" So I went over to the Circle K, which is right next to where the lights and all this pizza place usually is lit up. But just this little grid was out. And they were talking about it. They said something messed up the timer for the lights, and just in that little area. So I don't know if I gave the ghost a good idea. Was it telekinesis on my part?
 
 [02:05:18] Art Bell:  
-But I thank you, sir. I've heard a million stories, Brad, of people walking by streetlights and having them go out. I guess you've heard those too.
+I'm not sure either, but I thank you, sir. I've heard a million stories, Brad, of people walking by streetlights and having them go out. I guess you've heard those too.
 
 [02:05:26] Brad Steiger:  
 Oh yeah.
@@ -1772,13 +1775,13 @@ No, because it's not something you're thinking. I'm going to put that streetligh
 PK energy of some kind.
 
 [02:05:57] Brad Steiger:  
-Yeah, I think it's the energy. Know. I stopped doing it because I, when I would go into department stores, I the burglar alarm or whatever would give me vertigo, and I would point at the wall and say, Oh, your alarm is driving. And of course they'd get frightened because you know, am I casing the joint or what? Or how did I know the alarm?
+Yeah, I think it's the energy. I know I stopped doing it because I, when I would go into department stores, I the burglar alarm or whatever would give me vertigo, and I would point at the wall and say, "Oh, your alarm is driving me-" And of course they'd get frightened because you know, am I casing the joint or what? Or how did I know the alarm box was there?
 
 [02:06:23] Art Bell:  
 Indeed. Hold on, we'll be right back. Miracles or not, I don't know. It's certainly the unknown. Maybe one day we'll put it all together, or maybe we're not supposed to. We'll be right back.
 
 [02:06:44] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Ghost to Ghost AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:07:56] Art Bell:  
 Mother and child reunion is only a motion away. You know, it is said that that means nothing more than a person who write who wrote this song, Mr. Simon, who had chicken and some eggs on a plate. It. Nothing more complicated than that. The mother and child reunion, that close. Think about it.
@@ -1868,7 +1871,13 @@ No, I didn't ever see a depression. I could just feel it because you know it'd b
 Well, again, it's your sensitivity, and whatever this is, I remember early on when I was in high school and staying with a friend, and well, you can sleep in this bed, and I was I rolled in and just sat there, and all of a sudden I felt you know an ice cold body next to me, and I jumped up and said, What is this? I'm not sleeping here, and then I found out that the person's mother had died in that bed you know a year or so before, but again, I could feel the coldness, I could feel the body there.
 
 [02:12:38] Caller 10 (Glenn):  
-Man, oh man, well I tell you, I'm gonna rush out and get your book. Sounds really interesting. Thank you. I'm gonna pick that up.
+Man, oh man, well I tell you, I'm gonna rush out and get your book. Sounds really interesting.
+
+[02:12:42] Brad Steiger:  
+Thank you.
+
+[02:12:43] Caller 10 (Glenn):  
+I'm gonna pick that up.
 
 [02:12:44] Art Bell:  
 All right, speaking of rushing out and getting it, Brad, they can't exactly do that yet in the bookstores. Soon, maybe, but not yet.
@@ -1880,10 +1889,10 @@ I would say it's going to be there. Knowing the vagaries of publishing, you know
 It really does. I know all about it. Wildcard line, you're on the air with Brad Steiger and Art Bell. Top of the morning to you.
 
 [02:13:24] Caller 11:  
-Top of the morning to you, sir. And thank you so much, gentlemen, for yet another installment of Ghost Stories, which happened to be our my third one with Mr. Bell. In fact, the previous caller had mentioned Clarity. I am the gentleman who say brought Clarity home, and this is something I've had many experiences in my life. But one of the
+Top of the morning to you, sir. And thank you so much, gentlemen, for yet another installment of Ghost Stories, which happened to be our my third one with Mr. Bell. In fact, the previous caller had mentioned Clarity. I am the gentleman who say brought Clarity home, and this is something I've had many experiences in my life. But one of the-
 
 [02:13:41] Art Bell:  
-You want to tell that
+You want to tell that?
 
 [02:13:42] Caller 11:  
 The what the Denton, Texas experience?
@@ -1904,7 +1913,7 @@ Okay.
 Well, I'd like to hear it.
 
 [02:13:49] Caller 11:  
-And I tell you what, sir, it's weird. I always have to take a deep breath before I do this. But what had happened was I just moved from Anchorage, Alaska, and had a friend of mine here in Fort Worth, Texas, invited me to a party. And my mom had just left on a little trip, so it was kind of like my first time in her new car and kind of going to a party and like a little male bonding. But I meet this girl there, very nice young lady, who just gives me the name Clarity, and she was about maybe seventeen or eighteen years old, and we kind of parted ways after the party, and she said she needed a ride home. And at the time, I thought, oh, no problem. You know, I'm thinking to myself, this is you know, a positive experience here, so we're heading back to Grapevine, Texas, which is ironically should be about a 30 minute drive, and instead it winds up to be about an hour and a half into it. We start looking up and we start seeing signs for Oklahoma, and at that point, I'm kind of thinking, well, this is not too good. But she says, hey, I know this little town just off to the right here called Denton, Texas, and I could, you know, I know, I know, I used to live there, and you know, I'm thinking, well, hey, a little familiar surroundings sounds very good at this point because about 3 a.m. in the morning. So we arrive in Denton, Texas, and we're driving around. She goes, well, we need to go over to an apartment complex, and we go to the apartment complex, and she goes, " Okay, I'm thinking to myself over. Just going to go to a friend's house and make a phone call, and anyways, we she goes, " Well, first let's go over this hill. " So we kind of go over the hill, and I'm looking across, and I see nothing but yet a graveyard sitting there. And at this point, sir, you know you're thinking to yourself, " Well, it's 3:00 a.m. in the morning. You got a nice young lady, but you know we're going to the graveyard bit. " And I'm kind of, I've never been much for that, but she says, " Come on, let me show you a few things. You know, my family's names in here like that. " But that that part does interest me. So to make a long story short, we're kind of like tooling around in the graveyard, and I'm kind of at this point I'm starting to how you say clarity starting to come to me because the vodka is starting to wear off and all that, and I'm starting to get that eerie feeling. And I'm looking up, and I've always been a very much a admirer of the full moon, and it was just an absolutely gorgeous full moon that night, and Art and I had talked about this before. The blood still Texas night, where literally just there is no sound whatsoever, and I'm looking up in the air and I see the moon going, and I'm thinking, boy, this is just really beautiful. And suddenly, out of nowhere, seven white birds, literally like doves, attached to each other, were floating, kind of like a just almost in a wave, and they're just lightly floating up towards the moon. And I'm thinking, boy, this is just truly beautiful. And also, from the back of, just kind of standing, also in the back of me, I hear this the girl that I was with start quoting Bible prophecy about the return of the seven birds on the very still night. And I'm certainly just you know sensation running down my spine as she's quoting this Bible prophecy. And suddenly, at the moment, her voice kind of trails off and she finishes the prophecy. I just kind of like okay, snap out of it. Turn around, she's gone. I'm like, okay, not good. You know, 3:30 in the morning. You know, prophecy kind of run in a bit of a chill. So, they make a you know hard target search. I look around, no sign of her. And like I mentioned earlier, I said you know looks kind of strange. You know, 3:30 in the morning. I'm standing on a hill in Texas, screaming for Clarity. So, at that point, I basically go looking for a map, at least find a way home. The one thing I've always been is very inquisitive and kind of hey, you don't want to follow up on things. I went back to that same spot two years later, and what it inspired it was when one of the gates to the actual entrance to the graveyard had two huge, humongous stone pillars. Well, one of them was knocked over, and what kind of gave me the biggest chill was before we had the birds experience. She had said that her truck had knocked that state that big pillar over, and I'm thinking, well, maybe you know, a wild night in Texas and you know kind of damage the truck, but she never went into anything farther. I went back two years later, went to a Texaco down the street, talked to a gentleman there who was, you know, behind the counter, and I'm saying, sir, you know, I met a girl here and I returned her, you know, and she basically just ran off in the graveyard. Her name was Clarity, and he goes, well, sir, nobody ever goes by that graveyard ever since the girl died. And like, what do you mean died? She goes, well, he goes, hey, they were having I guess it was graduation night or something like that. They were having a wild party. They took the truck over the hill and wound up smashing into the pillar and wound up killing the driver, which was a young girl. And since then, you know, they've never really nobody's ever been by there, and I'm almost thinking maybe I returned her back home, and that was truly a that was always something that truly gave me a chill, and I apologize that it definitely it kind of gives me a chill thinking about it right now, it truly does, and then and make another long story short the reason why I called was I become a hotel manager about ten years later, and I had an experience where we had about a four story hotel we were building it putting it together and all that, and for some reason sir I'm never one to walk on top of roofs or get on top of high buildings or anything, but one night I'm all alone by myself there's maybe five people in the hotel, and I'm and my maintenance guy just showed me the entrance to the roof so I'm thinking well curiosity kills the cat, I go up on the roof and I'm kind of walk around just kind of seeing was up there and suddenly in the corner of my eye I catch it I look. I look. What looks like somebody standing on the corner, and I'm like, " No, this can't be." Walk around the corner. There's this young lady standing there, just standing right on the very corner of the building. It's probably about a four story building, and I'm like, " What's going on here, ma'am?" Can you? Can I help you? She's just standing there, and I literally walk up to her. She turns around. She goes, " Don't come any closer." I go, " What? What are you doing?" She's looked about 16 years old. She goes, " She goes, my you know." She went into the whole spiel about the parents not understanding her. She's having trouble like that. And I said, " You know, look, and you know, I did the whole, you know, please. There's more to life than you can possibly know. Please do this like that." She turns around. I lunge at her, grab her by the. She's wearing this long Winnie the Pooh like night shirt. Grab her by the Winnie the Pooh night shirt as she's starting to tumble over. Grab her. She's only maybe. She feels like maybe 70 pounds at that. And then at that point, I you know I grab her, go running back down towards the entrance to get downstairs, go downstairs, and as I'm running through the hall with this girl in my hand, I'm thinking to myself, you know, who is this? Who is this woman that I just grabbed off the roof? A door opens up, a woman steps out. She goes, and she goes, my God, what are you doing with my daughter? And I said, ma'am, your daughter was just standing on the roof, wanting to jump off the roof. I go to return her daughter. She walks back in there. Everything. I'm thinking, okay, this is fine. You know, I said, ma'am, you really need to you know get your daughters some help, and this is truly something you need to look into. Okay, something's wrong. Okay, everything's taken care of right. The next morning, I go to check my register and all that. I got nobody in the hotel. That's old man. They're all businessmen. So I go start doing the door to door thing. I come. I knock on this guy's door. He answers the door and he looks at me and goes, " What are you talking about?" I said, " Sir, I just returned. You know, I saw this woman, and she came running out of your door. Your daughter was standing on the roof. You know, I'm sure I sounded like a blithering idiot." He goes, " He goes, what are you talking about?" He goes, " My wife and daughter died several years ago." I go, " No, sir, no. I'm saying that your daughter was standing on my roof, and your wife came out and she said that was her daughter." And I'm like, going, " Wait a minute! This is I'm starting to have a moment here." He goes, " Son," he goes, " It's the third time this has happened." He says, " I don't know for some reason, but he says somebody comes up running up there, they find my daughter on the roof." He goes, " Son," he says, " They died like five years ago." He says, " I don't know why, but they just keep coming back." And I'm like, " Oh my God! I don't know why, but I just keep getting involved in these little moments."
+And I tell you what, sir, it's weird. I always have to take a deep breath before I do this. But what had happened was I just moved from Anchorage, Alaska, and had a friend of mine here in Fort Worth, Texas, invited me to a party. And my mom had just left on a little trip, so it was kind of like my first time in her new car and kind of going to a party and like a little male bonding. But I meet this girl there, very nice young lady, who just gives me the name Clarity, and she was about maybe 17 or 18 years old, and we kind of parted ways after the party, and she said she needed a ride home. And at the time, I thought, oh, no problem. You know, I'm thinking to myself, this is you know, a positive experience here, so we're heading back to Grapevine, Texas, which is ironically should be about a 30-minute drive, and instead it winds up to be about an hour and a half into it. We start looking up and we start seeing signs for Oklahoma, and at that point, I'm kind of thinking, well, this is not too good. But she says, hey, I know this little town just off to the right here called Denton, Texas, and I could, you know, I know, I know, I used to live there, and you know, I'm thinking, well, hey, a little familiar surroundings sounds very good at this point because about 3 a.m. in the morning. So we arrive in Denton, Texas, and we're driving around. She goes, "Well, we need to go over to an apartment complex," and we go to the apartment complex, and she goes, "Okay." I'm thinking to myself, "Oh, we're just going to go to a friend's house and make a phone call," and anyways, we- she goes, "Well, first let's go over this hill." So we kind of go over the hill, and I'm looking across, and I see nothing but yet a graveyard sitting there. And at this point, sir, you know you're thinking to yourself, "Well, it's 3:00 a.m. in the morning. You got a nice young lady, but you know we're going to the graveyard bit." And I'm kind of, I've never been much for that, but she says, "Come on, let me show you a few things. You know, my family's names in here like that." But that part does interest me. So to make a long story short, we're kind of like tooling around in the graveyard, and I'm kind of at this point I'm starting to how you say clarity starting to come to me because the vodka is starting to wear off and all that, and I'm starting to get that eerie feeling. And I'm looking up, and I've always been a very much a admirer of the full moon, and it was just an absolutely gorgeous full moon that night, and Art and I had talked about this before. The blood still Texas night, where literally just there is no sound whatsoever, and I'm looking up in the air and I see the moon going, and I'm thinking, boy, this is just really beautiful. And suddenly, out of nowhere, seven white birds, literally like doves, attached to each other, were floating, kind of like a just almost in a wave, and they're just lightly floating up towards the moon. And I'm thinking, boy, this is just truly beautiful. And also, from the back of, just kind of standing, also in the back of me, I hear this the girl that I was with start quoting Bible prophecy about the return of the seven birds on the very still night. And I'm certainly just you know sensation running down my spine as she's quoting this Bible prophecy. And suddenly, at the moment, her voice kind of trails off and she finishes the prophecy. I just kind of like okay, snap out of it. Turn around, she's gone. I'm like, okay, not good. You know, 3:30 in the morning. You know, prophecy kind of run in a bit of a chill. So, they make a you know hard target search. I look around, no sign of her. And like I mentioned earlier, I said you know looks kind of strange. You know, 3:30 in the morning. I'm standing on a hill in Texas, screaming for Clarity. So, at that point, I basically go looking for a map, at least find a way home. The one thing I've always been is very inquisitive and kind of hasty. I want to follow up on things. I went back to that same spot two years later, and what it inspired it was when one of the gates to the actual entrance to the graveyard had two huge, humongous stone pillars. Well, one of them was knocked over, and what kind of gave me the biggest chill was before we had the birds experience. She had said that her truck had knocked that state that big pillar over, and I'm thinking, well, maybe you know, a wild night in Texas and you know kind of damage the truck, but she never went into anything farther. I went back two years later, went to a Texaco down the street, talked to a gentleman there who was, you know, behind the counter, and I'm saying, sir, you know, I met a girl here and I returned her, you know, and she basically just ran off in the graveyard. Her name was Clarity, and he goes, well, sir, nobody ever goes by that graveyard ever since the girl died. And like, what do you mean died? She goes, well, he goes, hey, they were having I guess it was graduation night or something like that. They were having a wild party. They took the truck over the hill and wound up smashing into the pillar and wound up killing the driver, which was a young girl. And since then, you know, they've never really nobody's ever been by there, and I'm almost thinking maybe I returned her back home, and that was truly a that was always something that truly gave me a chill, and I apologize that it definitely it kind of gives me a chill thinking about it right now, it truly does, and then and make another long story short the reason why I called was I become a hotel manager about ten years later, and I had an experience where we had about a four story hotel we were building it putting it together and all that, and for some reason sir I'm never one to walk on top of roofs or get on top of high buildings or anything, but one night I'm all alone by myself there's maybe five people in the hotel, and I'm and my maintenance guy just showed me the entrance to the roof so I'm thinking well curiosity kills the cat, I go up on the roof and I'm kind of walk around just kind of seeing was up there and suddenly in the corner of my eye I catch it I look. I look. What looks like somebody standing on the corner, and I'm like, " No, this can't be." Walk around the corner. There's this young lady standing there, just standing right on the very corner of the building. It's probably about a four story building, and I'm like, " What's going on here, ma'am?" Can you? Can I help you? She's just standing there, and I literally walk up to her. She turns around. She goes, " Don't come any closer." I go, " What? What are you doing?" She's looked about 16 years old. She goes, " She goes, my you know." She went into the whole spiel about the parents not understanding her. She's having trouble like that. And I said, " You know, look, and you know, I did the whole, you know, please. There's more to life than you can possibly know. Please do this like that." She turns around. I lunge at her, grab her by the. She's wearing this long Winnie the Pooh like night shirt. Grab her by the Winnie the Pooh night shirt as she's starting to tumble over. Grab her. She's only maybe. She feels like maybe 70 pounds at that. And then at that point, I you know I grab her, go running back down towards the entrance to get downstairs, go downstairs, and as I'm running through the hall with this girl in my hand, I'm thinking to myself, you know, who is this? Who is this woman that I just grabbed off the roof? A door opens up, a woman steps out. She goes, and she goes, my God, what are you doing with my daughter? And I said, ma'am, your daughter was just standing on the roof, wanting to jump off the roof. I go to return her daughter. She walks back in there. Everything. I'm thinking, okay, this is fine. You know, I said, ma'am, you really need to you know get your daughters some help, and this is truly something you need to look into. Okay, something's wrong. Okay, everything's taken care of right. The next morning, I go to check my register and all that. I got nobody in the hotel. That's old man. They're all businessmen. So I go start doing the door to door thing. I come. I knock on this guy's door. He answers the door and he looks at me and goes, " What are you talking about?" I said, " Sir, I just returned. You know, I saw this woman, and she came running out of your door. Your daughter was standing on the roof. You know, I'm sure I sounded like a blithering idiot." He goes, "He goes, what are you talking about?" He goes, "My wife and daughter died several years ago." I go, "No, sir, no. I'm saying that your daughter was standing on my roof, and your wife came out and she said that was her daughter." And I'm like, going, "Wait a minute! This is I'm starting to have a moment here." He goes, "Son," he goes, "It's the third time this has happened." He says, "I don't know for some reason, but he says somebody comes up running up there, they find my daughter on the roof." He goes, "Son," he says, "They died like five years ago." He says, "I don't know why, but they just keep coming back." And I'm like, "Oh my God! I don't know why, but I just keep getting involved in these little moments."
 
 [02:20:58] Brad Steiger:  
 Yeah, well, a lot of people do. If you pick up a copy of Shadow World, you see several stories very similar to the one you told. In Chicago, there's one called Resurrection Mary, and again, people swear they meet her at a dance. They dance, they take her home, and it ends up, you know, the cemetery. Or this is called the Phantom Hitchhiker in the urban legends. But there are enough people who swear they've actually had these experiences, and they have minute detail the way you've described it. So again, whether these are spirit mimics, whether these are entities that are repeating a same pattern, whether the husband retained this memory and projected it, and you somehow, because of your sensitivity, interacted with it. You know, we could theorize, but these experiences are real, and they do happen to people.
@@ -1982,10 +1991,10 @@ Okay, we don't have a lot of time now.
 Yeah, excuse me. Okay, so anyway, we were having sex at one point, and I was on top. Okay, and there was and I don't think it was raining anymore. And all I know was at one point I looked down at his face. There's all this light on his face, like hot white light on his face, and he's shaking and he's just looking crazy. And I looked to one side of me without really turning my head. I just turned my eyes, and there was this white light, a hot white blue light like electricity, shining off my body about six inches.
 
 [02:24:42] Art Bell:  
-Oh my!
+Oh, my God!
 
 [02:24:43] Caller 12 (Jennifer):  
-Yeah, and I looked all the way around me, and it was doing the same thing. But I couldn't; it didn't hurt. And so, he was flipped out. He didn't say a word, but he was like, couldn't really catch his breath. And then he just told me, "I think we better stop." But all I know is, I sat there for a minute. I thought about it, and I was like, it didn't hurt. I didn't feel anything.
+Yeah, and I looked all the way around me, and it was doing the same thing. But I couldn't; it didn't hurt. And so, he was flipped out. He didn't say a word, but he was like, he couldn't really catch his breath. And then he just told me, "I think we better stop." But all I know is, I sat there for a minute. I thought about it, and I was like, it didn't hurt. I didn't feel anything.
 
 [02:25:02] Art Bell:  
 How old were you?
@@ -2075,7 +2084,7 @@ And I started to open my eyes, and I only got them about halfway open when I saw
 Those are the bad guys.
 
 [02:31:47] Caller 13 (Deb):  
-Say pardon.
+Beg pardon?
 
 [02:31:48] Brad Steiger:  
 Those are the bad guys.
@@ -2144,7 +2153,7 @@ Well, keep checking. I think you know we never know with whom we're connected. W
 Do you have any ideas on me sleeping and then rising up and looking down at my legs?
 
 [02:37:49] Brad Steiger:  
-Well, that's the beginning usually of out of body travel, out of body experience. If you want it to happen, just go with it. Don't. There must be a an aspect of you that doesn't want it to happen that has a fearful. So until you're ready, until it becomes natural, because it is so natural when it happens, don't force it. And if you want to go with it, go with it. If you're not quite ready yet, then keep doing what you're doing.
+Well, that's the beginning usually of out of body travel, out of body experience. If you want it to happen, just go with it. Don't. There must be a an aspect of you that doesn't want it to happen that has a fearful. So until you're ready, until it becomes natural, because it is so natural when it happens, don't force it. And if you want to go with it, go with it. If you feel you're not quite ready yet, then keep doing what you're doing.
 
 [02:38:15] Art Bell:  
 All right.
@@ -2189,13 +2198,19 @@ And they were having a revival with the people of the area, and also in a gang o
 No, no.
 
 [02:40:22] Caller 15 (Gerard):  
-So I just thought it might be.
+So I just thought it might be a good idea.
 
 [02:40:23] Brad Steiger:  
-There's good stories in my Guardian Angels and Spirit Guides book. I have some missionaries that shared some excellent stories, and by the way, Sherry and I have a column on angels and spirit guides on `www.beliefnet.com`. Really, and it's a monthly column. This time it's on angels and people and places. Next time it'll be on our angels, especially connected to mentally challenged children and so forth. So that's on `www.beliefnet.com`. That's a new one.
+There's good stories in my Guardian Angels and Spirit Guides book. I have some missionaries that shared some excellent stories, and by the way, Sherry and I have a column on angels and spirit guides on `www.beliefnet.com`.
+
+[02:40:41] Art Bell:  
+Really?
+
+[02:40:42] Brad Steiger:  
+And it's a monthly column. This time it's on angels and people and places. Next time it'll be on our angels, especially connected to mentally challenged children and so forth. So that's on `www.beliefnet.com`.
 
 [02:40:58] Art Bell:  
-All right, great.
+That's a new one. All right, great.
 
 [02:40:58] Brad Steiger:  
 Yeah, yeah. It's emphasized. It's got a lot of well. It's ecumenical. It covers all religious faiths, and that is devoted to spirituality.
@@ -2228,13 +2243,13 @@ I think he'd have a lot of cool comments on a lot of the stuff we're talking abo
 Be happy to do it. If anybody can help me with contact info, it would help.
 
 [02:42:05] Caller 16 (Mike):  
-Fabulous. Their organization is 3HO, and they're on the internet `www.3ho`. Anyway, that would be super. And I just think you and he together would be a wonderful pairing. Anyway, onto my story. About eight years, I'm a recovering addict, and about eight years ago, I was struggling with trying to get clean, and I just wasn't able to make it. I fell through all the cracks with any kind of social programs, or you know, and my insurance wasn't enough to cover things, and I just resigned to being a happy doper for the rest of my life. And
+Fabulous. Their organization is 3HO, and they're on the internet `www.3ho`. Anyway, that would be super. And I just think you and he together would be a wonderful pairing. Anyway, onto my story. About eight years, I'm a recovering addict, and about eight years ago, I was struggling with trying to get clean, and I just wasn't able to make it. I fell through all the cracks with any kind of social programs, or you know, and my insurance wasn't enough to cover things, and I just resigned to being a happy doper for the rest of my life. And-
 
 [02:42:38] Brad Steiger:  
 Terrible resignation.
 
 [02:42:40] Caller 16 (Mike):  
-Yeah, definitely. And fortunately, it's worked for me eventually. But so and it's funny, it's fortuitous that you would have played SOS from ABBA coming back into this segment because this is a save me story. Where I grew up out here in the northern Finger Lakes in upstate New York, there's a lot of swampy areas that are very foreboding and it's hard to get in. Well, I was sitting maybe a hundred feet off the road out in this area. I don't know why I chose this area because from early childhood on, I've always been terrified to drive through this one area. It's just one of those places where you don't want to look to either side of the road for a fear of what you might see.
+Yeah, definitely. And fortunately, it's worked for me eventually. But so and it's funny, it's fortuitous that you would have played SOS from ABBA coming back into this segment because this is a save me story. Where I grew up out here in the northern Finger Lakes in upstate New York, there's a lot of swampy areas that are very foreboding and it's hard to get in. Well, I was sitting maybe 100 feet off the road out in this area. I don't know why I chose this area because from early childhood on, I've always been terrified to drive through this one area. It's just one of those places where you don't want to look to either side of the road for a fear of what you might see.
 
 [02:43:17] Brad Steiger:  
 It's kind of a spooky area there anyway.
@@ -2249,7 +2264,7 @@ Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at
 Good morning, everybody. Brad Steiger is here and he's got a brand new book. It's called Shadow World. You'll find it on `amazon.com` or in your favorite bookstore. It's all about all the things we've been talking about tonight. Now I blew my way right through that break, and you didn't get to hear the end of that story. It's coming up in a moment.
 
 [02:46:41] Ross Mitchell:  
-Now, from the kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
+Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [02:46:49] Art Bell:  
 Well, I was so engrossed in that story that I just blew right through a break. So I held the caller over. Caller, please finish your story for us once again. Sorry about that.
@@ -2372,7 +2387,7 @@ I think you know. Here again, he was sleeping. That's when so many people are vu
 Well, it was funny. Well, I mean, this was all like in a matter. The window here was just a few seconds, I think.
 
 [02:53:32] Art Bell:  
-Boy, that's asking a lot, Brad, for people who are
+Boy, that's asking a lot, Brad, for people who are-
 
 [02:53:34] Brad Steiger:  
 Yeah, I know, I know, I know,
@@ -2471,7 +2486,7 @@ All right, but I think you reacted in a proper way. I'm sure you were loving, an
 My mouth.
 
 [02:57:20] Brad Steiger:  
-And you didn't make her feel you didn't make her feel odd or peculiar.
+And you didn't make her feel odd or peculiar.
 
 [02:57:24] Caller 18 (Jamie):  
 Oh no.
@@ -2510,7 +2525,7 @@ Hi, my name is Robert. Hi, how's it going?
 Fine, Robert.
 
 [02:58:44] Caller 19 (Robert):  
-I love your show.
+I love your show. I just wanted to let you know that.
 
 [02:58:45] Art Bell:  
 Thank you. Where are you?
@@ -2522,7 +2537,13 @@ I'm in San Antonio, Texas.
 All right.
 
 [02:58:48] Caller 19 (Robert):  
-And what I was going to tell you is, when I was about 18, I grew up in El Paso, Texas, and I decided to work at a graveyard. And really, yeah, just as a kind of like a summer job, like weed eating and that kind of thing. Huh. So a lot of weird things happen there, on and off, just little things here and there. Not nothing. I'm going to tell you, but I was talking to one of the guys that used to work there, and he was saying how he want he wanted to know if I wanted to go over to Juarez, Mexico and go drink, and I said yeah sure fine fine he goes well bring your girlfriend along and I said oh I don't have a I don't have a girlfriend he goes oh you don't and I said no and I said no but I'd like one or something I said can you hook me up, kind of like a joke.
+And what I was going to tell you is, when I was about 18, I grew up in El Paso, Texas, and I decided to work at a graveyard. And-
+
+[02:58:59] Art Bell:  
+Really?
+
+[02:58:59] Caller 19 (Robert):  
+Yeah, just as a kind of like a summer job, like weed eating and that kind of thing. Huh. So a lot of weird things happen there, on and off, just little things here and there. Not nothing. I'm going to tell you, but I was talking to one of the guys that used to work there, and he was saying how he wanted to know if I wanted to go over to Juarez, Mexico, and go drink, and I said, "Yeah, sure, fine, fine." He goes, "Well, bring your girlfriend along," and I said, "Oh, I don't have a girlfriend." He goes, "Oh, you don't?" And I said, "No," and I said, "No, but I'd like one," or something. I said, "Can you hook me up?" Kind of like a joke.
 
 [02:59:33] Art Bell:  
 In Juarez? Are you kidding?
@@ -2552,7 +2573,7 @@ Yeah, and so I walk back over, and she's not there anymore. Obviously, she's not
 Right.
 
 [03:02:11] Caller 19 (Robert):  
-And that was it. You know, and then I.
+And that was it. You know, and then I-
 
 [03:02:13] Art Bell:  
 That'd be enough.
