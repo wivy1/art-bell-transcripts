@@ -217,7 +217,7 @@ Yes, I have.
 [00:38:25] Art Bell:  
 Just a thought. Yes. All right, we're going to have to take a break here at the top of the hour, and when we come back, I would like, if we could, to summarize some of what we have just talked about because it's so very, very important. And then we'll move on from there. So, Dr. Van Flandern, Richard C. Hoagland, both of you, please hold on. All right, ladies and gentlemen, consider what you have just heard. Dr. Van Flandern is an astronomer, and he has just told you, with his reputation online, the odds of the face natural construct are about a billion to one against. We'll be right back.
 
-[00:39:14] Ross Mitchell:  
+[00:39:14] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:40:02] Art Bell:  
@@ -295,7 +295,7 @@ But what is really amazing is that we have this wonderful piece of fractal data,
 [00:58:15] Art Bell:  
 All right, of course it does. Gentlemen, hold on for a moment. Dr. Tom Van Flandern, an astronomer who has said some very very strong words, and Richard C. Hoagland are my guests. Do you understand the implications this has for everything that we thought we believed? I'm Art Bell. This is Coast to Coast AM.
 
-[00:58:43] Ross Mitchell:  
+[00:58:43] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now here again is Art.
 
 [00:59:28] Art Bell:  
@@ -490,7 +490,7 @@ Short answer: Yes. A little bit qualified. You have to do the best you can becau
 [01:20:02] Art Bell:  
 All right. But short answer is yes. Everybody stand by. We're at the top of the hour. This is Coast to Coast AM.
 
-[01:20:14] Ross Mitchell:  
+[01:20:14] Ross Mitchell (recording):  
 This is Coast to Coast AM with Art Bell.
 
 [01:20:21] Art Bell:  
@@ -733,8 +733,8 @@ Let me finish the thought. So tonight, what Mike did was he ran the numbers in R
 [01:39:21] Art Bell:  
 I'm afraid the conclusion is going to have to hold until after the bottom of the hour. It's what we in radio we call a hook. I'm Art Bell. This is Coast to Coast AM.
 
-[01:39:44] Ross Mitchell:  
-Fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Again is Art.
+[01:39:44] Ross Mitchell (recording):  
+If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Again is Art.
 
 [01:40:30] Art Bell:  
 Good morning everybody. Great to be here. A watershed program to be sure. Richard C. Hoagland and Ron Nicks are here, and they'll be back in a moment. The loading on the website is so fierce that the odds of your being able to get the new photograph right now are pretty slim. I've been trying for about the last ten minutes without luck. It's simply swamped. So please be patient. If you don't get it now, come back later. The market just moved above 9,100. Well, all right, back now to Richard C. Hoagland and Ron Nicks, gentlemen. You're both back on the air. Take it in the direction you would like to go. I think you want Richard.
@@ -1012,8 +1012,8 @@ All right, Ron. I've got a new version of that object, the lawn chair, up on the
 [02:00:09] Art Bell:  
 All right, take a look. All right. All right. Very good. All that means is the website is going to go into a total breakdown for a while here. Even I have given up. I tried for a while to get it, Richard. It's just absolutely swamped up there, as you can imagine. So I think that we've laid all this out pretty reasonably without being able to have new enhancements of the new raw data. So I'd like to come back and do an hour of open lines with you. How about that? Absolutely. All right. Coming up next, Richard C. Hoagland, with your opportunity to speak to him. I'm Art Bell.
 
-[02:00:56] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[02:00:56] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:02:03] Art Bell:  
 Good morning, everybody. All right, two quick notes. One is I have my studio cams turned off, and I am doing that to conserve bandwidth since everybody is rushing to the website to see the photographs. So the webcam, studio cam, is off tonight. Plus, my back is out with a vengeance, and I saw no point in subjecting you to pictures of a person in pain. This hour, we are going to concentrate on you and Richard C. Hoagland. Richard, let me read a fax that I just received and see if you can answer it. Art, please ask Richard if he's seen the hexagon. It looks at first glance like a crater at the base of a large hill just to the west of his, in quotes, lawn chair, it looks on closer inspection to be a hexagonally shaped wall erected at the top of a small hill. This is the most significant and intriguing feature that I found on the new images so far. Bill in Sioux Falls, South Dakota.
@@ -1258,8 +1258,8 @@ That have very artificial-looking archeology-type structures, which Ron and I ha
 [02:21:08] Art Bell:  
 No, it would make sense, Richard, that there would be other areas that would have been affected by a civilization. We've got to take a break here. We'll be right back from the High Desert. This is Coast to Coast AM, a watershed program. Stay right there.
 
-[02:22:29] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
+[02:22:29] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [02:23:08] Art Bell:  
 Once again, here I am. Good morning. Well, all right. Back now Richard C. Hoagland and your questions. One of them, Richard, that I'm getting from a number of people who are sending me email is, there are people who are seeing buildings. I repeat, buildings in the new photographs.
