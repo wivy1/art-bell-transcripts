@@ -1334,7 +1334,7 @@ PSA went back to normal. Absolutely no evidence of tumor anymore.
 I see. All right, hold on, doctor. That's really interesting. Now I know she would never say don't go to a doctor, but I had a feeling there were cases like that. We'll be right back.
 
 [01:43:29] Ross Mitchell:  
-In the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:44:03] Art Bell:  
 When the bullet hits bones, definite cellular changes immediately occur. When whatever it is Joyce, Dr. Joyce Hawkes has hits the bone, cellular changes occur as well. We'll talk more with her in a moment. All right. Once again, back to Doctor Joyce Hawkes. There were two motion pictures, Doctor, that affected me really deeply, and I'm not sure if I properly remember the name of the first. It was with Ellen Burstyn. I bet you've seen it. At least I would hope you have. It was called Resurrection, I think.
