@@ -1998,22 +1998,22 @@ That's a all new game. You know, that's an all new game. In fact, once
 You're out there, really, once you're out there, you're just step away from the moon, aren't you?
 
 [02:21:15] Ky Michaelson:  
-Right, right. We're. I mean, what we're talking about is a very doable thing. You know, I mean, that it's. I mean, you can you can do a lot of reading, a lot of research. It's all there. It's just a matter of doing
+Right, right. We're. I mean, what we're talking about is a very doable thing. You know, I mean, that it's. I mean, you can you can do a lot of reading, a lot of research. It's all there. It's just a matter of doing it, you know.
 
 [02:21:26] Art Bell:  
-It. You know. All right, first time caller line. You're on the air with Ky Michaelson. Good morning. Good morning,
+All right, first time caller line. You're on the air with Ky Michaelson. Good morning.
 
 [02:21:31] Caller 8:  
-There. Glad that you're back.
+Good morning there. Glad that you're back.
 
 [02:21:33] Art Bell:  
-Thank you. You're on a sort of a depleted cell phone. There. What's up?
+Thank you. You're on a sort of a depleted cell phone there. What's up?
 
 [02:21:36] Caller 8:  
-I just wanted to comment on his *October Sky*. Fantastic movie. I've watched at least a dozen times myself, and I've heard all you guys talking about the blue lights over Maryland and Washington
+I just wanted to comment on his *October Sky*. Fantastic movie. I've watched at least a dozen times myself, and I've heard all you guys talking about the blue lights over Maryland and Washington, D.C.
 
 [02:21:49] Art Bell:  
-D.C. Yes.
+Yes.
 
 [02:21:50] Caller 8:  
 Now I want to draw a timeline for you. Tuesday morning this week, 1:17 a.m. Mile marker 37, I-75 in Dayton, Ohio. There was a fantastic blue light that was there for about a second and a half. It lit up the inside of my truck, just like the beginning of sorry, the beginning of the. Oh, what's that movie?
