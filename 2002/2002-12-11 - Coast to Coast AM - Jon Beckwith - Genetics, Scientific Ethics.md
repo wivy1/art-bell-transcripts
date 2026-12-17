@@ -362,7 +362,7 @@ I'm in Cambridge, Massachusetts, where I was born.
 You are in Cambridge. All right. Been there all your life, huh?
 
 [00:50:33] Jon Beckwith:  
-Well, I've been away for off and on other countries, and
+Well, I've been away off and on to other countries, and
 
 [00:50:38] Art Bell:  
 I want to read you a story, and I'll get to that in a moment. You've been, then, for all of your adult life, your professional life, in the world of genetic research, study, and I guess the ethical aspects of all of this. Is that correct?
@@ -1499,7 +1499,7 @@ Well, I sure don't have it. And this music that you hear means that our program'
 It was fun.
 
 [02:49:30] Art Bell:  
-Was fun, and I hope everybody will go grab your book and read more about it.
+It was fun, and I hope everybody will go grab your book and read more about it.
 
 [02:49:36] Jon Beckwith:  
 Okay, thank you very much.
