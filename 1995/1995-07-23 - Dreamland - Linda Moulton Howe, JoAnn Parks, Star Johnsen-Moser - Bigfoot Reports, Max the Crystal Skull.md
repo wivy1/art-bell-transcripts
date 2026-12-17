@@ -5,7 +5,7 @@
 **Topics:** Bigfoot Reports, Max the Crystal Skull
 
 [00:00:01] Station announcer:  
-[unclear] Art Bell is recorded for rebroadcast at this time. Please do not call.
+[This hour of] Art Bell is recorded for rebroadcast at this time. Please do not call.
 
 [00:00:13] Announcer:  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
