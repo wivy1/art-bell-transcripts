@@ -2829,58 +2829,52 @@ Ha ha.
 Ha ha.
 
 [02:35:00] Caller 35 (Gary):  
-That's important. Maybe
+That's important.
 
 [02:35:01] Art Bell:  
-Both. Yeah, maybe both. I wonder how much money the government would give me, considering how big the plant would get, for not growing it.
+Maybe both. Yeah, maybe both. I wonder how much money the government would give me, considering how big the plant would get, for not growing it.
 
 [02:35:10] Caller 35 (Gary):  
-Yeah. Yeah, that's a good point. And you
-
-[02:35:13] Art Bell:  
-Know,
-
-[02:35:14] Caller 35 (Gary):  
-The the drought in Texas
+Yeah. Yeah, that's a good point. And you know, the the drought in Texas.
 
 [02:35:15] Art Bell:  
-Yes
+Yes.
 
 [02:35:16] Caller 35 (Gary):  
-You know meat prices are going to go up
+You know, meat prices are going to go up.
 
 [02:35:19] Art Bell:  
-It's a good point I'll hold the seeds
+It's a good point. I'll hold the seeds.
 
 [02:35:22] Caller 35 (Gary):  
-Okay and I wanted to talk about the the Christian supremacists
+Okay, and I wanted to talk about the the Christian supremacists.
 
 [02:35:26] Art Bell:  
-Yes
+Yes.
 
 [02:35:28] Caller 35 (Gary):  
-Wasn't Christ not not an Aryan
+Wasn't Christ not, not an Aryan?
 
 [02:35:34] Art Bell:  
-That'd be my guess yeah
+That'd be my guess, yeah.
 
 [02:35:36] Caller 35 (Gary):  
-He was Hebrew
+He was Hebrew.
 
 [02:35:36] Art Bell:  
-Well I doubt he was an Aryan
+Well, I doubt he was an Aryan.
 
 [02:35:39] Caller 35 (Gary):  
-Yeah
+Yeah.
 
 [02:35:40] Art Bell:  
-Right
+Right.
 
 [02:35:41] Caller 35 (Gary):  
-So I don't know how they can be Christian supremacists doesn't make any sense
+So I don't know how they can be Christian supremacists. Doesn't make any sense.
 
 [02:35:46] Art Bell:  
-Doesn't make any sense to me either and yet they are and they appear to be growing and as I discussed with another caller very insightful a few moments ago this racism today this hatred we've got today appears to me now that I think about it to be very sourced in a very different way than the old stuff. You know, granddad's racism in the South. It's not like that. This is new, and it's different.
+Doesn't make any sense to me either, and yet they are, and they appear to be growing. And as I discussed with another caller, very insightful, a few moments ago, this racism today, this hatred we've got today, appears to me, now that I think about it, to be very sourced in a very different way than the old stuff. You know, granddad's racism in the South. It's not like that. This is new, and it's different.
 
 [02:36:12] Caller 35 (Gary):  
 Right, right. I think that has a lot to do with people just hiding hate behind religion. Once again, it's happened through the ages. You know, this is nothing new.
