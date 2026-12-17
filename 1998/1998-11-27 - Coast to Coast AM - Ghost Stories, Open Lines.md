@@ -1255,10 +1255,10 @@ And I went, "Well, great." So immediately, I went to the front desk and said, "I
 That's what I would have done.
 
 [01:25:27] Caller 12 (Mike):  
-It was pretty, and even talking about it gives me the heebie-jeebies. Can I tell one more quick story?
+It was pretty, and even talking about it gives me the heebie-jeebies. Can I tell you one more quick, quick story?
 
 [01:25:33] Art Bell:  
-Very quickly.
+Very quickly, yes.
 
 [01:25:33] Caller 12 (Mike):  
 Okay. I was at Rosemary Clooney's house, and the house used to belong to Russ Columbo, and Russ Columbo was a crooner during, like, the '20s. He was like kind of a predecessor of Bing Crosby.
@@ -1324,10 +1324,10 @@ Really?
 Right. Okay. The apartment, I could not get it to stay warm. And I was just restless that night, and just wandering back and forth between the bedroom and the living room. And at the top of the landing, it was 13 steps down to the front door.
 
 [01:28:16] Art Bell:  
-Natural.
+That's right.
 
 [01:28:16] Caller 13 (Mary):  
-And had a little window.
+And it had a little window.
 
 [01:28:18] Art Bell:  
 Mm-hmm.
@@ -2212,7 +2212,7 @@ So I'd run upstairs and calm her down, put her back to sleep, and I'd go back do
 Oh my!
 
 [02:22:31] Caller 21 (Kelly):  
-And I'm thinking, oh wow, you know, that was kind of weird, and it never did scare me. 20 seconds, the temperature in the room dropped a good 15, 20 degrees to cool it off. And I, you know, I got the feeling that that he was apologizing to me in his own way, appeasing me. I don't know. Never woke her up again that night. After that night.
+And I'm thinking, oh wow, you know, that was kind of weird, and it never did scare me. Within 20 seconds, the temperature in the room dropped a good 15, 20 degrees to cool it off. And I, you know, I got the feeling that that he was apologizing to me in his own way, appeasing me. I don't know. Never woke her up again that night. After that night.
 
 [02:22:56] Art Bell:  
 So in other words, your little tantrum.
@@ -2809,7 +2809,7 @@ About 14 months ago, me and my wife and my dog and my kid moved to a house. It's
 Right.
 
 [03:04:22] Caller 28 (Mike):  
-And I came in the basement, and we had a dog. He was about six months old, and I it was that size of a large cat walked by me towards the back door, and I thought it was my dog.
+And I came in the basement, and we had a dog. He was about six months old, and I- it was about the size of a large cat, walked by me towards the back door, and I thought it was my dog.
 
 [03:04:33] Art Bell:  
 Right.
