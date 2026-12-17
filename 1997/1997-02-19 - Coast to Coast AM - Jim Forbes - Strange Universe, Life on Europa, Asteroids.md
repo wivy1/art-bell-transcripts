@@ -522,26 +522,23 @@ That's correct.
 [00:49:02] Jim Forbes:  
 And that's what you know. Again, Shoemaker-Levy 9 hopefully started to awaken people, but not enough that we're spending the money to go out and map it as rapidly as we should. It's a small investment. We're talking $4 million a year. There are basketball players. There are baseball players that make twice that salary in a year. Now, where are the priorities?
 
-[00:49:22] Art Bell:  
-Like to
-
-[00:49:23] Jim Forbes:  
-Save the
+[00:49:22] Jim Forbes:  
+I'd like to save the Earth.
 
 [00:49:24] Art Bell:  
-Earth, I would too. And I have this awful feeling, and it's just a feeling, that with all the attention suddenly given to asteroids, don't ask me why, but it seems as though once we begin thinking about something, it happens. Now maybe that's it's a dumb position to take, but I've got this feeling that we're going to have a problem with an asteroid. Now we had one just miss us, I think in March last March or something, 250 some 60,000 miles, whatever it is, not far. And I recall being on the air in years past, Jim, and the Associated Press would come on at the top of the hour, and would report, "Well, scientists just reported today that three days ago we had a very close encounter with an asteroid." They they told us about it three days after the fact,
+I would, too. And I have this awful feeling, and it's just a feeling, that with all the attention suddenly given to asteroids, don't ask me why, but it seems as though once we begin thinking about something, it happens. Now maybe that's it's a dumb position to take, but I've got this feeling that we're going to have a problem with an asteroid. Now we had one just miss us, I think in March last March or something, 250 some 60,000 miles, whatever it is, not far. And I recall being on the air in years past, Jim, and the Associated Press would come on at the top of the hour, and would report, "Well, scientists just reported today that three days ago we had a very close encounter with an asteroid." They told us about it three days after the fact,
 
 [00:50:17] Art Bell:  
 And I think an asteroid is a little like a bullet that hits you. You don't generally see the ones that are going to get you.
 
 [00:50:26] Jim Forbes:  
-That is particularly true, as you know, with comets, because comets are coming. the The ones that are most dangerous, most prevalent, are from the Oort cloud, way, way, way out in the edges of the universe.
+That is particularly true, as you know, with comets, because comets are coming. The ones that are most dangerous, most prevalent, are from the Oort cloud, way, way, way out in the edges of the universe.
 
 [00:50:39] Art Bell:  
 Right.
 
 [00:50:40] Jim Forbes:  
-And because they're so far away, obviously they don't reflect the sun, so we don't see them. And suddenly they come whizzing in, and according to John Matese at Southwest Louisiana State, you have, for instance, if Hale-Bopp were headed our way, and they all say at this point it is, of course, not, or Hyakutake. If it was headed our way, we would have had thirty to fifty days to prepare, and essentially that means we would have had thirty to fifty days to write our own epitaph, because there's not a darn thing we can do about it.
+And because they're so far away, obviously they don't reflect the sun, so we don't see them. And suddenly they come whizzing in, and according to John Matese at Southwest Louisiana State, you have, for instance, if Hale-Bopp were headed our way, and they all say at this point it is, of course, not, or Hyakutake. If it was headed our way, we would have had 30 to 50 days to prepare, and essentially that means we would have had 30 to 50 days to write our own epitaph, because there's not a darn thing we can do about it.
 
 [00:51:13] Art Bell:  
 In the movie Asteroid, they sent up a couple of fighter planes and they fired a laser beam at it, and it broke the thing up into a million pieces that then came down and destroyed Dallas. But I don't think that we have any magic laser-beamed fire at an asteroid, or anything else for that matter, to fire at an asteroid. And so that's a good question: Is that, in other words, would we only have time to put our head down between our legs and do the appropriate pucker, you know?
@@ -553,7 +550,7 @@ At this point, yes, because I mean there are theories. That being one of them, t
 That's right.
 
 [00:52:12] Jim Forbes:  
-Is doesn't take much,
+It doesn't take much.
 
 [00:52:14] Art Bell:  
 But we don't have that technology.
@@ -577,7 +574,7 @@ Hey, I've got one other question for you before I go to the phones. Have you eve
 Well, the closest I've come to it would be really the Philip Taylor Kramer story, he and what in fact he and his dad were working on.
 
 [00:54:09] Art Bell:  
-Yeah, they were working on faster than light technology. Technology, that's right. All right, let's give it a try. West of the Rockies, you're on the air with Jim Forbes. Good morning.
+Yeah, they were working on faster-than-light technology. Technology, that's right. All right, let's give it a try. West of the Rockies, you're on the air with Jim Forbes. Good morning.
 
 [00:54:20] Caller 1 (Gecko):  
 Good morning, Art.
@@ -613,40 +610,40 @@ All right. Well, look. I hate to blow your bubble up, but interesting as all tha
 Yes.
 
 [00:55:34] Art Bell:  
-What do you think, Jim, that we've got that we're not telling the world about? I live nearer, you know, the Tesside area, fifty-one, Dreamland. What do you think we've got that we're not telling? We have
+What do you think, Jim, that we've got that we're not telling the world about? I live near, you know, the Test Site, Area 51, Dreamland. What do you think we've got that we're not telling we have?
 
 [00:55:49] Jim Forbes:  
-In terms of hitting the asteroid, or
+In terms of hitting the asteroid, or-
 
 [00:55:51] Art Bell:  
 No? Well, in terms of technology generally, do we have anti-gravity? Do you think?
 
 [00:56:01] Jim Forbes:  
-You know, I struggle with that, Art. I, I, I've thought of it often. I think the technology that we do have is far beyond what our common knowledge is. I think it needs to be. I think it stands to reason it is.
+You know, I struggle with that, Art. I've thought of it often. I think the technology that we do have is far beyond what our common knowledge is. I think it needs to be. I think it stands to reason it is.
 
 [00:56:15] Art Bell:  
 Yeah, we have a right to keep secrets. Absolutely, sure, I believe that too.
 
 [00:56:18] Jim Forbes:  
-I, I don't think even our imagination understands quite some of the technology we've worked on, whether it be anti-gravity, whether it be faster than the speed of light. I, I think it's far beyond the realm of our understanding.
+I don't think even our imagination understands quite some of the technology we've worked on, whether it be anti-gravity, whether it be faster than the speed of light. I think it's far beyond the realm of our understanding.
 
 [00:56:35] Art Bell:  
-All right, here's a really, really hard question for you, Jim. If you were on to a story that we do possess anti-gravity technology, that craft at Area 51 or wherever have been using this, and you, you went out and you got some video of these craft, and then somebody from the government came to you and said, "Look, this is a matter of national security. If you show this film, you're going to harm national security." I don't know whether you've ever had this happen or not, but under a circumstance like that, pinning you to the wall here, what would you do?
+All right, here's a really, really hard question for you, Jim. If you were on to a story that we do possess anti-gravity technology, that craft at Area 51 or wherever have been using this, and you went out and you got some video of these craft, and then somebody from the government came to you and said, "Look, this is a matter of national security. If you show this film, you're going to harm national security." I don't know whether you've ever had this happen or not, but under a circumstance like that, pinning you to the wall here, what would you do?
 
 [00:57:21] Jim Forbes:  
-Someone presenting the fact that it it is a danger to national security isn't enough by any stretch of the imagination, and and I don't say that callously or lightly whatsoever. I believe we all have a tremendous interest in protecting the national security, but it's also a blanket and cloak statement that's used often and often in very innocuous things that make no sense. As any journalist, you sit there and you weigh objectively, and you demand proof as to why it is a danger, and you don't risk that danger, but you weigh it as a journalist with all your experience, and you don't go it alone. You know, you talk obviously with your editors and your organization,
+Someone presenting the fact that it is a danger to national security isn't enough by any stretch of the imagination, and I don't say that callously or lightly whatsoever. I believe we all have a tremendous interest in protecting the national security, but it's also a blanket and cloak statement that's used often and often in very innocuous things that make no sense. As any journalist, you sit there and you weigh objectively, and you demand proof as to why it is a danger, and you don't risk that danger, but you weigh it as a journalist with all your experience, and you don't go it alone. You know, you talk obviously with your editors and your organization-
 
 [00:58:07] Art Bell:  
-Sure, sure,
+Sure, sure.
 
 [00:58:07] Jim Forbes:  
-And and balance what is the public's right to know versus national security. So, in the hypothetical, that's the approach. Specifically, it would depend on the situation.
+And balance what is the public's right to know versus national security. So, in the hypothetical, that's the approach. Specifically, it would depend on the situation.
 
 [00:58:22] Art Bell:  
 All right, that's good answer. Good answer. And I guess that's all you could do. No, that's all you could do. You'd get together with your colleagues and you try and decide which side of the line you ought to be on. East of the Rockies, you're on the air with Jim Forbes. Hi.
 
 [00:58:36] Caller 2 (Scott):  
-Yes, this is Scott from KFH's country. Good show tonight. Where are
+Yes, this is Scott from KFH country. Good show tonight.
 
 [00:58:40] Art Bell:  
 Where are you, sir?
@@ -658,34 +655,31 @@ Wellington, Kansas.
 All right.
 
 [00:58:43] Caller 2 (Scott):  
-Okay. Hey, I'm interested in that program that your guest has. I started hearing about it when
-
-[00:58:51] Caller 2 (Scott):  
-You said that you were on his program,
+Okay. Hey, I'm interested in that program that your guest has. I started hearing about it when you said that you were on his program.
 
 [00:58:53] Art Bell:  
 Strange Universe. Yes.
 
 [00:58:55] Caller 2 (Scott):  
-Yes, yes, sir. What What cable network would that be on that I could watch on?
+Yes, yes, sir. What cable network would that be on that I could watch it on?
 
 [00:59:00] Art Bell:  
 All right, that's a good question. Where do people see Strange Universe?
 
 [00:59:03] Jim Forbes:  
-Well, it's not on cable. It is nationally syndicated in the vast majority of the country. We're in, I believe, over 90 of the country. So, depending on what your local television market is, whether that be Kansas City or Pittsburgh or wherever that would determine the the station and the time. It is not a network program per se. For those who aren't really knowledgeable of what syndication means, is it's on individual stations in each television market. So
+Well, it's not on cable. It is nationally syndicated in the vast majority of the country. We're in, I believe, over 90% of the country. So, depending on what your local television market is, whether that be Kansas City or Pittsburgh or wherever that would determine the station and the time. It is not a network program per se. For those who aren't really knowledgeable of what syndication means, is it's on individual stations in each television market.
 
 [00:59:30] Art Bell:  
-In other words, it could be on Fox, it could be on CBS, it could be on any of the networks.
+So, in other words, it could be on Fox, it could be on CBS, it could be on any of the networks.
 
 [00:59:35] Jim Forbes:  
-Exactly, Fox, CBS, UPN. We're on certainly on UPN in Los Angeles, New York, and many markets. Fox, ABC, NBC, CBS, all of the above. WB. It just depends on the city you're in,
+Exactly, Fox, CBS, UPN. We're on certainly on UPN in Los Angeles, New York, and many markets. Fox, ABC, NBC, CBS, all of the above. WB. It just depends on the city you're in.
 
 [00:59:50] Art Bell:  
 Jim.
 
 [00:59:50] Jim Forbes:  
-And what I would suggest-I'm sorry-I was going to add, Art, is that we are on the internet and at `Reichard.com` and strangeuniversereicher dot com, I should say, and I may be mistaken on that. I should know that better, but that's one way of finding exactly where we are.
+And what I would suggest-I'm sorry-I was going to add, Art, is that we are on the internet and at `rysher.com` and Strange Universe, `rysher.com`, I should say, and I may be mistaken on that. I should know that better, but that's one way of finding exactly where we are.
 
 [01:00:09] Art Bell:  
 Are you going to remain syndicated? If you had an offer from one of the networks to take on the show, is that something that might happen, or would you remain syndicated?
@@ -703,7 +697,7 @@ Oh hi.
 Yes, hello.
 
 [01:00:32] Caller 3 (Michael):  
-Oh, I'm sorry. I I thought I was on the air with Art Bell.
+Oh, I'm sorry. I thought I was on the air with Art Bell.
 
 [01:00:35] Art Bell:  
 Yes, you are, and Jim Forbes is my guest. If you're listening.
@@ -715,13 +709,13 @@ Oh, okay. I'm sorry. This is Michael from Eugene.
 Yes, sir.
 
 [01:00:42] Caller 3 (Michael):  
-Yeah. I was. I was watching that show, asteroid, and I don't know the the the last show that I saw like that was the day after, and you know what I'm saying? It had the same feel to it, and and I thought now that the Cold War is over, the government needs the American people to be scared about something to better control them.
+Yeah. I was. I was watching that show, Asteroid, and I don't know, the last show that I saw like that was The Day After, and you know what I'm saying? It had the same feel to it, and I thought now that the Cold War is over, the government needs the American people to be scared about something to better control them.
 
 [01:01:12] Art Bell:  
 Ah, it's a good point.
 
 [01:01:14] Caller 3 (Michael):  
-And
+And-
 
 [01:01:14] Art Bell:  
 It's a very good point.
@@ -733,12 +727,12 @@ This new asteroid thing is kind of like the latest threat.
 The yeah, I've got you, Jim. He makes a good point. We'll address it when we get back. It's the bottom of the hour, but I guess we do need an enemy, a threat, and without it, we seem directionless. I wonder what that says about us. We'll be right back from the high desert. This is the CBC Radio Network.
 
 [01:02:12] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:02:37] Art Bell:  
 Well, once again, here I am. Jim Forbes, the senior correspondent for Strange Universe, is my guest. What a cool job, huh? He gets to go and report on and investigate all these really strange stories. Right down my alley. All right.
 
-From Gary in Como Country, Jim. Gary says, "My personal thanks to Strange Universe for doing the feature on my world's first alien pin-up girl calendar last week. Did you do that?
+From Gary in KOMO country, Jim. Gary says, "My personal thanks to Strange Universe for doing the feature on my world's first alien pin-up girl calendar last week." Did you do that?
 
 [01:03:09] Jim Forbes:  
 Ah, no, I lost out on that one. I didn't. I saw the pictures.
@@ -759,16 +753,16 @@ Yes, it did.
 Okay.
 
 [01:03:24] Jim Forbes:  
-Yes, it did. They didn't send their senior correspondent on that. They they broke in the junior correspondent.
+Yes, it did. They didn't send their senior correspondent on that. They broke in the junior correspondent.
 
 [01:03:31] Art Bell:  
-Do you do you get to pick what you do, or are assignments handed to you? Do they say, ' All right, Jim, time to go out and cover the fifty-two Chevy down in L.A. that fell out of the sky'? It's.
+Do you get to pick what you do, or are assignments handed to you? Do they say, "All right, Jim, time to go out and cover the '52 Chevy down in L.A. that fell out of the sky?" It's-
 
 [01:03:45] Jim Forbes:  
-I think it's a joint venture between us. I pitch ideas, and they're very supportive of the ideas, and they come to me similarly, and we we're very much in lockstep.
+I think it's a joint venture between us. I pitch ideas, and they're very supportive of the ideas, and they come to me similarly, and we're very much in lockstep.
 
 [01:03:54] Art Bell:  
-All right, first time caller line. You're on the air with Jim Forbes. Hi. Yeah.
+All right, first-time caller line. You're on the air with Jim Forbes. Hi. Yeah.
 
 [01:03:59] Caller 4:  
 Hi. I was just wondering. Back in June 30th of 1908, there was a blast over the Tunguska basin in the Soviet Union.
@@ -786,37 +780,37 @@ That's right.
 And I was wondering, do you think it was a small meteorite that hit, or? Well, I know it's been attributed to different things like meteorite, black hole, antimatter, nuclear blast, but saying it was a meteorite, do you believe it would have been a rather small one?
 
 [01:04:34] Jim Forbes:  
-As a matter of fact, I spoke to Eugene Shoemaker about that very one. He used that as an illustration, following the point of the asteroid, which was relatively small that hit Meteor Crater outside of Flagstaff, and what it would have done in Manhattan. He said, "Well, just look at Tunguska in 1908, as you mentioned. That what's remarkable about it is it disintegrated in the atmosphere before touching down. It never touched down, and still burned out what was actually a thousand square miles of forest. And if you've seen the black and white film of that era, it was
+As a matter of fact, I spoke to Eugene Shoemaker about that very one. He used that as an illustration, following the point of the asteroid, which was relatively small that hit Meteor Crater outside of Flagstaff, and what it would have done in Manhattan. He said, "Well, just look at Tunguska in 1908," as you mentioned. That- What's remarkable about it is it disintegrated in the atmosphere before touching down. It never touched down, and still burned out what was actually 1,000 square miles of forest. And if you've seen the black-and-white film of that era, it was
 
 [01:05:11] Art Bell:  
 Like an airburst.
 
 [01:05:12] Jim Forbes:  
-Absolutely right, and the the debate is over whether it was a meteorite or a comet. I had heard as recently as a couple months ago that they were leaning comet, and Shoemaker was saying, "No, actually, now he's leaning meteorite." But it's the subject of debate among great minds.
+Absolutely right, and the debate is over whether it was a meteorite or a comet. I had heard as recently as a couple months ago that they were leaning comet, and Shoemaker was saying, "No, actually, now he's leaning meteorite." But it's the subject of debate among great minds.
 
 [01:05:30] Art Bell:  
-All right,
+All right.
 
 [01:05:31] Jim Forbes:  
-It certainly gives us a sense of what could what could happen.
+It certainly gives us a sense of what could happen.
 
 [01:05:33] Art Bell:  
 Sure. Before the break, we were talking a little bit about threats, and the caller is right. The Cold War is over. They say, if you want to believe that. I saw a report on 60 Minutes the other day about the Russian military that would stand the hair on the back of your neck up. But we've got to have a threat, and we've got to have a goal. I remember, and I'm sure you do, Jim, back when Kennedy set the goal to go to the moon, it seems like we're kind of drifting these days, without a real threat, without a real goal. We've not made our minds up to go to Mars. We're arguing about it: too expensive? Should we? Shouldn't we go? Are we kind of drifting as a nation, Jim? Do you think?
 
 [01:06:22] Jim Forbes:  
-Well, I think the nation is is drifted certainly in in recent decades. Frankly, I don't think it's the absence of a threat. I think there are many, many threats. It's I think there are many reasons, more than we want to go into right now. But what you bring up with in terms of drifting, let's let's narrow in on the space program, for instance.
+Well, I think the nation has drifted certainly in recent decades. Frankly, I don't think it's the absence of a threat. I think there are many, many threats. It's I think there are many reasons, more than we want to go into right now. But what you bring up with in terms of drifting, let's narrow in on the space program, for instance.
 
 [01:06:44] Art Bell:  
 Sure.
 
 [01:06:46] Jim Forbes:  
-Kennedy defined a goal. It was a very simple goal. It it certainly sparked the imagination. Sixty one, he says, you know, our intent is to land a man on the moon and bring him back safely again by the time the decade is out. I was sitting with my ten year old son watching the Cronkite special as he remembered the space program, and I said, "Think of this, Connor. I said, you were. Imagine when you were born that the president were to make that pronouncement, and by the time you were eight, it was accomplished. When you're in your grandfather's time,
+Kennedy defined a goal. It was a very simple goal. It certainly sparked the imagination. In 1961, he says, you know, "Our intent is to land a man on the moon and bring him back safely again by the time the decade is out." I was sitting with my 10-year-old son watching the Cronkite special as he remembered the space program, and I said, "Think of this, Connor." I said, "You were- Imagine when you were born that the president were to make that pronouncement, and by the time you were eight, it was accomplished." When you're in your grandfather's time,
 
 [01:07:19] Art Bell:  
 Right?
 
 [01:07:20] Jim Forbes:  
-A plane had never even taken. The Wright brothers had not taken flight. Think of how things have progressed so quickly. Well, after we did that, and that was certainly a part of the arms race. That was certainly to beat the Russians or the Soviets at the time. A defined goal. We met the goal, and from there on we drifted. But what I think is beginning to occur now, again referring to Europa, the the discovery of the possibility of life on Mars last summer, the the images of Hubble, Galileo, Voyager, certainly as it was going into the outer reaches, Voyagers one and two still, as it, I mean, there are hopefully in the next five six years going to send back some incredible information as they go to the the outer limits. Yep. Pathfinder. Pathfinder is going to crash land on Mars Fourth of July Independence Day. Mars Global Surveyor be taking high resolution images of Mars later in the fall. with all of this going on, I think it's beginning to spark the imagination of what's possible. What we need to do, as McKay and Zubrin are out there talking about terraforming Mars, I think we're beginning to get interest in the space program again. I know when I went in and talked to a fourth and fifth grade, two fourth and fifth grade classes, my son's class and another at the end of the fall semester, and we were discussing Pathfinder, the Mars Rovers, the Russian and NASA joint venture for a rover, the Nano Rover, the next version. These children were so fascinated by it, and each individually wrote me back a thank you letter. And I'll tell you, Art, their recollection of the specifics, the specific science in those pieces was amazing. They're fascinated by it, so I, I, I think the drift in terms of the space program may be coming back a little more centered. The threat, there are very many real threats.
+A plane had never even taken. The Wright brothers had not taken flight. Think of how things have progressed so quickly. Well, after we did that, and that was certainly a part of the arms race. That was certainly to beat the Russians or the Soviets at the time. A defined goal. We met the goal, and from there on we drifted. But what I think is beginning to occur now, again referring to Europa, the discovery of the possibility of life on Mars last summer, the images of Hubble, Galileo, Voyager, certainly as it was going into the outer reaches, Voyagers 1 and 2 still, as it, I mean, there are hopefully in the next five six years going to send back some incredible information as they go to the outer limits. Yep. Pathfinder. Pathfinder is going to crash land on Mars Fourth of July Independence Day. Mars Global Surveyor be taking high resolution images of Mars later in the fall. With all of this going on, I think it's beginning to spark the imagination of what's possible. What we need to do, as McKay and Zubrin are out there talking about terraforming Mars, I think we're beginning to get interest in the space program again. I know when I went in and talked to a fourth and fifth grade, two fourth and fifth grade classes, my son's class and another at the end of the fall semester, and we were discussing Pathfinder, the Mars Rovers, the Russian and NASA joint venture for a rover, the Nano Rover, the next version. These children were so fascinated by it, and each individually wrote me back a thank-you letter. And I'll tell you, Art, their recollection of the specifics, the specific science in those pieces was amazing. They're fascinated by it, so I think the drift in terms of the space program may be coming back a little more centered. The threat, there are very many real threats.
 
 [01:09:17] Art Bell:  
 Do you ever get accused of being part of a plot to prepare the American people for contact or prepare the American people for some incredible thing that's about to occur?
@@ -828,7 +822,7 @@ There hasn't been any organized accusation. Individuals will always accuse. Indi
 That's right.
 
 [01:09:42] Jim Forbes:  
-The caller earlier, the suggestion that asteroid was a government plot. Well, last I knew, the United States government was not programming NBC. I think Warren Littlefield would be surprised to find that out. I think we had kind of run out of disaster genre movies, and probably Shoemaker Levy Nine sparked someone in Hollywood. Hey, there's one we haven't touched yet. But I do think the threat of the asteroids and comets, as we said, are real. Is real today as they are a million years from now.
+The caller earlier, the suggestion that Asteroid was a government plot. Well, last I knew, the United States government was not programming NBC. I think Warren Littlefield would be surprised to find that out. I think we had kind of run out of disaster genre movies, and probably Shoemaker-Levy 9 sparked someone in Hollywood. Hey, there's one we haven't touched yet. But I do think the threat of the asteroids and comets, as we said, are real, as real today as they are a million years from now.
 
 [01:10:11] Art Bell:  
 But it's not a master plan.
@@ -837,25 +831,25 @@ But it's not a master plan.
 I don't believe so. Not in that. Not in that case.
 
 [01:10:15] Art Bell:  
-Wildcard line, you're on the air with Jim Forbes. Good evening. Morning,
+Wildcard line, you're on the air with Jim Forbes. Good evening. Morning.
 
 [01:10:18] Caller 5:  
-Hi Jim.
+Hi, Jim.
 
 [01:10:19] Jim Forbes:  
 Hi.
 
 [01:10:19] Caller 5:  
-Absolute pleasure. I love I love Strange Universe. I try to watch it whenever I can. However, in Las Vegas, they moved it to 12:30, so it's on kind of late.
+Absolute pleasure. I love Strange Universe. I try to watch it whenever I can. However, in Las Vegas, they moved it to 12:30, so it's on kind of late.
 
 [01:10:28] Jim Forbes:  
 Yes, it is.
 
 [01:10:29] Caller 5:  
-Hopefully soon you'll get some hour power, and you guys looking at that pretty soon, or
+Hopefully soon you'll get some hour power, and you guys looking at that pretty soon, or-
 
 [01:10:36] Jim Forbes:  
-As a matter of fact, one of my colleagues is working on it. I believe to what degree I can't say because I haven't really discussed it.
+As a matter of fact, one of my colleagues is working on it. I believe to what degree I can't say because I haven't really discussed it with him.
 
 [01:10:44] Caller 5:  
 I also have an idea, if I may interject it.
@@ -864,31 +858,31 @@ I also have an idea, if I may interject it.
 Please do.
 
 [01:10:47] Caller 5:  
-Okay, it's an idea of randomly randomly placed cameras and UFO hotspots for catching live UFO activity for the internet, kind of like that live camera system you were telling us are about.
+Okay, it's an idea of randomly placed cameras and UFO hotspots for catching live UFO activity for the internet, kind of like that live camera system you were telling us about.
 
 [01:10:59] Art Bell:  
-Oh yes,
+Oh, yes.
 
 [01:11:00] Caller 5:  
-Looking at the city of Amsterdam. Yeah,
+Looking at the city of Amsterdam.
 
 [01:11:01] Art Bell:  
-They're called QuickCams. They're all over the net.
+Yeah, they're called QuickCams. They're all over the net.
 
 [01:11:04] Caller 5:  
-Yeah, and you know, oh, they're already on.
+Yeah, and you know, oh, they're already on?
 
 [01:11:07] Art Bell:  
 Sure.
 
 [01:11:08] Caller 5:  
-For UFOs, though.
+For UFOs, though?
 
 [01:11:09] Art Bell:  
 No.
 
 [01:11:10] Caller 5:  
-Yeah, I was thinking that would be a great idea for like a Strange Universe for their internet part. would set up some live cameras, you know, out in the hills somewhere.
+Yeah, I was thinking that would be a great idea for like a Strange Universe for their internet part, would set up some live cameras, you know, out in the hills somewhere.
 
 [01:11:19] Art Bell:  
 Hotspots.
@@ -897,7 +891,7 @@ Hotspots.
 Yeah, hotspots where there's a lot of conjecture of UFOs, and also if you guys might in the future start covering a little more of these satellites that go down that nobody on any talk show except Art Bell's will talk about.
 
 [01:11:33] Art Bell:  
-All right, that is an interesting story, Jim. Are you up on that Telstar 401? Was, to the best of my knowledge, destroyed by some kind of a solar solar wave that came sweeping by. Had you heard about that?
+All right, that is an interesting story, Jim. Are you up on that? Telstar 401 was, to the best of my knowledge, destroyed by some kind of a solar wave that came sweeping by. Had you heard about that?
 
 [01:11:51] Jim Forbes:  
 No, I hadn't. I plead ignorance.
@@ -909,7 +903,7 @@ Telstar 401 is dead meat. It's just gone, and that occurred about a month ago, I
 Oh, I'm sorry. This is the AT&T, is it?
 
 [01:12:03] Art Bell:  
-Yeah,
+Yeah.
 
 [01:12:03] Jim Forbes:  
 Yeah, absolutely. I'm aware of it. Sure, I am.
@@ -924,19 +918,19 @@ As a matter of fact, I was at that time speaking with a colleague at AT&T, press
 What'd they tell you?
 
 [01:12:29] Jim Forbes:  
-He he was as befuddled as as everyone else claims to be. And there were no real answers at that time.
+He was as befuddled as everyone else claims to be. And there were no real answers at that time.
 
 [01:12:37] Art Bell:  
-Very very strange. East of the Rockies, you're on the air with Jim Forbes from Strange Universe. Hello.
+Very, very strange. East of the Rockies, you're on the air with Jim Forbes from Strange Universe. Hello.
 
 [01:12:43] Caller 6 (Lewis):  
-Oh, hello, Mr. Bell. Mister Forbes. This is Lewis in Illinois. I called to see if you could do three stories for me, Mister Forbes. The first one would be the the lost Ark of the Israelites. I hear it's in Ethiopia, in a town northern Ethiopia called Axum. The Ethiopians are always bragging that they have it there, and I figured you could send someone over there and see if they really do have it or not.
+Oh, hello, Mr. Bell. Mister Forbes. This is Lewis in Illinois. I called to see if you could do three stories for me, Mister Forbes. The first one would be the lost Ark of the Israelites. I hear it's in Ethiopia, in a town northern Ethiopia called Axum. The Ethiopians are always bragging that they have it there, and I figured you could send someone over there and see if they really do have it or not.
 
 [01:13:08] Art Bell:  
 You're talking about the Ark of the Covenant, right?
 
 [01:13:10] Caller 6 (Lewis):  
-Yes, whether Moses put the tablets in and everything.
+Yes, where Moses put the tablets in and everything.
 
 [01:13:13] Art Bell:  
 Have you done anything on that, Jim?
@@ -963,10 +957,10 @@ We did a story on the Philadelphia experiment back in December, I believe it was
 And the third story I was thinking of was the pyramids of Mexico, the pyramid of the sun and the moon. I'm not sure what sort of story you can do on that, but I figured that'd be interesting to watch.
 
 [01:13:56] Jim Forbes:  
-Again, Stacy Gualandi, one of our other correspondents, was down there again, I believe in in December, maybe November, and that was one of the stories that she did do at the time. And actually, in terms of the call concerning the cameras and UFO hotspots, it's one of the stories Stacy was doing down there, and as they were filming, taping, actually, sure enough, a UFO appeared. It was really quite a profound experience for Stacy.
+Again, Stacy Gualandi, one of our other correspondents, was down there again, I believe in December, maybe November, and that was one of the stories that she did do at the time. And actually, in terms of the call concerning the cameras and UFO hotspots, it's one of the stories Stacy was doing down there, and as they were filming, taping, actually, sure enough, a UFO appeared. It was really quite a profound experience for Stacy.
 
 [01:14:26] Art Bell:  
-And you got it on tape.
+And you got it on tape?
 
 [01:14:27] Jim Forbes:  
 You got it on tape.
@@ -978,28 +972,28 @@ Did you run the tape?
 You ran the tape, and Stacy's reaction and the lack of explanation.
 
 [01:14:38] Art Bell:  
-How many times do you send somebody out to one of these very odd stories, and then there's obviously something to it, as there apparently was in this case. And how does that affect your correspondence?
+How many times do you send somebody out to one of these very odd stories, and then there's obviously something to it, as there apparently was in this case. And how does that affect your correspondents?
 
 [01:14:53] Jim Forbes:  
 Scott Lasky, another one of our correspondents, he and I were speaking hours ago about just that, he had just come back from Mexico, as a matter of fact, and was doing a story on two teenagers who have the syndrome that essentially, in a nutshell, produces one to look like a werewolf to develop the hair.
 
 [01:15:14] Art Bell:  
-Yes,
+Yes.
 
 [01:15:15] Jim Forbes:  
 And they're in the circus down there, and Scott went down there as one would be as a human being, being somewhat ill at ease, concerned for these people as individuals, and he said that as that day evolved, that they were together. He left with a hug and a tear, that he was so profoundly affected by their humanity, their ability in adapting to life, and not in any way feeling abnormal, not being ignorant to the fact that others would look at them as saying that's abnormal, but in their soul not feeling such.
 
 [01:15:54] Art Bell:  
-Well, what is it that they have? Do they actually do they really begin to look like werewolves?
+Well, what is it that they have? Do they actually- Do they really begin to look like werewolves?
 
 [01:16:00] Jim Forbes:  
 It's a medical condition, the name of which escapes me. We had done a story earlier in the season concerning this. It's an extremely rare disorder that does cause, as Scott described it, the hair on their face is as thick as the hair on the top of their head.
 
 [01:16:19] Art Bell:  
-Wow. What about the ark? Now, I've seen photographs of Mount Ararat that appear that appear to show an ark there. Have you seen those?
+Wow. What about the ark? Now, I've seen photographs of Mount Ararat that appear to show an ark there. Have you seen those?
 
 [01:16:32] Jim Forbes:  
-I have seen those photographs, and the appearance. I would agree with you, and it's similar to the appearance of the face on Mars. I mean, there's no, there's no doubt of the appearance. What it it seems to suggest.
+I have seen those photographs, and the appearance. I would agree with you, and it's similar to the appearance of the face on Mars. I mean, there's no, there's no doubt of the appearance. What it seems to suggest.
 
 [01:16:48] Art Bell:  
 Is anybody going to dig this thing up? Do you know?
@@ -1038,7 +1032,7 @@ At this point, no. Dana has moved on to other ventures. Dana and I are very good
 Ah.
 
 [01:17:40] Caller 7 (Tim):  
-Okay. I wish her well. The production schedule for the spring and summer: will you be doing shows throughout the the spring and summer? Will we be doing reruns of previous shows?
+Okay. I wish her well. The production schedule for the spring and summer: will you be doing shows throughout the spring and summer? Will we be doing reruns of previous shows?
 
 [01:17:51] Jim Forbes:  
 No, we're still in fresh production and plan to be for the coming season.
@@ -1050,10 +1044,10 @@ So you never do reruns during the holidays?
 We what we did is repackaged some shows. What we found, as a matter of fact, they were very well received shows, very highly rated. In repackaging some of the material that we had done earlier in the season, you know, that's the coming from four generations of journalists, all of which were print. The beauty of print is if you can't read it now or you don't have the time, you take it and you set it aside. Television, specifically before the advent of videotape, you had one shot at it. If you don't get it, you lose it. And it'd be presumptuous to think that all our viewers are watching it consistently every night.
 
 [01:18:39] Art Bell:  
-What have been the highest rated episodes?
+What have been the highest-rated episodes?
 
 [01:18:43] Jim Forbes:  
-As I mentioned earlier, a lot of them had to do with the straight science of NASA. Last week's show with Philip Taylor Kramer, and I do know that Tuesdays we were producing a certain number consistently, and then one particular Tuesday, I believe, was November twenty-six, or was the Tuesday prior to Thanksgiving, was one of our highest-rated shows. That happened to feature Art Bell on it.
+As I mentioned earlier, a lot of them had to do with the straight science of NASA. Last week's show with Philip Taylor Kramer, and I do know that Tuesdays we were producing a certain number consistently, and then one particular Tuesday, I believe, was November 26, or was the Tuesday prior to Thanksgiving, was one of our highest-rated shows. That happened to feature Art Bell on it.
 
 [01:19:14] Art Bell:  
 Yeah. What do you know about the chupacabra?
@@ -1086,19 +1080,19 @@ So something, something is out there.
 Yes.
 
 [01:20:55] Art Bell:  
-Now, is there more of this kind of thing going on in our world? is there more material for Strange Universe? In other words, is the world becoming stranger and stranger as we go?
+Now, is there more of this kind of thing going on in our world? Is there more material for Strange Universe? In other words, is the world becoming stranger and stranger as we go?
 
 [01:21:10] Jim Forbes:  
-My world is certainly becoming stranger. Again, I I fall back on what I said earlier. I think I'm not so certain the world is becoming stranger. I think we're becoming more more aware
+My world is certainly becoming stranger. Again, I fall back on what I said earlier. I think I'm not so certain the world is becoming stranger. I think we're becoming more aware-
 
 [01:21:24] Art Bell:  
 More aware of it.
 
 [01:21:25] Jim Forbes:  
-You know, I referred to the Museum of
+the Museum of-
 
 [01:21:27] Art Bell:  
-Listen, we're listen, Jim, hold it. We're coming up to the top there. A lot of people want to talk to you. You want to do one more hour?
+Listen, we're- Listen, Jim, hold it. We're coming up to the top there. A lot of people want to talk to you. You want to do one more hour?
 
 [01:21:32] Jim Forbes:  
 Sure.
@@ -1107,7 +1101,7 @@ Sure.
 All right, done deal. Then we'll be right back.
 
 [01:22:38] Ross Mitchell:  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:23:00] Art Bell:  
 It certainly is, and I am not dead. Somebody called KABC in Los Angeles and said, "Woohoo! CNN's running a story saying Art Bell's dead." Well, no, they didn't. No, I'm not. It is, however, the way I feel, somewhat subjective. But I thought I would, I would come on the air this morning, just prove to you that I am indeed alive, albeit only a little bit. But I continue to cling to life. I've had something that I caught on an airplane coming back from Mexico. Every time I go on an airplane, I get something awful. I've got a guest, and he's a great guy. His name is Jim Forbes. He is the fellow who did the best television news story on me that has ever been done, and that's, it's as a matter of fact, it's not even close. It is the best one that's ever been done, and Jim actually captured the essence of the show that we do here, the program we do. And I did not think that would be possible. At any rate, we are exploring the strange universe of Mr. Jim Forbes. Back now to Jim Forbes, who is kindly answering your questions about the television show that he is the you are you are the chief correspondent. Is that correct?
@@ -1137,7 +1131,7 @@ Well, and also, you know, based on our history, I'd be extremely disappointed if
 Well, it's a cold business, Art.
 
 [01:25:43] Art Bell:  
-It is a cold business, Jim. You're right. First time caller line. You're on the air with Jim Forbes.
+It is a cold business, Jim. You're right. First-time caller line. You're on the air with Jim Forbes.
 
 [01:25:49] Caller 8 (Rick):  
 Hi, it's Rick in Vegas.
@@ -1413,7 +1407,7 @@ Well, that goes to the nature of time. It's a question about the nature of time,
 No, I was just going to step right up there and say, I know I'm certainly not qualified to answer that. I don't know.
 
 [01:40:12] Art Bell:  
-I I'm fascinated by time. I've always been fascinated by time, and I I'm I've been pursuing people who are working on machines. I've interviewed a couple of them. So I'll just leave it at that. I you know, if that's why I asked you if you had done anything at all on time or on time travel. First time caller line, you're on the air with Jim Forbes from Strange Universe. Hello.
+I I'm fascinated by time. I've always been fascinated by time, and I I'm I've been pursuing people who are working on machines. I've interviewed a couple of them. So I'll just leave it at that. I you know, if that's why I asked you if you had done anything at all on time or on time travel. First-time caller line, you're on the air with Jim Forbes from Strange Universe. Hello.
 
 [01:40:42] Caller 12:  
 Hello.
@@ -1467,7 +1461,7 @@ Ten fifteen. Well, it's doing very well.
 It is, and it's growing. All the numbers show that people are finding us. You know, like anything that's new, it takes time for audiences to find you, and they are. And the numbers are are growing in in the land of television. That's all all good news.
 
 [01:44:20] Art Bell:  
-That's right. That's exactly right. First time caller line. You're on the air with Jim Forbes. Hi.
+That's right. That's exactly right. First-time caller line. You're on the air with Jim Forbes. Hi.
 
 [01:44:25] Caller 13:  
 Hi, Art.
@@ -1828,7 +1822,7 @@ Goodbye, Jim. See you later.
 That's Jim Forbes from Strange Universe. I'm Art Bell, and we will be back to a couple hours of open line talk radio if I last. Stay right there.
 
 [02:03:01] Ross Mitchell:  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:03:23] Art Bell:  
 It is, and we're going to see if we can make it through a couple more hours of talk radio here. I'm Art Bell, and I have a terrible, terrible cold that I caught either in Mexico or on my way back from Mexico. I'm suspecting on my way back, and it's airplane air. And I'm telling you right now, I am one very unhappy camper about airplane air. Every time I've gone on an airplane, I have become sick, and I'm tired of it. Sick and tired of it. You have no idea how awful. Aside from the fact you have to sit here and listen to two days' repeat, how awful it's been for me. I don't like being off the air. I don't like sitting around the house, watching lousy, boring television. Even Asteroid was boring. Well, it was pretty good. The first part of it was good. I thought the first part of it was really excellent. But then they did what they always do, and they began to focus in that stupid little kid, who ran away from his grandfather, was trapped under. That was so dumb. I was getting so angry at that little kid. And then he finally wanders into Ground Zero, and I thought, this little monster, why don't they just throw him into the crater, and be done with it? I was so angry. Now I was probably in a lousy mood because I was feeling sick, but I just I couldn't believe that the program degenerated into what, into this little kid, headed toward Ground Zero. I mean, he could have gone anywhere, right? But he headed straight for Ground Zero. This Friday night, Saturday morning, Doctor Steven Greer from CSETI is going to be here. Thought I would give you that heads up, dear Art. Before watching the TV broadcast of asteroid, some thoughts on what would probably occur if astronomers really were to discover the Earth was about to have a close encounter of the apocalyptic kind. Liberals would demand legislation to ensure that the proper ratio of minorities would be killed. In the event that there were not enough minorities within the estimated impact zone, volunteers would be bussed in. Conservatives would demand full monetary compensation in advance for all projected property loss, and a bidding war would ensue to secure the exclusive product endorsement rights to the disaster. George Gilder would write a best-selling book, explaining that a major extinction event would be good for business, and would actually cause government tax revenues to increase. Television networks would interrupt their coverage of the impending asteroid impact for the latest post-trial O.J. updates. Rush Limbaugh would blame the impending disaster on environmentalist wackos and their failed liberal policies. Art Bell would find a clever way to incorporate advertisements for absolutely fresh flowers, Sangean shortwave radios, and the Art Bell end o everything cruise. Buckle down. Milt listening to WFOY in St. Augustine, Florida, and he's probably right. West of the Rockies, you're on the air. Hello.
@@ -2179,7 +2173,7 @@ Well, you know, they should have had like people, you know, praying or praying f
 Well, they they actually depicted people, Phil. I thought in a very realistic manner. They were doing what people usually do under those circumstances. I saw pictures of them carrying out television sets, and stereos, and whatever else they could glom their hands onto. Didn't you see that? They were looting. They were doing what people do under circumstances like that, Phil. They looted. Did they get down on their hands and knees and pray to God? Well, they didn't show any of that. They did show the looting, though. You can imagine that would certainly go on. Listen, everybody, don't forget we're going to Alaska. If you want to go with us, you've got to act quickly. You cannot wait. There are two numbers. East of the Rockies, call in the morning, 800-633-2732. West of the Rockies, 1-800-848-7120. This is CBC.
 
 [02:22:00] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:22:24] Art Bell:  
 Once again, here I am, sort of. Good morning, everybody. It is good to be here. It beats wandering around the house aimlessly with nothing to do. But I'll tell you, I'm here by a thread. Airplane air. Hi, Art. I too found fault with the TV movie asteroid. The mere idea that an astronomer would get preferential treatment-in other words, the jeep ride to go look for the rugrat when all holy heck is taking place and the city's falling apart-she got a personal ride into the condemned city to look for the rugrat when no one else was allowed to go in. Oh, come on, Anne in Albuquerque. Yeah, I completely agree, Anne. Ludicrous. I guess they had to focus on some sort of human element, but it could have been done so well, and they began so well, and it just sort of deteriorated into this silly pursuit of this little rugrat who was determined to go to Ground Zero. The only upshot was that it was Kansas City that was hit, and then Dallas, and for a change, it was not Las Vegas that was destroyed. That's about the only upside. East of the Rockies, you're on the air.
@@ -2569,7 +2563,7 @@ This is a special little version I made up for you. Heard that the other day, an
 Anyway, we're gonna break here at the top of the hour, and I've got all kinds of quickening related items, things that I've been collecting during the last few days while I've been under the weather, people have been sending me those, so we'll try and get those on the air. We're going to remain with open lines the remainder of this evening. Don't forget Friday night, Saturday morning, right here. Dr. Steven Greer of CSETI is going to be my guest, and that's one you're not going to want to miss from the High Desert. This is the American CBC Radio Network. Don't touch that dial.
 
 [02:42:23] Ross Mitchell:  
-Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
+Call Art Bell toll-free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:42:45] Art Bell:  
 Well, here's a nice fax, Art. When you do die, would you please put it on your web page so we can know? Also, understand it is not difficult to tell when you've died. Your telephone calls will taper off sharply. Dan in Nashville. Thanks for that, Dan. So if all of a sudden the phones aren't lighting up as they should, Dan, sounds like something out of the Twilight Zone, doesn't it? Talk show host dies on air, doesn't know it. Phones stop ringing. Boom! Terrible. Back to the lines east of the Rockies. You're on the air. Good morning.
@@ -2722,7 +2716,7 @@ No. But it certainly doesn't surprise me.
 Go back about three and a half, four years ago. I called you and told you that that Boeing was building an experimental aircraft to take off conventionally from an airport and then go into outer space. It refuel in in the atmosphere and then go into outer space. They showed it on Discovery. It is a it is a working model now.
 
 [02:49:25] Art Bell:  
-Well, I know that there. Thank you. There was a a craft That would go suborbital. A passenger aircraft. They had planned that was going to be suborbital, and it would, you know, like get you to Japan in an hour or something. Really incredible. But they gave up plans for that. Sadly. First time caller line. You're on the air. Hi.
+Well, I know that there. Thank you. There was a a craft That would go suborbital. A passenger aircraft. They had planned that was going to be suborbital, and it would, you know, like get you to Japan in an hour or something. Really incredible. But they gave up plans for that. Sadly. First-time caller line. You're on the air. Hi.
 
 [02:49:51] Caller 36 (Linda):  
 Good morning, Art. Sorry, you're feeling so poorly. This is Linda in Quincy, California.
@@ -3076,7 +3070,7 @@ Okay. Is there any chance to retrieve their number so I can call them?
 To retrieve the number? No, you know I don't hang on to those numbers. All you can do is order a copy of that program, and you can do that by calling 1-800-917-4278. That's 1-800-917-4278. It's good twenty four hours a day.
 
 [03:00:54] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at seven o two seven two seven one two nine five. That's seven o two seven two seven one two nine five. First time callers can reach Art Bell at seven o two seven two seven one two two two. Seven o two seven two seven one two two two. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:01:19] Art Bell:  
 Ah yes. By the way, I've just got a fax here, Art. If you had been taking colloidal gold and colloidal silver, you wouldn't be having this problem. I was taking it. How about that, huh? Supposed to kill every virus known to mankind. Well, I was taking both of those when I got this. Not only that, I was taking every vitamin known to mankind, and I've been drinking enough water to keep Noah afloat. All right. So this is a virus, and I've got it, and it's going to run its course, and that's all there is to it. And I've had every kind of broth, every kind of everything to burn this out of me that you can imagine, and it's not out. So before you send some suggestion to me, well-meaning as it might be, fact of the matter is, when you get it, it's going to run its course, and there's nothing you can do about it. Nothing. Which is a sad, sad, sad state of affairs when you think about it. I mean, that we can go to the moon, right? You've heard this a million times, but we can't cure the common cold, right? I, you know, I'm seeing all these articles here about how world leaders are paying homage to the Chinese leader who has died.
@@ -3316,7 +3310,7 @@ Even though it was a great show, enjoyed the show. I could hear in your voice yo
 That I wasn't feeling well. Yeah, it was beginning to descend on me then. Thank you. There's absolutely no question about it. I wasn't feeling well for several days prior to my really getting sick. But that's the way it works. Now I'm taking some cold medicine, and it's wearing off. So once again, my nasal cavity is filling. You know how that goes.
 
 [03:07:59] Art Bell:  
-I guess we're meant to go through this, huh? West of the wildcard line, that is. You're on the air. Hi. Hello there. Goodbye. First time caller line. You're on the air. Good morning.
+I guess we're meant to go through this, huh? West of the wildcard line, that is. You're on the air. Hi. Hello there. Goodbye. First-time caller line. You're on the air. Good morning.
 
 [03:08:18] Caller 42 (Anatoly):  
 Hi, guess it's Art Bell.
