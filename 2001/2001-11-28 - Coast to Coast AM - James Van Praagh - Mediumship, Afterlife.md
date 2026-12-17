@@ -875,19 +875,19 @@ Well, it's very funny. As a kid, like I said, I used to be very aware, very psyc
 Sure,
 
 [00:50:12] James Van Praagh:  
-Even to little haunted houses. I guess as kids, we had this one place called the Bell House in New York, and we it was supposedly haunted. And we went there, and I remember we went to the house, looking around as abandoned house. And I walked into one of the rooms, and I saw people dancing, and it looked ballroom dancing.
+Even to little haunted houses. I guess as kids, we had this one place called the Bell House in New York, and we- it was supposedly haunted. And we went there, and I remember we went to the house, looking around. It was an abandoned house. And I walked into one of the rooms, and I saw people dancing, and it looked like ballroom dancing.
 
 [00:50:29] Art Bell:  
 Wow.
 
 [00:50:29] James Van Praagh:  
-And they weren't there physically; they were spiritually. But and I would tell my friends what I was seeing, and we went upstairs to another room, and we found all these photographs in this room, and there were people actually in very similar situations, showing them dancing at nightclubs and this sort of thing, very similar. And one of the faces on the photographs was one of the spirits that I saw in the ballroom downstairs, and that was again as a child. When I got older, I'd say I closed down, just like most of us do around the age of nine, ten, eleven, we become conditioned by society and believe in you know those sorts of things which were taught.
+And they weren't there physically; they were spiritually. But and I would tell my friends what I was seeing, and we went upstairs to another room, and we found all these photographs in this room, and there were people actually in very similar situations, showing them dancing at nightclubs and this sort of thing, very similar. And one of the faces on that photograph was one of the spirits that I saw in the ballroom downstairs, and that was again as a child. When I got older, I'd say I closed down, just like most of us do around the age of nine, ten, eleven. We become conditioned by society and believe in you know those sorts of things which we're taught.
 
 [00:51:06] Art Bell:  
 Sure.
 
 [00:51:06] James Van Praagh:  
-And in my early and I had no belief in any of that about life after death. I didn't believe in spirit communication and I didn't necessarily believe in psychic phenomena either, until in my early twenties when a friend literally drags me to a medium who I didn't know what a medium was. And as soon as I walked into that room, this man looked at me and said, "You're a sensitive. You're a medium. You will be able to communicate with spirit in that many years. They're going to use you as a messenger." I thought the guy was crazy, but he proceeded to tell me things about my family members and who had passed over, names, details that nobody knew but myself and those people. And that was the beginning. I read up as much as I could on the subject, and most of the books I read talked about meditation, going within, going into the silence, communing with yourself, your inner voice.
+And in my early and I had no belief in any of that about life after death. I didn't believe in spirit communication and I didn't necessarily believe in psychic phenomena either, until in my early twenties when a friend literally drags me to a medium. Well, I didn't know what a medium was. And as soon as I walked into that room, this man looked at me and said, "You're a sensitive. You're a medium. You will be able to communicate with spirit in a number of years. They're going to use you as a messenger." I thought the guy was crazy, but he proceeded to tell me things about my family members and who had passed over, names, details that nobody knew but myself and those people. And that was the beginning. I read up as much as I could on the subject, and most of the books I read talked about meditation, going within, going into the silence, communing with yourself, your inner voice.
 
 [00:51:55] Art Bell:  
 So is that how you proceeded?
