@@ -45,7 +45,7 @@ So I wonder, would you be for or against a debit card? Is that a good idea or a 
 
 All right. Well, we'll dive into open line talk radio here in just a moment. Here are the relevant telephone numbers. Take them down to get on the air. Call our first time caller line if you have never called before at area code 702-727-1222. that's area code seven o two, seven two seven one triple two, or the wildcard lines at area code 702-727-1295. That's the wildcard lines at area code seven o two, seven two seven twelve ninety five.
 
-And finally, if you're east of the Rocky Mountains, that's right. For a while this morning, we're going to hold our toll-free line open for anybody east of the Rocky Mountains. That number is one, eight hundred, six one eight, eight two five five. Once again, if you're east of the Great Rocky Mountains, it's one, eight hundred, six one eight eight two five five. Back with a full night of talk radio next.
+And finally, if you're east of the Rocky Mountains, that's right. For a while this morning, we're going to hold our toll-free line open for anybody east of the Rocky Mountains. That number is 1-800-618-8255. Once again, if you're east of the Great Rocky Mountains, it's 1-800-618-8255. Back with a full night of talk radio next.
 
 [00:21:23] Ross Mitchell:  
 You're listening to the CBC Radio Network. We own the night, and now for the best in live two-way talk radio. Here's your host Art Bell.

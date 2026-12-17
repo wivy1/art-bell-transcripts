@@ -328,7 +328,7 @@ All right, listen, Robert. We're at the top of the hour, so you can take a rest 
 Robert Morning
 
 [00:39:12] Ross Mitchell:  
-Continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. One eight hundred six one eight T A L K. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295. Seven two seven one two nine five. In the seven zero two area code. Now again, here's Art Bell.
+Continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295. Seven two seven one two nine five. In the seven zero two area code. Now again, here's Art Bell.
 
 [00:39:41] Art Bell:  
 My guest is Robert Morning Sky, Native American Hopi and Apache, I believe, and I'll confirm that moment. And we're talking of many things, as I said we would. We were talking of the Blue Kachina Star. You said, " Yes, indeed, it might be Hale-Bopp," and you said it portends the arrival of another.
@@ -700,7 +700,7 @@ That that's what's going to happen in the next cycle.
 All right. Well said. We'll be right
 
 [01:15:44] Ross Mitchell:  
-Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. One eight hundred six one eight T A L K. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's our
+Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the Wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's our
 
 [01:16:39] Art Bell:  
 Once again. Here I am, Robert Morning Sky, Native American, native to the Hopi and Apache Indian nations. Back with us in a moment. A quick number fest for you. If you would like to order a copy of my book while they are still available, the number to call to order *The Art of Talk* is 1-800-864-7991 1-800-864-7991. We will be giving each of you who register for our big trip coming up to. up to Russia and to Scandinavia, a twelve-day excursion on Holland America's Pride and Joy, great big ship, beautiful vacation. Coming August third, call and get the brochure. I don't have time to tell you any more about all of it, but call and get the brochure. If you're in the Eastern time zones, you call 1-800-848-7120. That's 1-800-848-7120. They'll send you a whole brochure on this. Central Mountain times: call 1-800-633-2732, and Pacific time zones: call 1-800-624-7779. All of them at eight a.m. Pacific time. That's once again in the Pacific time zone. 1-800-624-7779. And the brochure is absolutely free. Show you where we're going. It's going to be an awful lot of fun. Another important number is if you would like to order a copy of this program or our newsletter, please make note of this number. Good twenty four hours a day. The number is 1-800-917-4278. That's 1-800-917-4278. All right, that was the number fest. Now let me give my guests an opportunity quickly to plug. What would you like to plug if you could plug something? You've got *The Terra Papers*. What would you like to plug, Robert?
