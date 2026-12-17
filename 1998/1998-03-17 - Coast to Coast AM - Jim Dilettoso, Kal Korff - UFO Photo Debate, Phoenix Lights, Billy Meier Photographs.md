@@ -115,7 +115,7 @@ You know, I have to say that this whole thing has been very interesting to me. W
 [00:15:09] Art Bell:  
 All right, we'll hold it there. Kal Korff responds when we get back, and we're going to let this be as interactive as we can get it. I suggest it will get that way as time goes on. We're discussing the Billy Meier case. Kal Korff thinks the early photographs, even the early ones, were a blatant hoax. He'll tell us how he determined that. Jim Dilettoso thinks they're legit. We'll be right back.
 
-[00:16:18] Ross Mitchell:  
+[00:16:18] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:16:31] Art Bell:  
@@ -346,7 +346,7 @@ You're a trained photographer. If you've been, I'm not an expert in this, althou
 [00:32:45] Art Bell:  
 All right, that's a fair question. Small model. We'll deal with it when we get back. What hardware and software and who? Both of you, relax. Hold it right there. We'll be back for before we. Well, let's put it this way: we have miles and miles to go. Jim Dilettoso and Kal Korff in debate. I'm Art Bell. This is Coast to Coast AM.
 
-[00:33:45] Ross Mitchell:  
+[00:33:45] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499. 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [00:34:21] Art Bell:  
@@ -1039,7 +1039,7 @@ And Art, I will say this for what I hope is the last time, because I hope it's v
 [01:33:41] Art Bell:  
 All right. Now that's where we're going to break here at the half hour, when we come back, we'll try and settle this. We'll see if we have the audio immediately available, and then we'll move on from there because there is a lot more material. There are allegations that Kal Korff made against Jim Dilettoso that I have here on paper. So we'll come back with that in a moment as the debate continues. Reminding my audience, you can vote on the website with regard to who you believe. I think it's called AF.
 
-[01:34:30] Ross Mitchell:  
+[01:34:30] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:34:51] Art Bell:  
@@ -1441,7 +1441,7 @@ Well, you just said their radio show, Erskine and Motzer, right? I haven't talke
 [01:54:56] Art Bell:  
 Okay. All right, gentlemen, we're at the top of the hour, so everybody cool off a little bit. We'll come back and settle this on the other side of the news, and we will, in fact, let Jim read those words. And either they are Kal Korff's words or they are not. This is a line that we can follow. We can't talk to the gentleman you're talking about now, so we can't settle it. This we can.
 
-[01:55:33] Ross Mitchell:  
+[01:55:33] Ross Mitchell (recording):  
 The fax for Art Bell in the Kingdom of Nye. Send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [01:55:54] Art Bell:  
@@ -1798,8 +1798,8 @@ Sorry, you said court records.
 [02:13:48] Art Bell:  
 All right, gentlemen. On that note, we'll have to hold it. It's the bottom of the hour, and we will continue for another thirty minutes, and then we'll have open lines. So the debate continues between Kal Korff and Jim Dilettoso. I'm Art Bell, and this is Coast to Coast AM.
 
-[02:14:47] Ross Mitchell:  
-From East of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
+[02:14:47] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [02:15:07] Art Bell:  
 Once again, here I am. Good morning. The debate continues between Kal Korff and Jim Dilettoso. Now back to my guests and the debate, and I want to give Kal Korff a chance here. Kal, you use two words. One was swindler, and we sort of dealt with that. I would like to move on to the other con artist. Now, in that category, I suppose you might certainly suggest if somebody misrepresents their educational credentials, that it is a con by the very definition of what do you know about Jim Dilettoso's alleged misrepresentation of educational background?
@@ -2425,7 +2425,7 @@ Good night. Thank you.
 [02:51:38] Art Bell:  
 All right, that's it. We'll end it there. Hard nights, long days. We'll be back with about a half hour of open lines. I'm Art Bell, and this is Coast to Coast AM. Thank you.
 
-[02:52:41] Ross Mitchell:  
+[02:52:41] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [02:53:16] Art Bell:  
