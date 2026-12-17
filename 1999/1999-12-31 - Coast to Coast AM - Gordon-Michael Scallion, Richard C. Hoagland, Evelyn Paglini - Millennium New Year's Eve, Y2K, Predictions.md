@@ -424,7 +424,7 @@ It was it was like you know seeing this this interconnectedness that that's poss
 Yes. And here's where I want to ask you a big question. You know the weather changes on Earth right now, Gordon. are obvious obvious to almost everybody. The Arctic has lost forty percent of the ice depth. The Antarctica has ice fields falling off. The glaciers are melting. The signs are everywhere, and the weather-I mean, the storms that just hit Europe, for example-unbelievable storms. What would have been Category Four hurricanes that shouldn't even be developing at this time of year in the winter in Europe, and yet they slammed into Europe with horrid destruction. And our own storms, our hurricanes, our tornadoes-they're all getting bigger and more frequent. And is that a part of this cycle?
 
 [01:02:57] Gordon-Michael Scallion:  
-It is part of it. It's according to the American Red Cross. This is the 1999 was the most destructive year in recorded history. We had more natural disasters affecting more places on the planet than ever before, and and so you know the Red Cross is is one of those organizations that I I support wholeheartedly. In fact, the the royalties from my book, Both in the Cosmos, are donated to organizations like the Red Cross.
+It is part of it. It's according to the American Red Cross. This is the 1999 was the most destructive year in recorded history. We had more natural disasters affecting more places on the planet than ever before, and and so you know the Red Cross is is one of those organizations that I I support wholeheartedly. In fact, the the royalties from my book, *Notes from the Cosmos*, are donated to organizations like the Red Cross.
 
 [01:03:34] Art Bell:  
 They've had a lot of work lately.
@@ -451,7 +451,7 @@ Really,
 You're seeing it in New England?
 
 [01:04:52] Gordon-Michael Scallion:  
-Yeah, it's not a very big one, but I was listening earlier on two meters, and I can hear that. Everyone familiar with that sound, that Russian white noise sound. Sure. And I said, "Oh, there's an aurora someplace." So we had, you know, somewhere we had something in the solar wind, a flare, something happened. Maybe not a big one. This wasn't well developed one, but the key thing is that the the cause of this, and this ties into the to the pyramids in Egypt as well as well as Earth changes, is the sun. The sun is the crucial instrument for all of this. When we were when I was on your show in February, we were talking about sunspots, and one of the things that I had said on that show was that I read the exact quote from: "This year we will see numbers that might hit three hundred, four hundred, or five hundred, not one hundred and fifty or two hundred as we recently experienced." And as you know, we've been tracking sunspots for 400 years.
+Yeah, it's not a very big one, but I was listening earlier on two meters, and I can hear that. Everyone familiar with that sound, that Russian white noise sound. Sure. And I said, "Oh, there's an aurora someplace." So we had, you know, somewhere we had something in the solar wind, a flare, something happened. Maybe not a big one. This wasn't a very well-developed one, but the key thing is that the the cause of this, and this ties into the to the pyramids in Egypt as well as well as Earth changes, is the sun. The sun is the crucial instrument for all of this. When we were when I was on your show in February, we were talking about sunspots, and one of the things that I had said on that show was that I read the exact quote from: "This year we will see numbers that might hit three hundred, four hundred, or five hundred, not one hundred and fifty or two hundred as we recently experienced." And as you know, we've been tracking sunspots for 400 years.
 
 [01:06:02] Art Bell:  
 Yes.
@@ -634,7 +634,7 @@ Mhm.
 And that's been going on in the last couple of years.
 
 [01:23:06] Gordon-Michael Scallion:  
-Yeah, in my in my map, future map of of the world, I said things to look for is that we would these magnetic shifts of about seven, seven to eight degrees, and there would be a series of three of these things that would occur. What that means is is that should that occur, should we have a major, a significant shift? There's two kinds of shift. One is a magnetic shift where the the pole shifts, and we have lots of scientific evidence that that's occurred hundreds, if not thousands, of times in the past. We know that through core samples that we that they've drilled deep in the earth, studying magnetite, and they can tell the direction of of the magnetic field. So we know it has shifted. We have no evidence whatsoever that the Earth itself has has tumbled in space, which would be a geophysical shift. where the whole Earth itself kind of shifts over. So, my information is kind of focused on the on the magnetic shifts being being triggered by solar activity. So that's that's been a constant in my information. What it means is that we would immediately change weather patterns in a matter of hours. Hours.
+Yeah, in my in my map, future map of of the world, I said things to look for is that we would have these magnetic shifts of about seven, seven to eight degrees, and there would be a series of three of these things that would occur. What that means is is that should that occur, should we have a major, a significant shift? There's two kinds of shift. One is a magnetic shift where the the pole shifts, and we have lots of scientific evidence that that's occurred hundreds, if not thousands, of times in the past. We know that through core samples that we that they've drilled deep in the earth, studying magnetite, and they can tell the direction of of the magnetic field. So we know it has shifted. We have no evidence whatsoever that the Earth itself has has tumbled in space, which would be a geophysical shift. where the whole Earth itself kind of shifts over. So, my information is kind of focused on the on the magnetic shifts being being triggered by solar activity. So that's that's been a constant in my information. What it means is that we would immediately change weather patterns in a matter of hours. Hours.
 
 [01:24:23] Gordon-Michael Scallion:  
 We could see a shifting of seasons, for example. It could be that severe.
@@ -777,7 +777,7 @@ Oh, you know, I don't think anything is a hundred percent. You know, but I would
 Ninety percent. Ninety percent.
 
 [01:39:20] Gordon-Michael Scallion:  
-Okay. There are. That does not mean that is the end of civilization. I just, it just means that we're going to see massive, you know, changes on the Earth magnetically, weather-wise. Because when I look to the future, I see, I see people in the civilizations, and people look a little differently, and the technology looks differently. But I see them, you know, and I see communities, and so I know that get through this time period.
+Okay. There are. That does not mean that is the end of civilization. I just, it just means that we're going to see massive, you know, changes on the Earth magnetically, weather-wise. Because when I look to the future, I see, I see people in the civilizations, and people look a little differently, and the technology looks differently. But I see them, you know, and I see communities, and so I know that we get through this time period.
 
 [01:39:46] Art Bell:  
 Man continues. Yeah. All right, as he probably always has in one form or another. All right, we'll break it right here. My guest is Gordon Michael Scallion, and I'm very honored to have him here this night, and I'm very honored to have my wife here, who's in a strange looking hat right now, of some sort. She'll bend down for the camera, and oh, it's a two thousand hat. Really nice. Happy New Year, East Coast. Here it comes. New York. Happy New Year, everybody. It's coming in about two minutes and fifty seconds.
@@ -810,7 +810,7 @@ Rivoli says two women there walked into a bank and took hostages. Six have now b
 We have two suspects inside the bank. The number of hostages is undetermined yet. The area is cordoned off. Our hostage negotiators and the FBI are in contact with these people.
 
 [01:43:49] Sam Litzinger:  
-Police were tipped to the hostage taking by a frantic phone call from inside the bank. He may be best remembered as the Attorney General who defied Richard Nixon over the Watergate investigation. Elliot Richardson has died at age 70. In 1973, Richardson refused Nixon's order to fire Special Prosecutor Archibald Cox. Another look at our top story: the crowds going wild in New York's Times Square, where more than one million people from all around the world gathered to say so long to 1999 and hello to a new year and a new millennium. For now, that famous square is the center of the universe. I'm Sam Litzinger CBS News.
+Police were tipped to the hostage taking by a frantic phone call from inside the bank. He may be best remembered as the Attorney General who defied Richard Nixon over the Watergate investigation. Elliot Richardson has died at age 70. In 1973, Richardson refused Nixon's order to fire Special Prosecutor Archibald Cox. Another look at our top story: the crowds going wild in New York's Times Square, where more than one million people from all around the world have gathered to say so long to 1999 and hello to a new year and a new millennium. For now, that famous square is the center of the universe. I'm Sam Litzinger CBS News.
 
 [01:44:28] Art Bell:  
 Good morning. The new millennium is on our shores.
@@ -2198,7 +2198,7 @@ Speak up. What did you say is in the air? First-time caller line, you're on the 
 Yeah. Hi. This is Mitch from Columbus, Ohio.
 
 [03:31:13] Art Bell:  
-Hi, Mitch. How you doing?
+Hi, Mitch. How are you doing?
 
 [03:31:14] Caller 14 (Mitch):  
 Good. I just wanted to call and let you know that at 12:02 Eastern Time, we lost power here on the west side of Columbus.
