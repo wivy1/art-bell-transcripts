@@ -840,7 +840,10 @@ Back in the late fifties, down around Carthage, Joplin, Missouri, they had some 
 Yeah, I'm familiar with that study. The Marfa lights in Texas. People have been looking at those as well, and and are looking at the idea that headlights are actually being observed at some distance and being distorted through haze or or simply distance and are are being resolved with the human eye as balls of light. So there are some explanations for these things.
 
 [01:33:26] Unknown Speaker 5:  
-That might not explain everything. Excuse me. That might not explain everything, but
+That might not explain everything. Excuse me.
+
+[01:33:28] Greg Long:  
+That might not explain everything, but
 
 [01:33:31] Greg Long:  
 No, no, it would tend to explain some of these that that tend to to hover always over the same location and don't seem to ever be seen anywhere else, and it tends to suggest that there must be something that's repeating over and over again there.
