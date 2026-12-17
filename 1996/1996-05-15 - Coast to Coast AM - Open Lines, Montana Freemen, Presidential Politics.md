@@ -2961,4 +2961,4 @@ Say good night, America.
 Good night, America.
 
 [02:45:05] Art Bell:  
-And keep reading from the high desert. Good night, America.
+And keep reading. From the high desert, good night, America.
