@@ -800,28 +800,28 @@ Right.
 But that is a possibility.
 
 [01:06:14] Art Bell:  
-After seeing this, do the two of you have sort of a different attitude about what might be up there? You
+After seeing this, do the two of you have sort of a different attitude about what might be up there? You know.
 
 [01:06:20] Jose:  
-Know. Well, like they say, you know, it would be a total waste of space.
+Well, like they say, you know, it would be a total waste of space.
 
 [01:06:26] Art Bell:  
-That's a that's a great line. You're exactly right.
+That's a great line. You're exactly right.
 
 [01:06:30] Captain Carl:  
 That's true. Yeah.
 
 [01:06:31] Art Bell:  
-All
+All right, Peter.
 
 [01:06:31] Peter Davenport:  
-Right, Peter. Can I? Could I get a just a brief question in here, Art?
+Can I? Could I get a just a brief question in here, Art?
 
 [01:06:36] Art Bell:  
 Go.
 
 [01:06:37] Peter Davenport:  
-Principally for Jose, who saw those apparently those faint white lines between the lights as the lights faded out. as the lights faded, did they all dim at the same rate?
+Principally for Jose, who saw those apparently those faint white lines between the lights as the lights faded out. As the lights faded, did they all dim at the same rate?
 
 [01:06:51] Jose:  
 Yes, they did. They did.
