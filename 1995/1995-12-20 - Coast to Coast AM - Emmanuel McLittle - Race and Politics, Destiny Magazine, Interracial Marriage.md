@@ -838,10 +838,10 @@ We strangely have talked about interracial marriages.
 Well, we have, but we
 
 [01:16:08] Emmanuel McLittle:  
-Nearly half of the
+Nearly half of the program.
 
 [01:16:09] Art Bell:  
-Program. But Destiny, my program is not half over. It's five hours for your information.
+But Destiny, my program is not half over. It's five hours for your information.
 
 [01:16:15] Emmanuel McLittle:  
 Yeah.
@@ -976,28 +976,46 @@ No. You're fixated to it.
 No, I'm not. No, I'm not. And let us go to that line. You're on the air with Emmanuel McLittle. Hello.
 
 [01:20:24] Caller 3:  
-I have a question for Manuel.
+I have a question for Emmanuel.
 
 [01:20:25] Art Bell:  
-All
+All right. Where are you, sir? Call the Wild Card lines. Area 702-727-1295.
 
-[01:20:26] Art Bell:  
-Right. Where where are you, sir? Call the Wild Card lines. Area 702-727-1295. I don't know who he is. We'll just that that that was just a that was just a stupid waste of time, Emmanuel. On the first time caller line, you're on the air with Emmanuel McLittle.
+[01:20:33] Emmanuel McLittle:  
+I don't know who he is.
+
+[01:20:37] Art Bell:  
+We'll just- that was just a stupid waste of time, Emmanuel. On the first time caller line, you're on the air with Emmanuel McLittle.
 
 [01:20:45] Caller 4:  
-Hello, Mr. McLittle. Hello, sir. Turn my radio down here.
+Hello, Mr. McLittle.
+
+[01:20:47] Emmanuel McLittle:  
+Hello, sir.
+
+[01:20:48] Caller 4:  
+Turn my radio down here.
 
 [01:20:49] Art Bell:  
-All right. Where where are you, by the
+All right.
+
+[01:20:50] Emmanuel McLittle:  
+Where are you, by the way?
 
 [01:20:51] Caller 4:  
-Way? I'm just outside of Portland, Oregon, in Vancouver, Washington. Okay, you two are close. How are you, sir?
+I'm just outside of Portland, Oregon, in Vancouver, Washington.
+
+[01:20:54] Art Bell:  
+Okay, you two are close.
+
+[01:20:55] Caller 4:  
+How are you, sir?
 
 [01:20:56] Emmanuel McLittle:  
-Beautiful country up there, isn't
+Beautiful country up there, isn't it?
 
 [01:20:57] Caller 4:  
-It? It's gorgeous. Yeah. I'm sorry I didn't hear what part of Oregon you were in, but the whole state is beautiful.
+It's gorgeous. Yeah. I'm sorry I didn't hear what part of Oregon you were in, but the whole state is beautiful.
 
 [01:21:03] Emmanuel McLittle:  
 Near the, near the, near the Grants Pass, Medford area.
