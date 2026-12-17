@@ -1703,7 +1703,7 @@ Okay.
 It was taken away, it was mysteriously taken away from me. But the effects is I project energy out of my eyes. In other words, your picture on Art's website there, you got that weird look. You know, it's kind of intense. Sometimes I have that look in my eyes, and people are almost sometimes either react good to it or they freak out at it. And I could I project energy that actually zaps them. And I don't know what to think of it or what to make of it anymore. You know, it I almost feel like Sasquatch. Like I'm Sasquatch, and people are looking at me and spotted something crazy, and then they could be hundreds of feet away from me. Sometimes I can lock them up with my energy, and I don't I don't know what's going on.
 
 [02:16:35] Art Bell:  
-All right, listen, we are woefully out of time. I'm terribly sorry, and then somebody's distracting me by calling me on Skype with a name, Skype name of beating a pale horse, David. It's been a pleasure having you on the program, but we are absolutely out of time.
+All right, listen, we are woefully out of time. I'm terribly sorry, and then somebody's distracting me by calling me on Skype with a name, Skype name of Beating a Pale Horse. David, it's been a pleasure having you on the program, but we are absolutely out of time.
 
 [02:16:52] David B. Sereda:  
 Out of time.
@@ -1729,4 +1729,4 @@ Thank you, Art.
 [02:17:11] Art Bell:  
 Take care. That's it.
 
-It goes on every night, five nights a week. It's called Midnight in the Desert. Thank you all and have a worldwide through all the time zones. Have a great night. See you tomorrow.
+It goes on every night, five nights a week. It's called Midnight in the Desert. Thank you all and have a- worldwide, through all the time zones, have a great night. See you tomorrow.
