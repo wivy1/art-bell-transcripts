@@ -327,7 +327,7 @@ Oh, would I be able to hold on the line and?
 No, because we're going to have guests on after the top of the hour, so very quickly tell me.
 
 [00:41:17] Caller 7 (Mitch):  
-Okay, three different incidents. The same thing happened. Somebody or knocking on the door, and upon opening the door, you know, just which only took seconds after they happened. Nobody there. There was one incident. There was fresh fallings, no tracks or anything like that. But each time these things happened, nobody was on the other side of the door. But a family relative had passed away just days after. I'm wondering if things like
+Okay, three different incidents. The same thing happened. Somebody or knocking on the door, and upon opening the door, you know, just which only took seconds after they happened. Nobody there. There was one incident. There was fresh falling snow, no tracks or anything like that. But each time these things happened, nobody was on the other side of the door. But a family relative had passed away just days after. I'm wondering if things like
 
 [00:41:50] Art Bell:  
 Then cutting to the chase, you think you might have had an encounter with a ghost?
@@ -681,7 +681,7 @@ Huh.
 We there was one night we were sitting here at the kitchen table, and we have a cordless telephone that was sitting on the table, and all of a sudden, it just started rattling and rattled right off of the table, and that was with four witnesses.
 
 [01:00:06] Art Bell:  
-Oh, oh, well, I was just saying earlier when I was talking to somebody who had called that when you open your mind to this sort of thing, you open a door, and you know, I think a lot of people who just toss this out as impossible and plausible just can't be. It doesn't happen to them, but or rarely to them. Occasionally, skeptics, you know, get haunted or whatever, but it's pretty rare. Most times, it's people who are open to this sort of thing, right?
+Oh, oh, well, I was just saying earlier when I was talking to somebody who had called that when you open your mind to this sort of thing, you open a door, and you know, I think a lot of people who just toss this out as impossible, implausible, just can't be. It doesn't happen to them, but or rarely to them. Occasionally, skeptics, you know, get haunted or whatever, but it's pretty rare. Most times, it's people who are open to this sort of thing, right?
 
 [01:00:36] Barbara McBeath:  
 Yes, and I think you know, and it's something. Sometimes ghost activity is so subtle and quiet. If you're not watching for it, it's easy to miss. You know, like something moving or floating.
@@ -984,7 +984,7 @@ Yeah. Yeah. That could be it. How much indication is there that certainly you're
 Right.
 
 [01:19:01] Brendan Cook:  
-I would say, you know, about seventy percent of the time it is in response to something that we've done.
+I would say, you know, about 70% of the time it is in response to something that we've done.
 
 [01:19:08] Art Bell:  
 And what do you think it is the rest of the time?
@@ -1365,13 +1365,13 @@ On this one, it's in the same theater, and you'll hear Brendan say, "I can hear 
 We're not done. Here we go.
 
 [01:43:33] Brendan Cook (recording):  
-I hear it from back here.
+I can hear it from back here.
 
 [01:43:43] Art Bell:  
 Here it comes. Here it comes. Here it comes. That's very, very, very clear. Her voice is. There's no question about what she's saying. We're not done. Is indeed what she's saying. Listen,
 
 [01:43:55] Brendan Cook (recording):  
-I'm here from back here.
+I can hear it from back here.
 
 [01:44:06] Art Bell:  
 There it is. There's nothing that you have to wonder about. That is, or no, except what she means.
@@ -1572,7 +1572,7 @@ Just to get people to kind of get a better feeling of the voice itself.
 How far down below the taped voice, say of one of you two, is the average EVP in volume?
 
 [01:58:18] Brendan Cook:  
-You know, I think a lot of times, and I'm going to say eighty percent, it is much lower than we are. But there are times that it is louder and much louder than we are.
+You know, I think a lot of times, and I'm going to say 80%, it is much lower than we are. But there are times that it is louder and much louder than we are.
 
 [01:58:33] Art Bell:  
 And does that appear to be connected to large emotion? When that occurs, I mean, is it somebody obviously very distressed, very angry, very emotional in some way?
@@ -1623,7 +1623,7 @@ Okay.
 I was told that it used to be an old mill, an old lumber mill that used to sit there at that property, in back in the Old West days. And I don't know there could have been deaths at that location at one time. But it's pretty active in that store.
 
 [02:00:25] Art Bell:  
-You two. Do you think? Do you think that it's the actual physical place that you're in, as in a museum or a graveyard, or I don't know, a theater or wherever it is you are, or it's the area itself? In other words, if you were to suddenly remove the theater, would the spirits still be haunting the same physical place?
+You two. Do you think? Do you think that it's the actual physical place that you're in, as in a mausoleum or a graveyard, or I don't know, a theater or wherever it is you are, or it's the area itself? In other words, if you were to suddenly remove the theater, would the spirits still be haunting the same physical place?
 
 [02:00:49] Barbara McBeath:  
 I believe so. This town, this particular town, it used to be quite a big railroad town in its heyday.
@@ -2303,7 +2303,7 @@ Let's listen.
 The daughter died about two three weeks ago.
 
 [02:39:23] Art Bell:  
-Yep. You know, you would think that would be I don't know perhaps the last thing you would think about would be the road of wealth of anybody when you don't have a body anymore, but.
+Yep. You know, you would think that would be I don't know perhaps the last thing you would think about would be the relative wealth of anybody when you don't have a body anymore, but.
 
 [02:39:42] Roger (recording):  
 The daughter died about two
@@ -2591,4 +2591,4 @@ Thank you, Art.
 Good night, Art.
 
 [02:51:14] Art Bell:  
-Yes. Good night, indeed. Well, I guess that's it for tonight. What there is tomorrow.
+Yes. Good night, indeed. Well, I guess that's it for tonight. But there is tomorrow.
