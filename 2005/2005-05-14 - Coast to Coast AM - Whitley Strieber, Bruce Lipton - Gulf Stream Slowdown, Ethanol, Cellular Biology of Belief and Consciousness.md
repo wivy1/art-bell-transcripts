@@ -138,7 +138,7 @@ Well, that's the thing. The other aspect of this that is troubling, really troub
 Last year actually wasn't so hot. Whitley, hold on. We're here at the bottom of the hour from the High Desert in the middle of the night. I'm Art Bell. This is Coast to Coast AM.
 
 [00:22:49] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option five, and dialing toll-free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:30] Art Bell:  
 Well, it certainly does sound like horses of some number thundering, doesn't it? Whitley Strieber is my guest, co-author of The Coming Global Superstorm. By the way, he's got a new book out. We'll tell you about that moment. However, the premise of that book appears to be coming true before our eyes. That is, if you have your eyes on nearly any British publication or European publication. Now maybe I'm wrong here, but I don't think so. We report on fingers that get found in chili and the mischief makers behind all that, and we report on so many things. But good God, you get a story like this, and just so that you understand the significance of it, let me read this one paragraph again from the Sunday Times in Britain, quite prestigious. Cambridge researchers have found that one of the engines driving the Gulf Stream (the sinking of supercooled water in the Greenland Sea) has weakened (now, right now, already) to less than one quarter of its former strength. Now I just got a fast blast from Anthony who says, "Isn't it sad that it is nowhere on CNN's website?" What a commentary on our newsroom's priorities, Whitley. As I mentioned, you know, we get fingers and chili stories and stuff like that, but here we've got something that's going to affect the weather of the whole world, could freeze all of Europe, and nary a mention. Hello, what's up here?
@@ -204,7 +204,7 @@ That's right.
 Even one credible report that came in saying that the observer had seen writing in English on the bottom of the craft, showing an emergency exit sign, suggesting that at least some of them probably are, as Colm Kelleher of the National Institute of Discovery Sciences maintained for years, secret aircraft.
 
 [00:31:00] Art Bell:  
-They may well be,
+They may well be.
 
 [00:31:01] Whitley Strieber:  
 But they're all over the place. But things like you saw are being just seen in droves right now.
@@ -357,7 +357,7 @@ Good night.
 All right, there you have it, folks. Whitley Strieber. I'm Art Bell. From the high desert in the middle of the night, there is an hour worth listening to a couple of times because what we wrote about, what we imagined, is happening.
 
 [00:45:12] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint Access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:54] Art Bell:  
 There is no doubt about it. One of the coolest, way coolest new shows on television is a show called Medium, which is on NBC. It's the story of a woman whose name is Allison DuBois. Allison DuBois is an average housewife, and not such an average woman in most every other way. She's a real psychic, the real McCoy, and the way they tell her story on television is astoundingly good and refreshing. And Ramona just bought me her book, the real story of Allison DuBois. She's in Phoenix and helps out various police agencies, FBI, that kind of thing. And Allison, I really would like to interview you. So would somebody please tell Allison DuBois that it's worth staying up late? She's real McCoy and she needs to get on coast. So word out, Art would like to interview Allison.
@@ -443,7 +443,7 @@ And yet it's exciting because it's a pathology in the sense that they're not in 
 Doctor, where can a person do some reading, Bruce? Where can a person do some reading to verify that, for example?
 
 [00:54:41] Bruce Lipton:  
-Okay, there's an organization of dissociate. It was a dissociation. I'll get it and then we can post it on the line. Okay, there's an organization for dissociation studies. Dissociation being people separating from their personality and acquiring other personalities. There's a big organization that studies this, and there's data to all this effect. Even you know the story, The Three Faces of Eve. I think that movie that came out.
+Okay, there's an organization of dissociation. It was a dissociation. I'll get it and then we can post it on the line. Okay, there's an organization for dissociation studies. Dissociation being people separating from their personality and acquiring other personalities. There's a big organization that studies this, and there's data to all this effect. Even you know the story, The Three Faces of Eve. I think that movie that came out.
 
 [00:55:05] Art Bell:  
 Yes.
@@ -557,7 +557,7 @@ Yeah.
 Okay. All right. Doctor Bruce Lipton is my guest. From the High Desert in the middle of the night. Lots to be learned this night about consciousness and the nature of what we really are. We tend to think of ourselves in such separate way. Our skin, all the rest of us, in our brain. That's all separate. Right. Wrong.
 
 [01:06:57] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:37] Art Bell:  
 My guest is Dr. Bruce Lipton, who essentially walked away from a tenured career at a major university. You just don't do that after having an epiphany about the nature of us. He had been doing cloning on human cells. Oh, we need to ask about that as well, which we will in a moment. My wife during the break said, "Well, then if we really are all of that, when we get a really terrible sunburn, haven't we just? Well, haven't we damaged our brains?" Since Doctor Lipton was involved actually in cloning human stem cells, it's an irresistible question to take you back to that research, Doctor, and ask you about the-I don't know-the advisability of the race we have going on right now with cloning, and eventually, I suppose, with genetic tampering and changing. And oh, we seem on the precipice of this incredible revolution. Do you think that we're wholly on a wise course here?
@@ -707,7 +707,7 @@ And the pressure is like so much that the only way out is to disconnect. And so 
 All right, doctor, hold it right there. So, what I'm interested in is, if you had such a diagnosis, what precise real steps would you begin to take to reverse it, or would it begin to reverse the moment you decided you were going to reverse it? Fascinating stuff from the high desert. I'm Art Bell and this is Coast to Coast AM.
 
 [01:28:28] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:29] Art Bell:  
 That would be me, all right. A creature of the night, no doubt about it. My guest is Doctor Bruce Lipton, and we're talking about consciousness and our brains and what our brains really are, what our cells really are. And I guess if you buy into it, you could probably cure just about anything. It's that honest to God buying into it that's going to be tough. Well, all right. Tomorrow night in the first hour, I've got breaking news for you. Tomorrow night, you don't want to miss this. I'm going to get it up on the web by hook or crook. It's a pretty big file, but there's a gentleman in Phoenix who has taped a very clear footage of the new Phoenix Lights, and these lights apparently have been seen quite frequently recently. But man, he nailed them in a good, clear video, and we're going to get that up for you tomorrow night as well as have him on the air in the first hour to talk about it. And then Nick Cook and The Hunt for Zero Point. I'm sure you recall Nick Cook. Right now, of course, Bruce Lipton and Doctor Bruce Lipton, I should say. And we're talking about, in a way, consciousness-the cellular consciousness, if you will. And I want to head off in a direction for a second, Doctor. There are some. Let me first ask you: How do you define, or would you attempt to define, consciousness? What is consciousness?
@@ -850,13 +850,13 @@ All right, then let me ask you, give you a scenario, and ask you if this would w
 Yes.
 
 [01:43:13] Art Bell:  
-Could I, over a period of time, go into a meditative state and virtually will that tumor to shrink and eventually disappear altogether? Could I be successful? I mean, is that
+Could I, over a period of time, go into a meditative state and virtually will that tumor to shrink and eventually disappear altogether? Could I be successful? I mean, is that -
 
 [01:43:31] Bruce Lipton:  
-That is the way people- essentially the way people do it.
+That is the way people - essentially the way people do it.
 
 [01:43:32] Art Bell:  
-The practical application of what- the practical application of what, everything we're talking about right now.
+The practical application of what, everything we're talking about right now?
 
 [01:43:37] Bruce Lipton:  
 Yes, this is, and people do this on a daily basis, and it's very important because we are told to don't look at that. That's not real, okay? And we keep getting shunted away from people who do these things because it's not in the interest to broadcast this kind of information. I said the placebo effect is a fundamental reality of how you can heal yourself, and yet we don't ever try to leverage it. We try. We don't even try to study it.
@@ -889,7 +889,7 @@ And then you work harder, and the harder you work, is the less likely it's going
 Well, I certainly have experienced that, and I would imagine many, many, many, many people in this audience have also experienced that. I mean, it's just an absolute truth. But the trouble is, we've never known why it's true. It just is. It's- all right. Hold on, we're at the bottom of the hour. Dr. Bruce Lipton is my guest, and he left a tenured position at a big university because he realized something all of a sudden about the very nature of ourselves, who we are, what we are, what drives us, not necessarily that curly little genetic thing.
 
 [01:51:05] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:46] Art Bell:  
 Indeed, so, and you know, once again, I would like to thank all of you who have made possible the astounding ratings that we've received. Ratings are in from the, you know, the major cities: New York, Los Angeles, Chicago, and they're astronomical. They really are astronomical, and that indicates that in a world of, I don't know, politically infested talk radio, there's a hunger for information that goes beyond the usual. That's what we dispense here, and I think the fact that the ratings are so through the roof indicates that there is a great hunger out there for this kind of information. So, thank you very much. Glad to be dispensing of it with hope it helps, and you know, this is exactly centered around what I think people want to hear that they're not hearing anywhere else in the media. And again, it accounts for the interest. So there's a lot of interest in this, with reference to the subject we're talking about right now. It's going to be dependent on people just absolutely buying this as kind of an article of faith, because that's what drives the engine that makes it work. And that's going to be a kind of a difficult job because there's so much out there, in the regular medical community, fighting against it so hard. It may be that the instinctual knowledge that people have-that some of the kind of information you're hearing this morning is genuine and real-a sort of an instinctual knowledge, even though it seems far out and you know, kind of off into the you know, touchy-feely category, right? But people have this instinctual understanding that what they're hearing is the real McCoy, and I think that accounts for all the interest in it, Doctor.
@@ -983,7 +983,7 @@ And now here's a point: The conscious mind was engaged in the discussion. Who wa
 That's right.
 
 [02:07:25] Bruce Lipton:  
-And here's the point: Then you had no idea the actual way you drove the car because when your conscious mind's busy, the subconscious mind, by its definition, is running the show. But your conscious mind was busy, so it didn't see. And here's the point: then all the programs that are in our subconscious mind is now demonstrated as a clear point. 95% of our daily activity comes from this unconscious mind, meaning 95% of your life is playing from this part of the mind that you don't observe when it's doing it. And most importantly, the fundamental programs that you're operating from were actually programmed into your awareness before you were even conscious. And it's all you have to do is recognize, were you one of those kids that was like in that store, and you heard from your parents, you're just an average kid. You don't deserve things. You're stupid. You're not smart. You can't play music. You're not good at art. Why? If these were in the program, then the subconscious mind, with you know a million times more power, is going to play that program, even if the conscious mind is saying, " I can do it. I can do it." Well, it's like shouting into the hurricane. It's like, no, the wind's blowing the other way here because the subconscious mind is so much more powerful. That's why you talk about well, then you have to use willpower. And the answer is, yeah, you're fighting yourself. And the issues are, and you brought up earlier, can you do something about it? And the answer is, at some point, yes.
+And here's the point: Then you had no idea the actual way you drove the car because when your conscious mind's busy, the subconscious mind, by its definition, is running the show. But your conscious mind was busy, so it didn't see. And here's the point: then all the programs that are in our subconscious mind is now demonstrated as a clear point. 95% of our daily activity comes from this unconscious mind, meaning 95% of your life is playing from this part of the mind that you don't observe when it's doing it. And most importantly, the fundamental programs that you're operating from were actually programmed into your awareness before you were even conscious. And it's all you have to do is recognize, were you one of those kids that was like in that store, and you heard from your parents, you're just an average kid. You don't deserve things. You're stupid. You're not smart. You can't play music. You're not good at art. Why? If these were in the program, then the subconscious mind, with you know a million times more power, is going to play that program, even if the conscious mind is saying, "I can do it. I can do it." Well, it's like shouting into the hurricane. It's like, no, the wind's blowing the other way here because the subconscious mind is so much more powerful. That's why you talk about well, then you have to use willpower. And the answer is, yeah, you're fighting yourself. And the issues are, and you brought up earlier, can you do something about it? And the answer is, at some point, yes.
 
 If you identify the programs that are limiting you in this subconscious mind, you can rewrite them, but here's the failure, and this is people's got to hear the failure is this. There's nobody in the subconscious mind trying to talk to yourself and say, oh, I don't like that behavior, and I don't want to do that again. Well, that's nice, but you didn't. There wasn't anybody there. The subconscious mind's a tape player, so I might as well like give you a cassette tape, and then you put it in your player and you push play, and then you realize you don't like that tape, and then I then so what do you do? You yell at the tape. Come on, play something different. I'm tired of this. Play something different. The point is this: how much yelling at the cassette tape is going to cause the program to change? And the answer is, you can yell till you're blue in the face.
 
@@ -1003,10 +1003,10 @@ And so that's why you say. So what's our issues with our lives? And most of the 
 All right, hold it right there, doctor. We're at the top of the hour. We're going to go to the phones with Doctor Lipton when we get back from the High Desert. Perhaps all of it, every bit of it, is in the air tonight, and every night.
 
 [02:12:42] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:24] Art Bell:  
-It is. Welcome to the University of the Knowledge of Nights. Or would that be knowledge in the night? Doctor Bruce Lipton, this hour is my guest, and in a moment we'll move over to you. In other words, we'll take calls. Stay right there. The good doctor's book is " The Biology of Belief: Unleashing the Power of Consciousness." And I suppose in that book you describe exactly how to unleash that power. Is that correct?
+It is. Welcome to the University of the Knowledge of Nights. Or would that be knowledge in the night? Doctor Bruce Lipton, this hour is my guest, and in a moment we'll move over to you. In other words, we'll take calls. Stay right there. The good doctor's book is "The Biology of Belief: Unleashing the Power of Consciousness." And I suppose in that book you describe exactly how to unleash that power. Is that correct?
 
 [02:14:10] Bruce Lipton:  
 Well, we describe how it works and how you can get to it, and it's a book and a it's a science book written for the lay audience, and if they go to the website, there's a place on there they can get information on the book. They can actually read a chapter, because its design was to take that leading edge science and make it everyday kind of knowledge.
@@ -1081,7 +1081,7 @@ And immediately play that, and you got to get back to that. And this is the crit
 Okay, here's one for you, doctor. Here's one for you. I lived for ten years on the island of Okinawa in the Far East, now Japan, and I remember the instant that I got off the airplane, touched ground at Kadena Air Base on Okinawa. I walked out of the plane and suddenly, of course, here I am on another continent, halfway around the world, and or an island in this case, and I walked off the airplane, and a certain smell hit me. Not a negative smell, as people might be chuckling or something, but a very like a whole different world smell. And I can still recall that, just like yesterday. And when I recall that smell, I recall the years, the very pleasurable years. I loved my time in the Japanese culture, and that smell is the key for me.
 
 [02:22:16] Bruce Lipton:  
-And these are because, as I said, every memory is really a is like a holographic snapshot that all your senses are recorded at that moment,
+And these are because, as I said, every memory is really a is like a holographic snapshot that all your senses are recorded at that moment.
 
 [02:22:25] Art Bell:  
 Yes.
@@ -1099,7 +1099,7 @@ Every other one as well.
 Exactly. All right, international line. You're on the air with Dr. Bruce Lipton. Good morning.
 
 [02:22:33] Caller 2:  
-Good morning, Dr. Lipton. I am so glad that you're on the air tonight. I wanted to talk about I had, or I've worked through it now, but I had dissociative disorder, multiple personalities, because I was abused all of my childhood, horrible, horrific abuse, and I had been diagnosed with lupus in my early 20s. And as I started working through my memories and all, about five years in, when I would go to the doctor, they would say, "You don't have that anymore." And you don't get cured from lupus. You have a certain antibody that's measured in the blood, and it was always there, and then it wasn't there anymore, and that's when I had learned that when I was, you know, maybe more one personality, it was there, and then as I started to-
+Good morning, Dr. Lipton. I am so glad that you're on the air tonight. I wanted to talk about I had, or I've worked through it now, but I had dissociative disorder, multiple personalities, because I was abused all of my childhood, horrible, horrific abuse, and I had been diagnosed with lupus in my early 20s. And as I started working through my memories and all, about five years in, when I would go to the doctor, they would say, "You don't have that anymore." And you don't get cured from lupus. You have a certain antibody that's measured in the blood, and it was always there, and then it wasn't there anymore, and that's when I had learned that when I was, you know, maybe more one personality, it was there, and then as I started to integrate.
 
 [02:23:40] Art Bell:  
 Oh, that's incredible.
@@ -1171,7 +1171,7 @@ Absolutely, because the evolution is just an evolution of awareness, and that's 
 I think you're right. All right, hold on, Doctor. Doctor Bruce Lipton is my guest as we cruise through the night. Hopefully, with some new understanding this morning, I can feel it. A lot of this hit you right between the eyes this morning, didn't it? I'm Art Bell.
 
 [02:34:29] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:10] Art Bell:  
 Aside from just loving ABBA, there's never going to be another ABBA in the world. I play this every now and then just to validate Phil Hendrie's parodies of me. Here's a good one from Dino in Leawood, Kansas, who says, "Does the doctor think because we're so conditioned to think we're going to die at a certain age that we believe we're going to die at a certain age that it causes it to happen?" Doctor?
@@ -1210,7 +1210,7 @@ And yeah, I get it.
 And the cells were, you know, the cells were obedient.
 
 [02:38:54] Art Bell:  
-Right, I've got it. First time caller line, you're on the air with Dr. Lipton. Good morning. Hello.
+Right, I've got it. First-time caller line, you're on the air with Dr. Lipton. Good morning. Hello.
 
 [02:39:01] Caller 4:  
 'Lo.
@@ -1264,13 +1264,13 @@ They don't get it.
 They don't.
 
 [02:42:16] Bruce Lipton:  
-And the same thing applies to doctors. The fact is, how many doctors come down with the things that their patients have? The answer is very, very few. And then you say, " Well,
+And the same thing applies to doctors. The fact is, how many doctors come down with the things that their patients have? The answer is very, very few. And then you say, "Well,
 
 [02:42:24] Art Bell:  
 Yeah, I've always wondered about that.
 
 [02:42:26] Bruce Lipton:  
-Are they different? You know, are they biologically different?" Answers: No. There's a mindset that says, " I'm the doctor. I can't have a sign of my door closed on account of illness." I mean, it doesn't make sense. And so, their own belief system puts this field up. And what's this field? Well, it's an energy field. And what is a? It is it's like a membrane itself. It lets things in that you need in, and blocks the things that would be detrimental to you. But when you get stressed, and this is where the science, where experiments revealed that, yeah, those fields are out there and they're harmful to some, but not as so harmful to others. And the difference was it wasn't the field then; it was more or less the status of the individual at that point, and because then their receptivity of the field, so becomes important. And also another thing about power: the higher the power, there's always this tendency. Well, if a little power doesn't, you know, change the cells, what if you crank up the power? And so you can see how fields affect cells. And it's interesting; it's inverse. The higher the power in the field, the less the cells pay attention to it. It's out of their physiological range. They look at that signal. Say this is not even relevant to biology.
+Are they different? You know, are they biologically different?" Answers: No. There's a mindset that says, "I'm the doctor. I can't have a sign of my door closed on account of illness." I mean, it doesn't make sense. And so, their own belief system puts this field up. And what's this field? Well, it's an energy field. And what is a? It is it's like a membrane itself. It lets things in that you need in, and blocks the things that would be detrimental to you. But when you get stressed, and this is where the science, where experiments revealed that, yeah, those fields are out there and they're harmful to some, but not as so harmful to others. And the difference was it wasn't the field then; it was more or less the status of the individual at that point, and because then their receptivity of the field, so becomes important. And also another thing about power: the higher the power, there's always this tendency. Well, if a little power doesn't, you know, change the cells, what if you crank up the power? And so you can see how fields affect cells. And it's interesting; it's inverse. The higher the power in the field, the less the cells pay attention to it. It's out of their physiological range. They look at that signal. Say this is not even relevant to biology.
 
 [02:43:31] Art Bell:  
 Gotcha.
@@ -1318,7 +1318,7 @@ Yeah, that's clear, doctor. How does she stop it?
 Well, there's a way of doing it. It's through energy psychology. There's a link on my website to a process called PSYCH-K. That's one of the number of them. So basically, what it is is a process where you identify the belief. You don't have to go back and experience it. You just have to say, what is keeping me from going forward? And then you check your system to see does it offer you a belief that you can get out of this or not? I mean, is you have to find what's your belief. What we already know where yours is in this point, it's still at this other level, this destructive belief. So then, in the energy psychology process, like part of like the PSYCH-K, is you get into a brain balanced state, which is it's a physical posture, it's a part of Brain Gym, NLP stuff. When you get into that, you get a balance of your right and left hemispheres, and because on our day-to-day lives we're either in our right or our left, it sort of goes back and forth during the day.
 
 [02:45:54] Art Bell:  
-But I'm not clear on this: how this is achieved? Is it a process of- Are you talking about a process of meditation of some kind?
+But I'm not clear on this: how this is achieved? Is it a process of - are you talking about a process of meditation of some kind?
 
 [02:46:01] Bruce Lipton:  
 No, no, this can occur in about a five-minute process.
@@ -1345,7 +1345,7 @@ Good morning, guys. I want to wish you both health and happiness.
 Thank you.
 
 [02:48:23] Bruce Lipton:  
-Appreciate. Thanks.
+Appreciate it. Thanks.
 
 [02:48:25] Caller 6:  
 Dr. Bruce, you mentioned three words earlier: quantum mechanical fields.
@@ -1354,7 +1354,7 @@ Dr. Bruce, you mentioned three words earlier: quantum mechanical fields.
 Yes.
 
 [02:48:31] Caller 6:  
-And it's funny because that introduces a trinity into science. That you know, quantum physics is the physical, mechanical, technological, and fields is basically the variable.
+And it's funny because that introduces a trinity into science that, you know, quantum physics is the physical, mechanical, technological, and fields is basically the variable.
 
 [02:48:42] Bruce Lipton:  
 Yes.
@@ -1396,7 +1396,7 @@ And that's why there have been mass extinctions, and in the briefest of time, in
 All right, your book, The Biology of Belief. When is everybody going to be able to get it?
 
 [02:52:25] Bruce Lipton:  
-It's available all the time. It's been it's on Amazon.
+It's available all the time. It's been - it's on Amazon.
 
 [02:52:27] Art Bell:  
 All right, what about this first chapter? When are you going to put that up?
@@ -1408,7 +1408,7 @@ That's on the website right now.
 Oh, you've already got it there.
 
 [02:52:32] Bruce Lipton:  
-You can go on the website. There's a belief book. It says book site information. Click on that, and you'll get all the details of the book. And for those on this show that buy the book, actually, when they click on the website `brucelipton.com`, there's also a free gift. If you buy a book from this show, you'll get a chapter from a wonderful book called Healing Yourself, Healing the Planet. An important insight into the fact that we are indeed on an evolutionary track right now that is going to cause something to happen in the next few years. And those people that are aware with consciousness are going to be able to get through this. And those people that are not acting with consciousness are going to be lost, and it's just going to be like a very strange world coming up. It's kind of strange every day now, actually.
+You can go on the website. There's a belief book. It says book site information. Click on that, and you'll get all the details of the book. And for those on this show that buy the book, actually, when they click on the website `brucelipton.com`, there's also a free gift. If you buy a book from this show, you'll get a chapter from a wonderful book called Healing Yourself, Healing the Planet, an important insight into the fact that we are indeed on an evolutionary track right now that is going to cause something to happen in the next few years. And those people that are aware with consciousness are going to be able to get through this. And those people that are not acting with consciousness are going to be lost, and it's just going to be like a very strange world coming up. It's kind of strange every day now, actually.
 
 [02:53:23] Art Bell:  
 Boy, you're not kidding.
@@ -1426,7 +1426,7 @@ Oh, I'm so sorry.
 Oh, it's been an absolute pleasure. What a classic show you've done, Doctor. Thank you.
 
 [02:54:05] Bruce Lipton:  
-Thank you so much.
+Thank you so much, Art.
 
 [02:54:06] Art Bell:  
-Good night, my friend. All right, there he is, Doctor Bruce Lipton. That was quite a program, perhaps a classic. That's it for tonight. We'll see you tomorrow night. As believe me, a classic weekend continues. I'm Art Bell. Good night.
+Good night, my friend. All right, there he is, Doctor Bruce Lipton. That was quite a program, perhaps a classic. That's it for tonight. We'll see you tomorrow night as, believe me, a classic weekend continues. I'm Art Bell. Good night.
