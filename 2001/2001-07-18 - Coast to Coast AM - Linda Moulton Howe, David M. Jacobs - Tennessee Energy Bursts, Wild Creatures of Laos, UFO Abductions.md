@@ -23,7 +23,7 @@ Oh, no kidding.
 Yes, and this afternoon, I talked with Ted Randall and Dave Fluehe, owner of Dave's Covert Surveillance in Hartsville, who provides electronic camera and video security monitoring equipment for businesses. My news reports about the Hartsville phenomena are posted in the Environment section of my website `www.earthfiles.com`, along with several photographs of some of the many dead birds found scattered all over the large mile-long city park. On July 6 in the afternoon, Dave Fluehe was in an insurance company mile away from WJKM. Later in the afternoon, when more electronic interference occurred.
 
 [00:03:23] Dave Fluehe (recording):  
-Again, huh? The only thing that I noticed was that the lights dimmed once. The computers kind of flickered, and says, "What world was that?" To one of the girls in there, and she says, "Oh, we've been having this problem all day." I don't really know what time it was. It was probably in the late afternoon, sometime when this happened. She mentioned something about that the electrician was already out here once, breaker box.
+Again, huh? The only thing that I noticed was that the lights dimmed once. The computers kind of flickered, and I said, "What in the world was that?" to one of the girls in there, and she says, "Oh, we've been having this problem all day." I don't really know what time it was. It was probably in the late afternoon, sometime when this happened. She mentioned something about that the electrician was already out here once, breaker box.
 
 [00:03:52] Linda Moulton Howe (recording):  
 And this insurance company is how far from the radio station and the newspaper?
