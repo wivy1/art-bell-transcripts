@@ -626,7 +626,7 @@ I appreciate the story, dear. Thank you. I guess it may be that you would have t
 
 All right, this is Ghost to Ghost, ghost stories all night long. When we return here in the Western time zone, it's going to officially be Halloween as the stories continue. I'm Art Bell and this is Ghost to Ghost AM.
 
-[00:40:53] Ross Mitchell:  
+[00:40:53] Ross Mitchell (recording):  
 Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [00:41:01] Art Bell:  
@@ -3152,7 +3152,7 @@ Thank you. As we continue to listen to the strange, the unusual, ghost stories. 
 
 The only thing about these are that they are real, and that's why they scare you. And another good question might be, why do you think you like to be scared? How much do you like to be scared? If you haven't done it yet, why don't you do it? Go turn, turn down the light, turn out the light. If you've got the guts, we've got another hour. Stay right there.
 
-[02:36:36] Ross Mitchell:  
+[02:36:36] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [02:36:41] Art Bell:  
