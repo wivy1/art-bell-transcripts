@@ -179,7 +179,7 @@ Yeah, they really do focus, and then they try and write to the stunt.
 You know, you said this yourself. I mean, Dead Like Me walks a really, really fine line. I mean, just sort of walking up to the edge of sacrilege, I suppose, for some who view it. You know, I mean, stealing from the dead kind of thing, and I wonder how that line is walked. How fine that must be a real fine line.
 
 [00:10:54] Hank Cohen:  
-Yeah, I think it. I think it's a fine line, and I, you know, one of the things that I think is so interesting about the show, while it is supposedly, I guess, at its core about death, I think people that watch it, and a lot of people have said this to me, and in fact, my nephew who even had a chance last year to read a couple of scripts before we shot them, he said, you know, and he had seen a couple of the episodes as well. He said, "It's funny. This show makes me a little less afraid to die."
+Yeah, I think it. I think it's a fine line, and I, you know, one of the things that I think is so interesting about the show, while it is supposedly, I guess, at its core about death, I think people that watch it, and a lot of people have said this to me, and in fact, my nephew who even had a chance last year to read a couple of the scripts before we shot them, he said, you know, and he had seen a couple of the episodes as well. He said, "It's funny. This show makes me a little less afraid to die."
 
 [00:11:20] Ellen Muth:  
 Yeah, and
@@ -329,7 +329,7 @@ No, you know I think we could do the show, but I don't think we could do the sho
 It would not be as real, would it? Would it, Ellen?
 
 [00:24:55] Ellen Muth:  
-Not at all. I mean, it's interesting you would ask that because a lot of people have asked me that question. You know, why not the WB or Fox? And I said, you know, basically a lot of things that happen in our show you can't show on regular network TV, and a lot of people, you know, like my grandmother would say, I can't watch you because you swear too much, and it's kind of funny, but a lot of it is necessary for the sense of humor that the scene is set.
+Not at all. I mean, it's interesting you would ask that because a lot of people have asked me that question. You know, why not the WB or Fox? And I said, you know, basically a lot of the things that happen in our show you can't show on regular network TV, and a lot of people, you know, like my grandmother would say, I can't watch you because you swear too much, and it's kind of funny, but a lot of it is necessary for the sense of humor that the scene is set.
 
 [00:25:30] Art Bell:  
 Absolutely,
@@ -377,7 +377,7 @@ I hope so.
 I hope so. Well, that's another thing. It is a huge hit, huge hit. And I guess how did it go, Hank? Did it start off with a roar, or was it more likely certain people began discovering it as it went along,
 
 [00:27:46] Hank Cohen:  
-I think a little of both. I mean, we came out of the box very strongly, and you know we've continued to grow. We're doing you know very very good and strong numbers right now, and you know it is a show that you can't say is across the board for everybody because there are certain people a very very small percentage. Hopefully, it would just make them too uncomfortable to watch it. But I will tell you, when you go on the websites, and as I said before, I am proud of all our shows. But you see what people write about this. This is a deep deep emotional connection to this show. Yeah, I was actually pretty blown away, Art, when we were down at Comic-Con, the big comic book convention, a couple months ago in San Diego, and Ellen, a couple of the cast members, were on the panel, and I was moderating it. People were standing up, and it was almost like a revival. I mean, they were talking about life's experiences. One woman, and I was really moved by this. She said after she watched the pilot, she went right to the phone and called her mother, and she hadn't talked to her in fifteen years. And told her mother, "You know what? We have to stop this fight."
+I think a little of both. I mean, we came out of the box very strongly, and you know we've continued to grow. We're doing you know very very good and strong numbers right now, and you know it is a show that you can't say is across the board for everybody because there are certain people a very very small percentage. Hopefully, it would just make them too uncomfortable to watch it. But I will tell you, when you go on the websites, and as I said before, I am proud of all our shows. But you see what people write about this. This is a deep deep emotional connection to this show. Yeah, I was actually pretty blown away, Art, when we were down at Comic-Con, the big comic book convention, a couple months ago in San Diego, and Ellen and a couple of the cast members were on the panel, and I was moderating it. People were standing up, and it was almost like a revival. I mean, they were talking about life's experiences. One woman, and I was really moved by this. She said after she watched the pilot, she went right to the phone and called her mother, and she hadn't talked to her in fifteen years. And told her mother, "You know what? We have to stop this fight."
 
 [00:28:45] Art Bell:  
 Is it sobering for you, Ellen, to realize how deeply this affects people? Just as Hank's saying,
@@ -544,7 +544,7 @@ Yeah. I didn't know if I could say that or not.
 [00:33:04] Hank Cohen:  
 Oh, sure you can say it. Sure you can.
 
-Yeah, sorry if we weren't supposed to, but we did it. We're doing a big tie-in. It starts. I think it starts next month or next week on with MTV and Gavin because music has become such an important part of this show and and all that credit goes to well John Masius our executive producer for us, but Stewart Copeland who writes this wonderfully imaginative music and a program that music really does sometimes help shape the mood for what
+Yeah, sorry if we weren't supposed to, but we did it. We're doing a big tie-in. It starts. I think it starts next month or next week on with MTV and Gavin because music has become such an important part of this show and and all that credit goes to well John Masius, our executive producer, of course, but Stewart Copeland who writes this wonderfully imaginative music and a program that music really does sometimes help shape the mood for what
 
 [00:33:34] Art Bell:  
 Boy does it ever
@@ -736,7 +736,7 @@ As
 Long as it's not going to kill me. And George is already dead, so there's no reason for
 
 [00:41:51] Hank Cohen:  
-Him to be afraid. You know, Art. It's funny you should say that. I, the only time we would say no, we can't do this, is we think it's too predictable or too thought, you know, too corny.
+Him to be afraid. You know, Art. It's funny you should say that. I, the only time we would say no, we can't do this, is if we think it's too predictable or too thought, you know, too corny.
 
 [00:42:01] Art Bell:  
 Way to go! You never get anywhere by copying, and you two are big originals. So Hank Cohen, Ellen Muth, thank you both so very much for being here. And if you ever want to be a talk show host, you know where to look.
@@ -882,7 +882,7 @@ He wants to do it again.
 So he's, you know, he's getting older, but he's still he's going to do it again, huh?
 
 [00:55:31] Tom Kasmer:  
-Sharp as a tack. He called me after he had read my three existing patents from front to back. The third patent is eighty-seven pages long, most of which I wrote. And he had an immediate grasp with the Hydristor, so he may be years older than I am, but I'll tell you, he is really a one-sharp individual. Very sharp.
+Sharp as a tack. He called me after he had read my three existing patents from front to back. The third patent is eighty-seven pages long, most of which I wrote. And he had an immediate grasp with the Hydristor, so he may be a few years older than I am, but I'll tell you, he is really a one-sharp individual. Very sharp.
 
 [00:55:54] Art Bell:  
 It's fascinating that he's going to take off and do it again. Anyway, you've worked in a lot of areas, rockets, for example, and you actually designed something that went to the moon on the LEMs.
@@ -924,7 +924,7 @@ And I tinkered around with the idea of it, and I came up with the capacitive-dis
 Okay.
 
 [00:58:08] Tom Kasmer:  
-So I had built all this, and I had it on my Corvette. And I went up for the summer job, and I ended up in the parking lot with Dr. Morris, the PhD physicist who headed the lab. And I showed him what I was working on, and was hired on the spot. So somewhere later on the summer, I was presented with this idea because I always got myself in a situation where I said I could do it. In other words, when presented with a job, no matter how tough it was, I took a look at it and I said I can do this, you know, kind of like a little engine that could.
+So I had built all this, and I had it on my Corvette. And I went up for the summer job, and I ended up in the parking lot with Dr. Morris, the PhD physicist who headed the lab. And I showed him what I was working on, and I was hired on the spot. So somewhere later on the summer, I was presented with this idea because I always got myself in a situation where I said I could do it. In other words, when presented with a job, no matter how tough it was, I took a look at it and I said I can do this, you know, kind of like a little engine that could.
 
 [00:58:47] Art Bell:  
 Sure.
@@ -2156,7 +2156,7 @@ All right. Good enough. Well, we'll ask the rest of the audience if anybody else
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:10:18] Art Bell:  
-It is indeed. Good morning, everybody. Open lines. Our guest had a bad phone connection, and so we've gone to open lines. And anything you want to talk about is fair game. That's the nature of open lines on unscreened, unprepared, and usually pretty wild. Open lines coming right up. All right, now in the middle of the night, it's just the two of us. First time caller line, you're on the air. Hi.
+It is indeed. Good morning, everybody. Open lines. Our guest had a bad phone connection, and so we've gone to open lines. And anything you want to talk about is fair game. That's the nature of open lines: unscreened, unprepared, and usually pretty wild. Open lines coming right up. All right, now in the middle of the night, it's just the two of us. First time caller line, you're on the air. Hi.
 
 [02:10:49] Caller 16:  
 Good morning, Mr. Bell.
@@ -2495,7 +2495,7 @@ Well, I'm not saying he's the Antichrist,
 But well, that's what that implies.
 
 [02:26:21] Caller 23 (Scott):  
-Years ago, about 1980, this computer builder, who built the computer systems for European Union, said that the word " computer" equals 666. And he was asked, "How do you come up with this?"
+Years ago, about 1980, this computer builder, who built the computer systems for the European Union, said that the word " computer" equals 666. And he was asked, "How do you come up with this?"
 
 [02:26:37] Art Bell:  
 Yeah, good. I'm glad. How did he answer that?
@@ -2561,7 +2561,7 @@ Yeah, and sorry about that. Listen, when I was on hold before, it went like some
 Get it now?
 
 [02:32:37] Caller 9:  
-Yeah, and then it went into a busy signal, and I got cut off.
+Yeah, and then it went into a busy signal, and then I got cut off.
 
 [02:32:41] Art Bell:  
 Do you think perhaps the long hand of he who you worship perhaps came along and snapped the line?
