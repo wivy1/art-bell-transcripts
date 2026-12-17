@@ -1595,4 +1595,10 @@ I think the message has to get out. If it's in the consciousness, then maybe the
 You mentioned Roswell too as another odd connection, other symbology which is cropped up in more than one place. I think that given the government's track record on its suppression of evidence from Roswell through the Marslanders to the archaeological ruins that they buried, there's a pattern of misinformation and disinformation that somebody on top and in some sort of a cabal or secret government somewhere has a vested interest in perpetuating, and that is the real enemy. The truth will out, hopefully, in time. And gentlemen, I congratulate you both in your commitment to doing exactly that.
 
 [02:02:11] Art Bell:  
-I thank you, sir. Thank you. And Robert, we've only got time get the information out again. So, folks, Through the Eye of the Shaman, you're going to love. I've got it right here. It is absolutely beautiful. Author's original manuscript is what I'm holding. Robert Ghost Wolf, you can get an autographed copy. And Days of Destiny, which will deal with all you've been hearing to.
+I thank you, sir.
+
+[02:02:12] Robert Ghost Wolf:  
+Thank you.
+
+[02:02:12] Art Bell:  
+And Robert, we've only got time to get the information out again. So, folks, Through the Eye of the Shaman, you're going to love. I've got it right here. It is absolutely beautiful. Author's original manuscript is what I'm holding. Robert Ghost Wolf, you can get an autographed copy. And Days of Destiny, which will deal with all you've been hearing to.
