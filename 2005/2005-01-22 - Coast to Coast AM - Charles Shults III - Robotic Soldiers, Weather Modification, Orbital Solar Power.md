@@ -57,7 +57,7 @@ Yeah, it's a blizzard. Yeah. What would you say the wind speeds are reaching the
 Well, I'm about a mile from the ocean, and they're saying there the sustained winds are about 40 miles an hour.
 
 [00:14:17] Art Bell:  
-Yeah,
+Yeah.
 
 [00:14:18] Caller 1 (Sam):  
 And they have-I was seeing on the television-they have hurricane warning winds on the Cape.
@@ -81,7 +81,7 @@ And so there's going to be a really deep snow. Are you prepared?
 Oh yeah, it's we've had snow this bad before. It's the wind element and probably the flooding that we don't always get. In '78 there was the flooding, but usually it's just a lot of snow.
 
 [00:14:52] Art Bell:  
-Yeah, usually it's well, poor kids. It's occurring Saturday night, going into Sunday. Probably isn't going to do him bit of good for school on Monday.
+Yeah, usually it's well, poor kids. It's occurring Saturday night, going into Sunday. Probably isn't going to do them a bit of good for school on Monday.
 
 [00:15:02] Caller 1 (Sam):  
 No, probably not.
@@ -102,7 +102,7 @@ They're saying that the temperature, because it's it was so low earlier, that is
 I would imagine. Yes, I would imagine at that temperature the snow is very dry or light kind of, right?
 
 [00:15:41] Caller 1 (Sam):  
-Yes,
+Yes.
 
 [00:15:41] Art Bell:  
 Like powder. It's going. You're going to have a lot of powder, partner. All right, thank you.
@@ -243,7 +243,7 @@ Who is it?
 You had a man that you interviewed a couple of times who was with the L.A. Times.
 
 [00:19:39] Art Bell:  
-Yes,
+Yes.
 
 [00:19:40] Caller 3:  
 I believe he was an assignment editor, a desk editor.
@@ -255,7 +255,7 @@ Ah, he was way up there.
 Was he?
 
 [00:19:45] Art Bell:  
-Yeah,
+Yeah.
 
 [00:19:46] Caller 3:  
 And he claimed to have been aboard, taken aboard several times. I only remember vaguely him saying that his wife wouldn't hear of it.
@@ -270,7 +270,7 @@ And I listened to a couple of interviews you did with him. He hasn't. I haven't 
 My no, I'm sure you heard the last one. Look, my take was the guy was being straight and level with us, and he had one hell of a lot to risk. I mean, when you're in that kind of position to be saying what he's saying, is way over the top. And so, I think he had more to risk than to gain by doing it personally.
 
 [00:20:28] Caller 3:  
-I quite agree with you, and I wondered, you know, what you thought, and if you ever, you know, had any idea of talking to him again, if he ever followed up with you, or
+I quite agree with you, and I wondered, you know, what you thought, and if you ever, you know, had any idea of talking to him again, if he ever followed up with you, or -
 
 [00:20:37] Art Bell:  
 Yeah, I could follow up on it. Sure.
@@ -282,7 +282,7 @@ It would be very interesting.
 Again, my - thank you very much. My take on it was that he was being sincere with us, and I think he has much more to lose than to gain by telling the story that he's telling, and it's one of alien abduction. And that just, you know, when you're coming from one of the nation's main newspapers, having worked in the city room, and you're pretty far up there. That's a very serious story to tell. I wish there were more people like that, of that caliber, who would come forward. If so, we might have a real investigation underway. What do you think? I'm Art Bell.
 
 [00:22:54] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:39] Art Bell:  
 All right, I debated internally about reading you what I'm about to read you, very hard, but I guess on balance, I will, I will, because there's some things I guess I need. We all need to know. It's just a simple email, and I'm going to withhold the name. And he does give his name. He says, "Dear Art, my name is Blank. I'm 15 years old, and I go to Lincoln." Well, you know, he names the high school here too, in somewhere in Illinois. And I guess maybe I don't want to say that either. "Some of my classmates have been being very cruel to animals. Last week, they were throwing snowballs at a goose repeatedly. The goose got so scared that it smashed its head into a window and killed itself. But I think the worst thing they did was put a cat in a microwave oven and cook it alive. Now there are some pretty weird people at my school. I heard that the culprits of this were devil worshippers. I'm going to report it, but I'd like you to please tell your listeners to report any kind of animal cruelty." And that totally freaks me out. And I'll tell you why: because anybody who would put a cat in a microwave and cook it is evil, really evil, really evil. And I can't even imagine that. However, perhaps it is more widespread than we know, and if it is, then we do need to know about it. So, if you know of incidents like this, and you wish to contact me confidentially, then I would appreciate being so contacted. And as for the rest of the details, I will assume this young man followed up and contacted the authorities. I certainly hope so. If you didn't, young fellow, do so immediately. But he said he would. Here now, how much of this is going on? I mean, this is really evil. This is really evil. As in, either there's a real devil, or I don't rule that out, and I don't rule it in. I think very likely there could be. This is just such a horrible thing that anybody would do to anybody or anything that lives, that it's. I can't contemplate it, and I hope it's not something that is spreading. I understand this kind of thing is always going on. A lot of these people who do this kind of thing go on to be serial killers. You know, they torture small animals, and then they go on to be serial killers. So this stuff needs to be stopped cold, and I hope it's not prolific.
@@ -368,7 +368,7 @@ Yeah, that is evil because I have a cat and a dog, and I would never do anything
 They're innocent animals, and in some ways, and I know people really go berserk when someone says this, but I'll tell you something. If somebody did that to one of my animals, I think I'd kill them.
 
 [00:30:32] Caller 5:  
-Oh yeah, I would be very angry. Yeah,
+Oh yeah, I would be very angry. Yeah.
 
 [00:30:35] Art Bell:  
 I'd call that very angry, you know, and I'd go to jail because of it. Obviously.
@@ -389,10 +389,10 @@ Ah, no.
 Yeah, because you know, because of the cold weather, the animals are being driven into our like mice.
 
 [00:31:01] Art Bell:  
-Uh huh. No, a mouse would not dare step foot in this.
+Uh huh. No, a mouse would not dare step foot in this house.
 
 [00:31:04] Caller 5:  
-Oh well, this mouse made the mistake of coming into our kitchen, and I don't know how he got in because we got a you know our house is
+Oh well, this mouse made the mistake of coming into our kitchen, and I don't know how he got in because we got a - you know, our house is -
 
 [00:31:11] Art Bell:  
 Well. Now we see that's a stupid mouse. Yeah. Well, I mean, really stupid.
@@ -407,19 +407,19 @@ A mouse that stupid deserves to be removed from the mouse genetic chain.
 Yeah. Well, anyways, I was like just like I have a fireplace and I have you know my drawing table and my computer and all that, and I was doing something the fireplace just rolling over the log just to make sure it burns properly, and next thing you know I heard I thought something dropped in the kitchen. I turn around and here's the cat has a mouse in its mouth, and he didn't kill it. There was some blood in that, and then he got away. Then he got it again.
 
 [00:31:50] Art Bell:  
-Yeah,
+Yeah.
 
 [00:31:51] Caller 5:  
 And then he finally the mouse was so scared I could pick it up by the tail and I just took it outside and then put it in the snowbank.
 
 [00:31:58] Art Bell:  
-Yeah, I understand that that response. That's what we oh one of you know our precocious youngster Yeti caught a mouse not in the house because I can assure you no mouse could survive in here, but he was out on the porch with us, and he did a mad dash off the porch. He knows he's not supposed to be off, so you know his entire back end wiggled a few times. He went shooting out, came back with a mouse in his mouth, and he wouldn't let it go. We had to pry his little cat mouth open to get that mouse out, and then released it in a very similar manner to that man. But all the while he was going, " My mouse, my mouse." He wasn't going to let it go, but he did. Man over mouse, west of the Rockies. No, hold that. First time caller line, you're on the air. Hello.
+Yeah, I understand that that response. That's what we oh one of you know our precocious youngster Yeti caught a mouse not in the house because I can assure you no mouse could survive in here, but he was out on the porch with us, and he did a mad dash off the porch. He knows he's not supposed to be off, so you know his entire back end wiggled a few times. He went shooting out, came back with a mouse in his mouth, and he wouldn't let it go. We had to pry his little cat mouth open to get that mouse out, and then released it in a very similar manner to that man. But all the while he was going, "My mouse, my mouse." He wasn't going to let it go, but he did. Man over mouse, west of the Rockies. No, hold that. First-time caller line, you're on the air. Hello.
 
 [00:32:59] Caller 6 (Gary):  
 Good evening, Art from the Low Desert.
 
 [00:33:01] Art Bell:  
-Yes,
+Yes.
 
 [00:33:01] Caller 6 (Gary):  
 Gary, calling from Palm Springs.
@@ -431,7 +431,7 @@ Welcome.
 Thank you very much. First of all, I called you on the subject of Nostradamus, but I have to add my two cents worth about the email that you got. It just -
 
 [00:33:14] Art Bell:  
-Yes,
+Yes.
 
 [00:33:14] Caller 6 (Gary):  
 It just destroyed me inside. I mean, you know, when you read what you read, I have a cat that I just adore, as you do. And if anybody touched my animal, I mean, I know what you said and how you'd go to jail and everything, but the way I've felt many, many times is, you know, you hear about human tragedies such as what happened with the tsunami and all this other things, and it's really tragic. But when I hear about people that hurt animals, it just kills me inside because they're defenseless. They have unconditional love.
@@ -440,7 +440,7 @@ It just destroyed me inside. I mean, you know, when you read what you read, I ha
 Yes.
 
 [00:33:50] Caller 6 (Gary):  
-Anyway, I just had to get that off my chest. George had a gentleman on the other evening that was talking about Nostradamus, and I fast blasted him, but he didn't. He didn't address it, and I was wondering. I'm fascinated by time travel, as you are, and I just wanted to get your take on what do you think the possibilities of Nostradamus or any of these other philosophers or
+Anyway, I just had to get that off my chest. George had a gentleman on the other evening that was talking about Nostradamus, and I fast blasted him, but he didn't. He didn't address it, and I was wondering. I'm fascinated by time travel, as you are, and I just wanted to get your take on what do you think the possibilities of Nostradamus or any of these other philosophers or -
 
 [00:34:17] Art Bell:  
 Have any been time travelers?
@@ -455,7 +455,7 @@ I'm. I'll tell you what, sir. I am actively considering that right now, not just
 Yeah, I mean, so many people, you know, have hit it right on the nose, and what's happening in the world today, and future events. You know, it seems to me that there may be some of that happening or has happened in the past that these people from the future that know what has happened to our planet,
 
 [00:35:37] Art Bell:  
-Yes,
+Yes.
 
 [00:35:37] Caller 6 (Gary):  
 Our world, have come back and made these predictions.
@@ -536,13 +536,13 @@ Oh, you get used to it. You know, it only happens two or three times a year, so.
 Yes.
 
 [00:39:00] Caller 8 (Jim):  
-I like the changes of the seasons. You know, it's not the same thing all the time. But
+I like the changes of the seasons. You know, it's not the same thing all the time. But -
 
 [00:39:05] Art Bell:  
 I do like them to change, but they don't have to become radical.
 
 [00:39:09] Caller 8 (Jim):  
-Well, they are getting radical. We used to, you know, April used to be the nicest month of the year here, and it doesn't really get spring anymore now until about the end of May. But
+Well, they are getting radical. We used to, you know, April used to be the nicest month of the year here, and it doesn't really get spring anymore now until about the end of May. But -
 
 [00:39:21] Art Bell:  
 Funny, a lot of people say.
@@ -608,7 +608,7 @@ Got to keep an open mind.
 I know, but first of all, I mean, every single president we've ever had, all these wild rumors are started around the presidency and whoever happens to be in there. You know, they did this or that, or and sometimes they did. I mean, you know, presidents had they had affairs. Apparently, quite a number of them actually, and they did weird things. Jimmy Carter's and not Jimmy Carter. He's the one who's not an example. Jimmy Carter was clean as a whistle from that perspective. It was Bill Clinton I was thinking of. I mean, so presidents have done pretty weird things, but you know, I don't think it's fair to lay these kinds of totally unsubstantiated rumors on them. I think instead we should be looking for anybody, and I mean anybody who actually is committing this kind of crime, and we need to find out what it's all about really quickly. It's so evil, so totally evil that I almost can't contemplate it. From the high desert, nice voices, aren't they? I'm Art Bell.
 
 [00:44:40] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:45:21] Art Bell:  
 It is. Can you imagine being an Iraqi soldier, or an insurgent? Huh? One that you can't tell from the other, and turning around, and there it is. It's metallic, and it's armed, and it's bad, and it's about to kill you. And there'd be some terror, no question about it. We'll ask Sir Charles Shults about it too. He worked at Martin Marietta Aerospace for ten years on guess what, weapon systems and computer-based automatic test equipment. He wrote the nuclear EMP test software for the Pershing II missile system. Yikes! The nuclear EMP test software for the Pershing II missile system. In other words, protection against EMP. Worked on the Patriot, the Copperhead tank killer, the advanced attack helicopter systems. He has performed research under grant on nuclear fusion. He was knighted and received a long-term grant for his present research in robotics and artificial intelligence. My, my, talk about a question served up for the night's guest. Holy mackerel! He has written many technical publications and magazine articles on space, astronomy, the atmosphere, and space resource development. In addition, Charles has also appeared on many TV and radio programs. Certainly, this one. In a moment, Sir Charles Shults III. Now, I really wanted desperately last week to talk about this, but the guest I had on, who I thought would talk about this, was selling his book more than he was answering questions. You will not find that to be the case with Sir Charles Shults. I mean, how often do you get served up one this good? You've got somebody who worked on robotics, artificial intelligence, weapons systems, and you get a story like this. It's like a gift from God. Sir Charles, welcome to the program.
@@ -878,7 +878,7 @@ These people are going to have out of their midst emerge a number of them who ar
 God, all right, listen, hold it there, Sir Charles. We're at a break point. I want one. I can say, put another coat on the house, coat on that porch out there, and the dishes. And when you're done with that, the dusting, and then rub my back. We'll be right back.
 
 [01:05:37] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:06:18] Art Bell:  
 Seems to me probably a lot of the insurgents wouldn't even have to receive a fifty-caliber bullet from one of these things. You just round a corner, you'd see it, you'd die of a heart attack. Robots going to Iraq now. Sir Charles, the work you do itself might have, I guess, in your career at some point brought on ethical questions for you. Certainly, writing software for missile systems and working on EMP protection for missile systems-that's exotic, wild work. But it is war work, right?
@@ -1220,7 +1220,7 @@ When we use orbital power.
 All right, Sir Charles, hold it right there. The rest of the story, as Paul would say, coming up after the break from the High Desert in the middle of the darkness, where we operate best. This is Coast to Coast AM.
 
 [01:28:42] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:29:24] Art Bell:  
 Sunstroke. I think the book was Sunstroke, right? Anyway, Sir Charles is talking about something that would gather energy in the quiet, silent, frozen atmosphere of space. The satellite with great big wings would silently just sort of collect the sun. Oh, very efficiently. Lots of sun up there, never-ending sun. And then through a microwave system, yeah, you'd fire up microwave tubes and you'd microwave the energy back to ground to a collection point on the ground of antennas that would then would distribute it to the grid, but where we're going here, folks, is this all seems wrapped into the third method of controlling, let's say, something like a hurricane, something like that. So in a moment, we'll ask Sir Charles exactly how you would then take this device and use it to control a hurricane, or a weather front, or possibly even prevent some disastrous, some other disastrous weather occurrence. Apparently, that's what he's talking about. Sir Charles, we just had a very large flare. Somebody named Ray in Burbank, California, says, "Hey, what would a - well, I don't know, a mega flare, for example - and we do have these big, giant, incredible flares lately - do to a power station of the sort Sir Charles is talking about?"
@@ -1586,7 +1586,7 @@ So to be used as a weapon, this is really a very impractical weapon. It's like
 Well, I think they were thinking more like an accident, not so much a weapon, but I'm sure there are applications there. I was thinking more of just an accident where the satellite begins to drift and stays hot. We'll address that when we get back. We're at the bottom of the hour, Sir Charles Shults III is my guest, and we're talking about power from the sun, from space to Earth, courtesy of a microwave beam. We'll be right back.
 
 [01:50:24] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:05] Art Bell:  
 I'm certainly honored that Sir Charles Shults and Gene Meyers and company would all choose this program to make this announcement on. So here it comes: an orbiting space power station that they're going to put in orbit. That's a pretty serious goal, and we'll get right back to it.  I must admit, if you had the insurance companies, a mighty force, as well as the government of the United States, and not to mention China, on your side, you really might get something like this done. And I am honored that you would choose this program to make the announcement on. That's pretty spiffy.
@@ -1937,7 +1937,7 @@ Oh, Sir Charles, I'm sorry, I've got to cut you off here. You know, instead of I
 Running with the night, playing with the shadows-that's our job. Good morning, everybody. I'm Art Bell. Sir Charles Shults is my guest, and I want you to listen very carefully. The phone numbers to get through and ask a question are a little different on the weekend, so here they are.
 
 [02:12:29] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:11] Art Bell:  
 And a very, very provocative program underway. We're going to talk a little bit about Titan, and then we're going to open the lines for all of you. I thought the microphone on the vehicle headed through the atmosphere was incredible, didn't you, Sir Charles? No. Oh, look at that! Would you look at that? We lost Sir Charles. I thought that he was a little slow to answer a provocative question like that. Let's get him back. I'll tell you, it's probably another satellite or something. Let's see. This happens all the time on talk radio. Why? I don't know, but it does. Let's see. There, that, and you press that button, and then you say, "Sir Charles."
@@ -1946,7 +1946,7 @@ And a very, very provocative program underway. We're going to talk a little bit 
 System. Pat Dixon.
 
 [02:14:15] Art Bell:  
-Oh,
+Oh.
 
 [02:14:15] Voicemail system:  
 Is on the phone.
@@ -2018,25 +2018,25 @@ You actually are. Yes, that's what.
 My uncle wrote the first book of Nikola Tesla, John J. O'Neill. They were friends.
 
 [02:17:17] Art Bell:  
-Really,
+Really?
 
 [02:17:18] Caller 10:  
 And you wrote about my uncle in one of your books because my uncle discovered a bridge that appeared to be man-made on the moon, and you put it in your book. But anyway, to get to the question,
 
 [02:17:30] Art Bell:  
-Yes,
+Yes.
 
 [02:17:30] Caller 10:  
 When he comes back on,
 
 [02:17:32] Art Bell:  
-Yes,
+Yes.
 
 [02:17:33] Caller 10:  
 Nikola Tesla was working on a project for him and Edison set up the electrical grid in New York. I guess the end of the 1890s or 1900s, and J.P. Morgan financed it.
 
 [02:17:46] Art Bell:  
-Right,
+Right.
 
 [02:17:47] Caller 10:  
 But anyway, Nikola Tesla, after that, wanted to give the world free electricity. So he was working on it, and it was to put something in the sky, and to collect it and beam it down. And my question for Sir Charles is, was that the same thing? But guess what happened?
@@ -2180,7 +2180,7 @@ It's a good red laser. Okay, well then you're not the guy. Somebody was messing 
 Yes, sir. Hello. This would be helpful to the shuttle program also. That if
 
 [02:23:27] Art Bell:  
-You mean the last guy or Sir Charles.
+You mean the last guy or Sir Charles?
 
 [02:23:30] Caller 12:  
 No, I'm talking about the suggestion I have to make.
@@ -2192,7 +2192,7 @@ Ah.
 That if we would make the fuel tanks, for and a Dewar flask, in his project we could wrap the reflective foil about the inner flask, and on the Earth we could pull a vacuum, making a perfect Dewar flask, so we wouldn't need insulation on the outside to pummel this space shuttle, and we could even, ah, when I got in outer space, was a vacuum on both sides. You could slip the outer shell off and unfurl this plastic membrane at your desire. When he was talking about making the thing to control the amount of sunlight that goes through it, in this case, you could even just wrap it back up. And of course, you could have two of these to take care of the gyroscope effects he was talking about.
 
 [02:24:24] Art Bell:  
-Okay, well, you know, I think the whole thing is fascinating. I mean, the idea of being able to control the weather is compelling, interesting, and a little worrisome. I'm not totally clear on that. There, you know, on the fact that there would not be unintended consequences with either heating or cooling parts of the planet that would not normally, by our seemingly random weather system, be heated or cooled. I'm not convinced there wouldn't be, but on the other hand, you can never stop progress, can you? First time caller line, you are on the air. Hello.
+Okay, well, you know, I think the whole thing is fascinating. I mean, the idea of being able to control the weather is compelling, interesting, and a little worrisome. I'm not totally clear on that. There, you know, on the fact that there would not be unintended consequences with either heating or cooling parts of the planet that would not normally, by our seemingly random weather system, be heated or cooled. I'm not convinced there wouldn't be, but on the other hand, you can never stop progress, can you? First-time caller line, you are on the air. Hello.
 
 [02:25:02] Caller 13:  
 Good morning, Art.
@@ -2201,7 +2201,7 @@ Good morning, Art.
 Good morning, sir.
 
 [02:25:04] Caller 13:  
-I had a question for Sir Charles. I'm a little upset; he's gone, but.
+I had a question for Sir Charles. I'm a little upset; he's gone, but -
 
 [02:25:12] Art Bell:  
 I would say, sir, it is suspicious that he is suddenly gone, and that both the primary and backup numbers are now something entirely different. Wouldn't you?
@@ -2252,7 +2252,7 @@ Uh huh. Now, with regard to the nothing can go wrong scenario for our power stat
 Well, obviously, we want lots of backups, and this is a prime example of that sort of failure. Yes. Single point failures are the worst.
 
 [02:28:06] Art Bell:  
-Yes. Yes. All right. Okay, I've got a. I had a caller. He's gone now too. I tell you, technically, this night is really in trouble. Let's take a few calls and see what kind of questions we get. First time caller line. Unless the world has collapsed, you're on the air.
+Yes. Yes. All right. Okay, I've got a. I had a caller. He's gone now too. I tell you, technically, this night is really in trouble. Let's take a few calls and see what kind of questions we get. First-time caller line. Unless the world has collapsed, you're on the air.
 
 [02:28:24] Caller 15:  
 Artie?
@@ -2339,7 +2339,7 @@ Indeed, it is.
 All right, my friend, hold it right there. We're at the bottom of the hour. Let's see if the magic of the telephone company can get us through the coming break. Stay right where you are.
 
 [02:34:01] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:34:42] Art Bell:  
 It is. My guest is Sir Charles Shults III. We're talking about an announcement that's been made tonight that we're going to put an orbiting power station. Going to blast it into orbit, and we're going to return power to the Earth. That project underway, as announced tonight. Otherwise, we're talking about Titan, energy, all kinds of things. If you have a question for Sir Charles, now would be the time. Stay right where you are. And now, all right. Let us see if the magic that's our phone company has maintained, Sir Charles, on the line. Sir Charles?
@@ -2372,7 +2372,7 @@ Huh, that's incredible. That's really incredible. Back for a second to the usefu
 Well, actually, methane is very useful. One of the interesting processes I've seen uses methane gas and converts it to methanol or methyl alcohol. And methyl alcohol has a great number of advantages. Number one is it can be stored very easily as a liquid, which is much denser than a gas when it goes for storing an amount of energy. Number two, methanol, as it turns out, can be used in many of the new generation fuel cells that are being made. So methanol wonderful fuel for the fuel cells that can produce electricity in laptop computers, cell phones, small electronic devices. It acts exactly as a battery, but is powered by chemical alcohol.
 
 [02:39:12] Art Bell:  
-All right. Many wish to speak to you. So, first time caller line, you're on the air with Sir Charles Shults. Hello.
+All right. Many wish to speak to you. So, first-time caller line, you're on the air with Sir Charles Shults. Hello.
 
 [02:39:18] Caller 17 (Bill):  
 Yeah. Hi. My name is Bill. I'm calling from Merced.
@@ -2582,10 +2582,10 @@ And in the meantime, you do have an active website, right?
 Indeed, I do.
 
 [02:51:01] Art Bell:  
-Which is,
+Which is?
 
 [02:51:02] Charles Shults III:  
-And that's `www.xenotechresearch.com`, and it's X E N O T E C H R E S E A R C H dot com.
+And that's `www.xenotechresearch.com`, and it's X-E-N-O-T-E-C-H-R-E-S-E-A-R-C-H dot com.
 
 [02:51:13] Art Bell:  
 We've got a link, no doubt. Hopefully, anyway, on our site, I'm sure we do.
