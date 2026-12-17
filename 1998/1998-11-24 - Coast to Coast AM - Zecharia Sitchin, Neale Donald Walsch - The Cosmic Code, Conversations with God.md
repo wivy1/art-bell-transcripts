@@ -285,7 +285,7 @@ Good night.
 [00:39:48] Art Bell:  
 That is Zecharia Sitchin, upon which so many people base their work. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:40:32] Ross Mitchell:  
+[00:40:32] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. Or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:41:15] Art Bell:  
@@ -528,7 +528,7 @@ Well, first of all, I agree with all of your observations, and there's a marvelo
 [01:15:50] Art Bell:  
 All right, we're very short on time here to the top of the hour, and we'll pick up on this when we come back. But what I want you to think about during the break is whether the husbanding of these resources that you just talked about is consistent with a capitalist economy, the one we a system. In fact, the one that we enjoy here and are now spreading worldwide. This is Coast to Coast AM.
 
-[01:16:29] Ross Mitchell:  
+[01:16:29] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:17:08] Art Bell:  
@@ -648,7 +648,7 @@ Great.
 [01:35:13] Art Bell:  
 All right. My guest is Neale Donald Walsch. His books are plastered all over the bestseller list with a bullet. They're called Conversations with God. And yes, I have him here because you referenced him so many times. So, if you have questions, we'll be going to the phone shortly from the High Desert. I'm Art Bell, and this is the Unpredictable Coast to Coast AM.
 
-[01:36:20] Ross Mitchell:  
+[01:36:20] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard Line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:37:03] Art Bell:  
@@ -843,7 +843,7 @@ Sure.
 [01:56:11] Art Bell:  
 All right. Then so it shall be, as is said. Neale Donald Walsch is my guest. He has a trilogy of books, a couple of which are just absolutely going nuts on the bestseller list nationwide. And if you're listening to him, perhaps you know why. Perhaps you'll be one of the ones going out to grab one of these books, sending it further up the list. Conversations with God: An Uncommon Dialogue.
 
-[01:56:57] Ross Mitchell:  
+[01:56:57] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:58:26] Art Bell:  
