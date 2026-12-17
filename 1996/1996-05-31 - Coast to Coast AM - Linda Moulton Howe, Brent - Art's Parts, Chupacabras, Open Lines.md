@@ -1578,55 +1578,55 @@ But the reason this is is that the liberals on the media are zealots, and zealot
 [02:28:10] Art Bell:  
 Well, in viewing, you can be objective and observing as you have observed, you're able to draw some objectivity from it yourself. So so yes, what you have suggested is absolutely correct. The the liberal media has been in a severe depression, and it's been very obvious. Very obvious. Wildcard line, you're on the air. Good morning.
 
-[02:28:37] Caller 23 (Charlie):  
+[02:28:37] Caller 23 (Charlie Liberal):  
 Yeah, Charlie, liberal in California.
 
 [02:28:39] Art Bell:  
 Hello there.
 
-[02:28:40] Caller 23 (Charlie):  
+[02:28:40] Caller 23 (Charlie Liberal):  
 Don, I wanted to ask that lady a question. That really upset me. I wanted to know about the potential. See, she was talking about what a a spacecraft would be made out of,
 
 [02:28:52] Art Bell:  
 Or what it might be made out of. Yeah.
 
-[02:28:54] Caller 23 (Charlie):  
+[02:28:54] Caller 23 (Charlie Liberal):  
 What would be even more interesting is what they would use for fuel. I forget. In order to fly between the stars, you'd have to travel at least the speed of light. That's 186,000 miles.
 
 [02:29:07] Art Bell:  
 Actually, you'd probably need to exceed it reasonably if you look at where there might be life.
 
-[02:29:13] Caller 23 (Charlie):  
+[02:29:13] Caller 23 (Charlie Liberal):  
 True, which is of course against what Einstein said, you could do. But even, even saying that that's possible, it would take some type of fuel that we've never. That would be absolutely awesome.
 
 [02:29:23] Art Bell:  
 It's true.
 
-[02:29:24] Caller 23 (Charlie):  
+[02:29:24] Caller 23 (Charlie Liberal):  
 Certainly, if governments were to get a hold of something like that, you would be they would do anything to to keep it keep it secret. Even on the Voyager, we have we put five, I think five, plutonium tablets in that thing.
 
 [02:29:38] Art Bell:  
 That's right.
 
-[02:29:38] Caller 23 (Charlie):  
+[02:29:38] Caller 23 (Charlie Liberal):  
 If you get in contact with it, kill you on the spot. So anything, anything in an alien spacecraft would probably be extremely lethal.
 
 [02:29:46] Art Bell:  
 Well, that's presumptive.
 
-[02:29:48] Caller 23 (Charlie):  
+[02:29:48] Caller 23 (Charlie Liberal):  
 So my my conclusion, though, would be if they if they got a hold of a space an alien spacecraft, it would be the fuel that would be the most highly guarded thing.
 
 [02:29:59] Art Bell:  
 I would think that would be true.
 
-[02:30:01] Caller 23 (Charlie):  
+[02:30:01] Caller 23 (Charlie Liberal):  
 Let me say, lastly, on these these these attacks on Bill Clinton, I don't know what the heck is wrong with you guys. But anyway, this is the thing that you conservatives don't understand. I'm going to try to force it through your skull just one more time. So listen very carefully. Government is not the problem. Government is good. It is a conservative lie that has been spread throughout the years that government is bad. Government has done good things for the people, and I think that's what that's what the liberals are trying to bring out. It's government that has gotten the elderly out of poverty.
 
 [02:30:38] Art Bell:  
 Well, it's the government. It's the government lie. It's the liberal lie, Charles. Look, your tenet is no more true than the one you're complaining about. Government is neither good nor bad. It is a reflection of all of us, Charles. And a government-we must keep our eye on government. We must watch it carefully. It is neither good nor evil. It is many things at many times.
 
-[02:31:04] Caller 23 (Charlie):  
+[02:31:04] Caller 23 (Charlie Liberal):  
 I agree with that part of that, but it is a vital tool. Without without government, we do not bring elderly people out of poverty. We cannot clean the environment, and we cannot invest in people who need to be invested. Such as.
 
 [02:31:16] Art Bell:  
