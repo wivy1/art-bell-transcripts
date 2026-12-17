@@ -205,8 +205,8 @@ Yeah, the Elmendorf Beast, and you know, a Texan rancher in Texas going to shoot
 [00:21:02] Art Bell:  
 Well, and that's in Texas, you know. I mean, yeah, right, Texas. All right, Whitley, hold tight. We're at the bottom of the hour, and we will come back and talk about this Elmendorf beast. Half the people call it that. Half call it a chupacabra. And I wonder if there's any. There were those canine teeth in the picture of this beast were gigantic, and you can see why it might have led to rumors about the chupacabra. I'm Art Bell.
 
-[00:22:50] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+[00:22:50] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:31] Art Bell:  
 Something strange is going on the sun. It really is. Over the last, I'm going to say almost three weeks now, the shortwave bands have been acting very strangely. I mean, really strangely. About three weeks now, I think. Anyway, it's still going on now, and I had, I, you know, I watch solar conditions. I'm very interested, and some of you who listen to a local station, you know, and you're 50 or 60 or 100 miles from that station. Might want to comment to me by email or fast blast. But a lot of the AM stations you would normally hear are perhaps right now not being heard very well, and there's a reason for that. I was looking at the sun, and I brought up a picture of the sun taken by the satellite that we've got out a million miles, and there were it was blank. The sun was blank. The sun is always to some degree or another peppered with sunspots, but this time when I looked, the sun was blank. And sure enough, here comes the following story from NASA, dated October 18th, something strange happened on the sun last week. All the sunspots vanished. This is a sign, say forecasters, that solar minimum is coming sooner than expected, and it has had certainly a bizarre effect on the shortwave bands and to some degree, I would think on the broadcast band as well. So if you're you know 40 or 50 miles, 60, 100, whatever from a station you normally listen to, I wonder if you have noticed that in the last three weeks, unexpected dropouts in reception have occurred. With that said, Whitley Strieber back in a moment and we'll talk of the Elmendorf beast.
@@ -440,7 +440,7 @@ Take care. Take care, my friend. Talk to you shortly. Bye. Bye. That's Whitley S
 
 World in the world right now, Democrat John Kerry sought to undercut President Bush on national security Saturday by charging that he was trying to scare voters with talk of terrorism. Bush portrayed his opponent as indecisive and suffering from quote election amnesia end quote with conflicting stands on Iraq. And speaking of Iraq, suicide bombers struck Iraqi security targets Saturday, north and west of Baghdad, killed 22 Iraqis. Six U.S. soldiers were wounded in an ambush on the road to Baghdad Airport. So, it continues as usual in Iraq. A Soyuz capsule carrying a U.S.-Russian crew back to Earth following six months at the International Space Station hurtled through the Earth's atmosphere, and then landed safely on target in Kazakhstan. So they're back home after six months circling the globe. You know about Japan, right? After just suffering a terrible typhoon, a series of powerful earthquakes and aftershocks rattled northern Japan Saturday, killed at least 15 people and injured more than 700 as buildings just, you know, flat came apart. A bullet train, one of the bullet trains I have in Japan, derailed and roadways were torn apart. At least 10 people were still missing tonight throughout the region. Electric, gas, and telephone services were knocked out and water and sewage mains burst. Well, listen. How many of you watched? I'm not normally a baseball fan. You know, it's a slow-paced game, but I must admit, I got very excited watching Boston pull off the impossible. In fact, I've got a story about that coming up. We won't have time for it tonight. In fact, coming up in the next hour is J. J. Hurtak, the Keys of Enoch Hurtak. So we're going to be doing that through the evening. But I will tell you that baseball story from the high desert in the middle of the dark night. I'm Art Bell.
 
-[00:44:41] Ross Mitchell:  
+[00:44:41] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033 from west of the Rockies. Call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:22] Art Bell:  
@@ -686,10 +686,10 @@ Had also documented, and a young woman by the name of Sarah Cuevas was interview
 [01:26:21] Art Bell:  
 All right, hold it right there, Doctor J. J. Hurtak is my guest from the High Deserts in the Darkness. I'm Art Bell.
 
-[01:26:31] Ross Mitchell:  
+[01:26:31] Ross Mitchell (recording):  
 Want to time travel? Go back to past shows on Streamlink. Sign up online at `coasttocoastam.com`.
 
-[01:27:51] Ross Mitchell:  
+[01:27:51] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, This is Coast to Coast AM with Art Bell.
 
 [01:28:33] Art Bell:  
@@ -841,8 +841,8 @@ If I can use a witticism and a pun, Bush becomes the Burning Bush, in other word
 [01:47:59] Art Bell:  
 Hold it right there. That's pretty heavy stuff. All right, Spain, Mexico. We know they've had a lot of contact. Yeah. Well, that certainly is true, isn't it? Dr. Hurtak is my guest. I'm Art Bell from the High Desert, in the midst of the darkness of the night. This is Coast to Coast AM. Stick around and learn.
 
-[01:49:35] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
+[01:49:35] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
 
 [01:50:17] Art Bell:  
 Seems to me when they sang this song, they knew it was already underway, don't you think? You listen to the words very carefully. It's like C.W. McCall knew what was going on when he sang it. Stay right where you are. Dr. Hurtak is my guest, and we'll be right back.
@@ -987,7 +987,7 @@ In fact, of course, the Bible also talks about event-driven. It says, you know, 
 [02:09:43] Art Bell:  
 All right, you two hold tight. When we come back, we'll be taking calls for the Hurtaks, the both of them actually. So, if you don't know the numbers, they'll be coming up after the news break. I'm Art Bell.
 
-[02:11:48] Ross Mitchell:  
+[02:11:48] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:29] Art Bell:  
@@ -1235,7 +1235,7 @@ I think most researchers out there recognize there are musical and acoustical re
 [02:31:24] Art Bell:  
 All right, Doctor, hold tight. We're at the bottom of the hour. We'll be right back from the high desert in the middle of the night. It's your call, folks. You've received an awful lot of information this night. I'm Art Bell. If you have questions for the Hurtaks, they're here for another 30 minutes in the darkness with us all.
 
-[02:33:12] Ross Mitchell:  
+[02:33:12] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:33:54] Art Bell:  
