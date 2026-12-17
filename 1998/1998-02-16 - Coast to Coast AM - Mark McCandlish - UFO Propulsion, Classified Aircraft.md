@@ -563,7 +563,7 @@ The net effect was they were seeing about a two and a half percent reduction in 
 Do you believe that you have the materials that you would need to actually construct a working model of a propulsion system that would defy gravity?
 
 [01:15:56] Mark McCandlish:  
-Well, actually, as it turns out, this kind of goes back to Art's parts. You may remember Linda Moulton Howe's discussion about this laminated material that was made up of 200 micron thin layers of a magnesium zinc alloy that was 97 percent magnesium and three percent zinc.
+Well, actually, as it turns out, this kind of goes back to Art's Parts. You may remember Linda Moulton Howe's discussion about this laminated material that was made up of 200 micron thin layers of a magnesium zinc alloy that was 97 percent magnesium and three percent zinc.
 
 [01:16:17] Art Bell:  
 Of course,
@@ -581,7 +581,7 @@ Well, it turns out, pure bismuth is almost the same sort of material that they m
 Yes. Yes. Oh, yes.
 
 [01:16:36] Mark McCandlish:  
-It has a very low melting temperature. It's the same kind of stuff that they use to seal up and repair radiators. Now, as it turns out, the question about Art's parts, as I recall, it was how can or who is making this laminated material? How can it be made? And I'd actually written a letter to Linda. I was well over a year ago.
+It has a very low melting temperature. It's the same kind of stuff that they use to seal up and repair radiators. Now, as it turns out, the question about Art's Parts, as I recall, it was how can or who is making this laminated material? How can it be made? And I'd actually written a letter to Linda. I was well over a year ago.
 
 [01:17:06] Art Bell:  
 Well, you must know, Linda approached every national lab. Linda approached every manufacturer of rare metals and got absolutely nowhere. There were even a couple that tried to reproduce it without luck.
@@ -764,7 +764,7 @@ Well, okay. Ask your question.
 What do you do? You believe in the extraterrestrial technology that we've acquired from the so-called Roswell incident?
 
 [01:36:08] Art Bell:  
-All right, all right, that's fine. Look, do I believe it exists? Yes. Yes. As a matter of fact, I have. We were talking earlier about Art's parts. A lot of this audience has no idea what those are. They were sent to me anonymously a long time ago. I retain some of them. Linda Moulton Howe has some of the parts, and Whitley Strieber. Nobody knows that until now has a sample of this as well. It was tested by just about every lab you can imagine, and it looks like it's an anti-gravitic material. So, did it come from? Well, we know it came from 1947 and from Roswell, or we think we know that. Now, he said he hit you straight up. Do you believe that we have alien technology that we have back engineered and we are using? That's a straight up question.
+All right, all right, that's fine. Look, do I believe it exists? Yes. Yes. As a matter of fact, I have. We were talking earlier about Art's Parts. A lot of this audience has no idea what those are. They were sent to me anonymously a long time ago. I retain some of them. Linda Moulton Howe has some of the parts, and Whitley Strieber. Nobody knows that until now has a sample of this as well. It was tested by just about every lab you can imagine, and it looks like it's an anti-gravitic material. So, did it come from? Well, we know it came from 1947 and from Roswell, or we think we know that. Now, he said he hit you straight up. Do you believe that we have alien technology that we have back engineered and we are using? That's a straight up question.
 
 [01:37:05] Mark McCandlish:  
 Yeah, I do. Absolutely.
