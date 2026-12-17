@@ -32,13 +32,13 @@ Well, you are. You've achieved that. I, you know, I can't turn on Discovery or a
 Well, thank you.
 
 [00:26:06] Art Bell:  
-You're very welcome. It's quite a talent being able to explain the inexplicable,
+You're very welcome. It's quite a talent being able to explain the inexplicable, huh?
 
 [00:26:12] Michio Kaku:  
-Huh? Mm-hmm. And there's so much to explain. There
+Mm-hmm. And there's so much to explain.
 
 [00:26:15] Art Bell:  
-Really is, and I've got one off the top that I've been thinking about, and I want to ask you about. All right.
+There really is, and I've got one off the top that I've been thinking about, and I want to ask you about. All right.
 
 [00:26:22] Michio Kaku:  
 Okay. Fire away.
@@ -1595,10 +1595,10 @@ So, no, not safe.
 Yeah, because that's what I thought. I thought they had sealed it up. I knew the area around it was still dangerous, but and of course, what's inside was dangerous. But it sounds like the thing is a almost a waste old time bomb. We it is
 
 [03:05:07] Art Bell:  
-It well it is a time bomb, and not in the way you think of a time bomb. You think of a time bomb eventually, essentially going off right. Well, this bomb is capable of going off or of leaking, of poisoning our planet for I don't know how long, thousands of years. I would suppose thousands of years. And now we have Japan to worry about Fukushima, and I do worry. You know, I understand that TEPCO is not telling us everything. I worry that there are some very serious things that TEPCO has not told us. I worry about the effect the water that is washing over these reactor cores, and that's what they're doing to keep them cool, try to keep them from you know heading for. Well, I guess it's on the other side of the world, so they'd be headed for this end of the world, wouldn't they? The China syndrome, backwards. Well, that's almost us, huh? You're on the air. Hello there,
+It well it is a time bomb, and not in the way you think of a time bomb. You think of a time bomb eventually, essentially going off right. Well, this bomb is capable of going off or of leaking, of poisoning our planet for I don't know how long, thousands of years. I would suppose thousands of years. And now we have Japan to worry about Fukushima, and I do worry. You know, I understand that TEPCO is not telling us everything. I worry that there are some very serious things that TEPCO has not told us. I worry about the effect the water that is washing over these reactor cores, and that's what they're doing to keep them cool, try to keep them from you know heading for. Well, I guess it's on the other side of the world, so they'd be headed for this end of the world, wouldn't they? The China syndrome, backwards. Well, that's almost us, huh? You're on the air. Hello there.
 
 [03:06:09] Caller 12:  
-Art. It is an unbelievable pleasure to be on your first show back. Welcome to Sirius XM.
+Art, it is an unbelievable pleasure to be on your first show back. Welcome to Sirius XM.
 
 [03:06:15] Art Bell:  
 Well, thank you. I have got a question for you.
@@ -1655,10 +1655,10 @@ Leave it there.
 Okay, got you. Well, since you've been gone, a few things have happened, and you just mentioned one with Fukushima. But I'd be very curious to what your opinion is on Sandy Hook.
 
 [03:08:17] Art Bell:  
-My opinion on Sandy Hook. Well, my opinion on Sandy Hook, my friend, is the same as it is on each and every one of these things that occurs. It's insane. It's absolutely insane. There is something profoundly wrong in our country. I don't know what it is. Maybe together we can figure it out. I don't know, but I do know that something basic and profound is wrong in the country. Let me say it one more time. We've always had guns. This country was founded with guns in the hands of just about everybody. There are perhaps rational uses for guns, right? What we're seeing now are irrational uses of guns. What is it in people and society that's causing the irrational use of guns? Not about to get into any kind of gun debate, no, thank you. But we should work on that. You know what is it that's causing this? All right, we're going to start answering calls cold now. Like this one, for example. You're on the air on Dark Matter. I'm Art Bell. Hi,
+My opinion on Sandy Hook. Well, my opinion on Sandy Hook, my friend, is the same as it is on each and every one of these things that occurs. It's insane. It's absolutely insane. There is something profoundly wrong in our country. I don't know what it is. Maybe together we can figure it out. I don't know, but I do know that something basic and profound is wrong in the country. Let me say it one more time. We've always had guns. This country was founded with guns in the hands of just about everybody. There are perhaps rational uses for guns, right? What we're seeing now are irrational uses of guns. What is it in people and society that's causing the irrational use of guns? Not about to get into any kind of gun debate, no, thank you. But we should work on that. You know what is it that's causing this? All right, we're going to start answering calls cold now. Like this one, for example. You're on the air on Dark Matter. I'm Art Bell.
 
 [03:09:31] Caller 13:  
-Art. Great to hear you again. I am so happy that you're back.
+Hi, Art. Great to hear you again. I am so happy that you're back.
 
 [03:09:36] Art Bell:  
 Okay. Well, we're now in unscreened territory. You tell them. Did anybody screen your call?
