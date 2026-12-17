@@ -1840,7 +1840,7 @@ I'm not exactly a prepper, but I am an amateur radio operator.
 All right,
 
 [01:58:39] Caller 24:  
-And you know, I think if you've been a ham forever and ever, like I have, back in the ' 70s, I first got licensed. A lot of your attention goes to, well, how would I be ready to do this if you know we had something that you know, if there's a disaster and
+And you know, I think if you've been a ham forever and ever, like I have, back in the '70s, I first got licensed. A lot of your attention goes to, well, how would I be ready to do this if you know we had something that you know, if there's a disaster and
 
 [01:58:58] Art Bell:  
 Yes,

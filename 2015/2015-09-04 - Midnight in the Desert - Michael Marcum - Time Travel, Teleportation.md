@@ -713,7 +713,7 @@ Basically, it's well, in simple terms, this thing looks like a basically a plasm
 How do you form a plasma tornado? Well,
 
 [00:46:36] Michael Marcum:  
-Basically, this thing looks like. Well, I think on your second, your when I told you about this during the second interview, like back in late ' 96, early ' 97, I can't remember when it was. basically, it looks like you called it a Stargate. It's not really well. It doesn't exactly look like Stargate SG-1, but because for one, it's vertical instead of horizontal.
+Basically, this thing looks like. Well, I think on your second, your when I told you about this during the second interview, like back in late '96, early '97, I can't remember when it was. basically, it looks like you called it a Stargate. It's not really well. It doesn't exactly look like Stargate SG-1, but because for one, it's vertical instead of horizontal.
 
 [00:47:00] Art Bell:  
 So. Okay, but again, what formed it?

@@ -38,7 +38,7 @@ Yes.
 Okay. All right. I don't know how we begin with all this, Elaine. I guess we begin with how long ago this began.
 
 [00:10:23] Elaine:  
-Well, it began when we moved here in '07. Actually, it was the end of ' 06 in December, and then January of '07, we were here in the country, but he was already here paroling around the place, but I didn't know it. And in September, I don't know why I remember the date. I just guess I remember it. It was September 17th is when I had the face-to-face encounter.
+Well, it began when we moved here in '07. Actually, it was the end of '06 in December, and then January of '07, we were here in the country, but he was already here paroling around the place, but I didn't know it. And in September, I don't know why I remember the date. I just guess I remember it. It was September 17th is when I had the face-to-face encounter.
 
 [00:10:49] Art Bell:  
 Well, you ought to remember that. Anybody who sees a a Bigfoot would mark that day one way or the other.

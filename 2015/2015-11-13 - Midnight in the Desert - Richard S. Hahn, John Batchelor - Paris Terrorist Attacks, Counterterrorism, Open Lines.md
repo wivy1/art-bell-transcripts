@@ -410,7 +410,7 @@ Not ready.
 We're not ready.
 
 [00:47:14] John Batchelor:  
-We're not. We're not. I'm measuring how we perform these last. Let's date it from the fall of the Soviet state in ' 89. We're not effective. We're fighting halfheartedly, or we're coming up with
+We're not. We're not. I'm measuring how we perform these last. Let's date it from the fall of the Soviet state in '89. We're not effective. We're fighting halfheartedly, or we're coming up with
 
 [00:47:28] Art Bell:  
 That all

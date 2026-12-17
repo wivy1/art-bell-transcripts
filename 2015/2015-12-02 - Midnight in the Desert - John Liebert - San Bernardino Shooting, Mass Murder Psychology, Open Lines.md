@@ -1103,7 +1103,7 @@ And okay, this went on for 87 years with the and that was vicious. That that was
 Right.
 
 [01:50:50] Caller 10:  
-You know, Clinton brokered the deal in ' 94.
+You know, Clinton brokered the deal in '94.
 
 [01:50:53] Art Bell:  
 Right. Okay. So your point overall point is
@@ -1445,7 +1445,7 @@ Why? Sure, appreciate it. But I just feel like we need to take our country back.
 Well, these are slightly different subjects. If you want to talk about economics, yes, jobs have gone to other countries, but that's because you know it's cheaper for the companies to do that. Simply that it's you know I don't mix the two. You can say yeah, there's not as many jobs here as there might have been, but is that why people are shooting up? You know, it become the Wild West around this country. I don't think that's it.
 
 [02:15:29] Caller 16:  
-No, no, sir, and I'm just saying it just seems like the country has went in a whole different direction. Well, that's for sure. What I grew up in, I was born in the mid ' 70s, and it just things were a whole lot different. It was very easy to get a job, you know. In those days, it seemed like in the seventies, eighties, and even nineties. But things have just changed so much.
+No, no, sir, and I'm just saying it just seems like the country has went in a whole different direction. Well, that's for sure. What I grew up in, I was born in the mid '70s, and it just things were a whole lot different. It was very easy to get a job, you know. In those days, it seemed like in the seventies, eighties, and even nineties. But things have just changed so much.
 
 [02:15:55] Art Bell:  
 But something else is going on
