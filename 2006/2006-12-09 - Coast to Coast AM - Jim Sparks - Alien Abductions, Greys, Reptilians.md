@@ -780,9 +780,7 @@ Got it.
 And
 
 [01:43:47] Art Bell:  
-All right, all
-
-Right, Jim. Look, you're Jim Sparks. You're a real estate guy, a developer, made condos, put together condos, that kind of thing. Why you? Why not? I mean, you're just an average citizen. Why pick on you? Why abduct you? Why not government official, for example?
+All right, all right, Jim. Look, you're Jim Sparks. You're a real estate guy, a developer, made condos, put together condos, that kind of thing. Why you? Why not? I mean, you're just an average citizen. Why pick on you? Why abduct you? Why not government official, for example?
 
 [01:44:07] Jim Sparks:  
 No, later on, as I learned, they they track family lines from day one. That's one strong thing. Now another, for whatever reason, and I can get into how I was shown that because I used to scream that out, " Why me? Why me?" a lot too. And I, I again, I did a good session and I got my answers. Kind of neat the way they showed it. And another, as it came out later, when I started having a few experiences with reptilians or the scale, the scaly guys, bumpy heads and stuff, that what they, that's what they, they're you know they give you corny answers sometimes, and they're so corny and they're so simple, but they're so pure and true. At first you just go, " Oh, come on," and then when you think about it, it's us that you know diversifies off of facts or goes off The first flight goes off the facts. Goes out on wings, but it. They did make contact with power leaders and power brokers and things of that nature. And the response. I'm sorry. We did I.
@@ -877,9 +875,7 @@ They did those tests. All right, listen. I still want to know about the ships.
 Yeah, that's what's going to lead to that.
 
 [01:58:36] Art Bell:  
-All
-
-Right, good. We're we're coming up on a break, so just hold tight right there, Jim. Jim Sparks is my guest, and clearly, the very best abductee interview we've ever done. And we're only through part of it. Good evening, everybody. As the sheets of typhoon rains sweep their way across Manila, with the center of the typhoon to the south of us, it's going to be up around 315 kilometers per hour. I'm Art Bell. Good morning. Good evening. Good afternoon. Whatever it is, Jim Sparks is my guest. Years and years of being abducted. He's not one of those who doesn't remember. He remembers ninety percent better of what happened to him. He's got the details. We'll query him about a little extra time if I can get it from Jim. I'm now notifying the network. We may run a little overtime on this interview, so we'll see how it goes. Jim Sparks, my guest, back in a moment. Jim Sparks, welcome back to the program, Jim. If I need another hour from you, can you give it to me?
+All right, good. We're we're coming up on a break, so just hold tight right there, Jim. Jim Sparks is my guest, and clearly, the very best abductee interview we've ever done. And we're only through part of it. Good evening, everybody. As the sheets of typhoon rains sweep their way across Manila, with the center of the typhoon to the south of us, it's going to be up around 315 kilometers per hour. I'm Art Bell. Good morning. Good evening. Good afternoon. Whatever it is, Jim Sparks is my guest. Years and years of being abducted. He's not one of those who doesn't remember. He remembers ninety percent better of what happened to him. He's got the details. We'll query him about a little extra time if I can get it from Jim. I'm now notifying the network. We may run a little overtime on this interview, so we'll see how it goes. Jim Sparks, my guest, back in a moment. Jim Sparks, welcome back to the program, Jim. If I need another hour from you, can you give it to me?
 
 [02:00:11] Jim Sparks:  
 Well, I have to work in the morning, but for you and your show, sure.
