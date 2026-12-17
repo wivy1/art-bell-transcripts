@@ -1063,7 +1063,7 @@ Wow. All right. Go right ahead.
 [01:29:52] Mark Macy:  
 He spoke some English while he was still alive, and he speaks English here. Okay, here it goes.
 
-[01:30:00] Unknown Speaker 7 (recording):  
+[01:30:00] Konstantin Raudive (recording):  
 I would like to make it clear this time. It's a ZLF receiving converter. Okay. ZLF receiving converter. It's a received radio communication. And yes, that's right, please, you're being out of the broadcast. Yes, hopefully, 1750 meter license repent, and so on. And you can have a converter. You simply connect the VRS converter to your ATF radius antenna input, and you have a suitable VRS antenna. Can ATF radio antenna input. Have a suitable U.S. antenna. Then you convert the entire U.S. band.
 
 [01:31:11] Art Bell:  
@@ -1156,7 +1156,7 @@ I'd love to hear that.
 [01:34:25] Mark Macy:  
 All right. This is a higher being who tells us he's never been in a physical body, has no gender, and when some people listen to it, they think it sounds like a woman. Some people think it sounds like a fellow, and but it's a really beautiful voice as far as I'm concerned. It's just a very ethereal kind of voice. Okay, I'll play the first part of the message. Came on a telephone answering machine. All right.
 
-[01:34:52] Unknown Speaker 8 (recording):  
+[01:34:52] Technician (recording):  
 Decades of thousands of earthly years, beings interested in human species meet to decide on the continuation of the.
 
 [01:34:59] Mark Macy:  
@@ -1192,7 +1192,7 @@ Yeah, sure, go ahead.
 [01:36:06] Mark Macy:  
 Okay. Wow.
 
-[01:36:09] Unknown Speaker 8 (recording):  
+[01:36:09] Technician (recording):  
 We're problems. The course of bygone decades, of thousands of earthly years, beings interested in the human species meet to decide on the continuation of the project.
 
 [01:36:45] Art Bell:  
@@ -1297,7 +1297,7 @@ But could anybody do this? I mean, could they put together the same kind of elec
 [01:44:11] Eric Kirschner:  
 The Boeing Company continues to be scrutinized by the Federal Aviation Administration and was put on notice yesterday. The FAA could slap the company with a one hundred thirty thousand dollar fine because of misaligned fuel shutoff valves on some of its seven fifty sevens. The agency says the problem was discovered in seven five sevens built between April ninety two and May nineteen ninety six. No accidents have been linked to the faulty valves. Assault charges could be filed against a fifteen year old Tacoma boy after he accidentally shot a three year old cousin in the chest Wednesday. Police spokesman Jim Mathis says the incident happened when the girl was being babysat.
 
-[01:45:10] Unknown Speaker 9:  
+[01:45:10] Unknown Speaker 7:  
 Some adult members in the house took the clip out of the gun, unloaded the clip, but failed to check the chamber. Gun was set down. It appears that a 15-year-old in the house picked it up, pulled the trigger, and accidentally shot the three-year-old girl.
 
 [01:45:23] Eric Kirschner:  
@@ -1483,7 +1483,7 @@ Okay,
 [02:05:44] Mark Macy:  
 For the benefit of the planet. So I'm all queued up now. If you want me to fire away, okay. This is a conversation between myself and Konstantin Raudive about a year ago on the telephone.
 
-[02:06:00] Unknown Speaker 10 (recording):  
+[02:06:00] Unknown Speaker 8 (recording):  
 The Progress here in Colorado is my group. How soon will people be able to expand into television contacts and computer contacts while we've been stuck with voice for quite a while? I'm thinking of incorporating several energy technologies into the system on my system. See you next time. Thank you, Bob. I got 40 years, and you both have to wait for the uh, thought you, um, you will have to wait for the, uh, thank you that, uh, you can tell me. Okay. Um, can you tell me about the equipment that you use to produce such a perfect, almost perfect, voice. I must take a lot of work on your side. Well, it depends on your... perception. Or, mainly, on your psyche perception. We intend to give plants power systems And to that, too, we also wanted to give a word from that as our work several important things were.
 
 [02:07:48] Mark Macy:  
@@ -1510,13 +1510,13 @@ The top story now from KOMO News Talk One Thousand KOMO, Seattle's news, traffic
 [02:10:30] Eric Kirschner:  
 Good morning. I'm Eric Kirschner. British au pair Louise Woodward has arrived in England. The woman convicted of killing eight-month-old Matthew Eappen in Massachusetts returned to her home country a short time ago. She's currently on her way to her hometown. She'll hold a news conference later on today. President Clinton expected to nominate United Nations Ambassador Bill Richardson to the post of Secretary of Energy Thursday. Clinton is also expected to name Bosnian peace broker Richard Holbrooke to take over as UN ambassador. The Wenatchee child sex ring lawsuit heard testimony from the plaintiffs Wednesday, asking the jury to award them up to $60 million in compensatory damages, plus an undetermined amount in punitive damages. Pastor Roby Roberson is one of the plaintiffs. He says the award would be put to good use.
 
-[02:11:12] Unknown Speaker 11:  
+[02:11:12] Unknown Speaker 9:  
 And I think that the Lord's going to put us in a position to work with other people, like the Innocence Project, and whatever we can come up with financially, we will be able to reinvest that into literally freeing people that are behind prison bars.
 
 [02:11:25] Eric Kirschner:  
 The defense presents the closing arguments later on this morning, with the jury expected to begin deliberations later on in the day. Washington's first lady, Mona Lee Locke, returned from a fact-finding mission to China yesterday. Governor Gary Locke's wife led a delegation of 50 people to explore and share ideas about early childhood education in both countries.
 
-[02:11:42] Unknown Speaker 12:  
+[02:11:42] Unknown Speaker 10:  
 Already, many of the delegates are talking about going back, maybe teaching English there, having delegations from China come back, forming sister schools.
 
 [02:11:52] Eric Kirschner:  
@@ -1549,7 +1549,7 @@ Absolutely.
 [02:22:05] Mark Macy:  
 So you can see, you can, you won't be able to understand the conversation on the telephone with the gal, but they're speaking in Luxembourgish, I believe. But you can get the feel for the good feelings between them. All right, okay. But first of all, we'll play this section. I'm going to play now. I'll read it first so you know what he's saying. He says, "This is the seventh time that we accompany and guide you on your progress toward a free, wealthy, and sane future, a future in which humanity would have stripped off the chains of intolerance and cruelty, a future in which it will be able to establish fruitful, durable relationships with the light, ethereal realms of existence. So what he's saying is, the whole intent of this is to enrich humanity with very high levels of spirit, where love and light exist. All right, I'll play that now.
 
-[02:22:58] Unknown Speaker 8 (recording):  
+[02:22:58] Technician (recording):  
 This is the seventh time that we accompany and guide you in your progress toward the free, wealthy, and sane future, in which humanity would have stripped off the chains of intolerance and cruelty, a future in which it will be able to
 
 [02:23:14] Art Bell:  
@@ -1759,7 +1759,7 @@ Very pleased to be home and back on English soil.
 [02:41:28] Joe Vaughn:  
 First though, then later after that news conference, she'll head home to her home in Elton, her hometown, where ABC's Linda Alban is waiting.
 
-[02:41:36] Unknown Speaker 13:  
+[02:41:36] Unknown Speaker 11:  
 A rainy homecoming for Louise Woodward, the British au pair, flying back first class from Boston with her father and a Massachusetts state trooper. She looked tired but composed upon her arrival at Heathrow Airport. Here in Elton, Woodward's hometown, there are yellow ribbons everywhere, and in some windows, posters that read "Justice for Louise."
 
 [02:41:55] Joe Vaughn:  
@@ -1768,7 +1768,7 @@ Tobacco legislation appears to be dead for this session of Congress. Republican 
 [02:42:01] Vic Ratner:  
 The legislation to reduce teen smoking never got a clear up or down Senate vote. It was buried in a parliamentary maneuver.
 
-[02:42:08] Unknown Speaker 14 (recording):  
+[02:42:08] Unknown Speaker 12 (recording):  
 Point of order is sustained, and the bill falls.
 
 [02:42:10] Vic Ratner:  
@@ -2227,7 +2227,7 @@ All right. You said you had one more to play.
 [03:29:04] Mark Macy:  
 Yeah. This is as I mentioned earlier. It's very difficult for our spirit colleagues to contact us, especially if they've been away from the Earth for a while. They have to revert to old patterns of thinking and acting that were that they were used to on Earth that they've long forgotten. And with this is a contact from Scott Joplin. He was a ragtime composer. He composed the music for a movie that came out a few years ago called The Sting. And he's been in contact with us a little bit off and on for the past ten years. And this was his very first contact with Earth after he had died. It came in 1987. He called Maggy Harsch-Fischbach in Luxembourg, and you can tell the difficulty he had trying to just say the word hello at the beginning of the conversation. It took about four efforts before he could finally say hello. Okay, so you'll hear that now.
 
-[03:30:08] Unknown Speaker 15 (recording):  
+[03:30:08] Unknown Speaker 13 (recording):  
 Hello? Hello? Hello? Hello? Hello? Hello? I'm Mr. Chaplin. Tell me if you want to speak. Chaplin. Chaplin Scott. Hello? Chaplin. Yes, I can hear you. Okay. I'm Mr. Chaplin. I'm here with me. Hello, Mr. Chaplin. I'm here with me. Hello. Mr. Chaplin. Yes? We see...
 
 [03:30:32] Mark Macy:  
@@ -2308,7 +2308,7 @@ We'll have you back again. Thank you. Take care, Mark. Okay, that's Mark Macy fr
 [03:39:42] Joe Vaughn:  
 From ABC News. I'm Joe Vaughn. Louise Woodward is hoping to close the door behind her now and resume a normal life in England, the former au pair convicted in the U.S. for killing an eight-month-old boy in her care returned to her homeland during the night. ABC's Linda Alvin is here with us live now from the village of Elton, where Woodward finally has been reunited with her family. Linda.
 
-[03:40:00] Unknown Speaker 13:  
+[03:40:00] Unknown Speaker 11:  
 Joe, a rainy homecoming for Louise Woodward here in Elton. The van carrying Louise Woodward from the Manchester Airport has just turned into Marsh Lane. The street sign decorated with two yellow ribbons. Woodward driving up to the family's red brick home. In the window, there is a poster which says Justice for Louise. A few supporters standing outside the house, and Louise for the first time walking through her front door in nearly two years to be reunited with her sister Vicky. Joe.
 
 [03:40:28] Joe Vaughn:  
@@ -2329,7 +2329,7 @@ Bruce Reed was on ABC's Nightline. You're listening to ABC News.
 [03:41:40] Eric Kirschner:  
 KOMO News Time, 2:02. Good morning. I'm Eric Kirschner with this hour's top local stories. A standoff ended peacefully in West Seattle last night when a man surrendered to police. The man had been holed up in his home since about eight o'clock after officers attempted to serve him with two arrest warrants. The Boeing company continues to be scrutinized by the Federal Aviation Administration and was put on notice yesterday. The FAA could slap the company with a $130,000 fine because of misaligned fuel shutoff valves on some of its 757s. The agency says the problem was discovered in 757s built between April 1992 and May 96. No accidents have been linked to the faulty valves. Assault charges could be filed against a 15-year-old Tacoma boy after he accidentally shot his three-year-old cousin in the chest Wednesday. Police spokesman Jim Mathis says the incident happened when the little girl was being babysat.
 
-[03:42:28] Unknown Speaker 9:  
+[03:42:28] Unknown Speaker 7:  
 Some adult members in the house took the clip out of the gun, unloaded the clip, but failed to check the chamber. Gun was set down. It appears that a 15-year-old in the house picked it up, pulled the trigger, and accidentally shot the three-year-old.
 
 [03:42:41] Eric Kirschner:  
@@ -2845,13 +2845,13 @@ The news now from KOMO News Talk 1000, Seattle's news, traffic, and weather stat
 [04:07:51] Eric Kirschner:  
 Good morning. I'm Eric Kirschner. British au pair Louise Woodward has arrived in England. The woman convicted of killing an eight-month-old boy returned home to her home country a short time ago. She's currently on her way to her hometown. She says she'll hold a news conference later today. President Clinton is expected to nominate United Nations Ambassador Bill Richardson to the post of Secretary of Energy Thursday. Clinton is also expected to name Bosnian peacekeeper Richard Holbrooke to take over as UN ambassador. Strikes continue at two General Motors plants in Flint, Michigan. Negotiators for GM and the United Auto Workers have been meeting over the past few days, but have apparently made no progress. The Wenatchee child sex ring lawsuit heard testimony from the plaintiffs Wednesday, asking the jury to award them up to $60 million in compensatory damages, plus an undetermined amount in punitive damages. Pastor Roby Roberson is one of the plaintiffs. He says the award will be put to good use.
 
-[04:08:41] Unknown Speaker 11:  
+[04:08:41] Unknown Speaker 9:  
 And I think that the Lord's going to put us in a position to work with other people, like the Innocence Project, and whatever we can come up with financially, we will be able to reinvest that into literally freeing people that are behind prison bars.
 
 [04:08:54] Eric Kirschner:  
 The defense presents its closing arguments later on this morning, with the jury expected to begin deliberations later on in the day. Washington's first lady, Mona Lee Locke, returned from a fact-finding mission to China yesterday. Governor Gary Locke's wife led a delegation of 50 people to explore and share ideas about early childhood education in both countries.
 
-[04:09:12] Unknown Speaker 12:  
+[04:09:12] Unknown Speaker 10:  
 Already, many of the delegates are talking about going back, maybe teaching English there, having delegations from China come back, forming sister schools.
 
 [04:09:20] Eric Kirschner:  
