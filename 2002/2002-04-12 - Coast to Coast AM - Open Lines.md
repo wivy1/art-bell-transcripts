@@ -56,7 +56,7 @@ Yes.
 And there is an underlying subculture here, earthly speaking, that is of non-earthly origins, and they do carry a soul that is not original.
 
 [00:25:21] Art Bell:  
-Wait, wait, wait! You're saying that in San Francisco there is a subculture of beings who are not of earthly
+Wait, wait, wait! You're saying that in San Francisco there is a subculture of beings who are not of earthly origin?
 
 [00:25:29] Caller 1 (Ricardo):  
 Worldwide, at this point, the veil is being lifted, and I think Sean should bring that up to you one day, Sean David Morton. That things that I did not hear him bring up about the Pope and the comet and so forth. I've been dreaming these things, and for years I've been playing things on radio on my own radio show in San Francisco for last three years until I got a back injury and neck injury, also, which I talked to you about in 1999. Certain things during that time period have brought me up to decide to just start revolving around this arena and letting it out that there is a very metaphysical plane that is of spiritual beings, and they work on an essence of getting information through the dream state, through outside interference from magnetic fields, through dimensional fields, and through assistance from what most people think to be angelic forms. Those are the people who've.
@@ -539,7 +539,7 @@ Infection.
 Well, sure.
 
 [00:38:36] Caller 6:  
-Don't want to take a look at it really. I've had some
+Don't want to take a look at it really. I've had some X-rays.
 
 [00:38:41] Art Bell:  
 Another? Oh, you have had
@@ -1295,7 +1295,7 @@ You know, okay, that's first I've heard of that. 27 levels.
 Yep. 27 levels underground.
 
 [01:08:29] Art Bell:  
-So those photographs we see, usually Russian satellite photographs of the above-ground stuff, that's nothing compared to what's
+So those photographs we see, usually Russian satellite photographs of the above-ground stuff, that's nothing compared to what's underground.
 
 [01:08:36] Caller 12:  
 Nothing compared to what's underground.
@@ -1541,7 +1541,7 @@ Six fingers. Oh, that's something.
 Some of your material that was well, some of the technology that we have came from Roswell, such as the microchip.
 
 [01:15:28] Art Bell:  
-Yep, I understand. A lot of technology came.
+Yep, I understand. A lot of technology came from Roswell.
 
 [01:15:30] Caller 12:  
 Yeah, well, most of the computer stuff came from Roswell.
@@ -2303,7 +2303,7 @@ Di.
 And there was a Diane. There was this table next to me, and they went, "How did you do that?" And I don't know, but and for a year, everything that my now ex-fiancee had given me was breaking, and these weird kind of things. I mean, that
 
 [01:48:15] Art Bell:  
-Actually that didn't break up your relationship?
+Actually that didn't break up your relationship, did it?
 
 [01:48:18] Caller 19 (Di):  
 No, no, no, no, no, no, no. That was just a sign from God that I should have been paying attention to, but of course didn't. But the other thing too, you know, those things when you wash your hands, you put your hands under, and the water comes on. When my when I'm out of body, but conscious in the present time, I'll put my hand under there, and nothing comes out. It's like I'm not in my body, but I'm usually above my body, and I do travel, and in my dreams I travel, and I know I travel because my friends who I see in my dreams phone me.
@@ -2720,7 +2720,7 @@ In my head, and it wasn't my voice, and it wasn't a voice that I'd ever heard be
 What did it say?
 
 [02:15:04] Caller 25 (Jimmy):  
-Well, the voice said, spoke to me, and in clear English, just said, "A death angel is going to visit you." Of course, a cold chill went down my spine, and I said, "Well, not me, Lord, because you told me you'd give me a long life if I sought you, and that's what I had been doing for a long time." Of course, it didn't nerve me, and I prayed about it and went on about my business and kind of thought, you know, kind of forgot about it. Then a week later, I was at my office and doing calculations. I'm an industrial designer and just drawing and so forth, and just really in my work and without notice, the same voice spoke the same words, and of course, I had the same reactions. And
+Well, the voice said, spoke to me, and in clear English, just said, "A death angel is going to visit you." Of course, a cold chill went down my spine, and I said, "Well, not me, Lord, because you told me you'd give me a long life if I sought you, and that's what I had been doing for a long time." Of course, it unnerved me, and I prayed about it and went on about my business and kind of thought, you know, kind of forgot about it. Then a week later, I was at my office and doing calculations. I'm an industrial designer and just drawing and so forth, and just really in my work and without notice, the same voice spoke the same words, and of course, I had the same reactions. And
 
 [02:15:53] Art Bell:  
 Oh, yeah. Well, now the second time that'd be even. I mean, you could always put the first time off to a bit of undigested something or another, right?
@@ -3292,7 +3292,7 @@ Yes, but it'll scare you the first time when your face shifts to a totally diffe
 That would be hard to get through without screaming and running.
 
 [02:44:09] Caller 31 (Debbie):  
-Yes. Well, I think that's about what I did the first.
+Yes. Well, I think that's about what I did the first time.
 
 [02:44:12] Art Bell:  
 But you've actually. Oh, you did scream and run.
