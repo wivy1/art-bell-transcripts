@@ -70,7 +70,7 @@ Well, we know that most, all, almost all species of mammals dream, Art, and so t
 I guess they are. My cats dream, and when they do, they run in their sleep and they meow. You know, like they're chasing something. Either one of the, maybe something of the, a cat of the opposite sex or a mouse. I mean, clearly they're having that dream. They're running like crazy.
 
 [00:09:55] Gillian Holloway:  
-Right, right. They are, and there are very if you, I mean, everyone has observed that there are very few things in nature that are just throwaways, and the dreaming activity is pronounced in mammals and in humans, and so we have to assume, as you said, that there's something productive intended here that it's that has remained with us for good reason. So the psychological ideas about dreaming have been a more recent area of inquiry and understanding, but before that, the phenomenon of dreaming we assume is leading us and preparing us for what comes next. And in fact, in my research and collecting dreams from different age groups of people, it's very clear to me that there's a cluster effect that we dream about things that are coming up in the next couple of years. When your kids have not yet gone to school, they'll start dreaming about first grade before they go. And if you're pre-adolescent, you'll start dreaming about your first kiss before you have it. You're dreaming about the next big thing that's coming. So it certainly seems that there's a developmental preparation going on for us.
+Right, right. They are, and there are very if you, I mean, everyone has observed that there are very few things in nature that are just throwaways, and the dreaming activity is pronounced in mammals and in humans, and so we have to assume, as you said, that there's something productive intended here that has remained with us for good reason. So the psychological ideas about dreaming have been a more recent area of inquiry and understanding, but before that, the phenomenon of dreaming we assume is leading us and preparing us for what comes next. And in fact, in my research and collecting dreams from different age groups of people, it's very clear to me that there's a cluster effect that we dream about things that are coming up in the next couple of years. When your kids have not yet gone to school, they'll start dreaming about first grade before they go. And if you're pre-adolescent, you'll start dreaming about your first kiss before you have it. You're dreaming about the next big thing that's coming. So it certainly seems that there's a developmental preparation going on for us.
 
 [00:11:09] Art Bell:  
 Certainly, a lot of my dreams have been clusters. No question about that.
@@ -717,10 +717,10 @@ I like that.
 Yeah, and nobody expects that. See, they expect grandma to be ninety, and she's now thirty, and she's very beautiful and has quite a sparkle in her eye. And so, this is something that I've heard from thousands of people, and none of them expected it.
 
 [00:52:41] Art Bell:  
-Well, when I talk to people who speak of the afterlife, they do say that you regain your youth when you were at your best, whatever that was, and you regain that in the next life. So, I guess that would make sense. But, and really, what you have said adds to the validity of your story because why would you dream of Grandma being young and actually have trouble, probably even recognizing her until you realized, oh my God, that's Grandma, and you look great, young. So that sort of adds to the validity of the whole thing about the afterlife.
+Well, when I talk to people who speak of the afterlife, they do say that you regain your youth when you were at your best, whatever that was, and you regain that in the next life. So, I guess that would make sense. But, and really, what you have said adds to the validity of your story because why would you dream of Grandma being young and actually have trouble, probably even recognizing her until you realize, "Oh my God, that's Grandma, and you look great, young"? So that sort of adds to the validity of the whole thing about the afterlife.
 
 [00:53:24] Gillian Holloway:  
-Well, it adds up over time. I mean, it's it is still speculative, but you ask me what my belief is, and that's what it is.
+Well, it adds up over time. I mean, it's, it is still speculative, but you ask me what my belief is, and that's what it is.
 
 [00:53:33] Art Bell:  
 Okay, and again, the main topic tonight was lucid dreaming, even though we've been all over the place. And what it means, folks, is suddenly it's something you can do-becoming conscious, now, type conscious in the middle of the dream you're having, and if you so desire, then perhaps even directing the dream. And again, you put something on the website, and this will help you do what?
@@ -956,7 +956,7 @@ Hi. I have a dream I would like analyzed.
 Okay.
 
 [01:17:27] Caller 1 (Chelsea):  
-So, a little bit of context. Somebody wrote in the snow of my car, "I love you with a big heart." Now I'm, I have this huge crush on this German guy in my math class, so I was kind of hoping it was him. But anyway, the dream was that somebody had left this Tom Petty record on my car, and it's one of those records that has a big heart on it, and so I go to the record store and I say, "Who left this record on my car?" And the record store owner says, "Oh, it was this foreign blonde guy." So my question is: Is that just wishful thinking, or am I, is it intuition, and am I picking up on something?
+So, a little bit of context. Somebody wrote in the snow of my car, "I love you with a big heart." Now I'm, I have this huge crush on this German guy in my math class, so I was kind of hoping it was him. But anyway, the dream was that somebody had left this Tom Petty record on my car, and it's one of those records that has a big heart on it, and so I go to the record store and I say, "Who left this record on my car?" And the record store owner says, "Oh, it was this foreign blonde guy." So my question is: Is that just wishful thinking, or am I, is it intuition? And am I picking up on something?
 
 [01:18:15] Art Bell:  
 Good question.
@@ -1280,7 +1280,7 @@ The sun, by the way, doctor goes in eleven-year cycles.
 Wow!
 
 [01:32:31] Art Bell:  
-Or at least, it has been. There's some recent information very concerning about that, but generally, it goes in eleven-year cycles. A full year, a full cycle being twenty-two years, actually, but it'll be very active for eleven years and then not so active for eleven years.
+Or at least, at least it has been. There's some recent information very concerning about that, but generally, it goes in eleven-year cycles. A full year, a full cycle being twenty-two years, actually, but it'll be very active for eleven years and then not so active for eleven years.
 
 [01:32:47] Gillian Holloway:  
 Okay,
