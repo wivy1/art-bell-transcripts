@@ -2260,7 +2260,7 @@ Well, because as with all of all of the things human, what starts out with the n
 All right, Richard, hold tight. We'll be back to you, and we are going to go to the phones next hour, aren't I? Managed to get to your website into the links concerning the frog and hail bomb. Yikes! The ramifications of levitation of biological beings are tremendous. I suggest you go up to the website and take a look too. This is CBC.
 
 [02:50:59] Ross Mitchell:  
-Fifteen hundred KSTP. Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at one eight hundred eight two five zero three three 1-800-825-5033. This is the CBC Radio Network.
+Fifteen hundred KSTP. Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:51:57] Art Bell:  
 Good morning. My guest is Richard C. Hoagland, and we are talking of many things. And we are going to get the lines open shortly and let you talk to Richard. It has been absolutely a fascinating night, hasn't it? Eight six three 1-800-522-8863. Back now to Richard C. Hoagland. Richard, I would like to be able to get some phone calls and questions for you before ends, can we do that?
