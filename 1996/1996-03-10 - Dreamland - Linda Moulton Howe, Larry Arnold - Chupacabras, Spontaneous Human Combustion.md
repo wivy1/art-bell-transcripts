@@ -5,7 +5,7 @@
 **Topics:** Chupacabras, Spontaneous Human Combustion  
 
 [00:00:45] Art Bell:  
-Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland. It certainly is another Sunday evening Dreamland in a way. Ah, life sometimes is funny. Yes, you know, we have this technology called Vidian that allows the people with the software out there to call up and see me in the studio doing my program. We're demonstrating that software now, and I can tell you how to get it. But there was just somebody online just before I came on the on the air, and as you know, I'm smoking again. She saw me sitting here smoking. She said, " Stop that!" I held the cigarette up to the camera. She said, " No!" I took a deep drag and blew some smoke at the camera. I was watching the the picture, and you could see the smoke cascading towards the camera. It was funny, and this big line of nose comes across the screen. Well, anyway, good evening, everybody. It's good to be here. Our guest tonight is going to be fascinating, and it's a program that I've been wanting to do for years, and I've never had the right person. Well, I sure do tonight. His name is Larry Arnold, and he has written an excellent book called " The Mysterious Fires of Spontaneous Human Combustion." Actually, it's called " Ablaze: The Mysterious Fires of Spontaneous Human Combustion," and it is fascinating. And I've got some photographs, and I want to add those who call tonight on video. And I will try and hold up a very critical photograph that we're not going to be allowed to put on the bulletin board, but we are going to publish in the newsletter. It will be one of the cases Larry is going to talk about. So all of that, Linda Moulton Howe, of course Emmy Award-winning Linda Moulton Howe, coming up here in just a few moments to begin the program as usual.
+Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland. It certainly is another Sunday evening Dreamland in a way. Ah, life sometimes is funny. Yes, you know, we have this technology called Vidian that allows the people with the software out there to call up and see me in the studio doing my program. We're demonstrating that software now, and I can tell you how to get it. But there was just somebody online just before I came on the on the air, and as you know, I'm smoking again. She saw me sitting here smoking. She said, " Stop that!" I held the cigarette up to the camera. She said, " No!" I took a deep drag and blew some smoke at the camera. I was watching the picture, and you could see the smoke cascading towards the camera. It was funny, and this big line of nose comes across the screen. Well, anyway, good evening, everybody. It's good to be here. Our guest tonight is going to be fascinating, and it's a program that I've been wanting to do for years, and I've never had the right person. Well, I sure do tonight. His name is Larry Arnold, and he has written an excellent book called " The Mysterious Fires of Spontaneous Human Combustion." Actually, it's called " Ablaze: The Mysterious Fires of Spontaneous Human Combustion," and it is fascinating. And I've got some photographs, and I want to add those who call tonight on video. And I will try and hold up a very critical photograph that we're not going to be allowed to put on the bulletin board, but we are going to publish in the newsletter. It will be one of the cases Larry is going to talk about. So all of that, Linda Moulton Howe, of course Emmy Award-winning Linda Moulton Howe, coming up here in just a few moments to begin the program as usual.
 
 All right, the documentary Emmy award-winning investigative journalist looking into crop circles, animal mutilations, and stuff going on in Puerto Rico. It's Linda Moulton Howe from Philadelphia. Hi, Linda.
 
@@ -31,7 +31,7 @@ Turkeys and some guinea guinea hens, in which the they had all a puncture wound,
 So it punctured right through the feathers into the tissue.
 
 [00:05:27] Carlos Soto (recording):  
-Exactly. And the and and the one that I like, I'm going to explain you. It had two puncture wounds, one in the right and left thorax. All right. So let's let's imagine again. We have a right and left puncture wound.
+Exactly. And the one that I like, I'm going to explain you. It had two puncture wounds, one in the right and left thorax. All right. So let's imagine again. We have a right and left puncture wound.
 
 [00:05:41] Linda Moulton Howe (recording):  
 Right. Okay. And the bird is on its back.
@@ -43,19 +43,19 @@ On its back, and no more external puncture wounds. That's it. Okay. Two. Two, ri
 Okay.
 
 [00:05:52] Carlos Soto (recording):  
-When I just open the the bird, okay. Mm-hmm. On its pectoral muscle, okay.
+When I just open the bird, okay. Mm-hmm. On its pectoral muscle, okay.
 
 [00:05:59] Linda Moulton Howe (recording):  
 Right.
 
 [00:06:00] Carlos Soto (recording):  
-Had four on the right side, four additional wounds in which they didn't appear on the outside of the skin. Okay,
+Had four on the right side, four additional wounds in which they didn't appear on the outside of the skin.
 
 [00:06:10] Linda Moulton Howe (recording):  
-And there was no bruising on
+Okay, and there was no bruising on the outside.
 
 [00:06:12] Carlos Soto (recording):  
-The outside. No bruising on the outside or anything. Some parts of the liver were missing on that, on that hen.
+No bruising on the outside or anything. Some parts of the liver were missing on that, on that hen.
 
 [00:06:22] Linda Moulton Howe:  
 So in that animal and in others, Doctor Soto has found tissue actually extracted from inside the bodies of birds or of a goat without any excisions on the outside, as well as these puzzling four holes on the inside without four puncture holes on the outside. And I saw photographs of exactly that phenomena at the University of Puerto Rico Medical Center.
@@ -106,10 +106,10 @@ Well, there certainly have over every once in a while there have been these stor
 Whew! Well, whatever it is, I hope it doesn't come here. Thank you very much, Linda. A wonderful report as usual, puzzling as usual, but wonderful. And give everybody a way to contact you, get your materials, whatever you would like to do.
 
 [00:14:44] Linda Moulton Howe:  
-Yeah, thanks. From everything, from whether it's unusual animal deaths or marks that could be in the crop circle area to the human abduction syndrome to all of the of the unusual phenomena in this planet, I love hearing your reports and your comments and your questions. My new mailing address is Post Office Box 300, Jamison, J A M I S O N, Pennsylvania, zip code 18929-0300. My toll free 800 number for information about my books and my documentaries and to leave a brief message is 1800 707 9993. Again, that's seven zero seven nine nine nine three, and for anyone who might want to fax, it's area code two one five four nine one nine eight four two.
+Yeah, thanks. From everything, from whether it's unusual animal deaths or marks that could be in the crop circle area to the human abduction syndrome to all of the unusual phenomena in this planet, I love hearing your reports and your comments and your questions. My new mailing address is Post Office Box 300, Jamison, J A M I S O N, Pennsylvania, zip code 18929-0300. My toll-free 800 number for information about my books and my documentaries and to leave a brief message is 1-800-707-9993. Again, that's 707-9993, and for anyone who might want to fax, it's area code 215-491-9842.
 
 [00:15:59] Art Bell:  
-Wonderful. we shall be looking forward to your report next week. And I want to know what that thing is.
+Wonderful. We shall be looking forward to your report next week. And I want to know what that thing is.
 
 [00:16:05] Linda Moulton Howe:  
 All right, I keep trying.
@@ -121,7 +121,7 @@ All right, Linda. Thank you.
 Thank you,
 
 [00:16:09] Art Bell:  
-Larry. Right, big bat, three foot bat. We have little bats out here, and they fly around sometimes at sunset. And I go out and have fun throwing rocks at them, which never hit them because they always sense it and dart away. But they're fun to throw rocks at. Maybe I should reconsider if one of their larger family members makes it up this far. One night, someone sitting in front of the television is in the easy chair. The next morning, he or she, nothing but a pile of ash and a sweet smell, a shrunken head, perhaps an intact leg with a foot still in the shoe. I've got that photograph here. The chair has a burnt hole in it. Maybe the phone on a nearby table slightly melted, but no evidence of an ordinary fire. It takes an incredible amount of heat to shrink a skull, thousands of degrees, literally. Yet the living room around it remains untouched. The above description reads kind of like plot for the Twilight Zone, but in fact it is true. It is happening to unsuspecting people all over the world. In Ablaze: The Mysterious Fires of Spontaneous Human Combustion. Larry Arnold, America's foremost expert-that's right-on spontaneous human combustion or SHC-investigates hundreds of cases, both famous and obscure. Twenty years of research has gone into this book. Interviews with survivors, yes, some firemen, coroners, morticians, as well as chemists, physicists, and biologists. Arnold explores the effects on the fragile human body of television radiation, alcohol, and smoking, inactivity and anger, all of which can, under the right circumstances, cause people to burn to ashes in 30 minutes or less. That is what's coming up.
+Larry. Right, big bat, three-foot bat. We have little bats out here, and they fly around sometimes at sunset. And I go out and have fun throwing rocks at them, which never hit them because they always sense it and dart away. But they're fun to throw rocks at. Maybe I should reconsider if one of their larger family members makes it up this far. One night, someone sitting in front of the television is in the easy chair. The next morning, he or she, nothing but a pile of ash and a sweet smell, a shrunken head, perhaps an intact leg with a foot still in the shoe. I've got that photograph here. The chair has a burnt hole in it. Maybe the phone on a nearby table slightly melted, but no evidence of an ordinary fire. It takes an incredible amount of heat to shrink a skull, thousands of degrees, literally. Yet the living room around it remains untouched. The above description reads kind of like plot for the Twilight Zone, but in fact it is true. It is happening to unsuspecting people all over the world. In Ablaze: The Mysterious Fires of Spontaneous Human Combustion. Larry Arnold, America's foremost expert-that's right-on spontaneous human combustion or SHC-investigates hundreds of cases, both famous and obscure. Twenty years of research has gone into this book. Interviews with survivors, yes, some firemen, coroners, morticians, as well as chemists, physicists, and biologists. Arnold explores the effects on the fragile human body of television radiation, alcohol, and smoking, inactivity and anger, all of which can, under the right circumstances, cause people to burn to ashes in 30 minutes or less. That is what's coming up.
 
 Coming next, Larry Arnold, author of Ablaze: The Mysterious Fires of Spontaneous Human Combustion. I know I think I've been close. All right, we will break here and be back with Larry. Stay right where you are. This is Dreamland.
 
@@ -162,13 +162,13 @@ Yeah. Well, you know, one almost might dismiss it that way, except for one littl
 Hey, there you go. You've you've got the bottom line. I like the way you think.
 
 [00:22:02] Art Bell:  
-Well, I have eyes, and I have this photograph in front of me, and it is only one of many. You include the the black and white photograph of a doctor who apparently burned up. It's in a bathroom, and it's pretty gory. But all that's left is a leg and a shoe, and the very small area in the bathroom where the fire occurred seems impossible.
+Well, I have eyes, and I have this photograph in front of me, and it is only one of many. You include the black and white photograph of a doctor who apparently burned up. It's in a bathroom, and it's pretty gory. But all that's left is a leg and a shoe, and the very small area in the bathroom where the fire occurred seems impossible.
 
 [00:22:28] Larry Arnold:  
 It does seem impossible, and what you've described is what we would call a classic scene of spontaneous human combustion. It is horrible, it is eerie, but it's also downright fascinating. And for something that sounds like the Twilight Zone, it is definitely that. But it's also X Files and Gothic Horror and Stephen King all wrapped up into one real-life flaming phenomenon.
 
 [00:22:51] Art Bell:  
-All right, I I got a piece of email from somebody prior to the show. We have a large email network, and this person says I've heard two possible explanations for spontaneous human combustion. One is that the normal chemical processes in the body are assisted by a catalyst that somehow goes wild, I guess. The other is that the body, the clothes rather, on the body acts kind of like a candle. This one has been shown to be possible in a lab setting using a cadaver. And people go on and on here. I've got a lot of comments on it. Your best guess, what is it that causes this?
+All right, I got a piece of email from somebody prior to the show. We have a large email network, and this person says, "I've heard two possible explanations for spontaneous human combustion. One is that the normal chemical processes in the body are assisted by a catalyst that somehow goes wild, I guess. The other is that the body, the clothes rather, on the body acts kind of like a candle. This one has been shown to be possible in a lab setting using a cadaver." And people go on and on here. I've got a lot of comments on it. Your best guess, what is it that causes this?
 
 [00:23:33] Larry Arnold:  
 Well, you're leaping right to the bottom line. What could cause spontaneous human combustion?
@@ -180,28 +180,28 @@ I guess I am.
 It is clearly an aberrant electrical discharge within the body, or induced in the body from an external source that is not readily apparent. And beyond that, we can get into more specifics later. As far as your email that says a that this is a possibly a chemical process that goes haywire. Yes, we would support that. And in our book Ablaze, we offer a number of theories that become more specific as how the biochemical and bioelectrical processes in the human cauldron-that is, our bodies-could have generated tremendous thermogenesis very quickly. To the other premise that this is explained away as the human candlewick, and now we'll go into debunk that. At least we think that we can quite, quite vigorously.
 
 [00:24:17] Art Bell:  
-I think they've also said, haven't they, Larry, that it's smokers, you know, laying in bed or the wrong place. But gee, I'm a smoker, and I'll tell you, Larry, much as I hate the fact, I've dropped a few cherries in my lap a couple times, even asleep, and both times it got my immediate screeching attention. And
+I think they've also said, haven't they, Larry, that it's smokers, you know, laying in bed or the wrong place. But gee, I'm a smoker, and I'll tell you, Larry, much as I hate the fact, I've dropped a few cherries in my lap a couple times, even asleep, and both times it got my immediate screeching attention.
 
 [00:24:42] Larry Arnold:  
-You're obviously still here to talk about
+And you're obviously still here to talk about it.
 
 [00:24:43] Art Bell:  
-It. Yeah, I didn't catch on fire. I got burned, and I got very angry, and so I refused to believe that it's smokers. I
+Yeah, I didn't catch on fire. I got burned, and I got very angry, and so I refused to believe that it's smokers.
 
 [00:24:54] Larry Arnold:  
-Mean, and those burns probably hurt too, didn't they?
+I mean, and those burns probably hurt too, didn't they?
 
 [00:24:56] Art Bell:  
 Oh, that's what I say. It got my screeching attention. I was jumping up and down.
 
 [00:25:01] Larry Arnold:  
-People people do die in smoking accidents. Sometimes they're not always still awake. They may have had a heart attack or a stroke, or for some other reason they're insensitive to their immediate predicament and they will burn up. But they do not burn up in the conditions that define the classic scene of spontaneous human combustion. They do not burn up and leave behind a scene that you just described in opening the segment that which happened to Doctor Bentley here in Pennsylvania back in nineteen sixty six. In those cases of smoking accidents, the body is still left sufficiently intact that it can be picked up, transported to a morgue, and autopsied. And then there's a cadaver left to be buried. In classic spontaneous human combustion, that is not the case. The body will be reduced almost completely to a pile of dehydrated dust, leaving behind behind a few extremities, perhaps the lower leg, the the forearm, for example, to prove to the observers at the scene that this pile of ash had once belonged to a human being.
+People people do die in smoking accidents. Sometimes they're not always still awake. They may have had a heart attack or a stroke, or for some other reason they're insensitive to their immediate predicament and they will burn up. But they do not burn up in the conditions that define the classic scene of spontaneous human combustion. They do not burn up and leave behind a scene that you just described in opening the segment that which happened to Doctor Bentley here in Pennsylvania back in nineteen sixty six. In those cases of smoking accidents, the body is still left sufficiently intact that it can be picked up, transported to a morgue, and autopsied. And then there's a cadaver left to be buried. In classic spontaneous human combustion, that is not the case. The body will be reduced almost completely to a pile of dehydrated dust, leaving behind behind a few extremities, perhaps the lower leg, the forearm, for example, to prove to the observers at the scene that this pile of ash had once belonged to a human being.
 
 [00:25:57] Art Bell:  
 Can you kind of give us the chronology or what happened to this doctor whose photograph I've got?
 
 [00:26:04] Larry Arnold:  
-We'd love to do that. That sets up a really complete understanding of this amazing phenomenon that we're going to be discussing for for a bit with you folks. In 1966, Dr. John Irving Bentley was a 92 year old retired physician living in Coudersport here in North Central Pennsylvania. Now, Doctor Bentley was beloved by the entire community. He apparently had no enemies in the world. The evening of December 4, about nine o'clock, he was left by some friends in his home alone for the rest of the evening, apparently in good spirits and in good health.
+We'd love to do that. That sets up a really complete understanding of this amazing phenomenon that we're going to be discussing for a bit with you folks. In 1966, Dr. John Irving Bentley was a 92 year old retired physician living in Coudersport here in North Central Pennsylvania. Now, Doctor Bentley was beloved by the entire community. He apparently had no enemies in the world. The evening of December 4, about nine o'clock, he was left by some friends in his home alone for the rest of the evening, apparently in good spirits and in good health.
 
 The following morning, about 9 a.m., a local meter reader named Don Gosnell entered Doctor Bentley's home to go down to the basement to read the gas meter, as was normal practice. When Mr. Gosnell was down in the basement, after he read the gas meter, he noticed in one corner of the earthen floor was a small pile of ash about five inches in height and 14 inches in diameter. Now, Mr. Gosnell, besides being a meter reader, was also a volunteer fireman. So that pile of ash obviously got his curiosity up, and he walked over and kicked it with his boot. There was no embers in that pile of ash. It was clearly cold. He noticed overhead, directly above this pile of ash, was a two by three foot hole in the basement ceiling. Well, he thought to himself. He told us later that there must have been a small fire in Dr. Bentley's home that night, but it had to be small because there was no fire alarm called in, and secondly, the fire had to be sufficiently small that it self extinguished. Well, his curiosity was still intact, and he went back upstairs.
 
@@ -219,10 +219,10 @@ That is quintessential spontaneous human combustion, in our view, and it certain
 All right, look, the human body and I-I can't pull the figure, but we're more liquid, blood, whatever, water, than we are anything else, aren't we?
 
 [00:29:27] Larry Arnold:  
-That's true. The human body is about seventy to eighty percent water, depending on specific compositional weight of any individual.
+That's true. The human body is about 70 to 80% water, depending on specific compositional weight of any individual.
 
 [00:29:33] Art Bell:  
-I know my wife periodically claims greater content. but you know, no matter what, whether it's seventy or eighty percent, it seems to me that couldn't burn.
+I know my wife periodically claims greater content. But you know, no matter what, whether it's 70 or 80%, it seems to me that couldn't burn.
 
 [00:29:46] Larry Arnold:  
 Well, that's one of the amazing paradoxes and quandaries of this phenomenon, and that's what common sense would tell you and would tell firemen initially. The human body is mostly water, and the reason that fire professionals like water so much is because it quells temperature; it lowers temperature, it puts out fire.
@@ -234,7 +234,7 @@ Right.
 So when you have a substance that is composed of mostly water, then how in the world could it burn? With that amount of water present, surely that water would preclude ignition and combustion rather than than engender it. However, in Ablaze, we do explore some biochemical and biophysical means. And indeed, look at the quantum physics of water and processes in the body that could explain how, even with that amount of water present, that the human body could still self combust and burn itself from within.
 
 [00:30:33] Art Bell:  
-All right. I know that, Larry, when some people get older and they lose a mate, or they lose their reason or will to live, they die. Now, what about the psychosomatic aspects of this? In other words, could it be that the individuals are either tired of living, simply want to die, and you know the brain is is an amazing thing. We use about ten percent of it. So as I say in a promo, I don't know what makes us think we know it all. Could there be something in the brain that actually triggers a chemical process because somebody wants to go?
+All right. I know that, Larry, when some people get older and they lose a mate, or they lose their reason or will to live, they die. Now, what about the psychosomatic aspects of this? In other words, could it be that the individuals are either tired of living, simply want to die, and you know the brain is an amazing thing. We use about 10% of it. So as I say in a promo, I don't know what makes us think we know it all. Could there be something in the brain that actually triggers a chemical process because somebody wants to go?
 
 [00:31:16] Larry Arnold:  
 That is a very precocious question, and we think that there is indeed a connection. We have found in the few cases where we've been able to quantify some psychological profile information about these victims that, indeed, in many cases, though not all cases, the individual is morose, is very depressed and having suicidal tendencies. Quite often, as a widow or widower, which would tie in with the point that you just raised.
@@ -249,13 +249,13 @@ And we think that all those conditions come together in a state of consciousness
 Huh. In what percentage of the cases? I guess you know it must take a lot of careful investigation. In other words, you hear something like this, then you've got to begin looking not just at the scene, but at that person's life and recent influences, and you've literally got to go in almost as a forensic detective.
 
 [00:32:17] Larry Arnold:  
-Yes, we do. But the kinds of information that we've been looking for in an attempt to resolve the mysteries of spontaneous human combustion requires a degree of investigation and an approach to investigation that goes far beyond what normal fire science is accustomed to doing. Firemen, when they mop up a fire scene, will be looking for mostly evidence of
+Yes, we do. But the kinds of information that we've been looking for in an attempt to resolve the mysteries of spontaneous human combustion requires a degree of investigation and an approach to investigation that goes far beyond what normal fire science is accustomed to doing. Firemen, when they mop up a fire scene, will be looking for mostly evidence of an accelerant.
 
 [00:32:37] Art Bell:  
-An accelerant. Sure. And
+Sure.
 
 [00:32:38] Larry Arnold:  
-If they don't find an accelerant, something that would fuel the flames, you know, they write it off as basically, you know, electrical fire or careless mishap. If they find evidence of accelerant, then the next question that comes up to is either it's foul play or it was, you know, intentionally will suicide by dousing the victim with, you know, gasoline or kerosene or some other flame inducing material. We have to go even far beyond that because, first, spontaneous human combustion, in its classic sense, burns the body more completely than can be done even if accelerants are used. And in these cases, when research is done by the fire officials initially, they do not find an accelerant to begin with.
+And if they don't find an accelerant, something that would fuel the flames, you know, they write it off as basically, you know, electrical fire or careless mishap. If they find evidence of accelerant, then the next question that comes up to is either it's foul play or it was, you know, intentionally will suicide by dousing the victim with, you know, gasoline or kerosene or some other flame inducing material. We have to go even far beyond that because, first, spontaneous human combustion, in its classic sense, burns the body more completely than can be done even if accelerants are used. And in these cases, when research is done by the fire officials initially, they do not find an accelerant to begin with.
 
 [00:33:15] Art Bell:  
 Well, that's what I was going to ask. In other words, in the case, for example, of the doctor in this photograph, there's part of the leg left.
@@ -273,7 +273,7 @@ Precisely.
 Anything found?
 
 [00:33:40] Larry Arnold:  
-Nothing was found in the case of Doctor Bentley and many other cases that are very much like his in the nature of the fire damage and the surrounding lack of fire damage to the immediate environment. Again, no accelerants are found, and in fact, in some cases where autopsies have been conducted on the few remnants left of these victims, there's no liquid moisture content found in in the limbs at all. Not even any blood samples. It's like the the water, the water content of the body has been completely dehydrated.
+Nothing was found in the case of Doctor Bentley and many other cases that are very much like his in the nature of the fire damage and the surrounding lack of fire damage to the immediate environment. Again, no accelerants are found, and in fact, in some cases where autopsies have been conducted on the few remnants left of these victims, there's no liquid moisture content found in the limbs at all. Not even any blood samples. It's like the water, the water content of the body has been completely dehydrated.
 
 [00:34:09] Art Bell:  
 Oh my! Now that is interesting.
@@ -291,31 +291,31 @@ No blood.
 Blood? No moisture in the tissue.
 
 [00:34:32] Larry Arnold:  
-That's what we are told by the the forensic people who have conducted those investigations.
+That's what we are told by the forensic people who have conducted those investigations.
 
 [00:34:40] Larry Arnold:  
 You sound speechless.
 
 [00:34:41] Art Bell:  
-I well, I am a little bit. I I just, you know, I can see in this photograph, gross as it is, that there is enough of the leg left that there should have been. In other words, it it looks like what's left of a human being, clearly, and even and and though it didn't burn, and though it may have been warmed by the fire itself, there certainly should have been traces of bodily fluids left in in the leg. So what could do that? What in the world could do that? And well, let me try this. How many cases that you believe to be spontaneous human combustion, do you believe have occurred that have been documented by yourself or others?
+I well, I am a little bit. I just, you know, I can see in this photograph, gross as it is, that there is enough of the leg left that there should have been. In other words, it it looks like what's left of a human being, clearly, and even and though it didn't burn, and though it may have been warmed by the fire itself, there certainly should have been traces of bodily fluids left in the leg. So what could do that? What in the world could do that? And well, let me try this. How many cases that you believe to be spontaneous human combustion, do you believe have occurred that have been documented by yourself or others?
 
 [00:35:23] Larry Arnold:  
 In Ablaze, we list more than 300 cases that fit the definition of spontaneous human combustion. Now, some of those may have normal, conventional explanations. In many cases, these are old events from you know 150, 200, 300 years ago. So at that time, you know, insufficient evaluation and documentation of the fire scene was done. However, in the cases from the latter part of this century, where in some instances a very detailed, thorough investigation was done at the fire scene, we come up with amazing evidence that simply falls outside the parameters and understanding of mainstream fire science and science in general. And that's where we get into the mysteries of spontaneous human combustion. This is a long hidden medical malady that we believe has confronted mankind for several thousands of years.
 
 [00:36:08] Art Bell:  
-Well, how does science, how do medical doctors and coroners and people like that treat it? In in some of the more obvious cases of real spontaneous human combustion, what do they generally list the cause of? Do they ever list the cause of death that way?
+Well, how does science, how do medical doctors and coroners and people like that treat it? In some of the more obvious cases of real spontaneous human combustion, what do they generally list the cause of? Do they ever list the cause of death that way?
 
 [00:36:25] Larry Arnold:  
 In general, they treat it with disbelief.
 
 [00:36:28] Larry Arnold:  
-Huh. Officially, they will write these deaths off, as in the case of Doctor Bentley, his death. Keep in mind the fire scene that we just described to you and your listeners, and and the photograph that you're showing on your new technology.
+Huh. Officially, they will write these deaths off, as in the case of Doctor Bentley, his death. Keep in mind the fire scene that we just described to you and your listeners, and the photograph that you're showing on your new technology.
 
-[00:36:39] Unknown Speaker 1:  
+[00:36:39] Art Bell:  
 Huh.
 
 [00:36:40] Larry Arnold:  
-His death was described as that as of a suffocation. Officially, that is how Doctor Bentley died.
+His death was described as that of asphyxiation. Officially, that is how Doctor Bentley died.
 
 [00:36:45] Art Bell:  
 Well, I suppose so, as he burned up.
@@ -327,13 +327,13 @@ As he burned up, at some point, yes, he suffocated. But when you read in a coron
 Of course not.
 
 [00:37:03] Larry Arnold:  
-So it's a big difference only to attribute carbon monoxide asphyxiation in a case like that. As we talked to the deputy coroner in that case, he told us that if he were truly rewriting the autopsy report, he would say that there was ninety-nine percent destruction of the human body. Now that goes far beyond asphyxiation.
+So it's a big difference only to attribute carbon monoxide asphyxiation in a case like that. As we talked to the deputy coroner in that case, he told us that if he were truly rewriting the autopsy report, he would say that there was 99% destruction of the human body. Now that goes far beyond asphyxiation.
 
 [00:37:21] Art Bell:  
 It sure does.
 
 [00:37:23] Larry Arnold:  
-In other instances, these accounts are written off as smoking mishap, or as we talked about earlier, you know, a carelessly dropped cigarette. Although once again, that's not only disingenuous, it's actually dishonest to claim that. We've talked to medical examiners who have considered spontaneous human combustion because what they encountered first defied everything that they've been trained medically to experience at a fire scene, and yet they've told us that to invoke spontaneous human combustion is so bizarre and strains credulity to such an extent that they're terrified to to to put that down officially as cause of death.
+In other instances, these accounts are written off as smoking mishap, or as we talked about earlier, you know, a carelessly dropped cigarette. Although once again, that's not only disingenuous, it's actually dishonest to claim that. We've talked to medical examiners who have considered spontaneous human combustion because what they encountered first defied everything that they've been trained medically to experience at a fire scene, and yet they've told us that to invoke spontaneous human combustion is so bizarre and strains credulity to such an extent that they're terrified to put that down officially as cause of death.
 
 [00:37:57] Art Bell:  
 All right, Larry, hold it right there. We'll be right back to you. This is Dreamland.
@@ -389,7 +389,7 @@ What about the good doctor? He was just an older fellow. You said he was how old
 Doctor Bentley? At one time, did drink alcohol. We were told, but about fifteen years before his death, he had completely given up that habit. He did smoke a pipe, and initially, the people at the scene said, " Well, he must have dropped a dropped his pipe on his lap." This is this is the explanation that is tendered to get away from our conclusion that Doctor Bentley died of spontaneous human combustion. The disbelievers, the skeptics, the debunkers of SHC say, " Well, Doctor Bentley haphazardly dropped a pipe on his lap." However, as we pointed out earlier, dropping a cigarette or, in this case, a pipe in one's garment is not going to engender a temperature of 3,000 degrees Fahrenheit for 12 hours, which is what is necessary to ash and bone inside a crematorium. and crematorium conditions were clearly not present in Doctor Bentley's bathroom.
 
 [00:45:49] Art Bell:  
-Well, the the whole house, you know, at temperatures that hot, the whole house should have burned down.
+Well, the whole house, you know, at temperatures that hot, the whole house should have burned down.
 
 [00:45:56] Larry Arnold:  
 Absolutely right. I'm so glad you made that point. When a whole house fire burns the structure to the ground, temperatures rarely go above 1,700 degrees Fahrenheit. That's about as hot as a structure fire gets. In a structure fire, if someone is entrapped in that blaze,
@@ -413,7 +413,7 @@ No, I'm looking at the photograph. He's just flat gone.
 Flat gone. Disappeared. Poof. Pile of ash. Secondly, in Dr. Bentley's case, while we said he was a pipe smoker, his pipe was found in its holder on a stand next to the chair where Dr. Bentley spent most of his days and nights. Now Dr. Bentley had indeed got the pipe into his lap and woken himself to find his garments ablaze, as you described, happened to yourself. The last thing we think that Dr. Bentley would have done, being a knowledgeable physician, would have been to reach into his burning lap, pick up the pipe, put it over on a stand, then try to get up out of the chair, and with the aid of his aluminum walker, hobbled the five minutes that it would take to get him into the bathroom to find a pitcher of water to douse the flame.
 
 [00:47:23] Art Bell:  
-Well, to correct, correct you a little bit, Arnold. I I've never been ablaze.
+Well, to correct you a little bit, Arnold. I've never been ablaze.
 
 [00:47:27] Larry Arnold:  
 Okay.
@@ -422,7 +422,7 @@ Okay.
 I have, as most smokers will attest, occasionally dropped a cherry in my lap. You know what I mean? The end of the cigarette dropped in my lap or on my pants. I've ruined more than one good pair of pants that way. But I guarantee you, the very second the cherry makes its way through my pants leg and that popping and jumping up and down. Moreover, I would expect that if that if I was completely dead to the world, had a heart attack, that cherry would burn down through my leg, through my outer flesh, perhaps, and then the moist tissue beneath, and go out. And
 
 [00:48:04] Larry Arnold:  
-We we wholly agree with that. That that that would be our conclusion. That's a very rare thing to happen. So then, how do we come up with cases like Barker family in 1966, Mrs. Maggie Rooney back in 1885, Illinois?
+We wholly agree with that. That would be our conclusion. That's a very rare thing to happen. So then, how do we come up with cases like Barker family in 1966, Mrs. Maggie Rooney back in 1885, Illinois?
 
 [00:48:17] Art Bell:  
 What what can you tell us about that one?
@@ -448,10 +448,10 @@ Evidence of an accelerant?
 No evidence of an accelerant whatsoever. That indeed was looked for, and none was found. Dr. Clendenin, now this is a professional medical physician back in 1885, pronounced cause of death. It appears to be almost combustion. He is not the only physician trained medically to say that people can, on rare occasions, die by this very aberrant, infrequent, and quite mystifying process called almost combustion.
 
 [00:50:59] Art Bell:  
-All right. Well, a lot of this is by necessity going to be a little gross, but I've got to ask about this. I know a number of very obese people. Thankfully, I'm not one of them. But you know, anybody who's ever seen a fat fire on the stove knows that fat can burn like crazy and it's almost unstoppable. You you you you can't throw water on it. You've got to smother it. And so there have been a lot of people over the years when this subject has come up, who've said, " Well, it's human fat." How much evidence is there that it might be that?
+All right. Well, a lot of this is by necessity going to be a little gross, but I've got to ask about this. I know a number of very obese people. Thankfully, I'm not one of them. But you know, anybody who's ever seen a fat fire on the stove knows that fat can burn like crazy and it's almost unstoppable. You can't throw water on it. You've got to smother it. And so there have been a lot of people over the years when this subject has come up, who've said, "Well, it's human fat." How much evidence is there that it might be that?
 
 [00:51:40] Larry Arnold:  
-Well, the evidence that that has been said is copious. Sure. The evidence that what has been said can indeed explain these cases, we think, requires or is dearth of support. Now we're always open to learning things that we don't know about. So maybe one of your listeners can set us straight here. But in 20 years of talking to forensics experts, firemen, medical professionals, and laboratory technicians, we have yet to find anyone who can give us one working example of the so-called human candlewick theory actually proving true. Experiments have been been conducted. We've done them ourselves, trying to take a piece of well-marbled fatty tissue, whether it's dry or whether it's been soaked for months in alcohol, putting a match to it, and coming back a few minutes later or a few hours later, and finding that well-marbled fatty tissue reduced to a pile of dehydrated dust. We have not been able to do that. People who grill meats on barbecue grills have never told us of walking away from the grill and coming back to find their T-bone steak, T-bone and all, reduced to a pile of pile of dry dust on the grill. In fact, crematorium operators have told us that the most difficult cadaver to cremate and to retort is an overweight fatty body, which defies the proponents who argue that the overweight fat well, overweight individual is going to burn up, burn up,
+Well, the evidence that that has been said is copious. Sure. The evidence that what has been said can indeed explain these cases, we think, requires or is dearth of support. Now we're always open to learning things that we don't know about. So maybe one of your listeners can set us straight here. But in 20 years of talking to forensics experts, firemen, medical professionals, and laboratory technicians, we have yet to find anyone who can give us one working example of the so-called human candlewick theory actually proving true. Experiments have been been conducted. We've done them ourselves, trying to take a piece of well-marbled fatty tissue, whether it's dry or whether it's been soaked for months in alcohol, putting a match to it, and coming back a few minutes later or a few hours later, and finding that well-marbled fatty tissue reduced to a pile of dehydrated dust. We have not been able to do that. People who grill meats on barbecue grills have never told us of walking away from the grill and coming back to find their T-bone steak, T-bone and all, reduced to a pile of dry dust on the grill. In fact, crematorium operators have told us that the most difficult cadaver to cremate and to retort is an overweight fatty body, which defies the proponents who argue that the overweight fat well, overweight individual is going to burn up, burn up,
 
 [00:53:06] Art Bell:  
 And
@@ -472,10 +472,10 @@ Huh.
 And what we suspect happens, and indeed in some cases confirmed by eyewitnesses, the energy that begins at that point in the body radiates outward like a human fireball. Whatever is beyond the radius of that fireball escapes significant damage. So the radius of that fireball, beginning in the lower abdomen, is perhaps one and a half feet. Now what is beyond that radius, say the lower legs or the forearms, which are outstretched from the center of the body, would escape damage, and that is indeed what we find in many of these cases.
 
 [00:54:27] Art Bell:  
-All right then, my brain says to me, what about what this person has digested? In other words, everybody remembers from high school with the chemistry sets that well, occasionally when you would put the wrong things together, your little test tube would begin to smoke and get hot as a firecracker. Now, is it possible that it's a combination of things ingested by a person? Diet
+All right then, my brain says to me, what about what this person has digested? In other words, everybody remembers from high school with the chemistry sets that well, occasionally when you would put the wrong things together, your little test tube would begin to smoke and get hot as a firecracker. Now, is it possible that it's a combination of things ingested by a person?
 
 [00:54:58] Larry Arnold:  
-Might indeed play a factor. This is again something that fire professionals are not trained to gather evidence about at a fire scene. We've attempted to obtain that information, as you might imagine, is very difficult to come by. We have to, you know, speak to the next of kin and talk to them in this kind of a situation. It's always a very delicate topic at best.
+Diet might indeed play a factor. This is again something that fire professionals are not trained to gather evidence about at a fire scene. We've attempted to obtain that information, as you might imagine, is very difficult to come by. We have to, you know, speak to the next of kin and talk to them in this kind of a situation. It's always a very delicate topic at best.
 
 [00:55:16] Art Bell:  
 Of course.
@@ -496,16 +496,16 @@ Do you think there could have been some sort of? That's a long diet of two thing
 It may well have been, but we'd have to work with some organic chemist who would know more about you know the actual mechanisms that would such a diet would engender in the body.
 
 [00:56:15] Art Bell:  
-Is
+Is there?
 
 [00:56:15] Larry Arnold:  
-There? That's why we're not willing to rule out much of anything.
+That's why we're not willing to rule out much of anything.
 
 [00:56:18] Art Bell:  
 Huh. Is there any way? This is probably a silly question because you don't know what causes it, so how are you going to know what prevents it? But I've got to ask: Is there a way to prevent going up in flames?
 
 [00:56:32] Larry Arnold:  
-Well, when we hear people talking about having explosive temper, I'm sorry, explosive tempers. Thank you. Having red hot anger and having fiery red rages lashing out at themselves or at others, we've alluded to earlier. People seem to be depressed or morose in many of these classic cases. We think all those factors again set up a state of consciousness whereby the body becomes more inflammably prone. So to avoid those conditions, we would suggest that that one has a a well balanced cool temper, good emotional outlook on life, maintain a good healthy diet, and beyond that at this point in our research we really can't offer any real security.
+Well, when we hear people talking about having explosive temper, I'm sorry, explosive tempers. Thank you. Having red hot anger and having fiery red rages lashing out at themselves or at others, we've alluded to earlier. People seem to be depressed or morose in many of these classic cases. We think all those factors again set up a state of consciousness whereby the body becomes more inflammably prone. So to avoid those conditions, we would suggest that that one has a well balanced cool temper, good emotional outlook on life, maintain a good healthy diet, and beyond that at this point in our research we really can't offer any real security.
 
 [00:57:11] Art Bell:  
 Well, all right, that to me means there's lots of people ready to go up if it has something to do with temper. Larry, hold on, we'll be right back to you, and we'll begin to take telephone calls. Spontaneous human combustion. Right here, Larry Arnold is my guest. His book about 500 pages long will tell you how to get it. Stay right there.
@@ -563,7 +563,7 @@ Hickory incense.
 That was how he described it.
 
 [01:06:10] Art Bell:  
-So that would that would lead that would give credence to the theory that there is a chemical change in the human body before it combusts.
+So that would lead that would give credence to the theory that there is a chemical change in the human body before it combusts.
 
 [01:06:21] Larry Arnold:  
 Most likely, yes, indeed.
@@ -590,19 +590,19 @@ We've heard, I believe, about what Bill is referring to. That was a report that 
 All right, your book is very impressive, Larry. It's almost 500 pages long. It's well documented. It's got a lot of photographs in it to prove what you're saying.
 
 [01:11:22] Larry Arnold:  
-Local bookstore and either purchase it off the shelf or insist that it be ordered in. This is indeed one of the hottest books of 1996. Or, as a favor to your millions of listeners, we'll be glad to send the book out directly to them from our offices here in Harrisburg, Pennsylvania.
+There are two ways. They can go to the local bookstore and either purchase it off the shelf or insist that it be ordered in. This is indeed one of the hottest books of 1996. Or, as a favor to your millions of listeners, we'll be glad to send the book out directly to them from our offices here in Harrisburg, Pennsylvania.
 
 [01:11:37] Art Bell:  
 Oh, really?
 
 [01:11:38] Larry Arnold:  
-The price of the book at either location is twenty-four ninety-five. It is hardcover, handline art, photographs, as you said. It's in excess of five hundred pages, actually, when you count the front matter.
+The price of the book at either location is $24.95. It is hardcover, handline art, photographs, as you said. It's in excess of 500 pages, actually, when you count the front matter.
 
 [01:11:48] Art Bell:  
 All right.
 
 [01:11:50] Larry Arnold:  
-If the listener is in Pennsylvania, you're going to have to add a dollar fifty sales tax. For you, United States listeners, we will pick up the shipping.
+If the listener is in Pennsylvania, you're going to have to add $1.50 sales tax. For you, United States listeners, we will pick up the shipping.
 
 [01:11:58] Art Bell:  
 I'm going to ask you a question.
@@ -614,52 +614,52 @@ Yes,
 Larry. I'm an author too, as well as an artist. I wrote a book, and I know that autographs are really, really valuable commodities. Would you be willing to autograph copies for people? Just sign your name.
 
 [01:12:14] Larry Arnold:  
-Absolutely. You
+Absolutely.
 
 [01:12:15] Art Bell:  
-Would.
+You would?
 
 [01:12:15] Larry Arnold:  
-Absolutely. If
+Absolutely.
 
 [01:12:16] Art Bell:  
-They order from you directly.
+If they order from you directly?
 
 [01:12:17] Larry Arnold:  
-If they order from us directly, and they and they make that request, that'll be personally inscribed to whatever name they want in the front of the book. We would do that. No charge.
+If they order from us directly, and they make that request, that'll be personally inscribed to whatever name they want in the front of the book. We would do that. No charge.
 
 [01:12:25] Art Bell:  
 Oh, really? All right then. Look out, because here it comes. All right. How do they order? What's the number?
 
 [01:12:30] Larry Arnold:  
-The address to order by mail is one zero two five Miller Lane, Harrisburg, PA one seven one one zero dash two eight nine nine. Make a check or money order payable PSI, and the amount again is twenty four ninety five. If you're ordering from Pennsylvania, add another dollar fifty for the sales tax here in PA. For overseas or out of the United States orders, write to that address. We'll send you a mailing form with all the necessary details, and we'll post it out to you immediately after getting the payment. Return mail.
+The address to order by mail is 1025 Miller Lane, Harrisburg, PA 17110-2899. Make a check or money order payable to PSI, and the amount again is $24.95. If you're ordering from Pennsylvania, add another $1.50 for the sales tax here in PA. For overseas or out of the United States orders, write to that address. We'll send you a mailing form with all the necessary details, and we'll post it out to you immediately after getting the payment. Return mail.
 
 [01:13:03] Art Bell:  
-All right. Is there a eight hundred number?
+All right. Is there a 800 number?
 
 [01:13:06] Larry Arnold:  
-Unfortunately, at this point, no. There's not any hundred number. All right. Then
+Unfortunately, at this point, no. There's not an 800 number.
 
 [01:13:09] Art Bell:  
-Give give the address again, if you would please.
+All right. Then give the address again, if you would please.
 
 [01:13:11] Larry Arnold:  
-One zero two five, Miller Lane, Harrisburg, PA.
+1025 Miller Lane, Harrisburg, PA.
 
 [01:13:16] Art Bell:  
 Right.
 
 [01:13:17] Larry Arnold:  
-One seven one one zero dash two eight nine nine. And the phone number for people who would like to call us either to request ordering information or to talk to us about cases that might prove to be valuable leads to our research. That number is seven one seven two three six zero zero eight zero. That is an Eastern Time number, and we'd appreciate calls during normal business hours.
+17110-2899. And the phone number for people who would like to call us either to request ordering information or to talk to us about cases that might prove to be valuable leads to our research. That number is 717-236-0080. That is an Eastern Time number, and we'd appreciate calls during normal business hours.
 
 [01:13:39] Art Bell:  
-Seven one seven two three six zero zero eight zero.
+717-236-0080.
 
 [01:13:43] Larry Arnold:  
 Correct.
 
 [01:13:44] Art Bell:  
-All right. I've got an awful lot of faxes here. About fifteen years ago, my husband was preparing a salad in the kitchen when his back spontaneously got on fire. Everybody panicked, but it went out by itself as quickly as it began. He sure was not burned, was scorched in any way, nor was his skin. There was no fire nearby. Don't know if this qualifies as spontaneous human combustion, but it sure was strange.
+All right. I've got an awful lot of faxes here. "About 15 years ago, my husband was preparing a salad in the kitchen when his back spontaneously caught on fire. Everybody panicked, but it went out by itself as quickly as it began. His shirt was not burned or scorched in any way, nor was his skin. There was no fire nearby. Don't know if this qualifies as spontaneous human combustion, but it sure was strange."
 
 [01:14:13] Larry Arnold:  
 Well, our first response is it certainly does sound strange, and it certainly does sound like many of the cases of spontaneous human combustion that we have already documented historically in our book Ablaze. We would very, very much like to hear from this woman. Specifically, in 1905, over in England, in Lincolnshire area, there is a servant girl who was swooping out the broom. I'm swooping out the broom, using a broom to sweep out the barn. There we go.
@@ -668,10 +668,10 @@ Well, our first response is it certainly does sound strange, and it certainly do
 Right.
 
 [01:14:35] Larry Arnold:  
-The the barn the the homesteader walked in and discovered that his maid servant had her back aflame. Until that point, she was oblivious to her predicament. Only when he started yelling at her that she was afire did she realize that indeed her back, as this lady wrote in to you, her back was aflame. So many of these cases, this is a painless phenomenon. To the person who who responded earlier, who said that this is pretty gruesome stuff, and what a way to go! Well, yes, it is indeed what a way to go. It can be instantaneous or nearly instantaneous, unlike most forms of death, and unlike many forms of death, it also appears in most cases to be painless. Besides all those things, it gets in the history books.
+The barn- the homesteader walked in and discovered that his maidservant had her back aflame. Until that point, she was oblivious to her predicament. Only when he started yelling at her that she was afire did she realize that indeed her back, as this lady wrote in to you, her back was aflame. So many of these cases, this is a painless phenomenon. To the person who responded earlier, who said that this is pretty gruesome stuff, and what a way to go! Well, yes, it is indeed what a way to go. It can be instantaneous or nearly instantaneous, unlike most forms of death, and unlike many forms of death, it also appears in most cases to be painless. Besides all those things, it gets in the history books.
 
 [01:15:15] Art Bell:  
-All right. Well, that leads us into this then, from Brian in Iowa. Please ask Larry Arnold if any of the instances of spontaneous human combustion have been witnessed.
+All right. Well, that leads us into this then, from Brian in Iowa. "Please ask Larry Arnold if any of the instances of spontaneous human combustion have been witnessed."
 
 [01:15:27] Larry Arnold:  
 Yes, Brian, they have. The case that we gave you a little bit ago about Peter Jones and his wife, clearly that was doubly witnessed once and singly witnessed a second time. We devote another chapter in our book specifically to the eyewitness cases. So once again, those who claim that spontaneous human combustion does not occur are going to have to deal with the eyewitness testimony, people who have seen it happen, and others people who who have survived it and reported seeing it happen in their own bodies.
