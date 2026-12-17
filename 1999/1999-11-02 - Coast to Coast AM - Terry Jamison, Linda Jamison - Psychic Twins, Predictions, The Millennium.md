@@ -1909,28 +1909,28 @@ Hi, Doug.
 [02:00:20] Caller 23 (Doug):  
 Yeah, I was wondering if there'd be a disarmament of America.
 
-[02:00:23] Unknown Speaker 54:  
+[02:00:23] Caller 23 (Doug):  
 Anytime.
 
-[02:00:23] Unknown Speaker 55:  
+[02:00:23] Unknown Speaker 54:  
 What's the question?
 
 [02:00:24] Art Bell:  
 He's wondering whether America is going to disarm.
 
-[02:00:32] Unknown Speaker 56:  
+[02:00:32] Unknown Speaker 55:  
 Yes, but not for many many decades. Maybe five decades.
 
 [02:00:39] Art Bell:  
 Five decades.
 
-[02:00:40] Unknown Speaker 56:  
+[02:00:40] Unknown Speaker 55:  
 Six decades exactly.
 
 [02:00:41] Art Bell:  
 So most of us will not see it in our lifetime.
 
-[02:00:44] Unknown Speaker 56:  
+[02:00:44] Unknown Speaker 55:  
 That's right.
 
 [02:00:46] Art Bell:  
@@ -1948,19 +1948,19 @@ First of all, the fault down by St. Louis is called the New Madrid Fault. You mi
 [02:00:59] Art Bell:  
 Some people say New Madrid.
 
-[02:01:00] Unknown Speaker 57:  
+[02:01:00] Unknown Speaker 56:  
 Yeah.
 
 [02:01:01] Caller 24 (Mike):  
 And next, secondly, what I was concerned with is any tips on how to how to get into an astral travel state and to talk to my guides and higher ups.
 
-[02:01:13] Unknown Speaker 58:  
+[02:01:13] Unknown Speaker 57:  
 I'm not an astral travel person, but I know that there are books written on that. And yeah, I don't specifically teach you.
 
 [02:01:21] Caller 24 (Mike):  
 Or any other tips for accessing your guides?
 
-[02:01:26] Unknown Speaker 58:  
+[02:01:26] Unknown Speaker 57:  
 Hello, connecting with guides. Did you say?
 
 [02:01:29] Art Bell:  
@@ -1978,13 +1978,13 @@ Your guides.
 [02:01:36] Art Bell:  
 Yes.
 
-[02:01:36] Unknown Speaker 58:  
+[02:01:36] Unknown Speaker 57:  
 The best way that I know is to just practice going into a very quiet meditative state and and just dialoguing and make get in the habit of asking questions and eventually you'll start sensing answers or hearing them as thoughts. And that's the best way-just practicing.
 
-[02:01:57] Unknown Speaker 59:  
+[02:01:57] Unknown Speaker 58:  
 Ask for clarity on your mission, Mike, and ask for specifics as
 
-[02:02:02] Unknown Speaker 58:  
+[02:02:02] Unknown Speaker 57:  
 To the direction you should be on or be taking in the near future, and specifics as to where you should be placed. And you will receive help. It's inevitable.
 
 [02:02:12] Art Bell:  
@@ -1999,7 +1999,7 @@ Okay.
 [02:02:26] Caller 25 (Jim):  
 I have a question, but I have something about the Miami Circle. Would they have any information about that? But let me say first, Art. I don't know if you know that just about 12, 14 hours ago, the state scientists have authenticated it to be 2,000 years old.
 
-[02:02:42] Unknown Speaker 60:  
+[02:02:42] Unknown Speaker 59:  
 Well,
 
 [02:02:42] Art Bell:  
@@ -2011,13 +2011,13 @@ Right. Well, and then they say that by today it will go beyond that even.
 [02:02:53] Art Bell:  
 Yep, that's right. No, I'm well aware of that. Thank you. And that's a new report out today, but it's sort of a reaffirmation of an old report. Do you gals know what the Miami Circle is?
 
-[02:03:02] Unknown Speaker 61:  
+[02:03:02] Unknown Speaker 60:  
 No, no, I'm sorry.
 
 [02:03:03] Art Bell:  
 It's an ancient artifact that was found on land that was destined to be developed into some modern something or another, and they've stopped construction on it. So it's something that you might take a look at when you get a chance.
 
-[02:03:20] Unknown Speaker 61:  
+[02:03:20] Unknown Speaker 60:  
 Okay.
 
 [02:03:21] Art Bell:  
@@ -2035,40 +2035,40 @@ Okay. I just wanted to say I'd like them to generalize a little more on the upco
 [02:03:45] Art Bell:  
 That, and you'd like to check it twice. All right, the upcoming disasters that you've chronicled.
 
-[02:03:52] Unknown Speaker 62:  
+[02:03:52] Unknown Speaker 61:  
 Okay, just briefly. Talking, are you talking about natural disasters?
 
 [02:03:58] Art Bell:  
 Well, natural and unnatural.
 
-[02:04:00] Unknown Speaker 62:  
+[02:04:00] Unknown Speaker 61:  
 And unnatural. Okay, yeah, we're seeing a lot of natural disasters in terms of earthquakes and hurricanes, blizzards and earthquakes coming up, especially within the next ten to twelve years. A lot of activity like that because of the global warming. We are seeing various terrorist attacks on federal government, excuse me, federal buildings. Yeah, particularly South Carolina or Georgia,
 
 [02:04:30] Art Bell:  
 Really,
 
-[02:04:30] Unknown Speaker 62:  
+[02:04:30] Unknown Speaker 61:  
 By July 2002, and also the New York Trade Center, the World Trade Center, in 2002,
 
 [02:04:38] Art Bell:  
 Really,
 
-[02:04:39] Unknown Speaker 62:  
+[02:04:39] Unknown Speaker 61:  
 With something with a terrorist attack, and yeah, so that we've seen school shootings, December 99 in Washington, Detroit in May 2001, Texas in about six months, where six will die. Yeah. Also Houston, school shootings in Houston, Tennessee, Alabama, in 2002, Alabama, Boston, and Omaha. We're also seeing Nebraska, Nebraska in seven years. Sorry.
 
 [02:05:11] Art Bell:  
 So you're seeing a lot of that, I'm afraid.
 
-[02:05:12] Unknown Speaker 63:  
+[02:05:12] Unknown Speaker 62:  
 Yes,
 
-[02:05:13] Unknown Speaker 62:  
+[02:05:13] Unknown Speaker 61:  
 Yeah, yeah. Tremendous amount of activity with the school shootings, school violence. There's an assassination attempt in 2004 or six, and again 2017 or 18. A very high likelihood of endangerment to the president, but I don't feel it'll be successful.
 
 [02:05:36] Art Bell:  
 Okay. You know, many times after something like this is said, I get a visit from the Secret Service, and I have to always go back and say, "Look, we were dealing with prophecy, somebody who had visions or whatever," and they go and they check it out and they say, "Thank you very much," but inevitably get them get a visit.
 
-[02:05:56] Unknown Speaker 62:  
+[02:05:56] Unknown Speaker 61:  
 So they can get you in trouble.
 
 [02:05:58] Art Bell:  
@@ -2125,7 +2125,7 @@ Okay.
 [02:06:48] Caller 27 (Marty):  
 And also for the twins, what do you foresee happening May third of two thousand when seven planets line up in the sign of of Taurus?
 
-[02:06:58] Unknown Speaker 64:  
+[02:06:58] Unknown Speaker 63:  
 Okay, good question. Around
 
 [02:07:00] Caller 27 (Marty):  
@@ -2143,7 +2143,7 @@ Astrologically. I understand, and that is going to create tumult on this planet.
 [02:07:17] Art Bell:  
 Well, I thought it was May fifth actually. I think it's May fifth of two thousand when all the planets align.
 
-[02:07:24] Unknown Speaker 64:  
+[02:07:24] Unknown Speaker 63:  
 Marty. Oh well.
 
 [02:07:26] Art Bell:  
@@ -2167,94 +2167,94 @@ KOGO, yes.
 [02:07:45] Caller 28:  
 KOGO Radio. I'm really enjoying the program. I just wanted to see how the ladies felt about a couple of issues. I'll just give them all three out.
 
-[02:07:55] Unknown Speaker 65:  
+[02:07:55] Unknown Speaker 64:  
 Just a tiny bit louder, please.
 
 [02:07:57] Caller 28:  
 Yeah. Sure. I can just go ahead. I just wanted to get your opinion on a few things, and one was if you, what your feelings were about the John Bonnet murder.
 
-[02:08:08] Unknown Speaker 66:  
+[02:08:08] Unknown Speaker 65:  
 I was waiting for that question.
 
 [02:08:10] Caller 28:  
 And the next one. Well, hold it. Okay. One at a time.
 
-[02:08:15] Unknown Speaker 66:  
+[02:08:15] Unknown Speaker 65:  
 Yeah, one at a time. Well, we definitely saw the parents being involved. Yes. From the very beginning.
 
 [02:08:23] Caller 28:  
 Wow. Okay. And the next.
 
-[02:08:24] Unknown Speaker 66:  
+[02:08:24] Unknown Speaker 65:  
 We don't feel they'll be convicted, however.
 
 [02:08:27] Caller 28:  
 Yeah, that's kind of what I think too. The next one was, what? What do you think about the Egyptian pyramids and what they actually meant?
 
-[02:08:36] Unknown Speaker 66:  
+[02:08:36] Unknown Speaker 65:  
 Oh wow, that's pretty deep.
 
 [02:08:38] Art Bell:  
 Yes, it is.
 
-[02:08:41] Unknown Speaker 66:  
+[02:08:41] Unknown Speaker 65:  
 They were supposedly built by aliens, I believe, extraterrestrial energy in part. I mean, guided it.
 
 [02:08:50] Art Bell:  
 Oh. Well, that that may be. We know the Egyptians certainly had a hand in building it because.
 
-[02:08:56] Unknown Speaker 66:  
+[02:08:56] Unknown Speaker 65:  
 Oh yes.
 
 [02:08:56] Art Bell:  
 I've been to the graves of those who built it.
 
-[02:08:59] Unknown Speaker 66:  
+[02:08:59] Unknown Speaker 65:  
 Oh yes, Egyptians actually did, but there was ET guidance.
 
 [02:09:02] Art Bell:  
 Well, there was some kind of guidance because they could not have raised those stones. There's no way. Even the Egyptologists, the most conservative of them, say they don't have the slightest idea of how that was done. So you're saying there was intervention?
 
-[02:09:18] Unknown Speaker 66:  
+[02:09:18] Unknown Speaker 65:  
 Oh yes, yes, absolutely, absolutely.
 
 [02:09:20] Art Bell:  
 All right. Listen, ladies, it has been wonderful.
 
-[02:09:23] Unknown Speaker 66:  
+[02:09:23] Unknown Speaker 65:  
 Been a joy.
 
 [02:09:23] Art Bell:  
 I want to give your number out, and it's good until what? Ten o'clock Pacific time.
 
-[02:09:28] Unknown Speaker 66:  
+[02:09:28] Unknown Speaker 65:  
 10 p.m. Oh yeah.
 
 [02:09:29] Art Bell:  
 All right. Is area code three two three five one two five four two four? That's three two three five one two five four two four. Do you ladies have any plans to get on the internet?
 
-[02:09:44] Unknown Speaker 66:  
+[02:09:44] Unknown Speaker 65:  
 We we've been on and off a couple times. We just we're still getting the website to get back on. When we have the web number, we will give it to you. The web
 
 [02:09:54] Art Bell:  
 Address.
 
-[02:09:55] Unknown Speaker 66:  
+[02:09:55] Unknown Speaker 65:  
 Address. Yes. We will give it to you, Art.
 
 [02:09:57] Art Bell:  
 So it is coming back then.
 
-[02:09:58] Unknown Speaker 66:  
+[02:09:58] Unknown Speaker 65:  
 Yes. In about a week.
 
 [02:10:00] Art Bell:  
 All right. Listen, if you suddenly pick up anything that is really going to happen in the very near term, right? I, you've got my number, and I sure would appreciate a call.
 
-[02:10:10] Unknown Speaker 66:  
+[02:10:10] Unknown Speaker 65:  
 Okay, we'll call you.
 
-[02:10:11] Unknown Speaker 67:  
+[02:10:11] Unknown Speaker 66:  
 You'll be the first one.
 
 [02:10:12] Art Bell:  
@@ -2421,7 +2421,7 @@ What do you call cold?
 [02:20:49] Caller 31 (Steve):  
 Well, it's down below sixty degrees.
 
-[02:20:52] Unknown Speaker 68:  
+[02:20:52] Art Bell:  
 Okay.
 
 [02:20:53] Art Bell:  
@@ -2526,7 +2526,7 @@ Mm-hmm.
 [02:24:33] Caller 33 (Joe):  
 Anyways, and it just these things. Cause these groups kind of disguise themselves as just self-help seminar kind of things.
 
-[02:24:38] Unknown Speaker 69:  
+[02:24:38] Unknown Speaker 67:  
 Mm-hmm.
 
 [02:24:39] Caller 33 (Joe):  
@@ -2556,7 +2556,7 @@ I would say it more accurately belongs in Current Affairs.
 [02:25:10] Caller 33 (Joe):  
 Yeah, and you know what? After the next time I checked, about three of the copies were gone.
 
-[02:25:15] Unknown Speaker 69:  
+[02:25:15] Unknown Speaker 67:  
 Huh.
 
 [02:25:15] Caller 33 (Joe):  
@@ -2586,7 +2586,7 @@ Really?
 [02:26:43] Caller 34 (Ben):  
 Yeah. It used to be a lot higher, and also along with that, we you now that that this initiative passed, you can't the state can't raise taxes or increase taxes or come up with new taxes without a popular vote.
 
-[02:27:00] Unknown Speaker 70:  
+[02:27:00] Art Bell:  
 Gotcha.
 
 [02:27:01] Caller 34 (Ben):  
