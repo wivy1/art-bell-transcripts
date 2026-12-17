@@ -2734,7 +2734,7 @@ Yeah, I bet I have it somewhere.
 If you could quickly find it, because that would tell Art a lot about how the straws are blowing in the wind.
 
 [02:44:28] Michael Heiser:  
-Well, I'd like to invite Art to the next one, AOD 2004. I know Art doesn't. You might. You don't do too many things, but you're.
+Well, I'd like to invite Art to the next one, AOD 2004. I know Art doesn't. You might. You don't do too many things, but you're welcome.
 
 [02:44:35] Art Bell:  
 I don't. But you might. You might not want to have me there because I, I really do have certain beliefs that.
@@ -2743,7 +2743,7 @@ I don't. But you might. You might not want to have me there because I, I really 
 Art, we had Richard C. Hoagland there. Let that sink in. You know, and and along those lines, what we wanted to show.
 
 [02:44:53] Richard C. Hoagland:  
-The only ungodly thing, Art, is they made me get up at seven o'clock Sunday morning. As I said, I've never been anywhere on a Sunday morning talking about God for many years.
+The only ungodly thing, Art, is they made me get up at seven o'clock on a Sunday morning. As I said, I've never been anywhere on a Sunday morning talking about God for many years.
 
 [02:45:03] Michael Heiser:  
 Well, we wanted to show. Look, it's not the Christians who have this interest that are shutting the, you know, the the non you know Christians out or the non, you know, evangelicals or whatever label you want. It usually works the other way around. I mean, we don't get invited to a lot of things. I've said before on the air, and I'll say it again because and I'll stand by it. Coast to coast is one of the few shows that even have me on. Hey, it is it is the other side that tends to be closed minded, and I appreciated what Richard said earlier about. There, there is a significant section of Christianity that's used to thinking cosmically, you know, the big picture kind of thing.
@@ -2830,7 +2830,7 @@ Good night.
 Good night, Mr. Bell.
 
 [02:49:21] Michael Heiser:  
-Thank you.
+Thank you, Art.
 
 [02:49:22] Art Bell:  
 Yes, good night. Well, what an intriguing, intriguing night, and a little taste of what I guess they're going to try to do. It's probably the question to be answered, and that is, of course, how the religious world-not just the Christians, but the entire religious world-would handle the news of, and I mean the hard news of an ET presence, and perhaps something even a little further that has to do with our roots and our beginnings and all of that. Indeed, and a very non-trivial question. That's it for this weekend. It has been, as always, a great pleasure, my pleasure. From the High Desert, I'm Art Bell. Here's Crystal to take us out. Good night.
