@@ -888,7 +888,7 @@ So we'll pose it and see how many minority militia members we get. Thank you ver
 Okay. Thanks, Art.
 
 [01:21:21] Art Bell:  
-Take care. I thought I'd have to dig it out here again. Yeah, here it is. This was really the most shocking fax of all. I thought. Art, this is again from Veronica and Valencia. ABC's Prime Time did a piece on the Montana Freemen, with a gentleman who videotaped a recruit meeting who asked his identity be hidden for fear of retribution, the man was terrified. Couldn't believe that the freemen said God authorized killing. They have orders to shoot to kill anyone who gets in their way. The speaker announced a bounty hunt of ten groups of four men with automatics and any shotguns to hunt down the sheriff, the deputy, a judge, and someone else. In the video, the Freemen also talked about Jews and blacks and claimed these groups are fathered by Satan. Art, could you please remind these gentlemen, her word, that Jesus was a Jew and no matter how much their imagination can wander, he was not white. whites are not a chosen group as they claim to be. It was frightening to watch. It was pure evil. They're full of hatred and paranoia. They've created this incident. No matter what happens, they'll claim the government set them up, and they will not take any responsibility for their actions. It's a scary world out there. It seems people are becoming more and more disoriented. Boy, do I agree with that one. Do I ever agree with that one?
+Take care. I thought I'd have to dig it out here again. Yeah, here it is. This was really the most shocking fax of all, I thought. "Art," this is again from Veronica in Valencia. "ABC's Prime Time did a piece on the Montana Freemen, with a gentleman who videotaped a recruit meeting who asked his identity be hidden for fear of retribution, the man was terrified. Couldn't believe that the freemen said God authorized killing. They have orders to shoot to kill anyone who gets in their way. The speaker announced a bounty hunt of ten groups of four men with automatics and any shotguns to hunt down the sheriff, the deputy, a judge, and someone else. In the video, the Freemen also talked about Jews and blacks and claimed these groups are fathered by Satan. Art, could you please remind these gentlemen, her word, that Jesus was a Jew and no matter how much their imagination can wander, he was not white. Whites are not a chosen group as they claim to be. It was frightening to watch. It was pure evil. They're full of hatred and paranoia. They've created this incident. No matter what happens, they'll claim the government set them up, and they will not take any responsibility for their actions. It's a scary world out there. It seems people are becoming more and more disoriented." Boy, do I agree with that one. Do I ever agree with that one?
 
 [01:23:05] Art Bell:  
 East of the Rockies, you're on the air. Hello.
@@ -900,7 +900,7 @@ How you doing, Mister Bell?
 I'm okay.
 
 [01:23:10] Caller 8:  
-Miss Bell, about the Freeman situation.
+Mr. Bell, about the Freeman situation.
 
 [01:23:13] Art Bell:  
 Sure. Where are you, by the way?
@@ -918,25 +918,25 @@ I've recently, within the past couple months, started to involve myself in some 
 I'm sure there's propaganda on both sides.
 
 [01:23:44] Caller 8:  
-Oh, yeah, and and it's just that people need to know that whatever these patriot groups are telling them, they had darn well better go look into it on their own and be willing to, if they want to perform any type of non-violent civil disobedience, be be willing to do it by themselves. without a support group, and and what I have found is I have not been able to find one of these so-called patriot groups that are logic based. They're all either racially or religious
+Oh, yeah, and it's just that people need to know that whatever these patriot groups are telling them, they had darn well better go look into it on their own and be willing to, if they want to perform any type of non-violent civil disobedience, be willing to do it by themselves without a support group, and what I have found is I have not been able to find one of these so-called patriot groups that are logic-based. They're all either racially or religious-based.
 
 [01:24:13] Art Bell:  
-Based. Yeah.
+Yeah.
 
 [01:24:14] Caller 8:  
 None of them, none of them are objective and give full disclosure over the argument.
 
 [01:24:18] Art Bell:  
-Well, that's a pretty broad brush, but I I would think certainly a large number of them are as you describe. But that that's too broad a brush for my taste. There are some, no doubt, objective groups that are pretty yeah mainstream. I have not yet
+Well, that's a pretty broad brush, but I would think certainly a large number of them are as you describe. But that's too broad a brush for my taste. There are some, no doubt, objective groups that are pretty, yeah, mainstream.
 
 [01:24:37] Caller 8:  
-Found
+I have not yet found one.
 
 [01:24:38] Art Bell:  
-One. Well, that may be. That may be. And I I do appreciate your your call. Thank you very much. And I think his advice is sound. Before you accept anybody's explanation of how everything that you don't like is voluntary, you better be damn careful. Voluntary taxes, voluntary driver's license, voluntary booking for an arrest-that was a good one, you know. Well, you don't have to be booked. I mean, you have to volunteer only if you volunteer. There's a lot of people in the joint listening right now, I'm sure, who are saying, "Hey, hey, I didn't volunteer. Hey, jailer, come here. This is big news breaking on the radio. West of the Rockies, you're on the air. Hello.
+Well, that may be. That may be. And I do appreciate your call. Thank you very much. And I think his advice is sound. Before you accept anybody's explanation of how everything that you don't like is voluntary, you better be damn careful. Voluntary taxes, voluntary driver's license, voluntary booking for an arrest-that was a good one, you know. Well, you don't have to be booked. I mean, you have to volunteer only if you volunteer. There's a lot of people in the joint listening right now, I'm sure, who are saying, "Hey, hey, I didn't volunteer. Hey, jailer, come here. This is big news breaking on the radio." West of the Rockies, you're on the air. Hello.
 
 [01:25:25] Caller 9 (Lee):  
-Yeah, this is Art.
+Yeah, this is Art?
 
 [01:25:26] Art Bell:  
 Yes, it is.
@@ -951,16 +951,16 @@ Lee from Bozeman. Bozeman's in here like a, like crazy this morning. Welcome.
 Yeah, it is. Well, I'm a college student here at MSU, and I'm originally from Eastern Montana, and my family farms about all about two hours from where all this is taking place. And basically, no, you know, about 99% of the people in Eastern Montana, and I think the rest of it for that matter, has no support for this group. They're all a bunch of disgruntled farmers that have lost their grasp on reality.
 
 [01:26:05] Art Bell:  
-Well, that's another. By the way, that's another question that they asked the senator from Montana on NBC yesterday. Is there any truth to the fact that these men have been unfairly? screwed out of their property, and the senator said, "Absolutely not."
+Well, that's another. By the way, that's another question that they asked the senator from Montana on NBC yesterday. Is there any truth to the fact that these men have been unfairly screwed out of their property? And the senator said, "Absolutely not."
 
 [01:26:23] Caller 9 (Lee):  
-Oh no, no, they
+Oh no, no, they haven't.
 
 [01:26:24] Art Bell:  
-Haven't. The government did not run in and steal their property or anything else.
+The government did not run in and steal their property or anything else.
 
 [01:26:27] Caller 9 (Lee):  
-No, they didn't. You know, you know, farmers have, you know, they go through hard times, and these particular ones just, you know, didn't know how to get through the hard.
+No, they didn't. You know, farmers have, you know, they go through hard times, and these particular ones just, you know, didn't know how to get through the hard times.
 
 [01:26:36] Art Bell:  
 There are a lot of people go through. Talk show hosts go through hard times. Look, can you stand by while we do some news?
@@ -972,44 +972,44 @@ Well, I sure can.
 All right, then that's what you're doing. Standing by in Bozeman, Montana.
 
 [01:28:09] Art Bell:  
-Welcome, I'm Art Bell. This is a program called Coast to Coast AM, and that kind of undersells it a little bit. Actually, it's worldwide, courtesy of the worldwide web. If you want real audio, if you want the late corrected Hoagland pictures, if you want many other things, go to my web page, worldwide web page, and there you will find them. My web address is `www.artbell`. That's A-R-T-B-E-L-L dot com. That's it. If you have a web browser of some sort, just enter the name Art Bell, a r t b e l l. It will eventually get you to my web page, and from there, the world. And also, real audio, by the way. Incidentally, to give you some idea, this last weekend when a lot of people were having trouble getting through to my web page, there was good cause for it. There were over the weekend 500,000 hits on that web page. So if you're one of the ones that experienced the slow going web, that's why our page actually slowed everything down. 500,000 hits throughout the weekend. Anyway, if you want to make it up there, there you will find much information. And soon, by the way, you will find my photographs of the book signing in Portland, even my signing of a bald head. Ha ha ha! That was great. And there's a photograph supplied by somebody who took it, a black and white of my wife and I that I think you'll enjoy. I really like it. It's one of the best pictures of my wife I've seen. And and I hope you enjoy it. So all that'll be up on the web page shortly, if it is not already. so it's just a great deal going on up there. Don't miss it. It's `www.artbell.com`. 
+Welcome, I'm Art Bell. This is a program called Coast to Coast AM, and that kind of undersells it a little bit. Actually, it's worldwide, courtesy of the World Wide Web. If you want RealAudio, if you want the late corrected Hoagland pictures, if you want many other things, go to my web page, World Wide Web page, and there you will find them. My web address is `www.artbell`. That's A-R-T-B-E-L-L dot com. That's it. If you have a web browser of some sort, just enter the name Art Bell, A-R-T-B-E-L-L. It will eventually get you to my web page, and from there, the world. And also, RealAudio, by the way. Incidentally, to give you some idea, this last weekend when a lot of people were having trouble getting through to my web page, there was good cause for it. There were over the weekend 500,000 hits on that web page. So if you're one of the ones that experienced the slow going web, that's why our page actually slowed everything down. 500,000 hits throughout the weekend. Anyway, if you want to make it up there, there you will find much information. And soon, by the way, you will find my photographs of the book signing in Portland, even my signing of a bald head. Ha ha ha! That was great. And there's a photograph supplied by somebody who took it, a black and white of my wife and I that I think you'll enjoy. I really like it. It's one of the best pictures of my wife I've seen. And I hope you enjoy it. So all that'll be up on the web page shortly, if it is not already. So it's just a great deal going on up there. Don't miss it. It's `www.artbell.com`. 
 
-Now, this morning we're breaking all kinds of news and following all kinds of stories live this morning because the radio station you're listening to cares enough to have live talk radio on, and it's a damn good thing because there are some serious things going on. The Freemen situation is blown up all out of. I don't want to say out of proportion because it's not really out of proportion. It deserves, I suppose, to be blown up. I just don't want it to be a blow up. If you follow me, NBC sent some camera people there yesterday to the Freemen quote compound unquote compound, whatever you want to call it, and they had their cameras and videotape taken at gunpoint. At gunpoint, and they were wise to surrender them, and I guess they had to leave. They just left without their camera and their tape. Probably an awful lot of money heisted away, and that that by the way occurred out on an open road. You might want to know a bunch of guys with guns and pickup truck approached the NBC people who were on their way out and stole their camera and their videotape. FBI is on the scene. I had a free man in the first hour of the show, call, and you have absolutely got to hear that call. And if you have a station that reairs the first hour of the program, or airs it for the first time, you're lucky because you're going to hear a call you won't believe. This man eventually got around to talking about relative freedom around the world, and I said, "Well, fine, yeah, freedom is relative. Name me a country where there's more relative freedom than the U.S." And his his answer was China, China. So we had about a 15 minute conversation with the free man right at the beginning. We are holding the line open for people in Montana, and I'm going to get back to that line and this caller in a second. Art. 
+Now, this morning we're breaking all kinds of news and following all kinds of stories live this morning because the radio station you're listening to cares enough to have live talk radio on, and it's a damn good thing because there are some serious things going on. The Freemen situation is blown up all out of. I don't want to say out of proportion because it's not really out of proportion. It deserves, I suppose, to be blown up. I just don't want it to be a blow up. If you follow me, NBC sent some camera people there yesterday to the Freemen quote compound unquote compound, whatever you want to call it, and they had their cameras and videotape taken at gunpoint. At gunpoint, and they were wise to surrender them, and I guess they had to leave. They just left without their camera and their tape. Probably an awful lot of money heisted away, and that by the way occurred out on an open road. You might want to know a bunch of guys with guns and pickup truck approached the NBC people who were on their way out and stole their camera and their videotape. FBI is on the scene. I had a free man in the first hour of the show, call, and you have absolutely got to hear that call. And if you have a station that reairs the first hour of the program, or airs it for the first time, you're lucky because you're going to hear a call you won't believe. This man eventually got around to talking about relative freedom around the world, and I said, "Well, fine, yeah, freedom is relative. Name me a country where there's more relative freedom than the U.S." And his answer was China, China. So we had about a 15-minute conversation with the free man right at the beginning. We are holding the line open for people in Montana, and I'm going to get back to that line and this caller in a second.
 
-If your Freeman caller was typical of the group, it's obvious that one of the requirements of membership is a brain ectomy performed pro bono by Dr. Granny and Jethro Bodine. That's from Jim in Tupelo, Mississippi. You're back on the air from Montana, sir. Welcome back.
+"Art, if your Freeman caller was typical of the group, it's obvious that one of the requirements of membership is a brainectomy performed pro bono by Dr. Granny and Jethro Bodine." That's from Jim in Tupelo, Mississippi. You're back on the air from Montana, sir. Welcome back.
 
 [01:32:36] Caller 9 (Lee):  
 Well, thank you, Art.
 
 [01:32:38] Art Bell:  
-And you're way up. Let's see, you're in. What is the name of that town again? Well,
+And you're way up. Let's see, you're in. What is the name of that town again?
 
 [01:32:44] Caller 9 (Lee):  
-I'm in Bozeman.
+Well, I'm in Bozeman.
 
 [01:32:45] Art Bell:  
 Oh, you're in Bozeman.
 
 [01:32:46] Caller 9 (Lee):  
-Yeah, I'm a college student, but I'm originally from a town called Sydney, which is right about ten miles from the Montana North Dakota border.
+Yeah, I'm a college student, but I'm originally from a town called Sidney, which is right about 10 miles from the Montana-North Dakota border.
 
 [01:32:54] Art Bell:  
-Okay. And
+Okay.
 
 [01:32:55] Caller 9 (Lee):  
-That's up close to where this is taking place. And then my family has a farm that's about. oh about an hour and a half west of there, which is even closer. So I would say that where our land is about two hours from this place.
+And that's up close to where this is taking place. And then my family has a farm that's about, oh, about an hour and a half west of there, which is even closer. So I would say that where our land is about two hours from this place.
 
 [01:33:10] Art Bell:  
 Mm-hmm.
 
 [01:33:12] Caller 9 (Lee):  
-And well, yeah, I don't think I think these guys have totally just just lost all perception, reality here. I mean, they, you know, I've known farmers in eastern Montana all my life, and and I've never, you know, I've never met any that have this kind of attitude or think like this at all. It's just
+And well, yeah, I don't think I think these guys have totally just lost all perception, reality here. I mean, they, you know, I've known farmers in eastern Montana all my life, and I've never, you know, I've never met any that have this kind of attitude or think like this at all. It's just
 
 [01:33:31] Art Bell:  
 It's wild, isn't it?
 
 [01:33:32] Caller 9 (Lee):  
-Yeah, it is, and you know, as far as you know, the the government government officials up here and fringing on our right. I mean, this is by far the most lenient state in the country to live in.
+Yeah, it is, and you know, as far as you know, the government officials up here infringing on our rights. I mean, this is by far the most lenient state in the country to live in.
 
 [01:33:47] Art Bell:  
 Well, that was one of the questions asked yesterday by NBC to the senator from Montana, and that was whether the people of Montana have actually abided this kind of behavior too long.
@@ -1021,10 +1021,10 @@ Well, I yes, I think they have.
 Maybe just been a little too tolerant.
 
 [01:34:07] Caller 9 (Lee):  
-Yeah. Now, I've kind of been keeping up on this Freeman thing because I'm close enough to it, and and I I just think that you know people, most people I talked to, just you know thought these guys were kooks from the beginning, and and and you know like like many people say that I think they're glad the feds are here.
+Yeah. Now, I've kind of been keeping up on this Freeman thing because I'm close enough to it, and I just think that you know people, most people I talked to, just you know thought these guys were kooks from the beginning, and you know like many people say that I think they're glad the feds are here.
 
 [01:34:29] Art Bell:  
-Good. I appreciate the call, sir. Thank you. And I I want to follow up. And one of the reasons I'm doing this is because I just got a fax from Texas here a little while ago, and they said, "Well, the militias down here in Texas are packing up and getting ready to go to Montana, to be damn sure that the Feds don't have - that we don't have another Waco or another Ruby Ridge." Don't do it. Before you raise the banner and start the march, you better sit down and listen to this talk program. You better listen to the people in Montana, because that aspect of the reporting seems correct thus far. There's not a lot of sympathy at all for what they're doing. In fact, there's a lot of fear up there, and the people of Montana seem damn glad to have the feds there, and finally something going on. And NBC said that these freemen have been literally scaring the people, holding them in a state of terror in that particular area, issuing million-dollar bounties on people to be brought to the sovereign land of justice, J U S T U S, where they might be tried. That sort of thing. You be careful about the banners you pick up out there. You sit down and you listen before you you move. Engage brain, please, before picking up gun. 
+Good. I appreciate the call, sir. Thank you. And I want to follow up. And one of the reasons I'm doing this is because I just got a fax from Texas here a little while ago, and they said, "Well, the militias down here in Texas are packing up and getting ready to go to Montana, to be damn sure that the Feds don't have - that we don't have another Waco or another Ruby Ridge." Don't do it. Before you raise the banner and start the march, you better sit down and listen to this talk program. You better listen to the people in Montana, because that aspect of the reporting seems correct thus far. There's not a lot of sympathy at all for what they're doing. In fact, there's a lot of fear up there, and the people of Montana seem damn glad to have the feds there, and finally something going on. And NBC said that these Freemen have been literally scaring the people, holding them in a state of terror in that particular area, issuing million-dollar bounties on people to be brought to the sovereign land of justice, J U S T U S, where they might be tried. That sort of thing. You be careful about the banners you pick up out there. You sit down and you listen before you move. Engage brain, please, before picking up gun. 
 
 Wildcard line. You're on the air. Hi.
 
