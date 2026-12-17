@@ -90,7 +90,7 @@ It's just it's a star. It's a little bit bigger than the sun. It's this, you kno
 Okay.
 
 [00:11:49] Seth Shostak:  
-Right, it's fifty percent larger than the sun, so it's maybe four or five times brighter than the sun. Anyhow, in order to see anything happening to that star, such as these big dips in its brightnesses, in its brightness, these this dimming, you need a telescope that can measure the brightness of the star, and measure it, you know, every minute or more often. That was the Kepler space telescope.
+Right, it's fifty percent larger than the sun, so it's maybe four or five times brighter than the sun. Anyhow, in order to see anything happening to that star, such as these big dips in its brightness, this dimming, you need a telescope that can measure the brightness of the star, and measure it, you know, every minute or more often. That was the Kepler space telescope.
 
 [00:12:15] Art Bell:  
 Yeah, it's broken.
@@ -613,7 +613,7 @@ Okay, you can't. All right, all right. So this must have- it must have occurred 
 Yes.
 
 [00:55:46] Art Bell:  
-All right. The next photograph down, you see this. I must admit, it is unlike anything I've ever seen. The orbs that I've talked about in the past that I kind of don't believe in so much are these just single points of light. But what you've got here, that's there's a construction to this thing. I don't know what it is, but
+All right. The next photograph down, you see this. I must admit, it is unlike anything I've ever seen. The orbs that I've talked about in the past that I kind of don't believe in so much are these just single points of light. But what you've got here, there's a construction to this thing. I don't know what it is, but
 
 [00:56:09] Michael Lynch:  
 Right, correct, yeah, it's a three dimensional object just being squished into a two dimensional surface. But whatever shape it took, and whatever shape it took, it could scratch individual marks on this gentleman.
