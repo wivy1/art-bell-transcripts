@@ -562,7 +562,7 @@ Yes, sir, I do.
 [00:47:20] Art Bell:  
 You do too, huh?
 
-[00:47:21] Unknown Speaker 1:  
+[00:47:21] Caller 6:  
 Yes, sir.
 
 [00:47:21] Art Bell:  
