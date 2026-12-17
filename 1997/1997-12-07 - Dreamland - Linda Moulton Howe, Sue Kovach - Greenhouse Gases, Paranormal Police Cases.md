@@ -1055,7 +1055,19 @@ No, just sense the presence and the temperature. It was definitely it was a like
 Yeah, that's real common also. Feeling cold.
 
 [01:20:16] Art Bell:  
-Very interesting. I very much appreciate your call, sir. Thank you very much. Have a good night. You too. Take care. I'm really shocked that so many are coming forward. Even on the vote, I'm just absolutely shocked. West of the Rockies, you're on the air with Sue Kovach and Art Bell. Hi.
+Very interesting. I very much appreciate your call, sir.
+
+[01:20:20] Sue Kovach:  
+Thank you very much, Art.
+
+[01:20:21] Art Bell:  
+Have a good night.
+
+[01:20:22] Caller 4:  
+You too.
+
+[01:20:23] Art Bell:  
+Take care. I'm really shocked that so many are coming forward. Even on the vote, I'm just absolutely shocked. West of the Rockies, you're on the air with Sue Kovach and Art Bell. Hi.
 
 [01:20:33] Caller 5:  
 Hello, Art.
