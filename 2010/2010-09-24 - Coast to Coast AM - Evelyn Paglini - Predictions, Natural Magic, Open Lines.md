@@ -1550,7 +1550,7 @@ You're welcome.
 God bless you.
 
 [02:29:58] Art Bell:  
-Thank you, Marianne. Take care. Running awfully short on time here. Livermore, California brings Mike. Welcome to the show, Mike.
+Thank you, Mary, and take care. Running awfully short on time here. Livermore, California brings Mike. Welcome to the show, Mike.
 
 [02:30:07] Caller 19 (Mike):  
 Oh, good evening, Art. I'll try to keep this short as possible. My wife is very intuitive, and it's basically she feels what others feel in pain mostly. The best way to describe it: a friend of mine, my wife was really distraught, feeling like she lost her best friend. Everything else, she didn't know what it was. She's crying. A half hour later, a friend calls, says that his wife died. She feels it from the other side too. We're in Tennessee. We're visiting some Civil War historical places. We're in this house. There's a tour going on. At one point, we were standing in a room by herself, and my wife turned pale white. And I'm looking at her, trying to figure out she's having trouble breathing. Finally, I grabbed her and pulled her away from that spot. She started breathing again. The tour guide came back out of the other room, started describing what was going on in this room. She said that somebody had gotten shot in the neck and bled to death in that spot. We looked down. There's blood on the floor. My daughter. At one point, we're going to a football game in the morning. My wife looks at me and says, "I can't go." Okay. I've at this point, I've learned to believe her when she says she can't do things. She can't. I go the game.
