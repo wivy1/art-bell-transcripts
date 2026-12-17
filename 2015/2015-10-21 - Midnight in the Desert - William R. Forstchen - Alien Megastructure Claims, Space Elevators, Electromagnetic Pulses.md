@@ -913,11 +913,8 @@ So I have to bypass this voltage. However, when a thunderstorm is in the area, a
 [01:24:19] William R. Forstchen:  
 All of it.
 
-[01:24:19] Art Bell:  
-All of
-
-[01:24:20] William R. Forstchen:  
-It. And of course, you're a ham radio operator, and so was my old man, and I used to spend many a night in the attic with him.
+[01:24:19] William R. Forstchen:  
+All of it. And of course, you're a ham radio operator, and so was my old man, and I used to spend many a night in the attic with him.
 
 [01:24:28] Art Bell:  
 Right.
@@ -1535,10 +1532,10 @@ Of course.
 You're in a vehicle.
 
 [02:09:09] Caller 7 (Phil):  
-Oh yeah, driving a
+Oh yeah, driving a truck.
 
 [02:09:11] Art Bell:  
-Truck. Okay. Welcome.
+Okay. Welcome.
 
 [02:09:13] Caller 7 (Phil):  
 Anyway, Doctor Forstchen, I have this question for you because the competitions, you know, had this. You know, you guys have talked about this, you know, before. And of course, he's been lobbying, you know, to isolate the power grids and all that. I'm thinking that it would be a lot worse than what's talked about because the motherboards, you know, the computers that are in all modern vehicles and the truck I'm driving right now. I'm driving a 2015 Freightliner Cascadia, and my thinking is if an EMP was to happen or a major solar flare, that I would be sitting on the freeway all of a sudden with everybody else in their cars, and the cars would just go dead most likely because of the electronics in them.
