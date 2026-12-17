@@ -3956,7 +3956,7 @@ I think that's a woman.
 [02:41:22] Art Bell:  
 Listen, that radio's got to go off or we're. Oh, turn it off.
 
-[02:41:28] Unknown Speaker 10:  
+[02:41:28] Caller 54 (Gloria):  
 Okay. Well.
 
 [02:41:31] Caller 54 (Gloria):  
