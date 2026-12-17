@@ -1067,7 +1067,7 @@ Okay, Art and Travis, it's great to talk to you both. It's Scott in Vancouver. I
 Yes, sir.
 
 [01:39:02] Caller 6 (Scott):  
-This is one of the most fantastic stories, obviously, that I've ever heard. You know, my I've heard Travis speak over the years, and the only thing I a few people have touched on it. What have you? Has time woken any memories up that might have been buried? Has anything come forward that might have been hidden before? What was there a message? I mean, you hear about these kids in South Africa that were it was imparted to them that we have to save the planet. Was there any direct message to you? So a few questions kind of combined there, and I'll listen off the air.
+This is one of the most fantastic stories, obviously, that I've ever heard. You know, my I've heard Travis speak over the years, and the only thing I a few people have touched on it. What have you? Has time woken any memories up that might have been buried? Has anything come forward that might have been hidden before? What was- was there a message? I mean, you hear about these kids in South Africa that were- it was imparted to them that we have to save the planet. Was there any direct message to you? So a few questions kind of combined there, and I'll listen off the air.
 
 [01:39:40] Art Bell:  
 All right, all right, Travis.
