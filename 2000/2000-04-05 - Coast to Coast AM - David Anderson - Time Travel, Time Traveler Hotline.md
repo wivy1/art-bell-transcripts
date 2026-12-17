@@ -125,7 +125,7 @@ I can hear the southern accent in you. No question about it.
 Yes, but no, I'm basically retired. My job was to go out to different dimensions and sort of scout them out and see basically how they different.
 
 [00:11:18] Art Bell:  
-You sound a little young to be retired. Of course, who am I to talk?
+You sound a little young to be retired. But of course, who am I to talk?
 
 [00:11:24] Caller 1 (Robert):  
 I've had rejuvenation,
@@ -362,7 +362,7 @@ Pretty much they would be the same. Ours mostly run on electric. We don't have a
 Figures.
 
 [00:22:21] Caller 1 (Robert):  
-We in the South prefer big muscle car.
+We in the South prefer a big muscle car.
 
 [00:22:24] Art Bell:  
 How can you have a muscle electric car? I guess you could if you had enough electricity.
@@ -500,7 +500,7 @@ No, man. No, something happened, and suddenly, I got touched. I felt like I got 
 You're sure that you just like didn't bang your head on as you were getting out of the truck or something?
 
 [00:25:12] Caller 3:  
-No, no. I mean, I made sure that's not what happened. If anything, it woke me up to a lot more than what I knew in the past, and I started to see into the future. And what I started to see into the future was this. I didn't see so much of the doom and gloom. What I started to see was the things that that the natural changes we're going through. It is tremendous rate of change right now, and it includes all of us. But most importantly, what I saw in a flash, in an instance, is one. What I saw was a better place to be. In other-
+No, no. I mean, I made sure that's not what happened. If anything, it woke me up to a lot more than what I knew in the past, and I started to see into the future. And what I started to see into the future was this. I didn't see so much of the doom and gloom. What I started to see was the things that that the natural changes. We're going through a tremendous rate of change right now, and it includes all of us. But most importantly, what I saw in a flash, in an instance, is one. What I saw was a better place to be. In other-
 
 [00:25:55] Art Bell:  
 How far ahead is that? Because right now the signs, I mean, the canaries are dropping like flies. Here,
@@ -1358,7 +1358,7 @@ You must spend a lot of time thinking about that. I certainly would. That's incr
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:18:55] Art Bell:  
-Incredible stuff, Doctor David Anderson on Long Island is my guest, and he's telling us he has achieved time control. Has achieved time control, and I'll tell you again because it's such a fantastic claim. More about Doctor Anderson in a moment. What a night! All right, some absolutely fantastic claims being made, and so once again, I think this important. David Anderson, the man you're listening to right now, is a former U.S. Air Force officer, flight test engineer, and scientist. He developed a passion for spacetime study while conducting research at the prestigious Air Force Flight Test Center, where he found and actually cured an anomaly in satellites being not where they ought to be, and that led to all the time study. For the last 20 years since, he's been formulating and developing his breakthrough concepts in spacetime physics and the study of time. His work led to the development of what is today called time warp field theory. His research holds the first promise for the development and application of practical time control technology, in 1995, Dr. Anderson founded the Time Travel Research Center. Today, the world's most advanced research lab, dedicated exclusively to the study and development of time control technology and its application in Long Island. His company also sponsors an organization called the Time Travel Research Association, that networks, which rather networks time travel information and interests from more than 80 countries around the world. Here he is again, Dr. Welcome back.
+Incredible stuff, Doctor David Anderson on Long Island is my guest, and he's telling us he has achieved time control. Has achieved time control, and I'll tell you again because it's such a fantastic claim. More about Doctor Anderson in a moment. What a night! All right, some absolutely fantastic claims being made, and so once again, I think this is important. David Anderson, the man you're listening to right now, is a former U.S. Air Force officer, flight test engineer, and scientist. He developed a passion for spacetime study while conducting research at the prestigious Air Force Flight Test Center, where he found and actually cured an anomaly in satellites being not where they ought to be, and that led to all the time study. For the last 20 years since, he's been formulating and developing his breakthrough concepts in spacetime physics and the study of time. His work led to the development of what is today called time warp field theory. His research holds the first promise for the development and application of practical time control technology, in 1995, Dr. Anderson founded the Time Travel Research Center. Today, the world's most advanced research lab, dedicated exclusively to the study and development of time control technology and its application in Long Island. His company also sponsors an organization called the Time Travel Research Association, that networks, which rather networks time travel information and interests from more than 80 countries around the world. Here he is again, Dr. Welcome back.
 
 [01:20:49] David Anderson:  
 Thank you.
@@ -1802,7 +1802,7 @@ Well, one of the great theoretical physicists that I speak with is Dr. Michio Ka
 Oh, wonderful!
 
 [01:55:17] Art Bell:  
-Many, many times, I guess you may have heard him.
+Many, many times, I guess you may have heard of him.
 
 [01:55:19] David Anderson:  
 Oh, of course! I think everybody knows his books, Hyperspace.
@@ -2477,7 +2477,7 @@ Absolutely.
 Is it possible that they're time travelers from our future?
 
 [02:46:37] Art Bell:  
-Absolutely, certainly is. And it opens up a whole fascinating area. All right, going back to the phones in a second, but here's another really good one. Stephen says, may have missed it earlier, but what happens to objects that enter or leave the time warp field, or pass through the boundary layer while the apparatus is turned on? For example, what would happen if you fired a shot from a gun of some kind into the field?
+Absolutely. It certainly is. And it opens up a whole fascinating area. All right, going back to the phones in a second, but here's another really good one. Stephen says, may have missed it earlier, but what happens to objects that enter or leave the time warp field, or pass through the boundary layer while the apparatus is turned on? For example, what would happen if you fired a shot from a gun of some kind into the field?
 
 [02:47:06] David Anderson:  
 Well, that shot obviously the time rate slows down, and you would see the physical effects of that. Again, remember the window that we're working in. We've accelerated time rates in the field to 300 percent, and we've decelerated it down to about successfully down to about 13 percent. And you will see when you put a material object through the field, you'll see the physical effects of it as if it was you know moving faster through time. If you put a living object through the boundary layer, it would be a very bad thing. As a matter of fact, when we start our experiments, we always initiate the field and then put the object in the field before we adjust the time rate divergence. Because this is too.
@@ -2708,7 +2708,7 @@ It's possible. It's very possible. It might open up new avenues, and I know ther
 No, that's all right. First time caller line. You're on the air with Dr. Anderson. Hi.
 
 [03:10:12] Caller 14:  
-Hi. How you guys doing today?
+Hi. How are you guys doing today?
 
 [03:10:14] Art Bell:  
 Okay, sir.
@@ -2723,10 +2723,10 @@ Giant step backward for mankind.
 Yes, believe me, it might save me on the battery, but every time I make a phone call, people always like, you know, you got throat cancer or something, so you know, I do apologize in advance. Doctor Anderson. You mentioned a couple hours ago, which is why I called you. That you were mentioning somebody who, Doctor Mihai Draganescu, and I was wondering if you could give me a little more information because I'm actually going to be in Bucharest on Sunday.
 
 [03:10:44] David Anderson:  
-Oh wow, absolutely. I'm trying to think the best way to do this. Do you have access to email?
+Oh wow, absolutely. I'm trying to think of the best way to do this. Do you have access to email?
 
 [03:10:50] Caller 14:  
-Yeah, sure do.
+Yeah, I sure do.
 
 [03:10:51] David Anderson:  
 Okay, why don't you email me at D Anderson.
@@ -2777,7 +2777,7 @@ Yeah, it is. There is a subtle difference in the case of an object traveling fas
 You have given us such a great gift by being here this morning, and all I've given you back is a bunch of emails so far. Do you have anything at all you would like to plug? Do you have a book? Have you written a book? Would is there anything I can do for you here?
 
 [03:14:53] David Anderson:  
-Well, I appreciate that. Actually, it's a real pleasure to be with you, Art, and as many other viewers have said, I wish you tremendous amounts of success and good health and happiness and whatever you decide to pursue.
+Well, I appreciate that. Actually, it's a real pleasure to be with you, Art, and as many other viewers have said, I wish you tremendous amounts of success and good health and happiness in whatever you decide to pursue.
 
 [03:15:03] Art Bell:  
 Thank you.
