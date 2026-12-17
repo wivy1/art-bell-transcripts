@@ -272,7 +272,7 @@ Right?
 [00:26:18] Art Bell:  
 But if you would be willing to put Sherry on for a moment, this might be a time when she should describe what happened to her. Okay. Is it?
 
-[00:26:27] Unknown Speaker 1:  
+[00:26:27] Ken:  
 She's willing.
 
 [00:26:29] Ken:  
@@ -607,7 +607,7 @@ You don't have to answer any of these. I'm just I'm trying to get to the bottom 
 [00:36:44] Ken:  
 Right. Well, I started getting really frustrated about it. Is how I was ended up reacting, which is it's kind of weird because since we've gotten out of there and we've been sitting there talking about it, it's like you know I knew what was going on, but something wasn't letting me deal with it the way that I should have.
 
-[00:37:05] Unknown Speaker 2:  
+[00:37:05] Unknown Speaker 1:  
 Huh.
 
 [00:37:06] Ken:  
@@ -775,7 +775,7 @@ From where you had to. Right
 [00:42:38] Ken:  
 From where I had dog. It did
 
-[00:42:39] Unknown Speaker 3:  
+[00:42:39] Unknown Speaker 2:  
 It.
 
 [00:42:39] Art Bell:  
@@ -880,7 +880,7 @@ You had told her about the room and the dog and all the rest of it.
 [00:49:45] Ken:  
 She was there.
 
-[00:49:45] Unknown Speaker 4:  
+[00:49:45] Unknown Speaker 3:  
 What happened?
 
 [00:49:45] Art Bell:  
@@ -892,7 +892,7 @@ Right? Exactly.
 [00:49:49] Art Bell:  
 So she knew something was in that room or under,
 
-[00:49:53] Unknown Speaker 5:  
+[00:49:53] Unknown Speaker 4:  
 Right,
 
 [00:49:53] Ken:  
@@ -1051,7 +1051,7 @@ So, at what point did you two say, "That's it"? That must have been the point.
 [00:56:53] Ken:  
 Well, this this is anyway. So I, that was later. Well, actually, the next day or later that night. That that was it, because I look out out there and there was no nothing there. And I turn around and she's back pedaling towards the windows,
 
-[00:57:10] Unknown Speaker 6:  
+[00:57:10] Unknown Speaker 5:  
 Right?
 
 [00:57:11] Ken:  
@@ -1060,7 +1060,7 @@ Trying to find some security, get her back up against something. And I, you know
 [00:57:30] Art Bell:  
 Yeah,
 
-[00:57:30] Unknown Speaker 7:  
+[00:57:30] Unknown Speaker 6:  
 Yep.
 
 [00:57:31] Ken:  
@@ -1134,7 +1134,7 @@ Right,
 [00:59:53] Ken:  
 And we went to bed that night, and the activity moved from downstairs up to our room, Sherry went to sleep at like 11:30, and I laid there till 3:30 watching this stuff. And I go, I got to go to sleep, and I'm looking. It's like almost four o'clock, and because I got to get up and go to work. So I lay in there on my side, and I close my eyes. And the next thing I know, the comforter is just sucked around me, and I'm rolled over flat on my back like I'm in a mummy bag. You know, one of them zip-up sleeping bags that you can hardly move in.
 
-[01:00:23] Unknown Speaker 8:  
+[01:00:23] Unknown Speaker 7:  
 Right.
 
 [01:00:24] Ken:  
@@ -1366,7 +1366,7 @@ Well, evidently, there's this is this has hasn't come out yet. And you mentioned
 [01:15:45] Art Bell:  
 Ah, human stem cells that would appear to be able to reproduce every single organ in your body. That's
 
-[01:15:53] Unknown Speaker 9:  
+[01:15:53] Unknown Speaker 8:  
 That's.
 
 [01:15:53] Caller 2 (Chuck):  
@@ -1438,7 +1438,7 @@ Can you can you tell me where this lab was?
 [01:19:56] Caller 2 (Chuck):  
 It's in Massachusetts.
 
-[01:19:57] Unknown Speaker 10:  
+[01:19:57] Unknown Speaker 9:  
 Massachusetts,
 
 [01:19:58] Art Bell:  
@@ -1453,7 +1453,7 @@ I knew this kind of stuff was going on in labs privately around the world. I kne
 [01:20:04] Caller 2 (Chuck):  
 And this this guy, you know, I I talked to his secretary, and he's a professor, and and really what he's involved in his-he's a real bigwig professor, and he-it doesn't sound like this is something he's doing on the side. Like you say, it's-it's not a-he's not a full-time researcher. It evidently this guy and his brother involved in
 
-[01:20:27] Unknown Speaker 11:  
+[01:20:27] Unknown Speaker 10:  
 It. So
 
 [01:20:28] Art Bell:  
@@ -1525,7 +1525,7 @@ Wrong? Well, it could. It very well could. And you know, I believe that the reas
 [01:24:10] Art Bell:  
 Up. Still, doesn't it slightly give you the heebie-jeebies?
 
-[01:24:13] Unknown Speaker 12:  
+[01:24:13] Unknown Speaker 11:  
 It
 
 [01:24:14] Caller 2 (Chuck):  
@@ -2506,7 +2506,7 @@ Oh, that song has knocked me out since I've heard it again. Yes. By the way, be 
 [02:15:01] Caller 12 (Dave):  
 It's about thirty feet away. Is it?
 
-[02:15:03] Unknown Speaker 13:  
+[02:15:03] Unknown Speaker 12:  
 I
 
 [02:15:04] Art Bell:  
@@ -2793,7 +2793,7 @@ Of belief. Yeah, no, I
 [02:28:27] Art Bell:  
 Understand.
 
-[02:28:27] Unknown Speaker 14:  
+[02:28:27] Unknown Speaker 13:  
 You know,
 
 [02:28:28] Caller 13 (Shane):  
@@ -3178,7 +3178,7 @@ Well, my father's Native American, and we had polk fish every year until I was l
 [02:49:29] Art Bell:  
 Fish that
 
-[02:49:30] Unknown Speaker 15:  
+[02:49:30] Unknown Speaker 14:  
 Has
 
 [02:49:34] Caller 19:  
