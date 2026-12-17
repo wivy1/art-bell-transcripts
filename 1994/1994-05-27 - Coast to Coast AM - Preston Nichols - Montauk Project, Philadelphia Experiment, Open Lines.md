@@ -2880,11 +2880,11 @@ I know. Thanks for the call, sir. Well, we're not at war, so you know the same t
 
 But you know, North Korea has submarines, and while our capital ships are pretty well protected, and the noisy old subs that North Korea has really wouldn't have much of a chance of getting one of our capital ships. I don't put it past them, but to try something like that.
 
-Now I'm going to do a little gun panel, not a panel. not a panel. I'm going to get two of you. I want one anti-gunner. I want one person who wants to ban guns to call me at the bottom of the hour break at area code 702, 727-1222.
+Now I'm going to do a little gun panel, not a panel. not a panel. I'm going to get two of you. I want one anti-gunner. I want one person who wants to ban guns to call me at the bottom of the hour break at area code 702-727-1222.
 
-When we go to the bottom of the hour break, anti-gunners, gun grabbers, people who think that every gun on the street ought to be confiscated, call area code 702, 727-1222.
+When we go to the bottom of the hour break, anti-gunners, gun grabbers, people who think that every gun on the street ought to be confiscated, call area code 702-727-1222.
 
-Everybody else wishing to oppose that position at the bottom of the hour, call 702, 727-1295.
+Everybody else wishing to oppose that position at the bottom of the hour, call 702-727-1295.
 
 On the wild card line, you're on the air. Hello.
 
