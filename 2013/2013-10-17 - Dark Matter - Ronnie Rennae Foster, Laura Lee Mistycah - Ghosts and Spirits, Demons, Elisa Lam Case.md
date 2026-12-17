@@ -160,10 +160,10 @@ Yeah. We call it was she was manipulated. She was scared to death. You could see
 Yes.
 
 [00:24:48] Ronnie Rennae Foster:  
-And now Laura Lee is going to take over that part about what
+And now Laura Lee is going to take over that part.
 
 [00:24:54] Laura Lee Mistycah:  
-We and this is in our book called *Got Ghosts*. We have definition of terminology and what we people would call a possession, we call a shove in, where a spirit will literally shove into a body and take the microphone and they're in charge. And we.
+About what we, and this is in our book called *Got Ghosts*. We have definition of terminology and what we people would call a possession, we call a shove-in, where a spirit will literally shove into a body and take the microphone and they're in charge. And we.
 
 [00:25:18] Art Bell:  
 Oh no! You mean like a talk show host?
@@ -391,10 +391,10 @@ It's really insidious what happens.
 How unusual! How unusual is something like what we're seeing here? How unusual?
 
 [00:38:28] Laura Lee Mistycah:  
-I think it happens more than what we think. It's my premise that now that we have more cameras and cell phone cameras and things, that we're going to be seeing a lot more of this kind of bizarre activity, and it's going to start getting on the map now, and
+I think it happens more than what we think. It's my premise that now that we have more cameras and cell phone cameras and things, that we're going to be seeing a lot more of this kind of bizarre activity, and it's going to start getting on the map now.
 
 [00:38:51] Ronnie Rennae Foster:  
-The veils are thinner as well.
+And the veils are thinner as well.
 
 [00:38:53] Laura Lee Mistycah:  
 Exactly. So more people are seeing crazy stuff that they didn't see ten years ago.
@@ -439,12 +439,12 @@ No, we won't let that happen to you, Art.
 All right, ladies, hold tight right there, please. Gonna take a break. Ronnie and Laura are the Ghostbuster gals, and if you haven't seen this video yet, go to `artbell.com`. And if you dare, I repeat, if you dare, watch the whole thing and tell me it doesn't creep you out.
 
 [00:43:31] Ross Mitchell:  
-Sirius XM master switch has been thrown. Skynet is active. Call now before a city you care about disappears behind the terminators. Save them now by calling 855-REAL-UFO. That's 855-732-5836.
+The Sirius XM master switch has been thrown. Skynet is active. Call now before a city you care about disappears behind the Terminator. Save them now by calling 855-REAL-UFO. That's 855-732-5836.
 
 [00:43:46] Art Bell:  
 Yeah, save them now. Listen, you've got to get up there and see that video. You really do, and you've got to watch it all the way through in the dark. God, it's frightening stuff. It's horrible, horrible. And the other one, obviously, when NASA takes a UFO photograph, it's got to be seen. All at `artbell.com`. `artbell.com`. Ronnie and Laura, the Ghostbuster gals are back, and well, wait a minute-they're not back yet. I've got to remember I have this commercial stuff to do, so I guess I better do it, huh?
 
-When you go to sleep at night, you want to sleep on a nice, soft pillow, right? You want to sleep with a loved one, sure you do. Well, no matter what, you want a soft pillow, and probably you want to be able to listen to radio. For example, Dark Matter. So, I've got a solution for you-really a good solution. So many people lie in bed trying to listen to the radio, and their partners going, " Come on, turn that off." C. Crane has something called a soft speaker, pillow speaker. That's a big title. A soft speaker, pillow speaker, and it is a dynamite way to listen to Dark Matter without having to disturb the most important person in your life, who's sleeping right next to you, doesn't want to be disturbed. So, if you order, here's a deal. I've got a deal for you. If you off, if you order a soft speaker by Monday, a soft speaker, pillow speaker, you will get the special price of $9.95. And that, you know what that is? Fifty percent off. But you've got to mention my name, Art Bell. That's the deal. 50% off! This thing is so cool, and you can just lie in bed and just like you're on a pillow and hear it and not disturb the person next to you. And that's half off if you mention my name. $9.95. That's incredible. Plugs into any device with a headphone jack. Has the highest music and voice fidelity of any pillow speaker ever made. Offers the perfect combination of comfort, privacy, and audio quality. And you know, there's a reason why they call C. Crane the marriage saver. Take advantage of it by ordering the soft pillow speaker. Pillow speaker. That sounds so redundant, doesn't it? For the 50% off price of the $9.95. You can call C. Crane right now and get one on the way while you're thinking about it. The number is 800-522-8863. Once again, 800-522-8863. Or visit them online at `ccrane.com`. Make sure you mention my name when you order. Art Bell for that $9.95. That's crazy, fifty percent off.
+When you go to sleep at night, you want to sleep on a nice, soft pillow, right? You want to sleep with a loved one, sure you do. Well, no matter what, you want a soft pillow, and probably you want to be able to listen to radio. For example, Dark Matter. So, I've got a solution for you-really a good solution. So many people lie in bed trying to listen to the radio, and their partners going, "Come on, turn that off." C. Crane has something called a soft speaker, pillow speaker. That's a big title. A soft speaker, pillow speaker, and it is a dynamite way to listen to Dark Matter without having to disturb the most important person in your life, who's sleeping right next to you, doesn't want to be disturbed. So, if you order, here's a deal. I've got a deal for you. If you off, if you order a soft speaker by Monday, a soft speaker, pillow speaker, you will get the special price of $9.95. And that, you know what that is? Fifty percent off. But you've got to mention my name, Art Bell. That's the deal. 50% off! This thing is so cool, and you can just lie in bed and just like you're on a pillow and hear it and not disturb the person next to you. And that's half off if you mention my name. $9.95. That's incredible. Plugs into any device with a headphone jack. Has the highest music and voice fidelity of any pillow speaker ever made. Offers the perfect combination of comfort, privacy, and audio quality. And you know, there's a reason why they call C. Crane the marriage saver. Take advantage of it by ordering the soft pillow speaker. Pillow speaker. That sounds so redundant, doesn't it? For the 50% off price of the $9.95. You can call C. Crane right now and get one on the way while you're thinking about it. The number is 800-522-8863. Once again, 800-522-8863. Or visit them online at `ccrane.com`. Make sure you mention my name when you order. Art Bell for that $9.95. That's crazy, fifty percent off.
 
 All right, gals, welcome back.
 
@@ -476,7 +476,7 @@ Right, right.
 She was beside herself. She was in so much fear.
 
 [00:49:56] Art Bell:  
-All right, one one more thing, Deborah Ann. This is writes. I can get messages while I'm on the air through something called the wormhole. If they go to my website, they can send a message. It appears here, and one has just appeared from Deborah. I won't give her last name, but she says, and I join her in this. By the way, she says, when I watched the Lam video, there appears to be an energy field in the elevator. It is stronger when the door is closed. Now, maybe it's just a lighting effect, or but I saw it too. At the time, I said, "Oh God, look at that in the dark!" And I don't know what it was, but he's she's right. It was stronger when the door was closed. What was that?
+All right, one more thing, Deborah Ann. This is writes. I can get messages while I'm on the air through something called the wormhole. If they go to my website, they can send a message. It appears here, and one has just appeared from Deborah. I won't give her last name, but she says, and I join her in this. By the way, she says, when I watched the Lam video, there appears to be an energy field in the elevator. It is stronger when the door is closed. Now, maybe it's just a lighting effect, or but I saw it too. At the time, I said, "Oh God, look at that in the dark!" And I don't know what it was, but he's she's right. It was stronger when the door was closed. What was that?
 
 [00:50:39] Ronnie Rennae Foster:  
 I saw it also, and I would just thought it might be the video because I looked at that and went, "What the heck is that?" But then I thought, well, the video itself is so grainy, and so I wasn't sure, and I just didn't really look at it.
@@ -593,10 +593,10 @@ Just like that, just like that.
 Okay, all right.
 
 [00:59:21] Laura Lee Mistycah:  
-So I instinctively, and I didn't know you could do this, but this ghost was just like getting really out of hand. So I put him in a cryogenic egg. I threw the egg around him, and he was just floored. He could not believe that anyone or anything could contain him. So he starts pounding on the shell and yelling and screaming and stinking. All of a sudden, we smell this horrible, horrible stench out there, like
+So I instinctively, and I didn't know you could do this, but this ghost was just like getting really out of hand. So I put him in a Kryahgenetics Egg. I threw the egg around him, and he was just floored. He could not believe that anyone or anything could contain him. So he starts pounding on the shell and yelling and screaming and stinking. All of a sudden, we smell this horrible, horrible stench out there, like
 
 [00:59:53] Ronnie Rennae Foster:  
-Rotting.
+Rotten eggs.
 
 [00:59:53] Laura Lee Mistycah:  
 Really, it was real, and we all smelled it. It's not just like something one of us smelled. So I put my hand toward where this was and kind of lowered it and said, "Night, night. You're going to sleep." And he was ranting and raving, and then pretty soon he was like anesthetized, and the smell went away. And so he's like falling asleep on the floor of this egg. And now this is all etheric, right? We don't have like an actual egg out there, but it's all etheric. And so he's like asleep, so that we can start doing our work.
@@ -611,16 +611,16 @@ Yes, and touches. You know, later on, we could physically feel the ghosts.
 Yeah.
 
 [01:00:44] Ronnie Rennae Foster:  
-So so what was happening?
+So what was happening?
 
 [01:00:46] Laura Lee Mistycah:  
-No, I'm trying to remember because this has been like ten years or twelve. This was like in 2001 or something. It was a long time ago. So part of us were in a circle out under the full moon, right? Classic. And all of a sudden, because I had thought several times, I said, "You know, Ronnie, people say, ' Have you ever seen a ghost?'" And I'm like, "Not really." But when we were at the Amargosa, all of a sudden, from behind, they had like an old gas station that wasn't used anymore. This guy was kind of lurking around there and acting really funny. I thought, "Who is that weird guy?" And then all of a sudden, he starts making a beeline over toward our circle. Now, now, who's going to do that? I mean, you know, we're obviously doing some kind of a ceremony, and he just makes a beeline over and starts yelling and talking about just incidental things that you know. Hey, how are you doing? What's going on here? So the woman that was the manager of the hotel, she said, "I'm going to go take care of him. It's Eduardo. You guys do not break the circle. Do not stop doing what you're doing." So she goes and says, "Oh, hi, Eduardo. Let me take in. We'll get you a cup of coffee." And she's talking to him, and we're like, "Okay, foo. We're glad that that disturbance is over, and we carry on." Well, the interesting thing is, one of the members of our group was sitting in front of the hotel, just kind of watching everything. He didn't want to be a part of this because it kind of scared him.
+No, I'm trying to remember because this has been like 10 years or 12. This was like in 2001 or something. It was a long time ago. So part of us were in a circle out under the full moon, right? Classic. And all of a sudden, because I had thought several times, I said, "You know, Ronnie, people say, ' Have you ever seen a ghost?'" And I'm like, "Not really." But when we were at the Amargosa, all of a sudden, from behind, they had like an old gas station that wasn't used anymore. This guy was kind of lurking around there and acting really funny. I thought, "Who is that weird guy?" And then all of a sudden, he starts making a beeline over toward our circle. Now, now, who's going to do that? I mean, you know, we're obviously doing some kind of a ceremony, and he just makes a beeline over and starts yelling and talking about just incidental things that you know. Hey, how are you doing? What's going on here? So the woman that was the manager of the hotel, she said, "I'm going to go take care of him. It's Eduardo. You guys do not break the circle. Do not stop doing what you're doing." So she goes and says, "Oh, hi, Eduardo. Let me take in. We'll get you a cup of coffee." And she's talking to him, and we're like, "Okay, foo. We're glad that that disturbance is over, and we carry on." Well, the interesting thing is, one of the members of our group was sitting in front of the hotel, just kind of watching everything. He didn't want to be a part of this because it kind of scared him.
 
 [01:02:24] Art Bell:  
 So how many members of your group are there?
 
 [01:02:27] Laura Lee Mistycah:  
-Well, it seemed like there was twenty or thirty, but there was only like six.
+Well, it seemed like there was 20 or 30, but there was only like six.
 
 [01:02:32] Art Bell:  
 Okay,
@@ -704,7 +704,7 @@ All right, all right, gals, hold on. We're at another break point here from the 
 It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:08:21] Art Bell:  
-I'll tell you what, lady sings this song really wails. It's incredible to me. The human voice can do that. Just absolutely incredible. Ghostbuster gals are here tonight. They've got a book. If you want it, it's called Got Ghosts. That's a question mark. Got Ghosts: The bizarre but true tales of the Ghostbuster gals. And you can pick it up, I'm sure, at their website `www.GhostbustersStories.com`. That should be easy enough. Welcome back, ladies.
+I'll tell you what, lady sings this song really wails. It's incredible to me. The human voice can do that. Just absolutely incredible. Ghostbuster gals are here tonight. They've got a book. If you want it, it's called Got Ghosts. That's a question mark. Got Ghosts: The bizarre but true tales of the Ghostbuster gals. And you can pick it up, I'm sure, at their website `www.ghostbustersstories.com`. That should be easy enough. Welcome back, ladies.
 
 [01:08:53] Ronnie Rennae Foster:  
 Thank you.
@@ -719,7 +719,7 @@ We want the rest of the story.
 Story, yes. I love that expression.
 
 [01:09:07] Ronnie Rennae Foster:  
-Yes, we do too. Because what happened? We're out there, and again, it's dark. And one of the ladies wanted to move into the hotel, and I felt like I needed to follow her. And then Kathy was still there, and we went into this corridor that was dark, and there was no air, and there was no windows, and it was all rubble and a mess. And she, we told her that the mean ghost was knocked out, so that we could help the rest of the ghosts leave. Now she'd already had three or four people try to remove the ghosts from the Amargosa. She had promised them that she would get help. Not one of them was successful. So I opened up a portal that literally was connected to what Laura Lee was doing outside, across the way, and we did this " Calling All Ghosts" kind of thing. I know that sounds funny, but we did. We psychically, telepathically, gave an invitation for all the ghosts that wanted to leave to go enter this portal and connect with the bigger portal we had outside. Well, let me tell you something. I've never been so shocked and freaked in my life because all of a sudden we could feel the ghosts moving past us. We could literally, our the hair on the back of our necks were standing up, and it would go whoosh, and it would just whoosh past us as they left. And there was no air, there was no windows, there was no nothing. So it was the ghosts as they were leaving. It was so freaky.
+Yes, we do too. Because what happened? We're out there, and again, it's dark. And one of the ladies wanted to move into the hotel, and I felt like I needed to follow her. And then Kathy was still there, and we went into this corridor that was dark, and there was no air, and there was no windows, and it was all rubble and a mess. And she, we told her that the mean ghost was knocked out, so that we could help the rest of the ghosts leave. Now she'd already had three or four people try to remove the ghosts from the Amargosa. She had promised them that she would get help. Not one of them was successful. So I opened up a portal that literally was connected to what Laura Lee was doing outside, across the way, and we did this "Calling All Ghosts" kind of thing. I know that sounds funny, but we did. We psychically, telepathically, gave an invitation for all the ghosts that wanted to leave to go enter this portal and connect with the bigger portal we had outside. Well, let me tell you something. I've never been so shocked and freaked in my life because all of a sudden we could feel the ghosts moving past us. We could literally, our the hair on the back of our necks were standing up, and it would go whoosh, and it would just whoosh past us as they left. And there was no air, there was no windows, there was no nothing. So it was the ghosts as they were leaving. It was so freaky.
 
 [01:10:53] Art Bell:  
 And you guys swear this is true.
@@ -749,7 +749,7 @@ You had her.
 I had. Yeah. And she stopped and then she turned around and she wouldn't go in. And I thought, well, well, that's kind of odd. And then pretty soon, this male ghost comes and they embrace and then they go in the portal together. And I thought, well, that's pretty cool. Well, now here's what happened on Ronnie's end.
 
 [01:12:03] Ronnie Rennae Foster:  
-This was so weird. So we're sending the ghost through, and there's a man. Dan, you know, we see them with our third eye, obviously not with our physical eyes.
+This was so weird. So we're sending the ghost through, and there's a man standing. You know, we see them with our third eye, obviously not with our physical eyes.
 
 [01:12:14] Art Bell:  
 That's. I think that's a hard time that everybody has with this. You're seeing these things with eyes that you all have, and other people don't, and that's what's causing them to say, "Oh, come on, you know, this has got to be baloney," because they don't see, ladies, what you see,
@@ -809,13 +809,13 @@ Yeah. So the ghosts are all gone, and now we had to deal with our demon and the 
 And he was ticked off. He was not a happy camper, and he's smelling again and raising all kinds of heck. And everybody smelled this rotten egg smell, and he's cursing, and he's spitting, and he's fuming, and it was horrible.
 
 [01:15:42] Ronnie Rennae Foster:  
-And I'm thinking now, what do I do with him? You see, when we cross most ghosts, we don't make them go anywhere. It is-it's not something we force them to do. And so, what we found, if we can find something that they loved and bring them down the portal, because we create a portal to the other side, if we bring them back through the portal, it might help that ghost go. Well, nothing was working with those dolls
+And I'm thinking now, what do I do with him? You see, when we cross most ghosts, we don't make them go anywhere. It is-it's not something we force them to do. And so, what we found, if we can find something that they loved and bring them down the portal, because we create a portal to the other side, if we bring them back through the portal, it might help that ghost go. Well, nothing was working with that ghost.
 
 [01:16:15] Laura Lee Mistycah:  
 Because he was an atheist.
 
 [01:16:16] Ronnie Rennae Foster:  
-He was an atheist, so we tried Archangel Michael and we tried Sananda, who people know as you know Jesus, and you know we call him Yeshua Ben Joseph. We tried the big of the bigs, you know, to try to get him to go, he wouldn't go. So I,
+He was an atheist, so we tried Archangel Michael and we tried Sananda, who people know as you know Jesus, and you know we call him Yeshua Ben Joseph. We tried the big of the bigs, you know, to try to get him to go, he wouldn't go. So I thought,
 
 [01:16:35] Art Bell:  
 I'll tell you, if you ever encounter Matthew Alper, you're going to have a time on your hands. In other words, if somebody, I get it. If somebody is an atheist, if they simply don't believe one way or the other, as a ghost, as somebody stuck here, they're not going to be interested in an invitation to go elsewhere at all.
@@ -851,7 +851,7 @@ And you know there's no roses out at the Amargosa Hotel.
 It was
 
 [01:20:01] Art Bell:  
-Not my knowledge. No,
+Not to my knowledge. No,
 
 [01:20:03] Ronnie Rennae Foster:  
 No, no. So we smelled that. It was a high vibrational thing. So that also told us that something happened. I mean, even if we're crazy, you know, Art. When I first started doing this, I really thought I was crazy when I started hearing disincarnated spirits and feeling.
@@ -878,7 +878,7 @@ Okay, so we get him to the hospital, and he was, you know, by the time I got the
 Well, once you've had an experience like this, it changes your life. There's no way it doesn't change your life. I'll give you that. I don't know the nature of this life that well, and I certainly don't know the nature of what comes after. But I guess your description is as good on one side as Matthew Alper's is on the other side. So who am I to disbelieve you? It's an amazing story, and so that began it. I mean, after that, you apparently were more sensitive to this whole thing.
 
 [01:22:26] Ronnie Rennae Foster:  
-Yeah, in fact, I took about a 180 degree turn of being an emergency medical technician, I went to go study with a, an Aztec medicine man who did psychic surgery. So like, complete opposite. And then it took about another ten years before I had another encounter.
+Yeah, in fact, I took about a 180 degree turn of being an emergency medical technician, I went to go study with a, an Aztec medicine man who did psychic surgery. So like, complete opposite. And then it took about another 10 years before I had another encounter.
 
 [01:22:47] Art Bell:  
 Is there anything? Is there really anything to this psychic surgery? I mean, it's pretty wild stuff where they claim they're putting their hand into your body, that kind of thing, right?
@@ -890,7 +890,7 @@ I've watched it. I've had it done to me. It's you know I've watched up his sleev
 How does it feel to have somebody reach in and grab your liver?
 
 [01:23:11] Ronnie Rennae Foster:  
-It's so freaky because that's what this guy would do. He would reach in and he clean your organs and then give you herbs and.
+It's so freaky because that's what this guy would do. He would reach in and he'd clean your organs and then give you herbs and.
 
 [01:23:19] Art Bell:  
 Listen, I just went to the dentist and had deep cleaning. That was horrible, horrible. I can't even imagine what. Well.
@@ -968,13 +968,13 @@ The Catholics do.
 There's certain circumstances where it's a very loving, compassionate thing for those that you're leaving behind to not have to watch you waste away and
 
 [01:28:38] Art Bell:  
-Right
+Right.
 
 [01:28:40] Laura Lee Mistycah:  
 So
 
 [01:28:40] Art Bell:  
-Right I'm totally with you there. So-
+Right, I'm totally with you there. So-
 
 [01:28:43] Ronnie Rennae Foster:  
 Absolutely
@@ -986,19 +986,13 @@ And those people generally do cross.
 They do. But the ones that don't, that kill themselves for other reasons, we have found them as ghosts to be stuck in time loops. One of the places, one of the first places I ever busted was the Glover Mansion and they kept hearing pacing and pacing on the top floor. Nobody wanted to go up there. It's freaky, right? Well, we found it was a maid that had committed suicide up there, and she just relived it over and over. The whole story's in the book. It's a fascinating story.
 
 [01:29:23] Art Bell:  
-In other words, another a time loop means whoever did whatever they did is going to be doing it
-
-[01:29:29] Ronnie Rennae Foster:  
-Again
-
-[01:29:29] Art Bell:  
-Eternally, again and again. Yes.
+In other words, another a time loop means whoever did whatever they did is going to be doing it eternally, again and again and again, yes?
 
 [01:29:32] Ronnie Rennae Foster:  
-Yes, until unless we find them, unless
+Yes, until unless we find them.
 
 [01:29:35] Laura Lee Mistycah:  
-Somebody that knows how to help them gets there,
+Unless somebody that knows how to help them gets there,
 
 [01:29:38] Ronnie Rennae Foster:  
 Like us, because I was able to help her. I she felt she was unworthy because she killed her unborn baby. That's the first thing she did. She the baby was actually born in a tub. I saw that claw footed tub, the vision of it, and like a year later, they actually showed me that claw footed tub on another floor of the mansion that I didn't even know was there, but anyway, I digress. She had the baby. It was the master of the house that had impregnated her, and she felt that she would not be able to have that baby. So she was Irish Catholic, killed the baby in the tub, and then threw the baby out, wrapped it in white towels, went downstairs, threw the baby out with the trash. Well, the thing that freaked her out so much was the guilt-not that she killed her baby, but she didn't give the baby a proper burial. This is what was going on in her mind. It was like so bizarre, and so she went a few days later, paced again back and forth, back and forth, and then went in the tub and killed herself. So they kept hearing that pacing, and it drove them crazy. And so when I went up there, and this was my first solo ghost busting, I saw her, I felt her, I knew what was going on. I established that communication with her and helped her cross. But she didn't feel worthy. I don't deserve to go back to God. Was what she kept saying. And I told her she did, and finally I got her to cross. And they never heard the pacing again. So like for the skeptics, it's like so you know how'd that happen?
@@ -1040,7 +1034,7 @@ Well, thank you, and Dannion, who's doing it. He's devoted his life to it. It's
 He has. I've been with him for 15 years, and
 
 [01:33:07] Art Bell:  
-An actual trainer.
+A national trainer.
 
 [01:33:10] Ronnie Rennae Foster:  
 Yeah. Yeah.
@@ -1091,7 +1085,7 @@ Well, Art, I've always been weird.
 I've I detected that immediately.
 
 [01:38:30] Laura Lee Mistycah:  
-Actually, and this story is in the book " Got Ghosts." But besides being weird all my life, it was in like the mid-'80s. We moved into a house that was extremely, extremely haunted, and it was. It's hard to describe how haunted that house and I'm trying to calm the kids down and help them not be afraid and it's really challenging.
+Actually, and this story is in the book "Got Ghosts." But besides being weird all my life, it was in like the mid-'80s. We moved into a house that was extremely, extremely haunted, and it was. It's hard to describe how haunted that house and I'm trying to calm the kids down and help them not be afraid and it's really challenging.
 
 [01:39:08] Art Bell:  
 Your children. You have children.
@@ -1103,7 +1097,7 @@ Yes, I have children.
 Okay, and they were at these hauntings were pretty obvious if the children were noticing.
 
 [01:39:17] Laura Lee Mistycah:  
-Yes, they all started having. They all knew that something was wrong with the house, and there was a place in the basement that we called the skeleton closet, and it was creepy. It was like a fruit room, but there was an entity in there, and just really weird things would happen. The clothes in the laundry room would come out as if somebody had wrapped a string around them, and then they're all knotted together and really staticky and just some very very strange things. We would hear things, we would see things. So I didn't know anything about anything. And so what I started doing is is putting psychic auto reverse tape players in all of the rooms, in all of the closets. And every once in a while, I would tune into it, and some of them would be taken out, and I would keep redoing it. And pretty soon, everything started to change. Now this story is in the book, and so I'd like people to read that because it's it helps you understand that you can do something about your own house, and it tells how I did that. And we had a toilet that would flush every night at ten o'clock, and we called it our potty geist.
+Yes, they all started having. They all knew that something was wrong with the house, and there was a place in the basement that we called the skeleton closet, and it was creepy. It was like a fruit room, but there was an entity in there, and just really weird things would happen. The clothes in the laundry room would come out as if somebody had wrapped a string around them, and then they're all knotted together and really staticky and just some very very strange things. We would hear things, we would see things. So I didn't know anything about anything. And so what I started doing is is putting psychic auto reverse tape players in all of the rooms, in all of the closets. And every once in a while, I would tune into it, and some of them would be taken out, and I would keep redoing it. And pretty soon, everything started to change. Now this story is in the book, and so I'd like people to read that because it's it helps you understand that you can do something about your own house, and it tells how I did that. And we had a toilet that would flush every night at 10 o'clock, and we called it our potty geist.
 
 [01:40:51] Art Bell:  
 Potty geist, Laura. Are children more sensitive to? It's my feeling they are to these sorts of things. I think it's the sensitivity they get when they're just months old, frankly, and then they grow out of it, sort of.
@@ -1169,13 +1163,13 @@ Well, this is true, and because it's an underground movement, and as soon as you
 Well, they weren't wrong about that, were they?
 
 [01:44:24] Laura Lee Mistycah:  
-No, they weren't. And you know, five years ago, nobody knew what that the ninety nine percent of the people are doing all the work, and the one percent have all the money. So it's really put it on the map, and they've done a tremendous job of changing people's perceptions and getting them to wake the heck up to what's really happening here.
+No, they weren't. And you know, five years ago, nobody knew what that the 99% of the people are doing all the work, and the 1% have all the money. So it's really put it on the map, and they've done a tremendous job of changing people's perceptions and getting them to wake the heck up to what's really happening here.
 
 [01:44:49] Art Bell:  
 Okay, so your answer is your own house was haunted, and that launched you into this.
 
 [01:44:55] Laura Lee Mistycah:  
-Yes, and that's how I kind of got started, and then my psychic abilities started waking up, and then I started realizing I could do some really wild and crazy things, and here I am today. Ronnie and I've been doing this for thirteen years. Ronnie
+Yes, and that's how I kind of got started, and then my psychic abilities started waking up, and then I started realizing I could do some really wild and crazy things, and here I am today. Ronnie and I've been doing this for 13 years. Ronnie
 
 [01:45:13] Art Bell:  
 And how in the world did the two of you? I mean, it does. It seems rather unlikely, given your backgrounds, that you would join together. So how did that happen?
@@ -1193,7 +1187,7 @@ Ooh ooh ooh ooh! Stop right there! Stop right there! Ghosts are one thing. Weird
 Ah, sort of, kind of, yeah.
 
 [01:46:15] Art Bell:  
-Yeah, sort of. But when you when you're working, what do you mean weird alien stuff?
+Yeah, sort of. But when you're working, what do you mean weird alien stuff?
 
 [01:46:19] Laura Lee Mistycah:  
 Okay, when you do ghost busting, anybody thinks that everything that goes bump in the night is a ghost. Not true. In fact, we have come across alien ghosts, and when that happens, they don't necessarily go with the angelic kingdom.
@@ -1229,7 +1223,7 @@ And you're saying little when they pass?
 Well, they were cute to me. Okay, Art.
 
 [01:48:36] Art Bell:  
-Nobody ever described Sasquatches cute to me.
+Nobody ever described Sasquatch as cute to me.
 
 [01:48:40] Laura Lee Mistycah:  
 Well, but okay, they were cute.
@@ -1277,7 +1271,7 @@ Well, just because she hasn't seen them doesn't mean they're not there. Yeah.
 All right, so you are aware they are there.
 
 [01:52:38] Laura Lee Mistycah:  
-Absolutely, and there's, you know, there's something that I call a cosmic recycle bin, and when I come across some really nasty ass soul that is alien or otherwise, I commission this cosmic recycle bin to put them in to clean them out, and then if there's anything useful, it comes out the other end. And I've worked with other people to teach them how to use this, and we have a whole crew of first wave indigos that are now using cosmic recycle bins to clean up the cosmos.
+Absolutely, and there's, you know, Art, there's something that I call a cosmic recycle bin, and when I come across some really nasty ass soul that is alien or otherwise, I commission this cosmic recycle bin to put them in to clean them out, and then if there's anything useful, it comes out the other end. And I've worked with other people to teach them how to use this, and we have a whole crew of first wave indigos that are now using cosmic recycle bins to clean up the cosmos.
 
 [01:53:18] Art Bell:  
 Kind of like sending a virus. Last week I sent a virus and many parts of it to the recycle bin.
@@ -1313,7 +1307,7 @@ From like information-wise, or
 Yeah, anything at all you can tell me. I mean, I've never talked about alien spirits, so it's a new area for me.
 
 [01:54:39] Laura Lee Mistycah:  
-Oh well, I have. I actually talked to aliens a lot.
+Oh well, I have. I actually talk to aliens a lot.
 
 [01:54:44] Art Bell:  
 Well then, tell me what you can.
@@ -1331,16 +1325,16 @@ Okay. It depends on who they are and what their agendas are. You know, some of t
 We really need to make this clear. That's ass souls.
 
 [01:55:11] Laura Lee Mistycah:  
-Yes, soul.
+Yes, souls.
 
 [01:55:12] Art Bell:  
 Because it will be heard the other way. Trust me.
 
 [01:55:15] Laura Lee Mistycah:  
-Soul, and this is in our book too. It talks about
+Ass soul, and this is in our book too. It talks about
 
 [01:55:19] Art Bell:  
-S-O-U-L-S, soul.
+S-O-U-L-S, souls.
 
 [01:55:21] Laura Lee Mistycah:  
 Exactly.
@@ -1382,7 +1376,7 @@ Absolutely, absolutely, and
 Holy smokes!
 
 [01:57:21] Laura Lee Mistycah:  
-There's so many different scenarios that are going on inside the hologram, and there's so many beings that are trying to manipulate the hologram and control it, and then control us here. And it's just you know like a battle of wit and control.
+There's so many different scenarios that are going on inside the hologram, and there's so many beings that are trying to manipulate the hologram and control it, and then control us here. And it's just you know like a battle of wits and control.
 
 [01:57:39] Art Bell:  
 That's downright fascinating, really. That it is.
@@ -1400,10 +1394,10 @@ I will know who it is, and I will come to your rescue.
 No, do me a big favor, will you? Don't help him. Don't help him. All right, we're going to take a break here. Ghostbuster gals on Dark Matter. I'm Art Bell.
 
 [02:00:45] Ross Mitchell:  
-Prime Directive disallows Dark Matter contact with emerging AM World lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
+The Prime Directive disallows Dark Matter contact with emerging AM World lifeforms. However, as an extraterrestrial client, you are cleared to call 855-REAL-UFO. That's 855-732-5836.
 
 [02:00:59] Art Bell:  
-You are cleared to call right now. So here it is, folks. Your opportunity to talk to the Ghostbuster Gals, and I'd like to again promote their book for them. Actually, so we're going to do that. It's a remarkable book, and if you want to read about that which you're hearing, it's called " Got Ghosts: The Bizarre But True Tales of the Ghostbuster Gals." And you can go to their website, and that's where you can get it. `www.ghostbustersstories.com`. Now let me get that straight. `www.ghostbustersstories.com`. That should be easy enough. What I want to do is open the lines and tell you that the number is simple 855-REAL-UFO. Is that a catch for a number or what? 855-REAL-UFO, or if you wish, 855-732-5836. And gals, you're back on the air again. So shortly now, we'll begin to take some calls.
+You are cleared to call right now. So here it is, folks. Your opportunity to talk to the Ghostbuster Gals, and I'd like to again promote their book for them. Actually, so we're going to do that. It's a remarkable book, and if you want to read about that which you're hearing, it's called "Got Ghosts: The Bizarre But True Tales of the Ghostbuster Gals." And you can go to their website, and that's where you can get it. `www.ghostbustersstories.com`. Now let me get that straight. `www.ghostbustersstories.com`. That should be easy enough. What I want to do is open the lines and tell you that the number is simple 855-REAL-UFO. Is that a catch for a number or what? 855-REAL-UFO, or if you wish, 855-732-5836. And gals, you're back on the air again. So shortly now, we'll begin to take some calls.
 
 [02:02:09] Ronnie Rennae Foster:  
 Great. If we can just make a quick correction, Art. It's Ghostbuster Stories, singular.
@@ -1415,10 +1409,10 @@ Really?
 Yep.
 
 [02:02:18] Art Bell:  
-Okay, let me see. Was there a typo there? I think you do. Yes, `GhostbustersStories.com`. That's well, no, it's `GhostbusterStories.com`. I just read it as `GhostbustersStories.com`, and I was wrong. So it's `GhostbusterStories.com`. Yes.
+Okay, let me see. Was there a typo there? I think you do. Yes, `ghostbustersstories.com`. That's well, no, it's `ghostbusterstories.com`. I just read it as `ghostbustersstories.com`, and I was wrong. So it's `ghostbusterstories.com`. Yes.
 
 [02:02:36] Ronnie Rennae Foster:  
-Yes, and we also have `GhostbusterGals.com`. That's a fun website.
+Yes, and we also have `ghostbustergals.com`. That's a fun website.
 
 [02:02:41] Art Bell:  
 Okay, sorry, gals. Anyway, that's the place, and they can get the book there, right?
@@ -1460,7 +1454,7 @@ Hey, thanks for taking my call. I used to listen to you quite a bit on AM. Have 
 Oh yes, Goldfield. Another very very haunted hotel. Yes.
 
 [02:03:52] Caller 1 (Scott):  
-Yeah. So I was wondering if your guests have been there, investigated it, or any of that, and just was curious if you made it over to Goldfield.
+Yeah. So I was wondering if your guests have been there, investigated it, or any of that, and just was curious if you've made it over to Goldfield.
 
 [02:04:04] Art Bell:  
 Okay. Thank you for the question. Oh, you haven't. Well, you seemed interested in Nevada, so there you go. That's a good place for you to go because that hotel is very legendarily haunted.
@@ -1469,7 +1463,7 @@ Okay. Thank you for the question. Oh, you haven't. Well, you seemed interested i
 Yeah. You know something interesting that I think will really suspend the belief of your listeners is that when we do our ghost bustings, most of the time we don't go there. We do our ghost bustings remotely. We kind of sit in our own spaces and do ghost bustings, you know, around the world that way, and have had just as much success than if we were actually physically there.
 
 [02:04:53] Art Bell:  
-Well, earlier tonight when we began the show, and by the way, I want to send people to `ArtBell.com` too if you haven't seen this yet, this incredible elevator video. I know that you two sat down, I guess not together, but in a way together, and looked at that situation, right?
+Well, earlier tonight when we began the show, and by the way, I want to send people to `artbell.com` too if you haven't seen this yet, this incredible elevator video. I know that you two sat down, I guess not together, but in a way together, and looked at that situation, right?
 
 [02:05:13] Ronnie Rennae Foster:  
 Yes.
@@ -1499,7 +1493,7 @@ I'm sorry, I'm sorry, sir. To what in your brain?
 They said a chemical in my brain got released, and that's why I could see what the doctors were doing because I told them exactly what happened, what they did to me, and how I remember the ambulance ride and everything. And they just said, well, you know, when you die like that, it's a chemical gets released in the brain, and you believe you saw it, but I know what I saw, and they just told me there was a chemical in my brain.
 
 [02:07:20] Art Bell:  
-Yeah, that's the title of a book too. I know what I saw. I know what I saw. I'm with you, sir, all the way. Believe me. Yeah, gals, that is the 99-cent medical explanation for what happens when you die, and you see your own body being worked on by medical personnel? Oh, it's chemical in your brain.
+Yeah, that's the title of a book too. I know what I saw. I know what I saw. I'm with you, sir, all the way. Believe me. Yeah, gals, that is the 99-cent medical explanation for what happens when you die, and you see your own body being worked on by medical personnel? Oh, it's a chemical in your brain.
 
 [02:07:40] Ronnie Rennae Foster:  
 Yeah.
@@ -1514,7 +1508,7 @@ Yeah, we
 There have been stories. There have been stories, ladies, of people clinically dead for an hour who have come back to life. Now, I'm sorry, but even for me, clinically dead for an hour, that's dead.
 
 [02:08:15] Ronnie Rennae Foster:  
-Yeah, well, you know, usually the brain dies after about seven, eight minutes without oxygen. But even Dannion, he was dead for twenty-eight minutes. He was, you know, on a gurney with a sheet over his head and toe tag on, dead, ready to go down to the morgue.
+Yeah, well, you know, usually the brain dies after about seven, eight minutes without oxygen. But even Dannion, he was dead for 28 minutes. He was, you know, on a gurney with a sheet over his head and toe tag on, dead, ready to go down to the morgue.
 
 [02:08:32] Art Bell:  
 I guess you know. I guess you know. I was with Dannion when he had his heart attack.
@@ -1532,7 +1526,7 @@ Hi, Art, long time listener and truck driver. You've kept me up many nights.
 Yes, sir. I'm proud of it, too.
 
 [02:08:59] Caller 3 (Greg):  
-Yes, sir. I have a question. I got a fourteen-year-old daughter, and from the time she was able to interact with anybody and start talking, she's had an imaginary friend she calls Isa. Now my daughter is fourteen years old now. A straight A student has never had a grade less than an A in school, and when she's doing homework, even to this day, she turns like she's talking to someone if she don't know the answer, and then gets the answer. What who she's saying that I don't? We don't hear. Me and her mother don't see.
+Yes, sir. I have a question. I got a 14-year-old daughter, and from the time she was able to interact with anybody and start talking, she's had an imaginary friend she calls Isa. Now my daughter is 14 years old now. A straight A student has never had a grade less than an A in school, and when she's doing homework, even to this day, she turns like she's talking to someone if she don't know the answer, and then gets the answer. What, who is she seeing that I don't? We don't hear. Me and her mother don't see.
 
 [02:09:36] Art Bell:  
 Wow.
@@ -1556,7 +1550,7 @@ It's a dog.
 It's a girl.
 
 [02:09:57] Laura Lee Mistycah:  
-Okay, okay. So the spirit, so so the being that she talks to is another girl.
+Okay, okay. So the spirit, so the being that she talks to is another girl.
 
 [02:10:04] Caller 3 (Greg):  
 That's what she says.
@@ -1640,7 +1634,7 @@ I don't know if that's possible.
 That's right.
 
 [02:13:41] Caller 4 (Lance):  
-My question was, I've done a lot of read on this subject, and I'm right on board with what you women talk about and what you say is what things are. And what my curiosity has always been is, someone dies and they've passed on, and it's talked about how you know we have spirit guides who kind of help us and keep us moving in the direction we should in this life and what have you, and sometimes try to help keep us out of harm's way. So when we a person passes over, I don't understand why they wouldn't want Why they seem to get stuck? And there's not a spirit guide or an angel that would, you know, give you know to give them some advice or guidance to get them where they need to go. How do they? How does? Why would someone want to get stuck here when they have such a limitless place to be able to move on to? That's amazing.
+My question was, I've done a lot of read on this subject, and I'm right on board with what you women talk about and what you say is what things are. And what my curiosity has always been is, someone dies and they've passed on, and it's talked about how you know we have a spirit guide to kind of help us and keep us moving in the direction we should in this life and what have you, and sometimes try to help keep us out of harm's way. So when we a person passes over, I don't understand why they wouldn't want Why they seem to get stuck? And there's not a spirit guide or an angel that would, you know, give you know to give them some advice or guidance to get them where they need to go. How do they? How does? Why would someone want to get stuck here when they have such a limitless place to be able to move on to? That's amazing.
 
 [02:14:37] Ronnie Rennae Foster:  
 Well, that's a good question. It's not like they want to get stuck. They can't help it because they have so much fear. It's the fear that keeps them down. It's the anger or the resentment or the unresolved issues that keeps them in a lower vibrational state, so they don't get to see the tunnel. So it's not like to have a choice. Oh, I want to stay in this blue gray place. It's like, oh, I don't know where I am. I'm confused. And then we find that a lot of people that die of drug overdoses, they all kind of congregate in the same blue gray place. It's just odd. And people that die of military things, they're congregating in this military type area. It's like a
@@ -1664,16 +1658,16 @@ Do I have the mic? Okay. First of all, the reason we wrote the book it was to he
 We wanted to teach a class on Ghost Busting 101, but we haven't done it yet. But we could get enough people over there and wherever you are, and we'll come.
 
 [02:16:30] Art Bell:  
-I guess make it and they will come, huh?
+All right. So I guess make it and they will come, huh?
 
 [02:16:34] Laura Lee Mistycah:  
-That's right. That's a very good way of saying.
+That's right. That's a very good way of saying it.
 
 [02:16:37] Art Bell:  
 Keith in Oklahoma, you're on with the Ghostbuster ladies.
 
 [02:16:40] Caller 5 (Keith):  
-Hey, Art Mega Roswells to you.
+Hey, Art. Mega Roswells to you.
 
 [02:16:42] Art Bell:  
 Thank you.
@@ -1697,7 +1691,7 @@ Yeah, it's a great yeah because you know the fact that you're saying that exorci
 That is correct.
 
 [02:18:40] Ronnie Rennae Foster:  
-Yeah, and so those, as far as we're concerned, they're not really demons. They're ass souls that shoved into human beings, and we're just creating all sorts of terrible things.
+Yeah, and so those, as far as we're concerned, they're shove-ins. They're not really demons. They're ass souls that shoved into human beings, and were just creating all sorts of terrible things.
 
 [02:18:58] Laura Lee Mistycah:  
 But that doesn't mean that there aren't alien shove-ins that somebody would perceive as a demon. Because if you've got some,
@@ -1706,7 +1700,7 @@ But that doesn't mean that there aren't alien shove-ins that somebody would perc
 Oh, that's such a good. That's a very good point.
 
 [02:19:09] Laura Lee Mistycah:  
-Very strange, bizarre alien being that shoves in. People would perceive that as a demon if it didn't look like a humanoid.
+Very strange, bizarre alien being that shoves in. People would perceive that as a demon if it didn't look like a human being.
 
 [02:19:18] Art Bell:  
 Oh, look in real life. Forget the other side. This side, you see an alien, and it's probably going to be so different that you're going to perceive it if it's
@@ -1730,7 +1724,7 @@ Especially if they're a loser.
 Yeah, loser. Here's another one for you, ladies. I do a lot of shows on EVPs because I don't know they seem so real, and I really honestly believe a lot of them are real. But what I wanted to bring up is, in greatly disproportionate numbers, EVPs seem to be in child's voices. It's very disturbing. Can you help me at all?
 
 [02:20:18] Laura Lee Mistycah:  
-Well, now I know that when we did the Amargosa, Kathy's husband would go there and play the guitar to the ghosts, and he left his tape recorder on. And one of them at the end said, " What did he say? Thanks, y'all. Thanks, y'all. Love y'all. Really, just very clear. And so you know, all EVPs aren't child's voice, or child's voices,
+Well, now I know that when we did the Amargosa, Kathy's husband would go there and play the guitar to the ghosts, and he left his tape recorder on. And one of them at the end said, what did he say? "Thanks, y'all. Thanks, y'all. Love y'all." Really, just very clear. And so you know, all EVPs aren't child's voice, or child's voices,
 
 [02:20:51] Ronnie Rennae Foster:  
 Right? It wasn't. And you know, the quick story about EVPs. We did the show Dead Famous. It's a TV show from the BBC. They actually came all the way over here from England, and they came to Spokane and they had a resident psychic doing their work. And so they took us on a tour of a very haunted place, the Bing Crosby Theater. And we went down in the basement, and we would point out where we felt that there were ghosts over here, not over here, over here, all through the place. And when we were done, they then told us that their host had taken his little EVP meter and found ghosts at the exact same place that we had pointed out. We just don't use that kind of a meter, but I don't think there were child voices on them, so that's all we have to say about that.
@@ -1739,7 +1733,7 @@ Right? It wasn't. And you know, the quick story about EVPs. We did the show Dead
 Well, in so many of the ones I've heard the EVPs, it's disproportionately children, and it's I don't know, it's just very concerning. Let's go here to Rob in Florida. Hi, Rob.
 
 [02:22:04] Caller 6 (Rob):  
-Hello. How you doing tonight?
+Hello. How are you doing tonight?
 
 [02:22:06] Art Bell:  
 Pretty well, thank you.
@@ -1778,7 +1772,7 @@ Oh my! Well, it's not hell, though, right?
 No, no, it's not hell, and it's and the earth really is not hollow. But there are subterranean levels that go down. Some people think they're under lakes in Alaska. I mean, I've heard a lot of under Mount Shasta. You know, the Middle Earth people, but it's not like they're down. You know the Earth is molten lava. I mean that's science. We may be a little on the woo woo side, but we believe in science.
 
 [02:23:29] Art Bell:  
-How little on the woo woo side, huh? Oh, you girls are-
+A little on the woo woo side, huh? Oh, you girls are-
 
 [02:23:33] Laura Lee Mistycah:  
 Okay, a big on the woo woo side. Okay.
@@ -1835,13 +1829,13 @@ Okay.
 Let's go to Ohio and John. John, hi.
 
 [02:28:18] Caller 8 (John):  
-How you doing?
+How are you doing?
 
 [02:28:19] Art Bell:  
 Very well.
 
 [02:28:21] Caller 8 (John):  
-I have a question, and it's more like a statement. My wife's Wiccan. I'm native. I notice a lot of the beliefs and practices are the same? Are they related and are intertwined in one way or the other?
+I have a question, and it's more like a statement. My wife's Wiccan. I'm native. I notice a lot of the beliefs and practices are the same? Are they related or intertwined in one way or the other?
 
 [02:28:37] Art Bell:  
 I'm not sure what you're asking. Intertwined with what?
@@ -1862,7 +1856,7 @@ Yes. Yes, I got that.
 I'm sorry, I'm the dummy who didn't get it. So they are related.
 
 [02:29:07] Ronnie Rennae Foster:  
-Well, yeah. There's a honoring of the earth and a love of the earth in both of those philosophies, and actually, when you think about a witch, if you go to Laura Lee's or our website `GhostbusterGals.com`, she has the description of what a witch is. And when I read that, I went, " Oh my gosh, I'm a witch!" Even though I'm an angel girl,
+Well, yeah. There's an honoring of the earth and a love of the earth in both of those philosophies, and actually, when you think about a witch, if you go to Laura Lee's or our website `ghostbustergals.com`, she has the description of what a witch is. And when I read that, I went, "Oh my gosh, I'm a witch!" Even though I'm an angel girl,
 
 [02:29:29] Laura Lee Mistycah:  
 That was enlightening.
@@ -1874,13 +1868,13 @@ But it is-it's an honoring of the earth herself, giving homage, and in both of t
 Do you gals know Evelyn Paglini?
 
 [02:29:48] Laura Lee Mistycah:  
-Yeah, I haven't heard from her for a long time, but yeah, I used to write to her like I don't know, ten, fifteen years ago. Used to have her on the show a lot.
+Yeah, I haven't heard from her for a long time, but yeah, I used to write to her like I don't know, 10, 15 years ago. Used to have her on the show a lot.
 
 [02:29:59] Art Bell:  
 She's to be on again. I've got her scheduled.
 
 [02:30:02] Laura Lee Mistycah:  
-Oh, good! That is awesome. We like great.
+Oh, good! That is awesome. We like her.
 
 [02:30:05] Art Bell:  
 She's really something. Now she tends to be on the darker side, and she talks about combat, which she's been in, and I mean spiritual combat.
@@ -1964,7 +1958,7 @@ Well, tell them to have a spokesperson.
 Yeah, yeah. So I was just wondering, is there any anything you can refer me to refine it or maybe control it a little better?
 
 [02:36:03] Laura Lee Mistycah:  
-No, if you read the book Got Ghosts, that will help you a lot because it has some really good tools to help you learn how to meditate better and clear your own energy field so that you get the garbage out and the Klingons out of your own field so that you can be more more focused. So I would suggest you get the book and Ronnie and I just discussed this in our last break. For all of your guests, Art Bell, that get one of our books, we're going to send you a free set of grid rocks to grid your house.
+No, if you read the book Got Ghosts, that will help you a lot because it has some really good tools to help you learn how to meditate better and clear your own energy field so that you get the garbage out and the Klingons out of your own field so that you can be more focused. So I would suggest you get the book and Ronnie and I just discussed this in our last break. For all of your guests, Art Bell, that get one of our books, we're going to send you a free set of grid rocks to grid your house.
 
 [02:36:41] Ronnie Rennae Foster:  
 That's a special space rock
@@ -1988,7 +1982,7 @@ Yes, sir.
 Okay. Good.
 
 [02:37:04] Caller 10 (Rock):  
-Good evening, and thanks for taking my call. My question is: is probably like four or five months ago, I was I drive truck, and I was parking the truck in the in a new yard that we have, and you know I was I haul cars, so I was up chaining a car down, and I heard like little rocks being thrown, and then one hit the truck, and you know I kind of freaked out. There's nobody in the yard, you know, but I seen you know a shadow moving around, and the gentleman that just called, and he was talking about shadow people. Well, as of late, I see them a lot and a lot more. I mean, a lot more than just one or two. I mean, I'm saying, you know, they're dart in between things. I see them, you know, day or night. I thought I was just kind of my mind playing tricks on me. I'm not sure what it is, but you know, when the guy was talking about them, I figured I call and say I don't know what it is, or you know, I mean, should I be thinking I'm going crazy or?
+Good evening, and thanks for taking my call. My question is: is probably like four or five months ago, I was I drive truck, and I was parking the truck in the in a new yard that we have, and you know I was I haul cars, so I was up chaining a car down, and I heard like little rocks being thrown, and then one hit the truck, and you know I kind of freaked out. There's nobody in the yard, you know, but I seen you know a shadow moving around, and the gentleman that just called, and he was talking about shadow people. Well, as of late, I see them a lot and a lot more. I mean, a lot more than just one or two. I mean, I'm saying, you know, they're dart in between things. I see them, you know, day or night. I thought it was just kind of my mind playing tricks on me. I'm not sure what it is, but you know, when the guy was talking about them, I figured I call and say I don't know what it is, or you know, I mean, should I be thinking I'm going crazy or?
 
 [02:38:00] Ronnie Rennae Foster:  
 No, I don't think you're going crazy. Okay.
@@ -2030,7 +2024,7 @@ There's so many things that it could be. We'd have to like tune into each specif
 Well, it scares me a little bit. I'm not sure that I want to be as open as you all are. I don't want to see these things necessarily all the time. I do understand that there are people like yourselves that do and that sort of plunge into it and open up to it, and that's fine. That's why I have you as guests. So
 
 [02:42:32] Laura Lee Mistycah:  
-So so maybe what you can say, Art, is okay. Duly noted. I saw you, and then go on about your business. Like okay, yeah, I saw you.
+So maybe what you can say, Art, is okay. Duly noted. I saw you, and then go on about your business. Like okay, yeah, I saw you.
 
 [02:42:42] Art Bell:  
 Okay. Okay.
@@ -2048,7 +2042,7 @@ Yeah, and there's a reason for that. I mean, I have my own reason, and I'm sure 
 That's pretty good. That's pretty good.
 
 [02:44:08] Ronnie Rennae Foster:  
-Because I then took the word love and kind of extrapolated out to God. So as far as I'm concerned, God is in all things. There is no thing that is not God. So the shadow people and the ghosts and the so-called demons-they're all an expression of God. And so I can do my work in that loving place without the fear. So I just thought I'd share that.
+Because I then took the word love and kind of extrapolated it out to God. So as far as I'm concerned, God is in all things. There is no thing that is not God. So the shadow people and the ghosts and the so-called demons-they're all an expression of God. And so I can do my work in that loving place without the fear. So I just thought I'd share that.
 
 [02:44:36] Art Bell:  
 I appreciate the sharing, but you know, there have been some poltergeist slash ghost occurrences that have been not real godlike at all. They've been horrifying.
@@ -2240,25 +2234,25 @@ Great, great.
 I have a situation here. I have a my daughter. She moved into her own apartment, and there's been several things going on there. At night, there's somebody whispering her name in her ear as she's trying to sleep. She's got someone turning the gas on after they go to bed at night on their gas stove, and she has a six-year-old son who actually talks with this spirit, and the spirit tries to get him to hurt himself. So I'm thinking it's really, really weird. And actually, my grandson he actually does not like staying at home. He's actually at my house now. But they're really terrified of being in that apartment, and they've already signed a one-year lease. And is there any way they can get this spirit to move on or get it out of their home or whatever?
 
 [02:56:52] Ronnie Rennae Foster:  
-Oh, absolutely. Again, that's the reason we wrote the book, Lashawn, because you know if people hire us to do the ghost busting, it can be pretty expensive. But we wrote the book, which is not really expensive at all, and it gives a step by step instruction on what to do to get rid of those ghosts, to protect the house, to clean out the energy. Some people think, oh, you know, you get some holy water and have a priest come and bless the house, but that does not get rid of the ghost. It just sends them away for a little bit and then they come back. So with yeah, with the book, it will actually help. And then we'll send the grid rocks, and they can your daughter can grid the place with these rocks, which are mind boggling. I mean, before we had these rocks and tried to do ghost bustings, it was like going through Jello. It took so long and it was so hard to do. Now with the rocks, it makes it that much easier. So
+Oh, absolutely. Again, that's the reason we wrote the book, Lashawn, because you know if people hire us to do the ghost busting, it can be pretty expensive. But we wrote the book, which is not really expensive at all, and it gives us step-by-step instruction on what to do to get rid of those ghosts, to protect the house, to clean out the energy. Some people think, oh, you know, you get some holy water and have a priest come and bless the house, but that does not get rid of the ghost. It just sends them away for a little bit and then they come back. So with yeah, with the book, it will actually help. And then we'll send the grid rocks, and they can your daughter can grid the place with these rocks, which are mind boggling. I mean, before we had these rocks and tried to do ghost bustings, it was like going through Jello. It took so long and it was so hard to do. Now with the rocks, it makes it that much easier. So
 
 [02:57:56] Laura Lee Mistycah:  
-Yeah, we used to get worn out before we started having our clients grid their houses with these little rocks. Before we would do a session. Now we won't do one at all. If people don't have the rocks, we don't do it. And so, and that will certainly if they get some rocks, if they get the book, and you know maybe for the children, these rocks are also in dust form, and we have little necklaces, and that might help the children feel better at night. They'll have something to hold, and they can talk to their rock buddies and help protect them. And there's things that you can do, but that that ghost is way out of line. Turning on the gas, I mean that's not cool, and that needs
+Yeah, we used to get worn out before we started having our clients grid their houses with these little rocks. Before we would do a session. Now we won't do one at all. If people don't have the rocks, we don't do it. And so, and that will certainly if they get some rocks, if they get the book, and you know maybe for the children, these rocks are also in dust form, and we have little necklaces, and that might help the children feel better at night. They'll have something to hold, and they can talk to their rock buddies and help protect them. And there's things that you can do, but that that ghost is way out of line. Turning on the gas, I mean that's not cool, and that needs to be
 
 [02:58:43] Art Bell:  
-Turning on the gas. Trying to get somebody to harm themselves. Yeah,
+Turning on the gas, trying to get somebody to harm themselves?
 
 [02:58:46] Laura Lee Mistycah:  
-That is not cool, and they need to be dealt with immediately.
+Yeah, that is not cool, and they need to be dealt with immediately.
 
 [02:58:51] Ronnie Rennae Foster:  
-So after you've done everything in there, listen on after you've tried all the things and you've done it, you can sense whether it's changed or not. And if you still have a problem, just drop us an email.
+So after you've done everything in there, Lashawn, after you've tried all the things and you've done it, you can sense whether it's changed or not. And if you still have a problem, just drop us an email.
 
 [02:59:03] Art Bell:  
 Boy, I don't think you'd rest a moment until you figured it out. All right, Vicky in California, you're on with the Ghostbuster gals. Hello.
 
 [02:59:12] Caller 15 (Vicky):  
-Hi, Art, and mucho Roswell to you. I wanted to share a story and ask their opinion. Hi, ladies. What I bought a house 21 years ago, and actually it's San Antonio, Texas. And I never really sensed anything going on in the house. The kids were always telling me that they would hear things and see things, and I just like told them, you know, it's just you know the wind, it's the doors, it's an old house, and well, okay, back in 2006, my son was 14 years old, and I was in a dead sleep, had to get up at five in the morning, and in the middle of the night, something it was like you know like a dream or a voice that said, " Get up and go check on your son." And I said, " Oh no, no, no! My kid's all right." And a couple of times it was just like a like something telling me, " Get up and go check on your son." I didn't do it. I was so tired, but something like I felt it on my arm, like pull or tug on my left arm, and I said, " Okay, what is going on here?" Now that did scare me. I got up and opened my son's door, and as I opened the door, okay, there was a little flame off of it. He had his floor lamp, and it was open on the top, and he didn't like the light being so bright, so he had a towel over it. Well, it started to flame as soon as I opened the door, and that freaked me out, and now I believe that they tell me that they still see like my daughter's 33 and at the house with my grandkids, and she says she still sees like not an apparition or anything, but feels like someone's looking at her from the hallway.
+Hi, Art, and mucho Roswell to you. I wanted to share a story and ask their opinion. Hi, ladies. What I bought a house 21 years ago, and actually it's San Antonio, Texas. And I never really sensed anything going on in the house. The kids were always telling me that they would hear things and see things, and I just like told them, you know, it's just you know the wind, it's the doors, it's an old house, and well, okay, back in 2006, my son was 14 years old, and I was in a dead sleep, had to get up at five in the morning, and in the middle of the night, something it was like you know like a dream or a voice that said, "Get up and go check on your son." And I said, "Oh no, no, no! My kid's all right." And a couple of times it was just like a like something telling me, "Get up and go check on your son." I didn't do it. I was so tired, but something like I felt it on my arm, like pull or tug on my left arm, and I said, "Okay, what is going on here?" Now that did scare me. I got up and opened my son's door, and as I opened the door, okay, there was a little flame off of it. He had his floor lamp, and it was open on the top, and he didn't like the light being so bright, so he had a towel over it. Well, it started to flame as soon as I opened the door, and that freaked me out, and now I believe that they tell me that they still see like my daughter's 33 and at the house with my grandkids, and she says she still sees like not an apparition or anything, but feels like someone's looking at her from the hallway.
 
 Mind you, I bought the house 21 years ago, and a lady named Hannah, I won't tell you the last name, did die. Not sure she died in the house, but she did die and pass, and her son sold me the house. Now I don't think it's a me. If it is a spirit, do you think it's a spirit? I mean, I just I don't know.
 
@@ -2281,27 +2275,27 @@ There are no good ghosts.
 There's no such thing as a good ghost. No,
 
 [03:02:53] Art Bell:  
-That'll certainly resonate with me for quite a while. All right, Iowa, you're on the air. Hello.
+That'll certainly resonate with me for quite a while. All right, Iowa, Don, you're on the air. Hello.
 
-[03:03:01] Caller 16:  
+[03:03:01] Caller 16 (Don):  
 Hello. I'm thinking that the master, Art Bell, is making the padawan nervous.
 
 [03:03:08] Art Bell:  
-Thank you,
+Thank you.
 
-[03:03:09] Caller 16:  
+[03:03:09] Caller 16 (Don):  
 Mega Roswells. Concerning the EVPs,
 
 [03:03:16] Art Bell:  
 Yes.
 
-[03:03:17] Caller 16:  
+[03:03:17] Caller 16 (Don):  
 What? Y'all were just saying about the ghosts, you know, not necessarily being good or bad, you know, but maybe they're
 
 [03:03:24] Art Bell:  
 No, no, no, no, no, no. Don't get it mixed up. They said there are no good ghosts.
 
-[03:03:30] Caller 16:  
+[03:03:30] Caller 16 (Don):  
 Well, okay, right, right, right. But they're coming across on the EVPs with the child's voice looking for help because you know, as humans, you know, we're going to help a child in a heartbeat, whereas you know, an adult, you know, yeah, we're still going to help them, but you know, we're naturally drawn to help the young even more, and maybe that's why more of the EVPs seem to come across as a child's voice. It's just something to think about now.
 
 [03:04:06] Art Bell:  
@@ -2328,7 +2322,7 @@ And maybe they're the spokesperson. Maybe I, you know, that really felt true to 
 [03:05:06] Art Bell:  
 Of course. All right, caller is still on the line. Anything else, sir?
 
-[03:05:09] Caller 16:  
+[03:05:09] Caller 16 (Don):  
 Yeah. Well, that's all. I just wanted to you know just something that I thought about. That you know, yeah, you know, puts us, you know, more inclined to help a child that you know that maybe they're looking for help.
 
 [03:05:23] Art Bell:  
@@ -2395,7 +2389,7 @@ Well, I mean, this was your girlfriend's ex boyfriend, right?
 Yeah, yeah.
 
 [03:09:29] Art Bell:  
-Well, you're lucky that's all that happened. I mean, it could have been absolutely tragic. In many ways, which I won't go into. Texas brings Tom. Hello, Tom.
+Well, you're lucky that that's all that happened. I mean, it could have been absolutely tragic. In many ways, which I won't go into. Texas brings Tom. Hello, Tom.
 
 [03:09:43] Caller 19 (Tom):  
 Hello.
@@ -2440,7 +2434,7 @@ Hundreds, yeah.
 Hundreds of years. So I would assume, which I probably shouldn't do, that on the other side, time is a different thing. We measure time here, but I kind of doubt it's measured over there as we measure here. Is it?
 
 [03:12:16] Ronnie Rennae Foster:  
-Oh, you're so right. It does. No, there is no time. Time doesn't exist. It's only a third-dimensional thing that we do linear time, and so sometimes hundreds of years doesn't feel like that to a ghost. That's for sure. And when we're on the other side, sometimes two hundred Earth years pass before we decide to incarnate again, but it doesn't feel like it. So there is no such thing as time or space. Is a little different too. That's how we can do remote ghost busting. We can remove ourselves from third dimension, go to the higher dimensions, and be anywhere, kind of like remote viewing, I guess. And then contact the ghost in that way. So you're at you're absolutely right. No time over there or here.
+Oh, you're so right. It does. No, there is no time. Time doesn't exist. It's only a third-dimensional thing that we do linear time, and so sometimes hundreds of years doesn't feel like that to a ghost. That's for sure. And when we're on the other side, sometimes 200 Earth years pass before we decide to incarnate again, but it doesn't feel like it. So there is no such thing as time or space. Is a little different too. That's how we can do remote ghost busting. We can remove ourselves from third dimension, go to the higher dimensions, and be anywhere, kind of like remote viewing, I guess. And then contact the ghost in that way. So you're at you're absolutely right. No time over there or here.
 
 [03:13:05] Art Bell:  
 Well, that's good because if I'm going to be stuck hundreds of years somewhere, I don't want to be looking at a clock. Dale in California, you're on the air.
@@ -2533,48 +2527,48 @@ No, I took it off. I'm so sorry.
 That's wonderful.
 
 [03:18:33] Caller 12 (Mike):  
-Roswell. All right. First time calling. This is a problem. Good evening. Good morning, ladies. All right. This is a problem I've had since I was a kid. I've been trying to talk to people about it, getting different stories. When I was about six or seven years old, my brothers sent me down. You know, the other plane in the room. They sent me down to get some water. And when I got to the top step, and I looked down, there's I there's Jesus. So, you know, the picture frame that you'd see of Jesus. You know, the white robe with the red sash. And I was like, okay. I just stood there, and I was like, who are you? And the figure, whatever was down there, would just beckon with his hand, just like beckoning me for to come down steps. And so I said, what do you want? And no words, just beckoning. And I couldn't see anything behind it. No, I couldn't see the furniture. Nothing was all just black. So I started going down a couple steps, and then I stopped and thought, why am I going down the steps? So I tossed a cup down the steps and went right through it. And it just continued.
+Roswell. All right. First time calling. This is a problem. Good evening. Good morning, ladies. All right. This is a problem I've had since I was a kid. I've been trying to talk to people about it, getting different stories. When I was about six or seven years old, my brothers sent me down. You know, they're playing in the room. They sent me down to get some water. And when I got to the top step, and I looked down, there's I there's Jesus. So, you know, the picture frame that you'd see of Jesus. You know, the white robe with the red sash. And I was like, okay. I just stood there, and I was like, who are you? And the figure, or whatever was down there, would just beckon with his hand, just like beckoning me for to come down steps. And so I said, what do you want? And no words, just beckoning. And I couldn't see anything behind it. No, I couldn't see the furniture. Nothing was all just black. So I started going down a couple steps, and then I stopped and thought, why am I going down the steps? So I tossed a cup down the steps and went right through it. And it just continued.
 
 [03:19:54] Art Bell:  
 You threw a cup at Jesus?
 
 [03:19:55] Caller 12 (Mike):  
-I threw a cup at Jesus. I was seven. They were bold at seven. So it just it didn't fade. It just continued to beckon. So by the fourth step down from the top, I said, you know what? Maybe I need some backup. And I started
+I threw a cup at Jesus. I was seven. They were bold at seven. So it just it didn't fade. It just continued to beckon. So by the fourth step down from the top, I said, you know what? Maybe I need some backup. And I started screaming.
 
 [03:20:11] Art Bell:  
-Backup with Jesus. You know, you're lucky you didn't get vaporized.
+Backup for Jesus? You know, you're lucky you didn't get vaporized.
 
 [03:20:15] Caller 12 (Mike):  
-Well, I used to pray every night for angels to come to the house and stand at my windows and my doors and on the roof. I see that blanket the house with angels, you know, and then I see this vision, and I'm like, okay. So I'm screaming at the top of the lungs for my brothers. I'm three feet away from the door where they're at, and I'm screaming at the top of my head. I hear them talking, and nothing. Not a you know what's going on. So I was like, you know what, this is too much for me. So
+Well, I used to pray every night for angels to come to the house and stand at my windows and my doors and on the roof. I used to blanket the house with angels, you know, and then I see this vision, and I'm like, okay. So I'm screaming at the top of my lungs for my brothers. I'm three feet away from the door where they're at, and I'm screaming at the top of my head. I hear them talking, and nothing. Not a you know what's going on. So I was like, you know what, this is too much for me. So
 
 [03:20:45] Art Bell:  
-All right, we got to wind this up quickly, sir. Out of time. So
+All right, we've got to wind this up quickly, so we're out of time.
 
 [03:20:48] Caller 12 (Mike):  
 So they went. You know, I stopped. You know, broke eye contact. Went to my brothers. Came back and I looked down. I told them there's something downstairs, and I could see the living room now. Jesus was gone, and it freaked us out. We checked the whole house. Now at that same exact spot where I saw Jesus, several days later, my older brother was in the living room playing with his little cars and everything, and he saw.
 
 [03:21:11] Art Bell:  
-All right, I'm sorry. We're going to have to stop the story right there. We're just out of time. We've got to take a break because we're coming to the end of everything. But you know, if I saw Jesus, I would. I don't think I'd say I'd call him that and it and stuff like that. If I really knew that this was a classic, I'd seen him before in the pictures. Jesus, and he was beckoning. I wouldn't throw a cup at him for sure. We'll be back.
+All right, I'm sorry. We're going to have to stop the story right there. We're just out of time. We've got to take a break because we're coming to the end of everything. But you know, if I saw Jesus, I would. I don't think I'd say I'd call him that and it and stuff like that. If I really knew that this was a classic, I've seen him before in the pictures. Jesus, and he was beckoning. I wouldn't throw a cup at him for sure. We'll be back.
 
 [03:23:07] Ross Mitchell:  
-Quantum leap by becoming entangled with Art Bell's Dark Matter by causing your finger digits to dial 855-REAL-UFO. That's 855-732-5836.
+Take a quantum leap by becoming entangled with Art Bell's Dark Matter by causing your finger digits to dial 855-REAL-UFO. That's 855-732-5836.
 
 [03:23:18] Art Bell:  
-Oh my! Nearly forgot. Thank you, Evan. The pillow speaker, the soft speaker, pillow speaker sale. We're talking fifty percent off here. All you've got to do is mention my name. Now, if you've got a partner who is asleep while you're trying to listen to the radio late at night, or you know, I understand that. I do it myself. I listen to the radio all the time. C. Crane soft speaker pillow speaker is a great way to listen to Dark Matter without having to disturb the one you love. I'm serious. This thing is just so soft you will not discern it from your pillow, and as you lay there, you'll hear the program, but your loved one will not. Now tonight, only tonight. Well, maybe through Monday. Way I'm speaking for Bob. I don't know if I should speak for Bob. $9.95. That is half off. Half off, folks. Big time deal. It plugs into any device with a headphone jack. Has the highest music and voice fidelity available in a pillow speaker. Lets you listen while your loved one sleeps. And anyway, it's a great, great sale. Half off. You don't get better than that. $9.95. Mention my name. Call C. Crane. The number is 1-800-522-8863. And they're there right now. How can you not have one of these and listen to radio late at night? How can you not? 800-522-8863. The C. Crane Company. Of course, you can see it online at `ccrane.com`. They're the only ones I know that have it.
+Oh my! Nearly forgot. Thank you, Evan. The pillow speaker, the soft speaker, pillow speaker sale. We're talking 50% off here. All you've got to do is mention my name. Now, if you've got a partner who is asleep while you're trying to listen to the radio late at night, or you know, I understand that. I do it myself. I listen to the radio all the time. C. Crane soft speaker pillow speaker is a great way to listen to Dark Matter without having to disturb the one you love. I'm serious. This thing is just so soft you will not discern it from your pillow, and as you lay there, you'll hear the program, but your loved one will not. Now tonight, only tonight. Well, maybe through Monday. Way I'm speaking for Bob. I don't know if I should speak for Bob. $9.95. That is half off. Half off, folks. Big time deal. It plugs into any device with a headphone jack. Has the highest music and voice fidelity available in a pillow speaker. Lets you listen while your loved one sleeps. And anyway, it's a great, great sale. Half off. You don't get better than that. $9.95. Mention my name. Call C. Crane. The number is 1-800-522-8863. And they're there right now. How can you not have one of these and listen to radio late at night? How can you not? 800-522-8863. The C. Crane Company. Of course, you can see it online at `ccrane.com`. They're the only ones I know that have it.
 
 All right, back to it we go, ladies. I have run myself properly out of time. It's pretty bad. I'm sorry that it has gone so quickly. It just like that, and the show's over. I can't believe it. It has been such a joy and an honor to have you on. And once again, I want to say that I admire you for what you did. I feel that I don't know you went the extra hundred miles for me. Thank you so very much. And I'm again I'm sorry for you know what happened to you. But again, I think that you have integrity that I really admire, and I want to give you a chance to plug your book because of that. So plug away.
 
 [03:25:59] Ronnie Rennae Foster:  
-Oh, thank you, Art. And the other way you can make it up to us is have us on again because we had
+Oh, thank you, Art. And the other way you can make it up to us is have us on again because we had fun.
 
 [03:26:04] Art Bell:  
-Oh we will. I guarantee. Guarantee was too much fun.
+Oh we will. I guarantee. Guarantee. It was too much fun.
 
 [03:26:08] Ronnie Rennae Foster:  
-Thank you. So the book is " Got Ghosts: The Bizarre But True Tales of the Ghostbuster Gals," and it includes a do-it-yourself ghostbusting guide, and you can get it at our website at `www.ghostbustergals.com`. Our other site is `ghostbusterstories.com`, where you can sign up for our free newsletter that we send out to people. Amazon does have it, but like Art pointed out, if you want it signed and you want your free grid rocks, you can get `ghostbustergals.com`.
+Thank you. So the book is "Got Ghosts: The Bizarre But True Tales of the Ghostbuster Gals," and it includes a do-it-yourself ghostbusting guide, and you can get it at our website at `www.ghostbustergals.com`. Our other site is `ghostbusterstories.com`, where you can sign up for our free newsletter that we send out to people. Amazon does have it, but like Art pointed out, if you want it signed and you want your free grid rocks, you can get it at `ghostbustergals.com`.
 
 [03:26:45] Art Bell:  
-Ah, yes, your free grid.
+Ah, yes, your free grid rocks.
 
 [03:26:47] Laura Lee Mistycah:  
 But you have to mention this show, or you don't get the free grid rocks. Yeah,
@@ -2583,7 +2577,7 @@ But you have to mention this show, or you don't get the free grid rocks. Yeah,
 Really. Okay, well that's easy enough. So you just mentioned Dark Matter, but again, I, you know, I think a lot of people really love autographed stuff, so I'm thinking you're going to do pretty well. And that website, one more time, please.
 
 [03:27:09] Ronnie Rennae Foster:  
-`GhostbusterGals.com`.
+`ghostbustergals.com`.
 
 [03:27:13] Art Bell:  
 All right. Women of integrity. Thank you so very much, and we'll do it again, ladies.
