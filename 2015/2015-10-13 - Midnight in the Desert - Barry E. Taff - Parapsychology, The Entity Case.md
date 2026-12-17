@@ -1069,7 +1069,7 @@ You were my chemistry teacher at high school. Remember?
 That is correct. That is correct.
 
 [01:50:37] Barry E. Taff:  
-Wow, Adrian, it's amazing. You analyzed our picture, Entity photo for Popular Photography back in 1976.
+Wow, Adrian, that's amazing. And you analyzed our picture, Entity photo for Popular Photography back in 1976.
 
 [01:50:44] Caller 7 (Adrian Vance):  
 That is correct.
@@ -1147,7 +1147,7 @@ Well, it would take me a while to lay it all out, but I think I have a very good
 All right. Well, thank you for the call. It's been wonderful having you on. And Dr. Taff,
 
 [01:54:07] Barry E. Taff:  
-Wow, unbelievable. Adrian Vance. Never forget his name ever.
+Wow, unbelievable. Adrian Vance. I'll never forget his name ever.
 
 [01:54:12] Art Bell:  
 Well, all right. Take on what he said. Now he said UFOs could be from another time, and couldn't they as easily be from another time?
@@ -1589,7 +1589,7 @@ It's going well, sir.
 Hey, I wanted to ask the doctor if he believes in past lives.
 
 [02:15:32] Art Bell:  
-Oh, good question, doctor. You know, I think we sort of lost him. I don't know where he went. He's still there. He's still connected, but it's like he's gone. So I don't know what to say. Caller, since I've got you, do you believe in past lives?
+Oh, good question. Doctor? You know, I think we've sort of lost him. I don't know where he went. He's still there. He's still connected, but it's like he's gone. So I don't know what to say. Caller, since I've got you, do you believe in past lives?
 
 [02:16:01] Caller 13:  
 I think I do.
@@ -1688,7 +1688,7 @@ Just wanted to make sure it was me.
 It's you.
 
 [02:20:23] Caller 15:  
-Okay. Thank you. Well, I had a question for the doctor also, and I wanted to ask him. Maybe you can if you get a chance. Has he said he had had a lot of out-of-body experiences? Well, I had one. It's a long time ago, and how it started was, I was just sitting in my living room, and I just sort of kind of went into a trance, stare at my curtains on the wall.
+Okay. Thank you. Well, I had a question for the doctor also, and I wanted to ask him. Maybe you can if you get a chance. Has he said he had had a lot of out-of-body experiences? Well, I had one. It was a long time ago, and how it started was, I was just sitting in my living room, and I just sort of kind of went into a trance, stare at my curtains on the wall.
 
 [02:20:53] Art Bell:  
 Yes.
@@ -1739,4 +1739,4 @@ Okay,
 But it went-
 
 [02:23:06] Art Bell:  
-Well, that's not just you. That's a lot more than out-of-body. I mean that is time travel. That's all kinds of things. And I'm sorry we don't have time to go into this because the show is actually ending. And so, I would like to say thank you to Dr. Taff, who I didn't have an opportunity to say goodbye to because he just disappeared. So I'll call him back and we'll touch base. But he just - I don't know - he was gone. All the phone lines are full; plenty of people to talk to him, but the doctor just vanished. I don't have a frequent chance to do this. I want to thank my team and all of you know this show doesn't just happen; it is a team effort. So Telos, Joe Talbot, my buddy here, thank you, Joe, for the wonderful audio. Keith Rowland, my webmaster, Heather Wade, my producer, StreamGuys, `LV.net`, sales, Pete Eberhart. TuneIn Radio distributes us to many, many, many, many. And of course Amy Martin. She's our new news lady, and boy, what a job she does. My goodness. So that's it, folks. Have a great night. We'll do it again tomorrow. I'll call the doctor and say, "Sorry we got discombobulated there." Through all the time zones, good night.
+Well, that's not just you. That's a lot more than out-of-body. I mean that is time travel. That's all kinds of things. And I'm sorry we don't have time to go into this because the show is actually ending. And so, I would like to say thank you to Dr. Taff, who I didn't have an opportunity to say goodbye to because he just disappeared. So I'll call him back and we'll touch base. But he just - I don't know - he was gone. All the phone lines are full; plenty of people to talk to him, but the doctor just vanished. I don't have a frequent chance to do this. I want to thank my team and all of you know this show doesn't just happen; it is a team effort. So Telos, Joe Talbot, my buddy here, thank you, Joe, for the wonderful audio. Keith Rowland, my webmaster, Heather Wade, my producer, StreamGuys, `LV.net`, sales, Pete Eberhardt. TuneIn Radio distributes us to many, many, many, many. And of course Amy Martin. She's our new news lady, and boy, what a job she does. My goodness. So that's it, folks. Have a great night. We'll do it again tomorrow. I'll call the doctor and say, "Sorry we got discombobulated there." Through all the time zones, good night.
