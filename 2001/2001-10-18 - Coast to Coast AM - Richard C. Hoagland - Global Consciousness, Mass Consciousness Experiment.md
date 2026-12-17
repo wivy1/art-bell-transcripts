@@ -1714,13 +1714,13 @@ And Efrain Palermo and Jill England and others have published a very neat paper 
 Right.
 
 [02:40:18] Richard C. Hoagland:  
-But if for our model, for the Enterprise model, what we're proposing or we're promulgating is that the GRS will find that the water they find around close under the surface is in two lobes, left and right, on the planet with nothing in between, which is a classic signature of a tidal former Mars. Mars is a former satellite of a big guy. That companion with the chlorophyll measurements that the camera can take.
+But if- for our model, for the Enterprise model, what we're proposing, or we're promulgating, is that the GRS will find that the water they find around close under the surface is in two lobes, left and right, on the planet with nothing in between, which is a classic signature of a tidal former Mars. Mars is a former satellite of a big guy. That companion with the chlorophyll measurements that the camera can take.
 
 [02:40:47] Art Bell:  
 Oh, they're going to take chlorophyll.
 
 [02:40:48] Richard C. Hoagland:  
-They will be viewing in the chlorophyll band, among other things. They will be photographing Arthur's bushes. Remember his
+They will be viewing in the chlorophyll band, among other things. They will be photographing Arthur's bushes. Remember his-
 
 [02:40:55] Art Bell:  
 Big life form, Richard. There shouldn't be, according to the model that we understand, any chlorophyll at all on Mars. Should there?
@@ -1744,7 +1744,7 @@ Now there is a Russian guy,
 If they were to find a lot of chlorophyll where they didn't expect it,
 
 [02:41:11] Richard C. Hoagland:  
-It would be dynamite. It would be gangbusters. It would mean that Arthur's right. There is big vegetation,
+It would be dynamite. It would be gangbusters. It would mean that Arthur's right: there is big vegetation.
 
 [02:41:17] Art Bell:  
 Big life on Mars.
@@ -1771,7 +1771,7 @@ Oh my!
 Which means we could be looking at pictures, and if they were honest and gave us the straight scoop, they would say, "Well, this is incredibly anomalous because it looks like highly refined metal."
 
 [02:42:10] Art Bell:  
-Well, if any, even half of these things came true, Richard, if they found chlorophyll, if they found large amounts of water very close to the surface, or metal, or artifacts, or whatever, God's name, they might find on Mars. That would be the key that would turn the money lock open. The public would go berserk. There would be an immediate manned mission to Mars with a suddenly pushed-up schedule. It could be the key that would turn the whole nation on, and we would be on our way to Mars. Do you think that's an understatement?
+Well, if any- even half of these things came true, Richard, if they found chlorophyll, if they found large amounts of water very close to the surface, or metal, or artifacts, or whatever in God's name they might find on Mars, that would be the key that would turn the money lock open. The public would go berserk. There would be an immediate manned mission to Mars with a suddenly pushed-up schedule. It could be the key that would turn the whole nation on, and we would be on our way to Mars. Do you think that's an understatement?
 
 [02:42:50] Richard C. Hoagland:  
 No, I think it's fairly down the middle of the freeway.
