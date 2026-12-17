@@ -1674,25 +1674,25 @@ Well, I guess you're in the business; you know what goes on, and so on. So.
 [01:34:48] Art Bell:  
 Well, yeah, I've been on TV, and I can tell you, it really is a bore. And if that's a bore, I wonder what motion pictures are like because it's even worse. Anyway, I'm trying to reserve that line away for Hollywood. Now, I will insist that only those of you in Hollywood wishing to take on Bruce call that line area code 702-727-1222, and the higher placed you are, the better. Directors. We'd love to hear from you. Directors, producers, scriptwriters, people like that. We'll see what we get. On my Hollywood line, you're on the air. Hello.
 
-[01:35:24] Caller 10 (Scott Norris):  
-Hi, Art. Hi. My name is Scott Norris. I actually produced a web show some time back called Eon-4. I don't know if you were familiar with.
+[01:35:24] Caller 10 (Scott Nourse):  
+Hi, Art. Hi. My name is Scott Nourse. I actually produced a web show some time back called Eon-4. I don't know if you were familiar with.
 
 [01:35:32] Art Bell:  
 Are you in Hollywood?
 
-[01:35:33] Caller 10 (Scott Norris):  
+[01:35:33] Caller 10 (Scott Nourse):  
 I'm not anymore, but I used to be.
 
 [01:35:35] Art Bell:  
 And well, all right then, that sort of qualifies you, I guess. What would your comment be? I mean, were you?
 
-[01:35:41] Caller 10 (Scott Norris):  
+[01:35:41] Caller 10 (Scott Nourse):  
 Well, actually, I mean, at the time, I was doing a sci-fi show on the internet called Eon-4, which was basically about a conspiracy. You know, it was the idea was a.
 
 [01:35:52] Art Bell:  
 I remember it.
 
-[01:35:53] Caller 10 (Scott Norris):  
+[01:35:53] Caller 10 (Scott Nourse):  
 Yeah, it was a. It was a website that was basically about. The idea was hacking into a NASA website and getting information that you weren't supposed to be getting about information being piped back from another planet, another galaxy. Were you familiar with it?
 
 [01:36:08] Bruce Rux:  
@@ -1704,85 +1704,85 @@ I remember Eon-4, yes.
 [01:36:11] Bruce Rux:  
 Yeah, sounds good. I remember actually. I remember someone talking about it though.
 
-[01:36:14] Caller 10 (Scott Norris):  
+[01:36:14] Caller 10 (Scott Nourse):  
 Well, when we created the show, you know, our whole goal was to see how the public would respond. You know, to something that was sort of modeled after NASA's.
 
 [01:36:26] Art Bell:  
 It was a very very slick, well done website that scared the hell out of a lot of people.
 
-[01:36:32] Caller 10 (Scott Norris):  
+[01:36:32] Caller 10 (Scott Nourse):  
 Yeah, it did, and it didn't really. I was surprised at the response that we got. I don't think I ever expected to get as many people believing it as they did.
 
 [01:36:44] Art Bell:  
 So then, how are we to know why you did this?
 
-[01:36:48] Caller 10 (Scott Norris):  
+[01:36:48] Caller 10 (Scott Nourse):  
 How are you to know why we did this?
 
 [01:36:51] Art Bell:  
 Why you did it? Yes.
 
-[01:36:52] Caller 10 (Scott Norris):  
+[01:36:52] Caller 10 (Scott Nourse):  
 Well, I can tell you why we did it.
 
 [01:36:55] Art Bell:  
 Why?
 
-[01:36:56] Caller 10 (Scott Norris):  
-We were there was a show on the internet called The Spot that was very popular, and a company called Fallon Collins, which was an ad agency, basically attempted to create a network from that show, and Eon-4 was its second show, and we had a gentleman by the name of Rockne O'Bannon who wrote Alien Nation. I don't know if you're familiar with that.
+[01:36:56] Caller 10 (Scott Nourse):  
+We were there was a show on the internet called The Spot that was very popular, and a company called Fattal & Collins, which was an ad agency, basically attempted to create a network from that show, and Eon-4 was its second show, and we had a gentleman by the name of Rockne O'Bannon who wrote Alien Nation. I don't know if you're familiar with that.
 
 [01:37:21] Art Bell:  
 I am. Yes.
 
-[01:37:22] Caller 10 (Scott Norris):  
+[01:37:22] Caller 10 (Scott Nourse):  
 Yes. Anyway, he was the writer of Alien Nation, and we got him on board to write Eon-4, which, interestingly enough, we've come to find out in the long run the story of Eon-4 was very similar to the story of Contact. But anyway, I mean, my reason for calling was during the creative process of trying to get this show launched. It became very clear to us early on that we were going to have to make the aliens look like the Grays if we were going to get anyone to believe it. Aha! And it was very successful in getting people to believe it. In fact, I would say the show was on for all of about three days when we started getting a ton of traffic coming in, and we finally figured out where the traffic was coming from. It was coming from your show.
 
 [01:38:16] Art Bell:  
 See a big circle here, don't you?
 
-[01:38:18] Caller 10 (Scott Norris):  
+[01:38:18] Caller 10 (Scott Nourse):  
 For the first week, most of the people that were writing in, we had a huge bulletin board there, and the people that were writing in, there was pretty much split down the middle on people that believed it and people that didn't believe it.
 
 [01:38:33] Art Bell:  
 Oh man, it fired up the whole internet. We put a link up on our site. I thought it was so good that I put a link up. You're absolutely correct.
 
-[01:38:39] Caller 10 (Scott Norris):  
+[01:38:39] Caller 10 (Scott Nourse):  
 Well, thanks for the link because it got us cool site of the day, and from that point, you know, it launched a 12 months successful show. So, thanks for that. But the interesting thing for me in the whole process was how there were continual spikes of people that would come in who really would believe this stuff, and. I think part of it was because we went out of our way to try to make it as convincing as possible.
 
 [01:39:05] Art Bell:  
 Oh yes, you did.
 
-[01:39:06] Caller 10 (Scott Norris):  
+[01:39:06] Caller 10 (Scott Nourse):  
 And we had done our research well enough, you know, as far as the alien theories and the UFO theories, to try to make elements resemble, you know, all the things that we hear.
 
 [01:39:22] Bruce Rux:  
 I might venture to suggest that if Rockne O'Bannon was associated with it, it's possible. I would not know this for a fact. It's just a possibility. It might have been a test, kind of, to throw out there to see how people would respond if this type of information got out. In other words, make it look as authentic as possible and see what sort of response you get.
 
-[01:39:41] Caller 10 (Scott Norris):  
+[01:39:41] Caller 10 (Scott Nourse):  
 Well, that might be, but you know, having worked with Rockne for a while, I would doubt that. And further, it was me that was fighting tooth and nail to make sure that the aliens looked like the Grays.
 
 [01:39:53] Bruce Rux:  
 All right.
 
-[01:39:53] Caller 10 (Scott Norris):  
+[01:39:53] Caller 10 (Scott Nourse):  
 He had a completely different idea of what they should look like. And the whole reason I fought for them to be the Grays was because our idea with this website was if we were going to generate an audience that would participate, we had to make it believable just long enough to where people would you know suspend disbelief, try to figure out what was going on. And our theory was people would either hate us and leave, or you know become very intrigued and stick around.
 
 [01:40:22] Art Bell:  
 Many did that. And you know what, caller, you really can't know for sure that you weren't just a cog in a wheel, a bigger wheel of a test.
 
-[01:40:30] Caller 10 (Scott Norris):  
+[01:40:30] Caller 10 (Scott Nourse):  
 Oh, I could have been, you know. And what's funny is that at the time that we were creating the show, the amount of quote coincidences that were coming up were just amazing.
 
 [01:40:43] Art Bell:  
 You had lots of good luck getting material and getting.
 
-[01:40:47] Caller 10 (Scott Norris):  
+[01:40:47] Caller 10 (Scott Nourse):  
 Oh yeah, in fact, you know, things were just falling into places. We were getting all kinds of participation from JPL and NASA. You know what surprised me?
 
 [01:40:56] Art Bell:  
 You know what? What? I get the same thing. I'm not kidding. I if I want an NASA spokesman, I get them. Whenever I want, I get. As this show has built, now
 
-[01:41:07] Caller 10 (Scott Norris):  
+[01:41:07] Caller 10 (Scott Nourse):  
 Amazing, isn't it?
 
 [01:41:07] Art Bell:  
