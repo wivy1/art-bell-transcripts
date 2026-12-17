@@ -692,10 +692,10 @@ Shadowy? Very interesting way to put it, Reverend. Hold on, we'll be right back.
 My guest is Reverend Howard Storm, and we're actually at the very beginning of a journey to hell. If you think you can handle it, fascinating stuff. We'll get right back to it.
 
 [01:06:43] Art Bell:  
-All right, once again, Reverend Storm, welcome back, Reverend. I do have, if I can ask one question before we continue, just because I know where we're going. You were an atheist, and you were doing what I suppose a lot of people do at that age. But because of where we're going here, I mean, were you a really bad person? I don't know how we're going to define bad here, but I mean, were you a terrible sinner? Were you real really out there, an awful person, or just sort of an average person?
+All right, once again, Reverend Storm, welcome back, Reverend. I do have, if I can ask one question before we continue, just because I know where we're going. You were an atheist, and you were doing what I suppose a lot of people do at that age. But because of where we're going here, I mean, were you a really bad person? I don't know how we're going to define bad here, but I mean, were you a terrible sinner? Were you real- really out there, an awful person, or just sort of an average person?
 
 [01:07:24] Howard Storm:  
-No, I thought of myself as a good person, and I think a lot of people. Well, some people thought I was a nice guy, and some people thought I was a jerk. But
+No, I thought of myself as a good person, and I think a lot of people- well, some people thought I was a nice guy, and some people thought I was a jerk. But-
 
 [01:07:34] Art Bell:  
 No, like life.
@@ -707,10 +707,10 @@ Yeah, it was. I didn't break the law.
 Yeah, you didn't. You weren't abducting people. You weren't doing bad crimes or anything like that. Just sort of an average guy.
 
 [01:07:47] Howard Storm:  
-No, and I was doing what I assumed everybody in our culture was doing, which was trying to have a good life. Trying, you know, I had my friends, and we, you know, drank and laughed and told jokes, and
+No, and I was doing what I assumed everybody in our culture was doing, which was trying to have a good life. Trying, you know, I had my friends, and we, you know, drank and laughed and told jokes, and-
 
 [01:08:01] Art Bell:  
-Right,
+Right.
 
 [01:08:01] Howard Storm:  
 I had a job and I worked hard and had a family and was providing for them. So I thought I was doing real well.
@@ -719,10 +719,10 @@ I had a job and I worked hard and had a family and was providing for them. So I 
 Gotcha. Okay. Back to the hospital room, and now you're outside the hospital room. You're in the corridor, and there are what you described almost as shadow beings, indistinct beings, beckoning you to come forward or come with them.
 
 [01:08:23] Howard Storm:  
-Right, and we start walking down the hall of the hospital, and at some point I became aware that the hallway of the hospital was kind of endless, and there weren't any walls or ceiling or lights or anything. It was just we're moving through a space now without any distinction at all. It's just endless space, and we're walking, walking. And if I were to try and duplicate this part of the journey, I would have to walk maybe a hundred miles or something. Wow, just went on and on and on and on for what seemed like not just hours but days or weeks.
+Right, and we started walking down the hall of the hospital, and at some point I became aware that the hallway of the hospital was kind of endless, and there weren't any walls or ceiling or lights or anything. It was just- we're moving through a space now without any distinction at all. It's just endless space, and we're walking, walking. And if I were to try and duplicate this part of the journey, I would have to walk maybe 100 miles or something. Wow, just went on and on and on and on for what seemed like not just hours but days or weeks.
 
 [01:09:00] Art Bell:  
-Do you remember during that time considering whether you were, I mean, were intellectualizing at all, thinking, "Gee, where am I going? Who are these people? Why am I doing this? Is this such a smart idea?" Were you doing any of that sort of thinking, or?
+Do you remember during that time considering whether you were- I mean, were you intellectualizing at all, thinking, "Gee, where am I going? Who are these people? Why am I doing this? Is this such a smart idea?" Were you doing any of that sort of thinking, or?
 
 [01:09:15] Howard Storm:  
 Yeah, and at first, my assumption was that these were people from the hospital who were taking me to surgery.
@@ -731,31 +731,31 @@ Yeah, and at first, my assumption was that these were people from the hospital w
 Right.
 
 [01:09:22] Howard Storm:  
-And then after a while, it was like, "This is not working out. This is definitely not the way to surgery." And I don't think this is even the hospital.
+And then after a while, it was like, "This is not working out. This is definitely not the way to surgery. And I don't think this is even the hospital."
 
 [01:09:30] Art Bell:  
 Right.
 
 [01:09:31] Howard Storm:  
-I don't know what this is, and then I would start to ask them questions, and they would send me, "Shut up! You know, don't ask questions. You don't need to. You know, you don't need to know anything." And then from that, to they started talking about me. It was like, you know, he thinks he's so great. You know, who does he think he is, and stuff like that. And then I would hear people say, "Sh, don't scare him. Don't scare him off."
+I don't know what this is, and then I would start to ask them questions, and they would say to me, "Shut up! You know, don't ask questions. You don't need to. You know, you don't need to know anything." And then from that, to they started talking about me. It was like, you know, "He thinks he's so great. You know, who does he think he is?" and stuff like that. And then I would hear people say, "Sh, don't scare him. Don't scare him off."
 
 [01:09:57] Art Bell:  
 Really?
 
 [01:09:58] Howard Storm:  
-And so, of course, I'm going from very worried to extremely paranoid. You know, yes, what is going on here? And it's getting as we're walking along. It's getting darker and darker, and pretty soon it's just abject darkness. And there are now a lot of people around me. At first there was a few. Now there's a big crowd in this darkness, and I'm terrified. And I said, "I'm not going any further." And they said, "You're almost there." And they start to push and pull at me to take me further into this darkness, and I tried to fight back with them. And I felt very capable. I felt very strong. I felt very alive, and I was punching and kicking and hitting.
+And so, of course, I'm going from very worried to extremely paranoid. You know, yes, what is going on here? And it's getting- as we're walking along, it's getting darker and darker, and pretty soon it's just abject darkness. And there are now a lot of people around me. At first there was a few. Now there's a big crowd in this darkness, and I'm terrified. And I said, "I'm not going any further." And they said, "You're almost there." And they start to push and pull at me to take me further into this darkness, and I tried to fight back with them. And I felt very capable. I felt very strong. I felt very alive, and I was punching and kicking and hitting.
 
 [01:10:45] Art Bell:  
 It was real physical battle.
 
 [01:10:47] Howard Storm:  
-Yeah, and there was this mob of people all around me, and if they had wanted to annihilate me, they could have just done it, and it would have been over with. But instead, they were toying with me, playing with me, tormenting me, and every once in a while, someone would like get a piece of my ear and just rip it off, or you know, someone's finger would be in my eye, and someone would be gnawing on my Achilles tendon, and you know, I'm trying to hit back and fight back, and was ultimately hopeless because there were so many of them and one of me, and around all this was this level of noise of their laughter and their insults and their delight at my struggle. And sort of the more I struggled, the more it gave them-why hesitate to call pleasure, but gave them enjoyment out of my pain.
+Yeah, and there was this mob of people all around me, and if they had wanted to annihilate me, they could have just done it, and it would have been over with. But instead, they were toying with me, playing with me, tormenting me, and every once in a while, someone would like get a piece of my ear and just rip it off, or you know, someone's finger would be in my eye, and someone would be gnawing on my Achilles tendon, and you know, I'm trying to hit back and fight back, and it was ultimately hopeless because there were so many of them and one of me, and around all this was this level of noise of their laughter and their insults and their delight at my struggle. And sort of the more I struggled, the more it gave them- well, I hesitate to call pleasure, but gave them enjoyment out of my pain.
 
 [01:11:51] Art Bell:  
 Uh-huh.
 
 [01:11:52] Howard Storm:  
-And this just went on. People asked me what it felt like, and I said, felt like what you think it would feel like. It just being beaten and ripped and bitten and clawed and scratched and pushed.
+And this just went on. People asked me what it felt like, and I said, "Felt like what you think it would feel like." It just being beaten and ripped and bitten and clawed and scratched and pushed.
 
 [01:12:10] Art Bell:  
 Was there at this point absolute darkness? Could you make these beings out at all in the physical fight?
@@ -767,13 +767,13 @@ Just complete darkness. They just felt like people. And what I remember from tha
 Yeah.
 
 [01:12:28] Howard Storm:  
-And then, in the midst of this, they were doing worse things to me-things to humiliate me and tear me down, not just physically but psychologically. I don't go there. I mean, I don't talk about that stuff.
+And then, in the midst of this, they were doing worse things to me, things to humiliate me and tear me down, not just physically but psychologically. I don't go there. I mean, I don't talk about that stuff.
 
 [01:12:46] Art Bell:  
 Why not?
 
 [01:12:47] Howard Storm:  
-Too painful.
+It's too painful.
 
 [01:12:49] Art Bell:  
 Was it personal stuff?
@@ -782,19 +782,19 @@ Was it personal stuff?
 Yeah. Too personal.
 
 [01:12:55] Art Bell:  
-I, you know, I only in this area have movies as a reference and a very great man that I interviewed named Father Malachi Martin, who's now passed away. But during he was an exorcist, a Catholic priest, and he said that frequently during an exorcism, the kind of personal psychological battle that you're talking about would occur. Very very personal, you know, hitting all the hottest buttons that you could possibly hit. Yeah, that kind of thing. Then,
+I, you know, I only in this area have movies as a reference and a very great man that I interviewed named Father Malachi Martin, who's now passed away. But during- he was an exorcist, a Catholic priest, and he said that frequently during an exorcism, the kind of personal psychological battle that you're talking about would occur. Very, very personal, you know, hitting all the hottest buttons that you could possibly hit. Yeah, that kind of thing, then?
 
 [01:13:37] Howard Storm:  
-Uh-huh. Yep, and eventually I was just so broken, physically and emotionally, that I was in trying to make myself as small as possible, sort of trying to form a ball on the ground of that place, and people were kicking me, and I was so weakened by all of this and exhausted by all of this that I could barely even moan, and I heard my voice, but I didn't say it, and I don't know how this happened. But I heard what sounded like my voice say, "Pray to God," and I thought to myself, "What a stupid idea! I don't believe in God." And in fact, I had probably said my last prayer when I was a teenager. This was more than twenty years later, so that just wasn't part of who I was or what I did. And then a second time, the same thing. I heard a voice, my voice, say, "Pray to God," and I thought, "I don't even know how to pray. I don't know how. I don't know how to ask for help." And part of the person that I was someone who never asked anybody for help. You know, I was an independent, self-sufficient guy who didn't need people. And a third time, I pray to God, and I was thinking, "What did I say when I was a kid?" And I got all confused because I thought that to pray was to recite some memorized verses. That's what I'd done as a child, and I was trying to remember what that was.
+Uh-huh. Yep, and eventually I was just so broken, physically and emotionally, that I was in- trying to make myself as small as possible, sort of trying to form a ball on the ground of that place, and people were kicking me, and I was so weakened by all of this and exhausted by all of this that I could barely even moan, and I heard my voice, but I didn't say it, and I don't know how this happened. But I heard what sounded like my voice say, "Pray to God," and I thought to myself, "What a stupid idea! I don't believe in God." And in fact, I had probably said my last prayer when I was a teenager. This was more than 20 years later, so that just wasn't part of who I was or what I did. And then a second time, the same thing. I heard a voice, my voice, say, "Pray to God," and I thought, "I don't even know how to pray. I don't know how. I don't know how to ask for help." And part of the person that I was was someone who never asked anybody for help. You know, I was an independent, self-sufficient guy who didn't need people. And a third time, "Pray to God," and I was thinking, "What did I say when I was a kid?" And I got all confused because I thought that to pray was to recite some memorized verses. That's what I'd done as a child, and I was trying to remember what that was.
 
 [01:15:29] Art Bell:  
 Something official.
 
 [01:15:30] Howard Storm:  
-Yeah. Right. Without intending it, I some things. I kind of murmured some things, and what it was sort of coming out like was "Glory, glory, hallelujah!" His truth goes marching on. I pledge allegiance.
+Yeah. Right. Without intending it, I- some things- I kind of murmured some things, and what it was sort of coming out like was "Glory, glory, hallelujah! His truth goes marching on. I pledge allegiance."
 
 [01:15:45] Art Bell:  
-The whole got mixed up, huh?
+All got mixed up, huh?
 
 [01:15:48] Howard Storm:  
 What?
@@ -806,25 +806,25 @@ All got mixed up.
 Yeah, Our Father, who I didn't have a son, you know. Just, but when I mentioned anything that had to do with God, the people that were around me became inflamed, and they were screaming at me in extremely vulgar, obscene terms that there was no God, nobody could hear me, and they were going to really hurt me now. Oh. What encouraged me to try and remember some phrases that had God in it was the fact that they hated it so much. I was finally able to get back at them, and then I noticed that any mention of God actually pushed them away from me and drove them back into that darkness. So I was trying to remember stuff, and it was just all mixed up.
 
 [01:16:41] Art Bell:  
-And so at this point, is cause and effect. In other words, you suddenly discovered you had some little weapon or some way to fight back.
+And so at this point, it's cause and effect. In other words, you suddenly discovered you had some little weapon or some way to fight back.
 
 [01:16:49] Howard Storm:  
-Yeah, it had this. What didn't have anything to do with faith or anything. It was just like this works. I'm going with it.
+Yeah, it had this. What didn't have anything to do with faith or anything. It was just like, "This works. I'm going with it."
 
 [01:16:54] Art Bell:  
 Right. Oh yeah. Whatever works in a situation like that.
 
 [01:16:57] Howard Storm:  
-Yeah. And so I'm trying to remember things that have God in them, and they're screaming and yelling at me and backing up and backing up further and further in darkness. And then I realized that the only thing I could hear anymore was me, and I stopped and I listened, and there was just silence around me. So I begin to consider my situation, and I can't-I'm too broken and ripped up to crawl. And if I could crawl, where would I go? Because absolutely no sense of how I'd gotten there or where I was-just darkness. I'm all alone in this place, and so I'm starting to think about my situation and what, since I didn't have any religious background at that time, what I thought had happened to me was that somehow I had gone down the sewer pipe of the universe, the cesspool, and this is where the human garbage goes.
+Yeah. And so I'm trying to remember things that have God in them, and they're screaming and yelling at me and backing up and backing up further and further in darkness. And then I realized that the only thing I could hear anymore was me, and I stopped and I listened, and there was just silence around me. So I began to consider my situation, and I can't- I'm too broken and ripped up to crawl. And if I could crawl, where would I go? Because absolutely no sense of how I'd gotten there or where I was- just darkness. I'm all alone in this place, and so I'm starting to think about my situation and what, since I didn't have any religious background at that time, what I thought had happened to me was that somehow I had gone down the sewer pipe of the universe, the cesspool, and this is where the human garbage goes.
 
 [01:18:00] Art Bell:  
-Could you walk around? You were in utter darkness. Could you? I think a natural thing for a human would be to try and define the boundaries of where they were. If you really thought you were alone, you'd try to sort of walk up and.
+Could you walk around? You were in utter darkness. Could you? I think a natural thing for a human would be to try and define the boundaries of where they were. If you really thought you were alone, you'd try to sort of walk up and-
 
 [01:18:13] Howard Storm:  
 I couldn't. I couldn't get up. I couldn't even crawl.
 
 [01:18:16] Art Bell:  
-So you were in the fetal position.
+So you were in the fetal position?
 
 [01:18:17] Howard Storm:  
 Yeah.
@@ -833,31 +833,31 @@ Yeah.
 All right.
 
 [01:18:19] Howard Storm:  
-And I was all broken and torn, and I thought about my life, and it all seemed so sad because I had wanted to be this great artist, and instead I'd been a mediocre artist at a little, you know, nothing university in the Midwest, and I wasn't a big shot. And I thought about how I'd failed as a father and as a husband and as a son to my parents, and when I thought over my life, it all seemed so pitiful and stupid and such a waste. And it was like, and I lived all that to end up here. What you know? What a stupid, sorry, pathetic little life I had.
+And I was all broken and torn, and I thought about my life, and it all seemed so sad because I had wanted to be this great artist, and instead I'd been a mediocre artist at a little, you know, nothing university in the Midwest, and I wasn't a big shot. And I thought about how I'd failed as a father and as a husband and as a son to my parents, and when I thought over my life, it all seemed so pitiful and stupid and such a waste. And it was like, "And I lived all that to end up here?" What- you know, what a stupid, sorry, pathetic little life I had.
 
 [01:19:06] Art Bell:  
 Yeah. The trouble is, you're describing a great number of us out here.
 
 [01:19:10] Howard Storm:  
-Yeah. And it just seems so pointless and empty and worthless. And I also was thinking about the situation that I was in, and that there was no way out of it for me, except that I knew that those people were going to come back, and I really didn't want to be the victim of their sadism anymore. And so I thought, if there was some way that I could get up my strength, if they came back, I would be as vicious and as cruel
+Yeah. And it just seems so pointless and empty and worthless. And I also was thinking about the situation that I was in, and that there was no way out of it for me, except that I knew that those people were going to come back, and I really didn't want to be the victim of their sadism anymore. And so I thought, if there was some way that I could get up my strength, if they came back, I would be as vicious and as cruel-
 
 [01:19:48] Art Bell:  
 As they were.
 
 [01:19:48] Howard Storm:  
-As they were, and instead of being the victim, I would become a victimizer. In other words, I would become one of them. You know, hey, if you can't fight it, join it. Join it.
+As they were, and instead of being the victim, I would become a victimizer. In other words, I would become one of them. You know, hey, if you can't fight it, join it.
 
 [01:19:58] Art Bell:  
-Yeah, let's find somebody else and kick them around.
+Join it. Yeah, let's find somebody else and kick them around.
 
 [01:20:01] Howard Storm:  
 And that wasn't very pleasing to me either, because I really didn't want to be part of their world and their life, which was just sort of gnawing, you know, and seeking sensation.
 
 [01:20:15] Art Bell:  
-I ask another question? Yeah. If you found yourself in this situation, one obvious conclusion you would come to is that you were dead, or that I mean, obviously you were no longer in the world that you had known. So you would have to at least intellectually consider the fact that you had died. Did that ever occur to you in the whole time?
+May I ask another question? Yeah. If you found yourself in this situation, one obvious conclusion you would come to is that you were dead, or that- I mean, obviously you were no longer in the world that you had known. So you would have to at least intellectually consider the fact that you had died. Did that ever occur to you in the whole time?
 
 [01:20:38] Howard Storm:  
-Well, the thing that was strange was since I didn't believe that there was life after death, I knew that I was alive, but I knew that I wasn't in the world. And so I thought it was like somehow I had left the world, and I would never be a part of the world again. One of the most painful things in this whole experience was the realization I was never going to see my wife, my kids, my parents, my you know my dog.
+Well, the thing that was strange was since I didn't believe that there was life after death, I knew that I was alive, but I knew that I wasn't in the world. And so I thought it was like somehow I had left the world, and I would never be a part of the world again. One of the most painful things in this whole experience was the realization I was never going to see my wife, my kids, my parents, my, you know, my dog.
 
 [01:21:05] Art Bell:  
 But that's another way of saying that you realize that you were off Earth, and you know, short of a shuttle trip or whatever, there's no other way to get off Earth alive, anyway.
@@ -869,7 +869,7 @@ Yeah. So, but the word "dead" didn't really occur to me because I was alive.
 Because you felt so alive, because you had such a physical presence, and you could feel all these injuries. Yeah, yeah, I'm with you. Okay, that makes sense.
 
 [01:21:32] Howard Storm:  
-And they one the saddest conclusion of all that I came to was that somehow I belonged in this place that I didn't. I hated the place, and I didn't want to be there. But I knew that I had a certain kind of affinity for the people who had attacked me, and my sense was that they were people who had lived life like I had lived it. Basically, people who had lived for their own gratification, and now I was with them, except that there was nothing good anymore-just emptiness and darkness and hopelessness. So the only gratification left was just sort of chewing on each other,
+And the saddest conclusion of all that I came to was that somehow I belonged in this place that I didn't- I hated the place, and I didn't want to be there. But I knew that I had a certain kind of affinity for the people who had attacked me, and my sense was that they were people who had lived life like I had lived it. Basically, people who had lived for their own gratification, and now I was with them, except that there was nothing good anymore- just emptiness and darkness and hopelessness. So the only gratification left was just sort of chewing on each other.
 
 [01:22:25] Art Bell:  
 Brother.
@@ -878,46 +878,46 @@ Brother.
 And my sense was that not only would this go on forever and ever, but that it was going to get worse. I didn't know how it would be worse,
 
 [01:22:37] Art Bell:  
-But gosh, you know, chewing on each other-that's almost a metaphor for what a lot of people do in life. Yeah, chew on each other.
+But gosh, you know, chewing on each other, that's almost a metaphor for what a lot of people do in life. Yeah, chew on each other.
 
 [01:22:45] Howard Storm:  
-Yeah,
+Yeah.
 
 [01:22:45] Art Bell:  
-But you know, is that really a? I guess you know, in your case, it's a ticket to hell, but it doesn't seem like it's deserved. I certainly don't know God as you know God, Reverend, but it seems to me that a man who supported his family and was basically good, maybe took a drink, did a little running around-I mean, that just doesn't seem like it ought to get you a ticket down there.
+But you know, is that really a- I guess, you know, in your case, it's a ticket to hell, but it doesn't seem like it's deserved. I certainly don't know God as you know God, Reverend, but it seems to me that a man who supported his family and was basically good, maybe took a drink, did a little running around. I mean, that just doesn't seem like it ought to get you a ticket down there.
 
 [01:23:13] Howard Storm:  
-Well, what I learned later in this experience was is that if we have love in us, and I'm not just talking about self love, but love for real love for other people,
+Well, what I learned later in this experience was is that if we have love in us, and I'm not just talking about self-love, but love for- real love for other people,
 
 [01:23:25] Art Bell:  
 Right?
 
 [01:23:26] Howard Storm:  
-And give ourselves to other people that that draws us to God. But if the only thing we care about is ourselves,
+And give ourselves to other people, that draws us to God. But if the only thing we care about is ourselves,
 
 [01:23:37] Art Bell:  
-But you were a family man, you loved your wife, I presume, your children.
+But you were a family man. You loved your wife, I presume, your children?
 
 [01:23:41] Howard Storm:  
-Yeah, but
+Yeah, but-
 
 [01:23:42] Art Bell:  
 You said you missed them.
 
 [01:23:43] Howard Storm:  
-Yeah, but the sad thing is, and I'm ashamed of this, and I'm proud of it, is that like I thought of my wife and my kids as like extensions of my ego. You know, my kids were beautifully behaved in public, like in restaurants, right? Because I didn't want them to make me look bad, you know what I mean. And so, sure, when my kids did well, it was because they made me look good, and I was glad for that. And if they got out of line, you know, I came down really hard.
+Yeah, but the sad thing is, and I'm ashamed of this, and I'm proud of it, is that like I thought of my wife and my kids as like extensions of my ego. You know, my kids were beautifully behaved in public, like in restaurants, right? Because I didn't want them to make me look bad, you know what I mean? And so, sure, when my kids did well, it was because they made me look good, and I was glad for that. And if they got out of line, you know, I came down on it really hard.
 
 [01:24:13] Art Bell:  
-So you're saying it was you were leading an egocentric life, right?
+So you're saying it was- you were leading an egocentric life, right?
 
 [01:24:18] Howard Storm:  
-Right, a total, totally self-centered. Oh, you know, everything was about me. And what I'd learned, you know, as an artist, was I thought that was the way to be. That's you know, all the great artists are big egomaniacs. You know, nobody ever heard about artists that you know cared about anything but.
+Right, a total- totally self-centered. Oh, you know, everything was about me. And what I'd learned, you know, as an artist, was I thought that was the way to be. That's- you know, all the great artists are big egomaniacs. You know, nobody ever heard about artists that, you know, cared about anything but-
 
 [01:24:35] Art Bell:  
 You know, sometimes half kind of crazed.
 
 [01:24:37] Howard Storm:  
-Yeah,
+Yeah.
 
 [01:24:39] Art Bell:  
 That's the life they lead. So yes, yes.
@@ -932,52 +932,52 @@ Yes, I'm familiar with the philosophy. Believe me.
 Yeah.
 
 [01:25:02] Art Bell:  
-I, for example, I have the philosophy that I live and let live. I really feel that, and I don't go ever go intentionally after other people. But if they come after me, I have no hesitation whatsoever in taking the war to them. If you follow me, uh huh. And I guess you do because that's the way you were too.
+I, for example, I have the philosophy that I live and let live. I really feel that, and I don't ever go intentionally after other people. But if they come after me, I have no hesitation whatsoever in taking the war to them, if you follow me. Uh-huh. And I guess you do because that's the way you were too.
 
 [01:25:22] Howard Storm:  
 Yeah. But there's a whole other world out there where that type of person goes, but all the good things that we enjoy in this world aren't there because I didn't realize it. But they're all gifts.
 
 [01:25:39] Art Bell:  
-All right, we are at a break point, Reverend, and it's just as well because I need a break for a second listening to this, and I suspect a lot of people out there do too. As you reflect on what he just said about who he was and who we all are, I'm Art Bell. This is Coast to Coast AM
+All right, we are at a break point, Reverend, and it's just as well because I need a break for a second listening to this, and I suspect a lot of people out there do too, as you reflect on what he just said about who he was and who we all are. I'm Art Bell. This is Coast to Coast AM.
 
 [01:27:39] Art Bell:  
 The Reverend Howard Storm is my guest. Have you ever heard anything like this before? I think not. We'll get right back to it.
 
 [01:28:12] Art Bell:  
-Once again, back to the Reverend Howard Storm. Reverend, welcome back. Okay, so so here you are, all curled up like a ball in the middle of nothingness. That you hadn't quite, you certainly had not computed in your head yet, was hell. Or maybe it wasn't hell. Yet,
+Once again, back to the Reverend Howard Storm. Reverend, welcome back. Okay, so here you are, all curled up like a ball in the middle of nothingness that you hadn't quite- you certainly had not computed in your head yet, was hell. Or maybe it wasn't hell yet.
 
 [01:28:35] Howard Storm:  
-I think I don't know. There's a lot. I'm sorry. Levels to hell. I think there's a you know almost unlimited variety of hellish experiences that people might have when they die, and this was just my hell,
+I think- I don't know. There's a lot- I'm sorry- of levels to hell. I think there's an, you know, almost unlimited variety of hellish experiences that people might have when they die, and this was just my hell.
 
 [01:28:48] Art Bell:  
 Yours. Uh-huh. Bad enough for me. Thank you. Anyway, please continue.
 
 [01:28:56] Howard Storm:  
-And this is, I'm really hard to explain or understand, but I feel like I was there for an eternity. I don't know how long I was in that situation, all alone, thinking about my life, but there was no sense of any limit to it; it just seemed like an extremely long time without any measure whatsoever, and feeling so sorry for myself and hopeless and desperately trying to find a way out of it, and there was no way out. I recalled in my memory myself as a child in a Sunday school classroom singing "Jesus Loves Me," and I felt what I had I was feeling what I had felt as a child this sense that there was something very good and beautiful, powerful out there in the world somewhere that cared about me, and I very much wanted something above and beyond myself to care about me. So, not knowing if this was just a childhood fantasy or not, I yelled out into the darkness, "Jesus, please save me!" With no, I had no sense of whether anyone would hear that or if there was such a thing or person at all, just in the desperate hope that that might be true. And when I did that, a tiny little, what appeared to be a star, began to shine in that darkness, and very rapidly got bigger and brighter, and came to me. And as its illumination shined on me, I could see that I looked like roadkill-just gore and ripped and filth-and I felt hands come out of this light and touch me, and all of the wounds and filth on me just began to disappear, and more importantly, inside of me, all the pain, all the despair, went away, and I was filled with ecstasy that I can't begin to describe. And the hands reached under me and picked me up, and I was embraced in this impossibly brilliant white light by what felt like a person, and he was stroking my back very gently, like a mother or a father would with a child, and I began to cry, and that was significant for me because in my adult life I'd only cried like maybe two or three times, because I, you know, grew up in a generation where real men don't cry, and so I was sort of crying all the tears that I had held in all of my life, and we began to rise up out of that darkness, and I think we were going faster and faster, and I was trying to get my composure together enough. I was trying to stop crying enough to see where we were going, and I looked out and I saw that way off in the distance there was a focal point or concentration of more light, and we were moving towards that. And there was all this activity around it, coming and going, and we were moving towards that. And as we moved towards it, I suddenly had the realization that that was like God or heaven or something. And I felt, and I thought to myself, "I'm such a piece of garbage. They've made a terrible mistake. I don't belong here." And with that, we stopped. And for the first time, this person whom I refer to as Jesus spoke to me, and he said, "We don't make mistakes. You do belong here." And then we began to converse, and I immediately realized that he could hear everything that I thought, and then he would project his voice into my head. And I wasn't hearing him through my ears; I was just hearing him speak into my mind.
+And this is- I'm- really hard to explain or understand, but I feel like I was there for an eternity. I don't know how long I was in that situation, all alone, thinking about my life, but there was no sense of any limit to it; it just seemed like an extremely long time without any measure whatsoever, and feeling so sorry for myself and hopeless and desperately trying to find a way out of it, and there was no way out. I recalled in my memory myself as a child in a Sunday school classroom singing "Jesus Loves Me," and I felt what I had- I was feeling what I had felt as a child, this sense that there was something very good and beautiful, powerful out there in the world somewhere that cared about me, and I very much wanted something above and beyond myself to care about me. So, not knowing if this was just a childhood fantasy or not, I yelled out into the darkness, "Jesus, please save me!" With no- I had no sense of whether anyone would hear that or if there was such a thing or person at all, just in the desperate hope that that might be true. And when I did that, a tiny little- what appeared to be a star began to shine in that darkness, and very rapidly got bigger and brighter, and came to me. And as its illumination shined on me, I could see that I looked like roadkill- just gore and ripped and filth- and I felt hands come out of this light and touch me, and all of the wounds and filth on me just began to disappear, and more importantly, inside of me, all the pain, all the despair, went away, and I was filled with ecstasy that I can't begin to describe. And the hands reached under me and picked me up, and I was embraced in this impossibly brilliant white light by what felt like a person, and he was stroking my back very gently, like a mother or a father would with a child, and I began to cry, and that was significant for me because in my adult life I'd only cried like maybe two or three times, because I, you know, grew up in a generation where real men don't cry, and so I was sort of crying all the tears that I had held in all of my life, and we began to rise up out of that darkness, and I think we were going faster and faster, and I was trying to get my composure together enough. I was trying to stop crying enough to see where we were going, and I looked out and I saw that way off in the distance there was a focal point or concentration of more light, and we were moving towards that. And there was all this activity around it, coming and going, and we were moving towards that. And as we moved towards it, I suddenly had the realization that that was like God or heaven or something. And I felt, and I thought to myself, "I'm such a piece of garbage. They've made a terrible mistake. I don't belong here." And with that, we stopped. And for the first time, this person whom I refer to as Jesus spoke to me, and he said, "We don't make mistakes. You do belong here." And then we began to converse, and I immediately realized that he could hear everything that I thought, and then he would project his voice into my head. And I wasn't hearing him through my ears; I was just hearing him speak into my mind.
 
 [01:34:07] Art Bell:  
 Right.
 
 [01:34:07] Howard Storm:  
-And he was trying to put me at ease, and he said he had friends that he wanted me to meet, so he called out with musical tones, and about seven people or beings of light, these brilliant white light people came and were hanging in space, and they hovered or hung around us. And then they tried to put me at ease. And one of the things they said to me was, "Do you want to see us in our human form?" And I said, "I hate people." When I say I said, I actually never said anything. I just what I thought. I thought I hate people. I never want to see people again. And I said, "Why would I want to see people? You know, you're like so much more beautiful than people." I mean, like you know. And they said, "That's okay. No, whatever. You know, fine." And after one of the funny things that happened was, I realized that at this point I wasn't wearing any clothes.
+And he was trying to put me at ease, and he said he had friends that he wanted me to meet, so he called out with musical tones, and about seven people or beings of light, these brilliant white light people came and were hanging in space, and they hovered or hung around us. And then they tried to put me at ease. And one of the things they said to me was, "Do you want to see us in our human form?" And I said, "I hate people." When I say I said, I actually never said anything. I just- what I thought. I thought, "I hate people. I never want to see people again." And I said, "Why would I want to see people? You know, you're like so much more beautiful than people." I mean, like you know. And they said, "That's okay. You know, whatever. You know, fine." And after- one of the funny things that happened was, I realized that at this point I wasn't wearing any clothes.
 
 [01:35:14] Art Bell:  
 Oh.
 
 [01:35:14] Howard Storm:  
-And I was trying to cover myself with my hands, and they were amused at that, and they said, "Don't worry about it. We've seen it before. It's no big deal. You know, you can relax. You know." And they said that they wanted to show me my life, and so that was fun because hey, it's going to be about me. You know, like this is great. You know, I'm getting all this attention. You know.
+And I was trying to cover myself with my hands, and they were amused at that, and they said, "Don't worry about it. We've seen it before. It's no big deal. You know, you can relax. You know." And they said that they wanted to show me my life, and so that was fun because, hey, it's going to be about me. You know, like this is great. You know, I'm getting all this attention. You know.
 
 [01:35:41] Art Bell:  
 Yes.
 
 [01:35:42] Howard Storm:  
-And so we started off, and we were watching little scenes, and these were sort of like they were projecting from their memory or record of my life. These scenes of my life, starting off as a baby, and you know, I see my mother and father playing with me, and it just was like to see my parents young and happy, you know, and playing with me as a baby was just so beautiful. And I saw myself growing up and swimming at the beach, and you know, and playing ball, you know, out the street in the neighborhood. Everything's like delightful and wonderful. And then I see, as my life's going on, things beginning to sort of deteriorate, you know, and this family fights, and I'm sort of hiding in my room because I don't want to get, you know, clobbered, you know, because of what's going on in the household and pulling back emotionally from my family and the world as a sort of defense mechanism. And then I'm moving. I'm skipping over. I'm not going to tell the whole story of my life, but as I see. Gives me the gift of a woman who falls in love with me, who I fall in love with, and I was more interested in the lust part than the love part. And we got married, and we had children. And I see myself just pulling back from people emotionally. I don't want to be involved with people because you're involved with people, you're going to have pain, you're going to get hurt, you know. And so I'm becoming more and more hard-hearted and manipulative of other people. Where basically, like everybody else, are like chess pieces that I have to kind of maneuver around or through to make my way.
+And so we started off, and we were watching little scenes, and these were sort of like they were projecting from their memory or record of my life, these scenes of my life, starting off as a baby, and you know, I see my mother and father playing with me, and it just was like to see my parents young and happy, you know, and playing with me as a baby was just so beautiful. And I saw myself growing up and swimming at the beach, and you know, and playing ball, you know, out in the street in the neighborhood. Everything's like delightful and wonderful. And then I see, as my life's going on, things beginning to sort of deteriorate, you know, and there's family fights, and I'm sort of hiding in my room because I don't want to get, you know, clobbered, you know, because of what's going on in the household and pulling back emotionally from my family and the world as a sort of defense mechanism. And then I'm moving. I'm skipping over. I'm not going to tell you the whole story of my life, but I see God gives me the gift of a woman who falls in love with me, who I fall in love with, and I was more interested in the lust part than the love part. And we got married, and we had children. And I see myself just pulling back from people emotionally. I don't want to be involved with people because you're involved with people, you're going to have pain, you're going to get hurt, you know. And so I'm becoming more and more hard-hearted and manipulative of other people, where basically, like everybody else, are like chess pieces that I have to kind of maneuver around or through to make my way.
 
 [01:37:36] Art Bell:  
 Yes.
 
 [01:37:37] Howard Storm:  
-Yes. But they, but I'm not interested in their feelings. You know, I'm not interested in them as people. They're just things that you have to deal with all the time. You know, and some of them are pleasurable things to deal with, and some of them are very disagreeable. And so, I just try and adopt this persona, being the biggest, baddest bear in the woods. You know. Mm-hmm. That way, I will get my way. You know, being kind of like a little mini tyrant in my little world. And it's very painful to see all this in this company because they were sharing with me their feelings of extreme disappointment, because what they were interested in, as we watched my life, was where I had been kind, loving, compassionate. One of the scenes then.
+Yes. But they- but I'm not interested in their feelings. You know, I'm not interested in them as people. They're just things that you have to deal with all the time. You know, and some of them are pleasurable things to deal with, and some of them are very disagreeable. And so, I just try and adopt this persona, being the biggest, baddest bear in the woods. You know. Mm-hmm. That way, I will get my way. You know, being kind of like a little mini-tyrant in my little world. And it's very painful to see all this in this company because they were sharing with me their feelings of extreme disappointment, because what they were interested in, as we watched my life, was where I had been kind, loving, compassionate. One of the scenes then-
 
 [01:38:31] Art Bell:  
 So you felt their disappointment, not judgment, or were you feeling judgment, or were you judging yourself?
@@ -1001,37 +1001,43 @@ I had gone out of my way to antagonize him and to be unsympathetic to him, you k
 But see, you're not describing anything so bad at all that almost everybody can't, in some way or another, identify with what you're saying right now with respect to their life.
 
 [01:39:46] Howard Storm:  
-Yeah, and I think, by our, the standards of our culture, what we call good isn't good enough. It's not what we were created for, and what God expects of us. God expects a whole lot more than what we're giving back to God. And I, at several points, I said, "Okay, that's enough. I don't want to see any more of this." Like you know, I get it. You know, I said, "No, you got to watch this." And one of the things that happened that was funny was every time we'd go close to a period of my life where I had won a prize or an honor or a promotion, you know, or some kind of achievement, yes, they would like skip it. I'd say, "Hey, wait a minute! You just missed. You know, you just skipped over something. This was like really big. You know,
+Yeah, and I think, by our- the standards of our culture, what we call good isn't good enough. It's not what we were created for, and what God expects of us. God expects a whole lot more than what we're giving back to God. And I, at several points, I said, "Okay, that's enough. I don't want to see any more of this." Like you know, I get it. You know, I said, "No, you've got to watch this." And one of the things that happened that was funny was every time we'd go close to a period of my life where I had won a prize or an honor or a promotion, you know, or some kind of achievement, yes, they would like skip it. I'd say, "Hey, wait a minute! You just missed- you know, you just skipped over something. This was like really big, you know."
 
 [01:40:35] Art Bell:  
 Plus point over there and going right past it.
 
 [01:40:38] Howard Storm:  
-Yeah, and they'd say, no, that was nothing. Watch this, and they'd show a scene of me blowing off a student who had come to see me. You know, for some sympathetic advice, and I was just like, you know, I'm thinking in my head while the student's like whining on about their you know sad little love life. I'm thinking, oh man, you know, they don't pay me enough to listen to this garbage all day long.
+Yeah, and they'd say, "No, that was nothing. Watch this," and they'd show a scene of me blowing off a student who had come to see me, you know, for some sympathetic advice, and I was just like, you know, I'm thinking in my head while the student's like whining on about their, you know, sad little love life. I'm thinking, "Oh man, you know, they don't pay me enough to listen to this garbage all day long."
 
 [01:41:04] Art Bell:  
 You know, yes, I'm with you.
 
 [01:41:05] Howard Storm:  
-And what they had hoped I would have done was to have cared about that person, you know, giving them a little time and attention. Not that my job wasn't to fix them, but to simply, you know, be there for them, to care about them, be compassionate. So it was my life review as it progressed was increasingly a disaster, and I'm like really embarrassed and ashamed. And the only good part of it was is that I knew that the company that I was in, Jesus and the angels, were that they loved me in spite of the fact that they knew everything about me. They knew all my dirty little secrets and all of the rotten things I'd done in the world, and they still loved me. Although they, I can really say that they hated things that I did. They still loved me as a person. Just as I loved my kids, no matter what they do, you know, even if they make me really angry or displeased with them, I still love them.
+And what they had hoped I would have done was to have cared about that person, you know, giving them a little time and attention. Not that- my job wasn't to fix them, but to simply, you know, be there for them, to care about them, be compassionate. So it was- my life review as it progressed was increasingly a disaster, and I'm like really embarrassed and ashamed. And the only good part of it was is that I knew that the company that I was in, Jesus and the angels, were- that they loved me in spite of the fact that they knew everything about me. They knew all my dirty little secrets and all of the rotten things I'd done in the world, and they still loved me. Although they- I can really say that they hated things that I did, they still loved me as a person. Just as I love my kids, no matter what they do, you know, even if they make me really angry or displeased with them, I still love them.
 
 [01:42:10] Art Bell:  
 Right.
 
 [01:42:11] Howard Storm:  
-And I knew that I was loved, even though
+And I knew that I was loved, even though-
 
 [01:42:13] Art Bell:  
 In that same sense.
 
 [01:42:14] Howard Storm:  
-Yeah. Yes. So when it was over, I was like really relieved, and it was like, boy, I never want to do that again. Whatever you do, don't show me my life.
+Yeah.
+
+[01:42:15] Art Bell:  
+Yes.
+
+[01:42:16] Howard Storm:  
+So when it was over, I was like really relieved, and it was like, "Boy, I never want to do that again. Whatever you do, don't show me my life."
 
 [01:42:25] Art Bell:  
-I'm not. I'm not looking forward to it myself. Yeah. I mean, there are things that I know that I'm not going to want to review.
+I'm not looking forward to it myself. Yeah. I mean, there are things that I know that I'm not going to want to review.
 
 [01:42:33] Howard Storm:  
-Yeah. And they said, "Do you have any questions?" And I went like, "Questions?" I said, "I got about a million questions." And they said, "Go ahead, ask anything you want." So, I had the most wonderful experience of asking questions, and they would answer everything I asked. And they were very kind teachers because the things that I asked, they would try and explain it in a way that I could understand. And of course,
+Yeah. And they said, "Do you have any questions?" And I went like, "Questions?" I said, "I've got about a million questions." And they said, "Go ahead, ask anything you want." So, I had the most wonderful experience of asking questions, and they would answer everything I asked. And they were very kind teachers because the things that I asked, they would try and explain it in a way that I could understand. And of course,
 
 [01:43:05] Art Bell:  
 The audience is obviously going to want to know what you did ask and what kind of responses you got. Anything that we should know?
@@ -1043,13 +1049,25 @@ Well, there's such a range of things I could just, you know, go on for days abou
 Please do, yes.
 
 [01:43:24] Howard Storm:  
-In terms of like a personal question, I said, "Why did God make me a person who was never satisfied with like what I was told. I was always like trying to find out more and more and more. You know, good question. You know, why did God make me a person who just wondered about everything all the time and was never never seemed to be able to just accept things like other people could just accept it? I couldn't accept it.
+In terms of like a personal question, I said, "Why did God make me a person who was never satisfied with like what I was told?" I was always like trying to find out more and more and more. You know, good question. You know, "Why did God make me a person who just wondered about everything all the time and was never- never seemed to be able to just accept things like other people could just accept it?" I couldn't accept it.
 
 [01:43:53] Art Bell:  
 Right. Really good question.
 
 [01:43:55] Howard Storm:  
-And they said that that was a really special gift from God. The only problem was is that I had misused the gift because the purpose of having that kind of a mind was to be able to discover the truth. And they said whenever I found the truth, I would just like, well, that's not it, and I'd keep going. You know, so instead of seeking the truth and finding the truth, I would I turned seeking into its own end. I was just always questioning and never receiving the answer, even when it was given to me. Right. You know, so it was like nothing ever satisfied me, made me happy. You know, it's like my wife loves me. Does she really love me? I don't know if she loves me. Why does she love me? Why would she love me? You know, I mean, it's like she doesn't love me. How could she love me? You know, like you know what I mean? Sure. When the fact was, she did love me and had stuck by me for twenty years, and it's like obvious to everybody in the world except to me. You know, that sort of thing. So I asked them. This was in 1985, and one of the things that I'd grown up with was the very real possibility of a nuclear war that would annihilate the whole planet.
+And they said that that was a really special gift from God. The only problem was is that I had misused the gift because the purpose of having that kind of a mind was to be able to discover the truth. And they said whenever I found the truth, I would just like, "Well, that's not it," and I'd keep going. You know, so instead of seeking the truth and finding the truth, I would- I turned seeking into its own end. I was just always questioning and never receiving the answer, even when it was given to me.
+
+[01:44:32] Art Bell:  
+Right.
+
+[01:44:33] Howard Storm:  
+You know, so it was like nothing ever satisfied me or made me happy. You know, it's like, "My wife loves me. Does she really love me? I don't know if she loves me. Why does she love me? Why would she love me?" You know, I mean, it's like, "She doesn't love me. How could she love me?" You know, like you know what I mean?
+
+[01:44:47] Art Bell:  
+Sure.
+
+[01:44:47] Howard Storm:  
+When the fact was, she did love me and had stuck by me for 20 years, and it's like obvious to everybody in the world except to me. You know, that sort of thing. So I asked them. This was in 1985, and one of the things that I'd grown up with was the very real possibility of a nuclear war that would annihilate the whole planet.
 
 [01:45:13] Art Bell:  
 Yes.
@@ -1067,40 +1085,40 @@ Yeah. Well, I was really comfortable with. I mean, these people were good. You k
 Good answer again. If true, Reverend, hold on. We're at the bottom of the hour. Oh, this is really getting good. So he actually had the opportunity to ask questions, and one of them was about nuclear war. We will continue with all of this in a moment. My guest is the Reverend Howard Storm. He's in Kentucky right now and has a church in Norwood, Ohio. We'll be right back.
 
 [01:49:26] Art Bell:  
-Really interesting. Really interesting watching the reactions on the Fast blast to the Reverend Storm. There's every range you can imagine, from thank you to I've always wondered to it worries me to boy am I angry. This is just a religious advertisement. To you, you name it. The entire range of spectrum of reaction you might get to a story like this, and I've never had one told on the story on the air like this. No story like this certainly. And so it's kind of interesting to observe the reaction out there. It ranges from joy to I guess dispassionate interest, passionate interest to anger. He's written a book called My Descent into Death and the Message of Love Which Brought Me Back, and I just went over. I went myself to `amazon.com`, and it received a five-star review. You know, they take a an average of all the customer reviews who have read the book, and it's got a full five-star review on `amazon.com`. Anyway, that is the title of his book. He wouldn't tell you. I will. My Descent into Death and the Message of Love Which Brought Me Back. Check it out yourself on Amazon. We'll be right back.
+Really interesting. Really interesting watching the reactions on the Fast Blast to the Reverend Storm. There's every range you can imagine, from "thank you" to "I've always wondered" to "it worries me" to "boy, am I angry. This is just a religious advertisement." To- you, you name it. The entire range of spectrum of reaction you might get to a story like this, and I've never had one told on the- story on the air like this. No story like this certainly. And so it's kind of interesting to observe the reaction out there. It ranges from joy to I guess dispassionate interest, passionate interest to anger. He's written a book called *My Descent into Death and the Message of Love Which Brought Me Back*, and I just went over. I went myself to `amazon.com`, and it received a five-star review. You know, they take an average of all the customer reviews who have read the book, and it's got a full five-star review on `amazon.com`. Anyway, that is the title of his book. He wouldn't tell you. I will. *My Descent into Death and the Message of Love Which Brought Me Back*. Check it out yourself on Amazon. We'll be right back.
 
 [01:50:56] Ross Mitchell:  
-Now we take you back to the night of May third, two thousand one, on Ark Bell, somewhere in time.
+Now we take you back to the night of May 3rd, 2001, on Art Bell's Somewhere in Time.
 
 [01:51:13] Art Bell:  
-Somebody comments he's giving us a lot more detail than he was able to do on Oprah. He was on Oprah, I guess, and of course he is. This is radio, not television. You're able to get into a lot more detail. Reverend, welcome back. So you were allowed to ask questions. That has got to be the most one of the most unusual opportunities a human has ever had. Nuclear war would not be allowed. Anything else?
+Somebody comments, "He's giving us a lot more detail than he was able to do on Oprah." He was on Oprah, I guess, and of course he is. This is radio, not television. You're able to get into a lot more detail. Reverend, welcome back. So you were allowed to ask questions. That has got to be the most- one of the most unusual opportunities a human has ever had. Nuclear war would not be allowed. Anything else?
 
 [01:51:41] Howard Storm:  
-Let's see. The like I said, that's just. I think I asked thousands of questions. I asked them what's going to happen in the United States, and they said that this country had been given more than any other nation in the history of the world, and that this was a gift from God, and that God expected us to do a lot with this gift, and we were not doing it, and God was very displeased with America, and that what God was expecting America to do was to be the moral leader of the world, a place where educators, engineers, scientists, teachers would stream out of this country and bring the rest of the world up to the kind of standards that we enjoy, and instead, we were more or less exploiting the rest of the world for our own.
+Let's see. The- like I said, that's just- I think I asked thousands of questions. I asked them what's going to happen in the United States, and they said that this country had been given more than any other nation in the history of the world, and that this was a gift from God, and that God expected us to do a lot with this gift, and we were not doing it, and God was very displeased with America, and that what God was expecting America to do was to be the moral leader of the world, a place where educators, engineers, scientists, teachers would stream out of this country and bring the rest of the world up to the kind of standards that we enjoy, and instead, we were more or less exploiting the rest of the world for our own-
 
 [01:52:42] Art Bell:  
 Gee, the last time God got disappointed in a specific area, there was Pompeii.
 
 [01:52:46] Howard Storm:  
-Yeah, and so I said, "What's going to happen?" They said, "Unless America changes its ways, America is going to lose all that it's been given." And I said, "Well, how?" And they said, "Economically, that our economic system would fail, and we would sink into chaos, and that the rest of the world would turn their backs on us because, although we are greatly admired by the rest of the world for our prosperity and our wealth, that we're deeply resented because the rest of the world knows that we are basically taking advantage of our position of power in this world, and that God wants the United States to be a force for good in the world instead of just.
+Yeah, and so I said, "What's going to happen?" They said, "Unless America changes its ways, America is going to lose all that it's been given." And I said, "Well, how?" And they said, "Economically, that our economic system would fail, and we would sink into chaos, and that the rest of the world would turn their backs on us because, although we are greatly admired by the rest of the world for our prosperity and our wealth, that we're deeply resented because the rest of the world knows that we are basically taking advantage of our position of power in this world, and that God wants the United States to be a force for good in the world instead of just-"
 
 [01:53:35] Art Bell:  
-So as your individual ego was demonstrated to you, really that that was sort of answering that the national ego is as much a problem.
+So as your individual ego was demonstrated to you, really that was sort of answering that the national ego is as much a problem.
 
 [01:53:48] Howard Storm:  
-Yeah,
+Yeah.
 
 [01:53:49] Art Bell:  
 Gotcha.
 
 [01:53:52] Howard Storm:  
-And I asked them questions about religion, like for example, I said, which is the best religion? And I was expecting them to say, you know, Presbyterian or Methodist or Catholic or something.
+And I asked them questions about religion, like for example, I said, "Which is the best religion?" And I was expecting them to say, you know, Presbyterian or Methodist or Catholic or something.
 
 [01:54:08] Art Bell:  
 Well, I would be interested in the answer.
 
 [01:54:10] Howard Storm:  
-And the answer was the one that brings you closest to God. That's exactly what they said. And I said, well, which is the one that brings you closest to God then? Yes. And they said, it depends on the culture and the tradition that the person was raised in. Would be the one. And I said, well, are religions all the same then? And they said, no. They said, there's good religions that have good and bad people in them, and there's bad religions with good and bad people in them. And it really doesn't have to do with religion. It's about what a person does with it. So you can have a perfectly awful religion, and have a really good person doing good in it, and you can conversely have a really fine religion and people tearing it down. And that has been my experience since then. Religions are not inherently good or bad; it's what the individual does with it that makes it either worthwhile or a detriment to, you know, human progress in respect to love. I asked them about what happens to people when they die, and they said that when a good person dies, that God sends angels and/or emissaries, and the emissaries might be loved ones that have preceded them, like for example, your grandmother or parent, her brother, or sister, or something,
+And the answer was, "The one that brings you closest to God." That's exactly what they said. And I said, "Well, which is the one that brings you closest to God then?" Yes. And they said, "It depends on the culture and the tradition that the person was raised in. Would be the one." And I said, "Well, are religions all the same then?" And they said, "No." They said, "There's good religions that have good and bad people in them, and there's bad religions with good and bad people in them. And it really doesn't have to do with religion. It's about what a person does with it." So you can have a perfectly awful religion, and have a really good person doing good in it, and you can conversely have a really fine religion and people tearing it down. And that has been my experience since then. Religions are not inherently good or bad; it's what the individual does with it that makes it either worthwhile or a detriment to, you know, human progress in respect to love. I asked them about what happens to people when they die, and they said that when a good person dies, that God sends angels and/or emissaries, and the emissaries might be loved ones that have preceded them, like for example, your grandmother or parent, or brother, or sister, or something,
 
 [01:55:31] Art Bell:  
 Right?
@@ -1109,10 +1127,10 @@ Right?
 To meet that person,
 
 [01:55:33] Art Bell:  
-Very common in NDE stories,
+Very common in NDE stories.
 
 [01:55:35] Howard Storm:  
-Yeah. And that they would then escort that person towards heaven, and as they progressed towards heaven, people would become transformed, and all of the worries and doubts and places where they were deficient in life would be changed, and they would become, in time, fully loving people, the children of God, and that eventually, that they would meet Jesus, and they would, in time, be presented to God. And I said, and if not, and I said, well, you know, what happens otherwise? And I said, well, what determines whether a person goes to heaven or not? And I said, well, if a person is loving and has been loving in their life, they will go to God. And if they haven't been loving, they'll go away from God. And that there's not an alternative to those two choices. You're either moving towards God or away from God, and there's nothing in between. And the journey to God doesn't necessarily happen very quickly. In the case of Mother Teresa, she would be on the express route, you know, the non-stop train to God.
+Yeah. And that they would then escort that person towards heaven, and as they progressed towards heaven, people would become transformed, and all of the worries and doubts and places where they were deficient in life would be changed, and they would become, in time, fully loving people, the children of God, and that eventually, that they would meet Jesus, and they would, in time, be presented to God. And I said, "And if not?" And they said, "Well, you know what happens otherwise." And I said, "Well, what determines whether a person goes to heaven or not?" And they said, "Well, if a person is loving and has been loving in their life, they will go to God. And if they haven't been loving, they'll go away from God." And that there's not an alternative to those two choices. You're either moving towards God or away from God, and there's nothing in between. And the journey to God doesn't necessarily happen very quickly. In the case of Mother Teresa, she would be on the express route, you know, the non-stop train to God.
 
 [01:57:07] Art Bell:  
 Yes.
@@ -1121,22 +1139,28 @@ Yes.
 Someone like me, you know, I'd be on the milk train, you know, making all the local stops while I became a better person in the process.
 
 [01:57:17] Art Bell:  
-Okay. So what? Again, what an incredible opportunity to be able to ask all of these questions. I don't suppose you posed one about Buddhists and others who have faith, but not in the God that you're talking about right now, who had Jesus on Earth, you know, and all the rest of that.
+Okay. So what- again, what an incredible opportunity to be able to ask all of these questions. I don't suppose you posed one about Buddhists and others who have faith, but not in the God that you're talking about right now, who had Jesus on Earth, you know, and all the rest of that.
 
 [01:57:41] Howard Storm:  
-No, I didn't. You know, I wish I. Well, I'm going to get to have this experience again sometime when I leave this world.
+No, I didn't. You know, I wish I- well, I'm going to get to have this experience again sometime when I leave this world.
 
 [01:57:48] Art Bell:  
 But you may not be able to come back and tell us about it, though. Right.
 
 [01:57:51] Howard Storm:  
-But at the time, my I had no religious background. You know, I'd never read the Bible or anything.
+But at the time, my- I had no religious background. You know, I'd never read the Bible or anything.
 
 [01:57:56] Art Bell:  
 Gotcha.
 
 [01:57:57] Howard Storm:  
-Didn't go to church, and so gotcha. I didn't ask really good questions. They were real kind of dumb, but that's where I was at that time. The outcome of all this was is that I finally said to him, "I said, okay, I'm ready to go to heaven. I want to go to heaven. You know, can I go to heaven now?
+Didn't go to church, and so-
+
+[01:57:58] Art Bell:  
+Gotcha.
+
+[01:57:59] Howard Storm:  
+I didn't ask really good questions. They were real kind of dumb, but that's where I was at that time. The outcome of all this was is that I finally said to him, I said, "Okay, I'm ready to go to heaven. I want to go to heaven. You know, can I go to heaven now?"
 
 [01:58:20] Art Bell:  
 Enough.
@@ -1148,25 +1172,25 @@ And they said, "No, you're going back to the world."
 To the world.
 
 [01:58:25] Howard Storm:  
-So we had a huge argument, and I was trying to convince them that it was in my best interest that I go to heaven, and they were trying to convince me that that just wasn't going to happen, and I had to come back to the world. Like for example, I said to them, "If you send me back into the world, I'm going to make lots of mistakes, and then I'll end up right back where I was. And what would be the point of all this if I'm going to go back into the world and be a perfect human being?" I said, "If you send me back, am I going to be perfect?" And they said, "No." I said, "So I'm going to make all these mistakes all over again?" And they said, "Yes. We know you're going to make mistakes. That's the nature of human beings. They make lots of mistakes." And I said, "This time, try and learn from your mistakes instead of just repeating them over and over and over again, and just keeping doing this. This
+So we had a huge argument, and I was trying to convince them that it was in my best interest that I go to heaven, and they were trying to convince me that that just wasn't going to happen, and I had to come back to the world. Like for example, I said to them, "If you send me back into the world, I'm going to make lots of mistakes, and then I'll end up right back where I was. And what would be the point of all this if I'm going to go back into the world and be a perfect human being?" I said, "If you send me back, am I going to be perfect?" And they said, "No." I said, "So I'm going to make all these mistakes all over again?" And they said, "Yes. We know you're going to make mistakes. That's the nature of human beings. They make lots of mistakes." And they said, "This time, try and learn from your mistakes instead of just repeating them over and over and over again, and just keeping doing this. This-"
 
 [01:59:16] Art Bell:  
 Same thing.
 
 [01:59:17] Howard Storm:  
-Yeah, they said they can be learning experiences, and you can actually become a better person by learning from your mistakes. And I said, don't worry about my mistakes. That if I took my mistakes to God and confessed my mistakes, that God would forgive me, and that that would be the end of them. They wouldn't be held against me. I said that to them. I said, you can't send me back to the world because the world is a horrible, cruel, ugly place full of evil people, and just why would you send me back there? And they said, well, there is that element in the world, but the world is also full of beauty and goodness and love and really fine people. And I said, "Well, that wasn't my experience." And they said, "Well, that's right. That wasn't your experience because that's what you are on the inside will attract the experience of life around you. So that if you're loving on the inside, you'll attract loving people to you. And if you look for beauty, you'll find beauty. But if you are cruel on the inside, you're going to find cruelty. And if you're looking for ugliness, you'll certainly find ugliness in the world. So everything that I brought up, they defeated. My final, really big argument was: I said, "You can't send me back to the world because I'll die in the world of a broken heart." Because I said to them, "Nobody has ever known me or loved me or cared about me the way that you do, and I can't live without this." And they said, "You know, haven't you learned?" They said to me, "Haven't you learned anything? Don't you know that we've always been with you, that we've always been around you and known you and cared about you, and we always will be with you?" And I said, "Well, I never saw you before. I never talked to you before. I never knew you were there. How will I know you back in the world? Will I be able to see you? Will I be able to talk to you?" And they said, "No." I said, "Well, then, when I get back there, how long is it going to be before I think you're not with me, and I'll feel alone like I did before. They said, "Well, if you pray, sometimes you might just know in your heart that we're with you, and that sometimes, not when you want it, but when we feel like you need it, we'll let you know that we're around." And I said to them, "Do you promise that?" And I said, "Yes." And I said, "Each of you promise me that you will be with me and let me know that you're with me." And so they did. And I said, "I can go back if you'll be with me forever." And they said, "We are." And then I was back.
+Yeah, they said, "They can be learning experiences, and you can actually become a better person by learning from your mistakes." And they said don't worry about my mistakes. That if I took my mistakes to God and confessed my mistakes, that God would forgive me, and that that would be the end of them. They wouldn't be held against me. I said that to them. I said, "You can't send me back to the world because the world is a horrible, cruel, ugly place full of evil people, and just why would you send me back there?" And they said, "Well, there is that element in the world, but the world is also full of beauty and goodness and love and really fine people." And I said, "Well, that wasn't my experience." And they said, "Well, that's right. That wasn't your experience because that's what you are on the inside will attract the experience of life around you. So that if you're loving on the inside, you'll attract loving people to you. And if you look for beauty, you'll find beauty. But if you are cruel on the inside, you're going to find cruelty. And if you're looking for ugliness, you'll certainly find ugliness in the world." So everything that I brought up, they defeated. My final, really big argument was: I said, "You can't send me back to the world because I'll die in the world of a broken heart." Because I said to them, "Nobody has ever known me or loved me or cared about me the way that you do, and I can't live without this." And they said, "You know, haven't you learned?" They said to me, "Haven't you learned anything? Don't you know that we've always been with you, that we've always been around you and known you and cared about you, and we always will be with you?" And I said, "Well, I never saw you before. I never talked to you before. I never knew you were there. How will I know you back in the world? Will I be able to see you? Will I be able to talk to you?" And they said, "No." I said, "Well, then, when I get back there, how long is it going to be before I think you're not with me, and I'll feel alone like I did before?" They said, "Well, if you pray, sometimes you might just know in your heart that we're with you, and that sometimes, not when you want it, but when we feel like you need it, we'll let you know that we're around." And I said to them, "Do you promise that?" And I said, "Yes." And I said, "Each of you promise me that you will be with me and let me know that you're with me." And so they did. And I said, "I can go back if you'll be with me forever." And they said, "We are." And then I was back.
 
 [02:02:13] Art Bell:  
 And when you were back, what was your circumstance?
 
 [02:02:17] Howard Storm:  
-I was like a fish out of water, gasping for air, and the pain that I had been in earlier was-I was returned right back to that same messed-up body, and I was gasping for breath. And immediately, the nurse who had been in the room a little bit earlier came back into the room and said, "A doctor has arrived at the hospital, and we're going to take you to surgery." And they evicted my wife from the room and they prepared me for surgery. And as I passed her on the gurney on the way to surgery, I looked at her and I said, "You know, everything's going to be good from now on." And she just cried more because she thought, "You know, this is like some you know brave words." She didn't realize that I really meant that,
+I was like a fish out of water, gasping for air, and the pain that I had been in earlier was- I was returned right back to that same messed-up body, and I was gasping for breath. And immediately, the nurse who had been in the room a little bit earlier came back into the room and said, "A doctor has arrived at the hospital, and we're going to take you to surgery." And they evicted my wife from the room and they prepared me for surgery. And as I passed her on the gurney on the way to surgery, I looked at her and I said, "You know, everything's going to be good from now on." And she just cried more because she thought, "You know, this is like some, you know, brave words." She didn't realize that I really meant that.
 
 [02:03:12] Art Bell:  
 Right?
 
 [02:03:14] Howard Storm:  
-And when I was in the recovery area after the surgery, this was now on Sunday morning. She came and saw me, and she said, "Howard," and I said, "I said it's all love." And she said, "I love you," and I said, "I know you love me," but I said, "It's all love." And she said, "Well, there's people that love you," and I said, "I know there's people that love me," but you don't understand. It's about love. That's what it's all about. And she said, "Oh, that's nice, dear." And I said, "I said it's huge. I said it's bigger than the whole ocean, and you've got to go into the ocean to experience the love." And she said, "You need to get some rest, dear. You know." And I realized that this was going to be very difficult trying to explain this to anyone.
+And when I was in the recovery area after the surgery, this was now on Sunday morning. She came and saw me, and she said, "Howard," and I said, I said, "It's all love." And she said, "I love you," and I said, "I know you love me," but I said, "It's all love." And she said, "Well, there's people that love you," and I said, "I know there's people that love me, but you don't understand. It's about love. That's what it's all about." And she said, "Oh, that's nice, dear." And I said, I said, "It's huge." I said, "It's bigger than the whole ocean, and you've got to go into the ocean to experience the love." And she said, "You need to get some rest, dear. You know." And I realized that this was going to be very difficult trying to explain this to anyone.
 
 [02:04:08] Art Bell:  
 Indeed.
@@ -1178,10 +1202,10 @@ And so, from that day on, I tried to tell her what had happened to me, and she h
 So you proceeded, obviously, to change your life. You became ordained, and I take it by then she knew you were pretty serious.
 
 [02:04:40] Howard Storm:  
-Yeah, but this was a long process. I mean, I went through a while of being a religious fanatic and managed to drive everybody away from me and off religion. I probably did more damage, you know, during those my fanatical period than many people do in a lifetime in trying to convert people, which doesn't work.
+Yeah, but this was a long process. I mean, I went through a while of being a religious fanatic and managed to drive everybody away from me and off religion. I probably did more damage, you know, during those- my fanatical period than many people do in a lifetime in trying to convert people, which doesn't work.
 
 [02:05:03] Art Bell:  
-Reverend, I'm kind of curious, and I have to ask for the audience: How do you know that all of this wasn't just a tortured dream, from somebody who had passed out in a terrible, painful physical condition. What makes you know that it was real?
+Reverend, I'm kind of curious, and I have to ask for the audience: How do you know that all of this wasn't just a tortured dream, from somebody who had passed out in a terrible, painful physical condition? What makes you know that it was real?
 
 [02:05:26] Howard Storm:  
 Right. Immediately, upon gaining consciousness, that was the first thing that I began to think about.
@@ -1202,28 +1226,28 @@ But on the other hand,
 Unless I'm absolutely sure this was real.
 
 [02:06:10] Howard Storm:  
-Yeah. But on the other hand, the angels and Jesus did reappear to me after the experience, and they did things that saved my life afterwards. And it became basically impossible for me because they were intervening in my life in miraculous ways.
+Yeah. But on the other hand, the angels and Jesus did reappear to me after the experience, and they did things that saved my life afterwards. And it became basically impossible for me because they were intervening in my life in miraculous ways-
 
 [02:06:35] Art Bell:  
 To do anything else.
 
 [02:06:36] Howard Storm:  
-To anything else, because you know I can't deny it.
+To do anything else, because, you know, I can't deny it.
 
 [02:06:40] Art Bell:  
 Well, that would do it, all right. I suppose otherwise you might eventually talk yourself into the fact that it had been just a bad dream of some sort, and revert to the easier way of living here on Earth. But you say they came again.
 
 [02:06:58] Howard Storm:  
-Yeah,
+Yeah.
 
 [02:06:58] Art Bell:  
-That would do it. That would do it. And so, in a long process, then you entered the you entered a seminary, I guess.
+That would do it. That would do it. And so, in a long process, then you entered the- you entered a seminary, I guess.
 
 [02:07:09] Howard Storm:  
-Well, first I went. First I discovered church and was in church for a while and thought that church was made up of a bunch of fumbling ordinary human beings, but they were pursuing something really worthwhile. And over a period of years, decided I really wanted to be a part of that. You know,
+Well, first I went- first I discovered church and was in church for a while and thought that church was made up of a bunch of fumbling ordinary human beings, but they were pursuing something really worthwhile. And over a period of years, decided I really wanted to be a part of that. You know,
 
 [02:07:32] Art Bell:  
-Well. What and then you wrote a book about it.
+Well. What- and then you wrote a book about it.
 
 [02:07:35] Howard Storm:  
 Yeah, last year a publisher from England called me out of the clear blue sky and asked me to write a book, so I did. It was kind of fun.
@@ -1235,7 +1259,7 @@ What an incredible story! Absolutely an astounding story, and I've never heard a
 That's great! I didn't know that.
 
 [02:08:09] Art Bell:  
-Oh well, I just took a look myself. It's very well reviewed, Reverend. So listen. Thank you for being here tonight. Thank you for telling the story. And as I told you, I'm getting reactions on the computer-wild reactions in every direction. I imagine we're going to get that on the phone too. So, bless you and thank you for being here tonight, sir.
+Oh well, I just took a look myself. It's very well reviewed, Reverend. So listen. Thank you for being here tonight. Thank you for telling the story. And as I told you, I'm getting reactions on the computer, wild reactions in every direction. I imagine we're going to get that on the phone too. So, bless you and thank you for being here tonight, sir.
 
 [02:08:31] Howard Storm:  
 Thank you, Arthur. It was a real pleasure talking with you.
@@ -1244,7 +1268,7 @@ Thank you, Arthur. It was a real pleasure talking with you.
 Good night. We'll be right back.
 
 [02:10:57] Art Bell:  
-You know, I just got an email from somebody. Let me roll back here and read it. It says, "The Reverend Howard Storm. The bottom line to Storm's mumbo jumbo is that there's no proof. The scientific method cannot be used on this because there are no facts to it. When proof is shown, then these nuts, he underlines, can put some weight behind their words." That's from Frank. Well, Frank, yes, you're right. There is no proof, and that that actually applies to most things that we talk about here. It's simply hoisted up for your consideration. You listen to the man's story, listen to what he has to say, and you can dismiss it. And I can understand that for you, it may be very comfortable and pleasing for you to do so. And I have no problem with you doing that. We just sort of allow these people to have their say. When I find an interesting story, I put it on the air, and you can do with it as you wish. You know, totally dismiss it as mumbo jumbo. I think your words were. Or you can consider it, and sort of put it in a file, a gray area. I think Stanton Friedman would say gray box, or you can embrace it, or you can dismiss it. You can do anything you want with it. It's just a story. I thought told in a very credible way, and that's it, and that's what a lot of things boil down to. There are there's very little absolute proof for a lot of what we talk about. It will always be so. Well, west of the Rockies, you're on the air. Hello.
+You know, I just got an email from somebody. Let me roll back here and read it. It says, "The Reverend Howard Storm. The bottom line to Storm's mumbo-jumbo is that there's no proof. The scientific method cannot be used on this because there are no facts to it. When proof is shown, then these nuts," he underlines, "can put some weight behind their words." That's from Frank. Well, Frank, yes, you're right. There is no proof, and that actually applies to most things that we talk about here. It's simply hoisted up for your consideration. You listen to the man's story, listen to what he has to say, and you can dismiss it. And I can understand that for you, it may be very comfortable and pleasing for you to do so. And I have no problem with you doing that. We just sort of allow these people to have their say. When I find an interesting story, I put it on the air, and you can do with it as you wish. You know, totally dismiss it as mumbo-jumbo, I think your words were. Or you can consider it, and sort of put it in a file, a gray area. I think Stanton Friedman would say "gray box," or you can embrace it, or you can dismiss it. You can do anything you want with it. It's just a story, I thought, told in a very credible way, and that's it, and that's what a lot of things boil down to. There are- there's very little absolute proof for a lot of what we talk about. It will always be so. Well, west of the Rockies, you're on the air. Hello.
 
 [02:12:30] Caller 9 (Tawasi):  
 Hello, Art Bell. Thanks for taking my call.
@@ -1289,16 +1313,16 @@ And you think it's a good decision then, renewable energy?
 Yes, yes, I think it's a good decision. You know, for me personally and for us as a nation.
 
 [02:13:40] Caller 9 (Tawasi):  
-I'm so glad to hear that because the public outcry on this has been amazingly small. And it's really disturbing to me as a parent because I have a child that's going to go into the you know, in the next however many decades, and she's going to have to breathe this bunk that they're producing with their fossil fuels.
+I'm so glad to hear that because the public outcry on this has been amazingly small. And it's really disturbing to me as a parent because I have a child that's going to go into the- you know, in the next however many decades, and she's going to have to breathe this bunk that they're producing with their fossil fuels.
 
 [02:14:02] Art Bell:  
 That's right.
 
 [02:14:02] Caller 9 (Tawasi):  
-Those oil barons are really. I've had it up to here with them, and that's pretty high.
+Those oil barons are really- I've had it up to here with them, and that's pretty high.
 
 [02:14:07] Art Bell:  
-I hear you, sir. I'm with you all the way, and all I can say is, I took a lot of money more than I should have, and just did it. That's all. I don't know. I can't really, except for what I say, perhaps in some small way influence what people think.
+I hear you, sir. I'm with you all the way, and all I can say is, I took a lot of money, more than I should have, and just did it. That's all. I don't know. I can't really, except for what I say, perhaps in some small way influence what people think.
 
 [02:14:25] Caller 9 (Tawasi):  
 Well, I would really appreciate it if you would have a show about alternative energy.
@@ -1331,25 +1355,25 @@ Greenpeace.
 Yep.
 
 [02:14:42] Caller 9 (Tawasi):  
-I know there's a magazine out there, Home Power Magazine.
+I know there's a magazine out there, *Home Power* magazine.
 
 [02:14:45] Art Bell:  
 That's right.
 
 [02:14:45] Caller 9 (Tawasi):  
-And I've heard the editor, the head editor, speak on a number of public radio.
+And I've heard the editor, the head editor, speak on a number of public radio-
 
 [02:14:50] Art Bell:  
-Well, he might be. I'd be glad to have him on if somebody wants to put me in touch with him. I'll have him on.
+Well, he might be- I'd be glad to have him on if somebody wants to put me in touch with him. I'll have him on.
 
 [02:14:54] Caller 9 (Tawasi):  
 I'll see if I can get you his address.
 
 [02:14:56] Art Bell:  
-All right. Thank you. I'm a big advocate. And all you can do is, if you believe in something strongly enough, you take individual action. You know, and despite what people think, I don't make a great deal of money doing what I'm doing. I've intentionally not sought it out. I've gone for other things, and so I took a substantial amount of money, more than I should have, and more than, no doubt, will be returned to me for a significant amount of time, and did it because I do believe in it. Solar power and wind power are absolutely real. There are only two alternatives, but they're absolutely real. They work. I've got it here. I know. So. I have a sort of a dual-track thought about the whole thing, and one is, I realize that in the short term we must have oil, we must have coal, we may even be forced to drill in ANWR. A conversion of a nation's energy supply is not going to be an immediate thing, so we've got to continue to have to meet our demands in the short term. What bothers me is that in the long term, we have decided to put our head in the sand, and we've cut the funding for alternative fuel research in half. Now that's just plain nutsoid, as far as I'm concerned, absolutely nutty. But it's what's going on. Wildcard line, you're on. Whoops, would have been. Make it the first time caller line. You're on the air. Hello. Hello.
+All right. Thank you. I'm a big advocate. And all you can do is, if you believe in something strongly enough, you take individual action. You know, and despite what people think, I don't make a great deal of money doing what I'm doing. I've intentionally not sought it out. I've gone for other things, and so I took a substantial amount of money, more than I should have, and more than, no doubt, will be returned to me for a significant amount of time, and did it because I do believe in it. Solar power and wind power are absolutely real. They're only two alternatives, but they're absolutely real. They work. I've got it here. I know. So I have a sort of a dual-track thought about the whole thing, and one is, I realize that in the short term we must have oil, we must have coal, we may even be forced to drill in ANWR. A conversion of a nation's energy supply is not going to be an immediate thing, so we've got to continue to meet our demands in the short term. What bothers me is that in the long term, we have decided to put our head in the sand, and we've cut the funding for alternative fuel research in half. Now that's just plain nutsoid, as far as I'm concerned, absolutely nutty. But it's what's going on. Wildcard line, you're on. Whoops, would have been. Make it the first-time caller line. You're on the air. Hello.
 
 [02:16:42] Caller 10 (Sam):  
-Yes.
+Hello? Yes.
 
 [02:16:43] Art Bell:  
 Yes. Yes. Turn your radio off, please.
@@ -1367,13 +1391,19 @@ Yes. Hello.
 Yes. Hello.
 
 [02:16:51] Caller 10 (Sam):  
-Ah. Yes. This is Sam. Sam. And I listened to your program, and I think you know Reverend was telling the truth. You know.
+Ah. Yes. This is Sam.
+
+[02:16:53] Art Bell:  
+Sam?
+
+[02:16:53] Caller 10 (Sam):  
+And I listened to your program, and I think, you know, Reverend was telling the truth. You know.
 
 [02:17:02] Art Bell:  
-So do I. But I mean, that's just you know, as the caller or as the emailer said, it's a lot of people will do what that emailer did, and they say baloney. There's no proof. End of story. Well, okay.
+So do I. But I mean, that's just, you know, as the caller or as the emailer said, it's- a lot of people will do what that emailer did, and they say, "Baloney. There's no proof. End of story." Well, okay.
 
 [02:17:15] Caller 10 (Sam):  
-I had experience like that also, and I had you know like pCO2 was my pCO2, you know, I almost died and pCO2 was high and pH was down and oxygen was low, and I had experience like that and I had same experience and I was told that there will be like a big comet will be coming in year 2004 around August 2004 there will be a comet coming to the earth and it will damage the oil fields you know so I agree with you. That should be alternative energy. You know, the comet is will be coming to the Saudi Arabia and Kuwait.
+I had experience like that also, and I had, you know, like pCO2 was my pCO2, you know, I almost died, and pCO2 was high and pH was down and oxygen was low. And I had experience like that, and I had the same experience. And I was told that there will be like a big comet will be coming in the year 2004. Around August 2004 there will be a comet coming to the Earth, and it will damage the oil fields, you know. So I agree with you. There should be alternative energy. You know, the comet is- will be coming to the Saudi Arabia and Kuwait.
 
 [02:18:09] Art Bell:  
 Well, that would cause lots of trouble.
