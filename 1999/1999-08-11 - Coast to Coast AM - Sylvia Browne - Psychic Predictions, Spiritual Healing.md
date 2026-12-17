@@ -149,7 +149,7 @@ Very short.
 Do you tell them?
 
 [00:13:54] Sylvia Browne:  
-Oh, if they ask me, I don't ever volunteer it. But if the person and you'd be surprised in how many people will ask. So many people, more so than it used to be even ten years ago, which, and I think that's what prompted me to write the book is because more and more people began to ask me. There's always the number one question: Where is Mrs. Right? Where is Mr. Right? You know.
+Oh, if they ask me, I don't ever volunteer it. But if the person and you'd be surprised at how many people will ask. So many people, more so than it used to be even ten years ago, which, and I think that's what prompted me to write the book is because more and more people began to ask me. There's always the number one question: Where is Mrs. Right? Where is Mr. Right? You know.
 
 [00:14:20] Art Bell:  
 Yes.
@@ -287,7 +287,7 @@ Uh-huh. She said because your structure is hung together very loosely. Your mole
 I see.
 
 [00:29:25] Sylvia Browne:  
-The laws of physics, she said, are almost reversed. We're much more solid, and I guess you know, for years and years, theologians and people, whether they're esoteric or whatever, and I think Plato said it better than probably anyone. He said we're very much like the shadows in the wall of the cave. This is the world of illusion, and the other side is the real world. So, regardless of what has been damaged here, from everything I've been able to garner from regressive therapy work and everything, is that the landscape is very much the same. I mean, the Rocky Mountains are the same, the topography is the same, except it doesn't have all the nightmare physiological changes and the horrible weather and everything else. It doesn't. It seems to be perfectly intact, and people go about their business, working and still learning for God, but without the negativity that we have here. Because after all, this is the school. This is where it is. This is the antithesis of the other world.
+The laws of physics, she said, are almost reversed. We're much more solid, and I guess you know, for years and years, theologians and people, whether they're esoteric or whatever, and I think Plato said it better than probably anyone. He said we're very much like the shadows on the wall of the cave. This is the world of illusion, and the other side is the real world. So, regardless of what has been damaged here, from everything I've been able to garner from regressive therapy work and everything, is that the landscape is very much the same. I mean, the Rocky Mountains are the same, the topography is the same, except it doesn't have all the nightmare physiological changes and the horrible weather and everything else. It doesn't. It seems to be perfectly intact, and people go about their business, working and still learning for God, but without the negativity that we have here. Because after all, this is the school. This is where it is. This is the antithesis of the other world.
 
 [00:30:30] Art Bell:  
 But objectively, if you could stand back and you could look at both sides, you're saying that would be regarded objectively as reality. This is the unreality. This is the dream.
@@ -1391,7 +1391,7 @@ Good morning. I'm calling from Lake Tahoe, California.
 Well, hi!
 
 [01:48:36] Caller 9:  
-Hi, Sylvia. I know that you're coming to Sacramento in September. You know the date and the venue that you're going to be at?
+Hi, Sylvia. I know that you're coming to Sacramento in September. Do you know the date and the venue that you're going to be at?
 
 [01:48:45] Sylvia Browne:  
 No, dear, I don't know. I'm going to hit about, I don't know, something like some horrible thing like 40 cities. So, but it's on my website.
@@ -1481,7 +1481,7 @@ Oh, absolutely.
 The chase better than the catch?
 
 [01:54:20] Sylvia Browne:  
-Oh, sure. And I think that's what makes it marvelous. On the other side is that it's a constant euphoria of search and seek and find, and then as soon as you think you found, then a whole other smorgasbord opens up to you, and then you're off and running again.
+Oh, sure. And I think that's what makes it marvelous. On the other side is that it's a constant euphoria of search. Search and seek and find, and then as soon as you think you found, then a whole other smorgasbord opens up to you, and then you're off and running again.
 
 [01:54:36] Art Bell:  
 All right, east of the Rockies, you are on the air with Sylvia Browne. Good morning.
@@ -1598,7 +1598,7 @@ Okay.
 Sylvia, I have this strange ability that I see faces in cliffs, and I think they, to me, they seem about as natural as Mount Rushmore. What do you think about that?
 
 [01:58:57] Sylvia Browne:  
-Well, I think that aside from the fact that I think we can see faces in clouds, we can see faces in cliffs or whatever, because I don't believe in the word imagination anyway. I think that's one of the worst words that was ever coined in the English language because it's made us all believe that everything we ever think or feel is imagination. What I think you're probably seeing is a form of energy that might have been there, whether it's an Indian face or whatever you've instructed it to be in the mountain. But I'd be rest assured. I'm convinced what you're seeing is probably the energy of someone or people that might have lived in that area, and you're just converting it to be the craggy mountainside or whatever.
+Well, I think that aside from the fact that I think we can see faces in clouds, we can see faces in cliffs or whatever, because I don't believe in the word imagination anyway. I think that's one of the worst words that was ever coined in the English language because it's made us all believe that everything we ever think or feel is imagination. What I think you're probably seeing is a form of energy that might have been there, whether it's an Indian face or whatever you've instructed it to be in the mountain. But I'd be rest assured. I'm convinced that what you're seeing is probably the energy of someone or people that might have lived in that area, and you're just converting it to be the craggy mountainside or whatever.
 
 [01:59:43] Caller 12 (Philip):  
 That's very interesting because some of them look like they're Egyptian in nature, and for me to be seeing something like that in Montana is very strange.
@@ -1742,7 +1742,7 @@ Hi. I have a couple of questions for Sylvia. Also, okay, she talked about a time
 I'm sorry, dear. I didn't understand.
 
 [02:06:54] Art Bell:  
-Nor did I. Something about a time when what?
+Nor did I. It's something about a time when what?
 
 [02:06:57] Caller 15 (Angela):  
 Like when we're being pushed like into the fourth dimension, and we start and
@@ -1805,7 +1805,7 @@ Do you see anything going to-
 And if you really look at our government now, it's really the Senate and the Congress. I mean, you know, the president really doesn't have that much to say. I think what it does is just create more of a well, let's say a democratic policy of just having like a Greek Senate.
 
 [02:10:22] Caller 16:  
-What about in terms of just one world power, so to speak, or world government?
+What about in terms of just one world, world power, so to speak, or world government?
 
 [02:10:29] Sylvia Browne:  
 I wish I could say that we'd all have one world power, but I don't think we're ever going to- As long as you have diversified people, and as long as you have, which seems to be somewhat indigenous to, not a great deal, but too much a majority of mankind is to fight over land and greed. I don't think we'll ever be able to have one world power. I wish we could, but no, we'd almost have to be robotic to do that.
@@ -1940,7 +1940,7 @@ Yes.
 In my years of being sensitive, I find it comes to me, and yet there seems to be some kind of fear or resistance to, and yet I so much enjoy being able to help people or work with this, and then yet I find so much some deep resistance inside of me. Some fear.
 
 [02:16:47] Sylvia Browne:  
-Well, I think that's a primordial fear that maybe came, you know, out of a lot of dogma. But I think it's sort of, you know, I've always said let God and let go. I think the fear also comes from the fear of being wrong, you know, because the stupid ego gets in the way. But if you just open your mouth and say God hit it, you know, I mean, it really comes so much easier. It takes practice to have that kind of courage, but once you do it enough, it's like a muscle that begins to respond. You know, it just comes.
+Well, I think that's a primordial fear that maybe came, you know, out of a lot of dogma. But I think it's sort of, you know, I've always said let God and let go. I think the fear also comes from the fear of being wrong, you know, because the stupid ego gets in the way. But if you just open your mouth and say, "God, hit it," you know, I mean, it really comes so much easier. It takes practice to have that kind of courage, but once you do it enough, it's like a muscle that begins to respond. You know, it just comes.
 
 [02:17:19] Art Bell:  
 All right, east of the Rockies. You're on the air, Sylvia Browne. Good morning. Hello.
