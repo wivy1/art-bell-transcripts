@@ -3239,7 +3239,7 @@ Yes, sir. We would love to do that.
 All right. Well, it's been the most incredible interview of its type that I've ever done, Pam.
 
 [02:54:33] Pamela Reynolds:  
-And it's been nothing but a pleasure for us as well. All right. Thanks so much for having us.
+And it's been nothing but a pleasure for us as well, Art. Thanks so much for having us.
 
 [02:54:37] Art Bell:  
 Thank you and good night.
