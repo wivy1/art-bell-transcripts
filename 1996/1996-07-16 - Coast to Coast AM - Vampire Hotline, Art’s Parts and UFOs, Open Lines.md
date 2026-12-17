@@ -322,7 +322,7 @@ If anybody's going to be in Sioux Falls, July 27th and 28th, they're having the 
 As you know, I interviewed him.
 
 [00:40:42] Caller 6 (Steve):  
-Yeah. A week ago. John Anthony West. huh. Captain Kevin Randall retired. Right. Bud Hopkins. Right. Paul David's, Daryl Sims, Doctor Doctor Jack Kasher.
+Yeah. A week ago. John Anthony West. huh. Captain Kevin Randall retired. Right. Budd Hopkins. Right. Paul David's, Daryl Sims, Doctor Doctor Jack Kasher.
 
 [00:40:57] Art Bell:  
 Now, there's one I haven't interviewed. First one.
