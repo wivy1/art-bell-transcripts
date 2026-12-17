@@ -20,7 +20,7 @@ And then, of course, there is this, which definitely has captured my attention a
 
 Now, you know, scientists think that comets are made up mainly of ice, right? But they're not absolutely positive. Who really knows what they're made up of? Are they iron, steel, solid ice, loosely packed snow? Who knows? And so there are people out there who have called me and have talked to me in recent days, and I certainly don't think that this will occur. But you hit something this hard, and you know we saw so many movies, right? Like Deep Impact and everything. Remember Deep Impact, where something was coming at Earth, and we had to stop it, or we all went by the way of the dinosaurs. Well, I must admit that a number of people in the last few days have called me, sort of panicky, saying, "What the hell are we doing? You know, we're liable to hit this thing and break it up, and something then could head toward Earth. Something we couldn't stop." Now, I don't think that's very likely, and I think that's a very outside scenario. But people seem worried about it. They don't like what we're doing, hitting this thing so hard, kaboom! And I guess it's good science. It'll be an explosion equal to 4.4 tons of TNT. Oh, it's not too bad, you know. The probe, of course, is going to be annihilated. They suggest it will create a 14-story-deep crater, and we're just going to blow the hell out of this thing. Now it's pretty big. They're actually saying here the fireworks should provoke plenty of oohs and ahs on Earth, except the scientists, of course. They're going to be-they just-they really don't know what's going to happen. And I'm sure that the science is solid, and whatever they think will happen will happen, and they'll get little pieces that they can analyze or whatever. But there might be a little reason for concern, a little reason for worry. I don't know. So I've sort of told everybody who's been calling me. I, you know, I wouldn't get too exercised about it. It'll probably be all right. But it is quite an endeavor. Boy, I'll tell you, science just does leap out there, doesn't it? And sometimes some of the things-I mean, look at the propagation, for example, I've complained so much about this on 75 meters in the ham band for the last two or three months. I'm telling you, something unnatural is going on. Yes, I know. We, by the way, we just had a giant X-class sun flare, hours, just a few hours before I have come on the air here tonight, and people will say it's that, but you know it's not. These conditions, these propagation conditions we've been having, are certainly unaccounted for. There is nothing that's happening on the sun, save for at this very moment, that would cause that sort of thing, and it's been going on for months. Something is wrong with the ionosphere. Something is profoundly wrong with the ionosphere. Ham radio operators are beginning all to say it. You know things like, well, I've been a ham operator for 50 years and I've never seen anything like this. I don't have quite 50 years under my belt yet, but I've never seen anything else like this. And you gotta wonder if it might be HAARP.
 
-[00:23:22] Ross Mitchell:  
+[00:23:22] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:04] Art Bell:  
@@ -491,7 +491,7 @@ Okay.
 [00:42:42] Art Bell:  
 All right. Thank you very much. Have a good morning. All right, we're going to take a break here at the top of the hour, and then we're going to talk to Ray Kurzweil. It's going to be a very interesting interview. We're going to be talking about artificial intelligence and robotics and a lot of very cool things. I just saw I, Robot, and if you haven't seen that movie yet, trust me, the effects in I, Robot are over the top.
 
-[00:44:40] Ross Mitchell:  
+[00:44:40] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033, from west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:22] Art Bell:  
@@ -692,7 +692,7 @@ There are many genes that play a role in disease. There are genes that play a ro
 [01:04:19] Art Bell:  
 So, for now, you pursue it all. I wonder. We've got to take a break here with the bottom of the hour. I wonder if there is, though, the possibility in the near future of that magic bullet, that one moment when a genetic scientist actually manages to turn off the aging process, literally just turn off the aging process, and that's it, baby. You don't get any older. Think how that would change the world, and that could happen in your lifetime.
 
-[01:06:32] Ross Mitchell:  
+[01:06:32] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:13] Art Bell:  
@@ -905,7 +905,7 @@ And I'm sorry, what year would that be by again?
 [01:26:07] Art Bell:  
 2029\. All right, hold tight. We're at the top of the hour. By 2029, I wonder if I'll make it to my first machine interview. Oh, that'd be so cool, wouldn't it? And now, well, he doesn't have a name, but he'll be fascinating for the next three hours. I give you R32, or something I don't know. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[01:27:44] Ross Mitchell:  
+[01:27:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:47] Art Bell:  
@@ -1148,7 +1148,7 @@ You know, early on before they've really manifested themselves as disease.
 [01:47:29] Art Bell:  
 All right, Ray, we're at the bottom of the hour. Hold on. Ray Kurzweil is my guest. We're going to open the lines and let you ask questions here shortly. Any of these areas would work fine: artificial intelligence, longevity, which apparently is directly ahead of us. That's really incredible. Can you imagine living long enough? Living long enough to live forever? Would you want to live forever? I think it's an important question.
 
-[01:49:35] Ross Mitchell:  
+[01:49:35] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:16] Art Bell:  
@@ -1361,7 +1361,7 @@ Well, sure, we'll be able to expand human intelligence. I mean, right now we do 
 [02:09:03] Art Bell:  
 All right, Ray, hold it right there. We're at the top of the hour. I once heard when you could turn brown eyes blue, then you'd be able to cure AIDS, and that was all wrapped up in the genetic world, I believe.
 
-[02:11:15] Ross Mitchell:  
+[02:11:15] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:57] Art Bell:  
@@ -1631,7 +1631,7 @@ I think so. I mean, we may have some short-term economic pressures because I rea
 [02:30:18] Art Bell:  
 But it's such a race, Ray. I mean, the Chinese now and the rest of the world rightfully want the kind of comforts and technological level that we have here in the U.S., and they're quickly moving in that direction. The problem is, of course, that with that they're you know running into all of the things that we have, like emissions from vehicles and all the rest of it. So it is indeed a race, and it's going to be interesting to see how that race turns out. Anyway, hold tight, Ray. We're at the bottom of the hour. Ray Kurzweil is my guest, and we're talking about where technology is taking us, and it's really an interesting place, according to Ray. Depending on how you feel about it, it's not a world where robots run everything and do everything for us, like many of us imagined. Not that world, but a world instead where the machines and mankind, in a very natural kind of way, merge, and that is our evolution. Evolution is in our hands. Think about that. We will be our own gods.
 
-[02:33:22] Ross Mitchell:  
+[02:33:22] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:15] Art Bell:  
