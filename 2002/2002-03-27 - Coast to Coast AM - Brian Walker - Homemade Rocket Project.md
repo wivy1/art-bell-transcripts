@@ -50,7 +50,7 @@ Yes, I do. The whole thing is madness. It's. But listen to me now, and I'm going
 Yes, I was listening to your program last night, and I just think we're getting a totally monolithic, one-sided view of post-9/11 events. And there's former CIA officials like Ralph McGehee, David MacMichael, and others who got so disgusted with the kind of propaganda they were ordered by their superiors to plant in various media outlets to frame up various countries for attack that they left the agency and set up magazines like CovertAction and others. And I think we're being subjected to the same type of thing. Listening last night, I couldn't believe the kindergarten simplistic ultra right ravings, bellicose ravings of the guests last night, and if we consider the manipulations towards
 
 [00:29:20] Art Bell:  
-Actually, sir, actually, sir, listen to me. He's not really ultra right at all, not ultra right at all. It's just that what he believes about the God part of the brain, and now apparently our self destructive wiring. He is, you know, he is very. I told him right in the air. He's very narrow minded. He is very narrow minded, and he is nevertheless for me a very intellectually stimulating in terms of getting into it with him, and I really enjoy think he's dead wrong on a couple of things and maybe right on a couple of others, and so do other very well-educated people like Professor Kaku. I think he's a very interesting, and he is stubborn, single-minded, macro-minded, even, but extremely interesting to intellectually spar with. No question about that. East of the Rockies, you're on the air. Hello. I know if you push button now, now you're on the air. Hello.
+Actually, sir, actually, sir, listen to me. He's not really ultra right at all, not ultra right at all. It's just that what he believes about the God part of the brain, and now apparently our self destructive wiring. He is, you know, he is very. I told him right in the air. He's very narrow minded. He is very narrow minded, and he is nevertheless for me a very intellectually stimulating in terms of getting into it with him, and I really enjoy that. I think he's dead wrong on a couple of things and maybe right on a couple of others, and so do other very well-educated people like Professor Kaku. I think he's a very interesting person, and he is stubborn, single-minded, macro-minded, even, but extremely interesting to intellectually spar with. No question about that. East of the Rockies, you're on the air. Hello. I know if you push button now, now you're on the air. Hello.
 
 [00:30:35] Caller 3 (Ethan):  
 Yeah, I'm Ethan. I'm from Kentucky.
@@ -881,7 +881,7 @@ Yeah,
 I see. Holy,
 
 [01:18:48] Brian Walker:  
-Not from a 46-year-old bachelor to a married parent in one step. But I'll tell you, it's funny. I've never had real strong desires to have a family until the past couple years. That although
+I'm going from a 46-year-old bachelor to a married parent in one step. But I'll tell you, it's funny. I've never had real strong desires to have a family until the past couple years. That although
 
 [01:19:03] Art Bell:  
 Well, my point when I asked was, and still is. I mean, obviously she is going to be, I guess, supportive of what you're about to do, or does she have questions?
@@ -1061,7 +1061,7 @@ Maybe you just need little signs. If necessary, pull this. Damn it, Brian! Don't
 Yeah, push don't pull. That's right.
 
 [01:30:17] Art Bell:  
-All right. Well, you know, Raven in Modesto says, "Okay, then, Art, should we call your guest Brian Walker?" No, but
+All right. Well, you know, Raven in Modesto says, "Okay, then, Art, should we call your guest Brian Sky Walker?" No, but
 
 [01:30:26] Brian Walker:  
 It's interesting. I got an email from a Brian Walker in Scotland today.
@@ -1088,7 +1088,7 @@ Well, it's not like that, but it's just like, for instance,
 Or actually, your new Russian wife would only have
 
 [01:31:56] Brian Walker:  
-Right. Having too many people around would be difficult, just because it would upset the flow of things. And trying to relay what I want done to someone else, and not being concerned about one to watch, look over their shoulders and stuff like that, it's a very difficult thing.
+Right. Having too many people around would be difficult, just because it would upset the flow of things. And trying to relay what I want done to someone else, and not being concerned about wanting to look over their shoulders and stuff like that, it's a very difficult thing.
 
 [01:32:12] Art Bell:  
 I see that
@@ -1301,7 +1301,7 @@ Now I've broken the sound barrier. I've been in a jet, broken the sound barrier 
 Well, you know when we when I broke the sound barrier in the MiG, I didn't even know it. The only way I could tell was looking at the instruments, all the instruments that depend upon airflow, you know, vertical or the airspeed indicator and stuff. Just as you reach that point, they flutter, and other than that, I didn't have any I didn't have any feeling that I was breaking the sound barrier.
 
 [01:40:07] Art Bell:  
-That sounds very interesting because I went Paris on the Concorde, and of course it's a very smooth flight, probably unlike the MiG. But in the Concorde, when we hit Mach one, you could kind of feel a sort of a slight backward and then a slight forward motion. It was very subtle, but you could sort of feel a slight backward and then a forward motion. It was kind of it was really interesting. Same deal at Mach two.
+That sounds very interesting because I went to Paris on the Concorde, and of course it's a very smooth flight, probably unlike the MiG. But in the Concorde, when we hit Mach one, you could kind of feel a sort of a slight backward and then a slight forward motion. It was very subtle, but you could sort of feel a slight backward and then a forward motion. It was kind of it was really interesting. Same deal at Mach two.
 
 [01:40:37] Brian Walker:  
 Well, I'm very certain that different aircraft obviously have different characteristics in that respect.
@@ -1445,7 +1445,7 @@ No.
 So anyway, so no Hooters girls now. They're out.
 
 [01:50:42] Brian Walker:  
-No, I probably will forego that. You know, I mean, I wanted to have my little cheer.
+No, I probably will forego that. You know, I mean, I wanted to have my little cheerleader.
 
 [01:50:46] Art Bell:  
 There goes half my reason for coming.
@@ -1538,7 +1538,7 @@ Hundred below zero. Okay, well, but up at thirty miles, what's the temperature l
 Really, really cold.
 
 [01:54:10] Art Bell:  
-Well, how really?
+Well, how really cold?
 
 [01:54:12] Brian Walker:  
 Oh, I probably in that minus hundred degree range. I mean,
@@ -1649,7 +1649,7 @@ Don't throw in the towel. This is important. This is what people need to see. I 
 Pretty good idea, actually.
 
 [02:00:19] Brian Walker:  
-It was a really neat idea. I was just a little before my time and not well-funded enough to make it a real effort. But there was six times where I was so- you know- I had to start from scratch. I had to move back into my folks' house and start all over again from scratch. And the last time that was 10 years ago, 35 years old. And you know, when you fail that big and you've got to literally begin all over again, it becomes very disheartening. And yet, the kind of response I've had from people that have drawn some inspiration and some strength, or whatever, from what my experiences have been, it's become a very important key element to this whole thing.
+It was a really neat idea. I was just a little before my time and not well-funded enough to make it a real effort. But there was six times where I was so- you know- I had to start from scratch. I had to move back into my folks' house and start all over again from scratch. And the last time that was 10 years ago, I was 35 years old. And you know, when you fail that big and you've got to literally begin all over again, it becomes very disheartening. And yet, the kind of response I've had from people that have drawn some inspiration and some strength, or whatever, from what my experiences have been, it's become a very important key element to this whole thing.
 
 [02:00:58] Art Bell:  
 Well, you're probably going to have your choice of media to be there. Now, aside from myself, and I've made you promise that, aside from myself, what major TV media, for example, what shows would you like to have come and cover this incredible endeavor?
@@ -1994,10 +1994,10 @@ Oh, I'm going to have complete telemetry. I plan on having anywhere from six to 
 Do you ever watch? Do you ever watch Fear Factor?
 
 [02:17:49] Brian Walker:  
-I, I've not really. I've come across it. I have.
+I, I've not really. I've come across it. I haven't seen it.
 
 [02:17:52] Art Bell:  
-Who should watch Fear Factor anyway? You should probably. In fact, you should be a contestant. No, no. What I was thinking was they have these helmets, you know, right? And they have a helmet cam,
+Well, you should watch Fear Factor anyway. You should probably. In fact, you should be a contestant. No, no. What I was thinking was they have these helmets, you know, right? And they have a helmet cam,
 
 [02:18:02] Brian Walker:  
 Right?
@@ -2435,7 +2435,7 @@ I want to continue what I'm doing and finish it because, like I've said before, 
 Actually, that's kind of a nasty question. Now that I think about it.
 
 [02:40:51] Brian Walker:  
-Well, you know, it's a very real. It's a human nature.
+Well, you know, it's a very real. It's a human nature question.
 
 [02:40:57] Art Bell:  
 Yeah, but it's a nasty question in a way because I too, oh my God, the opportunity to go into Earth orbit. That'd be hard to turn down.
@@ -2444,7 +2444,7 @@ Yeah, but it's a nasty question in a way because I too, oh my God, the opportuni
 It really hard. Yeah, it would be hard to turn down. So I just hope I'm never given the opportunity to. It's just like winning the lottery, you know. You win a lottery and win a huge amount of money, and you go from one situation to the next, and it's not. It's most cases not a good thing.
 
 [02:41:28] Art Bell:  
-Listen, a lot of people would love to. Do you dare give out your email address?
+Listen, a lot of people would love to email. Do you dare give out your email address?
 
 [02:41:33] Brian Walker:  
 Well, I have a. People can email me through my website.
@@ -2453,7 +2453,7 @@ Well, I have a. People can email me through my website.
 Okay.
 
 [02:41:37] Brian Walker:  
-So there's plenty of places. I mean, there's places that can you mail me right through.
+So there's plenty of places. I mean, there's places they can email me right through my website.
 
 [02:41:41] Art Bell:  
 Yeah, we've got a link to your website, of course.
