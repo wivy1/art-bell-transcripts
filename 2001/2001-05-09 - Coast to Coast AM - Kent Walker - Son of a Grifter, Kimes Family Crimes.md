@@ -14,7 +14,7 @@ So what's going on in Oregon? Well, rumbling, I suppose, underground. Listen to 
 Can you imagine growing up in a family with a mother and a brother who were eventually headed for the big house forever, essentially forever? I'm going to be interviewing a very interesting man named Kent Walker at the top of the hour, who wrote a book called "Son of a Grifter." Son of a grifter, the mother-son team convicted of murdering and kidnapping a New York millionaire, were each slapped with sentences of more than 100 years. That would be the man's brother that I'm going to interview and his mom, Sante Kimes, 65, was sentenced to 120 years and eight months behind bars, while her 25-year-old son Kenneth received 125 years and four months. The two grifters were convicted last month. This, at the time of this writing, May 9th, of killing 82-year-old Irene Silverman in a plot to take her $10 million townhouse. Kenneth Kimes was convicted on 60 counts, while his mother found guilty on 58 charges. Now, that's this man's family in jail forever. He grew up in a complete life of crime with grifters. Did you ever see the movie The Grifters? You know what grifters are: the short con, the long con. Remember The Sting? Well, sort of in that venue, I suppose. Except for real, can you imagine? Can you imagine what it would be like living in a family like that, where crime would be the way you lived? Crime is the way you live. I can't imagine that, but we're going to talk about it with a man who's just written the book, Kent Walker. Okay, open lines now. We still have not located little Yeti. He really has pulled a disappearing act. It's literally impossible. I wonder where he could possibly have gone. I'm telling you, it's like he disappeared. All right, open lines. First time caller line. You are on the air. Hello.
 
 [00:24:38] Caller 1 (Matt):  
-Hey Art, how you doing tonight?
+Hey, Art. How are you doing tonight?
 
 [00:24:39] Art Bell:  
 I'm doing okay, sir. Where are you?
@@ -32,7 +32,7 @@ Yeah.
 In your cab?
 
 [00:24:55] Caller 1 (Matt):  
-Yeah. He. I guess it's a he. I'll be driving down the road. You know, like when you're in a car, you can feel when somebody's knees are in your back.
+Yeah, he- I guess it's a he. I'll be driving down the road. You know, like when you're in a car, you can feel when somebody's knees are in your back.
 
 [00:25:05] Art Bell:  
 Oh, sure. If you're sitting in the driver's seat and they put their knees up there, you can feel it. Yeah.
@@ -50,13 +50,13 @@ Well, apparently it's a fairly large ghost. But I'll be driving down the road, a
 You know, I think I'd get a new cab. Had you thought of that?
 
 [00:25:35] Caller 1 (Matt):  
-No,
+No.
 
 [00:25:35] Art Bell:  
 I mean, a cab is a real small place, and to have a ghost in a cab with you is is like this town isn't big enough for you and me, buddy. I'd be out of there. Why not get a new cab and sic this on somebody you don't like?
 
 [00:25:49] Caller 1 (Matt):  
-I like the cab. I've gotten used to it, and I'm guessing. I'm going out a limb here. I think it might be my dad because the other night I felt the knees in my back again. I got the real strong the odor of real strong Folgers coffee, and that was what my dad used to drink.
+I like the cab. I've gotten used to it, and I'm guessing. I'm going out on a limb here. I think it might be my dad because the other night I felt the knees in my back again. I got the real strong- the odor of real strong Folgers coffee, and that was what my dad used to drink.
 
 [00:26:04] Art Bell:  
 He was big on Folgers, huh?
@@ -89,7 +89,7 @@ I don't know a website to send you to immediately, but that's how it would begin
 Yeah, he was in the sofa.
 
 [00:29:57] Art Bell:  
-Excuse me? In- did you say in the sofa? In the sofa. How could he have been? How could he get in the sofa?
+Excuse me? In- did you say in the sofa? In the sofa. How could he have been- how could he get in the sofa?
 
 [00:30:04] Caller 2:  
 Well, because we have reclining sofas.
