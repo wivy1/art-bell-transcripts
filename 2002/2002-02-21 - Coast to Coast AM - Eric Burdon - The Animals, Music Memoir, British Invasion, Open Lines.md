@@ -854,7 +854,7 @@ Eric Burdon is here tonight, now, and in a moment we'll get right back to him. S
 Once again, here is Eric Burdon. Eric, you formed the Animals. How'd that happen? How'd it all come together?
 
 [01:05:11] Eric Burdon:  
-It was a conglomeration of several bands that were in playing in my hometown, Newcastle, and Alan Price was recruited as piano player. Chas Chandler, the oldest member of the band, was the bass player. Hilton Valentine, guitar player, John Steel, drummer. John Steel and I went to art school together, and formulated jazz outfits at college, and then we started listening to jukeboxes and listening to blues, rhythm and blues, and of course Elvis Presley, people like that, and realized that that was what we really were wanting to, you know.
+It was a conglomeration of several bands that were playing in my hometown, Newcastle, and Alan Price was recruited as piano player. Chas Chandler, the oldest member of the band, was the bass player. Hilton Valentine, guitar player, John Steel, drummer. John Steel and I went to art school together, and formulated jazz outfits at college, and then we started listening to jukeboxes and listening to blues, rhythm and blues, and of course Elvis Presley, people like that, and realized that that was what we really were wanting to, you know.
 
 [01:05:59] Art Bell:  
 Presley was a big influence.
@@ -1421,7 +1421,7 @@ Well, we live in a very strange world where not all things are perfectly underst
 Yeah, but he's it's still there, and it's become quite a tourist attraction now. And but I would really like to know more or find out more about Van Tassel, but there isn't that much in print on about him.
 
 [01:53:47] Art Bell:  
-Why do you think that so many artists like yourself, like the Beatles, like so many more, went on quests? You know, really serious quests-the music lead you that way, or what? What part of being in that life led people in that direction? Do you think?
+Why do you think that so many artists like yourself, like the Beatles, like so many more, went on quests? You know, really serious spiritual quests. Did music lead you that way, or what? What part of being in that life led people in that direction? Do you think?
 
 [01:54:09] Eric Burdon:  
 Well, I'm guilty of using drugs for that. I mean, that's what I used LSD, mescaline, peyote for, because I believe, in my mind, if there are aliens, I believe that it's a psychic phenomena.
@@ -2261,7 +2261,7 @@ Yeah, that's true.
 There's only a few people like Robert Altman and directors like him that are still making movies in the old-fashioned way. You know, where it's where the images are warm and engaging and full of action on the screen. I mean, the digital, you know, digital effects have just taken over from writing and writers and stories. You know, it's not a very good situation, and I think all of Hollywood knows they're shakin' in their boots at the moment.
 
 [02:43:08] Art Bell:  
-Oh, you know, there's something's got to change. I think maybe it's just my age, but I can listen to music starting in the '50s and '60s and '70s a little bit, and I get into the '80s, and then there's not so much that I like in the '90s. There's hardly anything, and I just maybe I'm like my dad, who used to run in, you know, when I'd be playing songs like, "Here and turn that trash on," and I'm getting that way because my age. I don't know, but it just has changed, and I wonder if it's ever going to swing back.
+Oh, you know, there's something's got to change. I think maybe it's just my age, but I can listen to music starting in the '50s and '60s and '70s a little bit, and I get into the '80s, and then there's not so much that I like in the '90s. There's hardly anything, and I just maybe I'm like my dad, who used to run in, you know, when I'd be playing songs like yours, "And turn that trash on," and I'm getting that way because my age. I don't know, but it just has changed, and I wonder if it's ever going to swing back.
 
 [02:43:40] Eric Burdon:  
 Well, all I know is, is I buy CDs. It takes me a half an hour to break into the jewel box with a knife or with a pair of scissors. I get it out, and you put one thumbprint on it, and it's click, jump, scratch, and it's over. And you and then you know you want to travel with it, so you take it out of the jewel box and you put it into a carrying case, so you have in your car, and then you've lost track of where the jewel box is, so it ends up just lying on a stack of other CDs that you've bought, gathering dust, and as soon as they've got dust on them, they don't play anymore.
