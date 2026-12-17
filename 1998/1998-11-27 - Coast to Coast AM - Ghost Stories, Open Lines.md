@@ -186,8 +186,8 @@ Absolutely, Art.
 [00:18:33] Art Bell:  
 Stay right where you are. When one sees it, you can imagine a bit of undigested meat. When two see it, well...
 
-[00:18:44] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+[00:18:44] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:19:54] Art Bell:  
 My suggestion: turn the lights down, turn the radio up, get as comfortable as you can, because some of what you hear is going to require you be in a nice, comfortable place. By the way, with respect to my story about the Hotel del Coronado, I just got this. Hi, Art. My sister-in-law actually works at the Hotel del Coronado as a concierge. She says the ghost stories are real, and you can even, if you wish it, rent. I repeat, you can rent the haunted room. That's from Jeff in Amherst, Ohio. Wonder if that's really true. Thank you, Jeff. And by the way, for any of you who have ghost stories out there, just send me a fax and tempt me. Tell me how good it is, and give me a phone number. And if I am tempted enough, I will call you and get you on the air. My fax number is area code 702-727-8499. If you can't fit me in one page, you can't do it. So hold it to one page. Now back to the gentleman who saw the apparition down the hall in the bedroom, and then turned to his wife, and his wife saw too, right, sir?
@@ -1434,7 +1434,7 @@ Okay.
 [01:34:02] Art Bell:  
 Okay. Stay right there. Yes. Yes. If Curtis and his little band of so-called angels come out and screw my NFL Sunday, they're going to be haunting the halls of WABC. You hear me, Curtis? From the high desert, I'm Art Bell. This is Ghost to Ghost AM.
 
-[01:35:15] Ross Mitchell:  
+[01:35:15] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:35:53] Art Bell:  
@@ -2625,7 +2625,7 @@ Do that.
 [02:51:22] Art Bell:  
 All right. We will come back after the break and finish this one up. Can you imagine that? Are there worse, more serious human situations than that? You file for divorce. You're with your family. You find out you're pregnant. You begin thinking about an abortion. It's your second child. I don't know. It doesn't get much rougher than that, does it? From the high desert, where the clouds and the rain and the mist are moving in on kind of a creepy night. This is Coast to Coast AM. Stay buckled in. That's my recommendation.
 
-[02:53:02] Ross Mitchell:  
+[02:53:02] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye. From east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:53:47] Art Bell:  
