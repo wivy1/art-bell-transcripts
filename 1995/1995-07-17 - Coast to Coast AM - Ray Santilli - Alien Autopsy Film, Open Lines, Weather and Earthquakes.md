@@ -323,7 +323,7 @@ How you doing?
 Oh, pretty good. How about you?
 
 [00:38:22] Art Bell:  
-KVI, which becomes COMO at 1 a.m.
+KVI, which becomes KOMO at 1 a.m.
 
 [00:38:25] Caller 5 (Jeff):  
 Yeah, I've been confused for a while there. Is it okay if I change the subject a little?
