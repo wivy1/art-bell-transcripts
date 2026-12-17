@@ -390,7 +390,7 @@ So all you can see now is the bowling ball and the marble. So what would you thi
 You certainly would, yes.
 
 [01:05:36] Ronald Mallett:  
-Exactly. Well, that is the basis of Einstein's great discovery about gravity. What he said is that the sun is curving the space around it.
+Exactly. Well, that is the basis of Einstein's great discovery about gravity. What he said is that the sun is curving the empty space around it.
 
 [01:05:48] Art Bell:  
 I just got it.
@@ -459,7 +459,7 @@ Oh, you have a new situation.
 Is correct.
 
 [01:11:56] Art Bell:  
-So I said paradox. Now, what I'm wondering is, impossible to us that two of us could exist in the same space at the same time, and it's almost as a one of the two would have to cease to exist. Or you suggest no. So what would the condition be as you walked out? Would you see each other, or would that be impossible? Even though you're both there?
+So I said paradox. Now, what I'm wondering is, it seems impossible to us that two of us could exist in the same space at the same time, and it's almost as though one of the two would have to cease to exist. Or you suggest no. So what would the condition be as you walked out? Would you see each other, or would that be impossible? Even though you're both there?
 
 [01:12:32] Ronald Mallett:  
 No, you would see each other.
@@ -588,7 +588,7 @@ That's right.
 Okay, one-way ticket. So that in itself would create a very very difficult decision, Professor. Let's say that you built the machine that you have pictured here, that you actually managed to build it. How much hesitation would you have in going in and taking a you know taking a shot?
 
 [01:31:28] Ronald Mallett:  
-None. None. Me.
+None. None. Excuse me.
 
 [01:31:32] Art Bell:  
 That's quite all right.
@@ -867,7 +867,7 @@ Well, the thing is that for me, it would be one of these situations that if he w
 What is that website, please?
 
 [02:11:41] Ronald Mallett:  
-Okay, it's `www.physics.uconn`, and that's spelled U C O N N. Okay, short for University of Connecticut. `uconn.edu`. So it's physics dot UConn, U-C-O-N-N dot edu. And that web page has been - I've had it designed by a professional web designer who's done a beautiful job of it. And it talks about not only my work in detail. It talks about the funding and also it talks about my book as well. And oh, and incidentally, as I said, once again, we can't go into a lot of the details here. But I think that if you, you know, look at the book you'll find more information as well. But please visit my web page and this is what I would hope that investors would do because it would give them it would tell them about the scientific papers the refereed papers, and everything, and the information that they would need.
+Okay, it's `www.physics.uconn`, and that's spelled U C O N N. Okay, short for University of Connecticut. `uconn.edu`. So it's physics dot UConn, U-C-O-N-N dot edu. And that web page has been - I've had it designed by a professional web designer who's done a beautiful job of it. And it talks about not only my work in detail. It talks about the funding and also it talks about my book as well. And oh, and incidentally, as I said, once again, we can't go into a lot of the details here. But I think that if you, you know, look at the book you'll find more information as well. But please visit my web page and this is what I would hope that investors would do because it would give them it would tell them about the scientific papers the refereed papers, and everything, and give them the information that they would need.
 
 [02:12:48] Art Bell:  
 All right, going a little north of me to South Korea, Alan. You're on with Professor Mallett.
@@ -903,7 +903,7 @@ Okay, the de Sitter space affects superspace. So if superspace affects de Sitter
 Right.
 
 [02:13:44] Caller 11 (Alan):  
-Could that explain like dark matter, or like ninety percent? In other words, there's other universes affecting this universe and refuting the gravitational effects of them.
+Could that explain like dark matter, or like ninety percent? In other words, there's other universes affecting this universe and we're feeling the gravitational effects of them?
 
 [02:13:55] Ronald Mallett:  
 Well, now you bring up a good point because the let me explain you know to the audience what the gentleman is talking about. The so-called de Sitter universe is the representation of our expanding universe. Our we know that our universe is expanding. I mean, this is we see the evidence of this, and one of the solutions of Einstein's equations that was discovered by a physicist by the name of de Sitter, actually gives us a representation of an expanding universe. It would look like a balloon in which, if you painted dots on the balloon, and those white dots represented galaxies, and you blow up the balloon, the dots would expand away from each other on the balloon. And the de Sitter solution of Einstein's equations represents that expanding universe. Now, there's a term in there that is called the cosmological constant. This is some as a very controversial term, even for Einstein, but this term represents the possibility of dark energy. So you are right on that the notion some people have in our time is that this a portion of what we what makes up the universe may be the so called dark energy, not dark matter, but dark energy. So yes, the de Sitter universe, or at least the so called cosmological term associated with that, could represent a portion of what we call dark energy in our universe.
@@ -1125,10 +1125,10 @@ Well, yeah. But the thing is that once again, I think it's important to realize 
 Of course, first time wildcard line, rather Marlin in Ohio. You're on the air with Professor Mallett. Not a lot of time. Hi.
 
 [02:37:13] Caller 20 (Marlin):  
-Yeah, fantastic. I wanted to ask this one question: If we're all moving through time, we're moving together at the same speed of time, so we're moving relative together. But if you have a time machine, aren't you actually moving sideways in time since you're leaving this universe and going to another universe, and if there's going to be benefit in time travel, don't you need a collaborator from another universe to conspire with?
+Yeah, fantastic. I wanted to ask this one question: If we're all moving through time, we're moving together at the same speed of time, so we're all moving relative together. But if you have a time machine, aren't you actually moving sideways in time since you're leaving this universe and going to another universe, and if there's going to be benefit in time travel, don't you need a collaborator from another universe to conspire with?
 
 [02:37:41] Ronald Mallett:  
-Oh, okay. No, well, okay. Let's take your first question. Okay, the thing is that as far as you're actually disconnecting your time stream from everyone else, it's not that you're going sideways so much as you're disconnecting by either going faster or being in a different gravitational field. Okay, that's the answer to first. The second is that in a sense you might say it would be an unintended collaboration, and it's a good point because if you're going to this other universe, a time machine in that universe would have to have been turned on, so that you are able to be there in that machine. So absolutely, in a sense, you would have to have had an unintended collaborator in the universe you're going to. Because if there's no machine there, you're not going to end up in that universe.
+Oh, okay. No, well, okay. Let's take your first question. Okay, the thing is that as far as you're actually disconnecting your time stream from everyone else, it's not that you're going sideways so much as you're disconnecting by either going faster or being in a different gravitational field. Okay, that's the answer to your first. The second is that in a sense you might say it would be an unintended collaboration, and it's a good point because if you're going to this other universe, a time machine in that universe would have to have been turned on, so that you are able to be there in that machine. So absolutely, in a sense, you would have to have had an unintended collaborator in the universe you're going to. Because if there's no machine there, you're not going to end up in that universe.
 
 [02:38:30] Art Bell:  
 Professor, we're out of time.
