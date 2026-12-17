@@ -472,9 +472,7 @@ God.
 I saw nine eleven a nine before it happened. five years I got asked to be a state trooper here in Houston, and offline-I mean, off the phone-I get.
 
 [00:50:21] Art Bell:  
-All right,
-
-Well, look if you're if you're that good, then lay it on us. What's going to happen?
+All right, well, look if you're if you're that good, then lay it on us. What's going to happen?
 
 [00:50:25] Caller 13 (Tim):  
 Okay, these these these things-they come to you at random. You can kind of pick things and then lead up to it, and then you start getting visions up. That's how they start happening, and then you have to pick in these visions, dream states, because there's dream things that that have nothing to do with the actual reality and the shift in consciousness. But anyway,
