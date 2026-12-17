@@ -1262,7 +1262,7 @@ Hi. I'm just curious. This material they found at Roswell. Did it have a radar c
 [01:33:47] Kevin Randle:  
 I can go the same direction. I was an Army helicopter pilot. I don't know anybody as an Army helicopter pilot who saw anything out of the ordinary. Although, to be perfectly honest, we did chase a black helicopter in Cambodia once. But I don't think has any relevance to the black helicopters we were talking about.
 
-But but one of the one of the theories that have been postulated was what crashed at Roswell was really a flying wing because the flying wing form has a very small radar cross section, and that was the big secret at Roswell. Not that it was a flying wing, but because it was it it it detracted from radar. But I think our stealth technology kind of eliminates part of that that that problem.
+But but one of the one of the theories that have been postulated was what crashed at Roswell was really a flying wing because the flying wing form has a very small radar cross section, and that was the big secret at Roswell. Not that it was a flying wing, but because it was it it it detracted from radar. But I think our stealth technology kind of eliminates part of that problem.
 
 And the materials at Roswell, we describe them as metal, but they may not have had the same reflective capability of of real metals. But but again, Mackenzie and others said that they had watched this object for a number of days on radar. So we've got some problems that we simply just don't have information on. So we have to speculate in various arenas.
 
@@ -1349,7 +1349,7 @@ There should be, there should that the craft itself should become irradiated as 
 All right, this is going to have to be a quick answer. Chris in Everett, Washington, wants to know about something reported in the L.A. Times regarding a UFO fired on by the military allegedly. Have you heard of that?
 
 [01:40:26] Kevin Randle:  
-There's a number of cases where the military has fired on UFOs. I don't know whether it's a recent case or or or something.
+There's a number of cases where the military has fired on UFOs. I don't know whether it's a recent case or something.
 
 [01:40:32] Art Bell:  
 This was one some time ago, supposedly in Los Angeles. So you don't know anything specifically about that?
@@ -1431,7 +1431,7 @@ I think, first of all, Frank Joyce has said all along that Mac Brazel told him s
 My personal opinion is there was no crash on the Plains of San Agustin.
 
 [01:45:53] Kevin Randle:  
-That story came about because of the Barney Barnett testimonies offered from his friends, and that they may have understood what he was talking about. Our opinion is that that that that Barney Barnett came in contact with the archaeologist led by Curry Holden. Barnett, in his capacity as a soil conservation engineer, would have been dealing with the archaeological and the anthropological communities, and at some point he ran into this story, and it has been inadvertently changed into a story he heard from people into one that he was a participant in.
+That story came about because of the Barney Barnett testimonies offered from his friends, and that they may have understood what he was talking about. Our opinion is that Barney Barnett came in contact with the archaeologist led by Curry Holden. Barnett, in his capacity as a soil conservation engineer, would have been dealing with the archaeological and the anthropological communities, and at some point he ran into this story, and it has been inadvertently changed into a story he heard from people into one that he was a participant in.
 
 The evidence from the diary, for example, that his wife kept, puts him outside of the realm of being plausible that he was directly involved. We don't believe there was an event on the Plains of San Agustin, and we believe that was a mistake, an inadvertent mistake, not a conscious mistake, made by by the original investigators.
 
