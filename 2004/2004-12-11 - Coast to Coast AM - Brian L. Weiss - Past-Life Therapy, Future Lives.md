@@ -173,7 +173,7 @@ And I think what we have done is we have all but opened Pandora's box. Tale of a
 [00:21:08] Art Bell:  
 All right, sir. Thank you very much. Well, so far North America, except the temperature changes, has been largely spared. However, the rest of the world is a disastrous mess, and we're not getting news about it.
 
-[00:23:25] Ross Mitchell:  
+[00:23:25] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:24:07] Art Bell:  
@@ -1104,7 +1104,7 @@ Well, I didn't want to take them in groups into their current life because some 
 [01:47:13] Art Bell:  
 All right, hold it right there. That's just a great place, frankly, to hold it, and we'll find out what it's going to be like, what kind of world we're going to have in 1,000 years. In a few minutes.
 
-[01:49:30] Ross Mitchell:  
+[01:49:30] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:11] Art Bell:  
@@ -1302,7 +1302,7 @@ And it could be that angels are people from advanced earlier civilizations who h
 [02:09:10] Art Bell:  
 May well be. Certainly, man has had his hand in the rewriting of not just even fairly recent history, but history going back to the time when the religion many of us believe in began. How much of it I wonder was rewritten? My guest is Dr. Brian Weiss, and we're talking about past lives. When we get back, we'll launch to phone calls. We'll also find out about his books, where you can get them, and where you can read about more of this sort of thing, if you so desire, and if you're still with us at this point, I bet you do so desire. I'm Art Bell.
 
-[02:11:00] Ross Mitchell:  
+[02:11:00] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
 
 [02:11:52] Art Bell:  
@@ -1494,7 +1494,7 @@ Well, it gets back to that thing about this being a test, a school. Do we really
 [02:30:49] Art Bell:  
 Okay, well, hold on, we're at the bottom of the hour. Dr. Brian Weiss is my guest. I'm Art Bell. Past and future lives, what we're talking about. This is the man who's done the research with very heavy credentials. If you have questions, that's why we're here.
 
-[02:32:51] Ross Mitchell:  
+[02:32:51] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 . To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:33:32] Art Bell:  
