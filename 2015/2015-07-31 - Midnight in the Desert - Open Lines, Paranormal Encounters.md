@@ -2955,4 +2955,5 @@ That's what she described almost word for word. The words you used were what she
 [02:34:01] Art Bell:  
 I can a little bit. I had that experience, and it was as I said, overwhelming joy. The most, there aren't words for it. It was so overwhelming, there are not words for it, and it was very quick because it shocked me so badly that I immediately snapped out of it, and that was my extremely short but powerful OBE. I wish I could do as you heard the other night described with regard to getting out of body, but I don't know. Maybe I can learn it. Maybe I can do it.
 
+[02:34:40] Art Bell:  
 I want to thank you all for a really cool night of open lines. If you want to hear more open lines, let me know. You know this is your program, so what you want is what's going to happen. For now, sadly, that's all there is. It just flew by, didn't it? Goodness. There are moments from this night that I will remember forever. With that said, from the high desert to the world, good night all.
