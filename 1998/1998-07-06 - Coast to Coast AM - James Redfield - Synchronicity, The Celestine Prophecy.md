@@ -1120,7 +1120,7 @@ Thank you, Art.
 [01:59:19] Art Bell:  
 Good night, James Redfield.
 
-[02:00:14] Ross Mitchell:  
+[02:00:14] Ross Mitchell (recording):  
 Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [02:00:58] Art Bell:  
@@ -1372,13 +1372,13 @@ I love you, Bud.
 [02:18:18] Art Bell:  
 Good for you. Take care. Yeah, I meant to comment on that. I saw Armageddon with Bruce Willis, and I thought it was fantastic. Why? Because they were able to deal with the subject, which is more science reality than fiction, in a very serious way. But at the same time, do it with comedy. Now, I know that may not make sense, and it won't until you see the movie. But they did that. They actually combined successfully an extremely serious topic like Armageddon with humor. Sounds impossible, I know. But when you've seen it, you'll know what I mean. Until then, I guess I'll never be able to explain it. But see it-it's a good movie. Armageddon, Bruce Willis. I'm Art Bell. This is Coast to Coast AM.
 
-[02:20:01] Ross Mitchell:  
+[02:20:01] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [02:20:37] Art Bell:  
 It's now
 
-[02:20:38] Ross Mitchell:  
+[02:20:38] Ross Mitchell (recording):  
 Again. Here's Art.
 
 [02:20:39] Art Bell:  
@@ -2116,8 +2116,8 @@ Thank you, Mr. Art.
 [02:43:03] Art Bell:  
 Right, get ready. The latter part of '99, no matter what happens, is going to be really, really interesting.
 
-[02:44:05] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
+[02:44:05] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wildcard line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [02:44:49] Art Bell:  
 West of the Rockies, you're on the air. Good morning.
