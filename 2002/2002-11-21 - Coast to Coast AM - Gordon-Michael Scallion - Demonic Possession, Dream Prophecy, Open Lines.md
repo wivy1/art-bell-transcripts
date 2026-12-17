@@ -847,7 +847,7 @@ That's true. It's all part of it. This is kind of like the showdown, if you will
 [01:44:17] Art Bell:  
 Ah, but it just- it doesn't seem like we have a choice of teams. Hold it right there. What ball team we're going to play on, huh? We'll pick it up right there. That's very interesting. I'm Art Bell. This is Coast to Coast AM with Gordon-Michael Scallion roaring through the nighttime. What team do you think you're going to be on? Probably going to be on our team. Because what choice are you going to have?
 
-[01:46:29] Ross Mitchell:  
+[01:46:29] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:47:17] Art Bell:  
