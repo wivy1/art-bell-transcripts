@@ -362,10 +362,10 @@ Oh, to be sure. Oh, listen, there were civilizations here before, absolutely, an
 Absolutely, I. Oh, this was an amazing program, and I'm going to buy this book. And I think that you should think about having this gentleman on your program.
 
 [00:28:38] Art Bell:  
-All right, get me some contact info, and I'll see what I can do. Happy to. I have this feeling that these finds now are going to begin popping up all over the world, and this thing off Cuba is so significant and so big that the mainstream science world is not going to be able to ignore it, and so they're going to begin heaving and writhing and having a big problem. But in the end, they'll make it. The science world is going to have the hardest time with this. Believe it or not, all of you are going to have a much easier time than they will, because their little paradigms, their papers, their funding all depend on basically what they have written about what they believe to be true. And if it's not true, then all of that other stuff, that important stuff to them, is threatened. So they're not going to have an easy time of this. The average person will do pretty well, I think. East of the Rockies, you're on the air.
+All right, get me some contact info, and I'll see what I can do. Happy to. I have this feeling that these finds now are going to begin popping up all over the world, and this thing off Cuba is so significant and so big that the mainstream science world is not going to be able to ignore it, and so they're going to begin heaving and writhing and having a big problem. But in the end, they'll make it. The science world is going to have the hardest time with this. Believe it or not, all of you are going to have a much easier time than they will, because their little paradigms, their papers, their funding all depend on basically what they have written about what they believe to be true. And if it's not true, then all of that other stuff, that important stuff to them, is threatened. So they're not going to have an easy time of this. The average person will do pretty well, I think. East of the Rockies, you're on the air. Hi.
 
 [00:29:40] Caller 7 (Dan):  
-Hi. Hello. Hello. This is Dan talking from 580 AM, Augusta, Georgia.
+Hello. Hello. This is Dan talking from 580 AM, Augusta, Georgia.
 
 [00:29:46] Art Bell:  
 Well, welcome, welcome.
