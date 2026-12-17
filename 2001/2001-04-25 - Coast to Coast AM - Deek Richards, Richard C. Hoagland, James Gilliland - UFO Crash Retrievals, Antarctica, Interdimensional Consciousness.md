@@ -5,40 +5,40 @@
 **Topics:** UFO Crash Retrievals, Antarctica, Interdimensional Consciousness  
 
 [00:00:32] Art Bell:  
-From the high desert in the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be across this great land of ours, and it really does include all of that, you know, from Guam in the west, the Rock, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Good morning, and welcome to KCRS in Midland, Texas, 550 on the dial. Good dial position in Midland, Texas, and I'd like to say hello to Robert Hallmark, the PD there, as program director in Radio Ease. That's KCRS in Midland, Texas. Welcome to Chaos. That's what we have up here a lot of nights, and tonight, believe me, is no different. Oh my, there's so much going on.
+From the high desert in the great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be across this great land of ours, and it really does include all of that, you know, from Guam in the west, the Rock, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the Pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. Good morning, and welcome to KCRS in Midland, Texas, 550 on the dial. Good dial position in Midland, Texas, and I'd like to say hello to Robert Hallmark, the PD there, as program director in radio-ese. That's KCRS in Midland, Texas. Welcome to Chaos. That's what we have up here a lot of nights, and tonight, believe me, is no different. Oh my, there's so much going on.
 
-Just a little more station keeping business, and that is pretty good news, actually, for those of you who follow such things, and I usually try and give out the information as it comes in, the winter ratings book, that's the winter ratings book, has just come out in the first major cities across the U.S. And in this case, it will include two of the three months since I've been on the air. In other words, February and March. And the news is incredible. Really, is incredible. We have it up on the website. I think you already know about New York. Matt Drudge broke the news about that. But oh my goodness! Just to give you some idea, we went straight up to number one in Philadelphia. In Los Angeles, the uptick was unbelievable. We went from a 3.8 to a 6.9, or an 81.6% increase. Just giving you some idea. The whole story is on the website. In Chicago, on WL- hello, WLS, 12 plus persons, all persons, 12 plus. We went from an average quarter hour of 11.2 to 20.1. That's a 79.5% increase. So the whole story, with all of the details, if you read about such things, is on my website right now at `www.artbell.com`, entitled "Press Release Art Bell in Ratings Boom." Not exactly bad news for anybody in the radio business, so I'm pretty happy about that, as you might imagine.
+Just a little more station keeping business, and that is pretty good news, actually, for those of you who follow such things, and I usually try and give out the information as it comes in, the winter ratings book, that's the winter ratings book, has just come out in the first major cities across the U.S. And in this case, it will include two of the three months since I've been on the air. In other words, February and March. And the news is incredible. Really is incredible. We have it up on the website. I think you already know about New York. Matt Drudge broke the news about that. But oh my goodness! Just to give you some idea, we went straight up to number one in Philadelphia. In Los Angeles, the uptick was unbelievable. We went from a 3.8 to a 6.9, or an 81.6% increase. Just giving you some idea. The whole story is on the website. In Chicago, on WL- hello, WLS, 12-plus persons, all persons, 12-plus. We went from an average quarter-hour of 11.2 to 20.1. That's a 79.5% increase. So the whole story, with all of the details, if you read about such things, is on my website right now at `www.artbell.com`, entitled "Press Release: Art Bell in Ratings Boom." Not exactly bad news for anybody in the radio business, so I'm pretty happy about that, as you might imagine.
 
-Now, the work that I've got to do tonight is stacking up fast, and we've got a lot to do. I've got Deek Richards on the phone. This time, not a cell phone, but for his immediate safety in a public place on a regular phone, so he'll be easier to hear. He told a story the other night you might not have heard because it occurred late in the program. It's a story virtually of a second Roswell that you may never have heard before. There was so much interest the first time he told the story, and I mean from the highest level UFO researchers that I thought before I turned his phone number and he's authorized me to do that over to them that I would bring him on the air one more time and let him tell his incredible story and there are a couple of things we hadn't heard before we'll get to those. This is about a crash retrieval with bodies in Germany, folks. Serious story.
+Now, the work that I've got to do tonight is stacking up fast, and we've got a lot to do. I've got Deek Richards on the phone. This time, not a cell phone, but for his immediate safety in a public place on a regular phone, so he'll be easier to hear. He told a story the other night you might not have heard because it occurred late in the program. It's a story virtually of a second Roswell that you may never have heard before. There was so much interest the first time he told the story, and I mean from the highest-level UFO researchers, that I thought before I turned his phone number- and he's authorized me to do that- over to them, that I would bring him on the air one more time and let him tell his incredible story. And there are a couple of things we hadn't heard before. We'll get to those. This is about a crash retrieval with bodies in Germany, folks. Serious story.
 
-Also a very serious story. We're following what's going on at the bottom of the world now. The mainstream news tells me, I see AP, a rescue plane completed the perilous first leg of a flight home from the South Pole carrying an ailing American doctor across Antarctica before landing at a base near the coast. The propeller plane carrying Dr. Ronald Shemenski, who's suffering from a gallbladder ailment, flew from the U.S. base at the Pole to the Rothera Research Station in just about eight hours. They've landed safely, but oh, there is so much more to this story than what you're, what I'm reading here. And this is the top story right now, and it is apparently obscuring the more important news, far more important news. We've got a big update coming from Mr. Hoagland, short but big, in at the beginning of the next hour, or maybe toward the end of this hour. I'm not sure yet. And then, of course, we've got James Gilliland on. I hope I'm pronouncing that correctly, Gilliland, Gilliland, G-I-L-L-I-L-A-N-D. I think that's right, Gilliland. We'll find out. Anyway, I slaughter names all the time. In a moment, we'll be right back. And when we are, we'll have Deek Richards here, who was in Germany when something big came down.
+Also a very serious story. We're following what's going on at the bottom of the world. Now, the mainstream news tells me, I see AP, "A rescue plane completed the perilous first leg of a flight home from the South Pole carrying an ailing American doctor across Antarctica before landing at a base near the coast. The propeller plane carrying Dr. Ronald Shemenski, who's suffering from a gallbladder ailment, flew from the U.S. base at the Pole to the Rothera Research Station in just about eight hours." They've landed safely, but oh, there is so much more to this story than what you're- what I'm reading here. And this is the top story right now, and it is apparently obscuring the more important news, far more important news. We've got a big update coming from Mr. Hoagland, short but big, in- at the beginning of the next hour, or maybe toward the end of this hour. I'm not sure yet. And then, of course, we've got James Gilliland on. I hope I'm pronouncing that correctly, Gilliland, Gilliland, G-I-L-L-I-L-A-N-D. I think that's right, Gilliland. We'll find out. Anyway, I slaughter names all the time. In a moment, we'll be right back. And when we are, we'll have Deek Richards here, who was in Germany when something big came down.
 
 [00:06:32] Art Bell:  
-I received a three-page fax from a man named Deek Richards about, oh, I don't know, several days ago of an absolutely riveting fax detailing a what do you want to call it, a crash and a retrieval in Germany. Might as well call it what it is, the Fulda Gap area. Now, I wanted to bring Deek back on. There's been deep interest from high up in the UFO community. So, Deek, are you there?
+I received a three-page fax from a man named Deek Richards about, oh, I don't know, several days ago, an absolutely riveting fax detailing a- what do you want to call it?- a crash and a retrieval in Germany. Might as well call it what it is, the Fulda Gap area. Now, I wanted to bring Deek back on. There's been deep interest from high up in the UFO community. So, Deek, are you there?
 
 [00:07:03] Deek Richards:  
 Yes, I am.
 
 [00:07:04] Art Bell:  
-Oh, excellent. This is. Oh, I like regular phones so much better than cell phones, Deek.
+Oh, excellent. This is- oh, I like regular phones so much better than cell phones, Deek.
 
 [00:07:10] Deek Richards:  
-Does sound better, doesn't it?
+It does sound better, doesn't it?
 
 [00:07:11] Art Bell:  
-Yeah. Oh, much better. All right. What I would like you to do now, relax, take a deep breath, and unwind this story for me. If where did you grow up, Deek?
+Yeah. Oh, much better. All right. What I would like you to do now, relax, take a deep breath, and unwind this story for me. If- where did you grow up, Deek?
 
 [00:07:23] Deek Richards:  
 I grew up in Maine.
 
 [00:07:24] Art Bell:  
-In Maine. So you way-
+In Maine. So you grew way-
 
 [00:07:25] Deek Richards:  
-Up there in the confines of Northern Maine on a dairy farm.
+Up there in the confines of northern Maine on a dairy farm.
 
 [00:07:28] Art Bell:  
-So then you've always sort of been in that area.
+So then you've always sort of been in that area?
 
 [00:07:31] Deek Richards:  
 Oh yes, oh yes, definitely.
@@ -47,7 +47,7 @@ Oh yes, oh yes, definitely.
 Except when you went into military service. When was that?
 
 [00:07:36] Deek Richards:  
-I went in the military. I first originally joined when I was in high school, still on a delayed entry program.
+I went into the military. I first originally joined when I was in high school, still on a delayed entry program.
 
 [00:07:42] Art Bell:  
 Well, you were really anxious, weren't you?
@@ -77,13 +77,13 @@ We called it Fort Lost in the Woods Misery, but that's Fort Leonard Wood, Missou
 Well, I was in the Air Force. I was in basic training, and I know the misery, so I'd go with that. Anyway, listen, you joined. You went through some sort of tech school, probably.
 
 [00:08:17] Deek Richards:  
-Right. I took. I went down there to. I did my AIT down there in Fort Leonard Wood as well. That's my advanced individual training.
+Right. I took- I went down there to- I did my AIT down there in Fort Leonard Wood as well. That's my advanced individual training.
 
 [00:08:27] Art Bell:  
 Mm-hmm.
 
 [00:08:28] Deek Richards:  
-And I went to.
+And I went to-
 
 [00:08:28] Art Bell:  
 And what was that for?
@@ -110,7 +110,7 @@ Right. Recovery of what?
 Recovery of any wheeled vehicle.
 
 [00:08:49] Art Bell:  
-Okay. All right. Anything that might get stuck out there, or.
+Okay. All right. Anything that might get stuck out there, or-
 
 [00:08:53] Deek Richards:  
 Right.
@@ -119,7 +119,7 @@ Right.
 Crash or have trouble or whatever.
 
 [00:08:55] Deek Richards:  
-I knew exactly what I wanted to do because up there in one of our corn cornfields, a guy got stuck there one night, and I had to go out there at two o'clock in the morning to get him out of there because if this if my father found this guy in our cornfield, he would have had well butt full of buckshot.
+I knew exactly what I wanted to do because up there in one of our cornfields, a guy got stuck there one night, and I had to go out there at two o'clock in the morning to get him out of there because if this- if my father found this guy in our cornfield, he would have had, well, a butt full of buckshot.
 
 [00:09:10] Art Bell:  
 I hear you.
@@ -146,28 +146,28 @@ You were in for how long?
 I was in for ten years.
 
 [00:09:31] Art Bell:  
-Ten years. So
+Ten years. So-
 
 [00:09:32] Deek Richards:  
-I got out, and I got. Ah, you can say I went out on early retirement, out on my own.
+I got out, and I got- ah, you can say I went out on early retirement, out on my own.
 
 [00:09:39] Art Bell:  
 Okay. You were assigned in Germany from whence to whence?
 
 [00:09:45] Deek Richards:  
-I was there from December of '79 till April of '84, four and a half years
+I was there from December of '79 till April of '84, four and a half years.
 
 [00:09:52] Art Bell:  
-Of '84. All right, all right. Now, in your job in where were you in Germany?
+Of '84. All right, all right. Now, in your job in- where were you in Germany?
 
 [00:09:59] Deek Richards:  
 My first duty assignment there in Germany was with the 29th Supply and Service Company in Baumholder. We were up there on top of the hill, right there in Wetzel Kaserne. We shared the kaserne with the 48th Maintenance Company.
 
 [00:10:10] Art Bell:  
-Okay, so you did what you normally do. You retrieved. I take it normally, right?
+Okay, so you did what you normally do. You retrieved, I take it, normally, right?
 
 [00:10:17] Deek Richards:  
-Being in a supply and service company there, they had we had a laundry and bath platoon, and they went out to field quite often to service other military units. You know, infantry a lot that was in there, and Baumholder was well. The headquarters for 8th ID was up there in Bad Kreuznach, but the 8 ID, the main contingent of the 8th ID, the 8th Infantry Division, was right there in Baumholder. So our laundry platoon had to go up quite often, and so we had a wrecker. Before they changed the TO&E, we had a wrecker.
+Being in a supply and service company there, they had- we had a laundry and bath platoon, and they went out to the field quite often to service other military units. You know, infantry a lot that was in there, and Baumholder was- well, the headquarters for 8th ID was up there in Bad Kreuznach, but the 8th ID, the main contingent of the 8th ID, the 8th Infantry Division, was right there in Baumholder. So our laundry platoon had to go out quite often, and so we had a wrecker. Before they changed the TO&E, we had a wrecker.
 
 [00:10:46] Art Bell:  
 Okay.
@@ -179,22 +179,22 @@ And I was the only 63 Whiskey there in the unit, and I was assigned, of course, 
 How long had you been in Germany when the incident, we'll call it, occurred?
 
 [00:10:59] Deek Richards:  
-Well, let's see. The incident occurred during Reforger of '82, so let's say September. So let's say almost three years.
+Well, let's see. The incident occurred during REFORGER of '82, so let's say September. So let's say almost three years.
 
 [00:11:09] Art Bell:  
-Okay. So you had been there almost three years, and then what sends you out on this retrieval on this mission. Do you get a phone call?
+Okay. So you had been there almost three years, and then what sends you out on this retrieval, on this mission? Do you get a phone call?
 
 [00:11:20] Deek Richards:  
-Okay, well, I laid it out for you.
+Okay, well, I'll lay it out for you.
 
 [00:11:22] Art Bell:  
 All right.
 
 [00:11:25] Deek Richards:  
-The Twenty Ninth Supply and Service Company during Reforger had gotten tasked to support the 11th ACR, which is the 11th Armored Cavalry Regiment up there in Bad Hersfeld, Germany, and they patrol the 1K Zone, you know, no man's land, the Fulda Gap.
+The 29th Supply and Service Company during REFORGER had gotten tasked to support the 11th ACR, which is the 11th Armored Cavalry Regiment up there in Bad Hersfeld, Germany, and they patrol the 1K Zone, you know, no man's land, the Fulda Gap.
 
 [00:11:39] Art Bell:  
-Right, Fulda Gap. That's where people always speculated a war between Russia and. That's where the first
+Right, Fulda Gap. That's where people always speculated a war between Russia and- that's where the first-
 
 [00:11:47] Deek Richards:  
 Ground units would come across.
@@ -209,13 +209,13 @@ That's right.
 Okay.
 
 [00:11:51] Deek Richards:  
-So we're standing in the chow line there at 0530, 0600. I guess it was. I don't. I don't. I don't remember there, but I was still outside the tent when we heard this. When we heard this big, huge bang and a thud, that's right. You could feel the vibration right underneath your feet.
+So we're standing in the chow line there at 0530, 0600. I guess it was. I don't remember there, but I was still outside the tent when we heard this big, huge bang and a thud, that's right. You could feel the vibration right underneath your feet.
 
 [00:12:12] Art Bell:  
 Uh huh.
 
 [00:12:15] Deek Richards:  
-And I was still outside the door of the tent, like I said, and I managed to wait, wheedle my way through the chow line. Everybody's wondering what that was. What that was. So, I'm sitting down. I'm just about ready to dig into that wonderful Army SOS when the first sergeant came up to me and he says, "We got to go see the CO now."
+And I was still outside the door of the tent, like I said, and I managed to wheedle my way through the chow line. Everybody's wondering what that was. What that was. So, I'm sitting down. I'm just about ready to dig into that wonderful Army SOS when the first sergeant came up to me and he says, "We got to go see the CO now."
 
 [00:12:36] Art Bell:  
 What rank were you at that point? Do you recall?
@@ -233,13 +233,13 @@ E-4 on E-5 list.
 Right. All right. Sure.
 
 [00:12:43] Deek Richards:  
-And so the first sergeant said, "Well, obviously, when the first sergeant tells you to jump, you jump."
+And so the first sergeant said- well, obviously, when the first sergeant tells you to jump, you jump.
 
 [00:12:50] Art Bell:  
 That's right.
 
 [00:12:51] Deek Richards:  
-So I went and inside when we got into the CO's tent. Now you understand we were out in the field, so we had everything was in a tent.
+So I went and- inside, when we got into the CO's tent- Now you understand we were out in the field, so we had- everything was in a tent.
 
 [00:12:58] Art Bell:  
 Right.
@@ -254,7 +254,7 @@ Okay. Okay.
 So I went out and I fired it all up and checked everything out and made sure everything was okay.
 
 [00:13:15] Art Bell:  
-And I'm sure you're thinking you're probably were you relating it to the boom at that point, thinking, well, maybe I'm going to go get whatever it is that fell down.
+And I'm sure you're thinking, you're probably- were you relating it to the boom at that point, thinking, "Well, maybe I'm going to go get whatever it is that fell down"?
 
 [00:13:23] Deek Richards:  
 Well, not at this particular junction because there was a lot of jumping around there because you had a lot of recovery to do because people were getting stuck up there and everything else all the time.
@@ -263,19 +263,19 @@ Well, not at this particular junction because there was a lot of jumping around 
 All right, so no connection yet.
 
 [00:13:34] Deek Richards:  
-Right,
+Right.
 
 [00:13:34] Art Bell:  
 Go ahead.
 
 [00:13:35] Deek Richards:  
-But the first sergeant bit was on was unusual, but no connection yet.
+But the first sergeant bit was unusual, but no connection yet.
 
 [00:13:40] Art Bell:  
 Right. Okay.
 
 [00:13:40] Deek Richards:  
-Okay. So then the 48th Maintenance wrecker is coming right up by me, and instead of saying the wrecker, can I say his? Can I just call him? Can I say his first name?
+Okay. So then the 48th Maintenance wrecker is coming right up by me, and instead of saying the wrecker, can I say his- can I just call him- can I say his first name?
 
 [00:13:53] Art Bell:  
 Yeah.
@@ -287,22 +287,22 @@ Okay. His name was Mike.
 Okay.
 
 [00:13:56] Deek Richards:  
-And so anyway,
+And so anyway, Mike-
 
 [00:13:57] Art Bell:  
-Mike. You have a pretty. Let me stop you. You have a really good memory. I take it that called to do so, you could remember Mike's last name, no problem.
+You have a pretty- let me stop you. You have a really good memory. I take it that, called to do so, you could remember Mike's last name, no problem.
 
 [00:14:07] Deek Richards:  
 Yes.
 
 [00:14:07] Art Bell:  
-Oh,
+Oh.
 
 [00:14:08] Deek Richards:  
 Mike and I are still friends today.
 
 [00:14:09] Art Bell:  
-All right. Oh,
+All right. Oh.
 
 [00:14:10] Deek Richards:  
 He doesn't know I'm doing this.
@@ -311,31 +311,31 @@ He doesn't know I'm doing this.
 Well, he might. He might now. All right. Anyway, continue.
 
 [00:14:17] Deek Richards:  
-Okay, so Mike and I were standing out there. We're wondering what's going on, and I says, "Did you telling? Did you get any word?" No, I just told Pierce stand here and wait. So two jeeps come up and a deuce and a half come up, and then a HET pulling a D7 bulldozer from the 293rd Engineers, and so then two helicopters fly in. Now from this time to this time now, it's probably about an hour and a half.
+Okay, so Mike and I were standing out there. We're wondering what's going on, and I says, "Did you tell him? Did you get any word?" "No, I just told Pierce, stand here and wait." So two jeeps come up and a deuce and a half come up, and then a HET pulling a D7 bulldozer from the 293rd Engineers, and so then two helicopters fly in. Now from this time to this time now, it's probably about an hour and a half.
 
 [00:14:45] Art Bell:  
-Okay,
+Okay.
 
 [00:14:46] Deek Richards:  
-Because it's not too far past chow. Okay, and I managed to grab me a piece of French toast anyway. Yeah. So anyway, these two helicopters fly in, and there are people jumping off that helicopter in army fatigues. Now, at that time, we didn't have the BDUs. Okay, we still had the regular straight style fatigues.
+Because it's not too far past chow. Okay, and I managed to grab me a piece of French toast anyway. Yeah. So anyway, these two helicopters fly in, and there are people jumping off that helicopter in Army fatigues. Now, at that time, we didn't have the BDUs. Okay, we still had the regular straight style fatigues.
 
 [00:15:14] Art Bell:  
 Right.
 
 [00:15:14] Deek Richards:  
-And but the weird thing about these people was is that they had no insignia, no U.S. Army, no U.S. Air, nothing on their suits at all.
+And- but the weird thing about these people was is that they had no insignia, no U.S. Army, no U.S. Air, nothing on their suits at all.
 
 [00:15:22] Art Bell:  
 Yeah, it's really weird.
 
 [00:15:23] Deek Richards:  
-No military insignia at all. And the officer that was in the first helicopter, he comes over to us and he says, "Follow us, gentlemen." He gets into the jeep and we're trekking across the field. And because we had the HET with us, you know, which is a heavy equipment transport. At that time, it was an M920 was the nom was the nomenclature.
+No military insignia at all. And the officer that was in the first helicopter, he comes over to us and he says, "Follow us, gentlemen." He gets into the jeep and we're trekking across the field. And because we had the HET with us, you know, which is a heavy equipment transport. At that time, it was an M920 was the nom- was the nomenclature.
 
 [00:15:45] Art Bell:  
-Right,
+Right.
 
 [00:15:45] Deek Richards:  
-And you know that can only travel fifteen to twenty miles an hour when it's going cross country.
+And you know that can only travel 15 to 20 miles an hour when it's going cross-country.
 
 [00:15:52] Art Bell:  
 Right.
@@ -347,7 +347,7 @@ Okay. And it took us about maybe half an hour to get to where we were.
 What kind?
 
 [00:15:58] Deek Richards:  
-You didn't have no problem figuring out where.
+You didn't have no problem figuring out where you were.
 
 [00:16:00] Art Bell:  
 What kind of terrain is this?
@@ -356,7 +356,7 @@ What kind of terrain is this?
 Well, it's a field. It's an open field at first. Okay, and then it goes into a small wooded area. And then once we got to the wooded area, we had no problem figuring out what we were going after because the trail this thing led was incredible.
 
 [00:16:16] Art Bell:  
-So you were beginning to see what a debris trail, right?
+So you were beginning to see what, a debris trail, right?
 
 [00:16:19] Deek Richards:  
 We were beginning to see a debris trail.
@@ -365,7 +365,7 @@ We were beginning to see a debris trail.
 Could you make out pieces of metal at that point? What we-
 
 [00:16:25] Deek Richards:  
-No, no, no pieces of metal at that particular junction because we're right there up front. Okay, and we stopped, and because they had to unload the bulldozer, okay, because I mean trees were just I'm talking great big, humongous fir trees. I mean trees you can't get your arms around. These things were fifty to sixty feet tall, and they were uprooted. It was incredible. I mean the trees were down. I mean bang, boom. Some of them were cut right in half.
+No, no, no pieces of metal at that particular junction because we're right there up front. Okay, and we stopped, and because they had to unload the bulldozer, okay, because, I mean, trees were just- I'm talking great big, humongous fir trees. I mean trees you can't get your arms around. These things were 50 to 60 feet tall, and they were uprooted. It was incredible. I mean the trees were down. I mean bang, boom. Some of them were cut right in half.
 
 [00:16:52] Art Bell:  
 All right, but in an obvious trail.
@@ -374,22 +374,22 @@ All right, but in an obvious trail.
 Yes, it was an obvious trail right through the woods.
 
 [00:16:57] Art Bell:  
-All right,
+All right.
 
 [00:16:58] Deek Richards:  
 Right through the woods. So the bulldozer was there to plow up the trees. Even that little D7 being the workhorse as it is, it had trouble moving some of them big fir trees.
 
 [00:17:08] Art Bell:  
-Right,
+Right.
 
 [00:17:09] Deek Richards:  
-And so the jeeps were following first, and then it was the two wreckers, and then it was the and then it was the deuce and a half behind the wrecker that had the personnel in it.
+And so the jeeps were following first, and then it was the two wreckers, and then it was the deuce and a half behind the wrecker that had the personnel in it.
 
 [00:17:19] Art Bell:  
 All right.
 
 [00:17:20] Deek Richards:  
-So we're going for about 150 yards, and then he stops and tells us to put on our gas mask. When anybody has ever been out in the field, you always have your web gear and your gas mask with you. And so we had to put our gas mask on. So we drove up another 20 yards, and then he made the dismount signal, and we all dismounted, got out of the wrecker, and everything else. The bulldozer is continuing up. Now at this point, the only thing that we could see was this huge shiny thing sticking out of the ground. Okay, I personally call it. It looked like stainless steel. Okay.
+So we're going for about 150 yards, and then he stops and tells us to put on our gas masks. Well, anybody has ever been out in the field, you always have your web gear and your gas mask with you. And so we had to put our gas mask on. So we drove up another 20 yards, and then he made the dismount signal, and we all dismounted, got out of the wrecker, and everything else. The bulldozer is continuing up. Now at this point, the only thing that we could see was this huge shiny thing sticking out of the ground. Okay, I personally call it- it looked like stainless steel. Okay.
 
 [00:17:57] Art Bell:  
 All right. When you say huge, how big?
@@ -419,7 +419,7 @@ Okay. What they do? The Army's got these stretch flatbeds where they can stretch
 Circular?
 
 [00:18:33] Deek Richards:  
-Well, after we got it out after we got it out of the ground, I like to call it an oval triangle because you take a triangle and just round off the edges.
+Well, after we got it out of the ground, I like to call it an oval triangle because you take a triangle and just round off the edges.
 
 [00:18:43] Art Bell:  
 Yeah.
@@ -440,7 +440,13 @@ What? How much of it was buried?
 Half of it.
 
 [00:18:56] Art Bell:  
-Half of it. All right. Yes. Yes. Half of it. That's a lot. So there was a lot of that craft in the dirt.
+Half of it. All right.
+
+[00:18:57] Deek Richards:  
+Yes. Yes.
+
+[00:18:58] Art Bell:  
+Half of it. That's a lot. So there was a lot of that craft in the dirt.
 
 [00:19:01] Deek Richards:  
 Yes, there was.
@@ -449,19 +455,19 @@ Yes, there was.
 All right.
 
 [00:19:03] Deek Richards:  
-Yes, there was, and it was very because at the about the last hundred yards or so, I mean, it dug a trench. It dug a trench like you went in there with a bulldozer for a couple of days and just kept up piling up dirt. You know, the banks were as further in you went, the higher the banks went. And I mean, there was roots all over the place and everything else. It was just incredible the destruction this thing did.
+Yes, there was, and it was very- because at the- about the last 100 yards or so, I mean, it dug a trench. It dug a trench like you went in there with a bulldozer for a couple of days and just kept up piling up dirt. You know, the banks were- as further in you went, the higher the banks went. And I mean, there was roots all over the place and everything else. It was just incredible the destruction this thing did.
 
 [00:19:28] Art Bell:  
-How many of how many personnel on the scene at this point? As when you were
+How many of- how many personnel on the scene at this point? As when you were-
 
 [00:19:32] Deek Richards:  
-Well, at this point, with the people in the Deuce and a Half and the guys in the Jeep and Mike and I, there's about twenty.
+Well, at this point, with the people in the deuce and a half and the guys in the Jeep and Mike and I, there's about 20.
 
 [00:19:40] Art Bell:  
-Twenty. All right.
+20. All right.
 
 [00:19:41] Deek Richards:  
-There's about twenty, and we all walked up there. We all walked up to where this craft was, and that's when we saw the bodies. That's when we saw the bodies. The bodies were on completely on the left side of the craft, and it was like they were trying to walk out of the craft, and then they just fell dead in their tracks. And there was a strong smell of ammonia protruding from these bodies.
+There's about 20, and we all walked up there. We all walked up to where this craft was, and that's when we saw the bodies. That's when we saw the bodies. The bodies were on- completely on the left side of the craft, and it was like they were trying to walk out of the craft, and then they just fell dead in their tracks. And there was a strong smell of ammonia protruding from these bodies.
 
 [00:20:08] Art Bell:  
 All right. Now you didn't say that last time.
@@ -470,16 +476,16 @@ All right. Now you didn't say that last time.
 No, because I forgot about it.
 
 [00:20:13] Art Bell:  
-It. They smelled like ammonia, huh?
+They smelled like ammonia, huh?
 
 [00:20:15] Deek Richards:  
 Yes, they did. There was a strong smell of ammonia.
 
 [00:20:18] Art Bell:  
-So it's like they walked off the craft, took a couple of whiffs of atmosphere, and fell over. I mean, I'm not saying that's why, but
+So it's like they walked off the craft, took a couple of whiffs of atmosphere, and fell over. I mean, I'm not saying that's why, but-
 
 [00:20:25] Deek Richards:  
-Right. Well, well, there was some that obviously made it further. They weren't staggered, radiating a line. The furthest one away was about thirty-five to forty feet.
+Right. Well, well, there was some that obviously made it further. They weren't staggered right in the line. The furthest one away was about 35 to 40 feet.
 
 [00:20:35] Art Bell:  
 Uh huh.
@@ -491,7 +497,7 @@ Okay, and the closest one was about five feet.
 All right.
 
 [00:20:38] Deek Richards:  
-And he was trying, and he was right up against he was right up against the bank, and I'm assuming he just ran out of gas when he tried to climb up the bank because the other ones were able to make it up the bank.
+And he was trying, and he was right up against the bank, and I'm assuming he just ran out of gas when he tried to climb up the bank because the other ones were able to make it up the bank.
 
 [00:20:50] Art Bell:  
 All right, so they were just scattered. About how many total?
@@ -509,19 +515,19 @@ Good morning. You're listening to a crash retrieval story from a man, Deek Richa
 All right, now back to Deek Richards, who's at a very public place right now, on the road and trying to get the story out, doing a damn good job of it, at that. Deek, you're back on the air, and so here, this craft is halfway into the earth. You've got bodies, five of them, strewn about, and take it from there.
 
 [00:24:48] Deek Richards:  
-Well, after the all clear was given, they had to bring in a radiation team and check for radiation. And now you're well into the day. Now, you know everything's well into the day. They had to wait on. They had to wait for the body bags. We had the all clear so we could remove our gas masks. That's how we knew the smell of ammonia. And you know, if you got too close to these things, your throat would start to burn, your nostrils, and everything. If you ever been close to ammonia, just
+Well, after the all-clear was given, they had to bring in a radiation team and check for radiation. And now you're well into the day. Now, you know everything's well into the day. They had to wait on- they had to wait for the body bags. We had the all-clear so we could remove our gas masks. That's how we knew the smell of ammonia. And you know, if you got too close to these things, your throat would start to burn, your nostrils, and everything. If you ever been close to ammonia, just-
 
 [00:25:14] Art Bell:  
 Yes, I have.
 
 [00:25:14] Deek Richards:  
-Right off your feet. Basically, what had happened. So the guys that were putting the bodies in a formation type, so they could put them in the body bags, still had to wear their gas masks.
+Right off your feet. That's basically what had happened. So the guys that were putting the bodies in a formation type, so they could put them in the body bags, still had to wear their gas masks.
 
 [00:25:25] Art Bell:  
-What kind of guys are these? Were these
+What kind of guys are these? Were-
 
 [00:25:27] Deek Richards:  
-Were the guys that were in the deuce and a half, just regular soldiers there.
+These were the guys that were in the deuce and a half, just regular soldiers there.
 
 [00:25:29] Art Bell:  
 All right.
@@ -545,7 +551,7 @@ And there was three of them.
 All right.
 
 [00:25:47] Deek Richards:  
-Okay. One of the guys was over there at the bodies. The other one was over here talking to the bulldozer driver at this time. And the other one was over here talking to Mike and I how they were gonna how they wanted to do this.
+Okay. One of the guys was over there at the bodies. The other one was over here talking to the bulldozer driver at this time. And the other one was over here talking to Mike and I how they were gonna- how they wanted to do this.
 
 [00:26:01] Art Bell:  
 And you mean retrieve the craft?
@@ -554,19 +560,19 @@ And you mean retrieve the craft?
 Right.
 
 [00:26:04] Art Bell:  
-All right. How did so? How did you go about it?
+All right. How did- so, how did you go about it?
 
 [00:26:07] Deek Richards:  
-Well, first of all, the bulldozer had to dig away some of had to dig away some of the earth and had to make a trail so the wreckers could come in there. Now you got to keep in mind something. People would be saying, "Well, why didn't they use helicopters?" Well, you're talking about a wooded area. You're talking about fir trees that are 50 to 60 to 70 feet high.
+Well, first of all, the bulldozer had to dig away some of the earth and had to make a trail so the wreckers could come in there. Now you got to keep in mind something. People would be saying, "Well, why didn't they use helicopters?" Well, you're talking about a wooded area. You're talking about fir trees that are 50 to 60 to 70 feet high.
 
 [00:26:25] Art Bell:  
 Gotcha.
 
 [00:26:26] Deek Richards:  
-So you know a chopper wouldn't be very effective. So we had to wait for the bulldozer to get to where we get the wreckers in position. Meanwhile, Mike and I we had to take our spade shovels and we had to dig underneath the craft so we could put slings underneath it. They didn't want to use any metallic objects, you know, like a hook or chain or anything else like that. They wanted us to use our canvas slings. So they had to bring them in special. Okay, so we
+So you know a chopper wouldn't be very effective. So we had to wait for the bulldozer to get to where we get the wreckers in position. Meanwhile, Mike and I we had to take our spade shovels and we had to dig underneath the craft so we could put slings underneath it. They didn't want to use any metallic objects, you know, like a hook or chain or anything else like that. They wanted us to use our canvas slings. So they had to bring them in special. Okay, so we-
 
 [00:26:56] Art Bell:  
-So you're waiting most of the day for the body bags and this stuff. In other words, there a lot of time in between, right?
+So you're waiting most of the day for the body bags and this stuff. In other words, there was a lot of time in between, right?
 
 [00:27:01] Deek Richards:  
 Right, exactly.
@@ -578,10 +584,10 @@ Exactly. Might I ask just very briefly, what in God's name were you guys talking
 To say, Art. I mean, you get it. You get it. Take this in mind. I am just a backwards country boy from Maine. Grew up on a dairy farm, and I'm thrust into this situation right here.
 
 [00:27:22] Art Bell:  
-I know,
+I know. But still-
 
 [00:27:23] Deek Richards:  
-And I just I had to repeat my name over and over and over again. I had to help Mike. Mike, punch me. Make sure I'm still awake, please. You know, and Mike was just taking it in stride. Yeah, Raiiti was.
+And I just- I had to repeat my name over and over and over again. I had to help Mike. "Mike, punch me. Make sure I'm still awake, please." You know, and Mike was just taking it in stride. Yeah, right. He was.
 
 [00:27:35] Art Bell:  
 Did he punch you?
@@ -590,7 +596,7 @@ Did he punch you?
 Yeah, he did.
 
 [00:27:36] Art Bell:  
-I remember. All right. So anyway, you guys, do you know what you're dealing with? I mean, obviously these are not humans. It's a spaceship.
+I remember. All right. So anyway, you guys, do you know what you're dealing with? I mean, obviously these are not humans. It's a spaceship or something.
 
 [00:27:49] Deek Richards:  
 I want to say that the official news release was an F-4 aircraft, and I can tell you right now this was not an F-4 aircraft.
@@ -599,7 +605,7 @@ I want to say that the official news release was an F-4 aircraft, and I can tell
 I'm with you there. They said something.
 
 [00:28:00] Deek Richards:  
-No, it's like
+No, it's like-
 
 [00:28:01] Art Bell:  
 They said something.
@@ -611,10 +617,10 @@ Like my little niece goes.
 They said something crashed, but they said an F-4.
 
 [00:28:05] Deek Richards:  
-Right, and like my little niece goes. Da. Da.
+Right, and like my little niece goes, "Duh."
 
 [00:28:10] Art Bell:  
-Yeah. All right. Describe as best you're able these creatures.
+Duh. Yeah. All right. Describe as best you're able these creatures.
 
 [00:28:14] Deek Richards:  
 Okay. Now I wasn't no closer than four or five feet to these things.
@@ -623,7 +629,7 @@ Okay. Now I wasn't no closer than four or five feet to these things.
 Pretty close.
 
 [00:28:20] Deek Richards:  
-Yeah, exactly. And one of them was laying down on its it was on its side, but it was face down in the dirt. And they had if they were gray in color, and they had big heads like a small pumpkin.
+Yeah, exactly. And one of them was laying down on its- it was on its side, but it was face down in the dirt. And they had- they were gray in color, and they had big heads like a small pumpkin.
 
 [00:28:35] Art Bell:  
 Uh huh.
@@ -641,10 +647,10 @@ And they had black suits on.
 Black suits.
 
 [00:28:44] Deek Richards:  
-Yes, black suits, black skin tight suits. Like
+Yes, black suits, black skin-tight suits. Like-
 
 [00:28:49] Art Bell:  
-Which covered their whole.
+Which covered their whole-
 
 [00:28:49] Deek Richards:  
 Aerobic workers in leotards.
@@ -653,22 +659,22 @@ Aerobic workers in leotards.
 There you go. There you go. Like leotards. All right.
 
 [00:28:54] Deek Richards:  
-That's what I. Yeah, that's what I was trying to use before. Was leotards.
+That's what I- yeah, that's what I was trying to use before, was leotards.
 
 [00:28:57] Art Bell:  
-You could. So then, your discernment of their skin color was from seeing either their face or just the head.
+You could. So then, your discernment of their skin color was from seeing either their face or-
 
 [00:29:03] Deek Richards:  
-Well, I didn't see their face.
+Just the head. Well, I didn't see their face.
 
 [00:29:05] Art Bell:  
 Or, okay, then just the head.
 
 [00:29:07] Deek Richards:  
-The faces were down in
+The faces were down in-
 
 [00:29:08] Art Bell:  
-The heads were down
+The heads were down-
 
 [00:29:09] Deek Richards:  
 In the dirt.
@@ -683,19 +689,19 @@ Yes.
 And they were gray.
 
 [00:29:13] Deek Richards:  
-Yes. Okay. They were gray, and they had the black leotard suits on, and the one that was on its side had this on the on its chest. It had this weird writing. I mean it. I mean you know, I'm familiar with this Cyrillic alphabet. You know the Russian alphabet. The you know the backwards letters. The you know you see hieroglyphics and everything else, but this resembled nothing I've ever seen. Okay, and it just looked like some kid had drew a design on there. End of story.
+Yes. Okay. They were gray, and they had the black leotard suits on, and the one that was on its side had this on the- on its chest. It had this weird writing. I mean it- I mean, you know, I'm familiar with this Cyrillic alphabet. You know, the Russian alphabet. The- you know, the backwards letters. The- you know, you see hieroglyphics and everything else, but this resembled nothing I've ever seen. Okay, and it just looked like some kid had drew a design on there. End of story.
 
 [00:29:43] Art Bell:  
 You mean sort of like just a scribble design?
 
 [00:29:46] Deek Richards:  
-Yeah, well, I'm sorry, I don't have the vocabulary to put this in to words. You know, and still to this day, still to this day, it gets you know it upsets me when I speak about the.
+Yeah, well, I'm sorry, I don't have the vocabulary to put this into words. You know, and still to this day, still to this day, it gets- you know, it upsets me when I speak about the body.
 
 [00:29:58] Art Bell:  
 Could you take a-
 
 [00:29:59] Deek Richards:  
-Because they're freaking
+Because it's freaking me out.
 
 [00:29:59] Art Bell:  
 A piece of paper and in your mind's eye, and could you draw something that would approximate it?
@@ -707,13 +713,13 @@ I could, I could.
 Okay.
 
 [00:30:09] Deek Richards:  
-Because I've seen it for every day for the last twenty years.
+Because I've seen it for every day for the last 20 years.
 
 [00:30:12] Art Bell:  
 I hear you. All right, all right. So you were busy trying to get straps.
 
 [00:30:18] Deek Richards:  
-Right, right. So the other deuce and a half had come in. He had finally come in with the body bags, and he had these and he had these chests with him too. And you know there were you know there were metal coffins, okay?
+Right, right. So the other deuce and a half had come in. He had finally come in with the body bags, and he had these chests with him too. And you know, there were metal coffins, okay?
 
 [00:30:30] Art Bell:  
 Right.
@@ -731,25 +737,31 @@ And they had ice, so we had to go up there and help them because they had our st
 All right.
 
 [00:30:41] Deek Richards:  
-Okay. When I was unloading the deuce and a half, and that's when I was right there with the bodies,
+Okay. When I was unloading the deuce and a half, and that's when I was right there with the bodies.
 
 [00:30:45] Art Bell:  
 Right.
 
 [00:30:46] Deek Richards:  
-And when that's when they had them all in the formation and everything else, then I got out of there, then I got out of there because I couldn't stand the ammonia and I don't want to put that damn gas mask on. Yep. Back on.
+And that's when they had them all in the formation and everything else, then I got out of there, then I got out of there because I couldn't stand the ammonia and I don't want to put that damn gas mask on. Yep. Back on.
 
 [00:30:57] Art Bell:  
 All right, so you're out of there. You're back to your job.
 
 [00:31:00] Deek Richards:  
-Yes, and I'm back at my job. I got the slings. Meanwhile, the guys are putting the bodies in ice and filling them up with ice, and they put them on the deuce and a half and off the deuce and a half went. And then I'm Mike and I. We grabbed our shovels and we were figuring out, you know, because you know that's our MOS.
+Yes, and I'm back at my job. I got the slings. Meanwhile, the guys are putting the bodies in ice and filling them up with ice, and they put them on the deuce and a half and off the deuce and a half went. And then I'm- Mike and I, we grabbed our shovels and we were figuring out, you know, because you know that's our MOS.
 
 [00:31:17] Art Bell:  
 Right.
 
 [00:31:17] Deek Richards:  
-We're figuring out how are we going to do this. Well, obviously we couldn't move it. The thing that we were going to have to do is just lift it up, turn it so the flatbed could back right underneath it and put it onto the flatbed. Gotcha. That the game plan,
+We're figuring out, how are we going to do this? Well, obviously we couldn't move it. The thing that we were going to have to do is just lift it up, turn it so the flatbed could back right underneath it and put it onto the flatbed.
+
+[00:31:29] Art Bell:  
+Gotcha.
+
+[00:31:29] Deek Richards:  
+That was the game plan.
 
 [00:31:31] Art Bell:  
 All right.
@@ -764,10 +776,10 @@ Right.
 You know, and both Mike and I, we got spade shovels, and we're by ourselves. And so the guys come over and they called it a day for this day. They brought in tents. They weren't going to let nobody leave. And they called in other guys and they set up tents and everything else for us. They brought in chow and the whole nine yards. And we had to spend the night in a tent there too. We weren't allowed to go back to our garrison. We weren't allowed to do nothing except just stay right there until that job was done.
 
 [00:32:05] Art Bell:  
-That's where you were
+That's where you were-
 
 [00:32:06] Deek Richards:  
-Exactly, exactly. And all the time in the tent, there's three of us in that one tent. We were fortunate because we had a smaller tent and they brought in the cots, and we were we didn't say nothing to nobody. We were just sitting in there looking at each other, just wondering what's going on here. Are we, you know, where are we? But and so anyway, the next day we're out there, and we finally got enough dug underneath there where we could put the sling on each side of these things, and we positioned the wreckers out. One nice thing about the five-ton wrecker, it's very very versatile. It's got many many purposes, many uses.
+Exactly, exactly. And all the time in the tent, there's three of us in that one tent. We were fortunate because we had a smaller tent and they brought in the cots, and we were- we didn't say nothing to nobody. We were just sitting in there looking at each other, just wondering, "What's going on here? Are we- you know, where are we?" But- and so anyway, the next day we're out there, and we finally got enough dug underneath there where we could put the sling on each side of these things, and we positioned the wreckers out. One nice thing about the five-ton wrecker, it's very, very versatile. It's got many, many purposes, many uses.
 
 [00:32:46] Art Bell:  
 Right.
@@ -785,7 +797,7 @@ Boom winch.
 This would be a first-time use, though. I have a feeling.
 
 [00:32:55] Deek Richards:  
-A first-time use.
+A first-time use?
 
 [00:32:56] Art Bell:  
 Yeah. To pick one of these up.
@@ -794,7 +806,7 @@ Yeah. To pick one of these up.
 Oh yeah, yeah.
 
 [00:32:59] Art Bell:  
-All right. Anyway,
+All right. Anyway.
 
 [00:33:00] Deek Richards:  
 First time.
@@ -809,22 +821,22 @@ Okay. Now the left side, when you're looking at it from behind, the left side, w
 Right.
 
 [00:33:23] Deek Richards:  
-Yeah. You can call them extraterrestrials. I just call them people. And anyway, there was these five, I'd say about five inch in diameter tubes coming out of the side because there was a gash in there, and I'm just assuming my own personal assumption that this happened when it hit them big fir trees.
+Yeah. You can call them extraterrestrials. I just call them people. And anyway, there was these five, I'd say about five-inch-in-diameter tubes coming out of the side because there was a gash in there, and I'm just assuming my own personal assumption that this happened when it hit them big fir trees.
 
 [00:33:43] Art Bell:  
 Well, the gash in the craft, how big was that?
 
 [00:33:48] Deek Richards:  
-Oh, it went down into the dirt. Obviously, out. But the part that was showing was about twenty feet.
+Oh, it went down into the dirt. Obviously, out- but the part that was showing was about 20 feet.
 
 [00:33:54] Art Bell:  
-Twenty feet. Twenty big enough for these beings to come out, or.
+20 feet. 20- big enough for these beings to come out, or?
 
 [00:33:58] Deek Richards:  
 Well, no, the beings didn't come out of the gash.
 
 [00:34:00] Art Bell:  
-Oh, they didn't.
+Oh, they didn't?
 
 [00:34:01] Deek Richards:  
 No, the beings come out of a door.
@@ -833,16 +845,16 @@ No, the beings come out of a door.
 A door. All right. So this was a separate opening, unintended opening, we'll say.
 
 [00:34:08] Deek Richards:  
-Yes, because the trees. I'm assuming. I'm just assuming that the trees caused it. Okay, and there was no burn marks or nothing like that.
+Yes, because the trees- I'm assuming. I'm just assuming that the trees caused it. Okay, and there was no burn marks or nothing like that.
 
 [00:34:15] Art Bell:  
 All right, and you did get one look, sort of up in there at one point.
 
 [00:34:20] Deek Richards:  
-Well, the you literally had to lay down on the ground. My ear had to touch the dirt to look up inside, and all I could see from where I was, from my vantage point because most of the gash was down inside the dirt, but the tubes were coming out of the dirt, out of the craft, and it had this green ooze coming out of them, and it wasn't gushing out of there like a fire hose. It was just dripping out of there.
+Well, the- you literally had to lay down on the ground. My ear had to touch the dirt to look up inside, and all I could see from where I was, from my vantage point because most of the gash was down inside the dirt, but the tubes were coming out of the dirt, out of the craft, and it had this green ooze coming out of them, and it wasn't gushing out of there like a fire hose. It was just dripping out of there.
 
 [00:34:43] Art Bell:  
-Anything? Did it smell of anything? Or no,
+Anything? Did it smell of anything? Or no?
 
 [00:34:46] Deek Richards:  
 It didn't smell, but it was very luminescent at night. You could see the trail of it coming back in from about 150 yards out there. You could just see where it had touched one of the trees, and it was dripping off one of the trees.
@@ -851,16 +863,16 @@ It didn't smell, but it was very luminescent at night. You could see the trail o
 That's very interesting. Yes, yes.
 
 [00:35:00] Deek Richards:  
-So, excuse me. So the tubes were out there, and I mean they weren't any kind of order or anything like that. They were all over the place. They were all over the place. But what I could see from up inside, now personally with my mechanical background and my knowledge of mechanics, I personally thought that this was the engine room, and what you could see up inside there was this great big, humongous, just I mean, because it was dark inside there too. You got to understand that, right? And I didn't shine my flashlight up under underneath there because I was in cramped quarters, okay? Because my ear was right down into the dirt when I'm taking one eye and being able to look up inside this.
+So, excuse me. So the tubes were out there, and I mean they weren't any kind of order or anything like that. They were all over the place. They were all over the place. But what I could see from up inside, now personally with my mechanical background and my knowledge of mechanics, I personally thought that this was the engine room, and what you could see up inside there was this great big, humongous, just- I mean, because it was dark inside there too. You got to understand that, right? And I didn't shine my flashlight up underneath there because I was in cramped quarters, okay? Because my ear was right down into the dirt when I'm taking one eye and being able to look up inside this.
 
 [00:35:43] Art Bell:  
 Gotcha.
 
 [00:35:44] Deek Richards:  
-With the tubes out and
+With the tubes out and-
 
 [00:35:45] Art Bell:  
-So you didn't you can really barely see up into it.
+So you didn't- you could really barely see up into it.
 
 [00:35:48] Deek Richards:  
 Right, right. But what I could see, it was huge.
@@ -875,13 +887,13 @@ No, well, no, it wasn't empty. I mean, there was plainly machinery in there, som
 And that's all right. So,
 
 [00:36:12] Deek Richards:  
-No grinding gears or anything like that. But it was just it looked like just an engine room, just an engine room with a face on with a face on it. Okay. What I'm talking about a face, about a bulkhead, maybe. There you go. A bulkhead.
+No grinding gears or anything like that. But it was just- it looked like just an engine room, just an engine room with a face on it. Okay. What I'm talking about, by the face, about a bulkhead, maybe. There you go. A bulkhead.
 
 [00:36:29] Art Bell:  
 A bulkhead. All right.
 
 [00:36:30] Deek Richards:  
-Right. Okay. And then at the edge of the bulkhead, there was this machinery. Okay. And it was like I've never seen nothing like this before in my whole entire life. I mean, you know, it didn't resemble a 454 Chevy. Trying to keep my sense of humor here.
+Right. Okay. And then at the edge of the bulkhead, there was this machinery. Okay. And it was like I've never seen nothing like this before in my whole entire life. I mean, you know, it didn't resemble a 454 Chevy. I'm trying to keep my sense of humor here.
 
 [00:36:45] Art Bell:  
 Yeah, please do. That's fine. So, anyway, your main job- you got the- you obviously were able finally to lift this thing all the way out.
@@ -896,10 +908,10 @@ And obviously, at that point, you'd be able to see very clearly its shape, right
 Exactly, exactly. Because meanwhile, while we're out there, you got guys with brooms on top of this thing trying to dig off the dirt. And one thing I didn't mention before too is that whenever you hit this thing with a shovel,
 
 [00:37:12] Art Bell:  
-Yes,
+Yes.
 
 [00:37:13] Deek Richards:  
-I mean you know just because I did that a couple of times,
+I mean, you know, just because I did that a couple of times,
 
 [00:37:16] Art Bell:  
 Right?
@@ -908,34 +920,34 @@ Right?
 You know, it would have a nick in it. Then after you bring the shovel back down, the nick would be gone.
 
 [00:37:23] Art Bell:  
-Really.
+Really?
 
 [00:37:24] Deek Richards:  
-The nick would be totally gone. I mean, like I said, this is very very flexible.
+The nick would be totally gone. I mean, like I said, this is very, very flexible.
 
 [00:37:28] Art Bell:  
 It sort of reshaped itself. It reshaped itself.
 
 [00:37:32] Deek Richards:  
-Now, I didn't want to say that, but
+Now, I didn't want to say that, but-
 
 [00:37:34] Art Bell:  
-Again, that's right. I don't mind. The shape of the craft, though, when you had it fully up and you could really take a good look at it as it was going to the flatbed, you would again describe it as a triangle.
+Again, that's right. I don't mind. The shape of the craft, though, when you had it fully up and you could really take a good look at it as it was going to the flatbed, you would again describe it as a triangle?
 
 [00:37:47] Deek Richards:  
-As a triangle, but with there was rounded edges.
+As a triangle, but with- there was rounded edges.
 
 [00:37:53] Art Bell:  
 Rounded edges.
 
 [00:37:53] Deek Richards:  
-Right. It was an oval. It was an oval triangle.
+Right. It was an oval- it was an oval triangle.
 
 [00:37:57] Art Bell:  
 Okay.
 
 [00:37:57] Deek Richards:  
-With a, it was an oval with a point with like. Okay.
+With a- it was an oval with a point, with like- okay.
 
 [00:38:00] Art Bell:  
 No, I can draw. I can draw what I'm able.
@@ -944,19 +956,25 @@ No, I can draw. I can draw what I'm able.
 If you took some Silly Putty and rolled it up and made yourself an oval, and then took one end and tried to stretch that out a little bit, what would you have? You'd have an oval triangle.
 
 [00:38:10] Art Bell:  
-Yeah, that's right. No, I've got. With rounded edges.
+Yeah, that's right. No, I've got-
 
 [00:38:12] Deek Richards:  
-That there you go.
+With rounded edges. That- there you go.
 
 [00:38:13] Art Bell:  
 I just did it myself, and I see exactly what it was like.
 
 [00:38:16] Deek Richards:  
-Right, and it was oh, I'd say probably ten feet tall. Ten feet tall at its tallest point, and it narrowed down to about six feet tall in the nose.
+Right, and it was oh, I'd say probably 10 feet tall. 10 feet tall at its tallest point, and it narrowed down to about 6 feet tall in the nose.
 
 [00:38:31] Art Bell:  
-All right, you've already given me one very unusual thing about its makeup. It's metal or whatever it was. It was shiny. Skin, and it was shiny.
+All right, you've already given me one very unusual thing about its makeup. Its metal or whatever it was.
+
+[00:38:37] Deek Richards:  
+It was shiny.
+
+[00:38:38] Art Bell:  
+It was on the skin, and it was shiny.
 
 [00:38:40] Deek Richards:  
 Shiny like stainless steel. I mean, there was no burn marks or anything on it, but it was shiny like stainless steel. That's my word, Art.
@@ -971,28 +989,28 @@ No.
 No fire.
 
 [00:38:51] Deek Richards:  
-There was no burn marks on it whatsoever. I mean, there was there wasn't a scratch on this thing, except for the gash that was on the side where the tubes were coming out, and that's where some of the metal. Okay,
+There was no burn marks on it whatsoever. I mean, there was- there wasn't a scratch on this thing, except for the gash that was on the side where the tubes were coming out, and that's where some of the metal- okay.
 
 [00:39:03] Art Bell:  
 So there must have been some debris then.
 
 [00:39:04] Deek Richards:  
-Yes, there was. Yes, yes, there was. About the last eighty to fifty yards or so, there was debris from the first or second tree. That's why I'm assuming that the gash happened because of the trees. Because if you know anything about fir trees, they're going to stand there.
+Yes, there was. Yes, yes, there was. About the last 80 to 50 yards or so, there was debris from the first or second tree. That's why I'm assuming that the gash happened because of the trees. Because if you know anything about fir trees, they're going to stand there.
 
 [00:39:20] Art Bell:  
 I can hope. What happened to the smaller pieces of metal?
 
 [00:39:28] Deek Richards:  
-Well, that's when the troops were out there picking them up. They were doing police call. One of the can I call them government gurus?
+Well, that's when the troops were out there picking them up. They were doing police call. One of the- can I call them government gurus?
 
 [00:39:37] Art Bell:  
-If you wish,
+If you wish.
 
 [00:39:38] Deek Richards:  
-Okay. One of the government gurus was out there instructing them to pick up every little piece, no matter how minute, how many little pieces, had little little trash bags to put them in. I mean, to say the least, and they had probably twenty guys out there. Looked like they had a whole platoon out there picking up these little bitty pieces and putting them into these bags. He said, "No pieces unleft." And so anyway, Mike and I we got the craft up, and we had to spin it around. So one of us had to drop our wrecker. One of us had to drop our end after we got it out of the dirt, and after they got all the dirt off of it and everything else. And the I had to take my wrecker around with the sling still hooked up, and I spun it around. Mike came around with his boom, and then he lifted it up. And so we're sitting there, and then the flatbed backed right underneath it, and then we dropped it right down onto the flatbed. And it took them at least two hours to tarp this thing because it was definitely oversized for the flatbed, and they had to wait for. I'm assuming that they had to wait for clearance and everything else to take it down the Autobahn. That was the main clear thing that they were going to do.
+Okay. One of the government gurus was out there instructing them to pick up every little piece, no matter how minute, how many little pieces, and they had little trash bags to put them in. I mean, to say the least, and they had probably 20 guys out there. Looked like they had a whole platoon out there picking up these little bitty pieces and putting them into these bags. He said, "No pieces unleft." And so anyway, Mike and I we got the craft up, and we had to spin it around. So one of us had to drop our wrecker. One of us had to drop our end after we got it out of the dirt, and after they got all the dirt off of it and everything else. And I had to take my wrecker around with the sling still hooked up, and I spun it around. Mike came around with his boom, and then he lifted it up. And so we're sitting there, and then the flatbed backed right underneath it, and then we dropped it right down onto the flatbed. And it took them at least two hours to tarp this thing because it was definitely oversized for the flatbed, and they had to wait for- I'm assuming that they had to wait for clearance and everything else to take it down the Autobahn. That was the main clear thing that they were going to do.
 
 [00:40:51] Art Bell:  
-They had to go right down the Autobahn.
+They had to go right down the Autobahn?
 
 [00:40:54] Deek Richards:  
 Oh well, that's what I'm assuming that they had to take it down the Autobahn. How else were they going to get it down wherever they were taking it to?
@@ -1001,25 +1019,25 @@ Oh well, that's what I'm assuming that they had to take it down the Autobahn. Ho
 I've seen a lot of-
 
 [00:41:01] Deek Richards:  
-Bought it in on a truck.
+I mean, they bought it in on a truck.
 
 [00:41:02] Art Bell:  
-Yeah, I've seen a lot of weird stuff on the interstates. Is always covered with tarp, and you always go, "Oh man, I wonder what that is."
+Yeah, I've seen a lot of weird stuff on the interstates. It's always covered with tarp, and you always go, "Oh man, I wonder what that is."
 
 [00:41:08] Deek Richards:  
-No, they had to build with two by fours something to take away the silhouette of this thing. I mean, the tarp was on- was not on the craft. It was on two by fours. They were constructing a something to take away the silhouette, so they could transport it down the highway. Mm-hmm. And we're there during this whole thing because now we're in the third day. By the time this is all going on and everything else, and they were waiting for darkness to take that thing out of there. I mean, they took it out into the field, and they had an MP perimeter around this whole area, and they didn't want to work at night because they didn't want to draw attention.
+No, they had to build with 2x4s something to take away the silhouette of this thing. I mean, the tarp was on- was not on the craft. It was on 2x4s. They were constructing something to take away the silhouette, so they could transport it down the highway. Mm-hmm. And we're there during this whole thing because now we're in the third day. By the time this is all going on and everything else, and they were waiting for darkness to take that thing out of there. I mean, they took it out into the field, and they had an MP perimeter around this whole area, and they didn't want to work at night because they didn't want to draw attention.
 
 [00:41:48] Art Bell:  
 Right.
 
 [00:41:48] Deek Richards:  
-To anything. That hey, I'm just assuming that you know. Hey, I was in the military. I know these things. And so anyway, that was a stupid-
+To anything. That- hey, I'm just assuming that, you know? Hey, I was in the military. I know these things. And so anyway, that was a stupid statement.
 
 [00:41:59] Art Bell:  
-Right. Don't worry about it. Just let this story unwind the way it's going to unwind.
+All right. Don't worry about it. Just let this story unwind the way it's going to unwind.
 
 [00:42:04] Deek Richards:  
-So anyway, at the end of the third day, they brought in a sanitation team. Okay, now these were I'm assuming they're government gurus too. These guys are specialists. You know, they brought this all in. They got two bulldozers in there now. They're covering in the hole. They're taking the trees away. I mean, they cut them up. You know, with chainsaws. They're taking the trees away in dump trucks. I mean, they're just sanitizing this whole area.
+So anyway, at the end of the third day, they brought in a sanitation team. Okay, now these were- I'm assuming they're government gurus too. These guys are specialists. You know, they brought this all in. They got two bulldozers in there now. They're covering in the hole. They're taking the trees away. I mean, they cut them up. You know, with chainsaws. They're taking the trees away in dump trucks. I mean, they're just sanitizing this whole area.
 
 [00:42:29] Art Bell:  
 Oh, was there- were there officers in this?
@@ -1037,19 +1055,19 @@ Yes, there were officers there.
 Of what rank?
 
 [00:42:37] Deek Richards:  
-One was a full bird colonel.
+One was a full-bird colonel.
 
 [00:42:39] Art Bell:  
 Full bird.
 
 [00:42:40] Deek Richards:  
-One was a full bird colonel,
+One was a full-bird colonel,
 
 [00:42:41] Art Bell:  
 And he was directing matters.
 
 [00:42:43] Deek Richards:  
-He was directing the matter and he was in and out. He was also he was in and out.
+He was directing the matter and he was in and out. He was also- he was in and out.
 
 [00:42:50] Art Bell:  
 All right, hold it right there, Deek. Can you hold on?
@@ -1064,7 +1082,7 @@ All right, hold on. All my guests are going to get pushed a little bit, so every
 We're hearing a story from Deek Richards, which, if true, would rival the Roswell crash in almost every respect. Except we'd have an awful lot of witnesses, and we're going to get to that, and a lot more with Deek in a moment. Stay right where you are.
 
 [00:46:15] Art Bell:  
-All right, notification to all that we're going to be just pushing guests as we have to get this done. We have an update coming from Richard C. Hoagland on the incredible story ongoing from the Antarctic. Coming up immediately following this right now, and then of course James Gilliland, and I know I'm saying that wrong. After that, so we're trying to get it all done. Bear with us, everybody. This is important. All right, Deek, you're back on the air again.
+All right, notification to all that we're going to be just pushing guests as we have to get this done. We have an update coming from Richard C. Hoagland on the incredible story ongoing from the Antarctic, coming up immediately following this right now, and then of course James Gilliland, and I know I'm saying that wrong- after that, so we're trying to get it all done. Bear with us, everybody. This is important. All right, Deek, you're back on the air again.
 
 [00:46:40] Deek Richards:  
 Hello, Art.
@@ -1073,13 +1091,13 @@ Hello, Art.
 Hi. All right, Deek. A few questions for you. Is there any way that you could approximate or guess the weight of the craft?
 
 [00:46:52] Deek Richards:  
-Well, the flatbed trailer that they brought in there was it was a triaxle, and the wreckers were groaning even under the stilts. So, and even with the boom supports on there and everything else, it increases the wrecker weight to about 15,000 pounds each.
+Well, the flatbed trailer that they brought in there was- it was a triaxle, and the wreckers were groaning even under the stilts. So, and even with the boom supports on there and everything else, it increases the wrecker weight to about 15,000 pounds each.
 
 [00:47:10] Art Bell:  
 Okay.
 
 [00:47:11] Deek Richards:  
-So with both wreckers groaning and just this is just a guess, Art.
+So with both wreckers groaning and just- this is just a guess, Art.
 
 [00:47:15] Art Bell:  
 Right.
@@ -1097,13 +1115,13 @@ Why was the gash in there?
 That's right, the big hole.
 
 [00:47:30] Deek Richards:  
-Well, maybe the gash was too big to repair itself because it tore away some of the matter. I never tore away none of the matter. You would just make an indentation where you hit it with the shovel. You know, when you're taking a little small spade and put thrusting it up because you don't understand. I mean, I'm dealing with forest topsoil there with a lot of roots and everything else. So I got to thrust it down in there with my boot and everything else.
+Well, maybe the gash was too big to repair itself because it tore away some of the matter. I never tore away none of the matter. You would just make an indentation where you hit it with the shovel. You know, when you're taking a little small spade and thrusting it up, because you've got to understand. I mean, I'm dealing with forest topsoil there with a lot of roots and everything else. So I've got to thrust it down in there with my boot and everything else.
 
 [00:47:55] Art Bell:  
 Right.
 
 [00:47:55] Deek Richards:  
-So when I'm thrusting it up underneath there, obviously it's going to make a mark there on the under on the belly side of the craft.
+So when I'm thrusting it up underneath there, obviously it's going to make a mark there on the under- on the belly side of the craft.
 
 [00:48:03] Art Bell:  
 Uh huh. All right. Were there any German authorities on the site?
@@ -1115,34 +1133,34 @@ None.
 None. So this was-
 
 [00:48:09] Deek Richards:  
-Speaking German there. What's-
+There was nobody speaking German there whatsoever.
 
 [00:48:11] Art Bell:  
-Okay? This was all. This was all American. Then all the way.
+Okay, this was all- this was all American, then, all the way.
 
 [00:48:13] Deek Richards:  
-It was all military. They had an MP. They had MPs there. And about this time, after everything was coming down,
+It was all military. They had an MP. They had MPs there.
 
 [00:48:20] Art Bell:  
-Was there any- was there- Deek, was there anybody there recording this with on film or any other
+And about this time, after everything was coming down, was there any- was there- Deek, was there anybody there recording this with- on film or any other-
 
 [00:48:26] Deek Richards:  
-Government guru guy was.
+The government guru guy was.
 
 [00:48:28] Art Bell:  
-So there was a recording.
+So there was a recording there.
 
 [00:48:29] Deek Richards:  
 Yes, there was. They were taking pictures and everything.
 
 [00:48:33] Art Bell:  
-Okay. I've got a number of questions. I we've got to eventually close this out, but a number of questions for you. Why, after all these years, Deek, an obvious question, are you deciding to tell this story now?
+Okay. I've got a number of questions. I- we've got to eventually close this out, but a number of questions for you. Why, after all these years, Deek, an obvious question, are you deciding to tell this story now?
 
 [00:48:50] Deek Richards:  
-Well, Art, I've lived with this for 20 years, and you lived with something like this for 20 years. You want to get it done and get it off your chest. Look, this story needs to be told. And I've been out of the, I've been out of the military now since '89, and you know you hear a lot of things and everything about the government secrecy and everything else. Look, we have to have secrecy. We have to have it for national security related issues, but something like this, it needs to be told. They're out there.
+Well, Art, I've lived with this for 20 years, and you lived with something like this for 20 years. You want to get it done and get it off your chest. Look, this story needs to be told. And I've been out of the military now since '89, and you know you hear a lot of things and everything about the government secrecy and everything else. Look, we have to have secrecy. We have to have it for national security-related issues, but something like this, it needs to be told. They're out there.
 
 [00:49:19] Art Bell:  
-All right. Were once this entire operation was concluded, Deek?
+All right. Were- once this entire operation was concluded, Deek-
 
 [00:49:24] Deek Richards:  
 Yes.
@@ -1151,25 +1169,25 @@ Yes.
 Was everybody rounded up?
 
 [00:49:27] Deek Richards:  
-Yes, everybody was rounded up. We had to drive back to the garrison area. We weren't allowed to speak to anybody. We were put onto a bus out of the field area and shipped up the hill to the 11th ACR kaserne where the 11th ACR was, where they had the barracks and everything. Right. And we were put into one barracks. It was the first and the 13th. And we were on the first floor. And they put us all in there. And when this when the full bird colonel come walking in, and this was our debriefing. And well, if you want to call it debriefing, what it was, I do. You're reading the riot act.
+Yes, everybody was rounded up. We had to drive back to the garrison area. We weren't allowed to speak to anybody. We were put onto a bus out of the field area and shipped up the hill to the 11th ACR kaserne where the 11th ACR was, where they had the barracks and everything. Right. And we were put into one barracks. It was the first and the 13th. And we were on the first floor. And they put us all in there. And when this- when the full-bird colonel come walking in, and this was our debriefing. And well, if you want to call it debriefing, what it was, I do. You're reading the riot act.
 
 [00:50:12] Art Bell:  
 Okay, what did they say to you?
 
 [00:50:13] Deek Richards:  
-All right. Well, the Colonel had come up there and he had paused for a moment, and he had said, "Okay, gentlemen. He said, 'What you've seen here today is not to be spoke of outside this room. You're not to speak of it amongst yourselves, to nothing or nobody, not even your wives, not even your grandchildren.' And he says, 'To do so, you would be subject to UCMJ, which is the Uniform Code of Military Justice, and I would not hesitate to put one of you away for 20 to 30 years in Fort Leavenworth.' And why he's doing that, the government gurus are putting. I didn't mention this either. We had to sign a we had to sign a security agreement, and then he goes on with his.
+All right. Well, the Colonel had come up there and he had paused for a moment, and he had said, "Okay, gentlemen." He said, "What you've seen here today is not to be spoken of outside this room. You're not to speak of it amongst yourselves, to nothing or nobody, not even your wives, not even your grandchildren." And he says, "To do so, you would be subject to UCMJ, which is the Uniform Code of Military Justice, and I would not hesitate to put one of you away for 20 to 30 years in Fort Leavenworth." And while he's doing that, the government gurus are putting- I didn't mention this either. We had to sign a security agreement, and then he goes on with his-
 
 [00:51:02] Art Bell:  
 Did you read what you signed?
 
 [00:51:05] Deek Richards:  
-I didn't. It just he just said sign them. This is a he told us this was a security agreement with the United States government, and I'm just summarizing it for you. Okay. And he said, quote, this is on a need to know basis, gentlemen, and I can tell you beyond a shadow of a doubt that there is nobody in this room or outside this room that has a need to know basis. So in other words, just keep your mouth shut, sign the paper, send them forward.
+I didn't. It just- he just said, "Sign them." This is a- he told us this was a security agreement with the United States government, and I'm just summarizing it for you. Okay. And he said, quote, "This is on a need-to-know basis, gentlemen, and I can tell you beyond a shadow of a doubt that there is nobody in this room or outside this room that has a need-to-know basis." So in other words, just keep your mouth shut, sign the paper, send them forward.
 
 [00:51:31] Art Bell:  
 All right. Again, give me the exact date of this crash and the subsequent three days.
 
 [00:51:36] Deek Richards:  
-The date is hard to put down. It happened in late September during Reforger.
+The date is hard to put down. It happened in late September during REFORGER.
 
 [00:51:42] Art Bell:  
 Late September.
@@ -1178,91 +1196,91 @@ Late September.
 Because we have been up there in the field for about two weeks, right after this had happened.
 
 [00:51:47] Art Bell:  
-So I would say. So that was in late September of 1982 during Reforger. That'll pin it down pretty well.
+So I would say- so that was in late September of 1982 during REFORGER. That'll pin it down pretty well.
 
 [00:51:55] Deek Richards:  
 Right.
 
 [00:51:56] Art Bell:  
-How far? Do you remember how far into Reforger it was?
+How far? Do you remember how far into REFORGER it was?
 
 [00:51:59] Deek Richards:  
-Yeah, it was. It was about I'd say a good ten days, right in the thick of things.
+Yeah, it was. It was about, I'd say, a good 10 days, right in the thick of things.
 
 [00:52:04] Art Bell:  
 Okay, that'll nail it down pretty well.
 
 [00:52:06] Deek Richards:  
-Right, right in the thick of things of Reforger.
+Right, right in the thick of things of REFORGER.
 
 [00:52:07] Art Bell:  
 All right. All right. So you signed the security agreement. Everybody properly had the hell scared out of them, I guess.
 
 [00:52:14] Deek Richards:  
-Yeah. Yeah. At that time, you know, I'm still a kid, and you know, when this full bird colonel stands up there and he's telling you this, and he's speaking in a real firm voice when he's saying this, and you don't tell nobody.
+Yeah. Yeah. At that time, you know, I'm still a kid, and you know, when this full-bird colonel stands up there and he's telling you this, and he's speaking in a real firm voice when he's saying this, and you don't tell nobody.
 
 [00:52:28] Art Bell:  
 Yes.
 
 [00:52:29] Deek Richards:  
-And that was basically. I've never spoken of the incident until I wrote it down on paper and faxed it to you.
+And that was basically- I've never spoken of the incident until I wrote it down on paper and faxed it to you.
 
 [00:52:36] Art Bell:  
-All right, you yeah. What a fax. Then luckily you got through, and then finally we've connected with you here on a landline. All right. A couple of additional things. You've kept in contact and still are in contact with your friend Mike.
+All right, you- yeah. What a fax. Then luckily you got through, and then finally we've connected with you here on a landline. All right. A couple of additional things. You've kept in contact and still are in contact with your friend Mike.
 
 [00:52:51] Deek Richards:  
 Yes, I am.
 
 [00:52:52] Art Bell:  
-So he's available to back up what you say or not.
+So he's available to back up what you say or not?
 
 [00:52:56] Deek Richards:  
 Well, he doesn't know I'm doing this right now.
 
 [00:52:58] Art Bell:  
-Well, no, I realize that. I mean, if he were confronted, let's say, you think he would back up your story or he would hold to his security agreement.
+Well, no, I realize that. I mean, if he were confronted, let's say, you think he would back up your story or he would hold to his security agreement?
 
 [00:53:07] Deek Richards:  
 Well, I owe him a few charley horses. I could threaten him with that.
 
 [00:53:10] Art Bell:  
-All right. There are how many total people would you say, beginning to end, had knowledge of this direct knowledge, having seen the craft, and or
+All right. There are- how many total people, would you say, beginning to end, had knowledge of this, direct knowledge, having seen the craft, and/or-
 
 [00:53:21] Deek Richards:  
-Fifty to sixty people.
+50 to 60 people.
 
 [00:53:23] Art Bell:  
 How many?
 
 [00:53:23] Deek Richards:  
-Fifty to sixty.
+50 to 60.
 
 [00:53:25] Art Bell:  
-Fifty to sixty.
+50 to 60.
 
 [00:53:26] Deek Richards:  
-Right, fifty to sixty, and most of them were just ordinary soldiers.
+Right, 50 to 60, and most of them were just ordinary soldiers.
 
 [00:53:29] Art Bell:  
-All right, we would like these people to get.
+All right, we would like these people to get in-
 
 [00:53:31] Deek Richards:  
 No, I'm not counting the government gurus and the officers.
 
 [00:53:34] Art Bell:  
-Well, they're less likely to talk to us. But fifty to sixty other, either enlisted or officers.
+Well, they're less likely to talk to us. But 50 to 60 other, either enlisted or officers.
 
 [00:53:39] Deek Richards:  
-Right, right. Well, they were also yeah the fifty to sixty were all soldiers. They were from various companies, the 293rd, the 48th and the 29th.
+Right, right. Well, they were all soldiers. Yeah, the 50 to 60 were all soldiers. They were from various companies, the 293rd, the 48th and the 29th.
 
 [00:53:46] Art Bell:  
-All right,
+All right.
 
 [00:53:46] Deek Richards:  
-And our sister company was there too, the 24th Flying Service Automatic.
+And our sister company was there too, the 24th Supply and Service out of Giessen.
 
 [00:53:50] Art Bell:  
-All right, so if you were to appeal right now, which is what you can do to these various groups, you would appeal to what groups? I would like anybody out there who hears this deal to email me, `artbell@mindspring.com`, A-R-T-B-E-L-L at `mindspring.com`, and who would you appeal to to send me an email to back up your story?
+All right, so if you were to appeal right now, which is what you can do to these various groups, you would appeal to what groups? I would like anybody out there who hears this appeal to email me, `artbell@mindspring.com`, A-R-T-B-E-L-L at `mindspring.com`, and who would you appeal to to send me an email to back up your story?
 
 [00:54:12] Deek Richards:  
 I would appeal to anybody that was in the 29th Supply and Service Company stationed in Baumholder, anybody in the 24th Supply and Service Company out of Giessen, anybody in the 293rd Combat Engineers, and anybody in the 48th Maintenance, and anybody that was in the tent that morning that heard that loud bang and the thud, and anybody that knows about this,
@@ -1280,10 +1298,16 @@ All right.
 Please.
 
 [00:54:41] Art Bell:  
-All right. I want to additionally inform you that Dr. Stephen Greer of CSETI and a man named Dr. Stanton Friedman, who's a nuclear physicist, into this sort of thing, both would like to contact you, and also Linda Moulton Howe, Linda Moulton Howe as well. You may have heard her on my show. They all would like to speak to you, and I have, of course, your cell phone. So, with your permission, I will.
+All right. I want to additionally inform you that Dr. Steven Greer of CSETI and a man named Dr. Stanton Friedman, who's a nuclear physicist, into this sort of thing, both would like to contact you, and also Linda Moulton Howe, Linda Moulton Howe as well. You may have heard her on my show. They all would like to speak to you, and I have, of course, your cell phone. So, with your permission, I will.
 
 [00:55:08] Deek Richards:  
-Well, currently, right now, I'm with the Department of the Interior in the state of Maine, and I'm down going down to North Carolina to get some largemouth bass to introduce them to some of the lakes up there, because we have a very poor largemouth bass. Oh, so that's the time. So when I get home, I mean they can call me on my home phone number, and I just got that phone hooked up.
+Well, currently, right now, I'm with the Department of the Interior in the state of Maine, and I'm down going down to North Carolina to get some largemouth bass to introduce them to some of the lakes up there, because we have a very poor largemouth bass.
+
+[00:55:23] Art Bell:  
+Oh, so that's the time.
+
+[00:55:24] Deek Richards:  
+So when I get home, I mean they can call me on my home phone number, and I just got that phone hooked up.
 
 [00:55:30] Art Bell:  
 But I do have your cell number.
@@ -1304,10 +1328,10 @@ Okay.
 Yes, you most certainly may.
 
 [00:55:36] Art Bell:  
-I just wanted to be sure I had permission. Now you've just identified where you work. Now that that was up to you. You said it.
+I just wanted to be sure I had permission. Now you've just identified where you work. Now that was up to you. You said it.
 
 [00:55:45] Deek Richards:  
-That's not a problem. I don't care. I mean, it's it. You know, if they wanted to figure out all they would have to do is just go back to my military record, find my address in Maine, and go see my folks. And my folks says, "Oh, he works for the Department of Terrier, Maine."
+That's not a problem. I don't care. I mean, it's- it- you know, if they wanted to figure out, all they would have to do is just go back to my military record, find my address in Maine, and go see my folks. And my folks says, "Oh, he works for the Department of Interior in Maine."
 
 [00:56:02] Art Bell:  
 So, what do you think the repercussions of what you're doing right now might be?
@@ -1325,16 +1349,16 @@ How old are you now?
 I'm sorry?
 
 [00:56:15] Deek Richards:  
-Well, thirty-nine May first.
+Well, 39 May 1st.
 
 [00:56:17] Art Bell:  
-Thirty-nine May first.
+39 May 1st.
 
 [00:56:18] Deek Richards:  
 Yeah, the end of the world's coming one year away.
 
 [00:56:20] Art Bell:  
-Think so? Forty. Forty, huh? Well, look, you'll do all right. You'll make it. So, everything you've told me, is there anything that I've missed that was important or critical?
+Think so? 40. 40, huh? Well, look, you'll do all right. You'll make it. So, everything you've told me, is there anything that I've missed that was important or critical?
 
 [00:56:36] Deek Richards:  
 No, no, no. Everything. I just wanted to remind you about the ammonia. I forgot to tell you about the gas masks and the ammonia.
@@ -1343,7 +1367,7 @@ No, no, no. Everything. I just wanted to remind you about the ammonia. I forgot 
 Uh huh.
 
 [00:56:45] Deek Richards:  
-I mean, I could have wrote you a seven page fax with everything, but
+I mean, I could have wrote you a seven-page fax with everything, but-
 
 [00:56:49] Art Bell:  
 Ah, it was sufficient. Believe me, to get me interested. All right, my friend. I'm going to pass this on to people who know how to investigate this sort of thing, and they'll be in touch with you, and they'll be very nice. They're not Nazi inquisitors. So they'll just ask you some questions, and they'll do it with the background of having heard all of this tonight. All right.
@@ -1364,7 +1388,7 @@ Thank you, Deek. Good night.
 Talk to you later, Art.
 
 [00:57:30] Art Bell:  
-Holy smokes! So, what do you say to all that? Well, now it's going to get turned over to the big boys and girls, and we'll see where it goes. But that was a lot of detail. That was a lot of accuracy, and I think I believe the man. I don't know. It's like everything else. We submit it to you, the listener, and in this case, others, and we'll see where it goes. But I think you just heard a very important story. Now we're going to switch gears. We're going to be doing a lot of that gear switching tonight, and we're going to get an update on what's going on down at the bottom of the world. It sure is a hell of a mixed up situation in Antarctica. One story after another, one story contradicting another, even from the websites that are down there. It's incredibly confusing. The lead story nationally right now is about the rescue of the doctor in Antarctica, who I recall Richard saying didn't particularly want to be rescued at all. Here once again is Richard C. Hoagland continuing with the story in Antarctica. What's going on there?
+Holy smokes! So, what do you say to all that? Well, now it's going to get turned over to the big boys and girls, and we'll see where it goes. But that was a lot of detail. That was a lot of accuracy, and I think I believe the man. I don't know. It's like everything else. We submit it to you, the listener, and in this case, others, and we'll see where it goes. But I think you just heard a very important story. Now we're going to switch gears. We're going to be doing a lot of that gear switching tonight, and we're going to get an update on what's going on down at the bottom of the world. It sure is a hell of a mixed-up situation in Antarctica. One story after another, one story contradicting another, even from the websites that are down there. It's incredibly confusing. The lead story nationally right now is about the rescue of the doctor in Antarctica, who I recall Richard saying didn't particularly want to be rescued at all. Here once again is Richard C. Hoagland continuing with the story in Antarctica. What's going on there?
 
 [00:58:44] Richard C. Hoagland:  
 Well, good evening, Art. It is going to be an intriguing evening, I think.
