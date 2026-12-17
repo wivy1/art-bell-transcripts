@@ -1148,7 +1148,7 @@ Absolutely, of course.
 All right, Doctor Mallove, Richard C. Hoagland, hold on. I guess my point is, if we can't even get a mention of alternative methods that exist right now, when we're having people in the dark, then how do we get to the exotic stuff? I'm Art Bell, and this is Coast to Coast AM.
 
 [02:03:48] Ross Mitchell:  
-Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach us at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach us at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:04:23] Art Bell:  
 It certainly is. Good morning everybody. If you hold on just one moment, up. Have some rumble, huh? Some buzz. Let me give the number one more time. I think it got thunderclap. Now 1-800-522-8863, beginning at 6:30 a.m. Pacific time. All right, back now to Doctor Eugene Mallove and Richard C. Hoagland, gentlemen. Welcome back.
