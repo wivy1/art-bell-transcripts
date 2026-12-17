@@ -2302,7 +2302,7 @@ Sir,
 [02:03:47] Caller 21 (Mark):  
 A possible…
 
-[02:03:48] Unknown Speaker 14:  
+[02:03:48] Art Bell:  
 Sir,
 
 [02:03:49] Art Bell:  
@@ -2416,7 +2416,7 @@ Right, but I was told because I had the sleep paralysis for quite a long time, a
 [02:06:53] Art Bell:  
 Well, now that may be. It's been called a grand or minor mal seizure. huh. So that could be.
 
-[02:06:59] Unknown Speaker 15:  
+[02:06:59] Unknown Speaker 14:  
 And
 
 [02:07:00] Caller 22 (Paul):  
@@ -2497,7 +2497,7 @@ Like that.
 [02:09:09] Art Bell:  
 All right, sir. Thank you very much. My I know my modem does not sound like that. No modem sounds like that. It may be that an alarm system look sounds like that, but modems are very distinctive. Slower speed modems with what appears to sound like a single tone, a very different sound for the higher speed modems. It's also not a fax tone. We'll be back.
 
-[02:09:51] Unknown Speaker 16:  
+[02:09:51] Unknown Speaker 15:  
 Dinard.
 
 [02:10:41] Art Bell:  
@@ -2530,7 +2530,7 @@ Yes.
 [02:15:01] Art Bell:  
 It's Art. It's Art Bell, Post Office Box, four seven five five.
 
-[02:15:09] Unknown Speaker 17:  
+[02:15:09] Unknown Speaker 16:  
 Yes.
 
 [02:15:09] Art Bell:  
@@ -2581,7 +2581,7 @@ How you doing, it?
 [02:17:44] Caller 25 (Ed):  
 Okay, a couple of very diverse questions. First, Jackie Gleason, the late comedian.
 
-[02:17:51] Unknown Speaker 18:  
+[02:17:51] Unknown Speaker 17:  
 Yes.
 
 [02:17:53] Caller 25 (Ed):  
@@ -2605,7 +2605,7 @@ Suppose that would be Tesla, California, right?
 [02:18:32] Caller 25 (Ed):  
 Yes, that's it. Was near Livermore, California.
 
-[02:18:36] Unknown Speaker 19:  
+[02:18:36] Unknown Speaker 18:  
 Huh.
 
 [02:18:37] Caller 25 (Ed):  
@@ -2743,7 +2743,7 @@ Yes, but
 [02:25:00] Caller 28:  
 Even
 
-[02:25:01] Unknown Speaker 20:  
+[02:25:01] Unknown Speaker 19:  
 Yes,
 
 [02:25:01] Caller 28:  
@@ -2836,7 +2836,7 @@ So it is not unreasonable to believe that there would be a creature that would s
 [02:27:14] Caller 28:  
 Well, yeah, that's true, and a lot do. But why would it suddenly appear now? You know,
 
-[02:27:18] Unknown Speaker 21:  
+[02:27:18] Unknown Speaker 20:  
 I mean. Well, I don't know.
 
 [02:27:20] Art Bell:  
@@ -2914,7 +2914,7 @@ Right. Well, yeah,
 [02:29:22] Art Bell:  
 I guess
 
-[02:29:22] Unknown Speaker 22:  
+[02:29:22] Unknown Speaker 21:  
 The
 
 [02:29:23] Caller 29:  
@@ -2947,7 +2947,7 @@ Right, and number two, and I'll hang up and listen to you. I was told to ask wha
 [02:29:52] Art Bell:  
 Well, it is very interesting, and that's a very difficult question. But I'll try and answer it in a nutshell. Art's Parts were sent anonymously from Charleston, South Carolina, by a man who claims his father was on the retrieval team at Roswell, New Mexico, and he claims these parts are from a crashed extraterrestrial vehicle of some kind. We received them better than a half year ago, and we have been testing them all over the country in labs all over the country. We have a lot of anomalous results. As a matter of fact, right now we have got a video that you can get just by going up to my website. It will run on any 486 computer with a math co processor. You can download it. You can see the tests that were run at Redstone Arsenal down in Alabama, and they are completely anomalous, absolutely fascinating. We've had them at Carnegie in Washington. We've talked to rare metals manufacturers, and so far nobody knows what we've got. That's what we affectionately call Art's Parts. We'll be right back.
 
-[02:31:38] Unknown Speaker 23:  
+[02:31:38] Unknown Speaker 22:  
 Jesse Marcel
 
 [02:32:28] Art Bell:  
