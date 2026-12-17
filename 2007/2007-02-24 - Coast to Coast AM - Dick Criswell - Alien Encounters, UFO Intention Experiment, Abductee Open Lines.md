@@ -30,10 +30,10 @@ Hello, Art. How are you?
 I'm quite well.
 
 [00:14:10] Caller 1:  
-I just have a question about your reverse speech and why you no longer allow that on the air. What was your?
+I just have a question about your reverse speech and why you no longer allow that on the air.
 
 [00:14:17] Art Bell:  
-I don't disallow it. We just haven't had reverse speech on in a very, very long time. I had a disagreement with the fellow who used to do the majority of reverse speech.
+What was your question? I don't disallow it. We just haven't had reverse speech on in a very, very long time. I had a disagreement with the fellow who used to do the majority of reverse speech.
 
 [00:14:29] Caller 1:  
 I kind of remember that,
@@ -120,7 +120,7 @@ And I've talked to you before about. I asked you about if you would be willing t
 You think that's what I was doing?
 
 [00:19:19] Caller 4 (Walter):  
-Well, you said you didn't want the meditation was to focus away from all demons and everything else. Well, if you were so, and you were after
+Well, you said you didn't want the meditation was to focus away from all demons and everything else. Well, if you were to- so, and you were after-
 
 [00:19:33] Art Bell:  
 Actually, I don't recall saying that. What I recall saying was I asked everybody to focus on a joyous moment in their life, and then on top of that, to try and focus on or to project intent to have them, whoever they are, show up. That's how I recall it. Hello?
@@ -152,7 +152,7 @@ That building when it went down, that was deliberately detonated.
 Well,
 
 [00:24:17] Caller 5 (Richard):  
-And the reason
+And the reason-
 
 [00:24:18] Art Bell:  
 It is your- it is your opinion.
@@ -230,7 +230,7 @@ Tomorrow's my birthday. I'll be 48, and in night, in I've had MS now for 15 year
 Okay.
 
 [00:26:45] Caller 6 (Darren):  
-Well, I was like three years old. I had three questions: Who am I? Where I come from? And what is my purpose? And everybody, I
+Well, I was like three years old. I had three questions: Who am I? Where did I come from? And what is my purpose? And everybody, I-
 
 [00:26:52] Art Bell:  
 Good. 48 years of age. You probably still have them.
@@ -356,7 +356,7 @@ I'm in Washington State.
 Okay.
 
 [00:38:09] Caller 11 (Susan):  
-And I've had several experiences that don't seem to happen to other people, like
+And I've had several experiences that don't seem to happen to other people, like people-
 
 [00:38:18] Art Bell:  
 You must mean other people who don't listen to this program.
@@ -380,7 +380,7 @@ And he put earphones over my ears, and this white light went shooting through, a
 And what did you make out of all that?
 
 [00:39:13] Caller 11 (Susan):  
-I didn't make anything out of it. I was kind of
+I didn't make anything out of it. I was kind of-
 
 [00:39:18] Art Bell:  
 In shock?
@@ -391,7 +391,7 @@ Yeah, like shadows are supposed to be dark, and they weren't. And I've had one o
 [00:39:33] Art Bell:  
 Yeah, maybe going back to your shadow person experience for a moment, maybe we could conclude that if you have a shadow person experience and your eyes are open, it appears dark or as a shadow, as described by so many. But if, on the other hand, your eyes are closed, and you're experiencing the presence of a extra-dimensional being nearby, they appear as white or light. In other words, the opposite of what you've got, which, with your eyes closed, obviously is a sort of darkness, right? So, you would not perceive a shadow. So, to be perceived, it would have to be light. That's sort of another take on shadow people. From the high desert and the great American Southwest. I'm Art Bell.
 
-Here I am, coming up in a moment, Dick Criswell. Dick Criswell's first encounter with the UFO paranormal world was at the age of six. At seventeen, he listened to Frank Edwards, a news reporter for WTTV in Indianapolis, Indiana, who would focus on UFO paranormal topics and investigations, and that sparked his interest. As I hope we do with this program, with many of you, creating what I hope is the next generation of ufologists. With the developing fascination of UFO paranormal research in the Indianapolis area, Mr. Criswell hosted UFO and paranormal meetings in his home. During that time, he met Richard Hoagland, who introduced him to Dr. Michael Wolf. In 1994, Mr. Criswell became a team member on a project with Dr. Wolf called the Alpha Com. In 1997, he hosted a national radio show on the Cable News Network called a Star Fire Program. Dick Criswell is now a retired fellow, and is dedicating countless hours of his time to research and investigating UFOs and the paranormal. He is currently in talks with fellow enthusiasts and is creating a business plan to begin a national UFO paranormal research facility. In a moment, Dick Criswell. All right, I'm sure you've all been reading in the news or seeing on TV the incredible storm that's going through the Midwest right now. Dick Criswell is apparently right in the middle of it. Although I guess he's on the far edge of it right now. It's already passed by, and he's got a telephone that's going to go away if he loses power. Dick, welcome to the program.
+Here I am, coming up in a moment, Dick Criswell. Dick Criswell's first encounter with the UFO paranormal world was at the age of 6. At 17, he listened to Frank Edwards, a news reporter for WTTV in Indianapolis, Indiana, who would focus on UFO paranormal topics and investigations, and that sparked his interest. As I hope we do with this program, with many of you, creating what I hope is the next generation of ufologists. With the developing fascination of UFO paranormal research in the Indianapolis area, Mr. Criswell hosted UFO and paranormal meetings in his home. During that time, he met Richard Hoagland, who introduced him to Dr. Michael Wolf. In 1994, Mr. Criswell became a team member on a project with Dr. Wolf called the Alpha Com. In 1997, he hosted a national radio show on the Cable News Network called a Star Fire Program. Dick Criswell is now a retired fellow, and is dedicating countless hours of his time to research and investigating UFOs and the paranormal. He is currently in talks with fellow enthusiasts and is creating a business plan to begin a national UFO paranormal research facility. In a moment, Dick Criswell. All right, I'm sure you've all been reading in the news or seeing on TV the incredible storm that's going through the Midwest right now. Dick Criswell is apparently right in the middle of it. Although I guess he's on the far edge of it right now. It's already passed by, and he's got a telephone that's going to go away if he loses power. Dick, welcome to the program.
 
 [00:42:20] Dick Criswell:  
 Well, hello, Art. Nice to talk to you, and thank you for having me as a guest.
@@ -400,7 +400,7 @@ Well, hello, Art. Nice to talk to you, and thank you for having me as a guest.
 It's great to have you. When did all your interest in the world of UFOs and the paranormal begin?
 
 [00:42:34] Dick Criswell:  
-Actually, it started when I was age six, but at seventeen, I started investigating and researching the topics of UFOs and paranormal.
+Actually, it started when I was age 6, but at 17, I started investigating and researching the topics of UFOs and paranormal.
 
 [00:42:45] Art Bell:  
 How old are you now?
@@ -445,13 +445,13 @@ You remember that?
 Oh yes, very vivid.
 
 [00:44:14] Art Bell:  
-Yes, it was high comedy. Actually, the little dummies they held up and all the rest. All right, well let's go back a little bit. What's Alpha Com?
+Yes, it was high comedy. Actually, the little dummies they held up and all the rest of them. All right, well let's go back a little bit. What's Alpha Com?
 
 [00:44:24] Dick Criswell:  
 Alpha Com was a team that was set up to tell the American people exactly what the government knew, and it basically was to bring forward all the knowledge that they knew about aliens, different craft, and this was all supposed to come forward, and it never did.
 
 [00:44:56] Art Bell:  
-Wait just a moment. Alpha Com was an organization formed to get all the knowledge of the American government to the American people. Now that that would imply, was this your organization?
+Wait just a moment. Alpha Com was an organization formed to get all the knowledge of the American government to the American people. Now that would imply, was this your organization?
 
 [00:45:11] Dick Criswell:  
 No, it was not my organization. It was Doctor Michael Wolf's organization.
@@ -526,7 +526,7 @@ It was in 1953 when I lived in Wheeling, West Virginia. We lived on a farm, and 
 Right?
 
 [00:48:06] Dick Criswell:  
-And it was an experience that that I'd never had, and I couldn't get over the fact that they couldn't talk like we did. It was just like a thought that came in my head, and it was just tremendous. I mean, it was all around.
+And it was an experience that I'd never had, and I couldn't get over the fact that they couldn't talk like we did. It was just like a thought that came in my head, and it was just tremendous. I mean, it was all around.
 
 [00:48:27] Art Bell:  
 What did they communicate to you?
@@ -544,7 +544,7 @@ I'd never seen a craft, Art, at that time.
 Just the grays. How many?
 
 [00:49:18] Dick Criswell:  
-There was two. There was two grays.
+There was two grays.
 
 [00:49:21] Art Bell:  
 Did they? Was there any physical contact?
@@ -562,7 +562,7 @@ Six.
 Six. Oh, oh, that was the very beginning. Okay, well, that'd get you interested all right. And how did- were there many of these encounters or just one?
 
 [00:50:06] Dick Criswell:  
-Over the period of, I'd say about- well, until I was age seventeen, it would just come and go. I mean, it was kind of a hit and miss type thing. It wasn't a constant, ongoing thing. But the other thing that that was really interesting about these greys, we lived in a two story farmhouse, and these greys would come through the walls. And what scared me more than anything is they would just appear. They'd come through the wall just like it was nothing. And they told me that if I understood the concept, I could do the same thing. But alls I could do was bruise myself.
+Over the period of, I'd say about- well, until I was age 17, it would just come and go. I mean, it was kind of a hit and miss type thing. It wasn't a constant, ongoing thing. But the other thing that was really interesting about these greys, we lived in a two story farmhouse, and these greys would come through the walls. And what scared me more than anything is they would just appear. They'd come through the wall just like it was nothing. And they told me that if I understood the concept, I could do the same thing. But alls I could do was bruise myself.
 
 [00:50:56] Art Bell:  
 Yeah. You so you tried a couple of walls?
@@ -586,7 +586,7 @@ Yes, they told me. They told me that I didn't understand the concept of going th
 Huh? Did you tell anybody else, your parents, others, about these encounters?
 
 [00:51:51] Dick Criswell:  
-Did not tell my parents until I was about forty-five years of age, Art. For the simple fact, for the simple fact, my parents did not believe this stuff.
+Did not tell my parents until I was about 45 years of age, Art. For the simple fact, my parents did not believe this stuff.
 
 [00:52:04] Art Bell:  
 Uh huh. Oh well, a lot of people don't, Dick.
@@ -598,13 +598,13 @@ Yeah, I know.
 A lot of people don't. They're very much in doubt. And while we're on the subject, how sure are you that this really occurred in the real world? That you weren't sleeping? That you weren't having some sort of hallucination or any of the above?
 
 [00:52:26] Dick Criswell:  
-Art, I'm a hundred percent sure that this happened to me.
+Art, I'm 100% sure that this happened to me.
 
 [00:52:29] Art Bell:  
 Okay. Was there any overriding important message or thing they told you that we should know?
 
 [00:52:38] Dick Criswell:  
-One of the things that they told me that has bothered me clear to this day was the fact that we would be going through some troubling times, and they said that I would understand it fully when I become at the age of fifty. Well, that's come and went, so you know, I don't know what to make of that, other than the fact that I think that it might have been this Earth coming changes that I know about
+One of the things that they told me that has bothered me clear to this day was the fact that we would be going through some troubling times, and they said that I would understand it fully when I become at the age of fifty. Well, that's come and went, so you know, I don't know what to make of that, other than the fact that I think that it might have been this Earth coming changes that I know about.
 
 [00:53:13] Art Bell:  
 Coming Earth changes of what kind?
@@ -649,7 +649,7 @@ And what did your parents say? In other words, were they too visited? Did they h
 Well, my mother basically will not talk about her experience, but she said it was a very frightening experience. But my father told me about an experience that he had in Wheeling. It probably was in the mid-'30s, and he said that this craft came above him and a couple other people, and it blacked out the sky. And he said that what was interesting about it, it actually blacked it out so much that it took streetlights. You couldn't even see the streetlights. So this thing must have really been low. And I said to him, I said, well, how big was this thing? And he says, oh, it had to be a couple miles long. And he said that he kind of forgot about it, kind of like they took his memory away, and it was one of those things that he didn't talk about until I really really pressed him for it.
 
 [00:56:23] Art Bell:  
-So both your parents had something happen, and obviously you did. And from the age of six through seventeen, you had. Could you even guess at how many visits?
+So both your parents had something happen, and obviously you did. And from the age of 6 through 17, you had. Could you even guess at how many visits?
 
 [00:56:36] Dick Criswell:  
 Art, I've tried to think about that, and I can't really give you a concrete answer on that. But it's been it was several times.
@@ -664,7 +664,7 @@ It could have been like twice year, three times a year, something like that, and
 Okay, well, how's your recollection from the teen visits? You would think your recall of those would be much better.
 
 [00:57:24] Dick Criswell:  
-That's really interesting that you ask me that because it seems like the older I get, the more I remember about this, and you know it should be just the opposite. It just seems like I'll remember bits and pieces of little things that that really to me don't mean anything, and I look for those things in abductees that I interview.
+That's really interesting that you ask me that because it seems like the older I get, the more I remember about this, and you know it should be just the opposite. It just seems like I'll remember bits and pieces of little things that really to me don't mean anything, and I look for those things in abductees that I interview.
 
 [00:57:49] Art Bell:  
 Well, Dick, there are many who say that abductees are given a kind of a screen memory, and it may well be that after a period of time, that begins to break down, and more and more of what you experience begins to get through. Do you think that's possible?
@@ -697,7 +697,7 @@ Were you under the impression, Dick, that they were machines or biological entit
 You know, Art, when I first met them, I thought that they were basically human in nature, but as they would come back, it was more kind of like a robot.
 
 [01:00:10] Art Bell:  
-All right, hold it right there, Dick. We'll be right back from coast to coast and well beyond. On occasion, this is Coast to Coast AM. Here I am, indeed. We've got a very regular kind of guy on the phone here, Dick Criswell. He's been visited since he was the age of six, and had a lot of visits between six and seventeen years of age. And we're sort of rolling over what it seemed to be all about, and what they told him, and all the usual questions for somebody who's had a visitation or an abduction experience. Back to Dick Criswell in a moment. Once again, Dick Criswell. Dick, your website is `CanYouStandTheTruth.com`, right?
+All right, hold it right there, Dick. We'll be right back from coast to coast and well beyond. On occasion, this is Coast to Coast AM. Here I am, indeed. We've got a very regular kind of guy on the phone here, Dick Criswell. He's been visited since he was the age of six, and had a lot of visits between 6 and 17 years of age. And we're sort of rolling over what it seemed to be all about, and what they told him, and all the usual questions for somebody who's had a visitation or an abduction experience. Back to Dick Criswell in a moment. Once again, Dick Criswell. Dick, your website is `canyoustandthetruth.com`, right?
 
 [01:00:56] Dick Criswell:  
 That is correct.
@@ -748,7 +748,7 @@ No, I say I can talk about that.
 Okay.
 
 [01:03:40] Dick Criswell:  
-I saw these documents that showed that they knew of at least 70 different species. That's seven zero. I hear a lot of people talking about that they know seventeen. I believe that that story is way low, because I knew of about 70. When and we're looking about 1994, I think I seen these documents. And
+I saw these documents that showed that they knew of at least 70 different species. That's seven zero. I hear a lot of people talking about that they know 17. I believe that that story is way low, because I knew of about 70. When and we're looking about 1994, I think I seen these documents. And-
 
 [01:04:09] Art Bell:  
 Okay, what was the province of these documents? Where were they from, Dick?
@@ -820,7 +820,7 @@ Mm-hmm. Yes.
 Why would he be in possession of photographs of that sort?
 
 [01:08:30] Dick Criswell:  
-He was also a, he was also a CIA type agent at one time, and then he became a state FEMA director here, and he was very interested in the subject, and he knew that I was looking for information.
+He was also a CIA type agent at one time, and then he became a state FEMA director here, and he was very interested in the subject, and he knew that I was looking for information.
 
 [01:08:53] Art Bell:  
 I see. So he just up and gave these photographs to you, or you? You said he said you could not copy them. So in some way, you ended up with a copy. You still have it, or what?
@@ -874,7 +874,7 @@ Very interesting guy.
 Yes, he is. All right. Well, there's a question here about how many resources you have in your own collection. What do you mean by resources? Photographs, documents, that kind of thing.
 
 [01:12:08] Dick Criswell:  
-Well, books, auto, audios, videos. I have thousands of those in my collection, and so
+Well, books, auto, audios, videos. I have thousands of those in my collection, and so-
 
 [01:12:19] Art Bell:  
 You've been a collector of UFO materials, video and audio and books and that sort of thing.
@@ -910,7 +910,7 @@ They were either referred to me by an individual, or for some reason they just s
 If somebody wants to contact you, Dick, how would they do that?
 
 [01:13:44] Dick Criswell:  
-They can contact me through the website, which is `CanYouStandTheTruth.com`. It's Dick at `CanYouStandTheTruth.com`. They can also reach me at my cell phone, which is.
+They can contact me through the website, which is `canyoustandthetruth.com`. It's Dick at `canyoustandthetruth.com`. They can also reach me at my cell phone, which is.
 
 [01:14:03] Art Bell:  
 No, I don't think I'd unless you really want to. I don't think I'd give that out on the air, Dick. But that's up to you.
@@ -970,7 +970,7 @@ That is correct.
 And are you then able to follow up with investigation if you've got something hot?
 
 [01:15:38] Dick Criswell:  
-Yes, yes, we can do that. We can actually go to the we can actually go to the site. We have enough on the team that can do that.
+Yes, yes, we can do that. We can actually go to the site. We have enough on the team that can do that.
 
 [01:15:50] Art Bell:  
 Okay, when you say team, what do you mean? You've got yourself and who else?
@@ -982,7 +982,7 @@ Well, I have assembled various different people that ghost hunters, people that 
 I see. How many are on your team, if I might ask?
 
 [01:16:17] Dick Criswell:  
-At the present, there are twelve, but there are others in different states that we can call on to do these things in various different states.
+At the present, there are 12, but there are others in different states that we can call on to do these things in various different states.
 
 [01:16:30] Art Bell:  
 So you're chasing virtually everything in the paranormal world, from ghosts to, I presume, shadow people, that sort of thing, and then on to UFOs and the occupants of their craft.
@@ -1018,7 +1018,7 @@ Unearthly things?
 Oh yes.
 
 [01:17:50] Dick Criswell:  
-Well, that that it will do some healing, and
+Well, that it will do some healing, and-
 
 [01:17:54] Art Bell:  
 No, no, I meant material. In other words, it's composed of apparently several different things beyond silicon, right?
@@ -1045,7 +1045,7 @@ Wait, wait a minute. You mean it's composed entirely of silicon?
 No, no.
 
 [01:18:21] Art Bell:  
-Okay, what? What I'm trying to get at. What are the other properties?
+Okay, what I'm trying to get at is what are the other properties?
 
 [01:18:27] Dick Criswell:  
 It looks like cold fusion. When you look at it under a microscope, it has like little computer chips. It's very interesting.
@@ -1240,7 +1240,7 @@ Art Bell, how you doing?
 I'm all right, sir.
 
 [01:33:51] Caller 18 (Robert):  
-Ah, well, my name is Robert. I was recently discharged from Area 51 on a medical discharge. There was
+Ah, well, my name is Robert. I was recently discharged from Area 51 on a medical discharge. There was-
 
 [01:33:59] Art Bell:  
 Now we're cooking. All right. Okay.
@@ -1372,13 +1372,13 @@ I had pretty much forgotten the first one, except what they told me. So this jus
 So I guess in a way, caller, you've got to ask yourself if it was your brain concocting something in a situation that you know you couldn't deal with.
 
 [01:42:17] Caller 20:  
-I've been asking that so many. I mean, I believe, I feel in my heart that yes, this happened. Of course, like I say, the only other person I've ever told this to was my priest, and he's tried to blow it off in so many ways, and because I was you know I was brainwashed in Catholicism for many years, and had my doubts. Hey, that's that has no bearing. I'm just the reason being is that I'm
+I've been asking that so many. I mean, I believe, I feel in my heart that yes, this happened. Of course, like I say, the only other person I've ever told this to was my priest, and he's tried to blow it off in so many different ways, and because I was you know I was brainwashed in Catholicism for many years, and had my doubts. Hey, that's that has no bearing. I'm just the reason being is that I'm-
 
 [01:42:47] Art Bell:  
 Okay. We're almost losing you here.
 
 [01:42:50] Caller 20:  
-Okay, I'm sorry. I'm visiting Dallas, Texas here. So
+Okay, I'm sorry. I'm visiting in Dallas, Texas here. So-
 
 [01:42:57] Art Bell:  
 Okay, I'll tell you what. We'll hold the story right there. And this is interesting. I mean, the fact that so many people now tomorrow night, if you haven't had an opportunity to hear Jim Sparks, you really need to hear him. Some are able to articulate their experience better than others. Jim Sparks is one of those guys. But it doesn't take anything away from any of you who have seen or had contact with people or beings that you feel are alien. Doesn't take anything away from it at all. It's a fascinating phenomenon. There's no question about it. It's fascinating. So many. It's got to mean something. I've never had contact with an alien. I've never had contact with a ghost, but so many of you have that it has to mean something. We'll be right back. Well, all right. I guess what we're really looking for now tonight are people who have had close encounters of the third kind. That would be the third kind, right? Or is that just very close to a ship? I'm actually looking for people who have had contact. Wildcard line, you're on the air.
@@ -1474,7 +1474,7 @@ No, I do not.
 But you remember that you were abducted.
 
 [01:50:06] Caller 22 (Fred):  
-Well, I remember seeing all these people around me. Grays, or
+Well, I remember seeing all these people around me. Grays, or-
 
 [01:50:15] Art Bell:  
 Sounds like an abduction to me.
@@ -1534,7 +1534,7 @@ It was slowly going over Lake Michigan, of which I live approximately three bloc
 A lot of sightings in that area.
 
 [01:53:46] Caller 23:  
-Yes, and what was very interesting that there was this sudden feeling that I should take consciousness of this, forget about the telescope, and I followed it with my I got this intense feeling to hop in my car, drive the three blocks to the lake. When I got and where I live, there's a bluff. There's a you know what I mean. There's a drop off, a bluff there that goes down to the lake bed down below.
+Yes, and what was very interesting that there was this sudden feeling that I should take consciousness of this, forget about the telescope, and I followed it with my eyes. I got this intense feeling to hop in my car, drive the three blocks to the lake. When I got and where I live, there's a bluff. There's a you know what I mean. There's a drop off, a bluff there that goes down to the lake bed down below.
 
 [01:54:23] Art Bell:  
 Right.
@@ -1552,7 +1552,7 @@ I felt that I should follow this thing, and there was something telling me to fo
 Yes,
 
 [01:55:12] Caller 23:  
-This thing went down in into the water. I saw a huge, what I would call three hundred yard, four hundred yard radius glow underneath the water, and I felt that there was, you know, I was just intensely drawn to this thing. Now, all I can tell you is that I know what you're asking on the airwaves right now. You're the abduction, if you were abducted,
+This thing went down into the water. I saw a huge, what I would call 300-yard, 400-yard radius glow underneath the water, and I felt that there was, you know, I was just intensely drawn to this thing. Now, all I can tell you is that I know what you're asking on the airwaves right now. You're the abduction, if you were abducted,
 
 [01:55:51] Art Bell:  
 Or met a creature. Yeah.
@@ -1573,7 +1573,7 @@ No, it's a worthy story.
 And when it hit the water, it went under the water, and there was a large glow. And I've, I watched it and kind of lost consciousness. Now this was not again. I heard one of your earlier callers say that oh they don't do drugs and all this kind of stuff. I wasn't under the influence of anything at the time at all. I watched this in intense curiosity, and I've been listening to your show for quite some time, since before the new guys kind of took it over. Ah, which I do have a question if you would allow me to at the end, and I will tell you that approximately three to three and a half, maybe four hours later, I found myself in a haze driving back home, which is only a straight shot. There's a main boulevard, DeKoven Avenue, that goes right down to where I'm talking about, and there's a little.
 
 [01:57:23] Art Bell:  
-Okay, so you were missing all that time, three or four?
+Okay, so you were missing all that time, three or four hours?
 
 [01:57:26] Caller 23:  
 I missed three hours, and I approximately three hours plus, and I got back home, and I felt like I was in a haze when I got back home. I made it safely; everything was fine. I pulled into the driveway. At that time, my fiance had gotten back from work. I explained it all to her, of which we're both believers in. Well, shall we say, other entities in the universe. And I explained it all to her, but there was about a three and a half hour period of time that I lost.
@@ -1696,13 +1696,13 @@ Oh, I was probably about 14.
 14\. Okay, I appreciate the story. Again, I don't know what to do with it. These stories come in so many different forms. I mean, from a dog to a creature, a sparkly creature to the traditional grays to you name it. International line, you're on the air. Hello.
 
 [02:04:56] Caller 27:  
-Hi, this is AM 800?
+Hi, is this AM 800?
 
 [02:04:57] Art Bell:  
 It probably is. Yes.
 
 [02:05:01] Caller 27:  
-Yeah, I had a story about the grays and wanted to tell her so.
+Yeah, I had a story about the grays and wanted to tell Art, so-
 
 [02:05:05] Art Bell:  
 Okay, well, you're speaking to me, so go ahead.
@@ -1720,7 +1720,7 @@ That,
 Yeah, I appreciate the call, and I'm getting reports now. Yes, Art, it's true. Fox News did broadcast news of the event which transpired again over Chicago O'Hare Airport. Now, this surely cannot be the previous incident. If they're reporting this again tonight, apparently there's something else going on over O'Hare. Let's see. Confirming the Fox report, Art. This is DJ. It aired just before 8 p.m. Eastern. It was a story of the recent sightings. Overall, okay, maybe it was. The reporter covered both sides. Ended with the special effects of pretending that he was getting beamed up. Well, of course. Wildcard line, you're on the air.
 
 [02:07:06] Caller 28:  
-This Art?
+Is this Art?
 
 [02:07:07] Art Bell:  
 It is, yes.
@@ -1768,10 +1768,10 @@ Yes. How you doing, Art?
 Okay.
 
 [02:08:30] Caller 29 (Jeff):  
-My name's Jeff. I'm from upstate New York. I just got a weird story to tell you. It's just it's kind of like it's a ghost story, I guess. I do security work in an office building downtown. I open up the building for a bunch of employees that work there, and I get the place ready. I'm there about 45 minutes to a half hour before the place is actually open. Okay, so I'm in there. I get my logs together. I do my reports. I basically lock myself in for about a half an hour. So it's just me in this big building. I kid you not. I don't know what. I don't know what's going on, but it's like someone's like right behind me. At the lobby desk.
+My name's Jeff. I'm from upstate New York. I just got a weird story to tell you. It's just it's kind of like it's a ghost story, I guess. I do security work in an office building downtown. I open up the building for a bunch of employees that work there, and I get the place ready. I'm there about 45 minutes to a half hour before the place is actually open. Okay, so I'm in there. I get my logs together. I do my reports. I basically lock myself in for about a half an hour. So it's just me in this big building. I kid you not. I don't know what. I don't know what's going on, but it's like someone's like right behind me at the lobby desk.
 
 [02:09:16] Art Bell:  
-Yeah, I know the feeling. You can almost feel
+Yeah, I know the feeling. You can almost feel-
 
 [02:09:19] Caller 29 (Jeff):  
 Someone like breathing on me.
@@ -1864,7 +1864,7 @@ And
 Well, I you know nothing you're saying about this is a surprise. I had a very very bad one time experience with a Ouija board that I don't talk about, and I think they open doors to areas that you don't want to go?
 
 [02:15:01] Caller 30 (Hawk):  
-Well, this one at the bottom. I went back because they, my family still doesn't believe that that's what caused our all of our family's trouble. Even though half of our family's dead now, and I looked to where it said it was manufactured, and this was just a couple of years ago, and I wrote it down, and then all that's left of it, all the rattles and all the other things are gone, but the board is still there, and it says
+Well, this one at the bottom. I went back because they, my family still doesn't believe that that's what caused our all of our family's trouble. Even though half of our family's dead now, and I looked to where it said it was manufactured, and this was just a couple of years ago, and I wrote it down, and then all that's left of it, all the rattles and all the other things are gone, but the board is still there, and it says-
 
 [02:15:29] Art Bell:  
 Where was it made?
@@ -1942,7 +1942,7 @@ Are you still talking about alien abductions and seeing things?
 Yes, we are.
 
 [02:19:17] Caller 32 (Carolyn):  
-So I have this. I have this little story. I'm not sure if it is a alien thing or not, but when I was little little girl, I used to always see things in my closet, and I'd always freak out, right? And then, but when I've noticed over the years, I've always been like when I'm sleeping. Like if I'm sleeping on my tummy, I would always feel like someone's pricking me in the back. And then, when I was oh, just like about two weeks ago, the same thing started happening again to me. And this time, it was I felt like someone was like I woke up because I couldn't breathe, and something was like pressing against my back, and it totally freaked me out. And my cats were like freaking out at my door, meowing, trying to get in. And so that's basically my little.
+So I have this little story. I'm not sure if it is an alien thing or not, but when I was a little girl, I used to always see things in my closet, and I'd always freak out, right? And then, but when I've noticed over the years, I've always been like when I'm sleeping. Like if I'm sleeping on my tummy, I would always feel like someone's pricking me in the back. And then, when I was oh, just like about two weeks ago, the same thing started happening again to me. And this time, it was I felt like someone was like I woke up because I couldn't breathe, and something was like pressing against my back, and it totally freaked me out. And my cats were like freaking out at my door, meowing, trying to get in. And so that's basically my little thing.
 
 [02:20:07] Art Bell:  
 Okay, well they know cats know, and again, I'm not at all sure that these things are not all connected. That is to say, that UFOs, paranormal activity in general-that it's not all in some way connected. It may all be from the same source. And when you take call after call after call, I'm not really sure that it's easy to delineate between the people who describe alien contact, or at least some of them, and people who describe sleep paralysis combined with seeing something out their window and the rest of it. I'm kind of working on that in my mind, and I hope many of the rest of you are as well. Wildcard line, you're on the air.
@@ -1990,7 +1990,7 @@ No, I didn't. But what happened later was that I had an occasion to call Marcel 
 Yes,
 
 [02:23:18] Caller 33 (Annie):  
-I was writing a film script story, and I called him and I asked him the questions that I needed to about my story. Marcel Vogel was a solid state physicist that worked with IBM, and then he went into crystal work after he retired from IBM. And so, when I was talking to him on the phone, I asked him. I told him. I said, "Oh, I wanted to tell you about an experience I had," and I told him about this experience I had inside the ship. Well, the one part I left out was unintentionally was that I only had enough time in the ship to realize that this was a real experience, and then I was like back in my body. Suddenly, it just shocked me so much. It was like ah, and then I was back in my body. So, in physical Earth time, it was just that that instantaneous thing. But in whatever other time that is that you go into, I had feeling that it was a different time, and that it for me to know all of those things that I found out inside the ship were it was a different time, longer than a sigh, you might say. Well, so I told Marcel
+I was writing a film script story, and I called him and I asked him the questions that I needed to about my story. Marcel Vogel was a solid state physicist that worked with IBM, and then he went into crystal work after he retired from IBM. And so, when I was talking to him on the phone, I asked him. I told him. I said, "Oh, I wanted to tell you about an experience I had," and I told him about this experience I had inside the ship. Well, the one part I left out was unintentionally was that I only had enough time in the ship to realize that this was a real experience, and then I was like back in my body. Suddenly, it just shocked me so much. It was like ah, and then I was back in my body. So, in physical Earth time, it was just that instantaneous thing. But in whatever other time that is that you go into, I had feeling that it was a different time, and that it for me to know all of those things that I found out inside the ship were it was a different time, longer than a sigh, you might say. Well, so I told Marcel-
 
 [02:24:51] Art Bell:  
 On balance, you feel this wasn't a valid, real experience. It wasn't.
@@ -2110,7 +2110,7 @@ Hi. Hi. I'm so happy to get through. I knew I was going to get through. I was la
 Okay.
 
 [02:31:43] Caller 37:  
-Okay. This is a story about my grandson. When he was two years old, he was sleeping with his brother, and every night one of them would get out of bed and go sleep with the mother. Well, the older brother woke up, and he couldn't find his brother, and he. Well, I'm sorry. I'm nervous. He went in to talk to mom and find out where brother was, and the mother said, "No, he's not here. Go back and look for him." So he went back, and he couldn't find his brother. So he came back. Excuse me. He came back again, and couldn't find his brother. And he went back again, and he just decided to sleep on the couch. And the next morning, my daughter said, "I told you, brother was in bed." And the two-year-old said, "No, me not. Me on spaceship." So when he came the next day, I said, "What happened last night?" And he said, "I went on a spaceship." And he's like going zoom, zoom. And I said, "What? What did? What happened?" And he said, "They took me to see another Kenny that looks-"
+Okay. This is a story about my grandson. When he was two years old, he was sleeping with his brother, and every night one of them would get out of bed and go sleep with the mother. Well, the older brother woke up, and he couldn't find his brother, and he. Well, I'm sorry. I'm nervous. He went in to talk to mom and find out where brother was, and the mother said, "No, he's not here. Go back and look for him." So he went back, and he couldn't find his brother. So he came back. Excuse me. He came back again, and couldn't find his brother. And he went back again, and he just decided to sleep on the couch. And the next morning, my daughter said, "I told you your brother was in bed." And the two-year-old said, "No, me not. Me on spaceship." So when he came the next day, I said, "What happened last night?" And he said, "I went on a spaceship." And he's like going zoom, zoom. And I said, "What? What did? What happened?" And he said, "They took me to see another Kenny that looks just like me."
 
 [02:33:02] Art Bell:  
 I'm sorry. Another what?
