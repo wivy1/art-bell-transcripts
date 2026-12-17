@@ -796,10 +796,10 @@ So they'll probably get everything like the reindeer and everything short of Sai
 Maybe the mistletoe. That's the minimum, but I think they'll try. Happy New Year to you, Art.
 
 [00:45:06] Art Bell:  
-Well, Happy New Year to you too, sir. Number 60 is your prediction number, and I don't know. Disney buying Christmas. I don't think, but what do I know? What do I know? Wildcard line, you are on the air. Good morning. Hello. Hello.
+Well, Happy New Year to you too, sir. Number 60 is your prediction number, and I don't know. Disney buying Christmas. I don't think, but what do I know? What do I know? Wildcard line, you are on the air. Good morning.
 
 [00:45:30] Caller 16:  
-I'm on the air now.
+Hello. Hello. I'm on the air now.
 
 [00:45:32] Art Bell:  
 You are, for better or worse.
