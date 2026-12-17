@@ -17,13 +17,13 @@ Hello there. Thank you.
 It really is an honor to have you. I mean, I told you on the phone before the interview. My wife and I are really big time fans of both of these shows. The questions that I'm going to ask you tonight, I guess, are going to come from somebody who really watches the show and has serious questions. I love it. We love it. But let's go back. I heard you were once selling T-shirts in Venice or something. And it seems I just don't understand how somebody gets from T-shirts in Venice to where you are now. Is there a short way to say that?
 
 [00:02:55] Mark Burnett:  
-You know, just the American dream, really. Ah, I mean, I came to America with $600 in my pocket, and that was over twenty years ago, and I've only been doing this kind of television for over ten years. So for ten years, I had to make a living and move my way through, trying to improve myself in America. And one of the things I did do along the way was selling T-shirts on Venice Beach and made a lot of money. Had a great time doing it.
+You know, just the American dream, really. Ah, I mean, I came to America with $600 in my pocket, and that was over twenty years ago, and I've only been doing this kind of television for just over ten years. So for ten years, I had to make a living and move my way through, trying to improve myself in America. And one of the things I did do along the way was selling T-shirts on Venice Beach and made a lot of money. Had a great time doing it.
 
 [00:03:25] Art Bell:  
 Well, that's quite a trip. You're personally involved in extreme sports, right? I mean, so that's obviously one way you got there.
 
 [00:03:35] Mark Burnett:  
-Yeah, I actually did compete in contests very similar to Eco-Challenge before I produced on television. In fact, made a living and fed my family from sponsorship and prize money in those kind of contests. So, yeah, I really like it's more adventure sports than extreme sports, but I guess they are extreme.
+Yeah, I actually did compete in contests very similar to Eco-Challenge before I produced it on television. In fact, made a living and fed my family from sponsorship and prize money in those kind of contests. So, yeah, I really like it. It's more adventure sports than extreme sports, but I guess they are extreme.
 
 [00:03:55] Art Bell:  
 I heard you won one Eco-Challenge, right? And then I think that maybe in another one you got lost or something at the end.
@@ -131,7 +131,7 @@ And when the mountain became too steep, I changed the elevation of the mountain 
 Very funny. And do you at times, be honest, feel a little like that character?
 
 [00:14:28] Mark Burnett:  
-A little sometimes. No, I can understand that. But the funny thing is, I don't need to be. People really are that interesting in and of their own right. And if you put enough of a goal ahead of them, give them a group dynamic to overcome, such as the Eco-Challenge, they will have a meltdown. And it's so much more believable when rational, logical people have that meltdown, have that social interaction, and argue, cry, laugh. Much more believable. Putting truly crazy people in the situation would be unbelievable, and you wouldn't buy it. It would be seem like overacting. Remember, no one here is acting. But if you tried to cast for that behavior, it would seem fake.
+A little sometimes. No, I can understand that. But the funny thing is, I don't need to be. People really are that interesting in and of their own right. And if you put enough of a goal ahead of them, give them a group dynamic to overcome, such as the Eco-Challenge, they will have a meltdown. And it's so much more believable when rational, logical people have that meltdown, have that social interaction, and argue, cry, laugh. Much more believable. Putting truly crazy people in the situation would be unbelievable, and you wouldn't buy it. It would seem like overacting. Remember, no one here is acting. But if you tried to cast for that behavior, it would seem fake.
 
 [00:15:17] Art Bell:  
 Well, I you know I notice that whether it's Survivor and the interview on CBS the next day, which is not really the next day, or whether it's Eco-Challenge and the people who, you know, they leave like saying never again. But everybody, the Survivor people, everybody, given a chance, almost every single one of them, save one lately, I suppose, has said, "Oh my God, yes, I do it in a second. I do it again," and they do. They keep coming back to do it again and again, don't they?
