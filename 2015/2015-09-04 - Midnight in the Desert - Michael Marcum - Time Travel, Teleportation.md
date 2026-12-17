@@ -44,7 +44,7 @@ Oh, that's right.
 Then you basically hunted me down. So
 
 [00:11:07] Art Bell:  
-That's right. I hunted you down like a dog. Okay. So at that moment when I found you, Mike, and I do, you know, I use the term " madman" affectionately, right?
+That's right. I hunted you down like a dog. Okay. So at that moment when I found you, Mike, and I do, you know, I use the term "madman" affectionately, right?
 
 [00:11:21] Michael Marcum:  
 Yeah, it doesn't bother me any. So
@@ -155,7 +155,7 @@ Well, I mean, basically, that. Well, like I said, when I first when I first disc
 Okay,
 
 [00:17:01] Michael Marcum:  
-I didn't set out to actually go out and build a time. It's like I want to build a time machine. Let's try this.
+I didn't set out to actually go out and build a time machine. It's like I want to build a time machine. Let's try this.
 
 [00:17:05] Art Bell:  
 Right.
@@ -230,7 +230,7 @@ Was that's right. But not rich.
 No, not by a long shot. Not
 
 [00:19:56] Art Bell:  
-By. Okay. So at some point, your twenty one year old brain said, " Transformer, Transformer, Where can I get a transformer or two? " And that's that's. I guess when you came up with the idea of looking around for a spare power company transformer.
+By. Okay. So at some point, your twenty one year old brain said, "Transformer, Transformer, Where can I get a transformer or two?" And that's that's. I guess when you came up with the idea of looking around for a spare power company transformer.
 
 [00:20:18] Michael Marcum:  
 Yeah, I mean basically it's like, well, I need more kVA. It's like, oh, a pole, a pole transformer. Those, those are powerful enough.
@@ -239,7 +239,7 @@ Yeah, I mean basically it's like, well, I need more kVA. It's like, oh, a pole, 
 They certainly are.
 
 [00:20:28] Michael Marcum:  
-So anyhow, there's a King City at the time I was living in Stanberry, Missouri, and King with the King City about maybe ten or twelve miles south of there. There was like half a dozen. I'm just standing outside the fence in the in the substation that powers all of King City. It was just outside the substation, so it's like
+So anyhow, there's a King City at the time I was living in Stanberry, Missouri, and King with the King City about maybe ten or twelve miles south of there. There was like half a dozen of them just standing outside the fence in the in the substation that powers all of King City. It was just outside the substation, so it's like
 
 [00:20:46] Art Bell:  
 Obviously not in use at the time.
@@ -254,7 +254,7 @@ Not a good idea at all. And these were just what sitting on the ground.
 I'm sitting on like a little makeshift bench outside the fence. They were, I mean, they're obviously. I guess they were used for spares. Some of them were just taken out of service due to their age.
 
 [00:21:11] Art Bell:  
-Sure. Sure. And and and you saw them sitting there, and they were saying to you, " Come here, Mike, get me."
+Sure. Sure. And and and you saw them sitting there, and they were saying to you, "Come here, Mike, get me."
 
 [00:21:19] Michael Marcum:  
 I mean, it's like, well, if the utility, buckle utility, aren't going to use them, I can.
@@ -272,7 +272,7 @@ Oh
 Yeah, they weigh like three hundred, two hundred twenty, two hundred fifty, and three hundred fifty pounds each, so they're not light.
 
 [00:21:54] Art Bell:  
-How did you even get them up on the? I guess it took how many of you?
+How did you even get them up on the truck? I guess it took how many of you?
 
 [00:21:59] Michael Marcum:  
 Three of us. Basically, it was him, a friend. Basically, him and a friend of his, and me. So.
@@ -287,7 +287,7 @@ And it was still, it was still basically a struggle to get them in there. So, bu
 You know, Mike, the police would usually call those people co-conspirators or something else.
 
 [00:22:19] Michael Marcum:  
-Yeah. Well, yeah. I mean, I was basically more or less, basically told them, hey, I'm the mastermind. Don't basically. Well, of course they're not going. They'll take that into consideration, but they're not going to say, " Oh, you're the guy. You're the main guy that did it." They're just going. They're not just going to let everybody else go.
+Yeah. Well, yeah. I mean, I was basically more or less, basically told them, hey, I'm the mastermind. Don't basically. Well, of course they're not going. They'll take that into consideration, but they're not going to say, "Oh, you're the guy. You're the main guy that did it." They're just going. They're not just going to let everybody else go.
 
 [00:22:35] Art Bell:  
 Anyway, you got away with them, right?
@@ -659,7 +659,7 @@ Yeah, I mean, actually, yeah. I mean, I got I got some money out of it, but most
 I believe somehow you also came up with a warehouse.
 
 [00:44:22] Michael Marcum:  
-Yeah, that's that was that was the beauty of it. Basically, this guy said, " Well, you pay the electric bill, but you can basically right now it's empty. You can do what you want here for a few months." So it's like, " Okay, cool, thanks."
+Yeah, that's that was that was the beauty of it. Basically, this guy said, "Well, you pay the electric bill, but you can basically right now it's empty. You can do what you want here for a few months." So it's like, "Okay, cool, thanks."
 
 [00:44:34] Art Bell:  
 Were you yet reemployed at that that point, or?
@@ -1067,10 +1067,10 @@ All right, and that's where we're going to leave it. Wow, I'm beginning to learn
 To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:02:45] Art Bell:  
-Hold your calls. Hold your calls, everybody. Mike Madman Marcum is my guest, and we have now covered the the early years. I guess is is really the way to put it. So, Mike, welcome back. Somebody asks a question. It goes back. Otis wanting to know how do BB gunshots warrant a search warrant? Well, remember on that search warrant also were the transformers, which means either they knew ahead of time. Did you ever find out, Mike? Did they know ahead of time, or did they go over there and say, " Ooh, look at that. Let's go get a search warrant."
+Hold your calls. Hold your calls, everybody. Mike Madman Marcum is my guest, and we have now covered the the early years. I guess is is really the way to put it. So, Mike, welcome back. Somebody asks a question. It goes back. Otis wanting to know how do BB gunshots warrant a search warrant? Well, remember on that search warrant also were the transformers, which means either they knew ahead of time. Did you ever find out, Mike? Did they know ahead of time, or did they go over there and say, "Ooh, look at that. Let's go get a search warrant."
 
 [01:03:29] Michael Marcum:  
-Well, yeah, I'm. Here's this is just a guess, but I'm guess. Here's my guess is that the guy that got busted for the BB thing, he more or less spilled the beans on me to give him, so he get a lighter sentence or something. I don't know. That's my that's what my guess is. I never have figured out exactly what happened though.
+Well, yeah, I'm. Here's this is just a guess, but I'm guess. Here's my guess is that the guy that got busted for the BB thing, he more or less spilled the beans on me to give him, so he could get a lighter sentence or something. I don't know. That's my that's what my guess is. I never have figured out exactly what happened though.
 
 [01:03:50] Art Bell:  
 All right, do me a favor and back about an inch away from the phone. Your your it's really a good connection actually.
@@ -1154,7 +1154,7 @@ I mean, a lot of twenty year olds are like that. So.
 They are. And and a lot of them never make thirty.
 
 [01:08:56] Michael Marcum:  
-Yeah. But ended up, I don't know. I guess I thought about a minute or two. Basically, I made sure everybody made sure the camera is ready. Because, like I said, if I had thought about it too much, I would have said, " Okay, this is dumb. I'm, I'm, I'm not doing it."
+Yeah. But ended up, I don't know. I guess I thought of it about a minute or two. Basically, I made sure everybody made sure the camera is ready. Because, like I said, if I had thought about it too much, I would have said, "Okay, this is dumb. I'm, I'm, I'm not doing it."
 
 [01:09:14] Art Bell:  
 So, well, why not? I mean, this is an obvious question to me. I would, I would have some kind of cushioning, you know, like they do with stuntmen, where they have cardboard boxes and other stuff, so that if you did hit the floor, you might live.
@@ -1178,7 +1178,7 @@ Yeah.
 All right, so you climb up on the bucket, and you jump, and then what?
 
 [01:10:11] Michael Marcum:  
-Well, long story short, it feels like I got hit with a flashbang, and I wake up and I'm 800 miles east of there, and two years later. So that's basically. I ain't no other way to put it.
+Well, long story short, it feels like I got hit with a flashbang, and I wake up and I'm 800 miles east of there, and two years later. So that's basically, there ain't no other way to put it.
 
 [01:10:25] Art Bell:  
 800 miles east, and two years gone.
@@ -1279,11 +1279,8 @@ No, I mean basically, I mean it's weird. Basically, it erased. I mean, I could s
 [01:16:30] Art Bell:  
 Ah, so weird. All right, hold tight. My short break. Mike Madman Marcum is my guest. This man has traveled in time.
 
-[01:19:29] Unknown Speaker 2:  
-Got to be is be happy. All it's got to take is some warmth to make it blow away, blow.
-
 [01:20:18] Ross Mitchell:  
-Ride from the high desert and the Great American Southwest? This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
+Wanna take a ride? From the high desert and the Great American Southwest, this is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [01:20:35] Art Bell:  
 Respectively, eighteen to twenty years later, this is Mike Madman Marcum. All right, Mike. This is such an incredible story, and I really do. Again, I want to add myself that I searched so hard for you, and you were just gone.
@@ -1430,7 +1427,7 @@ Right.
 So,
 
 [01:29:13] Art Bell:  
-Mike, do you think that travel in either direction is possible, or only forward?
+Mike, do you think that time travel in either direction is possible, or only forward?
 
 [01:29:21] Michael Marcum:  
 Well, here's the thing. The from my previous experiments of going in reverse, because at first it's like a I tried to hold the portal open, so to speak, and basically that way I can walk through and then basically walk back, come back to where I started again.
@@ -1445,7 +1442,7 @@ But well, every time I've tried that, I've crashed the power grid. Takes way too
 I've got that.
 
 [01:29:58] Michael Marcum:  
-I mean, yeah, you could you can basically go backwards in time, but not to any point you pick. I mean, basically, I was like, " Oh, cool! I want to go see Christ. I want to go see Christ's crucifixion." Well, unless you build a time machine at zero, zero four BC or whenever, actually thirty three B, thirty three AD or whatever. Unless you actually build the machine at that time and have it powered up at that time, you can't return to that time. So, if I build the machine, long story short, if I have the machine powered up tomorrow,
+I mean, yeah, you could you can basically go backwards in time, but not to any point you pick. I mean, basically, I was like, "Oh, cool! I want to go see Christ. I want to go see Christ's crucifixion." Well, unless you build a time machine at zero, zero four BC or whenever, actually thirty three B, thirty three AD or whatever. Unless you actually build the machine at that time and have it powered up at that time, you can't return to that time. So, if I build the machine, long story short, if I have the machine powered up tomorrow,
 
 [01:30:29] Art Bell:  
 Yes,
@@ -1485,7 +1482,7 @@ Midnight in the Desert spans the world. To callers from outside the U.S. and Can
 All right. So what we're gonna do is open the lines. Well, actually, let me note two things. Number one, I am now on Periscope. I promise that. And frequently on Fridays we do a sort of a Periscope session. So hello there, if you're watching. Generally seeing the back of my head can't be very exciting, but you can see the show kind of in motion from that that angle. So I set it up that way rather than facing me and my ugly mug. No point in that. So we have classic stuff here. Mike Madman Marcum. You have now heard his story. I think to date, I'm sure there's there's much more to say. For example, Mike, here's a question. Somebody wants to know why, for example, weren't the police there or somebody to stop you from jumping through? They had to know that you were you were building up to it, right?
 
 [01:40:50] Michael Marcum:  
-Well, that's the thing. I kind of after all the publicity, I basically the only people that knew about it is the people that donated. So I never told anybody else, not the people I work, nobody. So.
+Well, that's the thing. I kind of after all the publicity, I basically the only people that knew about it is the people that donated. So I never told anybody else, not the people at work, nobody. So.
 
 [01:41:06] Art Bell:  
 Well, that really does make sense to me because somebody surely would have stopped you, right?
@@ -1590,7 +1587,7 @@ Right.
 When I actually told him I was going, oh, I'm going to go into the future, get the lottery numbers, and then come back and give them to myself. I mean, I actually when I told him that I was actually laughing when I said it. It was a joke. I mean, I didn't think they would take it seriously. They hung on every word I said. So
 
 [01:46:36] Caller 1 (Torch):  
-That would be the key to do, though. Though you think?
+That would be the key to do, though, don't you think?
 
 [01:46:38] Michael Marcum:  
 Well, that's the problem stopping the thing stopping me from doing that. Though is I don't know how to go in reverse. I mean, the time. I mean, like I said, I can't go back before I turn this thing on. The best I could do is turn it. Like if I turn it on today, I can come back, go to tomorrow, and then come back to today. But I have to keep the thing on the whole time.
@@ -1662,7 +1659,7 @@ Did they submit any reports to the police? Did they, you know, a missing person 
 Actually, well, that's actually one one. That's actually one of the first things I did when I was in that homeless shelter. I ended up going to the library and doing a search myself and see if. And nothing turned up. So basically, I don't know if they filed missing persons or not. Basically, they said they did, but I can't find anything. So.
 
 [01:50:15] Art Bell:  
-Right. Here is somebody named Clay, who is on the wormhole, saying, " Has Madman ever considered creating a Kickstarter page to fund yet another project? With the proper funding, he could even keep a video blog to record his results, thus proving the experiment works."
+Right. Here is somebody named Clay, who is on the wormhole, saying, "Has Madman ever considered creating a Kickstarter page to fund yet another project? With the proper funding, he could even keep a video blog to record his results, thus proving the experiment works."
 
 [01:50:36] Michael Marcum:  
 You know what? That's actually I never actually considered that. I mean, usually with Kickstarter, it's things with that that that. Well, I mean, with at large, there's probably so much skepticism. I didn't think I don't think I get that much anyway.
@@ -1803,7 +1800,7 @@ I'm doing well, Tom. What's up?
 Yeah, I just wanted to. I missed part of the show, unfortunately, and I just wanted to ask Mike, did you have any feedback from the government or anything? Did any government officials get in contact with you? I mean,
 
 [01:56:35] Art Bell:  
-That's a very, very good question. A very good.
+That's a very, very good question. A very good question.
 
 [01:56:38] Michael Marcum:  
 I mean, well, that's another thing. I mean, Hollywood basically, they'd have, they'd have to, they'd, they'd have me, the men in black, show up and make me disappear. Well, obviously, that didn't, that didn't actually happen. So,
@@ -1812,7 +1809,7 @@ I mean, well, that's another thing. I mean, Hollywood basically, they'd have, th
 Did anybody from the government at all contact you?
 
 [01:56:54] Michael Marcum:  
-No. Basically, you would think they would. I'm sure they. I mean, they have spy satellites everywhere, so I'm sure they know about it. But no, nothing. They, I didn't hear a peep out of them. Nobody, no, nobody came knocking on my door, offering me money, saying, " Hey, come work for us." We'll basically we'll give all give you all the funding you need. I mean, that works. That happens in every Hollywood movie you ever you ever watch, but
+No. Basically, you would think they would. I'm sure they. I mean, they have spy satellites everywhere, so I'm sure they know about it. But no, nothing. They, I didn't hear a peep out of them. Nobody, no, nobody came knocking on my door, offering me money, saying, "Hey, come work for us." We'll basically we'll give all give you all the funding you need. I mean, that works. That happens in every Hollywood movie you ever you ever watch, but
 
 [01:57:17] Art Bell:  
 Not real life.
@@ -1842,7 +1839,7 @@ Hi, Art. What a pleasure to be on the phone with you and with Mike. First of all
 Never ending.
 
 [01:58:30] Caller 5:  
-Because you have such an interest, it it allows all of us who also have an interest to enjoy these topics in depth. But my question is this: we we know obviously that he ended up in our dimension. In other words, when he when he went through this so-called time machine, he didn't go into like another dimension or an alternate future. He obviously was stayed within our own dimension, our own time, our own space. So that begs the question: the Earth is in a different spot two years from now. So if he ended up in the in the same locale, I'm sorry, the same dimension as well. No,
+Because you have such an interest, it it allows all of us who also have an interest to enjoy these topics in depth. But my question is this: we we know obviously that he ended up in our dimension. In other words, when he when he went through this so-called time machine, he didn't go into like another dimension or an alternate future. He obviously was stayed within our own dimension, our own time, our own space. So that begs the question: the Earth is in a different spot two years from now. So if he ended up in the in the same locale, I'm sorry, the same dimension as we are. No,
 
 [01:59:09] Art Bell:  
 No, wait a minute. He moved 800 miles. Remember?
@@ -1852,12 +1849,6 @@ No, no, no. The Earth.
 
 [01:59:14] Art Bell:  
 I'm with you. I'm with you. So, in other words, why didn't he materialize in space? We're at a break, and I have to break. So, Mike, that is kind of a cool question, and one worth considering during the break. I'm Art Bell.
-
-[02:01:51] Unknown Speaker 4:  
-Let me say, let me say,
-
-[02:02:11] Unknown Speaker 2:  
-Let me pour in all my love. Let me
 
 [02:02:36] Ross Mitchell:  
 Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know to call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
@@ -2046,7 +2037,7 @@ Imagine when you went back to yeah when you went back to the warehouse I'm sure 
 Oh yeah, I
 
 [02:09:54] Art Bell:  
-Mean. Here's what I imagine. I imagine that perhaps either whoever owned the warehouse or perhaps the tenant that came to the warehouse after you disappeared literally had everything just dragged away somewhere and probably put in you know the junkyard. I'd say that, but
+Mean. Here's what I imagine. I imagine that perhaps either whoever owned the warehouse or perhaps the tenant that came to the warehouse after you disappeared literally had everything just dragged away somewhere and probably put in you know the junkyard. I hate to say that, but
 
 [02:10:16] Michael Marcum:  
 Yeah, I mean while those electromagnets were yeah yeah probably they probably sold it for scrap and got quite a bit of money from it because there was a lot of copper in that. So I
@@ -2144,7 +2135,7 @@ Actually, this is a remarkable interview taking place eighteen to twenty years r
 [02:21:06] Michael Marcum:  
 No, unfortunately. I mean, drawings, but basically those are redrawn from memory.
 
-[02:21:13] Unknown Speaker 5:  
+[02:21:13] Unknown Speaker 4:  
 Right.
 
 [02:21:14] Art Bell:  
@@ -2412,7 +2403,7 @@ Dark Matter News. I'm Leo Ashcraft. Individuals have allegedly stolen the head o
 Reality TV stars of hit shows like Dirty Jobs, National Geographic's Taboo, and Netflix documentary Skeleton Inc. are allowing users to purchase real human skulls, including fetal specimens and other human bones, direct from their website, causing a stir on Reddit. And upon investigation, we learned that the purchase of these postmortem pieces aren't available for purchase just by anyone. The website states that due to stringent regulations, these specimens are only available to medical or educational academic institutions such as college professors, teachers, doctors, nurses, and the list goes on. And whether they check your credentials before they run your credit card, well, we don't know. Most human specimens seem to sell for around $950 to $1,850. If you have a low budget or are working in a specific area of research, they say the site will sell you a human finger bone for just about $12, which which some users say can be purchased by just about anyone in the museum storefront. The website also features a search and rescue pack, which appears to be a random grab bag of skeletal remains for training cadaver canine police units. Whose random bits are they selling? Well, we have no clue, but they claim to be legally and ethically obtained. Skulls Unlimited, founded in South Oklahoma City, offers taxidermy services in providing museum quality arrangements of humans and other animals, from as small as meerkats to as large as elephants and humpback whales. Their co-joined Museum of Osteology is a massive educational complex of meticulously preserved osteological specimens and is the first museum of its kind in North America. The company just recently opened a second museum, Skeletons Animals Unveiled, in Orlando, Florida. Ah, well, what's next? I'm Leo Ashcraft. This is Dark Matter News.
 
 [02:39:46] Ross Mitchell:  
-Wanna take a ride exclusively on the Dark Matter Digital Network? This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART
+Wanna take a ride exclusively on the Dark Matter Digital Network? This is Midnight in the Desert with your host Art Bell. To call Art, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:40:02] Art Bell:  
 Or MITD by Skype in North America and MITD five five internationally. My guest is a historic guy. Somebody I frankly thought was dead, but he's not. David in Los Angeles writes something that, as I bring back this caller and Mike, I think you all should hear. Art, I'm a real estate broker, and whenever someone just disappears from a property, we call a company to trash everything inside. Most times, we have no idea, nor do we care what's going into the dumpster. Then we rent to a new tenant. That's how it works. Caller, you're back on with Madman Mike.
@@ -2442,7 +2433,7 @@ Yeah, I'm sure there is. I mean, they had security cameras in there, so. Well, I
 Well, I understand it, but extraordinary claims you have to have extraordinary evidence. I mean, it's a great story, but there's a lot of holes, especially where you disappear, and there's all these witnesses. Nobody goes to the cops. No one goes to the media, and then, like you said, the credit cards.
 
 [02:41:56] Art Bell:  
-Actually, the hold it, hold it, hold it. One thing at a time. You're blasting a lot of things. The media, the media did pay attention, and the media did, including me, nationally, went on the air and said, " Madman is gone. We can't find him." And other media looked into it as well. Now, as Paulides will tell you, people disappear. It happens. Gone
+Actually, the hold it, hold it, hold it. One thing at a time. You're blasting a lot of things. The media, the media did pay attention, and the media did, including me, nationally, went on the air and said, "Madman is gone. We can't find him." And other media looked into it as well. Now, as Paulides will tell you, people disappear. It happens. Gone
 
 [02:42:22] Caller 15 (Ryan):  
 Because of.
@@ -2457,7 +2448,7 @@ Gone because of this. Him jumping into through his yeah through his time machine
 No, you can be critical. It's fine.
 
 [02:42:40] Caller 15 (Ryan):  
-Be critical. The story is just like, you know, family members would have panicked. Okay, if somebody would have said, " Hey, you know, your son, your daughter, your whatever," would have jumped through something like that. And he said they assumed that he vaporized. Well, I would think they'd go to the police. And
+Be critical. The story is just like, you know, family members would have panicked. Okay, if somebody would have said, "Hey, you know, your son, your daughter, your whatever," would have jumped through something like that. And he said they assumed that he vaporized. Well, I would think they'd go to the police. And
 
 [02:42:57] Art Bell:  
 I would too.
@@ -2484,13 +2475,13 @@ Well, I'll tell you this: if I were writing a policy,
 And there was no, and there was no. Okay, I figured maybe if the world assumes I'm dead, maybe there'll be a death certificate of me. No, I guess the world assumed I'm still alive, so because I can't find a death certificate on me.
 
 [02:44:21] Art Bell:  
-Well, after about a year, they can do that, or maybe it's more than that. I really don't know, but I was me neither.
+Well, after about a year, they can do that, or maybe it's more than that. I really don't know, but I was-
 
 [02:44:26] Michael Marcum:  
-So I
+Me neither, so.
 
 [02:44:27] Art Bell:  
-Was trying to say, if I was to ask if I was asked to write a policy on you, and I was the underwriter, I'd say no, no chance.
+I was going to say, if I was to ask if I was asked to write a policy on you, and I was the underwriter, I'd say no, no chance.
 
 [02:44:36] Michael Marcum:  
 Yeah, I mean, only yeah, I mean, the premiums for that would be insane.
@@ -2529,7 +2520,7 @@ Okay.
 He's traveling forward in time. He should always go in the same direction and either wind up above the ground or under the ground. Well, my next question is, if you saw them appear, did they appear underground or did they appear above the ground and fall to the ground?
 
 [02:46:13] Michael Marcum:  
-Well, I mean they were appeared above the. I mean they were like basically on the surface of the ground. They weren't under the ground, and they didn't arrive come back dead. So I'm assuming they didn't like pop in like high enough above the ground where the fall killed them. So,
+Well, I mean they were appeared above the ground. I mean they were like basically on the surface of the ground. They weren't under the ground, and they didn't arrive come back dead. So I'm assuming they didn't like pop in like high enough above the ground where the fall killed them. So,
 
 [02:46:29] Art Bell:  
 Were any of them physically affected in any way that you could detect, Mike?
@@ -2541,10 +2532,10 @@ No, I mean they were perfectly fine as far as I could tell. No, no burn marks. T
 Okay. All right.
 
 [02:46:54] Michael Marcum:  
-Let's go. Obviously, it did something. It probably did something to the nervous system, but as
+Let's go. Obviously, it did something. It probably did something to the nervous system, but-
 
 [02:46:58] Art Bell:  
-You pointed out, they can't talk.
+As you pointed out, they can't talk.
 
 [02:46:59] Michael Marcum:  
 Yeah. So.
@@ -2559,7 +2550,7 @@ Oh man, that's such a wonderful broadcast. So thanks for having me on.
 Sure.
 
 [02:47:11] Caller 17:  
-Mike, this is just a phenomenal story. I've been following it for well, eighteen years now, twenty years. However long it's been, I have had a lot of thoughts on on ways you can do it. I'm kind of surprised that you've used as many animals as you have. The technology has evolved quite a bit now. If you do build again, and if you were to try to guide them through, what about using something like GPRS or some sort of a tracker or beacon and shielding it with like a mylar bag, having it having the mylar bag pop with say like a CO2 canister on a timer, and then you could also try to record like a stop watch or have some other way to really see how much time has passed. On one side of the coin,
+Mike, this is just a phenomenal story. I've been following it for well, eighteen years now, twenty years. However long it's been, I have had a lot of thoughts on on ways you can do it. I'm kind of surprised that you've used as many animals as you have. The technology has evolved quite a bit now. If you do build again, and if you were to try to put items through, what about using something like GPRS or some sort of a tracker or beacon and shielding it with like a mylar bag, having it having the mylar bag pop with say like a CO2 canister on a timer, and then you could also try to record like a stop watch or have some other way to really see how much time has passed. On one side of the coin,
 
 [02:48:00] Art Bell:  
 You can't take anything metallic through. And and by the way, caller. By the way, real quick. Hold on, caller. Real quick. How many animals would you put through before you personally jump through?
@@ -2573,7 +2564,7 @@ Yes,
 [02:48:26] Caller 17:  
 Has some level of sentience after it.
 
-[02:48:29] Unknown Speaker 6:  
+[02:48:29] Unknown Speaker 5:  
 Huh.
 
 [02:48:29] Caller 17:  
@@ -2607,10 +2598,10 @@ I spoke to you on Truth or Trash.
 Okay.
 
 [02:49:07] Caller 18 (Mike):  
-Hey. So the guy, you know, had money. So did he have the money in the bank? Did he have a lot of interest when he got out? When he came
+Hey. So the guy, you know, had money. So did he have the money in the bank? Did he have a lot of interest when he got out? When he came two years later?
 
 [02:49:15] Art Bell:  
-Two years later, the guy you mean? You mean Madman had money?
+The guy you mean? You mean Madman had money?
 
 [02:49:19] Caller 18 (Mike):  
 Yeah. What happened to his bank accounts? What happened to the utilities that he was paying? Was he in arrears? Did he take care of that?
@@ -2687,7 +2678,7 @@ Yeah,
 [02:52:13] Caller 19:  
 Yeah. Well, that was just a theory on my part. No, so
 
-[02:52:15] Unknown Speaker 7:  
+[02:52:15] Unknown Speaker 6:  
 Oh,
 
 [02:52:16] Art Bell:  
