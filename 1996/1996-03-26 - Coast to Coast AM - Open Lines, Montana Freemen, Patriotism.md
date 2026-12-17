@@ -2298,7 +2298,7 @@ All right, stand by.
 Good morning, everybody. You've connected with the real thing, open line, live, unscreened talk radio. We've got a debate going on. Bob is in L.A. and I'm sorry, I forgot your first name. In Chico.
 
 [02:24:36] Caller 24 (Bob):  
-No, I'm Bob and Chico.
+No, I'm Bob in Chico.
 
 [02:24:37] Art Bell:  
 Oh, you're Bob and in in L.A. Jim. Jim. Okay, Bob and Jim. Subject: I I I just have one question before I let you resume, Bob. If I pay taxes and have a driver's license and go and pay my fees for my license plates and insurance and so forth, am I a patriot?
