@@ -5,7 +5,7 @@
 **Topics:** Alien Abduction, Alien-Human Hybrids  
 
 [00:00:26] Art Bell:  
-From the high desert and the great American Southwest, happy to all. Good evening, good morning, good afternoon, as the case may be in your time zone. Prolific as they are around the world, and all covered by this program, Coast to Coast AM. I'm Art Bell. Honored to be sharing my Sunday, going into Monday, with you, and it's going to be quite a Monday for us here in the desert. Tell you about that in a moment. On my webcam this night, while many people think you can't grow stuff in the desert, let me show you my wife's garden. We grow well; she grows artichokes, and all can she grow artichokes? So that was taken. Oh, that photograph was taken late this afternoon in Ramona's artichoke patch. Boy, are those good! Really good. Well, having tuned in shortwave radio a little early, in fact, minutes ago, really, the static levels on shortwave tonight are absolutely incredible, just incredible. They're awful, and I looked at the lightning map, and sure as heck, I thought I heard that static. I thought somebody's really getting rolled over by hell right now, and sure enough, they are. In fact, here's Rick in Winona, Minnesota, who said, "Hey, Art, we just went through a thunderstorm, likes of which I've never seen in my 53 years. There was lightning at two to five times a second, peals of thunder that were constant for 50 minutes, with torrential rains the whole time. Never seen anything like that before." Well, there's going to be more and more of that, I am afraid. Bigger storms, and certainly this spring, we have seen supercells, just incredible supercells in cycles of days over the central U.S. Okay, the world news tonight. I've got a little time to spend with you, and I guess I need to say something about this finally, huh? Baghdad, stung by a worldwide outcry, the U.S. military on Sunday announced the first court martial in the prisoner abuse allegations, ordering a reservist to face a public trial in Baghdad. That'll be May 19. Specialist Jeremy Sivits of Hyndman, Pennsylvania, a member of the 372nd Military Police Company is going to face military court less than a month after photos of prisoners being abused and humiliated were first broadcast April 28th. And this from London: Prime Minister Tony Blair apologized Sunday for any abuses that might have been committed by British soldiers in Iraq. Said those responsible would be punished, as the government acknowledged it had known for months about claims that its troops abused Iraqi prisoners. Lawmakers called for the publication of an International Committee of the Red Cross report detailing many of those allegations. Human rights groups, Amnesty International, said it told British officials about reports of violence and torture a year ago, and the big promise now is, after the president has had the worst week of his presidency, there is more to come, and it's not going to be what we've seen so far. It's going to be far worse, is the rumor. Now, of course, if it becomes far worse, then it becomes something else again, doesn't it? But you know, for those of you that go back with me long enough, you know I was very much one of the lone voices against the war before we went to Iraq. I didn't see the entrance strategy, and I don't see the exit strategy, and I didn't then, and I don't now. I questioned the whole weapons of mass destruction thing then, as I do now. However, I am nothing if not a practical, realistic, cynical kind of guy. And the fact of the matter is, we are now there, and we are fighting for our lives. Whether you agree with the fact that we ought to be there or not, fact is that we are there, and we are fighting for our lives, and losing many of them, young men and women, ours. And I, you know, this whole thing that's blown up. It seems to me there's incompetence involved here, and I really mean in- I mean, what in the hell were cameras doing inside a prison in the first place? I was in the military and Air Force, and what the hell would they have cameras for? And if they did have cameras, then how could the military police, and heavens knows, our intelligence agencies, with whatever presence they have there, and they do have presence there after all, CIA, NSA, but just all kinds of people are there, I'm sure. FBI is probably there. Everybody, all the agencies are there, I'm sure. And the would they let these pictures get out? What kind of incompetent behavior is that? Now that's not to say that I'll tell you something interesting. We have a radio station here in Pahrump, as you know, or maybe you don't. But Ramona and I own one here. It's KNYE FM in Pahrump, and we do a talk show every week, or every other week. And the question we asked on this last one was, " When, if ever, do you believe that torture is justified?" And the answer is, through 30 or 40 calls, whatever we took in a couple hours, was quite remarkable-a good 90 percent of those responding thought that it was justified. Frankly, it was justified, and you know what we have seen thus far. Now there may be much worse to come. I don't know, but photographs of prisoners chained, you know, to the bars or to their bed, or women's panties over their head, or whatever. I really don't know what the methods of softening people up and extracting information from them would be, but you know, frankly, information saves lives, and it if they were able to obtain information from those prisoners that would save American lives, then, probably in the hardcore real world, there are some things that are justified in doing. These people are trying to kill us. Dead, dead, dead. Kill us dead. So you know, incompetent. Just incompetent. To even let cameras in prisons to let these kinds of photographs get out. Incompetent all the way around. Somebody needs to tighten something up out there. We'll be right back. As far as Iraq goes, we're there now. We got to figure out a way to win. No more ducking with our tails between our legs and heading home. We're there now, and can't walk away. So we got to figure out how to win. That's what we have to do.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, as the case may be in your time zone. Prolific as they are around the world, and all covered by this program, Coast to Coast AM. I'm Art Bell. Honored to be sharing my Sunday, going into Monday, with you, and it's going to be quite a Monday for us here in the desert. Tell you about that in a moment. On my webcam this night, while many people think you can't grow stuff in the desert, let me show you my wife's garden. We grow well; she grows artichokes, and all can she grow artichokes? So that was taken. Oh, that photograph was taken late this afternoon in Ramona's artichoke patch. Boy, are those good! Really good. Well, having tuned in shortwave radio a little early, in fact, minutes ago, really, the static levels on shortwave tonight are absolutely incredible, just incredible. They're awful, and I looked at the lightning map, and sure as heck, I thought I heard that static. I thought somebody's really getting rolled over by hell right now, and sure enough, they are. In fact, here's Rick in Winona, Minnesota, who said, "Hey, Art, we just went through a thunderstorm, likes of which I've never seen in my 53 years. There was lightning at two to five times a second, peals of thunder that were constant for 50 minutes, with torrential rains the whole time. Never seen anything like that before." Well, there's going to be more and more of that, I am afraid. Bigger storms, and certainly this spring, we have seen supercells, just incredible supercells in cycles of days over the central U.S. Okay, the world news tonight. I've got a little time to spend with you, and I guess I need to say something about this finally, huh? Baghdad, stung by a worldwide outcry, the U.S. military on Sunday announced the first court martial in the prisoner abuse allegations, ordering a reservist to face a public trial in Baghdad. That'll be May 19. Specialist Jeremy Sivits of Hyndman, Pennsylvania, a member of the 372nd Military Police Company is going to face military court less than a month after photos of prisoners being abused and humiliated were first broadcast April 28th. And this from London: Prime Minister Tony Blair apologized Sunday for any abuses that might have been committed by British soldiers in Iraq. Said those responsible would be punished, as the government acknowledged it had known for months about claims that its troops abused Iraqi prisoners. Lawmakers called for the publication of an International Committee of the Red Cross report detailing many of those allegations. Human rights groups, Amnesty International, said it told British officials about reports of violence and torture a year ago, and the big promise now is, after the president has had the worst week of his presidency, there is more to come, and it's not going to be what we've seen so far. It's going to be far worse, is the rumor. Now, of course, if it becomes far worse, then it becomes something else again, doesn't it? But you know, for those of you that go back with me long enough, you know I was very much one of the lone voices against the war before we went to Iraq. I didn't see the entrance strategy, and I don't see the exit strategy, and I didn't then, and I don't now. I questioned the whole weapons of mass destruction thing then, as I do now. However, I am nothing if not a practical, realistic, cynical kind of guy. And the fact of the matter is, we are now there, and we are fighting for our lives. Whether you agree with the fact that we ought to be there or not, fact is that we are there, and we are fighting for our lives, and losing many of them, young men and women, ours. And I, you know, this whole thing that's blown up. It seems to me there's incompetence involved here, and I really mean in- I mean, what in the hell were cameras doing inside a prison in the first place? I was in the military and Air Force, and what the hell would they have cameras for? And if they did have cameras, then how could the military police, and heavens knows, our intelligence agencies, with whatever presence they have there, and they do have presence there after all, CIA, NSA, but just all kinds of people are there, I'm sure. FBI is probably there. Everybody, all the agencies are there, I'm sure. And the would they let these pictures get out? What kind of incompetent behavior is that? Now that's not to say that I'll tell you something interesting. We have a radio station here in Pahrump, as you know, or maybe you don't. But Ramona and I own one here. It's KNYE FM in Pahrump, and we do a talk show every week, or every other week. And the question we asked on this last one was, "When, if ever, do you believe that torture is justified?" And the answer is, through 30 or 40 calls, whatever we took in a couple hours, was quite remarkable-a good 90 percent of those responding thought that it was justified. Frankly, it was justified, and you know what we have seen thus far. Now there may be much worse to come. I don't know, but photographs of prisoners chained, you know, to the bars or to their bed, or women's panties over their head, or whatever. I really don't know what the methods of softening people up and extracting information from them would be, but you know, frankly, information saves lives, and it if they were able to obtain information from those prisoners that would save American lives, then, probably in the hardcore real world, there are some things that are justified in doing. These people are trying to kill us. Dead, dead, dead. Kill us dead. So you know, incompetent. Just incompetent. To even let cameras in prisons to let these kinds of photographs get out. Incompetent all the way around. Somebody needs to tighten something up out there. We'll be right back. As far as Iraq goes, we're there now. We got to figure out a way to win. No more ducking with our tails between our legs and heading home. We're there now, and can't walk away. So we got to figure out how to win. That's what we have to do.
 
 My wife just handed me this. Such a hot potato. This one is scientists warm to climate flick despite bad science. Well, their opinion, bad science, maybe. Maybe bad science to have to cram it in to a two-hour movie. But I mean, that's you know, it's what you got to do, right? It's The Day After Tomorrow. Once again, another story from Los Angeles Associated Press: A superstorm envelops the globe, sending tornadoes skittering through Los Angeles, pounding Tokyo with hail the size of grapefruits, and burying New Delhi in snow. Yeah, well, doesn't look too good for Europe either. But you know, I told you-you mark my words on this. You mark my words. If you saw 10.5, that's a literal picnic in the Sunday Park compared to what's going to be in The Day After Tomorrow. Last night, this broke during the show. A lot of things have a habit of breaking during the show. Headline: Ocean temp change led to Dust Bowl. The conclusion of scientists now, after more than 70 years of looking at you know what happened in the middle of our country by NASA is that ocean temperatures changed just a few degrees and produced that Dust Bowl in the middle of the United States that destroyed so many lives. Just a very few degrees, a very tiny change in ocean temperatures. They've now figured out led to the Dust Bowl, and eventually they're going to figure out a lot more. Still no news or confirmation or denial of a radio signal on 1420 megahertz. No return call this day from SETI, but I suppose they'll be up there to look. Anyway, you look. What we're going to do is open lines. So if you've got something, oh, Larry King, and this was during the program last night too, has received the honorarium known as the Snuffed Candle Award. The Snuffed Candle Award is my idea of a real honor. So congratulations, Larry. It's given for encouraging credulity, presenting pseudoscience as genuine, and contributing to the public's lack of understanding of the methods of scientific inquiry. I received one too. When did I get mine? It was way back on. Let me see, November 13, 1998, and I have it proudly still on the wall where I told you I would put it. It's actually quite nice, the Snuffed Candle Award. When you win that, you know. You know, people are listening, and when that group of stuffed skeptics gives it out, you know you've made the big time. Wildcard line, you are on the air. Good evening.
 
@@ -94,7 +94,7 @@ Yeah, you're doing a lot of throwing a lot of money after bad money in Iraq, and
 Are you?
 
 [00:14:41] Caller 2 (Bruce):  
-Yeah, because now everybody can see that the United States is just as much of a badass as any other country out there in the world. You're just a bunch of
+Yeah, because now everybody can see that the United States is just as much of a badass as any other country out there in the world. You're just a bunch of-
 
 [00:14:50] Art Bell:  
 No, no, no, no. We're not as much of a badass. Okay, you're the Corleone. You know what? You know what? No, no, no. Wait a minute. Wait a minute. Where you are, we're a badass. I agree with you. And to think that we don't do things that other nations do in war is wrong because we do do them, sir. But are we as much of a badass? No, we're not as bad. We're as big a badass as Saddam was, not by a long shot.
@@ -121,7 +121,7 @@ Baloney! Baloney! It's being covered all over the United States. What's happenin
 What during the Reagan era when you were only too happy?
 
 [00:15:53] Art Bell:  
-What now? What does the matter with you? Stick to the Bush era. We're talking about this problem right now.
+What now? What is the matter with you? Stick to the Bush era. We're talking about this problem right now.
 
 [00:16:00] Caller 2 (Bruce):  
 Yes, but it needs an historical context now, doesn't it?
@@ -133,7 +133,7 @@ No, it doesn't need anything going back to the Reagan administration.
 No, you need to go back like.
 
 [00:16:08] Art Bell:  
-No, I don't. You can go back there, but you do by yourself. You want to talk about this? Let's talk about it. Look, we're badasses here. I wouldn't pretend any different, but we're not as bad. We're not the Hitler of the world. We're not the Saddam Hussein of the world. The United States is a cut above. That's why you're seeing this scandal unfold right now. Because we are cut above. It couldn't unfold anywhere else. You couldn't have this scandal unfolding anywhere else. There'd simply be a bunch dead people. That's all. There wouldn't be any story. West of the Rockies, you're on the air. Hello. Hello. Going once. Going twice. Gone. First time caller line. You're on the air. Hello.
+No, I don't. You can go back there, but you do by yourself. You want to talk about this? Let's talk about it. Look, we're badasses here. I wouldn't pretend any different, but we're not as bad. We're not the Hitler of the world. We're not the Saddam Hussein of the world. The United States is a cut above. That's why you're seeing this scandal unfold right now. Because we are cut above. It couldn't unfold anywhere else. You couldn't have this scandal unfolding anywhere else. There'd simply be a bunch dead people. That's all. There wouldn't be any story. West of the Rockies, you're on the air. Hello. Hello. Going once. Going twice. Gone. First-time caller line. You're on the air. Hello.
 
 [00:16:56] Caller 3 (Ron):  
 Hi, Art. This is Ron in Memphis. I listen to you on 600 WREC.
@@ -184,7 +184,7 @@ Good lord! It just gives a black eye to the military. I just
 The whole country.
 
 [00:18:24] Caller 3 (Ron):  
-And hopefully. And
+And hopefully. And-
 
 [00:18:26] Art Bell:  
 I and I'm but understand clearly what I'm saying. I'm saying that the real tragedy so far with what I've seen is that these pictures got out at all. The incompetence displayed is incredible. I mean, you've got eight. This is the CIA and everybody else in the world over there. You've got military police everywhere, and how in the hell could they let people take posed photographs like that? Good lord, that
@@ -193,10 +193,10 @@ I and I'm but understand clearly what I'm saying. I'm saying that the real trage
 Is just crazy. And I would think that you know that the Arab world-I can understand their frustrations. That little, you know, they always say in the military, it's always that one or two percent that screw everything up for everybody. Hopefully, this can be rectified later on. I guess somebody at the White House will have to do something, and I don't know what at this point. But I don't know.
 
 [00:19:19] Art Bell:  
-Well, I heard that the president was going to give them money. I went, " Oh my God, he's going to compensate them."
+Well, I heard that the president was going to give them money. I went, "Oh my God, he's going to compensate them."
 
 [00:19:25] Caller 3 (Ron):  
-That's just-I don't know how that's going to work. The logical thing would be to be, I guess, more tolerant of some of their lifestyles. I guess I'm not sure. This is, you know, because when I was stationed in Germany, this was before the wall came down, about four months, and we had checked people that were coming over from the border. We had to treat them, give them seafessions, had to treat them well. The German government treated them well, and these people were just coming across a socialist country and had nothing. Driving across the border in trabbies with all their belongings, we had to treat them just like any other human being, if not better. So I just don't know what's going to happen with that. That's really it's going to, you know, spiral out of control eventually.
+That's just-I don't know how that's going to work. The logical thing would be to be, I guess, more tolerant of some of their lifestyles. I guess I'm not sure. This is, you know, because when I was stationed in Germany, this was before the wall came down, about four months, and we had checked people that were coming over from the border. We had to treat them, give them seafessions, had to treat them well. The German government treated them well, and these people were just coming across from a socialist country and had nothing. Driving across the border in Trabbies with all their belongings, we had to treat them just like any other human being, if not better. So I just don't know what's going to happen with that. That's really it's going to, you know, spiral out of control eventually.
 
 [00:20:11] Art Bell:  
 Well, you know, the whole thing has the potential to spiral out of control in more ways than one. How we've arrived at where we are today, I don't know.
@@ -205,10 +205,10 @@ Well, you know, the whole thing has the potential to spiral out of control in mo
 That's just there's. I don't know. It just seems like a widening gap that if somebody doesn't put a stop to something somewhere, or at least that's just a messy situation. Hopefully, to be corrected by. And I know this is an election year, but somebody in that Bush White House needs to figure out something how to get out of. That's the toughest thing besides trying to win that war.
 
 [00:20:50] Art Bell:  
-The war. Yeah, whatever. From the high deserts in the middle of the night, on the eve of fifty mile an hour winds that are forecast to streak their way across the area where I live later today, tomorrow our time. This is Coast to Coast AM.
+The war. Yeah, whatever. From the high deserts in the middle of the night, on the eve of 50-mile-an-hour winds that are forecast to streak their way across the area where I live later today, tomorrow our time. This is Coast to Coast AM.
 
 [00:22:29] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903, from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:25] Art Bell:  
 Hope you paid attention to the numbers because they're slightly different on the weekend. And don't forget, if you want to get hold of me by email, you can. I'm Art Bell at mindspring dot com or Art Bell at AOL dot com. Either way, pretty cool. We're going to be talking to Budd Hopkins. Budd is probably the world's acknowledged expert on abductions. He's written and interviewed extensively about abductions. So, if you've ever been curious about abductions, whether you think they're real or a bunch of claptrap, then you're going to want to be listening here toward the top of the hour. In the meantime, wide open lines, international line. You're on the air. Hello.
@@ -238,10 +238,10 @@ Oh boy, and I enjoy every minute of it. I'm an insomniac. I wanted to comment ab
 No, no, no, they're not. They're not guilty. Look, in America and in Canada, to perhaps a slightly less degree, we have a free press.
 
 [00:25:28] Caller 4 (Sheila):  
-Oh, actually, our press freer.
+Oh, actually, our press is freer, to be honest.
 
 [00:25:30] Art Bell:  
-The honor. All right. Well, so okay. You think it's freer? Whatever. Point is, it's press's duty to do this kind of thing. If this is put in the hands of the press, they're gonna publish. Period. It's not treasonous. They're doing their job.
+All right. Well, so okay. You think it's freer? Whatever. Point is, it's press's duty to do this kind of thing. If this is put in the hands of the press, they're gonna publish. Period. It's not treasonous. They're doing their job.
 
 [00:25:46] Caller 4 (Sheila):  
 That's true, and that's an emotional response on my part. But I'm concerned about the prisoners of war in the Allied forces who are really going to be facing some awful events.
@@ -271,7 +271,7 @@ Right. Thank you.
 Have a good night, and hi to Ramona.
 
 [00:26:41] Art Bell:  
-Okay, take care. Check out her large garden. It really is an amazing garden. We're due for fifty mile an hour winds here in the desert. Come screeching through the sky. My wife came in the walk. Goes. What do you mean screeching through the sky? Well, fifty mile an hour winds screeched through the sky. We're getting some pretty wild weather. And that's what's in the forecast for later today. So if you're in this part of the high desert, lash everything down. First time caller line, you're on the air. Hi.
+Okay, take care. Check out her large garden. It really is an amazing garden. We're due for 50-mile-an-hour winds here in the desert. Come screeching through the sky. My wife came in a little while ago. "What do you mean, screeching through the sky?" Well, 50-mile-an-hour winds screeched through the sky. We're getting some pretty wild weather. And that's what's in the forecast for later today. So if you're in this part of the high desert, lash everything down. First-time caller line, you're on the air. Hi.
 
 [00:27:12] Caller 5 (Marie):  
 I am.
@@ -295,7 +295,7 @@ Connecticut.
 Yep, in central Connecticut.
 
 [00:27:21] Art Bell:  
-And your first name is
+And your first name is?
 
 [00:27:23] Caller 5 (Marie):  
 Marie.
@@ -418,7 +418,7 @@ Good morning, Art.
 Good morning.
 
 [00:33:58] Caller 7:  
-First, I want to thank you for the last ten years of keeping me company overnight. I work third shift, and it's been a pleasure. You've enlightened, and entertained, and stimulated, and kept me company, and I thank you for that.
+First, I want to thank you for the last 10 years of keeping me company overnight. I work third shift, and it's been a pleasure. You've enlightened, and entertained, and stimulated, and kept me company, and I thank you for that.
 
 [00:34:09] Art Bell:  
 We are creatures of the night.
@@ -436,7 +436,7 @@ Yeah, and I mean, you know, I mean, you go all the way back to the election, you
 You know, you see it coming from the Democrats.
 
 [00:35:18] Caller 7:  
-I, you know, not really, but you know, it's always the lesser of two evils, you know. But the whole part of
+I, you know, not really, but you know, it's always the lesser of two evils, you know. But the whole part of-
 
 [00:35:27] Art Bell:  
 Maybe something needs to be done to change that. I mean, since when do we have to choose between the lesser of evils?
@@ -454,7 +454,7 @@ Oh, absolutely. That's the way it should be. That's the way it started out to be
 Not well, okay, all right, but as I said to you, sir, if they are in control, if there is some cabal behind the scenes jerking the strings of President Bush and all the others in high places, then they sure are screwing it up. They're not doing a very good job. They're very poor marionettes. Very poor indeed. So I don't know. I just it's incompetence is how I see all this. That's a word that continues to flash to mind is incompetence in letting all of this happen. On the one hand, we control the image of the war by not allowing photographs of the returning dead, and on the other hand, we don't control pictures of humiliation, whatever all went on, and God knows what's coming. Yeah. West of the Rockies, you're on the air. Hello.
 
 [00:37:17] Caller 8 (Ed):  
-Hi, Art. This is Ed in L.A. listening on KFI 640. Yes. Yeah. First about Tesla. I'm trying to start a Tesla museum project to build a Tesla Museum in the U.S. And for, as my knowledge, I don't think there's ever been a Tesla Museum. I think there.
+Hi, Art. This is Ed in L.A. listening on KFI 640. Yes. Yeah. First about Tesla. I'm trying to start a Tesla museum project to build a Tesla Museum in the U.S. And from my knowledge, I don't think there's ever been a Tesla Museum in the U.S.
 
 [00:37:37] Art Bell:  
 Oh, I think there is somewhere. I remember hearing about it, but I could be wrong.
@@ -478,7 +478,7 @@ It was formed supposedly in the 1800s in Sonora, California. That's Northern Cal
 Really?
 
 [00:38:42] Caller 8 (Ed):  
-Yes. So anyway, I try to find out more about the Sonora Aero Club, and
+Yes. So anyway, I'm trying to find out more about the Sonora Aero Club, and-
 
 [00:38:48] Art Bell:  
 All right, if you do, email me. Be happy to see it. East of the Rockies, you're on the air. Hello.
@@ -526,7 +526,7 @@ Yeah, I know. And so, this-I'm not trying to be funny or anything.
 I didn't think you were.
 
 [00:39:31] Caller 9:  
-Yeah,
+Yeah.
 
 [00:39:31] Art Bell:  
 So they did document. What is your point?
@@ -547,7 +547,7 @@ Hi.
 Hi. I've got a different perspective of both pictures. I think that every GI in the in every army should be given a camera and they should use them because then you could document the true horrors of war, and both the really bad things. Plus, you'd probably also take pictures of the real heroism that goes on at the same time.
 
 [00:40:42] Art Bell:  
-And
+And-
 
 [00:40:43] Caller 10 (Jason):  
 The pictures would also prevent, you know, I'll cover your butt, you cover my butt, and we won't tell, you know, the next higher up. And I think a lot of the abuses that go on would suddenly be limited if you're under camera scrutiny at all times.
@@ -580,7 +580,7 @@ Or well, yeah, because there would be back in World War II or Vietnam, they had 
 Well, gee, sir, we embedded reporters, wasn't that the term? Embed. It was kind of like that. Some people accused. They said that's the derivation. It's from in bed, embedded, as in bed with. Anyway, we're gonna take a 180 from last night. We had a real non-believer here last night. It was an amazing interview, actually, in a lot of ways. Coming up, we go 180 degrees to Budd Hopkins. From the high desert in the middle of the night, I'm Art Bell.
 
 [00:44:20] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:01] Art Bell:  
 Last night we had a professor of astronomy, a professor of physics, well-educated man, indeed, scientist named Guillermo Gonzalez, who believed that we're it, folks. If there's life on Mars, it came from here, and his own personal belief was that in all of the universe, we are the only ones. We are the only ones. The only intelligent life in the whole universe. We're all alone. In a moment comes Budd Hopkins. Somehow I doubt that he shares that view. Budd Hopkins is a world-renowned artist, author, pioneer, UFO abduction researcher, having investigated well over 700 cases now, he now heads the Intruders Foundation, which is a non-profit scientific research and support organization. Budd has pioneered and continues to lead the investigation into the most controversial aspect of the UFO phenomena: the systematic abduction of human beings by UFO occupants. As the world's premier expert on this issue, he's worked with more than 1,000 people who have reported abduction experiences over the past 20 years, two decades now. Hopkins' goal has always been to bring an objective, dispassionate scientific intelligence to bear on the UFO abduction phenomenon. In a moment, Budd Hopkins. Ladies and gentlemen, Budd Hopkins. Budd, welcome to the program.
@@ -604,7 +604,7 @@ Well, see, to me that has to be a theory like that. It is, of course, a theory. 
 Yes.
 
 [00:47:30] Budd Hopkins:  
-Because there's no way that one can make that kind of statement about this vast universe that there's nothing else out there. Actually, the certainly the average scientist today would say not only is it possible that life exists elsewhere, we can't say anything but that actually. But I think the average scientist would say it is probable that life exists elsewhere, and therefore intelligent life, if elsewhere too, it's just absurd to think to the opposite.
+Because there's no way that one can make that kind of statement about this vast universe that there's nothing else out there. Actually, the certainly the average scientist today would say not only is it possible that life exists elsewhere, we can't say anything but that actually. But I think the average scientist would say it is probable that life exists elsewhere, and therefore that intelligent life exists elsewhere, too. It's just absurd to think to the opposite.
 
 [00:48:05] Art Bell:  
 Well, he readily admitted his ideas were controversial, very controversial today. But that is sincerely what he thought, and you're right; he had that as an article of faith.
@@ -619,13 +619,13 @@ Well, he readily admitted that it would be quite a severe shock to his system, a
 Well, it's a very interesting thing. I over the years I had some rather complex dealings with the late Carl Sagan, and of course, despite his refusal to really entertain the possibility that the UFO phenomenon was really something that was absolutely real involved craft of some sort, extraterrestrial intelligence, and so on. Even though he would not accept that, at least on the surface, he was an absolute believer in the existence of intelligent life elsewhere in the universe.
 
 [00:49:52] Art Bell:  
-Yes,
+Yes.
 
 [00:49:52] Budd Hopkins:  
 As are most scientists who might look skeptically on the UFO phenomenon.
 
 [00:49:57] Art Bell:  
-But were you privileged to speak with Carl toward the end of his life? The rumor out there is that toward the end, Carl was beginning to perhaps change his views a little bit.
+Budd, were you privileged to speak with Carl toward the end of his life? The rumor out there is that toward the end, Carl was beginning to perhaps change his views a little bit.
 
 [00:50:11] Budd Hopkins:  
 Well, I think that the trajectory of his attitude here is very strange. He started off, and I remember the very first time I heard of him was when he started off on, I believe, the Johnny Carson's program or something like that on television, talking about the idea that he thought there was evidence based in his examination of ancient artifacts and cave drawings and material from primitive cultures and so on that mankind had been visited by intelligent life at some previous time, some ancient time. That's the way he made his national reputation with that claim. And of course, at one point he was, as a very young man, as a major astronomer, astrophysicist. He was very much connected with other scientists who were looking into the whole thing, including eventually Allen Hynek. But people along the way, and then it seemed that at some point he got his resistance to the UFO phenomenon stiffened. Even though at one time, as I said, he thought it should be looked into
@@ -643,16 +643,16 @@ Yes.
 Well,
 
 [00:53:01] Art Bell:  
-You know, perhaps, but he met up with some. You know, I mean, he was a quickly a very quick rising star, and he may have met up with some rather impressive mainstream- that during the middle of his life, the successful part of it, prohibited him from going out on that limb.
+You know, perhaps, but he met up with some. You know, I mean, he was a quickly a very quick rising star, and he may have met up with some rather impressive mainstream influence that during the middle of his life, the successful part of it, prohibited him from going out on that limb.
 
 [00:53:24] Budd Hopkins:  
 I think you're absolutely right with that, Art, and when you realize that, of course, any scientist in his position really is extremely dependent upon the government's handout, so to speak, in terms of having your scientific projects accepted and funded by the government.
 
 [00:53:45] Art Bell:  
-Yes,
+Yes.
 
 [00:53:45] Budd Hopkins:  
-And you're in a certain sense also beholden to your colleagues who are controlling the future of your professorship and the laboratory access that you have, and so forth. That it must have dawned on him at some points that taking any kind of a firmer stand was probably not going to be helpful in the long run. But I my feeling with about him and we exchanged letters and it was a kind of a complex interesting relationship. My sense always was that he was extremely uneasy about the subject. This was not a man who in any kind of intimate connection that one might have with him
+And you're in a certain sense also beholden to your colleagues who are controlling the future of your professorship and the laboratory access that you have, and so forth. That it must have dawned on him at some point that taking any kind of a firmer stand was probably not going to be helpful in the long run. But I my feeling with about him and we exchanged letters and it was a kind of a complex interesting relationship. My sense always was that he was extremely uneasy about the subject. This was not a man who in any kind of intimate connection that one might have with him.
 
 [00:54:33] Art Bell:  
 Uneasy. That's an interesting assessment. That's an interesting word. Why uneasy in what in the sense that he couldn't say what he thought probably was true.
@@ -685,13 +685,13 @@ Okay, I'd like to run this by you, Budd. It was in the last couple of months or 
 Well, you know, the basic way, of course, that we know we're dealing with a kind of alien program, one might call it, rather than just a simple collection of individual stories from people that don't collectively add up to anything, is when you see that there are these recurring themes that turn up again and again and again, and this is exactly what I mean about approaching these things from the point of view of finding patterns. And one of the things that I discovered, for example, when I was dealing with the fact that there is this reproductive focus to the UFO phenomenon, and this is something we go into at length in the book, which I'll talk about in a bit. But when I discovered that, I also noticed when I went over the accounts that the people were giving me of what had happened to them during abductions, is that there were certain things that never came up. In other words, we had what you might call a negative pattern. An example here is that for every one of us, when we go to the doctor, we have for our checkups and so forth. We the doctor pulls out the stethoscope and our blood count is taken, and people look into cholesterol and certainly the cardiovascular system is central to everybody's concern when they go to the doctor.
 
 [01:01:02] Art Bell:  
-Sure,
+Sure.
 
 [01:01:02] Budd Hopkins:  
-The heart is a big deal to us and the state of our arteries. And yet, I have no cases where people in abduction experiences are reporting anything being done to their heart, any interest in the cardiovascular system at all. Now, if you're dealing with thousands and thousands of reports and something that should turn up if this is fantasy never turns up ever ever ever.
+The heart is a big deal to us and the state of our arteries. And yet, I have no cases where people in abduction experiences are reporting anything being done to their heart, any interest in the cardiovascular system at all. Now, if you're dealing with thousands and thousands of reports and something that should turn up if this is fantasy never turns up ever, ever, ever.
 
 [01:01:26] Art Bell:  
-Right,
+Right.
 
 [01:01:26] Budd Hopkins:  
 And yet something like this interest in the reproductive system and the central nervous system, which always comes up, that has got to tell you there's some kind of distinct pattern here to these reports.
@@ -718,7 +718,7 @@ Well, my, actually, I have long since been more worried, more on the pessimistic
 All right, Budd, hold it right there. We're at the bottom, Darren. We'll be right back. Budd Hopkins is my guest in the nighttime, in the middle of the night. This is Coast to Coast AM, and I'm Art Bell.
 
 [01:05:59] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:51] Art Bell:  
 In a moment, we'll get down to cases, literally in this book, Sight Unseen. That's Budd Hopkins, my guest. Book, Sight Unseen. The case material is by far the most radical that he's ever presented, so it might be interesting to hear a bit of that case material coming up. Let's do exactly that. Let's get down to some cases. I mean, you put some pretty radical case material in the book. Can you preview some?
@@ -751,7 +751,7 @@ Right.
 Right. They had no memory of falling. They were both paralyzed and unable to speak. They were rushed to the hospital by a totally panicked mother, and examined. And though they had fallen, in effect, because of the basement steps where they were found on cement, they had fallen three stories. There was not a mark on either one of them, nothing, nothing that had done any kind of damage. And yet they both remembered consciously going, floating out the window, and some kind of huge shadow over the house. And they couldn't remember exactly what happened consciously, but the point is that the doctor and everyone else, of course, involved, said there's no possible way these children could have fallen three stories onto cement, which would have meant they would have had to fallen at a diagonal instead of straight down.
 
 [01:14:58] Art Bell:  
-Yes,
+Yes.
 
 [01:14:59] Budd Hopkins:  
 Without you know, actually, there's a very serious possibility that they would have been absolutely killed. They could not have survived. Oh, definitely not have a mark on them. Under hypnosis, the entire experience came up. The woman described their being floated out the window, she and her little brother, and lifted up into the craft. And then, when the experience was over, they were put down at this basement steps. And the brother remembers floating out the window. He doesn't remember. He doesn't want to undergo hypnosis, etc. But anyway, the basic point of all this. There's a great deal of material about this in the book. The point is that this happened in broad daylight, in the middle of a suburban area with stores and buildings and everything around, nobody saw a UFO. Nobody saw children come out of window, floating or falling or otherwise. Nobody heard any screams. There was no energy, no kind of injury to any of the people involved. And that's the kind of case which implies invisibility. And yet we have cases we deal with in the book where it becomes a much more tangible thing. For instance,
@@ -775,19 +775,19 @@ Missing.
 Now, this meant she, the two witnesses who said she just popped into existence. One of them, I interviewed at great length, and she said it was as if she just suddenly, in this room, popped into reality and had been invisible a moment before, and it was a terrifying thing to all of them. Nobody knew what to do or say. But I have other cases of this sort of thing happening too.
 
 [01:19:44] Art Bell:  
-So the implication of this is that you said there was an hour of missing time. So the implication is that the process of an abduction includes perhaps invisibility as a precursor to the abduction, and then something that lingers perhaps a little while following the-
+So the implication of this is that you said there was an hour of missing time. So the implication is that the process of an abduction includes perhaps invisibility as a precursor to the abduction, and then something that lingers perhaps a little while following the abduction.
 
 [01:20:03] Budd Hopkins:  
-In this case, it seems to be something that can be switched on and off. And if their problem is that somebody's being abducted from the busiest airport in the United States, O'Hare, and has to be returned to another part of the airport, the baggage return area. That perhaps there is a lingering period of whether invisibility state is maintained past the technical needs of the abduction itself.
+In this case, it seems to be something that can be switched on and off. And if their problem is that somebody's being abducted from the busiest airport in the United States, O'Hare, and has to be returned to another part of the airport, the baggage return area. That perhaps there is a lingering period where the invisibility state is maintained past the technical needs of the abduction itself.
 
 [01:20:33] Art Bell:  
-Yes, yes, yes. Do you have similar reports from others of invisibility of what seemingly spontaneous invisibility?
+Yes, yes, yes. Do you have similar reports from others of invisibility, of what's seemingly spontaneous invisibility?
 
 [01:20:43] Budd Hopkins:  
 Right. I go into six cases totally in the book in order to establish this as a pattern. Another took place with two airmen. It's a very interesting case who were at an air force base, and their job was to man a first response fire truck that went out at night onto the tarmac where the student pilots were practicing landings and takeoffs. And of course, even though fire trucks at airports, thank God, don't get much business in terms of accidents, at an air base with trainees, I'm sure that's quite different because landing and taking off can be a little difficult.
 
 [01:21:33] Art Bell:  
-Yes,
+Yes.
 
 [01:21:34] Budd Hopkins:  
 For somebody who's just learning. So there was a serious business. So they were parked there, and they did they set up their truck the way they're supposed to, putting their asbestos gear, their fireproof gear and so forth out, so they can get into it in a second and so on. And what they both remember is waking up, sort of coming to, and feeling extremely sick and thinking, "What's just happened?" With no memory of what it was that had just happened, their gear had been disturbed, had been sort of knocked around, and they realized that it was extremely late and they were past the time they were supposed to report back to the base. They had no idea what happened. One of them became violently ill and was vomiting. They were extremely frightened, and they realized their clothes were rather disorganized. And when they went back and checked in, had walked into the barracks where they were staying, still feeling extremely wobbly and totally confused. Somebody noticed that they were wearing each other's shirts. Their name tags were the wrong name tags. The shirts had been buttoned wrong and put on the wrong people. They had no idea what had happened. They knew something had gone very, very radically wrong. Now, the point about all this, of course, is the abduction material. Exactly what occurred turned up when I did hypnosis with one of these young men. But this is the important thing. They were in full view of this airbase. They were right out there on the runway near the control tower, this abduction where the craft came down over their truck, they were lifted up, a beam of light taken in the truck. No one could see it apparently at an airbase where there are all kinds of people standing around with binoculars and so on, and radar equipment and so on, watching the very area where they were, which was near where the planes were landing and taking off. So we have another case where invisibility seems to be the only explanation for how this thing could have taken place.
@@ -805,10 +805,10 @@ So New York is the sole case you know of.
 The only one.
 
 [01:25:17] Art Bell:  
-The only one. All right, but hold on. I want to talk to you about a whole bunch of things, like memories and how much these people remember of what actually happened to them during the abduction, and whether that only comes back through hypnosis, and then I want to talk about hypnosis and how effective that is in terms of getting to the truth. The truth-that's a tough one, right? I'm Art Bell. This is Coast to Coast AM, making its way through the nighttime with the world's expert on abductions. That would be Budd Hopkins. Stay right where you are.
+The only one. All right, Budd, hold on. I want to talk to you about a whole bunch of things, like memories and how much these people remember of what actually happened to them during the abduction, and whether that only comes back through hypnosis, and then I want to talk about hypnosis and how effective that is in terms of getting to the truth. The truth-that's a tough one, right? I'm Art Bell. This is Coast to Coast AM, making its way through the nighttime with the world's expert on abductions. That would be Budd Hopkins. Stay right where you are.
 
 [01:27:31] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll-free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll-free 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:12] Art Bell:  
 We are discussing rides with Budd Hopkins. Good morning, everybody. I'm Art Bell, and this is Coast to Coast AM. My guest is Budd Hopkins, and we're discussing abduction, specifically abductions that you cannot see for the most part. Hence the title of his latest book, Sight Unseen, a book you might want to check out. It's his latest. He doesn't write a lot of them. When he does, he's got a good reason. We'll be right back, and you'll hear some more of them. I would certainly be interested, you know, in any accounts out there of apparent- I'd say apparent, a spontaneous invisibility, because you might well, of course, not know then that it is attached to a period of time that you might be missing, not everybody notices the fact they've had missing time. Budd, welcome back.
@@ -823,7 +823,7 @@ And in fact, is that true? In other words, somebody might sort of, I don't know,
 Well, aren't my actual feelings are that the cases that we have heard about that get reported? Of course, you got a huge number of reports as you described having to do with the sexual issue, but the reports that we get over the years, I think is are really just a tiny tip of the iceberg. What actually goes on, people have an incredible ability to somehow explain away absolutely bizarre experiences that they've had. They may not remember fully the details of the event. They may remember perhaps the beginning of something or the end of it, but they don't remember what happened. And therefore, I think that what we hear about is only a tiny percentage. I want to give you one example too of this invisibility issue.
 
 [01:30:35] Art Bell:  
-Please,
+Please.
 
 [01:30:36] Budd Hopkins:  
 This is a man that I have worked with recently, and what he remembered consciously, and this is-it took him years and years. He's now in his forties before he began to connect a whole series of events to the UFO abduction phenomenon. He just didn't know why he was having these weird experiences. He's a Brit. He lives in the suburbs of London. But when he was 16, he went to a friend's house where he'd never been before, another part of London. Fellow he had met at a job, summer job they had. He was 16, as I say, they were young men. He went there for a party. They were going to watch a David Bowie television program. They were all David Bowie fans, and so he met his coworkers, other friends, other boys that came over there, and ultimately, when it got late, he spent the night there at his friend's place. Boy's family was away. Took off all his clothes, got in bed, went to sleep. And when he woke up, he felt very strange. But the room didn't look right. It didn't look like the way he remembered it from the night before.
@@ -832,10 +832,10 @@ This is a man that I have worked with recently, and what he remembered conscious
 Right.
 
 [01:31:49] Budd Hopkins:  
-And he saw a stairway in his room, which wasn't there before. Stumbled around, could not find any of his clothes. Wrapped himself up in the bedspread, not knowing what was happening. Went up the stairs and found himself in a strange kitchen of someone's house. Woman screamed and yelled, "What are you doing here?" And he said, "Well, I- John asked me to spend the night," and she said, "John who?" And it turned out he was in a different house, and yet, as it turned out, it was the house of one of the boys who had been at the party the night before. And that boy said, "What are you doing here in the house? How did you get in?" He said, "I have no idea." And he said, "Where your clothes?" "I have no idea." It turns out that this house is again a house he had never visited in his life. It was three miles away from the house where he had gone to bed and where his clothes still were, and nobody had any idea what this, what happened, how he managed in the dead of winter to somehow get from one house, stark naked, three miles to another house where he'd never been before.
+And he saw a stairway in his room, which wasn't there before. Stumbled around, could not find any of his clothes. Wrapped himself up in the bedspread, not knowing what was happening. Went up the stairs and found himself in a strange kitchen of someone's house. Woman screamed and yelled, "What are you doing here?" And he said, "Well, I- John asked me to spend the night," and she said, "John who?" And it turned out he was in a different house, and yet, as it turned out, it was the house of one of the boys who had been at the party the night before. And that boy said, "What are you doing here in the house? How did you get in?" He said, "I have no idea." And he said, "Where your clothes?" "I have no idea." It turns out that this house is again a house he had never visited in his life. It was three miles away from the house where he had gone to bed and where his clothes still were, and nobody had any idea what this, what happened, how he managed in the dead of winter to somehow get from one house, stark naked, three miles to another house where he'd never been before. There's no way of finding that house.
 
 [01:32:57] Art Bell:  
-This case, no way of finding that. How did this case make it to you?
+How did this case make it to you?
 
 [01:33:01] Budd Hopkins:  
 Well, he had a number of other experiences later on, which suggested to him finally. This was about three years ago that he had had that they may be connected with the abduction phenomenon because he remembered some more specific details of some of these later experiences.
@@ -844,7 +844,7 @@ Well, he had a number of other experiences later on, which suggested to him fina
 And well, a pathetically small number of rapes are ever reported to the police, is my understanding, Budd. So imagine how few people would be inclined, you know, to go to the police or authorities and say, "Look, I was abducted and raped by aliens or something like that." Not a lot of those are going to get reported. Plus, you know, if you don't remember, Budd, the human brain tries to make sense of what it simply can't process. You know, exactly, it has no reference.
 
 [01:33:54] Budd Hopkins:  
-Well, this young man said that his friends, who sort of stopped seeing him at the time because they thought he must be weird, began referring to him as the streaker. You know, the winter streaker, street three miles, stark naked across London. At any rate, when we looked into the case, out came a classic abduction experience, and he has physical marks. In other words, there's the whole range of evidence suggesting that these were real experiences. But we have no way to explain that if they weren't abductions, how the heck did this happen? But again, this suggests the role that a certain invisibility technology plays in the success that the aliens have in carrying off these experiences in big cities all around the world at will.
+Well, this young man said that his friends, who sort of stopped seeing him at the time because they thought he must be weird, began referring to him as the streaker. You know, the winter streaker, who streaked three miles, stark naked across London. At any rate, when we looked into the case, out came a classic abduction experience, and he has physical marks. In other words, there's the whole range of evidence suggesting that these were real experiences. But we have no way to explain that if they weren't abductions, how the heck did this happen? But again, this suggests the role that a certain invisibility technology plays in the success that the aliens have in carrying off these experiences in big cities all around the world at will.
 
 [01:34:46] Art Bell:  
 One of the questions you had written down here: Are there circles of power who already know about this invisibility technology and are suppressing it? That's very interesting. Well, now, now, Budd, they're working on airplanes that you cannot see from the ground. You hear them, you look up, and they reflect essentially the sky, and so they appear to be invisible. You know, invisible. But are we talking here about the invisibility of things and people that our government might be working on?
@@ -883,7 +883,7 @@ Correct.
 So you,
 
 [01:36:44] Art Bell:  
-But the kind of invisibility that's one kind. But we're talking about something
+But the kind of invisibility that's one kind. But we're talking about something-
 
 [01:36:49] Budd Hopkins:  
 We don't really know. You see exactly what the type is that the UFO occupants are able to carry out.
@@ -901,13 +901,13 @@ But that would indicate that our scientific progress, as you point out, is begin
 That's what it would seem like, and as our science develops, and of course it's developing at an incredible rate. Now, a second thing is of course that many abductees, many, and Linda Cortile, I wrote about in Witnessed, just one of many, have described that when they were on the table in the examination area of this UFO, their arm was lifted up, and a kind of a blunt, semi knife like instrument scraped across the skin, flaking off, of course, skin samples, which were collected by the aliens, and this has been reported by hundreds and hundreds and hundreds of abductees, and of course we didn't know what that was for. Except that now, very frequently, when we're doing experiments, genetic experiments, one of the basic techniques used is to take skin samples by scraping across the forearm and flaking off layers of skin, which of course is not intrusive or damaging in any way. And so we're doing something now that makes sense to us, of course, in terms of our own science. But it was being reported by abductees at a time that didn't make any sense to anybody. So these sorts of things, these connections between scientific developments of our own, either because it's just a natural way our science develops, or whether or not there is some particular impetus being given to that area of science by UFO abduction reports or descriptions, we don't really know. But the distance between alien science and human science is shrinking.
 
 [01:40:45] Art Bell:  
-But most of the or I guess the majority of the subjects that are willing to undergo hypnosis probably do, or you request them to. Is that a fact? Is that
+But most of the or I guess the majority of the subjects that are willing to undergo hypnosis probably do, or you request them to. Is that a fact? Is that-
 
 [01:40:56] Budd Hopkins:  
 Well, they have to want to do it,
 
 [01:40:59] Art Bell:  
-Right? Right, but assuming
+Right? Right, but assuming-
 
 [01:41:00] Budd Hopkins:  
 They don't really want to do it, nothing happens.
@@ -919,7 +919,7 @@ Right, of course, but assuming they volunteer, yeah, then you do take advantage 
 Well, that is a complex question. Let's start with the situation that the person has a period of missing time about which they're certain. In other words, to go back to the case of the young man in England, something happened. He went to bed in one place and he woke up in another place, and he woke up, you know, six, seven, eight hours later. How? What happened in all of that time? How did he get from one place to another? I mean, you start with the existence of a gap, of a mystery, of a problem. So we know that there's something that has to be recovered. Some kind of memory has to be recovered because he has some idea where how he got from one place to another. So you're starting with something that is a fixed viable period of time that has to be really understood as to where he went. Now, in terms of a person's perceptions under hypnosis, it isn't that the person is a truth machine, but the person is reporting his or her perceptions of what's going on at the time. Now, those perceptions might be to give an example, under hypnosis, a person who is nearsighted, who goes to bed. Let's say this abduction takes place at night during sleep, and he's awakened and taken out, or she goes to bed without their glasses on, and they're in a ship. They're not going to be describing anything that they couldn't, that they would have had trouble seeing with any kind of clarity. In other words, they'll say things are hazy off in the distance there, but I can see these figures standing close to me, or something of that sort. It's not any kind of magic trip into some sort of way of perceiving things.
 
 [01:43:26] Art Bell:  
-Can you explain what about hypnosis allows people to remember things that they otherwise
+Can you explain what about hypnosis allows people to remember things that they otherwise-
 
 [01:43:32] Budd Hopkins:  
 Well, actually, I don't think anybody really understands how it works because what seems to happen here with the UFO abduction phenomenon is that a kind of artificial block has been placed over the events of the abduction itself. Now that block is far from complete and absolute.
@@ -955,19 +955,19 @@ Huh.
 Now and you know there are further things of course that went on where each one was picking up they had conscious memories of different moments in the whole sequence of the abduction that they had both experienced in apparently exactly the same way.
 
 [01:46:45] Art Bell:  
-So all the objects of invisibility are visible to each other. Is that
+So all the objects of invisibility are visible to each other. Is that-
 
 [01:46:51] Budd Hopkins:  
-Absolutely
+Absolutely.
 
 [01:46:52] Art Bell:  
 Okay. Hold it right there, Budd. We'll be right back. My guest is Budd Hopkins, probably the world's leading researcher on people getting snatched, abducted by others. We'll be right back.
 
 [01:48:44] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:28] Art Bell:  
-Isn't it interesting? There's a commonality then between that and those affected by invisibility. It's as though they suddenly-well, I don't know-somebody threw a switch and they shifted into a different vibrational state. Once again, Budd Hopkins. So, in other words, it is kind of like somebody throws a switch, huh, Budd? And the people who are abducted. You see, I'm sitting here talking to somebody who's invisible because we lost a I don't know where he went. Budd, you're not there, so let's redial Budd right now. That's really funny. He was indeed invisible. Okay, here we go. This should do it. Maybe we'll see what happened. Budd.
+Isn't it interesting? There's a commonality then between that and those affected by invisibility. It's as though they suddenly-well, I don't know-somebody threw a switch and they shifted into a different vibrational state. Once again, Budd Hopkins. So, in other words, it is kind of like somebody throws a switch, huh, Budd? And the people who are abducted. You see, I'm sitting here talking to somebody who's invisible because we lost him. I don't know where he went. Budd, you're not there, so let's redial Budd right now. That's really funny. He was indeed invisible. Okay, here we go. This should do it. Maybe we'll see what happened. Budd?
 
 [01:50:37] Budd Hopkins:  
 Hello.
@@ -1036,7 +1036,7 @@ No, that we don't. You see, that's the point. That's the big question, and that'
 We don't know if it's to help them, or to help us, or to hurt us.
 
 [01:55:30] Budd Hopkins:  
-Well, we have no reason. You see, there hasn't been anything that looked like it was deliberately malevolence out to harm, out to do damage to us. That just doesn't turn up. On the other hand, we don't have any real sign that anything is being done to help us.
+Well, we have no reason. You see, there hasn't been anything that looked like it was deliberately malevolent, out to harm, out to do damage to us. That just doesn't turn up. On the other hand, we don't have any real sign that anything is being done to help us.
 
 [01:55:47] Art Bell:  
 Yes, but until we understand their objective, we're not going to understand if ultimately they're here from the government, like the government, to help us or what.
@@ -1051,7 +1051,7 @@ Do you believe there is such a group, Budd? Do you believe that within governmen
 Well, certainly, certainly that they're aware of it. I mean, there's no doubt to me of the fact of a government cover-up. I mean, I just think that's been proved beyond any reasonable doubt at this point that there is some branch thereof that is extremely aware and is taking it extremely seriously and probably at this moment beaming into the Art Bell program to find out what we might know. No, I don't think there's any doubt that there's a government cover-up. Now, whether or not there is contact between government sources and the aliens, whether even if there were contact, that it would be reliable. In other words, which side might be lying to the other? Who knows what? Those are questions that I don't really know the answer to. But the fact of the cover-up seems to me beyond doubt.
 
 [01:57:21] Art Bell:  
-Our government has not recently demonstrated the ability to cover things up all that well. I, you know, this would be obviously such a massive cover-up. Well, then, on the other hand, ladies and gentlemen, when you get that in the middle of the conversation, hear that click. Well, you know. Ah, then on the other hand, what an interesting moment for us to have lost the connection with Budd. Now that may be his telephone, but that was a strange way for it to lose power. If that's what it was, wasn't it? Very odd. Very odd indeed. Well, let's see. What are we going to do? I think what we're going to do is take a couple of phone calls, and Budd will put his phone on the hook, and I will try him at the top of the hour, and we'll see how much more we can squeeze out of Budd. So we'll let it recharge for a little bit, as opposed to going to the cellular line and trying to redial him right now. I don't think that would be. That was quite a moment for it to go out, wasn't it? Absolutely amazing. So why not? I'll take a few calls here. First time caller line, you're on the air. Hello.
+Our government has not recently demonstrated the ability to cover things up all that well. I, you know, this would be obviously such a massive cover-up. Well, then, on the other hand, ladies and gentlemen, when you get that in the middle of the conversation, hear that click. Well, you know. Ah, then on the other hand, what an interesting moment for us to have lost the connection with Budd. Now that may be his telephone, but that was a strange way for it to lose power. If that's what it was, wasn't it? Very odd. Very odd indeed. Well, let's see. What are we going to do? I think what we're going to do is take a couple of phone calls, and Budd will put his phone on the hook, and I will try him at the top of the hour, and we'll see how much more we can squeeze out of Budd. So we'll let it recharge for a little bit, as opposed to going to the cellular line and trying to redial him right now. I don't think that would be. That was quite a moment for it to go out, wasn't it? Absolutely amazing. So why not? I'll take a few calls here. First-time caller line, you're on the air. Hello.
 
 [01:58:48] Caller 11 (Desiree):  
 Hi, this is Desiree. Can you hear me?
@@ -1090,7 +1090,7 @@ Unless they're the ones doing it, that's what leads me to your last segment-that
 For what reason?
 
 [02:00:30] Caller 11 (Desiree):  
-Because Cheney is developing the oil pipeline in Alaska, and they wanted to create an up an uprising or an upheaval
+Because Cheney is developing the oil pipeline in Alaska, and they wanted to create an up an uprising or an upheaval.
 
 [02:00:40] Art Bell:  
 To what end?
@@ -1108,7 +1108,7 @@ Good morning. Oh gosh, it's been such a very long time since I was able to talk 
 Well, here you are on the air. Where are you?
 
 [02:01:38] Caller 12 (Beverly):  
-I'm. My name is Beverly, and I'm in Glendale Heights, Illinois, and I'm trying to set up the studio.
+I'm. My name is Beverly, and I'm in Glendale Heights, Illinois, and I'm trying to shut off this radio.
 
 [02:01:45] Art Bell:  
 Yeah, just turn it off, Beverly.
@@ -1210,19 +1210,19 @@ Yes. Have you heard of an individual named Bashar?
 No.
 
 [02:07:45] Caller 14 (Chris):  
-Go on your computer. He's a hybrid, 175,000 years in the future, who came back in time and has been speaking with us through a trans-channeling process for about ten years. And he wrote a very good book called- well, that's actually transcripts of a trans-channeling session- called Blueprint for Change.
+Go on your computer. He's a hybrid, 175,000 years in the future, who came back in time and has been speaking with us through a trans-channeling process for about 10 years. And he wrote a very good book called- well, that's actually transcripts of a trans-channeling session- called Blueprint for Change.
 
 [02:08:09] Art Bell:  
 Yeah, I'm not a big fan of channeling. Not because I don't think it exists; because it very well may. It's as likely as any other phenomena of its type. It's just that channeling is so easily picked apart, you know, because it seems to come out. I mean, out of the mouths of babes, you know, that sort of thing, out of the mouths of others, through the brain into the conscious typewriter of somebody who puts together channeled work. I'm not saying it doesn't exist. I'm just saying that there's so much room for misunderstanding about the material. From the High Desert, this is Coast to Coast AM.
 
 [02:10:34] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:16] Art Bell:  
-Man, you ought to see the pass class I'm getting. Poor Art, everything going wrong. Oh nonsense! This is what live radio's all about. Believe me, it's what it's all about. It's what makes it fun. That's why television is not so much fun because nothing ever goes wrong when you're pre-taped and you can edit everything. James from Alberta, Canada, writes something strange just happened across the internet. You lost your connection with Budd. Here, seconds later, my whole system lost its resources and locked up. Three other friends reported the same thing at the same time. Thought you might want to know. William in New Mexico says Art, all the planets and stars and moon are in the wrong place in the sky. Seriously, their positions are way off from where they ought to be. Something's going on big time out there, and no one seems to notice. Or, Art, I'm totally enthralled with tonight's show. Keep up the great interviews. You know, anyway, nonsense. Look, that's why live talk radio is so cool, and live talk radio, the last bastion really of live period, is so cool. So, operating on the premise that Budd's telephone may indeed have needed charge time during the break that's about to ensue, I will call him back. It will have had a little charge time, and we'll see if we can conclude this interview, or did somebody wait until just the right moment and step in? Once again, Budd Hopkins. Budd, it was very dramatic when we got cut off. It just went.
+Man, you ought to see the Fast Blasts I'm getting. "Poor Art, everything going wrong." Oh nonsense! This is what live radio's all about. Believe me, it's what it's all about. It's what makes it fun. That's why television is not so much fun because nothing ever goes wrong when you're pre-taped and you can edit everything. James from Alberta, Canada, writes, "Something strange just happened across the internet. You lost your connection with Budd. Here, seconds later, my whole system lost its resources and locked up. Three other friends reported the same thing at the same time. Thought you might want to know." William in New Mexico says, "Art, all the planets and stars and moon are in the wrong place in the sky. Seriously, their positions are way off from where they ought to be. Something's going on big time out there, and no one seems to notice." Or, "Art, I'm totally enthralled with tonight's show. Keep up the great interviews." You know, anyway, nonsense. Look, that's why live talk radio is so cool, and live talk radio, the last bastion really of live period, is so cool. So, operating on the premise that Budd's telephone may indeed have needed charge time during the break that's about to ensue, I will call him back. It will have had a little charge time, and we'll see if we can conclude this interview, or did somebody wait until just the right moment and step in? Once again, Budd Hopkins. Budd, it was very dramatic when we got cut off. It just went.
 
 [02:12:56] Budd Hopkins:  
-I know,
+I know.
 
 [02:12:56] Art Bell:  
 Just right at a critical moment.
@@ -1243,13 +1243,13 @@ I think it's extraordinarily widespread, and that's a long, complex subject to g
 Not one that's not totally can't patch it in. I mean, every line is ringing here, so I wouldn't begin to know where to do that. What I can do is briefly call you back and try and get the evil cell phone number, and we can finish it up there.
 
 [02:14:20] Budd Hopkins:  
-If we do that off-
+If we could do that off-mic.
 
 [02:14:21] Art Bell:  
-Yeah,
+Yeah.
 
 [02:14:22] Budd Hopkins:  
-Mike. Okay, very good. Any rate, no, I just think that the numbers are extreme. But now here, this is the point about the part of the book we call "seen": the existence of these sorts of transgenic beings that seem to be one of the ultimate products of the whole phenomenon operating in the real world.
+Okay, very good. Any rate, no, I just think that the numbers are extreme. But now here, this is the point about the part of the book we call "seen": the existence of these sorts of transgenic beings that seem to be one of the ultimate products of the whole phenomenon operating in the real world.
 
 [02:14:49] Art Bell:  
 Transgenic.
@@ -1297,7 +1297,7 @@ And as I get on in years, and as the phenomenon becomes more and more accepted b
 Well, Budd, you know, America is still kind of Victorian compared to a lot of the rest of the world, with regard to, for example, sex.
 
 [02:22:18] Budd Hopkins:  
-Yes,
+Yes.
 
 [02:22:18] Art Bell:  
 Very Victorian, and I know we feature ourselves as free spirits, but we really are quite a Victorian nation, kind of prudes, and so we're just now getting to the point, or just barely getting to the point, where this kind of material could be included. And I would see why you wouldn't include it in earlier books. It would just go so far over the top that it simply wouldn't be accepted.
@@ -1324,7 +1324,7 @@ Right.
 And if we're talking about the tip of the iceberg phenomenon here, actually, I have been looking into some abduction cases very recently that occurred within the past three months. I don't. It's very hard for me to tell whether there is momentum building or whether the whole thing is rather steady. I don't really know. I don't have a clear fix on that.
 
 [02:24:45] Art Bell:  
-We do a show of this kind, but I inevitably get a lot of people call up, and one of the questions they'll ask is, "Look, I would like to be abducted. How do I go about it?" I usually ask these people why they would wish for something of this sort, but people have their motivations. Have you run into that?
+Whenever we do a show of this kind, but I inevitably get a lot of people call up, and one of the questions they'll ask is, "Look, I would like to be abducted. How do I go about it?" I usually ask these people why they would wish for something of this sort, but people have their motivations. Have you run into that?
 
 [02:25:01] Budd Hopkins:  
 Well, I mean, people do say that, and of course I agree with you. I can't understand why they would subject themselves to what is inevitably traumatic. I mean, just supposing you were driving your car, the engine stops, the lights go out, there's a big thing above your car, and suddenly your whole body goes rigid and you cannot move. Now, to say that you would not be panicked at that point is ludicrous. You are going to be panicked.
@@ -1354,7 +1354,7 @@ And there's every indication that it follows family bloodlines. It follows gener
 Absolutely, that seems to be pretty clear cut.
 
 [02:25:54] Art Bell:  
-There should be a hint. There should be a hint there. Here we go again. Oh, here we go again. All right. Well, hopefully, Budd will hang his phone up and we'll pick it up after the bottom of the hour break, which is coming up very shortly. We'll just do the very best we can. Let him charge that up between now and then. So, on the one hand, we know so much about abductions, but we know so little about why. So very little about why it's occurring, and that's the answer that we've got to have. I mean, we really don't know. Some people, in fact, the majority, will say they've had wonderful experiences. I should ask, but about this, a lot of people just say they have wonderful experiences. But I wonder if that's a part of what is given to these people as suggestion, hypnotic suggestion, along with the block that they not remember nor talk about it. But if they do remember, they had a wonderful time. That's something worth exploration. West of the Rockies, you're on the air. Hello.
+There should be a hint. There should be a hint there. Here we go again. Oh, here we go again. All right. Well, hopefully, Budd will hang his phone up and we'll pick it up after the bottom of the hour break, which is coming up very shortly. We'll just do the very best we can. Let him charge that up between now and then. So, on the one hand, we know so much about abductions, but we know so little about why. So very little about why it's occurring, and that's the answer that we've got to have. I mean, we really don't know. Some people, in fact, the majority, will say they've had wonderful experiences. I should ask Budd about this. A lot of people just say they have wonderful experiences. But I wonder if that's a part of what is given to these people as suggestion, hypnotic suggestion, along with the block that they not remember nor talk about it. But if they do remember, they had a wonderful time. That's something worth exploration. West of the Rockies, you're on the air. Hello.
 
 [02:27:13] Caller 15:  
 Hello.
@@ -1381,7 +1381,7 @@ I want to know: Have they looked into? I mean, how many of these people were fem
 I would like all the answers to all those questions myself. And Budd has researched over now 700 cases, so I would guess he would be able to answer questions of that sort. And I will indeed,
 
 [02:28:21] Caller 15:  
-Yeah,
+Yeah.
 
 [02:28:21] Art Bell:  
 I'll ask him. Do you have any experience at all in this area?
@@ -1390,7 +1390,7 @@ I'll ask him. Do you have any experience at all in this area?
 Well, not really. I mean, I've since I've been a boy, I've been interested in the paranormal, and just listening to this program tonight, it seems that even though he's only scratched the surface as far as abductees, that you know, have they checked the lineage from 1948? I mean, I've heard of stories that go back into the 1800s, but you know, are any of these people interrelated? Are they connected in some fashion that you know may have curiosity towards the aliens that are you know doing the abductions? And obviously they must be gathering information, and you know, to what ends we may never know that, but maybe we could draw some conclusions.
 
 [02:29:13] Art Bell:  
-Well, you know, I I'll tell you this. Until I know whether what's being done is for our good, or perhaps not for our good, I'm going to assume that it's not benign. In other words, on the side of safety, I'm going to assume, and I would think that most people would, that there may be something not so good in this process for human beings. And I could be totally wrong, and I hope that I am totally wrong. But I think the safe assumption would be that there's possible danger here, wouldn't you think?
+Well, you know, I'll tell you this. Until I know whether what's being done is for our good, or perhaps not for our good, I'm going to assume that it's not benign. In other words, on the side of safety, I'm going to assume, and I would think that most people would, that there may be something not so good in this process for human beings. And I could be totally wrong, and I hope that I am totally wrong. But I think the safe assumption would be that there's possible danger here, wouldn't you think?
 
 [02:29:48] Caller 15:  
 Well, yeah. I mean, I would probably tap that as you know my conclusion on the onset of it. But if I want to you know drift further and start thinking about the gathered information that has been, you know, derived by other individuals and some of these reports, and you know, what are these similarities?
@@ -1399,7 +1399,7 @@ Well, yeah. I mean, I would probably tap that as you know my conclusion on the o
 All right, let me get Budd back on the line and ask exactly that. Through the night we go. What a fascinating night. I'm Art Bell.
 
 [02:31:29] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:48] Art Bell:  
 The night is not as it would seem. Oh, ain't that a fact? My intermittent guest this night is Budd Hopkins, and in a moment, with luck, we'll get right back to him. In a night full of mystery, here's Budd once again. Budd, welcome back.
@@ -1411,16 +1411,16 @@ Glad to be back, and I hope I can hang in there.
 I hope so. We've transacted the cell phone number, so if necessary, we'll try that. In the meantime, I did have a gentleman. I took a quick call, and he said, "Look, ask Budd. Aren't there some things we can sink our teeth into, like how many males versus females, how many blue-eyed versus brown-eyed people, how many particular types of people are there? Any stats you can break down in 700 cases or more?"
 
 [02:33:45] Budd Hopkins:  
-Well, there used to be. We used to get a preponderance of females to males, but that's changed. And I think that the reason I think it's now pretty much fifty-fifty. The reason that it happened that way is because women found it easier to make confessions of weird experiences than men did.
+Well, there used to be. We used to get a preponderance of females to males, but that's changed. And I think that the reason I think it's now pretty much 50-50. The reason that it happened that way is because women found it easier to make confessions of weird experiences than men did.
 
 [02:34:10] Art Bell:  
-Sure,
+Sure.
 
 [02:34:10] Budd Hopkins:  
 The macho factor being what it is. So I think that now it's pretty even. Now, in terms of racial makeup, all of these other issues.
 
 [02:34:21] Art Bell:  
-Yes,
+Yes.
 
 [02:34:21] Budd Hopkins:  
 That again is really all over the map. I mean, I have every kind of person you can imagine, every racial group, sexual alignments, whatever you want to mention, educational level, and so forth. It seems to be really very broadly distributed. So I don't know that there's anything that we've been able to see that would seem to boy favor one group.
@@ -1438,7 +1438,7 @@ True of crimes committed against women as well. Same deal.
 Exactly.
 
 [02:35:19] Art Bell:  
-It's you know
+It's you know-
 
 [02:35:21] Budd Hopkins:  
 As I've always said, I've dealt with a MacArthur Grant winner, you know, the genius grant. I've dealt with police officers, colonel in the army, people, psychiatrists and so forth, and just some just plain folks. The just plain folks are the ones who are more willing to come forward and perhaps take the risks of using their names and so on. The more secretive people are the people who have a great deal at stake.
@@ -1474,7 +1474,7 @@ Well, you also suggest though that the UFO community itself seems to be creating
 That's true. I mean, unfortunately, our field, as you know, probably better than most of us, contains within it people who are obsessives about one aspect or another of this. Of course, who have all of the answers, who are would be gurus or leaders of a sect, people who are just obsessed with conspiracy theories, which some of which are so beyond the pale, not worth discussing, and therefore we're so encumbered by these situations that scientists don't want to get mixed up with.
 
 [02:39:54] Art Bell:  
-Well, how do you end up separating the wheat and the chaff yourself? I mean, you're obviously you get a lot of reports, you get a lot of people call and talk to you,
+Well, how do you end up separating the wheat and the chaff yourself? I mean, you're obviously you get a lot of reports, you get a lot of people who call and talk to you,
 
 [02:40:03] Budd Hopkins:  
 Yeah.
@@ -1516,7 +1516,7 @@ Do you hear me, sir? I'm upset. Try my number again. We're sorry. You're very so
 Being disconnected.
 
 [02:42:38] Art Bell:  
-Yeah. All right. All right. All right. All right. Well, that's not going to work. But you know, all we've got to do is get about five more minutes from Budd on his other phone, the one that does work, and we're home free. I must say though, maybe it's the telephone, but the way that this has been occurring has been a rather odd indeed. It's obviously a very sensitive subject. At any rate, you certainly might want to check out Budd's latest book. And while he is not prolific in terms of how you know just knocking out one book after another, Sight Unseen is his latest, and it's good one. So I urge you to check it out. All right, we'll give Budd one more try here. Here we go. Disconnected. That's really weird. I'll tell you, that's a strange one. Okay, we'll go back to the original phone here and see if we can get them for just another moment or so. Let's see here, Budd, are you there? Okay, the other phone, believe it or not, came up as a disconnected telephone, Budd.
+Yeah. All right. All right. All right. All right. Well, that's not going to work. But you know, all we've got to do is get about five more minutes from Budd on his other phone, the one that does work, and we're home free. I must say though, maybe it's the telephone, but the way that this has been occurring has been a rather odd indeed. It's obviously a very sensitive subject. At any rate, you certainly might want to check out Budd's latest book. And while he is not prolific in terms of how you know just knocking out one book after another, Sight Unseen is his latest, and it's good one. So I urge you to check it out. All right, we'll give Budd one more try here. Here we go. Disconnected. That's really weird. I'll tell you, that's a strange one. Okay, we'll go back to the original phone here and see if we can get him for just another moment or so. Let's see here, Budd, are you there? Okay, the other phone, believe it or not, came up as a disconnected telephone, Budd.
 
 [02:43:52] Budd Hopkins:  
 What my cell phone?
@@ -1528,7 +1528,7 @@ Yeah.
 Oh gosh, it's on. It should work. Oh, well, I.
 
 [02:43:58] Art Bell:  
-We only have a few moments anyway. See what we can do.
+We only have a few moments anyway. Let's see what we can do.
 
 [02:44:02] Budd Hopkins:  
 Okay.
@@ -1564,7 +1564,7 @@ Simply because I think he's reached a conclusion I share with him, and that is t
 Well, I think that has to be taken for granted. Let's remember, the UFO occupants have been flying around here certainly.
 
 [02:46:26] Art Bell:  
-You know what, Budd? We're about to disappear. I'm going to thank you for a wonderful interview. Yeah, I knew it. There you have it. The end of Budd Hopkins for this night. So at least I got to thank him for a great interview, and it was a very good interview, despite the interruptions. We made our way through. Something's happening, and he's right about one thing: all of the ruckus going on right now, which circles back to the first hour of the program. The ruckus going on right now over the war, and over our treatment of prisoners, and the whole war thing in general has taken over just about every headline and every topic. And ufology is going to fall into the place where I'm sure many on certain committees and in certain groups would like it to be, and that's certainly away from the public's attention, totally. So that certainly occurred. That doesn't mean that it's not going on. And for any of you who have really do have missing time, I do recommend you follow Budd's thoughts on the subject. `Intruders.org` would be one possible avenue. You've got, in other words, what you've got to do is get to a researcher who will privately and reasonably help you find out what happened to you. In the meantime, I would be more than happy to continue to receive information from all of you. Those of you who have been abducted, whether it's had sexual content or not, I would be happy to sort of continue to read your experiences and try and figure out where we go from here with this whole very complex problem. I don't have the slightest idea. Let's see if we can squeeze one caller in. East of the Rockies, you're on the air. Hello.
+You know what, Budd? We're about to disappear. I'm going to thank you for a wonderful interview. Yeah, I knew it. There you have it. The end of Budd Hopkins for this night. So at least I got to thank him for a great interview, and it was a very good interview, despite the interruptions. We made our way through. Something's happening, and he's right about one thing: all of the ruckus going on right now, which circles back to the first hour of the program. The ruckus going on right now over the war, and over our treatment of prisoners, and the whole war thing in general has taken over just about every headline and every topic. And ufology is going to fall into the place where I'm sure many on certain committees and in certain groups would like it to be, and that's certainly away from the public's attention, totally. So that certainly occurred. That doesn't mean that it's not going on. And for any of you who have really do have missing time, I do recommend you follow Budd's thoughts on the subject. `intruders.org` would be one possible avenue. You've got, in other words, what you've got to do is get to a researcher who will privately and reasonably help you find out what happened to you. In the meantime, I would be more than happy to continue to receive information from all of you. Those of you who have been abducted, whether it's had sexual content or not, I would be happy to sort of continue to read your experiences and try and figure out where we go from here with this whole very complex problem. I don't have the slightest idea. Let's see if we can squeeze one caller in. East of the Rockies, you're on the air. Hello.
 
 [02:48:26] Caller 16 (Kelly):  
 Hello.
