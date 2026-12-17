@@ -857,10 +857,13 @@ Yeah. Let me tell you what this is all about. Sometime last year, in the middle 
 And okay, now he's obviously upset. Europa was canceled, and he says in reverse, " Why mess the scientist was awful? It shocked you all." Why mess the scientist was a professional.
 
 [01:22:12] Art Bell:  
-All right, David, I'll hold it right there, and that is a good place to hold it. And we will be right back. David John Oates is my guest. You're listening to Reverse Speech. Man, oh man, oh man. We'll be right back. KSTP, St. Paul, Minneapolis.
+All right, David, I'll hold it right there, and that is a good place to hold it. And we will be right back. David John Oates is my guest. You're listening to Reverse Speech. Man, oh man, oh man. We'll be right back.
+
+[01:22:26] KSTP Announcer:  
+KSTP, St. Paul, Minneapolis.
 
 [01:22:30] Ross Mitchell:  
-Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Network.
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:23:15] Art Bell:  
 And this is clearly some of the most dramatic reverse speech we've ever heard. Boy, is this something! We're doing reversals on the two gentlemen from NASA who were guests on my program, Ray Villard and Don Savage. Yet to come, more NASA, and then the mysterious Victor. You remember Victor with the voice changer? Well, we've got the reversals, and they're hair-raising. All that coming up with David John Oates. All right, the one zero five zero call and get it on the way. We have a studio cam going. Better yet, tonight we've got two studio cams going with a video sequencer. Thanks to Bob Crane. Thank you, Bob Crane. And you will see two views: one of me forward of my face, and then occasionally it will sequence to the back camera, which takes a shot of my console and the broadcast equipment, all the rest of that, or perhaps off to the side. So there you have it. If you want to go to my website and take a look, it's `www.artbell.com` and look in the new area. It will say live studio cam. That should now be plural. And take a look, and you'll see me sitting here doing a radio program for whatever that is worth. All right now, if you don't have a computer and you don't want a computer, but you want to be able to get on the web to be able to do this sort of thing, then what you need and what you should want is WebTV. Please listen closely. Nine. That's 1-800-659-2669. Remember everybody, you don't need a computer. It's just a little box that sits up on top of your television set. It's absolutely amazing, and you're on the web just like that. All right, David Oates back on the air again. David,
@@ -1037,10 +1040,13 @@ Well, now hold on, hold on, hold on. I don't want to do this till after the bott
 Oh yeah, we're still getting to the good stuff.
 
 [01:39:20] Art Bell:  
-Oh really? Okay. All right. Hold on, David. David John Oates, the discoverer of reverse speech, the master of reverse speech, I would say, is my guest. And if you were doubting at the beginning, how can you be doubting now? How? Ah, still there will be those who will doubt, but I think this is-it's stunning, is what it is. I'm Art Bell, and we are the Independent Americans CBC Radio Network. Yikes! The talk station, AM 1500 KSTP.
+Oh really? Okay. All right. Hold on, David. David John Oates, the discoverer of reverse speech, the master of reverse speech, I would say, is my guest. And if you were doubting at the beginning, how can you be doubting now? How? Ah, still there will be those who will doubt, but I think this is-it's stunning, is what it is. I'm Art Bell, and we are the Independent Americans CBC Radio Network. Yikes!
+
+[01:40:01] KSTP Announcer:  
+The talk station, AM 1500 KSTP.
 
 [01:40:41] Ross Mitchell:  
-Taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:41:05] Art Bell:  
 Well, once again, here I am. Good morning, David John Oates is my guest. We are doing reversals now on the NASA guests we had Ray Villard and Don Savage, and these are flat out mind blowers. Oh my! More to come in a moment. All right. Very quickly, I want to alert you to a fact, and it is we have now, as we are close to the payment date. If you've been waiting for it, a couple of openings of these cruises have been full. We're taking two cruises. One is to Alaska. It is the cruise of a lifetime. It comes August 23rd. It begins in Vancouver, BC. There we board a brand new Princess ship and sail through the famed Inside Passage to Ketchikan, Juneau, Skagway, then we sail right up to the face of the towering ice fields in Glacier Bay. I'm really looking forward to that. That's Glacier Bay National Park, and of course, majestic College Fjord. The cruise itself is great, but look, I know Alaska, and let me tell you, please let me tell you, this cruise goes to the interior of Alaska, unlike so many others. So when the ship gets to Seward, we go into Anchorage, we board the Princess Cruise Lines luxurious Ultra Dome railcars, and we head to the famed Denali National Park, and then on to Fairbanks. I mean, take a look at the magnificent trail of this trip. This quintessential Alaska tour? That's August 23rd, and then October 1st we go to oh my gosh we're going to Rome, we're going to Greece, we're going to the Greek islands, we're going to Israel, we're going to Giza and we're going to see the pyramids. There are two openings now in that cruise, so if you would like to come along on either cruise, I know it's getting late and we're just going to fill these as we get openings. So if you're serious and you want to come along, you've got to act fast. So call throughout the weekend, including Monday, and get yourself a spot. It's coming fast now and it's going to be a Both of these will. The number to call is 1-800-848-7120. Please write it down: 1-800-848-7120. 1-800-848-7120. And you can still come along. It's although these will fill again quickly and will be full. And I'll try and let you know if we get any other openings. In the meantime, don't wait. Come on along. We're going to have a lot of fun. I mean, we'll have meetings and signings and photograph sessions and all the rest of that. But the real reason you want to go is not me. I'm just another person. The real reason you want to go is because these are going to be incredible trips. Once again, the number is 1-800-848-7120. Call after eight o'clock in the morning Pacific time. They are open on the weekends. All right, back to David John Oates. David, yes, sir. All right, back to NASA, we go.
@@ -1493,7 +1499,10 @@ The aliens do not speak.
 And backwards, it's on the Pleiades. I mean, you told me you tell me that's not there. I mean, no.
 
 [02:19:33] Art Bell:  
-You know, no, that's there, David. That's there. I mean, this is clear as day. That's gonna floor a lot of people out there. All right, David, stand by. We'll be right back. Holy mackerel! Of all things to hear in reverse, the Pleiades. I'm Art Bell, and this is CBC, the Talk Station, AM 1500
+You know, no, that's there, David. That's there. I mean, this is clear as day. That's gonna floor a lot of people out there. All right, David, stand by. We'll be right back. Holy mackerel! Of all things to hear in reverse, the Pleiades. I'm Art Bell, and this is CBC.
+
+[02:19:55] KSTP Announcer:  
+The Talk Station, AM 1500 KSTP.
 
 [02:20:26] Ross Mitchell:  
 Art Bell is taking calls on the Wild Card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1697,7 +1706,10 @@ And then we'll move on and we'll do a few famous ones and take some calls in the
 Yeah, I'd love to take some calls on this one.
 
 [02:40:01] Art Bell:  
-You'll get some calls, all right? I'm sure. All right, David, hang tough, and we'll be back. And I mean hang tough because this has been some pretty rough stuff. If you want a copy of this program and you ought to want one, you can get it at 1-800-917-4278. It will be a total of a five hour show. That's 1-800-917-4278. I'm Art Bell and this is CBC, the talk station, AM 1500, KSTP. You know the man.
+You'll get some calls, all right? I'm sure. All right, David, hang tough, and we'll be back. And I mean hang tough because this has been some pretty rough stuff. If you want a copy of this program and you ought to want one, you can get it at 1-800-917-4278. It will be a total of a five hour show. That's 1-800-917-4278. I'm Art Bell and this is CBC.
+
+[02:40:29] KSTP Announcer:  
+The talk station, AM 1500, KSTP. You know the man.
 
 [02:41:01] Ross Mitchell:  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
@@ -1943,10 +1955,13 @@ Him. Yeah, that's the whole idea. Is he still alive?
 Maybe. Maybe it's a clue. What he said. Remember, he said, " I'm going to kill myself" or something like that.
 
 [02:56:35] Art Bell:  
-Yeah. Yeah, I remember. The problem was that it was very, very indistinct. Even forward, that particular line was very indistinct. But it's always worth a shot, I suppose. Okay, we're going to break here, and we'll be right back. David Oates is my guest, and again, if you want a copy of this very significant program, it's 1-800-917-4278. That's 1-800-917-4278. If you have a question, lines are open now. The talk station, AM fifteen
+Yeah. Yeah, I remember. The problem was that it was very, very indistinct. Even forward, that particular line was very indistinct. But it's always worth a shot, I suppose. Okay, we're going to break here, and we'll be right back. David Oates is my guest, and again, if you want a copy of this very significant program, it's 1-800-917-4278. That's 1-800-917-4278. If you have a question, lines are open now.
+
+[02:57:09] KSTP Announcer:  
+The talk station, AM 1500 KSTP.
 
 [02:57:44] Ross Mitchell:  
-Calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:58:12] Art Bell:  
 Well, once again, here I am. My guest is David Oates, Dave John Oates. He is the master of, the originator of, the discoverer of reverse speech. It's always been around. He's just the guy who found it. We'll get back to him in a moment. All right, back now to David Oates. David, are you there?
