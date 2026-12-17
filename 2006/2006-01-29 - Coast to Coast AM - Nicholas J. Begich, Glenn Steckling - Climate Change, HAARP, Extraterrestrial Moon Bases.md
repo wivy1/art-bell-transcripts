@@ -65,7 +65,7 @@ Well, you-you've spoken extensively with Dr. Eastlund. Has he admitted to you di
 Not to use those words, but he's indicated to me where the risks are. How about I can say it that way? And as a physicist, how big is a huge risk? You know, it's big when you know when you look at the potential downstream consequences of coupling a machine to the environment, so his you know his cautions to everyone is look when you're working in big science you can't do it in a closet.
 
 [00:11:25] Art Bell:  
-Yes,
+Yes.
 
 [00:11:26] Nicholas J. Begich:  
 You have to do it in the open where you get the full benefit because of knowledge because you can't play games with man. It's not like the old thing.
@@ -116,13 +116,13 @@ That's a fair statement. In fact, you know we're the canary in the coal mine is 
 So how's the canary doing? What's going on up there?
 
 [00:14:11] Nicholas J. Begich:  
-Well, you know we've had the warmest temperatures on record, of course, Like every everybody has, but we have more extremes. You know, they say average temperatures in the ocean to increase one degree supposedly takes 50 years. Well, here in Alaska, in a counter cyclic to El Nino cycle, a few years back, we had five to fifteen degree temperature increases in our ocean.
+Well, you know we've had the warmest temperatures on record, of course, Like every everybody has, but we have more extremes. You know, they say average temperatures in the ocean to increase one degree supposedly takes 50 years. Well, here in Alaska, in a counter cyclic to El Nino cycle, a few years back, we had 5 to 15 degree temperature increases in our ocean.
 
 [00:14:31] Art Bell:  
 Oh my God!
 
 [00:14:33] Nicholas J. Begich:  
-Natural. Now, and this is enough to where when you I fish every year, subsistence fish every year, and when you're in the water, you notice five to fifteen degrees. Believe me, this is the big phone.
+Natural. Now, and this is enough to where when you - I fish every year, subsistence fish every year, and when you're in the water, you notice 5 to 15 degrees. Believe me, this is the big phone.
 
 [00:14:42] Art Bell:  
 I should say, yes. Are you sure it's that high?
@@ -140,13 +140,13 @@ You look at the vegetation footprint across the north slope of Alaska. It's incr
 Well, all right, the glaciers in Alaska-that should certainly illustrate something to us. Over the last, I don't know how many years, how much retreat on average has there been in the glaciers? What's going on with the ice?
 
 [00:15:57] Nicholas J. Begich:  
-Okay, where I'm standing right now, which is just a little bit north of Anchorage, the glaciers six thousand years ago were four thousand feet thick where I'm standing. Now, in the last in my lifetime, a place called Portage Glacier, which is not far from where I'm where I am, it's about sixty miles from here. The glaciers retreated to the point where, as a kid, I could see it, and the ice would form in the lake, and it's gone. It's all the way around the corner. But that glade is receded, or that glacier's receded, almost nine miles over the last hundred years. And you know the rate. The real change, though, is happening now. I mean, we're seeing huge increases in the last forty years. Decreases in the ice level in the Arctic by forty percent. Our glaciers, they say, are contributing more fresh water to the oceans, and any than even Greenland right now coming out of Alaska because of the way our glaciers are melting down and the way the currents hit south central Alaska, which is where most of the glaciers of glaciers have formed.
+Okay, where I'm standing right now, which is just a little bit north of Anchorage, the glaciers 6,000 years ago were 4,000 feet thick where I'm standing. Now, in the last - in my lifetime, a place called Portage Glacier, which is not far from where I'm - where I am, it's about 60 miles from here. The glaciers retreated to the point where, as a kid, I could see it, and the ice would form in the lake, and it's gone. It's all the way around the corner. But that glacier's receded almost 9 miles over the last hundred years. And you know, the rate - the real change, though, is happening now. I mean, we're seeing huge increases in the last 40 years, decreases in the ice level in the Arctic by 40%. Our glaciers, they say, are contributing more fresh water to the oceans than even Greenland right now coming out of Alaska because of the way our glaciers are melting down and the way the currents hit south central Alaska, which is where most of the glaciers have formed.
 
 [00:16:58] Art Bell:  
 What about your tundra?
 
 [00:17:00] Nicholas J. Begich:  
-Well, this is the big change too. As I said, when you get the heating effect in the northern part of the state, it starts to melt the permafrost under the tundra, which acts as a cap for really the methane gas that then is produced by the decaying material, some of which has been there, you know, a hundred thousand years.
+Well, this is the big change too. As I said, when you get the heating effect in the northern part of the state, it starts to melt the permafrost under the tundra, which acts as a cap for really the methane gas that then is produced by the decaying material, some of which has been there, you know, 100,000 years.
 
 [00:17:20] Art Bell:  
 Yes.
@@ -182,7 +182,7 @@ No, I think that's that actually sums it up. I mean, I really do think these thi
 Yes.
 
 [00:21:04] Nicholas J. Begich:  
-And there's been a number of those. You know, if you go back eighty thousand years ago, the magnetic north pole was about the middle of where the Yukon Territory and the border of Alaska, in a place called Whitehorse. If you look fifty thousand years ago, it was off the coast of Scandinavia, and if you look fifteen thousand years ago, which is a really interesting number, it was right at the bottom of Hudson Bay.
+And there's been a number of those. You know, if you go back 80,000 years ago, the magnetic north pole was about the middle of where the Yukon Territory and the border of Alaska, in a place called Whitehorse. If you look 50,000 years ago, it was off the coast of Scandinavia, and if you look 15,000 years ago, which is a really interesting number, it was right at the bottom of Hudson Bay.
 
 [00:21:27] Art Bell:  
 Now, you know, I've heard that it's been perhaps you know there are small shifts all the time, but there have been some pretty good jump arounds. In fact, I think our pole now is headed for Russia, isn't it?
@@ -194,16 +194,16 @@ Right. Right. At a really fast rate, accelerating beyond what has been like a ve
 Doctor, I people have very diverse opinions on this, but if we do experience a sudden pole shift, what is your view of the effect it would have on all of us?
 
 [00:22:59] Nicholas J. Begich:  
-Pretty devastating. I mean, if it were a sudden shift, you know, I would expect wind velocities that we've never even heard of, you know, before, and I would expect to see
+Pretty devastating. I mean, if it were a sudden shift, you know, I would expect wind velocities that we've never even heard of, you know, before, and I would expect to see -
 
 [00:23:09] Art Bell:  
-Two or three hundred miles an hour.
+200 or 300 miles an hour.
 
 [00:23:11] Nicholas J. Begich:  
-Yeah, yeah, that kind of you know, three hundred mile an hour winds, I think would be you know expected. You know what else happens when you lose? You know, when the pole actually makes that shift, nobody really knows. You know, but every organism, every living organism, has a biomagnetic component that's very important to life on the planet. So, what happens on those shifts, I think, is going to be really interesting. I mean, migration patterns that are organized based
+Yeah, yeah, that kind of you know, 300-mile-an-hour winds, I think would be you know expected. You know what else happens when you lose? You know, when the pole actually makes that shift, nobody really knows. You know, but every organism, every living organism, has a biomagnetic component that's very important to life on the planet. So, what happens on those shifts, I think, is going to be really interesting. I mean, migration patterns that are organized based -
 
 [00:23:38] Art Bell:  
-Magnetite, I believe, isn't it? Magnetite in brains, including the human brain,
+Magnetite, I believe, isn't it? Magnetite in brains, including the human brain -
 
 [00:23:43] Nicholas J. Begich:  
 Right.
@@ -221,13 +221,13 @@ Do you believe that a pole shift would be the end of life down to the cellular l
 You know, I don't think so because we know we've had them every 750,000 years, and so you can look at the geologic record and you can see, you know, changes, but not total, you know, total starting over.
 
 [00:24:37] Art Bell:  
-But a real bad day for the
+But a real bad day for the pole.
 
 [00:24:38] Nicholas J. Begich:  
 Yeah, a real bad day for everyone. You know, the thing about all of this too is this: we don't know when exactly that is, and certainly we're in the frame of time where it can occur, given the geologic record, full reversal. But we absolutely know there's a pole shift taking place at an accelerating rate, and there's no disputing it. The science proves it. The implications of that, you know, everyone wants to argue about. It's like arguing climate change: is it man or is it nature? Well, at this point, it's not as relevant as the fact that it's changing, and those changes are going to have profound implications for every living thing on the planet.
 
 [00:25:14] Art Bell:  
-All right. Well, almost every living thing on the planet, human-wise, knows what happened this last year with hurricanes, Doctor. Now, I'm afraid I view that as just a warm-up. No pun intended, just a warm up, and I think that in the next several years, we're going to see a lot worse than we saw, and it was terrifying.
+All right. Well, almost every living thing on the planet, human-wise, knows what happened this last year with hurricanes, Doctor. Now, I'm afraid I view that as just a warm-up. No pun intended, just a warm-up, and I think that in the next several years, we're going to see a lot worse than we saw, and it was terrifying.
 
 [00:25:40] Nicholas J. Begich:  
 I think it. I think I agree absolutely, and you know we've said it, and you said it. You know, in the eighties, where the nineties doubled, you know, and dwarfed what happened in the eighties, and this century is already dwarfing the nineties. But the reality is, even if you assume man was fully responsible, and we stopped, all the experts say if we stopped everything dealing with fossil fuels and the contribution, it take a hundred years to stabilize. But when you add in natural releases of energy and increased energy being displaced on the planet, all of those things combined, there is no reversal at this point. It's only a recognition of the reality of climate change, the reality of Earth changes generally, and the smart issue is to not dispute so much the cause as to say, how do we deal with agricultural changes? How do we deal with what's happening? I mean, here we're seeing it. We've lost-
@@ -305,19 +305,19 @@ And that's what they've said publicly.
 Yeah. Now, here's the other thing that is not being considered that I think needs to be considered when you talk about temperature increases, whether it be in the Caribbean or in the Pacific, is undersea volcanoes, and there are volcanoes within the Caribbean. In fact, there's one I think smoldering down there now, and in Central America. When one of those- Here's- sunlight, you know, it strikes the surface of the ocean. You know, most of the heat is dissipated and reflected, and only a very small amount is absorbed into the sea, and it stays at the surface because it gets colder the deeper you get, and heat rises, and that's the basic physics of it. But heat energy released undersea in the form of venting or a volcano, 100 percent of the energy is absorbed into that water, and it and then that can contribute significantly to heating of oceans and in very rapidly. So when you think about those kinds of disturbances, along with climate change, weather modification changes that are taking place naturally, that's adding tremendous heat into this equation, whether it be in the Pacific or elsewhere, and then that's changing this whole dynamic of the way in which weather flows, and we're seeing the extremes of it literally everywhere.
 
 [00:34:40] Art Bell:  
-Moving into one other area that's, I think, right in the middle of all this. If you look at the changes in ocean currents over the last ten years, and even more specifically, even just the last couple of years, the current that keeps Europe relatively temperate is beginning to splinter and beginning to stall.
+Moving into one other area that's, I think, right in the middle of all this. If you look at the changes in ocean currents over the last 10 years, and even more specifically, even just the last couple of years, the current that keeps Europe relatively temperate is beginning to splinter and beginning to stall.
 
 [00:35:04] Nicholas J. Begich:  
 Right. This is a big problem. It's from the fresh water coming off of Greenland, which is actually dragging that heat back sooner, so it's dropping down faster. It's not making it to Europe.
 
 [00:35:15] Art Bell:  
-Yes,
+Yes.
 
 [00:35:16] Nicholas J. Begich:  
 And so it's true. You know, when you say global warming, you can't apply that everywhere because it changes in ocean currents. Then, as I said earlier, with snowfall, some glaciers are melting, others are getting thicker.
 
 [00:35:27] Art Bell:  
-Right,
+Right.
 
 [00:35:28] Nicholas J. Begich:  
 But it's the same true is true here. If you think about the citrus belt in the United States, even you know, it used to grow a lot more citrus a lot further north than we grow today, and yet the average temperatures are warming. So it's climate change is the better word than even global warming, although that does apply. When you start to think of Europe changing, you know, there's again a major implication in terms of food production, all of those important things to modern culture.
@@ -386,7 +386,7 @@ Okay.
 And over a period of time, forty members with a with their telescopes were looking at various geometrically shaped light patterns, confirmed sightings, fifty mile long opaque objects, great wide domes, long bridge like structures, and in 1958, the Russian scientists saw as well huge oval glow glowing objects that were unexplained. And this is just one of tens of thousands of reports. I have another document here in front of me that came from NASA. In fact, it's a chronological listings of lunar events. This was put out in 1966 at Goddard Space Flight Center.
 
 [00:43:38] Art Bell:  
-Yes,
+Yes.
 
 [00:43:38] Glenn Steckling:  
 And it lists going back as far as 1870 lunar volcanoes, purple haze, part of the Plato crater of Plato glowing with light, small red glowing objects moving around the moon, luminescent areas around the crater Tycho, and it goes on for pages and pages and pages. So there clearly is some type of activity going on up there, and we talk about water on the moon. Already here in 1971, the news released that moon water was detected, and there seems to be a familiar reoccurring theme: that information comes out, it kind of fades away for twenty, thirty years, and then the same information comes out as well, the same as regarding Mars. I have these articles as well.
@@ -398,7 +398,7 @@ What about our own space program, Glenn? We sent men to the moon and men to the 
 Well, let's look at some of the quotes here. You may be familiar with the astronaut and physicist Brian O'Leary.
 
 [00:45:21] Art Bell:  
-I am,
+I am.
 
 [00:45:22] Glenn Steckling:  
 And his quote was: "Contacts between extraterrestrials seem to have been going on for decades, but we still don't want to admit it." Now we all know Gordon Cooper, who recently passed away, and in 1976, on live television, he made a quote: "Intelligent beings from outer space visit our world in an effort to enter into contact with us, I have encountered various ships during my space voyages. NASA and the American government know this and possess a great deal of evidence. Nevertheless, they remain silent in order to not alarm the people." Now, there's another gentleman here by the name of Maurice Chatelain. He holds 11 patents for the telecommunications of the development for the Apollo system. Now, this man who sits in Mission Control Center has written a book, Our Ancestors Came from Outer Space, and he categorically lists that it seems that all Apollo and Gemini flights were followed both at a distance and sometimes also quite closely by space vehicles of extraterrestrial origin, flying saucers or UFOs. This is a direct quote from his book. So some have talked, some have not. There's a great deal of pressure, and there's a great deal of oversight in this particular subject. And absolutely, when it has to do with our ranking officials and officers that are going into space, and we all know that there are certain papers one has to sign. So
@@ -416,7 +416,7 @@ Yes.
 And they have to weigh the consequences and the potential problems that may occur by divulging such type of information. Also, you find that the general public is often not very sympathetic or very supportive, and so you risk being ostracized both from your professional peers.
 
 [00:47:56] Art Bell:  
-There is that,
+There is that.
 
 [00:47:56] Glenn Steckling:  
 And also from the general public as well, because there's such an incredible ridicule factor that has been attached over the last several years.
@@ -431,7 +431,7 @@ Yes, that's true.
 And of course, then we have the fact that many astronauts have ended up in divorce and various forms of real trouble. Certainly, you wouldn't expect that of all these guys with the right stuff, but they have.
 
 [00:48:34] Glenn Steckling:  
-Well,
+Well -
 
 [00:48:35] Art Bell:  
 I mean, as if you know, there's a lot of pain in trying to hide something. I'm not saying they are, but it could be suggested that they're under stress.
@@ -455,7 +455,7 @@ Well, it's difficult to put yourself inside the heads of somebody else. Let's pu
 Okay, that's that just tells me about the ever continuing cover up. What I want to know from you is why you think, in other words, would knowledge of extraterrestrial presence as close as the moon have too much of be too much of a social disruption? Would it disrupt our churches, our faith, our very basis for everyday living? Is that it?
 
 [00:50:53] Glenn Steckling:  
-Well, it would be if we wanted to be remained closed minded. It depends on the type of expression that we wanted to foster, as far as ourselves as individuals and as a people. I don't believe it would necessarily have to do that, but it depends on how closely we wanted to hold on to old beliefs. Remember, for they burned Bruno at the stake for his beliefs. We believe the Earth was flat for a long time. We have come up with some peculiar habits and some peculiar ways of persecuting those who come to enlighten us a little bit, and it's not necessarily a very pleasant deal.
+Well, it would be if we wanted to remain close-minded. It depends on the type of expression that we wanted to foster, as far as ourselves as individuals and as a people. I don't believe it would necessarily have to do that, but it depends on how closely we wanted to hold on to old beliefs. Remember, for they burned Bruno at the stake for his beliefs. We believe the Earth was flat for a long time. We have come up with some peculiar habits and some peculiar ways of persecuting those who come to enlighten us a little bit, and it's not necessarily a very pleasant deal.
 
 [00:51:32] Art Bell:  
 Yes, that well, of course, brings up another topic, and that is whether you think that this extraterrestrial presence is benign, or you think there's a really good chance that it is very ominous and very evil by our standards?
@@ -476,7 +476,13 @@ Fair enough, I guess.
 I'm not saying that. Let's put it this way: we experiment with all types of different research and development equipment here. We ultra high frequency, low frequency, microwaves. The list can go on and on. And a lot of these have psychological repercussions. They cause loss of memory, which can be attributed to lost time. It causes agitation. It causes aggression. We are experimenting with a great deal of our own type of equipment, and we do this in a general fashion, not necessarily just on laboratory animals. And so, whether-and I'm going to say this-all the stories of what people are talking about is can be attributed to visitors from other worlds. I call that into question. I'm not saying that all of them are and all of them aren't, but I'm saying I have to look at them with the same critical eye that we should look at everything.
 
 [00:54:15] Art Bell:  
-Well, I would say it'd be a safe bet to say that a lot of what's reported probably either didn't happen or was the source of somebody's overactive imagination or whatever. But clearly, there is something going on. I've interviewed enough people to know that something real is happening. People are being taken. I'm not sure that I can agree with your skepticism about their intent. The big question is by whom, or rather, the fact that you think that I guess that they're relatively benign, and that you dismiss stories of people have been taken against their will and had things done that they were not happy with. There are an awful lot of those stories for you to be in doubt of them.
+Well, I would say it'd be a safe bet to say that a lot of what's reported probably either didn't happen or was the source of somebody's overactive imagination or whatever. But clearly, there is something going on. I've interviewed enough people to know that something real is happening. People are being taken. I'm not sure that I can agree with your skepticism about their intent.
+
+[00:54:45] Glenn Steckling:  
+The big question is by whom.
+
+[00:54:48] Art Bell:  
+Or rather, the fact that you think that I guess that they're relatively benign, and that you dismiss stories of people who have been taken against their will and had things done that they were not happy with. There are an awful lot of those stories for you to be in doubt of them.
 
 [00:55:05] Glenn Steckling:  
 Well, there's a great deal of those stories as well, and I also look at it from somewhat of the eye of Carl Sagan, whose name we all recognize, and you know, his quote was that if we take the percentages upon which this is being reported without some type of a critical eye, then hundreds of millions of people are taken, including your neighbors, and we're not noticing that happening. So we have a great deal of looking into that particular side. I'm not saying that everything is benign. I'm just saying that when you look at what is questioned officially and how information is disseminated and how it is collected, there is definitely a two tier level to this particular subject.
@@ -510,7 +516,7 @@ Well, I'm not though, and I'm not suggesting that they would, you know, be monst
 Well, if we look at the records so far, and based upon the Air Force's records alone, there were a period of time where there were as many as 700 sightings in the United States alone. This doesn't encompass the rest of the world in cyclic periods of time, and if they wanted to squash us, they certainly could have done it over the thousands of years while we were running around with swords and spears and arrows and everything else.
 
 [01:02:14] Art Bell:  
-A very good point,
+A very good point.
 
 [01:02:15] Glenn Steckling:  
 Right. And so, when you look at the amount of sightings and interactions and films and really tangible evidence, if we were going to be squashed, it would have been simple to do it at any time, and is still simple to do it at any time. So perhaps we ourselves need to step and take a step further than that and see. Well, if that's not the case, what is happening? And perhaps there's more to it than just that.
@@ -519,10 +525,10 @@ Right. And so, when you look at the amount of sightings and interactions and fil
 Well, that's a good answer, Glenn. I've got to agree. We have all of this evidence that's piled up. I mean, obviously, something in fact is going on. Back to the moon for a second, Richard C. Hoagland made some remarkable claims about glass structures on the moon, crystalline glass structures. I've heard that from any number of guests. Gigantic things, just monstrous things, actually going very high above the surface of the moon. Do you give credence to that?
 
 [01:03:22] Glenn Steckling:  
-There have been reports, and it has been done by astronomers and both amateur and professional ones with different types of equipment in different locations, so that you get a varying angle, so that you start to eliminate, you know, haze factors and triangulation and things like that. And there is an area that has been reported- I myself have not seen that- a large Van de Graaff type structure that stands and based upon the measurements of its shadow, they're talking about it perhaps five thousand feet high.
+There have been reports, and it has been done by astronomers and both amateur and professional ones with different types of equipment in different locations, so that you get a varying angle, so that you start to eliminate, you know, haze factors and triangulation and things like that. And there is an area that has been reported- I myself have not seen that- a large Van de Graaff type structure that stands and based upon the measurements of its shadow, they're talking about it perhaps 5,000 feet high.
 
 [01:03:56] Art Bell:  
-Yes,
+Yes.
 
 [01:03:56] Glenn Steckling:  
 I know. I discussed this with John Lear, and I consider John a friend, even though we agree on some things, we disagree on others. But we share the same desire for the truth, and we serve together flying airplanes. So we have talked about this.
@@ -543,7 +549,7 @@ No.
 Oh, too bad.
 
 [01:04:32] Glenn Steckling:  
-No, but I've talked to him recently, and we're planning to get together in his neck of the woods. So I'm-
+No, but I've talked to him recently, and we're planning to get together in his neck of the woods. So I'm -
 
 [01:04:37] Art Bell:  
 Well, when you see him, be sure you take the Lear test.
@@ -558,7 +564,7 @@ I did, and it's worth doing, Glenn. Believe me, it's worth doing. He's quite a g
 Yes.
 
 [01:04:54] Art Bell:  
-Some of which even extend, Glenn, into its being a relay station. Brace yourself- for souls.
+Some of which even extend, Glenn, into its being a relay station. Brace yourself - for souls.
 
 [01:05:06] Glenn Steckling:  
 Well, there can be all kinds of speculation. I, at this stage of the game, have dealt with the NASA photographs that my father collected due to his association when he went to lecture before 22 scientists at Goddard Space Flight Center in '67. Actually, it was a invitation along with the Pentagon as well thereafter, and I've seen the microfiche and the volumes of photographs where you go through and then you order the photographs and they come in 8 by 10s or 20 by 15s and then you go through them high quality pictures and then you can start to pick out things like clouds and formations and areas that appear to be under construction and so there's a great deal of information and I don't believe the government hides that from us it just requires a curiosity factor and a diligence on our part to go and look for it.
@@ -579,7 +585,7 @@ Are you looking at the one here, the Apollo 12 from the dark side of the Moon?
 Let's see.
 
 [01:07:08] Glenn Steckling:  
-You see a large moon.
+You see a large luminescent object?
 
 [01:07:09] Art Bell:  
 Apollo 12, dark side of the Moon, large luminescent object lighting huge area of lunar surface. Now that appears to be well, okay, I see it. Something very, very bright is reflecting from the Moon's surface. There's no question about it. But now this is photography, right?
@@ -597,7 +603,7 @@ Well, this is the question, and this is the reason the book exists, and this is 
 So, what do you think it is?
 
 [01:07:50] Glenn Steckling:  
-This here on the dark side of the moon, on this particular orbit, it was during the time of the sun's in the opposite direction. So, you see, down here on the surface, normally, if this photograph would be taken on the dark side, with nothing luminescent on the surface, and of course, you'd have a black photo,
+This here on the dark side of the moon, on this particular orbit, it was during the time of the sun's in the opposite direction. So, you see, down here on the surface, normally, if this photograph would be taken on the dark side, with nothing luminescent on the surface, and of course, you'd have a black photo.
 
 [01:08:06] Art Bell:  
 Right?
@@ -609,10 +615,10 @@ And barely be able to see any of the topography or geology involved.
 Looks like they dropped a flare.
 
 [01:08:12] Glenn Steckling:  
-Yeah, well, a flare that would illuminate- well, shall we say, conservatively, conservatively perhaps twenty-five square miles would be quite a flare. So we're looking at a shot that's taken. This is a Hasselblad picture, so it's a high-quality, high-definition picture.
+Yeah, well, a flare that would illuminate - well, shall we say, conservatively, conservatively perhaps twenty-five square miles would be quite a flare. So we're looking at a shot that's taken. This is a Hasselblad picture, so it's a high-quality, high-definition picture.
 
 [01:08:28] Art Bell:  
-It is indeed
+It is indeed.
 
 [01:08:29] Glenn Steckling:  
 Of a large, illuminated area on the dark side of the moon, and that, of course, brings into question: Is it on the surface? Is there something down there that is creating it? Is it between? That's flying over the surface.
@@ -711,7 +717,7 @@ Well, that's not what said at all. In fact, when you see some of the NASA photog
 Is that debris just being held by the moon's gravity?
 
 [01:13:53] Glenn Steckling:  
-It can be held by the moon's gravity, but once you have lunar gravity, and then you have reports of water geysers, and you have reports of clouds, then you start to put together the
+It can be held by the moon's gravity, but once you have lunar gravity, and then you have reports of water geysers, and you have reports of clouds, then you start to put together the -
 
 [01:14:05] Art Bell:  
 Clouds? Now, what reports of clouds?
@@ -720,7 +726,7 @@ Clouds? Now, what reports of clouds?
 Well, here when we looked at the chronology of listings here, we're talking about mist moving over the floor of Crater Schickard, obscuration of the floor of Crater Plato, and so on and so forth. So you're they're talking about atmospheric disturbance, of course, greatly reduced from what we're accustomed to here, but some atmospheric disturbance on the Moon. On this particular article, they're talking about that Dr. John Freeman in 1971 said that instruments left on the Moon detected moon geysers lasting for 14 hours.
 
 [01:14:48] Art Bell:  
-Moon geysers, water,
+Moon geysers, water -
 
 [01:14:50] Glenn Steckling:  
 Water clouds erupted through cracks on the lunar surface, and the clouds spread to cover an area of more than 10 square miles. Well, a cloud has to be supported by a medium. It cannot spread in a vacuum. So one step leads to the next.
@@ -738,7 +744,7 @@ God, I just wonder if I can see this because you have suggested it to me, and it
 But it's not any longer. We're talking about lunar earthquakes, volcanoes, water geysers.
 
 [01:16:24] Art Bell:  
-In a moment or two, I'm going- Oh yeah, I do see that. Now I don't know that the light bulb has gone on over this second picture, but it's pretty interesting. It could be something else, but when it is described as it has been described by Glenn, it's not hard to see. It's really not hard to see. I don't know if all this adds up to the immensity of there are alien bases on the moon or not, yet. But then again, we're not done. We'll be right back. Okay, so you can follow along with these photographs. Glenn Steckling has them up on the `coasttocoastam.com` website, and you're welcome to follow along with us. Photograph one of the Moon dark side, big glowing something there, definitely intriguing. Photograph two, something pouring from one crater to another crater, also definitely intriguing. The third photograph is of one of our astronauts. So Glenn, let's talk about that.
+In a moment or two, I'm going - Oh yeah, I do see that. Now I don't know that the light bulb has gone on over this second picture, but it's pretty interesting. It could be something else, but when it is described as it has been described by Glenn, it's not hard to see. It's really not hard to see. I don't know if all this adds up to the immensity of there are alien bases on the moon or not, yet. But then again, we're not done. We'll be right back. Okay, so you can follow along with these photographs. Glenn Steckling has them up on the `coasttocoastam.com` website, and you're welcome to follow along with us. Photograph one of the Moon dark side, big glowing something there, definitely intriguing. Photograph two, something pouring from one crater to another crater, also definitely intriguing. The third photograph is of one of our astronauts. So Glenn, let's talk about that.
 
 [01:17:47] Glenn Steckling:  
 That's an Apollo 12 photograph, another Hasselblad high quality photograph as well, and it shows an elliptical object staying within the frame, as you can see, elliptical, bean shaped, luminescent object hanging over the astronaut's head, casting enough light and luminescence to completely light up the left side of the astronaut as we look at the frame.
@@ -747,7 +753,7 @@ That's an Apollo 12 photograph, another Hasselblad high quality photograph as we
 It's true. It's blossomed out, bloomed out. I think they call it in photography. It's bloomed out. Now, why isn't that the sun we're talking about?
 
 [01:18:24] Glenn Steckling:  
-Well, when we look at when we look at the sun, we look at an area that, of course, is not shaped as a ellipse or a bean shape or saucer shaped. We're looking at a complete planetary body that's casting light from it. So you're looking at a sphere rather than an ellipse, it's a totally different configuration.
+Well, when we look at the sun, we look at an area that, of course, is not shaped as a ellipse or a bean shape or saucer shaped. We're looking at a complete planetary body that's casting light from it. So you're looking at a sphere rather than an ellipse, it's a totally different configuration.
 
 [01:18:52] Art Bell:  
 Well, it's weird. I'll give you that. The best thing to do, and you know, it does seem to be illuminating the astronaut. Now, what about the possibility that the photograph itself is simply overexposed, terribly overexposed? Is that possible?
@@ -783,7 +789,7 @@ Well, how would we know that they didn't? You know, there is some telemetry, I r
 Is that so?
 
 [01:20:33] Glenn Steckling:  
-So, I mean, these particular frequencies are monitored expressly by their governing agencies. So,
+So, I mean, these particular frequencies are monitored expressly by their governing agencies. So -
 
 [01:20:39] Art Bell:  
 Do you happen to have any audio of that? I would sure love to hear it.
@@ -816,7 +822,7 @@ Right.
 You know, so we're taking a completely different quality of photo here.
 
 [01:23:09] Art Bell:  
-All right, next one, Lunar Orbiter Four. You're claiming this is actual construction activity
+All right, next one, Lunar Orbiter 4. You're claiming this is actual construction activity.
 
 [01:23:17] Glenn Steckling:  
 On this particular shot. There are some numerics into the frame itself, so someone else at the source was clearly doing some research on this particular picture.
@@ -846,10 +852,10 @@ Pretty weird. I, you know, I don't know if I can attach all the meaning that you
 Well, yeah. Each one has to determine what they see in it, and then it also helps to see the rest of the photographs in conjunction with it in the series.
 
 [01:24:42] Art Bell:  
-My wish, I wish it wasn't like a Rorschach test. I wish that, you know-
+My wish, I wish it wasn't like a Rorschach test. I wish that, you know -
 
 [01:24:47] Glenn Steckling:  
-Well, we have to remember too. I mean, we're talking about a body two hundred fifty thousand miles away, and you're you know you're going there in orbit, and so and you have to get used to looking at things from above to look for the shadows where the sun reflects, where it's dark, and what have you. So it wouldn't be any different than flying at seventy thousand feet or even much higher, and determining geological features here.
+Well, we have to remember too. I mean, we're talking about a body 250,000 miles away, and you're you know you're going there in orbit, and so and you have to get used to looking at things from above to look for the shadows where the sun reflects, where it's dark, and what have you. So it wouldn't be any different than flying at 70,000 feet or even much higher, and determining geological features here.
 
 [01:25:11] Art Bell:  
 Okay, this next one is really interesting. It's the last one in this series, and it says Lunar Orbiter Four cloud hanging over left side of crater. Now... It does look...
@@ -867,7 +873,7 @@ When you look at the picture, you can see there on the left hand side, you can s
 It does, doesn't it?
 
 [01:26:18] Glenn Steckling:  
-Yes, it does. So once again, another photo to
+Yes, it does. So once again, another photo to -
 
 [01:26:23] Art Bell:  
 Go "hmm."
@@ -915,13 +921,13 @@ Well, yeah, that's what you think. But then you know we have to look a little bi
 Well, look deeper for me.
 
 [01:31:06] Glenn Steckling:  
-All right, let's look deeper for a moment. Free energy suddenly creates no more oil consumption. The people who are making money out of petroleum products, which isn't just for our cars and jets, it overflows into plastics and into medical. It has come into every aspect of our consumer product lives. The repercussions from that. Every one of us has 401(k)s or looking for retirement. We have stocks and companies. We have all vested interests in maintaining a comfortable social climate that we have gotten accustomed to.
+All right, let's look deeper for a moment. Free energy suddenly creates no more oil consumption. The people who are making money out of petroleum products, which isn't just for our cars and jets, it overflows into plastics and into medical. It has come into every aspect of our consumer product lives. The repercussions from that. Every one of us has 401(k)s, are looking for retirement. We have stocks and companies. We have all vested interests in maintaining a comfortable social climate that we have gotten accustomed to.
 
 [01:31:46] Art Bell:  
 So, what are you telling me that?
 
 [01:31:47] Glenn Steckling:  
-So, what I'm telling you is that we do want. We do not want rapid change until we have managed to incorporate it in such a fashion that we can charge for it.
+So, what I'm telling you is that we do want - we do not want rapid change until we have managed to incorporate it in such a fashion that we can charge for it.
 
 [01:31:56] Art Bell:  
 So then, free energy would destroy the world as we know it.
@@ -1011,13 +1017,13 @@ There's no doubt about that.
 How do you think that might conceivably be obtained?
 
 [01:40:17] Glenn Steckling:  
-Well, the credibility factor comes in several different levels. First of all, I believe that the type of information that you represent and the way you represent it stands for itself, and the type of people who represent it as well are a either a credible or noncredible source. Also, as we take this more seriously and are willing to embrace it a little bit more from a real and scientific standpoint, then I think that we will get a lot more cooperation in that field now too. Right now, this field is a sea of confusion. It is a menagerie. It's like the Three Stooges. Everybody pointing fingers at each other. And
+Well, the credibility factor comes in several different levels. First of all, I believe that the type of information that you represent and the way you represent it stands for itself, and the type of people who represent it as well are a either a credible or noncredible source. Also, as we take this more seriously and are willing to embrace it a little bit more from a real and scientific standpoint, then I think that we will get a lot more cooperation in that field now too. Right now, this field is a sea of confusion. It is a menagerie. It's like the Three Stooges. Everybody pointing fingers at each other. And -
 
 [01:41:04] Art Bell:  
 Well, it's not helped by some of the people that are in it, of course.
 
 [01:41:07] Glenn Steckling:  
-No,
+No.
 
 [01:41:10] Art Bell:  
 It tends to attract the fringe element, and that's enough for the rest of the people to just sort of you know shake their heads and laugh or whatever.
@@ -1038,7 +1044,7 @@ That. Damn it, you know there's something real to it, but I just don't know how 
 Well, I yes, that's correct. And once you see something, then you start asking questions, and the more questions we ask, and the more we network and converse with people, we find out. I talked recently to some gentlemen in the former Soviet Union, Russia, and they talked about the number of these craft landing and the openness that's involved in the interaction.
 
 [01:42:06] Art Bell:  
-I know,
+I know.
 
 [01:42:07] Glenn Steckling:  
 And so the more we open up the dialogue and the more we interact, whether you know, that's how we bring down the barriers. We've seen that socially, just in the way we interact with each other.
@@ -1101,7 +1107,7 @@ Yes, yes. The contacts that came to George during the 1950s were involved with t
 Well, in fact, it does.
 
 [01:48:25] Glenn Steckling:  
-That's correct, and then it also disturbs the magnetic rings of the planet itself, and it causes disturbances out in space. So that was a concern. As well, also, the planet is going through a geological shift, and this is science that we even understand. There are certain cycles. One of them is approximately a twenty-six thousand year cycle, in which we have shifting polarity, we have tectonic increased activity, and whatnot. And the education of those particular cycles of our planet was also some of the information that was given to George, and he talked quite instead extensively to two scientists, two government officials, and to the general public as well. And so we're going through a planetary change, and also we are exciting some of that through our little bit of wanton disregard.
+That's correct, and then it also disturbs the magnetic rings of the planet itself, and it causes disturbances out in space. So that was a concern. As well, also, the planet is going through a geological shift, and this is science that we even understand. There are certain cycles. One of them is approximately a 26,000-year cycle, in which we have shifting polarity, we have tectonic increased activity, and whatnot. And the education of those particular cycles of our planet was also some of the information that was given to George, and he talked quite extensively to scientists, to government officials, and to the general public as well. And so we're going through a planetary change, and also we are exciting some of that through our little bit of wanton disregard.
 
 [01:49:18] Art Bell:  
 Is there any way to compare the number of sightings prior to Roswell with the number of sightings after Roswell, or how about this: the number of sightings prior to the detonation of the first atomic bomb versus the number of sightings since.
@@ -1131,7 +1137,7 @@ Over Rocky Mountain, the area as well in which we produce a lot of the plutonium
 Well, you have to wonder how an alien race would react to the knowledge that we have these weapons, and then are beginning to test, enlarge them, and now, of course, what we can do makes Hiroshima look like a, you know, a little firecracker going off. Right. And so you have to wonder: is it your view that if something awful started, they would stop it?
 
 [01:52:51] Glenn Steckling:  
-I have heard that they have intervened on three circumstances in the last forty-five years.
+I have heard that they have intervened on three circumstances in the last 45 years.
 
 [01:52:57] Art Bell:  
 Really? Care to name them?
@@ -1176,7 +1182,7 @@ Oh, would I now? And but see, this is a private institution, more or less, right
 Who provides the funding, not only to maintain, to construct, and also the funding as far as who gets access to the use of the equipment and for how long? This is you know usually the controlling agencies that take care of these instruments.
 
 [01:58:15] Art Bell:  
-All right, here they come. First time caller line, you're on the air with Glenn Steckling. Hello.
+All right, here they come. First-time caller line, you're on the air with Glenn Steckling. Hello.
 
 [01:58:21] Caller 1:  
 Hi, how you doing? I'm hooked on the show already.
@@ -1305,7 +1311,7 @@ That's correct.
 Okay. All right. So you're the guy. Okay.
 
 [02:01:55] Caller 2 (Al):  
-And I-
+And I -
 
 [02:01:56] Art Bell:  
 What do you see?
@@ -1323,7 +1329,7 @@ Well, I saw one craft that did a 180 degree turn without ever changing speed. I 
 Okay, so you have video tapes of all this. Is that correct?
 
 [02:02:47] Caller 2 (Al):  
-Yeah, I have some video tapes of a lot of that act. I do of the 180 degree and one small one shooting across the moon.
+Yeah, I have some videotapes of a lot of that act. I do of the 180 degree and one small one shooting across the moon.
 
 [02:02:56] Art Bell:  
 What have you done with this video?
@@ -1437,7 +1443,7 @@ I don't know, how far did you go in, ma'am? You're not looking at pixelization, 
 Yes, but I have a real fine quality. You can tell because you can tell the shadow casting and everything is still there.
 
 [02:07:48] Glenn Steckling:  
-That that I can't tell you off that picture offhand. If you go ahead and examine the pictures, and I've encouraged everyone, and my father encouraged everyone to do the same. That's why he supplied everyone with the serial numbers so that they could order the pictures themselves and go about the investigative process and show their friends, and that way we continue to keep this ball rolling. So, if you see that, I have no doubt that there's a lot more information on these pictures to be seen.
+That I can't tell you off that picture offhand. If you go ahead and examine the pictures, and I've encouraged everyone, and my father encouraged everyone to do the same. That's why he supplied everyone with the serial numbers so that they could order the pictures themselves and go about the investigative process and show their friends, and that way we continue to keep this ball rolling. So, if you see that, I have no doubt that there's a lot more information on these pictures to be seen.
 
 [02:08:15] Caller 3:  
 Well, while I looked at the two large craters, then I went to a smaller crater. I do have good photo equipment on the computer. Maybe nothing else, but that photo equipment is there. And in the smaller craters, it looks like. Seventeen years in the Air Force tells me it's almost like a silo on a couple of them.
@@ -1539,7 +1545,7 @@ Absolutely, if people like to have that, certainly I'm more than happy to do tha
 Ooh, people love that.
 
 [02:13:43] Glenn Steckling:  
-Yes,
+Yes.
 
 [02:13:44] Art Bell:  
 They absolutely love that, so they can get autographed copies. So to do that, where do they have to go?
@@ -1548,7 +1554,7 @@ They absolutely love that, so they can get autographed copies. So to do that, wh
 They'd have to order directly from us because I don't think Amazon would forward it. So they could go to the website and order it from GAF International here in Vista, California.
 
 [02:14:03] Art Bell:  
-Cool. All right. Wanted to get that in. First time caller line. You're on the air with Glenn Steckling. Hello.
+Cool. All right. Wanted to get that in. First-time caller line. You're on the air with Glenn Steckling. Hello.
 
 [02:14:08] Caller 5:  
 Hello.
@@ -1638,7 +1644,7 @@ As far as I understand, the moon rotates, but not in relationship to the Earth. 
 West of the Rockies, you're on the air with Glenn Steckling. Good morning.
 
 [02:18:45] Caller 8:  
-Hello,
+Hello.
 
 [02:18:46] Art Bell:  
 Hello.
@@ -1650,10 +1656,10 @@ Yeah, I was wondering exactly, you know, when they're taking these pictures of t
 I can't tell you exactly on that. From the photos that I've seen, if I believe correctly here, any type of orbit is like a sine wave. It is not a straight line, and a sine wave, as you look from an orbit of Earth as well, goes from equatorial up and then back down over both hemispheres. So I believe it. It's the same for the moon as well, based on its gravitational field.
 
 [02:19:23] Caller 8:  
-So, like, I mean, about approximately, about how much of a swath would they have, you know, in order to?
+So, like, I mean, about approximately, about how much of a swath would they have, you know, in order to -
 
 [02:19:30] Glenn Steckling:  
-They can vary the- you know, like with the Clementine that they sent up there, they have taken it and put it in different sections so as they radar map and photographic photomap the topography, then they do that in sweeps and with each adjustment of orbit they are able to cover the entire circumference.
+They can vary the - you know, like with the Clementine that they sent up there, they have taken it and put it in different sections so as they radar map and photomap the topography, then they do that in sweeps and with each adjustment of orbit they are able to cover the entire circumference.
 
 [02:19:48] Art Bell:  
 By the way, Glenn, just so there's no mistake about it, I do believe quite firmly that we went to the moon. However, there are there's a large body of people out there that don't believe we went to the moon, and they can make, if you listen to them, a fairly compelling case. In other words, they can cite quite a bit of evidence that worries you, and the only reason I mention that is because you are presenting some fairly compelling evidence regarding anomalies on the moon. Yes. And so you can make the same kind of case that they can really, but not go any further.
@@ -1698,7 +1704,7 @@ Yeah, is that me?
 That's you.
 
 [02:23:50] Caller 10:  
-Yeah, I got. I'm the same person I called earlier. I guess.
+Yeah, I got - I'm the same person I called earlier. I guess.
 
 [02:23:53] Art Bell:  
 Oh no no no no! You're only allowed to call once. That's a hard and fast rule. East of the Rockies, you're on the air with Glenn Steckling. Hi.
@@ -1755,10 +1761,10 @@ Okay, but my question was, how would we get a hold of that type of information h
 The best thing to do then is to contact a person in that particular country. Sometimes you can go online and you can find representatives of certain groups or associations in those countries, and then you can ask them directly because they know the means and procedures of obtaining that information very much like when we apply through the Freedom of Information Act as well. So each country is specifically different.
 
 [02:27:12] Art Bell:  
-But isn't all of this really rather easily dealt with by those who aren't ready for all of this to come out yet? I mean, if
+But isn't all of this really rather easily dealt with by those who aren't ready for all of this to come out yet? I mean -
 
 [02:27:19] Glenn Steckling:  
-They don't want to give it to you, they won't give it to you. Or for instance, no.
+If they don't want to give it to you, they won't give it to you. Or for instance, no.
 
 [02:27:22] Art Bell:  
 But I'm saying even if you get it from some country, it doesn't necessarily mean that it's the holy grail that suddenly everybody buys it all. We don't get anything that hard. We have countries that open up. France did some interesting things. South American countries are doing some interesting things. Mexico is. Yeah. Quite a few countries are opening up, but isn't that rather easily handled by those who don't want it believed?
@@ -1767,7 +1773,7 @@ But I'm saying even if you get it from some country, it doesn't necessarily mean
 It can be, yes, because it's easily twisted. I give you a brief example here. There was a report that came out of Russia in 1989. In fact, my father sat with the scientists that were involved, and this had to do with one of these craft landing and the people. And I stress this in this circumstance, they were humanoid people like you and I that came out. And TASS released an article on it, and TASS was the official agency at that particular time. Everything was heavily screened and looked at.
 
 [02:28:19] Art Bell:  
-Oh yes,
+Oh yes.
 
 [02:28:20] Glenn Steckling:  
 Had talked very expressly and very specifically what happened. Two days later, 48 hours later, the same report came out in Western European press, and now they were no longer humanoid-looking. They were ten feet tall with three arms. By the time the same report got to this country, also the report had been fabricated around again, so it made the whole story look not believable.
@@ -1827,7 +1833,7 @@ Well, I would say that we deserve that optimism if we wish to participate in it.
 Well, right, but I mean, you get there by looking at our actions forever. I mean, we've been at war forever. Likely, we'll be at war forever. So, listen, we could have a blast here. We could keep going, but we can't. We're out of time. Glenn Steckling, your book is Alien Bases on the Moon 2, and I recommend people if they want to know more, go get your book. So, buddy, thank you for being here.
 
 [02:31:44] Glenn Steckling:  
-All right, a pleasure to be with you. I look forward to do it again sometime.
+All right, a pleasure to be with you. I look forward to doing it again sometime.
 
 [02:31:46] Art Bell:  
 Take care.
