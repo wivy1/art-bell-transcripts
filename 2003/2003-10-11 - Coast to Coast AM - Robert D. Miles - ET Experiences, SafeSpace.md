@@ -13,7 +13,7 @@ He bows down to the master, Curtis of all humanoids. I love it, Kathy Woodbridge
 The After Dark Newsletter. Subscribe now by calling toll free one eight eight eight seven two seven fifty five zero five.
 
 [00:22:35] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wild Card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:23:10] Art Bell:  
 Indeed, so can you tell? I like this song. It's really cool. It's done by a young lady who is African, French, and English. Well, actually, she sings in African, French, and English. Remarkable piece done by somebody called Métisse, a young lady called Métisse. Really cool stuff. It was used in one of the episodes of *Dead Like Me*, which Showtime was airing. Now they've aired the last for the season, so you may not be able to see it for a while. But when it comes back on, you got to check it out. It's called *Dead Like Me*. Pretty cool show. I'm here to tell you. We'll be right back. The following is such a non-trivial item that I really have to cover it. And you know how all of us have wondered, haven't we, about the shape of our own universe, and this this article is entitled "Shape of Universe Known Long Ago." Scientists now know the universe is not infinite, and that space is curved in on itself in the shape of basically a soccer ball. Interesting, the scientific name for this, but I'll call it a soccer ball. Interestingly enough, the ancient Greeks, including Plato, thought the universe was made up of this geometrical shape, and the artist Leonardo da Vinci, who was the recipient of much ancient knowledge, studied these shapes as well. Astronomers think that this shape is the best way to account for the newest satellite observations. David Whitehouse writes in the BBC News Online that though scientists now think the universe is finite, we can never reach the edge of it because this shape would keep pushing us back toward the center again. In other words, we think we're making progress about the universe, but we're really not. We're really just climbing over another edge, which is more or less like a faceted soccer ball, if you can imagine that. In fact, if we went out one side of it, we'd be pushed back into the other. Try and wrap your mind around that one. So, how are they figuring all this out? Cosmic background radiation is the echo of the Big Bang, and so reading the echo. I mean, after all, radar is nothing, and sonar is nothing but energy sent out, and you read the returning waves. And so, like the initial boom from the Big Bang, we read what's coming back, and from that we conclude that the universe itself is as described, like a sort of like a giant faceted soccer ball. And while you might think you're making progress toward the other end of it, you're not because there is no other end of it. It's finite. You'll get right back to where you began from. So the next time somebody asks you how high is the sky, you might have some kind of response for them. Now, here is a gentleman who faxed me. If I can find his name, yeah, here it is. He faxed me. I don't know. A few hours ago, I would say this is this is Brent, and Brent is somewhere I think up in Oregon. Brent,
@@ -348,11 +348,8 @@ He said this to George Noory about three months, four months ago.
 [00:42:10] Art Bell:  
 Okay, well that may be, but again, it's timelines. What he has said specifically is that North Korea would be the first power to use a nuclear weapon in anger since the Second World War. That's what Ed Dames said. And the likelihood of his being right, particularly in view of recent news, I would say, is higher than ever. From the High Desert, I'm Art Bell, and this is Coast to Coast AM back on the air in New York City.
 
-[00:43:39] Unknown Speaker 1:  
-Ride?
-
 [00:43:59] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:44:42] Art Bell:  
 Appropriate because Robert D. Miles, who's coming up in a moment, is an ordinary guy who took an extraordinary ride. Boy, did he take a ride! We'll talk with Robert in a moment. By the way, thank you for the Fast Blast, Rob in Sherman Oaks, California. He's oh Sherman Oaks. That's where the network headquarters is. He says your local board op in New York City at WABC says he can provide you with the Curtis Sliwa promo. Yes, by all means, send it on. Because much as Curtis may put up a brave front and utter things like the Loony Kazuni from parts unknown when referring to me, it is nothing but a brave front. Because you see, even during my months of retirement, Curtis called me for instructions on a weekly basis, every week without fail. Curtis was on the phone saying, "Art, what do I do now?" And I ran that man's life just like I do every day on a continuing basis. Don't know what he'd do without me. Robert D. Miles coming up in a moment. I said Robert Miles was a regular guy. Well, not really. I mean, he's a television and motion picture writer and producer with 30 years' experience. He has written and published numerous articles, nonfiction stories. An avid adventurer, Robert designed and built four sailing vessels, cruised to Hawaii, Baja, Mexico, and Honduras. *SafeSpace*, his book, is a manifestation of his personal extraterrestrial experience. However, prior to this, he was a regular guy from a paranormal or ufological perspective. He, I presume, anyway. Robert, welcome to the program.
@@ -599,7 +596,7 @@ And she was the most, I would have to say, the most real thing that I had ever. 
 [00:57:20] Art Bell:  
 Yes,
 
-[00:57:20] Unknown Speaker 2:  
+[00:57:20] Unknown Speaker 1:  
 I am.
 
 [00:57:21] Robert D. Miles:  
@@ -1526,11 +1523,8 @@ No question about that.
 [01:45:58] Art Bell:  
 All right, I do too. All right, this is a this is quite some story. I I don't know. It's like a cross between Star Trek and well, no, it is Star Trek, sort of. However, the concept of a federation isn't so far-fetched actually, since that's how everything politically develops everywhere. Then why not in the larger worlds that are out there? You'll have to decide for yourself as you listen to Robert, but this is quite some story. From the high desert in the middle of the night, you're listening to Coast to Coast AM.
 
-[01:47:55] Unknown Speaker 3:  
-Want to take a ride?
-
-[01:47:57] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+[01:47:55] Ross Mitchell:  
+Want to take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:32] Art Bell:  
 Why it's back? Sometimes you get more of a ride than you expect. Robert D. Miles is my guest, and what began in a kind of an interesting gentle way just took off like a rocket ship, like one just went out of the park in New York, you know. So we'll get back to Robert in a moment.
@@ -1811,7 +1805,7 @@ The worst, but they can also prepare for the better. I mean, what people out the
 [02:07:26] Art Bell:  
 Well, maybe, Maybe you have not you have not yet convinced me that you have the answers. You you you sort of like a politician, Robert, who I don't know has it's like you know the promises, a chicken in every basket, and it sounds so good. The world will get together and we'll all live together and make you know food that is grown in just the right way and eat right and do all the rest of this sort of stuff. But I don't know. I just don't know. We'll be back.
 
-[02:08:14] Unknown Speaker 4:  
+[02:08:14] Unknown Speaker 2:  
 Find
 
 [02:09:07] Ross Mitchell:  
