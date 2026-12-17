@@ -371,7 +371,7 @@ Oh wow. Okay, the delay confused me. Wow, it's
 That's why you're supposed to turn your radio off.
 
 [00:40:01] Caller 8:  
-Yes. But I couldn't hear because the phone's quiet.
+Yes. But I couldn't hear it because the phone's quiet.
 
 [00:40:04] Art Bell:  
 Yes.
@@ -503,7 +503,7 @@ Oh yes, I did. I am, you know, one of the older generation, so I remember my fat
 Oh, Roswell.
 
 [00:48:43] Roger Leir:  
-Yes, and then he went on a long dissertation, telling her that you see, honey, I told you we're not the only living creatures in the vastness of this universe. And he was a bit irate when, after a day or so, he read the headline that said it wasn't a saucer; it was a balloon. That he was one of these old-fashioned people that thought, you know, if whatever you did, if you were professional and you would be an expert in whatever you do, you know, if you were, if it was radio, then you better know everything about radio.
+Yes, and then he went on, on a long dissertation, telling her that you see, honey, I told you we're not the only living creatures in the vastness of this universe. And he was a bit irate when, after a day or so, he read the headline that said it wasn't a saucer; it was a balloon. That he was one of these old-fashioned people that thought, you know, if whatever you did, if you were professional and you would be an expert in whatever you do, you know, if you were, if it was radio, then you better know everything about radio.
 
 [00:49:16] Art Bell:  
 Sure.
@@ -1139,7 +1139,7 @@ Well, to date, over eighty, and I think that some of the latest statistics I hea
 Up to
 
 [01:34:13] Roger Leir:  
-Now, one of the other differences that we have to realize that Roswell is going on, you know, about sixty years, and you know, 1996 to now is what about only about eight years? So we have a big difference.
+Now, one of the other differences is that we have to realize that Roswell is going on, you know, about sixty years, and you know, 1996 to now is what about only about eight years? So we have a big difference.
 
 [01:34:29] Art Bell:  
 We sure do.
@@ -1262,10 +1262,10 @@ Who were these people?
 Well, I didn't know who they were. I said to this friend of mine, who was my camera operator, "You know, I wonder what all these people are doing here." Well, they were for me. And one of them, the first person to stick out his hand and shake my hand and said something in Portuguese, was the mayor. So I almost fell over, and you know, I was introduced to the mayor's entourage and all these people from Varginha. I was treated like some celeb, you know, and I'm not used to that sort of thing.
 
 [01:44:29] Art Bell:  
-Well, maybe you were, and there are a lot of people who might believe that the mayor's turning out might indicate that their interest is not perhaps so scientific as it is. You know, we know of this American town, you know, Roswell, where they do so much business in T-shirts now, stuff like that, coffee cups, and maybe he wanted, you know, a tourist destination.
+Well, maybe you were, and there are a lot of people who might believe that the mayor's turning out might indicate that their interest is not perhaps so scientific as it is. You know, we know of this American town, you know, Roswell, where they do so much business in T-shirts now and stuff like that, coffee cups, and maybe he wanted, you know, a tourist destination.
 
 [01:44:53] Roger Leir:  
-Maybe you know, I didn't know at that time what was going to happen. You know, I was fresh there, fresh off the plane, but as it turned out, I don't know whether he had anything to do it. But what people came forth, new witnesses that had never come forth before, and I was fortunate enough to be able to interview them.
+Maybe you know, I didn't know at that time what was going to happen. You know, I was fresh there, fresh off the plane, but as it turned out, I don't know whether he had anything to do it. But what people came forth, new witnesses that had never come forth before, and of course I was fortunate enough to be able to interview them.
 
 [01:45:10] Art Bell:  
 Well, then obviously word made it around that you were on the way. I mean, word circulated somehow that you were about to be there.
@@ -1277,7 +1277,7 @@ Oh, undoubtedly, and you know, unlike Roswell, they don't have much for sale the
 Well, I know, but I'm thinking the mayor was there because he thought, boy, this could be the beginning of something big for my town. I don't know; that's just a guess.
 
 [01:45:31] Roger Leir:  
-You know, I can't argue with that. It's just that as things turned out, whatever it was pretty good for at least for the investigation.
+You know, I can't argue with that. It's just that as things turned out, whatever it was, it was pretty good for at least for the investigation.
 
 [01:45:40] Art Bell:  
 All right. Well, of course, I want to know. I mean, here you've got a craft that has crashed. You've got creatures at the stage of the story running loose in the countryside, or kneeling, whatever they were doing, but live creatures on the ground. So obviously, this story has got to have some sort of conclusion. The usual UFO story conclusion, I suppose, where everything is confiscated by the military and everything disappears, and the entire story then becomes unverifiable except for talking to the witnesses. That's the way almost all these stories end. Is that how this ends?
@@ -1295,7 +1295,7 @@ Subscribe to the After Dark newsletter online at `www.coasttocoastam.com`. Just 
 Talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:19] Art Bell:  
-I hope you're making note of those numbers because you're going to get a chance to utilize them coming up in this next hour with Doctor Roger Leir. And what a night this has been now. Before we hear the end of this story, which apparently is somewhat different than the way most of these kinds of stories end, apparently Dr. Leir had a chance to interview Brazilian doctors, the Brazilian doctors who had to do with all of this, and I wonder what they said. We'll find out in a moment. All right. Well, definitely the only polite thing to do when you have somebody disclosing information of this magnitude is to promote what he has. And Dr. Roger Leir has written a book which is called "The Aliens and the Scalpel." It's a pretty good title, huh? "The Aliens and the Scalpel," and we'll find out a moment where that book is or is not available these days. Also, a video and a DVD, and I think that's new. I don't recall that the scientific study of alien implants. Now, if there's a video with it, that should really be interesting and maybe even a little gory. I don't know. Anyway, the video and DVD, video DVD, it's new, right?
+I hope you're making note of those numbers because you're going to get a chance to utilize them coming up in this next hour with Doctor Roger Leir. And what a night this has been now. Before we hear the end of this story, which apparently is somewhat different than the way most of these kinds of stories end, apparently Dr. Leir had a chance to interview Brazilian doctors, the Brazilian doctors who had to do with all of this, and I wonder what they said. We'll find out in a moment. All right. Well, definitely the only polite thing to do when you have somebody disclosing information of this magnitude is to promote what he has. And Dr. Roger Leir has written a book which is called "The Aliens and the Scalpel." It's a pretty good title, huh? "The Aliens and the Scalpel," and we'll find out in a moment where that book is or is not available these days. Also, a video and a DVD, and I think that's new. I don't recall that the scientific study of alien implants. Now, if there's a video with it, that should really be interesting and maybe even a little gory. I don't know. Anyway, the video and DVD, video DVD, it's new, right?
 
 [01:50:38] Roger Leir:  
 Right.
@@ -2006,7 +2006,7 @@ Well, what the doctor told me, we'll repeat that was two things. He said that nu
 Do you think, based on all you know, Doctor, so far in this lifelong investigation, that we should? How should we think of these visitors? Should we think of them as potential friends, watchers? Should we be afraid of them? What?
 
 [02:43:14] Roger Leir:  
-Well, if humankind is any indication, what's out there in the universe? Better watch out because you know there's good guys and there's bad guys. So I wouldn't give any blanket invitation to anybody.
+Well, if humankind is any indication of what's out there in the universe, better watch out because you know there's good guys and there's bad guys. So I wouldn't give any blanket invitation to anybody.
 
 [02:43:33] Art Bell:  
 All right, West of the Rockies, you're on the air with Doctor Leir. Hi.
