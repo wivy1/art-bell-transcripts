@@ -1621,7 +1621,7 @@ I you know it's a great question. Personally, I think that because we have such 
 So you would think
 
 [02:24:59] Peter D. Ward:  
-That, that's my guess. I think we will have enough written record of how to build things again that we get back on our feet.
+I can't explain it either. That, that's my guess. I think we will have enough written record of how to build things again that we get back on our feet.
 
 [02:25:06] Caller 9:  
 So you would say then that we would probably have isolated pockets that would survive and maintain a reasonable level of technology. Then
