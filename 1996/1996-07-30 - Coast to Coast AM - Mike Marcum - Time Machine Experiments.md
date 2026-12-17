@@ -1539,7 +1539,7 @@ Okay, so none of this stuff was videotaped.
 [00:54:49] Mike Marcum:  
 Unfortunately. No.
 
-[00:54:51] Unknown Speaker 3:  
+[00:54:51] Art Bell:  
 No,
 
 [00:54:51] Art Bell:  
@@ -2226,7 +2226,7 @@ Turn my radio off. No problem.
 [01:17:08] Art Bell:  
 Very important, yes.
 
-[01:17:10] Unknown Speaker 4:  
+[01:17:10] Unknown Speaker 3:  
 Turn it off.
 
 [01:17:11] Art Bell (recording):  
@@ -2349,7 +2349,7 @@ See there? I take requests.
 [01:20:59] Art Bell:  
 Now, Michael, you listen to this. You're listening to the CBC Radio Network. Stay right there.
 
-[01:21:50] Unknown Speaker 5:  
+[01:21:50] Unknown Speaker 4:  
 You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:22:31] Ross Mitchell:  
@@ -2679,7 +2679,7 @@ Madman should be allowed to continue as an entrepreneur, since he has not taken 
 [01:38:30] Caller 17 (Chris):  
 Well, personally, I think he should be allowed to go ahead and go through with this. I mean, he's not hurting anybody but himself. If anything does go wrong,
 
-[01:38:38] Unknown Speaker 6:  
+[01:38:38] Unknown Speaker 5:  
 Yeah, true.
 
 [01:38:39] Caller 17 (Chris):  
@@ -3266,7 +3266,7 @@ Well, you know anything really that'll you know track it.
 [01:57:09] Art Bell:  
 Dogs make more noise. They bark a lot.
 
-[01:57:11] Unknown Speaker 7:  
+[01:57:11] Unknown Speaker 6:  
 Yeah,
 
 [01:57:12] Art Bell:  
@@ -3332,7 +3332,7 @@ Yes.
 [01:59:19] Caller 25 (Brian):  
 I know some people mentioned this Montauk project. I heard something about an alternative one, two, and three, and then Philadelphia experiment all tied in.
 
-[01:59:27] Unknown Speaker 8:  
+[01:59:27] Unknown Speaker 7:  
 Yep.
 
 [01:59:28] Caller 25 (Brian):  
