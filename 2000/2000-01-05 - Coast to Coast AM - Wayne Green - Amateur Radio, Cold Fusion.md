@@ -497,7 +497,7 @@ Yeah. Well, maybe they will. Sure. But the good news for the general public, the
 Now, why should somebody get a ham license?
 
 [00:56:49] Art Bell:  
-All right. Well, now there's the other. You heard me in the open. I've got the internet. You've got the internet. I'm sure. Mm-hmm. I can talk to and I can see somebody on the other side of the world without any fading, right? That is associated with shortwave communications or static or anything else. I can talk to somebody in Beijing or whatever over the internet. So and I can even see their face if I want to.
+All right. Well, now there's the other question. You heard me in the open. I've got the internet. You've got the internet. I'm sure. Mm-hmm. I can talk to you and I can see somebody on the other side of the world without any fading, right? That is associated with shortwave communications or static or anything else. I can talk to somebody in Beijing or whatever over the internet. So and I can even see their face if I want to.
 
 [00:57:19] Wayne Green:  
 How about Burkina Faso or Swaziland?
@@ -1718,7 +1718,7 @@ And that's not true. There's been no proof that that works that way at all. When
 I meant the type of school where you know it's like okay, if you choose to.
 
 [01:59:24] Art Bell:  
-All right, I remember school, and I have my comments too. Well, sure. Maybe it's changed, and maybe it hasn't. But Wayne, I remember sitting in class, in history class, for example, and it was so damn boring. Exactly. That you could, it was like watching grass grow, and you were lucky not to fall asleep. On the other hand, if you watch the History Channel on television, it's captivating, and you learn. Yep. And so I don't think schools changed. I think they still sit there making memorized dates.
+All right, I remember school, and I have my comments too. Well, sure. Maybe it's changed, and maybe it hasn't. But Wayne, I remember sitting in class, in history class, for example, and it was so damn boring. Exactly. That you could, it was like watching grass grow, and you were lucky not to fall asleep. On the other hand, if you watch the History Channel on television, it's captivating, and you learn. Yep. And so I don't think schools changed. I think they still sit there and make you memorize dates.
 
 [01:59:56] Caller 15:  
 It depends on the teachers you have. Teachers have to learn almost public speaking because they don't you're speaking a monotone voice the whole time.
@@ -1748,7 +1748,7 @@ Of course. So now,
 You know, one thing we've never discussed is what it's like to be in a submarine in World War II. We can talk about that next time.
 
 [02:00:46] Art Bell:  
-Let's do that. In the meantime, for a free list of what you can get, if you don't have a computer, then send Wayne Green a self-addressed stamped envelope. Wayne Green, Hancock, New Hampshire, 03449. That's really easy. Or Wayne, just even Wayne in Hancock, New Hampshire. Right. And the website. The website is a link from ours.
+Let's do that. In the meantime, for a free list of what you can get, if you don't have a computer, then send Wayne Green a self-addressed stamped envelope. Wayne Green, Hancock, New Hampshire, 03449. That's really easy. Or Wayne, just even Wayne in Hancock, New Hampshire. Right. And the website. The website is linked from ours.
 
 [02:01:09] Wayne Green:  
 Right.
@@ -1763,7 +1763,7 @@ Okay. Thank you, Art.
 Good night, my friend. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:03:54] Art Bell:  
-Wayne Green is really a special person, isn't he? Seventy-seven years old and still robbin' and stompin'. That's Wayne. I'm Art Bell, and we've got a well, almost an hour of absolutely open lines, straight ahead. So anything you want to talk about, fair game. All right, here we go. Open lines. Anything you would like to chat about is fair game. I try to get open lines in some open lines every single night. Headless. There's headless people in the lower part of California, not Southern California, Baja. Got a story about it here. Headless people. There are nearly neckless people in the NFL, and I wonder if they could use headless people. I mean, with headless people, you wouldn't have to have a helmet. All there would be this massive body hitting you, boom. I suppose I'd still have knee problems, huh? East of the Rockies, you're on the air. Hello.
+Wayne Green is really a special person, isn't he? Seventy-seven years old and still robbin' and stompin'. That's Wayne. I'm Art Bell, and we've got a well, almost an hour of absolutely open lines, straight ahead. So anything you want to talk about is fair game. All right, here we go. Open lines. Anything you would like to chat about is fair game. I try to get open lines in some open lines every single night. Headless. There's headless people in the lower part of California, not Southern California, Baja. Got a story about it here. Headless people. There are nearly neckless people in the NFL, and I wonder if they could use headless people. I mean, with headless people, you wouldn't have to have a helmet. All there would be this massive body hitting you, boom. I suppose I'd still have knee problems, huh? East of the Rockies, you're on the air. Hello.
 
 [02:05:02] Caller 16 (Ken):  
 Hello. Hi. Good morning, Art Bell.
@@ -2204,7 +2204,7 @@ Well, that's your answer.
 Okay.
 
 [02:22:16] Art Bell:  
-All right. Take care, sir. Here, this actually says it pretty well. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial. Guy's name is C.W. McCall.
+All right. Take care, sir. Here, this actually says it pretty well. I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial. This guy's name is C.W. McCall.
 
 [02:24:28] Art Bell:  
 Open lines directly ahead. Anything you want to talk about, as I'm famous for saying, is fair game. Well, that was an Orville Redenbacher commercial. You know, it's true, popcorn is really irresistible. I mean, the smell of popping popcorn is probably, it's like coffee. There are certain smells in the world that are absolutely. In fact, we should do a thing on that one night that are irresistible: popcorn, coffee, cigarettes. If you haven't had one in a long time, let's see what else. There are others. There are weird ones. You know what I used to really like? Know what I like the smell of? Vacuum cleaners. Now is that weird or what? My mom used to vacuum. Whenever she'd vacuum, it was this great smell. I don't know what it was. Maybe some sort of. It's not just dust. It's dust being collected by a vacuum cleaner. Now, I don't know why that would be particularly good, but I always enjoyed it, which shows you how weird I am. Vacuum cleaner operation. I don't even want to say it's the dust. It's a. It's some special smell that is produced by a vacuum cleaner vacuuming. I don't know what it is. International line, you're on the air. Hello.
@@ -2318,7 +2318,7 @@ Right. Right. Oh, the Y2K thing. I'm currently a correction officer here in Nash
 Sir.
 
 [02:29:15] Caller 23 (Ed):  
-We had extra officers up to our ears down here, Nashville.
+We had extra officers up to our ears down here in Nashville.
 
 [02:29:21] Art Bell:  
 Right.
@@ -2414,10 +2414,10 @@ You do have it. Yes. Good deal. I would appreciate you getting in contact with m
 Okay, Glenn. I'll take a look. See.
 
 [02:31:29] Caller 24 (Glenn):  
-Take look inside, Art. I'll tell you a lot of things that you've been questioning will be answered in the tape, not necessarily from the paradigm's point of view that I think that you subscribe to, but nonetheless there will definitely be some answers there.
+Take a look inside, Art. I'll tell you a lot of things that you've been questioning will be answered in the tape, not necessarily from the paradigm's point of view that I think that you subscribe to, but nonetheless there will definitely be some answers there.
 
 [02:31:43] Art Bell:  
-Oh, you know me. I don't look at anything.
+Oh, you know me. I'll look at anything.
 
 [02:31:45] Caller 24 (Glenn):  
 I'd appreciate hearing from you, Art.
@@ -2552,7 +2552,7 @@ Oh well, you know that's. Yeah.
 What was it? Somebody once said, "Why do you rob banks?" "Because that's where the money is." Where the money is. Don't rob banks. I appreciate your call, sir. Thank you and take care. Don't rob banks. That was just a joke. Somebody said, and you said I could rob the bank. No, I didn't. East of the Rockies, you're on the air.
 
 [02:36:01] Caller 26 (Rick):  
-Hello, Art. This is Rick. Call from Kansas in a truck.
+Hello, Art. This is Rick calling from Kansas in a truck.
 
 [02:36:06] Art Bell:  
 Hi, Rick.
