@@ -7,9 +7,9 @@
 [00:00:21] Art Bell:  
 From the High Desert and the Great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours, from Guam way out across the date line in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. This is Coast to Coast AM, and I'm Art Bell. Good morning, everybody. Well, anybody out there know what Eco-Challenge is? Did you happen to see it? I certainly recommended, you'll recall, that you watch it. Anyway, in a moment, we have an extreme team to speak with you, which made it all the way through the Eco-Challenge. Tell you all about it in a moment. Actually, that's really a good way to come into this segment, and it's good for all segments. I'm slowly deciding. Anybody out there know what Eco-Challenge is?
 
-In 1992, Mark Burnett of Survivor fame created Eco-Challenge way back in '92. Based the idea on the New Zealand-based multi-sport and European endurance races, popular during the early '80s, he lengthened the race, removed assistance crews, added a strong environmental message. Sabah 2000 is the seventh Eco-Challenge, Borneo, which is what we're going to talk about tonight. Redefined adventure as 76 four-person teams from 26 different countries set out on what I call non-stop torture. They call it non-stop expedition race, racing through the wild and exotic islands of the Borneo area. Teams travel day and night, no sleep, little sleep, grueling 320-mile race. They faced a host of physical challenges from paddling outrigger canoes to maneuvering mountain bikes along ancient headhunter trails, oh wonderful! Swimming down swollen jungle rivers, trekking through dense leech-infested jungles, climbing and rappelling down a 300-foot cliff, the longest rappel in Eco-Challenge history, and navigating the unforgiving lowlands and deep bat-infested caves. Oh yeah, the cave! Teams must have at least one member of the opposite sex and must cross the finish line together. If a team loses a member to illness, injury, fatigue, or disagreement, they are disqualified.
+In 1992, Mark Burnett of Survivor fame created Eco-Challenge way back in '92. Based the idea on the New Zealand-based multi-sport and European endurance races, popular during the early '80s, he lengthened the race, removed assistance crews, added a strong environmental message. Sabah 2000 is the seventh Eco-Challenge. Borneo, which is what we're going to talk about tonight, redefined adventure as 76 four-person teams from 26 different countries set out on what I call non-stop torture. They call it non-stop expedition race, racing through the wild and exotic islands of the Borneo area. Teams travel day and night, no sleep, little sleep, grueling 320-mile race. They faced a host of physical challenges from paddling outrigger canoes to maneuvering mountain bikes along ancient headhunter trails, oh wonderful! Swimming down swollen jungle rivers, trekking through dense leech-infested jungles, climbing and rappelling down a 300-foot cliff, the longest rappel in Eco-Challenge history, and navigating the unforgiving lowlands and deep bat-infested caves. Oh yeah, the cave! Teams must have at least one member of the opposite sex and must cross the finish line together. If a team loses a member to illness, injury, fatigue, or disagreement, they are disqualified.
 
-And we are honored tonight to have the majority of one of those teams with us. I hope. They are Playboy Extreme Team members, Danelle Folta. Now, I know this sounds wild. Why would they have- How could you possibly have on this kind of thing, Playboy centerfolds? Danelle Folta was captain of Playboy Extreme Team. And let me see. She was. There's so much to say about all of them in so little time. Miss April, 1995. All of them are athletes. There's Kalin Olson. And Kalin was a Playboy Playmate in 1997. Miss August, I believe. Jennifer LaVoie, and she was really something. They really portrayed her in a very interesting way on television. Jennifer was Miss August Playboy Playmate in 1993. I have never had such three on my lines before. I hope all of this works. Now check my website, and you will see a picture of these gals. In fact, the whole team, and there are links to. I think Jennifer has a website. You'll be able to see Jennifer. Remember, a little bit of it is adult-oriented, but what we're going to talk about right now is what they did and why they did it. Gals, are you all there?
+And we are honored tonight to have the majority of one of those teams with us. I hope. They are Playboy Extreme Team members, Danelle Folta. Now, I know this sounds wild. Why would they have- How could you possibly have on this kind of thing, Playboy centerfolds? Danelle Folta was captain of Playboy Extreme Team. And let me see. She was. There's so much to say about all of them in so little time. Miss April, 1995. All of them are athletes. There's Kalin Olson. And Kalin was a Playboy Playmate in 1997. Miss August, I believe. Jennifer LaVoie, and she was really something. They really portrayed her in a very interesting way on television. Jennifer was Miss August Playboy Playmate in 1993. I have never had such three on my lines before. I hope all of this works. Now check my website, and you will see a picture of these gals. In fact, the whole team, and there are links to… I think Jennifer has a website. You'll be able to see Jennifer. Remember, a little bit of it is adult-oriented, but what we're going to talk about right now is what they did and why they did it. Gals, are you all there?
 
 [00:04:27] Jennifer LaVoie:  
 I'm here.
@@ -60,7 +60,7 @@ I didn't.
 Yeah, well, I shed enough for her.
 
 [00:06:25] Art Bell:  
-All right. I there's so many things I want to ask about. I almost don't know where to begin. I guess number one, what kept you all from quitting? You probably all have your own answers for that, I would imagine.
+All right. I… there's so many things I want to ask about. I almost don't know where to begin. I guess number one, what kept you all from quitting? You probably all have your own answers for that, I would imagine.
 
 [00:06:39] Jennifer LaVoie:  
 Yeah. This is Jennifer. I think they even captured it during the show where I said I did. I did not want to quit. I didn't want to be the one, you know, to go to sleep at night knowing that, you know, I caused our team to not be able to finish the Eco-Challenge because, you know, I see these girls a lot, and I didn't want to have to see their faces and be like, have them look at me like, thanks, you know, we could have finished the Eco-Challenge had it been for you. I-
@@ -72,10 +72,10 @@ I think that drove a lot of teams, huh?
 Yes, sure. I mean, who wants to be the, you know, who wants to be the quitter? I certainly didn't want to be the quitter, and I'm sure my teammates didn't want to quit either.
 
 [00:07:17] Art Bell:  
-You both have the same answer. Yeah,
+You both have the same answer?
 
 [00:07:18] Kalin Olson:  
-I didn't want to disappoint my team. I mean, if anything, I kept going because I wanted to show them that I could keep going too. And we probably just all of us. We had to. We went into the race. We all felt the same. We raced together. We know each other inside and out. So that helped, you know, a lot during the race when one of us was having a problem or we were down and we weren't feeling well. You know, instead of getting angry, we tried to be understanding. And-
+Yeah, I didn't want to disappoint my team. I mean, if anything, I kept going because I wanted to show them that I could keep going too. And we probably just all of us. We had to. We went into the race. We all felt the same. We raced together. We know each other inside and out. So that helped, you know, a lot during the race when one of us was having a problem or we were down and we weren't feeling well. You know, instead of getting angry, we tried to be understanding. And-
 
 [00:07:49] Art Bell:  
 Is this Kalin? Is this Kalin?
@@ -732,7 +732,7 @@ Really?
 That was pretty freaky.
 
 [00:40:28] Art Bell:  
-What were your impressions of Mark Burnett. He seems such a sweetheart on the regular Survivor, you know. But even on Eco-Challenge, he seems like a nice guy. But my God, the torture he directs!
+What were your impressions of Mark Burnett? He seems such a sweetheart on the regular Survivor, you know. But even on Eco-Challenge, he seems like a nice guy. But my God, the torture he directs!
 
 [00:40:40] Jennifer LaVoie:  
 I think he's a great guy. You know, he gets a bad rap sometimes, but he's a great guy. He's a smart, you know. I mean, God, he's a great marketer. And he loves the sport. I mean, you know, that guy greeted every single winning team that crossed the finish line. So no matter what time of day, what time of night you went through.
@@ -741,7 +741,7 @@ I think he's a great guy. You know, he gets a bad rap sometimes, but he's a grea
 So even all the way through the race, girls, you always had sweet thoughts about Mark Burnett every mile you went, right?
 
 [00:41:08] Jennifer LaVoie:  
-Well, yeah. I mean, he was funny. He was so. I mean, he wanted us more than anything cross that finish line, and I heard from one of the like top five teams that they had gotten to PC 17, and they were so excited because they were in the lead, and they're like, yeah, you know, Mark, you know, cool, we're winning, and he goes, yeah, but did you hear that the Playboy Extreme Team, you know, made it to PC, you know, 13 or something like that, and they were like, who cares, you know, we're winning. So I just thought that was really funny.
+Well, yeah. I mean, he was funny. He was so… I mean, he wanted us more than anything to cross that finish line, and I heard from one of the like top five teams that they had gotten to PC 17, and they were so excited because they were in the lead, and they're like, yeah, you know, Mark, you know, cool, we're winning, and he goes, yeah, but did you hear that the Playboy Extreme Team, you know, made it to PC, you know, 13 or something like that, and they were like, who cares, you know, we're winning. So I just thought that was really funny.
 
 [00:41:40] Art Bell:  
 That is funny.
