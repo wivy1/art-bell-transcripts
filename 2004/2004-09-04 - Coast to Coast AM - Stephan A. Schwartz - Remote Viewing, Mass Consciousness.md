@@ -1588,7 +1588,7 @@ Well, there's just it's more numinous, would be the way I would describe it. For
 [01:46:23] Art Bell:  
 Okay, hold on, we're at the bottom of the hour. We got to take a break. The force, I don't know why not the force. That's a Star Wars phrase, but may the force be with you, right? Well, maybe it is. Dead Like Me is back. It's a great show on Showtime, and they use this music a lot.
 
-[01:48:19] Ross Mitchell:  
+[01:48:19] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:00] Art Bell:  
@@ -2203,7 +2203,7 @@ You remember that? I mean, I've forgotten what the name of this, which senator s
 [02:29:18] Art Bell:  
 By millions of minds, maybe, Stephan. By millions of minds. All right. Was for our friends in Florida who are indeed this morning riders on the storm. A lot of them hunched over in a deep dark place within their house, listening to it all howl out there. It really is quite frightening. From the high desert in the middle of the darkness. This is Coast to Coast AM.
 
-[02:31:00] Ross Mitchell:  
+[02:31:00] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:31:42] Art Bell:  
