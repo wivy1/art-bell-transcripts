@@ -164,7 +164,7 @@ Well, what we can do, the whole output, the whole reason for paying attention to
 Right.
 
 [00:13:38] Ian Xel Lungold:  
-And intuitively, inside each of us knows that we need to get back to the natural rhythms of life.
+And intuitively, inside, each of us knows that we need to get back to the natural rhythms of life.
 
 [00:13:46] Art Bell:  
 That's for sure.
@@ -197,7 +197,7 @@ Then, if it ends, how can you continue to project from it?
 Well, you don't. Actually, any game that you play has a beginning and an end.
 
 [00:15:05] Art Bell:  
-And an end. Well, I somehow it's just unsatisfactory to have you say game over because it's obviously not. I mean, here we are.
+And an end. Well, somehow, it's just unsatisfactory to have you say game over because it's obviously not. I mean, here we are.
 
 [00:15:15] Ian Xel Lungold:  
 Well, sort of. There was a day when you graduated from high school. That was not the end of your life, but it was certainly the end of your high school days.
@@ -209,7 +209,7 @@ Right.
 And we should look at the end of the Mayan calendar in a very similar way.
 
 [00:15:29] Art Bell:  
-Okay, but again, you now say you cannot project from that which has ended, or can you? Because in here, in the fax you sent, you're saying yes, you can. Creation is speeding up, and that we can virtually tell that what's going to happen in the future,
+Okay, but again, you now say you cannot project from that which has ended, or can you? Because in here, in the fax you sent, you're saying yes, you can. Creation is speeding up, and that we can virtually tell what's going to happen in the future.
 
 [00:15:46] Ian Xel Lungold:  
 Up till a certain point, and then we're going to have conjecture after that. Because once the Mayan calendar ends, pretty much its prediction ends. But we can extrapolate what happens after that. But what I think that we should go over a little bit about this Mayan calendar to show people what kinds of things have happened, how we came to understand how we can predict anything.
@@ -224,7 +224,7 @@ Okay.
 Oh yes.
 
 [00:16:15] Ian Xel Lungold:  
-Here we go. Now each of these nine levels has thirteen sections. It starts with inception, beginning the first section. It goes through a period of enlightenment, and then it goes through a period of application or adjustment, then it goes through another period of enlightenment, then adjustment and enlightenment, and so on. There are actually seven periods of light and six periods of dark in each one of these nine sections. Each one of those periods has a specific purpose and a specific end or outcome. The seventh light, or the very end, the thirteenth section, is the fruit, if you want to call it that way, the fruit of the plant or the end result of the plant, the expulsion of seeds for the procreation of another plant. And what we have here is the very first section after quite a long time, after 16.4 billion years, it produced the cell, the human cell.
+Here we go. Now each of these nine levels has thirteen sections. It starts with inception, a beginning. The first section, it goes through a period of enlightenment, and then it goes through a period of application or adjustment, then it goes through another period of enlightenment, then adjustment and enlightenment, and so on. There are actually seven periods of light and six periods of dark in each one of these nine sections. Each one of those periods has a specific purpose and a specific end or outcome. The seventh light, or the very end, the thirteenth section, is the fruit, if you want to call it that way, the fruit of the plant or the end result of the plant, the expulsion of seeds for the procreation of another plant. And what we have here is the very first section after quite a long time, after 16.4 billion years, it produced the cell, the human cell.
 
 [00:17:27] Art Bell:  
 Okay.
@@ -242,7 +242,7 @@ And we then moved into the galactic cycle, which started January 5th, 1999, and 
 Just 12.8 years.
 
 [00:19:23] Ian Xel Lungold:  
-Right now, the last cycle, the universal cycle, will last for 260 days.
+Right. Now, the last cycle, the universal cycle, will last for 260 days.
 
 [00:19:31] Art Bell:  
 That's not very long.
@@ -272,7 +272,7 @@ It may be.
 It may be the physical end of us.
 
 [00:19:48] Ian Xel Lungold:  
-Maybe. But what I want to point up here is that every bit, each one of these cycles contains the same amount of creation in 20 times less time. The same amount of creation that took for in 16.4 billion years, when creation was moving very slow, is going to happen now in these 12.8 years. And the same amount of creation, the same amount of change in all of our lives, the same amount of technology increase, the same amount of understanding that we will increase in this last 12.8 years will happen in the last 260 days as well.
+Maybe. But what I want to point up here is that every bit, each one of these cycles contains the same amount of creation in 20 times less time. The same amount of creation that took in 16.4 billion years, when creation was moving very slow, is going to happen now in these 12.8 years. And the same amount of creation, the same amount of change in all of our lives, the same amount of technology increase, the same amount of understanding that we will increase in this last 12.8 years will happen in the last 260 days as well.
 
 [00:20:27] Art Bell:  
 Oh, brother, that's some cycle.
