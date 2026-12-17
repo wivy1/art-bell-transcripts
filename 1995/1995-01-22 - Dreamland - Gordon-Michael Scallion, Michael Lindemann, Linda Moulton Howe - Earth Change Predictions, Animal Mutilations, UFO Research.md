@@ -4,9 +4,10 @@
 **Guests:** Gordon-Michael Scallion, Michael Lindemann  
 **Topics:** Earth Change Predictions, Animal Mutilations, UFO Research  
 
-[00:00:06] Art Bell:  
+[00:00:06] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:28] Art Bell:  
 Good evening. It is another Dreamland, and as promised, Gordon-Michael Scallion in just a moment. A lot of people have been waiting for his appearance this evening. I'm one of them.
 
 Now I want to preface this entire program with a bit of a warning. If predictions of natural disaster, earth changes, earthquakes-big time in the news recently-bother you, I would recommend that you tune out now. If you have small children in the room, I recommend you spirit them away, because some of this material is no doubt going to be disturbing in view of the recent earth changes that have occurred.
