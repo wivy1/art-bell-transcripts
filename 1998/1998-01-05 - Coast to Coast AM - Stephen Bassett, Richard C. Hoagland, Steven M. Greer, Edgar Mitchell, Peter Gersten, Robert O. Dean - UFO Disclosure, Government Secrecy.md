@@ -105,7 +105,7 @@ That's right.
 [00:22:46] Richard C. Hoagland:  
 Well, a couple, three days later, Webster Hubbell, appointed by the president to be deputy attorney general under Janet Reno, published his book "Friends in High Places." And lo and behold, in this book there is listed many of the people the Dr. Greer has had conversations with, and on the record in published form, I forget who the publisher is, it is confirmed that in fact Bill Clinton has sent his emissaries out looking for substance of information on the ET question, and has been stonewalled. And when we discovered this, Stephen and I, one of the things we suggested to you was that we do this show. We get Dr. Greer on if it was appropriate for him and his mind. He eventually agreed, and so that's going to be the substance of the next hour, which is the detailed conversation.
 
-[00:23:49] Ross Mitchell:  
+[00:23:49] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [00:23:54] Art Bell:  
@@ -333,7 +333,7 @@ And certainly we will. Bottom of the hour. That web address is `www.artbell.com`
 [01:01:50] Steven M. Greer:  
 Well, it is, and but I want to emphasize that the timing of this is because we have just finished a an approach to the Congress of the United States that we have been meeting with members of Congress, and we have now identified 15 key congressional committees which are in an area where they could have hearings on the subject. And our point here is that, if as Webster Hubbell says, and as certainly we learned through private meetings with other people, that the key people in the executive branch were not being having this information properly and fully disclosed to them, which constitutionally they certainly should. Then it is time to hold these hearings, and it is time for the people listening to your show to contact these key committees. Now, if they go onto our website, which is `www.cseti.org`, they will find on that a list of the chairman of these key committees, as well as their address and phone numbers and what have you. We are encouraging people to do that now because we have just sent to each of these the key chairmen of these committees a full briefing packet, a briefing document, a videotape of some of the top secret witnesses who were with us in Washington in April at the meetings that we held for the members of Congress, as well as a huge number of government documents and other pieces of evidence that have gone to them, and that is waiting for them when they come back from their New Year's break this week. And we would think it very advisable for people to write and call these specific chairmen. And by the way, this list is triage so that from top to bottom, it is listed the most important person and committee to contact down to the ones that are less important. So it is listed in rank order. So number one is Chairman Dan Burton, Congressman Dan Burton of the House Government Committee on Government Reform and Oversight. Number two is the House Permanent Select Committee on Intelligence, Chairman Porter Goss. Number three is the Senate Select Committee on Intelligence, Senator Richard Shelby, et cetera, and so on. Now these are ordered in the fashion they are for two reasons. One is the area of relevance to their holding hearings. Then otherwise these are committees that are extremely relevant. And number two, the fact that we have met with either Chairman or with members of these committees, and there has been interest from certain key people on these committees. But they need the public, I think, to let them know that they feel, as the American people, that this should be done. So we are really encouraging people to do that.
 
-[01:05:05] Ross Mitchell:  
+[01:05:05] Ross Mitchell (recording):  
 Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:05:13] Art Bell:  
@@ -672,7 +672,7 @@ Thank you for the opportunity.
 [02:01:52] Art Bell:  
 All right. When we come back, we're going to not shift gears. We are going to continue with the program, and we're going to be talking with a criminal defense attorney, Peter A. Gersten, and Robert O. Dean, who is a UFO researcher and analyst. And we will be analyzing some of what you have just heard. So, everybody, stand by for that. It's quite a night. Keep a notebook out, take notes, and remember my website `www.artbell.com`.
 
-[02:02:22] Ross Mitchell:  
+[02:02:22] Ross Mitchell (recording):  
 From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:03:00] Art Bell:  
@@ -1024,7 +1024,7 @@ Thank you, Art.
 [02:39:16] Art Bell:  
 All right, that's it, folks. For this hour, we will continue in some markets. As a matter of fact, Jim Marrs, author of the Alien Agenda, will be joining us, along with Peter Gersten and Stephen Bassett. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[02:40:35] Ross Mitchell:  
+[02:40:35] Ross Mitchell (recording):  
 From the Kingdom of Nye, across the country, around the world, and throughout the universe, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [02:40:52] Art Bell:  
