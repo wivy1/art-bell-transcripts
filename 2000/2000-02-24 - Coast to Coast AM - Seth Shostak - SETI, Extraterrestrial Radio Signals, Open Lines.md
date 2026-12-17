@@ -581,10 +581,10 @@ Well, you're not going to believe this, and you never know what has happened. Bu
 I don't know. Is it gone bonkers? Let's see.
 
 [00:47:25] Art Bell:  
-It says forbidden. Your client is not allowed to access the requested object. Is that
+It says forbidden. Your client is not allowed to access the requested object.
 
-[00:47:31] Unknown Speaker 1:  
-Right?
+[00:47:31] Seth Shostak:  
+Is that right?
 
 [00:47:32] Art Bell:  
 Yeah. And I imagine what's happened, Seth, is that. Well, you tell me, Seth. When hundreds of thousands of people potentially, at one time, try to access your SETI Cam, I guess we now know what happens.
