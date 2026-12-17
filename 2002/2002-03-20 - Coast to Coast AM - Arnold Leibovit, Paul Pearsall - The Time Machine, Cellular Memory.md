@@ -104,7 +104,7 @@ Yeah, exactly. It could be it could be infinite possibilities. I have some notio
 Yes, yes. If we make it,
 
 [00:12:45] Arnold Leibovit:  
-We make it, well, look, that's what the time machine's about. I mean, that's what the story is about. The story says something happens.
+If we make it, well, look, that's what the time machine's about. I mean, that's what the story is about. The story says something happens.
 
 [00:12:55] Art Bell:  
 Now you know, I I did get to see an HBO production of how you know you know the making of The Time Machine. I did see that, and some of the special effects are awesome. But you know, the one thing that I thought really was cool, and since they said it there, we can say it here. They used the dress shop.
@@ -137,7 +137,7 @@ No.
 And and then it happened, and it happened in a way which was so wonderful. And Steven is such a fan of the original, and and he tried so much to get that feeling of the Victorian and and the machine.
 
 [00:16:24] Art Bell:  
-Actually, almost only Steven Spielberg do justice. sort of an honor to get to remake such a film, and you know he's the one person who can sit in that seat.
+Actually, almost only Steven Spielberg could do justice. It's sort of an honor to get to remake such a film, and you know he's the one person who can sit in that seat.
 
 [00:16:37] Arnold Leibovit:  
 He really is. I mean, he's the only one that could to really do it this way. When you see the picture, and hopefully you will, the machine itself is a work of art. I mean, that machine is as intricate and designed like a like a scientific instrument. It is amazing, and the budget alone for that machine is more than the whole budget for George Pal's movie.
@@ -278,7 +278,7 @@ Yeah, I think Matt Sweeney did the machining of it and made it. And I mean, as I
 Oh, that's neat. That's neat, folks. You got to see the photograph again of Arnold sitting in the machine. It's a really good one. The second one is the one you want to click on. Really, it's absolutely excellent. Listen, through all this, and I have no idea what your views, you know, of time travel were prior to doing the movie. But I wonder if the movie provoked deep thought on the subject for you.
 
 [00:25:23] Arnold Leibovit:  
-Well, there are a lot of. I have a lot of thoughts, and first, I want to say I want to mention that I am a I'm a big science fiction fan. First of all, you know I go back to Day the Earth Stood Still and Forbidden Planet and all these films, and I, you know, I have the honor of knowing Robert Wise who directed The Day the Earth Stood Still and a lot of these people. And in fact, I did a website mentioning now called Sci-Fi Station, which is basically came about because of my love of the subject. I'm it's sort of an avocation for me. You know, I make films, but I wanted to do this site that it has a lot of merchandise. You know, we sell Robby the Robots and movies that are hard to find and posters and model kits. But you know, it's really the love of the subject that it all comes from, and and I do that and I feature that and the subject of time travel itself, you know, there's a wonderful line in the script that I like to quote when I, you know, kind of talk about this. And one of the main characters, the Overlord in the film, really the head Morlock fellow, he says, "We all have our time machines, don't we? The ones that take us back are memories, and the ones that take us forward are dreams."
+Well, there are a lot of. I have a lot of thoughts, and first, I want to say I want to mention that I am a I'm a big science fiction fan. First of all, you know I go back to Day the Earth Stood Still and Forbidden Planet and all these films, and I, you know, I have the honor of knowing Robert Wise who directed The Day the Earth Stood Still and a lot of these people. And in fact, I did a website I'm mentioning now called Sci-Fi Station, which is basically came about because of my love of the subject. I'm it's sort of an avocation for me. You know, I make films, but I wanted to do this site that it has a lot of merchandise. You know, we sell Robby the Robots and movies that are hard to find and posters and model kits. But you know, it's really the love of the subject that it all comes from, and and I do that and I feature that and the subject of time travel itself, you know, there's a wonderful line in the script that I like to quote when I, you know, kind of talk about this. And one of the main characters, the Overlord in the film, really the head Morlock fellow, he says, "We all have our time machines, don't we? The ones that take us back are memories, and the ones that take us forward are dreams."
 
 [00:26:41] Art Bell:  
 Well, that is very good. Yes,
@@ -293,7 +293,7 @@ It could be.
 You know, but as science believes time travel to be real, and if you pick up a copy of Popular Science this month, there's a whole article. It's on the front page of Popular Science. It says, "Time Travel: Science Says It Isn’t Fiction. But When?"
 
 [00:27:40] Art Bell:  
-Ah, that's exactly correct. I you know I interview some of the best minds in the world, theoretical physicists on this question, and they suggested will indeed be possible. It will be possible.
+Ah, that's exactly correct. I you know I interview some of the best minds in the world, theoretical physicists on this question, and they suggested it will indeed be possible. It will be possible.
 
 [00:27:52] Arnold Leibovit:  
 And that, and that's where that's where you and I, and that's that's where the paradox or the dilemma comes in the ethical question of time travel, because people are writing letters. I'm getting emails from people, and there's things all over the internet. Message boards are filled with this, and the question is, where would you go if you could time travel? Where, what, where would you go? And everyone has an answer for that. Sure, you do.
@@ -323,7 +323,7 @@ Well, that's a pretty neat theory. I mean, I'm happy with that. I'm okay with th
 Well, you really do think like a filmmaker. A thousand different stories, and you're right. You're absolutely correct. You you you could have a new universe every week,
 
 [00:30:00] Arnold Leibovit:  
-Right? Exactly, it fits in perfectly. You know, if I could just get those people to archive their their stories and send them to me, you know, maybe they would be fodder for some interesting story film project. There is a movie that I'm working on, which is a next project that I'm doing. It's a sci-fi. You kind of hinted at it. It's a sci-fi romance project that I'm doing. I'm going to direct it, and it has a time travel component to it.
+Right? Exactly, it fits in perfectly. You know, if I could just get those people to archive their their stories and send them to me, you know, maybe they would be fodder for some interesting story film project. There is a movie that I'm working on, which is the next project that I'm doing. It's a sci-fi. You kind of hinted at it. It's a sci-fi romance project that I'm doing. I'm going to direct it, and it has a time travel component to it.
 
 [00:30:32] Art Bell:  
 Does it?
@@ -341,7 +341,7 @@ Well, spill as many beans, or have you now spilled as many beans as you're able 
 Well, I'll tell you this, as much as I can say, because you know we're only talking to millions of people here.
 
 [00:30:54] Art Bell:  
-Whisper, whisper it in my ear.
+Whisper it, whisper it in my ear.
 
 [00:30:56] Arnold Leibovit:  
 Huh?
@@ -368,7 +368,7 @@ And he's visiting us from a distant star, and he comes back into time. So that's
 You know, there is this, isn't there? When you start making something like this, you really get into very serious dark secrecy as an absolute must, don't you?
 
 [00:31:35] Arnold Leibovit:  
-Well, there's a thing called intellectual property, and you have to be careful because everyone has their own ideas, and I have to. People send these scripts all the time and ideas. I have, you know, it's as they said, it's sort of a Gordian knot. You know, your, you know, you, it's half of half of this and half of the other. But you want to talk to everybody and you want to be open, but then you have to be very careful because you get a lot of material that's similar from a lot of different people. And what do you do?
+Well, there's a thing called intellectual property, and you have to be careful because everyone has their own ideas, and I have to. People send these scripts all the time and ideas. I have, you know, it's as I said, it's sort of a Gordian knot. You know, your, you know, you, it's half of half of this and half of the other. But you want to talk to everybody and you want to be open, but then you have to be very careful because you get a lot of material that's similar from a lot of different people. And what do you do?
 
 [00:32:03] Art Bell:  
 So here's another thing I want to ask about. I heard that involved was H.G. Wells’ progeny. I mean, a connection, a family connection, the current Wells descendant. Now, they they suggested this occurred very early in the process that it was not a cooked up deal. It just happened, and some one day somebody realized, oh look who we've got! Did it really happen that way?
@@ -458,7 +458,7 @@ You go. You've got to have that's just vision, you know, a lot of vision, and yo
 ’80s.
 
 [00:36:58] Art Bell:  
-Mm-hmm. Good lord! I mean, you could have four or five children by now.
+Mm-hmm. Good lord! I mean, you could have had four or five children by now.
 
 [00:37:00] Arnold Leibovit:  
 Through that time, right?
@@ -494,7 +494,7 @@ He might be, but you never know till you.
 It's an obvious question.
 
 [00:38:55] Arnold Leibovit:  
-Yeah, he might be. He might even there might be some contractual things, but I'm not aware of those specifically, but he might, he might very well be. I, I think that a lot of the performers in the picture, they're not big stars. I think that was smart. One of the things, again, going back to Pal, because this is something I always did, advised on the picture. I always advised them on all these things about Pal and the elements and all that, all that input was given. And one of the things that he did was he usually made his pictures without big names. He made them into big names, but he didn't use big names because when you do a film about the future, you don't want the audience to be thinking, oh, that's Mel Gibson of the present.
+Yeah, he might be. He might even there might be some contractual things, but I'm not aware of those specifically, but he might, he might very well be. I, I think that a lot of the performers in the picture, they're not big stars, and I think that was smart. One of the things, again, going back to Pal, because this is something I always did, advised on the picture. I always advised them on all these things about Pal and the elements and all that, all that input was given. And one of the things that he did was he usually made his pictures without big names. He made them into big names, but he didn't use big names because when you do a film about the future, you don't want the audience to be thinking, oh, that's Mel Gibson of the present.
 
 [00:39:35] Arnold Leibovit:  
 Right.
@@ -536,7 +536,7 @@ She speaks with a thick... She has a beautiful, beautiful accent.
 She does.
 
 [00:40:17] Arnold Leibovit:  
-Yeah, and she's English. She's kind of English Irish, but she's she's you know just beautiful and she's very charming. She has a very a real innocence about her that fits the part perfectly. the little boy Omero, plays the the her brother, and I think he does a superb job. We also have Jeremy Irons in it, who is the who is so sublime and so brilliant, really, and a number of other actors. Sienna Guillory, for instance, who is his who is Emma, who is beautiful, beautiful lady. She's English also. And Philip Bosco played a part in it, and we had Phyllida Law, who played Mrs. Watchit, who was excellent. So the casting it was very classy. My feeling is the movie is very classy.
+Yeah, and she's English. She's kind of English Irish, but she's she's you know just beautiful and she's very charming. She has a very a real innocence about her that fits the part perfectly. Her brother, the little boy Omero, plays the the her brother, and I think he does a superb job. We also have Jeremy Irons in it, who is the who is so sublime and so brilliant, really, and a number of other actors. Sienna Guillory, for instance, who is his who is Emma, who is beautiful, beautiful lady. She's English also. And Philip Bosco played a part in it, and we had Phyllida Law, who played Mrs. Watchit, who was excellent. So the casting it was very classy. My feeling is the movie is very classy.
 
 [00:41:10] Art Bell:  
 The whole thing is classy, and and sorry you, Arnold, we're out of time.
@@ -551,7 +551,7 @@ An hour goes that quickly.
 Yeah, wow. It's a time travel, for sure.
 
 [00:41:20] Art Bell:  
-It's definitely time travel. You know, of the very of the linear sort. Anyway, what a pleasure. And everybody, go see The Time Machine. But I don't have to tell my audience do that; they will anyway. Thank you, Arnold.
+It's definitely time travel. You know, of the very of the linear sort. Anyway, what a pleasure. And everybody, go see The Time Machine. But I don't have to tell my audience to do that; they will anyway. Thank you, Arnold.
 
 [00:41:32] Arnold Leibovit:  
 Thank you. I hope to talk to you again.
