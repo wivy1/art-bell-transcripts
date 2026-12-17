@@ -1979,7 +1979,7 @@ What's the wait a minute? What's the motive? Why
 [02:28:31] Caller 9:  
 Motive is we want to find out what happens next.
 
-[02:28:33] Unknown Speaker 5:  
+[02:28:33] Caller 9:  
 Absolutely.
 
 [02:28:36] Caller 9:  
@@ -2042,7 +2042,7 @@ As we did that, this that this scenario of old age will change, just as in the 1
 [02:30:10] Art Bell:  
 Gotcha. Hold on, Doctor. Doctor Ronald Klatz is my guest, and we're talking about anti-aging. Want to live forever out there? Huh? Maybe it's coming.
 
-[02:31:24] Unknown Speaker 6:  
+[02:31:24] Unknown Speaker 5:  
 Ronald
 
 [02:31:36] Ross Mitchell:  
