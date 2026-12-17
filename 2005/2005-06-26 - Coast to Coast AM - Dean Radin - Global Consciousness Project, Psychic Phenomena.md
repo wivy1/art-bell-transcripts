@@ -290,7 +290,7 @@ Oh, I'm sorry. I'm in the Kingdom of Nye is where I'm at.
 That's right.
 
 [00:22:19] Caller 6 (Sherry):  
-I wanted to ask you when Highway 160 was opened up into the four-lane. I think it was 1999.
+I wanted to ask you when Highway 160 was opened up into the four-lane. I think it was in 1999.
 
 [00:22:25] Art Bell:  
 I forget the year, but yes.
@@ -410,7 +410,7 @@ Yeah, a valid voice, and it's something you would have heard me say before last 
 Well, one way or the other, it's creation, right? They created us. He created us. He created them. They created us. I don't know. One way or the other, it's creation at work.
 
 [00:29:49] Caller 9:  
-Well, yes, sir, that's true. But the question I have, though, is how do you- I mean, if since I do have some idea of what you know, creationism is, and the fact that Mister Dean was talking about what he did last night, how does anybody explain the fact that hominids or our ancestors, you know, the fact that we came from a common ancestor, or is what been told for many years? How do you explain carbon dating for fossils that are supposedly millions of years old if we were only deposited on this planet 10,000 years ago?
+Well, yes, sir, that's true. But the question I have, though, is how do you- I mean, if since I do have some idea of what you know, creationism is, and the fact that Mister Dean was talking about what he did last night, how does anybody explain the fact that hominids or our ancestors, you know, the fact that we came from a common ancestor, or is what we've been told for many years? How do you explain carbon dating for fossils that are supposedly millions of years old if we were only deposited on this planet 10,000 years ago?
 
 [00:30:25] Art Bell:  
 Well, I know they said that there was a genetic change that was made, perhaps that long ago. Now mankind is on the verge of himself becoming a creator, aren't we? We're actually very close to it, and I guess that's like becoming a parent or becoming a grandparent. Mankind is now quickly approaching the point where it will become a creator. And in what different way will we feel then? How will we feel when we can create life? What different position does that put us in when we can create, cause the spark of life ourselves, even create new beings or bring back old ones that are now extinct? When we can ourselves create, what will that be like for mankind? Wildcard line, you're on the air. Hello.
@@ -494,7 +494,7 @@ No, I don't think so. I think what-
 What is justifying $60 a barrel for oil, then?
 
 [00:33:37] Caller 11:  
-Well, I think it's a lot like when the dairyman comes to the store and he puts the older milk forwards and he put in the shelf, and he puts the new stuff to the back. I think they're trying to get rid of the-
+Well, I think it's a lot like when the dairyman comes to the store and he puts the older milk frontwards in the shelf, and he puts the new stuff to the back. I think they're trying to get rid of the-
 
 [00:33:50] Art Bell:  
 The old, old, old stuff.
@@ -509,7 +509,7 @@ I see.
 Before they sell us the other.
 
 [00:33:58] Art Bell:  
-All right. Well, what- I've heard some stories, and they include the fact that oil companies are not building new tankers. Some are saying that new tankers are not being built, and the reason for that is that they know at some point they're going to run out of oil, or they have enough tankers to carry what's left. That's pretty scary to think about. I don't know that it's true, but it's been said by a number of guests on this program. And when you look at the investment capital of the oil companies. Some say that it seems to be diversified from their own business. In other words, they don't seem to be reinvesting in their own business. That too, if true, would seem to indicate a knowledge that they're not going to be doing that kind of business for a long time. Which may mean they know something we do not. Watch the price of oil. West of the Rockies, you're on the air. Hello.
+All right. Well, what I've heard, I've heard some stories, and they include the fact that oil companies are not building new tankers. Some are saying that new tankers are not being built, and the reason for that is that they know at some point they're going to run out of oil, or they have enough tankers to carry what's left. That's pretty scary to think about. I don't know that it's true, but it's been said by a number of guests on this program. And when you look at the investment capital of the oil companies. Some say that it seems to be diversified from their own business. In other words, they don't seem to be reinvesting in their own business. That too, if true, would seem to indicate a knowledge that they're not going to be doing that kind of business for a long time. Which may mean they know something we do not. Watch the price of oil. West of the Rockies, you're on the air. Hello.
 
 [00:34:53] Caller 12:  
 Yes, Art. The movie that you were referring to would be co- Oh gosh, I just have it in my head. City of Angels.
@@ -950,7 +950,7 @@ That's right.
 Right.
 
 [01:04:04] Dean Radin:  
-So. And so, all of our usual ways of thinking it. If somebody says, "How do you explain this phenomena of say entanglement? How do you explain it?" What they have in mind is an explanation which has to do with clockwork gears and that sort of thing. But there, we're really talking fundamentally here about the fabric of reality. What is the fabric of physical reality? Quantum mechanics says it is something completely unlike what common sense tells us, and that's why it's so difficult to wrap your mind around it.
+So. And so, all of our usual ways of thinking it. If somebody says, "How do you explain this, this phenomena of say entanglement? How do you explain it?" What they have in mind is an explanation which has to do with clockwork gears and that sort of thing. But there, we're really talking fundamentally here about the fabric of reality. What is the fabric of physical reality? Quantum mechanics says it is something completely unlike what common sense tells us, and that's why it's so difficult to wrap your mind around it.
 
 [01:04:37] Art Bell:  
 Right. Do you?
@@ -1013,7 +1013,7 @@ Right.
 Bioentanglement is when we start seeing that in living systems. We'll first see it in things like biomolecules, and then we'll see it in enzymes, and eventually bacteria, and so on. There's no theoretical reason why such entanglement cannot exist. We haven't seen it yet, but that's more due to limitations in apparatus that we have, rather than a theoretical reason.
 
 [01:09:44] Art Bell:  
-Doesn't mean it's not going on now.
+It doesn't mean it's not going on now.
 
 [01:09:46] Dean Radin:  
 Well, I think it is going on. See, this new book that I've written called *Entangled Minds*. The whole theme in the book is saying that if we follow this sequence of logic from classical to quantum physics and then entanglement and bioentanglement and so on, if we keep going in that, eventually going to end up with entanglement at the human level, in minds, entangled minds. What would that be like? Well, there are experiments that we've already done, been doing for decades, that suggest that two people can exchange information, both consciously and unconsciously, at a distance and well shielded and all the rest, and we never find any forces. We don't find any signals. We don't find any reduction of the ability at a distance. All of that doesn't make sense from a classical physics perspective. It makes a lot of sense from a quantum perspective.
@@ -1064,7 +1064,7 @@ And the idea permeates us all, and some people were more sensitive to it than ot
 The IONS Conference.
 
 [01:12:49] Dean Radin:  
-The Institute of Noetic Science. Every two years, we have a conference. We try to bring together all of the leading edge thinkers having to do with consciousness and healing, spirituality, psi research, quantum physics, and so on. And so, if you're interested in hearing a cell biologist and an astrophysicist debate a mystic and a monk, this is the conference for you.
+The Institute of Noetic Sciences. Every two years, we have a conference. We try to bring together all of the leading edge thinkers having to do with consciousness and healing, spirituality, psi research, quantum physics, and so on. And so, if you're interested in hearing a cell biologist and an astrophysicist debate a mystic and a monk, then this is the conference for you.
 
 [01:13:14] Art Bell:  
 It ought to be one hell of a year.
@@ -1088,7 +1088,7 @@ Well, we hope so.
 No, I think so.
 
 [01:13:38] Dean Radin:  
-You know, we face an interesting embarrassment here, in a sense, like an embarrassment of riches.
+You know, we face an interesting embarrassment here, in a sense. It's like an embarrassment of riches.
 
 [01:13:44] Art Bell:  
 Yes.
@@ -1286,7 +1286,7 @@ Yeah, I've heard something very similar just recently.
 You have?
 
 [01:26:06] Dean Radin:  
-I would guess that you're correct. That part of it is different language, different cultural history, and probably somewhat less of a taboo in the academic world, and so yes, so that at some point the Chinese may be well ahead of the rest of the world in understanding. Of course, the fear that arises is the one that you already mentioned, which is knowledge is power. So, if someone gets a significant increase over somebody else in terms of understanding, then that probably can be used in some way.
+I would guess that you're correct. That part of it is different language, different cultural history, and probably somewhat less of a taboo in the academic world, and so yes, so that at some point the Chinese may be well ahead of the rest of the world in understanding. Of course, the fear that arises is the one that you already mentioned, which is that knowledge is power. So, if someone gets a significant increase over somebody else in terms of understanding, then that probably can be used in some way.
 
 [01:26:48] Art Bell:  
 Used, Dean. There would be one school of thought in remote viewing, and it's certainly predominant that you might be able to look at something on the other side of the world, and describe it. You might be able to find something. You might be able to learn if somebody's alive or dead, or you might even be able to discern what their line of thinking is. But remote viewers are very careful to talk about remote influencing. That, but some of them do admit that indeed it may be possible, and that would be that an individual or a group of people intent with will on influencing the mind of another on the other side of the world might be able to do that. Is this something that your imagination says might be possible?
@@ -1769,7 +1769,7 @@ Huh.
 So, using this as a means of selecting talent, at least for the card test, did not work very well, and so now we'll try it again on the remote viewing test.
 
 [02:01:11] Art Bell:  
-When they were home in front of the monitor, relaxed, it just flowed. That's interesting. You know, I think I believe I described to you the one I've only had one incident in my whole life of precognition, and I didn't solicit it. I didn't want it. Wasn't thinking about it, and it forced itself on me, like with the strength of incoming ocean waves. I could no more resist it than the man in the moon. And, but it's never happened again. I can't bring it on at will. I'm not sure I'd want it to happen again.
+When they were home in front of the monitor, relaxed, it just flowed. That's interesting. You know, I think I believe I described to you the one I've only had one incident in my whole life of precognition, and I didn't solicit it. I didn't want it. I wasn't thinking about it, and it forced itself on me, like with the strength of incoming ocean waves. I could no more resist it than the man in the moon. And, but it's never happened again. I can't bring it on at will. I'm not sure I'd want it to happen again.
 
 [02:01:47] Dean Radin:  
 Right.
@@ -1817,7 +1817,7 @@ Oh?
 Who claims to train themselves be able to tell what playing cards were hidden playing cards. So I'm going to test it.
 
 [02:03:52] Art Bell:  
-I'm glad that you're able to do that. My feeling would be that if there were quite a number of individuals out there with tremendous amount of talent, that they might, after reflection, not really want it known. I mean, it could bring many problems.
+I'm glad that you're able to do that. My feeling would be that if there were quite a number of individuals out there with a tremendous amount of talent, that they might, after reflection, not really want it known. I mean, it could bring many problems.
 
 [02:04:12] Dean Radin:  
 Well, there's a difference between demonstrating an ability for purposes of science, where the person is not identified, and something quite different, where someone wants to now go on the Tonight Show and make a big splash.
