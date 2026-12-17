@@ -7,7 +7,7 @@
 [00:00:00] Unknown Speaker 1:  
 Talk 105.1.
 
-[00:01:03] Ross Mitchell:  
+[00:01:03] Ross Mitchell (recording):  
 Want to take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:01:40] Art Bell:  
@@ -1158,7 +1158,7 @@ Take care. That's Gerry Fox, my attorney. Again, anybody with information, pleas
 [01:51:27] Unknown Speaker 1:  
 Hot Talk 105.1.
 
-[01:51:53] Ross Mitchell:  
+[01:51:53] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:52:30] Art Bell:  
