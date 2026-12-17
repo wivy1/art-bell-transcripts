@@ -5,7 +5,7 @@
 **Topics:** SARS, Programmable Matter  
 
 [00:00:30] Art Bell:  
-From the high desert and the great American Southwest, have it you. Good evening, good morning, good afternoon, whatever may be the case, wherever you are around the world. Howdy, folks. I'm Art Bell, and I'd like to thank George Noory and Premiere Radio for this opportunity to pop back in the seat for a night. It's going to be kind of strange. I wonder if I could still do it. It's great to be here, actually. And I'm going to answer a few questions that I know almost everybody is probably asking, and so in that way, I hope to avoid the questions on the air. Let's review. I'll tell you what. Let's review what's going on in the world first. It's never any good. Scott Peterson arrested, as you know by now. I'm sure Friday, and the death of his wife Laci, who was eight months pregnant when she vanished on Christmas Eve, that arrest coming as authorities confirm, the two bodies that washed ashore this week were in fact Laci and her baby. He may face, with options, the death penalty for this, if convicted. The Iraqis exercise their new freedoms and jockeyed for power in what's the new era, I guess, in Iraq on Friday and marched to Baghdad. And they're getting used to freedom very quickly, aren't they? Demonstrating for the quick withdrawal of us, as in U.S. That's incredible. They're already demonstrating for us to leave.
+From the high desert and the great American Southwest, I bid you good evening, good morning, good afternoon, whatever may be the case, wherever you are around the world. Howdy, folks. I'm Art Bell, and I'd like to thank George Noory and Premiere Radio for this opportunity to pop back in the seat for a night. It's going to be kind of strange. I wonder if I could still do it. It's great to be here, actually. And I'm going to answer a few questions that I know almost everybody is probably asking, and so in that way, I hope to avoid the questions on the air. Let's review. I'll tell you what. Let's review what's going on in the world first. It's never any good. Scott Peterson arrested, as you know by now. I'm sure Friday, and the death of his wife Laci, who was eight months pregnant when she vanished on Christmas Eve, that arrest coming as authorities confirm, the two bodies that washed ashore this week were in fact Laci and her baby. He may face, with options, the death penalty for this, if convicted. The Iraqis exercise their new freedoms and jockeyed for power in what's the new era, I guess, in Iraq on Friday and marched to Baghdad. And they're getting used to freedom very quickly, aren't they? Demonstrating for the quick withdrawal of us, as in U.S. That's incredible. They're already demonstrating for us to leave.
 
 [00:02:09] Art Bell:  
 An Iraqi nerve agent has turned himself in. A top scientist involved in the country's development of a sophisticated nerve agent. In fact, has turned himself in to American authorities, and I'm sure we'll have many, many, many questions for him about the weapons of mass destruction. Speaking of which, North Korea shook up the world today. Plans for U.S.-North Korean talks in China on Pyongyang's nuclear weapons program were thrown into uncertainty Friday after the communist state appeared to announce steps that could yield, say, six to eight more atomic bombs. Now that's interesting. In the case of North Korea, there is no question at all about whether or not they have weapons of mass destruction, only how many. The oil well fires in Iraq are now out. In fact, we now say, we now predict that Iraq's southern oil fields might be producing 1.1 million barrels a day within seven weeks. But of course, it's not about oil.
@@ -18,12 +18,12 @@ Now, the following, as we dive into material that I consider worth discussion to
 Then there's a one other big piece of news that's rolling around right now, and that's SARS, which scares the crap out of me. I'll, you know what? Let's do something. Let's do this, and then we'll talk a little bit about SARS. I'll be right back. Once again, into the night. That is a pretty dark subject for me for a lot of reasons. We've been following the story of SARS very closely for a lot of very personal reasons. SARS scares the crap out of me. My wife is asthmatic. Ramona, as you know, is asthmatic, and it's my opinion and probably true that she wouldn't stand very much of a chance of surviving SARS. An asthmatic, no doubt, just simply wouldn't survive it. And so we've been following this very closely, as you know. I wrote a book called *The Quickening*, in which I predicted lots of new, creepy, crawly little things that we wouldn't like that would infect the population. And SARS would seem to really would seem to fit right into that place, wouldn't it? I pilfered the following from Whitley Strieber's *Unknown Country*. It has been discovered that SARS is in fact a new virus, not a mutated human or bird virus, as previously believed, startling new developments. Indeed, it opens up the possibility that it is a manufactured organism, although no evidence of this has yet been found in its genetic structure. We're going to be talking with Linda Moulton Howe about this. She's done some really critical interviews in a few moments. A short segment. While close contact or contact with a so-called super spreader, a person whose body, for some unknown reason, spreads the disease aggressively, has previously been thought to be necessary for transmission. New cases announced today in Toronto. This would have been a few days ago now, I'm sure, suggest the disease may be changing as it spreads and becoming more readily contagious. Now that's kind of interesting. Changing as it spread-that's frightening. Changing. Do they mean changing as a cold germ changes, or as the flu virus changes year to year? Or do they mean something else? Do they mean possibly becoming even more deadly from a contagious point of view? All right. And the following from ABC: SARS could be a biological weapon. Colon experts. This is kind of interesting. Russian infectious disease experts say severe acute respiratory syndrome, the name assigned to SARS, may be man-made, a man-made biological weapon. Nikolai Filatov, I think it is, head of Moscow's epidemiological services, told the Gazeta Daily that he thought the pneumonia was man-made because, quote, there is no vaccine for the virus, its makeup is unclear, it has not been very widespread, and the population is not immune to it. That's interesting. Yet he had some reservations since the virus has a low mortality rate so far, killing only about four percent of those infected, and because it is relatively difficult to pass on through direct contact or inhalation. Now I'm not sure that last part is accurate. I think there are others who are saying inhalation will very readily give you this virus. Virus, according to Academy of Medicine member - get this name, Sergei Kalashnikov, like the rifle, Sergei Kalashnikov - is a cocktail of mumps and measles, whose mix could never appear in nature. Now that's an important line. We're going to have to ask Linda about that. A cocktail of mumps and measles, whose mix could never appear in nature, we can, he said, only get that in laboratory. He said, " Quote: It may have spread because of an accidental leak from a lab. More than 100 people have died, about 3,000 others infected. I don't know if that's latest from SARS, which is believed to have originated in China's southern Guangdong province. The WHO scientists have infected monkeys with the same coronavirus suspected of causing SARS. The primates promptly developed the same disease symptoms experienced by human SARS patients. It is the same coronavirus that Canadian Centers for Disease Control geneticists were finally able to gene sequence this past weekend. Now, probably a couple weekends ago, this particular genetic structure has not been seen before in the coronavirus virus family, but was extracted from some SARS patients. So we now can say for certain the new coronavirus is in fact the cause of SARS. They're now predicting that SARS, quoting actually, SARS could become a pandemic on the order of the 1918 Spanish flu, the early Chinese reaction to SARS was interesting. They, of course, denied, you know, SARS little problem here, nothing big. The Chinese blew it off for a while, and then they they changed their minds and they decided it was really very serious matter indeed, and they were going to have to treat it as such. Now, of course, it's just about everywhere. I've got the numbers here somewhere. Most of our states, in fact, look at them. I'd say three quarters, half, half to three quarters of the U.S. states have SARS cases. So, what do you think? You think this is something that just popped up, folks? Or do you think there's something else to this? Do you think some lab tech somewhere went, oops, you know, and a vial went on the floor, and now we have SARS? Will we ever know? So, whatever it is, an accident or courtesy of Mother Nature. Fact of the matter is, we've got it now. We've got to deal with it. In a minute, coming up, a report with Linda Moulton Howe, all about SARS. I'm Art Bell.
 
 [00:22:51] Ross Mitchell:  
-From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. east of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [00:23:36] Art Bell:  
 Never thought I'd be a special guest host.
 
-[00:23:39] Unknown Speaker 1:  
+[00:23:39] Art Bell:  
 Ha!
 
 [00:23:40] Art Bell:  
@@ -128,11 +128,8 @@ We don't have a test yet, folks.
 [00:30:54] Linda Moulton Howe:  
 Not a blood test, but the latest criteria for diagnosis are X-rays that show evidence of pneumonia or respiratory distress in the lungs, especially at the alveoli air sac level.
 
-[00:31:07] Unknown Speaker 2:  
-No,
-
 [00:31:07] Art Bell:  
-I've been reading, Linda, that SARS scientists believe the body is tricked into overreacting in its defense against SARS, and that's what does the bulk of the damage. Is that true?
+Now, I've been reading, Linda, that SARS scientists believe the body is tricked into overreacting in its defense against SARS, and that's what does the bulk of the damage. Is that true?
 
 [00:31:21] Linda Moulton Howe:  
 Well, I did an interview with Dr. Donald Lowe in Toronto, the doctor who was quarantined in his own home for 10 days because he had treated twenty-five patients there,
@@ -176,49 +173,49 @@ The patient's sister, who works as a chemical and medical lab technician, hoped 
 [00:35:00] Art Bell:  
 Got it. All right, go ahead. Here it comes, folks.
 
-[00:35:04] Unknown Speaker 3:  
+[00:35:04] Unknown Speaker 1 (recording):  
 It was after stopping to get X-rays and seeing the doctor that he finally told them that she, in fact, did have SARS and they knew it all along, but they would not tell the family or her or her husband or anyone else that that was the case. And he told her it was because the hospital didn't appreciate that kind of publicity.
 
-[00:35:35] Linda Moulton Howe:  
+[00:35:35] Linda Moulton Howe (recording):  
 And what was your and your family's reaction that the doctor and the hospital would be concerned about publicity in the face of something as serious as SARS?
 
-[00:35:48] Unknown Speaker 3:  
+[00:35:48] Unknown Speaker 1 (recording):  
 We were very upset that they withheld it from us. The first that we actually saw my sister was ten minutes to midnight on a Wednesday, and by Monday, my mother was so sick. She was shaking violently. She was having chills, body aches, and it was just the way that SARS started. And when she got home to her home state and saw her doctor, he immediately started her on antibiotics and did a chest X-ray, and she did have pneumonia.
 
-[00:36:23] Linda Moulton Howe:  
+[00:36:23] Linda Moulton Howe (recording):  
 And you and your mother were not required to put on gowns and masks when you went to see her.
 
-[00:36:31] Unknown Speaker 3:  
+[00:36:31] Unknown Speaker 1 (recording):  
 No, and no one around had gowns and masks on. No one was required to do anything but wash your hands upon entering and leaving the room. There was no barrier of any type to protect us from any airborne virus particles.
 
 [00:36:53] Linda Moulton Howe:  
 Where did the healthy young North Carolina mother get lung-damaging SARS? Why did her mother get pneumonia, but the visiting sister remained healthy? Why did more than 200 residents in the Amoy Gardens high-rise apartments of Hong Kong contract SARS, while others in surrounding apartment buildings did not? In addition to close contact with infected patients, how else could this new coronavirus be spreading? Yesterday, I asked Dr. David Heymann, executive director of Communicable Diseases at the World Health Organization in Geneva, Switzerland.
 
-[00:37:31] David Heymann:  
+[00:37:31] David Heymann (recording):  
 Well, what we understand from Hong Kong is that what has occurred in the Amoy Gardens is possibly from their studies related to their sewage system in the apartment buildings. In other words, they have found that patients in Hong Kong, and in fact patients around the world, do excrete the virus in their feces and also in urine. So they're feeling that what's happened is that the sewage was contaminated and somehow contaminated patients, people who now have the disease, in the toilets or in the bathroom.
 
 [00:38:09] Linda Moulton Howe:  
 If the SARS virus can be on toilet seats or other surfaces where infected urine and feces are, how long is it contagious? I asked that question this morning to Albert Osterhaus, veterinarian and director of the Department of Virology at Erasmus Medical Center in Rotterdam, the Netherlands. His team announced this week that monkeys exposed to the coronavirus, collected from SARS patients, became ill with the same SARS symptoms seen in humans.
 
-[00:38:40] Albert Osterhaus:  
+[00:38:40] Albert Osterhaus (recording):  
 It can remain infectious for a certain period of time. We don't have the exact figures yet. The only thing I can tell you is that we know from other coronaviruses, the animal coronaviruses, that that they can remain infectious in material from patients like stools for, well, let's say days and that depends on the environmental temperature. So if it's very warm, and then the virus will degrade much more rapidly than when it's, let's say, around zero.
 
-[00:39:19] Linda Moulton Howe:  
+[00:39:19] Linda Moulton Howe (recording):  
 So the coronavirus, SARS, if it's like the others, could be viable as a contagious agent for several days.
 
-[00:39:30] Albert Osterhaus:  
+[00:39:30] Albert Osterhaus (recording):  
 That's not impossible.
 
-[00:39:31] Linda Moulton Howe:  
+[00:39:31] Linda Moulton Howe (recording):  
 How far do you think this can spread, and for how long?
 
-[00:39:35] David Heymann:  
+[00:39:35] David Heymann (recording):  
 Well, that's what we don't know. Our concern is that this would continue to spread and become another human disease, as we talked the last time, another human disease like tuberculosis or AIDS, what we hope is that it can be contained and stopped and not continue to spread. It's a very serious disease, especially for health workers who are the first in line to get infected because they're taking care of infected patients.
 
-[00:39:58] Linda Moulton Howe:  
+[00:39:58] Linda Moulton Howe (recording):  
 Since no one's ever seen this coronavirus before, could it have been some bioterrorist creation?
 
-[00:40:06] David Heymann:  
+[00:40:06] David Heymann (recording):  
 Our laboratory group that met yesterday here in Geneva felt that this is in no way an engineered virus. This is a naturally occurring virus. Now the question is, where did it come from?
 
 [00:40:19] Linda Moulton Howe:  
@@ -252,7 +249,7 @@ Thank you.
 Thank you. Pretty scary stuff. Take care, Linda Moulton Howe, and keep listening. Stay tuned. That is scary stuff. Acute respiratory syndrome disorder killer on the loose. All right, let's take a break. Then we'll talk about programmable atoms. How's that for a wild one? Programmable atoms from the High Desert. I'm Art Bell.
 
 [00:44:42] Ross Mitchell:  
-Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George here's special guest host Art Bell.
+Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
 
 [00:44:51] Art Bell:  
 Hey there, special guest host. That has a kind of a ring to it. It's nice. Good morning, everybody. I am Art Bell. Coming up in a moment. Best-selling novelist Wil McCarthy is a contributing editor for Wired magazine. The science columnist, get this, for the Sci-Fi Channel and the chief technology officer for Galileo Shipyards, an aerospace research corporation. The latest of McCarthy's many sci-fi novels, *The Wellstone*, published in March of 2003. *Hacking Matter* is an expansion of an article that appeared in Wired back in October of 2001. *Hacking Matter*, that's intriguing all by itself. " Hacking Matter," what does that mean? Well, you know what hacking means, right? As it applies to software and so forth, and I think it's about the way it applies to matter or atoms. Wil McCarthy spent his days looking to the future as chief technology officer for Galileo, an aerospace research corporation. His job is to think about what new realms of science and design the company ought to focus on. As columnist for `SciFi.com`, the SciFi Channel's online portal, he writes about the intersection of human dreams and technical possibilities. And as the author of a new book about a coming scientific breakthrough, he uses real life facts and figures to tell a very fascinating tale indeed. *Hacking Matter: Levitating Chairs, Quantum Mirages, and the Infinite Weirdness of Programmable Atoms* would seem to be at the top of the list. He explains the science behind programmable atoms-atoms that could someday be controlled by just the flick of a switch or the click of a mouse button. A soft cushion could become hard. A blue lampshade, transparent, theoretically even straw into gold. The opportunities to improve human life are, of course, much bigger than these examples, but they're pretty good examples. I mean, imagine faster, cleaner energy, manufacturing technologies-just two of the more practical reasons why leading technology companies and research labs are trying to make rapid progress in the creation of programmable matter. Mr. McCarthy's talent for making complex scientific subjects like this both accessible and entertaining is not a fluke. He's also the author of other best-selling sci-fi novels. The latest of which, as I mentioned, was *The Wellstone*, is about programmable matter and its uses in the future. This can be a very interesting man coming up if you'll just stay right where you are. All right, well we move toward the world of little things, very very little things with Wil McCarthy. Wil, welcome to the program.
@@ -485,7 +482,7 @@ But here we're talking about science, not so easily controlled. Somebody in a la
 [01:00:51] Wil McCarthy:  
 Well, right now it's sort of beyond our reach. Right now, somebody in Weehawken couldn't produce a molecular scale machine that was capable of reproducing itself.
 
-[01:01:03] Unknown Speaker 4:  
+[01:01:03] Art Bell:  
 Yeah.
 
 [01:01:04] Wil McCarthy:  
@@ -762,7 +759,7 @@ Sure.
 Yeah. Okay. Stay there. Wil McCarthy is my guest. We're talking about hacking atoms from the high desert. I'm Art Bell.
 
 [01:26:14] Ross Mitchell:  
-Worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call eight hundred eight two five five zero three three, and west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [01:26:59] Art Bell:  
 Special. Good morning, everybody. My guest is Wil McCarthy, and we'll get right back to him. Listen, my email address remains the same. If you'd like to blast me some email, it's always the same, always has been, guess always will. It's Art Bell at mindspring. dot com. That's all lowercase. Art Bell, A R T B E L L at mindspring. dot com, and or at aol. dot com. Same thing. Art Bell at aol. dot com. That's me. That's the way to reach me, and probably always will be. In a moment, we'll get back to splitting atoms with Wil McCarthy. These days, if you don't have a computer, I mean, you're just not there. If you don't know how to program a computer, the odds are pretty heavily against your getting a job and functioning in the world today. And this technology hasn't been this computer technology has not been with us that long. I mean, you think about it in the long cycle of human history. How long have computers, as we know them today, been with us? Not very long. But we have to have them, don't we, to function in today's society? It's like we've got to have a computer. If you don't, you're just not part of what's going on. It's getting to be that serious right now. So, imagine a technology like Wil is talking about. I've got his book here, *Hacking Matter*. It says, levitating chairs, quantum mirages, and the infinite weirdness of programmable atoms. It's a book you might want to read. They get this on Amazon and so forth. Wil.
@@ -848,7 +845,7 @@ Yes.
 [01:32:38] Wil McCarthy:  
 Change fairly dramatically when you're able to make a house out of programmable substances rather than out of the plaster and wood and brick that we use today. And the window is a perfect example because right now we have a lot of energy management issues in a house. We have light. We have heat.
 
-[01:32:58] Unknown Speaker 4:  
+[01:32:58] Art Bell:  
 That's right.
 
 [01:32:58] Wil McCarthy:  
@@ -989,7 +986,7 @@ You could, yeah, absolutely. You could produce ultraviolet light.
 [01:39:09] Art Bell:  
 Oh.
 
-[01:39:10] Unknown Speaker 5:  
+[01:39:10] Unknown Speaker 2:  
 Oh.
 
 [01:39:11] Wil McCarthy:  
@@ -1107,7 +1104,7 @@ They may come together. They may overlap. They may join into one larger thing.
 One larger thing. All right. We'll hold on. We're at the bottom of the hour, so it may be all right. It may be a new world of things that are almost what you imagine, or it may even get to be a world where what you imagine is not really that, but something only close to it. But that's all right. You're satisfied, 'cause you've got those cool windows that appear anywhere you want, and they're totally translucent. That may be the world ahead. I'm Art Bell.
 
 [01:48:00] Ross Mitchell:  
-Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
+Premiere Radio Networks presents Coast to Coast AM with George Noory, and now filling in for George, here's special guest host Art Bell.
 
 [01:48:10] Art Bell:  
 That's me, and I feel like I've been here before, déjà vu. My guest is Wil McCarthy, and we're talking about the programming of atoms. His book is *Hacking Matter*. That almost seems to lend itself toward the negative side, doesn't it? But the programming, the manipulation of things at the atomic level, why that'll bring an entire new world to us, folks. We'll continue to explore it in a moment. The manipulation of things at an atomic level will change every single aspect of our lives. It will put us in a new world, one in which everything is what we wish it to be. A world in which our entire environment, the light from the walls, whether they're even there or not, every application you can imagine and many you can't imagine, an entire life of things that are absolutely functional and almost real. I mean, to you they'll be absolutely real. The average person will certainly get to the point where they don't differentiate, I would think, between that which is almost real and that which is real, except that they're using more of that which is almost real. It seems to me it'll sweep the globe, and that we'll have a globe of things that are functional and wonderful and magic and not quite real. And isn't that possible? It's got a better chance to spread than gray goo. I hope that'd be the good side, right, Wil?
@@ -1148,7 +1145,7 @@ Sort of. Yeah, we can't really make things appear and disappear. You know, if we
 [01:51:04] Art Bell:  
 Do you think we'll make it? And when I ask that, I ask it in the spirit of Dr. Kaku, who was on this program a few nights ago.
 
-[01:51:10] Unknown Speaker 6:  
+[01:51:10] Unknown Speaker 3:  
 Ah.
 
 [01:51:11] Art Bell:  
@@ -1157,7 +1154,7 @@ He suggests that we are kind of a zero type planet right now, and then he envisi
 [01:51:53] Wil McCarthy:  
 I don't, I don't see that. Truthfully, we talked a little bit before about measure and countermeasure, about every threat having a response.
 
-[01:52:03] Unknown Speaker 4:  
+[01:52:03] Art Bell:  
 Yes.
 
 [01:52:03] Wil McCarthy:  
@@ -1337,7 +1334,7 @@ You said time space. Manipulate time space, right?
 [02:04:52] Wil McCarthy:  
 Space-time.
 
-[02:04:52] Unknown Speaker 7:  
+[02:04:52] Unknown Speaker 4:  
 Space-time.
 
 [02:04:53] Art Bell:  
@@ -1403,10 +1400,10 @@ Yeah.
 [02:07:37] Art Bell:  
 Well, hold on. We are at the top of the hour, so we'll break it when we come back. By the way, we'll be as we progress taking calls for Wil McCarthy, who wrote a really cool book called *Hacking Matter*. I'm Art Bell.
 
-Hello there, everybody. I'm Art Bell, and this is Coast to Coast AM. Listen to me. This hour, we're going to take calls from Wil McCarthy. All about what he's talking about: manipulation of matter, and what a different world it would be if you have questions for him. Listen very carefully, because here are the relevant phone numbers for tonight
+Hello there, everybody. I'm Art Bell, and this is Coast to Coast AM. Listen to me. This hour, we're going to take calls from Wil McCarthy. All about what he's talking about: manipulation of matter, and what a different world it would be if you have questions for him. Listen very carefully, because here are the relevant phone numbers for tonight.
 
 [02:09:24] Ross Mitchell:  
-From coast to coast and worldwide on the internet. This is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222, east of the Rockies call eight hundred eight two five five zero three three, and west of the Rockies call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet. This is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:10:09] Art Bell:  
 In a moment, if you'll stay right there, here you come. Wil McCarthy, my guest, wrote a book that you should be interested in right now called *Hacking Matter*, and that's what we're really talking about tonight. He works in aerospace and he writes science fiction, and that's a very very interesting, intriguing combustible combination really because you can imagine the things that you can write about quite readily and they're probably in line with what could become reality. Now, we were pretty well out on a cliff. We're going to go to the phones here in a minute, but I do have, I can't resist this. In all of the world, time travel is probably my favorite subject and dream I guess. Wil, and you said something intriguing. You said forward time travel. Yes, certainly might be possible. Well, in forward time travel, you don't have this terrible paradox problem, do you? Because nothing you could do in the future would affect the past. Right. Presumably, you're on a different timeline.
@@ -1715,16 +1712,10 @@ Turn it back
 And like metal. At the same time, though, certainly you could do that. But at the same time, you could also construct your airplane out of programmable matter.
 
 [02:28:44] Art Bell:  
-Oh God, those poor airlines. They got it bad enough right now, and here we are imagining that. My, my. Wil McCarthy, hold on. Poor airlines. *Hacking Matter* is his book. I'm Art Bell. Don't feel it coming
-
-[02:29:03] Unknown Speaker 8:  
-Day by day. People getting ready.
-
-[02:29:59] Ross Mitchell:  
-From coast
+Oh God, those poor airlines. They got it bad enough right now, and here we are imagining that. My, my. Wil McCarthy, hold on. Poor airlines. *Hacking Matter* is his book. I'm Art Bell.
 
 [02:30:41] Ross Mitchell:  
-To coast and worldwide on the internet, this is Coast to Coast AM with George Noory, filling in for George. Tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call eight hundred eight two five five zero three three, and west of the Rockies, call eight hundred six one eight eight two five five. International callers may reach Art by calling the AT and T international operator and dialing toll free eight hundred eight nine three zero nine zero three. Now for George Noory, special guest host Art Bell.
+From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033, and west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:31:25] Art Bell:  
 I don't know if I ever get used to that. Hey everybody, how you doing? I am Art Bell. Wil McCarthy is my guest. We're talking about magic, real magic, things that turn into things, pliable material that, at an order, jumps to your delight. What kind of world will it be then? Wonder what the telemarketers are going to be doing then. Can you imagine kind of calls you'd get? About six thirty in the evening, as usual, right in the middle of your meal, but they'll give you anything. So I'm talking, speaking with the holder of a very unique patent. This could be the next Bill Gates, the material guy. That be Wil, Wil McCarthy, I guess. Wil, that could be you? That you actually have a patent. So you think enough of this idea of the science of all the applications and of how quickly it might get here to put a patent down, lay down your flag, claim your land? That could be worth an awful lot of money, Wil.
@@ -1805,7 +1796,7 @@ I have a question for Mr. McCarthy. I was reading recently about metallic hydrog
 Well, the problem with metallic hydrogen is that it exists only either at extremely low temperatures or extremely high pressures. So, if you wanted to use it at room temperature, you'd have to have some way of keeping it under really really high compression. Certainly, though, with programmable matter, you would be able to introduce artificial atoms of hydrogen into your brick of semiconductor and create this sort of silicon hydrate material, which ordinarily wouldn't occur in nature, no one is really sure how the high temperature superconductors work. So it's a little bit difficult to speculate in that area about what might be possible. But certainly, right now people are trying to design new superconductors using only the 92 atoms of the periodic table, and that's a fairly limited palette of colors to work with. When we're able to design the atoms themselves and fit them together in any way that we like, I think that it's reasonable to suppose that we'll be able to design better superconductors than we have today.
 
 [02:37:25] Art Bell:  
-Caller,
+Caller?
 
 [02:37:25] Caller 5 (Matt):  
 Yes, happy. think what do you think that has implications for in magnetism and travel levitation things like that?
@@ -1822,7 +1813,7 @@ The Vomit Comet's about as close as you get.
 [02:37:58] Wil McCarthy:  
 Right. In the Vomit Comet, in an aircraft that's following a parabolic trajectory, you can simulate weightlessness simply by falling. You're falling inside the airplane, and the airplane's falling at the same speed. So, with regard to the airplane, you're weightless.
 
-[02:38:12] Unknown Speaker 9:  
+[02:38:12] Unknown Speaker 5:  
 Sure.
 
 [02:38:12] Wil McCarthy:  
@@ -2030,7 +2021,4 @@ Thank you.
 Take care, and for all the rest of you, I want to thank you all. It has been an incredible pleasure sitting back in the seat once again. I will now retreat to the world of my little FM station that I love so much here in Pahrump, Nevada, KNYE. Now Ramona and myself will be doing a program later locally. That's a blast called Tradio. In the meantime, for tonight's national scene, that's it, folks. Thank you. Until next time. Good night.
 
 [02:49:56] Art Bell:  
-This is Crystal Gayle. Nine
-
-[02:50:07] Unknown Speaker 10:  
-Nine.
+This is Crystal Gayle. Night night.
