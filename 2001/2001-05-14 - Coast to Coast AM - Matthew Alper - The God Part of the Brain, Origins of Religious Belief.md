@@ -7,7 +7,7 @@
 [00:00:00] Art Bell:  
 Well, all right. Matthew Alper is a man who wrote a book called The God Part of the Brain. Matthew Alper's contention is that our brains, through an evolutionary process, because of the biggest fear we all have-that of death-have fashioned in our own brains the need to worship, the need to believe in an afterlife and worship. And of course, as you might imagine, this rubs against the grain of many, many of you out there. However, from my point of view, there is no greater question on Earth right now than that of the existence of God, of the existence of an afterlife. Oh, what greater question might one ask or strive to get answered during this life? What greater question can you imagine than that? Even the presence of aliens or other life forms on other planets does not rise, in my opinion, to the question of whether there is an afterlife, whether there is a God. That's what we're talking about right now. And why is Matthew Alper back? Well, let me tell you. If you go pick up a copy of the May 7 edition of Newsweek, you'll probably fall over. On the cover of Newsweek is a picture of a person looking up toward the light, and the headline in Newsweek is "God and the Brain: How We're Wired for Spirituality." I went, "Oh my, that's an Alper kind of headline, isn't it?" It's an Alper kind of headline. How we're wired for spirituality, wired the brain, and then there's this. Scientists find biological reality behind religious experience, and this, let me see, is from Australia. So frequently I have to go out of the country, unfortunately, to find these kind of stories. But it reads:
 
-In a quiet laboratory, Andrew Newberg takes photographs of what believers call the presence of God. The young neurologist invites Buddhists and Franciscan nuns to meditate and pray in a secluded room. Then, at the peak of their devotions, he injects a tracer that travels to the brain and reveals its activity at the moment of transcendence. Pattern has emerged from the professor's experiments. There is, he says, a small region near the back of the brain that constantly calculates a person's spatial orientation, the sense of where one's body ends and the world begins. During intense prayer or meditation, and for unknown reasons, this region becomes a quiet oasis of inactivity. The professor says it creates a blurring of the self-other relationship. A assistant professor at the University of Pennsylvania, whose work appears in Psychiatry Research, says if they go far enough, they have a complete dissolving of the self, a sense of union, a sense of infinite spacelessness. Professor Newberg and other scientists are finding that people's diverse devotional traditions have a powerful biological, underlying biological reality. During intense meditation and prayer, the brain and body experience signature changes, as yet poorly understood, that could yield new insights into the religious experience. An example is a National Institutes of Health-sponsored clinical trial at Johns Hopkins University in Baltimore that will study the effects of group prayer sessions among Black women with breast cancer. The first such study, already scientists say, the young field has provided evidence that these meditative states, which rely on shutting down the senses and repeating words, phrases or movements, are a natural part of the brain that humans are, in some sense, inherently spiritual beings. Prayer is the modern brain's means by which we can connect to more powerful ancestral states of consciousness. It's from Harvard. With meditative states, people tend to turn off what Professor Jacobs called the internal chatter of the higher conscious brain. During meditation, researchers have observed increases in the activity of the theta brain wave, a type known to inhibit other brain or other activity in the brain. A preliminary analysis of recent data, Professor Jacobs said he had observed inhibitory theta activity coming from the same area of the brain that contains the becalmed oasis during prayer. Eventually, researchers hope to identify a common biological core in the world's many varieties of worship. That appeared in the Boston Globe.
+In a quiet laboratory, Andrew Newberg takes photographs of what believers call the presence of God. The young neurologist invites Buddhists and Franciscan nuns to meditate and pray in a secluded room. Then, at the peak of their devotions, he injects a tracer that travels to the brain and reveals its activity at the moment of transcendence. A pattern has emerged from the professor's experiments. There is, he says, a small region near the back of the brain that constantly calculates a person's spatial orientation, the sense of where one's body ends and the world begins. During intense prayer or meditation, and for unknown reasons, this region becomes a quiet oasis of inactivity. The professor says it creates a blurring of the self-other relationship. A assistant professor at the University of Pennsylvania, whose work appears in Psychiatry Research, says if they go far enough, they have a complete dissolving of the self, a sense of union, a sense of infinite spacelessness. Professor Newberg and other scientists are finding that people's diverse devotional traditions have a powerful biological, underlying biological reality. During intense meditation and prayer, the brain and body experience signature changes, as yet poorly understood, that could yield new insights into the religious experience. An example is a National Institutes of Health-sponsored clinical trial at Johns Hopkins University in Baltimore that will study the effects of group prayer sessions among Black women with breast cancer. The first such study, already scientists say, the young field has provided evidence that these meditative states, which rely on shutting down the senses and repeating words, phrases or movements, are a natural part of the brain that humans are, in some sense, inherently spiritual beings. Prayer is the modern brain's means by which we can connect to more powerful ancestral states of consciousness. It's from Harvard. With meditative states, people tend to turn off what Professor Jacobs called the internal chatter of the higher conscious brain. During meditation, researchers have observed increases in the activity of the theta brain wave, a type known to inhibit other brain or other activity in the brain. A preliminary analysis of recent data, Professor Jacobs said he had observed inhibitory theta activity coming from the same area of the brain that contains the becalmed oasis during prayer. Eventually, researchers hope to identify a common biological core in the world's many varieties of worship. That appeared in the Boston Globe.
 
 So, we've got this story from the Boston Globe, and we've got the cover of Newsweek magazine, virtually saying everything Matthew Alper has been saying. And in that search for God, in that search for eternity, and for what may lie beyond or what may not. It is only reasonable, in my mind anyway, that we examine all possible options. And by the way, tomorrow night, talking about whiplash. Tomorrow night, we're going to have Bob Larson here. He's a ordained minister who does exorcisms. Talk about whiplash, whiplash indeed. But tonight we're going to examine this because why? Because it is one absolute possibility. And a lot of the material that is going to be discussed with Matthew tonight is going to disturb some of you. I know that. If you feel it will disturb you too much to hear what this man has to say, then you may discard it by turning off the radio now. Otherwise, the man who wrote The God Part of the Brain that was way ahead of his time, witness Newsweek, witness the Boston Globe article, will now speak with us. Matthew, welcome.
 
@@ -30,7 +30,7 @@ Well, the only reason I flipped was because I gave the author of that article, S
 Sure.
 
 [00:08:13] Matthew Alper:  
-In which the headline on my press that I gave her was "Are we wired for spirituality?" Her headline on the cover of Newsweek: "How we're wired for spirituality." So if anything, it was more disconcerting, but it was also, you know, it was also rewarding in that it kind of gave me credibility. It, for the first time, gave me worldwide credence, you know, for my ideas that have been being attacked or ignored for the last five years.
+In which the headline on my press release that I gave her was "Are we wired for spirituality?" Her headline on the cover of Newsweek: "How we're wired for spirituality." So if anything, it was more disconcerting, but it was also, you know, it was also rewarding in that it kind of gave me credibility. It, for the first time, gave me worldwide credence, you know, for my ideas that have been being attacked or ignored for the last five years.
 
 [00:08:42] Art Bell:  
 Well, it absolutely does, and then also you just heard me read this Boston Globe article. Same rough idea, right?
@@ -45,10 +45,10 @@ So this is the fifth edition, huh? Not bad, not bad, Matthew.
 Well, I'd like to keep on top of this science. I'd like to keep ahead of people like Newsweek. So if you want to read what's going to be the cover of Newsweek five years from now, I suggest you go out and buy my fifth edition.
 
 [00:10:02] Art Bell:  
-Okay, well we'll plug that plenty tonight. But it's available. It's what in bookstores, `Amazon.com`, all the usual suspects, or
+Okay, well we'll plug that plenty tonight. But it's available. It's what in bookstores, `amazon.com`, all the usual suspects, or
 
 [00:10:11] Matthew Alper:  
-Or go to my website `GodPart.com` and you can order it signed directly there. But yeah, Amazon, `BarnesandNoble.com`, Barnes & Noble Books, etc.
+Or go to my website `godpart.com` and you can order it signed directly there. But yeah, Amazon, `barnesandnoble.com`, Barnes & Noble Books, etc.
 
 [00:10:21] Art Bell:  
 You know, Matthew, I personally hope you're wrong.
@@ -448,7 +448,7 @@ Probably. Yes, that would be the ultimate antichrist pill.
 The antichrist pill? Well, that's an interesting phrase. Linda in Santa Fe, New Mexico, has an interesting question. Mr. Alper often refers to nature, as in nature developed this evolutionary mechanism in the brain. What does he think nature, in quotes, is?
 
 [00:57:30] Matthew Alper:  
-Okay, a good question, a very good question. Yes. And when you apply nature in that way, you have to almost put quotes around it because I'm not suggesting nature is personified. Like nature in itself is its own nature is really another. It's just a word for the physical laws of the universe. Really, the laws of thermodynamics by which the entire physical universe abides, because the physic- because matter abides by certain physical laws such as gravity, etc. Natural selection, organic matter, seen in adhering to these laws, has is been taking us through a process of natural selection, trying to adapt these different creatures so that they are most efficient. So nature is really the process of the progress of time by which matter is going through, really the passing of entropy. You know, organic matter reach settling into a pattern of a path of least resistance of most of maximum efficiency, and that's what natural selection is. So it's just physical processes. So when I say nature, I'm not referring to mother nature or another personification, but rather the laws of physics. Simply.
+Okay, a good question, a very good question. Yes. And when you apply nature in that way, you have to almost put quotes around it because I'm not suggesting nature is personified, like nature in itself is its own God. Nature is really another. It's just a word for the physical laws of the universe. Really, the laws of thermodynamics by which the entire physical universe abides, because the physic- because matter abides by certain physical laws such as gravity, etc. Natural selection, organic matter, seen in adhering to these laws, has is been taking us through a process of natural selection, trying to adapt these different creatures so that they are most efficient. So nature is really the process of the progress of time by which matter is going through, really the passing of entropy. You know, organic matter reach settling into a pattern of a path of least resistance of most of maximum efficiency, and that's what natural selection is. So it's just physical processes. So when I say nature, I'm not referring to mother nature or another personification, but rather the laws of physics. Simply.
 
 [00:58:51] Art Bell:  
 Okay, laws of physics, interesting. Okay, nature then is just what is. It's the it's evolution, right? That you agree with that?
@@ -525,7 +525,7 @@ Well, let me rephrase that. Try to shoot holes in your whole theory. I think tha
 No, I didn't. But I'm pretty certain that this is the last. I feel like this one is so complete. It now has the neurophysiological data, and my argument is airtight. And I'm probably done with this fifth edition.
 
 [01:09:17] Art Bell:  
-You really think so? Okay. This final completed work, although works like this are rarely complete, there'll be some new discovery. Nevertheless, let's assume it's reasonably complete, or you think it is, is available at `Amazon.com`. You can get it, folks, by going to my website and going to `Amazon.com`. It's called The God Part of the Brain. Is it mostly in bookstores now? Have you cracked that?
+You really think so? Okay. This final completed work, although works like this are rarely complete, there'll be some new discovery. Nevertheless, let's assume it's reasonably complete, or you think it is, is available at `amazon.com`. You can get it, folks, by going to my website and going to `amazon.com`. It's called The God Part of the Brain. Is it mostly in bookstores now? Have you cracked that?
 
 [01:09:46] Matthew Alper:  
 Yeah, it's in Barnes and Noble.
@@ -540,7 +540,7 @@ Yeah, it can be ordered through any bookstore, through Borders, any even local b
 Really?
 
 [01:10:07] Matthew Alper:  
-Ah. Or they can order it from my website, which is `GodPart.com`. In which case, I'll sign those books. I always sign those books as well.
+Ah. Or they can order it from my website, which is `godpart.com`. In which case, I'll sign those books. I always sign those books as well.
 
 [01:10:15] Art Bell:  
 Have you ever heard the words John Lennon's "Imagine"? Have you ever heard "Imagine"?
@@ -808,8 +808,11 @@ That too. Yeah. And we say, you know, what kind of creator could this be that is
 [01:34:45] Art Bell:  
 The exceptions are interesting, though. East of the Rockies, you're on the air with Matthew Alper.
 
+[01:34:50] Matthew Alper:  
+Good morning.
+
 [01:34:51] Caller 3 (Dave):  
-Good morning. Good morning. I'm Dave from Lubbock, Texas. It's delightful to hear someone that so closely parallels my own views. And if I may, before I get my question, I'd like to make a comment on a question that you asked earlier, Art.
+Good morning. I'm Dave from Lubbock, Texas. It's delightful to hear someone that so closely parallels my own views. And if I may, before I get my question, I'd like to make a comment on a question that you asked earlier, Art.
 
 [01:35:10] Art Bell:  
 Sure.
@@ -877,7 +880,7 @@ Matthew, we are near this break point at this hour, where I can either hold you 
 Oh, that's okay. I'm always good to go for the show.
 
 [01:43:58] Art Bell:  
-You're always good to go. All right. I want to remind everybody that your book is available in bookstores nationwide. It's available on `Amazon.com`, where you can always get a really good buy on it. My God, they give good discounts. In Brooklyn where you can get an autographed copy, right?
+You're always good to go. All right. I want to remind everybody that your book is available in bookstores nationwide. It's available on `amazon.com`, where you can always get a really good buy on it. My God, they give good discounts. In Brooklyn where you can get an autographed copy, right?
 
 [01:44:17] Matthew Alper:  
 Well, it's in Manhattan. If you go to Coliseum Books. And again, for those of you who would like to order it on the web but don't have access, you can also send a check. It's $15.95 with priority shipping to Matthew Alper, 123 Seventh Avenue, Suite 164, Brooklyn, New York, 11215.
@@ -886,7 +889,7 @@ Well, it's in Manhattan. If you go to Coliseum Books. And again, for those of yo
 All right. Is this the part of the program where we give out your home number? I can't remember.
 
 [01:44:42] Matthew Alper:  
-No, this is not. But this was the part that we once did, and that was a later time.
+No, this is not. But this was the part that we once did, and that was the last time.
 
 [01:44:47] Art Bell:  
 All right, Matthew Alper, who says we're all hooked on a feeling. We'll be right back. I'm Art Bell, and this is- Here is Matthew Alper.
@@ -969,7 +972,7 @@ Well, if you're an when you're one or the other, but it's hard to be both.
 No, in point of fact, it's not. I'm an atheist because I don't think there is a God. I'm an agnostic because I recognize there's a chance I'm wrong. I'm just being honest about it.
 
 [01:53:59] Matthew Alper:  
-Then I don't think I'm wrong.
+I don't think I'm wrong.
 
 [01:54:00] Art Bell:  
 Then I think you're an agnostic by definition.
@@ -990,7 +993,7 @@ I would call myself an atheist with agnostic leanings.
 All right. Either way. Let's stop here and agree.
 
 [01:54:22] Caller 5 (Margaret):  
-Yeah. Either way, it the loss of faith was extremely painful to me, and it wasn't until I discovered how to meditate that I found something that was anything like as fulfilling as faith used to be. So it's not that I don't have the God center in my brain, or whatever it is, it's that I have to be honest with myself, no matter what. So there's more than one kind of atheist.
+Yeah. Either way, the loss of faith was extremely painful to me, and it wasn't until I discovered how to meditate that I found something that was anything like as fulfilling as faith used to be. So it's not that I don't have the God center in my brain, or whatever it is, it's that I have to be honest with myself, no matter what. So there's more than one kind of atheist.
 
 [01:54:54] Art Bell:  
 I suppose so. Okay, well, I that's very interesting. And really, you sort of agreed with her, didn't you?
@@ -1083,10 +1086,10 @@ We're believing in these things without any external stimuli. The belief system 
 But Matthew, how do you know?
 
 [02:00:54] Matthew Alper:  
-Because unless you can show me a miracle, unless you can handle on national television, you know, there's no reason for me to believe that we're believing in miracles because we're seeing them. We're believing in them because we're projecting our inherent perception of reality onto the world around us, and we're coming up with people who walk on water, and in other religions, people who can shoot fire bolts from their fingertips, et cetera. Do we see this in everyday life? Do we ever see this? Have we ever seen it? No, we've heard about it in ancient texts, but that doesn't prove that they're real. These miracles are projections of this inherent perception that we have, but our perception is not based on the miracles. Again, how many of us believe that someone can walk on water? A good percent of the human population. How much of us have seen someone walk on water?
+Because unless you can show me a miracle, unless you can handle on national television, you know, there's no reason for me to believe that we're believing in miracles because we're seeing them. We're believing in them because we're projecting our inherent perception of reality onto the world around us, and we're coming up with people who walk on water, and in other religions, people who can shoot fire bolts from their fingertips, et cetera. Do we see this in everyday life? Do we ever see this? Have we ever seen it? No, we've heard about it in ancient texts, but that doesn't prove that they're real. These miracles are projections of this inherent perception that we have, but our perception is not based on the miracles. Again, how many of us believe that someone can walk on water? A good percent of the human population. How much of us have seen someone walk on water? No one.
 
 [02:01:47] Caller 6:  
-No one. So again, can I ask you, can I interject here just for a second?
+So again, can I ask you, can I interject here just for a second?
 
 [02:01:51] Matthew Alper:  
 Yes, go ahead.
