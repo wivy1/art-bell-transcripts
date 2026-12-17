@@ -803,7 +803,7 @@ The center of the universe. You can't even imagine. There are so there. You can'
 [01:18:52] Art Bell:  
 Dannion, hold tight, hold tight right there. I'm going to go ahead and run this as bumper. This is a group called Cusco, and this was inspired by a trip to Cusco, Peru. You're listening to Dreamland. I'm Art Bell. We'll be right back.
 
-[01:20:58] Ross Mitchell:  
+[01:20:58] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:21:26] Art Bell:  
