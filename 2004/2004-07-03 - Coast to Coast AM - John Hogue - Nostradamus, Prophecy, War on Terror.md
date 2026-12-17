@@ -20,13 +20,13 @@ Okay. It's sort of confusing to know when you're on the air or not.
 I understand.
 
 [00:16:58] Caller 1:  
-Yeah. Hey, have you picked up? I need to do the prediction thing. I was wondering, have you picked up this July's issue of National Geographic?
+Yeah. Hey, have you picked up? I need to do the prediction thing, but I was wondering, have you picked up this July's issue of National Geographic?
 
 [00:17:09] Art Bell:  
 Let's see. Have I? No, I have not, sir.
 
 [00:17:11] Caller 1:  
-It has a great story about the weather, the sun, how it's going crazy.
+It has a great story about the weather of the sun, how it's going crazy.
 
 [00:17:15] Art Bell:  
 Oh, really?
@@ -392,7 +392,7 @@ This is Daniel from the Mountains of Ramapo. How are you?
 I'm all right.
 
 [00:37:40] Caller 6 (Daniel):  
-I was always I've always been forward looking, and actually writing a book about the end of days that might come out in the next couple of years. It's a very deep work and it's very complex and very difficult to edit, as you can imagine.
+I was always I've always been forward looking, and I'm actually writing a book about the end of days that might come out in the next couple of years. It's a very deep work and it's very complex and very difficult to edit, as you can imagine.
 
 [00:37:57] Art Bell:  
 All right, but what I am interested in is a near term prediction event of something that's about to happen.
@@ -530,7 +530,7 @@ You were relaxed, and it just sort of, kind of unguarded moment came up on you.
 Ah, it came on like crashing ocean waves, so strong that I couldn't ignore it. That's that. It was incredible from that point of view.
 
 [00:50:53] John Hogue:  
-I would, from my many case studies, I would say that I imagine before that crash of almost like an endorphin rush of that eureka kind of happened to you.
+I would, from my many case studies, I would say that I imagine before that crash of almost like an endorphin rush of "That's it! Eureka!" kind of happened to you.
 
 [00:51:09] Art Bell:  
 Yeah.
@@ -1498,13 +1498,13 @@ Yes.
 And there is actually a symbol. I'll just cue it for the ad, and then come back because the symbol of the Christian cross in esoteric Christianity has a greater significance, well, a deeper significance of symbolism than simply being the purported cross that Jesus suffered crucifixion on. It is a map to describe what is called the horizontal reality of our linear time and our feelings and the vertical, which is the spirit reality. There they meet when the horizontal plane of the cross is exactly balanced. You know, when the cross to sustain itself meets at the exact middle point between the either or, the right wrong, good evil, life death, the dialectic world of the horizontal plane of thinking. And most of us in our lives are living in that horizontal plane. When Lisa is in that point between waking and sleeping, that's the point. Or when someone's in meditation, or someone's in a great ecstasy, or feeling a great sense of love and expansiveness, that's when the opposites are balanced, and in that balance, you jump, you rise. Why is it that resurrection and rising and deepening and all these things that are vertical language used when describing a spiritual experience?
 
 [02:30:13] Art Bell:  
-Gotcha. All right, all right. Hold it right there, John. John Hogue is my guest, and I guess that state you want to try to attain to do what I've asked you to do for tomorrow night when we go into open lines. Only the really talented, those who have really made the effort, need apply. Short-term predictions, big stuff that's about to happen. Only.
+Gotcha. All right, all right. Hold it right there, John. John Hogue is my guest, and I guess that's the state you want to try to attain to do what I've asked you to do for tomorrow night when we go into open lines. Only the really talented, those who have really made the effort, need apply. Short-term predictions, big stuff that's about to happen. Only.
 
 [02:31:38] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:19] Art Bell:  
-It is an awfully interesting way to be able to do talk radio. I'll sure tell you that. A world expert on Nostradamus, my guest is John Hogue, and tomorrow night we're really going to continue the theme as I put out a call for the truly talented. And I mean this now. I don't want guessers. I want people who think they're able to accurately predict the future. That's what I want tomorrow night. And I want to know something that you think is about to happen. And when I about to happen is the key phrase. It's got to be close in something that's just about to happen. If you're a prophetic type of individual, I guess that's one way to put it. Talented, and you see something coming soon, then tomorrow night I want to know about it. So the call goes out for that. We'll be back with John Hogue in a moment. It sure did turn into a controversial program. Hey, John, welcome back.
+It is an awfully interesting way to be able to do talk radio. I'll sure tell you that. A world expert on Nostradamus, my guest is John Hogue, and tomorrow night we're really going to continue the theme as I put out a call for the truly talented. And I mean this now. I don't want guessers. I want people who think they're able to accurately predict the future. That's what I want tomorrow night. And I want to know something that you think is about to happen. And when I say "about to happen" is the key phrase. It's got to be close in something that's just about to happen. If you're a prophetic type of individual, I guess that's one way to put it. Talented, and you see something coming soon, then tomorrow night I want to know about it. So the call goes out for that. We'll be back with John Hogue in a moment. It sure did turn into a controversial program. Hey, John, welcome back.
 
 [02:33:31] John Hogue:  
 Yes.
@@ -1732,7 +1732,7 @@ Yes.
 But you know, half the world religions believe that we live only one life. The other half believe we live many lives. So there's a 50-50 chance that if you don't make the world today better, you may be reincarnated in your own mess. So make it better.
 
 [02:51:33] Art Bell:  
-That's a whole nother program which we can surely do, John. Yes. Listen, brother. Thank you for being here. It's a fantastic. Was a fantastically controversial, fun program. It really was. What a great discussion! Thanks.
+That's a whole nother program which we can surely do, John. Yes. Listen, brother. Thank you for being here. It's a fantastic, it was a fantastically controversial, fun program. It really was. What a great discussion! Thanks.
 
 [02:51:46] John Hogue:  
 So nice to hear you get your voice again.
@@ -1744,4 +1744,4 @@ Good night.
 Good night.
 
 [02:51:49] Art Bell:  
-There's John Hogue, and that really was a good discussion. Love it or hate it, it was really good. All right, we'll be back tomorrow night. Only the truly talented need apply. We're going to be looking for near-term, very near-term predictions from the High Desert. I'm Art Bell. Good night.
+There's John Hogue, and that really was, really was a good discussion. Love it or hate it, it was really good. All right, we'll be back tomorrow night. Only the truly talented need apply. We're going to be looking for near-term, very near-term predictions from the High Desert. I'm Art Bell. Good night.
