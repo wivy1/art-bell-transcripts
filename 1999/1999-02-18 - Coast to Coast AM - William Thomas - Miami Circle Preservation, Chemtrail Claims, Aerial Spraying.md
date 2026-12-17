@@ -7,7 +7,7 @@
 [00:01:00] Art Bell:  
 You're about to take a ride, all right. I want to warn you. What you're about to hear may scare you, and it may make you very angry. If you don't want to hear it, it involves the allegation that Americans are being sprayed from the air. I repeat, sprayed from the air. My guest is William Thomas. He's an author and an investigative journalist, and he's really on to a hot one. So I warn you again. This is going to be scary, and it's going to make you angry. And if you don't want to get scared, you don't want to get angry, and you have children in the room, get them out. And if that's you, turn the radio off now, because you're about to take a ride.
 
-[00:01:44] Ross Mitchell:  
+[00:01:44] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [00:02:20] Art Bell:  
@@ -79,7 +79,7 @@ This is an upper respiratory illness that has come on very suddenly, extremely v
 [00:17:43] Art Bell:  
 I agree with you. That's what I'm hearing too. Flu-like symptoms. All right, I'll tell you what. We are at the bottom of the hour, and that should give you folks a taste of what we're saying. I don't like saying this. I don't even like thinking this, because this is my country. This is your country, and I don't even like imagining that they would be spraying us with anything without our permission. I don't like to imagine that about America. Do you? Do you doubt all this? Well, stay where you are. Keep listening.
 
-[00:18:19] Ross Mitchell:  
+[00:18:19] Ross Mitchell (recording):  
 This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [00:18:24] Art Bell:  
