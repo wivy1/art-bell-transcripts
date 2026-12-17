@@ -2399,10 +2399,10 @@ I see what you're saying. Makes sense.
 Yeah.
 
 [02:59:06] Caller 31 (Jerry):  
-Alrighty. Love your show. I
+Alrighty. Love your show.
 
 [02:59:07] Art Bell:  
-Think so. Thank you very much.
+I think so. Thank you very much.
 
 [02:59:08] Caller 31 (Jerry):  
 Thank you.
