@@ -212,7 +212,7 @@ All right, stay right there. Yes, if what he's saying is well, I'll let him unwi
 We are the frogs. That's right, we are the frogs. You think about it a little bit. The old thing about the frogs slowly warming in a pan, they wouldn't know it, would they? We're slowly warming here in the pan, and most of us don't know.
 
 [00:23:45] Art Bell:  
-We are the frogs, and I'm just one little frog. Is starting to notice it's getting a little warm around here. Speaking of shadow people, there was an ad for After Dark tomorrow night I've booked a kind of an interesting guest, Dr. Morgan Spence, and she has been researching shadow people for 11 years. 11 years. In fact, she has a website up, `shadowbeings.com`. We've got a link on it for you know tomorrow night's guest appearance. Just thought you'd want to know. Second person I found who knows about shadow beings. Be very interesting to see what she has to say. I continue to get emails in the thousands on that subject, and as you know here on the phones when we open them up to live calls. So tomorrow night, Dr. Morgan Spence on shadow people. You're back on the air again, sir, and we're talking about Mars.
+We are the frogs, and I'm just one little frog starting to notice it's getting a little warm around here. Speaking of shadow people, there was an ad for *After Dark*. Tomorrow night I've booked a kind of an interesting guest, Dr. Morgan Spence, and she has been researching shadow people for 11 years. 11 years. In fact, she has a website up, `shadowbeings.com`. We've got a link on it for you know tomorrow night's guest appearance. Just thought you'd want to know. Second person I found who knows about shadow beings. Be very interesting to see what she has to say. I continue to get emails in the thousands on that subject, and as you know here on the phones when we open them up to live calls. So tomorrow night, Dr. Morgan Spence on shadow people. You're back on the air again, sir, and we're talking about Mars.
 
 [00:24:53] Caller 3 (Greg):  
 Thank you. Specifically, the face on Mars and its orientation to what was probably a planet that had orbited in the distant past.
@@ -428,13 +428,25 @@ You know, that's a good question. You ever wonder, really wonder about that? Whi
 Hello.
 
 [00:32:33] Art Bell:  
-Yes. Hello. Sir, turn your radio off, please. Okay. Hang on a second. Yes, I will. Everybody, have your radios close by, so when I surprise you and come on the line, you can.
+Yes. Hello. Sir, turn your radio off, please.
+
+[00:32:36] Caller 7:  
+Okay. Hang on a second.
+
+[00:32:37] Art Bell:  
+Yes, I will. Everybody, have your radios close by, so when I surprise you and come on the line, you can.
 
 [00:32:42] Caller 7:  
 There we go.
 
 [00:32:43] Art Bell:  
-There you go. Good. Proceed, sir. Pardon me. Proceed.
+There you go. Good. Proceed, sir.
+
+[00:32:47] Caller 7:  
+Pardon me?
+
+[00:32:48] Art Bell:  
+Proceed.
 
 [00:32:49] Caller 7:  
 Oh, this is Art Bell?
