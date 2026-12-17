@@ -398,10 +398,10 @@ Hey, how's it going?
 It's going fine. Turn your radio off, please.
 
 [00:33:20] Caller 8 (Chris):  
-Sorry about
+Sorry about that.
 
 [00:33:21] Art Bell:  
-That. That's quite all right. I surprise people.
+That's quite all right. I surprise people.
 
 [00:33:24] Caller 8 (Chris):  
 My name is Chris. I'm calling from Lakewood, Washington.
