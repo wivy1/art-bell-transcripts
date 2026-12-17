@@ -5,7 +5,7 @@
 **Topics:** Hurricane Katrina, Storm Tracking, Climate Change  
 
 [00:00:01] Art Bell:  
-I've taken you in talk radio with talk radio through a number of these kinds of large national impact events, and make no mistake, this is a national impact. It's it feels nice and safe, I guess, to be here in the desert right now, but it will impact all of us. What happens to a city, one of our major cities in this country, will ultimately impact everybody in the nation. Those people a lot more, but and we'll talk about in way you know some of the ways that it will impact them, and some of the ways that it will impact you. Now I wonder a lot of times, you know, in talk radio, what do you do when something like this of this proportion happens? And I think the answer is your job. You just you take calls from people in the affected area. You talk with people who might have information about this sort of thing. I realize that in the long run, there's really no way that we can compete with those who have people on the spot, in the eye, as it were, and they do so many networks now, from the Weather Channel to CNN to Fox to I guess everybody with concerns in the media in that area has people down there, virtually in the eye of the storm. I was on Matt Drudge a little bit earlier tonight in the hour prior to this program, of jokingly, but not so jokingly, really, said that you know the anchors who are down there holding onto the lamp posts and taking short flights off the ground for the camera. I suppose they convey a sense of the amount of danger there is to be in this storm. But beyond that, it's mostly about ratings. I mean, really, it's mostly about ratings. I don't think anybody, radio and television and media, is about ratings. And ratings equal money. It's a business. The media is a business. That's why you have the kind of media that you have today that sends reporters down to the eye of the storm, hanging on a lamppost. So somebody ought to say it. It's all about the ratings. I mentioned that on the Matt Drudge Show, and a lot more. I also said something that I want to say to you right now, and that is that yes, of course, there is an eerie resemblance to the book that we wrote, The Coming Global Superstorm in the movie The Day After Tomorrow. There's an eerie kind of chilling moment for myself, and I'm sure for Whitley, who, by the way, will be on later. You saw in that motion picture New York inundated by water, and that's what they're talking about with respect to New Orleans. Latest info on the storm. It's of course still a Category Five storm, packing winds of 160 miles an hour. 160 miles an hour, my God. It's moving north northwest at 10 miles an hour. It is presently about 160 miles south southeast of New Orleans itself. The impacts are already beginning. It's at 27.8 north and 89.4 west. Once again, 27.8 north and 89.4 west. I have been watching the media now, not just today, but for days prior to this event, and I knew, I damn well knew, that when this hurricane got into the Gulf, we were going to have some kind of tragic occurrence. They're not talking too much about it, and most of the meteorologists scoff at the global warming explanation. But that's what's happening here, folks. The globe is getting warmer. The water is getting warmer. They're barely mentioning it, though they have certainly. The temperatures in the Gulf are going into the nineties. That water is in the nineties, and when you have a situation like that, you have the fuel for a hurricane. Hurricanes are like big air conditioners for our planet, and they try to take that energy, and it is energy. And they try and convert it. They try to do what an air conditioner does, and convert it. So you could think of them as sort of rolling air conditioners for the planet. And then, of course, you can think of them in many other ways as well. So we'll do a variety of things this night. In a moment, we're going to talk, if we're able to. Now, all of this is, you know, particularly with people in the area, it depends on whether we can actually get to them. Mark Sudduth, I hope that's how we pronounce it, is an interesting gentleman. In 1995, after graduating from college, Mark Sudduth began his career in hurricane awareness reporting and research. His work revolves around using field experience and documentation of hurricanes to help the public better understand what they're up against. Using a combination of remotely operated weather stations, streaming video units, and a mobile command communications vehicle. And by the way, folks, we've got links to all of what we're talking about right now on the website. Mark and his team of five are able to safely observe, report, and research hurricanes as they affect the U.S. The data, video, and still pictures that Mark and his team collect are used in a wide variety of awareness campaigns, lectures, conferences, worldwide TV and media outlets, even within the U.S. government. NOAA, for example, U.S. Army Corps of Engineers, Federal Aviation Administration, two thousand five has seen the dawn of a new era for Mark and his team as they broadcast unprecedented video and data from even the worst hurricanes using wireless internet to literally put PC users right into the heart of the storm. Mark lives in North Carolina with the rest of his team, strategically located in Florida, Virginia, and the Carolinas. In a moment, with a little bit of luck, Mark will be right here. All right, as luck would have it, of course, and I told you that it may well go this way. Mark Sudduth's line is busy at the moment, so we'll try to continue to get through to him. In the meantime, I guess I want to start the program like this. I want to hear from you. I want to hear from people who are in the affected area, and doggone, it's a big area. It's really a large area of the southeast U.S., and ultimately, of course, this hurricane will continue and will affect many of you right up to Tennessee and right up the eastern seaboard. So, here's what I propose. I propose number one that all of our phone lines, and I'm going to tell you what some of these phone line numbers are in a moment, will be open only for those of you in the affected area. And so, if you have a cell phone, if you're able to get through, let me give you our telephone numbers here now. And if you are in the affected area, if you have been evacuated from your home in New Orleans, or you have evacuated, and everybody is concentrating on New Orleans because, of course, it's headed straight for Piers B, headed straight for New Orleans. But the area of impact is gigantic. Here are the numbers to reach me. First time callers, at area code 775-727-1222, and I'm putting you all on your honor to only use these numbers if you are in an affected area and if you would like to tell us what's going on, how you feel. That's the human side of this story, and it's the one that we can tell, I think, most appropriately with talk radio. By the way, again, 775-727-1222, the wildcard line, area code 775-727-1295, area code 775-727-1295, east of the Rockies, 1-800-825-5033. That's 1-800-825-5033. And finally, west of the Rockies, the number is 1-800-618-8255. 1-800-618-8255. So, we'd like to hear from people in the affected area. We'll fill a little time with that. Try to get hold of Mark Sudduth in the meantime. First-time caller line, you're on the air. Good evening, morning, whatever.
+I've taken you in talk radio with talk radio through a number of these kinds of large national impact events, and make no mistake, this is a national impact. It's it feels nice and safe, I guess, to be here in the desert right now, but it will impact all of us. What happens to a city, one of our major cities in this country, will ultimately impact everybody in the nation. Those people a lot more, but and we'll talk about in way you know some of the ways that it will impact them, and some of the ways that it will impact you. Now I wonder a lot of times, you know, in talk radio, what do you do when something like this of this proportion happens? And I think the answer is your job. You just you take calls from people in the affected area. You talk with people who might have information about this sort of thing. I realize that in the long run, there's really no way that we can compete with those who have people on the spot, in the eye, as it were, and they do so many networks now, from the Weather Channel to CNN to Fox to I guess everybody with concerns in the media in that area has people down there, virtually in the eye of the storm. I was on Matt Drudge a little bit earlier tonight in the hour prior to this program, of jokingly, but not so jokingly, really, said that you know the anchors who are down there holding onto the lamp posts and taking short flights off the ground for the camera. I suppose they convey a sense of the amount of danger there is to be in this storm. But beyond that, it's mostly about ratings. I mean, really, it's mostly about ratings. I don't think anybody, radio and television and media, is about ratings. And ratings equal money. It's a business. The media is a business. That's why you have the kind of media that you have today that sends reporters down to the eye of the storm, hanging on a lamppost. So somebody ought to say it. It's all about the ratings. I mentioned that on the Matt Drudge Show, and a lot more. I also said something that I want to say to you right now, and that is that yes, of course, there is an eerie resemblance to the book that we wrote, The Coming Global Superstorm in the movie The Day After Tomorrow. There's an eerie kind of chilling moment for myself, and I'm sure for Whitley, who, by the way, will be on later. You saw in that motion picture New York inundated by water, and that's what they're talking about with respect to New Orleans. Latest info on the storm. It's of course still a Category Five storm, packing winds of 160 miles an hour. 160 miles an hour, my God. It's moving north northwest at 10 miles an hour. It is presently about 160 miles south southeast of New Orleans itself. The impacts are already beginning. It's at 27.8 north and 89.4 west. Once again, 27.8 north and 89.4 west. I have been watching the media now, not just today, but for days prior to this event, and I knew, I damn well knew, that when this hurricane got into the Gulf, we were going to have some kind of tragic occurrence. They're not talking too much about it, and most of the meteorologists scoff at the global warming explanation. But that's what's happening here, folks. The globe is getting warmer. The water is getting warmer. They're barely mentioning it, though they have certainly. The temperatures in the Gulf are going into the nineties. That water is in the nineties, and when you have a situation like that, you have the fuel for a hurricane. Hurricanes are like big air conditioners for our planet, and they try to take that energy, and it is energy. And they try and convert it. They try to do what an air conditioner does, and convert it. So you could think of them as sort of rolling air conditioners for the planet. And then, of course, you can think of them in many other ways as well. So we'll do a variety of things this night. In a moment, we're going to talk, if we're able to. Now, all of this is, you know, particularly with people in the area, it depends on whether we can actually get to them. Mark Sudduth, I hope that's how we pronounce it, is an interesting gentleman. In 1995, after graduating from college, Mark Sudduth began his career in hurricane awareness reporting and research. His work revolves around using field experience and documentation of hurricanes to help the public better understand what they're up against. Using a combination of remotely operated weather stations, streaming video units, and a mobile command communications vehicle. And by the way, folks, we've got links to all of what we're talking about right now on the website. Mark and his team of five are able to safely observe, report, and research hurricanes as they affect the U.S. The data, video, and still pictures that Mark and his team collect are used in a wide variety of awareness campaigns, lectures, conferences, worldwide TV and media outlets, even within the U.S. government. NOAA, for example, U.S. Army Corps of Engineers, Federal Aviation Administration, 2005 has seen the dawn of a new era for Mark and his team as they broadcast unprecedented video and data from even the worst hurricanes using wireless internet to literally put PC users right into the heart of the storm. Mark lives in North Carolina with the rest of his team, strategically located in Florida, Virginia, and the Carolinas. In a moment, with a little bit of luck, Mark will be right here. All right, as luck would have it, of course, and I told you that it may well go this way. Mark Sudduth's line is busy at the moment, so we'll try to continue to get through to him. In the meantime, I guess I want to start the program like this. I want to hear from you. I want to hear from people who are in the affected area, and doggone, it's a big area. It's really a large area of the southeast U.S., and ultimately, of course, this hurricane will continue and will affect many of you right up to Tennessee and right up the eastern seaboard. So, here's what I propose. I propose number one that all of our phone lines, and I'm going to tell you what some of these phone line numbers are in a moment, will be open only for those of you in the affected area. And so, if you have a cell phone, if you're able to get through, let me give you our telephone numbers here now. And if you are in the affected area, if you have been evacuated from your home in New Orleans, or you have evacuated, and everybody is concentrating on New Orleans because, of course, it's headed straight for Piers B, headed straight for New Orleans. But the area of impact is gigantic. Here are the numbers to reach me. First time callers, at area code 775-727-1222, and I'm putting you all on your honor to only use these numbers if you are in an affected area and if you would like to tell us what's going on, how you feel. That's the human side of this story, and it's the one that we can tell, I think, most appropriately with talk radio. By the way, again, 775-727-1222, the wildcard line, area code 775-727-1295, area code 775-727-1295, east of the Rockies, 1-800-825-5033. That's 1-800-825-5033. And finally, west of the Rockies, the number is 1-800-618-8255. 1-800-618-8255. So, we'd like to hear from people in the affected area. We'll fill a little time with that. Try to get hold of Mark Sudduth in the meantime. First-time caller line, you're on the air. Good evening, morning, whatever.
 
 [00:09:33] Caller 1 (Scott):  
 Hey, how's it going? My name's Scott. I'm from New Orleans.
@@ -59,7 +59,7 @@ You're live, yes. You're absolutely. Yeah. Just turn your radio off, please.
 Okay.
 
 [00:11:29] Art Bell:  
-Yeah,
+Yeah.
 
 [00:11:29] Caller 1 (Scott):  
 Radio off, dude.
@@ -83,7 +83,7 @@ Well, again,
 Texas for a couple years.
 
 [00:12:11] Art Bell:  
-Yeah, again, what are your expectations? They're talking about New Orleans being buried. You know, worst case scenario, under twenty or thirty feet of water.
+Yeah, again, what are your expectations? They're talking about New Orleans being buried. You know, worst case scenario, under 20 or 30 feet of water.
 
 [00:12:20] Caller 1 (Scott):  
 Exactly. Well, that's just one of those things, you know, that you have to deal with when you live down here. And when you can't get out because we weren't going to get stuck in gridlock, like God.
@@ -113,10 +113,10 @@ You know, I've wondered about that. I have four cats, and if I had to evacuate, 
 Right, and I'm thinking about all the poor people who left their animals here, and are going to come back to drown pets.
 
 [00:13:18] Art Bell:  
-God, that's
+God, that's right.
 
 [00:13:19] Caller 1 (Scott):  
-Right. And in a worst case scenario, I'm thinking, you know, maybe it won't be so bad. But then again, you know, you pray and you keep your powder dry. So we pray and we hope for the best. You know, we don't want anybody to get bilayed by a thing, but
+And in a worst-case scenario, I'm thinking, you know, maybe it won't be so bad. But then again, you know, you pray and you keep your powder dry. So we pray and we hope for the best. You know, we don't want anybody to get bilayed by a thing, but
 
 [00:13:31] Art Bell:  
 Yeah, and I hope your powder stays dry, buddy.
@@ -125,7 +125,7 @@ Yeah, and I hope your powder stays dry, buddy.
 Amen.
 
 [00:13:34] Art Bell:  
-All right, thank you very, sir. Thank you very much for the call and take care. Godspeed, you're going to need it. I can't imagine why anybody would stay there. Can you? I don't know if you've seen any of the graphics that they've been popping up for us to see about New Orleans, but the way New Orleans is built, it is a bowl. You know that's potentially under the worst case scenario going to fill up. The pumps are not going to be able to handle it. New Orleans is going to be a river, twenty or thirty feet of water. How does anybody make the decision to stay under those circumstances? Even pets. I mean, that's almost. But then, how does anybody leave one of their animals? Now, I'm a strange person about animals. Maybe not so strange. Maybe there are many others like me. But to me, they are my children. To my wife, they are our children. We really, really care about them, and I don't think. I don't think I could walk away, knowing there is almost a sure chance that my pet is going to die, is going to drown. I just, I don't think I could do that. Let me try. Our guest right now. I understand his phone may be clear. We'll see if he's there. This is Talk Radio on the Run. Something we do a lot around here. So let's see what we get. Let's give it a try. And here we go. Maybe, Mark. The ring is good. It was busy. Rings are good.
+All right, thank you very, sir. Thank you very much for the call and take care. Godspeed, you're going to need it. I can't imagine why anybody would stay there. Can you? I don't know if you've seen any of the graphics that they've been popping up for us to see about New Orleans, but the way New Orleans is built, it is a bowl. You know that's potentially under the worst case scenario going to fill up. The pumps are not going to be able to handle it. New Orleans is going to be a river, 20 or 30 feet of water. How does anybody make the decision to stay under those circumstances? Even pets. I mean, that's almost. But then, how does anybody leave one of their animals? Now, I'm a strange person about animals. Maybe not so strange. Maybe there are many others like me. But to me, they are my children. To my wife, they are our children. We really, really care about them, and I don't think. I don't think I could walk away, knowing there is almost a sure chance that my pet is going to die, is going to drown. I just, I don't think I could do that. Let me try. Our guest right now. I understand his phone may be clear. We'll see if he's there. This is Talk Radio on the Run. Something we do a lot around here. So let's see what we get. Let's give it a try. And here we go. Maybe, Mark. The ring is good. It was busy. Rings are good.
 
 [00:15:17] Mark Sudduth:  
 Hello, this is Mark.
@@ -206,7 +206,7 @@ We are indeed.
 All right, and so they can. The audience can potentially see what you're seeing right now in Gulfport.
 
 [00:18:34] Mark Sudduth:  
-Yes, the site. I had to set it up as a subscriber base site because you can imagine if a hundred thousand people try to hit streaming video, the bandwidth will be beyond my capability to pay for, and the site is called `hurricanelivenet.com`, and folks can sign up for the rest of this year and all of next year as we experiment and learn what we're doing, and hopefully we can learn from the feedback from people that sign up. But yes, Art, right now there is a live video transmission. A good friend of yours named Paul, he's been watching it out there in Nevada for a while as I've done my testing, in fact, and he has been interacting with me. I can talk to Paul through the streaming video because of its audio, and then Paul can send me text messages to let me know, for example, that you're trying to reach me.
+Yes, the site. I had to set it up as a subscriber base site because you can imagine if 100,000 people try to hit streaming video, the bandwidth will be beyond my capability to pay for, and the site is called `hurricanelivenet.com`, and folks can sign up for the rest of this year and all of next year as we experiment and learn what we're doing, and hopefully we can learn from the feedback from people that sign up. But yes, Art, right now there is a live video transmission. A good friend of yours named Paul, he's been watching it out there in Nevada for a while as I've done my testing, in fact, and he has been interacting with me. I can talk to Paul through the streaming video because of its audio, and then Paul can send me text messages to let me know, for example, that you're trying to reach me.
 
 [00:19:25] Art Bell:  
 Yes. Get off the phone, Art wants you. Yes. So indeed, Paul Bowman runs Air Internet here in town, and that's how I connected with you. Again, I think the way to cover this tonight is just to talk to all of you, and we're going to do that. In addition to some others, headline: Just breaking news. I want to thank Ramona, by the way, for keeping me up on all of this. Headline: Oil soars to record as Hurricane Katrina shuts U.S. production. Crude oil soared to a record above. Brace yourself, folks. $70 a barrel in New York after Hurricane Katrina forced companies, including Exxon Mobil Corporation, Chevron Corporation, and others, to shut operations down in the Gulf of Mexico. Oil had its biggest gain in 29 months as Katrina may become the strongest storm to hit the Gulf Coast since 1969. So beware out there, and I'm sure with the rise in the price of barrel of oil to $70, you're going to see it at the pump almost immediately. We'll be back with Mark in a moment. By the way, everybody, we're going to do this kind of ad hoc this morning, and I don't know how long I'm going to be with you. I may stay with you well past the official ending of the program, which means that those affiliates that carry the show into replay will simply be carrying us live instead. I haven't made up my mind about that yet, but I believe it was a Picayune whose headline down there was simply regarding New Orleans. It just said in big bold black letters, "Ground Zero." And if the worst case scenarios are realized, and my God, CNN just ran a crawl on the bottom that said, "Eyewall waves have been measured now at 60 feet, 60 feet near the eyewall." Can you imagine that? I can't. Mark, welcome back.
@@ -218,7 +218,7 @@ Hey, I'm right here. Thank you.
 Okay, Mark Sudduth. Is that the way your name is pronounced? Mark Sudduth. Is that correct?
 
 [00:21:57] Mark Sudduth:  
-That's right. Just like Skip Sudduth, the actor who used to be on Third Watch. That's my cousin.
+That's right. Just like Skipp Sudduth, the actor who used to be on Third Watch. That's my cousin.
 
 [00:22:02] Art Bell:  
 All right. Oh, I'll be darned. All right, Mark. If you would, what are your conditions right now?
@@ -305,16 +305,16 @@ Okay, but I meant time wise. I've got 10:48 West Coast time right now. There's g
 I'm think by eight o'clock in the morning Eastern time, we're going to know if it's really going to go over to New Orleans or split between Gulfport and New Orleans. But it's still going to be bad in New Orleans. Maybe just not the worst case scenario. It's that fine of a line, we're really you know dancing on a razor's edge here, as to what the track just a few degrees east of north can save a world of hurt for the Crescent City.
 
 [00:30:56] Art Bell:  
-If it becomes the worst case, I take it that you also have seen on television descriptions of what might occur in New Orleans. You know, the twenty or thirty feet of water that New Orleans could be left with. Would that, if that did happen, Mark? And again, I may be asking you a question way out of your field. Would that be the end of New Orleans? I mean, with all this awful mixture that would occur of everything in a city like that, would that?
+If it becomes the worst case, I take it that you also have seen on television descriptions of what might occur in New Orleans. You know, the 20 or 30 feet of water that New Orleans could be left with. Would that, if that did happen, Mark? And again, I may be asking you a question way out of your field. Would that be the end of New Orleans? I mean, with all this awful mixture that would occur of everything in a city like that, would that?
 
 [00:31:27] Mark Sudduth:  
 It would be the end of it for a while. If the worst-case scenario happened, you are going to have, like you said, a terrible mixture, and it would be the end of it for a while. You are going to have huge economic impact in the United States. It is very difficult to comprehend what could happen. There are some in FEMA and the Army Corps of Engineers whose job is to try to comprehend with computer models and different types of simulations for storm surge and.
 
 [00:31:58] Art Bell:  
-I know they're actually doing those models, Mark, right now. Actually, doing them right now, trying to decide if some buildings in New Orleans will stand or fall. We've heard information there might be 200 mile per hour wind gusts. They don't. They don't know a lot about that. We've heard that just a few moments ago that they have sixty foot waves around the eye wall. That seems. I can't even imagine that.
+I know they're actually doing those models, Mark, right now. Actually, doing them right now, trying to decide if some buildings in New Orleans will stand or fall. We've heard information there might be 200 mile per hour wind gusts. They don't. They don't know a lot about that. We've heard that just a few moments ago that they have 60-foot waves around the eye wall. That seems. I can't even imagine that.
 
 [00:32:25] Mark Sudduth:  
-Six story building there. It's. It's very frightening. Let me give you another perspective on it. High rise buildings, typically three hundred to five hundred feet high, you can tack on a category up there for the wind speed. I have learned that by going to the National Hurricane Conference year after year for several years. A little side note: the National Hurricane Conference for this year for two thousand five was held in none other than New Orleans.
+Six story building there. It's. It's very frightening. Let me give you another perspective on it. High rise buildings, typically 300 to 500 feet high, you can tack on a category up there for the wind speed. I have learned that by going to the National Hurricane Conference year after year for several years. A little side note: the National Hurricane Conference for this year for 2005 was held in none other than New Orleans.
 
 [00:32:54] Art Bell:  
 New Orleans. So the winds are worse as you go up by quite a measure, correct?
@@ -341,16 +341,16 @@ Yes.
 Oh, I don't even want to talk about a levee going. I mean, goodness, if a levee goes, you only have seconds until it's over.
 
 [00:34:13] Art Bell:  
-Again, Mark, I may be asking you questions you're not equipped to answer, but for those people remaining in New Orleans, and I don't know what the number is right now. I was hearing numbers like around a hundred thousand. Do you have any idea how many people might still be there?
+Again, Mark, I may be asking you questions you're not equipped to answer, but for those people remaining in New Orleans, and I don't know what the number is right now. I was hearing numbers like around 100,000. Do you have any idea how many people might still be there?
 
 [00:34:32] Mark Sudduth:  
-They said from some of the news reports that I heard that about seventy-five percent of New Orleans evacuated, which is an extraordinary number.
+They said from some of the news reports that I heard that about 75% of New Orleans evacuated, which is an extraordinary number.
 
 [00:34:40] Art Bell:  
-From the population of New Orleans being what six, seven hundred thousand in the city?
+From the population of New Orleans being what, 600,000, 700,000 in the city?
 
 [00:34:47] Mark Sudduth:  
-I believe so. That's a very good estimate for sure. There's some thirty to fifty thousand people. However, again, from what I'm seeing on the local news channels down here, at least thirty thousand people who have taken shelter inside the Superdome.
+I believe so. That's a very good estimate for sure. There's some 30,000 to 50,000 people. However, again, from what I'm seeing on the local news channels down here, at least 30,000 people who have taken shelter inside the Superdome.
 
 [00:35:02] Art Bell:  
 Yeah, the supposed shelter of last resort. Right. Can I ask you? Do you know anything about the Superdome? For example, I've heard that they can't use the lower portions of it, because they could conceivably flood. So I wonder how many people they can actually hold there.
@@ -398,7 +398,7 @@ A good deal of it. Hurricanes are a product of the heat and the latent heat and 
 Yes.
 
 [00:38:01] Mark Sudduth:  
-But it's also a product of a very well set up environment that the hurricane itself extends up to 200 millibars in the atmosphere above 30,000 feet or so, cyclonic circulation up to around thirty thousand feet, maybe more, and then at the top of that is a large, warm, anticyclonic flow of air, spreading all of the heat sucked in at the surface out into the stratosphere with just completely unimaginable energy.
+But it's also a product of a very well set up environment that the hurricane itself extends up to 200 millibars in the atmosphere above 30,000 feet or so, cyclonic circulation up to around 30,000 feet, maybe more, and then at the top of that is a large, warm, anticyclonic flow of air, spreading all of the heat sucked in at the surface out into the stratosphere with just completely unimaginable energy.
 
 [00:38:36] Art Bell:  
 Can you hold through the break, Mark?
@@ -419,13 +419,19 @@ I won't take up much more of your time at all, Mark. But those are the latest fi
 If it moves due north from there without any east trajectory,
 
 [00:40:30] Art Bell:  
-Yes,
+Yes.
 
 [00:40:31] Mark Sudduth:  
-It could bring that core right over Lake Pontchartrain, where they will have north to northwest winds over a hundred miles per hour. The good news, the real quick though, is it is down to 160. We need every little bit we can get, and we'll take it. But if it does continue the way it is, I mean, I'm looking at a radar shot live right now. It's only seven minutes old, so it's relatively live from the National Weather Service, and I can just see the eye wall, and it is due south. The eye wall appears to be due south of Grand Isle and the toe of Louisiana. So, if it moves straight north and did not have any east component at all,
+It could bring that core right over Lake Pontchartrain, where they will have north to northwest winds over 100 miles per hour. The good news, the real quick though, is it is down to 160. We need every little bit we can get, and we'll take it. But if it does continue the way it is, I mean, I'm looking at a radar shot live right now. It's only seven minutes old, so it's relatively live from the National Weather Service, and I can just see the eye wall, and it is due south. The eye wall appears to be due south of Grand Isle and the toe of Louisiana. So, if it moves straight north and did not have any east component at all,
 
 [00:41:15] Art Bell:  
-Well, it's got a little bit of. I believe it's got a little bit of west component. Correct, northwest, north northwest.
+Well, it's got a little bit of. I believe it's got a little bit of west component.
+
+[00:41:18] Mark Sudduth:  
+Correct, northwest.
+
+[00:41:19] Art Bell:  
+North-northwest.
 
 [00:41:21] Mark Sudduth:  
 So it's still looking very bad for New Orleans. It is still looking very bad. We're going to really hope for that eastern jog to begin at any point. And eastern means just getting it from north northwest to north. That'll help a lot, but it'll devastate. Don't take this to think that oh, it'll be great. It'll it will devastate Mississippi and where I am. I'm at 89.1, and the center of this is at 89.6. The center of the eye, is at 89.6. The core extends out to 89.1.
@@ -446,13 +452,13 @@ Yes, I've been working with two great companies, if I may mention them: Lowe's H
 Sure.
 
 [00:42:58] Mark Sudduth:  
-To sponsor my hurricane awareness and public information work, which is mostly through `HurricaneTrack.com`, just like it sounds, `HurricaneTrack.com`. And over the last five years, I have helped through the support from Lowe's Home Improvement Stores and Sprint, hundreds of thousands of people through the internet with my work, telling people why hurricanes are as bad as they are because I go through them, not just in North Carolina where I live, but in Florida, in Texas, and now Louisiana. Who better to talk about how to run their own radio show than Art Bell? Right. Better to talk about hurricanes than Mark Sudduth, at least in terms of what to expect.
+To sponsor my hurricane awareness and public information work, which is mostly through `hurricanetrack.com`, just like it sounds, `hurricanetrack.com`. And over the last five years, I have helped through the support from Lowe's Home Improvement Stores and Sprint, hundreds of thousands of people through the internet with my work, telling people why hurricanes are as bad as they are because I go through them, not just in North Carolina where I live, but in Florida, in Texas, and now Louisiana. Who better to talk about how to run their own radio show than Art Bell, right? Who better to talk about hurricanes than Mark Sudduth, at least in terms of what to expect.
 
 [00:43:43] Art Bell:  
 All right, Mark. We'll get back to you as the show continues and as the eye gets closer. Thank you very much.
 
 [00:43:49] Mark Sudduth:  
-Thanks a lot for having me, and wish us all luck, Danny. I think we're going to need it.
+Thanks a lot for having me, and wish us all luck down here. I think we're going to need it.
 
 [00:43:52] Art Bell:  
 Godspeed, buddy. Take care. We'll talk to you later on in the show. And can you imagine that he's in Gulfport? There's really no way. As I mentioned earlier, so frequently these hurricanes take unaccountable last-minute jogs. Now, maybe it's the way the landmass begins to affect the hurricane as it comes ashore. Maybe it's the sudden change in barometric pressure. Who knows? You know, even the weather guys don't really know what the intimate details of what drives these monsters. We are here to observe and comment, and that is what we shall do in a moment. I'm going to try or attempt to talk to a very old friend of mine, whose name is Lyn Whitlake. I interviewed him one time previously on this program. He lives in New Orleans. Many many years ago now, Lyn and I were together in the United States Air Force, stationed at Amarillo Air Force Base, and like young fools, we chased tornadoes in a Volkswagen and took footage and sold it to local TV stations and that kind of thing. So, as you can see, my fascination with storms is very deep indeed. Lyn is in Lake Charles, mostly out of harm's way, according to the track we see right now. But we'll try and get hold of Lyn, who I want to say I he grew up to be a weatherman. That's the path he took while I went into broadcasting. Really, he did too. Reporting the weather is certainly, I suppose, broadcasting, isn't it? So, we'll try and get Lyn on the phone in a moment. As you might imagine, we are all about Hurricane Katrina this night and this morning, across the nation, paying attention to it. And now, as I mentioned, a very old friend of mine. His name is Lyn Whitlake. He works for one of our affiliates here on Coast KAOK in Lake Charles, Louisiana. Hi, Lyn. Hey, buddy.
@@ -476,7 +482,7 @@ Oh, most certainly.
 Okay, Lyn. I, you know, everybody here now. They, the audience knows that you and I in the Air Force. How long ago now, Lyn?
 
 [00:46:39] Lyn Whitlake:  
-Well, that was vintage nineteen sixty-two, sixty-three, right into. That would be what forty-two, forty-three years ago.
+Well, that was vintage 1962, '63, right into this. That would be, what, 42, 43 years ago?
 
 [00:46:48] Art Bell:  
 Oh, we were young and dumb.
@@ -572,7 +578,7 @@ Yes, it is. There are not many of us, you know, and I'm kind of like you. I work
 Right, and you provide what hourly or are you? What is your current schedule? Have you retired as you've aged, as we both have?
 
 [00:52:44] Lyn Whitlake:  
-No, no, I'm still doing it full time. Hard. I'm not in semi-retirement yet. Ah, I don't know how much longer I'll go like this.
+No, no, I'm still doing it full-time, Art. I'm not in semi-retirement yet. Ah, I don't know how much longer I'll go like this.
 
 [00:52:52] Art Bell:  
 What does full time mean for you? Reporting
@@ -620,7 +626,7 @@ No, this is relative to this eye replacement cycle that you were talking to Mark
 And then strengthen.
 
 [00:56:06] Lyn Whitlake:  
-Yes, immediately. Yes. Immediately. Once the cycle was complete, and that eye cleared up, when you begin to see that well-defined hole the satellite picture, that's when it, you know, suddenly increased.
+Yes, immediately. Yes. Immediately. Once the cycle was complete, and that eye cleared up, when you begin to see that well-defined hole from the satellite picture, that's when it, you know, suddenly increased.
 
 [00:56:20] Art Bell:  
 Okay, you heard me ask Mark about the whole eye replacement thing. It's do you have anything to offer in that category? Don't really don't you either, huh? So it's one of the what sciences' great mysteries we don't understand the process of.
@@ -653,7 +659,7 @@ Oh my goodness. Once again, my old friend Lyn Whitlake, and I think that maybe, 
 Yes. Uh-huh.
 
 [00:57:52] Art Bell:  
-All right. So that everybody there understands who they're hearing, if you don't mind, the name you use on air is
+All right. So that everybody there understands who they're hearing, if you don't mind, the name you use on air is?
 
 [00:57:59] Lyn Whitlake:  
 Rob Robin.
@@ -662,7 +668,7 @@ Rob Robin.
 Rob Robin. Mm hmm. Okay. I think that's very important. A lot of people probably say, "I know that guy's voice." So, Rob Robin is the name you know in Lake Charles. All right. Listen, we can't talk about the eye wall replacement because even you and even the people at NOAA apparently don't know about that. What do we have to look forward to after this? The rest of this hurricane season, Lyn, what does it look like to you?
 
 [00:58:31] Lyn Whitlake:  
-Well, I know this hasn't been advertised too much because of Katrina, but it looks like there's another hot prospect. What is it? Eight hundred, nine hundred miles or so east of the Lesser Antilles, trying to close off into a depression that may have done so. I already haven't looked at the latest tropical weather outlook. I could do that actually here while I'm talking to you.
+Well, I know this hasn't been advertised too much because of Katrina, but it looks like there's another hot prospect. What is it? 800, 900 miles or so east of the Lesser Antilles, trying to close off into a depression that may have done so. I already haven't looked at the latest tropical weather outlook. I could do that actually here while I'm talking to you.
 
 [00:58:52] Art Bell:  
 Okay, be my guest. All eyes right now, naturally, and of course,
@@ -671,7 +677,7 @@ Okay, be my guest. All eyes right now, naturally, and of course,
 See if it's done it yet. Because, like I say, everything's been so much, you know, focused on. Let's see. Okay.
 
 [00:59:03] Art Bell:  
-Yeah,
+Yeah.
 
 [00:59:04] Lyn Whitlake:  
 Area of low pressure associated with tropical wave gradually becoming better organized about 275 miles southeast of the Cape Verde Islands. System has the potential to become a tropical depression over the next day or so. That's one of them. Oh brother. Another one.
@@ -710,7 +716,7 @@ Yeah. It just depends. We'll just have to watch and wait and see how it all evol
 Have you heard any recent news on the number of people remaining in New Orleans?
 
 [01:02:10] Lyn Whitlake:  
-Before we started our conversation, I think I heard something on CNN about like about a hundred thousand people, something like that. But I've heard other figures of two hundred and fifty thousand. So I don't really know.
+Before we started our conversation, I think I heard something on CNN about like about 100,000 people, something like that. But I've heard other figures of 250,000. So I don't really know.
 
 [01:02:22] Art Bell:  
 You know, this is kind of an event unprecedented, I think, in all of our history that a hurricane would of this size would head directly toward New Orleans. It's just the nightmare scenario of them all.
@@ -746,10 +752,10 @@ I've heard of.
 That's right. That's right. Well, you're way west in Lake Charles. I take it that really large as it is, this hurricane is not going to affect you at all, or will there be minor effects where you are?
 
 [01:03:48] Lyn Whitlake:  
-What will be minor effects? I can step outside right now, and normally at this time of night, it's perfectly calm. There's a definite northeasterly breeze blowing about five ten miles an hour, and we've got this high cirrus shield over us with occasional middle clouds from rained-out spiral bands coming out of the system, trying to move into our area. But see, on this side, we've got this dry flow coming down from the north, and as the spiral rain bands approach us, they tend to diminish, and it makes a little tricky trying to forecast the probability of rain for tomorrow. So I've stuck a fifty-fifty chance, and some of the rain bands will reach us, but we shouldn't see any significant weather this far west, anything more than some gusty winds and maybe some showers-that would be about it.
+There'll be minor effects. I can step outside right now, and normally at this time of night, it's perfectly calm. There's a definite northeasterly breeze blowing about five ten miles an hour, and we've got this high cirrus shield over us with occasional middle clouds from rained-out spiral bands coming out of the system, trying to move into our area. But see, on this side, we've got this dry flow coming down from the north, and as the spiral rain bands approach us, they tend to diminish, and it makes a little tricky trying to forecast the probability of rain for tomorrow. So I've stuck a fifty-fifty chance, and some of the rain bands will reach us, but we shouldn't see any significant weather this far west, anything more than some gusty winds and maybe some showers-that would be about it.
 
 [01:04:35] Art Bell:  
-They're saying this is about a one in five hundred year event.
+They're saying this is about a one-in-500-year event.
 
 [01:04:40] Lyn Whitlake:  
 Yeah, but the minute you say that, the minute you say that, next year there'll be another one just like it somewhere. You know, you just-it's just happenstance. This particular storm happened to move into this particular area. I mean, it could be another. Like I say, if Andrew would have come inland just a little bit north of where it did back in 1992, you would have been talking about another catastrophe.
@@ -785,7 +791,7 @@ Of course I do. Yes.
 Yeah, the northeastern quadrant is the most dangerous quadrant.
 
 [01:06:21] Art Bell:  
-For wind or
+For wind or -
 
 [01:06:23] Lyn Whitlake:  
 Well for the whole thing for tornadoes or the storm surge because you're on the right side of the counterclockwise revolving wind field, so that pushes the water on up. If you actually get on the other side of it, the water sometimes will drop down actually a little bit. And then of course there's the like I say the danger of tornadoes embedded in the rain bands, mostly the outer rain bands, and they're under tornado watch right now throughout that whole area. They add insult to injury. It's just how the systems are, or the system is built, that it ends up like that. Well, you're going to get hit by a hurricane. It's best to be out to the west of it than it is an equal distance to the east of it.
@@ -818,7 +824,13 @@ Well, thank you for calling, Art. I've enjoyed it.
 Have a good night, buddy. That's a very, very old friend of mine, Lyn Whitlake, and I thought he ought to have a comment on this, as I'm going to let Whitley Strieber do shortly. In the meantime, I want to stress again: we're going to take calls as this show progresses, and we're going to take more and more calls from the audience. And I would like all of you, if you would, to exercise a little bit of discipline, because we want to hear from people in the affected area only, people who have evacuated only. That kind of thing is what we want to have on the air, and that's about what I think talk radio can effectively do is exactly that. First-time caller line, you're on the air. Hi.
 
 [01:08:55] Caller 2:  
-Yeah. Yes. I just missed talking with Rob there. Oh yes. I didn't know that. When I was in college, they used to write the college paper about him chasing tornadoes.
+Yeah. Yes. I just missed talking with Rob there.
+
+[01:08:59] Art Bell:  
+Oh yes.
+
+[01:09:00] Caller 2:  
+I didn't know that. When I was in college, they used to write the college paper about him chasing tornadoes.
 
 [01:09:06] Art Bell:  
 Yes, we did some crazy things, sir. You're in you're actually in Lake Charles, also. Is that correct?
@@ -830,10 +842,10 @@ I'm in Lake Charles, also, and I was wanting to get some information about the L
 Oh yes, I would imagine it's everything's closed, isn't it? In other words, everything would be shut down. The oil rigs out there have shut down. I just had a story that oil went rocketing over $70 a barrel.
 
 [01:09:36] Caller 2:  
-Gas prices are up twenty cents in Chicago.
+Gas prices are up 20 cents in Chicago.
 
 [01:09:39] Art Bell:  
-Twenty? Did you say twenty cents?
+Twenty? Did you say 20 cents?
 
 [01:09:42] Caller 2:  
 On the market.
@@ -845,7 +857,7 @@ Since when?
 Since this evening, it was on the hourly news.
 
 [01:09:47] Art Bell:  
-Good God! Up twenty cents.
+Good God! Up 20 cents.
 
 [01:09:51] Caller 2:  
 Per gallon, yes.
@@ -866,7 +878,7 @@ New Orleans had the lowest price for gas, oddly enough, at $2.45 a gallon. But t
 Yes.
 
 [01:10:09] Caller 2:  
-But that Louisiana Offshore Oil Port was not built to sustain this kind of hurricane. It was built to sustain one hundred and forty-three mile an hour winds, and the seas are right at. I think they said they had sixty-five foot seas.
+But that Louisiana Offshore Oil Port was not built to sustain this kind of hurricane. It was built to sustain 143-mile-an-hour winds, and the seas are right at. I think they said they had 65-foot seas.
 
 [01:10:24] Art Bell:  
 Yes.
@@ -875,13 +887,13 @@ Yes.
 And it's not built for that either.
 
 [01:10:26] Art Bell:  
-Well, what they actually said was they had sixty-five foot waves around the eye wall,
+Well, what they actually said was they had 65-foot waves around the eye wall,
 
 [01:10:33] Caller 2:  
 And this will-it's not built for that. That would take years to rebuild, and it's about half the Gulf of Mexico's production goes through there.
 
 [01:10:41] Art Bell:  
-Good Lord! All right. Well, thank you very, very much. I appreciate the call, and again, I suppose from that point of view, it is hitting us at an absolutely awful time, isn't it? Just when we're beginning to bend, not perhaps yet broken, with regard to oil and gas prices, something like this comes along. Actually, the least of our worries, though, right now, a city-a city, a very important city to the U.S., New Orleans. Its fate is literally in the air. Its fate at this hour is literally in the air. We could lose an old landmark city. I've never been there. The people who have love New Orleans, and to actually lose a city is unthinkable. To have a situation where 20 or 30 feet of water could be covering one of our major cities, where a million two hundred thousand people or a million people at least have left and will have nothing to come back to. All of this is almost unthinkable. What could happen to those who remain? Also unthinkable. Wildcard line, you're on the air. Hi. Hello. Wildcard line, are you there? Going once. Going twice.
+Good Lord! All right. Well, thank you very, very much. I appreciate the call, and again, I suppose from that point of view, it is hitting us at an absolutely awful time, isn't it? Just when we're beginning to bend, not perhaps yet broken, with regard to oil and gas prices, something like this comes along. Actually, the least of our worries, though, right now, a city-a city, a very important city to the U.S., New Orleans. Its fate is literally in the air. Its fate at this hour is literally in the air. We could lose an old landmark city. I've never been there. The people who have love New Orleans, and to actually lose a city is unthinkable. To have a situation where 20 or 30 feet of water could be covering one of our major cities, where 1,200,000 people or a million people at least have left and will have nothing to come back to. All of this is almost unthinkable. What could happen to those who remain? Also unthinkable. Wildcard line, you're on the air. Hi. Hello. Wildcard line, are you there? Going once. Going twice.
 
 [01:11:58] Caller 3:  
 Hello.
@@ -956,10 +968,10 @@ Well, it is.
 What's going to happen is going to happen. It's right there. So, Whitley, you and I have written a lot about climate, climate change, rapid climate change.
 
 [01:19:59] Whitley Strieber:  
-And this is part of it. It is exactly the sort of thing that I was afraid and you were afraid would start to happen, and it is happening. And the National Weather Service is saying this is only the beginning for this year. That there are going to likely be even stronger storms or more storms between now and the end of the season, which probably won't come until mid or late October. So we could be back on the air in a few weeks with another storm. Hopefully, we won't be. Unfortunately, unfortunately, New Orleans. The situation there is it's almost unimaginable if this does not drop back to the point where the storm surge is under 15 feet, and if the levees are breached. Right now, they are looking at estimates predicting 60 to 80 percent of the city's houses destroyed by the wind, and with flood damage, in addition to that, homeless American city, a million people without homes.
+And this is part of it. It is exactly the sort of thing that I was afraid and you were afraid would start to happen, and it is happening. And the National Weather Service is saying this is only the beginning for this year. That there are going to likely be even stronger storms or more storms between now and the end of the season, which probably won't come until mid or late October. So we could be back on the air in a few weeks with another storm. Hopefully, we won't be. Unfortunately, unfortunately, New Orleans. The situation there is it's almost unimaginable if this does not drop back to the point where the storm surge is under 15 feet, and if the levees are breached. Right now, they are looking at estimates predicting 60 to 80% of the city's houses destroyed by the wind, and with flood damage, in addition to that, homeless American city, a million people without homes.
 
 [01:21:08] Art Bell:  
-Did you say? Did you say sixty to eighty percent of the buildings,
+Did you say? Did you say 60 to 80% of the buildings?
 
 [01:21:14] Whitley Strieber:  
 Of the houses,
@@ -986,10 +998,10 @@ And I was just-we were just in New Orleans in last September and having a wonder
 I had heard Whitley that in New Orleans a lot of people were actually buried above ground. Is that true?
 
 [01:22:23] Whitley Strieber:  
-That's correct. Yeah, you're going to have in addition to the fact that there is a big chemical industry, the gasoline fractioning industry around New Orleans. So this water, if a massive flood occurs, is going to be toxic and filled with corpses. I mean, it's just not a. It's unimaginable. I mean, it's a. You talk about a disaster of biblical proportions. This has been something that planners in the Army Corps of Engineers have been worrying about and concerned about through the past two administrations. The result next year, the Coast, the Corps of Engineers budget for New Orleans is going to be slashed by seventy-one million dollars, and planning or a study to figure out how to plan for the storm that's happening tonight is being shelved. Shelved.
+That's correct. Yeah, you're going to have in addition to the fact that there is a big chemical industry, the gasoline fractioning industry around New Orleans. So this water, if a massive flood occurs, is going to be toxic and filled with corpses. I mean, it's just not a. It's unimaginable. I mean, it's a. You talk about a disaster of biblical proportions. This has been something that planners in the Army Corps of Engineers have been worrying about and concerned about through the past two administrations. The result next year, the Coast, the Corps of Engineers budget for New Orleans is going to be slashed by $71 million, and planning or a study to figure out how to plan for the storm that's happening tonight is being shelved. Shelved.
 
 [01:23:29] Art Bell:  
-I wonder if the city of New Orleans is threatening with being shelved itself. I mean, if there was, for example, thirty feet of water, if that horrible thing occurred and there was thirty feet of water covering everything, you're right. It would be this toxic, absolute toxic soup that I suppose potentially could make New Orleans not to mention getting the water out. But even if you did, uninhabitable for I don't know how long.
+I wonder if the city of New Orleans is threatening with being shelved itself. I mean, if there was, for example, 30 feet of water, if that horrible thing occurred and there was 30 feet of water covering everything, you're right. It would be this toxic, absolute toxic soup that I suppose potentially could make New Orleans not to mention getting the water out. But even if you did, uninhabitable for I don't know how long.
 
 [01:23:55] Whitley Strieber:  
 Well, for a very long time, the and maybe permanently. The problem being that if what's left behind after it's pumped out is too toxic, it might become impossible to live there anymore, and that could happen. If this stays the way it is, going in there with 150 plus mile an hour winds, you're going to see a storm surge that will substantially breach the levee system, and this scenario, in some form, hopefully not the worst one we're talking about right now, will unfold. It will happen. The hopefully, if it drops down to a Category Three, and you start to look at 130 mile an hour winds on forty mile an hour winds, perhaps not with the thing beginning to break up. Maybe it won't happen that way.
@@ -1037,10 +1049,10 @@ Shockingly quickly,
 Ten hours faster than the original National Weather Service prediction.
 
 [01:28:23] Art Bell:  
-Absolutely,
+Absolutely.
 
 [01:28:25] Whitley Strieber:  
-Because the stratosphere is much cooler than it has been in the past, and the lower atmosphere and the water are much warmer. And this is the scenario that we outlined in Superstorm, and it is it's happening before our eyes. Quite frankly, I mean, we're going to see many gigantic hurricanes. I mean, this is going to become, unfortunately, the norm. And you're looking at a hurricane right now that if we're not if we if we're lucky, it won't take out a major American city. If we're lucky, it won't take out a major American city.
+Because the stratosphere is much cooler than it has been in the past, and the lower atmosphere and the water are much warmer. And this is the scenario that we outlined in Superstorm, and it is it's happening before our eyes. Quite frankly, I mean, we're going to see many gigantic hurricanes. I mean, this is going to become, unfortunately, the norm. And you're looking at a hurricane right now that if we're not if we're lucky, it won't take out a major American city. If we're lucky, it won't take out a major American city.
 
 [01:29:02] Art Bell:  
 And that is going to take luck. Now, from what I can see,
@@ -1064,19 +1076,19 @@ Yeah, and we got another depression in the out in the Atlantic in the same area 
 Whitley, is there any location in the entire along? We have a lot of coastline in the U.S. Thousands and thousands and thousands of miles of coastline. Is there any single place along all those thousands of miles of coastline that would it? There would be more serious for a hurricane to hit than exactly where this one is hitting.
 
 [01:30:03] Whitley Strieber:  
-No, because this is this city is below sea level. It's the only coastal city in this country that's below sea level. So
+No, because this is this city is below sea level. It's the only coastal city in this country that's below sea level.
 
 [01:30:10] Art Bell:  
-It's the worst possible place that
+So it's the worst possible place that it could be.
 
 [01:30:12] Whitley Strieber:  
-It worst scenario, and this is why experts have been urging that there be planning to understand what to do to prevent New Orleans from being destroyed by a Category Five. That planning should have been going on five six years ago.
+It's the worst scenario, and this is why experts have been urging that there be planning to understand what to do to prevent New Orleans from being destroyed by a Category Five. That planning should have been going on five, six years ago.
 
 [01:30:28] Art Bell:  
 Well, there was a man. I you know they did some interviews on CNN and elsewhere, and he's been repeating this nightmare scenario. He's one of the planners of something or another in the city, some official guy, and he was saying, "Yeah, I've been screaming my lungs out about this possibility, and now here it is."
 
 [01:30:48] Whitley Strieber:  
-And it's a little line item deep in the budget, and they just slashed it. This is, I mean, seventy one million dollars is going to gut the program that exists, and you'll hear them, oh, declaring an emergency and talking on the TV and the radio about how sorry they are for the poor people in New Orleans and everything else. No one will be talking about the fact that they slashed the budget and never did the planning that should have started years ago to save the city from this very scenario that's coming down on it like a
+And it's a little line item deep in the budget, and they just slashed it. This is, I mean, $71 million is going to gut the program that exists, and you'll hear them, oh, declaring an emergency and talking on the TV and the radio about how sorry they are for the poor people in New Orleans and everything else. No one will be talking about the fact that they slashed the budget and never did the planning that should have started years ago to save the city from this very scenario that's coming down on it like a
 
 [01:31:24] Art Bell:  
 Out of curiosity, Whitley, what would have had? What could they have done?
@@ -1094,7 +1106,7 @@ That's right. That's correct.
 So,
 
 [01:32:34] Whitley Strieber:  
-And yes, it would be expensive, but what do we have to make some choices here? We are going to see. We are in the middle of a climate change situation. Sudden climate change is occurring. It's taking place right now. Methane is outgassing in massive quantities in Siberia because the tundra in Siberia is melting much faster because it goes farther south in the tundra in Alaska. The permafrost is melting. We see that the great columns of cold water that used to drop down south of Greenland that were driving the Gulf Stream. There were twelve of them. Now they're only three, and they're not moving very strongly. We see the Greenland glaciers are turning into torrents of water. We see let more less ice cover in the North Polar region than at any time in history.
+And yes, it would be expensive, but what do we - we have to make some choices here. We are going to see. We are in the middle of a climate change situation. Sudden climate change is occurring. It's taking place right now. Methane is outgassing in massive quantities in Siberia because the tundra in Siberia is melting much faster because it goes farther south in the tundra in Alaska. The permafrost is melting. We see that the great columns of cold water that used to drop down south of Greenland that were driving the Gulf Stream. There were twelve of them. Now they're only three, and they're not moving very strongly. We see the Greenland glaciers are turning into torrents of water. We see less ice cover in the North Polar region than at any time in history.
 
 [01:33:36] Art Bell:  
 Adjacent areas seventy five mile per hour gusts. So I'm trying to stay as abreast of this as I can. In the meantime, we have with us at this hour Whitley Strieber, and we're just going to kind of be going in this program. I'm not saying when we're going to end it. I kind of have an option to go as I want to go, and I'm going to just sort of watch and decide. We're going to play this whole thing by ear. That's what talk radio does best. Just sort of shoots from the hip. And so, in a moment, we'll have Whitley back. We'll continue to watch the situation, give you details as we can. Katrina. Good morning. I'm Art Bell, and we're watching Katrina as it bears down on New Orleans. Paul from Calgary, Alberta, says, "Hey, Art," referring to an earlier fast blaster. He's not kidding. The Princeton eggs are absolutely going berserk. Well, I'm not surprised at all by that, nor shocked in any way. I would imagine it to be so. That power is real. That power, I think, is established in my mind beyond any shadow of a doubt. But I reiterate, I don't understand this power, and therefore I'm not going to use it except to ask you to pray for a situation, a favorable outcome. There, I think that's about as close as we can get, and it's virtually kind of the same thing, but not quite. Traditional prayer will be just fine. At any rate, Whitley, welcome back.
@@ -1109,7 +1121,7 @@ And where again, please, is this?
 That's 50 miles east of the mouth of the Mississippi River. And as you know, the National Weather Service is looking at possible waves as high as 28 feet.
 
 [01:36:02] Art Bell:  
-Yes,
+Yes.
 
 [01:36:02] Whitley Strieber:  
 And that could be the kind. That's the kind of wave that would over severely overtop the levees, and that if that storm surge is that strong, if it's above 20 feet, in fact, and significantly above 20 feet for any length of time, it's going to flood New Orleans.
@@ -1124,7 +1136,7 @@ Well, the question would be, could it be rebuilt?
 Well, I guess that would be first. Could it be done? But even beyond that, should it be done? You've just finished documenting a lot of changes going on in the world right now that are going to produce increasingly large storms. From your point of view, is that a fair statement?
 
 [01:37:01] Whitley Strieber:  
-Well, that is a fair statement, and I think that areas that are marginal, like New Orleans, are just at risk. And yes, I think the question of whether or not it we should absorb that population into the country or try to rebuild the city, if it was a economically and feasible thing to do in an engineering project, it could be accomplished. Well, that's a decision that will have to be made if this happens if it if it's that bad, and you know I have to tell you I'm such an incorrigible optimist and I just can't believe it's going to be that bad. Maybe
+Well, that is a fair statement, and I think that areas that are marginal, like New Orleans, are just at risk. And yes, I think the question of whether or not it we should absorb that population into the country or try to rebuild the city, if it was a economically and feasible thing to do in an engineering project, it could be accomplished. Well, that's a decision that will have to be made if this happens if it's that bad, and you know I have to tell you I'm such an incorrigible optimist and I just can't believe it's going to be that bad. Maybe
 
 [01:37:44] Art Bell:  
 I hope everybody hopes you're right, Whitley.
@@ -1172,10 +1184,10 @@ Yeah, I do because I just see those very warm Gulf waters, and the only thing th
 Isn't that possible? I mean, we've already got a portion of the hurricane over land, right?
 
 [01:41:00] Whitley Strieber:  
-Yeah, but it's slowing down. It's down to twelve miles an hour, and if it slows down more, if it the more it slows down, the more dangerous it is, and unless of course went into reverse, which is unfortunately not going to happen.
+Yeah, but it's slowing down. It's down to 12 miles an hour, and if it slows down more, if it the more it slows down, the more dangerous it is, and unless of course went into reverse, which is unfortunately not going to happen.
 
 [01:41:17] Art Bell:  
-Right,
+Right.
 
 [01:41:18] Whitley Strieber:  
 But it slowed down from 13 miles an hour to 12 miles an hour, and we'll have to look and see what the next advisory says if it's down to 10 or 8.
@@ -1199,7 +1211,7 @@ Well, is this country with the global changes that you talked about? Is America 
 Well, unfortunately, there's no way to predict. Yes is the answer. The problem is there's no way to predict how. I can assure you, if you live in Atlantic coastal areas or on the Gulf Coast, you need to think very carefully because your future may be limited in those areas. As far as the rest of the country is concerned, Art, there's just no way to tell. The main problem is going to be things like Europe is experiencing right now, just the past few days.
 
 [01:43:39] Art Bell:  
-Yes,
+Yes.
 
 [01:43:40] Whitley Strieber:  
 Is a phenomenal drought in southern in Spain and Portugal, and flooding in central and eastern Europe, beyond almost beyond. In fact, so far outside of the records, it's never really happened like that there before. At the same time, a few weeks ago in Bombay in India, they had 37 inches of rain in a day. Now that's so much rain that cattle drowned where they stood.
@@ -1331,7 +1343,7 @@ Because getting oil is one thing, but you have to refine it to get gasoline. Wit
 Well, it'll happen. It'll happen because of the fact that these refineries and so forth, the oil platforms, need to be shut down, and for an indefinite period of time. And if New Orleans is flooded and the area becomes unviable, then there's going to be a substantial amount of production of gasoline, storage, and production infrastructure that's going to stop working for an unknown amount of time.
 
 [01:52:39] Art Bell:  
-All right, Whitley. Listen, we're coming to the end of this hour. I want to thank you for being here, and I'm going to take some calls. I'm going to try and take some calls from the affected area, but I really thank you for being here tonight. Winds remain at 155 miles an hour. That's about one mile an hour under Category Five, so it's an extremely dangerous hurricane, moving north at this moment at 12 miles per hour, again north. So let's see, it's 110 miles south-southwest of New Orleans, moving north. The pressure is 915 millibars. That's up a little bit. So what we're going to do now, I think, for however long we're going to do it, is to take calls. And if you would please, here's the way we'll line it up on the first set of lines. I would like people only in the affected area. And by first set of lines, I mean the first time caller line, the wild card line, and perhaps the east of the Rockies line. All of those it seems would be appropriate for affected area callers. And then on the other two lines, west of the Rockies, international, we will go ahead and take calls because that's what talk radio does. But obviously, people on those lines cannot and will not be in the affected area. So with all of that in mind, let us begin. First-time caller line, you're on the air. Hi.
+All right, Whitley. Listen, we're coming to the end of this hour. I want to thank you for being here, and I'm going to take some calls. I'm going to try and take some calls from the affected area, but I really thank you for being here tonight. Winds remain at 155 miles an hour. That's about one mile an hour under Category Five, so it's an extremely dangerous hurricane, moving north at this moment at 12 miles per hour, again north. So let's see, it's 110 miles south-southwest of New Orleans, moving north. The pressure is 915 millibars. That's up a little bit. So what we're going to do now, I think, for however long we're going to do it, is to take calls. And if you would please, here's the way we'll line it up on the first set of lines. I would like people only in the affected area. And by first set of lines, I mean the first-time caller line, the wild card line, and perhaps the east of the Rockies line. All of those it seems would be appropriate for affected area callers. And then on the other two lines, west of the Rockies, international, we will go ahead and take calls because that's what talk radio does. But obviously, people on those lines cannot and will not be in the affected area. So with all of that in mind, let us begin. First-time caller line, you're on the air. Hi.
 
 [01:54:03] Caller 4:  
 Hi. How are you, Art?
@@ -1376,10 +1388,10 @@ No, they can't. There is in Orleans Parish, there is our neighboring parish, Jef
 Yeah.
 
 [01:57:28] Caller 4:  
-The fear is also there are thirty five thousand people in the Superdome, and there are a number of plazas that are situated in different levels.
+The fear is also there are 35,000 people in the Superdome, and there are a number of plazas that are situated in different levels.
 
 [01:57:39] Art Bell:  
-Let me stop you just very quickly, so I can be sure of that. You're saying there are currently thirty-five thousand people in Superdome.
+Let me stop you just very quickly, so I can be sure of that. You're saying there are currently 35,000 people in Superdome?
 
 [01:57:46] Caller 4:  
 Yes, plus or minus two or three people, two or three thousand. I'm sorry. Wow, it's a significant number.
@@ -1412,7 +1424,7 @@ No, there wasn't. At three o'clock, when I actually had the ability to leave the
 I wonder. I also wonder how many people are going to be caught on the highways.
 
 [01:59:36] Caller 4:  
-I saw significant number of people that don't have the ability. New Orleans is has a high level of poverty. Twenty-four percent of the people in New Orleans live in poverty, and they just don't have the ability to leave. And Mayor Nagin was trying to commandeer some public transportation buses.
+I saw significant number of people that don't have the ability. New Orleans is has a high level of poverty. 24% of the people in New Orleans live in poverty, and they just don't have the ability to leave. And Mayor Nagin was trying to commandeer some public transportation buses.
 
 [01:59:57] Art Bell:  
 He mentioned that buildings and vehicles could be commandeered.
@@ -1427,7 +1439,7 @@ Okay, I've got somebody who's fast blasted me here. Dean in San Diego caller, an
 I really I don't think it's hard to digest.
 
 [02:01:18] Art Bell:  
-Yeah,
+Yeah.
 
 [02:01:18] Caller 4:  
 It's frightening because I think about how much life will change in New Orleans. This is something that many people will never recover from. Everything that they have will be lost and their jobs. There's a lot of small business owners. New Orleans does not have large commerce, and you really start to think about that how deeply people's lives will be affected.
@@ -1475,13 +1487,13 @@ My God, my God, sir! I'm reading CNN headline news right now that the price went
 Oh come on!
 
 [02:06:00] Art Bell:  
-No, no, no, no. That's not the price of gas, I guess, but the price of you know the oil futures that kind of deal. But three dollars. So.
+No, no, no, no. That's not the price of gas, I guess, but the price of you know the oil futures that kind of deal. But $3. So.
 
 [02:06:10] Caller 5:  
 Well, what I was trying to say is that all the gasoline, after it's refined, is put in pipelines and sent to regional centers. And if anything happens with that pipeline, or the refinery shuts down for even a day, maybe three days, you don't your gas is going to go up half dollar a gallon.
 
 [02:06:31] Art Bell:  
-A half dollar. Immediate. Yeah, they're saying that about six hundred thousand barrels is pumped every single day. So holy nitro.
+A half dollar. Immediate. Yeah, they're saying that about 600,000 barrels is pumped every single day. So holy nitro.
 
 [02:06:44] Caller 5:  
 This I just I cannot sleep right now. I know I've got things I have to do tomorrow, but I just I cannot go to bed this morning.
@@ -1490,19 +1502,19 @@ This I just I cannot sleep right now. I know I've got things I have to do tomorr
 The same problem I've been having. In fact, I had that yesterday morning. The news was breaking all over the place about this. It was in the middle of that strengthening when, for a time, it went to 175 miles an hour, and it went to Cat Five just like that. And I was glued to the coverage. I'm a total news junkie.
 
 [02:07:08] Caller 5:  
-We are thirsty. When this thing came in, you know, and everybody thought this thing was going to come in between my North Miami and Palm Beach, and this little crazy storm, a Category One hurricane, took a jog south and tore up some friend of mine's places down in Homestead, Florida.
+We know Thursday when this thing came in, you know, and everybody thought this thing was going to come in between my North Miami and Palm Beach, and this little crazy storm, a Category One hurricane, took a jog south and tore up some friend of mine's places down in Homestead, Florida.
 
 [02:07:25] Art Bell:  
-Oh,
+Oh.
 
 [02:07:26] Caller 5:  
-Dumped 16 inches of rain. Then this thing did something they did never thought it was going to do, come across the Everglades, go south again and tear up Marathon, Florida, and the Keys, and get down into Key West.
+Dumped 16 inches of rain. Then this thing did something they had never thought it was going to do, come across the Everglades, go south again and tear up Marathon, Florida, and the Keys, and get down into Key West.
 
 [02:07:38] Art Bell:  
 Right.
 
 [02:07:39] Caller 5:  
-Then it was headed, slapped Panama City, which I'm in Columbus, Georgia. And when Opal came up, which was a Category Five before it made landfall, hit Panama City and was Category Three. Then it came up our area about two hundred twenty miles, and we had sixty mile an hour winds here in Columbus, and it was just terrible here. And these people here in Nashville, Tuesday in Nashville, and in Birmingham, they're going to probably have seventy five, eighty mile an hour winds out of this thing. It's just unreal.
+Then it was headed, slapped Panama City, which I'm in Columbus, Georgia. And when Opal came up, which was a Category Five before it made landfall, hit Panama City and was Category Three. Then it came up our area about 220 miles, and we had 60-mile-an-hour winds here in Columbus, and it was just terrible here. And these people here in Nashville, Tuesday in Nashville, and in Birmingham, they're going to probably have seventy five, eighty mile an hour winds out of this thing. It's just unreal.
 
 [02:08:14] Art Bell:  
 You're quite right. I appreciate the call. I'm sure that's going to occur, and worse. This, of course, is going to move as you might imagine, right toward the Northeast Corridor. It's going to go over a bunch of mountains. There's going to be terrible flooding, and all kinds of things that are going to come of all this. But again, I want to go back to Dean's question of San Diego. I thought it's so relevant in a lot of interesting ways. We never have lost a city. We've never lost a city in the U.S. that I'm aware of. If we were to actually lose one of our major cities, I know it's absolutely unthinkable. But if we did, how would it affect the American psyche? I think there would be a very deep effect indeed. East of the Rockies, you're on the air. Hello.
@@ -1520,13 +1532,13 @@ Ah, in South Georgia. We're getting some feeder bands off this thing right now.
 I see.
 
 [02:09:07] Caller 6 (Ed):  
-Ah, you know, some rains coming up outside. I'm sure it's from the same storm. But at any rate, I had I just heard him say the other guy, thirty five thousand people in the dome.
+Ah, you know, some rains coming up outside. I'm sure it's from the same storm. But at any rate, I had I just heard him say the other guy, 35,000 people in the dome.
 
 [02:09:16] Art Bell:  
 Yes.
 
 [02:09:17] Caller 6 (Ed):  
-Ah, I'd heard ten thousand, and then I'd heard thirty five thousand. But however many people are in there right now, I used to put ah lay the turf down in there.
+Ah, I'd heard 10,000, and then I'd heard 35,000. But however many people are in there right now, I used to put ah lay the turf down in there.
 
 [02:09:26] Art Bell:  
 Yes, sir.
@@ -1619,7 +1631,7 @@ That is so odd.
 That is weird, isn't it?
 
 [02:11:20] Art Bell:  
-It is really weird. And one anchor, standing in front of one of those green screens, you know, with the hurricane plot behind him and everything, was trying to explain something about the hurricane, and the other anchor kept interrupting him, and he went berserk. He just he threw his papers down and said, "If you let me talk," and so that shows you how high the, you know, how high the tension is beginning to get in these news reporting organizations. You'd almost never see anything like that on camera, but he got, oh, pretty angry, and so obviously we're all under a lot of tension right now, and I would ask you to consider that also as you decide what you're going to say on the air, because it is your turn coming right up. God willing, it won't happen. But again, somehow, the San Diego Fast Blaster caught me, and I've been thinking about it ever since. If we've never lost a city, we've never lost a city. God willing, that won't happen. But if it did, how would it affect the American psyche? How would it affect America to lose a whole city? It's the unthinkable, but I guess here we are, talk radio, so we can think a little bit about it. The worst case scenario: if we were to lose an American city, how would that affect us? It surely would. First time caller line, you're on the air. Good morning. Hello.
+It is really weird. And one anchor, standing in front of one of those green screens, you know, with the hurricane plot behind him and everything, was trying to explain something about the hurricane, and the other anchor kept interrupting him, and he went berserk. He just he threw his papers down and said, "If you let me talk," and so that shows you how high the, you know, how high the tension is beginning to get in these news reporting organizations. You'd almost never see anything like that on camera, but he got, oh, pretty angry, and so obviously we're all under a lot of tension right now, and I would ask you to consider that also as you decide what you're going to say on the air, because it is your turn coming right up. God willing, it won't happen. But again, somehow, the San Diego Fast Blaster caught me, and I've been thinking about it ever since. If we've never lost a city, we've never lost a city. God willing, that won't happen. But if it did, how would it affect the American psyche? How would it affect America to lose a whole city? It's the unthinkable, but I guess here we are, talk radio, so we can think a little bit about it. The worst case scenario: if we were to lose an American city, how would that affect us? It surely would. First-time caller line, you're on the air. Good morning. Hello.
 
 [02:13:00] Caller 7 (Mario):  
 Good morning.
@@ -1733,7 +1745,7 @@ Hi.
 Hi. Yeah. I was speaking to you before and got cut off.
 
 [02:18:04] Art Bell:  
-Oh, that's right. Your first name is
+Oh, that's right. Your first name is?
 
 [02:18:06] Caller 8 (Evie):  
 Evie.
@@ -1877,7 +1889,7 @@ Yeah. Okay.
 But collectively, see, we have a hard time with the concept that we are all sinners, and the fact is that God many times uses one instance of justice to spare many, many other people if we take heed.
 
 [02:25:50] Art Bell:  
-Sir, sir, I'm going to agree with you that there's none that walks without sin, not on the globe right now. But I, I'm not going to cozy up to the concept of this is because of our sin that this hurricane, this terrible tragedy, may be about to hit New Orleans and whatever other damage and death it produces because of something we did. Not, not in that way, anyhow. On the other hand, I also don't rule out what you're saying. I'm not a person of great faith. I'm sort of a Christian. I know I'll get a million emails. You can't be a sort of a Christian, but I still have difficulty with the concept that this is a very directly a result of any sin. That's me right now, anyway. First time caller line, you're on the air. Hello.
+Sir, sir, I'm going to agree with you that there's none that walks without sin, not on the globe right now. But I, I'm not going to cozy up to the concept of this is because of our sin that this hurricane, this terrible tragedy, may be about to hit New Orleans and whatever other damage and death it produces because of something we did. Not, not in that way, anyhow. On the other hand, I also don't rule out what you're saying. I'm not a person of great faith. I'm sort of a Christian. I know I'll get a million emails. You can't be a sort of a Christian, but I still have difficulty with the concept that this is a very directly a result of any sin. That's me right now, anyway. First-time caller line, you're on the air. Hello.
 
 [02:26:47] Caller 11 (Brenda):  
 Hello.
@@ -1982,10 +1994,10 @@ I'm going to let you go. I appreciate.
 Okay. All right. I appreciate your call. Thank you very much. And that all sounds pretty dire. This is Coast to Coast AM doing what we do in the middle of the night. I will continue now, after the break, into the fifth hour. Good morning, everybody. I'm Art Bell. We're in our fifth hour of coverage, talking now with you on the telephone, and I'm asking that the first three lines, first-time caller line, the wild card line, and east of the Rockies be reserved for only people in the affected areas, and I mean the areas that are virtually in peril right now. People who have evacuated that sort of thing. The other lines, you're free to call for any other associated reason. Here are the numbers. Please listen very carefully
 
 [02:31:08] Ross Mitchell:  
-To talk with Art Bell. Call the wild card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:31:49] Art Bell:  
-It's a dreadful nightmare in progress right now, as this horrible hurricane, packing winds still of one hundred and fifty miles an hour at this hour, moves toward New Orleans, Louisiana, and the associated coastline north at fifteen miles an hour. It's a little bit faster. It's sped up a little bit. The pressure at nine hundred and seventeen millibars, which is damn low, 28.8 North, 89.6 West. The exact I know a lot of you plot on a map, and it's beginning to happen. The winds they expected are beginning to occur now in the area. So we'll just watch it. Obviously, it's coming ashore a little faster than they thought it would. Let's see, 150, make that 90 miles rather south-southeast of New Orleans, and 15 miles an hour, and you can do the math. But you know, major portions of the storm are beginning to hit now. The network anchors I've been listening to are expressing fears that the levees in New Orleans will not hold. Of course, that was you know a fear all along, and I guess it's an appropriate time to say pray because there's nothing else to say, is there? Pray. As you know, on this program, we deal with a very great number of people who make predictions, whether it would be through remote viewing or what other, whatever other extra sort of sensory method of perceiving events. We have a lot of those kind of guests, many of them, and there's only one that I know that essentially called this. And you're welcome to, you know. You're welcome to go review the tapes for yourself. But Evelyn Paglini, I think, called it right down the line in terms of what was coming and what now is happening. I assume a lot of you are with us in the overnight hours, watching the coverage, listening to us, kind of hopping and skipping around the media. Generally, that's certainly what I do. I'm a news junkie, and so I kind of hop and skip around the media to find out what I can find out. I'm sure you're doing the same. And if you're hopping and skipping over us at the moment, welcome. We're talking to people in the area, people who have been affected or will be by this massive hurricane. First time caller line, you're on the air. Hi. Hello.
+It's a dreadful nightmare in progress right now, as this horrible hurricane, packing winds still of 150 miles an hour at this hour, moves toward New Orleans, Louisiana, and the associated coastline north at 15 miles an hour. It's a little bit faster. It's sped up a little bit. The pressure at 917 millibars, which is damn low, 28.8 North, 89.6 West. The exact I know a lot of you plot on a map, and it's beginning to happen. The winds they expected are beginning to occur now in the area. So we'll just watch it. Obviously, it's coming ashore a little faster than they thought it would. Let's see, 150, make that 90 miles rather south-southeast of New Orleans, and 15 miles an hour, and you can do the math. But you know, major portions of the storm are beginning to hit now. The network anchors I've been listening to are expressing fears that the levees in New Orleans will not hold. Of course, that was you know a fear all along, and I guess it's an appropriate time to say pray because there's nothing else to say, is there? Pray. As you know, on this program, we deal with a very great number of people who make predictions, whether it would be through remote viewing or what other, whatever other extra sort of sensory method of perceiving events. We have a lot of those kind of guests, many of them, and there's only one that I know that essentially called this. And you're welcome to, you know. You're welcome to go review the tapes for yourself. But Evelyn Paglini, I think, called it right down the line in terms of what was coming and what now is happening. I assume a lot of you are with us in the overnight hours, watching the coverage, listening to us, kind of hopping and skipping around the media. Generally, that's certainly what I do. I'm a news junkie, and so I kind of hop and skip around the media to find out what I can find out. I'm sure you're doing the same. And if you're hopping and skipping over us at the moment, welcome. We're talking to people in the area, people who have been affected or will be by this massive hurricane. First-time caller line, you're on the air. Hi. Hello.
 
 [02:34:30] Caller 12 (Tom):  
 Yeah, my name's Tom.
@@ -2000,13 +2012,13 @@ Yeah, I'm. I left my home right outside of New Orleans, and little town in the s
 Yes, sir.
 
 [02:34:41] Caller 12 (Tom):  
-And been on the road about fifteen hours, and just getting close to en route to Beaumont.
+And been on the road about 15 hours, and just getting close to en route to Beaumont.
 
 [02:34:49] Art Bell:  
 Fifteen hours on the road. You're probably beginning to get just about punch drunk by now.
 
 [02:34:56] Caller 12 (Tom):  
-Oh yeah, I'm welling in my third thermos of coffee.
+Oh yeah, I'm well in my third thermos of coffee.
 
 [02:35:00] Art Bell:  
 I can understand. What do you think is going to happen? What do you imagine will happen to home?
@@ -2018,7 +2030,7 @@ Oh, I'm afraid it's just gonna it's gonna be gone. You know the way the eye of t
 Yes, sir.
 
 [02:35:32] Caller 12 (Tom):  
-And the levee on that side, they say it's only good for seven feet. You know they're talking twenty thirty feet of water coming over. So.
+And the levee on that side, they say it's only good for seven feet. You know they're talking 20, 30 feet of water coming over. So.
 
 [02:35:43] Art Bell:  
 Yeah. So.
@@ -2030,7 +2042,7 @@ I don't think there'll be anything left.
 It does indeed look as though it's just aiming. It's so incredibly aiming for New Orleans. Several days ago, if you listen to people talk, and I don't know what the talk was like in New Orleans. You were there. Maybe you can tell me. But the people I talked to seemed convinced from the beginning, and I'm going back several days now that New Orleans was flat, going to get hit, and damned if that isn't what's happening.
 
 [02:36:14] Caller 12 (Tom):  
-Yeah. Well, to be honest with you, on Friday, yeah, went to work, came home, didn't knew about the storm being down there, but last I heard, it was going to hit the panhandle of Florida, and went to sleep Friday night and got up Saturday, did my little business around the house, turned on the TV, and Category Five heading right to New Orleans. I was shocked.
+Yeah. Well, to be honest with you, on Friday, yeah, went to work, came home, I knew about the storm being down there, but last I heard, it was going to hit the panhandle of Florida, and went to sleep Friday night and got up Saturday, did my little business around the house, turned on the TV, and Category Five heading right to New Orleans. I was shocked.
 
 [02:36:43] Art Bell:  
 Yes. Oh, I'm sure many were. I live in the overnight hours. It's a very good point. I, of course, knew about it, but a lot of people would have been just like yourself, you know, getting up at what? What time of day do you normally get up?
@@ -2066,13 +2078,13 @@ Yeah, coming in real clear tonight, which is a strange thing.
 A blessing. A blessing indeed. Yeah, there's been a lot of static on the radio lately, a lot of thunderstorms. So I'm glad you're getting us.
 
 [02:38:54] Caller 13 (Dennis):  
-Yeah. Okay. My aunt works at Lufkin Daily News, and she just came in from work about an hour and 17 minutes ago, and she said, "If you need to fill up, go do it now because by daylight the prices of gas here in Texas are going to be three dollars a gallon." Also.
+Yeah. Okay. My aunt works at Lufkin Daily News, and she just came in from work about an hour and 17 minutes ago, and she said, "If you need to fill up, go do it now because by daylight the prices of gas here in Texas are going to be $3 a gallon." Also.
 
 [02:39:10] Art Bell:  
 Oh, I believe it.
 
 [02:39:11] Caller 13 (Dennis):  
-Yeah,
+Yeah.
 
 [02:39:11] Art Bell:  
 I absolutely believe it.
@@ -2093,7 +2105,7 @@ Vacations get shorter and closer or not at all.
 Yeah, that's like saying get ready for a new lifestyle because we're on the edge of that right now.
 
 [02:39:55] Caller 13 (Dennis):  
-You know, my uncle at whenever she was saying that week, we got to talking about it, and you know, he was cussing the oil companies, and I said, well, you know, there's one reason that the American oil companies could be letting the prices go up when they've always protected us before. You know, it'll help us explore new energy sources because now they're feasible. That wasn't much comfort for him, but I think that may be part of it.
+You know, my uncle, whenever she was saying that, we got to talking about it, and you know, he was cussing the oil companies, and I said, well, you know, there's one reason that the American oil companies could be letting the prices go up when they've always protected us before. You know, it'll help us explore new energy sources because now they're feasible. That wasn't much comfort for him, but I think that may be part of it.
 
 [02:40:23] Art Bell:  
 Well, it's going to get a lot rougher before it gets better.
@@ -2138,7 +2150,7 @@ Yes, I know him well.
 Yes, the book Angels Don't Play This HAARP.
 
 [02:42:05] Art Bell:  
-Right,
+Right.
 
 [02:42:05] Caller 14:  
 And there's some pretty interesting paragraphs in there that talk about the DOD sampled lightning and hurricane manipulation studies in Project Skyfire and Project Stormfury. And there's another little paragraph in here. It's editorial, 1977, in Saturday Review, and it warned about weather warfare and called it a moral issue, saying, "If the world is in for a long spell of crippling weather, and we are fools and monsters if we don't get together for the purpose of monitoring and response, as though our life depended on it, as indeed it does."
@@ -2159,10 +2171,10 @@ But it did take out the entire city, and they did rebuild. And my hopes are that
 One question, though, that I'm sure would be asked by a lot of people, sir, is the difference between Chicago and New Orleans is that New Orleans is below sea level, and so to rebuild, you know, below sea level, intentionally rebuild there might be it might be a pretty strong argument to move it.
 
 [02:44:29] Caller 15:  
-Yeah, I don't. I'm not an engineer, so I don't know. I mean, is if it survived for many many years prior to this, so one could say, well, once every couple hundred years, we'll take this gamble and let these people live their lives, or they've always lived their lives, and their generations before them have lived their lives, and I think there's going to be a lot of strong sentiment to rebuild there.
+Yeah, I don't. I'm not an engineer, so I don't know. I mean, is if it survived for many many years prior to this, so one could say, well, once every couple hundred years, we'll take this gamble and let these people live their lives where they've always lived their lives, and their generations before them have lived their lives, and I think there's going to be a lot of strong sentiment to rebuild there.
 
 [02:44:54] Art Bell:  
-That's it. Thank you very much. That's a very interesting question, and I wonder how some of you would answer it. Perhaps you wouldn't want to, at a dire moment like this. Maybe you don't want to answer a question like that, but it's an obvious one. If something did happen to New Orleans, how strong would the argument be to not rebuild in a place that is that begins below sea level, knowing the kind of fight you would have, that inevitably you would have again? It'd be a pretty strong argument, I suspect. First time caller line, you're on the air. Hello.
+That's it. Thank you very much. That's a very interesting question, and I wonder how some of you would answer it. Perhaps you wouldn't want to, at a dire moment like this. Maybe you don't want to answer a question like that, but it's an obvious one. If something did happen to New Orleans, how strong would the argument be to not rebuild in a place that is that begins below sea level, knowing the kind of fight you would have, that inevitably you would have again? It'd be a pretty strong argument, I suspect. First-time caller line, you're on the air. Hello.
 
 [02:45:30] Caller 16 (Keith):  
 Yes, hello, Art. This is Keith. I tried calling you earlier.
@@ -2180,7 +2192,7 @@ Yes, okay.
 And I'm trying to call from Arizona because the West Coast line can't get through from here.
 
 [02:45:40] Art Bell:  
-Well, and see now, so I'm sorry, Keith. You're going to have to call the West Coast line if you want to get through. Let me reiterate again. All right, these are hard and fast rules. Let me give out the numbers for people in the affected areas. And I realize you might not have heard this, but Keith had heard it. Three lines. I'm going to hold for people in the affected area only. The first time caller line at area code 775-727-1222. The wildcard line at area code 775-727-1295. And east of the Rockies at 1-800-825-5033. The affected area only. First time caller line, you're on the air. Hi.
+Well, and see now, so I'm sorry, Keith. You're going to have to call the West Coast line if you want to get through. Let me reiterate again. All right, these are hard and fast rules. Let me give out the numbers for people in the affected areas. And I realize you might not have heard this, but Keith had heard it. Three lines. I'm going to hold for people in the affected area only. The first-time caller line at area code 775-727-1222. The wildcard line at area code 775-727-1295. And east of the Rockies at 1-800-825-5033. The affected area only. First-time caller line, you're on the air. Hi.
 
 [02:46:26] Caller 17:  
 Oh, hi, sir. How you doing?
@@ -2228,7 +2240,13 @@ Well, all we can do at this point is pray. That's all that's left.
 We have we pray and we trust in God. We're Catholics. Not that that makes us better than anybody else, but you know we are, and we've been praying, and that the winds have come down, and I heard on the Weather Channel, that it's going to it's due north, and then it's going to turn a little bit to the east.
 
 [02:48:05] Art Bell:  
-Okay. Well, we'll see how that manifests. In fact, we're watching all of that very closely. They're evacuating, of course, the bottom floors of many buildings in that area. They are almost sure that the water level is going to come up and be a problem for people on the first floors of just about anything. Wildcard line, you're on the air. Good morning. Hello. Yes. Hello.
+Okay. Well, we'll see how that manifests. In fact, we're watching all of that very closely. They're evacuating, of course, the bottom floors of many buildings in that area. They are almost sure that the water level is going to come up and be a problem for people on the first floors of just about anything. Wildcard line, you're on the air. Good morning.
+
+[02:48:28] Caller 18 (Brown):  
+Hello?
+
+[02:48:28] Art Bell:  
+Yes, hello.
 
 [02:48:30] Caller 18 (Brown):  
 Yeah. Brown is the name. Or I was in one. Had one question I wanted to ask, and I'm going to hang up, and I want to see who's going to answer it. You're not the only person here. Bonnet Carré Spillway, that was built above New Orleans to take care of the Mississippi River in case it ever did get up like that. They could break it and let it run into the Lake Pontchartrain.
@@ -2270,7 +2288,13 @@ Yes.
 This question has been addressed on your program by more than one of your esteemed guests, one that I'm going to mention now is Sean David Morton. He has predicted that the city would be left uninhabitable. He has suggested, as have others, that we could take intelligent steps towards preparing for that, and I think that needs to be addressed in a panel discussion in the future.
 
 [02:50:46] Art Bell:  
-All right. Well, thank you very much. That's kind of what we're doing right now is we're discussing it on so an panel way, but with all of you, it's your turn on the lines. We're here in the fifth hour, and we're just sort of moving along, watching, praying, and Katrina is happening. From the High Desert, I'm Art Bell. And remember, folks, I'm reserving three of these lines away for people in the affected area only. First-time caller, 775-727-1222. The wild card line, 775-727-1295. And east of the Rockies, 1-800-825-5033. Now, if you're calling on any other line, you're welcome, and we'll certainly take your comments. But for obvious reasons, we're trying to keep it to those in the particular affected area and get an idea as best we can from you. What's going on? What it's when you know what it is like right now? What you're experiencing? We're getting to that point in the program. Fifth hour of the show underway. With interest. All right, back again in our fifth hour of talk, and the talk, of course, is about Katrina, and this is kind of an interesting fast blast. It's from Jeff in Seattle, Washington, who says, "A question about rebuilding. It may not be if they want to rebuild, but more like whether they're allowed to rebuild. Insurance companies may not want to insure below sea level again, and FEMA may also have something to say about it." So I suppose that's worth contemplating with the worst case scenario. To the phones we go. Let's see. Wildcard line, you're on the air. Hello. Hello. Yes. Yes, you're breaking up, sir. Where are you?
+All right. Well, thank you very much. That's kind of what we're doing right now is we're discussing it on so an panel way, but with all of you, it's your turn on the lines. We're here in the fifth hour, and we're just sort of moving along, watching, praying, and Katrina is happening. From the High Desert, I'm Art Bell. And remember, folks, I'm reserving three of these lines away for people in the affected area only. First-time caller, 775-727-1222. The wild card line, 775-727-1295. And east of the Rockies, 1-800-825-5033. Now, if you're calling on any other line, you're welcome, and we'll certainly take your comments. But for obvious reasons, we're trying to keep it to those in the particular affected area and get an idea as best we can from you. What's going on? What it's when you know what it is like right now? What you're experiencing? We're getting to that point in the program. Fifth hour of the show underway. With interest. All right, back again in our fifth hour of talk, and the talk, of course, is about Katrina, and this is kind of an interesting fast blast. It's from Jeff in Seattle, Washington, who says, "A question about rebuilding. It may not be if they want to rebuild, but more like whether they're allowed to rebuild. Insurance companies may not want to insure below sea level again, and FEMA may also have something to say about it." So I suppose that's worth contemplating with the worst case scenario. To the phones we go. Let's see. Wildcard line, you're on the air. Hello.
+
+[02:52:48] Caller 20:  
+Hello?
+
+[02:52:50] Art Bell:  
+Yes. Yes, you're breaking up, sir. Where are you?
 
 [02:52:53] Caller 20:  
 I'm in my building.
@@ -2279,7 +2303,7 @@ I'm in my building.
 Okay, you're going to have to get to a better location. You're going to have to walk a few inches or something to get that. So
 
 [02:53:01] Caller 20:  
-I'm behind the sticks on the boat here. I'm going to watch. Kind of difficult to do. Hey, take the.
+I'm behind the sticks on the boat here. I'm on watch. It's going to be kind of difficult to do. Hey, take this.
 
 [02:53:06] Art Bell:  
 All right, all right. Hold it right there. You're okay now. You're on. You say you're on a boat?
@@ -2324,28 +2348,28 @@ Okay.
 Fort Lauderdale.
 
 [02:53:56] Art Bell:  
-I don't know very much about the speed of movement on the highways, but my guess would be they-if they really did leave, then they're probably safe by now.
+I don't know very much about the speed of movement on the highways, but my guess would be they - if they really did leave, then they're probably safe by now.
 
 [02:54:05] Caller 20:  
-Well, I don't know. Last time I talked to them, they hadn't even got in. They were-they were outside of LaPlace, and now I can't get a hold of them. Their phones-you know, my son has a cell phone, and it's-I guess it's not working.
+Well, I don't know. Last time I talked to them, they hadn't even got in. They were outside of LaPlace, and now I can't get a hold of them. Their phones - you know, my son has a cell phone, and it's - I guess it's not working.
 
 [02:54:16] Art Bell:  
 When did you? When did you last speak to them?
 
 [02:54:19] Caller 20:  
-Oh, gee, that was at eleven o'clock last night. They left at around seven, so it was five hours, and they hadn't even made. Usually, from my house to LaPlace is like a-I don't know-thirty-minute drive.
+Oh, gee, that was at eleven o'clock last night. They left at around seven, so it was five hours, and they hadn't even made. Usually, from my house to LaPlace is like a - I don't know - 30-minute drive.
 
 [02:54:29] Art Bell:  
 Oh my God!
 
 [02:54:30] Caller 20:  
-So it wasn't-it wasn't looking good. I got-I got two brothers that stayed, and luckily I talked my mother into leaving, and my two brothers-they stayed there and.
+So it wasn't looking good. I got two brothers that stayed, and luckily I talked my mother into leaving, and my two brothers - they stayed there and -
 
 [02:54:41] Art Bell:  
 What was their well? If you don't mind, sir, if you could tell me what was their thinking, their rationale for staying in a situation like that?
 
 [02:54:49] Caller 20:  
-Well, it was my last getting split up, and they couldn't get back together. My brother's cars broke down. My little brother don't even have a car. My older brother, his car was in the shop. Everybody, you know, the deal was, you know, you leave at a certain time. So my mom left, and they're kind of stuck there. So.
+Well, it was more or less getting split up, and they couldn't get back together. My brother's cars broke down. My little brother don't even have a car. My older brother, his car was in the shop. Everybody, you know, the deal was, you know, you leave at a certain time. So my mom left, and they're kind of stuck there. So.
 
 [02:55:09] Art Bell:  
 Well, I certainly hope it all works out. I'm sorry to hear that it apparently was moving so slowly, and I hope others will call us and tell us what the current situation on the highway is. That would be a valuable call. If you're out there and you can describe the situation along the evacuation routes, that might be certainly worth knowing. Area code 775-727-1295. Let's go east of the Rockies. You're on the air. Hello.
@@ -2408,7 +2432,7 @@ What's the condition like outside now?
 I would call it only blustery. I haven't stuck my head out, but
 
 [02:57:01] Art Bell:  
-Right,
+Right.
 
 [02:57:01] Caller 21 (John):  
 You know, it's just that. Well, it goes one pop. You don't know what that was, part of a tree or something. But you know, it's kicking up slowly. It's a slow gradient on up in activity, and I guess let me just peek at my little battery. Yeah, 4:44 here.
@@ -2588,7 +2612,7 @@ Yes.
 And I would like to say one quick thing that we hope and be prepared in the future for the people and also the little souls, the four-legged souls and the thin souls, the animals and the dogs that will need help after this disaster. And the best of luck to everybody. And I just wanted to call and say that the effects are going to be quite large. And we've had floods from several of the storms that we've this deluge of rough storms we've experienced flooding here and tornadoes and a lot of damage here in Georgia as well. But our hearts and prayers go out to these people down in the Gulf because they all need it.
 
 [03:06:40] Art Bell:  
-They all need it indeed. Thank you very very much. Yes, prayers. That's all there is right now is prayers and they are a force. I don't think you find too many people who would disagree with that. That prayers are a force. It may be a force associated with that other force we're examining. They may in fact be synonymous, but they are a force. It's real. First time caller line, you're on the air. Hello.
+They all need it indeed. Thank you very very much. Yes, prayers. That's all there is right now is prayers and they are a force. I don't think you find too many people who would disagree with that. That prayers are a force. It may be a force associated with that other force we're examining. They may in fact be synonymous, but they are a force. It's real. First-time caller line, you're on the air. Hello.
 
 [03:07:06] Caller 26 (Ted):  
 Yes. Good morning.
