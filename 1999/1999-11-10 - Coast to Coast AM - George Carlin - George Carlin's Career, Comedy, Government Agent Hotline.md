@@ -1532,7 +1532,7 @@ Sure.
 And it's a licensing thing, and then I they run it for 18 times if they want, and and then I keep it.
 
 [01:41:04] Art Bell:  
-But they never say a word.
+But they never say a word?
 
 [01:41:05] George Carlin:  
 I have not since 1977, when I began with them 12 shows ago. They have never said a word to me, and I swear to you that's the truth. And that's one of the things that saved me. I had an album career, and by the way, before I get off tonight, Art, I do want to plug my CD box set, and I'll tell you about that later. All
@@ -1562,7 +1562,7 @@ Well, all during my album career, and before that, when I had an earlier surge o
 So you you save the controversy for the albums or the HBOs.
 
 [01:44:00] George Carlin:  
-Yeah, HBO is my real art, you know, and I refer to it as art, even though that's your first name, Art. I know it sounds pretentious sometimes for a comedian to to use the word art. It is entertainment first, but there's an artistic process on. It's a writing job, and and you are interpreting the world through your own prism. So that's an artistic process. And and I go to HBO just to show pictures of what I do. It's really essentially nothing but my theater act shown in your home, the same way a baseball game is. The baseball game it's that happens in the in the stadium, but they show them at home and unchanged. That's what I do for HBO.
+Yeah, HBO is my real art, you know, and I refer to it as art, even though that's your first name, Art. I know it sounds pretentious sometimes for a comedian to to use the word art. It is entertainment first, but there's an artistic process on. It's a writing job, and and you are interpreting the world through your own prism. So that's an artistic process. And and I go to HBO just to show pictures of what I do. It's really essentially nothing but my theater act shown in your home, the same way a baseball game is. The baseball game happens in the stadium, but they show them at home unchanged. That's what I do for HBO.
 
 [01:44:38] Art Bell:  
 Do people write stuff for you, or do you write it?
@@ -1712,7 +1712,7 @@ My! All stuff from that era that didn't make the albums then, because at that ti
 That's right.
 
 [01:53:29] George Carlin:  
-So we always had some things I had to leave out, and it always bothered me. But I've taken them all, put them together, put them in the bonus CD. And here's the really interesting part, because you know, a box set is a fan's purchase. This is not a general consumer item. People don't go spend 80 bucks on a comedian's box set. But if they're fans, if they're really crazed, they care about these things. And in this bonus CD, on it are some recordings I made as a child before tape recorders were very common. In fact, they were only sold in showrooms at the time, not even in consumer stores. I was lucky enough. My mother bought me a tape recorder when I graduated from grammar school in 1951. But it was as big as a Beauregard.
+So we always had some things I had to leave out, and it always bothered me. But I've taken them all, put them together, put them in the bonus CD. And here's the really interesting part, because you know, a box set is a fan's purchase. This is not a general consumer item. People don't go spend 80 bucks on a comedian's box set. But if they're fans, if they're really crazed, they care about these things. And in this bonus CD, on it are some recordings I made as a child before tape recorders were very common. In fact, they were only sold in showrooms at the time, not even in consumer stores. I was lucky enough. My mother bought me a tape recorder when I graduated from grammar school in 1951. But it was as big as a Buick, Art.
 
 [01:54:12] Art Bell:  
 So you were how old?
@@ -1721,7 +1721,7 @@ So you were how old?
 I was at that time 14. Just had just turned 14.
 
 [01:54:17] Art Bell:  
-So this is material from when you were 14.
+So this is material from when you were 14?
 
 [01:54:19] George Carlin:  
 It's before that. It's when I was 12. Because before I had my tape recorder, I had to go to those little booths. Remember those little booths?
@@ -1739,7 +1739,7 @@ That's right. I oh yes, I remember.
 Well,
 
 [01:54:33] George Carlin:  
-I had I made eight of them when I was about 12 years old, and I've kept them all these years. And we put them on this CD, and it's got my you know it's just like hearing a prototype of what I wound up doing later-it's all these little routines and comedy impressions and newscasts and sports things-and you can hear my old New York accent. I say, "Good evening, this is George Carlin with the news," and it warms my heart. And I think a fan would might be interested in it. There are six of those little records on there.
+I had I made eight of them when I was about 12 years old, and I've kept them all these years. And we put them on this CD, and it's got my you know it's just like hearing a prototype of what I wound up doing later-it's all these little routines and comedy impressions and newscasts and sports things-and you can hear my old New York accent. I say, "Good evening, this is George Carlin with the news," and it warms my heart. And I think a fan might be interested in it. There are six of those little records on there.
 
 [01:55:03] Art Bell:  
 Oh, that's neat.
@@ -1781,10 +1781,10 @@ You mean I followed the the plan?
 Yeah. In other words, did you become a disc jockey?
 
 [01:56:28] George Carlin:  
-Yes. I I got into disc jockeying when I was nineteen. I was in the the air force down in Shreveport, Louisiana. I was on the number one station in a nine station market. I had a fifty two share art.
+Yes. I I got into disc jockeying when I was nineteen. I was in the the air force down in Shreveport, Louisiana. I was on the number one station in a nine station market. I had a fifty two share, Art.
 
 [01:56:39] Art Bell:  
-Fifty two share.
+Fifty two share?
 
 [01:56:41] George Carlin:  
 A fifty two share in a nine station market. That's
