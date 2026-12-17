@@ -377,19 +377,19 @@ All right. So this got pride from the hands of the FBI.
 Yes.
 
 [00:48:11] William Birnes:  
-Jim knew where the file was, where this video was located, and basically asking about that file, making a mandatory request for material in that file. That's what pride out of the FBI's hands.
+Jim knew where the file was, where this video was located, and basically asking about that file, making a mandatory request for material in that file. That's what pried it out of the FBI's hands.
 
 [00:48:24] Art Bell:  
-All
+All right.
 
 [00:48:25] William Birnes:  
-Right. It was already declassified.
+It was already declassified.
 
 [00:48:26] Art Bell:  
-All right, Michael and Virginia. Art, I want to know more about your guest indictment. What was the charge? Misdemeanor or felony? Was he found guilty? Was he sentenced? Thanks. It
+All right, Michael and Virginia. "Art, I want to know more about your guest indictment. What was the charge? Misdemeanor or felony? Was he found guilty? Was he sentenced? Thanks."
 
 [00:48:36] Jim Sanders:  
-Was felony for conspiracy, aiding and abetting. The conspiracy was, even though I did not ask for the residue, but merely received it, and I from Terry Stacy, seven forty-seven pilot, who was assigned to the investigation. Who over a period of weeks we talked about it, and he goes, "Well, you're a retired cop, and they're refusing to tell us what the they, the FBI, is refusing to tell us what that red residue is." So I give you a piece. Will you test it? And I say, "Yes." I had First Amendment lawyers that were paid by the Press Enterprise out in California to monitor my actions, and they said perfectly legal. It's within the case law at that. You know, in 1996, without any problem at all, as long as I didn't say go in and get but he volunteer brought it out. Then I, as a journalist, was home free on it.
+It was felony for conspiracy, aiding and abetting. The conspiracy was, even though I did not ask for the residue, but merely received it, and I from Terry Stacy, seven forty-seven pilot, who was assigned to the investigation. Who over a period of weeks we talked about it, and he goes, "Well, you're a retired cop, and they're refusing to tell us what the they, the FBI, is refusing to tell us what that red residue is. So I give you a piece. Will you test it?" And I say, "Yes." I had First Amendment lawyers that were paid by the Press Enterprise out in California to monitor my actions, and they said perfectly legal. It's within the case law at that. You know, in 1996, without any problem at all, as long as I didn't say go in and get but he volunteered, brought it out. Then I, as a journalist, was home free on it.
 
 [00:49:36] Art Bell:  
 Okay,
