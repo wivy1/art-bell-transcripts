@@ -1012,13 +1012,13 @@ All of a sudden you're. It's like having magical powers almost. You're having it
 [01:15:30] Art Bell:  
 Really, it's like having a bad acid trip,
 
-[01:15:32] Unknown Speaker 3:  
+[01:15:32] Art Bell:  
 Right?
 
-[01:15:33] Art Bell:  
+[01:15:33] Albert Taylor:  
 Right.
 
-[01:15:33] Unknown Speaker 4:  
+[01:15:33] Unknown Speaker 3:  
 It's
 
 [01:15:34] Albert Taylor:  
@@ -1140,7 +1140,7 @@ Present, whatever, right? Right. So yeah, I mean, look at the volatile Nasdaq, r
 [01:25:07] Albert Taylor:  
 And that's when I was. Remember, I said about that snowball rolling downhill.
 
-[01:25:10] Unknown Speaker 1:  
+[01:25:10] Art Bell:  
 Yeah.
 
 [01:25:10] Albert Taylor:  
@@ -1567,7 +1567,7 @@ At
 [01:55:51] Art Bell:  
 `aol.com`.
 
-[01:55:51] Unknown Speaker 5:  
+[01:55:51] Unknown Speaker 4:  
 That's it.
 
 [01:55:53] Albert Taylor:  
@@ -1813,7 +1813,7 @@ I said hello.
 [02:04:27] Caller 9:  
 Oh, hi.
 
-[02:04:28] Unknown Speaker 6:  
+[02:04:28] Unknown Speaker 5:  
 How are you, ma'am?
 
 [02:04:28] Caller 9:  
@@ -1866,7 +1866,7 @@ You know how this energizes me.
 [02:09:28] Art Bell:  
 I do actually. All right, the book, folks. `Amazon.com` is where you get what 30% discount. It's called Soul Traveler. You can go look it up. It's linked on my website right now, or you can email Dr. Albert Taylor at Soul Traveler. That's S O L S O L, traveler, common spelling at aol dot com, soul traveler at aol dot com, or by all means, trust me when I tell you, get this book, and you will be able to do this. Now, may want to decide whether you want to do it beforehand. That's a decision that's all yours. But I'm telling you, it can be done, and I'm telling you, this book will teach you how to do it. It's up to you.
 
-[02:11:00] Unknown Speaker 7:  
+[02:11:00] Unknown Speaker 6:  
 We'll be right back.
 
 [02:12:27] Art Bell:  
@@ -2256,7 +2256,7 @@ If you've seen
 [02:38:00] Albert Taylor:  
 Them once, remember when I said I I had those fearful experiences in the beginning, and then I after a while, after I understood what was happening, I didn't.
 
-[02:38:08] Unknown Speaker 8:  
+[02:38:08] Unknown Speaker 7:  
 Right.
 
 [02:38:08] Albert Taylor:  
@@ -2402,7 +2402,7 @@ You would be snapped back right away.
 [02:45:12] Albert Taylor:  
 Right, it would be like crashing in from the ceiling. But you know, there's, I'm gonna, I can say this clearly, and and it's.
 
-[02:45:19] Unknown Speaker 9:  
+[02:45:19] Unknown Speaker 8:  
 Well,
 
 [02:45:19] Art Bell:  
@@ -2531,7 +2531,7 @@ Hello.
 [02:50:05] Caller 19:  
 My name? Well, I'm not going to say my name.
 
-[02:50:07] Unknown Speaker 10:  
+[02:50:07] Unknown Speaker 9:  
 Okay.
 
 [02:50:08] Art Bell:  
