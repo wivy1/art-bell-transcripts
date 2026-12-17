@@ -710,7 +710,7 @@ Yeah, there are people saying they clocked it at 98. You know, I was at the stat
 Yeah, because we're you know we're way at the west end here of town, and it comes right off that mountain over there.
 
 [00:44:53] Art Bell:  
-Yeah, I know. Funnels right down. It's very dangerous. Well, this is the worst I've seen. Thank you. Okay, take care. Undergoing some sort of change-a change in which not just the kind of weather you're hearing that I had here today, that we had here, but weather that's going to be different everywhere. In some places, perhaps that are normally violent, it will not be as violent. That's also one possibility. As a matter of fact, we've got a storm chaser coming on. There was a report on CNN the other day that were actually fewer tornadoes. Now, that means a big change. First-time caller line, you're on the air. Good morning.
+Yeah, I know. Funnels right down. It's very dangerous. Well, this is the worst I've seen. Thank you. Okay, take care. So we're undergoing some sort of change-a change in which not just the kind of weather you're hearing that I had here today, that we had here, but weather that's going to be different everywhere. In some places, perhaps that are normally violent, it will not be as violent. That's also one possibility. As a matter of fact, we've got a storm chaser coming on. There was a report on CNN the other day that were actually fewer tornadoes. Now, that means a big change. First-time caller line, you're on the air. Good morning.
 
 [00:45:30] Caller 14:  
 Hello, Art.
@@ -1322,7 +1322,7 @@ But you would think something of that substance. I mean, it would certainly take
 You never know. There may be some munchkin driving it around in the Land of Oz right now.
 
 [01:37:56] Art Bell:  
-Yeah, there may be. Do you particularly chase our tornadoes? Your specialty, or do you look at all kinds of weather and disasters?
+Yeah, there may be. Do you particularly chase? Are tornadoes your specialty, or do you look at all kinds of weather and disasters?
 
 [01:38:05] Warren Faidley:  
 Well, I chase everything. I start in the winter with blizzards and work the way through the spring with tornadoes, and then lightning in the desert Southwest during the summer, late summer, and then of course hurricanes along the Gulf, the Atlantic, and occasionally down in Baja during the late fall. And then I usually get three or four months to relax and go through everything and do the marketing.
@@ -2636,7 +2636,7 @@ Hi.
 Hi, you're on the air, sir. Go ahead.
 
 [03:40:10] Caller 22:  
-Hi, Warren. I'm one of those people that enjoys and also respects weather. There were there was one thing I wanted to mention was that we were sailing up and at anchor during a very deep depression up in the North Channel, the Georgian Bay, when a worst storm I've ever seen in my entire life came at us with three levels of clouds and lateral lightning, and my nephew was playing "The End" by the Doors, and I thought it was the end. I mean, it really truly was the most frightening thing I've ever seen in my life. A lot of wind, but then it sort of it just went away. It just rose up and went over us. But what I was talking about was straight line winds here in Detroit. And Detroit does not get a lot of severe weather. We get typical summer storms and that sort of thing. Since I've been here my entire life and live very close to Lake St. Clair. But 1996, we had our first. I believe it was the first time a experienced a straight line wind and it tore up trees like I've never seen in my life, like a tornado would, but only in a specific, like maybe a the width of a half a mile, maybe three quarters of a mile, and that was it.
+Hi, Warren. I'm one of those people that enjoys and also respects weather. There were there was one thing I wanted to mention was that we were sailing up and at anchor during a very deep depression up in the North Channel of Georgian Bay, when the worst storm I've ever seen in my entire life came at us with three levels of clouds and lateral lightning, and my nephew was playing "The End" by the Doors, and I thought it was the end. I mean, it really truly was the most frightening thing I've ever seen in my life. A lot of wind, but then it sort of it just went away. It just rose up and went over us. But what I was talking about was straight line winds here in Detroit. And Detroit does not get a lot of severe weather. We get typical summer storms and that sort of thing. Since I've been here my entire life and live very close to Lake St. Clair. But 1996, we had our first. I believe it was the first time a experienced a straight line wind and it tore up trees like I've never seen in my life, like a tornado would, but only in a specific, like maybe a the width of a half a mile, maybe three quarters of a mile, and that was it.
 
 [03:41:27] Art Bell:  
 This is a really good question.
@@ -2888,7 +2888,7 @@ Absolutely, I'll give them a call and we'll set it up.
 Done deal.
 
 [03:51:19] Warren Faidley:  
-And I hope everybody got some out of it. And I just say everybody be safe this year and you know keep advised and know what to do.
+And I hope everybody got something out of it. And I just say everybody be safe this year and you know keep advised and know what to do.
 
 [03:51:26] Art Bell:  
 Thank you, Warren, and good night.
