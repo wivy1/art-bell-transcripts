@@ -29,7 +29,7 @@ Can you also smell it?
 Smell it, taste it, breathe it. I think everyone's got a bad throat. You know, scratchy throat from having been outside and trying to breathe any of this. It's pretty phenomenal. On Sunday, it was the worst. I don't think you could see even a mile, and that's not typically normal for us. And the smoke-it was like being out at a campfire, and it was-it was pretty indescribable on Sunday. We've had some breeze that has moved things around over the last couple days, but it's still there. You can't look very far; you can't see the mountains. It's pretty amazing.
 
 [00:19:18] Art Bell:  
-Let me ask you this: There's a big controversy that always rages about this, and some scientists say, " Look, you've got to have these kinds of fires."
+Let me ask you this: There's a big controversy that always rages about this, and some scientists say, "Look, you've got to have these kinds of fires."
 
 [00:19:27] Caller 1 (Heather):  
 Yeah, it's supposed to be normal.
@@ -74,7 +74,7 @@ And previously fires have started in these coal mines, and they continue to burn
 Well, we all have something to worry about. If everything changes, I suppose the areas of the mountains that are now forested could be virtually deforested through events like this.
 
 [00:22:13] Caller 1 (Heather):  
-Well, we're definitely
+Well, we're definitely going to be.
 
 [00:22:14] Art Bell:  
 The place. The place I live in here, which is already a desert with very high temperatures in the summer, could conceivably become unlivable.
@@ -338,7 +338,7 @@ Well, I'm glad you're profiting from this. I've been listening to you since you 
 That's a long time ago.
 
 [00:36:23] Caller 4 (Chuck):  
-Well, sir, I used to call you and aggravate you about mad cow disease, and you used to say, " Oh, you're a wacko." Well, now we've got CWD here in the elk, in the deer herd, all because of game farms.
+Well, sir, I used to call you and aggravate you about mad cow disease, and you used to say, "Oh, you're a wacko." Well, now we've got CWD here in the elk, in the deer herd, all because of game farms.
 
 [00:36:37] Art Bell:  
 We do,
@@ -449,7 +449,7 @@ Yeah, Nancy, you could control the American press, I guess, if you could control
 Yeah.
 
 [00:45:08] Art Bell:  
-I go on here, and so far, I'm still alive, right? And I do reporting on this kind of thing all the time, and I've never once had anybody come to me in any official capacity and say, " Hey, listen, you know that, you know, guys in suits, that kind of deal." I've never had that. So it's kind of hard to imagine. It would have to be done from the very top.
+I go on here, and so far, I'm still alive, right? And I do reporting on this kind of thing all the time, and I've never once had anybody come to me in any official capacity and say, "Hey, listen, you know that, you know, guys in suits, that kind of deal." I've never had that. So it's kind of hard to imagine. It would have to be done from the very top.
 
 [00:45:30] Nancy Lieder:  
 Yes.
@@ -643,11 +643,8 @@ I suppose, musicians. They do say they enjoy music, and what they have genetical
 [00:54:29] Art Bell:  
 Wow.
 
-[00:54:30] Nancy Lieder:  
-And they
-
-[00:54:31] Art Bell:  
-They have thrown off the joy of eating.
+[00:54:30] Art Bell:  
+And they have thrown off the joy of eating?
 
 [00:54:34] Nancy Lieder:  
 Yeah, and they manufacture their own nutrients in the lab.
@@ -704,7 +701,7 @@ Oh, absolutely. That's frequently thrown out there. She's schizophrenic. She hea
 You don't sound like it.
 
 [01:00:46] Nancy Lieder:  
-Yeah, Michael Lindemann, ZetaTalk actually started in his online chat group in America Online early 1995. His statement was, " It is cogent and consistent." There's 1,300 pages out there right now that have been written at separate times in responses to questions, interactions since 1995, and there's a consistency that I actually forget what I've written frequently. You know.
+Yeah, Michael Lindemann, ZetaTalk actually started in his online chat group in America Online early 1995. His statement was, "It is cogent and consistent." There's 1,300 pages out there right now that have been written at separate times in responses to questions, interactions since 1995, and there's a consistency that I actually forget what I've written frequently. You know.
 
 [01:01:13] Art Bell:  
 All right. Well, let's talk because there is so much that you have written. So many questions to answer. You say that they gave you information about life on other worlds, and that's something we all want to know about. We look at the night sky, stars everywhere, planets going around, life almost. I mean, look at Mars. We just found out about the water, volcanism beneath Mars, and you've got life. And even as bad as Mars is right now, and we'll talk more about Mars. But I mean, life on other worlds-is it? What did they say about it? Is it common? Is there a lot of life? What?
@@ -740,7 +737,7 @@ Before around the time of Roswell, 1950 or so, in fact, contacts were in the con
 Do you know whether they have attempted whether they've attempted to contact our government?
 
 [01:06:15] Nancy Lieder:  
-Oh well, they definitely contacted our government, and this, which is why MJ12, which very was very real. I can tell you many experiences I had with MJ12. The reason it developed was just we're due for a transformation during the coming Earth changes. There is going to be a large die-off of the population of the world, and we are going to move into what Jesus described as the thousand years of peace when He's going to return. Well, this is an analogy to say the good people are going to come. You know, it's going to be a home for good people. So there was a vote, which everyone pretty much knew which way it would go, as to whether the Earth should be a reform school for the bad guy or one of these very pleasant places, which 95 percent of worlds become. And of course, we chose that route because the people on Earth are generally good-hearted folk and care about each other.
+Oh well, they definitely contacted our government, and this, which is why MJ12, which very was very real. I can tell you many experiences I had with MJ12. The reason it developed was just we're due for a transformation during the coming Earth changes. There is going to be a large die-off of the population of the world, and we are going to move into what Jesus described as the thousand years of peace when He's going to return. Well, this is an analogy to say the good people are going to come. You know, it's going to be a home for good people. So there was a vote, which everyone pretty much knew which way it would go, as to whether the Earth should be a reform school for the bad guy or one of these very pleasant places, which 95% of worlds become. And of course, we chose that route because the people on Earth are generally good-hearted folk and care about each other.
 
 [01:07:10] Art Bell:  
 What do you mean we chose that? Who specifically?
@@ -770,7 +767,7 @@ Yes, yes, and there's a change. There seems be more truth out there.
 However, Nancy, at the same time, all of this is occurring. I agree with you. Consciousness is expanding. I talked about that with Gordon-Michael Scallion yesterday. He said there's going to be a big break in that. But at the same time, you know, they're driving airplanes into buildings and threatening to poison us with radioactivity or biological terror. In other words, for every good thing you could name, I could name one negative thing that's occurring, and these are all occurring at the same time.
 
 [01:08:46] Nancy Lieder:  
-Yes, it's described as polarization on the increase. The bad guys that are going to be hauled off to reform school, and there's a certain number of bad aliens that can come. The rules are that human controls contact, and communication with aliens. If you have a bad guy saying he wants to murder his neighbor, or you know, and run off with his neighbor's wife, he's going to get a visit from a bad guy advising him how to do that. They're trying to get recruits to go with them to their worlds, and basically recruiting foot soldiers so they can be generals and the like. And there's a polarization. They don't want to let go, you know. That and also there's a moving to different camps. You have parts of the world like Scandinavia is becoming more and more socially democratic and the like. And you look at Africa, and there seems to be some horrific practices of slavery and chopping off hands and misuse of people. So, polarization everywhere in governments. You can see it in our Democratic and Republican parties. I won't give away my political orientation, but there's the ultra writers, you know, the hard hitters, and there's people who say, " What about national health insurance?" There's a difference in the emphasis.
+Yes, it's described as polarization on the increase. The bad guys that are going to be hauled off to reform school, and there's a certain number of bad aliens that can come. The rules are that human controls contact, and communication with aliens. If you have a bad guy saying he wants to murder his neighbor, or you know, and run off with his neighbor's wife, he's going to get a visit from a bad guy advising him how to do that. They're trying to get recruits to go with them to their worlds, and basically recruiting foot soldiers so they can be generals and the like. And there's a polarization. They don't want to let go, you know. That and also there's a moving to different camps. You have parts of the world like Scandinavia is becoming more and more socially democratic and the like. And you look at Africa, and there seems to be some horrific practices of slavery and chopping off hands and misuse of people. So, polarization everywhere in governments. You can see it in our Democratic and Republican parties. I won't give away my political orientation, but there's the ultra writers, you know, the hard hitters, and there's people who say, "What about national health insurance?" There's a difference in the emphasis.
 
 [01:10:06] Art Bell:  
 That's true. That's all true. But you're saying that ultimately, at a reincarnated soul level, there has been essentially a vote or a tally taken, and that we're headed to be eventually a good planet. But sometime between now and then, a lot's going to happen.
@@ -800,7 +797,7 @@ Oh yes.
 Okay. Well, I do too, and I've interviewed him many, many times, and I understand exactly what he's saying about Nibiru and what our role was. Do you buy into that that we were at one time gold mining slaves and we were created to mine gold? That's what Zecharia.
 
 [01:11:52] Nancy Lieder:  
-Partially true, gold mining slaves, yes, but the Zetas have said that the Nibiruans who were actually at least 50 percent larger and stronger than us, because their planet is twenty-three times the mass, and therefore they the surface gravity pressure is about 1.6 or something like that.
+Partially true, gold mining slaves, yes, but the Zetas have said that the Nibiruans who were actually at least 50% larger and stronger than us, because their planet is twenty-three times the mass, and therefore they the surface gravity pressure is about 1.6 or something like that.
 
 [01:12:11] Art Bell:  
 So they'd have to be big
@@ -830,7 +827,7 @@ Many different teams of genetic engineers. It's a many-step operation. You know,
 So they made it. They made it look like evolution.
 
 [01:12:53] Nancy Lieder:  
-Yeah, yeah, yeah. Well, you know, it happened rapidly, and people say, " Where's the missing link?" and they keep looking, and they can't find it. And well, there's a lot of clues. There's something. It wasn't evolution alone. Apparently, the apes have forty-seven chromosomes, and we have forty-six, and there's just gaps, and there's things that.
+Yeah, yeah, yeah. Well, you know, it happened rapidly, and people say, "Where's the missing link?" and they keep looking, and they can't find it. And well, there's a lot of clues. There's something. It wasn't evolution alone. Apparently, the apes have forty-seven chromosomes, and we have forty-six, and there's just gaps, and there's things that.
 
 [01:13:14] Art Bell:  
 So then, who specifically engineered us? Is it was a group effort of alien cultures?
@@ -1019,7 +1016,7 @@ A quick kiss. That's really interesting, and it also is in line with what a gues
 Yes, and I have actually gone off the planet, elsewhere in the universe, with my children. This is how I knew that MJ12 existed years and years ago. Because before we could get on this large spaceship that was going to take us off the surface of the planet, I had some people approaching with the Zetas, and I said, "Good heavens, they look like humans," and they had light tan uniforms, no insignia, and they were sort of apologetic and said they were told I would understand, and they just escorted me to the ship. And my son described it as something like customs that they had to sign in and out, you know, with humans. MJ12, if they took us off the face of the planet,
 
 [01:25:22] Art Bell:  
-It's incredible. All right, we'll come back to all of this. I'm sure. I want to ask. We have to ask before it gets too late about this Planet X. I've just I've had thousands of requests to do shows on what's called Planet X, or some call it Nibiru. It's called many things, and you know, I thought myth, you know, even urban legend in the science fiction world, whatever you want to call it. And then ABC came out with this story recently that they have spotted something out there, out past the way past the last planet that could be a burned out sun or some large planetary body, and they're actually sensing and seeing something out there, and so that gives it sort of a little bit of credibility. And when I saw that ABC story, I went, " Holy smokes!" You know, what if they're right? You aware of that?
+It's incredible. All right, we'll come back to all of this. I'm sure. I want to ask. We have to ask before it gets too late about this Planet X. I've just I've had thousands of requests to do shows on what's called Planet X, or some call it Nibiru. It's called many things, and you know, I thought myth, you know, even urban legend in the science fiction world, whatever you want to call it. And then ABC came out with this story recently that they have spotted something out there, out past the way past the last planet that could be a burned out sun or some large planetary body, and they're actually sensing and seeing something out there, and so that gives it sort of a little bit of credibility. And when I saw that ABC story, I went, "Holy smokes!" You know, what if they're right? You aware of that?
 
 [01:26:26] Nancy Lieder:  
 Oh yeah, I was aware of that story and a lot of others. Actually, we're being led to an understanding by the media and the scientists. NASA knows where it is, and they discovered it the exact location in 1983 when they sent up an infrared balloon above the atmosphere or way high in the atmosphere to peer out. And they've been monitoring it ever since. Our observatories are pretty well controlled, but in fact, the Zetas, my Zetas, have given the path of the way if you view from Earth, where you're going to find this, getting ready to make a passage through the solar system, as you've had Sitchin on, it makes this weird elliptical orbit and comes zooming through every 3,600 years or so.
@@ -1052,7 +1049,7 @@ Well, the coordinates are on my on the Troubled Times website, and if you go to 
 That's right.
 
 [01:28:20] Nancy Lieder:  
-And it was very very close, almost right on to the Zeta coordinates. Then somebody in Vancouver, Steve Habas, also found it and sighted it was like a dim blob. And the people in the observatory that were assisting the public said, " Oh, look at that!" You know, and it wasn't on the star charts. And then somebody went to Flagstaff. Now, after the first sighting in France, there was resistance in Flagstaff and Vancouver, in that they had like scaffolding, so you couldn't point the main telescope in that direction. But and you know, you can read all about this if you go to the web page because these letters describing the resistance and the stalling they got. But in Vancouver, Steve actually got an admission from the head guy there that they know it and they watch it and they know where it is and they watch it, but they're not allowed to talk about it.
+And it was very very close, almost right on to the Zeta coordinates. Then somebody in Vancouver, Steve Havas, also found it and sighted it was like a dim blob. And the people in the observatory that were assisting the public said, "Oh, look at that!" You know, and it wasn't on the star charts. And then somebody went to Flagstaff. Now, after the first sighting in France, there was resistance in Flagstaff and Vancouver, in that they had like scaffolding, so you couldn't point the main telescope in that direction. But and you know, you can read all about this if you go to the web page because these letters describing the resistance and the stalling they got. But in Vancouver, Steve actually got an admission from the head guy there that they know it and they watch it and they know where it is and they watch it, but they're not allowed to talk about it.
 
 [01:29:11] Art Bell:  
 Boy, we're closing in, Nancy, on not being able to do this because of this telephone, really, this is killing me. Because I really want all this. I'm going to try and hold you on, but if it gets much worse, we're going to have to reschedule this.
@@ -1112,16 +1109,16 @@ Well, actually, not everybody dies off in that change, but a lot of people just 
 Oh well, give me some estimated numbers.
 
 [01:32:41] Nancy Lieder:  
-10 percent will survive.
+10% will survive.
 
 [01:32:43] Art Bell:  
-90 percent die.
+90% die.
 
 [01:32:45] Nancy Lieder:  
 Yes.
 
 [01:32:46] Art Bell:  
-You see, you know, I in a lot of ways, I you know, I enjoy people like you, Nancy, but you know, you take you really your cup of water is more than half full. I mean, you're very upbeat, but to suggest you know, I mean, to skip by the fact that 90 percent will die, that's
+You see, you know, I in a lot of ways, I you know, I enjoy people like you, Nancy, but you know, you take you really your cup of water is more than half full. I mean, you're very upbeat, but to suggest you know, I mean, to skip by the fact that 90% will die, that's
 
 [01:33:16] Nancy Lieder:  
 Yeah. Although, however, we have grim life on our planet now. We have starvation in Africa.
@@ -1130,7 +1127,7 @@ Yeah. Although, however, we have grim life on our planet now. We have starvation
 Yes, we
 
 [01:33:22] Nancy Lieder:  
-People go out because of cancer. Oh yeah, and we have human slavery practices. So it's not like we live in a tea party in a rose garden. And there are things that a person can do if they wish to survive, like and actually, Troubled Times is just rife with discussions on what life will be and what steps to take. For instance, you should distill your water to get rid of the volcanic dust. Then you don't get lead poisoning. You can eat bugs, and as weird as that sounds, and earthworms-they're 82 percent protein. Oh yeah. They grow in garbage, and actually, bears get big and fat from bugs. You can eat weeds. The fish fishing will be good. We probably won't do real well with cattle because the vegetation suffers from the gloom, but the oceans will be lush because they'll pull up the carbon dioxide from all the volcanic explosions and utilize that in kelp. So ocean fishing will be very good. Yes, the poles will melt and the sea level will rise 675 feet, but eventually they'll freeze.
+People go out because of cancer. Oh yeah, and we have human slavery practices. So it's not like we live in a tea party in a rose garden. And there are things that a person can do if they wish to survive, like and actually, Troubled Times is just rife with discussions on what life will be and what steps to take. For instance, you should distill your water to get rid of the volcanic dust. Then you don't get lead poisoning. You can eat bugs, and as weird as that sounds, and earthworms-they're 82% protein. Oh yeah. They grow in garbage, and actually, bears get big and fat from bugs. You can eat weeds. The fish fishing will be good. We probably won't do real well with cattle because the vegetation suffers from the gloom, but the oceans will be lush because they'll pull up the carbon dioxide from all the volcanic explosions and utilize that in kelp. So ocean fishing will be very good. Yes, the poles will melt and the sea level will rise 675 feet, but eventually they'll freeze.
 
 [01:34:29] Art Bell:  
 Wait, wait. The ocean level will rise 675 feet?
@@ -1202,7 +1199,7 @@ But so I'm almost thinking that we should reschedule because I could go down the
 Yeah.
 
 [01:37:19] Nancy Lieder:  
-Yes, very grumpy. She's very grumpy about this. She doesn't buy into this. Her basic statement is, " Why would anyone want to live then?" And we should all just
+Yes, very grumpy. She's very grumpy about this. She doesn't buy into this. Her basic statement is, "Why would anyone want to live then?" And we should all just
 
 [01:37:29] Art Bell:  
 Okay. All right. Well, then, just hold on. You know, in some ways, I agree with her. I do. Absolutely. All right. Let's think about this. I mean, you just heard what would happen, right? The coasts are gone. Waters inland everywhere. The pole has changed. The world is topsy-turvy. Nine out of ten people are dead, which means nine out of ten people you know are probably dead. And so, is a reaction like that, if that should occur, really abnormal, or is that normal? You know, like people when you talk about nuclear war, right? Well, I just go out and throw my arms up and welcome whatever's going to happen. I don't want to live in the world that follows. We will be back.
@@ -1238,13 +1235,13 @@ Yes, and you make the decisions. Are you going to help others and add sacrifice 
 And your sister's?
 
 [01:42:44] Nancy Lieder:  
-Yes, yes. It's I. I totally sympathize when people write to me and say, " How do I get my spouse or my family?" I say, "Listen, I'm there." I got one person in my family who listens and thinks about it and connects, and the rest are either in denial or putting their heads in the sand or they don't want to hear it. And this is the first reaction, actually.
+Yes, yes. It's I. I totally sympathize when people write to me and say, "How do I get my spouse or my family?" I say, "Listen, I'm there." I got one person in my family who listens and thinks about it and connects, and the rest are either in denial or putting their heads in the sand or they don't want to hear it. And this is the first reaction, actually.
 
 [01:43:08] Art Bell:  
 Does your sister think you're crazy?
 
 [01:43:10] Nancy Lieder:  
-No, no. She has actually taken a look at the evidence. I had a real hard time. I mean, we're dealing genius IQs or near genius, right? Gifted and all around, and you can't get them to look at the evidence. Is well, when I have time, and then finally they say, " I don't want it because when I think about it, makes my tummy hurt." Yeah, you know you get this kind of stuff.
+No, no. She has actually taken a look at the evidence. I had a real hard time. I mean, we're dealing genius IQs or near genius, right? Gifted and all around, and you can't get them to look at the evidence. Is well, when I have time, and then finally they say, "I don't want it because when I think about it, makes my tummy hurt." Yeah, you know you get this kind of stuff.
 
 [01:43:32] Art Bell:  
 But you know, there's no question. There have been sightings by observ- Do you know the Vatican has an observatory?
@@ -1262,7 +1259,7 @@ I heard in Arizona. I'm not sure which one.
 Yep, yep, yep.
 
 [01:43:43] Nancy Lieder:  
-They're all looking down toward Orion. Well, actually, goes beyond the sightings. That was 2001. This January, there was two images made in infrared. One of them. The interesting thing is, last November, the Zetas said the coordinates are going to change because, you know, between the 5th of January and the 19th, they're going to like drop in declination, but not really change in right angle. That's R and D, which is X and Y for astronomers, or maybe it's Y and X. Anyway, the one taken on the 5th was taken by a guy who lives somewhere in the southeast U.S. who calls himself open-minded. We don't know who he is, and he provided this graphic. And he said, " Okay, Nancy, where is it?" That was the subject line in the sci.astro Usenet.
+They're all looking down toward Orion. Well, actually, goes beyond the sightings. That was 2001. This January, there was two images made in infrared. One of them. The interesting thing is, last November, the Zetas said the coordinates are going to change because, you know, between the 5th of January and the 19th, they're going to like drop in declination, but not really change in right angle. That's R and D, which is X and Y for astronomers, or maybe it's Y and X. Anyway, the one taken on the 5th was taken by a guy who lives somewhere in the southeast U.S. who calls himself open-minded. We don't know who he is, and he provided this graphic. And he said, "Okay, Nancy, where is it?" That was the subject line in the sci.astro Usenet.
 
 [01:44:27] Art Bell:  
 Yes.
@@ -1280,7 +1277,7 @@ Yes.
 You know, if they wanted to point the Hubble where you told them to point it, or others have told them to point it, couldn't the Hubble find this rather easily?
 
 [01:44:56] Nancy Lieder:  
-Why do you think we don't get the direct feed off the Hubble? You remember the moon missions where, when one of the astronauts said, " We're not the first." After that, we never got direct feeds. It was a period of time. It got edited. We got little pieces.
+Why do you think we don't get the direct feed off the Hubble? You remember the moon missions where, when one of the astronauts said, "We're not the first." After that, we never got direct feeds. It was a period of time. It got edited. We got little pieces.
 
 [01:45:10] Art Bell:  
 I recall, yes.
@@ -1298,7 +1295,7 @@ Yeah, here's the interesting thing. Here comes France taking an infrared shot on
 Yes, yes.
 
 [01:47:00] Nancy Lieder:  
-Before we went forward with this announcement, a young astrophysics student was allowed to use the infrared equipment in Haute-Provence Observatory, and they weren't watching him. They thought, " What? He's just a kid. He's just a student." And he took this terrific recording, and our French translator, Veronique, is a space mechanic and understands this. And is anyway, NASA took away their NEAT, the NEAT program is looking for asteroids. It's the near Earth asteroid and the dark objects in our solar system. Yes, track over a thousand of them.
+Before we went forward with this announcement, a young astrophysics student was allowed to use the infrared equipment in Haute-Provence Observatory, and they weren't watching him. They thought, "What? He's just a kid. He's just a student." And he took this terrific recording, and our French translator, Veronique, is a space mechanic and understands this. And is anyway, NASA took away their NEAT, the NEAT program is looking for asteroids. It's the near Earth asteroid and the dark objects in our solar system. Yes, track over a thousand of them.
 
 [01:47:35] Art Bell:  
 That's correct. Yes,
@@ -1310,7 +1307,7 @@ That their that image of that part of the sky most recently taken, I think it wa
 Oh my!
 
 [01:47:51] Nancy Lieder:  
-And Steve Havas and Vancouver caught them at this. But anyway, the bottom line is it wasn't there on the fifth. Where you know,
+And Steve Havas in Vancouver caught them at this. But anyway, the bottom line is it wasn't there on the fifth. Where you know,
 
 [01:47:59] Art Bell:  
 All right. Well, let me give you another. Let's solicit another bottom line. If this object, whatever it is, Planet X, we'll call it, is coming our way, there is going to come a time when nobody can deny it anymore, much as they would want to. Like a comet seen in the night sky,
@@ -1322,10 +1319,16 @@ Yes,
 As it grows in intensity, as it gets closer,
 
 [01:48:21] Nancy Lieder:  
-Yes. Seven weeks. Seven weeks before the passage, you and I, without a telescope, will be able to go in our backyards, assuming that it's our night sky is pointed in the right direction, and we'll see it coming. And we'll see it coming.
+Yes. Seven weeks. Seven weeks before the passage, you and I, without a telescope, will be able to go in our backyards, assuming that it's our night sky is pointed in the right direction.
+
+[01:48:33] Art Bell:  
+And we'll see it coming.
+
+[01:48:34] Nancy Lieder:  
+And we'll see it coming.
 
 [01:48:35] Art Bell:  
-All right. All right. All right. But back up from that. How about amateur telescope people? In other words, when will we have no longer deniability or pixel reorienting or any. In other words, it'll get close enough that astronomers, even amateur astronomers, are going to be able to say, " Look, fools, there it is. We all see it. It'll be obvious to everybody." When will that be?
+All right. All right. All right. But back up from that. How about amateur telescope people? In other words, when will we have no longer deniability or pixel reorienting or any. In other words, it'll get close enough that astronomers, even amateur astronomers, are going to be able to say, "Look, fools, there it is. We all see it. It'll be obvious to everybody." When will that be?
 
 [01:49:01] Nancy Lieder:  
 Well, the Zetas have said mid-2002. We're about there now. The amateurs can see it. The problem is, is that Orion or that location is in the sun, meaning you'd have to look at the stars past the sun or around the sun, and of course you can't see stars. You certainly can't see some dim, diffuse, reddish infrared object.
@@ -1361,7 +1364,7 @@ That's big.
 And in 1983, when they found it, when the infrared team, IRAS team found it. It hit the Washington Post front page article. That's on December 31st of '83. Planet X, and they said we don't know if it's. Well, they described all the things that might be, and then the guy said, but we can say it's not inbound. I want to put as much cold water on that as I can. Well, how can he say it's not inbound if he doesn't know what it is?
 
 [01:51:25] Art Bell:  
-That's very good point. That's very good point. You know, they talk about blue shift and red shift and all the rest of that. They probably don't know, but you know, if this is coming, then all our lives. Well, actually, the majority of our lives are going to end, and for those who remain, our lives will change. What's it going to be like after the passage? For those who is
+That's very good point. That's very good point. You know, they talk about blue shift and red shift and all the rest of that. They probably don't know, but you know, if this is coming, then all our lives. Well, actually, the majority of our lives are going to end, and for those who remain, our lives will change. What's it going to be like after the passage for those who remain?
 
 [01:51:53] Nancy Lieder:  
 Like camping, like camping,
@@ -1379,10 +1382,10 @@ You're a cockeyed optimist, and that's fine. But there are people you've got to 
 Yes.
 
 [01:53:28] Art Bell:  
-And they really like the lifestyle they have right now, and they will throw up their arms and just say, " Take me."
+And they really like the lifestyle they have right now, and they will throw up their arms and just say, "Take me."
 
 [01:53:35] Nancy Lieder:  
-Yes. And the Zetas have said there's going to be a lot of partying, you know, because not only can you see it seven weeks before the shift, but a week before rotation of the Earth stops, and people say, " Oh, that." But folklore reports that the long day that Joshua said the sun stood still in the sky.
+Yes. And the Zetas have said there's going to be a lot of partying, you know, because not only can you see it seven weeks before the shift, but a week before rotation of the Earth stops, and people say, "Oh, that." But folklore reports that the long day that Joshua said the sun stood still in the sky.
 
 [01:53:52] Art Bell:  
 Yes.
@@ -1412,7 +1415,7 @@ Yeah, then there's. I would have to say that the mix will probably end up about 
 Well, if that's true, then we've got Mad Max world for a while.
 
 [01:55:45] Nancy Lieder:  
-Well, to some degree, but there's going to be some intervention as we progress. In other words, the bad guys may not find the camps of good people. They just might not see them. You've heard of contactees saying, " Well, I saw an owl" or " I saw a deer in the wood." It's screen memory. You think you see something, but it's something different than what you really saw. And also, we advise groups of good-hearted people to be very low profile. The Mad Max gangs do not survive long term, contrary to what our movies tell us, they loot, and when they can't loot anymore, they starve and freeze and kill each other off, and they have a tendency to kill each other off anyway. So they don't last that long, and the good-hearted people are going to continue to grow because good-hearted souls are going to be allowed to incarnate, and some good-hearted encampments.
+Well, to some degree, but there's going to be some intervention as we progress. In other words, the bad guys may not find the camps of good people. They just might not see them. You've heard of contactees saying, "Well, I saw an owl" or "I saw a deer in the wood." It's screen memory. You think you see something, but it's something different than what you really saw. And also, we advise groups of good-hearted people to be very low profile. The Mad Max gangs do not survive long term, contrary to what our movies tell us, they loot, and when they can't loot anymore, they starve and freeze and kill each other off, and they have a tendency to kill each other off anyway. So they don't last that long, and the good-hearted people are going to continue to grow because good-hearted souls are going to be allowed to incarnate, and some good-hearted encampments.
 
 [01:56:36] Art Bell:  
 Well, there's going to have to be then divine intervention because historically, the weak are downtrodden and enslaved in that kind of situation, and you would have a sort of a society of warlords, and all of history, unless there's divine intervention, would suggest there would be feuds and kingdoms and dictators and sort of a Mad Max world, and that those people, those violent people, would rule for at least a time, unless there was some sort of great intervention.
@@ -1424,13 +1427,13 @@ Yes, there is. There is the intervention is that the bad souls will not incarnat
 Yes,
 
 [01:57:28] Nancy Lieder:  
-Will set up communities, and they have said that in fact, some good-hearted people will say, " Well, we've got these new neighbors, and they look kind of weird. They're bald. They don't really speak, but they gave me this nifty battery that just doesn't seem to run out."
+Will set up communities, and they have said that in fact, some good-hearted people will say, "Well, we've got these new neighbors, and they look kind of weird. They're bald. They don't really speak, but they gave me this nifty battery that just doesn't seem to run out."
 
 [01:57:41] Art Bell:  
 And they have small breasts.
 
 [01:57:43] Nancy Lieder:  
-Yeah, you know, they said that in times of trouble like this, where your whole world literally turns upside down, you're not going to start worrying about you're not going to get anxious about you know about weird looking neighbors and so there's going to be an infloding of all the good hearted people. There's as many spirits and other life forms in attendance here that are almost entirely good hearted as there are incarnating souls on earth.
+Yeah, you know, they said that in times of trouble like this, where your whole world literally turns upside down, you're not going to start worrying about you're not going to get anxious about you know about weird looking neighbors and so there's going to be an inflooding of all the good hearted people. There's as many spirits and other life forms in attendance here that are almost entirely good hearted as there are incarnating souls on earth.
 
 [01:58:13] Art Bell:  
 Do they believe in God?
@@ -1448,7 +1451,7 @@ Well, actually, yeah, the devil actually existed. Not what they've said is heave
 Well, you know, that's how Australia started out, but they're okay now.
 
 [01:58:43] Nancy Lieder:  
-Well, yes, some of these people go to reform school and emerge and say, " I've made the wrong choice. I don't want to be self centered anymore." You know, that's what they have to do, or they're stuck there forever. So, let's see, where were we? We oh, I'll tell you. Actually, the devil was actually a life form that had very hot skin, and he was in attendance by three little people who held spikes, and that's why they have this three prongs fork thing associated with him.
+Well, yes, some of these people go to reform school and emerge and say, "I've made the wrong choice. I don't want to be self centered anymore." You know, that's what they have to do, or they're stuck there forever. So, let's see, where were we? We oh, I'll tell you. Actually, the devil was actually a life form that had very hot skin, and he was in attendance by three little people who held spikes, and that's why they have this three prongs fork thing associated with him.
 
 [01:59:16] Art Bell:  
 All right, hold it right there. We're at the top of the hour. Fortunately, we seem to have cured our phone woes by you going down to the lowest connection in your house, the one not hit by lightning. Figures. Nancy Lieder is my guest. ZetaTalk is her game. I'm Art Bell.
@@ -1457,7 +1460,7 @@ All right, hold it right there. We're at the top of the hour. Fortunately, we se
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:01:58] Art Bell:  
-Boy, you know it's really interesting to think about in a lot of ways. Mark from Phoenix, Arizona, says a psychic named Ruth Montgomery. Oh, I know her well. Predicted that the number of survivors after the pole shift would number only in the millions, which I imagine would be about 10 percent of the population now, six billion. That could easily be so. You know, it's interesting to think about if all of this should be true. If Planet X is getting ready to make its swing back as early as a year. That's not very long, huh? So it provokes, brings on many changes, as the song from M\*A\*S\*H said, theme from M\*A\*S\*H. Remember that many changes, and you can take or leave them as you please, but not here. So it'll be really it'll be an interesting human study. It certainly would be interesting to live through. And so I guess in a way I'm saying that when it got really right down to it, despite what I might say now, sort of half joking, I think I try to be one of the survivors. I'm, you know, I'm just that type A. I would, I dig a hole. You know, I dig a hole. How about you? We're about to go to the phones with Nancy Lieder, and I'm sure you've got a lot of questions about Planet X. I sure do, and the Zeta Reticulans. I'm not exactly sure the way that should be said. Is that right, Nancy?
+Boy, you know it's really interesting to think about in a lot of ways. Mark from Phoenix, Arizona, says a psychic named Ruth Montgomery. Oh, I know her well. Predicted that the number of survivors after the pole shift would number only in the millions, which I imagine would be about 10% of the population now, six billion. That could easily be so. You know, it's interesting to think about if all of this should be true. If Planet X is getting ready to make its swing back as early as a year. That's not very long, huh? So it provokes, brings on many changes, as the song from M\*A\*S\*H said, theme from M\*A\*S\*H. Remember that many changes, and you can take or leave them as you please, but not here. So it'll be really it'll be an interesting human study. It certainly would be interesting to live through. And so I guess in a way I'm saying that when it got really right down to it, despite what I might say now, sort of half joking, I think I try to be one of the survivors. I'm, you know, I'm just that type A. I would, I dig a hole. You know, I dig a hole. How about you? We're about to go to the phones with Nancy Lieder, and I'm sure you've got a lot of questions about Planet X. I sure do, and the Zeta Reticulans. I'm not exactly sure the way that should be said. Is that right, Nancy?
 
 [02:03:32] Nancy Lieder:  
 It sounds good. It sounds good to me. They don't actually go by that, and of course that's our name for them. Yes, you know, they don't even have names. They're so telepathic they don't need names.
@@ -1472,7 +1475,7 @@ Well, there's certainly more information flow, and they said that's always a sho
 So there is, there remains individuality.
 
 [02:04:37] Nancy Lieder:  
-Oh, I give you an instance. How often do people report three? There were three aliens that visited me. Why the three? Because three breaks a tie. If you have a difference of opinion between two, the third weighs in and breaks the tie. And when they're out and about in the universe, far away from anybody else, like they can't go in front of a panel or you know get some guidelines, and they encounter a new situation, they say, " Well, what should we do with this?" So they obviously don't think alike.
+Oh, I give you an instance. How often do people report three? There were three aliens that visited me. Why the three? Because three breaks a tie. If you have a difference of opinion between two, the third weighs in and breaks the tie. And when they're out and about in the universe, far away from anybody else, like they can't go in front of a panel or you know get some guidelines, and they encounter a new situation, they say, "Well, what should we do with this?" So they obviously don't think alike.
 
 [02:05:07] Art Bell:  
 How many other abductees have you met?
@@ -1493,7 +1496,7 @@ All right. Well, do you want to give out your email address?
 Actually, it's on the website, and there's a click on the left-hand side, contact Nancy. It's a web form. You can send me a message. No attachments. We live in the virus age.
 
 [02:06:16] Art Bell:  
-Oh, we do. Probably a fifth of my emails full of these.
+Oh, we do. Probably a fifth of my email is full of these.
 
 [02:06:19] Nancy Lieder:  
 Oh.
@@ -1571,7 +1574,7 @@ Absolutely.
 All right, we've got a link to Nancy's website. Hey, Nancy, if we'd got down to weeks or months, assuming we might have months' notification because of all the astronomers who couldn't keep it secret anymore. If this thing is really coming, I mean, you know, at some point it's going to be obvious. So, is partying down rational or irrational from you from your point of view?
 
 [02:10:04] Nancy Lieder:  
-Oh, as a personal point of view, I guess if I felt that I didn't have people depending on me and I couldn't help other people and that my life was going to be a misery, partying down and just going out with it would be not an unreasonable approach to take. A lot of people would do that though, just because they don't know what else to do. And the Zetas have said they feel people should have a choice. In particular, they've said it's not so much rational or irrational as maybe irresponsible. If you know this is coming and you have a skill set and can help other people, it's almost like what about the little orphans? Think of all the children whose parents are going to die. Imagine this toddler standing over a dead mother and father, broken arm, crying, and here's a hungry dog pack circling it. I mean, it's just heart-wrenching. So if you can help in that situation, you should. A lot of people have written me and said, " Well, you know, I need kidney dialysis. I'm not going to live, and I know it. You know."
+Oh, as a personal point of view, I guess if I felt that I didn't have people depending on me and I couldn't help other people and that my life was going to be a misery, partying down and just going out with it would be not an unreasonable approach to take. A lot of people would do that though, just because they don't know what else to do. And the Zetas have said they feel people should have a choice. In particular, they've said it's not so much rational or irrational as maybe irresponsible. If you know this is coming and you have a skill set and can help other people, it's almost like what about the little orphans? Think of all the children whose parents are going to die. Imagine this toddler standing over a dead mother and father, broken arm, crying, and here's a hungry dog pack circling it. I mean, it's just heart-wrenching. So if you can help in that situation, you should. A lot of people have written me and said, "Well, you know, I need kidney dialysis. I'm not going to live, and I know it. You know."
 
 [02:11:10] Art Bell:  
 Well, it doesn't sound like there's going to be a big calling for talk show hosts immediately. I mean.
@@ -1673,13 +1676,13 @@ Oh yes.
 Why?
 
 [02:16:03] Nancy Lieder:  
-People look at the puzzle in pieces. Are they? They say, " Well, we've got the frozen mastodons. Well, we had ice ages or wandering poles." They don't put all the pieces together because they have no answer for that. So this ZetaTalk has put all this together with an explanation that makes sense.
+People look at the puzzle in pieces. Are they? They say, "Well, we've got the frozen mastodons. Well, we had ice ages or wandering poles." They don't put all the pieces together because they have no answer for that. So this ZetaTalk has put all this together with an explanation that makes sense.
 
 [02:16:22] Art Bell:  
 Okay, if you know about this, and our government is aware, then what are their plans? I mean, here we are proceeding with these trivial pursuits of killing Taliban and grieving about the attack on America and what may yet come and worried about that and all the rest. I mean, trivial compared to what you're talking about. If a planet or a body of whatever it is is going to come this close and kill nine out of ten people, I'd say that's right on up there. And the government by now certainly knows about it. If Nancy Lieder does,
 
 [02:17:02] Nancy Lieder:  
-Yes, they definitely know about it. And people at Kokomo, Indiana, will tell you that the Kokomo Hum is related because they're burrowing in there, making an underground. Mount Weather used to be the place of choice, but it's too close
+Yes, they definitely know about it. And people at Kokomo, Indiana, will tell you that the Kokomo Hum is related because they're burrowing in there, making an underground. Mount Weather used to be the place of choice, but it's too close to the coast.
 
 [02:17:16] Art Bell:  
 So Nancy, you're telling me the Kokomo hum is the government burrowing in, and maybe even the Taos hum.
@@ -1709,7 +1712,7 @@ Oh yeah, well sure, you know, and it's going to be. But you know, you have to fi
 Sure.
 
 [02:18:30] Nancy Lieder:  
-And the problem with even the rich hiring a militia, a private militia, and saying, " Well, we've got our own cave and we have enough food to last for fifty years." And what do you suppose these mercenaries are going to do as soon as they realize they can't be called to account. No police force, no courts. They're going to take over.
+And the problem with even the rich hiring a militia, a private militia, and saying, "Well, we've got our own cave and we have enough food to last for fifty years." And what do you suppose these mercenaries are going to do as soon as they realize they can't be called to account. No police force, no courts. They're going to take over.
 
 [02:18:48] Art Bell:  
 I told you, Mad Max.
@@ -1751,7 +1754,7 @@ Yes, and take a look at the Terminator gene. Recently, we had a Monsanto was pro
 I don't know.
 
 [02:22:59] Nancy Lieder:  
-Can you imagine Monsanto being the warlord or people like that saying, " Well, you can't grow your crops, but if you come and work for us as serfs, then we'll give you seed that works." Terrible.
+Can you imagine Monsanto being the warlord or people like that saying, "Well, you can't grow your crops, but if you come and work for us as serfs, then we'll give you seed that works." Terrible.
 
 [02:23:13] Art Bell:  
 Well, you really think that's what it is?
@@ -1787,7 +1790,13 @@ Hello.
 Yes. Hello.
 
 [02:24:00] Caller 7:  
-Yes. Is Rocky's me? Yes. Yeah. Hi. I have two questions. I'd like to know if either you or your guests have heard of the ResidenSea, which is a great big boat, which has been built for rich people, very very luxurious, and if hopefully Mr. Bell or your guests have a an idea to go there because I know all your fans. If we don't survive, we sure would like you to survive.
+Yes. East of the Rockies, me?
+
+[02:24:02] Art Bell:  
+Yes.
+
+[02:24:03] Caller 7:  
+Yeah. Hi. I have two questions. I'd like to know if either you or your guests have heard of the ResidenSea, which is a great big boat, which has been built for rich people, very very luxurious, and if hopefully Mr. Bell or your guests have a an idea to go there because I know all your fans. If we don't survive, we sure would like you to survive.
 
 [02:24:26] Art Bell:  
 Well, let me reiterate. Number one, I haven't heard of it. Number two, I definitely haven't been invited, nor do I have enough money to get on it anyway. So what about you, Nancy? You heard of this?
@@ -1997,7 +2006,7 @@ Yes, sir.
 I'm a security chief, and I guess that would make me a creditable observer. I spotted a UFO about six months ago, relatively close range. What I'd like to ask the guest is the Zetas that you refer to-is that the same thing as a gray?
 
 [02:35:31] Nancy Lieder:  
-Yeah, people-they're often referred to as grays, although the Zetas say that you cannot see all the colors. We have a very limited color range, and so when you say, " Oh, it was gray," you just didn't see the color, you know.
+Yeah, people-they're often referred to as grays, although the Zetas say that you cannot see all the colors. We have a very limited color range, and so when you say, "Oh, it was gray," you just didn't see the color, you know.
 
 [02:35:45] Art Bell:  
 Well, we see a limited spectrum, certainly.
@@ -2048,7 +2057,7 @@ And two, does it orbit the sun in the same direction as all the other planets, o
 Okay. Very good questions. Pause for a second. Earth type, or solid, or gas giant, or what?
 
 [02:38:37] Nancy Lieder:  
-It's a like Earth. It's not a gas giant, and it actually is a smoldering brown dwarf. We're used to thinking of brown dwarfs as being huge gaseous things because that's what we can see out there. But actually, there's a variation across the spectrum as to just when something, quote, lights. It exudes light through the rifts and in its ocean. It has an atmosphere and it actually supports life. Second, the orbit is outside of human astrophysics. We the humans say, " Oh, such an orbit can't exist." Well, of course, every once in a while we're saying, " Whoops, humans were wrong. We now know." So the orbit is like a sling orbit. It goes more like a railroad track, but past one of the suns that it orbits, and then it turns around and comes back, zoom past that sun, and go. We have a binary sun, a dead sun that our Earth is a twin of, and they both are stationary in space, fixed there. The dithering has stopped. No dance going on, and this guy slings back and forth, and every 3,657 years, it makes a very rapid passage. It picks up speed. It comes zooming past our sun, goes about a quarter of the way past, and sits there for three years or so. Then turns around and comes zooming back, and then sits between the two suns for almost all of its orbital period.
+It's a like Earth. It's not a gas giant, and it actually is a smoldering brown dwarf. We're used to thinking of brown dwarfs as being huge gaseous things because that's what we can see out there. But actually, there's a variation across the spectrum as to just when something, quote, lights. It exudes light through the rifts and in its ocean. It has an atmosphere and it actually supports life. Second, the orbit is outside of human astrophysics. We the humans say, "Oh, such an orbit can't exist." Well, of course, every once in a while we're saying, "Whoops, humans were wrong. We now know." So the orbit is like a sling orbit. It goes more like a railroad track, but past one of the suns that it orbits, and then it turns around and comes back, zoom past that sun, and go. We have a binary sun, a dead sun that our Earth is a twin of, and they both are stationary in space, fixed there. The dithering has stopped. No dance going on, and this guy slings back and forth, and every 3,657 years, it makes a very rapid passage. It picks up speed. It comes zooming past our sun, goes about a quarter of the way past, and sits there for three years or so. Then turns around and comes zooming back, and then sits between the two suns for almost all of its orbital period.
 
 [02:40:04] Art Bell:  
 So almost pendulum-like.
