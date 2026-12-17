@@ -968,19 +968,19 @@ Cold reading. Yes. Right. So let's talk.
 I've been accused many times of that too. So we can talk about that.
 
 [00:57:45] Art Bell:  
-I'm sure. Stay right there. Here's an angel. And her name is Crystal Gayle. Waiting for the times to get better is a famous song. I get a million requests for it. I'm Art Bell.
+I'm sure. Stay right there. Here's an angel. And her name is Crystal Gayle. “Waiting for the Times to Get Better” is a famous song. I get a million requests for it. I'm Art Bell.
 
 [00:58:35] Art Bell:  
 Once again, James Van Praagh. James, so there is a way of having a conversation with somebody where you sort of lead them into a question, and based on their response, if you're just a basically intuitive person, you can sort of lead them into information that they think they're getting, right?
 
 [00:58:51] James Van Praagh:  
-Oh, sure. I think it's a great. Magicians can do that. I think wonderful. That's a wonderful thing to do. I mean, wonderful technique.
+Oh, sure. I think it's a great question. Magicians can do that. I think... wonderful. That's a wonderful thing to do. I mean, wonderful technique.
 
 [00:58:57] Art Bell:  
 Magic.
 
 [00:58:58] James Van Praagh:  
-It's. I'd say it's magic.
+It's... I'd say it's magic.
 
 [00:58:59] Art Bell:  
 Magic.
@@ -995,16 +995,16 @@ Parlor trick.
 Parlor trick.
 
 [00:59:04] Art Bell:  
-And but then there are the real ones, and I think you're one of the real ones. And so for you, there are all kinds of other questions that I have.
+And... but then there are the real ones, and I think you're one of the real ones. And so for you, there are all kinds of other questions that I have.
 
 [00:59:14] James Van Praagh:  
-Well, I just quickly, if you don't mind, is a cold reading thing. Yeah, it's interesting when people just generalize, and I think that's very important that people realize that it is a generalization. Yes, there are some fake people out there, but there are also very genuine ones, as you said. And the cold reading thing with me, I've said over the years. What do you say to people who bring information through about spirits that, or information that the person you're reading has no awareness or consciousness about that person that's coming through? For instance, I was doing a reading for someone, and this man named Michael came through and talked about Ruth, and talked about a lawnmower, and talked about his death and stuff. This woman had no idea about these details, but someone next door wrote everything down, so it was not in her consciousness. It wasn't even in her awareness. She went home. It was her neighbor down the street whose son named Michael died. He used to fix lawnmowers, and all these details applied to that woman. So it was not even within that lady's consciousness.
+Well, I just quickly, just quickly, if you don't mind, as a cold reading thing... Yeah, it's interesting when people just generalize, and I think that's very important that people realize that it is a generalization. Yes, there are some fake people out there, but there are also very genuine ones, as you said. And the cold reading thing with me, I've said over the years: What do you say to people who bring information through about spirits that... or information that the person you're reading has no awareness or consciousness about that person that's coming through? For instance, I was doing a reading for someone, and this man named Michael came through and talked about Ruth, and talked about a lawnmower, and talked about his death and stuff. This woman had no idea about these details, but someone next door wrote everything down, so it was not in her consciousness. It wasn't even in her awareness. She went home. It was her neighbor down the street whose son named Michael died. He used to fix lawnmowers, and all these details applied to that woman. So it was not even within that lady's consciousness.
 
 [01:00:11] Art Bell:  
 So sometimes you can seemingly fail, but you really have succeeded once the person thinks about it.
 
 [01:00:16] James Van Praagh:  
-Yes, and part of the reason, as I said earlier, that man came from New York, who was a who came to that book signing, also was because he didn't know certain things that his brother came through with when Holman asked his mother, and it was so funny because he didn't remember about the wheel that fell off in that boat trailer. She did, and she had several many other things that she knew that he didn't even realize. So if you're doing cold reading, that would not apply.
+Yes, and part of the reason, as I said earlier, that man came from New York, who was a... who came to that book signing, also was because he didn't know certain things that his brother came through with when Holman asked his mother, and it was so funny because he didn't remember about the wheel that fell off in that boat trailer. She did, and she had several many other things that she knew that he didn't even realize. So if you're doing cold reading, that would not apply.
 
 [01:00:39] Art Bell:  
 Sure, sure. Most people, and I'm at the head of the pack, really want to know about the nature of the other side, Mike in Bedford, Indiana writes or blasts to me on the computer screen. Would you please ask James what happens when an evil person dies? Does the evil go with the spirit? Does the spirit go to a different place? Is there really a hell?
