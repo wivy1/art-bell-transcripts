@@ -2648,28 +2648,28 @@ That's right. And I think you said that you felt the courts would have ultimatel
 I believe they will. Yes.
 
 [02:43:37] Caller 17 (Nonpartisan Tim):  
-I think you're probably right. If you look at, if you remember Rod Hudson, who turned out to be gay, and after he died, his partner, you know, was awarded by the courts the same type of settlement that a heterosexual couple would have been awarded.
+I think you're probably right. If you look at, if you remember Rock Hudson, who turned out to be gay, and after he died, his partner, you know, was awarded by the courts the same type of settlement that a heterosexual couple would have been awarded.
 
 [02:43:58] Art Bell:  
 Yes.
 
 [02:43:58] Caller 17 (Nonpartisan Tim):  
-So I don't see how the courts can.
+So I don't see how the courts can...
 
 [02:44:00] Art Bell:  
 I well, I think it's obvious. I mean, if you look at what the inability of the court in Hawaii to come up with any reason why it should not be, and their challenge back to the state to either come up with a reason why it should not be, or in effect saying it will be, then I think you're going to see the U.S. Supreme Court with the exact same problem.
 
 [02:44:21] Caller 17 (Nonpartisan Tim):  
-That's right. That's right. Like it or not, I think ultimately the courts are going to decide that that homosexuals have the same right to yes.
+That's right. That's right. Like it or not, I think ultimately the courts are going to decide that homosexuals have the same right to yes.
 
 [02:44:30] Art Bell:  
-But but for me, the answer will remain not. I will not like it.
+But for me, the answer will remain not. I will not like it.
 
 [02:44:35] Caller 17 (Nonpartisan Tim):  
-No, I won't like it either. I personally don't like the whole idea of of any couple being able to reap all kinds of special benefits because they decide to get married.
+No, I won't like it either. I personally don't like the whole idea of any couple being able to reap all kinds of special benefits because they decide to get married.
 
 [02:44:46] Art Bell:  
-Well, that's what you. But see, really, the academic arguments on their side because they will not receive special benefits. That is to say, not any more special than you receive for being married if you are, or any heterosexual couple receives, they simply want equal benefits, and the academic argument is really on their side, and the lawful argument ultimately may be on their side, and the only arguments against them, frankly, are prejudicial, emotional, conditioned, and very real, but they just don't hold water in court. First time caller line, you're on the air. Hi.
+Well, that's what you. But see, really, the academic argument's on their side because they will not receive special benefits. That is to say, not any more special than you receive for being married if you are, or any heterosexual couple receives, they simply want equal benefits, and the academic argument is really on their side, and the lawful argument ultimately may be on their side, and the only arguments against them, frankly, are prejudicial, emotional, conditioned, and very real, but they just don't hold water in court. First time caller line, you're on the air. Hi.
 
 [02:45:33] Caller 18:  
 Hi, Art.
@@ -2708,7 +2708,7 @@ I have suffered from that for as long as I can remember, and within the last yea
 Sure.
 
 [02:45:59] Caller 18:  
-I couldn't do anything else, and I started having that floaty feeling. Well, the the buzz in my head and that. You
+I couldn't do anything else, and I started having that floaty feeling. Well, the buzz in my head and that. You
 
 [02:46:07] Art Bell:  
 Really? You too? Huh?
@@ -2717,13 +2717,13 @@ Really? You too? Huh?
 It's icky, but so I went with it, and I started like leaving my body, and I'd get up to the ceiling of my bedroom floor, and I'd be afraid to go through it, so I pull back. And but then other then I, the next time it happened, I decided to go all the way, and I just went. I don't know where I went, and came back and decided I really didn't like this. So please don't do it to me again. And I really haven't had it.
 
 [02:46:41] Art Bell:  
-Well, that's amazing. I see. I on the one hand, you want to say it's a a kind of a seizure. Some doctors will say that grand mal or whatever. but from what you've just said, I I that's something different. Fascinating. You you say you don't know where you went?
+Well, that's amazing. I see. I on the one hand, you want to say it's a kind of a seizure. Some doctors will say that grand mal or whatever. But from what you've just said, I... that's something different. Fascinating. You say you don't know where you went?
 
 [02:47:02] Caller 18:  
-No, it was like it was more kind of a dark place, I guess. there were like colored things. I thought that I was just having terrible migraine headaches because that that was the result of it. Afterwards, that that that intense buzzing and vibrations that that felt was just real bad migraine headaches. But listening to people, I've never heard of anyone else having that. I thought this was uniquely my own experience. So I'm like, wow, there's others out there too. It's illuminating to me.
+No, it was like it was more kind of a dark place, I guess. There were like colored things. I thought that I was just having terrible migraine headaches because that was the result of it. Afterwards, that intense buzzing and vibrations that that felt was just real bad migraine headaches. But listening to people, I've never heard of anyone else having that. I thought this was uniquely my own experience. So I'm like, "Wow, there's others out there too." It's illuminating to me.
 
 [02:47:40] Art Bell:  
-I I appreciate the call, and I can I can only relate to it in one way. This is a kind of an interesting story. Many years ago, I had had some dental work done, and this is the only way I can relate to what you're saying. I'd had some dental work done, and they gave me some codeine, and I apparently have some sort of allergy to codeine. And the dental work was all done; it was fine. And that night, I went to a drive-in theater, and I had taken one of these codeins, and I passed out. But in the process, the only time in my whole life, as a matter of fact, that I passed out, in the process of passing out, I had that same rushing feeling, that same sort of vibrational rushing feeling that was it almost brought on, frankly, nausea. And then I passed out, and the young lady who was with me at the drive-in theater, I mean, boy, talk about screwing up a date. When, of course, immediately, and they called an ambulance. And the ambulance, you know, I don't know what if you recall about drive-in theaters. Any of you who are old enough to remember drive-ins, they are still out there, but not many. The ambulance came roaring in. You remember those those things that come up out of the ground, so that if you drive over it, your tire is shredded. The ambulance came in the wrong entrance, and all four of its tires got shredded, all four of them. And by then, of course, I was recovered, and I said, "No, I don't want to go to the hospital. I'm all right." But here were these poor ambulance drivers sitting there with all four tires totally shredded. I mean, they just flew over that thing, and you you can imagine what it would do to a tire. And so I don't know why I just told you that, but it's the only time that I felt, for several instants, what these people seem to be describing, and it was the period between consciousness and unconsciousness, and it was totally, totally frightening. East of the Rockies, you're on the air. Hi.
+I appreciate the call, and I can only relate to it in one way. This is a kind of an interesting story. Many years ago, I had had some dental work done, and this is the only way I can relate to what you're saying. I'd had some dental work done, and they gave me some codeine, and I apparently have some sort of allergy to codeine. And the dental work was all done; it was fine. And that night, I went to a drive-in theater, and I had taken one of these codeines, and I passed out. But in the process, the only time in my whole life, as a matter of fact, that I passed out, in the process of passing out, I had that same rushing feeling, that same sort of vibrational rushing feeling that was it almost brought on, frankly, nausea. And then I passed out, and the young lady who was with me at the drive-in theater, I mean, boy, talk about screwing up a date, went, of course, immediately, and they called an ambulance. And the ambulance, you know, I don't know what if you recall about drive-in theaters. Any of you who are old enough to remember drive-ins, they are still out there, but not many. The ambulance came roaring in. You remember those things that come up out of the ground, so that if you drive over it, your tire is shredded. The ambulance came in the wrong entrance, and all four of its tires got shredded, all four of them. And by then, of course, I was recovered, and I said, "No, I don't want to go to the hospital. I'm all right." But here were these poor ambulance drivers sitting there with all four tires totally shredded. I mean, they just flew over that thing, and you can imagine what it would do to a tire. And so I don't know why I just told you that, but it's the only time that I felt, for several instants, what these people seem to be describing, and it was the period between consciousness and unconsciousness, and it was totally, totally frightening. East of the Rockies, you're on the air. Hi.
 
 [02:50:01] Caller 19 (Jane):  
 Hey, good morning.
@@ -2738,10 +2738,7 @@ I'm Jane from Tennessee.
 Well, glad to have you, and I like your accent, Jane.
 
 [02:50:07] Caller 19 (Jane):  
-I want to make two three comments. The reverse speech that was very very interesting, but like a previous caller said, I got goosebumps also.
-
-[02:50:18] Caller 19 (Jane):  
-I missed the first hour, and I want to ask a couple of quick questions.
+I want to make two, three comments. The reverse speech, that was very, very interesting, but like a previous caller said, I got goosebumps also. I missed the first hour, and I want to ask a couple of quick questions.
 
 [02:50:22] Art Bell:  
 All right.
@@ -2756,7 +2753,13 @@ That's correct. Yes. Obviously, he would be very very interested in speech patte
 Yeah. Okay. And did you? And then another caller said something about rock music and backward masking. Did y'all talk about that?
 
 [02:50:44] Art Bell:  
-We did, but it is not the same thing. Not the same thing. Most back masking is done intentionally.
+We did, but it is not the same thing.
+
+[02:50:46] Caller 19 (Jane):  
+Not the same thing.
+
+[02:50:47] Art Bell:  
+Most back masking is done intentionally.
 
 [02:50:50] Caller 19 (Jane):  
 Yes.
