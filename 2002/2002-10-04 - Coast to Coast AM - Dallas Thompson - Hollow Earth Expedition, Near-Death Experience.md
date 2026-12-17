@@ -26,10 +26,10 @@ Yes, Chris. Where are you?
 I'm talking to you from the high desert of Southeast Idaho.
 
 [00:22:22] Art Bell:  
-Southeast Idaho. All right. And
+Southeast Idaho. All right.
 
 [00:22:23] Caller 1 (Chris):  
-I'm listening to you on I believe 1240 KSEI.
+And I'm listening to you on, I believe, 1240 KSEI.
 
 [00:22:29] Art Bell:  
 Yes, sir.
@@ -62,7 +62,13 @@ That couldn't have been too great.
 No, actually.
 
 [00:22:53] Art Bell:  
-Oh, maybe it was. I mean, everything works out the way it should work out. Yeah. If it's appropriate, congratulations. Yeah. Continue, sir.
+Oh, maybe it was.
+
+[00:22:53] Caller 1 (Chris):  
+I mean, everything works out the way it should work out.
+
+[00:22:56] Art Bell:  
+Yeah. If it's appropriate, congratulations. Yeah. Continue, sir.
 
 [00:23:00] Caller 1 (Chris):  
 But I want to tell you a ghost story, but because I've had like five experiences with ghosts, but I-
@@ -341,25 +347,25 @@ Look at the Canadian flag. What is on the Canadian flag?
 A maple leaf.
 
 [00:31:40] Caller 3:  
-No, it's a pot leaf. It's a-
+No, it's a pot leaf.
 
 [00:31:42] Art Bell:  
-What?
+It's a what?
 
 [00:31:43] Caller 3:  
 It's a pot leaf.
 
 [00:31:44] Art Bell:  
-A pot leaf.
+A pot leaf?
 
 [00:31:46] Caller 3:  
 Well, you are the virtual sounding board for marijuana's virtues. Don't you know that the demon weed is what seduces our young people into the world of drugs and sex and pornography? And it is a strategy put forth by the Soviet English Alliance.
 
 [00:32:04] Art Bell:  
-You, you, you really believe this, huh?
+You really believe this, huh?
 
 [00:32:08] Caller 3:  
-A hundred percent, Art Bell.
+100%, Art Bell.
 
 [00:32:11] Art Bell:  
 I don't. I don't think so.
@@ -374,10 +380,10 @@ You're speaking all kinds of pieces right now, and I just can't honestly believe
 Listen, Mister Bell, the time has come, a reckoning time, a time when all the mighty buildings shall be shattered and splintered and split, when the world's bellies will bloat, when America will be put to the fire and tested in the new revelation, and either we will stand the.
 
 [00:32:36] Art Bell:  
-When the world's bellies will bloat, now that requires a little definition. What do you mean by that?
+When the world's bellies will bloat, now that requires a little definition. What do you mean by that? The world's bellies?
 
 [00:32:43] Caller 3:  
-The world's bellies is going to take away the food. God is going to take away the prosperity of America.
+The world is going to take away the food. God is going to take away the prosperity of America.
 
 [00:32:49] Art Bell:  
 Okay, I just wanted to know that-that's bloated, as in starvation, right?
@@ -413,7 +419,13 @@ Planned Parenthood. They've been killing American babies for years.
 All right, that's it for tonight. Now he gets through on a cell phone. Unbelievable! Absolutely unbelievable! I hadn't heard those commandments. I really hadn't heard those commandments before. Somebody should put them to tablet at the very least. We'll put it on the website. First time caller line. You're on the air. Hello.
 
 [00:34:07] Caller 4:  
-Hi, Art. Hi. I. Do you hear those commandments? Those were some mighty fine commandments.
+Hi, Art.
+
+[00:34:08] Art Bell:  
+Hi. I-Do you hear those commandments?
+
+[00:34:11] Caller 4:  
+Those were some mighty fine commandments.
 
 [00:34:13] Art Bell:  
 Were they? Are you? Are you clear? I mean, are you going to make it straight to heaven? Those newer commandments in mind?
@@ -557,13 +569,13 @@ Good morning, Art.
 Good morning.
 
 [00:38:40] Caller 6:  
-I've noticed a few of your callers are experimenting with the new grain alcohol IV drip. I just want to know a few a little bit more about these people that see these like these people with the they look like negatives of photos that they're not human beings or like aliens that are mixed in with human beings. I want to know where I could learn some more about this. Do you know what I'm talking?
+I've noticed a few of your callers are experimenting with the new grain alcohol IV drip. I just want to know a few a little bit more about these people that see these like these people with the they look like negatives of photos that they're not human beings or like aliens that are mixed in with human beings. I want to know where I could learn some more about this. Do you know what I'm talking about?
 
 [00:39:12] Art Bell:  
-You're really. It sounds like you're talking about the shadow people. What we call the shadow people.
+You're really- It sounds like you're talking about the shadow people. What we call the shadow people.
 
 [00:39:16] Caller 6:  
-No, it's
+No, it's-
 
 [00:39:17] Art Bell:  
 Yeah, it does. It does. They are said to mix in with us. You obviously didn't hear the show last night, did you?
@@ -575,7 +587,7 @@ I heard parts of it.
 Parts of it. Parts. You missed that part. Yeah, I think that we're describing the shadow people here. These are creatures of ill-defined creatures. We don't know much about them. They sort of, you know, live in the corner of your eye in just a flash, something you barely catch. Very occasionally, you see them full on, and we've named them for lack of a better thing, the shadow people. But they could easily be alien in nature, and so I think that's what you're talking about. These creatures, they come and go, and I guess they're part of us. I'm Art Bell from the High Desert. This is going to be Dallas Thompson is next.
 
 [00:41:00] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:41:36] Art Bell:  
 It certainly is. Good morning, everybody. This should be extremely interesting. Coming up in a moment is Dallas Thompson, and Dallas Thompson is going to follow Admiral Byrd's lead, and he's going to find a hole up at the North Pole, and he's going to descend into it in a personal craft. Tell you more in a moment. All right, here we go. This is bound to be interesting. May 24th, 2003, Dallas Thompson and a crew from an LA film production company will, in fact, begin an expedition to the North Pole to find the hole reported by Admiral Byrd. That'll be May 24th, 2003. So that's coming up pretty quick now. Along with an LA film crew going to the North Pole. Holy mackerel! Once the hole is found, Dallas plans on flying into the hole using a SoloTrek helicopter. We're gonna have to learn more about that. He hopes to meet the intelligent beings from within the Earth, and discover the crystal cities of Shambhala reported to exist inside the planet by many tribes of old. Dallas studied under a Hawaiian kahuna. The kahuna, also known as a shaman, was a very powerful man. Taught Dallas the ancient ways of the Hawaiian shaman. Dallas was granted the divine opportunity to hold the Hawaiian elder's sacred talking rock. Several moons later, Dallas Thompson had a life-changing NDE, near-death experience, during his horrific car accident. His car flew off a 250-foot cliff backwards, going 70 miles per hour. He experienced a grand tour of our beautiful universe, and he witnessed visions from the past and visions about our future shift on planet Earth. Well, we will have a very great deal of ground to cover with Dallas Thompson. After reading just that, Dallas, welcome to the program.
@@ -602,7 +614,7 @@ Okay.
 I am.
 
 [00:43:58] Art Bell:  
-You are in Bakersfield.
+You are in Bakersfield, aren't you?
 
 [00:43:59] Dallas Thompson:  
 Yes, correct.
@@ -650,19 +662,13 @@ Portal, and it's an actual physical hole as well.
 Exactly that merges into a higher vibration and frequency that is a higher dimension. So time becomes now.
 
 [00:46:04] Art Bell:  
-Time becomes.
+Time becomes now.
 
 [00:46:06] Dallas Thompson:  
 There's basically a different time frame. Human beings in the Hollow Earth could actually live up to eight hundred, twelve, sixteen, seventeen hundred years old because of the firmament atmosphere that keeps them protected from ultraviolet rays and infrared.
 
 [00:46:20] Art Bell:  
-That-
-
-[00:46:20] Dallas Thompson:  
-Would be rays.
-
-[00:46:22] Art Bell:  
-That would be like biblical humans, Dallas.
+That would be a very good thing. That would be like biblical humans, Dallas.
 
 [00:46:24] Dallas Thompson:  
 Well, we actually did have a firmament around Mother Earth in the beginning in the biblical day. It was actually beautiful. You could look up upon it, and it would act like a telescopic lens because it was actually water that had frozen over, and it would pull in the planetary systems and celestial readings.
@@ -755,10 +761,16 @@ Actually, I lived on Bear Mountain in a cabin.
 Yeah.
 
 [00:50:42] Dallas Thompson:  
-And actually had was abducted up there. I'd like to remember to bring that up. Bear Mountain would be right by Ant Hill, Tehachapi Mountain. That's a hotbed for UFO activity, and that also was another puzzle piece that
+And actually had was abducted up there. I'd like to remember to bring that up. Bear Mountain would be right by Ant Hill, Tehachapi Mountain. That's a hotbed for UFO activity, and that also was another puzzle piece that-
 
 [00:51:00] Art Bell:  
-Dallas. Yes, try and answer my question straight on. Okay, part of the. I'm asking you why your car was going backwards at 70 miles.
+Dallas?
+
+[00:51:02] Dallas Thompson:  
+Yes.
+
+[00:51:03] Art Bell:  
+Try and answer my question straight on. Okay, part of the. I'm asking you why your car was going backwards at 70 miles.
 
 [00:51:10] Dallas Thompson:  
 I'm sorry, sir. I have my mind full of thoughts.
@@ -767,7 +779,7 @@ I'm sorry, sir. I have my mind full of thoughts.
 Okay, well, empty your mind for a moment. Okay, at least shallow it out a bit and try and focus on this. Why were you going backwards at 70 miles an hour?
 
 [00:51:20] Dallas Thompson:  
-Okay, I was leaving from my cabin in Tehachapi, going to Rosedale, which is in Bakersfield, and it was in the middle of El Nino.
+Okay, I was leaving from my cabin in Tehachapi, going to Rosedale, which is in Bakersfield, and it was in the middle of El Niño.
 
 [00:51:27] Art Bell:  
 Right.
@@ -779,7 +791,7 @@ I actually knew it was going to happen from when I met my Kahuna. Actually, I wa
 Dallas. Dallas. Dallas.
 
 [00:51:45] Dallas Thompson:  
-Driving down the highway. Yes. In the middle of El Nino.
+Driving down the highway. Yes. In the middle of El Niño.
 
 [00:51:48] Art Bell:  
 Yes.
@@ -839,10 +851,10 @@ The story.
 The story. Okay, I'm there.
 
 [00:52:37] Dallas Thompson:  
-Okay, and that's the actual newspaper article and the actual photos of
+Okay, and that's the actual newspaper article and the actual photos of it.
 
 [00:52:40] Art Bell:  
-"Driver escapes death in fall from rain-slicked highway." Is the story. Okay, there it is. And there's your car. Oh my God, Dallas.
+"Driver escapes death in fall from rain-slicked highway" is the story. Okay, there it is. And there's your car. Oh my God, Dallas.
 
 [00:52:52] Dallas Thompson:  
 Yes, exactly.
@@ -875,7 +887,7 @@ There was actually a policeman and fireman there, and they brought down. There w
 I see a quote from you here. It says, "Rain," Thompson said, "is something that can kill you."
 
 [00:53:47] Dallas Thompson:  
-Exactly. El Nino is coming again. By the way.
+Exactly. El Niño is coming again. By the way.
 
 [00:53:50] Art Bell:  
 I know. I know.
@@ -884,16 +896,16 @@ I know. I know.
 I already defeated it one time, so I should be all right the next time.
 
 [00:53:55] Art Bell:  
-You defeated El Nino.
+You defeated El Niño.
 
 [00:53:57] Dallas Thompson:  
-I went to the heart of an El Nino and I conquered and came out alive. So, and we made peace. And there was a everything happened for a reason.
+I went to the heart of an El Niño and I conquered and came out alive. So, and we made peace. And there was a everything happened for a reason.
 
 [00:54:04] Art Bell:  
-You made peace with El Nino.
+You made peace with El Niño.
 
 [00:54:07] Dallas Thompson:  
-Yes, peace with El Nino. Just peace with nature in general. And I understood my purpose, and I balanced and harmonized myself.
+Yes, peace with El Niño. Just peace with nature in general. And I understood my purpose, and I balanced and harmonized myself.
 
 [00:54:15] Art Bell:  
 Right, well, look, I'm willing to certainly. I mean, here are the photos. There's no denying it. You should be dead. You had when they. You say you had an NDE. Did you actually experience physical death, Dallas?
@@ -914,10 +926,10 @@ Did you experience to your knowledge, actual physical? It looks to me like you w
 Well, I think death is spiritual. So I did experience a spiritual reality, which is now. I went in. Some could say the astral realm. I'm still learning and understanding as I go, but I definitely did enter a dimensional vibration and frequency. Everything came clear. I under because when you come now, the future is not the future. The future is now, and so I understood what was to come. Things became more clear, and it opened me up to bring back basically the manuscript, which is my gift and thanks to everyone on the planet. That I love everyone. Basically, I'm sorry if I've done anybody wrong. I got another chance, and do we need to love the planet? Because that's the main vision that I had. We must. We have.
 
 [00:55:49] Art Bell:  
-Oh, you must love it. You're getting ready to-
+Oh, you must love it. You're getting ready to go down into it.
 
 [00:55:52] Dallas Thompson:  
-Yeah. Go down into it. We have got to take care of our planet. We're running out of oxygen. Our trees are being cut down. We need to plant more trees. We're digging holes in Mother Earth that are unbalancing her. We're putting buildings that are shifting her harmonic balance. There's a lot of negativity going on, and it's making the.
+Yeah. We have got to take care of our planet. We're running out of oxygen. Our trees are being cut down. We need to plant more trees. We're digging holes in Mother Earth that are unbalancing her. We're putting buildings that are shifting her harmonic balance. There's a lot of negativity going on, and it's making the.
 
 [00:56:10] Art Bell:  
 You sound, Dallas, like the Hopi.
@@ -1043,13 +1055,13 @@ Listen,
 Hold on, Dallas. We'll try and reconnect to see if we can get a kind of a crackle on you too, and we'll see if we can get rid of that. Dallas Thompson is my guest, and we'll get down to the nuts and bolts of what he's going to do with a film crew at the North Pole, where he's going to. And as you listen to Dallas, you can, I think, begin to imagine that he's serious about what he says. He probably, really, will try this. The more I listen to Dallas, the more I'm convinced that may indeed be true. From the High Desert, I'm Art Bell. This is Coast to Coast AM.
 
 [01:02:22] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:02:57] Art Bell:  
 It is. My guest is Dallas Thompson, and you know what? I'm looking at his website, and there's no way a human could survive that. I agree with the officer, whoever said what he said. There would have been decapitation and a whole lot more. There's no way Dallas could have lived through this. If you doubt that, take a look at the photographs and read the news story yourself. I'm Art Bell. We'll be right back.
 
 [01:03:55] Dallas Thompson:  
-I passed my test with good intent and goodwill, and
+I passed my test with good intent and goodwill, and-
 
 [01:04:02] Art Bell:  
 Yeah, but I mean, you would have been crushed. So what is that?
@@ -1061,7 +1073,7 @@ That's why I do believe that I was taken from that. I was transported to a safe 
 You remember being transported?
 
 [01:04:14] Dallas Thompson:  
-I remember it was spiritual, and that's what was really odd. I felt that it was physical yet spiritual. I was more activated in my spirit mode at that time, and there were and our beings in that realm. I've actually seen.
+I remember it was spiritual, and that's what was really odd. I felt that it was physical yet spiritual. I was more activated in my spirit mode at that time, and there were and are beings in that realm. I've actually seen.
 
 [01:04:32] Art Bell:  
 So I guess what I'm asking is, at the time the accident actually occurred, were you suddenly in a different place?
@@ -1154,13 +1166,19 @@ I understand. You've been given a choice, so it was coming. Yeah.
 Yeah. So the movie was ready for production. Kahuna tells me he's getting ready to transfer. Several moons later, I'm back on the mainland, and Kahuna was killed. He was ran over by a Humvee.
 
 [01:10:22] Art Bell:  
-Oh no. Yeah. Humvee.
+Oh no.
+
+[01:10:23] Dallas Thompson:  
+Yeah.
+
+[01:10:23] Art Bell:  
+A Humvee.
 
 [01:10:24] Dallas Thompson:  
 And he was in a car, and he never drove a car either. And the one time he drove in like three or four years to go take care of a court case. It was a case over his land. He was ran over on the way there.
 
 [01:10:38] Art Bell:  
-So the spiritual Kahuna was accorded by a Humvee.
+So the spiritual Kahuna was accordioned by a Humvee.
 
 [01:10:44] Dallas Thompson:  
 It was a government Humvee.
@@ -1187,13 +1205,19 @@ We, I have Kahuna's caves that are all over. I actually.
 The question is, how are you getting the money?
 
 [01:11:05] Dallas Thompson:  
-We have investors. One's from Japan, one is in Hollywood, and that's taken care of. I'm not asking for any donations. Two investors.
+We have investors. One's from Japan, one is in Hollywood, and that's taken care of. I'm not asking for any donations.
 
 [01:11:11] Art Bell:  
-Are these? Have you checked into whether these people are involved in the Faces of Death videos at all?
+Two investors. Are these? Have you checked into whether these people are involved in the Faces of Death videos at all?
 
 [01:11:17] Dallas Thompson:  
-I actually they're not. They actually have been involved in a few blockbusters actually. But not Faces of Death. I mean, I don't think Faces of Death. I think that they see a great documentary, a great movie, and they get rides to it. They like my character. They know I'm full of energy, full of.
+I actually-they're not. They actually have been involved in a few blockbusters, actually.
+
+[01:11:25] Art Bell:  
+But not Faces of Death.
+
+[01:11:27] Dallas Thompson:  
+I mean, I don't think Faces of Death. I think that they see a great documentary, a great movie, and they get rights to it. They like my character. They know I'm full of energy, full of life.
 
 [01:11:38] Art Bell:  
 But don't they understand at some level that you could be committing suicide? I mean, after all, a plan to take what is this SoloTrek?
@@ -1358,13 +1382,7 @@ All right. Amazing.
 S-O-L-O-T-R-E-K.
 
 [01:14:36] Art Bell:  
-Solo.
-
-[01:14:38] Dallas Thompson:  
-Trek.
-
-[01:14:39] Art Bell:  
-`Trek.com`. Right. Okay.
+SoloTrek. `solotrek.com`. Right. Okay.
 
 [01:14:41] Dallas Thompson:  
 Yeah, I'm excited. It's beautiful.
@@ -1382,10 +1400,10 @@ All right. Here it is.
 Yes.
 
 [01:14:47] Art Bell:  
-Yeah. Okay. It looks like it's got two gigantic fans. They are-
+Yeah. Okay. It looks like it's got two gigantic fans.
 
 [01:14:50] Dallas Thompson:  
-Exactly that.
+They are exactly that.
 
 [01:14:52] Art Bell:  
 Okay.
@@ -1427,10 +1445,10 @@ Actually, JP-4, JP-5, and JP-8.
 Jet fuel.
 
 [01:15:38] Dallas Thompson:  
-Jet fuel, yes. Maximum speed is like 70 knots. Maximum range is a hundred nautical miles. So
+Jet fuel, yes. Maximum speed is like 70 knots. Maximum range is 100 nautical miles.
 
 [01:15:45] Art Bell:  
-A hundred nautical.
+So, 100 nautical miles.
 
 [01:15:46] Dallas Thompson:  
 Yeah, but we plan on actually modifying the fuel tank.
@@ -1553,7 +1571,7 @@ Yes.
 Jim Berkland, the geologist, watches that very closely. Right for earthquakes and so forth and so on. And I would think you would want to because you certainly wouldn't want to be in the hole when there's an earthquake.
 
 [01:20:08] Dallas Thompson:  
-Actually, the animals are really sensitive. The whales and dolphins are already. They're already-they're already experiencing the shift. We are already in the shift. It's already started. It's just a slow process before it does it real quick. That's why the animals are going to go berserk again. They're going to beach themselves. Sharks-they're going to attack again. A lot of people say that's with heart, but it goes beyond and it has.
+Actually, the animals are really sensitive. The whales and dolphins are already experiencing the shift. We are already in the shift. It's already started. It's just a slow process before it does it real quick. That's why the animals are going to go berserk again. They're going to beach themselves. Sharks-they're going to attack again. A lot of people say that's with heart, but it goes beyond and it has.
 
 [01:20:33] Art Bell:  
 They've actually been making videos lately of animals that attack their owners.
@@ -1610,10 +1628,10 @@ Okay.
 That lava is actually a vent system that just it goes around the mantle.
 
 [01:21:38] Art Bell:  
-So it's vented. It's not everywhere. No. So in other words, it'll be what a constant cool temperature then.
+So it's vented. It's not everywhere. No. So in other words, it'll be what a constant cool temperature then?
 
 [01:21:45] Dallas Thompson:  
-Some parts it's so cold it's hot. So that's kind of spooky, but
+Some parts it's so cold it's hot. So that's kind of spooky, but-
 
 [01:21:50] Art Bell:  
 What does that mean?
@@ -1643,7 +1661,7 @@ Yeah, and then there's some caverns that are basically so cold below freezing th
 Oh well, that would be traditional cold. It just yeah, it's like a burn when you get something that cold. I see. So cold, not hot. I'm Art Bell. Dallas Thompson is my guest. He's going into the hole at the North Pole soon.
 
 [01:24:46] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:25:22] Art Bell:  
 That's who I am, all right. Dallas Thompson is my guest. He's headed for the North Pole in a vehicle, one-man vehicle, is going to descend down into the hole, Admiral Byrd talked about down toward the center of the Earth. He's going to have a film crew. He's got investors. He's got the money. He's got the means. And in a moment, a couple of comments for him with regard to what the audience is saying about this whole concept, as explained thus far. All right. Once again, here is Dallas Thompson, who plans to go down to the center of the Earth. And Dallas, I'm going to level with you, and I'm going to read you a couple of comments that I'm getting. Typical comments I'm getting from the audience on Fast Blast, which is you know our computer ability to send messages here, and some of it is rather harsh.
@@ -1670,7 +1688,7 @@ Yes.
 Egyptians, even back into Sumerian times, have had elders, seers, shamans, go into the caves and caverns and keep the bloodlines going, keep the tribe alive.
 
 [01:27:44] Art Bell:  
-Well, do you think they honestly understood what was within the earth, or even had been there, or they just, or that it was a myth and a legend that grew? Because of course we walk on the earth, so we naturally wonder what's below us. But I mean, come on, this hollow world where there are beings living and all the rest of that, Dallas, that's pretty far out stuff. You got to
+Well, do you think they honestly understood what was within the earth, or even had been there, or they just, or that it was a myth and a legend that grew? Because of course we walk on the earth, so we naturally wonder what's below us. But I mean, come on, this hollow world where there are beings living and all the rest of that, Dallas, that's pretty far out stuff. You got to-
 
 [01:28:04] Dallas Thompson:  
 Actually, it's not. If you think of it, think of Mother Earth as a hive.
@@ -1754,13 +1772,13 @@ Right,
 Admiral Byrd traversed the hole. He no longer had to use his fuel in the plane. It basically was navigated from the intelligence within. He was guided to Crystal City.
 
 [01:30:58] Art Bell:  
-Now he wrote all of this down.
+Now he wrote all of this down?
 
 [01:31:00] Dallas Thompson:  
-This is all within me. I just remember
+This is all within me. I just remember.
 
 [01:31:03] Art Bell:  
-Within you. What about actual evidence, though?
+Within you? What about actual evidence, though?
 
 [01:31:06] Dallas Thompson:  
 This is actual evidence. This document is. I have documents. I can show you.
@@ -1769,16 +1787,16 @@ This is actual evidence. This document is. I have documents. I can show you.
 I know, but these are your documents, right?
 
 [01:31:13] Dallas Thompson:  
-No, these are the documents. The diary.
+No, these are the documents.
 
 [01:31:15] Art Bell:  
-Well, that's what I'm asking about. What did he actually write in the diary? Not what you know is true within you.
+The diary. Well, that's what I'm asking about. What did he actually write in the diary? Not what you know is true within you.
 
 [01:31:20] Dallas Thompson:  
-I'm telling you, it's exact diary.
+I'm telling you, it's an exact diary.
 
 [01:31:22] Art Bell:  
-Oh, oh, you are.
+Oh, oh, you are?
 
 [01:31:22] Dallas Thompson:  
 Yeah.
@@ -1901,7 +1919,7 @@ Exactly.
 I don't think my wife would let me have it, but I'd love to have one.
 
 [01:34:14] Dallas Thompson:  
-Yes, I actually will be able to purchase them pretty soon. So, hey, Art, I have some Hollow Earth Tribe skull photos. I really want to show you
+Yes, I actually will be able to purchase them pretty soon. So, hey, Art, I have some Hollow Earth Tribe skull photos. I really want to show you-
 
 [01:34:23] Art Bell:  
 Hollow Earth what?
@@ -2111,10 +2129,10 @@ I think that they can.
 Is that a yes or a no?
 
 [01:39:21] Dallas Thompson:  
-They can unfold that script if they want to.
+They can unfold that script if they want to. So, but it may not be the genuine script.
 
 [01:39:24] Art Bell:  
-So, but it may not be the genuine. Are you thinking that all gods are aliens? That's a question.
+Are you thinking that all gods are aliens? That's a question.
 
 [01:39:29] Dallas Thompson:  
 I would say that.
@@ -2129,10 +2147,10 @@ Yeah, they're an alien to our perception, but in the divine process and celestia
 Are all gods that we worship here on Earth, including the God of Christians, really aliens masquerading? Is that what you're saying?
 
 [01:39:54] Dallas Thompson:  
-I'm saying that they can take any form they want, and if a form that feels comfortable for you or me, that'll be basically what they present themselves. They basically an alien is an organic flesh suit or a holographic laser. So,
+I'm saying that they can take any form they want, and if a form that feels comfortable for you or me, that'll be basically what they present themselves. They basically an alien is an organic flesh suit or a holographic laser.
 
 [01:40:09] Art Bell:  
-Would you say then that most written literature with regard to the presence of gods on Earth, and there are many worshipped very fervently here,
+So would you say then that most written literature with regard to the presence of gods on Earth, and there are many worshipped very fervently here,
 
 [01:40:20] Dallas Thompson:  
 Right?
@@ -2147,19 +2165,19 @@ No, they were actually. We can get into the Nephilim, the Anunnaki,
 Yeah.
 
 [01:40:30] Dallas Thompson:  
-And into that. So there are actually some are real beings, and
+And into that. So there are actually some are real beings, and-
 
 [01:40:34] Art Bell:  
-Were Nephilim real beings? Were they Nephilim were giants?
+Were Nephilim real beings? Were they-
 
 [01:40:37] Dallas Thompson:  
-Actually, once they breeded with humans.
+Nephilim were giants, actually, once they breeded with humans.
 
 [01:40:41] Art Bell:  
-Oh yes, but were they cast down? No, was that
+Oh yes, but were they cast down? No.
 
 [01:40:47] Dallas Thompson:  
-Art?
+Was that, Art?
 
 [01:40:47] Art Bell:  
 Were they cast down? Were the Nephilim cast down, or are these were those aliens?
@@ -2195,10 +2213,10 @@ They wanted to know basically what I know.
 Well, then why didn't you begin telling them like this?
 
 [01:42:05] Dallas Thompson:  
-Because it just flows out of me, basically. That's why I-
+Because it just flows out of me, basically. That's why it is.
 
 [01:42:09] Art Bell:  
-Feel the flow, Dallas.
+I feel the flow, Dallas.
 
 [01:42:10] Dallas Thompson:  
 Exactly.
@@ -2237,13 +2255,13 @@ I actually am here for a reason, and I want to say to people that do have doubts
 All right, say that when we get back, because we're at the bottom of the hour. I'm Art Bell.
 
 [01:45:27] Ross Mitchell:  
-Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach us on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach us on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:46:02] Art Bell:  
-It is, and my guest is Dallas Thompson. And in a moment, we're going to learn more about Dallas on various levels. And what I'm going to do is open the phone lines and let you ask Dallas questions. I think that would be enlightening. So we'll do that coming up very shortly. All right. Once again, into the dark night with Dallas Thompson and Dallas. Offhand, do you remember the names of the producers that you spoke with who did the pre-interview with you? Pre-interview?
+It is, and my guest is Dallas Thompson. And in a moment, we're going to learn more about Dallas on various levels. And what I'm going to do is open the phone lines and let you ask Dallas questions. I think that would be enlightening. So we'll do that coming up very shortly. All right. Once again, into the dark night with Dallas Thompson and Dallas. Offhand, do you remember the names of the producers that you spoke with who did the pre-interview with you?
 
 [01:46:40] Dallas Thompson:  
-Radio interview?
+Pre-interview? Radio interview?
 
 [01:46:41] Art Bell:  
 Yeah, yeah. Before you came on here.
@@ -2285,19 +2303,13 @@ A pumpkin head skull, yeah.
 Timely, Halloween's coming. But I mean, really, he thinks they look like Coneheads.
 
 [01:47:35] Dallas Thompson:  
-Yeah, could some do?
+Yeah, some do.
 
 [01:47:36] Art Bell:  
-Do that? Just like the-
+Do they?
 
 [01:47:37] Dallas Thompson:  
-Graves.
-
-[01:47:38] Art Bell:  
-Some people think the
-
-[01:47:38] Dallas Thompson:  
-Graves are cone too.
+Just like the Grays. Some people think the Grays are cone, too.
 
 [01:47:40] Art Bell:  
 Yeah. All right. I'd like to subject you to questions from the audience.
@@ -2342,16 +2354,16 @@ You do?
 No, I do. Yes.
 
 [01:48:24] Art Bell:  
-That very tape.
+That very tape?
 
 [01:48:25] Dallas Thompson:  
 That very tape.
 
 [01:48:26] Art Bell:  
-And where might
+And where might-
 
 [01:48:27] Dallas Thompson:  
-It was with you, Art Bell?
+It was with you, Art Bell.
 
 [01:48:28] Art Bell:  
 So, in other words, you took my recording.
@@ -2387,10 +2399,10 @@ So, caller, he's not worried because there's positive caverns down there.
 Yeah. Okay. All right. Well, good luck, Dallas.
 
 [01:50:15] Dallas Thompson:  
-Alrighty. When I say positive caverns, I mean they're like Atlantis. The ruins of Atlantis would be positive. By comparison,
+Alrighty. When I say positive caverns, I mean they're like Atlantis. The ruins of Atlantis would be positive.
 
 [01:50:23] Art Bell:  
-Obviously, I mean to that anything would be pretty much positive, right?
+By comparison, obviously. I mean, to that anything would be pretty much positive, right?
 
 [01:50:26] Dallas Thompson:  
 Yeah, exactly. The technology is positive. It's what we do with it that I'm concerned about.
@@ -2567,7 +2579,7 @@ This Halloween?
 Yes.
 
 [01:54:42] Art Bell:  
-You have had some sort of vision about this, or
+You have had some sort of vision about this, or-
 
 [01:54:45] Dallas Thompson:  
 I just know that activity increases a lot, and you know, so do the shadow people. I wanted to touch on animals and Bigfoot. As a matter of fact, if you wouldn't mind, I have a story which is pretty phenomenal.
@@ -2591,7 +2603,7 @@ So the wasps became essentially invisible.
 Basically, yes. And animals can do that. Cats can do it. That's why there's cats around all the time, and you don't see them only until that one specific time when you catch them out the corner of your eye.
 
 [01:56:15] Art Bell:  
-Well, you know, one of two things certainly is true about cats, and I have four of them. And on occasion, they can find, or they can seem to find, hiding places that truly. I mean, I've looked in every crack, and like this cat is not in the house. But then, when you call it, or you rattle food, right? Rattling food is good. From where
+Well, you know, one of two things certainly is true about cats, and I have four of them. And on occasion, they can find, or they can seem to find, hiding places that truly. I mean, I've looked in every crack, and like this cat is not in the house. But then, when you call it, or you rattle food, right? Rattling food is good. From where-
 
 [01:56:36] Dallas Thompson:  
 Back to your vibrational frequencies.
@@ -2720,10 +2732,10 @@ Ah, yeah, actually, would-
 You would?
 
 [01:58:52] Caller 9 (Jeff):  
-Yeah, but
+Yeah, but-
 
 [01:58:53] Art Bell:  
-Even to the degree of accompanying Dallas down,
+Even to the degree of accompanying Dallas down?
 
 [01:58:56] Caller 9 (Jeff):  
 I'm not sure about that part.
@@ -2843,10 +2855,10 @@ Hi. How you doing? Good. Well, I have a plan, but before that, I heard the noise
 Yes.
 
 [02:01:54] Caller 10 (Jimmy):  
-And that's strikingly similar to a noise I heard the other night on the Discovery Channel. It was I can't remember the name of the program. It was something like Mysteries of the Deep, and the scientist had sent some type of a microphone underwater. And they heard
+And that's strikingly similar to a noise I heard the other night on the Discovery Channel. It was I can't remember the name of the program. It was something like Mysteries of the Deep, and the scientist had sent some type of a microphone underwater. And they heard something.
 
 [02:02:08] Art Bell:  
-Something. They heard something like that underwater.
+They heard something like that underwater?
 
 [02:02:11] Caller 10 (Jimmy):  
 Yeah, and they got a sound from. It was one of the deepest trenches in the world. They were talking about the spine of the earth that goes underneath all the seas, and it was a sound just like that. But it was a little different, you know, because it was underwater.
@@ -2912,10 +2924,16 @@ But you can't be sure it's not the rocket ship to hell.
 To be straight with you, that's a possibility. If well, you guys keep talking this, maybe I'll back out completely. Oh. I don't think so. But I've taken all of it in consideration, and if it's not me, it'll be a different explorer. But there's going to be a.
 
 [02:04:27] Art Bell:  
-If not you, then who? Right. Yeah. Exactly. All right, Dallas. Hold on, Dallas Thompson is my guest, and he's going where no man hath gone before, no living man anyway, into a hole in the North Pole, and he's got people who put up money for this. I'm Art Bell from the High Desert. This is Coast to Coast AM, only in the middle of the night. Only in the middle of the night. Would we dare?
+If not you, then who? Right.
+
+[02:04:28] Dallas Thompson:  
+Yeah, exactly.
+
+[02:04:29] Art Bell:  
+All right, Dallas. Hold on. Dallas Thompson is my guest, and he's going where no man hath gone before, no living man anyway, into a hole in the North Pole, and he's got people who put up money for this. I'm Art Bell from the High Desert. This is Coast to Coast AM, only in the middle of the night. Only in the middle of the night would we dare.
 
 [02:06:18] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:06:54] Art Bell:  
 It is indeed. My guest is one Dallas Thompson, who plans to descend into the bowels of the Earth, very center of the Earth. He will do this from the North Pole, relying on Admiral Byrd's word. Sorry, that there is a hole there that descends deep into the darkness, or if you listen to Dallas, the not so dark inner Earth. Remarkable trek he's about to embark on. More in a moment. Now, once again, here is Dallas Thompson. Dallas, something your public awaits you, but there is something I want to ask you about. For a trip like this, that is financed by, well, we haven't named them, whoever it is financing this. What about insurance, Dallas?
@@ -3038,7 +3056,7 @@ Oh, it was horrible story.
 I'm not, I'm not taking that route, and I know better. I'm more intelligent. I'm, you know, willing to talk with people and, you know, come to a conclusion.
 
 [02:11:56] Art Bell:  
-Yeah, but did you hear Mel when he was on last about the animal that was inside.
+Yeah, but did you hear Mel when he was on last about the animal that was inside?
 
 [02:12:01] Dallas Thompson:  
 Yeah. Yes, I did.
@@ -3047,13 +3065,13 @@ Yeah. Yes, I did.
 Yeah. Well, I mean, what if something like that befalls you?
 
 [02:12:07] Dallas Thompson:  
-That's a possibility. And like I say, once you give off when you're here in the third dimension,
+That's a possibility. And like I say, what you give off when you're here in the third dimension,
 
 [02:12:12] Art Bell:  
 Yeah.
 
 [02:12:12] Dallas Thompson:  
-That's what you transfer to when you transfer
+That's what you transfer to when you transfer.
 
 [02:12:14] Art Bell:  
 Karma.
@@ -3101,7 +3119,7 @@ Huh?
 That's the fun.
 
 [02:12:43] Caller 11 (Madeline):  
-Sure. I'll be down there. Who isn't down
+Sure. I'll be down there. Who isn't down there?
 
 [02:12:45] Art Bell:  
 Yeah, that's right. All right.
@@ -3116,10 +3134,10 @@ Period.
 I know because I know because I know.
 
 [02:13:01] Art Bell:  
-Yeah, that's the answer he gave before. I know because I know because I know. And people and
+Yeah, that's the answer he gave before. I know because I know because I know. And people-
 
 [02:13:04] Dallas Thompson:  
-You know too. You just have to remember.
+And you know too. You just have to remember.
 
 [02:13:06] Caller 11 (Madeline):  
 I know too.
@@ -3281,19 +3299,19 @@ Planet X, the shift in general. I just it's not that I'm I'll sit in a lawn chai
 Have you talked with Mark Hazlewood?
 
 [02:16:08] Dallas Thompson:  
-I actually I belong to one of his groups. I've actually I've talked to the guy. I'm aware of his thought, and he's real serious about his project.
+I actually I belong to one of his groups. I've actually talked to the guy. I'm aware of his thought, and he's real serious about his project.
 
 [02:16:19] Art Bell:  
 When Mark Hazlewood heard what you had to say, how did he react?
 
 [02:16:23] Dallas Thompson:  
-He actually it took him to a deeper level of thought, realizing wait a minute I exposed my research is the Hollow Earth. I've looked into Planet X and Wormwood for a couple years now, and once we met, it was actually refreshing to meet someone that's been researching and you know
+He actually it took him to a deeper level of thought, realizing wait a minute I exposed my research into the Hollow Earth. I've looked into Planet X and Wormwood for a couple years now, and once we met, it was actually refreshing to meet someone that's been researching and, you know-
 
 [02:16:39] Art Bell:  
 Who understands you.
 
 [02:16:40] Dallas Thompson:  
-Yeah, that understands me, and there's a lot people like there out there like me, you know, and that's why I say I get thousands of email from your cell.
+Yeah, that understands me, and there's a lot of people out there like me, you know, and that's why I say I get thousands of email from your cell.
 
 [02:16:47] Art Bell:  
 Caller, would you say that you're one of the people that understands Dallas?
@@ -3374,7 +3392,7 @@ And it's gone up to a bestseller.
 Yes. It's amazing. It talks about barefoot connections. It's basically an instruction, kind of a key to enlightenment, and it's an experience. It's not just a book.
 
 [02:18:07] Art Bell:  
-No, the fact that it's out there and it's a bestseller is a comment on society as a whole. That's remarkable, and so
+No, the fact that it's out there and it's a bestseller is a comment on society as a whole. That's remarkable, and so-
 
 [02:18:16] Dallas Thompson:  
 I wish you'd read it, Art.
@@ -3422,10 +3440,16 @@ Author?
 Yes.
 
 [02:18:58] Art Bell:  
-A-U-T-H-O-R. Uh-huh. At `cosmicmanuscript.com`. Correct. Okay. Well, you definitely will get a lot of email.
+A-U-T-H-O-R. Uh-huh. At `cosmicmanuscript.com`.
+
+[02:19:01] Dallas Thompson:  
+Correct.
+
+[02:19:02] Art Bell:  
+Okay. Well, you definitely will get a lot of email.
 
 [02:19:05] Dallas Thompson:  
-I have been, and
+I have been, and-
 
 [02:19:05] Art Bell:  
 Now if I'm asking you to be brutally honest with me, Dallas, of the gazillions of emails you said you get, how many would you say are supportive versus those who are not supportive?
@@ -3446,10 +3470,10 @@ And what did they mostly want?
 They wanted to be a part of the project.
 
 [02:19:47] Art Bell:  
-You mean to actually perhaps
+You mean to actually perhaps participate?
 
 [02:19:49] Dallas Thompson:  
-Participate, like maybe with technical or you know whatever their expertise would be? They would participate, and that's why I urge people to contact us and contact me, and I will get back with you. If it's not timely, it's because I'm overwhelmed with email, but I will personally email everyone back.
+Like maybe with technical or you know whatever their expertise would be? They would participate, and that's why I urge people to contact us and contact me, and I will get back with you. If it's not timely, it's because I'm overwhelmed with email, but I will personally email everyone back.
 
 [02:20:03] Art Bell:  
 Well, as dangerous as this potentially is, should you really be involving others in it? I mean,
@@ -3518,7 +3542,7 @@ So you are prepared to meet creatures of this magnitude.
 Yeah, I love humanity so much. I'm willing to take the step to help us accelerate into the dimensions because we're shifting in the fourth and fifth dimension, if we like it or not.
 
 [02:22:29] Art Bell:  
-Well, you worried they will accelerate you like pow zoom to the moon?
+Well, aren't you worried they will accelerate you like pow, zoom to the moon?
 
 [02:22:33] Dallas Thompson:  
 It's a possibility, but like I said, I've already had contact with these tribes. You know, it's not the first time.
@@ -3566,7 +3590,7 @@ I think that the information has been construed all through the cycles, but he b
 All right, on that note, we've got a break, which we're going to do right now. We'll be right back with Dallas Thompson, who's going down there.
 
 [02:25:41] Ross Mitchell:  
-Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:26:16] Art Bell:  
 Does a little talk of the fiery sewage pits of hell scare Dallas Thompson? No, he doesn't fear the Reaper. He's going down into a hole at the North Pole, going to descend into the bowels of the earth and meet with whatever's there-dimensional beings, dinosaurs, lizard people, you name it. He's on his way in May. As a matter of fact, we'll be right back. Once again, here is our guest, Dallas Thompson. Dallas, welcome back. We're in the stretch run here, Dallas.
@@ -3581,7 +3605,13 @@ Right, right, right. You are. I was worried about your vision with the flying th
 But actually, I have better vision than I've ever had, and I do take noni, by the way, which helps a lot. Which is from my kahuna, which is the root, and that does wonders for you. I speak about healing herbs. Everything I said tonight, and much more in my book, and I do recommend it just because it is a key to enlightenment, like I say, and it basically will help the transferring, the transformation, basically go more smoothly.
 
 [02:27:40] Art Bell:  
-Well, you know, Dallas, I hear I have a lot of new age type people who have spoken on the show about what they call a transition. Oh, gee, they call it a transition, and they speak about it as though it's going to be all light and wonderful. Oh, it's going to be terrible. Yeah, but see, actually, most of the people on Earth, when you really press these folks, are going to die.
+Well, you know, Dallas, I hear I have a lot of new age type people who have spoken on the show about what they call a transition. Oh, gee, they call it a transition, and they speak about it as though it's going to be all light and wonderful.
+
+[02:27:57] Dallas Thompson:  
+Oh, it's going to be terrible.
+
+[02:27:58] Art Bell:  
+Yeah, but see, actually, most of the people on Earth, when you really press these folks, are going to die.
 
 [02:28:06] Dallas Thompson:  
 Have third or more.
@@ -3626,7 +3656,13 @@ I was so heartbroken.
 Don't remind me of that. I was, you know, I was heartbroken too. I was heartbroken for several days following that event. At any rate, you have a question, no doubt, for Dallas.
 
 [02:29:14] Caller 15 (Nikki):  
-Yes, yes, I do. Proceed, Miss Mister Dallas. I was wondering since you have so much, you've gotten so much positive feedback from so many other people. Why don't you just wait and get everybody that is interested in going with you, and like everybody could go.
+Yes, yes, I do.
+
+[02:29:16] Art Bell:  
+Proceed, miss.
+
+[02:29:17] Caller 15 (Nikki):  
+Mister Dallas, I was wondering since you have so much, you've gotten so much positive feedback from so many other people. Why don't you just wait and get everybody that is interested in going with you, and like everybody could go.
 
 [02:29:35] Dallas Thompson:  
 That's a good point you make, and that's a possibility.
@@ -3728,19 +3764,19 @@ I got them from some inside sources. That's basically what I'll say.
 Not just something off the internet.
 
 [02:31:36] Dallas Thompson:  
-Exactly. I got a lot of. I have satellite photos that'll blow your mind. Okay. They literally they show the hole. By the way.
+Exactly. I got a lot of. I have satellite photos that'll blow your mind. Okay. They literally-they show the hole, by the way.
 
 [02:31:41] Art Bell:  
-They show
+They show the hole?
 
 [02:31:42] Dallas Thompson:  
-The hole. Yeah, I was trying to get you to look at them, but you said my.
+Yeah, I was trying to get you to look at them, but you said my.
 
 [02:31:44] Art Bell:  
 Caller. Do you believe that there's a hole at the North Pole into which you can descend into the Earth?
 
 [02:31:49] Caller 16 (Chris):  
-Well, as far as what, from what I've heard of Admiral Bird, he may have seen something, but the whole interdimensional, that stuff there kind of throws the whole story.
+Well, as far as what, from what I've heard of Admiral Byrd, he may have seen something, but the whole interdimensional, that stuff there kind of throws the whole story.
 
 [02:31:58] Dallas Thompson:  
 Sir, ask me a question.
@@ -3815,7 +3851,7 @@ My name is Darlene. I'm in North Carolina.
 Okay, I'll keep an eye out in North Carolina.
 
 [02:33:30] Caller 17 (Darlene):  
-And then my question is my last thing. I don't want to tie you up
+And then my question is my last thing. I don't want to tie you up.
 
 [02:33:32] Art Bell:  
 All right. Oh, Kevin, but Darlene, just one question: How would you like to be involved in the project? I mean, as a professional actress, how do you think you would fit in?
@@ -3884,7 +3920,7 @@ I like you said. You talk of it like negative, but I do think there are slave ra
 Yeah, yeah, well, yeah. I mean, we, you know, if you listen to some people, we were a slave race, right? Mining gold, right?
 
 [02:35:31] Dallas Thompson:  
-Exactly, and even the Yeti is seen with coal on its fur, and that's suspicious. But
+Exactly, and even the Yeti is seen with coal on its fur, and that's suspicious. But-
 
 [02:35:38] Art Bell:  
 Might have been just a bad Christmas.
@@ -3950,7 +3986,7 @@ And you have these secret diaries on your website.
 I do, and also, I mean,
 
 [02:36:50] Art Bell:  
-I mean, is it like you've got it in Byrd's handwriting, or do you have like
+I mean, is it like you've got it in Byrd's handwriting, or do you have like-
 
 [02:36:57] Dallas Thompson:  
 I have the actual documentation.
@@ -4003,8 +4039,11 @@ Yes. Turn your radio off and proceed, sir. Where are you?
 [02:38:01] Caller 19:  
 I'm in a truck stop. I'm a truck driver.
 
-[02:38:04] Art Bell:  
-How you doing tonight? Figures you'd be in a truck stop. I mean, you know what part of the world?
+[02:38:04] Dallas Thompson:  
+How you doing tonight?
+
+[02:38:05] Art Bell:  
+Figures you'd be in a truck stop. I mean, you know what part of the world?
 
 [02:38:09] Caller 19:  
 Well, I'm in California right now.
@@ -4016,22 +4055,31 @@ California. Okay. Anyway, you have a question?
 Yeah, is this? I thought I was calling Art Bell. Is this Art Bell?
 
 [02:38:21] Art Bell:  
-Yes, yes, yes. This is actually Art Bell, and you're actually on the air, so you should actually ask the question. Oh, really? Oh, yes.
+Yes, yes, yes. This is actually Art Bell, and you're actually on the air, so you should actually ask the question.
+
+[02:38:27] Caller 19:  
+Oh, really?
+
+[02:38:27] Art Bell:  
+Oh, yes.
 
 [02:38:28] Caller 19:  
 Oh man, this is hard to believe. I've been listening to you ever since you was just on KDWN. Roy Masters was on just before. Anyway, it's a long time ago. Get to the point.
 
 [02:38:36] Art Bell:  
-Yes,
+Yes, please.
 
 [02:38:37] Caller 19:  
-Please. I lived on the bottom of Mount Shasta.
+I lived on the bottom of Mount Shasta.
 
 [02:38:41] Dallas Thompson:  
 Yes, that's hollow, by the way. There's activity in there.
 
 [02:38:44] Caller 19:  
-You better believe it. Yes, there is. I learned about the Lemurians and the Hollow Earth theory, and the Atlantis charta and the inner sun, and how they're probably going to come out around the year 2012, when the Mayan calendar runs out, in 2012 could actually be 2003.
+You better believe it. Yes, there is. I learned about the Lemurians and the Hollow Earth theory, and the Atlantis charta and the inner sun, and how they're probably going to come out around the year 2012, when the Mayan calendar runs out.
+
+[02:39:03] Dallas Thompson:  
+And 2012 could actually be 2003.
 
 [02:39:06] Art Bell:  
 That's all right. Well, so in other words, Dallas, if you or somebody else doesn't go to them,
@@ -4040,7 +4088,7 @@ That's all right. Well, so in other words, Dallas, if you or somebody else doesn
 It'll come to us.
 
 [02:39:14] Art Bell:  
-They're going to come to us
+They're going to come to us?
 
 [02:39:16] Dallas Thompson:  
 Once we hit a frequency and vibration that merges.
@@ -4115,7 +4163,7 @@ Don't you see it splitting families apart, though? I mean, like wives taking off
 Well, I don't see that as a problem, really.
 
 [02:41:12] Caller 20 (Todd):  
-But well, Art, it's not just that. But you know, if I leave my job, I'm going to be fired. And if
+But well, Art, it's not just that. But you know, if I leave my job, I'm going to be fired. And if-
 
 [02:41:20] Art Bell:  
 If you leave your job, sir, if you leave your job, a lot of necessary cargo is not going to make it to where it needs to go.
@@ -4142,7 +4190,13 @@ I'm not claiming. I haven't claimed you. I have not claimed any dates for one. I
 But you are saying soon.
 
 [02:42:01] Dallas Thompson:  
-I'm saying soon. I see the pole shift coming really soon. California will be underwater, and that's and it will be aqua. Will be like an aquarium, aqua water.
+I'm saying soon. I see the pole shift coming really soon. California will be underwater.
+
+[02:42:05] Art Bell:  
+And that's it.
+
+[02:42:06] Dallas Thompson:  
+And it will be aqua. Will be like an aquarium, aqua water.
 
 [02:42:10] Art Bell:  
 California will be underwater.
