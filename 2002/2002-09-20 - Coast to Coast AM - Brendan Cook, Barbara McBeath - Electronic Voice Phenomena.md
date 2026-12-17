@@ -539,7 +539,10 @@ Well, I had one guest the other night who suggested that perhaps it was a handle
 Oh, I'm talking about the door that was behind the door.
 
 [00:38:46] Art Bell:  
-Yeah. Oh, the second door, like the last caller. Yeah. Yeah.
+Yeah. Oh, the second door, like the last caller.
+
+[00:38:49] Caller 9 (Chuck):  
+Yeah. Yeah.
 
 [00:38:50] Caller 9 (Chuck):  
 Uh huh. I think they've already been in there. Yeah.
@@ -905,7 +908,10 @@ But I've heard voices. We played on this program that you all have recorded of l
 Yes.
 
 [01:01:14] Art Bell:  
-Do you remember those? Yes.
+Do you remember those?
+
+[01:01:15] Brendan Cook:  
+Oh, yes.
 
 [01:01:16] Brendan Cook:  
 And you know wherever they're at, that's you know that could be what it's like. I mean we constantly one of our main questions that we ask when we're out is what is it like where you're at?
