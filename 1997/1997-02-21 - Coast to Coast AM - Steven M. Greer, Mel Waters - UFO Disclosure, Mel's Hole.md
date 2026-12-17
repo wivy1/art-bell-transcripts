@@ -1206,7 +1206,7 @@ They do sell it. You don't need it, but it's kind of neat. I mean, you can, you 
 Yeah, right now I'm charging it up. I about an hour from now, I'm still going to listen to your show, and I'll email you as to how it is.
 
 [01:34:28] Art Bell:  
-Yeah, but what I was telling everybody is, you can actually run that radio directly off no more light than comes from like a hundred watt bulb. It's amazing. All right, sir, I appreciate the call. Thank you. If you want to get one of the BayGen radios before they're gone, it's one eight hundred five two two eight eight six three. West of the Rockies, you're on the air. Hi.
+Yeah, but what I was telling everybody is, you can actually run that radio directly off no more light than comes from like a hundred watt bulb. It's amazing. All right, sir, I appreciate the call. Thank you. If you want to get one of the BayGen radios before they're gone, it's 1-800-522-8863. West of the Rockies, you're on the air. Hi.
 
 [01:34:53] Caller 16:  
 Oh, Art.
