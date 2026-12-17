@@ -303,7 +303,7 @@ Very good friend of mine, also here in Las Vegas, John Lear, son of you know Bil
 Yep.
 
 [00:29:40] Art Bell:  
-Is a commercial, was a commercial pilot, still is really, and told stories of UFOs. And one day they took him into the office and they said, "You're not serious about this, are you, John?" And John said, "Why? As a matter of fact, yes, I am." And they said, "Well, then goodbye."
+He is a commercial, was a commercial pilot, still is really, and told stories of UFOs. And one day they took him into the office and they said, "You're not serious about this, are you, John?" And John said, "Why? As a matter of fact, yes, I am." And they said, "Well, then goodbye."
 
 [00:29:57] Martin Caidin:  
 Many many of the detailed stories that John Lear had, he had pretty well on his own, and when he reported them and turned them over to the government, he was he was castigated for it. They did a hatchet job on John Lear.
@@ -1194,10 +1194,10 @@ Mm-hmm.
 That doesn't mean that we said no. There are no such things. It means that we weren't capable with our science and technology for identifying these things clearly and surely.
 
 [01:45:32] Art Bell:  
-Well, perhaps not as good as the as the eye. In other words, you see an object, spherical, round, whatever, in the sky with your eye, and you know what you're seeing. You take a picture of it, and if it's dark, what you end up with is a light in the middle of the picture. Well, what does that mean? You
+Well, perhaps not as good as the as the eye. In other words, you see an object, spherical, round, whatever, in the sky with your eye, and you know what you're seeing. You take a picture of it, and if it's dark, what you end up with is a light in the middle of the picture. Well, what does that mean?
 
 [01:45:50] Martin Caidin:  
-Got a light.
+You got a light.
 
 [01:45:51] Art Bell:  
 You got a light. Exactly right. Stand by, Martin. We'll be right back to you. That's the problem I had. We were seeing lights out here, pop over the mountain, over near Area 51 for a long time. I got fed up with it. One night, I took my video camera out and I set it on the porch and I just let it. But there wasn't enough light. The video camera didn't like that. So I took some photographs of it. Well, I got them back, and I got exactly what I took. A light, albeit a moving light, but a light. And what does that mean? Nothing definitive. No question about it. We'll be right back.
