@@ -74,7 +74,7 @@ This would cause dietary supplements to be. This is another.
 Oh, that one. Okay, all right.
 
 [00:17:28] Caller 3 (Stephen):  
-Yeah, still got the Geo.
+Yeah. Still got the Geo?
 
 [00:17:30] Art Bell:  
 I have a little Chevy now, which is just like the Geo.
@@ -265,7 +265,7 @@ What kind of world do you imagine that to be?
 Well, Art. The way things are going, and the way you know, there's so many areas that are deteriorating in the world at this point. But to look at the most, what seems to me, and I think I believe you also, to be the most pressing issue upon us, which would be euphemistically, I think, called climate change. It's really global heating beyond global warming, basically. So little has been done to remediate this in any sector, whether or not it be chlorofluorocarbons, which I firmly believe that it's chlorofluorocarbons finally exhausted the transformative ozone gases, which gave us the cooler green and blue rays that we got in the summer in the springtime of the sun. Now we're getting ultraviolet year-round, and that's what's melting the glaciers, and that's what's drying the woods out, and causing all these forest fires around the world. They're paying absolutely no attention to it, but they do pay very close attention to managing the affairs of man.
 
 [00:32:28] Art Bell:  
-That's very not true. We did cut down on CFCs. The ozone, to some degree,
+That's really not true. We did cut down on CFCs. The ozone, to some degree,
 
 [00:32:33] Caller 7 (Mark):  
 Yeah.
@@ -1042,19 +1042,19 @@ The problem is again. Well, actually, the problem is that Wendell Moore passed a
 Half an hour is a long time. Half an hour, thirty minutes, long time.
 
 [01:47:22] Daniel H. Wilson:  
-Yeah, I think if you want to see it appeared in an Ovaltine commercial. So that was the era for that.
+Yeah, I think if you want to see it, it appeared in an Ovaltine commercial. So that was the era for that.
 
 [01:47:31] Art Bell:  
 I see. Now, well, what? Look, how's back when we did all this, and we thought it was coming because we had the science fiction telling us it was. It wasn't moving quickly. We thought it was, but it wasn't. Is it now?
 
 [01:47:48] Daniel H. Wilson:  
-Science is moving faster than ever. Yeah, and I think you know what I look at really is how optimistic are we about science, right? It seemed like in the '50s everything was great. You know, I mean, technology is going to solve every problem you can think of. Yeah, there's a technological solution, and you know, then it seemed like there were a lot more dystopian scenarios of the future for a while. You know, the Cold War. You know, we're going to wipe ourselves out. And now I'm looking around, and I'm really happy to see. You know, I think that we're returning to an optimistic outlook now. There's this the situation where we have these wealthy benefactors who are offering you know huge cash rewards for anybody who can do these great things. Like, you know, there's the X Prize and America's Space Prize, and a lot of other prizes. And this is kind of you know reminiscent of all the great prizes that were offered for people who can you know cross transatlantic flight.
+Science is moving faster than ever. Yeah, and I think you know what I look at really is how optimistic are we about science, right? It seemed like in the '50s everything was great. You know, I mean, technology is going to solve every problem you can think of. Yeah, there's a technological solution, and you know, then it seemed like there were a lot more dystopian scenarios of the future for a while. You know, the Cold War. You know, we're going to wipe ourselves out. And now I'm looking around, and I'm really happy to see. You know, I think that we're returning to an optimistic outlook now. There's this the situation where we have these wealthy benefactors who are offering you know huge cash rewards for anybody who can do these great things. Like, you know, there's the X Prize and America's Space Prize, and a lot of other prizes. And this is kind of you know reminiscent of all the great prizes that were offered for people who can you know cross-
 
 [01:48:43] Art Bell:  
-Exactly right.
+Transatlantic flight.
 
 [01:48:45] Daniel H. Wilson:  
-To the poles, things like that, and you know I'm happy to see that people are getting are being optimistic about the technology.
+Exactly right. To the poles, things like that, and you know I'm happy to see that people are getting are being optimistic about the technology.
 
 [01:48:52] Art Bell:  
 Well, I have a friend who is orbiting satellites privately right now, and plans eventually to have a well a space station in which we can all perhaps take a vacation one day. I mean, he's actually working on that.
@@ -1280,7 +1280,7 @@ Fine.
 Yeah, this is Carl in Missouri. I was wondering, Doctor Wilson is a man of considerable intelligence himself. Are you artificial intelligence or part artificial intelligence, Doctor Wilson?
 
 [02:05:33] Daniel H. Wilson:  
-Not yet. You know, I do misplace my keys a worrying amount of time, and there are there is some research in prosthetics. You know, extra memory for a person. So, for instance, you might have a camera that accompanies you everywhere, and then it remembers where your keys are, and you simply ask it, or it remembers the faces of people you meet. You never. You always remember.
+Not yet. You know, I do misplace my keys a worrying amount of time, and there are there is some research in prosthetics. You know, extra memory for a person. So, for instance, you might have a camera that accompanies you everywhere, and then it remembers where your keys are, and you simply ask it, or it remembers the faces of people you meet. You never. You always remember that.
 
 [02:05:59] Caller 12 (Carl):  
 Yeah, it probably build it into a cell phone.
