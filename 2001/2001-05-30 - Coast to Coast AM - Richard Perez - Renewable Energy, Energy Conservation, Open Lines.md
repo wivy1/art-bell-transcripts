@@ -1259,7 +1259,7 @@ I hear you. I don't have a system like that. If I wanted one, how much?
 Oh,
 
 [01:22:35] Art Bell:  
-Probably the like the one you just described.
+Probably, like the one you just described.
 
 [01:22:38] Richard Perez:  
 A batch heater.
@@ -1277,7 +1277,7 @@ Really?
 Yes.
 
 [01:22:45] Art Bell:  
-And what do we spend on a hot water heater typically, whether it's propane or electricity during the year, usually?
+And what do we spend on a hot water heater typically, whether it's propane or electricity, during the year, usually?
 
 [01:22:52] Richard Perez:  
 Oh, $350 or $400.
@@ -1310,7 +1310,7 @@ Oh yes, oh yes. It's a specialized thing. In the solar world, we have two distin
 Right.
 
 [01:23:55] Richard Perez:  
-And the solar thermal people not only handle hot water, but they'll also heat your home. These same collectors can be used to hydronically heat floors or radiators, so that a home can back off on whatever the fossil fuel or electric heat source that it's using, and use more sun. And then you can go one step further and have a passive solar home, which is generally super insulated with properly placed windows and whatnot. Our home on Agate Flat, we normally get wintertime temperatures many, many nights below zero, sometimes as low as minus ten
+And the solar thermal people not only handle hot water, but they'll also heat your home. These same collectors can be used to hydronically heat floors or radiators, so that a home can back off on whatever the fossil fuel or electric heat source that it's using, and use more sun. And then you can go one step further and have a passive solar home, which is generally super insulated with properly placed windows and whatnot. Our home on Agate Flat, we normally get wintertime temperatures many, many nights below zero, sometimes as low as minus 10 Fahrenheit
 
 [01:24:36] Art Bell:  
 Right
@@ -1325,16 +1325,16 @@ Wow!
 And the rest of the time, it's sunshine and super insulation. So you know, we have almost no heating bills. We can heat our entire place in the winter on oh less than two cords of wood.
 
 [01:24:59] Art Bell:  
-My goodness. Well, I live here in the desert where we have sun almost relentless sun almost every day of the week. Not far from Death Valley, so I'm a good solar candidate. I'm already there, but I guess I'm also a good candidate for this batch heater.
+My goodness. Well, I live here in the desert where we have sun, almost relentless sun, almost every day of the week, not far from Death Valley. So I'm a good solar candidate. I'm already there, but I guess I'm also a good candidate for this batch heater.
 
 [01:25:14] Richard Perez:  
 Mm-hmm.
 
 [01:25:15] Art Bell:  
-I suppose I could probably get. It'd be hard for me to handle the temperatures, so I probably can't. I think I'm going to do that. That's an astoundingly good idea, and would save money people save people money in the short really the short run.
+I suppose I could probably get. It'd be hard for me to handle the temperatures, so I probably can't. I think I'm going to do that. That's an astoundingly good idea, and would save people money in the short, really the short run.
 
 [01:25:29] Richard Perez:  
-Yes, it's the fastest payback of any solar technology that we have right now. When you contrast it to what you're going to spend anyway, it's a much faster payback than solar electricity. You know, we people often ask me, "What's the payback on solar electricity?" And I like to say, "Well, if you look at a 1,000-watt array, a kilowatt array, the payback there is one metric ton, that's 2,200 pounds of carbon dioxide yearly." About money, because the utility rates, even today, are ridiculously cheap and subsidized, whereas solar is not subsidized, and so we look at it differently. But the main reason we see people putting solar in on grid these days is not to save money, but to keep the lights on. That's the reason that folks are telling us that they're doing it on grid. They're saying, "I'm doing it to have the lights on."
+Yes, it's the fastest payback of any solar technology that we have right now. When you contrast it to what you're going to spend anyway, it's a much faster payback than solar electricity. You know, people often ask me, "What's the payback on solar electricity?" And I like to say, "Well, if you look at a 1,000-watt array, a kilowatt array, the payback there is one metric ton, that's 2,200 pounds of carbon dioxide yearly." About money, because the utility rates, even today, are ridiculously cheap and subsidized, whereas solar is not subsidized, and so we look at it differently. But the main reason we see people putting solar in on grid these days is not to save money, but to keep the lights on. That's the reason that folks are telling us that they're doing it on grid. They're saying, "I'm doing it to have the lights on."
 
 [01:26:33] Art Bell:  
 Yeah, doing it to keep lights on. Yeah, that's right.
