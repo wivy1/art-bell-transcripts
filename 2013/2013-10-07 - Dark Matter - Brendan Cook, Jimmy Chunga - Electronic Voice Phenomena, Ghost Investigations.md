@@ -2259,7 +2259,7 @@ Be part of Dark Matter this night, please direct your finger digits to dial 1-85
 Well, how are you doing? Hanging in there? Here's the deal. We've got about four more EVPs to do. However, we could indeed. We're going to open the phone lines now. My God, Sirius XM is wonderful, isn't it? A nice, clear signal, so you can hear this, all of this, all the better.
 
 [02:36:07] Art Bell:  
-Little levity, sorry, required. So I'm opening the phone lines right now. If you have a question or a comment, the number is eight five five real UFO eight five five seven three two five eight three six. Let's continue with number eighteen coming up next. And you said, remember that voice? It's burned in. No problem. What's number eighteen?
+Little levity, sorry, required. So I'm opening the phone lines right now. If you have a question or a comment, the number is 855-REAL-UFO 855-732-5836. Let's continue with number eighteen coming up next. And you said, remember that voice? It's burned in. No problem. What's number eighteen?
 
 [02:36:41] Jimmy Chunga:  
 Well, number eighteen is without a without a doubt one of the top two most disturbing and heart wrenching EVPs I've ever heard. It's also, to to my knowledge, one of the longest EVPs ever recorded. Typically, when an EVP is recorded, it's one word or you know just a few short words or maybe a really short phrase. This EVP is nearly a minute and a half long.
@@ -2412,7 +2412,7 @@ Okay, let me do that one more time. A little more volume.
 How old are you?
 
 [02:47:52] Art Bell:  
-All right, there you've got it. We're gonna go to the phones. So eight five five real UFO. Come get it.
+All right, there you've got it. We're gonna go to the phones. So 855-REAL-UFO. Come get it.
 
 [02:49:39] Ross Mitchell:  
 Dark Matter with Art Bell. For you to really matter, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
