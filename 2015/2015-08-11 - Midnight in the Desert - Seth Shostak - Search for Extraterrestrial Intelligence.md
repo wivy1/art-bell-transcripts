@@ -1873,7 +1873,7 @@ Some good physical evidence. You know, witness testimony is absolutely worthless
 Ah, you can't depend on photos anymore. Not with Photoshop.
 
 [02:13:56] Seth Shostak:  
-Well, it's hard. I agree with you, but you know that that's a difficulty. So yeah, we physical evidence. You just pick something up that you can cart to a local lab.
+Well, it's hard. I agree with you, but you know that that's a difficulty. So yeah, we have physical evidence. You just pick something up that you can cart to a local lab.
 
 [02:14:05] Caller 18:  
 Thank you.
