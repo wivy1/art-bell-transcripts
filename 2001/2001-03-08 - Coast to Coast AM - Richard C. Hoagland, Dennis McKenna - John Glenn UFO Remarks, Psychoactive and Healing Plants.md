@@ -5,7 +5,7 @@
 **Topics:** John Glenn UFO Remarks, Psychoactive and Healing Plants  
 
 [00:00:20] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours, stretching from the island of Guam out across the date line eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. This is Coast to Coast AM, carried worldwide on the internet. And yes, thank you all over the world who sent me emails. We have turned on your countries. So next time we do an international line fest, you'll be able to get in. Anyway, it's great to be here. We've got a lot to do. In the next hour, we're going to have Dennis McKenna here. Dennis McKenna is a brother of Terence McKenna, and when you hear Dennis, you're going to think you're hearing the late Terence McKenna. God rest his soul. I mean, they sound so much alike, but I guess brothers would. And Dennis McKenna kind of stayed to the scientific side of drugs. We'll find out to what extent. While Terence stayed on the let's pop it and see what it does side of drugs, so we're going to talk a little bit about drugs in the second hour. Coming up in a moment, Richard C. Hoagland, and I'll tell you why he's here. As you know, I saw the Frasier show and taped it, fortunately, the other night. And now there's a big brouhaha about what Senator Glenn said on the Frasier show. And let me say once again for the minions: in the context of comedy, Senator John Glenn said on the Frasier show, quote, "Back in those glory days, I was very uncomfortable when they asked us to say things that I didn't want to say and deny other things. Some people asked, you know, were you alone out there? We never gave the real answer, yet we've seen things out there, strange things. But we know what we saw out there, and we couldn't really say anything. The bosses were scared of this; they were afraid of the war of the worlds type stuff and about panic in the streets. So we had to keep quiet. And now we only see these things in our nightmares, or maybe in the movies. And some of them are pretty close to being the truth." End quote. Now, obviously, this is on a comedy show, but why, you know, why would John Glenn say this? Did John Glenn want to say it? Certainly, if he had not wanted to say it, he would not have said it. In other words, he knew very well what was in the script. I've been on these things, and even though it looked very extemporaneous, you can bet it wasn't. I mean, these things are scripted carefully. I've been on enough TV shows, too damn many, to not know that they're scripted very carefully. So he knew what he was going to say. Now, there's a lot of reaction on some other programs and by other individuals, remaining unnamed right now, reacting furiously to this, saying, "Oh, this comedy was nothing." Well, maybe it was nothing, or maybe it was something. Who knows? It was interesting, that's for sure. Now, now check this out, folks. Go to my website right now at `www.artbell.com`, and you're not going to believe this, but NBC has two video clips up there on NBCi. Two video clips. One of Senator John Glenn making part of this statement, only part of this statement. They cut it off, and I'll tell you where in a minute. And then the second video clip is of John Glenn, sort of talking, you know, about the fact that the Joe Frazier came to him. Now Richard C. Hoagland has some contrary information. We'll talk to Richard in a moment and find out about that. This whole thing is blowing up in a very interesting way, and now all of a sudden, there are video clips on the NBC page. So we've got links. You can actually see a video clip of Senator John Glenn saying, in part, what he said on Frasier, but only in part. All right. Having said all of that, in a moment, we'll get further into it with Richard C. Hoagland. Now here from the mountains of New Mexico, the man who consulted at one time for NASA won the Angstrom Science Award. Worked with Walter Cronkite. Daddy, here is Richard C. Hoagland. Richard, hi.
+From the high desert and the great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours, stretching from the island of Guam out across the date line eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole. This, of course, is Coast to Coast AM, carried worldwide on the internet. And yes, thank you all over the world who sent me emails. We have turned on your countries. So next time we do an international line fest, you'll be able to get in. Anyway, it's great to be here. We've got a lot to do. In the next hour, we're going to have Dennis McKenna here. Dennis McKenna is a brother of Terence McKenna, and when you hear Dennis, you're going to think you're hearing the late Terence McKenna. God rest his soul. I mean, they sound so much alike, but I guess brothers would. And Dennis McKenna kind of stayed to the scientific side of drugs. We'll find out to what extent. While Terence stayed on the let's pop it and see what it does side of drugs, so we're going to talk a little bit about drugs in the second hour. Coming up in a moment, Richard C. Hoagland, and I'll tell you why he's here. As you know, I saw the Frasier show and taped it, fortunately, the other night. And now there's a big brouhaha about what Senator Glenn said on the Frasier show. And let me say once again for the minions: in the context of comedy, Senator John Glenn said on the Frasier show, quote, "Back in those glory days, I was very uncomfortable when they asked us to say things that I didn't want to say and deny other things. Some people asked, you know, were you alone out there? We never gave the real answer, yet we've seen things out there, strange things. But we know what we saw out there, and we couldn't really say anything. The bosses were scared of this; they were afraid of the war of the worlds type stuff and about panic in the streets. So we had to keep quiet. And now we only see these things in our nightmares, or maybe in the movies. And some of them are pretty close to being the truth." End quote. Now, obviously, this is on a comedy show, but why, you know, why would John Glenn say this? Did John Glenn want to say it? Certainly, if he had not wanted to say it, he would not have said it. In other words, he knew very well what was in the script. I've been on these things, and even though it looked very extemporaneous, you can bet it wasn't. I mean, these things are scripted carefully. I've been on enough TV shows, too damn many, to not know that they're scripted very carefully. So he knew what he was going to say. Now, there's a lot of reaction on some other programs and by other individuals, remaining unnamed right now. People are reacting furiously to this, saying, "Oh, this comedy was nothing." Well, maybe it was nothing, or maybe it was something. Who knows? It was interesting, that's for sure. Now, now check this out, folks. Go to my website right now at `www.artbell.com`, and you're not going to believe this, but NBC has two video clips up there on NBCi. Two video clips. One of Senator John Glenn making part of this statement, only part of this statement. They cut it off, and I'll tell you where in a minute. And then the second video clip is of John Glenn, sort of talking, you know, about the fact that the show Frasier came to him. Now Richard C. Hoagland has some contrary information. We'll talk to Richard in a moment and find out about that. This whole thing is blowing up in a very interesting way, and now all of a sudden, there are video clips on the NBC page. So we've got links. You can actually see a video clip of Senator John Glenn saying, in part, what he said on Frasier, but only in part. All right. Having said all of that, in a moment, we'll get further into it with Richard C. Hoagland. Now here from the mountains of New Mexico, the man who consulted at one time for NASA won the Angstrom Science Award. Worked with Walter Cronkite. Daddy, here is Richard C. Hoagland. Richard, hi.
 
 [00:05:21] Richard C. Hoagland:  
 Good evening, Art.
@@ -110,19 +110,19 @@ The comment today was made in real time after this whole thing had erupted, and 
 On the other hand, there's no reason for Glenn to lie either.
 
 [00:11:20] Richard C. Hoagland:  
-Well, but it all depends on the nuance. Remember, we're in the era of spin. You know, let's say, who knows how it actually went down, and whether he really made the phone call, or did one of his people make the phone call, and then they responded so he could say they came to me. You know what I mean? In other words, you don't know the precise.
+Well, but it all depends on the nuance. Remember, we're in the era of spin. You know, let's say, who knows how it actually went down, and whether he really made the phone call, or did one of his people make the phone call, and then they responded so he could say they came to me. You know what I mean? In other words, you don't know the precise footprint.
 
 [00:11:42] Art Bell:  
-Yeah, no, of course we don't. But
+Yeah, no, of course we don't.
 
 [00:11:44] Richard C. Hoagland:  
-It's interesting that there is a controversy because we're going to get to the bottom of this.
+But it's interesting that there is a controversy because we're going to get to the bottom of this.
 
 [00:11:48] Art Bell:  
-Well, what I really find interesting, aside from the fact that NBC is probably going nuts, is the fact that they did put the clip up there, number one, which means they must be reacting to an awful lot of, you know, an awful lot of phone calls, an awful lot of interest. I mean, why else put the clip up? Number
+Well, what I really find interesting, aside from the fact that NBC is probably going nuts, is the fact that they did put the clip up there, number one, which means they must be reacting to an awful lot of, you know, an awful lot of phone calls, an awful lot of interest. I mean, why else put the clip up?
 
 [00:12:06] Richard C. Hoagland:  
-Where that interest came from.
+And I wonder where that interest came from.
 
 [00:12:07] Art Bell:  
 Yeah, number. Well, number two, just because we do a program and we talk about the clip, it generates spokespersons coming on other programs, sort of doing damage control, it would seem, by saying, "Oh, it's just comedy. It's just what? What are they making a big deal out of it for? It's just comedy. Well, if it's no big deal, why bring a spokesperson on to say it's no big deal?"
@@ -194,13 +194,13 @@ But the point is that this again has to be viewed in context. If we had not had 
 Large life.
 
 [00:15:35] Richard C. Hoagland:  
-Large life, yeah. And if we hadn't had previous astronauts claiming that the government is snookered us on this critical issue, John Glenn's statement would be just one data point, but there is a pattern. There is a flow here. There is a definite. Running up the flagpole and see what happens. And NBC and the government and whoever's behind this, Glenn included, are certainly seeing what happens.
+Large life, yeah. And if we hadn't had previous astronauts claiming that the government is snookered us on this critical issue, John Glenn's statement would be just one data point, but there is a pattern. There is a flow here. There is a definite "run it up the flagpole and see what happens." And NBC and the government and whoever's behind this, Glenn included, are certainly seeing what happens.
 
 [00:16:01] Art Bell:  
 All right. Well, Richard, wonderful. I think we've laid it out pretty well. All I can say is I am suspicious of the amount of reaction to what we did the other night. No doubt, the reaction to what we're going to do now. I mean, video clips go up, people get on other shows denying things. Come on, folks.
 
 [00:16:20] Richard C. Hoagland:  
-Official NASA spokespersons like Oberg say, Oh, come on, lighten up, guys. It's just comedy.
+Non-official NASA spokespersons like Oberg say, "Oh, come on, lighten up, guys. It's just comedy."
 
 [00:16:25] Art Bell:  
 Yeah.
@@ -212,42 +212,42 @@ Well, the only thing I can say is stay tuned.
 Stay tuned, Richard. Thank you. Good night, Larry. Good night, Richard. And thank you very much for coming on. So, folks, again, on my website right now, if you go to it, you do have a kind of a rare opportunity. Usually, with television shows, you never get to see what somebody like myself is just talking about. Unfortunately, you don't get to see the whole statement, but you do get to see it at least in part. So, if you'll go to my website under just put your cursor over What's New, first thing you'll see is video clips of John Glenn's statement, and it will take you to an NBCI page where they have actually put the video clips up. There are broadband and narrowband versions for dial-up folks out there. I've got a story here that I'm not going to let go of. I'm just not going to let go of. And the Boston Globe ran what I'm about to read you back in October of 2000. October of 2000. All right. Entitled "Space Fungus: A Menace to Orbital Habitats." Now that the service module has docked and the International Space Station will soon be habitable, a growing number of cosmonauts and astronauts could soon face a new threat: space fungus. During a recent mission, Mir crew members noticed that the view from the station's portal was deteriorating due to an unknown film that was spreading like some horror movie scum. This is the Boston Globe, folks. The portal was examined carefully after the crew returned to Earth, with the results shocking researchers and engineers. Although the portal and other windows were made of extra hard quartz glass and mounted on titanium covered with enamel, they were partly destroyed by a colony of fungi and bacteria visible to the naked eye. A communication device on Mir was damaged by space fungus during the 24th main mission. Engineers later learned the fungus also damaged electronic equipment on Mir, including a control block for a communication device used on the outpost from 1997 to '98 during the 24th main mission to Mir. The microorganisms crept under the steel cover of the block and sat on electrical contacts and polyurethane rather pieces. As a result, parts of the copper cables located nearby were also oxidized. Substance for these microorganisms was certainly not the metal. You can't subsist on metal, not glass, not plastic, according to Natalia Novikova, a deputy chief of the Department of Institute of Biomedical Problems in Moscow. Quote, "They consume organic stuff, which consists of skin lipids and other products of human activity. Human activity," she said. Quote, "These products get into the station atmosphere from human breath, sweat, and so forth, and stick to the station's surfaces. Bacteria and fungi eat this stuff and generate products of metabolism, particularly organic acids, which can corrode steel, glass, and plastic. It is a mysterious strain." And I tell you once again, folks, it's all over Mir. It's infesting Mir all over the place, and I know they say Mir will burn up, or at least the better part of it will burn up. Some is going to get to the ground, but this fungus or whatever it is is in Mir. Now, if Earth people are lucky, why? Obviously, it's going to burn up and become sterilized as it re-enters the atmosphere. If we're not so lucky, why? It's probably going to miss the Pacific Ocean east of Australia, New Zealand, and it's going to come down in Canada, and it's going to begin eating tasty Canadians. Anyway, the mainstream press is just not reporting this, and I get story after story. This one from the Boston Globe that I just read you, going back to October. So there's something strange up there, and it's coming this way. Open lines ahead. A couple of more items. I'm Art Bell. This from the High Desert is Coast to Coast AM.
 
 [00:22:02] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:22:34] Art Bell:  
-Ah, good morning, everybody. Remember, I'm not going to be here tomorrow night. Ian's going to be filling in because I'm going to a convention. I hardly ever go to conventions, ever, ever, ever. So this is sort of a new thing for me, but I am going to Radio and Records Talk Convention down in Los Angeles, and it's going to be kind of interesting. Somebody sent me the following an email. Ooh ha! Now there is a match. I can see the Variety headline now: Major League Medicine Man ready to rumble Queen of Sludge. Let's get ready to rumble. No, it's not going to be like that. I am going to go up on stage with Matt Drudge, I'm told, and we're going to have a little bit of an exchange. And as soon as I break his arm and he tells me where he broke the story about my returning to radio, then we'll have a civilized conversation. It'll be fun. Actually, it'll be fun. So I'll be in Los Angeles and back on Monday. Looking at the news headlines out there right now, House approves Bush tax cut plan. True, but before you start counting your pennies, know the Senate gets it next, and not smooth sailing there. Pearl Harbor, Hawaii, in the investigation of blame for the sub wreck, they're beginning to shift blame, which they always do, of course. Today going toward a crewman who failed to report the ship was nearby. As testimony entered the fourth day, criticism mounted against a fire control technician. And then the other thing that looks interesting is AIDS vaccine experiments promising. Well, I've seen about a million of these stories. It says in a study giving new evidence that AIDS can be controlled by vaccine, inoculated monkeys stayed healthy despite exposure to high levels of the virus. The new vaccine is being fast tracked toward human testing. In a report appearing tomorrow in the journal Science, researchers said the vaccine uses a one-two-three punch with two shots to prime the immune system to resist the AIDS virus, and a final shot with a modified pox virus to boost protection, and I'm sure that there will be years of testing on people at high risk for AIDS. But I'll tell you this: with my recent experience with a flu shot, I'm going to let a lot of people take this one before I ever open up my arm to somebody with a needle. This is an interesting story, very interesting story from UK news. A lot of times, stories like this appear in UK news and Europe, and you know, all around the world, but rarely here. A computer chip implanted behind the eyeball that could record a person's every lifetime thought and sensation is to be developed by British scientists. Dr. Chris Winter said, quote, "This is the end of death." End quote. He said that he predicts within three decades it's going to be possible to relive other people's lives by playing back their experiences on a computer, kind of like the Dennis Potter television series. By combining this information with the record of the person's genes, we could recreate a person physically, emotionally, and spiritually. Can you imagine? Dr. Winter's team of eight scientists at BT's health labs near Ipswich call the chip the soul catcher. It would be possible to imbue a newborn baby with a lifetime's experiences by giving him or her the soul catcher chip of a dead person. Holy smokes! So if you wanted to, can you? Maybe that's going to be the television of the future. Talk about reality TV. My lord, you actually get to relive somebody else's life. I mean, they say television is bad enough. You know, you sit in front of the boob tube and you're sort of living life vicariously. But oh my God, to be able to actually experience the feelings, the smells, the touches, the moments of passion, the moments of anger, the moments of religious insight of another person-if you think you're stuck in front of the TV now, suppose you could slip in a chip and just live somebody's extraordinary life. Year 2525 is right. We're going to have our arms hanging by our sides before you know it. And this also caught my eye, being a smoker. From the BBC News, cigarette packet gives verbal warning. Now they better not do this over here. Scientists are working on a cigarette pack which gives smokers a verbal health warning every time they satisfy their craving. Now, isn't that the pits? You reach for a cigarette, and your pack is going to go. The surgeon general says you better not do this, or something like that. You know, like those little, those stupid little things where you squeeze their belly, and there's a little mess every time you take out a cigarette. It's going to say something. I wouldn't do that. You'll be sorry. You're going to be breathing through a tube. You know, they'll probably have all kinds of different messages. Do I want my cigarette pack to talk to me? No, I don't. And so they better never bring it over here. But in Britain, it's on the way. Mollins is a company in Britain, and they're going to actually do it. Under their design, a stiff plastic strip connects the hinged lid of a cigarette pack to a microchip and a miniature loudspeaker hidden in the base. Well, that ought, gee, that ought to raise the cost of a pack of cigarettes by another two or three dollars at least, huh? Oh, and here's another one, just one more, sorry, and then we'll do some open lines. In Sydney, Australia, we talked to some Aussies last night. They've got a real mystery. Seems something fell out of the sky-a gigantic chunk of ice. Authorities were stumped today. That's Wednesday, March 7th, over the origin of a chunk of ice that crashed through the roof of a ceiling of a house on Sydney's northern beaches, nobody hurt. When the ice cream container-sized block smashed apart on the bathroom floor of a 63-year-old woman in Coles Road, Hartford, at 7:15 p.m. yesterday, now hail has been ruled out. Was not hail. Now you'd say normally okay. Well, then how about an airplane? Everybody always thinks it's an airplane, right? Well, once again, first they talked to the duty forecaster at the Weather Bureau. Said no, wasn't hail. Could have been hail. Wasn't any hail. And hail, no, it wasn't. Wasn't that at all. And then they checked with the airplane people, and they say nope, sorry, virtually impossible. Air Services Australia spokesperson said virtually impossible. The ice had fallen from the plane. For the ice to freeze on the airplane, it would have to be flying at a very high altitude level. In addition, there she's not over any flight path. No airplanes went over her, so not an airplane, not hail, and a great big piece of ice. It came down through her roof, right, boom, made a big hole through her roof, and landed on the floor. What in our atmosphere could cause something like that to happen? Does anybody out there have any idea? I certainly don't. Okay, we will in just one moment do open lines. And to the phones we go. And on the wild card line, you are on the air. Good morning.
+Ah, good morning, everybody. Remember, I'm not going to be here tomorrow night. Ian's going to be filling in because I'm going to a convention. I hardly ever go to conventions, ever, ever, ever. So this is sort of a new thing for me, but I am going to Radio and Records Talk Convention down in Los Angeles, and it's going to be kind of interesting. Somebody sent me the following an email. Ooh ha! Now there is a match. I can see the Variety headline now: Major League Medicine Man ready to rumble Queen of Sludge. Let's get ready to rumble. No, it's not going to be like that. I am going to go up on stage with Matt Drudge, I'm told, and we're going to have a little bit of an exchange. And as soon as I break his arm and he tells me where he broke the story about my returning to radio, then we'll have a civilized conversation. It'll be fun. Actually, it'll be fun. So I'll be in Los Angeles and back on Monday. Looking at the news headlines out there right now, House approves Bush tax cut plan. True, but before you start counting your pennies, know the Senate gets it next, and not smooth sailing there. Pearl Harbor, Hawaii, in the investigation of blame for the sub wreck, they're beginning to shift blame, which they always do, of course. Today going toward a crewman who failed to report the ship was nearby. As testimony entered the fourth day, criticism mounted against a fire control technician. And then the other thing that looks interesting is AIDS vaccine experiments promising. Well, I've seen about a million of these stories. It says in a study giving new evidence that AIDS can be controlled by vaccine, inoculated monkeys stayed healthy despite exposure to high levels of the virus. The new vaccine is being fast tracked toward human testing. In a report appearing tomorrow in the journal Science, researchers said the vaccine uses a one-two-three punch with two shots to prime the immune system to resist the AIDS virus, and a final shot with a modified pox virus to boost protection, and I'm sure that there will be years of testing on people at high risk for AIDS. But I'll tell you this: with my recent experience with a flu shot, I'm going to let a lot of people take this one before I ever open up my arm to somebody with a needle. This is an interesting story, very interesting story from UK news. A lot of times, stories like this appear in UK news and Europe, and you know, all around the world, but rarely here. A computer chip implanted behind the eyeball that could record a person's every lifetime thought and sensation is to be developed by British scientists. Dr. Chris Winter said, quote, "This is the end of death." End quote. He said that he predicts within three decades it's going to be possible to relive other people's lives by playing back their experiences on a computer, kind of like the Dennis Potter television series. By combining this information with the record of the person's genes, we could recreate a person physically, emotionally, and spiritually. Can you imagine? Dr. Winter's team of eight scientists at BT's health labs near Ipswich call the chip the soul catcher. It would be possible to imbue a newborn baby with a lifetime's experiences by giving him or her the soul catcher chip of a dead person. Holy smokes! So if you wanted to, can you? Maybe that's going to be the television of the future. Talk about reality TV. My lord, you actually get to relive somebody else's life. I mean, they say television is bad enough. You know, you sit in front of the boob tube and you're sort of living life vicariously. But oh my God, to be able to actually experience the feelings, the smells, the touches, the moments of passion, the moments of anger, the moments of religious insight of another person-if you think you're stuck in front of the TV now, suppose you could slip in a chip and just live somebody's extraordinary life. Year 2525 is right. We're going to have our arms hanging by our sides before you know it. And this also caught my eye, being a smoker. From the BBC News, cigarette packet gives verbal warning. Now they better not do this over here. Scientists are working on a cigarette pack which gives smokers a verbal health warning every time they satisfy their craving. Now, isn't that the pits? You reach for a cigarette, and your pack is going to go. The surgeon general says you better not do this, or something like that. You know, like those little, those stupid little things where you squeeze their belly, and there's a little mess every time you take out a cigarette. It's going to say something. I wouldn't do that. You'll be sorry. You're going to be breathing through a tube. You know, they'll probably have all kinds of different messages. Do I want my cigarette pack to talk to me? No, I don't. And so they better never bring it over here. But in Britain, it's on the way. Mollins is a company in Britain, and they're going to actually do it. Under their design, a stiff plastic strip connects the hinged lid of a cigarette pack to a microchip and a miniature loudspeaker hidden in the base. Well, that ought, gee, that ought to raise the cost of a pack of cigarettes by another $2 or $3 at least, huh? Oh, and here's another one, just one more, sorry, and then we'll do some open lines. In Sydney, Australia, we talked to some Aussies last night. They've got a real mystery. Seems something fell out of the sky-a gigantic chunk of ice. Authorities were stumped today. That's Wednesday, March 7th, over the origin of a chunk of ice that crashed through the roof of a ceiling of a house on Sydney's northern beaches, nobody hurt. When the ice cream container-sized block smashed apart on the bathroom floor of a 63-year-old woman in Coles Road, Hartford, at 7:15 p.m. yesterday, now hail has been ruled out. Was not hail. Now you'd say normally okay. Well, then how about an airplane? Everybody always thinks it's an airplane, right? Well, once again, first they talked to the duty forecaster at the Weather Bureau. Said no, wasn't hail. Could have been hail. Wasn't any hail. And hail, no, it wasn't. Wasn't that at all. And then they checked with the airplane people, and they say nope, sorry, virtually impossible. Air Services Australia spokesperson said virtually impossible. The ice had fallen from the plane. For the ice to freeze on the airplane, it would have to be flying at a very high altitude level. In addition, there she's not over any flight path. No airplanes went over her, so not an airplane, not hail, and a great big piece of ice. It came down through her roof, right, boom, made a big hole through her roof, and landed on the floor. What in our atmosphere could cause something like that to happen? Does anybody out there have any idea? I certainly don't. Okay, we will in just one moment do open lines. And to the phones we go. And on the wildcard line, you are on the air. Good morning.
 
-[00:31:15] Caller 1 (Eric):  
-Hello, Eric.
+[00:31:15] Caller 1:  
+Hello, Art.
 
 [00:31:16] Art Bell:  
 Hi there.
 
-[00:31:16] Caller 1 (Eric):  
+[00:31:16] Caller 1:  
 From Hawaii. Yes. And I have a couple ham radio questions for you, if you don't mind.
 
 [00:31:22] Art Bell:  
 Sure, fire away.
 
-[00:31:23] Caller 1 (Eric):  
+[00:31:23] Caller 1:  
 Okay, I'm in the Air Force, and I was wondering, do you know if the Air Force has any laws on ham radio, or should I?
 
 [00:31:31] Art Bell:  
 Well, when I was in, I had no problem. I lived in a barracks, for example, at Amarillo Air Force Base, and I was able to go out and put a dipole on top of the barracks. They allowed me to do that until I began to interfere too much with the TVs and radios, and then they moved me to a building far at the end of the base. But no, as far as I know, no rules.
 
-[00:31:54] Caller 1 (Eric):  
+[00:31:54] Caller 1:  
 Okay. I okay. And if you're allowed, can you give your call sign or handle?
 
 [00:32:00] Art Bell:  
 Sure. My call sign is I handle that's CB. My call sign is W6OBB, Old Broken Bones.
 
-[00:32:09] Caller 1 (Eric):  
-Okay. And one other thing, do you know what the best low cost ham radio would be, and also your best ham radio, no matter what the cost is.
+[00:32:09] Caller 1:  
+Okay. And one other thing, do you know what the best low-cost ham radio would be, and also your best ham radio, no matter what the cost is.
 
 [00:32:20] Art Bell:  
 Well, that calls for product endorsement. The best way to get a good, inexpensive rig is to go to a ham swap meet, and there you will find all kinds of extremely reasonably priced used equipment. That's your best shot.
 
-[00:32:39] Caller 1 (Eric):  
+[00:32:39] Caller 1:  
 Okay. Thank you.
 
 [00:32:39] Art Bell:  
@@ -302,10 +302,10 @@ I had a question and a suggestion.
 All right. Question is.
 
 [00:33:43] Caller 2 (James):  
-Michael Moore. I called last week about him. You know who he is. Do you have any thoughts on him? I didn't quite catch that.
+Michael Moore. I called last week about him. You know who he is. Do you have any thoughts on him?
 
 [00:33:48] Art Bell:  
-Who?
+I didn't quite catch that last question. Who?
 
 [00:33:49] Caller 2 (James):  
 Michael Moore, TV Nation, The Awful Truth guy.
@@ -338,7 +338,7 @@ Hi, Art Bell. That's true. This is Quickwig. Okay. I'm just going to use that na
 I don't care. You know, call yourself Tomato if you want to.
 
 [00:35:01] Caller 3 (Quickwig):  
-Great. So this is Quickwig from Sacko Tomato.
+Great. So this is Quickwig from Sacratomato.
 
 [00:35:06] Art Bell:  
 Okay.
@@ -356,7 +356,7 @@ Right,
 And the female's nucleus,
 
 [00:35:47] Caller 3 (Quickwig):  
-You could in fact
+You could in fact-
 
 [00:35:49] Art Bell:  
 Clone an exact duplicate.
@@ -368,19 +368,19 @@ Well, presumably, I mean there are some. Let's say you could get a much higher p
 Yeah, I'm with you. Okay, I should have asked about. I should have thought of that myself. Right, right. That's a good one.
 
 [00:36:08] Caller 3 (Quickwig):  
-And then, you know, he said that you get one out of ten of tries actually goes on to mature. That you can implant of the one of the ten out of a hundred that you implant five. Now it's fifty percent come out and actually develop. Correct. Yes. He then did not go on to say of that fifty percent. That was the five percent remaining. How many of those have mistakes? I mean, he did not give you figures that were meaningful. You know, he talked in generalities, and that's the crux. How you know what kind of mistakes are they? Teratogenic mistakes? Are they developmental mistakes?
+And then, you know, he said that you get one out of ten of tries actually goes on to mature. That you can implant of the one of the ten out of a hundred that you implant five. Now it's 50% come out and actually develop. Correct. Yes. He then did not go on to say of that 50%. That was the 5% remaining. How many of those have mistakes? I mean, he did not give you figures that were meaningful. You know, he talked in generalities, and that's the crux. How you know what kind of mistakes are they? Teratogenic mistakes? Are they developmental mistakes?
 
 [00:36:54] Art Bell:  
-No, but even he said that, given his druthers, even though he wouldn't put government regulation on it, he's very wary about going ahead, and he understands there are going to be mistakes. Right. And some of the mistakes are going to be living human
+No, but even he said that, given his druthers, even though he wouldn't put government regulation on it, he's very wary about going ahead, and he understands there are going to be mistakes. Right. And some of the mistakes are going to be living human-
 
 [00:37:09] Caller 3 (Quickwig):  
-Horrors,
+Horrors.
 
 [00:37:10] Art Bell:  
 Mutants. Yes. Horrors. Yeah.
 
 [00:37:13] Caller 3 (Quickwig):  
-Okay. Now here's a last point. That there was this point made that in Genesis there's this reference to people remembering seven eight hundred years back, and there's some different interpretations of what that really means, and let me give you one that's not usually mentioned in the mainstream, but is a good one. All right, and that is that when though when the report you know as reported in Genesis that they could remember seven eight hundred years back.
+Okay. Now here's a last point. That there was this point made that in Genesis there's this reference to people remembering 700, 800 years back, and there's some different interpretations of what that really means, and let me give you one that's not usually mentioned in the mainstream, but is a good one. All right, and that is that when though when the report you know as reported in Genesis that they could remember 700, 800 years back.
 
 [00:37:46] Art Bell:  
 Yes.
@@ -401,13 +401,13 @@ Well, yeah, but it was said that they lived that length of time. Actually,
 No, no, no, no, no, no, no, no, no. It says that they can remember that they can, if I remember correctly, and that is an interpretation that is made, and it and you have to go back to the original translate to the original.
 
 [00:38:30] Art Bell:  
-It was something like seven, eight, nine hundred years, wasn't it?
+It was something like 700, 800, 900 years, wasn't it?
 
 [00:38:33] Caller 3 (Quickwig):  
 Right.
 
 [00:38:34] Art Bell:  
-All right. Well, no, I think the Bible is rather specific, and I think the Bible said that humans did live that long, have that kind of lifespan, and then the idiot bit into the apple, and you know here we are with seventy years, eighty years, whatever. First time caller line, you're on the air.
+All right. Well, no, I think the Bible is rather specific, and I think the Bible said that humans did live that long, have that kind of lifespan, and then the idiot bit into the apple, and you know here we are with seventy years, eighty years, whatever. First-time caller line, you're on the air.
 
 [00:38:50] Caller 4:  
 Good morning, afternoon, and whatever, Mr. Bell.
@@ -479,7 +479,7 @@ Okay, they were our big competition. We played all the songs that annoyed the he
 Okay, but you yourself then never gave interviews concerning that.
 
 [00:40:45] Art Bell:  
-No, as I say, back then on my off duty time from the Air Force, and or my off mic time from KSBK, I chased women rather than UFOs.
+No, as I say, back then on my off-duty time from the Air Force, and or my off-mic time from KSBK, I chased women rather than UFOs.
 
 [00:40:56] Caller 4:  
 Okay, so you must have been in Koza a lot.
@@ -536,7 +536,7 @@ All right, thanks, Art.
 All right, thank you. Take care. I'm not saying this fungus is dangerous, but they don't make it sound real good either. And it's in Mir. And indeed, this way, it's coming.
 
 [00:44:27] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:45:00] Art Bell:  
 It is indeed coming up in a moment. Is Dennis McKenna, Doctor Dennis McKenna, the brother of Terence McKenna, late Terence McKenna, who was on this program many times, was a good friend. Terence, God bless him, is gone now, and I'm so sorry. He was such a great man. He was such a great mind. But you're about to have a strange journey yourself because his brother Dennis. He almost, frankly, he sounds like a clone. But I'll let you decide for yourself. Last hour we talked with Richard C. Hoagland. We've got a link up on the website right now to the John Glenn statement made on Frasier, or at least a sort of a little part of it, you can see that little part right now by going to my website at `www.artbell.com`. Everybody's taking a look at that one. NBC posted it, put it up there. It's actual video with the audio and only a partial statement. And then just to sort of wrap that up, Anne in Albuquerque, New Mexico, writes, "Hey Art, is it possible that Richard C. could be the Antichrist?" Yeah, I thought about that. Sure, it's possible. Now, Dennis McKenna, who sent me the following bio on himself. I'm going to try and read this. No guarantees. For the last 25 years, Dennis McKenna has pursued the interdisciplinary study of ethnopharmacology and plant hallucinogens. His co-author, he is co-author of course with his brother Terence of The Invisible Landscape: Mind, Hallucinogens, and the I Ching, Seabury Press, 1975, Citadel Press, '91, a philosophical and metaphysical exploration of the ontological implications of psychedelic drugs, which resulted from the two brothers' early investigations of the Amazonian hallucinogens in 1971. He received his doctorate in 1984 from the University of British Columbia. His doctoral research focused on ethnopharmacological investigations of the botany, chemistry, and pharmacology of ayahuasca and oo-koo-hé, two orally active, I believe it's tryptamine-based hallucinogens used by indigenous peoples of the Northwest Amazon. Following the completion of his doctorate, Dr. McKenna received postdoctoral research fellowships in the Laboratory of Clinical Pharmacology, National Institute of Mental Health, and the Department of Neurology, Stanford University's School of Medicine. In 1990, he joined Shaman Pharma. He joined Shaman. Yes. He joined Shaman what? Pharmaceutical.
@@ -545,7 +545,7 @@ It is indeed coming up in a moment. Is Dennis McKenna, Doctor Dennis McKenna, th
 Pharmaceutical.
 
 [00:48:05] Art Bell:  
-Oh, Pharmaceuticals as director of
+Oh, Pharmaceuticals as director of-
 
 [00:48:07] Dennis McKenna:  
 Ethnopharmacology.
@@ -569,16 +569,16 @@ He currently works as a scientific consultant to clients in the herbal, nutritio
 Phytomedicine.
 
 [00:49:08] Art Bell:  
-Thank you, International Journal of. Phytotherapy and Phytopharmacology. Wonderful. Founding board member and vice president of the Hefner, right? Hefner.
+Thank you, International Journal of Phytotherapy and Phytopharmacology. Wonderful. Founding board member and vice president of the Hefner, right? Hefner.
 
 [00:49:20] Dennis McKenna:  
 Heffter.
 
 [00:49:20] Art Bell:  
-Okay, Heffter. I'll be confused with Hefner. I understand. Okay, a non-profit scientific organization dedicated to the investigation of therapeutic applications for psychedelic plants and compounds. He has also served as board member and research advisor to Botanical Dimensions, a non-profit organization dedicated to the investigation of ethnobotanically significant plants. He was a primary organizer and key scientific collaborator for the Hoasca Project, an international biomedical study of hoasca, a psychoactive drink used in ritual contexts by indigenous peoples and syncretic religious groups in Brazil. He has conducted extensive
+Okay, Heffter. I'll be confused with Hefner. I understand. Okay, a non-profit scientific organization dedicated to the investigation of therapeutic applications for psychedelic plants and compounds. He has also served as board member and research advisor to Botanical Dimensions, a non-profit organization dedicated to the investigation of ethnobotanically significant plants. He was a primary organizer and key scientific collaborator for the Hoasca Project, an international biomedical study of hoasca, a psychoactive drink used in ritual contexts by indigenous peoples and syncretic religious groups in Brazil. He has conducted extensive-
 
 [00:50:03] Dennis McKenna:  
-Ethnobotanical
+Ethnobotanical-
 
 [00:50:05] Art Bell:  
 Fieldwork in the Peruvian, Colombian, and Brazilian Amazon. He has served as invited speaker at numerous scientific congresses, seminars, and symposia. Dr. McKenna's author or co-author of over 35 scientific papers in peer-reviewed journals, his publications have appeared in the Journal of Yes,
@@ -680,10 +680,10 @@ Uh huh. Well, I guess you know how to get into this story. You know, we both.
 Okay, why did you go down? What made you go down there?
 
 [00:56:04] Dennis McKenna:  
-Well, we both grew up in the '60s, of course, and I guess you could say we were hippies during the you know that period of foment in the United you know, I was in Haight-Ashbury in '67, and Terence living in Berkeley, and so we were interested. We were interested in psychedelics, you know, and sort of in an experimental phase of those with our lives. But the one that stuck out in our experience at that time was one that that still is fairly rare, and that is DMT, which is which stands for dimethyltryptamine. Back in the '60s, it used to be called the businessman's trip because it's so short in duration. The way that DMT is normally taken, pure synthetic DMT is well, essentially you smoke the free base as you do crack, and when you do that, it produces a very rapid but extremely intense psychedelic experience, which lasts about ten minutes.
+Well, we both grew up in the '60s, of course, and I guess you could say we were hippies during the you know that period of foment in the United you know, I was in Haight-Ashbury in '67, and Terence living in Berkeley, and so we were interested. We were interested in psychedelics, you know, and sort of in an experimental phase of those with our lives. But the one that stuck out in our experience at that time was one that still is fairly rare, and that is DMT, which is which stands for dimethyltryptamine. Back in the '60s, it used to be called the businessman's trip because it's so short in duration. The way that DMT is normally taken, pure synthetic DMT is well, essentially you smoke the free base as you do crack, and when you do that, it produces a very rapid but extremely intense psychedelic experience, which lasts about ten minutes.
 
 [00:57:25] Art Bell:  
-Terence had a quote about that experience that he used to say. He compared it. I'm trying to remember what he compared it to, but he had a
+Terence had a quote about that experience that he used to say. He compared it. I'm trying to remember what he compared it to, but he had a-
 
 [00:57:35] Dennis McKenna:  
 Roller coaster ride or perhaps a rocket ship ride.
@@ -692,7 +692,7 @@ Roller coaster ride or perhaps a rocket ship ride.
 No, well something about yeah a rocket ship ride. But he said it was probably the closest thing to heaven on earth, or something fairly significant like that.
 
 [00:57:49] Dennis McKenna:  
-Well, I don't know if it's exactly heaven on earth because it couldn't. It can be quite terrifying. I mean, it's very overwhelming, you know, in that form, and it's also sort of very hard to pull anything out of it. It's such a profound and such a rapid experience that you come back not really able to English much that that you experience. I mean, about all you can say is, "My God, what happened?" And that was part of our motivation. That was at least the exoteric motivation for going to the Amazon because we had heard in a paper by an ethnobotanist, Richard Schultes, about a very obscure hallucinogen used by the Witoto in the northwest Amazon. This was called oo-koo-hé in their language, and it was a DMT containing sap or resin from a tree. But what was unusual about it, and what's unusual about the pharmacology of DMT to a certain extent, is that DMT is not orally active. It is if you eat it pure DMT, nothing happens because you have to
+Well, I don't know if it's exactly heaven on earth because it couldn't. It can be quite terrifying. I mean, it's very overwhelming, you know, in that form, and it's also sort of very hard to pull anything out of it. It's such a profound and such a rapid experience that you come back not really able to English much that you experience. I mean, about all you can say is, "My God, what happened?" And that was part of our motivation. That was at least the exoteric motivation for going to the Amazon because we had heard in a paper by an ethnobotanist, Richard Schultes, about a very obscure hallucinogen used by the Witoto in the northwest Amazon. This was called oo-koo-hé in their language, and it was a DMT containing sap or resin from a tree. But what was unusual about it, and what's unusual about the pharmacology of DMT to a certain extent, is that DMT is not orally active. It is if you eat it pure DMT, nothing happens because you have to-
 
 [00:59:16] Art Bell:  
 Smoke it.
@@ -722,7 +722,7 @@ No, I wouldn't say it's a lesser experience. It's a different experience than LS
 If you compare intensity levels,
 
 [01:01:13] Dennis McKenna:  
-Again, it's always related to dose. I mean, ayahuasca can be extremely intense. It's similar to mushrooms, and it's similar chemically and pharmacologically to mushrooms because that is also. I mean, psilocybin and DMT are
+Again, it's always related to dose. I mean, ayahuasca can be extremely intense. It's similar to mushrooms, and it's similar chemically and pharmacologically to mushrooms because that is also. I mean, psilocybin and DMT are-
 
 [01:01:31] Art Bell:  
 Mescaline?
@@ -734,7 +734,7 @@ In the same chemical family. Mescaline is in a different chemical family. DMT an
 And there's no language to describe the difference from LSD or from some other experience that somebody out there might relate to.
 
 [01:02:12] Dennis McKenna:  
-Well, I think you could say LSD, at least in my past experience, has been, excuse me, tends to be more of a personal thing, more psychoanalytic, more, in a sense, about you and about your, you know, your psychology, whatever problems you may have, that sort of thing. Ayahuasca can be that way, but I think there are more transpersonal elements, more archetypal elements. It's much like dreaming, and it's like dreaming while you're awake, in the sense that you experience many archetypal type themes, and it's well, I guess that's the best way to describe it. People do use it for self-examination and psychotherapy, but it seems to incorporate. It seems to be, I guess, more of a direct pipeline to the collective unconscious. Many of what
+Well, I think you could say LSD, at least in my past experience, has been, excuse me, tends to be more of a personal thing, more psychoanalytic, more, in a sense, about you and about your, you know, your psychology, whatever problems you may have, that sort of thing. Ayahuasca can be that way, but I think there are more transpersonal elements, more archetypal elements. It's much like dreaming, and it's like dreaming while you're awake, in the sense that you experience many archetypal type themes, and it's well, I guess that's the best way to describe it. People do use it for self-examination and psychotherapy, but it seems to incorporate. It seems to be, I guess, more of a direct pipeline to the collective unconscious. Many of what-
 
 [01:03:19] Art Bell:  
 Now that's something Terence said about it.
@@ -788,7 +788,7 @@ Well, we were very naive at the time. We didn't really know. We had read a few p
 Really, they told you that?
 
 [01:09:06] Dennis McKenna:  
-Well, he told us that, but he was a little paranoid himself. So as it turned out, it wasn't so bad. And when I actually went back in 1981 as a graduate student to sort of more systematically go about this, I went to a different place. Colombia was difficult to travel in at that point, and I went to Peru to a village called Pucarquio, which is just north of the Amazon, downriver from the city of Iquitos, and that is sort of the new home of the Witoto after they were driven out of Colombia during the rubber boom, and so I went there and interviewed many people and sampled many collections, and what I found was that you know it's a kind of a it's a disappearing tradition among these people who have been you know very much culturally impacted, and it's it was kind of like well I remember my grandfather knew something about this, you know my father knew something I can try and make it. Of course they didn't speak English or even Spanish. We were working through translators, but that was you know that seemed to be the position it held at that time. But we did find one or two older people, older shamans in this group, who really did know how to make the real stuff, and so you know we did end up getting samples, bringing them back to the lab, and being able to, well, for my personal reasons, complete the thesis.
+Well, he told us that, but he was a little paranoid himself. So as it turned out, it wasn't so bad. And when I actually went back in 1981 as a graduate student to sort of more systematically go about this, I went to a different place. Colombia was difficult to travel in at that point, and I went to Peru to a village called Pucaurquillo, which is just north of the Amazon, downriver from the city of Iquitos, and that is sort of the new home of the Witoto after they were driven out of Colombia during the rubber boom, and so I went there and interviewed many people and sampled many collections, and what I found was that you know it's a kind of a it's a disappearing tradition among these people who have been you know very much culturally impacted, and it's it was kind of like well I remember my grandfather knew something about this, you know my father knew something I can try and make it. Of course they didn't speak English or even Spanish. We were working through translators, but that was you know that seemed to be the position it held at that time. But we did find one or two older people, older shamans in this group, who really did know how to make the real stuff, and so you know we did end up getting samples, bringing them back to the lab, and being able to, well, for my personal reasons, complete the thesis.
 
 [01:10:51] Art Bell:  
 How long were you there? In both instances.
@@ -800,7 +800,7 @@ Well, in 1971, when we went down, we weren't really there that long. We went dow
 That's quite a while.
 
 [01:11:09] Dennis McKenna:  
-Right, and in '81, when I went to Peru, I wasn't a Pukara Keo the whole time. I was traveling all over the country because I was also investigating ayahuasca, and I was there about five and a half months.
+Right, and in '81, when I went to Peru, I wasn't at Pucaurquillo the whole time. I was traveling all over the country because I was also investigating ayahuasca, and I was there about five and a half months.
 
 [01:11:26] Art Bell:  
 Oh no, that's quite a while.
@@ -818,10 +818,10 @@ Part of the time, part of the time. But when you are when you're working with ay
 How much longer will all of this even be there? In other words, you're saying it's being assimilated, it's disappearing. In another ten or twenty or fifty years, would you not be able to make that trip with the same results?
 
 [01:12:20] Dennis McKenna:  
-It would be difficult. It would. I mean, a lot of these indigenous tribes are definitely in a state of cultural decline. They've been impacted by so many factors, you know, relocation, dislocation, and loss of their cultures. But in mestizo folk medicine, where ayahuasca is is commonly used and is kind of the you know at the center of a whole pharmacopoeia of medicinal plants that these people use. It's you know I think that tradition is going to survive, especially now that there's so much interest from American tourists. I mean, this whole industry of drug tourism, you know, which I don't necessarily think is entirely a bad thing or a good thing, but it's in a sense it's been a shot in the arm to the traditional people.
+It would be difficult. It would. I mean, a lot of these indigenous tribes are definitely in a state of cultural decline. They've been impacted by so many factors, you know, relocation, dislocation, and loss of their cultures. But in mestizo folk medicine, where ayahuasca is commonly used and is kind of the you know at the center of a whole pharmacopoeia of medicinal plants that these people use. It's you know I think that tradition is going to survive, especially now that there's so much interest from American tourists. I mean, this whole industry of drug tourism, you know, which I don't necessarily think is entirely a bad thing or a good thing, but it's in a sense it's been a shot in the arm to the traditional people.
 
 [01:13:19] Art Bell:  
-You mean there are people that virtually they're drug tourists. They go down there just
+You mean there are people that virtually they're drug tourists. They go down there just-
 
 [01:13:24] Dennis McKenna:  
 People that go down to have these experiences, usually with ayahuasca. The problem is that there's also, you know, anytime there's a revival, there's also a lot of charlatans. It's not easy to get to the people that really know what they're doing, but you can easily find anybody on the street corners of Iquitos who'd be willing to sell you know, something that they call ayahuasca. You couldn't really be sure that's what it is, but yeah. So, you know, it's a mix. It's a mixed bag. But I think, you know, one of the positive things about it is that these some of these people are sincere and they are rediscovering their own traditions. I mean, I don't think ayahuasca is going to go away very soon. And in fact, you know there are indications that it may be spreading, and that you know again that has negative and positive aspects about it.
@@ -836,7 +836,7 @@ I would like to say I appreciate that you sort of put in that caveat there at th
 I too have a lot of trouble with the war on drugs, right? Particularly the way it's being orchestrated disproportionately with regard to marijuana, for example.
 
 [01:15:15] Dennis McKenna:  
-Well, it doesn't. For I mean, it simply doesn't work. I think the thing to do, you know, a better approach is to enable people to make informed choices. And you know, when I say form relationships with plants, I use that term deliberately because I think when you choose to use a drug of any sort, you're choosing to have a relationship with that and you know, just as you should be careful in choosing your friends and choosing the people you want to hang out with, you should be careful and make informed choices in terms of the substances you know you put into your body. And particularly with the psychedelics, the circumstances, the set and setting that Leary talked about is so important for the effects. And that is why shamanism is really the model. These people have been working with these substances for thousands of years. And you know, if we're going to develop models, whether psychotherapeutic or shamanic or whatever, but we need you need to in order to use these substances safely and, you know, in a way that has benefits, and I believe they can be used safely and they can be beneficial, but the context is so important, and this is the problem that in this culture we lack that context. We lack that traditional context.
+Well, it doesn't. For I mean, it simply doesn't work. I think the thing to do, you know, a better approach is to enable people to make informed choices. And you know, when I say form relationships with plants, I use that term deliberately because I think when you choose to use a drug of any sort, you're choosing to have a relationship with that substance, and you know, just as you should be careful in choosing your friends and choosing the people you want to hang out with, you should be careful and make informed choices in terms of the substances you know you put into your body. And particularly with the psychedelics, the circumstances, the set and setting that Leary talked about is so important for the effects. And that is why shamanism is really the model. These people have been working with these substances for thousands of years. And you know, if we're going to develop models, whether psychotherapeutic or shamanic or whatever, but we need you need to in order to use these substances safely and, you know, in a way that has benefits, and I believe they can be used safely and they can be beneficial, but the context is so important, and this is the problem that in this culture we lack that context. We lack that traditional context.
 
 [01:16:50] Art Bell:  
 Are there laws against these drugs now? In America,
@@ -860,13 +860,13 @@ When it comes to plants that contain DMT, of which many do, because DMT is a ver
 Doctor, quick question for you: Hallucinogens, the entire family, as a whole, are they addictive, physically addictive, in your opinion?
 
 [01:18:09] Dennis McKenna:  
-No, no, they're not. They're not physically addictive. They don't work on that part of the brain that that leads to addiction, which substances like cocaine, for instance, have a completely different neurochemistry, neuropharmacology, and they work on the parts of the brain that have to do with our pleasure sensations, and so they tend to create a craving. If anything, the hallucinogens are anti-addictive, or you're certainly, you know,
+No, no, they're not. They're not physically addictive. They don't work on that part of the brain that leads to addiction, which substances like cocaine, for instance, have a completely different neurochemistry, neuropharmacology, and they work on the parts of the brain that have to do with our pleasure sensations, and so they tend to create a craving. If anything, the hallucinogens are anti-addictive, or you're certainly, you know,
 
 [01:18:43] Art Bell:  
 Some people would take and say, I'm not that again.
 
 [01:18:45] Dennis McKenna:  
-Exactly. You sort of have to get your courage up to keep doing it. So yeah, they're definitely not addictive in the physiological sense or the psychological.
+Exactly. You sort of have to get your courage up to keep doing it. So yeah, they're definitely not addictive in the physiological sense or the psychological sense.
 
 [01:18:56] Art Bell:  
 Are there diminishing returns as one continues to use it?
@@ -875,7 +875,7 @@ Are there diminishing returns as one continues to use it?
 Again, I think that depends on the substance that one is using, and it depends on the context in which you use it. If you use it for recreational purposes or without any real intent, I mean, in taking ayahuasca, they always emphasize that it's important to have an intent. Then I think after a while there are diminishing returns because you know you have no framework in which to you know in which to understand it. On the other hand, if you're working in a context, whether it's something that you create, you know, sort of your self-referential context for learning, or whether it's a more traditional shamanic type context, then I think there are anything but diminishing returns. I mean, that's the thing, particularly with substances like ayahuasca. If you know, people shouldn't get involved with it without knowing that it's really a life's work. It's a path. It's not an instant. You know, it's not a fast track to enlightenment or anything like that. It's like any other discipline. And to be involved with ayahuasca, or many of these substances, really what I call the classic, classical hallucinogens, it's a discipline, and people should approach it that way.
 
 [01:20:27] Art Bell:  
-All right. Back to the war on drugs for just a second. Do you delineate in your own mind the difference between the hallucinogens and cocaine, for example? We've got, my God, over two million people in jail in America right now for various drug violations. Very few of them, no doubt, relating to DMT or any other class of hallucinogen. Some, right. But the majority, cocaine and heroin and right that sort of class of drugs.
+All right. Back to the war on drugs for just a second. Do you delineate in your own mind the difference between the hallucinogens and cocaine, for example? We've got, my God, over 2 million people in jail in America right now for various drug violations. Very few of them, no doubt, relating to DMT or any other class of hallucinogen. Some, right. But the majority, cocaine and heroin and right that sort of class of drugs.
 
 [01:20:57] Dennis McKenna:  
 Right. Right. Well, again, you know, where I think a differentiation could be made that might be useful and might actually help clarify some of the issues on the war on drugs are to make a distinction between plants and compounds. If you look at the way coca is used in Peru among the indigenous peoples, or even opium, you know, as a plant substance, it's much less harmful.
@@ -884,7 +884,7 @@ Right. Right. Well, again, you know, where I think a differentiation could be ma
 Yeah, they chew it.
 
 [01:21:29] Dennis McKenna:  
-Much more difficult to become addicted or abused. And I think if the drug warriors were to say, we'll make a distinction between plants and drugs, we will focus on substances that are extracted, purified, or synthesized plants, we're not so interested in. Ninety percent of the drug problem would go away if they would just, you know, say, you know, we're not going. I mean, for I'm primarily cannabis would drop out of the debate.
+Much more difficult to become addicted or abused. And I think if the drug warriors were to say, we'll make a distinction between plants and drugs, we will focus on substances that are extracted, purified, or synthesized plants, we're not so interested in. 90% of the drug problem would go away if they would just, you know, say, you know, we're not going. I mean, for I'm primarily cannabis would drop out of the debate.
 
 [01:22:00] Art Bell:  
 Sure. Oh, right away.
@@ -914,7 +914,7 @@ Well, I think that that would, yes, I think that that would be a step in the rig
 Absolutely right. All right. So, you know, here we are at the top of the hour already. Time really flies. You find out. So, Doctor McKenna, hold on. We'll get back to you after the news at the top of the hour. We're talking about drugs, all kinds of drugs, with Doctor Dennis McKenna. I'm Art Bell.
 
 [01:25:29] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:23] Art Bell:  
 My guest is Dr. Dennis McKenna, and we are talking about drugs. We're talking about plants, and we're talking about drugs, and we're talking about the drug war, and we're talking about all kinds of strange things and interesting things. So I suggest you stay right where you are because we have only just begun. Once again, here is Dr. Dennis McKenna. Dennis, welcome back.
@@ -923,7 +923,7 @@ My guest is Dr. Dennis McKenna, and we are talking about drugs. We're talking ab
 Thank you.
 
 [01:26:54] Art Bell:  
-I have a question for you that you cannot, you certainly don't have to answer. You can consider it, not answer it. I spoke with Dr. Timothy Leary before he passed away, briefly, and had set up an interview. And of course, there wasn't enough life left, and we never made it. Although he was very comfortable to the very end, he had a big cylinder next to him. Is a long story. Anyway, when I interviewed Terence, I asked Terence something that I had heard about Dr. Leary, and that was that out there somewhere, buried or secreted away, in a place that might still be found, it is said, and has been said for years, there are twenty thousand hits of blue Sandoz LSD. And Terence chuckled a little and didn't exactly say he knew where they were, but he didn't say he didn't know where they were. He didn't know where they were. You don't think he knew?
+I have a question for you that you cannot, you certainly don't have to answer. You can consider it, not answer it. I spoke with Dr. Timothy Leary before he passed away, briefly, and had set up an interview. And of course, there wasn't enough life left, and we never made it. Although he was very comfortable to the very end, he had a big cylinder next to him. Is a long story. Anyway, when I interviewed Terence, I asked Terence something that I had heard about Dr. Leary, and that was that out there somewhere, buried or secreted away, in a place that might still be found, it is said, and has been said for years, there are 20,000 hits of blue Sandoz LSD. And Terence chuckled a little and didn't exactly say he knew where they were, but he didn't say he didn't know where they were. He didn't know where they were. You don't think he knew?
 
 [01:28:02] Dennis McKenna:  
 Of course not.
@@ -965,7 +965,7 @@ Again, that's a war against the plants. It's not a war against the people that a
 Well, yeah, it's a war. It's an attempt to exterminate the plants, which is in itself a bad idea. But the problem is it also impacts. I mean, these plants are growing where these people live, and you know they also grow their crops in the same or adjacent fields. So it gets in their food supply. It gets on the people themselves directly. You know, this is just one of the consequences of this misguided policy.
 
 [01:30:51] Art Bell:  
-All right, a little about DMT and drugs like it. I played a song just for fun, you know, before you came on Journey to the Center of the Mind. And at one part of that song, it says, "But be careful," referring to the journey. You might not come back. Now, with LSD, there were some people that essentially didn't come back. Right. They. And I've always wondered, and I'd like your opinion. Do you think that these are people who were predisposed psychological difficulties in the first place, or that the ingestion of whatever drug we're talking about here was the primary cause of
+All right, a little about DMT and drugs like it. I played a song just for fun, you know, before you came on Journey to the Center of the Mind. And at one part of that song, it says, "But be careful," referring to the journey. You might not come back. Now, with LSD, there were some people that essentially didn't come back. Right. They. And I've always wondered, and I'd like your opinion. Do you think that these are people who were predisposed psychological difficulties in the first place, or that the ingestion of whatever drug we're talking about here was the primary cause of-
 
 [01:31:37] Dennis McKenna:  
 No, I think that in most cases I mean the incidences of people who quote unquote don't come back are extremely low for one thing and I think that in most cases you can say that there were previous psychological problems and that the drugs the LSD or whatever was basically a catalyst that they were at risk you know of psychosis anyway.
@@ -1070,7 +1070,7 @@ Well, exactly, they are here. I'm a little uncomfortable with the idea that natu
 On the other hand, there were the Ten Commandments, and he didn't tell us not to take them. He didn't tell us. No, doctor, hold on. We're at the bottom of the hour. We'll be right back from the High Desert. I'm Art Bell. My guest is Dr. Dennis McKenna.
 
 [01:46:57] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:47:54] Art Bell:  
 Boy, wasn't that interesting? The 49th day and a spike in DMT in the brain. 49th day. 49th day. You know they call that something else too. I think they call that the quickening. Back now to Dr. Dennis McKenna, and we were talking about plants and the fact that they were here. And I said, well, no commandments against interacting with the plants, or as you pointed out earlier, having a relationship with them. We have it's been a coevolution. The plants have been here probably before the walking things, but we're both here, and they're here to be used or looked at or admired or perhaps chewed on, or I don't know. What is, what do you think is intended for human beings and plants?
@@ -1091,7 +1091,7 @@ Well, we could have a conversation about that if you want.
 Right. I mean, is it you know is it God that's you know running the show, or is it you know dome-headed beings in geosynchronous orbit, or is it Gaia? I mean, I'm more comfortable with the Gaia notion that the whole biosphere is in some sense an organism. You can think of the you know the entire biosphere. I mean, it's really a mega-organism or a superorganism, and just as in a cell in the body, all of the processes of the cell between say what's going on in the nucleus and what's going on in the cytoplasm and on the membrane, that's all controlled and coordinated through chemical messengers that are shuttling back and forth from the membrane to the cytoplasm to the nucleus and so on, the same thing is going on in the biosphere. The biosphere is permeated with chemical messengers, and many of them are made by plants. And plants are very good at it. I mean, they use these molecular messengers to establish relationships with all sorts of organisms in the environment.
 
 [01:54:24] Art Bell:  
-Well, that makes
+Well, that makes-
 
 [01:54:25] Dennis McKenna:  
 Insects, for example, insects are probably the primary example.
@@ -1166,7 +1166,7 @@ Right. Because again, I think this is a function of the fact that it's very hard
 Doctor, I lived in a state where there was a rational moment. I lived in Alaska when the Alaskan Supreme Court struck down the laws against marijuana, and it became legal to have to grow your own plants and to have I can't remember an ounce or two for your own personal use, and that that was it was a great success for a while in Alaska. But then all of a sudden, from Washington D.C., they came rushing in, and all conversation stopped. The drug war was in full force, and Alaska reversed it all.
 
 [02:04:09] Dennis McKenna:  
-Mm-hmm. So, well, again, this is sort of the irony, you know, the current administration and the you know the position of the conservatives traditionally is get government off people's back, and what I actually think they mean is get the government off corporations' you know, put. I mean, when it comes to what we do in our bedrooms or what we put in our bodies or how we handle our reproductive choices, you know, these regimes are very, you know, very much totalitarian. They want to control that kind of behavior. They think it's very much their business, and you know, this is where the conflict is.
+Mm-hmm. So, well, again, this is sort of the irony, you know, the current administration and the you know the position of the conservatives traditionally is get government off people's back, and what I actually think they mean is get the government off corporations' backs. You know, put- I mean, when it comes to what we do in our bedrooms or what we put in our bodies or how we handle our reproductive choices, you know, these regimes are very, you know, very much totalitarian. They want to control that kind of behavior. They think it's very much their business, and you know, this is where the conflict is.
 
 [02:04:54] Art Bell:  
 I take it you would consider yourself politically a libertarian.
@@ -1190,7 +1190,7 @@ Sure.
 Are you? Okay. Good. Stay right there then. My guest is Dr. Dennis McKenna, the brother of the late Terence McKenna, who appeared on the show many, many times. And they're both obviously brilliant minds. I'm Art Bell, and this is Coast to Coast AM. Screaming through the night like a freight train. Glad to have you along as passenger. Sit down. Stick around.
 
 [02:08:41] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the Wild Card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:09:16] Art Bell:  
 Do you ever wonder if we were headed in the right direction in the '60s? And then there was the war. And then there was another war. Wonder if you ever wondered about that? Wonder if Dr. McKenna ever wondered about that? We'll be right back. Once again, Doctor Dennis McKenna, that's got to bring back some memories for you, I suppose, huh?
@@ -1214,13 +1214,13 @@ Well, we were headed in a bit of a different direction, and yes, I think that th
 That's right.
 
 [02:11:16] Dennis McKenna:  
-You know, a lot of people of our generation thought that Kennedy was, you know, was the sign of some needed change. And when he was struck down, I think it was kind of a message that no, nothing is really going to change. I mean, you know, however flawed he may have been as a man, I think he symbolized change for a lot of people. And I think when that went away, you know, I think it began the process of deepening cynicism that that has continued.
+You know, a lot of people of our generation thought that Kennedy was, you know, was the sign of some needed change. And when he was struck down, I think it was kind of a message that no, nothing is really going to change. I mean, you know, however flawed he may have been as a man, I think he symbolized change for a lot of people. And I think when that went away, you know, I think it began the process of deepening cynicism that has continued.
 
 [02:11:54] Art Bell:  
 And then we sort of moved toward as the decades went by. It seems like we moved from where we were in the '60s and where we were headed to a more materialistic society, and we kind of replaced what went on with the '60s with materialism. Anyway, listen, I want to ask you a question that's a sensitive question and about Terence, and it was actually a question that I asked Terence, and I guess I would like to ask you. Many many people said brain tumor. Right. Why should we not believe that it's possible that some of the substances and chemicals and things that Terence did contributed to that may have been a main contributor to that brain tumor? Right. I'm sure you thought about it.
 
 [02:12:42] Dennis McKenna:  
-Well, I have thought about it, and is that there's simply no evidence for it. If psychedelics or cannabis caused brain tumors, there would be a lot more that kind of thing than there are. Brain tumors, particularly the kind that he had, is actually an extremely rare form of cancer. Only 20,000 cases a year supposedly are reported in this country. Although I personally think it must be more than that, but as cancers go, this one is rare. And you know, there's just there's simply no evidence. There's no correlation between your intake of marijuana, say, and brain tumors. In fact, there is research that has been done that shows that cannabis, you know, tetrahydrocannabinol may inhibit brain tumors. Obviously, for my brother, this didn't work. But you know, I mean, you can say that, but it's not really a fair criticism. You know, I mean, another person who maybe never touches any of these things may get a brain tumor, and you may say, well, you know, it's because they led a bad life or something.
+Well, I have thought about it, and the answer is that there's simply no evidence for it. If psychedelics or cannabis caused brain tumors, there would be a lot more that kind of thing than there are. Brain tumors, particularly the kind that he had, is actually an extremely rare form of cancer. Only 20,000 cases a year supposedly are reported in this country. Although I personally think it must be more than that, but as cancers go, this one is rare. And you know, there's just there's simply no evidence. There's no correlation between your intake of marijuana, say, and brain tumors. In fact, there is research that has been done that shows that cannabis, you know, tetrahydrocannabinol may inhibit brain tumors. Obviously, for my brother, this didn't work. But you know, I mean, you can say that, but it's not really a fair criticism. You know, I mean, another person who maybe never touches any of these things may get a brain tumor, and you may say, well, you know, it's because they led a bad life or something.
 
 [02:14:02] Art Bell:  
 Sure.
@@ -1238,10 +1238,10 @@ Yeah, absolutely.
 So you didn't want to be a giant insect. What? What was that all about?
 
 [02:14:38] Dennis McKenna:  
-Well, it's hard to explain that without sort of going into the whole narrative of what got us to go to La Chorrera in the first place, which we started talking about at the top of the program, but then we sort of got derailed into other subjects. But I guess to put it in a nutshell, a lot of the ideas concerns that we were sort of processing at La Chorrera in these hyper psychedelic states had to do with the notion of insect metamorphosis and in and you know insects undergo several stages of metamorphosis like a butterfly a caterpillar turning into a butterfly is the classic example and we had some notions whether correct or not at least we thought at the time they seemed correct that the tryptamines and the beta carbolines in this plant environment had to do with the kind of an actual metamorphosis in humans
+Well, it's hard to explain that without sort of going into the whole narrative of what got us to go to La Chorrera in the first place, which we started talking about at the top of the program, but then we sort of got derailed into other subjects. But I guess to put it in a nutshell, a lot of the ideas concerns that we were sort of processing at La Chorrera in these hyper psychedelic states had to do with the notion of insect metamorphosis and in and you know insects undergo several stages of metamorphosis like a butterfly a caterpillar turning into a butterfly is the classic example and we had some notions whether correct or not at least we thought at the time they seemed correct that the tryptamines and the beta carbolines in this plant environment had to do with the kind of an actual metamorphosis in humans.
 
 [02:15:43] Art Bell:  
-I see
+I see.
 
 [02:15:44] Dennis McKenna:  
 And that you know, and that was what the basis of that was about. I wasn't so sure I wanted to undergo this metamorphosis, and I was convinced that I was about to.
@@ -1271,7 +1271,7 @@ Huh. Obviously, you're not exactly an anti-drug poster child, and nor was your b
 So far.
 
 [02:16:36] Art Bell:  
-All right. First time caller line. You're on the air with Dr. Dennis McKenna. Hi.
+All right. First-time caller line. You're on the air with Dr. Dennis McKenna. Hi.
 
 [02:16:40] Caller 6 (Laura):  
 Hi, Art. I'm Laura, and I'm a PhD candidate in a Washington D.C. area university, and I'm doing the first ethnographic, life history narrative based research study with near death experiencers.
@@ -1334,7 +1334,7 @@ Well, exactly.
 Who is to say that parallel worlds. That there is not a path and a door opened. Comment briefly, if you would, on ketamine. Ketamine is being called the NDE drug.
 
 [02:22:43] Dennis McKenna:  
-Well, my own experience with ketamine is extremely limited. I've only taken it one time in my life, and I didn't find it that it wasn't pleasant for me. It was interesting. It was sort of it was sort of like an anti psychedelic to me in the sense that it seemed to be a state of sensory deprivation and complete isolation from the body, and sort of like, you know, how in states of sensory deprivation you start to confabulate, you start to fill that empty space with thoughts.
+Well, my own experience with ketamine is extremely limited. I've only taken it one time in my life, and I didn't find it that it wasn't pleasant for me. It was interesting. It was sort of like an anti psychedelic to me in the sense that it seemed to be a state of sensory deprivation and complete isolation from the body, and sort of like, you know, how in states of sensory deprivation you start to confabulate, you start to fill that empty space with thoughts.
 
 [02:23:25] Art Bell:  
 Yes, of course.
@@ -1352,7 +1352,7 @@ Good morning, Art. Good morning, Dennis. Morning. God, I'm having a flashback.
 I bet.
 
 [02:24:39] Caller 7:  
-I was a runaway flower child in 1964. Became an electric acid test flower child Ken Kesey style, wound up in 1967 living on a hippie houseboat in the three boats down from Alan Watts. And everybody I knew who used psychedelic drugs were very brilliant, very intelligent, very creative people. Okay, I have over the years. I mean, in those days, I was a teenager in my early teenager in early twenties. I used lots and lots of psychedelics of all kinds: ayahuasca, psilocybin mushrooms, mescaline, peyote buttons, DMT, and DET. Which I'm sure Dennis, you know what DET is.
+I was a runaway flower child in 1964. Became an electric acid test flower child Ken Kesey style, wound up in 1967 living on a hippie houseboat in the three boats down from Alan Watts. And everybody I knew who used psychedelic drugs were very brilliant, very intelligent, very creative people. Okay, I have over the years. I mean, in those days, I was a teenager, in my early 20s. I used lots and lots of psychedelics of all kinds: ayahuasca, psilocybin mushrooms, mescaline, peyote buttons, DMT, and DET. Which I'm sure Dennis, you know what DET is.
 
 [02:25:20] Dennis McKenna:  
 Mm-hmm. Diethyltryptamine.
@@ -1400,7 +1400,7 @@ And most people, in fact, who have, you know, in which these things have played 
 Something went wrong. Sure. Most. No, he was right. In the great majority of cases, these people are now productive citizens. All right, we've got a break here. We'll be right back. Doctor Dennis McKenna is my guest. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:30:18] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:30:52] Art Bell:  
 Charlie in York, South Carolina says, "Did anybody ever consider the fact that psychedelic drugs and pot are, according to Charlie, very, very, very, very fun? Quit trying to analyze it to death," he says. Guess that's an attitude. Again, Doctor Dennis McKenna, and welcome back, Doctor.
@@ -1439,13 +1439,13 @@ Level of deviance.
 You know, it's no nice way to put that. I guess.
 
 [02:32:10] Dennis McKenna:  
-Well, no. I mean, if you've been listening to the previous conversation, we were making a distinction between plants and drugs. I'm not a doctrinaire saying that LSD, for example, should be banned and persecuted, and peyote shouldn't be. I mean, I think, you know, we have to find a context in which, particularly with the psychedelics, in which these things, you know, can be used in a way that is safer for people. But people shouldn't be denied access to these experiences if they feel that, you know, that they should have them. I'm not sure what you do about the war on drugs? That's just one example that you know it has to do with the fact that you form relationships with drugs or plants, and it's much easier in a way if you have a if you have a relationship with a plant that happens to also be a drug. I think it's you know I think you have a much better chance to you know have a good relationship with that particular entity if you grow it if you nurture it and in return it provides you with a visionary experience. I mean that is a true symbiosis and that's what we're talking about. It's harder to have that kind of relationship with something that may come in a gelatin capsule, or in the case of LSD, on a windowpane, you know, square of gelatin. Not that it's not possible. I mean, I know that people do use LSD in a creative way, but it's this whole issue about how do we if people are going to have relationships with drugs, how do we foster you know good relationships, mutually beneficial relationships, rather than destructive relationships? And with some drugs, because of the way they work, because of their neurochemistry, it's more difficult to foster good relationships. In the sense, I mean, good, bad. These are charged words, but you know what I mean. Relationships that are not self-destructive. With the psychedelics, I think it's much. You know, they lend themselves to a more positive type of relationship because they do open the way into experiences that many people would consider spiritual experiences.
+Well, no. I mean, if you've been listening to the previous conversation, we were making a distinction between plants and drugs. I'm not a doctrinaire saying that LSD, for example, should be banned and persecuted, and peyote shouldn't be. I mean, I think, you know, we have to find a context in which, particularly with the psychedelics, in which these things, you know, can be used in a way that is safer for people. But people shouldn't be denied access to these experiences if they feel that, you know, that they should have them. I'm not sure what you do about the war on drugs? That's just one example that you know it has to do with the fact that you form relationships with drugs or plants, and it's much easier in a way if you have a relationship with a plant that happens to also be a drug. I think it's you know I think you have a much better chance to you know have a good relationship with that particular entity if you grow it if you nurture it and in return it provides you with a visionary experience. I mean that is a true symbiosis and that's what we're talking about. It's harder to have that kind of relationship with something that may come in a gelatin capsule, or in the case of LSD, on a windowpane, you know, square of gelatin. Not that it's not possible. I mean, I know that people do use LSD in a creative way, but it's this whole issue about how do we apply- if people are going to have relationships with drugs, how do we foster you know good relationships, mutually beneficial relationships, rather than destructive relationships? And with some drugs, because of the way they work, because of their neurochemistry, it's more difficult to foster good relationships. In the sense, I mean, good, bad. These are charged words, but you know what I mean. Relationships that are not self-destructive. With the psychedelics, I think it's much. You know, they lend themselves to a more positive type of relationship because they do open the way into experiences that many people would consider spiritual experiences.
 
 [02:34:54] Caller 8:  
 All right. And my second question, and part of me, if either of these were mentioned before, I didn't catch the whole program, but not too long ago, I was watching TV and I saw something on the CIA admissions of using psychedelics and things like LSD in the '50s for. Right. I guess you'd call it quasi mind control, more just.
 
 [02:35:12] Art Bell:  
-All right. Caller, hold it right there. That's great because that's exactly where I was going, Doctor. The government had a relationship with LSD for a while, right? And I guess not such a good one in view of what they did.
+All right. Caller, I'll hold it right there. That's great because that's exactly where I was going, Doctor. The government had a relationship with LSD for a while, right? And I guess not such a good one in view of what they did.
 
 [02:35:27] Dennis McKenna:  
 Right. Well, these drugs don't particularly have moral qualities in the sense that you know, if you're a bad person, just taking the psychedelic is not going to make you a good person. I mean, you know, it's a two-sided, you know, it's a two-way street, as in any relationship. It depends on what you bring to it. You know, just because the LS, just because the CIA used LSD in their experiments, didn't. I mean, it didn't turn them into saints, obviously.
@@ -1541,7 +1541,7 @@ Mm-hmm.
 I think that would help our society progress more than anything at this point that I can think of for us to do.
 
 [02:44:17] Dennis McKenna:  
-Well, in the right context, I think it could. I mean, I think it could. You know, going back to this, what an earlier caller said about how, you know, the perception is that if you take psychedelics, you have to be dysfunctional, or the larger society thinks it drives you crazy, or it makes you feeble minded, or something. You know, in the course of working, I worked with my colleagues on what we call the Hoasca Project. We did a biomedical study of hoasca, which is the Portuguese translation of ayahuasca, and hoasca is used by in Brazil by several syncretic churches, one of which is called the UDV, the União do Vegetal, and it's a syncretic church. It's and ayahuasca is their sacrament. What was most amazing to me in the process of doing this study, I mean, we had to hang around with these people a lot. Subjects were you know being tested, and we were drawing blood samples, and we spent about five weeks in very close contact with this group in the summer of 1993 when we were doing the study. And but what was remarkable was just experiencing this society. They're a very close-knit community. In lectures, I've referred to them as psychedelic Mormons, in the sense, in the in me in them, with the meaning that is meant to be complimentary to Mormons and the UDV, in the sense that Mormons also place a great deal of emphasis on, you know, being productive members of their community, being having a close-knit community, being creative, being successful in business, not in other words, being a drag on the society, but being trying to help society. And these people were much that way. I mean, they had much less incidents of domestic violence, for example, than is common in Brazilian society. No alcoholism, no drug abuse. Most of the people were successful. They were doctors, lawyers, businessmen, even politicians. You know, so I was just impressed in hanging out with this group how high functioning most of them were, and you know their kids were seemed healthy and intelligent. Their families seemed stable. You know, and a lot of it, of course, had to do with the community that they were involved with. I mean, it was a very, very close knit community. But I think a lot of it also had to do with the fact that they had this tea, as they call it, this hoasca, as their sacrament, and you know every two weeks, at a minimum, they would take it in large groups every two weeks, and I think they learned from that, and it helped them to keep their lives on track. I'm you know there were aspects of the UDV that I would not. I mean, I personally, I don't really, you know, I would not join a cult, but if I was going to join a cult, that
+Well, in the right context, I think it could. I mean, I think it could. You know, going back to this, what an earlier caller said about how, you know, the perception is that if you take psychedelics, you have to be dysfunctional, or the larger society thinks it drives you crazy, or it makes you feeble minded, or something. You know, in the course of working, I worked with my colleagues on what we call the Hoasca Project. We did a biomedical study of hoasca, which is the Portuguese transliteration of ayahuasca, and hoasca is used by in Brazil by several syncretic churches, one of which is called the UDV, the União do Vegetal, and it's a syncretic church. It's and ayahuasca is their sacrament. What was most amazing to me in the process of doing this study, I mean, we had to hang around with these people a lot. Subjects were you know being tested, and we were drawing blood samples, and we spent about five weeks in very close contact with this group in the summer of 1993 when we were doing the study. And but what was remarkable was just experiencing this society. They're a very close-knit community. In lectures, I've referred to them as psychedelic Mormons, in the sense, in the in me in them, with the meaning that is meant to be complimentary to Mormons and the UDV, in the sense that Mormons also place a great deal of emphasis on, you know, being productive members of their community, being having a close-knit community, being creative, being successful in business, not in other words, being a drag on the society, but being trying to help society. And these people were much that way. I mean, they had much less incidents of domestic violence, for example, than is common in Brazilian society. No alcoholism, no drug abuse. Most of the people were successful. They were doctors, lawyers, businessmen, even politicians. You know, so I was just impressed in hanging out with this group how high functioning most of them were, and you know their kids were seemed healthy and intelligent. Their families seemed stable. You know, and a lot of it, of course, had to do with the community that they were involved with. I mean, it was a very, very close knit community. But I think a lot of it also had to do with the fact that they had this tea, as they call it, this hoasca, as their sacrament, and you know every two weeks, at a minimum, they would take it in large groups every two weeks, and I think they learned from that, and it helped them to keep their lives on track. I'm you know there were aspects of the UDV that I would not. I mean, I personally, I don't really, you know, I would not join a cult, but if I was going to join a cult, that-
 
 [02:47:47] Art Bell:  
 Might be the one.
@@ -1607,7 +1607,7 @@ Back east. All right, Doctor. Stay right there. We'll be right back. This is Coa
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:51:48] Art Bell:  
-Well, I'll tell you, the song has a lot of meaning for me. Good morning, Dr. Dennis McKenna. He's my guest, brilliant man, obviously. About a little after four in the morning, where he is right now. I forgot about the time zone difference. He'll be right back. All right, back two time zones to Dr. Dennis McKenna. Doctor, you're back on, and lots of people still want to talk to you. It's loaded up, so here we go once again. All right. First time caller line. You're on the air with Dr. McKenna. Hi.
+Well, I'll tell you, the song has a lot of meaning for me. Good morning, Dr. Dennis McKenna. He's my guest, brilliant man, obviously. About a little after four in the morning, where he is right now. I forgot about the time zone difference. He'll be right back. All right, back two time zones to Dr. Dennis McKenna. Doctor, you're back on, and lots of people still want to talk to you. It's loaded up, so here we go once again. All right. First-time caller line. You're on the air with Dr. McKenna. Hi.
 
 [02:52:31] Caller 10:  
 You doing, sir?
@@ -1622,7 +1622,7 @@ Ah, in Augusta, Georgia.
 Augusta. All right.
 
 [02:52:36] Caller 10:  
-Ah, my question for the doctor is that I know that he did make the statement once that he thought it should be his right to do in his home, you know, whatever he felt. My question is, what makes you think that it will stay within the home? It's not legal now, and it hits the streets. I believe that something becomes legal that the people that do hide out now are going to say it's perfectly all right to go out, and we're going to have more people on the street with it. First part of my question for you.
+Ah, my question for the doctor is that I know that he did make the statement once that he thought it should be his right to do in his home, you know, whatever he felt. My question is, what makes you think that it will stay within the home? It's not legal now, and it hits the streets. I believe that something becomes legal that the people that do hide out now are going to say it's perfectly all right to go out, and we're going to have more people on the street with it. That's the first part of my question for you.
 
 [02:53:03] Art Bell:  
 All right. Well, maybe we could reduce that to: we already have alcohol and drunk drivers out there. That's kind of where you're going, right?
@@ -1691,13 +1691,13 @@ Well,
 Yeah. Well, what happened to the investigation of these plants?
 
 [03:00:49] Dennis McKenna:  
-Well, the company was not successful, but not because investigating these things is not a good idea. Probably because of more business decisions. You know, they're out there trying to compete in the world of venture capital and large pharmaceutical firms. I mean, I don't want to really get into it on the radio, but I just think that they I just think that they made some decisions that were bad business decisions, and those didn't work out. They didn't have the resources to continue.
+Well, the company was not successful, but not because investigating these things is not a good idea. Probably because of more business decisions. You know, they're out there trying to compete in the world of venture capital and large pharmaceutical firms. I mean, I don't want to really get into it on the radio, but I just think that they made some decisions that were bad business decisions, and those didn't work out. They didn't have the resources to continue.
 
 [03:01:23] Caller 11:  
-Is it possible
+Is it possible that-
 
 [03:01:24] Dennis McKenna:  
-That? But it is.
+But it is.
 
 [03:01:26] Caller 11:  
 Dennis, is it possible that maybe if we made this, gave this to the herb companies, various herb companies that are out there, that we could get these plants that dissolve kidney stones, gallstones, stop bleeding of wounds, etc.
@@ -1709,7 +1709,7 @@ Yeah, this is already happening. In fact, Shaman Pharmaceuticals has reinvented 
 Doctor, let me ask you a question. Right along these lines, we have AIDS, cancer, heart disease, lots of big killers out there, and you know it's interesting from the International Space Station or anything else that orbits. One of the biggest things that you're able to see from space, aside from the city lights, are the lights of the burning rainforest. Very brilliant and very sad. And so a lot of this is virtually going up in smoke. And you've got to wonder how many cures are going up in smoke down there.
 
 [03:03:20] Dennis McKenna:  
-Well, that is a question. And again, this is a partly a function of the shortsightedness of governments. You know, the rainforests are worth. I mean, if you just look at it in cold hard economic terms, the rainforests are worth far more in an intact state than they are if you cut them down and harvest the timber, say, or cut them down and put cattle pastures in there. Yes, that that produces a short-term economic return, but the long-term return is exactly what kind of remedies are there, what kind of genes are still there. Only about 10 percent or less of the there is an estimated 250,000 plant species on the face of the earth. Only much less than 10 percent of those have ever been investigated as potential sources of new medicines. And out of that 10 percent, you know, enormous benefit has come things like Taxol, the anti-cancer drug, you know, quinidine, quinine for malaria. All of these remedies that now basically we depend on have come from less than 10%. There was an interesting article published a few years ago in Economic Botany, which tried to estimate the. Made a lot of assumptions, but tried to estimate how many undiscovered major blockbuster drugs remain to be discovered in the rainforest if there were resources to do that. What would they be worth? And they did a lot of legerdemain and making different economic assumptions and so on. But the number they came up with that there's approximately 328 drugs undiscovered remaining to be found in the rainforest. Each one of these, after development costs, after research, after marketing, in terms of its profit potential, would be worth about $100 million.
+Well, that is a question. And again, this is a partly a function of the shortsightedness of governments. You know, the rainforests are worth. I mean, if you just look at it in cold hard economic terms, the rainforests are worth far more in an intact state than they are if you cut them down and harvest the timber, say, or cut them down and put cattle pastures in there. Yes, that produces a short-term economic return, but the long-term return is exactly what kind of remedies are there, what kind of genes are still there. Only about 10% or less of the there is an estimated 250,000 plant species on the face of the earth. Only much less than 10% of those have ever been investigated as potential sources of new medicines. And out of that 10%, you know, enormous benefit has come things like Taxol, the anti-cancer drug, you know, quinidine, quinine for malaria. All of these remedies that now basically we depend on have come from less than 10%. There was an interesting article published a few years ago in Economic Botany, which tried to estimate the. Made a lot of assumptions, but tried to estimate how many undiscovered major blockbuster drugs remain to be discovered in the rainforest if there were resources to do that. What would they be worth? And they did a lot of legerdemain and making different economic assumptions and so on. But the number they came up with that there's approximately 328 drugs undiscovered remaining to be found in the rainforest. Each one of these, after development costs, after research, after marketing, in terms of its profit potential, would be worth about $100 million.
 
 [03:05:27] Art Bell:  
 Wow!
@@ -1751,16 +1751,16 @@ Oh, way up north, well east. I'm not too far from Detroit. Okay. Buffalo. You kn
 Do the wild thing at 775-727-1295. No, I have to take that out. Okay, let's rephrase it. Yeah, just, what are the ramifications to the stuff you did? How about that?
 
 [03:08:17] Caller 12:  
-Yeah. Well, what's in the garbage of the LSD now floating around? Like I haven't done it since August ninth, nineteen ninety-three.
+Yeah. Well, what's in the garbage of the LSD now floating around? Like I haven't done it since August 9th, 1993.
 
 [03:08:22] Art Bell:  
 Now that's really a good question.
 
 [03:08:24] Caller 12:  
-Like I found. Color.
+Like I found-
 
 [03:08:26] Art Bell:  
-Hold on. Slow down. We're so short on time. It's a good question. The original LSD was one thing. What's around in the streets now is probably something quite different. Do you have any insights, Doctor?
+Caller, hold on. Slow down. We're so short on time. It's a good question. The original LSD was one thing. What's around in the streets now is probably something quite different. Do you have any insights, Doctor?
 
 [03:08:41] Dennis McKenna:  
 Well, yeah, I'm not. I'm not really an expert on the quality of street drugs, but the, you know, the feedback I get from people that are more knowledgeable about this is that actually the LSD, most of the LSD that is circulating is very pure. It's remarkably good in that sense, but the doses tend to be lower. The usual dose is around 65 micrograms, I believe. And back in the '60s, it was you know rare that you would encounter a dose less than 100 or sometimes 200 or 500 micrograms. So the doses that are circulating tend to be smaller, and that's partly a function of the fact that they're used you know more recreationally rather than for discovery. They're often used in the rave kind of context.
@@ -1769,10 +1769,10 @@ Well, yeah, I'm not. I'm not really an expert on the quality of street drugs, bu
 Sure.
 
 [03:09:37] Dennis McKenna:  
-There are problems, I understand, with MDMA, with ecstasy, which is you know very much in the rave scene, and there are problems with purity there, or adulteration or substitution. There often methamphetamine is substituted for ecstasy, or ecstasy is cut with methamphetamine. There's more purity concerns with that, I think, than there is with LSD. There's actually an organization which some of you may know about called DanceSafe, which is I think they have a website called `Dancesafe.com`, and they are basically disseminators of information about the purity of street drugs. I believe they have they often have representatives at raves. You can take samples of whatever you're taking, and they'll get it analyzed for you anonymously and confidentially. These are the sorts of things that the government should be supporting. You know, help people if they're going to use drugs, help them to do it safely. And but of course, this is all funded through private donations and so on. But they are doing a good job. They are doing, you know, if young people are going to go out and go to raves and encounter these substances, at least we can help to ensure that
+There are problems, I understand, with MDMA, with ecstasy, which is you know very much in the rave scene, and there are problems with purity there, or adulteration or substitution. There often methamphetamine is substituted for ecstasy, or ecstasy is cut with methamphetamine. There's more purity concerns with that, I think, than there is with LSD. There's actually an organization which some of you may know about called DanceSafe, which is I think they have a website called `dancesafe.com`, and they are basically disseminators of information about the purity of street drugs. I believe they have they often have representatives at raves. You can take samples of whatever you're taking, and they'll get it analyzed for you anonymously and confidentially. These are the sorts of things that the government should be supporting. You know, help people if they're going to use drugs, help them to do it safely. And but of course, this is all funded through private donations and so on. But they are doing a good job. They are doing, you know, if young people are going to go out and go to raves and encounter these substances, at least we can help to ensure that-
 
 [03:11:03] Art Bell:  
-They're getting the
+They're getting the-
 
 [03:11:03] Dennis McKenna:  
 Right thing.
@@ -1811,10 +1811,10 @@ Good night.
 Isn't it eerie, folks, listening to that voice? Because you know you've heard it before. Speaking of the rainforest, I'm Art Bell. We'll be right back.
 
 [03:11:59] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [03:13:05] Art Bell:  
-Well, wasn't Dr. McKenna absolutely brilliant? And wasn't it kind of like having a flashback to Terence to hear him? Brilliant man. I'm sure the show I just did is considered mainstream heresy, but that's all right too. What you'll get on this program is all kinds of different stuff, never the same thing, never quite the same thing, and I suppose a lot of heresy. More in a moment. All right, let us now proceed to open lines. I want to remind everybody that I will not be here tonight. Ian Punnett will be holding forth. Please welcome him back, and I'll be back on Monday. I've got a date with a kind of an interesting group of industry people down in Los Angeles at the Radio and Records Talk Radio Convention, and it's going to be fun. We'll see a lot of you there, a lot of the program directors and managers and all kinds of people. So, once in a lifetime, I'm going to do that. I rarely ever go to these events. This is a new thing for me, so I'll be on my way to Los Angeles. First time caller line, you're on the air. Hi.
+Well, wasn't Dr. McKenna absolutely brilliant? And wasn't it kind of like having a flashback to Terence to hear him? Brilliant man. I'm sure the show I just did is considered mainstream heresy, but that's all right too. What you'll get on this program is all kinds of different stuff, never the same thing, never quite the same thing, and I suppose a lot of heresy. More in a moment. All right, let us now proceed to open lines. I want to remind everybody that I will not be here tonight. Ian Punnett will be holding forth. Please welcome him back, and I'll be back on Monday. I've got a date with a kind of an interesting group of industry people down in Los Angeles at the Radio and Records Talk Radio Convention, and it's going to be fun. We'll see a lot of you there, a lot of the program directors and managers and all kinds of people. So, once in a lifetime, I'm going to do that. I rarely ever go to these events. This is a new thing for me, so I'll be on my way to Los Angeles. First-time caller line, you're on the air. Hi.
 
 [03:14:26] Caller 13 (Ganesh):  
 Hi. Yes, this is Ganesh from San Francisco.
@@ -1859,7 +1859,7 @@ Yes, and so I didn't know if you if anybody had related that they haven't been a
 Oh, listen, there's a lot of people, as you well know, that are not affected by all kinds of drugs. There's people that will try marijuana and say, "What was that? Nothing, nothing." So so sure.
 
 [03:15:44] Caller 13 (Ganesh):  
-And my only experience with ketamine, I guess, was in a K-hole and was going through this whole experience of a game show, that to me at the time seemed bowling for consciousness, and I kept getting gutter balls. And so
+And my only experience with ketamine, I guess, was in a K-hole and was going through this whole experience of a game show, that to me at the time seemed bowling for consciousness, and I kept getting gutter balls. And so-
 
 [03:16:03] Art Bell:  
 Throwing gutter balls in the game of life, huh?
@@ -1943,7 +1943,7 @@ Hi, Art. This is Josh in Roanoke, Virginia.
 Hi, Josh.
 
 [03:18:54] Caller 15 (Josh):  
-And I just want to say a quick shout out to my friends in the Art Bell chat room on DALnet. Hello there, you guys. And
+And I just want to say a quick shout out to my friends in the Art Bell chat room on DALnet. Hello there, you guys. And-
 
 [03:19:02] Art Bell:  
 You know, DALnet is so easy to get onto, but EFnet lately has been absolutely impossible. What's going on with the EFnet servers, anyway?
@@ -1991,7 +1991,7 @@ Yeah, and that was one of the things Terence had was an early proponent of, and 
 No, I have not.
 
 [03:21:09] Caller 15 (Josh):  
-He wrote something called Temporary Autonomous Zone, which is a remarkable book. And
+He wrote something called Temporary Autonomous Zone, which is a remarkable book. And-
 
 [03:21:15] Art Bell:  
 I've heard of it.
@@ -2054,7 +2054,7 @@ Yes,
 I was thinking maybe one night you could just be a DJ for five hours.
 
 [03:22:40] Art Bell:  
-There's times I've almost done that, Andy. Thank you. There have been a couple of times when years ago, when I was working at KDWN in Las Vegas, which is now an affiliate, by the way, when the phones quit. I mean, the telephones just quit. Now, how do you do a talk show when you have no telephones? I mean, no telephones. Well, you do okay for about twenty minutes or thirty minutes or maybe even forty-five minutes if you're really inspired. But at some point, you've got to tell the audience what's going on. Hey, folks, our phones quit. And then, of course, you've got technical work going on around you. So there were a couple of times when I almost became a DJ. I did disc jockey work for a lot of years early in my life, and so you know it's all still there. And I could do it, but I prefer a little more intellectual stimulation. What I like to do is mix the music I like with the talk that I'm doing. But then you should have noticed that by now. First time caller line, you're on the air. Hi.
+There's times I've almost done that, Andy. Thank you. There have been a couple of times when years ago, when I was working at KDWN in Las Vegas, which is now an affiliate, by the way, when the phones quit. I mean, the telephones just quit. Now, how do you do a talk show when you have no telephones? I mean, no telephones. Well, you do okay for about twenty minutes or thirty minutes or maybe even forty-five minutes if you're really inspired. But at some point, you've got to tell the audience what's going on. Hey, folks, our phones quit. And then, of course, you've got technical work going on around you. So there were a couple of times when I almost became a DJ. I did disc jockey work for a lot of years early in my life, and so you know it's all still there. And I could do it, but I prefer a little more intellectual stimulation. What I like to do is mix the music I like with the talk that I'm doing. But then you should have noticed that by now. First-time caller line, you're on the air. Hi.
 
 [03:23:48] Caller 17 (Misty):  
 Hi, this is Misty.
@@ -2093,13 +2093,13 @@ Had gotten really into like methamphetamines.
 Oh.
 
 [03:24:32] Caller 17 (Misty):  
-And I'm just kind of wondering what kind of information you know about this, or it seems like it's been common-young people dying of brain aneurysms, heart attacks, just
+And I'm just kind of wondering what kind of information you know about this, or it seems like it's been common-young people dying of brain aneurysms, heart attacks, just-
 
 [03:24:47] Art Bell:  
 Well, that's something that methamphetamine can do to you. On top of destroying, oh gee, bone marrow, it'll ruin your teeth. Methamphetamine will ruin your life. Methamphetamine can indeed raise your blood pressure, and a blood vessel can go, and you go with it.
 
 [03:25:07] Caller 17 (Misty):  
-Certainly. The other one was a girl that had actually had been using ecstasy periodically. I personally don't do either, but like I said, they were acquaintances, and she had done ecstasy the night before she had passed away, and she was at work and just pretty much collapsed and
+Certainly. The other one was a girl that had actually had been using ecstasy periodically. I personally don't do either, but like I said, they were acquaintances, and she had done ecstasy the night before she had passed away, and she was at work and just pretty much collapsed and-
 
 [03:25:33] Art Bell:  
 Cause of death?
@@ -2123,10 +2123,10 @@ I just wanted to ask those few questions and see what your thoughts were.
 Okay. I appreciate the call. Thank you. Certainly, methamphetamine is an easy one. That's killer. That's an absolute killer, and I'm sure that as Dr. McKenna said, the relationship with that kind of drug is not the kind of relationship that he was talking about with plants, not even close. Wildcard line, you're on the air. Hi.
 
 [03:26:20] Caller 18 (Stormy Weather):  
-Yes, this is stormy weather from the Oregon.
+Yes, this is Stormy Weather from the Oregon.
 
 [03:26:23] Art Bell:  
-Stormy weather. Extinguish your radio, please.
+Stormy Weather. Extinguish your radio, please.
 
 [03:26:26] Caller 18 (Stormy Weather):  
 Okay, a second. All right. Anyway, a couple of nights ago, he mentioned something about the Antichrist had written a book. A report from the northwest here that the Antichrist, which he had rumored, heard rumors that he had written a book.
@@ -2216,7 +2216,7 @@ Yeah, absolutely.
 Well, Art, thanks and welcome back.
 
 [03:28:59] Art Bell:  
-Okay, thank you. First time caller line, you're on the air. Hi.
+Okay, thank you. First-time caller line, you're on the air. Hi.
 
 [03:29:03] Caller 21:  
 Oh, let me turn my radio off.
@@ -2309,7 +2309,7 @@ Yeah.
 Really, as sort of a final,
 
 [03:31:02] Caller 23 (Kevin):  
-Yeah, a
+Yeah, a-
 
 [03:31:03] Art Bell:  
 Final thing.
@@ -2324,7 +2324,7 @@ I can do that. Yeah. That it?
 Basically it.
 
 [03:31:10] Art Bell:  
-All right. All right. Thank you very much for the suggestion. Whoops, first time caller line. You're on the air. Hello.
+All right. All right. Thank you very much for the suggestion. Whoops, first-time caller line. You're on the air. Hello.
 
 [03:31:15] Caller 24:  
 Hi, Art. How are you?
