@@ -1179,7 +1179,7 @@ I thank you.
 Yes, thank you, and good night.
 
 [02:11:42] Art Bell:  
-Let me give specific instructions because I want some overseas calls right now. So here's the deal: you go to my website `artbell.com`, where you can see all of these things that I've been talking about. Everybody's been talking about tonight, and then you go to interact. You go, just click on interact and call in phone numbers. All right, call in phone numbers. We'll take you to a list, an international list. If you just scroll down, and no matter where you are in the world, it's got a list of countries there. I think everything but France. Yeah, France is still not there. Come on, folks, get France in there. So if you're in Germany, it gives you the code. You dial that code, and then you dial the number. So just check whatever country you're in. We'd love to hear from you. It's a toll-free call. That's not emphasized enough. Toll-free. We pay for the call on this end. So you dial the code, and then you just dial 800-893-0903. I mean, we know there are people out there worldwide in Asia, in Europe, and South America. We know are listening. So, pick up the phone. Get it's good morning to do it. As a matter of fact, get off your duff and give us a call. Go get that code if you have to, or alternately, you can try calling the AT&T operator. You know, call your operator and ask for the AT&T operator, and then have her call the international number 800-893-0903. And for you, wherever you are in the world, quite a gift. It'll be absolutely toll free. Let's hear from you.
+Let me give specific instructions because I want some overseas calls right now. So here's the deal: you go to my website `artbell.com`, where you can see all of these things that I've been talking about, everybody's been talking about tonight. And then you go to Interact. You go, just click on Interact and Call-In Phone Numbers. All right, Call-In Phone Numbers will take you to a list, an international list, if you just scroll down. And no matter where you are in the world, it's got a list of countries there. I think everything but France. Yeah, France is still not there. Come on, folks, get France in there. So if you're in Germany, it gives you the code. You dial that code, and then you dial the number. So just check it. Whatever country you're in, we'd love to hear from you. It's a toll-free call. That's not emphasized enough. Toll-free. We pay for the call on this end. So you dial the code, and then you just dial 800-893-0903. I mean, we know there are people out there worldwide, in Asia, in Europe, and South America, we know are listening. So pick up the phone. It's a good morning to do it, as a matter of fact. Get off your duff and give us a call. Go get that code if you have to, or alternately, you can try calling the AT&T operator. You know, call your operator and ask for the AT&T operator, and then have her call the international number 800-893-0903. And for you, wherever you are in the world, quite a gift. It'll be absolutely toll free. Let's hear from you.
 
 [02:13:42] Art Bell:  
 All right, here we go, and to the international line, you are on the air. Where are you calling from, please?
@@ -1188,7 +1188,7 @@ All right, here we go, and to the international line, you are on the air. Where 
 Mexico.
 
 [02:13:49] Art Bell:  
-Mexico, really? What part?
+Mexico? Really? What part?
 
 [02:13:51] Caller 7:  
 Morelia.
