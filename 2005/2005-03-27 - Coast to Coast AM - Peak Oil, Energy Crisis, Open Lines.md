@@ -1302,8 +1302,11 @@ But am I ringing through here? It's the number one problem, Art. I hope someone 
 [01:36:59] Art Bell:  
 Well, inexplicably, we haven't built new refineries. The ones we have are getting old. In fact, the explosion they had down in Texas the other day-part of it, I guess, was, you know, safety and old stuff. And I don't know. They'll make some determination, but it is old stuff, and
 
-[01:37:14] Caller 17 (Jim):  
-There's not much of it. And I heard just several years ago, just on a sideline story, when I really wasn't even paying attention to the energy crisis, you know, particular, there's some problem somewhere around Illinois and the Mississippi River where there's broken pipes. There's like a flow problem of our oil in this nation.
+[01:37:14] Art Bell:  
+there's not much of it.
+
+[01:37:15] Caller 17 (Jim):  
+And I heard just several years ago, just on a sideline story, when I really wasn't even paying attention to the energy crisis, you know, particular, there's some problem somewhere around Illinois and the Mississippi River where there's broken pipes. There's like a flow problem of our oil in this nation.
 
 [01:37:32] Art Bell:  
 All right. Well, no matter what it is, if it comes down to Mad Max time, would you kill or steal if necessary to feed your family?
