@@ -1669,7 +1669,7 @@ This is TRN and CBC, Talk Radio Network and Chancellor Broadcasting Company, hom
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:26:14] Art Bell:  
-That's what it is. Top of the morning, everybody. I'm Art Bell. Great to be here. We'll get back to the phones. It'll stay open lines now through the end of the program. And and I'm very very glad you're along for whatever this ride turns out to be. And I never know night tonight. All right, this is kind of an interesting letter that relates to a lot of what we're discussing this morning. See what you think. Dear Mr. Bell, I've been a listener to Dreamland for about three years. I'm also a pilot and flight instructor and a veteran of U.S. Air Force Intel. I was in the 4602nd A.I.S.S. in the late 1950s, whatever that is. I'm certain you've heard of this unit. No, I haven't. Like you, I've had one UFO sighting. Been a member of MUFON since 1986, and continue to be interested in the subject. However, I'm also somewhat skeptical of many so-called ufologists who have emerged in the last several years. What prompts me to write to you is a rather unusual phenomenon, which I've been experiencing since early December of '96. At first, I thought it was a low hearing problem or a hearing problem, because I've been hearing low-frequency noise coming from my apartment. Not finding anything, I asked the neighbors, and finally the local electric company. Within days, I noticed I was hearing the noise-a low pulsating hum, varying in intensity and pattern, but not frequency, while hiking west, north, and northeast of Tucson, at distances of up to 15 miles apart. I thought something was amiss with my hearing, so I consulted an audiologist, a specialist here in town. I received a comprehensive hearing test, an acoustic reflex test. The doctor's equipment was able to test a person's hearing down to 125 hertz. What I was hearing, and I heard it during the tests as well, was below the capacity of his equipment, probably in the area of 20 to 80 hertz. He concluded, and I concluded, the noise was not internal, but external. The doctor mentioned to me that he had received telephone calls from three other people during the last month from divergent locations around Tucson, all reporting the same kind of sounds. Also, during a trip last week to Prescott, Arizona, 200 miles north of here, I heard the same sounds on two occasions when I was a mile or so outside of town. Another local audiologist told me that similar hearings were reported last year from the Santa Fe, Taos, New Mexico area, and the source was perhaps the Hughes missile systems and/or U.S. military. Frankly, I suspect a similar source for what I've been hearing. I understand the U.S. military was involved in the 1960s in ELF radio transmissions to submerge submarines around the world from a huge antenna array located in the Upper Peninsula of Michigan. I lived in southern Michigan for many years and heard these accounts from time to time. I'm told that normal human hearing is 20 to 20,000 hertz. However, most people cannot hear what I hear. I'd like to know whether you are aware of any military and/or corporate low-frequency experiments going on during the last month or two. Larry from Tucson, Arizona. Larry, we've got a buzz going on here where I live right now. There is some kind of low frequency something that is being heard and felt by people in my valley, the Pahrump Valley. Indeed, there was such an occurrence ongoing in New Mexico. So I thought I would toss that out for anybody out there who has also heard what Larry has heard. West of the Rockies, you're on the air. Hi. Hello. Hello.
+That's what it is. Top of the morning, everybody. I'm Art Bell. Great to be here. We'll get back to the phones. It'll stay open lines now through the end of the program. And I'm very, very glad you're along for whatever this ride turns out to be. And I never know night to night. All right, this is kind of an interesting letter that relates to a lot of what we're discussing this morning. See what you think. Dear Mr. Bell, I've been a listener to Dreamland for about three years. I'm also a pilot and flight instructor and a veteran of U.S. Air Force Intel. I was in the 4602nd A.I.S.S. in the late 1950s, whatever that is. I'm certain you've heard of this unit. No, I haven't. Like you, I've had one UFO sighting. Been a member of MUFON since 1986, and continue to be interested in the subject. However, I'm also somewhat skeptical of many so-called ufologists who have emerged in the last several years. What prompts me to write to you is a rather unusual phenomenon, which I've been experiencing since early December of '96. At first, I thought it was a low hearing problem or a hearing problem, because I've been hearing low-frequency noise coming from my apartment. Not finding anything, I asked the neighbors, and finally the local electric company. Within days, I noticed I was hearing the noise-a low pulsating hum, varying in intensity and pattern, but not frequency, while hiking west, north, and northeast of Tucson, at distances of up to 15 miles apart. I thought something was amiss with my hearing, so I consulted an audiologist, a specialist here in town. I received a comprehensive hearing test, an acoustic reflex test. The doctor's equipment was able to test a person's hearing down to 125 hertz. What I was hearing, and I heard it during the tests as well, was below the capacity of his equipment, probably in the area of 20 to 80 hertz. He concluded, and I concluded, the noise was not internal, but external. The doctor mentioned to me that he had received telephone calls from three other people during the last month from divergent locations around Tucson, all reporting the same kind of sounds. Also, during a trip last week to Prescott, Arizona, 200 miles north of here, I heard the same sounds on two occasions when I was a mile or so outside of town. Another local audiologist told me that similar hearings were reported last year from the Santa Fe, Taos, New Mexico area, and the source was perhaps the Hughes missile systems and/or U.S. military. Frankly, I suspect a similar source for what I've been hearing. I understand the U.S. military was involved in the 1960s in ELF radio transmissions to submerge submarines around the world from a huge antenna array located in the Upper Peninsula of Michigan. I lived in southern Michigan for many years and heard these accounts from time to time. I'm told that normal human hearing is 20 to 20,000 hertz. However, most people cannot hear what I hear. I'd like to know whether you are aware of any military and/or corporate low-frequency experiments going on during the last month or two. Larry from Tucson, Arizona. Larry, we've got a buzz going on here where I live right now. There is some kind of low frequency something that is being heard and felt by people in my valley, the Pahrump Valley. Indeed, there was such an occurrence ongoing in New Mexico. So I thought I would toss that out for anybody out there who has also heard what Larry has heard. West of the Rockies, you're on the air. Hi. Hello. Hello.
 
 [02:30:40] Caller 22 (Shane):  
 I have a question for you.
@@ -1678,7 +1678,7 @@ I have a question for you.
 All right. I'm
 
 [02:30:42] Caller 22 (Shane):  
-Still you head on. First, my name is Shane. I'm calling from Tri Cities, Washington.
+Still you head on. First, my name is Shane. I'm calling from Tri-Cities, Washington.
 
 [02:30:46] Art Bell:  
 Yes, sir.
@@ -1690,24 +1690,28 @@ And it was about a guy named Mel that had a hole.
 Yeah, we talked about that tonight.
 
 [02:30:52] Caller 22 (Shane):  
-Okay,
-
-I I missed that because I just I just got off work and turned my radio on and I just wanted to get any follow up on it.
+Okay, I missed that because I just got off work and turned my radio on and I just wanted to get any follow-up on it.
 
 [02:30:58] Art Bell:  
 Ah, yes, Mel has sold the property.
 
 [02:31:01] Caller 22 (Shane):  
-Oh, he sold it. Yep. All right. Did he sell it to government or something?
+Oh, he sold it?
+
+[02:31:02] Art Bell:  
+Yep.
+
+[02:31:03] Caller 22 (Shane):  
+All right. Did he sell it to government or something?
 
 [02:31:06] Art Bell:  
-Well, that's a very good question. I I read the fax. I'll try and get to it again if I can, but I've read it already twice tonight.
+Well, that's a very good question. I read the fax. I'll try and get to it again if I can, but I've read it already twice tonight.
 
 [02:31:14] Caller 22 (Shane):  
 Ah. Okay. Well, thanks.
 
 [02:31:15] Art Bell:  
-All right. Take care. Yes, he has sold or leased the property, and apparently the deal he has made is going to fix him up for life. Now you can choose to either believe this to be true or not. But he is not going; does not want to talk to the media. And boy, I've got a lot of a lot of media who would like to talk to Mel. I'll tell you that. West of the Rockies, you're on the air. Hi.
+All right. Take care. Yes, he has sold or leased the property, and apparently the deal he has made is going to fix him up for life. Now you can choose to either believe this to be true or not. But he is not going... does not want to talk to the media. And boy, I've got a lot of media who would like to talk to Mel. I'll tell you that. West of the Rockies, you're on the air. Hi.
 
 [02:31:48] Caller 23:  
 Hello there. I'd like to speak to the host there.
@@ -1731,25 +1735,25 @@ All right.
 How do you feel? I mean, I know you guys been talking about possible alien life and everything like that, but I feel honestly, I feel that there is no life out there besides what we have here on planet Earth. How do you feel about that?
 
 [02:32:24] Art Bell:  
-Could be,
+Could be.
 
 [02:32:25] Caller 23:  
-Really, because it just doesn't seem possible that there's anything else. I mean, you look into the stars, you look out there, and I mean, there's a lot out there, but it just-it's so impossible to even, you know, fathom that there's life out there.
+Really? Because it just doesn't seem possible that there's anything else. I mean, you look into the stars, you look out there, and I mean, there's a lot out there, but it just... it's so impossible to even, you know, fathom that there's life out there.
 
 [02:32:43] Art Bell:  
-What?
+Why?
 
 [02:32:44] Caller 23:  
-Why? Mhm. only reason why I'd say that. I mean, all
+Why? Mhm. The only reason why I'd say that is...
 
 [02:32:48] Art Bell:  
-Those little pinpoints of light out there-they're stars.
+I mean, all those little pinpoints of light out there, they're stars.
 
 [02:32:52] Caller 23:  
-Yeah, they're
+Yeah, they're...
 
 [02:32:52] Art Bell:  
-Like that. They're like our sun, right?
+Like, they're like our sun, right?
 
 [02:32:55] Caller 23:  
 Yes.
@@ -1767,16 +1771,16 @@ More planets than you can imagine. More planets than there are grains of sand on
 Oh yeah, yeah, yeah. That's yeah.
 
 [02:33:07] Art Bell:  
-Yeah, yeah. So, so I mean, why is it hard for you you to imagine that that there would be life elsewhere?
+Yeah, yeah. So, I mean, why is it hard for you to imagine that there would be life elsewhere?
 
 [02:33:14] Caller 23:  
-Well, well, the only reason why I imagine, I mean, that I feel this way is because it it it life. I mean, if you look at a human, like with computers and everything, it is so hard to even produce something that is even slightly intelligent. It would take. Oh my gosh! It just is so hard to even.
+Well, the only reason why I imagine, I mean, that I feel this way is because it... life. I mean, if you look at a human, like with computers and everything, it is so hard to even produce something that is even slightly intelligent. It would take... oh my gosh! It just is so hard to even...
 
 [02:33:38] Art Bell:  
 It happens here.
 
 [02:33:39] Caller 23:  
-Yeah, that's what I'm saying. We're a fluke of nature, is what I'm saying. It would just be. It's so impossible for it even happening anywhere else. It God doesn't even know what happened here. Is my opinion.
+Yeah, that's what I'm saying. We're a fluke of nature, is what I'm saying. It would just be... it's so impossible for it even happening anywhere else. It... God doesn't even know what happened here, is my opinion.
 
 [02:33:52] Art Bell:  
 God doesn't know what happened here.
@@ -1791,13 +1795,13 @@ So we are a mystery even to God.
 Well, I think so. Yes.
 
 [02:34:01] Art Bell:  
-Certainly a new take on things. How how did you arrive at this philosophical conclusion?
+Certainly a new take on things. How did you arrive at this philosophical conclusion?
 
 [02:34:07] Caller 23:  
-Well, I think I think we're kind of a an experiment, and and even you know you know a higher being, even God would would say that we are. We are an experiment gone wild, maybe. I mean, we're beyond.
+Well, I think we're kind of an experiment, and even, you know, a higher being, even God would say that we are. We are an experiment gone wild, maybe. I mean, we're beyond.
 
 [02:34:26] Art Bell:  
-Who's wait wait wait? Whose experiment are we?
+Whose... wait, wait, wait. Whose experiment are we?
 
 [02:34:30] Caller 23:  
 Oh, it has to be God's experiment.
@@ -1806,13 +1810,13 @@ Oh, it has to be God's experiment.
 I thought you just said God didn't know anything about us.
 
 [02:34:35] Caller 23:  
-Well, no, I think I think no, God knows about us. I mean, there's no doubt about that. But I it I I think we we have gone beyond what God expected. Starting from the beginning, though, I mean, when when when everything was created and He did or she whatever it is did His own thing, it it it's gone a step beyond where. Going back to my original point, I think that we are the only life, or not maybe not only life. I think there might be other life out there.
+Well, no, I think... no, God knows about us. I mean, there's no doubt about that. But I... it... I think we have gone beyond what God expected. Starting from the beginning, though, I mean, when everything was created and He did or she whatever it is did His own thing, it's gone a step beyond where. Going back to my original point, I think that we are the only life, or not... maybe not only life. I think there might be other life out there.
 
 [02:35:09] Art Bell:  
 Well, we already know there's microbial life from Mars. We know that.
 
 [02:35:13] Caller 23:  
-Yeah, there might be other cellular life or anything like that,
+Yeah, there might be other cellular life or anything like that.
 
 [02:35:16] Art Bell:  
 But nothing that has evolved to an intelligent level.
@@ -1821,7 +1825,7 @@ But nothing that has evolved to an intelligent level.
 That's correct. Yeah, that's my opinion at least.
 
 [02:35:22] Art Bell:  
-All right, good enough. I I appreciate your opinion, and you could be correct. But wouldn't it be sad and lonely to look at all those stars with all those planets and imagine the only place that life, intelligent life, has evolved would be here? That would be pretty sad, wouldn't it? First time caller line, you're on the air. Hi.
+All right, good enough. I appreciate your opinion, and you could be correct. But wouldn't it be sad and lonely to look at all those stars with all those planets and imagine the only place that life, intelligent life, has evolved would be here? That would be pretty sad, wouldn't it? First-time caller line, you're on the air. Hi.
 
 [02:35:52] Caller 24 (Dan):  
 Hi, Art. This is Dan from Denver.
@@ -1830,13 +1834,13 @@ Hi, Art. This is Dan from Denver.
 Ah, yes, sir.
 
 [02:35:54] Caller 24 (Dan):  
-On kind of on the subject of Earth, I've got that information down. I'm going to set up my equipment record it, but you've heard of these number stations that you can pick up on shortwave, there?
+On... kind of on the subject of HAARP, I've got that information down. I'm going to set up my equipment to record it, but you've heard of these number stations that you can pick up on shortwave, there?
 
 [02:36:05] Art Bell:  
 The what stations?
 
 [02:36:06] Caller 24 (Dan):  
-Number stations. They just it's a recorded voice that just keeps going on and on with an endless string of numbers and letters. Have you ever heard those?
+Number stations. They just... it's a recorded voice that just keeps going on and on with an endless string of numbers and letters. Have you ever heard those?
 
 [02:36:19] Art Bell:  
 Yeah. Usually it's some kind of code.
@@ -1851,13 +1855,13 @@ Secret codes. I don't know what they are.
 I don't know. It'd be kind of interesting if you could.
 
 [02:36:39] Art Bell:  
-Four. Twelve. H. Sixteen. Dash. four, three.
+4. 12. H. 16. Dash. 4, 3.
 
 [02:36:47] Caller 24 (Dan):  
-That's about it. Oh, on the on the BayGen radio. Yeah, I've had one of those for several months, and I'll tell you what, that everything you say, it is great for camping. I take that along with my Select-A-Tenna. W. People that don't have one, they don't know what they're missing.
+That's about it. Oh, on the BayGen radio. Yeah, I've had one of those for several months, and I'll tell you what, that everything you say it is, great for camping. I take that along with my Select-A-Tenna. W. People that don't have one, they don't know what they're missing.
 
 [02:37:03] Art Bell:  
-I know it's a wonderful radio. I appreciate the call, sir. Thank you. There are a lot of odd things that you will hear on short wave that are very hard to explain, and they are various things. Many of them are codes. Some from the government. Some, no doubt, from drug dealers. All kinds of nefarious, strange sources in all corners of the world. That is part of the adventure of shortwave. West of the Rockies, you're on the air. Hi. Oh, we just missed them. Wildcard line, you're on the air. Good morning.
+I know it's a wonderful radio. I appreciate the call, sir. Thank you. There are a lot of odd things that you will hear on shortwave that are very hard to explain, and they are various things. Many of them are codes. Some from the government. Some, no doubt, from drug dealers. All kinds of nefarious, strange sources in all corners of the world. That is part of the adventure of shortwave. West of the Rockies, you're on the air. Hi. Oh, we just missed them. Wild card line, you're on the air. Good morning.
 
 [02:37:41] Caller 25:  
 Hi, Art. U District here.
@@ -1887,10 +1891,10 @@ Okay.
 Yeah. Just a thought.
 
 [02:38:14] Art Bell:  
-All right, thank you. Take care. First time caller line, you're on the air. Hi.
+All right, thank you. Take care. First-time caller line, you're on the air. Hi.
 
 [02:38:19] Caller 26 (J.J.):  
-Hi, Art. This is JJ from Austin, Austin, Texas.
+Hi, Art. This is J.J. from Austin, Austin, Texas.
 
 [02:38:24] Art Bell:  
 Yes, sir.
@@ -1908,22 +1912,22 @@ Well, I do somewhere because I consider myself extremely open-minded in comparis
 I think it's simply less likely. I think it's more likely that there is life than not.
 
 [02:39:07] Caller 26 (J.J.):  
-Yeah. Basically, anybody that can think that it's just not possible-that you know, considering what all we must have gone through to evolve to the point that we're at-you know-I think if you really did look at the big picture of things, philosophically speaking, you would have to be an extremely egotistical person to think that. Because in the big scheme of things, we really don't amount to a hill of beans, if even that. And I don't know. It's just the skeptics like that. I appreciate them though, because it makes the grasp of the information has to be that much more solid.
+Yeah. Basically, anybody that can think that it's just not possible... that, you know, considering what all we must have gone through to evolve to the point that we're at, you know, I think if you really did look at the big picture of things, philosophically speaking, you would have to be an extremely egotistical person to think that. Because in the big scheme of things, we really don't amount to a hill of beans, if even that. And I don't know. It's just the skeptics like that. I appreciate them though, because it makes the grasp of the information has to be that much more solid.
 
 [02:39:56] Art Bell:  
 Well, look, don't sell us too short here. We're more than a few beans.
 
 [02:40:01] Caller 26 (J.J.):  
-Well, well, yeah,
+Well, well, yeah.
 
 [02:40:03] Art Bell:  
 But we might be less than a towering mountain.
 
 [02:40:05] Caller 26 (J.J.):  
-I don't know. I I think philosophically speaking, you know, like of course I I think very eastern philosophically. So I think that might have something to do with it. But I don't know. It's just interesting to listen to people like that. Just you.
+I don't know. I think philosophically speaking, you know, like of course I think very Eastern philosophically. So I think that might have something to do with it. But I don't know. It's just interesting to listen to people like that. Just you.
 
 [02:40:23] Art Bell:  
-You think very eastern? Mean like a New Yorker?
+You think very Eastern? You mean like a New Yorker?
 
 [02:40:26] Caller 26 (J.J.):  
 That too. I'm pretty short with people. I don't mean to be, but I can't. But not in a bad way. I just feel like I'm just getting by or something. I don't know. But I do want to let you know I have started little Art Bell parties all over Austin here.
@@ -1932,13 +1936,19 @@ That too. I'm pretty short with people. I don't mean to be, but I can't. But not
 Really? In that case, you might want to know that modeling myself after the president, I have adjacent to my studio a bedroom where my uplink transmitter is located. We call it the uplink room, and we're going to be auctioning off opportunities to sleep in the uplink room.
 
 [02:41:08] Caller 26 (J.J.):  
-You're kidding me. Oh no, I want in on this.
+You're kidding me.
+
+[02:41:09] Art Bell:  
+Oh, no.
+
+[02:41:10] Caller 26 (J.J.):  
+I want in on this.
 
 [02:41:11] Art Bell:  
-Listen, I have to go. I just thought I'd drop that little bomb on you there. Yes, indeed. Opportunities to sleep in the famous uplink room, east of the Rockies. You're on the air. Hello.
+Listen, I have to go. I just thought I'd drop that little bomb on you there. Yes, indeed. Opportunities to sleep in the famous uplink room. East of the Rockies, you're on the air. Hello.
 
 [02:41:24] Caller 27 (Jerry):  
-Yeah. Hi, Art. This Jerry in St. Louis, Missouri.
+Yeah. Hi, Art. This is Jerry in St. Louis, Missouri.
 
 [02:41:26] Art Bell:  
 Hi, Jerry. How are you?
@@ -1953,13 +1963,13 @@ Ah, very interesting.
 I sure hope he makes it. Hey, Art. Do you know if they're going to try and pick up Dreamland in St. Louis again?
 
 [02:41:44] Art Bell:  
-Dreamland will most assuredly either on the station you're now listening to or another be in Dreamland. Be in Dreamland. Be in St. Louis shortly.
+Dreamland will most assuredly, either on the station you're now listening to or another, be in Dreamland. Be in Dreamland. Be in St. Louis shortly.
 
 [02:41:54] Caller 27 (Jerry):  
 Okay. Thank you very much, Art.
 
 [02:41:55] Art Bell:  
-All right. Take care. All things given time, west of the Rockies, you're on the air. Hello.
+All right. Take care. All things given time. West of the Rockies, you're on the air. Hello.
 
 [02:42:02] Caller 28:  
 Hi. Let me turn my radio off here.
@@ -1998,13 +2008,13 @@ Now I kind of want to hear your opinion on that.
 Well, my opinion is that the more likely than not, there is intelligent life out there.
 
 [02:42:47] Caller 28:  
-Well, I believe it very much, in my opinion. But I just remember years ago, just being so surprised that he would say something like that. I mean, we we look at the universe and there's places that just we don't even know exist, or if we do, we are it's beyond our imagination.
+Well, I believe it very much, in my opinion. But I just remember years ago, just being so surprised that he would say something like that. I mean, we look at the universe and there's places that just we don't even know exist, or if we do, we are... it's beyond our imagination.
 
 [02:43:00] Art Bell:  
 You know, I wasn't actually aware that he really said that. Quite the contrary, I always thought that he had maintained that there was a high probability of life.
 
 [02:43:09] Caller 28:  
-Well, yeah, this is probably actually this is probably ten years ago, and I remember him saying it. I remember just like it put me back to hear him say something like that. But you know, who knows? Just wanted your opinion. Love your show.
+Well, yeah, this is probably actually this is probably 10 years ago, and I remember him saying it. I remember just like it took me aback to hear him say something like that. But you know, who knows? Just wanted your opinion. Love your show.
 
 [02:43:21] Art Bell:  
 Thank you very much.
@@ -2016,7 +2026,7 @@ All right, bye-bye.
 Take care.
 
 [02:43:24] Art Bell:  
-The only thing that I have wondered aloud about, and I will wonder aloud about it again right here, is that our planet absolutely is irradiating and has been for many years now, all kinds of RF energy that would easily escape the ionosphere, FM, television, microwave, all kinds of things that would be by now light years and light years out. And one would imagine that many evolved intelligent civilizations would at least go through a period where they would emit RF energy. Now, we should have, it seems to me, received some kind of signal by now. and we have not. Actually, that's not true. SETI has received signals they cannot account for, but nothing that you would expect to receive, for example, from Earth, several light years out. So, I don't know. It just it seems to me we should have heard. West of the Rockies, you're on the air. Hi.
+The only thing that I have wondered aloud about, and I will wonder aloud about it again right here, is that our planet absolutely is irradiating and has been for many years now, all kinds of RF energy that would easily escape the ionosphere, FM, television, microwave, all kinds of things that would be by now light years and light years out. And one would imagine that many evolved intelligent civilizations would at least go through a period where they would emit RF energy. Now, we should have, it seems to me, received some kind of signal by now. And we have not. Actually, that's not true. SETI has received signals they cannot account for, but nothing that you would expect to receive, for example, from Earth, several light years out. So, I don't know. It just... it seems to me we should have heard. West of the Rockies, you're on the air. Hi.
 
 [02:44:43] Caller 29 (Kim):  
 Hi, Art. This is Kim from Santa Susana.
@@ -2037,16 +2047,19 @@ In Southern California.
 What's on your mind?
 
 [02:44:55] Caller 29 (Kim):  
-Well, I have a couple questions. First, first I'm listening to you on my BayGen radio, and it's everything you say. I know.
+Well, I have a couple questions. First, I'm listening to you on my BayGen radio, and it's everything you say.
+
+[02:45:02] Art Bell:  
+I know.
 
 [02:45:03] Caller 29 (Kim):  
-Except for on KABC, you're not on at eleven, so I have to get Nevada. I mean, I get all kinds of stations.
+Except for on KABC, you're not on at 11, so I have to get Nevada. I mean, I get all kinds of stations.
 
 [02:45:12] Art Bell:  
 Right.
 
 [02:45:12] Caller 29 (Kim):  
-You know. And I was wondering if and when you're going to be, if you're going to cover that eleven p.m. slot on KABC.
+You know. And I was wondering if and when you're going to be, if you're going to cover that 11 p.m. slot on KABC.
 
 [02:45:23] Art Bell:  
 There will be a solution to it shortly.
@@ -2061,10 +2074,10 @@ Yes.
 Is the Woodpecker effect still going on from that?
 
 [02:45:38] Art Bell:  
-No, I have no, no. I have the Russian Woodpecker. Was we believe an attempt at over-the-horizon radar, the ability to look over the horizon and get a return, as you would in in in radar normally. And for years and years, the Russians polluted the shortwave frequencies with this thing called the woodpecker, and it was really a pain in the neck for hams because the Russians, of course, did not respect amateur frequencies, and their stupid woodpecker was all over the place. But in recent years, I have not heard it, so I presume. Well, actually, without the money, they probably had to turn the damn thing off. We'll be right back.
+No, I have... no, no. I have... the Russian Woodpecker was, we believe, an attempt at over-the-horizon radar, the ability to look over the horizon and get a return, as you would in radar normally. And for years and years, the Russians polluted the shortwave frequencies with this thing called the woodpecker, and it was really a pain in the neck for hams because the Russians, of course, did not respect amateur frequencies, and their stupid woodpecker was all over the place. But in recent years, I have not heard it, so I presume. Well, actually, without the money, they probably had to turn the damn thing off. We'll be right back.
 
 [02:46:29] Ross Mitchell:  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network. Art Bell is taking calls on the Wildcard Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network. Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:48:27] Art Bell:  
 Guess what, everybody? It is confirmed. I just spoke to the newsroom at KENS in San Antonio. It's confirmed.
@@ -2076,7 +2089,7 @@ Maybe not.
 Wait till you hear this.
 
 [02:48:58] Art Bell:  
-Now I'm going to ask you to do me a favor and not call the KENS television newsroom, but I just did on the advice of a listener because they confirmed it. Here is the first report I got. Hello, Art. This is Derek in San Antonio, and I thought you'd want to know that KENS television has obtained photographs of a chupacabra captured in a trap just south of San Antonio. A rancher took photos of the beast and brought them to us. He claims there were three, one in the trap and two others jumping up and down as they ran when he approached. I will try my best to describe the photos for you. The creature is about as long as a human leg, pasty white, has ridges on its back like a dragon. It has two front legs and two rear legs, and at the end of each, two tiny offshoots that I would not call fingers, but I wouldn't call them paws either, almost claw looking. You can see teeth on the thing which is draped across the ground in an arc. The farmer says some men saw him showing the creature, and took it, saying they would have stuffed, he claims to know where the body is, and we are investigating. I'll be happy to send you a copy of our story if you'd like it, or send you a video of the Polaroid pictures. Contact the ad; he gives me a number. I thought you'd like this information. Well, I read that as I do many things I get. Then I got this, Art. I just got off the phone with someone at the K E N S television station, and she confirmed the story. She said the creature has been taken to Austin, so they have it for further analysis. They have the video, but they cannot yet release it. The phone number for the newsroom is blah blah blah. If you want to call them, and I did during the news break. She confirms it, and that's all I can tell you at this hour. They have a chupacabra. They have a chupacabra, folks, and it is presently on its way to Austin to be tested. So there you are. Now please do not call the KENS television newsroom. Take what I have given you as the definitive information. The poor gal there is going nuts taking calls ever since I read that story, and that's all she would be able to tell you what I just told you. So There you have it. When there are further developments, you know me. I will get them to you. If I can get my hands on this photograph, you know me. It'll be up there for you to see. East of the Rockies, you're on the air. Hi.
+Now I'm going to ask you to do me a favor and not call the KENS television newsroom, but I just did on the advice of a listener because they confirmed it. Here is the first report I got. "Hello, Art. This is Derek in San Antonio, and I thought you'd want to know that KENS television has obtained photographs of a chupacabra captured in a trap just south of San Antonio. A rancher took photos of the beast and brought them to us. He claims there were three, one in the trap and two others jumping up and down as they ran when he approached. I will try my best to describe the photos for you. The creature is about as long as a human leg, pasty white, has ridges on its back like a dragon. It has two front legs and two rear legs, and at the end of each, two tiny offshoots that I would not call fingers, but I wouldn't call them paws either, almost claw-looking. You can see teeth on the thing which is draped across the ground in an arc. The farmer says some men saw him showing the creature, and took it, saying they would have it stuffed. He claims to know where the body is, and we are investigating. I'll be happy to send you a copy of our story if you'd like it, or send you a video of the Polaroid pictures. Contact me at..." He gives me a number. "I thought you'd like this information." Well, I read that as I do many things I get. Then I got this: "Art, I just got off the phone with someone at the KENS television station, and she confirmed the story. She said the creature has been taken to Austin, so they have it for further analysis. They have the video, but they cannot yet release it. The phone number for the newsroom is blah blah blah, if you want to call them." And I did during the news break. She confirms it, and that's all I can tell you at this hour. They have a chupacabra. They have a chupacabra, folks, and it is presently on its way to Austin to be tested. So there you are. Now please do not call the KENS television newsroom. Take what I have given you as the definitive information. The poor gal there is going nuts taking calls ever since I read that story, and that's all she would be able to tell you what I just told you. So there you have it. When there are further developments, you know me. I will get them to you. If I can get my hands on this photograph, you know me. It'll be up there for you to see. East of the Rockies, you're on the air. Hi.
 
 [02:51:58] Caller 30 (Mike):  
 Hi. This is Mike in Minnesota.
@@ -2091,16 +2104,16 @@ I called the other night with Jim Forbes.
 Oh yes.
 
 [02:52:07] Caller 30 (Mike):  
-About the the green the green meteors. I never got my question answered. If if that was if you knew what that was the green color. If it'd be like copper or.
+About the green meteors. I never got my question answered. If that was... if you knew what that was the green color. If it'd be like copper or...
 
 [02:52:16] Art Bell:  
-Oh well, no, I don't know. I know that meteors reentering would produce all kinds of different colors. Obviously, depending on, as you know, as they burn in the atmosphere, depending on what they're made of. So no, I I don't know what it would be.
+Oh well, no, I don't know. I know that meteors reentering would produce all kinds of different colors. Obviously, depending on, as you know, as they burn in the atmosphere, depending on what they're made of. So no, I don't know what it would be.
 
 [02:52:31] Caller 30 (Mike):  
-Had a couple other questions. Do you think Bob Lazar is credible? And is the Gulf Breeze sightings? Are they? Have they been deemed a hoax?
+And I had a couple other questions. Do you think Bob Lazar is credible? And is the Gulf Breeze sightings? Are they? Have they been deemed a hoax?
 
 [02:52:42] Art Bell:  
-No, they have not. There are people who tried to show they were a hoax. They found some sort of model that a lot of people think was planted. But most people I know, most ufologists, believe Gulf Breeze was absolutely genuine. There were hundreds of witnesses. So,
+No, they have not. There are people who tried to show they were a hoax. They found some sort of model that a lot of people think was planted. But most people I know, most ufologists, believe Gulf Breeze was absolutely genuine. There were hundreds of witnesses. So...
 
 [02:53:01] Caller 30 (Mike):  
 Yeah, I was there, and I mean, we didn't spend much time looking, but we found a little spot where they kind of congregate along the south beach there.
@@ -2112,9 +2125,7 @@ No, it seems credible. Bob Lazar, my answer is I don't know. I don't know. I wou
 Yeah, I got that model for Christmas.
 
 [02:53:38] Art Bell:  
-Yep. Have you seen that?
-
-I've got one sitting five feet away from me.
+Yep. Have you seen that? I've got one sitting 5 feet away from me.
 
 [02:53:42] Caller 30 (Mike):  
 Are you ever going to be coming to Minneapolis? Are you going to be on a book tour for The Quickening?
@@ -2132,7 +2143,7 @@ Right, my friend. Thank you very much for the call.
 Okay, bye.
 
 [02:54:02] Art Bell:  
-Take care. Another thing is, please do not call my publisher. We have a. I have a big book coming out. I'm almost sorry I even said anything about it ahead of time. I probably should not have because it's generating so much discussion and so many calls to a very, very busy publisher. It is a big book. It's about three hundred and thirty or forty pages now. By the time it's done, and it's going to the printer on Monday. That's how close it is. But you can't get it yet. Although I do have a galley copy. Don't forget, folks. We're auctioning off nights in the uplink room. We call it the esteemed uplink room, adjacent to the room where I'm actually doing the program here. Donations. West of the Rockies, you're on the air. Hello.
+Take care. Another thing is, please do not call my publisher. We have a... I have a big book coming out. I'm almost sorry I even said anything about it ahead of time. I probably should not have because it's generating so much discussion and so many calls to a very, very busy publisher. It is a big book. It's about three hundred and thirty or forty pages now, by the time it's done. And it's going to the printer on Monday. That's how close it is. But you can't get it yet. Although I do have a galley copy. Don't forget, folks, we're auctioning off nights in the uplink room. We call it the esteemed uplink room, adjacent to the room where I'm actually doing the program here. Donations. West of the Rockies, you're on the air. Hello.
 
 [02:55:04] Caller 31:  
 Good morning, Art.
@@ -2141,7 +2152,7 @@ Good morning, Art.
 Good morning, sir.
 
 [02:55:07] Caller 31:  
-So they finally got one of the little Dickens, huh?
+So they finally got one of the little dickens, huh?
 
 [02:55:10] Art Bell:  
 It would seem so. Yeah.
@@ -2159,10 +2170,10 @@ Um.
 No. Well.
 
 [02:55:18] Caller 31:  
-No. The government.
+No. The government?
 
 [02:55:19] Art Bell:  
-I only. No, not the government. Apparently.
+I only... no, not the government, apparently.
 
 [02:55:22] Caller 31:  
 Okay.
@@ -2192,7 +2203,7 @@ I follow you. Yes. The answer is yes. They probably could.
 They put that DNA on that dinosaur. Is viable, right?
 
 [02:55:56] Art Bell:  
-Do you think? Now here is one where we really should ask. Should we? I mean,
+Do you think? Now here is one where we really should ask. Should we? I mean...
 
 [02:56:00] Caller 31:  
 No.
@@ -2204,7 +2215,7 @@ You don't want to see any dinosaurs?
 Well, not if they got a big fat guy with glasses working a computer, you know.
 
 [02:56:11] Art Bell:  
-You know, you've got to wonder sometimes about movies being just barely ahead of reality,
+You know, you've got to wonder sometimes about movies being just barely ahead of reality.
 
 [02:56:17] Caller 31:  
 Absolutely.
@@ -2213,7 +2224,13 @@ Absolutely.
 Sometimes leading us into it. You know they're going to try something like that, though. You just know it.
 
 [02:56:24] Caller 31:  
-Oh, absolutely. Yeah. If they're not doing it now.
+Oh, absolutely.
+
+[02:56:25] Art Bell:  
+Yeah.
+
+[02:56:26] Caller 31:  
+If they're not doing it now.
 
 [02:56:28] Art Bell:  
 Well, I say let's start with the plant eaters, okay?
@@ -2243,7 +2260,7 @@ Yeah.
 I particularly dislike the raptors.
 
 [02:56:45] Caller 31:  
-Yeah, but I just thought to put that in your mind there.
+Yeah, but I just thought I'd put that in your mind there.
 
 [02:56:48] Art Bell:  
 Thank you. Great. I'll have a nice dream about that. Yeah, sure. Cloning. My God, what a story this cloning is! I'm going to have, I think, the appropriate guest on for it Friday night Saturday morning, and we'll get the good hard science, and we'll get the religious view and the ethical view as well. I really think this is as big a story as the splitting of the atom. That's how big it is going to get. Are we cloning humans? Yes, I believe we have already done so. Is it wrong? I don't know. East of the Rockies, you're on the air. Hi. Going once. Going twice. Gone. West of the Rockies, you're on the air. Hi.
@@ -2273,10 +2290,16 @@ Right. You did hear what the sheep did say to the clone, didn't you? I am you.
 Oh no. Really? I appreciate that, sort of, sir.
 
 [02:58:29] Caller 32:  
-Is remember you got up here at Portland, and if you go on your book book tour, we hope you come back up.
+Yes. Remember, you got up here at Portland, and if you go on your book tour, we hope you come back up.
 
 [02:58:34] Art Bell:  
-All right, thank you, thank you. Take care. I am you. We're going to have to live with a lot of jokes out of this, you know. You know, I just realized it was a little stuffy in here, and I realized I had my windows shut. Very exciting! It looks like they've got a chupacabra in San Antonio, folks. East of the Rockies, you're on the air.
+All right, thank you.
+
+[02:58:36] Caller 32:  
+Thank you.
+
+[02:58:36] Art Bell:  
+Take care. I am you. We're going to have to live with a lot of jokes out of this, you know. You know, I just realized it was a little stuffy in here, and I realized I had my windows shut. Very exciting! It looks like they've got a chupacabra in San Antonio, folks. East of the Rockies, you're on the air.
 
 [02:59:00] Caller 33 (Chris):  
 Hi, thank you very much, Art. This is Chris in Seminole, Florida.
