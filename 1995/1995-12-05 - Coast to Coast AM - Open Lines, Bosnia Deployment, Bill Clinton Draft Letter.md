@@ -858,10 +858,10 @@ Please.
 Okay, then it is.
 
 [01:06:17] Caller 11 (Martha):  
-You've done. You've done
+You sound so different.
 
 [01:06:20] Art Bell:  
-So different. Oh no.
+Oh, no.
 
 [01:06:21] Caller 11 (Martha):  
 Yes.
@@ -876,13 +876,7 @@ Oh my! I'm not going to ask you how you are because you sound handsome and healt
 I'm handsome.
 
 [01:06:32] Caller 11 (Martha):  
-Handsome
-
-[01:06:32] Art Bell:  
-And
-
-[01:06:32] Caller 11 (Martha):  
-Healthy.
+Handsome and healthy.
 
 [01:06:33] Art Bell:  
 Yeah, I guess I'm healthy.
