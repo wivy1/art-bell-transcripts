@@ -650,13 +650,13 @@ Yeah, yeah, big big explosion, and we're still riding it out right now.
 All right. I have a great variety of guests on this program, John, from people who believe that man has only been here 6,000 years, to guests who believe man has been here again and again and again, that civilizations have come and gone and man has come and gone through events like the one you're talking about and others. Where do you fit in? How old? How long do you think man's been walking around?
 
 [01:13:10] John Cogan:  
-Oh, as a hominoid, that is bipedal on our back legs and all that sort of stuff.
+Oh, as a hominoid, that is a bipedal on our back legs and all that sort of stuff.
 
 [01:13:17] Art Bell:  
 Yes,
 
 [01:13:17] John Cogan:  
-A couple million years. Before that, we drift off into the ape family and then down to little tiny things that ran around under the trees. We were underfoot.
+A couple million years. Before that, we'd drift off into the ape family and then down to little tiny things that ran around under the trees. We were underfoot.
 
 [01:13:27] Art Bell:  
 So you're an evolutionist.
@@ -752,7 +752,7 @@ In that, but I've explained it as to the way I see it, that there was a first ci
 Who joins you scientifically in this? Anybody?
 
 [01:20:00] John Cogan:  
-No, just me. Me in the library, I guess, and Seattle, and at the University of Washington.
+No, just me. Me in the library, I guess, in Seattle, and at the University of Washington.
 
 [01:20:08] Art Bell:  
 I see.
@@ -1897,7 +1897,7 @@ Okay. Number one: How do we know for sure, despite seeing pictures from space an
 Yeah. Okay.
 
 [02:41:13] Caller 18 (Craig):  
-Number two: How do we know for certain that this existence that we all reside in is actually being alive? What I'm saying.
+Number two: How do we know for certain that this existence that we all reside in is actually being alive? You know what I'm saying?
 
 [02:41:24] Art Bell:  
 Yes, yes.
@@ -2044,7 +2044,7 @@ Hi, Gabriel in LA.
 Yes, Gabriel.
 
 [02:46:15] Caller 21 (Gabriel):  
-Stan Deyo has an excellent theory about Atlantis. He says that Plato, when he talks about the twin peaks of Hercules, he says it's the twin peaks of a in Lebanon, not not the Rock of Gibraltar. And he says that ocean that you could get to from Atlantis would be the Indian Ocean. He says that Atlantis was actually Saudi Arabia, and he said that Plato talked about it being after this flood or whatever, it all became mud and became impassable and you couldn't get to the ocean. Well, underneath the sands of Saudi Arabia is mud, and also they found petrified trees in Saudi Arabia, which which show that it was fertile. And guess where all that oil could have come from? You know, he says it's the dead animals and chlorophyll and all the stuff that was just crushed in the flood. And he said just a number of things. He also pointed out that the that Plato said that there was tons of elephants in Atlantis, and you have these elephants in Africa and you have them in Siberia, and that's right in between them, you know, Saudi Arabia. So it was a lot of interesting points that he brought up about, you know, Atlantis being Saudi Arabia.
+Stan Deyo has an excellent theory about Atlantis. He says that Plato, when he talks about the twin peaks of Hercules, he says it's the twin peaks of a in Lebanon, not not the Rock of Gibraltar. And he says that ocean that you could get to from Atlantis would be the Indian Ocean. He says that Atlantis was actually Saudi Arabia, and he said that Plato talked about it being after this flood or whatever, it all became mud and became impassable and you couldn't get to the ocean. Well, underneath the sands of Saudi Arabia is mud, and also they found petrified trees in Saudi Arabia, which would show that it was fertile. And guess where all that oil could have come from? You know, he says it's the dead animals and chlorophyll and all the stuff that was just crushed in the flood. And he said just a number of things. He also pointed out that the that Plato said that there was tons of elephants in Atlantis, and you have these elephants in Africa and you have them in Siberia, and that's right in between them, you know, Saudi Arabia. So there's a lot of interesting points that he brought up about, you know, Atlantis being Saudi Arabia.
 
 [02:47:26] John Cogan:  
 Well, thank you. I'll have to read that book.
