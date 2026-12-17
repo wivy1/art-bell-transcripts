@@ -518,10 +518,10 @@ And I'm using that loosely in view of what you're saying.
 Right down to the places I was supposed to go, what I was supposed to do, and everything, and I did it. It happened. So I can see where that. See that has the ring of authenticity to me. That because it's not something that you just dream up. It's not a form of communication that people think about.
 
 [00:40:18] Art Bell:  
-All right, it's hard for me to believe, and I'm just playing the devil's advocate here. But whatever Spanish language publications there wrote this story, how could they write the story and not say whether the 24 came back or not? I mean, that-that's such a big detail, isn't it?
+All right, it's hard for me to believe, and I'm just playing the devil's advocate here. But whatever Spanish language publications there wrote this story, how could they write the story and not say whether the 24 came back or not? I mean, that-that's such a big detail.
 
 [00:40:37] Whitley Strieber:  
-Cute. I kept reading and rereading this, and I got a translator reading it. And I said, "Are we missing something?" And he said, "No, we're not missing something. This is just not. This is the whole story."
+Isn't it cute? I kept reading and rereading this, and I got a translator reading it. And I said, "Are we missing something?" And he said, "No, we're not missing something. This is just not. This is the whole story."
 
 [00:40:51] Art Bell:  
 So that, as
@@ -614,7 +614,7 @@ Well, when B broke off, they got a look at C, and I saw a quote from a scientist
 Right. And then now the next ice that breaks off of that area is shelf ice. It's I mean it's not shelf ice. It's sheet ice from the continent.
 
 [00:45:34] Art Bell:  
-Yeah, from the beginning of I don't know if it'd be Ross or not, but one of the big on land masses, and that means folks, it's not like ice cubes in the water. It's like putting ten more ice cubes in the water.
+Yeah, from the beginning of I don't know if it'd be Ross or not, but one of the big on land masses, and that means folks, it's not like ice cubes in the water anymore. It's like putting ten more ice cubes in the water.
 
 [00:45:49] Whitley Strieber:  
 The other thing, yeah, and it will raise sea levels. The other thing, though, that this ice breaking off in these massive quantities means is that there is a tremendous amount of fresh water down in the Antarctic, and this means that this water is conducting heat to temperature very very differently than the salt water that was there.
@@ -1175,10 +1175,10 @@ Yes,
 To get his lunch, and instead of finding him in 20 minutes while he'd been gone, Leedskalnin had loaded the whole damn truck with these stones by himself. Now there's no physical way that one man could have done that with any conventional technology,
 
 [01:22:21] Art Bell:  
-Unless he had a
+Unless he had the secret.
 
 [01:22:22] Richard C. Hoagland:  
-Way to make them weightless.
+Unless he had a way to make them weightless.
 
 [01:22:25] Art Bell:  
 Unless he had the secret that the Egyptians had, and that maybe the Martians had.
@@ -2072,7 +2072,7 @@ Exactly.
 Okay.
 
 [02:21:40] Richard C. Hoagland:  
-And what we're seeing now is that this 3D thing, this pyramid, this massive pyramid, was built on a two-dimensional platform that has seven sides. Now, why is the seven sides interesting? Because again, it's more mathematical redundancy. If you take a tetrahedron and you spin it, aren't there are only seven ways to spin a tetrahedron? There may be, according to Simon Garfunkel, 50 ways to leave your lover, but there are only seven ways to symmetrically spin a tetrahedron. So, and remember, when you put the tetrahedron in the sphere, you get the 19.5. Sure. The new platform. If you look at the angles there, one of the new angles with the buttress is 19 and a half degrees. In the internal angles of the new object that we're seeing in a new light, old object in a new light. The point of all this being that the only way to resolve the issue from Earth, whether there was an ancient civilization on Mars, is not what it looks like, but what the numbers tell us. And the numbers tell us over and over and over again in all kinds of ways, all over this complex that I and my colleagues have been studying for the last twenty years, that the tetrahedral geometry is the message of Cydonia. It's the means of determining that it's real. It's the means of proving it to skeptics who are willing to put their preconceptions aside and look at the numbers.
+And what we're seeing now is that this 3D thing, this pyramid, this massive pyramid, was built on a two-dimensional platform that has seven sides. Now, why is the seven sides interesting? Because again, it's more mathematical redundancy. If you take a tetrahedron and you spin it, Art, there are only seven ways to spin a tetrahedron? There may be, according to Simon Garfunkel, 50 ways to leave your lover, but there are only seven ways to symmetrically spin a tetrahedron. So, and remember, when you put the tetrahedron in the sphere, you get the 19.5. Sure. The new platform. If you look at the angles there, one of the new angles with the buttress is 19 and a half degrees. In the internal angles of the new object that we're seeing in a new light, old object in a new light. The point of all this being that the only way to resolve the issue from Earth, whether there was an ancient civilization on Mars, is not what it looks like, but what the numbers tell us. And the numbers tell us over and over and over again in all kinds of ways, all over this complex that I and my colleagues have been studying for the last twenty years, that the tetrahedral geometry is the message of Cydonia. It's the means of determining that it's real. It's the means of proving it to skeptics who are willing to put their preconceptions aside and look at the numbers.
 
 [02:23:09] Art Bell:  
 All right, Richard.
@@ -2378,7 +2378,7 @@ All right.
 All right. I'm giving a little hint there of what might be in this thing.
 
 [02:43:12] Art Bell:  
-Well, I mean, you need that to get a lot of the audience in. So that would be one.
+Well, I mean, you need that to get a lot of the audience in. So that would be one of the things.
 
 [02:43:16] Richard C. Hoagland:  
 My old friend Gene Roddenberry, when he did his first Star Trek movie, which was with the support of the fans, he found a way to include a lot of Star Trek fans as extras in the film. So all I'm doing is continuing the democratization process of enterprise in this investigation, and as I said on that show, the one criteria that we are kind of insisting on is that people who want to be in this know what we're talking about, and that means they have read the Monuments of Mars. And here's where the offer comes, because there's a way tonight you can get that book for free. All you do is you call the 800 number I'm going to give you in a minute, and you ask and order the complete tape set of the things I've done at NASA, the UN, Ohio State. There's several tapes you know that chronicle this investigation as we proceeded through it over the last 20 years.
@@ -2726,7 +2726,7 @@ Of course.
 He found that when he just let it sit there, that after a few hours it had lost several seconds compared to a control at another part of the lab. If he let it sit there for a day, it lost several minutes.
 
 [03:10:15] Art Bell:  
-Yeah, there's something about motion. There's no.
+Yeah, there's something about motion. There's no question about it.
 
 [03:10:17] Richard C. Hoagland:  
 It's the rotational energy, for lack of a better term, in terms of angular momentum, that is the key to understanding this physics,
