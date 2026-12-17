@@ -36,7 +36,7 @@ Well, I just called about the weather here, and I'm calling from Sacramento. Lis
 Yes, sir.
 
 [00:18:49] Caller 1:  
-And just the weather we've been getting these last couple days here is just phenomenal. I'm sitting here right now, listening to heavy storm coming on down.
+And just the weather we've been getting these last couple days here is just phenomenal. I'm sitting here right now, listening to a heavy storm coming on down.
 
 [00:18:59] Art Bell:  
 Yes, and when that storm reaches me, instead of producing a lot of rain, it's going to produce wicked winds. We've got a wind advisory for the desert that I'm not looking forward to.
@@ -138,7 +138,7 @@ We had a Manx cat, and it had two little kittens in the corner of our closet. In
 Oh God!
 
 [00:27:04] Caller 3 (Richard):  
-Well, our neighbor happened to have a barn, and they had a litter of kittens two weeks earlier. So I had the bright idea, and I asked them if we could have a couple of their kittens, which also were Manx. So I took the two kittens, which were two weeks older, so they were twice as big as her newborns. I put them back in the closet and rubbed them around in where her original kittens were born. And I let Portia outside before I did this, and the kittens were upstairs in the closet. And as soon as I opened up the door, she came in and started looking around, and then she just froze, then she just jammed upstairs, and she found the two kittens, and it had all the scent of her little kittens in it. And she was purring; she wouldn't leave them alone.
+Well, our neighbor happened to have a barn, and they had a litter of kittens two weeks earlier. So I had the bright idea, and I asked them if we could have a couple of their kittens, which also were Manx. So I took the two kittens, which were two weeks older, so they were twice as big as her newborns. I put them back in the closet and rubbed them around in where her original kittens were born. And I let Portia outside before I did this, and the kittens were upstairs in the closet. And as soon as I opened up the door, she came in and started looking around, and then she just froze, and then she just jammed upstairs, and she found the two kittens, and it had all the scent of her little kittens in it. And she was purring; she wouldn't leave them alone.
 
 [00:27:56] Art Bell:  
 Oh, what a wonderful thing to have done! Oh, and so now she's nursing them. I take it.
@@ -360,7 +360,7 @@ A lot of your individuals that get on the show and talk about various religions 
 Do you think, in other words, you believe that we're causing these things to start becoming true ourselves, and we're trying to manifest what the Bible says will happen? We're causing all this to happen ourselves.
 
 [00:34:32] Caller 6:  
-Well, basically, if you look at society as a whole, and you look at how the government's doing things and how private industry is doing things, it's all in the name of homeland security. And my personal observations is that you believe that the terrorists were the only ones who participated in 9/11, then you're you know you're uneducated. That's my observation. But as far as my comment, most people don't challenge things that are written in various books, such as the Bible. When Adam and Eve were in the garden, and the Lord God, not God, but the Lord God, said, "If you eat of the tree of knowledge, you shall become like one of us to know good and evil." Well, how was there a difference if God was supposed to be the omnipresent being of all goodness? Why is there a separation? Why is there a parallel or paradox? So, a lot of people that call up and preach all this spiritual stuff, which I believe in the Creator, but not in the sense that man has put the connotations on it. I think and feel that we manifest these things as an excuse to make these realities come true because we can't see the forest through trees.
+Well, basically, if you look at society as a whole, and you look at how the government's doing things and how private industry is doing things, it's all in the name of homeland security. And my personal observations is that you believe that the terrorists were the only ones who participated in 9/11, then you're you know you're uneducated. That's my observation. But as far as my comment, most people don't challenge things that are written in various books, such as the Bible. When Adam and Eve were in the garden, and the Lord God, not God, but the Lord God, said, "If you eat of the tree of knowledge, you shall become like one of us to know good and evil." Well, how was there a difference if God was supposed to be the omnipresent being of all goodness? Why is there a separation? Why is there a parallel or a paradox? So, a lot of people that call up and preach all this spiritual stuff, which I believe in the Creator, but not in the sense that man has put the connotations on it. I think and feel that we manifest these things as an excuse to make these realities come true because we can't see the forest through trees.
 
 [00:35:41] Art Bell:  
 So they become self-fulfilling prophecy.
@@ -564,7 +564,7 @@ Well, I've been looking into these issues for quite a few years.
 All right, let's begin by describing exactly what it is. The article is entitled in the book "The Long Emergency." Describe what you mean by that.
 
 [00:48:01] James Howard Kunstler:  
-Well, you know, I got into this after writing several books about the destiny of suburbia, and however you look at that, it's very hard to avoid a reflection of what our energy future is. And if you look into what our energy future is, you very rapidly come to the conclusion that we're having a problem with crude oil and natural gas, and that can be described as the global production peak. Years ago, an American geologist named Marion King Hubbert, who came out of the oil industry itself, and eventually went into academia, Columbia University and Colorado School of Mines, developed a model for predicting how much oil remained in the United States. And he said, and this was in the 1950s. He predicted that the United States oil production would peak in about 1970, that it would reach a certain point, and that we would never produce more, and after that, our production would decline. And events proved him to be entirely correct. America did peak in about 1970.
+Well, you know, I got into this after writing several books about the destiny of suburbia, and however you look at that, it's very hard to avoid a reflection of what our energy future is. And if you look into what our energy future is, you very rapidly come to the conclusion that we're having a problem with crude oil and natural gas, and that can be described as the global production peak. Some years ago, an American geologist named Marion King Hubbert, who came out of the oil industry itself, and eventually went into academia, Columbia University and Colorado School of Mines, developed a model for predicting how much oil remained in the United States. And he said, and this was in the 1950s. He predicted that the United States oil production would peak in about 1970, that it would reach a certain point, and that we would never produce more, and after that, our production would decline. And events proved him to be entirely correct. America did peak in about 1970.
 
 [00:49:37] Art Bell:  
 You're saying we've already peaked.
@@ -576,7 +576,7 @@ The United States has peaked in production. We were producing 10 million barrels
 I went through all of that. I remember the fistfights, the anger, the long lines. A lot of Americans alive today, of course, did not go through that. Don't remember that at all.
 
 [00:50:34] James Howard Kunstler:  
-Well, I was young newspaper reporter when that happened, and I covered the story, and it was an amazing disruption in normal American life.
+Well, I was a young newspaper reporter when that happened, and I covered the story, and it was an amazing disruption in normal American life.
 
 [00:50:47] Art Bell:  
 It certainly was.
@@ -993,7 +993,7 @@ Well, that is going to be part of the picture. You know, we also have the proble
 How would they do that?
 
 [01:39:01] James Howard Kunstler:  
-Well, here is the problem. Well, first, let me answer my own question, my own rhetorical question. The reason that we're being so poorly prepared is that nobody wants to touch this issue about what the American economy really is, and the fact that it's utterly dependent on this chain of suburban activities, the building of ever more tract houses, you know, the building of ever more strip malls and big box stores, and sooner or later, we're going to bump up against some very uncomfortable limits. We already are. One of them is that the middle class in America has been struggling for a while to keep their incomes up, keep their wages up. In fact, it's been a losing battle, and a great deal of the retail action for the last 10 years has simply been people giving their credit cards a workout, and we know where that leads.
+Well, here is the problem. Well, first, let me answer my own question, my own rhetorical question. The reason that we're being so poorly prepared is that nobody wants to touch this issue about what the American economy really is, and the fact that it's utterly dependent on this chain of suburban activities, the building of ever more tract houses, you know, the building of ever more strip malls and big box stores, and sooner or later, we're going to bump up against some very uncomfortable limits. We already are. One of them is that the middle class in America has been struggling for a while to keep their incomes up, to keep their wages up. In fact, it's been a losing battle, and a great deal of the retail action for the last 10 years has simply been people giving their credit cards a workout, and we know where that leads.
 
 [01:39:59] Art Bell:  
 Yes.
@@ -1008,7 +1008,7 @@ So the destiny of suburbia?
 The destiny of suburbia is to become dysfunctional, to lose value. A lot of the presumed wealth in America exists in the form of suburban real estate. That presumed wealth is going to evaporate. It will prove to have been a temporary hallucination.
 
 [01:40:55] Art Bell:  
-And so the necessity, driven by energy shortages, will be to get people close together again. The city life-
+And so the necessity, driven by energy shortages, will be to get people close together again in the city life-
 
 [01:41:03] James Howard Kunstler:  
 That's one way of looking at it, but I wouldn't put it quite that way. There are other options, and you have to sort of look at other activities to see where this is going.
@@ -1080,7 +1080,7 @@ That's a good point. Hold it right there. No question about what the airlines ar
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:33] Art Bell:  
-Always follow the money, right? That's a hard and fast rule. So when you look at the oil companies, James made an awfully good point that they are not looking for new oil, particularly not investing money in that area, but instead of buying back their own stock and divesting and looking at other things, there's a very, very serious reason for that. Think about it. James Howard Kunstler writes in a very blunt, in-your-face fashion, telling you what's about to happen, what is happening with regard to energy and our economy. And it seems to me, James, that in every even biggest disasters. There are winners and losers, so there are going to be areas that will do and people that will do better than others during this long emergency. Can you pick out any of the winners or good places to be?
+Always follow the money, right? That's a hard and fast rule. So when you look at the oil companies, James made an awfully good point that they are not looking for new oil, particularly not investing money in that area, but instead of buying back their own stock and divesting and looking at other things, there's a very, very serious reason for that. Think about it. James Howard Kunstler writes in a very blunt, in-your-face fashion, telling you what's about to happen, what is happening with regard to energy and our economy. And it seems to me, James, that in every, even the biggest disasters, there are winners and losers, so there are going to be areas that will do and people that will do better than others during this long emergency. Can you pick out any of the winners or good places to be?
 
 [01:52:43] James Howard Kunstler:  
 Well, this is a kind of fascinating aspect in reflecting on where we're going and what's going to happen with us. And you know, of course, I don't pretend to have a crystal ball, but I think that there are some predictions that you can make. They're already pretty clear. This period I call the long emergency will be one of economic hardship, political turbulence, and some parts of the United States are going to do better than others. I'm rather pessimistic about the Southwest.
@@ -1359,7 +1359,7 @@ Well, what they've done is essentially create their own currency. It's been entr
 James.
 
 [02:22:07] James Howard Kunstler:  
-Yes. Well, I know about the Ithaca experiment. You know, they still use the U.S. dollar in Ithaca, New York, and mainly the Ithaca experiment has been kind of an idealistic cooperative experiment to construct a network of favors and barter and the ability to obtain local services and to promote that idea, and it's been a good-hearted experiment. I'm not sure that it really is the way we're going to be doing stuff in the future in America. I imagine we're still going to be using the dollar. The dollar may have quite a bit less value. We may see quite a bit of barter. Sometimes I think that we're going to be living in garage sale nation.
+Yes. Well, I know about the Ithaca experiment. You know, they still use the U.S. dollar in Ithaca, New York, and mainly the Ithaca experiment has been kind of an idealistic cooperative experiment to construct a network of favors and barter and the ability to obtain local services and to promote that idea, and it's been a good-hearted experiment. I'm not sure that it really is the way we're going to be doing stuff in the future in America. I imagine we're still going to be using the dollar. The dollar may have quite a bit less value. We may see quite a bit of barter. Sometimes I think that we're going to be living in a garage sale nation.
 
 [02:22:56] Caller 10 (Jim):  
 That's similar to what that community is like.
@@ -1377,7 +1377,7 @@ So this so-called currency was an effort to sort of localize the economy.
 Exactly, it's called the "Ithaca Hour."
 
 [02:23:20] Art Bell:  
-All right, I've got it. Thank you. So you don't think that of that, James, as a possible successful?
+All right, I've got it. Thank you. So you don't think of that, James, as a possible successful experiment?
 
 [02:23:26] James Howard Kunstler:  
 Well, I see it as a noble, small-scale, local experiment, but not necessarily something that has widespread implications for what's really going to happen in the states. And you know, it's also among a fractional population of the people who live there.
@@ -1392,7 +1392,7 @@ Well, the Soviet Union or the former Soviet Union, Russia has, in fact actually 
 I'm speaking economics.
 
 [02:24:04] James Howard Kunstler:  
-Yeah, they're still pretty super. I don't know. I happen to believe that our economy is largely sort of hallucinated economy right now. We're kind of levitating, kind of running on fumes, and it wouldn't take much to kind of knock the hallucinated props out from under it. And all of this implies that we may have less of an ability to project our power internationally than we believe that we do. I mean, we certainly have airplanes and nuclear powered aircraft carriers and bombs and rockets and things, but you know we're already proving that just to occupy one unfriendly nation is a very difficult enterprise, and not something that we could necessarily sustain for a long period of time. So, I think that we probably will withdraw back into the Western Hemisphere, and the world will be a larger place.
+Yeah, they're still pretty super. I don't know. I happen to believe that our economy is largely a sort of hallucinated economy right now. We're kind of levitating, kind of running on fumes, and it wouldn't take much to kind of knock the hallucinated props out from under it. And all of this implies that we may have less of an ability to project our power internationally than we believe that we do. I mean, we certainly have airplanes and nuclear powered aircraft carriers and bombs and rockets and things, but you know we're already proving that just to occupy one unfriendly nation is a very difficult enterprise, and not something that we could necessarily sustain for a long period of time. So, I think that we probably will withdraw back into the Western Hemisphere, and the world will be a larger place.
 
 [02:25:03] Art Bell:  
 And that will be a well. Again, you're projecting the beginning of the really tough times in about three years. So, when do we begin withdrawing? Is there a way to foresee that?
@@ -1530,7 +1530,7 @@ Well, there are two points the gentleman made that I think are kind of interesti
 Right?
 
 [02:41:18] James Howard Kunstler:  
-But the problem isn't the technology. The problem is the energy that the technology runs on. You know, you can find new technology all day long for all sorts of things. You know, everything from you know running rock and roll music through your eardrums to you know running a Volkswagen on the residue of a French fry machine. But you know, if you don't have the basic energy to run these things, then it sort of doesn't matter what kind of technology you come up.
+But the problem isn't the technology. The problem is the energy that the technology runs on. You know, you can find new technology all day long for all sorts of things. You know, everything from you know running rock and roll music through your eardrums to you know running a Volkswagen on the residue of a French fry machine. But you know, if you don't have the basic energy to run these things, then it sort of doesn't matter what kind of technology you come up with.
 
 [02:41:50] Art Bell:  
 Are you truly convinced, James, that there will not be some technological breakthrough in the area of energy? I mean, that is a possibility. Even
