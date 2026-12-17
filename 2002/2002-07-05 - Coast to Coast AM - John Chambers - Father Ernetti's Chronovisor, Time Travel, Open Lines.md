@@ -212,7 +212,7 @@ All right, all right. Hold on, we're at the top of the hour, and we'll be right 
 Back now to my guest John Chambers. So so glad that we found you, John. All right. So he allegedly, nevertheless, photographed the crucifixion of Christ, but that wasn't all they allegedly did with it, is it?
 
 [00:38:41] John Chambers:  
-He no. He claimed to have gone a little further back to Rome in 169 BC, as I think you read earlier, and to have watched a tragedy or a play that we don't. It's lost to antiquity, but people we knew we know of it. It's called Thyestes by a guy named Quintus Ennius, and Ernetti claims to have, I guess, jotted down a bunch of the dialogue of this play, to have come back or to have retrieved using his chronovisor a fragment of this play
+He no. He claimed to have gone a little further back to Rome in 169 BC, as I think you read earlier, and to have watched a tragedy or a play that we don't. It's lost to antiquity, but people we knew we know of it. It's called Thyestes by a guy named Quintus Ennius, and Ernetti claims to have, I guess, jotted down a bunch of the dialogue of this play, and to have come back or to have retrieved using his chronovisor a fragment of this play
 
 [00:39:20] Art Bell:  
 As proof, I guess, huh?
@@ -891,7 +891,7 @@ I want to tell you about an experience I had maybe a year ago, in a Walmart. I w
 You really of a Walmart. We're going to get a big new 177,000 foot square foot a super Walmart here in little Pahrump, Nevada, and we're all waiting for it. So, so you're telling me you can have a cool experience in a Walmart, huh?
 
 [01:21:19] Caller 5:  
-Yeah. Well, what it was, it on the surface it looked like it could have been an ordinary happening, but it was just so unusual that you wouldn't think of it as happening in every day. I was in there with my girlfriend. She was looking at something. We were near the entrance, and I saw a woman walk in. She was pushing an empty shopping cart,
+Yeah. Well, what it was, it on the surface it looked like it could have been an ordinary happening, but it was just so unusual that you wouldn't think of it as happening in every day. I was in there with my girlfriend, and she was looking at something. We were near the entrance, and I saw a woman walk in. She was pushing an empty shopping cart,
 
 [01:21:38] Art Bell:  
 Right?
@@ -1891,7 +1891,7 @@ And I had the girls at home. We was looking at TV and just watching TV waiting f
 Oh.
 
 [02:13:21] Caller 17 (Don):  
-And the strangest thing, my girls heard it too, and they both looked at me and they said, "Dad, is a mom out eating dinner with the teacher friends?" And I said, "Yeah." She said, "Well, I heard her call your name." And I don't want to. I don't want them to get frightened. So I said, "Well, you might have been hearing things," but I heard it. It was clear, loud and clear. As a matter of fact, I almost responded to it. So I walked to the other side of the house because I figured that something must be wrong for her to call my name like that.
+And the strangest thing, my girls heard it too, and they both looked at me and they said, "Dad, is a mom out eating dinner with the teacher friends?" And I said, "Yeah." And she said, "Well, I heard her call your name." And I don't want to. I don't want them to get frightened. So I said, "Well, you might have been hearing things," but I heard it. It was clear, loud and clear. As a matter of fact, I almost responded to it. So I walked to the other side of the house because I figured that something must be wrong for her to call my name like that.
 
 [02:13:48] Art Bell:  
 Yeah.
@@ -2104,4 +2104,4 @@ I know. Listen, I appreciate your theory, and so from our neighbor to the north,
 Okay, everyone have a good evening.
 
 [02:26:20] Art Bell:  
-That's one way. That's the Canadian way to do it. Everybody have a good evening, eh? All right, everybody. I'll be back Monday night, Tuesday morning. I hope you have a wonderful weekend. I'm certainly planning on it. Bonnie Crystal and company are here right now, and Jessica's with her, and we're going to be doing some fascinating work in electronics over the weekend. So if I don't fry myself, I'll see you Monday. Ciao.
+That's one way. That's the Canadian way to do it. Everybody have a good evening, eh? All right, everybody. I'll be back Monday night, Tuesday morning. I hope you have a wonderful weekend. I'm certainly planning on it. Bonnie Crystal and the company are here right now, and Jessica's with her, and we're going to be doing some fascinating work in electronics over the weekend. So if I don't fry myself, I'll see you Monday. Ciao.
