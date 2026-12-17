@@ -763,7 +763,7 @@ Uh-huh. All right. So we've given the people the type of machine they would use.
 Yes, and you don't have to do it at night if people are leery about going out at nighttime, they don't have to do that at nighttime. The reason we do is because it has there's less noise, there's not so many people out and about. But we have gone into places at four o'clock in the afternoon.
 
 [01:09:17] Art Bell:  
-And then one more thing: once at a location, you try to provoke the person.
+And then one more thing: once at a location, you try to provoke the-
 
 [01:09:23] Barbara McBeath:  
 We invite them to come and speak with us and join in our conversation and talk with us.
