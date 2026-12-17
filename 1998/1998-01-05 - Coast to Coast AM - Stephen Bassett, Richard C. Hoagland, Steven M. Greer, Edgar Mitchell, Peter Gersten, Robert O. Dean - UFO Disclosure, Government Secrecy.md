@@ -246,8 +246,8 @@ Good night, Art. And good luck, everyone.
 [00:40:47] Art Bell:  
 That's it. Luck is what we'll need. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:41:15] Ross Mitchell:  
-Fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
+[00:41:15] Ross Mitchell (recording):  
+To fax Art Bell in the Kingdom of Nye, dial area code 702-727-8499. That's area code 702-727-8499. Please limit faxes to one or two pages. This is Coast to Coast AM with Art Bell.
 
 [00:41:34] Art Bell:  
 It is, and I wish you all a good morning. This is a special program this morning. With us is Stephen Bassett, the nation's only UFO lobbyist in Washington D.C. He comes to us from Washington. He's got a very distinguished background. As a matter of fact, he's got a background in business development consulting and a degree in physics, and he's brought all of that Washington D.C. and is working for a number of organizations, one of which is CSETI. And we will also have this hour, Dr. Steven Greer. Dr. Greer is widely regarded as the world's foremost authority on the subject of extraterrestrial intelligence, and is the founder and international director of the Center for Study of Extraterrestrial Intelligence, or CSETI. A lifetime member of Alpha Omega Alpha, the nation's most prestigious medical honors society, Dr. Greer is an emergency physician and former chairman of the Department of Emergency Medicine at Caldwell Memorial Hospital in North Carolina. Dr. Greer, as director of CSETI, has led research teams throughout the world investigating the existence of ETI, and on several occasions, has successfully established preliminary contact and communication with extraterrestrial spacecraft at close range. He has met with and provided briefings for senior members of government, military, and intelligence operations in the U.S. and around the world, including senior CIA officials, joint chiefs of staff, White House staff, senior members of Congress and congressional committees, senior UN leadership and diplomats, senior military officials in the United Kingdom and Europe, and cabinet-level members of the Japanese government, among others. And that is very specifically what we are going to be talking about this evening. That is contacts that have been previously not talked about. So that's what's coming up in a moment. All right, for what you are about to hear, ladies and gentlemen, there are links on my website right now. So if you want to read as you listen, the address is `www.artbell.com`. And much of what you're going to hear, the critical information you're going to hear, you can read about in depth on the CSETI website as well as the other links we have up there for you now. Back to Washington D.C. and Stephen Bassett. Stephen, welcome back.
@@ -414,7 +414,7 @@ Sure, absolutely, and it should be used. He wants a legacy. You know, one of the
 [01:21:42] Art Bell:  
 All right, Doctor, stand by, please, Doctor Steven Greer and Stephen Bassett are my guests. When we return, we will be joined by Apollo 14 astronaut, Dr. Edgar Mitchell. This is Coast to Coast AM.
 
-[01:22:29] Ross Mitchell:  
+[01:22:29] Ross Mitchell (recording):  
 Now, from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [01:22:44] Art Bell:  
@@ -811,7 +811,7 @@ Can you guarantee these people a hearing in an open court?
 [02:24:57] Peter Gersten:  
 Yeah, if they come forward, I'll put in a Freedom of Information Act request based on what they saw from eyewitness testimony. Personally saw, we'll go through the same process we go through with Corso.
 
-[02:25:11] Ross Mitchell:  
+[02:25:11] Ross Mitchell (recording):  
 Now from the Kingdom of Nye, more Coast to Coast AM with Art Bell. Here again is Art.
 
 [02:25:32] Art Bell:  
