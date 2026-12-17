@@ -2670,7 +2670,7 @@ Confidential.
 Uncover your competitors' top business secrets and protect your own.
 
 [02:26:10] Art Bell:  
-And even though you won't get a real cheap copy on You will get a slightly cheaper copy on `Amazon.com`. First time I've ever seen this happen. They must be afraid of this book, John. John, thank you.
+And even though you won't get a real cheap copy on `amazon.com`, you will get a slightly cheaper copy on `amazon.com`. First time I've ever seen this happen. They must be afraid of this book, John. John, thank you.
 
 [02:26:26] John A. Nolan:  
 Thank you, Art.
