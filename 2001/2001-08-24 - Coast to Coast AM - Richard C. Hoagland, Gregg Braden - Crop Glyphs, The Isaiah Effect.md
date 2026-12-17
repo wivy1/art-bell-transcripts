@@ -1175,10 +1175,10 @@ Yes.
 As if to teach.
 
 [01:14:14] Gregg Braden:  
-Well, precisely, and again, they seem to fall into categories, Art. It's very interesting. Some of them are biological, some are mathematical, some are based on ancient sacred geometric principles, and some are regarding cosmology. Very interesting. One, 1993, showed our solar system a very perfect replica of our solar system, and every planet was in its orbit except for one conspicuous difference, and that was that there was no Earth in the orbit. There was an orbit, and there was no Earth there. Many people interpreted that to say that that Earth was going to disappear, and others interpreted to say the Earth as we know it will no longer exist. There's a new Earth emerging, and that certainly falls in line with the ancient texts and the prophecies and the traditions. So I think that with out of context, these are strange and mysterious phenomenon that they really don't have a lot of meaning within the context of this time in history, the great change that's been predicted, that science is now seeing, and that the ancient and indigenous peoples allow for in their traditions, it becomes one more phenomenon that asks us to look back at ourselves and our relationship to our world and creation.
+Well, precisely, and again, they seem to fall into categories, Art. It's very interesting. Some of them are biological, some are mathematical, some are based on ancient sacred geometric principles, and some are regarding cosmology. Very interesting. One, 1993, showed our solar system a very perfect replica of our solar system, and every planet was in its orbit except for one conspicuous difference, and that was that there was no Earth in the orbit. There was an orbit, and there was no Earth there. Many people interpreted that to say that that Earth was going to disappear, and others interpreted to say the Earth as we know it will no longer exist. There's a new Earth emerging, and that certainly falls in line with the ancient texts and the prophecies and the traditions. So I think that out of context, these are strange and mysterious phenomenon that they really don't have a lot of meaning. Within the context of this time in history, the great change that's been predicted, that science is now seeing, and that the ancient and indigenous peoples allow for in their traditions, it becomes one more phenomenon that asks us to look back at ourselves and our relationship to our world and creation.
 
 [01:15:28] Art Bell:  
-Maybe we weren't getting it, Gregg. In all the years of these complex, impossibly complex crop circles in Great Britain, I looked at them as a layperson, and I went, "Oh my God!" Like everybody else, that's beautiful. Man could not have done that. I don't believe man did that, but I couldn't get past. That's beautiful. It's symmetrical. It seems like there's something mathematical about it.
+Maybe we weren't getting it, Gregg. In all the years of these complex, impossibly complex crop circles in Great Britain, I looked at them as a layperson, and I went, "Oh my God!" Like everybody else, that's beautiful. Man could not have done that. I don't believe man did that, but I couldn't get past "That's beautiful." It's symmetrical. It seems like there's something mathematical about it.
 
 [01:15:52] Gregg Braden:  
 Sure.
@@ -1529,7 +1529,7 @@ I thought it was important. I really wanted the viewers to be able to see some o
 No, this is just good proof for the hardware kind of people that we are right now. That's all.
 
 [01:55:46] Gregg Braden:  
-Well, sure, sure. That's precisely what these images showing. Now, before we go to the other images on the website, I'd like to share three experiments, at least begin them before the top of the hour, and then maybe
+Well, sure, sure. That's precisely what these images are showing. Now, before we go to the other images on the website, I'd like to share three experiments, at least begin them before the top of the hour, and then maybe
 
 [01:56:00] Art Bell:  
 No, but right ahead,
@@ -2111,7 +2111,7 @@ Good morning, Gregg. The term quantum physics has been used a lot, Gregg.
 Yes.
 
 [02:49:29] Caller 5 (Blair):  
-And a lot of people know what it means, but there are some that don't. Would you give us a quick definition of quantum? As it has to do with your discussion?
+And a lot of people know what it means, but there are some that don't. Would you give us a quick definition of quantum as it has to do with your discussion?
 
 [02:49:37] Gregg Braden:  
 Certainly. Good question. Thanks for calling in, Blair.
@@ -2120,7 +2120,7 @@ Certainly. Good question. Thanks for calling in, Blair.
 Sure.
 
 [02:49:40] Gregg Braden:  
-It's a the term. It is a very good question. We toss it around so much we take it for granted. Everyone knows the world around us is not a solid, continuous world, and a physics was developed early in this century, theorized in 1900 by Max Planck, that says the reality that we see is solid and continuous is actually made of short bursts of energy, tiny energy packets called quanta, q-u-a-n-t-a. So quantum physics is the study of those short, rapid bursts of energy that our eyes and our minds link together to give us the illusion of what looks like a solid, continuous world. So it's actually very short burst of energy, is what we're seeing. And this was the difficulty between Max Planck's theories of quantum physics and Einstein's theories of relativity. They didn't match very well. And this is where the string theories now are actually including both of them, saying both must be present to unify all of these theories into a single umbrella or a global understanding of the energy and creation.
+It's a the term. It is a very good question. We toss it around so much we take it for granted. Everyone knows the world around us is not a solid, continuous world, and a physics was developed early in this century, theorized in 1900 by Max Planck, that says the reality that we see as solid and continuous is actually made of short bursts of energy, tiny energy packets called quanta, q-u-a-n-t-a. So quantum physics is the study of those short, rapid bursts of energy that our eyes and our minds link together to give us the illusion of what looks like a solid, continuous world. So it's actually very short burst of energy, is what we're seeing. And this was the difficulty between Max Planck's theories of quantum physics and Einstein's theories of relativity. They didn't match very well. And this is where the string theories now are actually including both of them, saying both must be present to unify all of these theories into a single umbrella or a global understanding of the energy and creation.
 
 [02:50:51] Art Bell:  
 You know, one of my favorite movies was Somewhere in Time, where time travel was achieved virtually by emotion. Now, theoretical physicists tell us that it will take enormous amounts of power to achieve time travel. They think it may be possible. Enormous power required, though. But what if, at the quantum level, once we've mastered these transmissions by emotion, gee, maybe something like that might be possible.
@@ -2129,7 +2129,7 @@ You know, one of my favorite movies was Somewhere in Time, where time travel was
 Oh, there's another program right there.
 
 [02:51:26] Art Bell:  
-That's right. That's all another program.
+That's right. That's a whole other program.
 
 [02:51:27] Gregg Braden:  
 I want to say thank you for being such a gracious host tonight.
@@ -2147,4 +2147,4 @@ Good night, my friend.
 Good night.
 
 [02:51:37] Art Bell:  
-And his book again is The Isaiah Effect. If you want to read more about what you've heard so much about tonight. Now, hop over to `Amazon.com`. My website will take you over to `Amazon.com`, and you can grab the book and read much more about it. Because if you've been listening carefully, I suspect for many of you, the light bulb went on very brightly. Listen, that's it. I'm Art Bell from the High Desert.
+And his book again is The Isaiah Effect. If you want to read more about what you've heard so much about tonight, hop over to `amazon.com`. My website will take you over to `amazon.com`, and you can grab the book and read much more about it. Because if you've been listening carefully, I suspect for many of you, the light bulb went on very brightly. Listen, that's it. I'm Art Bell from the High Desert.
