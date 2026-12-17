@@ -1319,31 +1319,31 @@ Well, I think he accomplished his goal then.
 [02:12:44] Art Bell:  
 Apparently. All right. Well, listen. Thank you very much. That was interesting. She did obviously remember it very clearly. Somewhere in California. Hello, you're on the air. Not a lot of time.
 
-[02:12:55] Caller 15:  
+[02:12:55] Caller 15 (Larry):  
 Ah, yeah, I'm calling from Hawaii.
 
 [02:12:58] Art Bell:  
 Hawaii!
 
-[02:12:58] Caller 15:  
+[02:12:58] Caller 15 (Larry):  
 And actually, yeah. You know, Art, I'm so glad you're back. You make my night so good.
 
 [02:13:04] Art Bell:  
 Thank you.
 
-[02:13:05] Caller 15:  
+[02:13:05] Caller 15 (Larry):  
 But anyway, with your guest, it's. I find it very interesting that she's avoiding the fact that this man that you're saying did such good things is doing the work of Satan, and I mean, we all know that his biggest trick is to convince you that he doesn't exist. So you know.
 
 [02:13:28] Art Bell:  
 Well, I would have to say that what she has said is consistent with that.
 
-[02:13:35] Caller 15:  
+[02:13:35] Caller 15 (Larry):  
 That he doesn't exist.
 
 [02:13:37] Art Bell:  
 Well, yeah, more or less, right. If you listen to the interview, she basically, yeah, basically said that.
 
-[02:13:45] Caller 15:  
+[02:13:45] Caller 15 (Larry):  
 Well, one last thing-I did grow up in San Francisco, and I remember as a kid having to go by that spooky house and run by it, and all the kids and stuff. And I heard that some neighbors disappeared after complaining about his pet lion in the backyard. Is that true?
 
 [02:14:06] Blanche Barton:  
