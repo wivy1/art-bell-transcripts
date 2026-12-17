@@ -52,7 +52,7 @@ Yes, thank you, Ott. Let me turn off my radio.
 Please do. Yes, get it off right away.
 
 [00:22:11] Caller 2 (Jake):  
-Ott, have you the strength of character to accept a mild rebuke and then and
+Art, have you the strength of character to accept a mild rebuke and then and
 
 [00:22:17] Art Bell:  
 Dialogue? Rebuke all you want, sir. Go right ahead.
@@ -642,10 +642,10 @@ Do.
 No, I don't.
 
 [01:03:07] Art Bell:  
-You you don't say anything like you said on that other talk show about me to my face. So do you get my do you get
+You you don't say anything like you said on that other talk show about me to my face. So do you get my- do you get my request?
 
 [01:03:15] Caller 10 (Radio Free America):  
-My request? Like frankly, you you've taken a number of shots throughout the years at me, Art. You know when we've gotten off our conversation.
+Like frankly, you you've taken a number of shots throughout the years at me, Art. You know when we've gotten off our conversation.
 
 [01:03:23] Art Bell:  
 The only time I talk about you is when you're here, or maybe immediately after a call. But it's with your presence, and I'm only asking you give me the same courtesy.
@@ -1069,7 +1069,7 @@ Well, that's an interesting way to look at it. So, you would like the criterion 
 Well, well, why not? I mean, hey, you know, if we're going to spend this much money and let the guy run,
 
 [01:22:15] Art Bell:  
-I'll say this much, sir: had we had Perot or maybe Harry Brown or Howard Phillips in the debates, at least we would have had
+I'll say this much, sir: had we had Perot or maybe Harry Browne or Howard Phillips in the debates, at least we would have had
 
 [01:22:25] Caller 15:  
 A debate.
@@ -2799,7 +2799,7 @@ They're fighting back. The Earth is fighting back.
 Yep, that'd be the revenge of Mother Nature or your Maker, depending on what you want to believe. Thank you for the call. East of the Rockies, you're on the air. Hello.
 
 [02:39:56] Caller 40 (Darren):  
-Yeah, all right. I was calling about the frogs. This is Darren. Listen, W T N in Nashville. I guess I'm the tenth caller to call from W T N.
+Yeah, all right. I was calling about the frogs. This is Darren, listening to WTN in Nashville. I guess I'm the 10th caller to call from WTN.
 
 [02:40:03] Art Bell:  
 Darren, we got to hop right along here. All
