@@ -565,7 +565,7 @@ Yes. Yes.
 Or cremated him, or what?
 
 [00:28:52] Caller 3:  
-Well, he was cremated. Now this picture is taken before he died. It was taken in June of ' 78.
+Well, he was cremated. Now this picture is taken before he died. It was taken in June of '78.
 
 [00:29:01] Art Bell:  
 Oh.
@@ -1407,7 +1407,7 @@ Probably with with some sort of primates aboard. So certainly, if we have monkey
 Stan,
 
 [01:31:49] Stanton Friedman:  
-No indication that everybody has a lot of people have looked at that possible explanation. It's a natural White Sands missile range is over the mountains, hundred miles west. Well, a little more than that, west of Roswell. The monkey experiments didn't start till later. As far as we know, some of the key witnesses were part of the 509, the only atomic bombing squad in the world. I talked to people who were there. If it doesn't fit, you must acquit. It wasn't a balloon. It certainly wasn't a mogul balloon. It wasn't monkeys. It wasn't crash test dummies. Although, you know, interesting, the Air Force has really discovered something new. They discovered time travel for crash test dummies. They dropped them in ' 53, and somehow they were observed in ' 40s, 1947. That was
+No indication that everybody has a lot of people have looked at that possible explanation. It's a natural White Sands missile range is over the mountains, hundred miles west. Well, a little more than that, west of Roswell. The monkey experiments didn't start till later. As far as we know, some of the key witnesses were part of the 509, the only atomic bombing squad in the world. I talked to people who were there. If it doesn't fit, you must acquit. It wasn't a balloon. It certainly wasn't a mogul balloon. It wasn't monkeys. It wasn't crash test dummies. Although, you know, interesting, the Air Force has really discovered something new. They discovered time travel for crash test dummies. They dropped them in '53, and somehow they were observed in '40s, 1947. That was
 
 [01:32:37] Art Bell:  
 Good.

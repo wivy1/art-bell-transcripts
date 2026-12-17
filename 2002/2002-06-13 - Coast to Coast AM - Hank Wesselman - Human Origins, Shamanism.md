@@ -1349,7 +1349,7 @@ Berkeley,
 Berkeley, huh? Well, no wonder he was floating up out of the tents. So you want to dismiss that?
 
 [01:27:59] Hank Wesselman:  
-Well, you know, as I've said, I was very straight in the ' 70s. I, you know, I was helping to run these field expeditions. I was doing high-powered science in in a lab, the lab of human evolutionary studies.
+Well, you know, as I've said, I was very straight in the '70s. I, you know, I was helping to run these field expeditions. I was doing high-powered science in in a lab, the lab of human evolutionary studies.
 
 [01:28:10] Art Bell:  
 I know, but you were you were in Berkeley.
@@ -1711,7 +1711,7 @@ These are bombs which you can make to look like a rock. You know, you can put th
 And they should be. I mean, there's a lot of fear coming from Washington. The American people fear feel a lot of fear, and for you know, I guess good reason. God, we're getting the warnings every single day. These are people who, it seems, Professor, just simply want to kill us. And
 
 [01:52:18] Hank Wesselman:  
-We don't. I think a lot of this has to do with the games that people choose to play in life, the life games. You know, I'm distinguishing between trivial and frivolous games played for amusement or entertainment or distraction, and those serious and significant life games that present us with challenges and objectives that contribute to our own personal growth and to the greater good of society and the world around us. You know, it's really in response to these life games that our constellation of survival skills and abilities is formed and sharpened, and this is what really enables each of us to succeed in becoming who and what we are. You know, without these games worth playing, life becomes filled with repetition and boredom, giving rise to an ever-growing cycle of meaninglessness and disharmony, depression and despair. Now, you know, in thinking about this idea, I came across a book in on my bookshelves which I hadn't looked at in about thirty years. I don't know if you remember it. Do you remember a book that came out in the late ' 60s by a guy named de Ropp, and it was called *The Master Game*.
+We don't. I think a lot of this has to do with the games that people choose to play in life, the life games. You know, I'm distinguishing between trivial and frivolous games played for amusement or entertainment or distraction, and those serious and significant life games that present us with challenges and objectives that contribute to our own personal growth and to the greater good of society and the world around us. You know, it's really in response to these life games that our constellation of survival skills and abilities is formed and sharpened, and this is what really enables each of us to succeed in becoming who and what we are. You know, without these games worth playing, life becomes filled with repetition and boredom, giving rise to an ever-growing cycle of meaninglessness and disharmony, depression and despair. Now, you know, in thinking about this idea, I came across a book in on my bookshelves which I hadn't looked at in about thirty years. I don't know if you remember it. Do you remember a book that came out in the late '60s by a guy named de Ropp, and it was called *The Master Game*.
 
 [01:53:19] Art Bell:  
 I do not.
@@ -2142,7 +2142,7 @@ Right. You know, the grid is very important because it takes us into the third l
 Yes,
 
 [02:21:55] Hank Wesselman:  
-And this is what happened to me out in Africa. I began to perceive the spirit world through the grid, but I had no idea what I was experiencing in those days. You know, I wasn't ready. But in the ' 80s, I had a whole series of these visionary experiences. I began to vision, very much like traditional shamans, and it seemed to be a completely spontaneous affair that was triggered, that was double-clicked by lovemaking, lovemaking with my wife, and we talked about this when we conversed back in January.
+And this is what happened to me out in Africa. I began to perceive the spirit world through the grid, but I had no idea what I was experiencing in those days. You know, I wasn't ready. But in the '80s, I had a whole series of these visionary experiences. I began to vision, very much like traditional shamans, and it seemed to be a completely spontaneous affair that was triggered, that was double-clicked by lovemaking, lovemaking with my wife, and we talked about this when we conversed back in January.
 
 [02:22:26] Art Bell:  
 I recall.

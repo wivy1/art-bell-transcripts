@@ -116,7 +116,7 @@ Hey, how's it going?
 It's going okay here, sir. How are you?
 
 [00:23:45] Caller 2 (Kate):  
-I'm doing pretty good. My name's Kate. I'm calling right outside of Denver area. It's in Lakewood, and you know, I-I just from my limited perspective here in Colorado, although I've been following global warming since I was young, since I was 14 years old, I, you know, kind of jumped on to that whole issue. But I can say, just right here in Colorado, that definitely the weather has changed. That the winters have become more mild, and that the summers have gotten hotter. You know, back in ' 82, you had we had that you know those these great these amazing snowstorms that would happen every once in a while, and you know you could count on at least a couple of snow days for school. Those are you know those days.
+I'm doing pretty good. My name's Kate. I'm calling right outside of Denver area. It's in Lakewood, and you know, I-I just from my limited perspective here in Colorado, although I've been following global warming since I was young, since I was 14 years old, I, you know, kind of jumped on to that whole issue. But I can say, just right here in Colorado, that definitely the weather has changed. That the winters have become more mild, and that the summers have gotten hotter. You know, back in '82, you had we had that you know those these great these amazing snowstorms that would happen every once in a while, and you know you could count on at least a couple of snow days for school. Those are you know those days.
 
 [00:24:41] Art Bell:  
 Yeah, they're the big ones. How old are you now?

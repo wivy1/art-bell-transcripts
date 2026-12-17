@@ -710,7 +710,7 @@ We told you so. Yeah. Right. Yeah. Yeah. Yeah. I think. I think there. You know,
 Are you going to write another book? Are you going to continue to give talks? What are you going to do?
 
 [00:56:49] Phillip H. Krapf:  
-Well, I'm. I'm thinking of another book, but you know, I have to. I have to have something to write about. you know, if something, if I had another experience, and I don't know that I ever will. I never know from one day to the next, you know, if I'm ever going to see them again, you know, because it was like, the first time was in ' 97, and it was two and a half years went by before I even heard from them again.
+Well, I'm. I'm thinking of another book, but you know, I have to. I have to have something to write about. you know, if something, if I had another experience, and I don't know that I ever will. I never know from one day to the next, you know, if I'm ever going to see them again, you know, because it was like, the first time was in '97, and it was two and a half years went by before I even heard from them again.
 
 [00:57:14] Art Bell:  
 Well, I suppose if something awful does happen, you can write something that would be titled "What Could Have Been" or something like that.
@@ -1174,7 +1174,7 @@ Yeah, and I'm sure you do. I went around and and we talked, sir. There you go. S
 So I I agree. So I don't know how we're going to come out of this.
 
 [01:24:57] Caller 5:  
-I don't know. I was born in ' 62. So when I was born, there was something sort of like happening like this. So I don't know. It's wild.
+I don't know. I was born in '62. So when I was born, there was something sort of like happening like this. So I don't know. It's wild.
 
 [01:25:08] Art Bell:  
 There sure was. It is wild. Thank you very much. Yeah. I I agree. I know it seems duplicitous. Probably isn't the right word. Just not not really workable. I mean, on the one side, nobody wants war. Nobody really and nobody with any sanity wants war. Oh, by the way, don't forget the insanity test on my website. I'd love to get some comments on that, either in fast blast or here on phone lines. It's really fun. You really enjoy this. It takes you about one minute. It's under what's new, and it it reads the insanity test. Be sure you have your computer speakers on. Take the insanity test. It comes from apparently Cornell University. If you look at the URL, it's a Cornell URL, and it's really worth the look see and the listen. The insanity test on my website now. Want to know how you make out? East of the Rockies, you're on the air. Hi. Hello.
@@ -2232,7 +2232,7 @@ I know.
 And I
 
 [02:22:07] Art Bell:  
-Know you're one of thousands, sir. I mean, look, since the the mid ' 80s, you know, when all of this came down, thousands of people have gone up there, and particularly in the earlier years, the sightings are legion. There's no question about the fact that kind of stuff is and has been flying up there. Period. It's the truth. It is flying up there.
+Know you're one of thousands, sir. I mean, look, since the the mid '80s, you know, when all of this came down, thousands of people have gone up there, and particularly in the earlier years, the sightings are legion. There's no question about the fact that kind of stuff is and has been flying up there. Period. It's the truth. It is flying up there.
 
 [02:22:29] Caller 22:  
 Oh yeah, yeah. I've gotten to see several things flying around up there that I have no explanation for. And living up there was absolutely terrific because you got to go up, go out there at night, and it was kind of like fishing-just wait to see what pops up. I often came in contact with the security personnel out there from time to time, and it's no longer Wagon Hut who has the contract. Not sure who has it.

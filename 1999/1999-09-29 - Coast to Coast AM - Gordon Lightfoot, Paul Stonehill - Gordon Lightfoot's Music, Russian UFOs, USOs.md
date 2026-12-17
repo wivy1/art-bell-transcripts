@@ -2181,7 +2181,7 @@ Is that still going round?
 Oh, it's still available, I believe. Yes.
 
 [03:03:00] Caller 17:  
-Yeah, because Frank Edwards started talking about this in the late ' 40s, and he got me interested in it. And then I lived in Los Angeles. Ray Briem got me interested in Nikolai Tesla.
+Yeah, because Frank Edwards started talking about this in the late '40s, and he got me interested in it. And then I lived in Los Angeles. Ray Briem got me interested in Nikolai Tesla.
 
 [03:03:12] Art Bell:  
 Oh, Ray talked about that kind of thing for years. And you're sure I know Ray well.

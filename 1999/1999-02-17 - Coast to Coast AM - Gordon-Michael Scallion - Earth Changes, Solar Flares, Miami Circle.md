@@ -768,7 +768,7 @@ But now you take the dependence and you increase it. E-commerce is really develo
 For how long have you been publishing the Earth Changes newsletter?
 
 [01:23:16] Gordon-Michael Scallion:  
-The first issue came out in 1991. That was when I warned about that year and the earthquakes that were coming. I did it because of the earthquakes I saw happening in ' 92.
+The first issue came out in 1991. That was when I warned about that year and the earthquakes that were coming. I did it because of the earthquakes I saw happening in '92.
 
 [01:23:29] Art Bell:  
 Right. So ever since then, it has been a regular feature, and now I guess it comes how frequently to people?
