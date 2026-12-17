@@ -1325,82 +1325,76 @@ Yes.
 Well, my name is Mark from California.
 
 [01:55:46] Art Bell:  
-Mark of California. And I
+Mark of California.
 
 [01:55:47] Caller 12 (Mark):  
-Am a Jewish sovereign freeman militiaman.
+And I am a Jewish sovereign freeman militiaman.
 
 [01:55:52] Art Bell:  
-You are.
+You are?
 
 [01:55:53] Caller 12 (Mark):  
 Yes, sir.
 
 [01:55:54] Art Bell:  
-That's quite a title, Mark of California. Well,
+That's quite a title, Mark of California.
 
 [01:55:56] Caller 12 (Mark):  
-I'm trying to get it all
+Well, I'm trying to get it all in there.
 
 [01:55:57] Art Bell:  
-In there. Sovereign militiaman.
+Sovereign militiaman.
 
 [01:55:59] Caller 12 (Mark):  
-Yeah, and I have-I know exactly what these guys are doing up there because I actually, according to the last gentleman who I do know, at least by name and voice, I guess I'm one of these writ writers.
+Yeah, and I have - I know exactly what these guys are doing up there because I actually, according to the last gentleman who I do know, at least by name and voice, I guess I'm one of these writ writers.
 
 [01:56:12] Art Bell:  
-You're a writ writer.
+You're a writ writer?
 
 [01:56:13] Caller 12 (Mark):  
-Yes, sir. this country is based on law. Is that correct?
+Yes, sir. This country is based on law. Is that correct?
 
 [01:56:19] Art Bell:  
-No, no, no, no, no. The laws are supposed to be based on the Constitution. No,
+No, no, no, no, no. The laws are supposed to be based on the Constitution.
 
 [01:56:25] Caller 12 (Mark):  
-Sir.
+No, sir.
 
 [01:56:25] Art Bell:  
 And why not? Excuse me. And they're absolutely off base. Am I now?
 
 [01:56:30] Caller 12 (Mark):  
-Yeah, just like the the
+Yeah, just like the -
 
 [01:56:31] Art Bell:  
 Right. If there is a law that is regarded by individuals or states or groups as being unconstitutional, we have the right to challenge it through the system of courts set up to receive those challenges, including finally the U.S. Supreme Court.
 
 [01:56:47] Caller 12 (Mark):  
-The first thing you have to do is you have to go into jurisdiction of law, and what these guys are doing up there is the best thing that could happen to this nation, and the reason is now their foibles on religion, what they want to call them, as long as they don't come into my neck of the woods and I don't have to deal with whether they want to be white Christian, whatever, that's fine. They're only going to affect their local area. Here in California, we have a burgeoning sovereign community that is going out and reclaiming this country through law. But you have to understand that the Constitution is not this this document that that everything in the world falls under. And when you start to understand what the Constitution is, it is a limitation document. It is supposed to limit the federal government to ten square miles of land in a few territories, a few arsenals and and magazines and some ports for naval vessels. That's
+The first thing you have to do is you have to go into jurisdiction of law, and what these guys are doing up there is the best thing that could happen to this nation, and the reason is now their foibles on religion, what they want to call them, as long as they don't come into my neck of the woods and I don't have to deal with whether they want to be white Christian, whatever, that's fine. They're only going to affect their local area. Here in California, we have a burgeoning sovereign community that is going out and reclaiming this country through law. But you have to understand that the Constitution is not this document that everything in the world falls under. And when you start to understand what the Constitution is, it is a limitation document. It is supposed to limit the federal government to 10 square miles of land in a few territories, a few arsenals and magazines and some ports for naval vessels. That's it.
 
 [01:57:51] Art Bell:  
-It. Oh, would you think that would include the modern definition of defense of this nation as it is now?
+Oh, would you think that would include the modern definition of defense of this nation as it is now?
 
 [01:57:56] Caller 12 (Mark):  
-Well, if you're talking about a standing army, no. But if you're talking about a navy, yes. And if you're talking about how the states themselves and the tri-state militia is a great example of the states themselves were supposed to take on the defense of the people by the people and for the people.
+Well, if you're talking about a standing army, no. But if you're talking about a navy, yes. And if you're talking about how the states themselves and the Tri-State Militia is a great example of the states themselves were supposed to take on the defense of the people by the people and for the people.
 
 [01:58:16] Art Bell:  
-All right. Well, let's let's back up a little bit. You declared yourself to be, in effect, one of these free men, though in California.
+All right. Well, let's back up a little bit. You declared yourself to be, in effect, one of these free men, though in California.
 
 [01:58:22] Caller 12 (Mark):  
-Yeah, I've been using the comptroller warrants.
-
-[01:58:25] Art Bell:  
-I
-
-[01:58:26] Caller 12 (Mark):  
-Know how they work.
+Yeah, I've been using the comptroller warrants. I know how they work.
 
 [01:58:27] Art Bell:  
-Are you prepared to go up and defend these free men in Montana.
+Are you prepared to go up and defend these Freemen in Montana?
 
 [01:58:32] Caller 12 (Mark):  
 These guys can defend themselves.
 
 [01:58:37] Art Bell:  
-Huh. You know, you know. Have you ever played that game Go? You know,
+Huh. You know, you know. Have you ever played that game Go?
 
 [01:58:38] Caller 12 (Mark):  
-The FBI has been watching their place for three years.
+You know, the FBI has been watching their place for three years.
 
 [01:58:41] Art Bell:  
 Yeah.
@@ -1412,7 +1406,7 @@ And so the FBI just didn't waltz in there.
 Yeah.
 
 [01:58:44] Caller 12 (Mark):  
-They they know they've known about these guys. Yeah. I got a call from the FBI of Montana myself. And and so they knew what I was doing, and they knew what they were doing, and if they were doing anything illegal, from what I heard, the their very first charge I had to write it down. The very first charge that they charged them with was criminal cynicism.
+They know they've known about these guys. Yeah. I got a call from the FBI of Montana myself. And so they knew what I was doing, and they knew what they were doing, and if they were doing anything illegal, from what I heard, their very first charge I had to write it down. The very first charge that they charged them with was criminal cynicism.
 
 [01:59:08] Art Bell:  
 Criminal what?
@@ -1424,34 +1418,34 @@ Cynicism.
 There's no such charge, sir.
 
 [01:59:12] Caller 12 (Mark):  
-They they had to drag out of law book.
+They had to drag out of law book.
 
 [01:59:18] Art Bell:  
 There's criminal conspiracy, not cynicism. Cynicism, sir. You can't be charged for an attitude.
 
 [01:59:24] Caller 12 (Mark):  
-On the news on the radio, because I listen to talk radio, KSFO. Then they came out with this charge, and the reason I knew about it is because I just watched Leroy and his tape of his of his people up there talking about the financial instruments that they use to try and take back this country. And for the last two hours, I've been listening to you bash these guys, but you don't even know you don't even know about what law merchant is, and I'm sure you don't know the UCC code, and I'm sure you don't know that that this country is is based on not only commercial law, which is civil law, it's also based on common law, the right of the citizen to govern himself.
+On the news on the radio, because I listen to talk radio, KSFO. Then they came out with this charge, and the reason I knew about it is because I just watched Leroy and his tape of his people up there talking about the financial instruments that they use to try and take back this country. And for the last two hours, I've been listening to you bash these guys, but you don't even know you don't even know about what law merchant is, and I'm sure you don't know the UCC code, and I'm sure you don't know that this country is based on not only commercial law, which is civil law, it's also based on common law, the right of the citizen to govern himself.
 
 [02:00:12] Art Bell:  
 Ah, to make his own license plates.
 
 [02:00:16] Caller 12 (Mark):  
-Why would you even need a
+Why would you even need a license plate?
 
 [02:00:16] Art Bell:  
-License plate? To to throw away his license? Say, I don't need a license to operate on the roads.
+To throw away his license? Say, "I don't need a license to operate on the roads."
 
 [02:00:21] Caller 12 (Mark):  
 Wait a minute. A license is only for a taxi cab.
 
 [02:00:24] Art Bell:  
-No, wait a minute. Wait a minute. To issue million dollar rewards for public officials. If you
+No, wait a minute. Wait a minute. To issue million-dollar rewards for public officials?
 
 [02:00:30] Caller 12 (Mark):  
-Have a lien against the government for a hundred million dollars, why can't you put out a million dollar reward?
+If you have a lien against the government for $100 million, why can't you put out a million-dollar reward?
 
 [02:00:36] Art Bell:  
-Yeah, you're just like the guy that he talked about writing out writs on the back of napkins. Have a good night, sir. This is really dangerous. You got a lot of people around with attitudes like this fellow, and you've got a very dangerous situation. But I thought interestingly, the bottom line was you're going to rush to the rabble. No, they can they can handle their own situation. Let them write their own writs. I'll be my own writ writer. Shh. First time caller line. You're on the air. Hello. Hello. Yes, sir. You're on the air.
+Yeah, you're just like the guy that he talked about writing out writs on the back of napkins. Have a good night, sir. This is really dangerous. You got a lot of people around with attitudes like this fellow, and you've got a very dangerous situation. But I thought interestingly, the bottom line was you're going to rush to the rabble. No, they can handle their own situation. Let them write their own writs. I'll be my own writ writer. Shh. First-time caller line. You're on the air. Hello. Hello. Yes, sir. You're on the air.
 
 [02:01:12] Caller 13:  
 Yes. Want to speak to Art?
@@ -1460,52 +1454,52 @@ Yes. Want to speak to Art?
 That's me.
 
 [02:01:15] Caller 13:  
-Oh. Yeah, I'm down here in Tampa, Florida. Yes, sir. And there's a lady here in Tampa, Florida. She's a she is the editor and publisher of a newspaper that deals with. and she got very interested in this case up in Montana. She drove up there. In fact, the matter is the only people that she was scared of. What she told me was the people in the town, and she had some problem. the The Freeman didn't want to allow her to interview them, and finally they did. She spent three days there, and she came back.
+Oh. Yeah, I'm down here in Tampa, Florida. Yes, sir. And there's a lady here in Tampa, Florida. She's a - she is the editor and publisher of a newspaper that deals with judicial corruption. And she got very interested in this case up in Montana. She drove up there. In fact, the matter is the only people that she was scared of, what she told me, was the people in the town, and she had some problem. The Freemen didn't want to allow her to interview them, and finally they did. She spent three days there, and she came back.
 
 [02:01:55] Art Bell:  
-She was afraid of the people of the town.
+She was afraid of the people of the town?
 
 [02:01:59] Caller 13:  
 She was more afraid of the people in the town. They didn't appreciate her being there investigating.
 
 [02:02:04] Art Bell:  
-I see, and
+I see.
 
 [02:02:05] Caller 13:  
-She's got altogether a different story, and the story she's got to tell.
+And she's got altogether a different story, and the story she's got to tell.
 
 [02:02:09] Art Bell:  
-Yes,
+Yes.
 
 [02:02:10] Caller 13:  
 There evidently is some extensive judicial corruption in that town.
 
 [02:02:15] Art Bell:  
-Really,
+Really?
 
 [02:02:15] Caller 13:  
-It involves the county attorney, who's in. He's the CEO for the phone company up there. He owns
+It involves the county attorney, who's in. He's the CEO for the phone company up there. He owns the bank.
 
 [02:02:22] Art Bell:  
-The bank. The way I understand it, well, maybe he does own the bank. Well, now I see the connection. See, these guys apparently lost their farms not because anybody came rushing in in the middle of the night and took them away, because they couldn't pay.
+The way I understand it, well, maybe he does own the bank. Well, now I see the connection. See, these guys apparently lost their farms not because anybody came rushing in in the middle of the night and took them away, because they couldn't pay.
 
 [02:02:37] Caller 13:  
 Well, anyway, this woman's husband. In fact, when we go off the air, I'd like to give you the phone number because this lady is a dedicated reporter.
 
 [02:02:45] Art Bell:  
-There's nobody here to take any number. I'm the only one here. So could I
+There's nobody here to take any number. I'm the only one here.
 
 [02:02:48] Caller 13:  
-Give you the number on
+So could I give you the number on the air?
 
 [02:02:50] Art Bell:  
-The air? No, you can't. You can fax it to me if you want.
+No, you can't. You can fax it to me if you want.
 
 [02:02:53] Caller 13:  
-But anyway, it's criminal syndicalism, husband William.
+But anyway, it's criminal syndicalism, and this woman's husband, William -
 
 [02:03:00] Art Bell:  
-Oh, that's different, sir. That that's that's syndicate in effect, not not cynicism. There's no such thing as criminal cynicism.
+Oh, that's different, sir. That's syndicate in effect, not cynicism. There's no such thing as criminal cynicism.
 
 [02:03:09] Caller 13:  
 Syndicalism.
@@ -1514,13 +1508,13 @@ Syndicalism.
 Yeah, well, that's different.
 
 [02:03:10] Caller 13:  
-Okay, and Nick Murnion was on PrimeTime Live ABC, and he bragged how there was that these people there was no crime that they that they committed, so they created the crime, the syndicated syndicalism or whatever.
+Okay, and Nick Murnion was on PrimeTime Live ABC, and he bragged how there was that these people there was no crime that they committed, so they created the crime, the syndicated syndicalism or whatever.
 
 [02:03:27] Art Bell:  
 Wow.
 
 [02:03:27] Caller 13:  
-And this this particular statute was repealed in Montana 25 years ago.
+And this particular statute was repealed in Montana 25 years ago.
 
 [02:03:33] Art Bell:  
 All right. Well, I appreciate you. Go ahead. You give me that fax number, and I'll follow up and I'll contact her. However, the crimes that I've heard that are charged are very common crimes. You cannot go around writing bad checks. You cannot go around being your own law. In other words, going and saying there is hereby a lien of a hundred million dollars against federal government for doing the following, and now we're going to begin writing checks on the bank that we have created, the bank of the free men, and then start to write checks that bounce. You ought not go out and hold shotguns on network television camera crews and steal their cameras. That's a real crime. That's an actual, real, chargeable offense, criminal activity. So maybe I'm being criminally cynical here, but that is the way I read it. That there is actual criminal activity going on.
