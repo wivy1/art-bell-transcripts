@@ -463,7 +463,7 @@ When they occur, I'll stick with your vocabulary here. Yeah. When they occur, a 
 [00:56:54] Dannion Brinkley:  
 Isn't that great?
 
-[00:56:55] Unknown Speaker 1:  
+[00:56:55] Dannion Brinkley:  
 Isn't that great? Lucky dogs. Lucky dogs.
 
 [00:56:58] Art Bell:  
