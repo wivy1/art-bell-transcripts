@@ -2190,4 +2190,10 @@ Good enough. I hope we sell a gazillion of them. Thank you both.
 Thank you.
 
 [02:43:10] Art Bell:  
-Good night. Bye. All right, that's it, folks. Boy, wasn't that interesting? All right, we'll do it again. For now, I'm sorry we're out of time. If you get it, I'll see you Sunday on Dreamland. If not, Monday night, Tuesday morning. Good night.
+Good night.
+
+[02:43:10] Ron Regehr:  
+Bye-bye.
+
+[02:43:11] Art Bell:  
+All right, that's it, folks. Boy, wasn't that interesting? All right, we'll do it again. For now, I'm sorry we're out of time. If you get it, I'll see you Sunday on Dreamland. If not, Monday night, Tuesday morning. Good night.
