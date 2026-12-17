@@ -1319,7 +1319,7 @@ The third. Quick.
 Oh God! What is this?
 
 [01:40:47] Richard C. Hoagland:  
-Ah, this was the this is the top of we put at the top of the page, right?
+Ah, this was the this is the top of we put it at the top of the page, right?
 
 [01:40:51] Art Bell:  
 What the hell is this?
@@ -1379,10 +1379,10 @@ And the little things are much much tinier. Now look at the crenellations on the
 Yeah.
 
 [01:41:49] Richard C. Hoagland:  
-Christensen said these were mazes. Go down to the second image.
+Christensen said these were mesas. Go down to the second image.
 
 [01:41:54] Art Bell:  
-They do look like mazes.
+They do look like mesas.
 
 [01:41:55] Richard C. Hoagland:  
 Yeah. Well, have you ever seen mazes with double walls?
@@ -2000,7 +2000,7 @@ Hey, Art. This is Ian in Portland, Oregon.
 Yes, sir.
 
 [02:15:14] Caller 4 (Ian):  
-And looking at that color image, to me, you know, it really reminds me of an aerial view of Portland. Actually, I mean, it's sitting there right below the hills and just above the water level. It would look like a water level with all that red stuff. Mm-hmm. And then you look across the opposite side of the river. You know, there's that little smaller settlement for the folks that feel they got to live over there. You know, it just really fits. And then if you scroll down, it looks familiar. Because maybe it does. It really does. And then that close up on the lower right, or just to the right of Phobos thermal IR, right? I mean, that sure looks a lot like building rooftops with their air ducts and all that.
+And looking at that color image, to me, you know, it really reminds me of an aerial view of Portland. Actually, I mean, it's sitting there right below the hills and just above the water level. It would look like a water level with all that red stuff. Mm-hmm. And then you look across the opposite side of the river. You know, there's that little smaller settlement for the folks that feel they've got to live over there. You know, it just really fits. And then if you scroll down, it looks familiar. Because maybe it does. It really does. And then that close up on the lower right, or just to the right of Phobos thermal IR, right? I mean, that sure looks a lot like building rooftops with their air ducts and all that.
 
 [02:15:56] Art Bell:  
 It sure does. All right, caller, thank you. We're trying to get a quick kind of survey here. First time caller line, you're on the air with Richard C. Hoagland and Art Bell. Hello.
@@ -2018,7 +2018,7 @@ First time tried to get in.
 Okay, you're in.
 
 [02:16:10] Caller 5 (Dino):  
-And it's honor talking to both of you. And yes, this looks definitely like a an ancient city buried under dust and whatever you know, being sitting there for eons, just waiting for somebody to discover it again.
+And it's an honor talking to both of you. And yes, this looks definitely like a an ancient city buried under dust and whatever you know, being sitting there for eons, just waiting for somebody to discover it again.
 
 [02:16:25] Richard C. Hoagland:  
 Now, Art, we've taken what five random calls?
@@ -2249,7 +2249,7 @@ The March issue of the After Dark newsletter is like nothing you've ever seen. W
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:29:28] Art Bell:  
-Well, that certainly was an interesting little random test, wasn't it? Of those who had seen the photographs, so that may encourage you. There on Richard C. Hoagland's main site, the Phobos photographs. The new ones are on my site under Richard's name, and then the older Phobos photographs from a greater distance are on Richard's site. That new, old, new old Phobos photograph. So, pretty incredible stuff. There's no two ways about it. And as you heard, ten or twelve people heard it and saw it exactly the same way. The question is, what do we do about it, and do we really break free of this Brookings thing that says that we'll go fairly berserk if we find out it's not all the way we thought it was.
+Well, that certainly was an interesting little random test, wasn't it? Of those who had seen the photographs, so that may encourage you. They're on Richard C. Hoagland's main site, the Phobos photographs. The new ones are on my site under Richard's name, and then the older Phobos photographs from a greater distance are on Richard's site. That new, old, new old Phobos photograph. So, pretty incredible stuff. There's no two ways about it. And as you heard, ten or twelve people heard it and saw it exactly the same way. The question is, what do we do about it, and do we really break free of this Brookings thing that says that we'll go fairly berserk if we find out it's not all the way we thought it was.
 
 [02:32:14] Art Bell:  
 Well, all right. Open lines for the balance of the show. There is so very much to talk about. We've got this shadow government thing. I, you know, what kind of idiots? Or should I even ask that? I mean, why would they call it? Why in God's name the shadow government? Five minutes on the internet, and they would know. It's like George Bush coming out and talking about one worldism, one world governments, one world this and that, and now shadow government. Couldn't they have picked a better name? No, it's got to be the shadow government. So we've got that. We've got an entire wild week that we've had here on the air that we can talk about any of the subjects from chemtrails outward to the terrible rash that nobody can figure out that they're understating. They're very good at understating things, and they're understating this rash, stupendously. It's virtually everywhere, as far as I can see, adults as well as children. So something's going on here. You know, I know nobody has really said this yet. Maybe I shouldn't say it either. You know, and I'm so I'm not going to say this. We'll just leave it as a mystery rash for now. All right, certainly worthy of some discussion. So many things going on, and now we've got Mars on top of all that. So anything you want to do between now and the end of the program, it's all yours. First time caller line, you're on the air. Hi.
@@ -2768,7 +2768,7 @@ Yeah, this is Jim calling from Michigan, listening to you out of Windsor, Ontari
 Yes, sir.
 
 [03:13:13] Caller 18 (Jim):  
-Hey, listen, I have two questions on Mars, but first I'd like to say that on the religious reaction to the findings on Mars, it would seem everybody says omnipotent, describing God, but then they try to limit his creative imaginings. So my first question with looking at the photographs, the wide spectrum of scans they have available.
+Hey, listen, I have two questions on Mars, but first I'd like to say that on the religious reaction to the findings on Mars, it would seem everybody says omnipotent, describing God, but then they try to limit his creative imaginings. So my first question is, with looking at the photographs, the wide spectrum of scans they have available.
 
 [03:13:35] Art Bell:  
 Right.
@@ -2918,7 +2918,7 @@ Just had a question for Art.
 That would be me.
 
 [03:20:13] Caller 21:  
-Oh, okay. For taking my call. It's wonderful. Listen, it's because you had a story about what three, four weeks ago, of this one lady that went through a whole life change, with a near death experience, and now she has a whole point of a different point of view of life altogether.
+Oh, okay. Thanks for taking my call. It's wonderful. Listen, it's because you had a story about what three, four weeks ago, of this one lady that went through a whole life change, with a near death experience, and now she has a whole point of a different point of view of life altogether.
 
 [03:20:32] Art Bell:  
 Well, I'm not exactly sure. I'm going to have another one next week. Are you talking about a lady who-
@@ -3140,7 +3140,7 @@ Anyway, basically, calling about tonight's show as far as the Brookings Institut
 Ah, yes.
 
 [03:37:41] Caller 24 (Richard):  
-Yeah, I would love to see a show, and like it's a suggestion for a future show, whether it's done in the month of March or sometime soon or month after that, whatever. But could you please, Art? You know, have a show where there's like a real, honest reevaluation of this report, like 2002 style. Like if you were to possibly get some experts, you know, in a panel of your choosing.
+Yeah, I would love to see a show, and like it's a suggestion for a future show, whether it's done in the month of March or sometime soon or a month after that, whatever. But could you please, Art? You know, have a show where there's like a real, honest reevaluation of this report, like 2002 style. Like if you were to possibly get some experts, you know, in a panel of your choosing.
 
 [03:38:12] Art Bell:  
 You know what I think, sir? What I have suggested. I'm going to tell you a little secret. I have suggested to people who have the money to fund such a thing that there should be a second Brookings report, and that idea is being worked on. The Brookings Institution claims to be busy with other things, so even if funded, they might not do it. But I would like to see a second Brookings report. I'm sure that I really don't have. Look, this is something you could not have a public, full public discussion about. You just couldn't do it. I don't think you could do it. Maybe you could. What do I know? I'll consider it.
@@ -3407,7 +3407,7 @@ Sweet little lies.
 It kind of reminds me of my dad. You know, years ago, developing never-ending make-work projects. You know, like pulling all the weeds in the yard or varnishing the basketball hoop, and you know, I would never finish. I knew I would never finish, and I never really began it. You know,
 
 [03:48:52] Art Bell:  
-He made you varnish the basketball?
+He made you varnish the basketball hoop?
 
 [03:48:54] Caller 28 (John):  
 Well, sand it and varnish it, and that type of thing. You know, I mean, it reminds me really of pitting the new world order and the military and the secret government against the new agers and the peaceniks and the environmentalists, and keeping us all so busy that we're missing the big story. That wasn't mentioned that night was that you know here we are ten thousand years into an interglacial period, overdue for an ice age.
