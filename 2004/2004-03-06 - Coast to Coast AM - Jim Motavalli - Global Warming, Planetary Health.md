@@ -193,7 +193,7 @@ That's right. And more, I think importantly, is that immediately after you've di
 Right. Well, you're getting that right off the Earth's magnetic field there, basically. And have you actually hooked it in? See if you could actually charge up some batteries and stuff.
 
 [00:32:44] Art Bell:  
-No, I haven't tried that yet. That would be somewhere down the line. Thanks very much. I'll do that and I'll try and we're going to, as I said, we're going to get a helicopter. We're going to make some measurements, field strength measurements. Unfortunately, I have a friend who's got a helicopter, and if I call him, he'll come buzzing over here for such an interesting adventure, and we'll make measurements of this and try and document some of this, so we understand a little bit of why this is working the way it is. But right now, if I had to sit down and write for a technical journal and explain the way it's working, I couldn't. I can certainly document the reports and what I'm hearing and what people are hearing from me. That's easily documented, but why it's working is not so easily documented. That's where I wanted the help of the audience. Any of you who know anything about very large horizontal loop antennas, perhaps even close to what I've built, I would appreciate any information any of you might have. West of the Rockies, you're on the air. Hi.
+No, I haven't tried that yet. That would be somewhere down the line. Thanks very much. I'll do that and I'll try and we're going to, as I said, we're going to get a helicopter. We're going to make some measurements, field strength measurements. I'm fortunate. I have a friend who's got a helicopter, and if I call him, he'll come buzzing over here for such an interesting adventure, and we'll make measurements of this and try and document some of this, so we understand a little bit of why this is working the way it is. But right now, if I had to sit down and write for a technical journal and explain the way it's working, I couldn't. I can certainly document the reports and what I'm hearing and what people are hearing from me. That's easily documented, but why it's working is not so easily documented. That's where I wanted the help of the audience. Any of you who know anything about very large horizontal loop antennas, perhaps even close to what I've built, I would appreciate any information any of you might have. West of the Rockies, you're on the air. Hi.
 
 [00:33:45] Caller 4 (Dennis):  
 Yeah, hello, Art.
@@ -529,7 +529,7 @@ And of course, that is one of the drivers that is affecting what we're talking a
 How quickly is it really happening? And is it? I mean, when you look at the Arctic, that's that's really frightening. I mean, you look at like half the Arctic gone, and you go, "Half the Arctic gone? Yikes!"
 
 [00:52:27] Jim Motavalli:  
-Well, we've we're seeing icebergs the size of Rhode Island floating free, and I think people should be should realize that we're no longer talking about a long-term effect. It's not comfortably three hundred four hundred years ahead. It's right here now. We're already in the early stages of global warming.
+Well, we've we're seeing icebergs the size of Rhode Island floating free, and I think people should realize that we're no longer talking about a long-term effect. It's not comfortably three hundred four hundred years ahead. It's right here now. We're already in the early stages of global warming.
 
 [00:52:46] Art Bell:  
 All right, Jim. Here's what I've kind of concluded and said, you know, all my listeners. People will argue that it's a natural cyclical change. That yes, Mother Earth does this every so often, and there's quite a bit of geological evidence to back that up. Then then there's this big fight, Jim, between the people who believe that man's hand has a lot to do with it, and people who believe it's just a natural cycle. To me, it doesn't matter what's to blame or what's driving this. The fact is, it's happening and about to happen, and we need to make adjustments for it if we want to make it through.
@@ -1208,7 +1208,7 @@ The scientists recently repeated this study. They found the two brass bolts and 
 They took off.
 
 [01:42:05] Jim Motavalli:  
-They had taken off, and at the same time, we're seeing large game fish like marlin, tarpon, and not tarpon, but we're seeing fish like marlin that are formerly associated with warm water appearing off the off the California coast.
+They had taken off, and at the same time, we're seeing large game fish like marlin, tarpon, and not tarpon, but we're seeing fish like marlin that are formerly associated with warm water appearing off the California coast.
 
 [01:42:22] Art Bell:  
 Another odd thing that was reported in the last couple of years by swimmers and by surfers, going into water that had normally been reasonably warm, was suddenly and inexplicably ice cold, radically, profoundly colder than it had been before. And there were quite a number of reports of this all up and down the eastern seaboard.
@@ -1514,7 +1514,7 @@ Right, and you know, people. What was it? I think President Bush's aide said som
 There you are.
 
 [02:07:30] Jim Motavalli:  
-It's not like it's not like I am not part of that. I'm a consumer. I'm a I'm a very enthusiastic participant in the American way of life. I like the American way of life. I don't want to see it disrupted either.
+It's not like it's not like I am not part of that. I'm a consumer. I'm a very enthusiastic participant in the American way of life. I like the American way of life. I don't want to see it disrupted either.
 
 [02:07:44] Art Bell:  
 Me too. The sacred American life, the way of American life, is true.
@@ -1552,7 +1552,7 @@ Area code 775-727-1295. The first time caller line is area code 775-727-1222. To
 [02:12:16] Art Bell:  
 That was funny. During the break, a lady called and said, "Hey, Art, why do you keep apologizing for what you're going to say about President Bush? Why don't you just let him have it?" Well, I'm not a Bush hater. I'm not. I like President Bush in most ways, and I think he's trying to do what he thinks is best for America. I just don't agree with his environmental policies at all. But otherwise, I think he's a president trying to do the best for us. In his opinion, I do believe that. So I'm not one of those Bush haters out there, and I'm just not going to be. We'll be right back. Once again, Jim Motavalli, and listen-you can get his book, which is called *Feeling the Heat: Dispatches from the Front Lines of Climate Change*, probably just about anywhere right now.
 
-And I would suggest that you do. It's all about what's happening now, and Jim, this perhaps will interest you. It's Tom from New York City, and it's pretty typical of what you get when you get off on these topics. It says Jim's scientific analysis comes from his political ideology. His political ideology doesn't come from scientific analysis. His belief of how we should live comes from anti-capitalism more than from dispassionate research. Or I could be wrong.
+And I would suggest that you do. It's all about what's happening now, and Jim, this perhaps will interest you. It's Tom from New York City, and it's pretty typical of what you get when you get off on these topics. It says, "Jim's scientific analysis comes from his political ideology. His political ideology doesn't come from scientific analysis. His belief of how we should live comes from anti-capitalism more than from dispassionate research. Or I could be wrong."
 
 [02:13:40] Jim Motavalli:  
 Well, he is wrong because everything in our book is completely based on what we call peer-reviewed science, which means that it appears in scientific journals. The material has been vetted by other scientists. This is the best scientific literature we have in the world. The book is not a political book. I don't think the word Bush appears in it. It is not about that. It is about observable climate effects, and these are the best things we can see. And we report what scientists say about them.
@@ -2018,7 +2018,7 @@ In reference to Mister Motavalli, earlier you made reference to something called
 PZEVs, right? I don't like acronyms, so let me just say partial zero-emission vehicle.
 
 [02:46:57] Caller 19 (Bill):  
-Okay. Now, say if a consumer, I'm interested in getting one of these installed in my vehicle. Is that possible, or would have to buy a brand new vehicle?
+Okay. Now, say if a consumer, I'm interested in getting one of these installed in my vehicle. Is that possible, or would I have to buy a brand new vehicle?
 
 [02:47:07] Art Bell:  
 And where do you say you were again?
