@@ -1526,7 +1526,7 @@ In that epoch, the energy density in the universe was dominated by a quantum vac
 I've got that part. And eventually, energy was lost.
 
 [01:56:09] J. Richard Gott III:  
-And yet, when the energy density remained the same during this period, because if you imagined a box in this universe, right? You would say, Oh, here's a box that has negative pressure and it has a positive energy density. Now, the expansion of the universe pulls on the sides of that box, and that because there's a negative pressure, a suction. This expansion of the universe does work on the box and adds the energy density in the box. So, if you were looking at it as one little box, you'd say, I understand what's going on. The energy density in the universe is staying the same because I'm in this expanding box and the walls are pulling outward, and therefore I'm getting an additional energy. But actually, what's pulling on you is just the next box, you know. So, from the point of view of the total energy density content of the universe, you're seeing that go up as just as the volume of the universe increases. So, it's during that epoch, the energy density in the universe is going up, and it's as it's getting bigger. Then this vacuum energy decays into normal particles that we would experience, and it becomes very hot. And then, then, then the pressure is positive, and you get an opposite effect where, as the universe expands, cools and slow, things cool off
+And yet, when the energy density remained the same during this period, because if you imagined a box in this universe, right? You would say, Oh, here's a box that has negative pressure and it has a positive energy density. Now, the expansion of the universe pulls on the sides of that box, and that because there's a negative pressure, or a suction, this expansion of the universe does work on the box and adds to the energy density in the box. So, if you were looking at it as one little box, you'd say, I understand what's going on. The energy density in the universe is staying the same because I'm in this expanding box and the walls are pulling outward, and therefore I'm getting an additional energy. But actually, what's pulling on you is just the next box, you know. So, from the point of view of the total energy density content of the universe, you're seeing that go up just as the volume of the universe increases. So during that epoch, the energy density in the universe is going up as it's getting bigger. Then this vacuum energy decays into normal particles that we would experience, and it becomes very hot. And then, then, then the pressure is positive, and you get an opposite effect where, as the universe expands, cools and slow, things cool off
 
 [01:57:37] Art Bell:  
 And slow.
@@ -1535,10 +1535,10 @@ And slow.
 And during that epoch, the expansion is slowing. But recently, for the last several billion years, at least, the universe has been showing a renewed accelerating expansion.
 
 [01:57:52] Art Bell:  
-Dark matter, dark matter is that the answer?
+Dark matter? Dark matter? Is that the answer?
 
 [01:57:54] J. Richard Gott III:  
-This is called dark energy. Dark energy. It's permeates all of space.
+This is called dark energy. Dark energy. It permeates all of space.
 
 [01:57:59] Art Bell:  
 Yeah.
@@ -2105,10 +2105,10 @@ Yeah, would it rely on the actually in the individual, or would it actually rely
 Yeah, we're trying to- we're trying to press the- we're interested in investigating this because we're trying to push the laws of physics to their limits. Why? We- in other words- oh, he said why. Yeah, that's why: understand how the universe works. An example I would give of this is that Richard Feynman mentioned that learning the laws of physics was like- look, watching chess games and trying to figure out the rules.
 
 [02:35:44] Caller 17:  
-I'm a chess player
+I'm a chess player.
 
 [02:35:45] J. Richard Gott III:  
-Yes, and you'd say, 'Oh, I've noticed that these bishops, they seem to always be on the same- stay on the same color.' And then you'd say, 'Oh, that's a law of chess.' And you write this down. Then you say, 'Oh, I get it. They move along a diagonal,' and then they must move on the same color, and now you've discovered like general relativity after Newton. You know that's a big yeah. I see that, and but you watch chess games, you say, well, one of the things that never happens is pieces never change their identity, and you write that down as law of physics. But then you watch an extreme chess game where that pawn goes to the end and it gets promoted, turns into a queen, and you never saw a chess game that extreme before. So, so you say, wait a minute, that violates the law of physics. But no, that's really the laws of chess. It is you do change to a queen. So we're interested in exploring the laws of physics in extreme situations in order to see what possibilities they have, and so time travel is one of the possibilities that comes up in curved space-time, and we're interested to see if this provides clues as to how the universe works, or, as I said, even how it began. This might be a trick that the universe is used at the beginning.
+Yes, and you'd say, 'Oh, I've noticed that these bishops, they seem to always be on the same- stay on the same color.' And then you'd say, 'Oh, that's a law of chess.' And you write this down. Then you say, 'Oh, I get it. They move along a diagonal,' and then they must move on the same color, and now you've discovered like general relativity after Newton. You know that's a big yeah. I see that, and but you watch chess games, you say, well, one of the things that never happens is pieces never change their identity, and you write that down as the law of physics. But then you watch an extreme chess game where that pawn goes to the end and it gets promoted, turns into a queen, and you never saw a chess game that extreme before. So, so you say, wait a minute, that violates the law of physics. But no, that's really the laws of chess. It is you do change to a queen. So we're interested in exploring the laws of physics in extreme situations in order to see what possibilities they have, and so time travel is one of the possibilities that comes up in curved space-time, and we're interested to see if this provides clues as to how the universe works, or, as I said, even how it began. This might be a trick that the universe has used at the beginning.
 
 [02:37:00] Caller 17:  
 Well, in that case, I mean that it pretty much answers it. The only thing I'll just leave it with a comment then is that knowing that man himself has a desire, quite often I find through what I've at least observed of history, to want to break the laws. There's a love for that. I'll say that nonetheless, it'll be very interesting if we actually can travel through time. And man, what a trip!
