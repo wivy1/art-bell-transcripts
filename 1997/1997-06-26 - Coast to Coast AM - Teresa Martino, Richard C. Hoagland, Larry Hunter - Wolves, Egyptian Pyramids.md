@@ -1544,7 +1544,7 @@ Exactly. Well, I wouldn't use the term " killed" in this sense because Egypt is 
 I know what you mean. However, the gravity of what we're about to tell people of what's going on, is going to it brings the pressure
 
 [02:08:04] Larry Hunter:  
-On the village worker, of which Hawass in his efforts have tried to starve this village, keep these people from working, and if you really got down in it and we had the time, I would give you a cute little story of the economics involved with the plateau and amounts of money that tourists are charged, and how the people are trying to survive. And in all amongst this, where we hear the latest stories of the camel people costing so much to clean the plateau, about thirty-five thousand dollars a year for fifty people to clean up the stool of the horses and the camels.
+On the village worker, of which Hawass in his efforts have tried to starve this village, keep these people from working, and if you really got down in it and we had the time, I would give you a cute little story of the economics involved with the plateau and amounts of money that tourists are charged, and how the people are trying to survive. And in all amongst this, where we hear the latest stories of the camel people costing so much to clean the plateau, about $35,000 a year for 50 people to clean up the stool of the horses and the camels.
 
 [02:08:36] Art Bell:  
 All right, but no
@@ -1898,7 +1898,7 @@ Larry, how many pounds of these samples did you bring back?
 One rock was eight pounds in its own right, a huge block of this stone. The rest were small where they would bust up.
 
 [02:36:03] Art Bell:  
-All right, I need to tell everybody that we have been desperately trying to get the three photographs just mentioned. Back to you now, Richard. Well, not fax. No, they're being emailed to. They're being hopefully emailed to Keith Rowland, who will get them up on the website. So I want to tell everybody before we lose some of the affiliates here at the top of the hour to be checking my website because these photographs are going to be there. The ones you just heard described, showing evidence of illegal digging, serious illegal.
+All right, I need to tell everybody that we have been desperately trying to get the three photographs just mentioned. They're being faxed to you now, Richard. Well, not fax. No, they're being emailed to. They're being hopefully emailed to Keith Rowland, who will get them up on the website. So I want to tell everybody before we lose some of the affiliates here at the top of the hour to be checking my website because these photographs are going to be there. The ones you just heard described, showing evidence of illegal digging, serious illegal.
 
 [02:36:36] Larry Hunter:  
 We don't know if it's illegal. They could have permission and it's all secret. So be careful. I would say
