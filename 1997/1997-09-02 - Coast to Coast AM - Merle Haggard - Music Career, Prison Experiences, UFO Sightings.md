@@ -1019,13 +1019,13 @@ Yes. We, Willie Nelson and I, discussed that. We have a message, a continuing me
 You know how I feel about if you're a listener. You know how I feel about the song The Highwayman.
 
 [01:48:14] Merle Haggard:  
-I think I would imagine.
+I think I would imagine I know how you feel.
 
 [01:48:17] Art Bell:  
-I don't know how you feel.
+Very strongly.
 
 [01:48:17] Merle Haggard:  
-Very strongly. Oh, it's great.
+Oh, it's great.
 
 [01:48:20] Art Bell:  
 Ah, it's obviously a song about reincarnation. And all years ago, I just happened to be watching MTV, and I caught that song, and it just it hit me so profoundly. And it always has ever since. It just it says the right things. It says I think what I believe. I think I believe in reincarnation.
@@ -1886,10 +1886,10 @@ One of those big rocks. One of those big rocks. Yeah, I agree with you. Maybe a 
 Well, they're training. They're in the process, but for some reason the government has taken on the task of training several hundred cities in America over the next four years for the in the event of germ warfare or chemical warfare as to what to do. I guess you know the thing would be to invest in masks. You know.
 
 [02:48:38] Art Bell:  
-Yeah, and there's a reason they're doing that. I mean, they're not doing that without cause. There is a reason. There's something to warrant that. Merle, hang tight. We're at the bottom of the hour. We've got 30 minutes to go, and we'll be back with that shortly. From the now finally clearing high desert, we had storms here like you wouldn't believe last night. I'm Art Bell, and this is Coast to Coast AM. Merle, back again. You know, I'm not a weather expert by any means, but I would have thought with what came through here last night, which was unbelievable. The temperature plunged to about sixty degrees right now, which is cool for believe me for our desert at this time of year. And there should not be enough energy out there to be producing what I see headed our way right now. It's really weird. Well, I'll
+Yeah, and there's a reason they're doing that. I mean, they're not doing that without cause. There is a reason. There's something to warrant that. Merle, hang tight. We're at the bottom of the hour. We've got 30 minutes to go, and we'll be back with that shortly. From the now finally clearing high desert, we had storms here like you wouldn't believe last night. I'm Art Bell, and this is Coast to Coast AM. Merle, back again. You know, I'm not a weather expert by any means, but I would have thought with what came through here last night, which was unbelievable. The temperature plunged to about sixty degrees right now, which is cool for believe me for our desert at this time of year. And there should not be enough energy out there to be producing what I see headed our way right now. It's really weird.
 
 [02:49:47] Merle Haggard:  
-Tell you, I'm looking at the Weather Channel on the TV. It looks like you got a thunderstorm of about 250 miles circumference there that's stalled out right over your area, and it doesn't seem to be moving.
+Well, I'll tell you, I'm looking at the Weather Channel on the TV. It looks like you got a thunderstorm of about 250 miles circumference there that's stalled out right over your area, and it doesn't seem to be moving.
 
 [02:50:10] Art Bell:  
 It shouldn't be so active at this time of night. You know, I mean, here we are in the dead of night. That's not.
