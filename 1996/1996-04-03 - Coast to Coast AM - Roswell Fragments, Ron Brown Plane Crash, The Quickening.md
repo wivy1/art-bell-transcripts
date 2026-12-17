@@ -279,19 +279,19 @@ But
 [00:22:04] Art Bell:  
 Bye. First time caller line, you're on the air. Good morning. I think we missed them. A wild card line, you're on the air. Hello.
 
-[00:22:13] Caller 6 (Charlie):  
+[00:22:13] Caller 6 (Charlie Liberal):  
 Charlie, liberal in California. First of all, the - the guy who made the point that someone breaking the laws the way these individuals did would be punished a lot worse than in Mexico. Well, he's absolutely right in that point. There's no, there's no question about that.
 
 [00:22:32] Art Bell:  
 Yeah.
 
-[00:22:33] Caller 6 (Charlie):  
+[00:22:33] Caller 6 (Charlie Liberal):  
 But I think that's what makes this country great, is the fact that people are treated better in this country. The fact that we do look at justice in this country.
 
 [00:22:43] Art Bell:  
 You know, it really rankles me. I, I, I think lately you've been calling me up and agreeing with me just to rankle me, haven't you?
 
-[00:22:49] Caller 6 (Charlie):  
+[00:22:49] Caller 6 (Charlie Liberal):  
 No, I think there's a, I think that you and I tend to disagree more on the, not really on the social, the social end of it.
 
 [00:22:59] Art Bell:  
@@ -300,31 +300,31 @@ All right, look, hold on, Charlie. We got a break. We'll be right back to you.
 [00:28:43] Art Bell:  
 Once again, I am here. Hi, everybody. Talking about many things under a full moon. Always a joy. You'd like to join in? The only number not given there is our new international number. Sporadically working. Help us check it out. The way to get through is your AT and T direct access number to the U.S., when in whatever country you're in, and then simply dial our eight hundred number. That's 800-893-0903. 800-893-0903. All right, Charles, you're back on.
 
-[00:29:18] Caller 6 (Charlie):  
+[00:29:18] Caller 6 (Charlie Liberal):  
 Yeah, just saying, don't panic your little head just because we've agreed a couple weeks. Just keep in mind, I think you're a you're an extreme conservative when it comes to economic issues. I consider you to be on social issues to be a moderate conservative, and sometimes moderates and liberals tend to intertwine every once in a while. It doesn't happen a lot, but every once in a while. But you're still an extremist right winger.
 
 [00:29:38] Art Bell:  
 Thank you. Thank you.
 
-[00:29:39] Caller 6 (Charlie):  
+[00:29:39] Caller 6 (Charlie Liberal):  
 I just say that, but our our principles and our laws are superior, and they should not ever ever be compromised. Because the thing is, once you start compromising our laws, it's like unraveling a thread. And once you start unraveling that thread, who knows where it's going to stop? And unfortunately, I think a lot of people look at these guys. Yeah, they were Mexicans. Yeah, they were breaking the law. But you have to look at it this way too. If those, if you know something, these guys in Montana-they're pointing guns at police off at peace officers. They're disrespecting the law. And if you say that if these people should be beaten because they're disrespecting the law, then we should go in there and do what we got to do to these Montana guys because they're because they're doing the same thing. Because you know you have to even things out. To me, that's absolutely right. If you're going to say the other one's right, if they're both wrong and they're both wrong, but let's not let's not start unraveling our laws and saying maybe we should be more like those guys in Mexico.
 
 [00:30:36] Art Bell:  
 Look, Charles, I wouldn't be any more in favor of the FBI or anybody else who would catch one of the suspects in Montana and beat the hell out of them.
 
-[00:30:43] Caller 6 (Charlie):  
+[00:30:43] Caller 6 (Charlie Liberal):  
 Exactly, exactly. And there's and I think we should maintain that thing. Let me say lastly that you know a lot of people, and I got some bad news for you, some really bad news for some for a lot of your listeners, and that is that there is nothing nothing that we can do to stop this immigration problem as long as there's a better life on this side of the border. Unless we go to what Pat Buchanan says, and that's building large walls, putting a you know army, military, and arming them, and letting them shoot people coming over. Unless we go to that extreme, which we won't do because it's unconstitutional. We're always going to have this problem, and
 
 [00:31:19] Art Bell:  
 It's not it's not unconstitutional to put a wall there.
 
-[00:31:21] Caller 6 (Charlie):  
+[00:31:21] Caller 6 (Charlie Liberal):  
 It is well, I don't know if a wall would actually stop it, but I I don't see a wall. Mexican - Mexican Americans are just too powerful politically. It's not going to happen. There's never going to be a wall there. This this problem is never going to go away, and it's only going to get worse. We're beefing up the border patrol. That's not going to help.
 
 [00:31:39] Art Bell:  
 Well, that that's where you are shown to be an extreme liberal.
 
-[00:31:42] Caller 6 (Charlie):  
+[00:31:42] Caller 6 (Charlie Liberal):  
 Well, I'm just. I mean, you're you know, I'm not saying I'm in favor of it. I'm telling you what I believe is going to happen. What's going to happen is we have our there's a huge dam. We have our finger in the dike, and it's cracking. And there is nothing, and there's not a damn thing that we can do about it. And economically speaking, you look at the fact that Japan's buying up land all over the United States. The world is getting smaller. Barriers are breaking down. There's a lot of bad, you know, there's a lot of bad side to that. There's no question about that. But that is what's happening, and there's nothing that we can do about it.
 
 [00:32:15] Art Bell:  
