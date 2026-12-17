@@ -5,7 +5,7 @@
 **Topics:** Chupacabras and UFOs, Militia standoff and gun control, Open Lines  
 
 [00:00:55] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening and good morning across all these many time zones, from the Tahitian and Hawaiian Islands, all the way east across this great land to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole. Worldwide on the internet, this is Coast to Coast AM. I'm Art Bell. Well, well, well, we're going to get lots of trouble tonight, I suppose. I've got a lot of neat guests coming up, and I just have a surprise guest for you tonight. Subject: Chupacabra, and I've got a million texts and emails here, dear Art. We saw a report about the goat sucker or chupacabra on our local NBC Channel Four news today out of Los Angeles. The news anchors Ken and Barbie did not seem amused. Looks like some fairly serious stuff. See you on the radio. Regards, Bill. Or here we go again. Right now, 6:20 p.m. CBS affiliate channel two. There is a long report about the chupacabras, saying that there have been accounts all over the outskirts of Los Angeles now where dead animals like chickens and rabbits have been showing up by the dozens with two puncture marks in various parts of their bodies. No blood on the ground. In fact, no blood. No signs of struggle. My skin is crawling. This is getting a little too close to home. That's from an archaeologist in Los Angeles. Or Art just got done watching the six o'clock news on Channel Two. CBS did a long-term segment on Chupacabra or the Goat Sucker. They showed dead goat, chickens, other various animals. This story from Mexico City. Reuters: A giant bat-like creature is terrorizing a village in a northern Mexican state where goats are found dead daily, with their blood sucked dry. Poor farmers from a village there have formed night-time vigilante squads to track down the flying beast that has been dubbed the Goatsucker. We are telling people to keep the women and children locked up and inside at night. This is real. There's something out there. It may be very old. It may be very new. I really couldn't tell you, but I can just tell you that it certainly is out there. So, coming up in just a couple of moments, a few moments, I've got Hector or Tito, as you wish, Armstrong, who is from Puerto Rico. He just happens to be the guy who operates the chupacabra. web page on the internet also happens to be studying this whole thing. is at Princeton University in New Jersey and is as much of an expert as you're going to find these days on Chupacabra, which is some kind of horrible new animal. Here, somehow, unimaginably, either something new, something from somebody's lab, something created, or something that has come through the veils, the openings to elsewhere. We don't know. But we're going to talk about it. And by the way, that is the very topic that is going to be discussed on America Online's Periscope in their Periscope area. If you'd like to join in on the discussion, here's how you do it: You get on America Online quick as you can because it will fill quickly. Matter of fact, I better get on quickly or there won't be room for me. And then you go, you go to Keyword on AOL. Just click on Keyword and enter the word Periscope, P-A-R-A-S-C-O-P-E, Periscope. And then the chat area called the Grassy Knoll. Grassy Knoll. Grassy Knoll. What a what a name for a chat area. yesterday, by the way, resulted in the first cloning of that chat room. So many people in there, it automatically cloned itself. So I would hurry and get in there. The discussion will be, no doubt, about chupacabra, this creature that is now all over our news. First in Puerto Rico, then Mexico, then South America, Central America, Mexico, and now chupacabra looks as though it has landed right here in the good old USA. So in just a moment, we're going to go all the way to Princeton University, and we're going to talk to Hector Armstrong, who is from Puerto Rico and knows about the chupacabra? And by the way, if you want to go up to my webpage, there is a link to Hector's chupacabra page, and you can read all about the chupacabra and see a drawing of it. Ugly, ugly sucker that it is. To Princeton University in New Jersey, we go, and to Hector or Tito Armstrong. Hector, welcome to the program.
+From the High Desert and the Great American Southwest, I bid you all good evening and good morning across all these many time zones, from the Tahitian and Hawaiian Islands, all the way east across this great land to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole. Worldwide on the internet, this is Coast to Coast AM. I'm Art Bell. Well, well, well, we're going to get in lots of trouble tonight, I suppose. I've got a lot of neat guests coming up, and I just have a surprise guest for you tonight. Subject: Chupacabra, and I've got a million faxes and emails here. "Dear Art, we saw a report about the goat sucker or chupacabra on our local NBC Channel 4 news today out of Los Angeles. The news anchors Ken and Barbie did not seem amused. Looks like some fairly serious stuff. See you on the radio. Regards, Bill." Or here we go again. "Right now, 6:20 p.m. CBS affiliate Channel 2. There is a long report about the chupacabras, saying that there have been accounts all over the outskirts of Los Angeles now where dead animals like chickens and rabbits have been showing up by the dozens with two puncture marks in various parts of their bodies. No blood on the ground. In fact, no blood. No signs of struggle. My skin is crawling. This is getting a little too close to home." That's from an archaeologist in Los Angeles. Or, "Art, just got done watching the 6 o'clock news on Channel 2. CBS did a long-term segment on Chupacabra or the Goat Sucker. They showed dead goats, chickens, other various animals." This story from Mexico City. Reuters: A giant bat-like creature is terrorizing a village in a northern Mexican state where goats are found dead daily, with their blood sucked dry. Poor farmers from a village there have formed night-time vigilante squads to track down the flying beast that has been dubbed the Goatsucker. We are telling people to keep the women and children locked up and inside at night. This is real. There's something out there. It may be very old. It may be very new. I really couldn't tell you, but I can just tell you that it certainly is out there. So, coming up in just a couple of moments, a few moments, I've got Hector or Tito, as you wish, Armstrong, who is from Puerto Rico. He just happens to be the guy who operates the chupacabra web page on the internet. Also happens to be studying this whole thing, is at Princeton University in New Jersey and is as much of an expert as you're going to find these days on Chupacabra, which is some kind of horrible new animal. Here, somehow, unimaginably, either something new, something from somebody's lab, something created, or something that has come through the veils, the openings to elsewhere. We don't know. But we're going to talk about it. And by the way, that is the very topic that is going to be discussed on America Online's ParaScope in their ParaScope area. If you'd like to join in on the discussion, here's how you do it: You get on America Online quick as you can because it will fill quickly. Matter of fact, I better get on quickly or there won't be room for me. And then you go to Keyword on AOL. Just click on Keyword and enter the word ParaScope, P-A-R-A-S-C-O-P-E, ParaScope. And then the chat area called the Grassy Knoll. Grassy Knoll. Grassy Knoll. What a name for a chat area. Yesterday, by the way, resulted in the first cloning of that chat room. So many people in there, it automatically cloned itself. So I would hurry and get in there. The discussion will be, no doubt, about chupacabra, this creature that is now all over our news. First in Puerto Rico, then Mexico, then South America, Central America, Mexico, and now chupacabra looks as though it has landed right here in the good old USA. So in just a moment, we're going to go all the way to Princeton University, and we're going to talk to Hector Armstrong, who is from Puerto Rico and knows about the chupacabra. And by the way, if you want to go up to my webpage, there is a link to Hector's chupacabra page, and you can read all about the chupacabra and see a drawing of it. Ugly, ugly sucker that it is. To Princeton University in New Jersey, we go, and to Hector or Tito Armstrong. Hector, welcome to the program.
 
 [00:06:36] Hector Armstrong:  
 Thank you very much, Art. How are you?
@@ -29,46 +29,46 @@ How long have you been up here going to school?
 Basically, I'm a class of 1996, which means that I was here since 1990, basically.
 
 [00:07:03] Art Bell:  
-I see. Quite a while then. Yeah,
+I see. Quite a while then.
 
 [00:07:06] Hector Armstrong:  
-Definitely four years in the U.S.
+Yeah, definitely four years in the U.S.
 
 [00:07:09] Art Bell:  
 All right. What, if I might ask, I guess because of where you're from, but what got you interested in chupacabra?
 
 [00:07:18] Hector Armstrong:  
-Well, some friends of mine went home for break last year in October, and I hadn't been home for a long time, and they told me that the new thing in Puerto Rico was the chupacabra. It's something that everybody was talking about. It was something that was on the news. It was like the latest thing in Puerto Rico. So that basically got me informed about it. I had not heard about it before, and it got me very interested in in the subject because everyone was talking about it. Basically,
+Well, some friends of mine went home for break last year in October, and I hadn't been home for a long time, and they told me that the new thing in Puerto Rico was the chupacabra. It's something that everybody was talking about. It was something that was on the news. It was like the latest thing in Puerto Rico. So that basically got me informed about it. I had not heard about it before, and it got me very interested in the subject because everyone was talking about it, basically.
 
 [00:07:48] Art Bell:  
 All right. There are a lot of people in my audience that don't have computers, Hector, and they can't go to your homepage. So let's begin this way. What the hell is this thing, and what does it look like? Can you describe it as best you can without being able to show people a picture? If you just close your eyes and describe it, what does this creature look like?
 
 [00:08:11] Hector Armstrong:  
-Okay. Well, according to most eyewitness accounts, or most reports, this creature supposedly has the shape of a small kangaroo, but is is sort of reptilian in nature with two large red eyes, and so basically it it would look like a cross between a small kangaroo and a small dinosaur. That's I think the best way to describe it. And it has allegedly some spines growing out of its back. I
+Okay. Well, according to most eyewitness accounts, or most reports, this creature supposedly has the shape of a small kangaroo, but is sort of reptilian in nature with two large red eyes, and so basically it would look like a cross between a small kangaroo and a small dinosaur. That's I think the best way to describe it. And it has allegedly some spines growing out of its back.
 
 [00:08:45] Art Bell:  
-Was going to ask you about that. It looks scaly on its back.
+I was going to ask you about that. It looks scaly on its back.
 
 [00:08:48] Hector Armstrong:  
-Exactly. Yes. And then it it basically looks very like typically gray alien in nature with regards to its head, and then the body then looks sort of like kangarooish with a tail in the end.
+Exactly. Yes. And then it basically looks very like typically gray alien in nature with regards to its head, and then the body then looks sort of like kangarooish with a tail in the end.
 
 [00:09:03] Art Bell:  
 Can this thing fly?
 
 [00:09:05] Hector Armstrong:  
-Allegedly, it can. I mean, there have been some reports that it can fly, but I mean, obviously, due to the nature of this, that hasn't been confirmed in any in any way yet.
+Allegedly, it can. I mean, there have been some reports that it can fly, but I mean, obviously, due to the nature of this, that hasn't been confirmed in any way yet.
 
 [00:09:16] Art Bell:  
 Right. All right. What in the? It began, I guess, in Puerto Rico, or at least the first reports were there. Then I began to hear reports about South America. Then I started to hear reports about Mexico, and in the last couple days, suddenly Los Angeles, even Oregon, the U.S. West Coast. How can this thing be spreading so quickly?
 
 [00:09:40] Hector Armstrong:  
-Well, I mean, I think the the most logical thing to assume is that this sort of thing has been going on already for a while, and it's only because of the exposure of the chupacabra or the name chupacabra in Puerto Rico that people started to link the name to these sort of happenings that have been going on for a while.
+Well, I mean, I think the most logical thing to assume is that this sort of thing has been going on already for a while, and it's only because of the exposure of the chupacabra or the name chupacabra in Puerto Rico that people started to link the name to these sort of happenings that have been going on for a while.
 
 [00:10:03] Art Bell:  
 Well, now wait a minute. I'm not sure about that, Hector or Tito. I'm sorry, we'll call you Tito, Tito. Because I watch the news very carefully for things like this, and we have not been getting reports other than an occasional cattle mutilation of chickens and goats with the blood drained from their bodies and two marks on the outside and four marks on the inside. It's we've not been getting those reports. This is fairly recent.
 
 [00:10:31] Hector Armstrong:  
-Okay, well then that that means that that definitely something stranger is is going on. I mean, my explanation would would sound logical, but I guess that if if we haven't been hearing about stuff like that, then this is even more mysterious than than we previously had thought.
+Okay, well then that means that definitely something stranger is going on. I mean, my explanation would sound logical, but I guess that if we haven't been hearing about stuff like that, then this is even more mysterious than we previously had thought.
 
 [00:10:48] Art Bell:  
 Right.
@@ -80,31 +80,31 @@ Which is very interesting indeed.
 It is, and it seems to be spreading quickly. If you had to make a guess, or maybe I'd ask you, Tito, what is the best guess about where this thing comes from?
 
 [00:11:04] Hector Armstrong:  
-The best guess? Yeah. That's very hard to say. I mean, theories. People have been sending me theories ever since I put the webpage on, and they range from very out there to very to very mainstream explanations, I would I would hesitate to hazard a guess. But basically, the consensus, if there is any, seems to be that this is something that that is not native to the Earth. I mean, however strange that sounds, I think regarding everything that's been going on, that's that's our best bet. And then if we go from there, then I mean that that we go from there. But this is definitely something that that hasn't been seen before, and everything about it, even its attacks, the way it does this, samples that have been collected the creature itself point to something that that hasn't been seen that is not native to the earth,
+The best guess? Yeah. That's very hard to say. I mean, theories. People have been sending me theories ever since I put the webpage on, and they range from very out there to very mainstream explanations. I would hesitate to hazard a guess. But basically, the consensus, if there is any, seems to be that this is something that is not native to the Earth. I mean, however strange that sounds, I think regarding everything that's been going on, that's our best bet. And then if we go from there, then I mean, then we go from there. But this is definitely something that hasn't been seen before, and everything about it, even its attacks, the way it does this, samples that have been collected of the creature itself point to something that hasn't been seen that is not native to the Earth.
 
 [00:12:07] Art Bell:  
-Not native to the earth.
+Not native to the Earth.
 
 [00:12:09] Hector Armstrong:  
-Which I mean by that I mean that that for example the chemical composition of blood samples taken have been have not been able to be classified in any way, and even the way that this creature attacks animals hasn't been seen before. So that's basically what I mean by this. It is something totally
+Which I mean by that I mean that, for example, the chemical composition of blood samples taken have been... have not been able to be classified in any way, and even the way that this creature attacks animals hasn't been seen before. So that's basically what I mean by this. It is something totally new.
 
 [00:12:31] Art Bell:  
-New. Well, the theories I get, Tito, are that it it may have come through a veil through an opening from another dimension. It may have come. It may be something new. Maybe it's something from one of our labs. You know, we're doing a lot of genetic tampering about these days. So you think, though, that it comes from off world?
+Well, the theories I get, Tito, are that it may have come through a veil through an opening from another dimension. It may have come. It may be something new. Maybe it's something from one of our labs. You know, we're doing a lot of genetic tampering about these days. So you think, though, that it comes from off world?
 
 [00:12:55] Hector Armstrong:  
-Well, I mean, basically, one one of the major theories is, is of course, related to the alien theory, especially alien crossbreeding experiments. That's that's a pretty popular theory currently, and it it posits that that this creature was created and then somehow either let loose or or some of the thing on in in Puerto Rico and elsewhere. I mean, and then this creature has become a native species to the Earth. Then,
+Well, I mean, basically, one of the major theories is, of course, related to the alien theory, especially alien crossbreeding experiments. That's a pretty popular theory currently, and it posits that this creature was created and then somehow either let loose or some other thing in Puerto Rico and elsewhere. I mean, and then this creature has become a native species to the Earth. Then,
 
 [00:13:26] Art Bell:  
-You think it began in Puerto Rico?
+Do you think it began in Puerto Rico?
 
 [00:13:29] Hector Armstrong:  
-I'm, I'm, I'm really not so sure. I mean, I think, I mean, due to the like, like the the big, I mean, the the very, like the very big exposure it got in Puerto Rico and the the many animals that that were that were found, I'd I'd have to hazard a guess that that at least this type of creature, this type of chupacabra, of chupacabra, did start in Puerto Rico.
+I'm really not so sure. I mean, I think, I mean, due to the like the big, I mean, the very, like the very big exposure it got in Puerto Rico and the many animals that were found, I'd have to hazard a guess that at least this type of creature, this type of chupacabra, did start in Puerto Rico.
 
 [00:13:56] Art Bell:  
-All right. Well, what what seemed to begin as a taste for chicken and goats recently seems to have turned to a taste for humans. There's reports now of human beings being attacked.
+All right. Well, what seemed to begin as a taste for chicken and goats recently seems to have turned to a taste for humans. There's reports now of human beings being attacked.
 
 [00:14:07] Hector Armstrong:  
-Uh huh. And if I mean if if one assumes that that that this creature is a species and it exhibits normal species characteristics, which it means that it breeds, or it-I mean that there's more than one. Then I guess it would be inevitable for it to have more and more contact with human beings, and then an interaction or altercation is inevitable. Then, but I don't think that necessarily means that the chupacabra is ready to or is starting to attack humans per se. But then again, I mean, I would be on my guard just in case.
+Uh huh. And if, I mean, if one assumes that this creature is a species and it exhibits normal species characteristics, which it means that it breeds, or it, I mean that there's more than one. Then I guess it would be inevitable for it to have more and more contact with human beings, and then an interaction or altercation is inevitable. Then, but I don't think that necessarily means that the chupacabra is ready to or is starting to attack humans per se. But then again, I mean, I would be on my guard just in case.
 
 [00:14:42] Art Bell:  
 Well, I wouldn't want to meet one.
@@ -113,130 +113,121 @@ Well, I wouldn't want to meet one.
 Definitely.
 
 [00:14:46] Art Bell:  
-Another theory that some people have forwarded. There's a story running today about how many thousands of people in the U.S. are dying because of pollution. Uh huh. And there have been a million science fiction movies done about creepy crawly things that come out of swamps, which, by the way, you've got quite a few of down there on Puerto Rico, I guess. Uh huh. And could it be some reaction to toxicity released by man? Could that have caused? Do you suppose some kind of mutation?
+Another theory that some people have forwarded. There's a story running today about how many thousands of people in the U.S. are dying because of pollution. Uh huh. And there have been a million science fiction movies done about creepy crawly things that come out of swamps, which, by the way, you've got quite a few of down there on Puerto Rico, I guess. Uh huh. And could it be some reaction to toxicity released by man? Could that have caused, do you suppose, some kind of mutation?
 
 [00:15:18] Hector Armstrong:  
-That that is that is possible. I mean, however, that would mean that that the mutation would would have happened over. I mean, over a while because mutations don't usually happen like overnight. And
+That is possible. I mean, however, that would mean that the mutation would have happened over. I mean, over a while because mutations don't usually happen like overnight. And
 
 [00:15:33] Art Bell:  
 Well, unless they've got help.
 
 [00:15:35] Hector Armstrong:  
-Exactly. It's always a possibility. I mean, it it it does happen in nature. This is a fact.
+Exactly. It's always a possibility. I mean, it does happen in nature. This is a fact.
 
 [00:15:42] Art Bell:  
-Okay. Well, what what can you tell me about what happened in Puerto Rico. It's all been very sketchy. A gal who's on my Dreamland show, Linda Howell, has gone to Puerto Rico and looked for this creature. Now, I don't think I would do that. I don't want to hunt up this creature and hope it doesn't hunt me up. But what has it done in Puerto Rico? What is documented?
+Okay. Well, what can you tell me about what happened in Puerto Rico. It's all been very sketchy. A gal who's on my Dreamland show, Linda Howell, has gone to Puerto Rico and looked for this creature. Now, I don't think I would do that. I don't want to hunt up this creature and hope it doesn't hunt me up. But what has it done in Puerto Rico? What is documented?
 
 [00:16:02] Hector Armstrong:  
-Well, basically, there have been documented cases of basically animals being found drained of their blood in Puerto Rico. Probably thousands of animals over over the past year.
+Well, basically, there have been documented cases of basically animals being found drained of their blood in Puerto Rico. Probably thousands of animals over the past year.
 
 [00:16:14] Art Bell:  
-Thousands.
+Thousands?
 
 [00:16:15] Hector Armstrong:  
-Yeah, probably the low thousands. There hasn't been an official count, probably because the government doesn't really take this very seriously. They're basically keeping their distance, and it's basically been the the local people who have taken it upon themselves to basically either be on their guard or try to look for this thing, and they have organized a lot of searches for it, and they've come up with nothing so far.
+Yeah, probably the low thousands. There hasn't been an official count, probably because the government doesn't really take this very seriously. They're basically keeping their distance, and it's basically been the local people who have taken it upon themselves to basically either be on their guard or try to look for this thing, and they have organized a lot of searches for it, and they've come up with nothing so far.
 
 [00:16:43] Art Bell:  
 If they should find this thing, Hector, would you think they should try and tranquilize it if that's possible, or put a bullet through its little brain, or you know, what would you see done with it?
 
 [00:16:58] Hector Armstrong:  
-Personally, I mean, I would I would definitely not. I mean, I would definitely study it because due to due to what it does and what it is, I think it presents a very interesting. It's a very interesting chance to like learn something new. I mean, that's that's putting it mildly. This is something that that is that is new and and should be studied. And if it poses a threat, then I guess people will will deal with that when the time comes. But I mean, it since it's only been attacking animals, I don't think it justifies annihilating it for now.
+Personally, I mean, I would definitely not. I mean, I would definitely study it because due to what it does and what it is, I think it presents a very interesting. It's a very interesting chance to like learn something new. I mean, that's putting it mildly. This is something that is new and should be studied. And if it poses a threat, then I guess people will deal with that when the time comes. But I mean, it since it's only been attacking animals, I don't think it justifies annihilating it for now.
 
 [00:17:37] Art Bell:  
 Yeah. Okay. Look, sucking blood or sucking all the blood from a victim is a either bat or vampire like thing. Uh huh. And could this be a variation of a bat?
 
 [00:17:56] Art Bell:  
-There are there are blood sucking bats, right?
+There are blood-sucking bats, right?
 
 [00:17:58] Hector Armstrong:  
-Yes. It's a it's totally possible, and due to the fact that a lot of people have reported that this thing flies, then that that gives credence to that to that hypothesis.
+Yes. It's a it's totally possible, and due to the fact that a lot of people have reported that this thing flies, then that gives credence to that hypothesis.
 
 [00:18:10] Hector Armstrong:  
-However,
-
-[00:18:12] Hector Armstrong:  
-I mean the the way that that that vampire bats work, I mean they they since they're so small, then they only suck out very little blood out of their victims. They definitely don't drain them dry.
+However, I mean, the way that vampire bats work, I mean, they... since they're so small, then they only suck out very little blood out of their victims. They definitely don't drain them dry.
 
 [00:18:23] Art Bell:  
 That's a good point.
 
 [00:18:24] Hector Armstrong:  
-And especially since there's only been observed maybe two puncture marks in most of the victims,
-
-[00:18:30] Art Bell:  
-Most
-
-[00:18:31] Hector Armstrong:  
-Of the animal victims, then that either means that if it is a bat, it's a very big one, and it's something totally new, and which may exhibit the characteristics of a bat, but could be called a bat per se. But that that's that definitely enters into the whole, you know.
+And especially since there's only been observed maybe two puncture marks in most of the victims, most of the animal victims, then that either means that if it is a bat, it's a very big one, and it's something totally new, and which may exhibit the characteristics of a bat, but couldn't be called a bat per se. But that definitely enters into the whole, you know.
 
 [00:18:47] Art Bell:  
-How how big do you think this creature is?
+How big do you think this creature is?
 
 [00:18:51] Hector Armstrong:  
-People have said that this creature is about maybe four feet tall, maybe smaller. That's basically been the consensus out of the many people who have seen this face
+People have said that this creature is about maybe 4 feet tall, maybe smaller. That's basically been the consensus out of the many people who have seen this face to face.
 
 [00:19:03] Art Bell:  
-To face. If you, with all your interest in chupacabra, had an opportunity to go home to Puerto Rico or even here in the states and come face to face with one, would you do it?
+If you, with all your interest in chupacabra, had an opportunity to go home to Puerto Rico or even here in the States and come face to face with one, would you do it?
 
 [00:19:20] Hector Armstrong:  
-Would I? I mean, if if yeah, I think I would do it.
+Would I? I mean, if... yeah, I think I would do it.
 
 [00:19:24] Art Bell:  
 You would, huh?
 
 [00:19:25] Hector Armstrong:  
-Yeah, it it sounds like something very you know that that I I would like to do is, if if there had been reports of of the chupacabra or a chupacabra-like creature attacking humans, that I definitely not consider it. But I'll tell you one thing: I wouldn't be alone. And I'll tell you another thing: I wouldn't be totally without any sort of any means of protection.
+Yeah, it sounds like something very, you know, that I would like to do is... if there had been reports of the chupacabra or a chupacabra-like creature attacking humans, then I'd definitely not consider it. But I'll tell you one thing: I wouldn't be alone. And I'll tell you another thing: I wouldn't be totally without any sort of any means of protection.
 
 [00:19:47] Art Bell:  
 Are you a religious person, Tito?
 
 [00:19:50] Hector Armstrong:  
-Not not really.
+Not really.
 
 [00:19:52] Art Bell:  
-Okay, there are many religious people who would say this is a manifestation of the devil on earth. Mm-hmm. And certainly, some of what it does is pretty devilish. I
+Okay, there are many religious people who would say this is a manifestation of the devil on earth. Mm-hmm. And certainly, some of what it does is pretty devilish.
 
 [00:20:03] Hector Armstrong:  
-Would guess.
+I would guess.
 
 [00:20:04] Art Bell:  
-To put it mildly. All right. What I would like you to do is hold on. We're going to take a break here at the bottom of the hour. You're listening to Tito Armstrong, who runs the Chupacabra homepage on the internet and is at Princeton University in New Jersey, and we'll get back to him and soon your calls and questions about this brand new creature, something new on our earth. From where? That one's open to speculation, and we'll be right
+To put it mildly. All right. What I would like you to do is hold on. We're going to take a break here at the bottom of the hour. You're listening to Tito Armstrong, who runs the Chupacabra homepage on the internet and is at Princeton University in New Jersey, and we'll get back to him and soon your calls and questions about this brand new creature, something new on our earth. From where? That one's open to speculation, and we'll be right back.
 
 [00:21:48] Ross Mitchell:  
-To Art Bell somewhere in time tonight, featuring a replay of Coast to Coast AM from May eighth, nineteen ninety six.
+You're listening to Art Bell Somewhere in Time. Tonight, featuring a replay of Coast to Coast AM from May 8th, 1996.
 
 [00:21:56] Art Bell:  
-Top of the morning, everybody. Good to be here. It's going to be quite an evening. We've got Tito Armstrong from Princeton University in New Jersey. He runs the Chupacabra homepage, and that's what we're talking about. The Chupacabra. It began in Puerto Rico, but recent reports indicate, guess what? It's here now. So we'll talk more about that in just a moment. Also, I want to remind you there is a chat going on if you are a computer person Underway right now on America Online, in a place called the Periscope area. It's an area, really. You go and just hit keyword Periscope, P-A-R-A-S-C-O-P-E. Periscope, type that in for a keyword, and then go to the Grassy Knoll chat room. You'll find me in there right now, and a lot of other people talking about Chupacabra. Now it's back to Princeton University in New Jersey, and Tito Armstrong, who runs the the Chupacabra homepage. And Tito, are you there?
+Top of the morning, everybody. Good to be here. It's going to be quite an evening. We've got Tito Armstrong from Princeton University in New Jersey. He runs the Chupacabra homepage, and that's what we're talking about. The Chupacabra. It began in Puerto Rico, but recent reports indicate, guess what? It's here now. So we'll talk more about that in just a moment. Also, I want to remind you there is a chat going on if you are a computer person, underway right now on America Online, in a place called the ParaScope area. It's an area, really. You go and just hit keyword ParaScope, P-A-R-A-S-C-O-P-E. ParaScope, type that in for a keyword, and then go to the Grassy Knoll chat room. You'll find me in there right now, and a lot of other people talking about Chupacabra. Now it's back to Princeton University in New Jersey, and Tito Armstrong, who runs the Chupacabra homepage. And Tito, are you there?
 
 [00:23:09] Hector Armstrong:  
-Yes,
+Yes, I am.
 
 [00:23:10] Art Bell:  
-I am. All right. One of the people on the chat room that I'm in right now, Tito, Wanted me to tell you, and I should not have forgotten this. There have been ongoing UFO reports in and around Mexico City for about the last year, Tito. And this is really serious. I mean, with hundreds of thousands of people seeing these craft, almost now so frequently to the point where they take it in stride in Mexico City. Do you think there might be some kind of relationship between all this UFO activity, and you've had fair amount down in Puerto Rico too?
+All right. One of the people on the chat room that I'm in right now, Tito, wanted me to tell you, and I should not have forgotten this. There have been ongoing UFO reports in and around Mexico City for about the last year, Tito. And this is really serious. I mean, with hundreds of thousands of people seeing these craft, almost now so frequently to the point where they take it in stride in Mexico City. Do you think there might be some kind of relationship between all this UFO activity, and you've had a fair amount down in Puerto Rico too?
 
 [00:23:46] Hector Armstrong:  
-Yes,
+Yes.
 
 [00:23:47] Art Bell:  
-And the appearance of chupacabra.
+And the appearance of chupacabra?
 
 [00:23:52] Hector Armstrong:  
-I mean, one one would think just because of the sheer volume of of sightings that that there has to be a link. I mean, my my best guess or my only guess would be that yeah, there has to be a link. But I mean, that gets the question exactly what is is this link? Because we we only have that evidence of of sightings and that the chupacabra exists and is on the rampage. We don't have anything else yet. So I would hesitate to to.
+I mean, one would think just because of the sheer volume of sightings that there has to be a link. I mean, my best guess or my only guess would be that yeah, there has to be a link. But I mean, that begets the question, exactly what is this link? Because we only have that evidence of sightings and that the chupacabra exists and is on the rampage. We don't have anything else yet. So I would hesitate to...
 
 [00:24:23] Art Bell:  
 I don't suppose we know a thing about chupacabra's sexual habits, do we?
 
 [00:24:28] Hector Armstrong:  
-Nope. Just that that there has to be more than one if it if it is indeed a real creature. That's basically. And then if there is more than one, then that means that it's. I mean, it exhibits normal and I mean what what what you could call animal characteristics in that it mates and it reproduces.
+Nope. Just that there has to be more than one if it is indeed a real creature. That's basically. And then if there is more than one, then that means that it's. I mean, it exhibits normal and I mean what you could call animal characteristics in that it mates and it reproduces.
 
 [00:24:48] Art Bell:  
-I can't think that a lot of us would like a lot of these around. I mean, first of all, four feet. I mean, you can deal with a bat. The stories of bats that suck blood, and that's one thing. But when you start talking about something four feet tall, it's going to have a big appetite.
+I can't think that a lot of us would like a lot of these around. I mean, first of all, 4 feet. I mean, you can deal with a bat. The stories of bats that suck blood, and that's one thing. But when you start talking about something 4 feet tall, it's going to have a big appetite.
 
 [00:25:04] Hector Armstrong:  
-Exactly, and it's it's. I mean, the the one concrete true fact of this whole thing is that it's this. I mean, whatever it is, it's hurting people economically. So I mean, and the way things work in in this country and elsewhere, that that basically is reason enough to get rid of these things. I mean, if that's good or bad, I don't know. But I
+Exactly, and it's... I mean, the one concrete true fact of this whole thing is that it's this. I mean, whatever it is, it's hurting people economically. So I mean, and the way things work in this country and elsewhere, that basically is reason enough to get rid of these things. I mean, if that's good or bad, I don't know. But I mean...
 
 [00:25:27] Art Bell:  
-Mean, I don't know either. I mean, wolves. You remember wolves? They hurt. They hurt farmers economically and would kill farm animals.
+I don't know either. I mean, wolves. You remember wolves? They hurt. They hurt farmers economically and would kill farm animals.
 
 [00:25:35] Hector Armstrong:  
 Yes.
@@ -251,13 +242,13 @@ Huh. But now they're taking wolves back into Yellowstone.
 Huh. And trying to repopulate to the astonishment of some farmers out there trying to repopulate Yellowstone with gray wolves. Mhm. So I wonder, in this modern day and age of politically correct everything, if chupacabra might not be listed as an endangered species.
 
 [00:26:06] Hector Armstrong:  
-Who who is to say? I mean, if if if the chupacabra exhibits the characteristics that that people say say it does, then I guess keeping it under control it would be nearly impossible if that were true, and that makes it a lot difficult for it to follow the example of the wolf. But then again, I mean it is way too early to speculate on that.
+Who is to say? I mean, if the chupacabra exhibits the characteristics that people say it does, then I guess keeping it under control it would be nearly impossible if that were true, and that makes it a lot difficult for it to follow the example of the wolf. But then again, I mean it is way too early to speculate on that.
 
 [00:26:28] Art Bell:  
 You would rather see it studied, I take it, than eradicated.
 
 [00:26:31] Hector Armstrong:  
-At least, well, yes, at first. I mean, I'm, I'm, I think it would sound stupid for me to say, yeah, we should eradicate this. I mean, without gaining as much insight as we can as to what it is or what and what does it do and why does it do what it do. So, I mean, I definitely take the line that that this thing should be studied.
+At least, well, yes, at first. I mean, I'm, I think it would sound stupid for me to say, yeah, we should eradicate this. I mean, without gaining as much insight as we can as to what it is or what and what does it do and why does it do what it do. So, I mean, I definitely take the line that this thing should be studied.
 
 [00:26:50] Art Bell:  
 Mm-hmm. Where
@@ -275,13 +266,13 @@ I'm from a city called Ponce, which is on the south coast of Puerto Rico.
 Mm-hmm. Where has a lot of the has the action when it began in Puerto Rico? Did it begin at one part of the island, or did it sort of spread everywhere?
 
 [00:27:08] Hector Armstrong:  
-I'm not sure. I mean, the the only thing that I can say is that is that it started in rural areas, possibly to the north, north northwest of the island, and but it it definitely was not limited to that area. It it either spread or was there already. So this is definitely not something that that was that was localized in Puerto Rico, even though it's a very small island.
+I'm not sure. I mean, the only thing that I can say is that it started in rural areas, possibly to the north, north-northwest of the island, and but it definitely was not limited to that area. It either spread or was there already. So this is definitely not something that was localized in Puerto Rico, even though it's a very small island.
 
 [00:27:32] Art Bell:  
 All right. Look, we've got a link on our webpage over to your webpage, so people can very easily jump over there. Let me ask you this: What's on your homepage that people can see?
 
 [00:27:46] Hector Armstrong:  
-Have various articles from from many magazines and some newspapers that detail what that the whole chupacabra phenomenon from from the beginning, from when it became very very prevalent in the news. I have an article, for example, from a magazine called Strange Magazine, and I have an article from various other internet resources that pretty much sum up what the chupacabra is and what people have been seeing and what has been the result, which is animals being found with with their blood drained, and that that's one part of the page. Another part of the page deals with just like the chupacabras as a cultural phenomenon, the way people have been commercializing this, and
+I have various articles from many magazines and some newspapers that detail what... that... the whole chupacabra phenomenon from the beginning, from when it became very very prevalent in the news. I have an article, for example, from a magazine called Strange Magazine, and I have an article from various other internet resources that pretty much sum up what the chupacabra is and what people have been seeing and what has been the result, which is animals being found with their blood drained, and that's one part of the page. Another part of the page deals with just like the chupacabras as a cultural phenomenon, the way people have been commercializing this, and...
 
 [00:28:33] Art Bell:  
 Yeah, I think you can get a chupacabra T-shirt now, right?
@@ -289,17 +280,14 @@ Yeah, I think you can get a chupacabra T-shirt now, right?
 [00:28:36] Hector Armstrong:  
 Yeah, actually, I own one.
 
-[00:28:37] Unknown Speaker 1:  
-Oh,
-
-[00:28:38] Art Bell:  
-Oh, you do?
+[00:28:37] Art Bell:  
+Oh, oh, you do?
 
 [00:28:39] Hector Armstrong:  
-Yeah, my my grandmother sent me one from Puerto Rico. Apparently, they they're selling very well there and in New York, is what I've been hearing.
+Yeah, my grandmother sent me one from Puerto Rico. Apparently, they're selling very well there and in New York, is what I've been hearing.
 
 [00:28:49] Art Bell:  
-I when I first heard about this, I thought urban or even suburban legend, you know, sort of a myth. Yes, it sounds like a mythical creature, but now the reports are getting too numerous, many, too many reports to believe that. I think something. So, so one of two things is happening: either we have this urban suburban legend that is growing by leaps and bounds, or the chupacabra is growing by leaps and bounds because one little chupacabra certainly could not. There's no way that it, no way that it could spread from Puerto Rico to South America, Central America, North America now, all the way up to Oregon for heaven's sakes.
+I... when I first heard about this, I thought urban or even suburban legend, you know, sort of a myth. Yes, it sounds like a mythical creature, but now the reports are getting too numerous, many, too many reports to believe that. I think something. So one of two things is happening: either we have this urban-suburban legend that is growing by leaps and bounds, or the chupacabra is growing by leaps and bounds because one little chupacabra certainly could not. There's no way that it, no way that it could spread from Puerto Rico to South America, Central America, North America now, all the way up to Oregon for heaven's sakes.
 
 [00:29:32] Hector Armstrong:  
 Definitely,
@@ -308,22 +296,22 @@ Definitely,
 Definitely. They've got to be out there doing a bit of breeding. Is there? Do we know anything about its habitat? In other words, first it sounded like a warm or tropical area, semi-tropic area inhabitant, but now it's spreading north into temperate zones, and that's a little frightening.
 
 [00:29:54] Hector Armstrong:  
-Yeah, I mean, I guess you you you you could spec you could speculate all day on its habits. I mean, from from just from just from the evidence we have, I think we you know we can draw a few conclusions in that it's not very basically limited to climates such as Puerto Rico, and we may even speculate that that that the chupacabras or chupacabras like creature moves to find either food. I mean, just like any other animal.
+Yeah, I mean, I guess you could speculate all day on its habits. I mean, just from the evidence we have, I think we you know we can draw a few conclusions in that it's not very basically limited to climates such as Puerto Rico, and we may even speculate that the chupacabras or chupacabras-like creature moves to find either food. I mean, just like any other animal.
 
 [00:30:25] Art Bell:  
-Do we
+Do we know?
 
 [00:30:26] Hector Armstrong:  
-Know? I've been hearing right now that that reports from Puerto Rico have been slowly decreasing in in the past few weeks, while reports from Mexico have been increasing.
+I've been hearing right now that reports from Puerto Rico have been slowly decreasing in the past few weeks, while reports from Mexico have been increasing.
 
 [00:30:35] Art Bell:  
 Exactly.
 
 [00:30:37] Hector Armstrong:  
-And in also in the U.S. as well. So that that may be a another piece another piece of evidence, another clue as to what I mean. This creature is all about.
+And in... also in the U.S. as well. So that may be a... another piece of evidence, another clue as to what, I mean, this creature is all about.
 
 [00:30:50] Art Bell:  
-Do we know anything about, for example, is it? Do you think a nocturnal beast?
+Do we know anything about, for example, is it, do you think, a nocturnal beast?
 
 [00:30:58] Hector Armstrong:  
 From I mean, just from what people have been telling me through email, it seems to be mainly nocturnal, but definitely not limited to this. There's one report in one of the magazine articles in the page about a sighting which was, it was the chupacabra was witnessed by a woman in Puerto Rico in broad daylight. So, when it's described in articles, it's mostly described as diurnal, which means that it's seen both day and night.
@@ -332,19 +320,19 @@ From I mean, just from what people have been telling me through email, it seems 
 Great. Has anybody yet managed to take a photograph?
 
 [00:31:35] Hector Armstrong:  
-Not that I would see. I mean, I, I basically, I mean, the the way the the the whole chupacabra has been moving throughout the internet is that people exchange information very rapidly, and if someone had taken a photograph, then I would imagine that by now it it I would have got my hands on it. People have not. It's only been limited to people sketching the chupacabra and basically either doing an an animation or doing a a computer image of it, which is, for example, the the image that I have on my page at the beginning. That's that would be an artist's rendering of it.
+Not that I would see. I mean, I basically, I mean, the way the whole chupacabra has been moving throughout the internet is that people exchange information very rapidly, and if someone had taken a photograph, then I would imagine that by now it... I would have got my hands on it. People have not. It's only been limited to people sketching the chupacabra and basically either doing an animation or doing a computer image of it, which is, for example, the image that I have on my page at the beginning. That's... that would be an artist's rendering of it.
 
 [00:32:12] Art Bell:  
 Okay, I can just tell you, I would pick up and run. Let's. You wanted to talk a little bit too about the cultural aspect of this. Yes. So give me your best shot there.
 
 [00:32:24] Hector Armstrong:  
-Well, basically, you touched upon it earlier when you were talking about the chupacabras as a myth. I find I find the subject to be as interesting, or maybe even more interesting than than the whole mystery of the chupacabras, the creature. I think that the way, especially Puerto Ricans have have reacted to this, and and then Mexicans and Americans and South Americans have reacted to this, points to the fact that the that of the creation of a new type of folkloric beast, or similar to, say for example, a leprechaun in Ireland. So this has become a part of Puerto Rican culture, for better or for worse, right now. And it's also been given life in the commercial sphere due to the T-shirts. And there's been a couple songs written on it.
+Well, basically, you touched upon it earlier when you were talking about the chupacabras as a myth. I find the subject to be as interesting, or maybe even more interesting than the whole mystery of the chupacabras, the creature. I think that the way, especially Puerto Ricans have reacted to this, and then Mexicans and Americans and South Americans have reacted to this, points to the fact that the that of the creation of a new type of folkloric beast, or similar to, say for example, a leprechaun in Ireland. So this has become a part of Puerto Rican culture, for better or for worse, right now. And it's also been given life in the commercial sphere due to the T-shirts. And there's been a couple songs written on it.
 
 [00:33:18] Art Bell:  
-Songs, trooper, combo songs.
+Songs? Chupacabra songs?
 
 [00:33:20] Hector Armstrong:  
-Yeah, in in a genre called merengue, which is a type of Latin music. Right. There's been a couple songs written about that, and they've been hits in Puerto Rico. So that's another piece of the the cultural puzzle of it. And then, I mean, obviously the T-shirts. There's a report, for example, in of a restaurant being named after it in Miami.
+Yeah, in a genre called merengue, which is a type of Latin music. Right. There's been a couple songs written about that, and they've been hits in Puerto Rico. So that's another piece of the cultural puzzle of it. And then, I mean, obviously the T-shirts. There's a report, for example, in of a restaurant being named after it in Miami.
 
 [00:33:43] Art Bell:  
 Really.
@@ -377,46 +365,46 @@ Well, let me tell you what bothers me, Tito. As long as this beast is hitting go
 Yes.
 
 [00:34:26] Art Bell:  
-But they had a they had pictures of a man in Mexico City or near it, who was attacked, who had two giant bite marks, and had a lot of his blood sucked, and they had, and so it's beginning to attack human beings. Yeah,
+But they had pictures of a man in Mexico City or near it, who was attacked, who had two giant bite marks, and had a lot of his blood sucked, and they had, and so it's beginning to attack human beings.
 
 [00:34:41] Hector Armstrong:  
-I think you're exactly right, and if if it happens that that it starts attacking humans, then this will turn very seriously, basically overnight, and it won't seem as funny anymore.
+Yeah, I think you're exactly right, and if it happens that it starts attacking humans, then this will turn very seriously, basically overnight, and it won't seem as funny anymore.
 
 [00:34:55] Art Bell:  
-Yeah, well, we're we're a great source of quite a bit of blood. The human being carries a lot of blood, and is would a creature, I guess, a bat, get sustenance from blood? Is blood a you know, for lack lack of a better phrase, is it a life giver? Would it sustain a creature of that size? Could it live on blood alone?
+Yeah, well, we're a great source of quite a bit of blood. The human being carries a lot of blood, and is would a creature, I guess, a bat, get sustenance from blood? Is blood a you know, for lack of a better phrase, is it a life giver? Would it sustain a creature of that size? Could it live on blood alone?
 
 [00:35:22] Hector Armstrong:  
-Well, I have a couple sources in in Puerto Rico who are telling me that that this creature does not lit does not like human blood. How how this person got this information, I I really can't say because I don't know. I know this person personally and I I trust his judgment. So this is what he's saying. And besides that, people from people who have been emailing me, some people who seem to have some sort of information which I I don't know how they got it. They say that this is not the case. However, I mean, obviously you have to take this with a grain of salt. So I really can't tell you until we see this creature attacking humans, then we can assume that that it's going to continue to to do this, and maybe hopefully the the man in Mexico City incident is an isolated event.
+Well, I have a couple sources in Puerto Rico who are telling me that this creature does not like human blood. How this person got this information, I really can't say because I don't know. I know this person personally and I trust his judgment. So this is what he's saying. And besides that, people from people who have been emailing me, some people who seem to have some sort of information which I don't know how they got it. They say that this is not the case. However, I mean, obviously you have to take this with a grain of salt. So I really can't tell you until we see this creature attacking humans, then we can assume that it's going to continue to do this, and maybe hopefully the man in Mexico City incident is an isolated event.
 
 [00:36:13] Art Bell:  
 Hopefully, but you know these reports, I'm quite shocked that the major networks are reporting on this in Los Angeles and elsewhere, and they're treating it not like the UFO stories where you know frequently at the end of the newscast they all have a little laugh and so forth. They're not laughing.
 
 [00:36:32] Hector Armstrong:  
-I mean, they're treating this serious.
+You mean they're treating it seriously?
 
 [00:36:34] Art Bell:  
 Yes, that's right.
 
 [00:36:36] Hector Armstrong:  
-Yeah, that that is that is very surprising. It's I think in some ways it's unprecedented, and that definitely is another piece of evidence that something serious is going on, what I mean, what that is, then we we don't really know for sure. But that definitely something. I mean, that this is something seriously.
+Yeah, that is very surprising. It's I think in some ways it's unprecedented, and that definitely is another piece of evidence that something serious is going on, what I mean, what that is, then we don't really know for sure. But that definitely something. I mean, that this is something seriously.
 
 [00:36:56] Art Bell:  
 All right.
 
 [00:36:56] Hector Armstrong:  
-And it it shouldn't be totally dismissed. And I mean, you know, obviously be because of lack of evidence, this shouldn't be taken totally seriously. But I mean, we should be looking for for you know to find answers.
+And it shouldn't be totally dismissed. And I mean, you know, obviously because of lack of evidence, this shouldn't be taken totally seriously. But I mean, we should be looking for, you know, to find answers.
 
 [00:37:08] Art Bell:  
 All right. Let's take a couple of calls before the top of the hour, Tito, and see what people have to say. East of the Rockies, you're on the air with Tito Armstrong about the Chupacabra. Hi.
 
 [00:37:19] Caller 1:  
-Hello, Tito. Hello. with the Chupacabra, uh huh. Do you think there's any? You talked about it like being from a manifestation of from hell or something of that
+Hello, Tito. Hello. With the Chupacabra, uh huh. Do you think there's any... You talked about it like being from a manifestation of from hell or something of that...
 
 [00:37:30] Art Bell:  
 No, I did. Oh, you did. Yeah, I said, well, obviously a religious person is going to think this thing, the way it looks and the way it operates, is from down under, and I don't mean Australia.
 
 [00:37:43] Caller 1:  
-Yeah. Do you think there's any correlation between that and Howard Stern and Bababooey?
+Yeah. Do you think there's any correlation between that and Howard Stern and Baba Booey?
 
 [00:37:48] Art Bell:  
 Ah, oh, without a doubt, sir.
@@ -425,10 +413,10 @@ Ah, oh, without a doubt, sir.
 Tito, what about you?
 
 [00:37:51] Hector Armstrong:  
-Without
+Without a doubt.
 
 [00:37:52] Art Bell:  
-A doubt. It's unanimous.
+It's unanimous.
 
 [00:37:55] Caller 1:  
 Okay.
@@ -476,22 +464,22 @@ It's true.
 Like down in Mexico or South Puerto Rico, and then up in Portland. Seems pretty strange that they haven't been sighted between the two areas.
 
 [00:39:15] Art Bell:  
-It's a good. It's a good point. Also, I've got a message here that I want to ask you about Tito from the chat room. It says, "Please ask more about the blood that was studied from the animal carcasses." You mentioned that it was an unknown blood type.
+It's a good point. Also, I've got a message here that I want to ask you about, Tito. From the chat room, it says, "Please ask more about the blood that was studied from the animal carcasses." You mentioned that it was an unknown blood type.
 
 [00:39:33] Hector Armstrong:  
-Yeah, there there have been some reports about that. This this blood was analyzed in a lab, and for example, one of the things that that was found is that the iron content of it was there was no correlation between that type of iron content and any other type of blood that that's been found in animals or humans.
+Yeah, there have been some reports about that. This blood was analyzed in a lab, and for example, one of the things that was found is that the iron content of it was there was no correlation between that type of iron content and any other type of blood that's been found in animals or humans.
 
 [00:39:56] Art Bell:  
-Oh, that's that's odd.
+Oh, that's odd.
 
 [00:39:57] Hector Armstrong:  
-Yeah, it is very odd. I mean, I I really cannot confirm this report at all. But if if this is true, then I mean, then that's that's a that's that's a piece of the puzzle, right there. I mean, from from scientific investigation of this, and not just any claim of of some person who claims to have seen this. If this is true, then then it could be actual evidence pointing out that this is something new. I mean, a creature that that is not that I mean would that has no That is new to this earth, or as you said, a mutation of some sort.
+Yeah, it is very odd. I mean, I really cannot confirm this report at all. But if this is true, then I mean, then that's a piece of the puzzle, right there. I mean, from scientific investigation of this, and not just any claim of some person who claims to have seen this. If this is true, then it could be actual evidence pointing out that this is something new. I mean, a creature that is not... that, I mean, would... that has no... that is new to this earth, or as you said, a mutation of some sort.
 
 [00:40:34] Art Bell:  
 Well, I'll say this much. Whatever it is, it seems to me that we've got to get one and study it, and we've got to find out what its sexual habits are like and whether it's multiplying. One can only imagine, with all the reports across this many miles, that it is multiplying rapidly. And you've got to wonder how we should react to it. In other words, whether it is something new, even though horrible to us, normal, and it should be here, or whether we should, as a civilization, decide we are going to eradicate it. But before we do either one or make a decision, we've got to know more about it, which means we've got to get our hands on one.
 
 [00:41:15] Hector Armstrong:  
-Mm-hmm. Exactly. There. I mean, it's. And I guess this is time to bring up the government cover-up angle, which is alive and well with the chupacabras, as it as it seems to be with a lot of things nowadays. Some people have said that the government has captured a couple of these creatures.
+Mm-hmm. Exactly. There. I mean, it's. And I guess this is time to bring up the government cover-up angle, which is alive and well with the chupacabras, as it seems to be with a lot of things nowadays. Some people have said that the government has captured a couple of these creatures.
 
 [00:41:36] Art Bell:  
 Oh.
@@ -506,40 +494,40 @@ Probably
 An email.
 
 [00:41:46] Art Bell:  
-Probably at Wright Patterson Air Force Base, no doubt.
+Probably at Wright-Patterson Air Force Base, no doubt.
 
 [00:41:49] Hector Armstrong:  
-Huh. Could be, and that that they are studying this right now. And then I think it would if I was a government official, then it would be logical for me to get this to keep this quiet at least for the time being
+Huh. Could be, and that they are studying this right now. And then I think it would if I was a government official, then it would be logical for me to get this to keep this quiet at least for the time being.
 
 [00:42:02] Art Bell:  
-Until you figured out what you were dealing with
+Until you figured out what you were dealing with.
 
 [00:42:04] Hector Armstrong:  
-Exactly and basically the the same philosophy that that that that people have been saying that the government hasn't been forthcoming about UFOs is that they they want to avoid a panic so if if I was them and I had a creature then I would definitely keep it quiet for now
+Exactly. And basically the same philosophy that people have been saying that the government hasn't been forthcoming about UFOs is that they want to avoid a panic. So if I was them and I had a creature, then I would definitely keep it quiet for now.
 
 [00:42:20] Art Bell:  
-All right Tito hold on we're going to take a break here at the top of the hour my guest is Tito Armstrong the subject an unusual one La Chupacabra which now is making its debut appearance here in the U S so it's worth listening to anybody want to make a blood donation a lot of calls when we come back.
+All right, Tito, hold on. We're going to take a break here at the top of the hour. My guest is Tito Armstrong, the subject, an unusual one, La Chupacabra, which now is making its debut appearance here in the U.S. So it's worth listening to. Anybody want to make a blood donation? A lot of calls when we come back.
 
 [00:43:40] Ross Mitchell:  
-Welcome to Art Bell, Somewhere in Time, tonight featuring Coast to Coast AM from May eighth, nineteen ninety-six.
+Welcome to Art Bell, Somewhere in Time, tonight featuring Coast to Coast AM from May 8th, 1996.
 
 [00:43:48] Art Bell:  
-Good morning, everybody. We just did two hours on Chupacabra. You know me; I like doing different stuff. We have Tito Armstrong here from Princeton, New Jersey, who operates the webpage that deals exclusively with Chupacabra. If you want to know more about it, go to my webpage and jump to the Chupacabra page. That jump is there for you now. My webpage is `www.artbell.com`. All right, it's off into the world of open line talk radio, and I'll outline some of what we're going to do here in a few moments. I want to let everybody know Vidian is on. We just brought the Vidian program up, so if anybody wants to call and see me do my thing, now is the time. Off into news here in a moment. Credible sources in the U.S. forecast that unless present federal law is changed and quickly, the next generation in America is going to pay more than eighty percent, eighty percent of their income in taxes. Try and imagine that. I think it'll be a revolution. First, that means you and everybody in America will depend on government for everything over your twenty percent allowance. It is going to happen here unless we stop it. Bad news is we're going to have to stop it, do it ourselves. In case you haven't noticed, government gets its power and your money by convincing you it's acting in your interest. You know I'm from the government here to help you. That's how we got into all of this. Good news is we can absolutely force Washington back on track. It's all in the Sentinel strategy from the American Sentinel Group. The information you're going to have to have to light a fire under Washington's butt. For a limited time only, it's nineteen dollars and ninety-five cents. Call 1-800-219-8787 and ask for the Sentinel Strategy. It's your call. The number is 1-800-219-8787. Have Mastercard or Visa ready. Write it down. Call it now. 1-800-219-8787. And one more note on Chupacabra, dear Art. I've seen the website, and you have not seen the look of terror as the victims were overlooking their herd of goats. Somebody needs to interview these people. It was a full blown news story on K M O L in San Antonio, Art. Not. It is Bear. He says Bear County. Bear County is what it is. It is real. How come Linda Moulton Howe hasn't been here by now? These people knew the deal. Well, I would imagine Linda Moulton Howe will make it down there if that's going to be a center of activity for Chupacabra. I wanted to tell you about some guests that I'm working on. I have booked the attorney from the O.J. Simpson trial, Gerald Uelmen, who's written a new book called Lessons from the Trial. He'll be here June 3rd. I'm going to book and have been talking with Jerry Pournelle, Dr. Jerry Pournelle. He wrote, co-wrote actually, a book called Lucifer's Hammer, which I have been a big fan of for a very, very long time. And also, I have been talking with, though I have not booked because he's a busy man, Tom Clancy. I talked to Tom Clancy back and forth with a few email messages early this morning, after the program yesterday morning, actually. Now, and so I even know the title of his new book, but I can't tell. And so, indeed, at some point here, we're going to have Tom Clancy on, and I'm really really looking forward to that. I've wanted to interview Tom Clancy for a long time. So that's a a little bit of what's coming up. Now, this was mentioned on yesterday's show, late in the program, and it appears to be true. Aren't sorry to fill up your mailbox with email, but this new Pepsi drink story is true. There's a new Pepsi drink. Now, it's a pretty strange story. It apparently uses some kind of Brazilian berry. While many Brazilians consider the guanabá berry, I think it is, to be a sexual stimulant, PepsiCo is making no claims like that. It is a new soft drink made with the exotic Amazon fruit. Let's just say people are drawn to the berry by its powerful image and mystery, said Brad Shaw, spokesman for Pepsi at headquarters in Somers, New York. PepsiCo said Monday it is expanding the test marketing of Josta. That's J-O-S-T-A, a carbonated beverage made with this berry that contains caffeine. And they say, they say it is a sexual stimulant. Now they may not be Pepsi; they're not making that claim, but everybody else is saying it. And I think instead of calling it Josta, they should call it Love Potion Number Nine. I don't know if they're going to do that, but I think they ought to. The news from Washington, such as it is, really isn't much. The the big thing today is. the fight over the gas tax. It's kind of dumb. The president had a news conference. Bob Dole had a news conference. The president said he wanted two good clean bills: a temporary repeal of the 4.3 cent gas tax ( temporary through that wording) and a hike in the minimum wage. He'd want that to be permanent. Bob Dole said, " Well, okay, let's do it, but we'll have three clean bills. We'll have we'll have the repeal of the gas tax. I think Bob Dole wants it to be permanent. Yes, we'll have a hike in the minimum wage, and number three, a union labor act, also clean, called the Team Act. Well, late in the day, the president said he'd veto number three, and Bob Dole said, " Un momento, you're going to veto that? Well, then, then we're back to square one. Look, folks, it's what I told you a long time ago about gas prices, and NBC did a big deal on it yesterday. They finally admitted the truth about it all. Gas prices are about to fall anyway. What the president's going to do with one day's supply injected into the system is the only way you'd really affect anything because you're affecting supply and demand. But you know, it's kind of like spitting in the ocean. Good old-fashioned supply and demand-that's really going to cure this, and it is being cured. Foreign oil imports are up, refinery output is up, inventories are up. Wholesale gas in the last week went from 77 to 68 cents. More importantly, crude oil has fallen four dollars per barrel since February. So all of this is going to be apparent at the pump soon. Prices should fall by about the middle of this month, so that you might know what other nations pay for their gas. In the U.S. now, we have an average of one dollar and forty-six cents per gallon. Britain 2.99, Japan 3.90, and in the Netherlands, if you want to tool about, it will cost you four dollars and forty-three cents a gallon. So the whole thing, the political manipulation of this is exactly that, political manipulation, and it's ridiculous. Supply and demand is what is either going to cure or kill all of this. Anyway, it's a useless argument, and what what is of interest is the recent Harris poll that shows Bill Clinton 31 points ahead of Bob Dole, and the obvious question is, is there any way, any way that you can see that Bob Dole could possibly, in any way, beat Bill Clinton. If there is, if you know of any way, I would certainly be interested in knowing about it. And by the way, one of the reasons that I want to bring the author or the co-author of Lucifer's Hammer in is, I'm beginning to get word of a an asteroid that is out there, and I'll try and dig out what information I have on it. We've done a couple of what-if shows regarding asteroids, and yesterday morning, coincidentally, I sat down and watched something. I wonder how many of you recall a movie called Without Warning. Without Warning. I thought that's one of the best things a network ever put together, and I sat down and watched Without Warning again. It is one chilling movie. I don't think you can get a copy of it. I think it was CBS that ran it, and they ran it one time only. it was when was that? Was it Halloween? I think it was Halloween. They did it on the anniversary, on Halloween. And what a frightening movie that was about a comet headed toward Earth. And I wouldn't want to spoil it for anybody who's not seen it yet, but it had a remarkable ending to it. All right, what we're going to do is Open Line Talk Radio. Kavorkian has struck again in Michigan, and he'll probably go end up going on trial once again. There's the guy I'd like to interview, Kavorkin. I'd love to interview Kavorkin. Anybody knows how to get hold of Kavorkin? By all means, get hold of him and tell him I want to interview him. The Whitewater testimony continues. The U.S. is threatening China with sanctions because they keep copying our software, and it's never ending. There's a new report out today saying pollution kills. Ooh, what a surprise! 64,000 Americans meeting their early grave due to pollution. Maybe that's where the chupacabra came from. Who knows? The Court of Appeals has rejected our president's attempt to further delay the Paula Jones case? The president presently has until May 16th to file a petition with the U.S. Supreme Court to get all this stopped. Otherwise, the president goes to trial, be a civil trial. And yesterday we talked a bit about drugs, and I said I didn't say that we should do it. I started something really big. I didn't say that we should do it. Are you listening to me now? I said that it would work, that the government or anybody else could, in effect, interdict some drugs, hardcore drugs, you know, crack cocaine, perhaps, heroin, that sort of thing, and covertly poison those drugs, and the net effect would be people would stop using them. Well, not all people. It's true the hardcore addicts would continue to use those drugs. Of course, they'd be dropping dead, so they wouldn't be back for more. And everybody who was using them socially would go, Ah, I don't want any of that stuff. Thank you. So, you know, that caused all hell to break loose here on the program yesterday when I said that. They called up and said, " But that'd be murder." Well, in a war, people die. In a war, when people die, they don't call it murder. Would it be in this case? Well, I suppose technically so. All right, anything is fair game for talk radio here. Anything at all you want to talk about? Let's rock. West of the Rockies, you're on the air.
+Good morning, everybody. We just did two hours on Chupacabra. You know me; I like doing different stuff. We have Tito Armstrong here from Princeton, New Jersey, who operates the webpage that deals exclusively with Chupacabra. If you want to know more about it, go to my webpage and jump to the Chupacabra page. That jump is there for you now. My webpage is `www.artbell.com`. All right, it's off into the world of open line talk radio, and I'll outline some of what we're going to do here in a few moments. I want to let everybody know Vidian is on. We just brought the Vidian program up, so if anybody wants to call and see me do my thing, now is the time. Off into news here in a moment. Credible sources in the U.S. forecast that unless present federal law is changed and quickly, the next generation in America is going to pay more than 80%, 80% of their income in taxes. Try and imagine that. I think it'll be a revolution first. That means you and everybody in America will depend on government for everything over your 20% allowance. It is going to happen here unless we stop it. Bad news is we're going to have to stop it, do it ourselves. In case you haven't noticed, government gets its power and your money by convincing you it's acting in your interest. You know I'm from the government here to help you. That's how we got into all of this. Good news is we can absolutely force Washington back on track. It's all in the Sentinel strategy from the American Sentinel Group. The information you're going to have to have to light a fire under Washington's butt. For a limited time only, it's $19.95. Call 1-800-219-8787 and ask for the Sentinel Strategy. It's your call. The number is 1-800-219-8787. Have Mastercard or Visa ready. Write it down. Call it now. 1-800-219-8787. And one more note on Chupacabra. Dear Art, I've seen the website, and you have not seen the look of terror as the victims were overlooking their herd of goats. Somebody needs to interview these people. It was a full-blown news story on KMOL in San Antonio, Art. Not. It is Bear. He says Bear County. Bear County is what it is. It is real. How come Linda Moulton Howe hasn't been here by now? These people knew the deal. Well, I would imagine Linda Moulton Howe will make it down there if that's going to be a center of activity for Chupacabra. I wanted to tell you about some guests that I'm working on. I have booked the attorney from the O.J. Simpson trial, Gerald Uelmen, who's written a new book called Lessons from the Trial. He'll be here June 3rd. I'm going to book and have been talking with Jerry Pournelle, Dr. Jerry Pournelle. He wrote, co-wrote actually, a book called Lucifer's Hammer, which I have been a big fan of for a very, very long time. And also, I have been talking with, though I have not booked because he's a busy man, Tom Clancy. I talked to Tom Clancy back and forth with a few email messages early this morning, after the program yesterday morning, actually. Now, and so I even know the title of his new book, but I can't tell. And so, indeed, at some point here, we're going to have Tom Clancy on, and I'm really, really looking forward to that. I've wanted to interview Tom Clancy for a long time. So that's a little bit of what's coming up. Now, this was mentioned on yesterday's show, late in the program, and it appears to be true. Art, sorry to fill up your mailbox with email, but this new Pepsi drink story is true. There's a new Pepsi drink. Now, it's a pretty strange story. It apparently uses some kind of Brazilian berry. While many Brazilians consider the guarana berry, I think it is, to be a sexual stimulant, PepsiCo is making no claims like that. It is a new soft drink made with the exotic Amazon fruit. "Let's just say people are drawn to the berry by its powerful image and mystery," said Brad Shaw, spokesman for Pepsi at headquarters in Somers, New York. PepsiCo said Monday it is expanding the test marketing of Josta. That's J-O-S-T-A, a carbonated beverage made with this berry that contains caffeine. And they say, they say it is a sexual stimulant. Now they may not be Pepsi; they're not making that claim, but everybody else is saying it. And I think instead of calling it Josta, they should call it Love Potion Number Nine. I don't know if they're going to do that, but I think they ought to. The news from Washington, such as it is, really isn't much. The big thing today is the fight over the gas tax. It's kind of dumb. The president had a news conference. Bob Dole had a news conference. The president said he wanted two good clean bills: a temporary repeal of the 4.3-cent gas tax (temporary through that wording) and a hike in the minimum wage. He'd want that to be permanent. Bob Dole said, "Well, okay, let's do it, but we'll have three clean bills. We'll have the repeal of the gas tax." I think Bob Dole wants it to be permanent. "Yes, we'll have a hike in the minimum wage, and number three, a union labor act, also clean, called the TEAM Act." Well, late in the day, the president said he'd veto number three, and Bob Dole said, "Un momento, you're going to veto that? Well, then we're back to square one." Look, folks, it's what I told you a long time ago about gas prices, and NBC did a big deal on it yesterday. They finally admitted the truth about it all. Gas prices are about to fall anyway. What the president's going to do with one day's supply injected into the system is the only way you'd really affect anything because you're affecting supply and demand. But you know, it's kind of like spitting in the ocean. Good old-fashioned supply and demand-that's really going to cure this, and it is being cured. Foreign oil imports are up, refinery output is up, inventories are up. Wholesale gas in the last week went from 77 to 68 cents. More importantly, crude oil has fallen $4 per barrel since February. So all of this is going to be apparent at the pump soon. Prices should fall by about the middle of this month, so that you might know what other nations pay for their gas. In the U.S. now, we have an average of $1.46 per gallon. Britain $2.99, Japan $3.90, and in the Netherlands, if you want to tool about, it will cost you $4.43 a gallon. So the whole thing, the political manipulation of this is exactly that, political manipulation, and it's ridiculous. Supply and demand is what is either going to cure or kill all of this. Anyway, it's a useless argument, and what is of interest is the recent Harris poll that shows Bill Clinton 31 points ahead of Bob Dole, and the obvious question is, is there any way, any way that you can see that Bob Dole could possibly, in any way, beat Bill Clinton? If there is, if you know of any way, I would certainly be interested in knowing about it. And by the way, one of the reasons that I want to bring the author or the co-author of Lucifer's Hammer in is, I'm beginning to get word of an asteroid that is out there, and I'll try and dig out what information I have on it. We've done a couple of what-if shows regarding asteroids, and yesterday morning, coincidentally, I sat down and watched something. I wonder how many of you recall a movie called Without Warning. Without Warning. I thought that's one of the best things a network ever put together, and I sat down and watched Without Warning again. It is one chilling movie. I don't think you can get a copy of it. I think it was CBS that ran it, and they ran it one time only. It was, when was that? Was it Halloween? I think it was Halloween. They did it on the anniversary, on Halloween. And what a frightening movie that was about a comet headed toward Earth. And I wouldn't want to spoil it for anybody who's not seen it yet, but it had a remarkable ending to it. All right, what we're going to do is Open Line Talk Radio. Kevorkian has struck again in Michigan, and he'll probably go end up going on trial once again. There's the guy I'd like to interview, Kevorkian. I'd love to interview Kevorkian. Anybody knows how to get hold of Kevorkian? By all means, get hold of him and tell him I want to interview him. The Whitewater testimony continues. The U.S. is threatening China with sanctions because they keep copying our software, and it's never ending. There's a new report out today saying pollution kills. Ooh, what a surprise! 64,000 Americans meeting their early grave due to pollution. Maybe that's where the chupacabra came from. Who knows? The Court of Appeals has rejected our president's attempt to further delay the Paula Jones case? The president presently has until May 16th to file a petition with the U.S. Supreme Court to get all this stopped. Otherwise, the president goes to trial, be a civil trial. And yesterday we talked a bit about drugs, and I said I didn't say that we should do it. I started something really big. I didn't say that we should do it. Are you listening to me now? I said that it would work, that the government or anybody else could, in effect, interdict some drugs, hardcore drugs, you know, crack cocaine, perhaps, heroin, that sort of thing, and covertly poison those drugs, and the net effect would be people would stop using them. Well, not all people. It's true the hardcore addicts would continue to use those drugs. Of course, they'd be dropping dead, so they wouldn't be back for more. And everybody who was using them socially would go, Ah, I don't want any of that stuff. Thank you. So, you know, that caused all hell to break loose here on the program yesterday when I said that. They called up and said, "But that'd be murder." Well, in a war, people die. In a war, when people die, they don't call it murder. Would it be in this case? Well, I suppose technically so. All right, anything is fair game for talk radio here. Anything at all you want to talk about? Let's rock. West of the Rockies, you're on the air. Hi.
 
 [00:56:44] Caller 3 (Rafael):  
-Hi. Hi, how you doing? This is Rafael from Bakersfield.
+Hi, how you doing? This is Rafael from Bakersfield.
 
 [00:56:46] Art Bell:  
 Ah, yes, Rafael.
 
 [00:56:47] Caller 3 (Rafael):  
-Yeah, I'm listening to you through a forty KVEG.
+Yeah, I'm listening to you through 840 KVEG.
 
 [00:56:52] Art Bell:  
-That's right. Well, I'm
+That's right.
 
 [00:56:54] Caller 3 (Rafael):  
-Buckling in the Bakersfield station because they don't give you the Dreamland complete. So,
+Well, I'm buckling in the Bakersfield station because they don't give you the Dreamland complete. So,
 
 [00:57:00] Art Bell:  
 Oh, I see.
@@ -551,13 +539,13 @@ I'm telling everybody in Bakersfield, watch it on 840.
 Listen, no, you don't watch. We're not on television, Rafael. We're radio, so you got to listen to it on 840, or of course KNZR in Bakersfield.
 
 [00:57:12] Caller 3 (Rafael):  
-All right. Anyway, I want to talk about the drug. Remember, about 15 years ago, marijuana was contaminated with paracquat.
+All right. Anyway, I want to talk about the drug. Remember, about 15 years ago, marijuana was contaminated with paraquat.
 
 [00:57:23] Art Bell:  
-Paracquat. It was called paracquat.
+Paraquat. It was called paraquat.
 
 [00:57:25] Caller 3 (Rafael):  
-Paracquat. Yeah, that didn't stop it at all.
+Paraquat. Yeah, that didn't stop it at all.
 
 [00:57:28] Art Bell:  
 No, but that also didn't kill people.
@@ -602,7 +590,7 @@ But I mean, he did marry her, right?
 Well, after that. But talk about character, man.
 
 [00:58:04] Art Bell:  
-Married her though.
+He married her, though?
 
 [00:58:05] Caller 3 (Rafael):  
 Yeah.
@@ -614,7 +602,7 @@ So
 Nothing.
 
 [00:58:07] Art Bell:  
-Chupacabra. Did the honorable? That's quite a jump. Now we're going to talk about Chupacabra. All right.
+Chupacabra. He did the honorable thing. That's quite a jump. Now we're going to talk about Chupacabra. All right.
 
 [00:58:12] Caller 3 (Rafael):  
 Well, I have a lot of things. Oh, you should read the latest Roswell letter too.
@@ -665,16 +653,16 @@ As I listened to your program tonight about it, first time I've ever heard of th
 Oh yes.
 
 [00:59:12] Caller 4:  
-Something that you know people have seen Have evidence of its being, but have never caught. And I have a feeling that it's going to be the same thing with the chupacabra. That it's been around so long that nobody's ever going to catch it.
+Something that you know people have seen, have evidence of its being, but have never caught. And I have a feeling that it's going to be the same thing with the chupacabra. That it's been around so long that nobody's ever going to catch it.
 
 [00:59:29] Art Bell:  
 Well, you never know. I mean, maybe the dumb thing will run into a boxed alley or something one of these days, and they'll get it.
 
 [00:59:38] Caller 4:  
-Yeah, that's kind of like Sasquatch. You think you jump out like the the movie Harry and the Hendersons.
+Yeah, that's kind of like Sasquatch. You think you jump out like the movie Harry and the Hendersons.
 
 [00:59:44] Art Bell:  
-You know what I don't like about this? I mean, anything that could run, say, sixty-five miles an hour.
+You know what I don't like about this? I mean, anything that could run, say, 65 miles an hour.
 
 [00:59:50] Caller 4:  
 Yeah.
@@ -713,7 +701,7 @@ Hi, Art.
 Yes, hello.
 
 [01:00:17] Caller 5 (Sean):  
-Yeah, hi. I was calling to talk about the a chupacabra.
+Yeah, hi. I was calling to talk about the chupacabra.
 
 [01:00:22] Art Bell:  
 All right.
@@ -731,13 +719,13 @@ And what I wanted to talk to him about is I spent some time down in Peru.
 Yes.
 
 [01:00:37] Caller 5 (Sean):  
-In a little village called Ushantaida, and the shaman down there, which is really unusual, He had a pipe carved out of this creature, and the first time I saw the creature, I said, I asked him through the translator, I said, "What is that?" And he explained to me through the translator that that was the spirit that protected the village, and that creature that was carved was a winged creature. And what was most amazing about it is they had put these two huge red orange beads in the creature as eyes.
+In a little village called Ushantaida, and the shaman down there, which is really unusual, he had a pipe carved out of this creature, and the first time I saw the creature, I said, I asked him through the translator, I said, "What is that?" And he explained to me through the translator that that was the spirit that protected the village, and that creature that was carved was a winged creature. And what was most amazing about it is they had put these two huge red-orange beads in the creature as eyes.
 
 [01:01:18] Art Bell:  
-Yes,
+Yes.
 
 [01:01:18] Caller 5 (Sean):  
-It had wings, big huge ears, and I asked him, " Have you seen this creature?" And he said many times, and he told everyone at night, he said, " If you see this creature, do not follow it into the jungle. It's very, very bad. But it is a protector, and he, what they believe, and I wanted to ask Tito if he had had any reports about this at all, is that it came from the spirit world, and it was a protector. However, they believe.
+It had wings, big huge ears, and I asked him, "Have you seen this creature?" And he said many times, and he told everyone at night, he said, "If you see this creature, do not follow it into the jungle. It's very, very bad, but it is a protector." And he, what they believe, and I wanted to ask Tito if he had had any reports about this at all, is that it came from the spirit world, and it was a protector. However, they believe.
 
 [01:01:46] Art Bell:  
 Listen, sir, I've got a break. Do you want to hold on?
@@ -752,10 +740,10 @@ Stay where you are. We'll bring you back after the break. It's our nickel.
 These are the Statler Brothers.
 
 [01:04:16] Ross Mitchell:  
-Listening to Art Bell, Somewhere in Time, tonight, featuring a replay of Coast to Coast AM from May eighth, nineteen ninety six.
+You're listening to Art Bell, Somewhere in Time, tonight, featuring a replay of Coast to Coast AM from May 8th, 1996.
 
 [01:04:24] Art Bell:  
-It certainly is, and I've got a little information for you here. Remember, I told you I'm pursuing Dr. Jerry Parnell, co-author of Lucifer's Hammer. Let me tell you one of the reasons why. I got this delivered to me on the internet today. Astronomers are keeping a watchful eye on Markoltz II, a comet discovered to be racing toward the sun by an American scientist last month. Shortly after the comet was discovered, observers reported the comet had broken up in a manner similar to Comet Shoemaker-Levy 9 before its impact with Jupiter in July. There is some concern the fragments of Comet Markoltz II could impact the Earth in the future. Five fragments have been spotted thus far. All are headed for Earth's orbit. However, astronomers warn it is extremely difficult to predict the long-term behavior of the comet fragments, and advise the comet will be monitored closely. That was from Dr. Byron Weeks, who signs it. Let a smile be your umbrella. Yep. West of the Rockies, you're back on the air again. Hi.
+It certainly is, and I've got a little information for you here. Remember, I told you I'm pursuing Dr. Jerry Pournelle, co-author of Lucifer's Hammer? Let me tell you one of the reasons why. I got this delivered to me on the internet today. "Astronomers are keeping a watchful eye on Machholz II, a comet discovered to be racing toward the sun by an American scientist last month. Shortly after the comet was discovered, observers reported the comet had broken up in a manner similar to Comet Shoemaker-Levy 9 before its impact with Jupiter in July. There is some concern the fragments of Comet Machholz II could impact the Earth in the future. Five fragments have been spotted thus far. All are headed for Earth's orbit. However, astronomers warn it is extremely difficult to predict the long-term behavior of the comet fragments, and advise the comet will be monitored closely." That was from Dr. Byron Weeks, who signs it, "Let a smile be your umbrella." Yep. West of the Rockies, you're back on the air again. Hi.
 
 [01:05:39] Caller 5 (Sean):  
 Yeah. Hi, Art. Anyway, I was speaking to you about. I didn't catch the first part of what Tito said, but what I was curious about was whether or not because I actually have I brought home with me because I was so amazed at this creature because the shaman had said that he had physically seen the creature and that it was the protector of the village. I have a staff with a carving of this creature on it, with the big orange eyes in it.
@@ -764,16 +752,16 @@ Yeah. Hi, Art. Anyway, I was speaking to you about. I didn't catch the first par
 Wow!
 
 [01:06:06] Caller 5 (Sean):  
-And I was wondering what they believe is it's from the spirit world, but they believe that it comes from Middle Earth. And what I was wondering was whether he Tito had spoke at all about if there had been any knowledge or anyone to come forth saying that it was the possibility or if he had any reports. I know they'd be obviously a lot more difficult. As in
+And I was wondering what they believe is it's from the spirit world, but they believe that it comes from Middle Earth. And what I was wondering was whether he Tito had spoke at all about if there had been any knowledge or anyone to come forth saying that it was the possibility or if he had any reports. I know they'd be obviously a lot more difficult.
 
 [01:06:26] Art Bell:  
-From the Earth,
+As in from the Earth?
 
 [01:06:28] Caller 5 (Sean):  
 Not from the Earth, but from the spirit world itself.
 
 [01:06:30] Art Bell:  
-Well, yes, yes. All right, look, we had a man from who was the state director for Mufon in Florida, presently in Los Angeles, who I brought on the program. He said there was a report of somebody who had literally seen the earth open. Strange, I know it sounds strange, but this might indeed be the source of these creatures. Might be. I don't know. I have no way of knowing. All right, back to it we go. Frankly, I am not surprised by reports of the chupacabra. I'm not surprised that these kinds of things are going on. Somehow, it all fits in, doesn't it? I'm not sure how, but it all fits in with what's going on in the world today. It just sort of fits in. New diseases. new creatures, new things just about every day. Maybe it's always been that way. I don't know, but it does seem to be accelerating, doesn't it? West of the Rockies, you're on the air. Hello.
+Well, yes, yes. All right, look, we had a man from who was the state director for MUFON in Florida, presently in Los Angeles, who I brought on the program. He said there was a report of somebody who had literally seen the earth open. Strange, I know it sounds strange, but this might indeed be the source of these creatures. Might be. I don't know. I have no way of knowing. All right, back to it we go. Frankly, I am not surprised by reports of the chupacabra. I'm not surprised that these kinds of things are going on. Somehow, it all fits in, doesn't it? I'm not sure how, but it all fits in with what's going on in the world today. It just sort of fits in. New diseases, new creatures, new things just about every day. Maybe it's always been that way. I don't know, but it does seem to be accelerating, doesn't it? West of the Rockies, you're on the air. Hello.
 
 [01:07:45] Caller 6 (Barbie):  
 Hi, Art. This is Barbie from Mesa, Arizona.
@@ -785,19 +773,19 @@ Hi, Barbie.
 And I wanted to let you know about that odd soda that you guys have been talking about.
 
 [01:07:54] Art Bell:  
-You mean Love Potion Number Nine? That's what I'm. I wouldn't
+You mean Love Potion Number Nine? That's what I'm.
 
 [01:07:58] Caller 6 (Barbie):  
-Exactly call it that. That's guiana that they put in that, which is a really high caffeine herb from South America. It is not an aphrodisiac.
+I wouldn't exactly call it that. That's guarana that they put in that, which is a really high caffeine herb from South America. It is not an aphrodisiac.
 
 [01:08:05] Art Bell:  
 Listen, dear, would you turn your radio off for us, please?
 
 [01:08:08] Caller 6 (Barbie):  
-Oh, I'm sorry, I missed
+Oh, I'm sorry, I missed one.
 
 [01:08:09] Art Bell:  
-One. You mean you have multiple radios on?
+You mean you have multiple radios on?
 
 [01:08:14] Caller 6 (Barbie):  
 Got to be able to hear you. I can only hear the one in the bedroom. In the bedroom.
@@ -809,7 +797,7 @@ I see. All right. Well, you say it is not an aphrodisiac.
 It's not an aphrodisiac. Actually, it's an adrenal stimulant.
 
 [01:08:23] Art Bell:  
-Well, maybe that is for some a an aphrodisiac, and maybe if people think it's an aphrodisiac, it is.
+Well, maybe that is, for some, an aphrodisiac, and maybe if people think it's an aphrodisiac, it is.
 
 [01:08:32] Caller 6 (Barbie):  
 You're right. There is a psychological factor to it.
@@ -818,22 +806,16 @@ You're right. There is a psychological factor to it.
 Yeah, exactly.
 
 [01:08:36] Caller 6 (Barbie):  
-But that's what it is. It's guarana, and it's a it's an herb from South America, which is like caffeine. It's it is caffeine.
-
-[01:08:42] Art Bell:  
-That's
-
-[01:08:42] Caller 6 (Barbie):  
-Basically what it is.
+But that's what it is. It's guarana, and it's an herb from South America, which is like caffeine. It is caffeine. That's basically what it is.
 
 [01:08:43] Art Bell:  
-Caffeine is thought by many to be an an a you know stimulant and aphrodisiac and stuff. So maybe maybe in that loose sense they they're classing it there. Anyway, it's bound to be popular. Have you had any?
+Caffeine is thought by many to be a, you know, stimulant and aphrodisiac and stuff. So maybe in that loose sense they're classing it there. Anyway, it's bound to be popular. Have you had any?
 
 [01:08:57] Caller 6 (Barbie):  
-I've used guarana before in in conjunction with a diet, that didn't do anything for me. A
+I've used guarana before in conjunction with a diet, that didn't do anything for me.
 
 [01:09:05] Art Bell:  
-Diet, huh?
+A diet, huh?
 
 [01:09:06] Caller 6 (Barbie):  
 Sure, it's like caffeine. It stimulates your nervous system and it depresses your appetite.
@@ -842,13 +824,13 @@ Sure, it's like caffeine. It stimulates your nervous system and it depresses you
 All right. Well, thank you very much. It seems anything that would do that, water could be said to have aphrodisiac qualities to it. I think they'd have changed the name. Hey, PepsiCo, change the name. You know, if you're going to stick your neck out, go out all the way. Call it Love Potion Number Nine. It'll sell like crazy. Wild Card Line, you're on the air. Hello.
 
 [01:09:34] Caller 7 (Shadow):  
-Yes, you got the shadow here from Citrus Heights.
+Yes, you got the Shadow here from Citrus Heights.
 
 [01:09:37] Art Bell:  
 Hello, Shadow.
 
 [01:09:38] Caller 7 (Shadow):  
-Yeah, I want to ask you three things. First of all, could you play the the cat sound effect you got? I'm recording your show, and I'd like to play it back for my parents' cat.
+Yeah, I want to ask you three things. First of all, could you play the cat sound effect you got? I'm recording your show, and I'd like to play it back for my parents' cat.
 
 [01:09:47] Art Bell:  
 For your parents' cat?
@@ -860,13 +842,10 @@ Uh huh. Sure. The other thing I want to say, I got an idea for a good guest host
 Say I am. Yes.
 
 [01:09:57] Caller 7 (Shadow):  
-Yeah. Have you heard of Ray Charles Ferrell?
+Yeah. Have you heard of Ray Taliaferro?
 
-[01:09:59] Unknown Speaker 2:  
-Yeah,
-
-[01:10:00] Art Bell:  
-I've heard of Ray.
+[01:09:59] Art Bell:  
+Yeah, I've heard of Ray.
 
 [01:10:02] Caller 7 (Shadow):  
 I thought you were.
@@ -875,16 +854,10 @@ I thought you were.
 Are you? Are you? Are you kidding?
 
 [01:10:05] Caller 7 (Shadow):  
-I'm kidding. Of course, I'm kidding. I just had to throw it because I know most of your your listeners have never heard of him, and of course, us on the West Coast have heard of him. So I thought I'd throw that out just to see what your reaction would be.
+I'm kidding. Of course, I'm kidding. I just had to throw it because I know most of your listeners have never heard of him, and of course, us on the West Coast have heard of him. So I thought I'd throw that out just to see what your reaction would be.
 
 [01:10:19] Art Bell:  
-My reaction is that my audience would lynch me when I got back in the country.
-
-[01:10:23] Caller 7 (Shadow):  
-I
-
-[01:10:24] Art Bell:  
-Mean, Ray's. Ray's. Look, I've talked to Ray. Ray's actually a very nice guy, but I don't think he'd precisely fit in, you know.
+My reaction is that my audience would lynch me when I got back in the country. I mean, Ray's. Ray's. Look, I've talked to Ray. Ray's actually a very nice guy, but I don't think he'd precisely fit in, you know.
 
 [01:10:31] Caller 7 (Shadow):  
 Oh, anyway, I just want to say hello to everyone working for Premium Security. That's the company I work for.
@@ -902,40 +875,34 @@ All right, you got in your plug.
 Okay, bye.
 
 [01:10:41] Art Bell:  
-Thanks, bye. Ray's a good guy, actually. Ray is every inch the liberal on in San Francisco, and I've listened to Ray for years. It's the only radio I ever kicked. Once I kicked a radio listening to Ray, it was a horrible thing to do. I regret it to this day. He's something else. Anyway, by request, here it comes. Get any cats you have off your lap. I hereby warn you. Get them off your lap, or they're going to do a peel out on your lap that you're not going to like one bit. Because here comes the. This is so good, so good. I even my cats, who have heard it now a million times, react the same way every time they hear it. They go absolutely nuts. I am convinced the following is a real true sound of a cat getting its tail stepped on. And and you just you've got to see the expression on your cat. Dogs like it. Dogs like it. They seem to enjoy it when when the sound. You know, it's obviously a cat in great distress. I really suspect a tail being crunched or something. I don't know. I don't know how they got it, but I bet that's how they got it. Anyway, check this out. Turn the volume up and watch your cat's face. Here it comes. Absolutely guaranteed. First time caller line. You're on the air.
+Thanks, bye. Ray's a good guy, actually. Ray is every inch the liberal on in San Francisco, and I've listened to Ray for years. It's the only radio I ever kicked. Once I kicked a radio listening to Ray, it was a horrible thing to do. I regret it to this day. He's something else. Anyway, by request, here it comes. Get any cats you have off your lap. I hereby warn you. Get them off your lap, or they're going to do a peel out on your lap that you're not going to like one bit. Because here comes the. This is so good, so good. I even my cats, who have heard it now a million times, react the same way every time they hear it. They go absolutely nuts. I am convinced the following is a real true sound of a cat getting its tail stepped on. And you just you've got to see the expression on your cat. Dogs like it. Dogs like it. They seem to enjoy it when the sound. You know, it's obviously a cat in great distress. I really suspect a tail being crunched or something. I don't know. I don't know how they got it, but I bet that's how they got it. Anyway, check this out. Turn the volume up and watch your cat's face. Here it comes. Absolutely guaranteed. First time caller line. You're on the air.
 
 [01:12:13] Caller 8:  
-Hello, Mr. El.
+Hello, Mr. Bell.
 
 [01:12:13] Art Bell:  
 Hi.
 
 [01:12:15] Caller 8:  
-I had a kind of a folklore story
-
-[01:12:17] Art Bell:  
-From
-
-[01:12:17] Caller 8:  
-The Philippines. It has to do kind of with the chucacabra.
+I had a kind of a folklore story from the Philippines. It has to do kind of with the chupacabra.
 
 [01:12:20] Art Bell:  
-Yes. Yes. Over
+Yes. Yes.
 
 [01:12:22] Caller 8:  
-In the Philippines, they have what's called the manananggal. You ever heard of it?
+Over in the Philippines, they have what's called the manananggal. You ever heard of it?
 
 [01:12:25] Art Bell:  
 No, I haven't.
 
 [01:12:27] Caller 8:  
-It's a it's kind of a vampire-like creature where at night leaves the lower half of its body in the room, flies out the window, go around the land, taking young children.
+It's kind of a vampire-like creature where it at night leaves the lower half of its body in the room, flies out the window, go around the land, taking young children.
 
 [01:12:37] Art Bell:  
 Right.
 
 [01:12:38] Caller 8:  
-Anyway, I heard about this down at language school in psychological operations for the army, and they talked about how the CIA back-I don't know-I think it was in the ' 70s-used to do. They used to grab people, the rebels. They grab one of the guys and take him off and kill him, drain out his blood and leave him. That's kind of a psychological type thing. So I don't know how much truth there is to it, but it's kind of an interesting story. It's an interesting folklore, and as you said, there's all kinds of.
+Anyway, I heard about this down at language school in psychological operations for the Army, and they talked about how the CIA back-I don't know-I think it was in the '70s-used to do. They used to grab people, the rebels. They grab one of the guys and take him off and kill him, drain out his blood and leave him. That's kind of a psychological type thing. So I don't know how much truth there is to it, but it's kind of an interesting story. It's an interesting folklore, and as you said, there's all kinds of.
 
 [01:13:05] Art Bell:  
 Well, I would like for all of this to stay folklore. The problem is, at the moment, it's not.
@@ -971,7 +938,7 @@ This is Leonard from San Antonio, Nuevo Mexico, calling you.
 Bexar County, right?
 
 [01:13:53] Caller 9 (Leonard):  
-Yes, sir. B E X A R, but it's pronounced B E A R.
+Yes, sir. B-E-X-A-R, but it's pronounced B-E-A-R.
 
 [01:13:57] Art Bell:  
 I finally got that. Believe me, I made that mistake once, and I got 10,000 faxes from Bexar County.
@@ -983,7 +950,7 @@ I've been trying for a couple hours now to get a hold of you. A little footnote 
 Yes.
 
 [01:14:10] Caller 9 (Leonard):  
-I've been there before. Back in the late '60s, it was reported in the newspapers, San Antonio Light and the Express News, that there was cattle mutilations and there were sightings of a bird the size of a small airplane.
+I've been there before. Back in the late '60s, it was reported in the newspapers, San Antonio Light and the Express-News, that there was cattle mutilations and there were sightings of a bird the size of a small airplane.
 
 [01:14:28] Art Bell:  
 The size of a small airplane?
@@ -1016,16 +983,16 @@ Where are you now?
 I'm in Amarillo.
 
 [01:14:55] Art Bell:  
-Amarillo. Yes, sir. Okay. Well. All right. Thank you very much. Yes, there are. I can tell you. I was asking because I already knew. There are a lot of stories running now about Chupacabra in San Antonio. And if you look at a map, if you look carefully at a map and look where San Antonio is, it's no big surprise. Look at Mexico, look at San Antonio, and look at the southern U.S. border and California. And I don't know about this. All the reports we're getting right now from Oregon, but it makes sense that it would be hitting in the border areas first. And bear in mind, there is a story from Mexico City. It was on Mexican television Network, showing a man who had been unfortunately attacked by a chupacabra. So it's getting it's getting fairly serious. East of the Rockies, you're on the air. Hello.
+Amarillo. Yes, sir. Okay. Well. All right. Thank you very much. Yes, there are. I can tell you. I was asking because I already knew. There are a lot of stories running now about Chupacabra in San Antonio. And if you look at a map, if you look carefully at a map and look where San Antonio is, it's no big surprise. Look at Mexico, look at San Antonio, and look at the southern U.S. border and California. And I don't know about this. All the reports we're getting right now from Oregon, but it makes sense that it would be hitting in the border areas first. And bear in mind, there is a story from Mexico City. It was on Mexican television network, showing a man who had been unfortunately attacked by a chupacabra. So it's getting fairly serious. East of the Rockies, you're on the air. Hello.
 
 [01:15:59] Caller 10 (Deborah):  
-Hi Art, this is Deborah, Columbia, South Carolina.
+Hi, Art. This is Deborah in Columbia, South Carolina.
 
 [01:16:02] Art Bell:  
-Hi Deborah.
+Hi, Deborah.
 
 [01:16:03] Caller 10 (Deborah):  
-I was thinking about your recent show on the Philadelphia experiment and the cloaking process.
+I was thinking about your recent show on the Philadelphia Experiment and the cloaking process.
 
 [01:16:09] Art Bell:  
 Yes.
@@ -1061,7 +1028,7 @@ Right, Armstrong. He mentioned that there were some hit songs in Puerto Rico.
 That well, as a matter of
 
 [01:17:19] Caller 11 (Ben):  
-Tupacabra.
+Chupacabra.
 
 [01:17:19] Art Bell:  
 As a matter of fact, if you go to his web page, I believe you can download one of them.
@@ -1097,7 +1064,7 @@ Excellent program there.
 Well, interesting. I try to do programs that other people don't do. You know, people say I'm nuts. Maybe I am.
 
 [01:17:52] Caller 12:  
-Okay, I'll try to run through the quick list here. Matter of fact, last week heard Stanton Friedman on a Florida program, there radio program, yes. That the there was a UFO crash in Brazil somewhere. Two.
+Okay, I'll try to run through the quick list here. Matter of fact, last week I heard Stanton Friedman on a Florida program, there radio program, yes. That there was a UFO crash in Brazil somewhere. Two.
 
 [01:18:07] Art Bell:  
 No, no, no, no. That's wrong.
@@ -1112,28 +1079,28 @@ Wrong, wrong. Stanton is going down to a conference in Brazil.
 Well, no, I heard on a program there was maybe either Brazil or somewhere there about southern South America.
 
 [01:18:21] Art Bell:  
-Well, the rumor was that it was a UFO crash. From what I heard from Stanton, it's not true. Ah. It it grew out of the fact that he is going to a conference in Brazil.
+Well, the rumor was that it was a UFO crash. From what I heard from Stanton, it's not true. Ah. It grew out of the fact that he is going to a conference in Brazil.
 
 [01:18:32] Caller 12:  
-Okay. Well, I just thought. Well, what they talked about was that that there there was two bodies. One had passed away, then one was taken to the United States, and any possible for the Tupacaba you know, the alien connection, shall we say, is some sort of hybrid. Well, you know, yeah. The lady talked about opening that window, shall we say. Yes. The the well.
+Okay. Well, I just thought. Well, what they talked about was that there was two bodies. One had passed away, then one was taken to the United States, and any possible for the chupacabra, you know, the alien connection, shall we say, is some sort of hybrid. Well, you know, yeah. The lady talked about opening that window, shall we say. Yes. The, well.
 
 [01:19:01] Art Bell:  
 What do you think? Let me ask you what you think. Do you think this chupacabra thing is real, or do you think it is just some growing myth?
 
 [01:19:09] Caller 12:  
-Well, I would not be surprised if it were real. Simply is that the information you gather from different sources, the the they have the wild man of Russia, they call it. They used observed up to speeds of forty five miles an hour.
+Well, I would not be surprised if it were real. Simply is that the information you gather from different sources, they have the wild man of Russia, they call it. They used observed up to speeds of 45 miles an hour.
 
 [01:19:23] Art Bell:  
 Yep.
 
 [01:19:25] Caller 12:  
-Well, you know, the matter of fact, I was, I, I got a, I got a kick out of. I was out in the garage moving things around. I got to get a car and our restoration vehicle, and I heard the person call about the Raptors, and I thought, finally, you know, I mean, that sort of speed, something with that sort of potential.
+Well, you know, the matter of fact, I was, I got a kick out of. I was out in the garage moving things around. I got to get a car and our restoration vehicle, and I heard the person call about the raptors, and I thought, finally, you know, I mean, that sort of speed, something with that sort of potential.
 
 [01:19:43] Art Bell:  
 Sounds like a raptor, doesn't it?
 
 [01:19:45] Caller 12:  
-Well, to have that sort of speed, it you know, the Archaeopteryx was the you know sort of the forefront of the the birds, shall we say, nowadays, the present day or the.
+Well, to have that sort of speed, it you know, the Archaeopteryx was the you know sort of the forefront of the birds, shall we say, nowadays, the present day or the.
 
 [01:19:56] Art Bell:  
 It's enough to make a person agoraphobic.
@@ -1148,7 +1115,7 @@ Yeah.
 So you see, it's open to speculation.
 
 [01:20:12] Art Bell:  
-Plaintiff barks disappearing into the sunset. Yes. In San Francisco, art all hell broke loose today. The headlines screamed: Congress assails same-sex marriage, and families intact, and city blasts policy. And such regarding a bill introduced to define marriage as one man, one woman. A bill introduced to define marriage as one man, one woman. When my faxer says, are people going to decide that they need to speak up, or are we in an era where families are to become non-existent? Marriage is a biblical term. In states where same-sex marriage is proposed, the statutes force churches and synagogues to fall under the political strong arm of having to perform such marriages. If union were the term, it would almost be different. But no, the term marriage is used in all cases to one, make folks feel normal. Adoption is next because when marriage doesn't do it, maybe kids will. Two, eliminate the objections of the Bible and Quran and such, believing churches, synagogues, and temples. And three, pave the way for the formation of an official religion in violation of the First Amendment. But who cares under a world government? Come on, folks, wake up. Art in San Francisco. Well, how do you guys feel about that? Should marriage be defined by law as one man, one woman? West of the Rockies, you're on the air.
+Plaintive barks disappearing into the sunset. Yes. In San Francisco, Art, all hell broke loose today. The headlines screamed: Congress assails same-sex marriage, and families intact, and city blasts policy. And such regarding a bill introduced to define marriage as one man, one woman. A bill introduced to define marriage as one man, one woman. "When," my faxer says, "are people going to decide that they need to speak up, or are we in an era where families are to become non-existent? Marriage is a biblical term. In states where same-sex marriage is proposed, the statutes force churches and synagogues to fall under the political strong arm of having to perform such marriages. If union were the term, it would almost be different. But no, the term marriage is used in all cases to one, make folks feel normal. Adoption is next because when marriage doesn't do it, maybe kids will. Two, eliminate the objections of the Bible and Quran and such, believing churches, synagogues, and temples. And three, pave the way for the formation of an official religion in violation of the First Amendment. But who cares under a world government? Come on, folks, wake up." Art in San Francisco. Well, how do you guys feel about that? Should marriage be defined by law as one man, one woman? West of the Rockies, you're on the air.
 
 [01:21:59] Caller 13 (John):  
 Art Bell.
@@ -1181,7 +1148,13 @@ Just wanted to say... Doo-doo-doo-doo!
 That was it, huh? I think that was his attempt at Gabriel's horn. Wasn't a very good one, was it? That was more like Tim's horn or something. East of the Rockies, you're on the air.
 
 [01:22:22] Caller 14:  
-Hello. Hello. Yes, who is this, man?
+Hello?
+
+[01:22:23] Art Bell:  
+Hello.
+
+[01:22:24] Caller 14:  
+Yes, who is this, man?
 
 [01:22:25] Art Bell:  
 Who are you calling?
@@ -1217,52 +1190,43 @@ Because my parents reside in Puerto Rico, and I had heard about this a long, lon
 Right.
 
 [01:22:47] Caller 14:  
-And it was brought out by the mayor of the town where this creature first appeared. It's called Canovanas.
+And it was brought out by the mayor of the town where this creature first appeared. It's called Canóvanas.
 
 [01:22:53] Art Bell:  
 Oh.
 
 [01:22:53] Caller 14:  
-And it's a very small town, almost at the foot of the El Junque National Forest.
+And it's a very small town, almost at the foot of the El Yunque National Forest.
 
 [01:22:58] Art Bell:  
 Right.
 
 [01:22:59] Caller 14:  
-And when he first brought it out, you know, and called the news and the law enforcement, everybody was like making fun of him,
-
-[01:23:04] Art Bell:  
-Saying, "
-
-[01:23:05] Caller 14:  
-Well, he's just trying to call attention to himself." But he persisted with the information that this is really going on. And then I think there was an interview in one of the Univision Spanish shows, Christina.
+And when he first brought it out, you know, and called the news and the law enforcement, everybody was like making fun of him, saying, "Well, he's just trying to call attention to himself." But he persisted with the information that this is really going on. And then I think there was an interview in one of the Univision Spanish shows, Cristina.
 
 [01:23:19] Art Bell:  
-So you believe you believe the chupacabra is very real? I take it.
+So you believe the chupacabra is very real, I take it?
 
 [01:23:23] Caller 14:  
-I think so because when I my parents sent me the newspapers from Puerto Rico, and they had pictures of the animals with this wound on their neck.
+I think so because when my parents sent me the newspapers from Puerto Rico, and they had pictures of the animals with this wound on their neck.
 
 [01:23:31] Art Bell:  
 Right.
 
 [01:23:32] Caller 14:  
-And I mean the story was all over the place. And in this Christina show in Univision, they interviewed one of the veterinarians that looked the animals.
+And I mean the story was all over the place. And in this Cristina show in Univision, they interviewed one of the veterinarians that looked at the animals.
 
 [01:23:41] Art Bell:  
 Listen, dear, I've got a break coming up. Can you hold?
 
 [01:23:43] Caller 14:  
-Sure.
-
-[01:23:43] Unknown Speaker 3:  
-Yeah.
+Sure, yeah.
 
 [01:23:44] Art Bell:  
-All right, we'll hold you through the news and come right back to you. Chupacabra, animals coming across, blood suckers, strange times, cursed to live in strange times, folks. Oh, la, la, la, la, la, la. la la la.
+All right, we'll hold you through the news and come right back to you. Chupacabra, animals coming across, bloodsuckers, strange times, cursed to live in strange times, folks. Oh, la, la, la, la, la, la, la, la, la.
 
 [01:25:50] Art Bell:  
-Tighten down the hatches, everybody. I'm about to change the subject and it's going to get very serious. Well, I guess the chupacabra is very, very serious in its own way. But I've got a story here that's going to curl your hair. So get ready. Let us finish up with this young lady, and I'm sorry, where were you?
+Batten down the hatches, everybody. I'm about to change the subject and it's going to get very serious. Well, I guess the chupacabra is very, very serious in its own way. But I've got a story here that's going to curl your hair. So get ready. Let us finish up with this young lady, and I'm sorry, where were you?
 
 [01:26:19] Caller 14:  
 Leavenworth, Kansas.
@@ -1283,34 +1247,22 @@ That's true, and a couple of other prisons around this place. It's called Prison
 Prison Town, huh? Well, anyway, on the Chupacabra.
 
 [01:26:36] Caller 14:  
-Ah, yes, going back to the Chupacabras. yeah, these animals first appear in Puerto Rico, and lately it's been appearing all over the place. But it's also been all over the island too, in different towns, different different you know, like West Coast, East Coast, Southern Coast of the island.
+Ah, yes, going back to the Chupacabras. Yeah, these animals first appear in Puerto Rico, and lately it's been appearing all over the place. But it's also been all over the island too, in different towns, different, you know, like West Coast, East Coast, Southern Coast of the island.
 
 [01:26:50] Art Bell:  
 Yes.
 
 [01:26:51] Caller 14:  
-And it's getting pretty weird. At first, you know, I was skeptical too, and I said, oh, you know, this is just publicity, whatever. But then I watch Unsolved Mysteries, and they had sent a crew down there too to look into it, and some other people that are related to like to UFOs and things like that also went down there
-
-[01:27:10] Art Bell:  
-To
-
-[01:27:11] Caller 14:  
-Look into it. But nothing has come out. No one has come up with anything real about you know what's going on.
+And it's getting pretty weird. At first, you know, I was skeptical too, and I said, oh, you know, this is just publicity, whatever. But then I watch Unsolved Mysteries, and they had sent a crew down there too to look into it, and some other people that are related to like to UFOs and things like that also went down there to look into it. But nothing has come out. No one has come up with anything real about, you know, what's going on.
 
 [01:27:17] Art Bell:  
-Even our Linda How from Dreamland has gone down there and interviewed people who have seen this damn thing.
-
-[01:27:25] Caller 14:  
-And
-
-[01:27:26] Art Bell:  
-So I too have come around. I first thought myth, weird, odd, and so on and so on. Right. But now the reports appear to be everywhere.
+Even our Linda Howe from Dreamland has gone down there and interviewed people who have seen this damn thing. And so I, too, have come around. I first thought myth, weird, odd, and so on and so on. Right. But now the reports appear to be everywhere.
 
 [01:27:35] Caller 14:  
 Right. Yeah.
 
 [01:27:36] Art Bell:  
-So we've got it here. Are you are you originally from Puerto Rico?
+So we've got it here. Are you originally from Puerto Rico?
 
 [01:27:40] Caller 14:  
 Yes, I am.
@@ -1328,7 +1280,7 @@ Oh, cute! All right.
 And the way it's got its name is because the first animals that were dead were goats, and the farmer, you know, named the animal chupacabra. So...
 
 [01:27:57] Art Bell:  
-Well, let's hope it doesn't acquire a taste for a little Puerto Rican girls.
+Well, let's hope it doesn't acquire a taste for little Puerto Rican girls.
 
 [01:28:00] Caller 14:  
 I hope not.
@@ -1346,7 +1298,7 @@ Thank you.
 Carry on.
 
 [01:28:05] Art Bell:  
-Take care. Carry on. Well, carry on. In a moment is going to be some pretty serious stuff. This comes under the category of " I Told You So," I guess. It comes to me from K O N A, our affiliate in Tri Cities, Washington. Thank you, Fred. It is an Associated Press story, and Fred writes to me, Art, a little something this morning to brighten your day. Associated Press, folks, in case you want to know where it's from, Oregon News. Members of the Eastern Oregon Militia say they are prepared to declare war. I said, declare war on the U.S. military if the Freeman Standoff in Montana should turn violent. Walt Hassie, that's H-A-S-S-E-Y, who describes himself as legal adviser to the militia, says there are no civilian targets. He says the targets are going to be the military. the FBI, going on here, issued a nationwide alert to law enforcement agencies on April 23rd, warning of a militia war plan. I told you about that. Hasey says the Eastern Oregon militia has a plan called Operation Clean Sweep to defend the freemen and protect their rights. Hasey warns, if federal agents storm in and people are killed in Montana, there's going to be retribution. He says military members won't have to go to Montana. He says there are military targets in other states. At the same time, he says the public has nothing to fear. He says the militia is not involved in terrorism. So the Oregon militia, according to this story, has plans to go to war against the U.S. military if the freemen are attacked. I would like to talk to somebody, maybe this man Massey, or a member of the Oregon militia. So I am hereby setting aside a line for somebody in the Oregon militia or this man Massey to call the program. Everybody else, stop calling my first-time caller line. All right, I'm going to try, ever hopeful, to hold this line open only for members of the Eastern Oregon Militia, or this Massey fellow who appears to be a spokesman for them, and as I said, I'll tell you what this comes under the category of " I told you so." I told you so. Anyway, that number open right now is area code 702-727-1222. Please call right now. 702-727-1222. If you're in the Eastern Oregon Militia, or if you're this Massey fellow, or if you know about this, what do you suppose is going to happen if militias begin declaring war on the U.S. military? If they begin attacking, forget civilian targets. If they begin attacking military targets in the U.S., and I've got a list here in that warning. So now this certainly comes under the category of " here we go again." The story I read you was Associated Press. Cursed to live in interesting times, huh? No wonder the trooper cobra is here. If you suffer from headaches, neck aches, low back discomfort, rheumatism, bursitis, joint pain, If you bent your thumb back the way I did, what an abysmal injury that was! I hurt myself. I really, really hurt myself. I had pain that can only be described as the worst pain you would have when you have a toothache. I mean, sharp, jabbing pain. You wouldn't think your thumb could hurt that way, but I'll tell you what, it can. I used Liprina on it, and it took that pain from a sharp, hurting, jabbing pain right down to a dull ache, and that was an amazing, absolutely amazing transition. This is liquid aspirin. It's real aspirin in a bottle. well, actually in a spray bottle. Soon to be in a roll-on. But right now, a spray bottle. All you do, go chchch, spray it on, rub it in a little bit, and the pain's gone like that. You see, I can snap my finger at my thumb, and you know I can do that again, thanks to Luprina. Health naturally sells it, and you just have got to get yourself some. It belongs in your medicine cabinet. Whoever told you you've got to take aspirin by mouth, I guess just didn't know about Luprina. The number to call to order is 1-800-308-4565. 1-800-308-4565. What we're going to do again? I mean this. If you're calling my first-time caller line, hang up. You'll be wasting your money unless you are a member of the Eastern Oregon Militia, or you are a man named Massey who is the spokesman for them. We're going to set up a little discussion here. I think this is really serious stuff. Can you do that? Can you threaten to attack the military? That's not exactly. I guess it's not exactly calling for the overthrow of the government. It's awfully damn close, isn't it? So if you're in the militia, you call me at area code 702-727-1222, and we'll get a bit of a discussion going here. Here we go. This is somebody who are we are going to identify only as J. That's not his real name. He is in Oregon. Is that right? Somewhere in Oregon, not to be identified. Where, right, Jay?
+Take care. Carry on. Well, carry on. In a moment is going to be some pretty serious stuff. This comes under the category of "I Told You So," I guess. It comes to me from KONA, our affiliate in Tri-Cities, Washington. Thank you, Fred. It is an Associated Press story, and Fred writes to me, "Art, a little something this morning to brighten your day." Associated Press, folks, in case you want to know where it's from, Oregon News. Members of the Eastern Oregon Militia say they are prepared to declare war. I said, declare war on the U.S. military if the Freemen standoff in Montana should turn violent. Walt Hassey, that's H-A-S-S-E-Y, who describes himself as legal adviser to the militia, says there are no civilian targets. He says the targets are going to be the military. The FBI, going on here, issued a nationwide alert to law enforcement agencies on April 23rd, warning of a militia war plan. I told you about that. Hassey says the Eastern Oregon militia has a plan called Operation Clean Sweep to defend the Freemen and protect their rights. Hassey warns, if federal agents storm in and people are killed in Montana, there's going to be retribution. He says military members won't have to go to Montana. He says there are military targets in other states. At the same time, he says the public has nothing to fear. He says the militia is not involved in terrorism. So the Oregon militia, according to this story, has plans to go to war against the U.S. military if the Freemen are attacked. I would like to talk to somebody, maybe this man Massey, or a member of the Oregon militia. So I am hereby setting aside a line for somebody in the Oregon militia or this man Massey to call the program. Everybody else, stop calling my first-time caller line. All right, I'm going to try, ever hopeful, to hold this line open only for members of the Eastern Oregon Militia, or this Massey fellow who appears to be a spokesman for them, and as I said, I'll tell you what this comes under the category of "I told you so." I told you so. Anyway, that number open right now is area code 702-727-1222. Please call right now. 702-727-1222. If you're in the Eastern Oregon Militia, or if you're this Massey fellow, or if you know about this, what do you suppose is going to happen if militias begin declaring war on the U.S. military? If they begin attacking, forget civilian targets. If they begin attacking military targets in the U.S., and I've got a list here in that warning. So now this certainly comes under the category of "here we go again." The story I read you was Associated Press. Cursed to live in interesting times, huh? No wonder the chupacabra is here. If you suffer from headaches, neck aches, low back discomfort, rheumatism, bursitis, joint pain, if you bent your thumb back the way I did, what an abysmal injury that was! I hurt myself. I really, really hurt myself. I had pain that can only be described as the worst pain you would have when you have a toothache. I mean, sharp, jabbing pain. You wouldn't think your thumb could hurt that way, but I'll tell you what, it can. I used L'Aprina on it, and it took that pain from a sharp, hurting, jabbing pain right down to a dull ache, and that was an amazing, absolutely amazing transition. This is liquid aspirin. It's real aspirin in a bottle. Well, actually in a spray bottle. Soon to be in a roll-on. But right now, a spray bottle. All you do, go chchch, spray it on, rub it in a little bit, and the pain's gone like that. You see, I can snap my finger at my thumb, and you know I can do that again, thanks to L'Aprina. Health Naturally sells it, and you just have got to get yourself some. It belongs in your medicine cabinet. Whoever told you you've got to take aspirin by mouth, I guess just didn't know about L'Aprina. The number to call to order is 1-800-308-4565. 1-800-308-4565. What we're going to do again? I mean this. If you're calling my first-time caller line, hang up. You'll be wasting your money unless you are a member of the Eastern Oregon Militia, or you are a man named Massey who is the spokesman for them. We're going to set up a little discussion here. I think this is really serious stuff. Can you do that? Can you threaten to attack the military? That's not exactly. I guess it's not exactly calling for the overthrow of the government. It's awfully damn close, isn't it? So if you're in the militia, you call me at area code 702-727-1222, and we'll get a bit of a discussion going here. Here we go. This is somebody who we are going to identify only as Jay. That's not his real name. He is in Oregon. Is that right? Somewhere in Oregon, not to be identified where, right, Jay?
 
 [01:34:54] Caller 15 (Jay):  
 That's true.
@@ -1361,16 +1313,16 @@ That's true.
 All right, did you hear the story I just read from the Associated Press?
 
 [01:35:02] Caller 15 (Jay):  
-I heard the story that that you just read. Do you
+I heard the story that you just read.
 
 [01:35:05] Art Bell:  
-Know that to be roughly accurate?
+Do you know that to be roughly accurate?
 
 [01:35:08] Caller 15 (Jay):  
-I know that to be roughly roughly accurate, and I also know that Oregon is not the only person involved in this.
+I know that to be roughly accurate, and I also know that Oregon is not the only person involved in this.
 
 [01:35:15] Art Bell:  
-I've been hearing about this now for some days, Jay. And the plan would be then, if the freemen are attacked, the Oregon militia, or at least that part of it, and other militias across the country, unnamed, will attack military targets.
+I've been hearing about this now for some days, Jay. And the plan would be then, if the Freemen are attacked, the Oregon militia, or at least that part of it, and other militias across the country, unnamed, will attack military targets.
 
 [01:35:35] Caller 15 (Jay):  
 This is true.
@@ -1382,10 +1334,10 @@ Do you want to give me your reasoning for doing that?
 Simply because the government is overstepping its boundaries here.
 
 [01:35:50] Art Bell:  
-All right. I take it you sympathize with the freemen's plight.
+All right. I take it you sympathize with the Freemen's plight.
 
 [01:35:55] Caller 15 (Jay):  
-I sympathize with with all militias and and and all militias and the freemen. Yes, I do.
+I sympathize with all militias and all militias and the Freemen. Yes, I do.
 
 [01:36:04] Art Bell:  
 Do you worry at all, Jay, that were you to begin attacking the military, there would virtually be a war?
@@ -1409,13 +1361,13 @@ We're sick of being limited by government.
 Do you think it's realistic, Jay, to imagine that you can have an effect on the U.S. military, that you can have an effect on U.S. policy by attacking hard targets, military targets?
 
 [01:37:13] Caller 15 (Jay):  
-I don't know. I, I seriously don't know.
+I don't know. I seriously don't know.
 
 [01:37:17] Art Bell:  
 Don't you think it would be suicidal?
 
 [01:37:24] Caller 15 (Jay):  
-I probably, but The Afghans has held a hell of a force against Russia.
+I probably, but the Afghans has held a hell of a force against Russia.
 
 [01:37:32] Art Bell:  
 They did. It's true. Can you tell me or us, all of us, it's not just you say the Eastern Oregon militia.
@@ -1442,7 +1394,7 @@ Take care. Damn. You know, I don't know what to say to that. Except, I guess I'v
 Are you ready for this? Are we ready for this? Do the people who are about ready to do this understand what they're going to be doing? God help us. On my first time caller line, you're on the air. Yes, now you're on the air. Hello.
 
 [01:38:46] Caller 16 (DJ):  
-Hello, calling from Lagrand, Oregon. My name is DJ.
+Hello, calling from La Grande, Oregon. My name is DJ.
 
 [01:38:49] Art Bell:  
 DJ? Huh.
@@ -1454,19 +1406,19 @@ That's right.
 All right.
 
 [01:38:51] Caller 16 (DJ):  
-I'm 20 years old, and I just got off work. I listen to you all the time. Great show. I'm scared. is this. I live in the town of Lagrand.
+I'm 20 years old, and I just got off work. I listen to you all the time. Great show. I'm scared. Is this. I live in the town of La Grande.
 
 [01:39:04] Art Bell:  
 You're Eastern Oregon, aren't you?
 
 [01:39:06] Caller 16 (DJ):  
-Eastern Oregon. That's the the paper you read.
+Eastern Oregon. That's the paper you read.
 
 [01:39:08] Art Bell:  
 Yeah.
 
 [01:39:09] Caller 16 (DJ):  
-That's that's our local paper. So you know this this hits home definitely. I'm not I'm not in a position where I would you know I'm not concerned about this yet. And I don't really. Did Did you read what they what their nickname for them or no? It wasn't their nickname. It was their motto.
+That's our local paper. So you know this hits home definitely. I'm not in a position where I would you know I'm not concerned about this yet. And I don't really. Did you read what they what their nickname for them or no? It wasn't their nickname. It was their motto.
 
 [01:39:32] Art Bell:  
 What's their motto?
@@ -1481,22 +1433,19 @@ Only liberator of the oppressed. Huh?
 Yes, liberator of the oppressed.
 
 [01:39:40] Art Bell:  
-And I guess they were referring to the free men and people like the free men who were having problems with the IRS and government agencies, that kind of thing.
+And I guess they were referring to the Freemen and people like the Freemen who were having problems with the IRS and government agencies, that kind of thing.
 
 [01:39:47] Caller 16 (DJ):  
-I suppose so. Only, you know, at this point in time, I really don't see who who is so oppressed. We have it pretty good here in our country, and I think people need to take a step back and look around and really understand. Man,
+I suppose so. Only, you know, at this point in time, I really don't see who is so oppressed. We have it pretty good here in our country, and I think people need to take a step back and look around and really understand.
 
 [01:40:02] Art Bell:  
-I'm telling you, this is dangerous.
+Man, I'm telling you, this is dangerous.
 
 [01:40:04] Caller 16 (DJ):  
 This is very dangerous, Art. It scares me. It really does. But I have to take a position, you know, myself that says I'm not going to get too excited about anything until they come to my front door, kick it down, and come inside and you know hurt me or my family or take things away from us. But
 
-[01:40:25] Unknown Speaker 4:  
-Well,
-
 [01:40:25] Art Bell:  
-You know what?
+Well, you know what?
 
 [01:40:26] Caller 16 (DJ):  
 What?
@@ -1505,13 +1454,7 @@ What?
 By then, it's kind of too late.
 
 [01:40:28] Caller 16 (DJ):  
-Well, you know, Art, you're right, but I think if I did anything else, I would be taking an offensive position,
-
-[01:40:36] Art Bell:  
-And
-
-[01:40:38] Caller 16 (DJ):  
-That's not right.
+Well, you know, Art, you're right, but I think if I did anything else, I would be taking an offensive position, and that's not right.
 
 [01:40:39] Art Bell:  
 I hear you. Well, thank you.
@@ -1535,19 +1478,19 @@ I made it back.
 All right, good. Jay, I'm-you know-this scares the hell out of me. I mean, doesn't it scare you guys?
 
 [01:42:42] Caller 15 (Jay):  
-If I-I'll tell you what. ancestors from the Revolutionary War did it scare them to establish freedom in this country?
+If I-I'll tell you what. Our ancestors from the Revolutionary War, did it scare them to establish freedom in this country?
 
 [01:42:54] Art Bell:  
 Right, I'm sure it did, and a lot of them were hung. A lot of the people who signed the Declaration of Independence swung from trees and had their lives ruined.
 
 [01:43:06] Caller 15 (Jay):  
-Sir, we we are we're ready to have this
+Sir, we're ready to have this done.
 
 [01:43:08] Art Bell:  
-Done. I I can tell, I I can hear that in your voice, and I can read it in the story that I just got. So I
+I can tell, I can hear that in your voice, and I can read it in the story that I just got. So I
 
 [01:43:17] Caller 15 (Jay):  
-My my rights have been violated, sir. My rights have been violated. You're going to tell me what kind of weapon I can own?
+My rights have been violated, sir. My rights have been violated. You're going to tell me what kind of weapon I can own?
 
 [01:43:26] Art Bell:  
 Well,
@@ -1565,22 +1508,22 @@ Sir, I have been limited to the amount of rounds I can carry in my firearm.
 I tell you what I'm going to do, Jay. I'm coming up on a break. It's the bottom of the hour. I assume that you're on a phone now that you're fairly comfortable with, right?
 
 [01:43:50] Caller 15 (Jay):  
-I'm, I'm, I'm on a, I'm, I'm on a phone that I am sure that they have the technology to trace. I don't want to sit too long and and and be traced if if it is possible for me to be traced. Not that I that not that I distrust you, Art, because I listen to your program every day.
+I'm on a phone that I am sure that they have the technology to trace. I don't want to sit too long and be traced if it is possible for me to be traced. Not that I distrust you, Art, because I listen to your program every day.
 
 [01:44:09] Art Bell:  
-All right. Well, look. What I'd like to do is set up a debate between you and anybody else, somebody else. Are you willing to go for that? If I
+All right. Well, look. What I'd like to do is set up a debate between you and anybody else, somebody else. Are you willing to go for that?
 
 [01:44:17] Caller 15 (Jay):  
-Can be sworn to that I am not traced.
+If I can be sworn to that I am not traced.
 
 [01:44:19] Art Bell:  
-I'm swearing to you that I I certainly will not trace your line, and I wouldn't be part of anything that would. So, as far as I know, you're perfectly safe.
+I'm swearing to you that I certainly will not trace your line, and I wouldn't be part of anything that would. So, as far as I know, you're perfectly safe.
 
 [01:44:27] Caller 15 (Jay):  
 If I'm perfectly safe, I'm willing to debate anybody on this subject.
 
 [01:44:31] Art Bell:  
-All right, then I'll find somebody for you. In the meantime, you're not going to hear anything during the break. I'll just keep you on hold, standby, James.
+All right, then I'll find somebody for you. In the meantime, you're not going to hear anything during the break. I'll just keep you on hold. Stand by, Jay.
 
 [01:44:38] Caller 15 (Jay):  
 Sir, may I speak to you off the air?
@@ -1588,47 +1531,38 @@ Sir, may I speak to you off the air?
 [01:44:39] Art Bell:  
 Yeah, hold on.
 
-[01:45:37] Unknown Speaker 5:  
+[01:45:37] Unknown Speaker 1:  
 Armstrong;
 
 [01:46:40] Art Bell:  
-Good morning, everybody. This should be a classic. I've got Jay, who says he's a member of the Eastern Oregon Militia, and I'm going to bring him up on one line. Jay, are you there? Hello,
+Good morning, everybody. This should be a classic. I've got Jay, who says he's a member of the Eastern Oregon Militia, and I'm going to bring him up on one line. Jay, are you there?
 
 [01:46:54] Caller 15 (Jay):  
-Sir.
+Hello, sir.
 
 [01:46:54] Art Bell:  
-All right, and I have for you a debate partner, Jay. The liberal, the liberals, liberal from Southern California. His name is Charlie. Okay. And you both know what the topic is. You both know who the other person is. The air is yours.
+All right, and I have for you a debate partner, Jay. The liberal, the liberal's liberal from Southern California. His name is Charlie. Okay. And you both know what the topic is. You both know who the other person is. The air is yours.
 
 [01:47:13] Caller 15 (Jay):  
-Sure. don't you go
+Sure.
 
 [01:47:16] Caller 17 (Charlie):  
-First? I
+Why don't you go first?
 
 [01:47:17] Caller 15 (Jay):  
-Don't have
-
-[01:47:18] Caller 17 (Charlie):  
-To
-
-[01:47:18] Caller 15 (Jay):  
-Go first. You know my position.
+I don't have to go first. You know my position.
 
 [01:47:20] Caller 17 (Charlie):  
-Well, yeah, your position is the well. You know what? Let me let me put it this way. Would you say that the act in Oklahoma was that an act of terrorism in your opinion?
+Well, yeah, your position is the well. You know what? Let me put it this way. Would you say that the act in Oklahoma was that an act of terrorism in your opinion?
 
 [01:47:30] Caller 15 (Jay):  
-I think that was an act of
-
-[01:47:31] Caller 17 (Charlie):  
-Terrorism,
+I think that was an act of terrorism.
 
 [01:47:32] Caller 15 (Jay):  
-Yes, sir.
+Yes, sir, I do.
 
 [01:47:33] Caller 17 (Charlie):  
-I do. huh. Well, then why wouldn't you say this is? Why would you? Wouldn't you say what you're endorsing is an act of terrorism?
+Huh. Well, then why wouldn't you say this is? Why would you? Wouldn't you say what you're endorsing is an act of terrorism?
 
 [01:47:39] Caller 15 (Jay):  
 I'm being violated by the government, sir.
@@ -1703,16 +1637,10 @@ Yeah, in wars people do get killed.
 Well, then if you declare war on somebody, that means you're going to kill them, don't it?
 
 [01:49:00] Caller 15 (Jay):  
-Did I say I declared war? Did I say we declared war? No, I did not. Aren't
+Did I say I declared war? Did I say we declared war? No, I did not.
 
 [01:49:05] Caller 17 (Charlie):  
-You? Oh,
-
-[01:49:05] Caller 15 (Jay):  
-So
-
-[01:49:06] Caller 17 (Charlie):  
-They have declared war on you?
+Aren't you? Oh, so they have declared war on you?
 
 [01:49:07] Caller 15 (Jay):  
 Is that right? You bend my words whichever way you want to bend them, just like your man in Washington bends my words.
@@ -1721,40 +1649,34 @@ Is that right? You bend my words whichever way you want to bend them, just like 
 So under no circumstances will you pick up a gun and actively go out and kill federal police officers. Is that correct?
 
 [01:49:23] Caller 15 (Jay):  
-I will not go out and kill federal police officers. I will not. Okay,
+I will not go out and kill federal police officers. I will not.
 
 [01:49:28] Caller 17 (Charlie):  
-And then
+Okay, and then
 
 [01:49:29] Caller 15 (Jay):  
 Certainly, father is a police officer, sir.
 
 [01:49:33] Caller 17 (Charlie):  
-Well, then, what the heck do you guys? Why don't you guys have any respect for for authority, then?
+Well, then, what the heck do you guys? Why don't you guys have any respect for authority, then?
 
 [01:49:38] Caller 15 (Jay):  
-I have respect for authority, but I also have respect for my United States Constitution, sir. Oh,
+I have respect for authority, but I also have respect for my United States Constitution, sir.
 
 [01:49:43] Caller 17 (Charlie):  
-You have respect for your United States Constitution. Yes, I
+Oh, you have respect for your United States Constitution?
 
 [01:49:46] Caller 15 (Jay):  
-Do.
+Yes, I do.
 
 [01:49:46] Caller 17 (Charlie):  
-Uh huh. Let me tell you. Let me tell you something. You look at those jerks in Montana. They don't have any respect for the Constitution. What they have respect for is themselves, and that's what you have to understand. They have respect for for the for the for the mighty dollar and for getting as much as they can get, and basically screwing over their people, their neighbors, and that's why their neighbors can't stand them. That's what the problem is. There,
+Uh huh. Let me tell you. Let me tell you something. You look at those jerks in Montana. They don't have any respect for the Constitution. What they have respect for is themselves, and that's what you have to understand. They have respect for the mighty dollar and for getting as much as they can get, and basically screwing over their people, their neighbors, and that's why their neighbors can't stand them. That's what the problem is there.
 
 [01:50:10] Caller 15 (Jay):  
-Southern California. Where do you live?
+In Southern California, where do you live?
 
 [01:50:13] Caller 17 (Charlie):  
-Where
-
-[01:50:13] Caller 15 (Jay):  
-Do
-
-[01:50:13] Caller 17 (Charlie):  
-I live?
+Where do I live?
 
 [01:50:13] Caller 15 (Jay):  
 Yes, sir.
@@ -1769,46 +1691,37 @@ Riverside. So you're making pretty good money.
 Yeah, I work two decent jobs. Yeah, I'm making pretty good money. Yes.
 
 [01:50:22] Caller 15 (Jay):  
-So you don't have to worry about them taking thirty percent of your money out of your pocket, do you?
+So you don't have to worry about them taking 30% of your money out of your pocket, do you?
 
 [01:50:27] Caller 17 (Charlie):  
-Who is well? Who is them?
+Who is... Well, who is them?
 
 [01:50:29] Caller 15 (Jay):  
-The the United States government.
+The United States government.
 
 [01:50:31] Caller 17 (Charlie):  
-What is this thing you're talking about? We elect we elect officials who set tax rates. If you don't like the tax rates, then elect somebody else to change them.
+What is this thing you're talking about? We elect officials who set tax rates. If you don't like the tax rates, then elect somebody else to change them.
 
 [01:50:40] Caller 15 (Jay):  
-I try
+I try to.
 
 [01:50:42] Caller 17 (Charlie):  
-To. Well, maybe if you didn't belong to the extremist moron party and you joined the Republican party, maybe maybe you could do things in straight and normal way.
+Well, maybe if you didn't belong to the extremist moron party and you joined the Republican Party, maybe you could do things in a straight and normal way.
 
 [01:50:51] Caller 15 (Jay):  
-Sir, that is the typical response I expect from a liberal
-
-[01:50:54] Caller 17 (Charlie):  
-Name calling.
-
-[01:50:55] Caller 15 (Jay):  
-Blatant
+Sir, that is the typical response I expect from a liberal: name calling. Blatant lies.
 
 [01:50:56] Caller 17 (Charlie):  
-Lies. The typical response from an extremist like yourself, is this? I can't call extremist. You don't know what I can. All you know is
+The typical response from an extremist like yourself is this. I can't call extremist. You don't know what I can. All you know is
 
 [01:51:05] Caller 15 (Jay):  
 On one issue, sir.
 
-[01:51:06] Unknown Speaker 6:  
-No,
-
 [01:51:06] Caller 17 (Charlie):  
-No, no. This is this is what the tax rates are too high. They're trying to take my guns, so obviously I don't have any power. So I need to get all my guns, and we need to get together and form this little army. And if anybody, we feel anybody's messing with us, we're going to go out and kill them. There, do you believe in your religion,
+No, no, no. This is what the tax rates are too high. They're trying to take my guns, so obviously I don't have any power. So I need to get all my guns, and we need to get together and form this little army. And if anybody, we feel anybody's messing with us, we're going to go out and kill them.
 
 [01:51:23] Caller 15 (Jay):  
-Or do you have a religion?
+Sir, do you believe in your religion, or do you have a religion?
 
 [01:51:25] Caller 17 (Charlie):  
 Do I have a religion?
@@ -1828,20 +1741,14 @@ What the hell does?
 [01:51:38] Caller 15 (Jay):  
 No, no, no. I want you to answer my questions, sir.
 
-[01:51:42] Unknown Speaker 7:  
-What
-
 [01:51:42] Caller 17 (Charlie):  
-The hell does some sort of weird Baptist religion have to do with what? With
+What the hell does some sort of weird Baptist religion have to do with what? With
 
 [01:51:47] Caller 15 (Jay):  
-Your theory, your theory is driving me as a Baptist from the beginning, right? That's
-
-[01:51:51] Caller 17 (Charlie):  
-What
+You're stereotyping me as a Baptist from the beginning, right?
 
 [01:51:51] Caller 15 (Jay):  
-You are going to call me as a Baptist. I don't know what religion you are. What religion are you? It sounds to me like there is a little bit of prejudice there.
+Is that what you're going to call me as a Baptist? I don't know what religion you are. What religion are you? It sounds to me like there is a little bit of prejudice there.
 
 [01:51:58] Caller 17 (Charlie):  
 No, what was Jefferson? What religion was Thomas Jefferson?
@@ -1862,10 +1769,10 @@ Know. You
 Are the genius. You tell me. You you seem to be the genius. He wasn't a Bible.
 
 [01:52:10] Caller 17 (Charlie):  
-You tell me. What religion was Thomas Jefferson? He was. He was a deist. He wasn't a theist. Excuse me. He wasn't a. The theologian, extremist Christian. Was he a theologian? Did you know
+You tell me. What religion was Thomas Jefferson? He was. He was a deist. He wasn't a theist. Excuse me. He wasn't a. The theologian, extremist Christian. Was he a theologian? Did you know that?
 
 [01:52:21] Caller 15 (Jay):  
-That? Was he a theologian?
+Was he a theologian?
 
 [01:52:22] Caller 17 (Charlie):  
 Was he a theologian?
@@ -1874,46 +1781,37 @@ Was he a theologian?
 Yes, sir.
 
 [01:52:25] Caller 17 (Charlie):  
-I
+I don't believe that. What religion do theologians belong to?
 
 [01:52:26] Caller 15 (Jay):  
-I
-
-[01:52:26] Caller 17 (Charlie):  
-Don't
-
-[01:52:26] Caller 15 (Jay):  
-Believe what religion do theologians belong to? I am done with this man because he has that. Let me just
+I am done with this man because he has that.
 
 [01:52:32] Caller 17 (Charlie):  
-Say, here's the problem. You should not go around saying this is a problem that I have. And number one,
+Let me just say, here's the problem. You should not go around saying this is a problem that I have.
 
 [01:52:38] Caller 15 (Jay):  
-You should not be telling me what I have to say because I have freedom of speech, sir.
+And number one, you should not be telling me what I have to say because I have freedom of speech, sir.
 
 [01:52:42] Caller 17 (Charlie):  
 You have freedom. You have. You guys.
 
 [01:52:44] Caller 15 (Jay):  
-I have freedom to speak any way I wish. You do not have
+I have freedom to speak any way I wish.
 
 [01:52:47] Caller 17 (Charlie):  
-Freedom to threaten. You guys. I'm
+You do not have freedom to threaten. You guys.
 
 [01:52:49] Caller 15 (Jay):  
-Not threatening anybody.
+I'm not threatening anybody.
 
 [01:52:50] Caller 17 (Charlie):  
 Oh come on, come on. You belong to a militia, do you? Don't you?
 
-[01:52:54] Caller 15 (Jay):  
-Don't you
-
-[01:52:55] Caller 17 (Charlie):  
-Belong to a
+[01:52:54] Caller 17 (Charlie):  
+Don't you belong to a militia?
 
 [01:52:56] Caller 15 (Jay):  
-Militia? I belong to a militia.
+I belong to a militia.
 
 [01:52:57] Caller 17 (Charlie):  
 Why?
@@ -1949,13 +1847,13 @@ I'm backing what I believe in. So you have absolutely no...
 The Liberal Democratic Party doesn't. We don't feel that we need to carry around guns and ammunition because we think the system works. And obviously, you don't think the system works, do you?
 
 [01:53:29] Caller 15 (Jay):  
-You think that the system works. So if you call nine one one right now because a man is breaking into your house with a gun, you are going to be saved, right? There's
+You think that the system works. So if you call 911 right now because a man is breaking into your house with a gun, you are going to be saved, right?
 
 [01:53:37] Caller 17 (Charlie):  
-Nobody to kill you. And what you're basically saying is, you do not feel that the system works. Therefore, it is necessary for you to go out and get some weapons and get some guns to to protect yourself against the quote unquote federal system. Isn't that correct?
+There's nobody going to kill you. And what you're basically saying is, you do not feel that the system works. Therefore, it is necessary for you to go out and get some weapons and get some guns to protect yourself against the quote-unquote federal system. Isn't that correct?
 
 [01:53:55] Caller 15 (Jay):  
-What I'm protecting myself is against a socialist system, which this president and his administration have set up, in which they are, which which they are pushing, in which liberals like yourself want government be involved in every decision that I make.
+What I'm protecting myself is against a socialist system, which this president and his administration have set up, in which they are, which they are pushing, in which liberals like yourself want government be involved in every decision that I make.
 
 [01:54:12] Caller 17 (Charlie):  
 What? Let me ask you a question. Under what circumstances would you actually use that gun to quote unquote defend yourself against the federal gun government? I'm going to protect myself. Give me the exact circumstance, so I'll know.
@@ -1967,16 +1865,16 @@ I'm going to protect myself under anything which is deemed unconstitutional by m
 Huh.
 
 [01:54:31] Caller 17 (Charlie):  
-And so and so, if some guys in your your group tell you that the government did something constitutional, you're going to get your gun and take action, isn't
+And so, if some guys in your group tell you that the government did something constitutional, you're going to get your gun and take action. Is that correct?
 
 [01:54:39] Caller 15 (Jay):  
-Correct? I've got my own mind. I can make up my own mind. All
+Sir, I've got my own mind. I can make up my own mind.
 
 [01:54:43] Art Bell:  
-Right. Well, all right. Hold it, gentlemen. Gentlemen, hold it a second. The story I've got here, the Associated Press story, says that if the freemen are attacked, if blood flows in Montana, that the Eastern Montana Militia will attack military targets. Is that Eastern
+All right. Well, all right. Hold it, gentlemen. Gentlemen, hold it a second. The story I've got here, the Associated Press story, says that if the Freemen are attacked, if blood flows in Montana, that the Eastern Montana Militia will attack military targets. Is that...
 
 [01:54:56] Caller 15 (Jay):  
-Oregon, sir?
+Eastern Oregon, sir.
 
 [01:54:58] Art Bell:  
 Eastern Oregon will attack military targets. Is that correct?
@@ -1994,16 +1892,16 @@ That is a correct statement.
 Do you agree with that action? If that action is taken, would you agree with it?
 
 [01:55:12] Caller 15 (Jay):  
-If that if that action is taken, I will do whatever I can to preserve what rights I have.
+If that action is taken, I will do whatever I can to preserve what rights I have.
 
 [01:55:16] Caller 17 (Charlie):  
 Well, you know that's a you can you know something you don't even have the nerve to sit there. Hold it a second. You don't even have the nerve to sit there and say, you know what? If they take that action, you're damn straight, Art. I'm going to get my gun and I'm going to go out and I'm gonna kill somebody and do whatever I have to do. Why did you say that?
 
 [01:55:33] Caller 15 (Jay):  
-You're damn straight. Oh,
+You're damn straight.
 
 [01:55:35] Caller 17 (Charlie):  
-I finally squeeze that out of you.
+Oh, I finally squeezed that out of you.
 
 [01:55:38] Caller 15 (Jay):  
 You are damn straight. You've never asked me that question. You are damn straight.
@@ -2018,19 +1916,13 @@ And you don't consider you don't consider yourself a terrorist.
 I do not consider myself a terrorist. I consider myself a rebel.
 
 [01:55:49] Caller 17 (Charlie):  
-Uh huh. And and you being a rebel, you're gonna get your gun and you're gonna go out and kill some FBI agents. Is that what you're gonna do?
+Uh huh. And you being a rebel, you're gonna get your gun and you're gonna go out and kill some FBI agents. Is that what you're gonna do?
 
 [01:55:55] Caller 15 (Jay):  
-In in
-
-[01:55:57] Caller 17 (Charlie):  
-In
-
-[01:55:57] Caller 15 (Jay):  
-1776, John Hancock was a liberal or was a was a rebel. He established what you're living under today. Let me cut. He he established what you're living under today because he was a
+In 1776, John Hancock was a liberal or was a rebel. He established what you're living under today. Let me cut. He established what you're living under today because he was a rebel.
 
 [01:56:11] Caller 17 (Charlie):  
-Rebel. Let me tell you something, and you get this through your thick skull. If you pick up a gun and you go after federal or police officers, a, you're going to get your butt killed, and you deserve to get killed. Just like the Afghans did.
+Let me tell you something, and you get this through your thick skull. If you pick up a gun and you go after federal or police officers, A, you're going to get your butt killed, and you deserve to get killed. Just like the Afghans did.
 
 [01:56:23] Caller 15 (Jay):  
 You are nothing.
@@ -2039,18 +1931,18 @@ You are nothing.
 But listen to this.
 
 [01:56:24] Caller 15 (Jay):  
-Just like the Afghans did, right,
+Just like the Afghans did, right, sir?
 
 [01:56:26] Caller 17 (Charlie):  
-Sir? What you are, what you are, is a criminal, pure and simple. I've never committed a criminal act in my life, and then you can wrap it around. You can say, oh, Thomas Jefferson, and how about the Constitution? Don't give me that crap. Common sense tells me, sir. When you kill
+What you are, what you are, is a criminal, pure and simple. I've never committed a criminal act in my life, and then you can wrap it around. You can say, oh, Thomas Jefferson, and how about the Constitution? Don't give me that crap. Common sense tells me, sir. When you kill innocent people.
 
 [01:56:43] Caller 15 (Jay):  
-Innocent people, I've already told you
+I've already told you how I believe.
 
 [01:56:44] Caller 17 (Charlie):  
-How I believe. Common sense tells me, when you kill innocent people, you are a criminal. Period.
+Common sense tells me, when you kill innocent people, you are a criminal. Period.
 
-[01:56:49] Unknown Speaker 8:  
+[01:56:49] Unknown Speaker 2:  
 Period.
 
 [01:56:50] Caller 15 (Jay):  
@@ -2060,13 +1952,7 @@ Who have I killed?
 And you just went through saying, you just went through saying a minute ago, didn't you, that you wouldn't kill a police officer? Didn't you say that?
 
 [01:56:58] Caller 15 (Jay):  
-I said
-
-[01:56:59] Caller 17 (Charlie):  
-That I would.
-
-[01:57:00] Caller 15 (Jay):  
-Do what I have been asked to do to military posts. I never said I would kill anybody.
+I said that I would do what I have been asked to do to military posts. I never said I would kill anybody.
 
 [01:57:05] Caller 17 (Charlie):  
 Well, you just said a second ago that if they give the word, you're going
@@ -2081,7 +1967,7 @@ Are you confused or something?
 I'm not confused. I just know that I'm beating a dead horse right here.
 
 [01:57:17] Caller 15 (Jay):  
-Are you going to twist my words? You're going to make me say what you want me to say, just like no, no, no, no, no. I really, I really want me finish.
+Are you going to twist my words? You're going to make me say what you want me to say, just like no, no, no, no, no. I really, let me finish.
 
 [01:57:27] Caller 17 (Charlie):  
 I'm
@@ -2132,67 +2018,52 @@ That's it. Well, your bottom, your bottom. You know what your bottom line is, Jo
 I am done, sir.
 
 [01:58:49] Caller 17 (Charlie):  
-Your bottom line is that is that basically you will go out and kill anyone that you have to kill. If it's gotten to if it's gotten to that point, you're just going to get yourself killed and a bunch of innocent people killed. Period.
+Your bottom line is that basically you will go out and kill anyone that you have to kill. If it's gotten to that point, you're just going to get yourself killed and a bunch of innocent people killed. Period.
 
 [01:59:04] Caller 15 (Jay):  
 I got five words. You're looking at a revolution.
 
 [01:59:07] Caller 17 (Charlie):  
-Well, you're looking. You know what you're
+Well, you're looking. You know what you're looking at?
 
 [01:59:09] Caller 15 (Jay):  
-Looking at. That's
-
-[01:59:10] Caller 17 (Charlie):  
-It. I'm done
-
-[01:59:11] Caller 15 (Jay):  
-Talking
-
-[01:59:11] Caller 17 (Charlie):  
-To
-
-[01:59:11] Caller 15 (Jay):  
-This person, Art.
+That's it. I'm done talking to this person, Art.
 
 [01:59:12] Caller 17 (Charlie):  
-Let me tell you something. You're looking at a group of nutcases. a small group of nut cases that are going to go out, get themselves killed. They're not going to accomplish anything, and they're going to make people who who who are honest on the right, people like Art Bell, who are on the right, look extreme. And everybody, you know something, the the right, the right, the political spectrum spectrum is going to be severely hurt by extremists like yourself, which I think is good. But I think it's unfortunate that people like yourself go out and do that kind of thing. But it's got to happen, I guess.
+Let me tell you something. You're looking at a group of nutcases, a small group of nutcases that are going to go out, get themselves killed. They're not going to accomplish anything, and they're going to make people who are honest on the right, people like Art Bell, who are on the right, look extreme. And everybody, you know something, the right, the political spectrum is going to be severely hurt by extremists like yourself, which I think is good. But I think it's unfortunate that people like yourself go out and do that kind of thing. But it's got to happen, I guess.
 
 [01:59:42] Art Bell:  
 So you're saying, you're saying, Jay, this is going to be a revolution.
 
 [01:59:47] Caller 15 (Jay):  
-That's what you're looking at, sir. Yes. I'm done talking to Charlie. I'll I'll answer the questions you have to say. But if that man is still here and he's going to call me, what his party is accusing everybody else I'm through talking to the man. If he can talk to me, if he can talk to me civilly, and he can debate the issue without calling me an extremist, without calling me a fascist, without calling me whatever he wants,
+That's what you're looking at, sir. Yes. I'm done talking to Charlie. I'll answer the questions you have to say. But if that man is still here and he's going to call me what his party is accusing everybody else of, I'm through talking to the man. If he can talk to me, if he can talk to me civilly, and he can debate the issue without calling me an extremist, without calling me a fascist, without calling me whatever he wants,
 
 [02:00:10] Art Bell:  
-All right. I'll tell you what. Let's do. Let's let's reduce it to this. Let's talk about the freemen in Montana, Jay. I really would like to hear from you. Why you think the freemen need to be defended if necessary with arms and or and or attacks on the military or a revolution or whatever? Why is their protection justified, Jay?
+All right. I'll tell you what. Let's do. Let's reduce it to this. Let's talk about the Freemen in Montana. Jay, I really would like to hear from you why you think the Freemen need to be defended if necessary with arms and/or attacks on the military or a revolution or whatever? Why is their protection justified, Jay?
 
 [02:00:30] Caller 15 (Jay):  
-Sir, they they have they have not been convicted of any crime. If I remember right, in the Constitution of the United States, it says that you are innocent until proven guilty. the the The mainstream media and other programs have these people deemed guilty without ever going to trial. Mr. O.J. Simpson got to have his trial.
+Sir, they have not been convicted of any crime. If I remember right, in the Constitution of the United States, it says that you are innocent until proven guilty. The mainstream media and other programs have these people deemed guilty without ever going to trial. Mr. O.J. Simpson got to have his trial.
 
 [02:00:54] Caller 17 (Charlie):  
 Well, you're leaving out. You're leaving out.
 
 [02:00:56] Caller 15 (Jay):  
-I'm not talking to you. I'm talking to Mr. Art Bell.
+Sir, I'm not talking to you. I'm talking to Mr. Art Bell.
 
 [02:00:58] Art Bell:  
-Right. All right. I I will allow Charlie to respond. We'll try to keep it civil, Charlie. Try not to call names and just okay.
+Right. All right. I will allow Charlie to respond. We'll try to keep it civil. Charlie, try not to call names and just...
 
 [02:01:05] Caller 17 (Charlie):  
-The part the part that he's leaving out leaving out if had O.J. Simpson locked himself out locked himself in a building and put up a gun and said, you know what, you guys are not going to arrest me. Period. You know what would happen to O.J. Simpson? O.J. Simpson would have would have probably gotten killed. Thing is, is that these guys have not been convicted of anything. Sir, can I ask you a question? Let me make my point. Can I ask you one one question?
+Okay, the part that he's leaving out, if... had O.J. Simpson locked himself out, locked himself in a building and put up a gun and said, you know what, you guys are not going to arrest me. Period. You know what would happen to O.J. Simpson? O.J. Simpson would have probably gotten killed. Thing is, is that these guys have not been convicted of anything. Sir, can I ask you a question? Let me make my point. Can I ask you one question?
 
 [02:01:31] Caller 15 (Jay):  
 Yeah, Charlie, you believe that O.J. Simpson was guilty or not guilty?
 
 [02:01:34] Caller 17 (Charlie):  
-He he he
-
-[02:01:35] Caller 15 (Jay):  
-Gave himself up to
+He gave himself up to trial.
 
 [02:01:38] Art Bell:  
-Trial. Charlie, ask answer his question, Charlie.
+Charlie, answer his question, Charlie.
 
 [02:01:40] Caller 17 (Charlie):  
 O.J. Simpson was found not guilty.
@@ -2207,10 +2078,10 @@ I think he was guilty as hell.
 Okay, so he's walking free when he committed a heinous crime as he did.
 
 [02:01:51] Caller 17 (Charlie):  
-O.J. Simpson, this is a key point. This is a key point. It's very very important. O.J. Simpson gave himself up to the police. He decided, you know what? So if I give
+O.J. Simpson, this is a key point. This is a key point. It's very very important. O.J. Simpson gave himself up to the police. He decided, you know what?
 
 [02:02:00] Caller 15 (Jay):  
-Myself up to police, no matter who the hell I've killed, I'm free to go as I wish because I've given myself up to the police, right, sir?
+So if I give myself up to the police, no matter who the hell I've killed, I'm free to go as I wish because I've given myself up to the police, right, sir?
 
 [02:02:08] Caller 17 (Charlie):  
 Well, the problem with those guys,
@@ -2219,13 +2090,7 @@ Well, the problem with those guys,
 No, right, sir?
 
 [02:02:10] Caller 17 (Charlie):  
-Have those guys
-
-[02:02:10] Caller 15 (Jay):  
-Gone to giving
-
-[02:02:11] Caller 17 (Charlie):  
-Themselves up?
+Have those guys given themselves up?
 
 [02:02:12] Caller 15 (Jay):  
 Tell me,
@@ -2237,25 +2102,25 @@ Charlie, answer his question.
 Which is what?
 
 [02:02:15] Caller 15 (Jay):  
-So if if I go out and I kill as many military people as I possibly can, if I give myself up to police, I'm free to go, just like OJ Simpson was.
+So if I go out and I kill as many military people as I possibly can, if I give myself up to police, I'm free to go, just like O.J. Simpson was.
 
 [02:02:24] Caller 17 (Charlie):  
-No, if you give yourself up to police, then there's a trial. They'll probably find you but guilty, and you'll probably get the death penalty. But you gave yourself up to police. The guys in Montana. That's
+No, if you give yourself up to police, then there's a trial. They'll probably find your butt guilty, and you'll probably get the death penalty. But you gave yourself up to police. The guys in Montana.
 
 [02:02:35] Caller 15 (Jay):  
-What I'm telling you. There's a double standard here when it comes when it comes to people that stand on the way that I stand in the way that Charlie wants to see that they stand.
+That's what I'm telling you. There's a double standard here when it comes to people that stand on the way that I stand and the way that Charlie wants to see that they stand.
 
 [02:02:43] Caller 17 (Charlie):  
-All I want to see is these guys. You know what? You said OJ Simpson
+All I want to see is these guys. You know what?
 
 [02:02:47] Caller 15 (Jay):  
-Was guilty, correct, sir?
+You said O.J. Simpson was guilty, correct, sir?
 
 [02:02:48] Caller 17 (Charlie):  
 Let's say no. Let's say they're innocent. Let's say the guys in Montana. No, I'm not. Let me make my point.
 
 [02:02:52] Caller 15 (Jay):  
-If he was if he was innocent, sir.
+If he was innocent, sir.
 
 [02:02:54] Caller 17 (Charlie):  
 Let's say the guys in Montana are innocent. Let's say they're all innocent, okay? All we're asking is that the guys in Montana give themselves up and go to trial. If you refuse to give yourself up and you're running from the cops...
@@ -2270,7 +2135,7 @@ You can't do it until they give themselves up. Why don't they give themselves up
 All right, that's a fair question, Jay. They could give themselves up, and surely they would get a trial, correct?
 
 [02:03:23] Caller 15 (Jay):  
-Correct, but whose jury would they have? Would they have a jury of people to think like-minded as me, as OJ Simpson did, or would they have people that are not like-minded, like myself, like Charlie?
+Correct, but whose jury would they have? Would they have a jury of people that think like-minded as me, as O.J. Simpson did, or would they have people that are not like-minded, like myself, like Charlie?
 
 [02:03:36] Art Bell:  
 In other words, they don't trust the jury system, Charlie.
@@ -2336,7 +2201,7 @@ You just said that you'll do whatever your commander tells you to do. Now that's
 All right, you two. All right, you two. We're going to hold it right there, and I wanted to give everybody an idea of what's going on out there, and I think they've got that idea. We'll be right back. All right, well that about does it for this half hour, and I'm not sure where you'd go after all that anyway. So we'll be back in most markets in a moment, and you can react to what you've just heard if you wish. Cursed to live in interesting times, right?
 
 [02:07:09] Art Bell:  
-The things that happen in the middle of the night, huh? Good morning, everybody. The largest live overnight talk show in America, in fact, the world. This is Coast to Coast AM. Good to be here. If you don't have a chill running down your spine and a hair in back your neck isn't standing up, then you don't have a spine and you don't have hair. God, are we in trouble? So that you understand what we're talking about this morning, I'm going to kind of update you here. Associated Press story cleared the wire. I don't know, about an hour ago. Associated Press: Members of the Eastern Oregon Militia say they are now prepared to declare war on the U.S. military if the Freeman Standoff in Montana turns violent. Walt Hassy, who describes himself as legal advisor to the militia, says there are no civilian targets. He says the targets will be military. The FBI issued a nationwide alert to law enforcement agencies on April 23, warning of a militia quote war plan end quote. Hassy says the Eastern Oregon militia has a plan called Operation Clean Sweep to defend the freemen, protect their rights. Hassy warns if federal agents storm in, people are killed in Montana. There's going to be retribution. He says militia members won't have to go to Montana. He says there are military targets in other states. At the same time, he says the public has nothing to fear. Says the militia is not involved in terrorism. Now, from the Herald and News, Klamath Falls, Oregon, Sunday, May 5th, I have that FBI bulletin, and it reads as follows: The alleged militia war warning that prompted the FBI to issue an alert to law enforcement agencies contained a suggested list of targets of opportunity, including federal satellite uplinks and communication centers, military fuel depots, military and law enforcement storage facilities and aircraft on the ground, law enforcement communication centers, troop equipping and staging centers, Internal Revenue Service record facilities, senior federal law enforcement officials, Federal Reserve Board governors, media installations that are, quote, "not providing the people with what's really going on," end quote. Lists ABC, CBS, CNN, and NBC. Continuing, the militia plan concludes, quote, "These are just ideas. There are many other targets of opportunity, things that must, in fact, be protected." On the list of things to be protected, loyal federal, state, and local officials. "We need them," it says, "when this is all over." Secure public water, sewer, and power facilities, things that would otherwise disrupt the civilian population. Move to protect outspoken members of the community. It also calls for seizing jails and sweeping civilian gun stores and confiscating weapons. And then it adds at the end, "Be sure to leave a receipt for what you take." A couple of faxes, dear Art. On tonight's local news, it was reported that here in Central Illinois, a group of 30 militia members, calling themselves Freeman sympathizers, have filed liens on the properties of several local government officials. They claim this is going on all around the country, unknown to the officials involved until a check is done on the property for such purposes as loans. As soon as the militia members try to call in liens, The police will attempt to arrest them. Liberals sue in Illinois. Or this, hey militia, wake up! High art. If the militia showed any hint of intelligence, they would realize the futility of their beliefs. This is obvious by looking at both outcomes of militia activity against the U.S. military. One, if the militia engages the military in the U.S., they'll more than likely be crushed. Two, should by some fluke they get the upper hand on the U.S. military, it would leave this country wide open for attacks from other nations. It would be a feeding frenzy between every nation that's ever been hostile to the U.S. The militia would be incapable of defending the U.S. from foreign military aggression. Either way, America loses. If the militia wants to make America work, they'd better learn to have their revolution in the voting booth, not in the streets of America. Well, that's what I've been warning right along. Don't you understand? If this occurs, if a war, an insurrection begins, we all lose. One way or the other. we lose. If the government wins, we lose. If the militia, unlikely, wins, we lose. If there's ongoing conflict, we lose. If there's a war, and there's retribution that begins from both sides, we lose. If this begins, you try and figure a way that we win, because I can't. West of the Rockies, you're on the air.
+The things that happen in the middle of the night, huh? Good morning, everybody. The largest live overnight talk show in America, in fact, the world. This is Coast to Coast AM. Good to be here. If you don't have a chill running down your spine and if the hair in the back of your neck isn't standing up, then you don't have a spine and you don't have hair. God, are we in trouble? So that you understand what we're talking about this morning, I'm going to kind of update you here. Associated Press story cleared the wire. I don't know, about an hour ago. Associated Press: Members of the Eastern Oregon Militia say they are now prepared to declare war on the U.S. military if the Freemen standoff in Montana turns violent. Walt Hassey, who describes himself as legal advisor to the militia, says there are no civilian targets. He says the targets will be military. The FBI issued a nationwide alert to law enforcement agencies on April 23, warning of a militia quote war plan end quote. Hassey says the Eastern Oregon militia has a plan called Operation Clean Sweep to defend the Freemen, protect their rights. Hassey warns if federal agents storm in, people are killed in Montana. There's going to be retribution. He says militia members won't have to go to Montana. He says there are military targets in other states. At the same time, he says the public has nothing to fear. Says the militia is not involved in terrorism. Now, from the Herald and News, Klamath Falls, Oregon, Sunday, May 5th, I have that FBI bulletin, and it reads as follows: The alleged militia war warning that prompted the FBI to issue an alert to law enforcement agencies contained a suggested list of targets of opportunity, including federal satellite uplinks and communication centers, military fuel depots, military and law enforcement storage facilities and aircraft on the ground, law enforcement communication centers, troop equipping and staging centers, Internal Revenue Service record facilities, senior federal law enforcement officials, Federal Reserve Board governors, media installations that are, quote, "not providing the people with what's really going on," end quote. Lists ABC, CBS, CNN, and NBC. Continuing, the militia plan concludes, quote, "These are just ideas. There are many other targets of opportunity, things that must, in fact, be protected." On the list of things to be protected, loyal federal, state, and local officials. "We need them," it says, "when this is all over." Secure public water, sewer, and power facilities, things that would otherwise disrupt the civilian population. Move to protect outspoken members of the community. It also calls for seizing jails and sweeping civilian gun stores and confiscating weapons. And then it adds at the end, "Be sure to leave a receipt for what you take." A couple of faxes. "Dear Art, on tonight's local news, it was reported that here in Central Illinois, a group of 30 militia members, calling themselves Freemen sympathizers, have filed liens on the properties of several local government officials. They claim this is going on all around the country, unknown to the officials involved until a check is done on the property for such purposes as loans. As soon as the militia members try to call in liens, the police will attempt to arrest them." Liberal Sue in Illinois. Or this: "Hey militia, wake up! Hi, Art. If the militia showed any hint of intelligence, they would realize the futility of their beliefs. This is obvious by looking at both outcomes of militia activity against the U.S. military. One, if the militia engages the military in the U.S., they'll more than likely be crushed. Two, should by some fluke they get the upper hand on the U.S. military, it would leave this country wide open for attacks from other nations. It would be a feeding frenzy between every nation that's ever been hostile to the U.S. The militia would be incapable of defending the U.S. from foreign military aggression. Either way, America loses. If the militia wants to make America work, they'd better learn to have their revolution in the voting booth, not in the streets of America." Well, that's what I've been warning right along. Don't you understand? If this occurs, if a war, an insurrection begins, we all lose. One way or the other, we lose. If the government wins, we lose. If the militia, unlikely, wins, we lose. If there's ongoing conflict, we lose. If there's a war, and there's retribution that begins from both sides, we lose. If this begins, you try and figure a way that we win, because I can't. West of the Rockies, you're on the air.
 
 [02:14:01] Caller 18 (Gary):  
 Good morning, Art. This is Gary in Phoenix.
@@ -2345,7 +2210,7 @@ Good morning, Art. This is Gary in Phoenix.
 Hello, Gary.
 
 [02:14:06] Caller 18 (Gary):  
-This is well. Listening to that militia member, it shows exactly how ridiculous their thinking is. Just like your facts just said, if they're so grounded in the Constitution, then why aren't they taking the legal, constitutional means to change the system that they don't like? You know.
+This is, well, listening to that militia member, it shows exactly how ridiculous their thinking is. Just like your fax just said, if they're so grounded in the Constitution, then why aren't they taking the legal, constitutional means to change the system that they don't like? You know.
 
 [02:14:25] Art Bell:  
 Well, you heard the militia guy say, "Well, I tried that and it didn't work." In other words, the people he voted for didn't get elected, and so, as far as he's concerned, then the system does not work.
@@ -2360,37 +2225,37 @@ Well, you would think so, wouldn't you?
 Well,
 
 [02:14:48] Art Bell:  
-But but I guess finally, you know, when you form these groups, there's a certain cycle of life to these groups, I think, and they form and they originally start out to be constitutional, and they're going to go out and get involved in the community, and blah blah blah blah. After a while, things aren't going their way. They get more and more frustrated, and cynical, and paranoid, and pretty soon the conclusion inevitably is the system does not work. Ergo, it's got to be overturned.
+But I guess finally, you know, when you form these groups, there's a certain cycle of life to these groups, I think, and they form and they originally start out to be constitutional, and they're going to go out and get involved in the community, and blah blah blah blah. After a while, things aren't going their way. They get more and more frustrated, and cynical, and paranoid, and pretty soon the conclusion inevitably is the system does not work. Ergo, it's got to be overturned.
 
 [02:15:19] Caller 18 (Gary):  
-Right. Well, and you know when you listen, and it sickens me to have to agree with Charlie, but I totally agreed with Charlie when you listen to their reasoning, and then when you try to hit him up on any solid issue to try to get him to answer, all he did, all he did, was sit there and yell back at Charlie. Yeah, I know. You know, and I don't know. Even the lady that you had on last night that debated on this issue.
+Right. Well, and you know when you listen, and it sickens me to have to agree with Charlie, but I totally agreed with Charlie. When you listen to their reasoning, and then when you try to hit him up on any solid issue to try to get him to answer, all he did was sit there and yell back at Charlie. Yeah, I know. You know, and I don't know. Even the lady that you had on last night that debated on this issue.
 
-[02:15:44] Unknown Speaker 9:  
+[02:15:44] Art Bell:  
 Yes.
 
 [02:15:44] Caller 18 (Gary):  
-She just her view of reality seems so off base that, I mean, at first when this all started, I I actually did like most of the American public, I felt some sympathy towards these guys and thought, okay, they're trying to draw public attention, they're trying to not let happen to them what happened to the people in Waco. Well, once they got their attention, then they could have come out under the protection of the media and the whole nation watching them. Now they're just letting this go on and on, and you know I think this is going to set a dangerous precedent in this country if we keep letting groups like this hold the federal government hostage and at bay like this. You know we're going to end this tomorrow or the next day. The next one is going to be next week. And how long are we going to let this go on?
+She just her view of reality seems so off base that, I mean, at first when this all started, I actually did like most of the American public, I felt some sympathy towards these guys and thought, okay, they're trying to draw public attention, they're trying to not let happen to them what happened to the people in Waco. Well, once they got their attention, then they could have come out under the protection of the media and the whole nation watching them. Now they're just letting this go on and on, and you know I think this is going to set a dangerous precedent in this country if we keep letting groups like this hold the federal government hostage and at bay like this. You know we're going to end this tomorrow or the next day. The next one is going to be next week. And how long are we going to let this go on?
 
 [02:16:35] Art Bell:  
 I don't know. My sense is, from what I'm hearing this morning and reading, it can't go on much longer. And if the federal government allows this to go on very much longer, I I can clearly see what's going to happen.
 
 [02:16:48] Caller 18 (Gary):  
-Right. Well, you know, I think, you know, I I am really, really against any kind of regulation against any kind of group meeting. You know, we have the right to assembly and all that. But these groups, I think, they're quickly moving to be classified as subversive groups. I mean, they are actually disrupting, you know, the way that our country is operating. I mean, you know, now we're trying to be careful about what we say, what the federal government says, because they're worried about setting one of these groups off. That's that's real dangerous. We're starting to look like a third world country where we're worried about you know all those you know ragtag groups that you know we have to worry about what we're going to say because they may rise up against us.
+Right. Well, you know, I think, you know, I am really, really against any kind of regulation against any kind of group meeting. You know, we have the right to assembly and all that. But these groups, I think, they're quickly moving to be classified as subversive groups. I mean, they are actually disrupting, you know, the way that our country is operating. I mean, you know, now we're trying to be careful about what we say, what the federal government says, because they're worried about setting one of these groups off. That's real dangerous. We're starting to look like a third world country where we're worried about you know all those you know ragtag groups that you know we have to worry about what we're going to say because they may rise up against us.
 
 [02:17:32] Art Bell:  
-Well,
+Well, if you were...
 
 [02:17:33] Caller 18 (Gary):  
-If you were not the America that I grew up
+That's not the America that I grew up in.
 
 [02:17:35] Art Bell:  
-In, sir, if you were in charge right now, it's been going on six, going soon into seven weeks. What would you do?
+Sir, if you were in charge right now, it's been going on six, going soon into seven weeks. What would you do?
 
 [02:17:43] Caller 18 (Gary):  
-Well, you know, actually, I think with what we learned from Waco, where you know we can't go in there with tanks. Okay, we need to tell these guys we need to bring whoever we need to bring in there. If it needs to be Janet Reno walking up the front walk of this place, saying, " Look, it's over. Let's sit right here. Let's talk about it. Let's have media cameras, whatever you guys want. Let's end this thing. You know, I don't think we need to go in with guns ablazing. We know we've already seen that doesn't work. Everybody on both sides is going to get hurt. We need to sit down with these people. They're obviously looking for attention and cover. They don't want to be. They don't want to turn into another Waco. So go in with Dan rather, whoever they want to go in, and let it all be open. Well, I think that's the only way that we're going to end this.
+Well, you know, actually, I think with what we learned from Waco, where you know we can't go in there with tanks. Okay, we need to tell these guys we need to bring whoever we need to bring in there. If it needs to be Janet Reno walking up the front walk of this place, saying, "Look, it's over. Let's sit right here. Let's talk about it. Let's have media cameras, whatever you guys want. Let's end this thing." You know, I don't think we need to go in with guns ablazing. We know we've already seen that doesn't work. Everybody on both sides is going to get hurt. We need to sit down with these people. They're obviously looking for attention and cover. They don't want to be. They don't want to turn into another Waco. So go in with Dan Rather, whoever they want to go in, and let it all be open. Well, I think that's the only way that we're going to end this.
 
 [02:18:36] Art Bell:  
-You know, as you know, Bogreitz went in, tried to mediate. He finally ended up in discussing. Look, this is going to end badly. These people have a an ideology that's pretty close to those folks down in Waco. They're not going to give up. They are prepared to shoot. And once the bullets start flying on this one, I don't see how we're going to get it stopped.
+You know, as you know, Bo Gritz went in, tried to mediate. He finally ended up in discussing. Look, this is going to end badly. These people have an ideology that's pretty close to those folks down in Waco. They're not going to give up. They are prepared to shoot. And once the bullets start flying on this one, I don't see how we're going to get it stopped.
 
 [02:19:02] Caller 18 (Gary):  
 Right. Well.
@@ -2399,10 +2264,10 @@ Right. Well.
 This is scary stuff.
 
 [02:19:04] Caller 18 (Gary):  
-Yes, it is, and I hope that you know we somehow through this can be a learning process, and you know the militias and the federal government can learn how to work together on this. Because, like I said, I don't want this to set a precedent where every month it's the latest militia group hold up somewhere.
+Yes, it is, and I hope that you know we somehow through this can be a learning process, and you know the militias and the federal government can learn how to work together on this. Because, like I said, I don't want this to set a precedent where every month it's the latest militia group holed up somewhere.
 
 [02:19:24] Art Bell:  
-I know. Well, well, thank you very much for the call.
+I know. Well, thank you very much for the call.
 
 [02:19:27] Caller 18 (Gary):  
 Okay. Have a good night.
@@ -2417,13 +2282,13 @@ This is Jim.
 Hi, Jim.
 
 [02:19:39] Caller 19 (Jim):  
-I have a couple of comments I'd like to include for you that really fit in with your discussion with with the militia discussion, and also I'd like to point out an advertisement that you do, which is regards to the currency trades and other things.
+I have a couple of comments I'd like to include for you that really fit in with your discussion with the militia discussion, and also I'd like to point out an advertisement that you do, which is regards to the currency trades and other things.
 
 [02:20:01] Art Bell:  
 Sure.
 
 [02:20:02] Caller 19 (Jim):  
-The reason why that problem exists is actually embedded in a Senate report that many people need to read, and that Senate report is 93549. It specifically was done in 1973, and it is the Emergency Powers Statutes, and it specifically talks about what happened since 1933, and that is the real issue of what is needing to be understood of what has happened to this country.
+The reason why that problem exists is actually embedded in a Senate report that many people need to read, and that Senate report is 93-549. It specifically was done in 1973, and it is the Emergency Powers Statutes, and it specifically talks about what happened since 1933, and that is the real issue of what is needing to be understood of what has happened to this country.
 
 [02:20:36] Art Bell:  
 You think it's worth having a civil war about, sir?
@@ -2450,31 +2315,31 @@ All right.
 Well, people don't understand how that all fits with what's going on.
 
 [02:21:33] Art Bell:  
-I understand exactly what you're saying, but and I've heard it many times from many people. But if you think. what you just said justifies attacks on the military, justifies people doing what the freemen are doing, so-called freemen, not free, justifies issuing liens and writing hot checks and all the rest of it, that kind of illegal, obviously illegal activity. Then I think you're cracked, and I think you don't understand what what it is that you're about to bring on. Oh well, a state of emergency has existed since 1933. You you start attacking the military in this country, you're going to see a state of emergency. You're going to bring on exactly what you say you fear. Overnight. Really want that to happen? Well, I would say everybody involved in this better take a big damn deep breath. Think really hard about what they're doing. Wildcard line, you're on the air.
+I understand exactly what you're saying, but and I've heard it many times from many people. But if you think that what you just said justifies attacks on the military or justifies people doing what the Freemen are doing, so-called Freemen, not free, justifies issuing liens and writing hot checks and all the rest of it, that kind of illegal, obviously illegal activity, then I think you're cracked, and I think you don't understand what it is that you're about to bring on. Oh well, a state of emergency has existed since 1933. You start attacking the military in this country, and you're going to see a state of emergency. You're going to bring on exactly what you say you fear overnight. Really want that to happen? Well, I would say everybody involved in this better take a big damn deep breath. Think really hard about what they're doing. Wildcard line, you're on the air.
 
 [02:22:52] Caller 20:  
 Hi, Art. God, I'm glad I get through tonight. There's I've got about four sentences for the malicious guys up there in Oregon that they ought to take to heart. Number one is the government can engineer a group to do almost anything it wants to do. We can derail Chilean governments and military groups in Chile and Panama. And the fact that somebody is steering them towards attacking our military. To me, means that somebody's probably steering them that way. Number two is in the Western militia, Washington. They had a guy in there who was working himself near the top. He was number four in the militia. They happened to have access to a policeman who checked his fingerprints. Turned out he was a full-time Fed agent, and he was advocating action. They threw him out. Three weeks later, he showed up in a Kentucky militia, and he's still a full-time Fed agent.
 
 [02:23:42] Art Bell:  
-Well, I'm sure, I'm sure that's going on. I'm sure the Feds have agents in there, spying, and I'm sure the militias are spying back, and they're all getting a little more paranoid about each other. And I think this whole thing's getting close to coming down, and I don't like like it all. I we
+Well, I'm sure, I'm sure that's going on. I'm sure the Feds have agents in there, spying, and I'm sure the militias are spying back, and they're all getting a little more paranoid about each other. And I think this whole thing's getting close to coming down, and I don't like it at all.
 
 [02:23:59] Caller 20:  
-Can
+We can...
 
 [02:24:00] Art Bell:  
-Don't think that the government is trying to bring this on. Well, I'm not saying that there aren't agents that are part of sting operations that seem to be encouraging it all, because I'm sure that is going on. But as as far as really trying to bring this whole thing to a head, so they can have a state of emergency, so that they can have martial law, no, I don't think they want that. It would cripple the economy of this country. And you know what people say? I'm going to hold you over for the break. People, just stay right there. People think the government wants to bring this on. I don't think so. Follow the money trail. If we start having a revolution in this country, our economy is going to hell. Nobody benefits from that.
+I don't think that the government is trying to bring this on. Well, I'm not saying that there aren't agents that are part of sting operations that seem to be encouraging it all, because I'm sure that is going on. But as far as really trying to bring this whole thing to a head, so they can have a state of emergency, so that they can have martial law, no, I don't think they want that. It would cripple the economy of this country. And you know what people say? I'm going to hold you over for the break. People, just stay right there. People think the government wants to bring this on. I don't think so. Follow the money trail. If we start having a revolution in this country, our economy is going to hell. Nobody benefits from that.
 
 [02:26:48] Ross Mitchell:  
-Listening to Art Bell somewhere in time tonight, featuring a replay of Coast to Coast AM from May eighth, nineteen ninety six.
+You're listening to Art Bell Somewhere in Time. Tonight, featuring a replay of Coast to Coast AM from May 8th, 1996.
 
 [02:26:57] Art Bell:  
 Sir, you're back on the air. Thank you for holding on.
 
 [02:26:59] Caller 20:  
-Yes, sir, Art. We can beat Clinton at the ballot box. I tell you, ten days before the last election, when the news media was saying we were only going to get five or ten seats, I worked strongly with the Republican Party. We had a scientific study done nationwide. We kept it a secret, but we knew we could win both houses ten days before the election. Jimmy the Greek, before he died, in the April newsletter, the financial strategic investment letter, was given eight to five odds that Clinton would be forced out of office before the election, and that went nationwide. So I encourage these people to put on their good suits, go door to door, get people signed up for the conservative cause, and get them down there to vote because we still have a lot more on our side than what the news media is putting out, but don't fall into the trap of making any rash judgment. Wait till after the election, because I don't think he's going to make it there. There's 40, there's 60 more people going to be indicted in Whitewater, and one of us getting ready to talk in the next week or two.
+Yes, sir, Art. We can beat Clinton at the ballot box. I tell you, 10 days before the last election, when the news media was saying we were only going to get 5 or 10 seats, I worked strongly with the Republican Party. We had a scientific study done nationwide. We kept it a secret, but we knew we could win both houses 10 days before the election. Jimmy the Greek, before he died, in the April newsletter, the financial strategic investment letter, was given 8 to 5 odds that Clinton would be forced out of office before the election, and that went nationwide. So I encourage these people to put on their good suits, go door to door, get people signed up for the conservative cause, and get them down there to vote because we still have a lot more on our side than what the news media is putting out, but don't fall into the trap of making any rash judgment. Wait till after the election, because I don't think he's going to make it there. There's 40, there's 60 more people going to be indicted in Whitewater, and one of them is getting ready to talk in the next week or two.
 
 [02:27:58] Art Bell:  
-That may well be the case, my friend. Thank you very much for the call. Glad you got to say what you wanted to. That may well be, but right now it looks a little bleak. I don't know about any secret surveys. I know about the public ones showing the president with about a 31 point lead over Bob Dole. And should anything near that be maintained, which it will not, coming into the election, I mean, there's going to be closure. Not nearly enough, probably, but there's going to be. It's going to close, of course, as we head toward election day. But I'll tell you, doesn't look good. And if the margin is big enough, it may well be that Mr. Clinton will bring with him liberals into the House for a majority there. That's entirely possible. Less likely, the Senate, but entirely possible. Well, let's take care of a little bit of business right now, and then we'll go roaring to the top of the hour. Here we go again. First time caller line. You're on the air.
+That may well be the case, my friend. Thank you very much for the call. Glad you got to say what you wanted to. That may well be, but right now it looks a little bleak. I don't know about any secret surveys. I know about the public ones showing the president with about a 31-point lead over Bob Dole. And should anything near that be maintained, which it will not, coming into the election, I mean, there's going to be closure. Not nearly enough, probably, but there's going to be. It's going to close, of course, as we head toward election day. But I'll tell you, doesn't look good. And if the margin is big enough, it may well be that Mr. Clinton will bring with him liberals into the House for a majority there. That's entirely possible. Less likely, the Senate, but entirely possible. Well, let's take care of a little bit of business right now, and then we'll go roaring to the top of the hour. Here we go again. First-time caller line. You're on the air.
 
 [02:29:14] Caller 21 (Bob):  
 Hello, Art. Bob from Santee.
@@ -2483,13 +2348,13 @@ Hello, Art. Bob from Santee.
 Hi, Bob.
 
 [02:29:17] Caller 21 (Bob):  
-How are you this evening? A little worried.
+How are you this evening? A little worried?
 
 [02:29:20] Art Bell:  
 Yeah.
 
 [02:29:21] Caller 21 (Bob):  
-Well, you know, I think that the the country has a lot to worry about.
+Well, you know, I think that the country has a lot to worry about.
 
 [02:29:24] Art Bell:  
 Yeah, me too.
@@ -2504,25 +2369,25 @@ Yeah.
 And it's actually my belief that there may be random acts of kindness starting to happen all over the country. As a matter of fact, I believe that those acts may have already started to occur, and the government is trying to keep it out of the paper.
 
 [02:29:46] Art Bell:  
-Well, that that would be understandable.
+Well, that would be understandable.
 
 [02:29:48] Caller 21 (Bob):  
 You know, I know that your program has offered a forum for debate, and I think that the most important thing is that the government offer a forum for debate and allow this thing to be publicized and televised.
 
 [02:30:03] Art Bell:  
-Well, I don't know. I I don't know. I mean, if I were in if I were in the government or a spokesman, and I I knew that there had been some attacks on military installations or what have you, I would be hard pressed to know whether I'd be better off publicizing it or keeping it quiet. It seems to me like there's a lot of people on edge, just waiting for the first shot heard round the country. You know. Yeah. So I'm not sure. I'm not sure which is right.
+Well, I don't know. I don't know. I mean, if I were in if I were in the government or a spokesman, and I knew that there had been some attacks on military installations or what have you, I would be hard pressed to know whether I'd be better off publicizing it or keeping it quiet. It seems to me like there's a lot of people on edge, just waiting for the first shot heard round the country. You know. Yeah. So I'm not sure. I'm not sure which is right.
 
 [02:30:35] Caller 21 (Bob):  
-Well, you know, the people in Waco at that trial, the jury, poor woman, she cried and said that the wrong people were on trial there, and then the judge do forty years at the people that were on trial.
+Well, you know, the people in Waco at that trial, the jury, poor woman, she cried and said that the wrong people were on trial there, and then the judge threw 40 years at the people that were on trial.
 
 [02:30:47] Art Bell:  
 Yeah, I know, I know. But what's going on in Montana is not Waco.
 
 [02:30:51] Caller 21 (Bob):  
-Well, you know, there is a there is a cord of similarity between the three groups: Weaver, Waco, and these Freeman.
+Well, you know, there is a cord of similarity between the three groups: Weaver, Waco, and these Freemen.
 
 [02:30:59] Art Bell:  
-Well, there's standoffs. That's the similarity. Beyond that, I don't I don't see that the people at Waco, nor do I see that what occurred up at Ruby Ridge, it's not the same. I mean, here we've got people that are clearly, simply, in my opinion, thugs violating the law and writing hot checks and scheming and trying trying to do by sleight of hand what they couldn't do with sweat of the brow.
+Well, there's standoffs. That's the similarity. Beyond that, I don't I don't see that the people at Waco, nor do I see that what occurred up at Ruby Ridge, it's not the same. I mean, here we've got people that are clearly, simply, in my opinion, thugs violating the law and writing hot checks and scheming and trying to do by sleight of hand what they couldn't do with sweat of the brow.
 
 [02:31:28] Caller 21 (Bob):  
 Well, what they're doing is much the same as what the government has done, with sleight of hand and and what's called sophistry in language and legalities.
@@ -2561,40 +2426,34 @@ Well, I think that intelligent people should sit down and look at relative level
 Well, you know, one last thing, Art. These people teach that we're living in Babylon, and they're not talking about the nation of Babylon. They're talking about the system of Babylon.
 
 [02:33:26] Art Bell:  
-I
+I know.
 
 [02:33:28] Caller 21 (Bob):  
-Know. And it appears that we might be.
+And it appears that we might be.
 
 [02:33:31] Art Bell:  
-All right, sir. We need to
+All right, sir.
 
 [02:33:32] Caller 21 (Bob):  
-Change it.
+We need to change it.
 
 [02:33:32] Art Bell:  
-All right, I I I sure don't agree with you, at least in with respect to the manner of that change. Oh God, this is frightening. Well, you know, nothing's forever, huh? Maybe that applies to America too. Nothing's forever. Why do we think that we deserve to to go on if this is what it's been reduced to? Maybe we don't. We've been lucky, huh? We've had it for a while, but I think it's about to slip through our hands. That's what I think. But it's been good. West of the Rockies, you're on the air.
+All right, I sure don't agree with you, at least in with respect to the manner of that change. Oh God, this is frightening. Well, you know, nothing's forever, huh? Maybe that applies to America too. Nothing's forever. Why do we think that we deserve to go on if this is what it's been reduced to? Maybe we don't. We've been lucky, huh? We've had it for a while, but I think it's about to slip through our hands. That's what I think. But it's been good. West of the Rockies, you're on the air.
 
 [02:34:21] Caller 22:  
-Yeah, how you doing,
+Yeah, how you doing, Art?
 
 [02:34:22] Art Bell:  
-Art? I'm doing
+I'm doing real good.
 
 [02:34:23] Caller 22:  
-Real good. You know, people don't realize sometimes what a little anger or injustice, what they think can cause. In other words, what I'm saying is, you take the people in Oregon. That one guy that they're in was talking about his rights have been violated because of the restriction on his guns.
-
-[02:34:43] Art Bell:  
-But
-
-[02:34:44] Caller 22:  
-Those restrictions on guns does not mean you need to die over that.
+You know, people don't realize sometimes what a little anger or injustice, what they think can cause. In other words, what I'm saying is, you take the people in Oregon. That one guy that they're in was talking about his rights have been violated because of the restriction on his guns. But those restrictions on guns does not mean you need to die over that.
 
 [02:34:48] Art Bell:  
 Well, I, you know, what comes to my mind is you don't know what you got till it's gone.
 
 [02:34:52] Caller 22:  
-That's right. You know, I was in the military. I've been to 27 different countries, just like you were. I've been to a lot of different countries, and we've seen where you don't have the freedom that we have in the United States. You know, we might disagree with the government and power at that time. That's why we have elections, and of course, we have Republicans and Democrats, and sometimes independents that get elected.
+That's right. You know, I was in the military. I've been to 27 different countries, just like you were. I've been to a lot of different countries, and we've seen where you don't have the freedom that we have in the United States. You know, we might disagree with the government in power at that time. That's why we have elections, and of course, we have Republicans and Democrats, and sometimes independents that get elected.
 
 [02:35:11] Art Bell:  
 You know, you ask these people. I asked them. Well, what about the vote? Well, I tried that. Well, my candidate didn't get elected, so it's like I give up. You know, the only way we're going to change this is barrel of a gun.
@@ -2603,7 +2462,13 @@ You know, you ask these people. I asked them. Well, what about the vote? Well, I
 That's true, and that's sometimes what people think about, but they don't really think it out. Sometimes people will do anything or make any excuse to have a little battle or a little fight and try to act like they're more powerful than they are. Just like our gains, we have.
 
 [02:35:40] Art Bell:  
-But little battles, little fights have have a way of becoming big ones. And right now, everything's supercharged. That's true. The government supercharged FBI, BATF. Everybody's sitting on eggs, you know. And these these militia people, they're sitting on eggs. Everybody's sitting on the fence. One shot, the wrong shot, the wrong place. Easy to get started, hard to stop.
+But little battles, little fights have a way of becoming big ones. And right now, everything's supercharged.
+
+[02:35:46] Caller 22:  
+Well, that's true.
+
+[02:35:47] Art Bell:  
+The government's supercharged, FBI, BATF. Everybody's sitting on eggs, you know. And these militia people, they're sitting on eggs. Everybody's sitting on the fence. One shot, the wrong shot, the wrong place. Easy to get started, hard to stop.
 
 [02:36:05] Caller 22:  
 That's true. That's very true, sir. Thank you very much.
@@ -2618,7 +2483,7 @@ Oh, Art.
 Hello.
 
 [02:36:14] Caller 23 (Kevin):  
-Yeah. Hi, Kevin from Kansas City.
+Yeah. Hi. Kevin from Kansas City.
 
 [02:36:17] Art Bell:  
 Yes, sir.
@@ -2627,7 +2492,7 @@ Yes, sir.
 You guys have already gone off the air here.
 
 [02:36:20] Art Bell:  
-Right about about fifteen twenty minutes ago.
+Right, about 15, 20 minutes ago.
 
 [02:36:23] Caller 23 (Kevin):  
 Yeah. Well, I'm glad to finally get in. Yeah, calling about the the Oregon terrorist group.
@@ -2642,16 +2507,16 @@ Well, I don't give them too much of a chance. There's been small pockets of rebe
 Nearly. Yeah, but here, he said. Now you can either choose to believe it or not believe it, but he said we're not the only ones. There are groups, similar groups, ready all over the country. Now, that may easily be an exaggeration, but it it doesn't take much, and a lot of revolutions have begun with very small groups, numerically, percentage-wise, very small groups.
 
 [02:37:10] Caller 23 (Kevin):  
-Well, they they say that they're not going to attack civilian targets, but
+Well, they say that they're not going to attack civilian targets, but
 
 [02:37:16] Art Bell:  
 Yeah, right.
 
 [02:37:17] Caller 23 (Kevin):  
-Yeah, that's what I say too. First chance they get, I mean, these people in Montana or whatever, you know, they've been given this long to just give up, they haven't, and Bob Wrights, I think, is also.
+Yeah, that's what I say too. First chance they get, I mean, these people in Montana or whatever, you know, they've been given this long to just give up, they haven't, and Bo Gritz, I think, is also...
 
 [02:37:34] Art Bell:  
-Bob Wrights.
+Bo Gritz.
 
 [02:37:34] Caller 23 (Kevin):  
 Yeah, part of the militia movement, if memory serves me correct.
@@ -2663,13 +2528,19 @@ Well.
 And if he can't get them to surrender, then you know.
 
 [02:37:45] Art Bell:  
-Well, actually, if you recall his words when he came out, at one point he just gave up. He said, " It's not going to work. It's going to end badly. These people's ideology is very close in many ways to that of the people in Waco. In other words, it's going to end in fire and death. Yep. And maybe that is the way it's going to end. And if it ends that way, then apparently there's all these people who are ready to step in and start attacking military targets, they say.
+Well, actually, if you recall his words when he came out, at one point he just gave up. He said, "It's not going to work. It's going to end badly. These people's ideology is very close in many ways to that of the people in Waco." In other words, it's going to end in fire and death.
+
+[02:38:01] Caller 23 (Kevin):  
+Yep.
+
+[02:38:02] Art Bell:  
+And maybe that is the way it's going to end. And if it ends that way, then apparently there's all these people who are ready to step in and start attacking military targets, they say.
 
 [02:38:11] Caller 23 (Kevin):  
-Well, I've read some militia material and all the, from what I understand, and if any militia members are still up and listening and can confirm this or not, any citizen can call a militia. Now, if this is true, then the people in the surrounding town, all they have to do is say, "Hey, we're forming a militia." Now, if these fringe groups want to say, "Well, hey, you know, they formed a militia, went in and took it," then then we're going to declare war on the government. Then, you know, hey, go for it, but you're just going to get your, you know, your tails blown off.
+Well, I've read some militia material and all the, from what I understand, and if any militia members are still up and listening and can confirm this or not, any citizen can call a militia. Now, if this is true, then the people in the surrounding town, all they have to do is say, "Hey, we're forming a militia." Now, if these fringe groups want to say, "Well, hey, you know, they formed a militia, went in and took it," then we're going to declare war on the government. Then, you know, hey, go for it, but you're just going to get your, you know, your tails blown off.
 
 [02:38:54] Art Bell:  
-All right, sir, I appreciate it. Boy, I'll tell you, this wears you down. I feel worn down after this show this morning. Worn down, discouraged. It's like you see it coming. It's like I used to live in Amarillo, Texas. It's in the Panhandle of Texas, up in the middle of the Panhandle. Amarillo Air Force Base, and we used to have these storms in Amarillo, and you would you would look up and there'd be a blue sky, and then to the horizon there'd be clouds that would build to fifty, sixty thousand feet, and there'd be a storm front headed toward you. And ahead of this storm front, there would be a solid red wall. It was terrifying. Many times they sprouted tornadoes. You know, I used to chase the damn things. But I feel like one of those solid red walls is headed at us right now, and I've got about as much chance to stop it as I did in Amarillo. It's one of those things that you sit back. It's like a spectator sport. You know, you sit back and you watch it, and it will inevitably reach you and come sweeping across you. And you've got about as much chance of stopping what's about to occur as you do one of those red walls. First-time caller line, you're on the air.
+All right, sir, I appreciate it. Boy, I'll tell you, this wears you down. I feel worn down after this show this morning. Worn down, discouraged. It's like you see it coming. It's like I used to live in Amarillo, Texas. It's in the Panhandle of Texas, up in the middle of the Panhandle. Amarillo Air Force Base, and we used to have these storms in Amarillo, and you would look up and there'd be a blue sky, and then to the horizon there'd be clouds that would build to 50,000, 60,000 feet, and there'd be a storm front headed toward you. And ahead of this storm front, there would be a solid red wall. It was terrifying. Many times they sprouted tornadoes. You know, I used to chase the damn things. But I feel like one of those solid red walls is headed at us right now, and I've got about as much chance to stop it as I did in Amarillo. It's one of those things that you sit back. It's like a spectator sport. You know, you sit back and you watch it, and it will inevitably reach you and come sweeping across you. And you've got about as much chance of stopping what's about to occur as you do one of those red walls. First-time caller line, you're on the air.
 
 [02:40:33] Caller 24 (Jim):  
 Hello.
@@ -2681,19 +2552,16 @@ Hello.
 I'm a first-time caller.
 
 [02:40:36] Art Bell:  
-Yes, sir. Turn your okay, first first-time callers, turn your radio
-
-[02:40:43] Caller 24 (Jim):  
-Off.
+Yes, sir. Turn your radio... Okay, first-time callers, turn your radio off.
 
 [02:40:43] Art Bell:  
 Yes, sir. Turn your radio off.
 
 [02:40:44] Caller 24 (Jim):  
-It's
+It's off.
 
 [02:40:45] Art Bell:  
-Off. Okay, good. Go ahead.
+Okay, good. Go ahead.
 
 [02:40:47] Caller 24 (Jim):  
 Hello.
@@ -2714,46 +2582,46 @@ And I'm a first-time caller. I really don't want to talk about the issues that h
 Well, that is the issue we're talking about.
 
 [02:41:07] Caller 24 (Jim):  
-Well, you know, the whether the militia has the proper stand, or you know, I I really am unopinionated about that. The one thing I think we could have done for this fellow Jay in Lagrand tonight was to, if nothing else, had you talk with him or had a reasonable person debate him.
+Well, you know, the... whether the militia has the proper stand, or you know, I really am unopinionated about that. The one thing I think we could have done for this fellow Jay in La Grande tonight was to, if nothing else, had you talk with him or had a reasonable person debate him.
 
 [02:41:26] Art Bell:  
-Jay didn't say he was in Lagrand.
+Jay didn't say he was in La Grande.
 
 [02:41:28] Caller 24 (Jim):  
 He said he belonged to that group.
 
 [02:41:32] Art Bell:  
-Well, he he he was calling from an unidentified point in Oregon.
+Well, he was calling from an unidentified point in Oregon.
 
 [02:41:36] Caller 24 (Jim):  
 Exactly. To me, though, he sounded like a very reasonable man, and certainly didn't
 
 [02:41:40] Art Bell:  
-Reasonable. What's reasonable? Well, certainly, he didn't degenerate. To excuse me. All right, fine. The name calling aside.
+Reasonable? What's reasonable? Well, certainly, he didn't degenerate. To excuse me. All right, fine. The name calling aside.
 
 [02:41:46] Caller 24 (Jim):  
 The name calling is the primary thing.
 
 [02:41:48] Art Bell:  
-No,
+No, it isn't.
 
 [02:41:48] Caller 24 (Jim):  
-It isn't. Nothing was.
+Nothing was.
 
 [02:41:49] Art Bell:  
 No, it isn't. No, no, no, no. It isn't the primary thing. The primary thing is a plan to attack the military.
 
 [02:41:56] Caller 24 (Jim):  
-Well, if you're going to have a debate, name calling certainly doesn't get you to first date.
+Well, if you're going to have a debate, name-calling certainly doesn't get you to first base.
 
 [02:42:00] Art Bell:  
-Look, why don't you forget the name calling and worry about what's really important? What's really important is this group out there that says if the freemen are moved on, they're going to begin attacking military targets.
+Look, why don't you forget the name-calling and worry about what's really important? What's really important is this group out there that says if the Freemen are moved on, they're going to begin attacking military targets.
 
 [02:42:13] Caller 24 (Jim):  
-Exactly. But what you tried to arrange tonight was someone to debate this fella, and we certainly didn't
+Exactly. But what you tried to arrange tonight was someone to debate this fella, and we certainly didn't have that.
 
 [02:42:20] Art Bell:  
-Have that. You're worried about peanuts.
+You're worried about peanuts.
 
 [02:42:21] Caller 24 (Jim):  
 I'm not worried about peanuts.
@@ -2774,10 +2642,10 @@ And find out what makes them tick, at least...
 Yeah, yeah, yeah, look, look, look, look, look. I don't control these debates. I have a situation where I stand back and I let people go at each other on the air. I'm not changing it. So if you're bitching about the fact that they were calling each other names or that Charlie called them names, you're wasting airtime.
 
 [02:42:56] Caller 24 (Jim):  
-Well, I think that you wasted airtime having
+Well, I think that you wasted airtime having that debate.
 
 [02:42:58] Art Bell:  
-That debate. Well, goodbye. I don't care what you think. You know, I don't give a rat's behind what you think. I I conduct my show the way I conduct it, and I I give people airtime to flat go at it. All right, if you can't take the heat, get out of the kitchen or in your case, turn off the radio. I don't care. I conduct this program the way I conduct it, so that things are heard here that aren't heard elsewhere. If you don't like that, go elsewhere. And I presume that's exactly what you'll do. Don't let the door hit you in the butt. West of the Rockies, you're on the air.
+Well, goodbye. I don't care what you think. You know, I don't give a rat's behind what you think. I conduct my show the way I conduct it, and I give people airtime to flat go at it. All right, if you can't take the heat, get out of the kitchen or in your case, turn off the radio. I don't care. I conduct this program the way I conduct it, so that things are heard here that aren't heard elsewhere. If you don't like that, go elsewhere. And I presume that's exactly what you'll do. Don't let the door hit you in the butt. West of the Rockies, you're on the air.
 
 [02:43:38] Caller 25 (Slick Willie):  
 Hi, Art. Hello. This is Slick Willie from Berkeley.
@@ -2789,19 +2657,19 @@ All right.
 Well, I'm not. Well, it's my little nickname out here. Anyways, just because the militias say they're going to attack military targets, it doesn't mean that they're actually going to attack the military. They might consider any federal office or building out there a military target.
 
 [02:44:01] Art Bell:  
-Well, I've got a list. I read it. Oh,
+Well, I've got a list. I read it.
 
 [02:44:03] Caller 25 (Slick Willie):  
-I missed it.
+Oh, I missed it.
 
 [02:44:04] Art Bell:  
 You missed it, huh?
 
 [02:44:05] Caller 25 (Slick Willie):  
-Yeah. Well,
+Yeah.
 
 [02:44:07] Art Bell:  
-All right. Let's see what you think about a couple of the items. All right.
+Well, all right. Let's see what you think about a couple of the items. All right.
 
 [02:44:11] Caller 25 (Slick Willie):  
 Okay.
@@ -2818,7 +2686,7 @@ Yeah. Media. ABC, CBS, CNN, NBC. Media.
 [02:44:46] Caller 25 (Slick Willie):  
 Mmm.
 
-[02:44:47] Unknown Speaker 10:  
+[02:44:47] Unknown Speaker 3:  
 Mmm.
 
 [02:44:47] Art Bell:  
@@ -2828,25 +2696,25 @@ Yeah,
 They're really kind of losing it out there.
 
 [02:44:51] Art Bell:  
-Mmm. They
+Mmm. They are.
 
 [02:44:53] Caller 25 (Slick Willie):  
-Are. And I don't know. I just really don't understand why these people. Oh, they're going to defend these. Oh, it's my cat. Sorry.
+And I don't know. I just really don't understand why these people. Oh, they're going to defend these. Oh, it's my cat. Sorry.
 
 [02:45:01] Art Bell:  
 Oh, that's all right.
 
 [02:45:02] Caller 25 (Slick Willie):  
-These people out here in
+These people out here in...
 
 [02:45:04] Art Bell:  
-You
+You have cats?
 
 [02:45:04] Caller 25 (Slick Willie):  
-Have you have cats? Yeah, I have a cat.
+Yeah, I have a cat.
 
 [02:45:06] Art Bell:  
-How many? Oh, just one.
+How many? Oh, just one?
 
 [02:45:07] Caller 25 (Slick Willie):  
 Just one cat.
@@ -2858,7 +2726,7 @@ Really?
 Yeah.
 
 [02:45:10] Art Bell:  
-Turn turn your radio up for a minute.
+Turn your radio up for a minute.
 
 [02:45:13] Art Bell:  
 I hardly ever tell people. I never tell people to turn radios up. Can you turn yours up?
@@ -2870,16 +2738,16 @@ Yeah. Wait. Let me catch the cat really quick.
 No, don't catch your cat. Don't catch your cat. Just turn the radio up.
 
 [02:45:23] Caller 25 (Slick Willie):  
-She's she's the radio's in the other room.
+She's... the radio's in the other room.
 
 [02:45:25] Art Bell:  
 Oh.
 
 [02:45:26] Caller 25 (Slick Willie):  
-Hold
+Hold on.
 
 [02:45:26] Art Bell:  
-On. That's too bad. All right. Well, I'll hold.
+That's too bad. All right. Well, I'll hold.
 
 [02:45:28] Caller 25 (Slick Willie):  
 Okay, I'm right there.
@@ -2891,7 +2759,7 @@ Okay, you got your radio up?
 Yep, got it.
 
 [02:45:32] Art Bell:  
-All right. Well. Now now let your cat hear that. Hold your radio up.
+All right. Well. Now let your cat hear that. Hold your radio up.
 
 [02:45:38] Caller 25 (Slick Willie):  
 Okay.
@@ -2900,7 +2768,7 @@ Okay.
 Take a couple seconds here. I can't hear your radio.
 
 [02:45:45] Caller 25 (Slick Willie):  
-You can't hear it.
+You can't hear it?
 
 [02:45:46] Art Bell:  
 No.
@@ -2912,10 +2780,10 @@ No. The cat ran into her little. We got a little cage out here with a little bed
 Yeah.
 
 [02:45:58] Caller 25 (Slick Willie):  
-Oh
+Oh, well.
 
 [02:45:59] Art Bell:  
-Well. Oh well. Normally that sound will drive a cat to the edge of madness. Listen, I'm afraid the program's over, and frankly, it's just as well that it is. I'm going to give you the honors from Berkeley of all places. You get the honors tonight. You know what they are?
+Oh, well. Normally that sound will drive a cat to the edge of madness. Listen, I'm afraid the program's over, and frankly, it's just as well that it is. I'm going to give you the honors from Berkeley of all places. You get the honors tonight. You know what they are?
 
 [02:46:17] Caller 25 (Slick Willie):  
 Good night, America.
@@ -2924,4 +2792,4 @@ Good night, America.
 That's it.
 
 [02:46:22] Art Bell:  
-Yeah, in more ways than one. Well, all right. Thank you all. We'll do this again tomorrow morning when I've had a chance to recover from the high desert, where people still have time to think. Good night, America.
+Yeah, in more ways than one. Well, all right. Thank you all. We'll do this again tomorrow morning when I've had a chance to recover. From the high desert, where people still have time to think, good night, America.
