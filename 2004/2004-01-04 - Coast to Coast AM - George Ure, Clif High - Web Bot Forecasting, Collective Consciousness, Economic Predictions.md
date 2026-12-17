@@ -680,10 +680,10 @@ Well, are you are you then confirming what the caller said?
 No,
 
 [00:35:38] Art Bell:  
-You're
+You're not?
 
 [00:35:38] Caller 9:  
-Not. I have. I have. I am not confirming or denying. In fact, I am very far from
+I have. I have. I am not confirming or denying. In fact, I am very far from
 
 [00:35:44] Art Bell:  
 The
