@@ -1079,7 +1079,7 @@ Townes Van Zandt. Townes Van Zandt wrote the song. Huh. And incredible song. I m
 Yeah, creativity comes in these great bursts, and for a while you just can't do anything wrong. Everything you do will turn out right, and it can go the other way too.
 
 [01:54:36] Merle Haggard:  
-Oh yeah, it's this like I'm having the other side of the coin right Cash and I was talking here today, and I said Cash, I said I haven't had a number one record since 1989. He said Haggard, he said I haven't had one since ' 39.
+Oh yeah, it's this like I'm having the other side of the coin right now. Johnny Cash and I was talking here today, and I said, "Cash," I said, "I haven't had a number one record since 1989." He said, "Haggard," he said, "I haven't had one since '39."
 
 [01:54:58] Art Bell:  
 Listen, rest. I want to open up the phones when we get back. Let people ask you some questions. Would that be all right?
