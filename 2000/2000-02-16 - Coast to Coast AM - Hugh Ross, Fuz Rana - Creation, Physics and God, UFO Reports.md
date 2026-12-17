@@ -205,9 +205,7 @@ Here. Can you hear me?
 Oh, you are there. Okay, good. Fine. And Doctor Ross?
 
 [00:21:12] Hugh Ross:  
-Yes, I'm
-
-Here too.
+Yes, I'm here too.
 
 [00:21:12] Art Bell:  
 Okay, we're off and running then. Let's back up a little bit, since we have Doctor Rana here. We were talking, Doctor, about double-blind studies involving prayer, and I have recent information to indicate that several religious groups were invited in the blind to pray for some people that were very sick. The results were absolutely spectacular in every case, with the people recovering at twice the rate and all kinds of impressive statistics. regarding the power of the the apparent power of prayer.
@@ -268,9 +266,7 @@ Okay, it does that by telling us that time is created and that God is operating 
 Would not all this be best expressed then with the sign of infinity? No beginning, no end.
 
 [00:26:56] Hugh Ross:  
-It'd
-
-Be better to describe it as infinity to the infinity power. in other words, in a single line of time, you can have an infinite number of cause and effect events sequentially strung out. But in a plane of time, you can have an infinity of an infinity of those kinds of cause and effect expressions.
+It'd be better to describe it as infinity to the infinity power. In other words, in a single line of time, you can have an infinite number of cause and effect events sequentially strung out. But in a plane of time, you can have an infinity of an infinity of those kinds of cause and effect expressions.
 
 [00:27:16] Hugh Ross:  
 Now, it's not just time, it's also space. There are places where the Bible speaks about the equivalent of several dimensions of space beyond length, width, and height. The Bible is also the whole, only, holy book that explicitly describes God's attributes in a way that are impossible to fit into just length, width, height, and time, but are easily conceived within ten spacetime dimensions or more.
