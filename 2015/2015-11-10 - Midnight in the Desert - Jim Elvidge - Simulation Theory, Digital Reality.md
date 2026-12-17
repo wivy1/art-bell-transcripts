@@ -333,7 +333,7 @@ Why not? Sure. Yeah, theoretically could be. However, the evidence. You know, ag
 All right. Well, let's flip it for a second, Jim, and let's forget about whether we're in a matrix, but we are. I'll say it again: advancing so quickly that if you look at the last 50 years and project, I don't know, 300 years from now, we might well be in a position to be gods ourselves and to create a world with living, conscious, aware entities that may or may not have a soul, depending on whether you think that when you attain AI, soul comes along with it, or what we call the soul. What would be the ethical arguments about us creating such a world ourselves?
 
 [01:01:05] Jim Elvidge:  
-Well, it gets a little bit far away from my-
+Well, it gets a little bit far away from my arguments.
 
 [01:01:10] Art Bell:  
 I know it does, but why not? I mean, you're already far away from a lot of standard stuff anyway, so take the jump.
@@ -564,7 +564,7 @@ When we die, that connection goes away. Our consciousness remains. We wipe out t
 Thank you. That's great. Earlier they talked about or you talked about energy not being destroyed in the holographic universe theory. There is a idea that around black holes or around the edge of the universe, we want to say that all data is actually printed in a two dimensional nature. That reality is projected through this. When we pass back and forth through these barriers, our memories are wiped, so to speak. Is so you're saying that's only a one way wipe that we're not we don't forget about this experience when we leave or pass through those barriers?
 
 [01:27:53] Jim Elvidge:  
-Well, two different things there. One is the you know the holographic projection the whole black hole theory that is just a theory but it's an interesting one in the sense that the people who've done the research have shown that energies and characteristics of a reality in ten dimensions is similar to the one that's projected like on the surface of a black hole. So it kind of looks like there's evidence for a simulation but they're using the idea of a black hole as a vehicle for creating this holographic projection. I don't know that you need to do that. I think that a lot of these ideas are at sort of a higher level. The very deep fundamental level reality is the stuff I'm talking about: the digital consciousness theory. Quantum mechanics sits on top of that. Holographic theory probably sits between quantum mechanics and the digital consciousness theory.
+Well, two different things there. One is the you know the holographic projection the whole black hole theory that is just a theory but it's an interesting one in the sense that the people who've done the research have shown that energies and characteristics of a reality in ten dimensions is similar to the one that's projected like on the surface of a black hole. So it kind of looks like there's evidence for a simulation but they're using the idea of a black hole as a vehicle for creating this holographic projection. I don't know that you need to do that. I think that a lot of these ideas are at sort of a higher level. The very deep fundamental level of reality is the stuff I'm talking about: the digital consciousness theory. Quantum mechanics sits on top of that. Holographic theory probably sits between quantum mechanics and the digital consciousness theory.
 
 [01:28:50] Caller 1 (Robert):  
 Oh.
@@ -1005,7 +1005,7 @@ That's actually Phil, Art. That's my nickname I use in a lot of the games I play
 Okay, Phil. Well, that's all I can see when you call, buddy. So to me, you're Crypto Lord.
 
 [01:57:54] Caller 10 (Phil):  
-Yeah, I hope my Skype's working right now because it was cutting in and out. I had to call back in because I dropped the call, got dropped minutes ago.
+Yeah, I hope my Skype's working right now because it was cutting in and out. I had to call back in because the call got dropped a few minutes ago.
 
 [01:58:01] Art Bell:  
 Okay. All right. Well, proceed.
@@ -1179,7 +1179,7 @@ Right. That's right.
 So theoretically, that's also something that is you know coming out of the black hole, but this is something different you're talking about, right?
 
 [02:03:44] Art Bell:  
-Well, I don't know what I'm talking about. I just read the story that said that NASA two telescopes and actually observed something getting spit out of a black hole, and I don't think ever in all the history that I can recall, I've ever heard of such a thing. But you know, and if it was observed by one telescope, you might question it. You know, as some aberration. But they saw it on two separate telescopes. Supposedly, nothing comes out of a black hole.
+Well, I don't know what I'm talking about. I just read the story that said that NASA had two telescopes and actually observed something getting spit out of a black hole, and I don't think ever in all the history that I can recall, I've ever heard of such a thing. But you know, and if it was observed by one telescope, you might question it. You know, as some aberration. But they saw it on two separate telescopes. Supposedly, nothing comes out of a black hole.
 
 [02:04:13] Jim Elvidge:  
 Yeah, and supposedly we can't go faster than the speed of light. And I think I don't know. I think a lot of these laws are made to be broken.
