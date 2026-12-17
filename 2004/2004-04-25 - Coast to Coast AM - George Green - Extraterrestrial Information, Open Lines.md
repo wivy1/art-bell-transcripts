@@ -116,7 +116,7 @@ Yes, absolutely.
 Yes.
 
 [00:18:39] Caller 2 (Russ):  
-Anyway, well, I think maybe going through that tunnel is going into that second dimension of pure white. But the thing is, the other bubbles that were in there were larger, and some were smaller. And from what I understood, the larger the bubble, the older the universe was. And there was this other universe that I understood that there were beings that were they were light energy, they were just light beings, and they were able to travel from universe to universe at the speed of thought. And I also got this information on how to collect free energy that surrounds us.
+Anyway, well, I think maybe going through that tunnel is going into that second dimension of pure white. But the thing is, Art, the other bubbles that were in there were larger, and some were smaller. And from what I understood, the larger the bubble, the older the universe was. And there was this other universe that I understood that there were beings that were they were light energy, they were just light beings, and they were able to travel from universe to universe at the speed of thought. And I also got this information on how to collect free energy that surrounds us.
 
 [00:19:17] Art Bell:  
 How?
@@ -626,7 +626,7 @@ Want to time travel? Go back to past shows on StreamLink. Sign up online at `coa
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:44:27] Art Bell:  
-Good evening from the high desert. Coming up, George Green. He majored in geophysics at Colorado School of Mines and law and business at the University of Illinois. Rather, he's an expert in UFO phenomena investigation and making contacts. He in fact has had contact with ETs and shares their message in a book he claims they authored called "The Handbook for the New Paradigm." Mr. Green has information on how this planet began. That'll be interesting. How the so-called elite have plans for World War III, the reduction of the population, and Plan 2000, which is in motion as part of the political agenda, says Mr. Green today. So there you have it. In a moment, George Green. In Texas. Okay, you're going to have to stay good and close to your phone for me, George.
+Good evening from the high desert. Coming up, George Green. He majored in geophysics at Colorado School of Mines and law and business at the University of Illinois. Rather, he's an expert in UFO phenomena investigation and making contacts. He in fact has had contact with ETs and shares their message in a book, a book he claims they authored called "The Handbook for the New Paradigm." Mr. Green has information on how this planet began. That'll be interesting. How the so-called elite have plans for World War III, the reduction of the population, and Plan 2000, which is in motion as part of the political agenda, says Mr. Green today. So there you have it. In a moment, George Green. In Texas. Okay, you're going to have to stay good and close to your phone for me, George.
 
 [00:45:32] George Green:  
 Is that better?
@@ -983,7 +983,7 @@ Yeah, and then the extraterrestrial thing, as far as the visualization, and I'm 
 Okay, well, why not publish your photographs? That would help.
 
 [01:06:51] George Green:  
-Well, what'd it do? It's just photographs. And you know, I got thousands of photographs that people send me from all over the world. That's not the point of the issue at this minute. The point is,
+Well, what'd it do? It's just photographs. And you know, I've got thousands of photographs that people have sent me from all over the world. That's not the point of the issue at this minute. The point is,
 
 [01:07:01] Art Bell:  
 No, but-
@@ -1253,7 +1253,7 @@ No, I had communication with a group. We were discussing this is previous inform
 I see.
 
 [01:18:30] George Green:  
-Because I was asking questions like you were, you know, we're talking about right now, and the ETs' contact with a lot of answers that I may or may not have. I don't know.
+Because I was asking questions like you are, you know, what we're talking about right now, and the ETs' contact with a lot of answers that I may or may not have. I don't know.
 
 [01:18:42] Art Bell:  
 So. We began, and now the plan unfolds. And you somehow know something about World War Three and what their plans are for us-reduction of population, all kinds of things-that are in motion right now. How do you know this? Also came from them?
@@ -1466,7 +1466,7 @@ Well, that's why open lines. Yes, and you're on the air, and so you see, that's 
 I have an experience I'd like to share with you.
 
 [01:30:11] Art Bell:  
-Well, you're going to have to get a little louder first. You're kind of hard to hear. Where are you calling? Where are you calling from?
+Well, you're going to have to get a little louder first, because you're kind of hard to hear. Where are you calling? Where are you calling from?
 
 [01:30:16] Caller 10:  
 New Rochelle, New York.
@@ -1571,7 +1571,7 @@ Like I say, the FCC forgot a letter.
 Okay, what's up, Dave?
 
 [01:36:02] Caller 12 (Dave):  
-You had a caller a while ago that made comment about you or about how to collect energy.
+You had a caller here a while ago that made a comment about you or about how to collect energy.
 
 [01:36:12] Art Bell:  
 Yes.
@@ -1829,7 +1829,7 @@ Okay, there's only two things on your show that I've heard in the past like five
 Ghost to Ghost. Yes.
 
 [01:45:29] Caller 17:  
-Yes. Every time I hear those stories, I have to turn the radio down really low. So it's just you know noise in the background.
+Yes. Every time I hear the ghost stories, I have to turn the radio down really low. So it's just you know noise in the background.
 
 [01:45:37] Art Bell:  
 See, I have had experiences along exactly the same line. The opposite reaction to it. I turn that up high and listen to it very carefully. Okay, Ghost to Ghost.
@@ -1883,7 +1883,7 @@ If I remember correctly,
 You do.
 
 [01:51:00] Caller 18 (Sean):  
-Now I don't know, you know, instantaneously. I don't know, is that is 100% possible? But what might be possible? I was thinking was since magnetism operates at one tenth light speed. Is that correct?
+Now I don't know, you know, instantaneously. I don't know if that is 100% possible, but what might be possible, I was thinking, was since magnetism operates at one tenth light speed. Is that correct?
 
 [01:51:18] Art Bell:  
 Well, I'm not really sure.
@@ -2597,7 +2597,7 @@ Yeah, you've got all that irrigation and that moisture now evaporating, changing
 Absolutely, golf courses and greenery where it was not meant to be by Mother Nature. So yes.
 
 [02:33:11] Caller 31:  
-Yeah, and a lot of these people on here they're trying to say there's all kinds of strange reasons for it. It might be just something as simple as arid land now being irrigated.
+Yeah, and you get a lot of these people on here that are trying to say there's all kinds of strange reasons for it. It might be just something as simple as arid land now being irrigated.
 
 [02:33:21] Art Bell:  
 Well, you absolutely can't rule it out. I've always been, you know, I live with my wife and I live in the desert, and we leave our we have desert landscape. In other words, we don't try and bring the greenery to a place where it doesn't belong, unless it's greenery that flourishes, you know, in this particular environment. In other words, meant to be here. I do think that too many people across the desert southwest are bringing Boston with them, bringing L.A. with them. Well, actually, L.A. is another poor example because minus the water from the dam, it too would be mostly desert. The minute you get in from the ocean, you're pretty much in the desert, were it not for artificial irrigation. So the man has a point. That could produce changes. Wildcard line, you're on the air. Hello.
