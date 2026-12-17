@@ -2400,7 +2400,7 @@ No, they're not.
 
 They're not remote viewers.
 
-[02:20:29] Unknown Speaker 46:  
+[02:20:29] Caller 31 (Steve):  
 Not remote viewers.
 
 [02:20:30] Art Bell:  
