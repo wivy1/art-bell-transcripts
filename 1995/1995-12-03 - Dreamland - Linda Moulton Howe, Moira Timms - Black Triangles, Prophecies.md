@@ -325,7 +325,7 @@ So you feel helpless?
 [00:36:48] Art Bell:  
 You do, Moira. Moira, Moira, hold on a moment. We're at the top of the hour. Relax. We'll be back to you, all right? Moira Timms is my guest from an area near Dreamland. This is Dreamland.
 
-[00:37:28] Ross Mitchell:  
+[00:37:28] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:37:52] Art Bell:  
@@ -502,7 +502,7 @@ However, that is true. But we have the force of history behind us in the sense t
 [00:55:36] Art Bell:  
 The golden age. Hold it right there, Moira. We're at the bottom of the hour. Rest for about four minutes. We'll come back and get to some phone calls shortly. You have a question for Moira Timms? Get your phone warmed up. We're going to the phones here in just a moment. This is Dreamland.
 
-[00:56:08] Ross Mitchell:  
+[00:56:08] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [00:56:39] Art Bell:  
