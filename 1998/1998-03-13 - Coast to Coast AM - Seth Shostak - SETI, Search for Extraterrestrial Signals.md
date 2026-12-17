@@ -262,8 +262,8 @@ Well, it's not really. See, these antennas, these are big antennas. I mean, thes
 [00:20:39] Art Bell:  
 All right, I'm okay. Hold on, we're at the bottom of the hour, and I'm going to ask you about exactly that. I want to know what kind of antennas you're using. As a matter of fact, a million questions. Seth Shostak is my guest. He is from the SETI project in Mountain View, California. You know, just like in the movie Contact, except for real, we'll be right back.
 
-[00:21:29] KSTP Announcer:  
-You're listening to AM 1500 KSTP, 1500 KSTP, Saint Paul, Minneapolis.
+[00:21:29] KSTP Announcer (recording):  
+You're listening to AM 1500 KSTP, Saint Paul, Minneapolis. AM 1500 KSTP, Saint Paul, Minneapolis.
 
 [00:21:44] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye on the wildcard line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
@@ -1102,7 +1102,7 @@ For those who care, there are at least another hundred billion galaxies, each wi
 [01:26:15] Art Bell:  
 Stay right there. We'll be right back to you.
 
-[01:26:22] KSTP Announcer:  
+[01:26:22] KSTP Announcer (recording):  
 AM 1500 KSTP.
 
 [01:26:26] Ross Mitchell (recording):  
@@ -1750,7 +1750,7 @@ That's a good number. Yeah, somewhere between ten and fifteen billion years. So 
 [02:05:32] Art Bell:  
 And if we could look past that Big Bang point, which someday I presume we'll be able to, I'll hold that one till we get back. Stay right there. I'm Art Bell, and this, of course, is Coast to Coast AM.
 
-[02:05:52] KSTP Announcer:  
+[02:05:52] KSTP Announcer (recording):  
 The talk station.
 
 [02:06:25] Ross Mitchell (recording):  
