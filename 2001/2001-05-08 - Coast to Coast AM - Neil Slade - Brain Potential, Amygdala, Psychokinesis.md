@@ -1310,7 +1310,7 @@ Well, I guess then, if feng shui is having things in the right place so that eve
 KCMO
 
 [02:05:04] Art Bell:  
-Back to feng shui here for a moment. There's only one part of this that I don't get, and that is, yes, I have to have everything in the place that I have designed for it to be, for me to be happy, then I am not happy. But it isn't. I give you that. But from my understanding of feng shui, why a feng shui expert would come into my room and go, "Oh, Mr. Bill, oh, wrong. You must have that over there, and this entire section must be renovated to show an airy presence of ying and yang and stuff like that." You know, in other words, there's my way, and then there's the feng shui way.
+Back to feng shui here for a moment. There's only one part of this that I don't get, and that is, yes, I have to have everything in the place that I have designed for it to be, for me to be happy. And I am not happy when it isn't. I give you that. But from my understanding of feng shui, why a feng shui expert would come into my room and go, "Oh, Mr. Bill, oh, wrong. You must have that over there, and this entire section must be renovated to show an airy presence of yin and yang and stuff like that." You know, in other words, there's my way, and then there's the feng shui way.
 
 [02:05:48] Neil Slade:  
 You hit the nail on the head.
@@ -1376,7 +1376,7 @@ This will actually teach them, right?
 Absolutely, and we it's all the books are written so that even if you're a junior high school dropout, you'll get it, you'll understand how it works, and they're all fun. Everything is just we keep it all fun, so that's the first book to get. There's one called Brain Magic. There's a brand new one that we came out with this year called Cosmic Conversations, and we go back to the scientific data, and that actually comes with a CD of brain music. Really? There's ten brain music CDs that are now available, and you can buy individual books, which we keep very reasonably priced. They're $14.94, and they all come with a 40-minute CD now.
 
 [02:10:17] Art Bell:  
-Just say $14.94.
+Did you say $14.94?
 
 [02:10:18] Neil Slade:  
 Yes, $14.94.
@@ -1913,16 +1913,16 @@ I wasn't dead.
 No, you were in bed.
 
 [02:44:21] Art Bell:  
-Oh, in bed? Yes, I wasn't dead. In bed, but I guarantee you, I know dreams, you know nightmares, and I can differentiate by a million miles, you know, a dream and what happened to me in Paris. Trust me on this.
+Oh, in bed? Yes, I wasn't dead. In bed, but I guarantee you, I know dreams, I know nightmares, and I can differentiate by a million miles, you know, a dream and what happened to me in Paris. Trust me on this.
 
 [02:44:36] Neil Slade:  
 Oh yeah, no, I believe you on that. It's this timeless sort of all-knowing unity, peak consciousness experience.
 
 [02:44:45] Art Bell:  
-I don't know. I don't know if I had to call it that, but
+I don't know. I don't know if I had to call it that, but it's a connection with outside yourself.
 
 [02:44:50] Neil Slade:  
-It's a connection with outside yourself. It's going beyond the limitations of what you know when you're on.
+It's going beyond the limitations of what you know in your own life.
 
 [02:44:58] Art Bell:  
 Oh, big time!
