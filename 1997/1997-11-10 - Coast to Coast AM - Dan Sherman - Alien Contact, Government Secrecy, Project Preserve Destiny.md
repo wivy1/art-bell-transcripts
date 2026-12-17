@@ -1856,7 +1856,7 @@ Sure.
 All right, then consider it done. Stay right there. Dan Sherman is my guest, and it's really funny. I have come full circle with respect to how I feel about what Dan has said. I really have come full circle. At the beginning, I had high doubt, and as we've gone along in the interview, I've come to have more and more confidence that what I'm hearing is the truth. It never-it never ceases to surprise even me, what I do in talk radio, and it just-it never ceases to surprise me. I rarely do requests, but here it is. This is my wife's favorite song. She says it describes her. A lot of you out there want to hear it, I guess. So here it is. Listen carefully. Does it describe you, my dear?
 
 [02:43:10] Ross Mitchell:  
-Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art this morning.
+To reach Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. That's 1-800-825-5033. From west of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255. That's 1-800-618-8255. First-time callers dial Art at area code 702-727-1222. 702-727-1222. This is Coast to Coast AM with Art Bell. Now again, here's Art this morning.
 
 [02:43:49] Art Bell:  
 Yep, indeed. All right, Dan Sherman, back again. Are you there, Dan?
