@@ -1315,7 +1315,7 @@ Where are you, sir?
 I am in Trenton, Michigan, at south of Detroit.
 
 [01:17:50] Art Bell:  
-All right. WJR Country. Thank you. Got it. Thank you very much. And yes, indeed. Thank you. I'm glad you enjoy. Well, I guess you will enjoy my book, and while I'm on it, I guess I should give you a number. You know, you can order my book now on the internet. On my web page, you can actually order it. Oh, technology! Or if you want to send in a check and get it, or you want to have a credit card and want to get it, I'm going to give you a number here to get a book called The Art of Talk. And you can get the hardcover edition, or you can get the audio book. And the number is one eight hundred eight six four seven nine nine one. Let me give it to you again: one eight hundred eight six four seven nine nine one. Back now to the phones east of the Rockies. You're on the air. Hello.
+All right. WJR Country. Thank you. Got it. Thank you very much. And yes, indeed. Thank you. I'm glad you enjoy. Well, I guess you will enjoy my book, and while I'm on it, I guess I should give you a number. You know, you can order my book now on the internet. On my web page, you can actually order it. Oh, technology! Or if you want to send in a check and get it, or you want to have a credit card and want to get it, I'm going to give you a number here to get a book called The Art of Talk. And you can get the hardcover edition, or you can get the audio book. And the number is 1-800-864-7991. Let me give it to you again: 1-800-864-7991. Back now to the phones east of the Rockies. You're on the air. Hello.
 
 [01:18:46] Caller 19:  
 Art.
