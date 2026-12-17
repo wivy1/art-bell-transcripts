@@ -5,22 +5,22 @@
 **Topic:** Alien Encounter Claims  
 
 [00:01:34] Ross Mitchell:  
-Take a ride from the high desert and the Great American Southwest, exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
+Wanna take a ride? From the high desert and the Great American Southwest, exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:47] Art Bell:  
-Well, welcome to Extraterrestrial Radio, everybody. I am Art Bell, and it's great to be here tonight. Few adventures since yesterday. You know, though, first I would like to note, in a, of course, non-biblical way, I love my studio. Over the past several days, I've been getting, you know, everything adjusted in the right place, just exactly the way I want it. I've got this gorgeous atomic clock above me. I keep getting emails about that. One day I'll tell you where to get one like that. I found that clock-the clock you see in the studio picture-if you've seen it in Radio France Internationale. I went in there and was given a guided tour based on the network's status back in the USA, let me in, badges and all, right up to Radio France Internationale, into the control room, and there was this clock. And I went, " Oh God, I've got to have it!" And you know, I was beating around trying to figure out where it came from. They had producers rushing in, trying to figure out where the clock came from. Well, they never did. So I came back to the U.S. and I began searching like crazy, and I finally found this clock. Now I've got one here, another one in the house. I've got one in Manila. So there you have it. I love these clocks. They're expensive, but man, if you're a time person, there's no other way to go. So yeah, I love my studio.
+Well, welcome to Extraterrestrial Radio, everybody. I am Art Bell, and it's great to be here tonight. Few adventures since yesterday. You know, though, first I would like to note, in a, of course, non-biblical way, I love my studio. Over the past several days, I've been getting, you know, everything adjusted in the right place, just exactly the way I want it. I've got this gorgeous atomic clock above me. I keep getting emails about that. One day I'll tell you where to get one like that. I found that clock-the clock you see in the studio picture-if you've seen it in Radio France Internationale. I went in there and was given a guided tour based on the network's status back in the USA. They let me in, badges and all, right up to Radio France Internationale, into the control room, and there was this clock. And I went, "Oh God, I've got to have it!" And you know, I was beating around trying to figure out where it came from. They had producers rushing in, trying to figure out where the clock came from. Well, they never did. So I came back to the U.S. and I began searching like crazy, and I finally found this clock. Now I've got one here, another one in the house. I've got one in Manila. So there you have it. I love these clocks. They're expensive, but man, if you're a time person, there's no other way to go. So yeah, I love my studio.
 
-Last night after the program, I went home, sat down at the computer to browse a little bit, random browsing. Took my glasses off to clean them with my shirt. My expensive titanium framed glasses off, and as they were in my two hands before I even applied the shirt, I was holding two halves of my glasses. I was chatting with a friend on the phone. Went, oh my god, my glasses are broken. Left a note for my wife this morning, and she went off to the optometrist, as I had asked her to do. And he put in one lens from one set of glasses, and I had another pair of frames, and he put another lens in the other side that was completely wrong. So when I got them back, I put them on. I went, whoa, this isn't going to work. How am I going to read anything on the air? So anyway, it's all straightened out. Titanium, my foot.
+Last night after the program, I went home, sat down at the computer to browse a little bit, random browsing. Took my glasses off to clean them with my shirt. Took my expensive titanium-framed glasses off, and as they were in my two hands before I even applied the shirt, I was holding two halves of my glasses. I was chatting with a friend on the phone. Went, oh my god, my glasses are broken. Left a note for my wife this morning, and she went off to the optometrist, as I had asked her to do. And he put in one lens from one set of glasses, and I had another pair of frames, and he put another lens in the other side that was completely wrong. So when I got them back, I put them on. I went, whoa, this isn't going to work. How am I going to read anything on the air? So anyway, it's all straightened out. Titanium, my foot.
 
-By the way, last night, Doctor Greer, his wife Emily, you know she's a sweetheart, and she told me, " Look, Doctor Greer is really tired, and he's been hopping from continent to continent." Remember, we talked about that secret meeting, continent to continent, and he really has been. And I said, " Well, sit him down with a you know a cup of coffee," and I think she sat him down with a cup of coffee and a pot of coffee and maybe some Red Bull. I have no idea, but boy, that guy could go. All right, I've got some news for you. And by the way, when a guest goes like that, there is nothing to be done. Either you interrupt them, and you get you know, it sounds really rude, or you don't. And that's about all you do. And I don't interrupt.
+By the way, last night, Doctor Greer, his wife Emily, you know she's a sweetheart, and she told me, "Look, Doctor Greer is really tired, and he's been hopping from continent to continent." Remember, we talked about that secret meeting, continent to continent, and he really has been. And I said, "Well, sit him down with a you know a cup of coffee," and I think she sat him down with a cup of coffee and a pot of coffee and maybe some Red Bull. I have no idea, but boy, that guy could go. All right, I've got some news for you. And by the way, when a guest goes like that, there is nothing to be done. Either you interrupt them, and you get you know, it sounds really rude, or you don't. And that's about all you do. And I don't interrupt.
 
-I've got good news for you. Oh Canada, oh Canada, guess what? Canada was unable. A whole country, mind you, was unable to call our 800 number, which, by the way, is 800. No, it isn't. It's 855. I guess it's still technically in the 800s, right? 855-REAL-UFO, or 855-732-5836. Now Canada can call. They've unlocked the entire country of Canada. Thank you very much, Sirius XM, and thank you for other things too, Sirius XM. Thank you for the sound quality. I've been getting a number of emails saying, " My gosh, Art, the sound quality is really superb," and you know why? Because Sirius XM upped the sound quality for the show. That's right, they upped it. So now you know. But I want to thank them for that. I'm very sensitive to sound, as you know. You know how I feel about cell phones, right? Well, they've upped the whole sound quality. I'm talking about on the satellite. No minor matter.
+I've got good news for you. Oh Canada, oh Canada, guess what? Canada was unable. A whole country, mind you, was unable to call our 800 number, which, by the way, is 800. No, it isn't. It's 855. I guess it's still technically in the 800s, right? 855-REAL-UFO, or 855-732-5836. Now Canada can call. They've unlocked the entire country of Canada. Thank you very much, Sirius XM, and thank you for other things too, Sirius XM. Thank you for the sound quality. I've been getting a number of emails saying, "My gosh, Art, the sound quality is really superb," and you know why? Because Sirius XM upped the sound quality for the show. That's right, they upped it. So now you know. But I want to thank them for that. I'm very sensitive to sound, as you know. You know how I feel about cell phones, right? Well, they've upped the whole sound quality. I'm talking about on the satellite. No minor matter.
 
-Big improvements in the wormhole. I could barely read it before, and now Keith has made it friendly. Has a blue background, white letters. I love it. So you know a lot of changes down here. I want to remind you that if you have a guest for, or that you think would be ideal for the program, you want to contact Paul Bowman. Paul loves getting emails. He's been telling me how much he loves getting emails. So if you have a guest you'd like to put from the show, go to `artbell.com` and find Paul Bowman's name. He's my producer and he will take care of you. So that oh, there's one other thing here in the desert. Normally, we have really, really clear skies. You know, I mean, absurdly clear skies. But right now, and since this morning, we have had this haze. Oh, it's freaky. I mean, you can't see the mountains. You can't find out where the haze is coming from. Normally, if there's a fire, you know, we know about that, and then we get smoke or whatever from California or wherever. No fires. No reason for the haze. No statements from the weather bureau. I hope it's not Fukushima dust.
+Big improvements in the wormhole. I could barely read it before, and now Keith has made it friendly. Has a blue background, white letters. I love it. So you know a lot of changes down here. I want to remind you that if you have a guest for, or that you think would be ideal for the program, you want to contact Paul Bowman. Paul loves getting emails. He's been telling me how much he loves getting emails. So if you have a guest you'd like to book from the show, go to `artbell.com` and find Paul Bowman's name. He's my producer and he will take care of you. So that oh, there's one other thing here in the desert. Normally, we have really, really clear skies. You know, I mean, absurdly clear skies. But right now, and since this morning, we have had this haze. Oh, it's freaky. I mean, you can't see the mountains. You can't find out where the haze is coming from. Normally, if there's a fire, you know, we know about that, and then we get smoke or whatever from California or wherever. No fires. No reason for the haze. No statements from the weather bureau. I hope it's not Fukushima dust.
 
 So, oh, and this one last sort of note, and that is, last night we were discussing. Everybody wants to welcome me back to radio, and you know that's really cool. And I know you're all welcoming me back to radio, but instead of doing it, we're going to adopt from Rush. Rush used dittoes. Well, somebody sent me an email, and I don't know how to give credit because I. Wait a minute. Maybe I do. Yeah. How about this, Fred? How about Roswells, folks? If you want to wish me welcome back to radio and all that stuff, just call up and say "Roswells, Art", and that'll do two things. One, it will take care of welcome back, and it's great to hear you again, and all that sort of thing. And two, it'll keep Roswell on everybody's mind as well it should be. Looking very quickly around the world.
 
-Beirut seems now they've mapped out the trajectory of the rockets that delivered the nerve agent sarin, and the trajectory looks right at the government. So 'twas not apparently the rebels gassing themselves, or anything like it. Just what you thought, the government. They're the ones with the rockets. Passengers scream, " Stop! Stop!" Seconds before their bus crashed through a crossing barrier in Canada, and then into a commuter train during the morning rush hour in Canada's capital on Wednesday. Six dead, 34 injured. In Egypt, they're letting the ousted president Morsi talk to his family, and he's okay, I guess. In Mexico, they've got storm after storm after storm, and I believe there are as many as 80 dead now there in the hurricanes that have been spinning up off the coast of Mexico, so not good news. All right, in a moment you're going to take quite a journey. We're going to be talking to Doctor Jonathan Reed, and boy, let me tell you, this guy has a story to tell that's going to curl your hair. So stand by.
+Beirut seems now they've mapped out the trajectory of the rockets that delivered the nerve agent sarin, and the trajectory looks right at the government. So 'twas not apparently the rebels gassing themselves, or anything like it. Just what you thought, the government. They're the ones with the rockets. Passengers scream, "Stop! Stop!" Seconds before their bus crashed through a crossing barrier in Canada, and then into a commuter train during the morning rush hour in Canada's capital on Wednesday. Six dead, 34 injured. In Egypt, they're letting the ousted president Morsi talk to his family, and he's okay, I guess. In Mexico, they've got storm after storm after storm, and I believe there are as many as 80 dead now there in the hurricanes that have been spinning up off the coast of Mexico, so not good news. All right, in a moment you're going to take quite a journey. We're going to be talking to Doctor Jonathan Reed, and boy, let me tell you, this guy has a story to tell that's going to curl your hair. So stand by.
 
 Let me talk to you for a moment. You trust me, right? I hope you trust me after all these years. It's something called the Senta Ally, and boy, is it an ally! Instead of a little tinny sound coming out of your cell phone, all you do is put your cell phone together by Bluetooth with the Senta Ally, and then you've got music that sounds like a concert hall. I'm not kidding, folks. It sounds that good. I've shown this to my friends, and they all want it, and they and then all their friends want it. It's one of those things you have to see to believe. Go to the `ccrane.com` website and see it. I want you to see it because it's hard to describe. It's kind of a half circle. Anyway, you can carry it anywhere. It's light, powerful, rechargeable. Can accept Bluetooth, USB thumb drives, SD cards, and on and on and on. Anything you want. Full stereo sound that makes a well. It frankly it makes most stereos sound lousy. It's that good. You can take it anywhere. Picnics, room to room, whatever you want, and it'll stay connected by Bluetooth. It is so cool. It is exactly $69.95, which I wouldn't have believed. $69.95. The Senta Ally. If you trust me about cool electronics gadgets, trust me on this. Their number is 1-800-522-8863. That's 1-800-522-8863, the C. Crane Company. And what we're going to do tonight is going right back to near the beginning. I'm Art Bell, and this is Dark Matter.
 
@@ -46,7 +46,7 @@ That really does it, Roswells. So, how the heck are you, Doctor Reed?
 Boy, you got a few days.
 
 [00:16:21] Art Bell:  
-I got a few hours.
+I've got a few hours.
 
 [00:16:23] Jonathan Reed:  
 I'm doing good now, and we'll get into some of those details later. But I'm doing well, and I certainly appreciate the opportunity to be back on with you.
@@ -55,7 +55,7 @@ I'm doing good now, and we'll get into some of those details later. But I'm doin
 Well, I know that your story is wildly controversial, but I also know, and the audience should know, I don't know if we'll bring them all on, but we've got like three more witnesses to what you're about to tell us, as incredible as it's going to sound to this audience. And we have to remember, there's a lot of new folks, you know, Sirius XM people that have never heard the show, and certainly never heard you, and never heard your story. So we're going to go through the original story because it's so, I guess, out of this world. Is it fair a comment?
 
 [00:17:11] Jonathan Reed:  
-Well, definitely warrants some time to consider all the steps that I went through, because I always say, "Look, if I hadn't have experienced this myself, I wouldn't have believed it either."
+Well, it definitely warrants some time to consider all the steps that I went through, because I always say, "Look, if I hadn't have experienced this myself, I wouldn't have believed it either."
 
 [00:17:28] Art Bell:  
 So, yeah, I of course I'll just wait. I, you know, I want to ask you how the years have been in reaction to the story, but I not now. Let's do the story so we get it out there.
@@ -112,7 +112,7 @@ Okay.
 And so we just got out, and like I said, it's the Pacific Northwest, Washington State is a beautiful evergreen area that has lots of trails and old logging trails, and that's essentially what this was. We had been there many times before, casually walking, casually, occasionally seeing some wildlife. Early in the day, when we started walking, we saw some deer, and this was common, you know. And you could take your dog off the leash and let her run, and she could have a ball.
 
 [00:19:39] Art Bell:  
-I know, and the northwest is gorgeous, doctor. It's just a gorgeous place to live. And when the weather is nice and it's not raining, then and particularly in August. I mean, you're you know, August 15, middle of August, must have been really
+I know, and the northwest is gorgeous, doctor. It's just a gorgeous place to live. And when the weather is nice and it's not raining, then and particularly in August. I mean, you're you know, August 15, middle of August, must have been really-
 
 [00:19:55] Jonathan Reed:  
 October 15th.
@@ -223,7 +223,7 @@ But instead, there was this thing tearing my dog apart, and all I remember is th
 Oh, I so understand that. I so understand that. How long have you had you? How long? Oh, of course, yes. How long had you had her?
 
 [00:28:42] Jonathan Reed:  
-I had had her about six years.
+Well, I had had her about six years.
 
 [00:28:44] Art Bell:  
 Oh,
@@ -262,7 +262,7 @@ If you were able, and so you smashed it, huh?
 Oh well, and you've seen the pictures, and there's pictures now on.
 
 [00:30:32] Art Bell:  
-Okay, let's stop here. Let yeah, let's stop here and send people to `artbell.com`. That's the actual website `artbell.com`, and we've got. You want to describe what's up there, where we should look, and what we should be looking at for this part of the story, anyway?
+Okay, let's stop here. Let-yeah, let's stop here and send people to `artbell.com`. That's the actual website `artbell.com`, and we've got. You want to describe what's up there, where we should look, and what we should be looking at for this part of the story, anyway?
 
 [00:30:48] Jonathan Reed:  
 Well, I don't have a computer on in front of me, but I'll tell you what I sent you.
@@ -274,7 +274,7 @@ Sure.
 I sent you three different pictures of this creature. We'll call him a creature at the moment. And this was after I had knocked it down and laid it on a thermal blanket that I had in my pack. But you can see its head. You can see its neck. It's very old looking. It has veins and eyelids and a mouth and no ears. It has ear canals. If you expand the one side view, you can actually see the ear canals.
 
 [00:31:34] Art Bell:  
-Yeah, everybody better go take a look. `Artbell.com`, and he actually has pictures of the creature. I would guess, I would say this. The second one is my favorite, or is it the first? There is, yeah, there's three. Oh no, the third one is my favorite.
+Yeah, everybody better go take a look. `artbell.com`, and he actually has pictures of the creature. I would guess, I would say this. The second one is my favorite, or is it the first? There is, yeah, there's three. Oh no, the third one is my favorite.
 
 [00:31:51] Jonathan Reed:  
 Now let me just say something here because it's important. These pictures were taken prior to digital photography. In 1996, we were still using film. This is 35-millimeter slide film and negative film.
@@ -316,7 +316,7 @@ At this point, the creature is itself on the ground next to you,
 Laying. As far as I was concerned, dead on the ground, within about two and a half to three feet from me, and I was now laying face to face with it.
 
 [00:34:16] Art Bell:  
-God, and you were sick as a dog. How long did that last?
+God, and you were as sick as a dog. How long did that last?
 
 [00:34:20] Jonathan Reed:  
 Probably about two and a half hours. I couldn't get up. I would try to get up. I would fall back down. I'd try to slow down my breathing, and I would be gasping for breath. I felt like something had instantly hit me, had overcome me, had taken over my whole body at the second that the impact of the branch hit his skull. And again, this didn't make any sense to me. It didn't make any logical sense. Prior to this, I was feeling just fine. It was just a normal day. But the
@@ -340,7 +340,7 @@ I believe that. I mean, if you were down for hours, couple hours.
 Well, I just couldn't get up. I just
 
 [00:35:39] Art Bell:  
-Yeah, I'm with you. I you would think you're dying. Sure, that's a common.
+Yeah, I'm with you. I-you would think you're dying. Sure, that's a common.
 
 [00:35:43] Jonathan Reed:  
 I was crawling the ground. The air felt different. It felt spongy and thick and hot. Nothing felt normal. Everything felt out of place. None of the things that I recognized as a normal life were now in place, and all I could think was, "I've got to survive this. I've got to get away." And I started to crawl away from the body, just to get away, to maybe mentally focus on something else.
@@ -349,7 +349,7 @@ I was crawling the ground. The air felt different. It felt spongy and thick and 
 Quick question: Do you think that the effect that stayed with you for like a couple of hours that you just described to us was from being in continued proximity to that body? I mean, I would do the same thing, try and crawl away from it. But I'm just wondering: Do you think that continuing effect was because the body was there, or just from what happened when you cracked that thing in the skull?
 
 [00:36:45] Jonathan Reed:  
-I think it was a combination of things, of events. As I tried to crawl away, using what little logic I could find that made any sense, I started to hear a sound-a sound in the forest-and it was like a low, ebbing, harmonic tone. And I didn't know what it was. I didn't know where it was coming from. But in my mind, I thought, "Well, maybe it's another hiker. Maybe somebody's got a radio or a boombox or something." And I'm hearing the sound, and I thought, "Yes, I need help. I hope you know that this is what it is." And so I would kind of crawl a little further, and I kind of propped myself up next to a tree, and then I'd get sick again, and I'd throw up, and I'd you know just lose all control of my body. But I didn't see anything, but I still could hear this sound. I could almost feel this sound, and it was almost like it was scratching in my ears, almost a tactile feeling. And I went a little farther, and I'd fall down, and then I'd prop myself up against a tree, and I'd get sick again. And finally, I got almost angry, and I got up and I kind of ran through the brush, and actually fell down in this little ravine, and then I realized I was next to something that was unbelievable. It was a big black shaped, diamond shaped object that I estimated to be approximately nine and a half feet long by about two to three feet high and about three to four feet wide. And it was black.
+I think it was a combination of things, of events. As I tried to crawl away, using what little logic I could find that made any sense, I started to hear a sound-a sound in the forest-and it was like a low, ebbing, harmonic tone. And I didn't know what it was. I didn't know where it was coming from. But in my mind, I thought, "Well, maybe it's another hiker. Maybe somebody's got a radio or a boombox or something." And I'm hearing the sound, and I thought, "Yes, I need help. I hope you know that this is what it is." And so I would kind of crawl a little further, and I kind of propped myself up next to a tree, and then I'd get sick again, and I'd throw up, and I'd you know just lose all control of my body. But I didn't see anything, but I still could hear this sound. I could almost feel this sound, and it was almost like it was scratching in my ears, almost a tactile feeling. And I went a little farther, and I'd fall down, and then I'd prop myself up against a tree, and I'd get sick again. And finally, I got almost angry, and I got up and I kind of ran through the brush, and actually fell down in this little ravine, and then I realized I was next to something that was unbelievable. It was a big black shaped, diamond shaped object that I estimated to be approximately 9.5 feet long by about 2 to 3 feet high and about 3 to 4 feet wide. And it was black.
 
 [00:38:48] Art Bell:  
 We've got a photograph. Yeah, we've got a picture, folks, of this on the website. Big picture.
@@ -403,7 +403,7 @@ When I finally got enough.
 No, doctor, hold it right there. Hold it right there. We're going to take a break. My guest is Doctor Jonathan Reed. And I guess I don't have to tell you what you're hearing. This is contact.
 
 [00:42:31] Ross Mitchell:  
-It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
+It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:43:09] Art Bell:  
 I can only imagine, with what I've heard so far, that if it happened to me, I'd be dead. You know, my age, it'd be heart gone, and just with what has been described so far, I'd be gone. I'm sure I would. Maybe not, but I just don't think I'd make it through that. Jonathan, welcome back.
@@ -430,7 +430,7 @@ You're lucky it didn't go then.
 Oh, absolutely.
 
 [00:44:02] Art Bell:  
-All right, here you are. Be trying to crawl away from this thing. You crashed into it. It's making you sick. Really sick.
+All right, here you are. You're trying to crawl away from this thing. You crashed into it. It's making you sick. Really sick.
 
 [00:44:09] Jonathan Reed:  
 Well, I wasn't sure what was making me sick, except I knew something in the whole area, was causing me to feel sick and me to feel out of anything that I felt natural with. My world was gone. This was a totally unusual, unparalleled feeling of being out of your own element. I mean, I thought I was either completely going insane or that I was going to die from this sickness just from the fact that my body was becoming so dehydrated, and I just couldn't control it. And after I fell against this thing for a brief second, just for a minuscule second, I almost felt like I was inside of it, and then got thrown out. So
@@ -493,7 +493,7 @@ Not a fraction.
 Okay.
 
 [00:47:03] Jonathan Reed:  
-It made almost no sound. As far as me trying to put my hands on it or leaning against it, it almost felt like it was kind of absorbing the sound. Now, this could have been all an illusion because of my sickness, as far as the overall sound. But I carried on to say to myself, " Well, I guess it's here. I guess this is in front of me because it's tangible. It ripped the skin off of my hand. I know that didn't just happen with a tree branch, and I can't move this thing. And it's making a sound. And for a brief second, I felt almost like it was trying to identify something. And then maybe I wasn't it. But this is speculation after years and years of thinking about this, I mean, at the time I had no idea. I was just going completely out of my mind, trying to find some logic to hold on to, because nothing made any sense. And I knew that my body alone was quickly becoming in severe state of shock. And I was conscious of that. I was conscious of the fact that I couldn't breathe. I was gasping for air. And when you do this for a long period of time, you almost lose consciousness and then come back because of the you know the whole air process of your body. So I was readily aware that my body was going into shock, so my mind was survival. My mind at that moment was survive this. So at that moment, I said, " Okay, I got to get some water. I have to get some water in me because I had emptied all of the water in my body that I had between throwing up and losing control of all of my functions."
+It made almost no sound. As far as me trying to put my hands on it or leaning against it, it almost felt like it was kind of absorbing the sound. Now, this could have been all an illusion because of my sickness, as far as the overall sound. But I carried on to say to myself, "Well, I guess it's here. I guess this is in front of me because it's tangible. It ripped the skin off of my hand. I know that didn't just happen with a tree branch, and I can't move this thing. And it's making a sound." And for a brief second, I felt almost like it was trying to identify something. And then maybe I wasn't it. But this is speculation after years and years of thinking about this, I mean, at the time I had no idea. I was just going completely out of my mind, trying to find some logic to hold on to, because nothing made any sense. And I knew that my body alone was quickly becoming in severe state of shock. And I was conscious of that. I was conscious of the fact that I couldn't breathe. I was gasping for air. And when you do this for a long period of time, you almost lose consciousness and then come back because of the you know the whole air process of your body. So I was readily aware that my body was going into shock, so my mind was survival. My mind at that moment was survive this. So at that moment, I said, "Okay, I got to get some water. I have to get some water in me because I had emptied all of the water in my body that I had between throwing up and losing control of all of my functions."
 
 [00:49:08] Art Bell:  
 So you were in shock. You were severely dehydrated,
@@ -517,7 +517,7 @@ Well, I had to take the camera out to get to the water.
 Right.
 
 [00:50:34] Jonathan Reed:  
-It wasn't clear thinking. It was just the process of elimination. And at that moment, Art, in my head was none of this is real. I was actually thinking to myself, " This has to be all an illusion. I have you know somehow, you know, hurt myself or fell down or had some kind of massive stroke, and I am now living in this illusion. That's what my mind was telling me, because none of it felt real. So when I saw my camera, I thought, " Well, I'm going to take a picture of this, and none of it will come out, and then it'll prove to me that this nightmare is not going on." That was my thinking.
+It wasn't clear thinking. It was just the process of elimination. And at that moment, Art, in my head was none of this is real. I was actually thinking to myself, "This has to be all an illusion. I have you know somehow, you know, hurt myself or fell down or had some kind of massive stroke, and I am now living in this illusion." That's what my mind was telling me, because none of it felt real. So when I saw my camera, I thought, "Well, I'm going to take a picture of this, and none of it will come out, and then it'll prove to me that this nightmare is not going on." That was my thinking.
 
 [00:51:23] Art Bell:  
 I completely understand. Yeah.
@@ -673,7 +673,7 @@ Well, yes. At that point, Art, I decided I would cover this thing up, and I tuck
 I can see. Okay, quick question. I'm sorry. I don't mean to be barging in, but a sense of maybe you didn't get it from dragging, but do you have any sense of how heavy this thing was?
 
 [01:04:59] Jonathan Reed:  
-Well, when I pushed the thermal blanket underneath the edge of it, I moved the body. I could feel my hands and my arms moving the body, and I felt surprised that it was so light in weight, that it was so extremely light. This was the size of a twelve-year-old child.
+Well, when I pushed the thermal blanket underneath the edge of it, I moved the body. I could feel my hands and my arms moving the body, and I felt surprised that it was so light in weight, that it was so extremely light. This was the size of a 12-year-old child.
 
 [01:05:23] Art Bell:  
 Oh, oh, that's pretty big.
@@ -691,7 +691,7 @@ Yes. Yes.
 Okay. Okay.
 
 [01:05:51] Jonathan Reed:  
-So I wrapped it up. I folded the ends around it. I took the straps of my pack and put around it lift it up like a sling, and I was going to drag that over to the edge of this hill and cover, put branches on it if I could find them. Well, when I picked it up, I realized you know this is amazingly light. That's and it's just incredible. So I took it over to the edge of this hill as best I could, stopping to throw up. And I really couldn't find any branches right there. So I decided, well, I'm going to walk up, put my pack in one hand and this thing in the other. It created a balance, and I'm going to find a place to put this, and then I'm going to get out of here. I'm going to go to my Jeep because at that time it was getting later in the day. At that point, it was, you know, past probably 3:30, and late in October it starts to get dark.
+So I wrapped it up. I folded the ends around it. I took the straps of my pack and put around it to lift it up like a sling, and I was going to drag that over to the edge of this hill and cover, put branches on it if I could find them. Well, when I picked it up, I realized you know this is amazingly light. That's and it's just incredible. So I took it over to the edge of this hill as best I could, stopping to throw up. And I really couldn't find any branches right there. So I decided, well, I'm going to walk up, put my pack in one hand and this thing in the other. It created a balance, and I'm going to find a place to put this, and then I'm going to get out of here. I'm going to go to my Jeep because at that time it was getting later in the day. At that point, it was, you know, past probably 3:30, and late in October it starts to get dark.
 
 [01:07:01] Art Bell:  
 Right.
@@ -727,13 +727,13 @@ Well, literally, I was carrying it because if I say dragging,
 50 pounds. That's 50 pounds, Doctor.
 
 [01:11:59] Jonathan Reed:  
-People the thermal blanket would have been torn to shreds, and they're right.
+People will say the thermal blanket would have been torn to shreds, and they're right.
 
 [01:12:04] Art Bell:  
 I see you've been interrogated on the story before.
 
 [01:12:07] Jonathan Reed:  
-Art, I have lived with it for seventeen years.
+Art, I have lived with it for 17 years.
 
 [01:12:12] Art Bell:  
 I'm sure,
@@ -751,7 +751,7 @@ Well, well, I thought so too, and I would carry it. I would stop. I would drink 
 Pure adrenaline.
 
 [01:13:06] Jonathan Reed:  
-How did I get here in such little time? What felt like ten or fifteen minutes, and it didn't make any sense. But of course, nothing made any sense at that time. Nothing. There was no reality, except what I was looking at. What was in my hand, you know, was my key for my Jeep, and that looked comfortable. That looked like home to me. And all I remember is opening the back of the Jeep, putting my pack in this package that was fairly small, wrapped up in this thermal blanket, putting it in the back of my Jeep. And I remember sitting in the driver's seat, closing the door, and just sitting there for some time. Not starting the car. Not just kind of zoning out, thinking, you know, just thinking nothing. And then I looked over and I realized Susie wasn't sitting in the seat next to me like she always was. And I knew something had happened. Something
+How did I get here in such little time? What felt like 10 or 15 minutes, and it didn't make any sense. But of course, nothing made any sense at that time. Nothing. There was no reality, except what I was looking at. What was in my hand, you know, was my key for my Jeep, and that looked comfortable. That looked like home to me. And all I remember is opening the back of the Jeep, putting my pack in this package that was fairly small, wrapped up in this thermal blanket, putting it in the back of my Jeep. And I remember sitting in the driver's seat, closing the door, and just sitting there for some time. Not starting the car. Not just kind of zoning out, thinking, you know, just thinking nothing. And then I looked over and I realized Susie wasn't sitting in the seat next to me like she always was. And I knew something had happened. Something
 
 [01:14:16] Art Bell:  
 Was there any- may I ask a question? Was there any at any point when you touched, even through the thermal blanket? I guess you wouldn't know. I'm just curious whether there was any warmth to the body of this creature, or stone cold, or you know anything.
@@ -775,7 +775,7 @@ Sure. Sure. The inside.
 There was.
 
 [01:15:36] Jonathan Reed:  
-Yeah, the inside of the palm of my hand was skin was torn off. So, but you know, over seventeen years, that's kind of healed.
+Yeah, the inside of the palm of my hand, the skin was torn off. So, but you know, over 17 years, that's kind of healed.
 
 [01:15:45] Art Bell:  
 Healed, right?
@@ -886,7 +886,7 @@ Yeah, I'm sure Keith is doing backflips over there. But kudos to Keith. Well, he
 I get out. I try to calm down. I try to drink water. I try to sit down. I can't. I'm laying down. I'm thinking. I am just- I'm feeling a little better, maybe 10% better. So I'm not panicking, trying to think. Well, I've got to go to the emergency room. But I'm now thinking, this had to be trauma. This had to be trauma induced by the fact that my dog was killed in front of me by an animal, and that's what my mind wanted to believe. My mind started to create this scenario while I was in the house, while I was calming down, that this was the only logical answer. That this must have been an animal, and that killed my dog, and I just, for some reason, spaced out. I just lost
 
 [01:23:14] Art Bell:  
-Somewhere in your mind, though, you knew number one, there's something I put in the freezer. Number two, I took a whole lot of photographs.
+Somewhere in your mind, though, you knew number one, there's something I put in the freezer, and number two, I took a whole lot of photographs.
 
 [01:23:22] Jonathan Reed:  
 Well, at that point, Art, I was thinking, what's got to be in the freezer is my dog, Susie.
@@ -925,7 +925,7 @@ And it wasn't pleasant, and it was always there, and it didn't even seem to dimi
 Yes,
 
 [01:24:47] Jonathan Reed:  
-I saw that it wasn't my dog. I put it back in the freezer. I went in the house, and I'm now thinking I got to call some people. I got to get some help for me with this. I'm you know trying to keep from going into shock again. So I called, started calling my friends, and you know you just pick up the phone and you start dialing those who are most familiar that you call.
+I saw that it wasn't my dog. I put it back in the freezer. I went in the house, and I'm now thinking I got to call some people. I've got to get some help for me with this. I'm you know trying to keep from going into shock again. So I called, started calling my friends, and you know you just pick up the phone and you start dialing those who are most familiar that you call.
 
 [01:25:13] Art Bell:  
 That's what I would do too. I you know if you really think about it, would you call the police right away? Well, no, maybe not because you just think thought you killed something.
@@ -943,10 +943,10 @@ And at that point, comfort seemed to be to contact my friends who knew me, who I
 Mm-hmm.
 
 [01:26:43] Jonathan Reed:  
-And I said, well, it's true. It is true. It's, and he said, well, Jonathan, you know, we all go through difficult times, and I'm sure you're sure you
+And I said, well, it's true. It is true. It's, and he said, well, Jonathan, you know, we all go through difficult times, and I'm sure you're-sure-
 
 [01:26:55] Art Bell:  
-Probably got a bad bump on the head, buddy.
+You probably got a bad bump on the head, buddy.
 
 [01:26:57] Jonathan Reed:  
 Right. Exactly. And what can I do for you? And I got angry, and I said, "Come with me." And I'm going to take you and show you. And he's reluctant, and he's saying, "Jonathan, you know, you just need to rest. You just need to calm down." And I took him to the garage, and I opened the freezer, and I laid it on the floor, and I showed him, and I said, "Tell me that you don't see this. Tell me this isn't what you see."
@@ -1081,7 +1081,7 @@ So that's what we did, and so anyway, consequently, we met with these people. I 
 You had an awful lot of proof.
 
 [01:35:59] Jonathan Reed:  
-Yeah, yeah, I did at that time, and I gave it to him. And then they said, "Okay, we'll hear you know another number for us. Call us back, and you know we'll definitely be talking to you by tomorrow at a certain time." Well, that time came and went. They never called. We called the number; it didn't exist. It was an out of order number. We called a MUFON number that was listed in the directory. That's you know a paper book for those who don't know the phone book, and they said they never had heard from us. They said that they had never gotten a call from us. So somebody had intercepted my phone, my phone calls, had you know pretended to be MUFON, and now had my about 50% of my evidence. So, and then it got worse, and then people started coming to my door and knocking on my door. Three individuals who were dressed in black, who drove a great big black car, and who were very strange the way they talked to me.
+Yeah, yeah, I did at that time, and I gave it to them. And then they said, "Okay, well, here's, you know, another number for us. Call us back, and you know we'll definitely be talking to you by tomorrow at a certain time." Well, that time came and went. They never called. We called the number; it didn't exist. It was an out of order number. We called a MUFON number that was listed in the directory. That's you know a paper book for those who don't know the phone book, and they said they never had heard from us. They said that they had never gotten a call from us. So somebody had intercepted my phone, my phone calls, had you know pretended to be MUFON, and now had my about 50% of my evidence. So, and then it got worse, and then people started coming to my door and knocking on my door. Three individuals who were dressed in black, who drove a great big black car, and who were very strange the way they talked to me.
 
 [01:37:22] Art Bell:  
 In what sense? How?
@@ -1102,7 +1102,7 @@ I understand, Doctor. Hold on, we've got to take a break. Doctor Jonathan Reed i
 Dark Matter, much like Sirius XM, is all around you. To beam up with us, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [01:39:20] Art Bell:  
-I spoke briefly with Keith Rowland during the break, and I said, "Keith, things are crashing over here." He tells me the website's still alive, limping a little, but alive. And what's crashing is Google. So Google, in trying to get messages to me, is gulping hard and falling over. This is Dark Matter, everybody. Doctor Jonathan Reed is my guest, and we're talking about a classic story called "The Alien in the Freezer." And no joke, I know that a lot of you are probably sitting there wishing it was a joke, but it's not. Doctor Reed, welcome back.
+I spoke briefly with Keith Rowland during the break, and I said, "Keith, things are crashing over here." He tells me the website's still alive, limping a little, but alive. And what's crashing is Google. So Google, in trying to get the messages to me, is gulping hard and falling over. This is Dark Matter, everybody. Doctor Jonathan Reed is my guest, and we're talking about a classic story called "The Alien in the Freezer." And no joke, I know that a lot of you are probably sitting there wishing it was a joke, but it's not. Doctor Reed, welcome back.
 
 [01:40:07] Jonathan Reed:  
 Thank you, Art.
@@ -1243,7 +1243,7 @@ Right. No, no. Exactly. Gary named him Freddie. I didn't want to give it a name.
 That was a killer of your dog.
 
 [01:47:29] Jonathan Reed:  
-Exactly. So, I'm putting away the table, the folding table, and the light in the garage. And I hear this sound that sounds kind of like a scratching or a rubbing sound. And I thought, well, maybe it's the compressor on the freezer because it was an older freezer that somebody had gave to me. And I thought, well, if the compressor is going out. You know the body will decompose. We're in serious trouble.
+Exactly. So, I'm putting away the table, the folding table, and the light in the garage. And I hear this sound that sounds kind of like a scratching or a rubbing sound. And I thought, well, maybe it's the compressor on the freezer because it was an older freezer that somebody had gave to me. And I thought, well, if the compressor is going out, you know the body will decompose. We're going to be in serious trouble.
 
 [01:48:05] Art Bell:  
 Yep.
@@ -1315,7 +1315,7 @@ Good point. Or maybe the cold somehow induced some kind of time for it to heal. 
 All right, folks. It's all at `artbell.com`. What he's referencing, the photographs, the evidence, the video-it's all up on `artbell.com` right now. So,
 
 [01:53:28] Jonathan Reed:  
-And what's important to say here, Art, is I didn't-I wasn't the one who pointed out that he was moving and his eyes were moving. Somebody else who saw the video actually pointed that out to me years later. But you know, the truth of it is, Art, I didn't care. I was more concerned with the thing tearing me apart than its eyes blinking. You know, that was a bigger concern for me. But the reality is, it seemed want to stay in the freezer. Because I went back out there a few hours later with Gary, and it was inside the freezer and the door was closed. And I thought, well, maybe the lid came down on his head or something, or maybe he passed out or is unconscious. And so I again cracked open the lid of the freezer, and this time it didn't scream. It just kind of looked up at me and made some weird chirpy, squeaky sounds, kind of almost like a bird or a dolphin sound.
+And what's important to say here, Art, is I didn't-I wasn't the one who pointed out that he was moving and his eyes were moving. Somebody else who saw the video actually pointed that out to me years later. But you know, the truth of it is, Art, I didn't care. I was more concerned with the thing tearing me apart than its eyes blinking. You know, that was a bigger concern for me. But the reality is, it seemed to want to stay in the freezer. Because I went back out there a few hours later with Gary, and it was inside the freezer and the door was closed. And I thought, well, maybe the lid came down on his head or something, or maybe he passed out or is unconscious. And so I again cracked open the lid of the freezer, and this time it didn't scream. It just kind of looked up at me and made some weird chirpy, squeaky sounds, kind of almost like a bird or a dolphin sound.
 
 [01:54:41] Art Bell:  
 All right. You know, at this point. Doctor. I think. Tell me about the witnesses. Okay. We've got Robert Raith, right?
@@ -1393,7 +1393,7 @@ Absolutely, absolutely. He knows a lot. He ended up spending over a year with me
 Okay.
 
 [01:58:53] Jonathan Reed:  
-And then he also has been part of my ongoing team for the last seventeen years.
+And then he also has been part of my ongoing team for the last 17 years.
 
 [01:59:01] Art Bell:  
 Okay. He'll be an interesting guy to talk to. And then there's two more. I don't know if we can get to them all, but I would like to know.
@@ -1453,7 +1453,7 @@ Robert saw it.
 Robert. Okay. Good. Well, we're trying to get Robert on the line.
 
 [02:00:59] Jonathan Reed:  
-Okay. So Dan McEvoy, the other UFO researcher, saw and experienced a lot of what went on in my life and what has since gone on since I was on the radio with you, Art, for the last twelve years. He has walked with me. He has been with me, different places around the world. He also has seen something that I call the Link Artifact.
+Okay. So Dan McEvoy, the other UFO researcher, saw and experienced a lot of what went on in my life and what has since gone on since I was on the radio with you, Art, for the last 12 years. He has walked with me. He has been with me, different places around the world. He also has seen something that I call the Link Artifact.
 
 [02:01:26] Art Bell:  
 Okay.
@@ -1471,7 +1471,7 @@ Okay.
 See what we can do. We do have numbers and contact information for Robert Raith and the other two witnesses. Whether we can get them through a jammed up phone system, we'll see. I'm Art Bell, and this is Dark Matter.
 
 [02:03:31] Ross Mitchell:  
-Want to take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS Very Large Signal. Please call 1-855-REAL-UFO. That's 1-855-732-5836.
+Want to take a ride? To call Dark Matter with Art Bell and be part of the Sirius XM's VLS, Very Large Signal, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:03:46] Art Bell:  
 Well, all right. Very interesting. We had a wrong number somehow in the translation of the doctor giving the number to my producer, and my producer giving it to me. The number was wrong, so we've got the right number now, or at least we had the right number, and we're going to get Robert Raith on here shortly. I hope. So I'm told that we're reaching out to him right now. Sorry about that, doctor. I do understand. You related that number any number of times, and it came out wrong. So
@@ -1666,16 +1666,16 @@ After your house had been ransacked,
 Right?
 
 [02:17:22] Art Bell:  
-Freddie was gone, so he walked
+Freddie was gone.
 
 [02:17:25] Jonathan Reed:  
-Out and went back to his own.
+So he walked out and went back to his own.
 
 [02:17:29] Art Bell:  
-And took the freezer with him.
+And took the freezer with him?
 
 [02:17:32] Jonathan Reed:  
-No, but the apparently the men in black took the freezer, but they didn't take him, because within about a month or so, Freddie just appeared in the room next to me. He just winked in and sat and watched me for about ten or fifteen minutes, and then he just faded out. And again, I thought I was having you know insane illusions.
+No, but the-apparently the men in black took the freezer, but they didn't take him, because within about a month or so, Freddie just appeared in the room next to me. He just winked in and sat and watched me for about 10 or 15 minutes, and then he just faded out. And again, I thought I was having you know insane illusions.
 
 [02:18:01] Art Bell:  
 Well, I've seen Freddie's picture on the website, Doctor, and he didn't look to be in great health at the time you took that photograph. Did he, in some way, heal?
@@ -1696,10 +1696,10 @@ Duct tape brain surgery.
 Well, it was dead.
 
 [02:18:54] Art Bell:  
-I do understand, and the duct tape was
+I do understand.
 
 [02:18:57] Jonathan Reed:  
-In the garage.
+And the duct tape was in the garage.
 
 [02:18:59] Art Bell:  
 Maybe being in the freezer had a healing effect.
@@ -1831,10 +1831,10 @@ I had the Link Artifact was analyzed in Osaka, Japan, in 1999 by the University 
 Really?
 
 [02:24:46] Jonathan Reed:  
-They did metallurgy testing and biochemistry testing and X rays and all kinds of things, and they
+They did metallurgy testing and biochemistry testing and X-rays and all kinds of things, and they-
 
 [02:24:55] Art Bell:  
-Do tell what did they find?
+Do tell. What did they find?
 
 [02:24:57] Jonathan Reed:  
 They found that the basic materials were silicone polymer, beryllium, aluminum, magnesium, copper, zinc, bismuth, gold,
@@ -1879,7 +1879,7 @@ Want to take a ride? To initiate a dialogue sequence with Art Bell, please call 
 It's a pleasure to be with you this night. My guest is Jonathan Reed, and I hope you've heard the story. If not, there's not going to be any way to catch you up. You'll have to get it on the repeat. But we're talking about an alien encounter, a very, very, very serious alien encounter, and we've got another witness who's coming forward. He would be Dan McEvoy, who is a UFO research investigator. We've got a call in to the microbiologist as well. But Dan McEvoy, if you're there, speak up now.
 
 [02:29:46] Dan McEvoy:  
-Hi, Art. How you doing? It's great to be back on and your show to be back on here. Something sorely missed.
+Hi, Art. How are you doing? It's great to be back on and your show to be back on here. Something sorely missed.
 
 [02:29:55] Art Bell:  
 Oh, thank you so very much. No, no. Supposed to say Roswells. All right, as briefly as you're able, Dan, you are a UFO research investigator.
@@ -1888,7 +1888,7 @@ Oh, thank you so very much. No, no. Supposed to say Roswells. All right, as brie
 Yes.
 
 [02:30:10] Art Bell:  
-And how did you get in contact with Jonathan? And what do you do?
+And how did you get in contact with Jonathan? And what did you do?
 
 [02:30:14] Dan McEvoy:  
 Well, I had heard him on your show back in 1999, I believe it was, and I was intrigued, and then heard him again on the show, and then realized that out in Laughlin, Nevada, there would be a convention where he would speak for the first time and present his book and his information, and I decided to go out there, and as you would say, I wanted to take that ride, and I wanted to do it on this because this was not like anything else that I've seen. You know, we've seen lights in the sky, we've seen possible abductions, but this goes way beyond.
@@ -1918,7 +1918,7 @@ So you actually saw him disappear and you saw him reappear.
 Exactly.
 
 [02:34:39] Art Bell:  
-Okay. And you work with the J. Allen Hynek Group and you worked with MUFON, right?
+Okay. And you worked with the J. Allen Hynek Group and you worked with MUFON, right?
 
 [02:34:46] Dan McEvoy:  
 Well, yes. And you know this case has put a schism between those folks. You know, there's been so much controversy. You know that they you know that they did nothing for me and was just abused and just a not you know the organizations aren't what they used to be.
@@ -1930,7 +1930,7 @@ I understand.
 You know it's a shame, but
 
 [02:35:20] Art Bell:  
-And what's over this case, huh?
+And it was over this case, huh?
 
 [02:35:22] Dan McEvoy:  
 Well, as far as I can tell from all the publications, talking with all the prominent researchers in the field, that's the sense I get, and it's because there's so much here, it's so deep that others just want to skim off the top, and you know the and the other correlation I think is money. Through this, we've never in 15 years have never taken money from anyone. We did it for free. We gave books for free. We handed them out to free, and this goes from California to Seattle, all the way down throughout Mexico, down into Central America, and then into South America. And it was so big, and the reception was so great that we didn't have to sell any books. You know, it didn't matter.
@@ -2059,7 +2059,7 @@ Yes, there were blood and tissue samples. Harold Chacon and two other biologists
 But again, the results of the testing.
 
 [02:43:00] Jonathan Reed:  
-Many of the results are still available. We have actually published them on the web years and years ago. And of course, soon as we would publish them, they would amazingly disappear within moments.
+Many of the results are still available. We have actually published them on the web years and years ago. And of course, as soon as we would publish them, they would amazingly disappear within moments.
 
 [02:43:13] Art Bell:  
 Of course, Dark Matter. You're on the air with Dr. Reed. Hello.
@@ -2071,7 +2071,7 @@ Hello. I encountered an alien, and with my time with the Air Force, it made thos
 He did make kind of a whistling, chiming sound sometimes, and I think it depended on his mood, his curiosity at the moment. He was extremely afraid, just like I was.
 
 [02:44:07] Art Bell:  
-Well, you're right. He's right. That holding the phone up to that was insufficient to me. It sounded like clicks, and I'm sure to the audience it did as well. It didn't go beyond that, but when you're trying to, you know, just hold a phone line, you're a player. It doesn't work that well. But
+Well, you're right. He's right. That holding the phone up to that was insufficient. To me, it sounded like clicks, and I'm sure to the audience it did as well. It didn't go beyond that, but when you're trying to, you know, just hold a phone line, you're a player. It doesn't work that well. But
 
 [02:44:22] Jonathan Reed:  
 Yes, he did make these kind of sounds. And to answer the previous caller, we believe that he's from either Orion or the Andromeda area of the sky.
@@ -2098,10 +2098,10 @@ Yeah. Hey, first, Art, I just want to say Roswell and Dr. Reed. I was wondering.
 Okay. In regard to this, I believe that Freddie probably was only defending himself when my dog came upon him, and it was like as if we were attacked by a wild animal. You do whatever you have to do to defend yourself, your life. And I believe that's actually what he was doing. But I believe that the technology of his suit, of this black suit that expanded itself around the head of my dog, was a defense mechanism to protect Freddie himself. That's my belief. I have since spent lots of time apologizing to Freddie, telling him I didn't know what I was doing, that I didn't mean to hurt him, and that I now know he was only trying to defend himself. There has been there's been no.
 
 [02:46:52] Art Bell:  
-Did Freddie actually say anything to you about your dog? I mean, was there no
+Did Freddie actually say anything to you about your dog? I mean, was there a communication?
 
 [02:46:57] Jonathan Reed:  
-No? There's never been any kind of indication that he even understands what I said regarding my dog.
+No. There's never been any kind of indication that he even understands what I said regarding my dog.
 
 [02:47:06] Art Bell:  
 So you think that was a purely defensive mechanism?
@@ -2119,28 +2119,28 @@ Hi, Art. Jake here. Thanks for taking my call, Dr. Reed.
 You bet.
 
 [02:47:21] Caller 5 (Jake):  
-You said that he communicated with you, and another caller asked that question. You answered it pretty good. Have you ever gotten any feelings about what they're looking for? What are why are they here? I know they're here checking out plant life, that kind of thing. Us, but what is their purpose? Is there something more that they're wanting to do?
+You said that he communicated with you, and another caller asked that question, and you answered it pretty good. Have you ever gotten any feelings about what they're looking for? What are why are they here? I know they're here checking out plant life, that kind of thing. Us, but what is their purpose? Is there something more that they're wanting to do?
 
 [02:47:49] Jonathan Reed:  
 Yes, there. Wonderful question. Okay, it's very involved. The answer, but the short answer is yes. I have a pretty good idea of what they are doing, they are caretakers. They are caretakers of life, not only of plant life but all life. This planet is nothing more than a huge, huge melting pot of life, a jewel in the universe, as some would say. Where beings, where creatures, are have been put possibly to thrive and survive, and maybe we are the same. Maybe we are part of that group that was put here, and that we are also being carefully tended to, carefully loved.
 
 [02:48:41] Art Bell:  
-Were you made aware of his mission? I mean, for example, that encounter in the woods and the obelisk. There, he had to be in the middle of some mission or movement or something to be there at that time for you to have that encounter. What was Freddie doing? Was that Were you ever made aware?
+Were you made aware of his mission? I mean, for example, that encounter in the woods and the obelisk. There, he had to be in the middle of some mission or movement or something to be there at that time for you to have that encounter. What was Freddie doing? Was that-Were you ever made aware?
 
 [02:49:03] Jonathan Reed:  
 It was something to do with the geology of the area that they were monitoring. Something to do with that area. What's very interesting is if you take a compass up to that location, it'll just spin. It'll just spin endlessly.
 
 [02:49:21] Art Bell:  
-Really,
+Really?
 
 [02:49:22] Jonathan Reed:  
-And other people have gone there
+And other people have gone there.
 
 [02:49:25] Art Bell:  
-To this very day.
+To this very day?
 
 [02:49:26] Jonathan Reed:  
-To this very day, other people have gone there and checked out radiation samples, ground samples, and found that there is a an extra amount of radiation that seems to be in a 300-foot degree area.
+To this very day, other people have gone there and checked out radiation samples, ground samples, and found that there is an extra amount of radiation that seems to be in a 300-foot degree area.
 
 [02:49:42] Art Bell:  
 More evidence.
@@ -2206,7 +2206,7 @@ It communicated before I could even say anything. It was answering my thoughts. 
 All right, Doctor, hold tight. Doctor Jonathan Reed is my guest. You're listening to Dark Matter, exclusively on Sirius XM Radio. I'm Art Bell.
 
 [02:55:36] Ross Mitchell:  
-Listening to Dark Matter with Art Bell. For you to really matter, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
+You're listening to Dark Matter with Art Bell. For you to really matter, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:55:47] Art Bell:  
 You know, I find this music calms me, and frankly, I need a little calming right now. This is one hell of a story. Believe it, not believe it. Think it's a hoax. Think it's gospel. Whatever. It's a hell of a story. That's all there is to it. Let's see. I've got a message from the wormhole asking Doctor if you know the coordinates to this location where the compasses spin and where all this occurred.
@@ -2281,7 +2281,7 @@ No. No. No. Not by what I now know.
 Because I remember when I first interviewed you. I think you would have undone it, but quick.
 
 [03:00:25] Jonathan Reed:  
-Well, that's what I said originally. When it had torn my life apart, I was left with nothing. But in you know, in the last ten, twelve years, since I stopped publicly speaking, since I decided to basically court the science side of life one more time. I have been sought out by science groups and universities all around the world. I have spoken to heads of state and heads of countries about this. I was invited by the Vatican one month ago to speak with the new pope.
+Well, that's what I said originally. When it had torn my life apart, I was left with nothing. But in you know, in the last 10, 12 years, since I stopped publicly speaking, since I decided to basically court the science side of life one more time. I have been sought out by science groups and universities all around the world. I have spoken to heads of state and heads of countries about this. I was invited by the Vatican one month ago to speak with the new pope.
 
 [03:01:07] Art Bell:  
 Oh, isn't that interesting? Are you going to do it?
@@ -2428,7 +2428,7 @@ All right. Well, I have a question for Doctor Reed, then.
 Go ahead.
 
 [03:07:57] Caller 10:  
-Yeah, Doctor Reed. It sounds like Freddie has gone from being the frozen ET burrito in the freezer to walking around in your garage. I was wondering, does he consume any sustenance or leave any refuse?
+Yeah, Doctor Reed. It sounds like Freddie has gone from being the frozen ET burrito in the freezer to walking around in your garage. I was wondering, does he consume any sustenance or leave any refuse? Does he eat anything?
 
 [03:08:14] Art Bell:  
 Okay. All right. That's a good question. All right. Does he take in any?
@@ -2464,7 +2464,7 @@ Yes, Art. This is Dave from Pittsburgh. Look, I'm 24 years old, so I was oh I wa
 Thank you.
 
 [03:09:03] Caller 11 (Dave):  
-You have a lot of younger fans out there. My question for Doctor Reed is this: What if anything? I think the previous caller was asking. You know, did the alien eat anything, or did he steal anything from you? Did he take anything from you? I mean, he was in your freezer, so did you have any pizza rolls missing, or anything missing? If you can answer that, I'd be appreciative.
+You have a lot of younger fans out there. My question for Doctor Reed is this: What if anything? I think the previous caller was asking. You know, did the alien eat anything, or did he steal anything from you? Did he take anything from you? I mean, he was in your freezer, so did you have any pizza rolls missing, or anything missing? If you could answer that, I'd be appreciative.
 
 [03:09:26] Jonathan Reed:  
 Yeah, nothing. Nothing was missing.
@@ -2518,7 +2518,7 @@ Absolutely, and there are again, I'm going to say this is not just about me. The
 I know, but you're the one who's left with so much physical evidence. So many of the cases are circumstantial, is the word I guess I would use. They just don't come with the kind of incredible amounts of evidence that you've got, Doctor. Dark Matter, you're on the air with Doctor Reed. Hello.
 
 [03:12:58] Caller 14:  
-Hi, right, Roswells to you. And Doctor, my mental buffers are backing up with questions about the bracelet, so I'll go quickly and be brief. I was surprised in the interview you mentioned you had some health problems since all this started happening. I almost expected you to say when you put the bracelet on that it had healing properties for you. My question, plural, is number one: Is there any ongoing testing or research with regard to this bracelet and its properties? And the second question is: Has anybody else ever put it on? I would have brought it and asked the Pope to put it on.
+Hi, right, Roswells to you. And Doctor, my mental buffers are backing up with questions about the bracelet, so I'll go quickly and be brief. I was surprised in the interview you just mentioned you had some health problems since all this started happening. I almost expected you to say when you put the bracelet on that it had healing properties for you. My question, plural, is number one: Is there any ongoing testing or research with regard to this bracelet and its properties? And the second question is: Has anybody else ever put it on? I would have brought it and asked the Pope to put it on.
 
 [03:13:37] Jonathan Reed:  
 Well, first of all, yes, somebody else has tried to put it on. In fact, the initial person who put it on after I did was Robert, and he was immediately sick for about a week. I mean, really, really sick, like I was in the woods. Now he didn't go anywhere, but he put it on when I happened to be going to the bathroom in the other room, just to try it, and it didn't work. Now two other people, two other scientists, have attempted to try it, and both of them are dead. One died immediately, and the other one died a week later. It is being tested and it is being used for the communication that we are setting up. Something you need to know, Art, and I need to say this.
@@ -2542,7 +2542,7 @@ All right, doctor. We've got one more break and one more round of questions, and
 It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:17:38] Art Bell:  
-Maybe after you've had an experience like Doctor Reed's, you don't fear the Reaper anymore. Good evening, everybody. I am Art Bell, and Doctor Reed is still here. We'll take some more questions. With what time we have left? Hello, you're on the air. Dark Matter is listening.
+Maybe after you've had an experience like Doctor Reed's, you don't fear the Reaper anymore. Good evening, everybody. I am Art Bell, and Doctor Reed is still here. We'll take some more questions with what time we have left. Hello, you're on the air. Dark Matter is listening.
 
 [03:17:58] Caller 15:  
 Hi, Art Bell.
@@ -2572,7 +2572,7 @@ Yes.
 I had had a massive heart attack at one time, and I remember fading away. And people speak of the walking toward the light, and I was afraid to walk toward the light. But I felt compelled to do so.
 
 [03:19:53] Jonathan Reed:  
-Let me tell you something. I know that our lives continue. I know that we are immortal, our soul, our energy that lives inside of us. I've seen it. I've seen where it goes. I see. Have seen the process in front of my very eyes.
+Let me tell you something. I know that our lives continue. I know that we are immortal, our soul, our energy that lives inside of us. I've seen it. I've seen where it goes. I see-have seen the process in front of my very eyes. I know that.
 
 [03:20:13] Art Bell:  
 I hope you're right about that.
@@ -2599,7 +2599,7 @@ Correct.
 And I also get the sense that you were affiliated with some sort of university in the state of Washington.
 
 [03:21:26] Art Bell:  
-You know, let me add for you, sir, that if you miss the first part of it immediately after the show, it begins repeating. So
+You know, let me add for you, sir, that if you missed the first part of it, immediately after the show, it begins repeating. So
 
 [03:21:34] Caller 16:  
 Oh yes, I know I'm going to catch it. But my question is, and you might have answered it before, but did you lose your job over this? I mean, what were outside of the shock of it happening. What were the ramifications?
