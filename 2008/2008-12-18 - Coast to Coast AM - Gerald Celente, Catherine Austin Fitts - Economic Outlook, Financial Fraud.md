@@ -96,7 +96,7 @@ Those are the only things that they keep coming up with.
 Well, they're doing.
 
 [00:14:47] Gerald Celente:  
-Those are not solutions.
+And those are not solutions.
 
 [00:14:49] Art Bell:  
 And they're printing so much money already that the dollar is beginning to tank.
@@ -176,7 +176,7 @@ No one could get a loan, and this cheap money, these fiat currencies, as I menti
 By the way, as long as you're on oil, for just a second, I noticed that OPEC huffed and puffed and said they were going to blow away 2 million barrels a day in production, and oil went from I don't know $40-something or another down to about $36.50 or something like that. It just crazy. Oil is just falling, falling, falling. Where's it going? What's happening?
 
 [00:24:13] Gerald Celente:  
-This is it. We're in a global depression. That's what's coming next after the collapse. Look, it took them a year to admit that we were in a recession in 2008.
+Well, this is it. We're in a global depression. That's what's coming next after the collapse. Look, it took them a year to admit that we were in a recession in 2008.
 
 [00:24:25] Art Bell:  
 Right.
@@ -382,7 +382,7 @@ Well, what's financing all those crazy, crazy spaceships at Area 51? I mean, the
 I lived in Media, Pennsylvania. You know that.
 
 [00:50:23] Catherine Austin Fitts:  
-Really?
+Oh, really?
 
 [00:50:24] Art Bell:  
 Yeah.
