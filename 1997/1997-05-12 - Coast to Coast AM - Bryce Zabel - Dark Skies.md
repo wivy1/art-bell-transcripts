@@ -41,16 +41,16 @@ Well, let's let's be honest. It's not that complicated. We didn't connect with e
 There's really no show, in my opinion, that could survive the number of preemptions that you had. How many did you actually have?
 
 [00:04:52] Bryce Zabel:  
-Well, we had I think four big blocks of preemptions. This latest one being the fifth, and each one being two to three weeks. This latest one, by the way, is nine weeks. But I think that's because they already gave up on us. But that's certainly got to be some kind of a record. Although in fairness, you have to understand that any network has to preempt sometimes because if you if you look at it, if you if you're trying to put an episode a week on, well, I can't make them that fast. So obviously something has to go on. But usually what'll happen is they'll either repeat your show or they'll try very hard to let people know that you're not off the schedule and that you'll be coming back. And there are ways to reassure people. And and we we didn't get that kind
+Well, we had I think four big blocks of preemptions. This latest one being the fifth, and each one being two to three weeks. This latest one, by the way, is nine weeks. But I think that's because they already gave up on us. But that's certainly got to be some kind of a record. Although in fairness, you have to understand that any network has to preempt sometimes because if you if you look at it, if you if you're trying to put an episode a week on, well, I can't make them that fast. So obviously something has to go on. But usually what'll happen is they'll either repeat your show or they'll try very hard to let people know that you're not off the schedule and that you'll be coming back. And there are ways to reassure people. And and we we didn't get that kind of treatment.
 
 [00:05:37] Art Bell:  
-Of treatment. all right. The let's go back to the first episode. And you're quite right. NBC gave you a wonderful send off. It was terrific.
+All right. Let's go back to the first episode. And you're quite right. NBC gave you a wonderful send off. It was terrific.
 
 [00:05:44] Art Bell:  
 We had advertising. We did here. I saw it everywhere. There was a big build up, and I would bet that the ratings were quite good in the beginning.
 
 [00:05:53] Bryce Zabel:  
-They were. They were very good. Or yeah, at the very least, I'd say they were more than acceptable. They were strong. then, of course, the thing is, Dark Skies is a challenging kind of series. A lot of series. Let's take an example-not to trash the series, but just as an example. You take a look at either a Doctor Quinn, which was our competition, or any number of shows like that. Every week, you know, it'll be a different kind of story, and if you miss one week, it won't matter because it's-it's all very much, you know, modular-one one episode or another. Sure. And you take a look at Dark Skies, and what we're telling is kind of an epic story, gone with the wind, with with aliens. And I think some of the people may have thought, if they missed an episode or two, that maybe they couldn't catch up. I don't happen to think that was true, but I think people might have thought that. And then, of course, when you're preempted for three weeks, people think they missed something, even though they didn't, and then they feel like they shouldn't. Well, they actually think after
+They were. They were very good. Or at the very least, I'd say they were more than acceptable. They were strong. And then, of course, the thing is, Dark Skies is a challenging kind of series. A lot of series. Let's take an example-not to trash the series, but just as an example. You take a look at either a Doctor Quinn, which was our competition, or any number of shows like that. Every week, you know, it'll be a different kind of story, and if you miss one week, it won't matter because it's-it's all very much, you know, modular-one one episode or another. Sure. And you take a look at Dark Skies, and what we're telling is kind of an epic story, gone with the wind, with with aliens. And I think some of the people may have thought, if they missed an episode or two, that maybe they couldn't catch up. I don't happen to think that was true, but I think people might have thought that. And then, of course, when you're preempted for three weeks, people think they missed something, even though they didn't, and then they feel like they shouldn't. Well, they actually think after
 
 [00:06:49] Art Bell:  
 Three weeks they think you're canceled.
@@ -283,10 +283,10 @@ Righty, and my last absolute last question to you.
 Yes,
 
 [00:25:23] Caller 1 (Jeff):  
-I remember last time I asked you about taping it. You said you didn't have a problem. You wanted everybody to tape it, distribute it to everybody they know. You still way?
+I remember last time I asked you about taping it. You said you didn't have a problem. You wanted everybody to tape it and distribute it to everybody they know. You still don't feel that way?
 
 [00:25:31] Bryce Zabel:  
-Well, sure. I mean, the only problem I have with taping it is is just that in effect, someone who watches a tape that someone else made is is is part of the problem, and that NBC is not was not measuring them, and and so they feel like those people weren't represented. One of the things that I was encouraging people to do if they taped it is to take that little black tab out of the tape, the the record tab, and mail it to these people and say, hey, you know, just because I'm watching it, a lot of other people are watching it too. Great, appreciate it. Thanks, guys. Thank you. Thank
+Well, sure. I mean, the only problem I have with taping it is is just that in effect, someone who watches a tape that someone else made is is is part of the problem, and that NBC was not measuring them, and and so they feel like those people weren't represented. One of the things that I was encouraging people to do if they taped it is to take that little black tab out of the tape, the the record tab, and mail it to these people and say, hey, you know, just because I'm watching it, a lot of other people are watching it too. Great, appreciate it. Thanks, guys. Thank you. Thank
 
 [00:26:03] Art Bell:  
 You very much for the call, and have a good morning. First time caller line, you're on the air with Bryce Zabel.
@@ -403,7 +403,7 @@ No kidding. I have to confess, I'm the thing I'm going to miss is what how you'r
 Ah, good point, Bryce. Very good point. Star Trek. You may recall, sure. It debuted. It was incredible. People loved it the way they loved Dark Skies, and and then it got in trouble.
 
 [00:32:11] Bryce Zabel:  
-Well, you know why? It's because the when you play at the number one network level. They're looking for home runs. That's the game they play. So Star Trek wasn't a home run in its its run on NBC, and it and it took time to build to the phenomenon it is now. And we weren't a home run on our first season either.
+Well, you know why? It's because when you play at the number one network level, they're looking for home runs. That's the game they play. So Star Trek wasn't a home run in its its run on NBC, and it and it took time to build to the phenomenon it is now. And we weren't a home run on our first season either.
 
 [00:32:34] Art Bell:  
 I know, but you didn't have very many innings.
@@ -415,7 +415,7 @@ No, no, you didn't. And and I think by the way, it's a far far different world o
 Well, who, if I might ask, makes the decisions about or how do they make them about what lives or dies? I mean, as you pointed out, not all shows take off right away. So how do they make those decisions?
 
 [00:33:24] Bryce Zabel:  
-Through a lot of different. Let me put it this way: let's let's analyze the eight o'clock Saturday time slot. If you're NBC, you're saying basically, look, we want a hit here. I can make all the arguments in the world why Dark Skies didn't succeed at eight o'clock, and they'd say, well, we agree with you. Those it probably wasn't fair what we did, and it it probably you know, did need more time to break out. But we're looking for a miracle. Clearly, we found that you're not our miracle, so we might as well try another one. So that's one answer. The other is, it is a new world in terms of ownership of shows as well. Congress a couple of years ago said that the networks could own their own shows, and the networks said as they were getting that privilege, well, of course we'll still reach out to the community. We want to maintain diversity, etc. But in fact, in point of fact, the only show on NBC Saturday Night lineup that was not owned partly or wholly by NBC was Dark Skies. We've been replaced by a show that is half owned by NBC, and that is why, by the way, I think that stayed in the eight o'clock time slot.
+Through a lot of different. Let me put it this way: let's let's analyze the eight o'clock Saturday time slot. If you're NBC, you're saying basically, look, we want a hit here. I can make all the arguments in the world why Dark Skies didn't succeed at eight o'clock, and they'd say, well, we agree with you. It probably wasn't fair what we did, and it it probably you know, did need more time to break out. But we're looking for a miracle. Clearly, we found that you're not our miracle, so we might as well try another one. So that's one answer. The other is, it is a new world in terms of ownership of shows as well. Congress a couple of years ago said that the networks could own their own shows, and the networks said as they were getting that privilege, well, of course we'll still reach out to the community. We want to maintain diversity, etc. But in fact, in point of fact, the only show on NBC Saturday Night lineup that was not owned partly or wholly by NBC was Dark Skies. We've been replaced by a show that is half owned by NBC, and that is why, by the way, I think that stayed in the eight o'clock time slot.
 
 [00:34:32] Art Bell:  
 You know what I would have loved had it been on the air long enough that the timeline could have caught up and I could have played myself.
