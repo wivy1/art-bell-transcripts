@@ -67,7 +67,7 @@ This is the Planetary Society's BETA experiment in SETI, which has been partiall
 [00:16:51] Art Bell:  
 Life is just never going to be boring for me, Richard. Hold on, please. We're at the bottom of the hour. Sorry to delay Ghost to Ghost AM, but I think you see why. This is Ghost to Ghost AM.
 
-[00:18:12] Ross Mitchell:  
+[00:18:12] Ross Mitchell (recording):  
 Ghost AM from the Kingdom of Nye with Art Bell.
 
 [00:18:17] Art Bell:  
@@ -385,7 +385,7 @@ To have an indigenous civilization.
 [00:44:48] Art Bell:  
 However - all right, Richard, hold on. We've got a break here at the bottom of the hour. We've got a break. So we've got a story, a monstrous story brewing. It is either very coordinated, a sort of hoax for the 50th anniversary of Orson Welles, or it's the real thing. We'll be right back.
 
-[00:45:57] Ross Mitchell:  
+[00:45:57] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:46:20] Art Bell:  
@@ -583,7 +583,7 @@ Friend, welcome back.
 [00:55:56] Art Bell:  
 Thanks, Richard. Take care. That's Richard C. Hoagland, and I hope you understand. I have no way of telling you that I know all of this is so, but alarm bells are going off now all over the place. I repeat, all over the place. In my mind, they're going off like crazy, and it just may be that something or somebody is on the way. It just may be that something in the Pegasus system is, in fact, sending a signal. As Richard would say, we're beginning to get an awful lot of data points. Now, if that's not enough reason to go up to my website, let me give you, as we try and return to Ghost to Ghost AM, let me try and give you a really good reason to go to my website.
 
-[00:57:00] Ross Mitchell:  
+[00:57:00] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. Call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:58:30] Art Bell:  
