@@ -386,26 +386,19 @@ Good. I'm from Boston, and my name is Joe.
 Okay, Joe, extinguish your radio totally.
 
 [00:36:48] Caller 8 (Joe):  
-Got
-
-It out.
+Got it out.
 
 [00:36:49] Art Bell:  
-And proceed. Let
+And proceed.
 
 [00:36:50] Caller 8 (Joe):  
-Me get the other one out. I got two
+Let me get the other one out. I got two on.
 
 [00:36:52] Art Bell:  
-On. Oh, jeez.
+Oh, jeez.
 
 [00:36:53] Caller 8 (Joe):  
-That's ' cause one
-
-[00:36:54] Caller 8 (Joe):  
-Is
-
-The pilot.
+That's 'cause one is the pilot.
 
 [00:36:55] Art Bell:  
 All right.
