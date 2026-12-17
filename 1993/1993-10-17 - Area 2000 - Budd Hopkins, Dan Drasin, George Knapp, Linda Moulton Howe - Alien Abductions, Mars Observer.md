@@ -5,7 +5,7 @@
 **Topics:** Alien Abductions, Mars Observer  
 
 [00:00:01] Unknown Speaker 1:  
-The following program is made possible by a grant from the Bigelow Foundation. Welcome to Area 2000. This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 06, and now Area 2000.
+The following program is made possible by a grant from the Bigelow Foundation. Welcome to Area 2000. This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near-death and after-death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:50] Art Bell:  
 Good evening, everybody. Welcome to Area 2000. I'm Art Bell, and it is going to be a very serious program this morning. It is, of course, every week, but this week, in addition to George, who is back, George Knapp, our roving journalist, and Linda Moulton Howe, who's got a special guest herself, we'll be having Budd Hopkins as our guest. And most of you should know Budd. Missing Time, Intruders, two bestseller list books to his credit, and a whole lot more.
