@@ -1159,11 +1159,14 @@ I understand. I understand, sir. All right, thank you. Well, that also would not
 [01:14:11] Caller 16:  
 Good morning, Art. Good morning, Ma Bell.
 
-[01:14:13] Art Bell:  
-Good morning. Where are you, sir?
+[01:14:13] Jane Bell:  
+Good morning.
+
+[01:14:14] Art Bell:  
+Where are you, sir?
 
 [01:14:15] Caller 16:  
-I am in New Jersey, and I just wanted to ask my question. What was a, worst habit as a boy?
+I am in New Jersey, and I just wanted to ask Ma a question. What was Art's worst habit as a boy?
 
 [01:14:23] Art Bell:  
 God, thanks a lot. All right, my worst habit.
@@ -1732,7 +1735,13 @@ Well, mothers remember those stories.
 Right. All right. Well, if you have questions for my ma in the next half hour here, fire away. Here we go. West of the Rockies. You're on the air with Art Bell and Ma Bell. Hello.
 
 [01:32:51] Caller 26:  
-Hello there. Hi. I actually got the radio off for a change.
+Hello there.
+
+[01:32:52] Art Bell:  
+Hi.
+
+[01:32:53] Caller 26:  
+I actually got the radio off for a change.
 
 [01:32:55] Art Bell:  
 Good for you. Where are you, sir?
@@ -1765,7 +1774,7 @@ Well, she really wasn't around when I did that. I was in the Air Force when I di
 Right. I remember reading about it in your book.
 
 [01:33:30] Art Bell:  
-Right. That that occurred in the Air Force, and I was at Amarillo Air Force Base at the time. So I was off on my own, getting in trouble by that time. Wildcard line, you're on the air with Art Ma Bell. Hi.
+Right. That that occurred in the Air Force, and I was at Amarillo Air Force Base at the time. So I was off on my own, getting in trouble by that time. Wildcard line, you're on the air with Art and Ma Bell. Hi.
 
 [01:33:43] Caller 27:  
 Hi. Art and Ma Bell.
@@ -1795,7 +1804,7 @@ I I don't know. I she seems to be doing all right for herself if she has you cou
 Right.
 
 [01:34:34] Art Bell:  
-First time caller line, you're on the air with Art Ma Bell. Hi.
+First time caller line, you're on the air with Art and Ma Bell. Hi.
 
 [01:34:37] Caller 28:  
 Hi there, Art. I'm from Stockton.
@@ -1870,7 +1879,7 @@ Just do it.
 Hope it keeps.
 
 [01:36:37] Art Bell:  
-That's just do it. Is my attitude. Wild card, don't think about it, just do it. Wild card line, you're on the air with Art Ma Bell. Hi.
+That's just do it. Is my attitude. Wild card, don't think about it, just do it. Wild card line, you're on the air with Art and Ma Bell. Hi.
 
 [01:36:43] Caller 30:  
 Yes, Ma Bell. I want to thank you for your son. This is an old lady that stays up all night listening to him, and then I sleep in the daytime. I
@@ -1939,7 +1948,13 @@ Well, I'm dying to know the first two hours of the show.
 All right, thank you very much. We'll see if we can get hold of him. West of the Rockies, you're on the air with Art Ma Bell. Hi. Hello there. Going once, twice, three times gone. First time caller line. You're on the air.
 
 [01:38:43] Caller 31 (Gary):  
-Hi. Hi, Art. Hello. Boy, I always pay about probably ten cents every time I try to call you.
+Hi. Hi, Art.
+
+[01:38:45] Art Bell:  
+Hello.
+
+[01:38:45] Caller 31 (Gary):  
+Boy, I always pay about probably ten cents every time I try to call you.
 
 [01:38:50] Art Bell:  
 Well, here you are.
@@ -1972,10 +1987,19 @@ Just a feeling and the facts. I mean, you know, it's being documented year by ye
 Right. Well, yeah, but I don't understand. You know, last winter we didn't have as much snow, and now it's you know that's a lot worse.
 
 [01:39:44] Art Bell:  
-Mhm. Well, it depends on what the jet stream is doing, and if you look carefully at the jet stream, you will see that it is begin beginning to twist and writhe, and as Ed Dames has suggested, in spots touching the deck east of the Rockies. You're on the air with Art and Ma Bell. Hi.
+Mhm. Well, it depends on what the jet stream is doing, and if you look carefully at the jet stream, you will see that it is begin beginning to twist and writhe, and as Ed Dames has suggested, in spots touching the deck. East of the Rockies, you're on the air with Art and Ma Bell. Hi.
 
 [01:40:01] Caller 32:  
-How you doing, Art? How you doing, Ma? Hi. Hi. All right, Art. Do you know that you were on the shortwave a while back?
+How you doing, Art? How you doing, Ma?
+
+[01:40:03] Jane Bell:  
+Hi.
+
+[01:40:04] Art Bell:  
+Hi.
+
+[01:40:05] Caller 32:  
+All right, Art. Do you know that you were on the shortwave a while back?
 
 [01:40:08] Art Bell:  
 No, I didn't know that.
@@ -2116,7 +2140,7 @@ Being honest. Not
 All the time.
 
 [01:42:59] Art Bell:  
-Not all the time, but a lot of time. East of the Rockies, you're on the air with Art Ma Bell. Hi.
+Not all the time, but a lot of time. East of the Rockies, you're on the air with Art and Ma Bell. Hi.
 
 [01:43:03] Caller 34 (Fred):  
 Oh, Rochester, New York. Art, Fred calling.
@@ -2247,15 +2271,13 @@ Yeah, she's gone.
 Oh, I'm sorry. There was something else. I interrupted her actually.
 
 [01:44:58] Art Bell:  
-Was there? Was there anything? She was trying to think of the most embarrassing question. Oh well, oh well. Too bad, Danelle. Wildcard line, you're on the air with Art Ma Bell. Hi.
+Was there? Was there anything? She was trying to think of the most embarrassing question. Oh well, oh well. Too bad, Danelle. Wildcard line, you're on the air with Art and Ma Bell. Hi.
 
 [01:45:10] Caller 36 (John):  
 Good morning, Mrs. Bell.
 
-[01:45:11] Art Bell:  
-Good
-
-Morning.
+[01:45:11] Jane Bell:  
+Good morning.
 
 [01:45:12] Caller 36 (John):  
 I want to ask you about spankings, but I think Art is still sometimes a bad boy.
@@ -2306,10 +2328,16 @@ I see. Well, welcome to Nevada, and I hope you have a wonderful visit.
 Thank you very much. It's a wonderful state.
 
 [01:46:07] Art Bell:  
-All right, take care, my friend. East of the Rockies, you're on the air with Art Ma Bell. Hi.
+All right, take care, my friend. East of the Rockies, you're on the air with Art and Ma Bell. Hi.
 
 [01:46:11] Caller 37 (Don):  
-Yes. Good morning, Art. Good morning. Good morning, Mrs. Bell.
+Yes. Good morning, Art.
+
+[01:46:12] Art Bell:  
+Good morning.
+
+[01:46:13] Caller 37 (Don):  
+Good morning, Mrs. Bell.
 
 [01:46:14] Jane Bell:  
 Good morning.
@@ -4078,9 +4106,7 @@ So need I say more?
 No.
 
 [02:49:08] Art Bell:  
-All
-
-Right, there you are. Thank you very much for the call, and have a good morning. First time caller line, you're on the air. Hello.
+All right, there you are. Thank you very much for the call, and have a good morning. First time caller line, you're on the air. Hello.
 
 [02:49:17] Caller 66 (Jim):  
 This is Jim from Lenoir City, Tennessee. This Art Bell?
