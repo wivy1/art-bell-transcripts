@@ -160,7 +160,7 @@ Yes, my name's Harry. I'm calling from Texas, and
 Hey, Harry.
 
 [00:25:13] Caller 6 (Harry):  
-Make a comment about your subject last night as to why things are the way they are.
+I wanted to make a comment about your subject last night as to why things are the way they are.
 
 [00:25:19] Art Bell:  
 Yes, sir.
