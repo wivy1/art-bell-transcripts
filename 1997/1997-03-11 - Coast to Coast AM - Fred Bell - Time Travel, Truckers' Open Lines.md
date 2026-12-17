@@ -3040,7 +3040,13 @@ Oh, I do. I try to convert them over to listening to you because I talk to them 
 All right, my friend. Thank you from out in the middle of the that's heartland country on my international line. You are on the air. Good morning.
 
 [02:35:13] Caller 31:  
-Hi, Art. Sounds like it's unanimous. Where are you? I'm in Kananaskis, Alberta, Canada.
+Hi, Art. Sounds like it's unanimous.
+
+[02:35:16] Art Bell:  
+Where are you?
+
+[02:35:17] Caller 31:  
+I'm in Kananaskis, Alberta, Canada.
 
 [02:35:20] Art Bell:  
 Are you a trucker?
