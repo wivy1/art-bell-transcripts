@@ -2372,16 +2372,16 @@ Good morning.
 I enjoyed your guest, David John Oates.
 
 [02:25:52] Art Bell:  
-Yes, wasn't that something? It
+Yes, wasn't that something?
 
 [02:25:54] Caller 13:  
-Really was. It's one of the only guests I've listened to. A lot of your guests they gave me goosebumps.
+It really was. It's one of the only guests I... And I've listened to a lot of your guests. They gave me goosebumps.
 
 [02:26:00] Art Bell:  
-It gave me goosebumps too. You know what? You know the one that really got to me. I mean, there was there were many good ones, but the one that really got to me was a child. The child that said, " What's that? "
+It gave me goosebumps too. You know what? You know the one that really got to me? I mean, there was there were many good ones, but the one that really got to me was a child. The child that said, "What's that?"
 
 [02:26:13] Caller 13:  
-Yeah, and actually the first one, the Bob Dole, it's an honor. Got to me.
+Yeah, and actually the first one, the Bob Dole "It's an honor," got to me.
 
 [02:26:17] Art Bell:  
 Yeah.
@@ -2393,7 +2393,7 @@ The sing-songy portion of it. That's what made me uncomfortable. You can tell th
 You can tell when you're getting a reverse speech message. Message, boy, I'm having trouble myself because it is sing-songy, and yes, I clearly heard that.
 
 [02:26:37] Caller 13:  
-And that made me. It just about had a, I don't know, an evil ring to it. And I and I don't want to. That's only kind of. That's the only words I can come up with. It or an uncomfortable. It made the hair on my arms stand up. The sing-songy portion of it.
+And that made me. It just about had a, I don't know, an evil ring to it. And I don't want to. That's only kind of. That's the only words I can come up with. It or an uncomfortable. It made the hair on my arms stand up. The sing-songy portion of it.
 
 [02:26:54] Art Bell:  
 Yes, I understand.
@@ -2402,10 +2402,10 @@ Yes, I understand.
 Very uncomfortable. I wonder if any of the other listeners got that.
 
 [02:26:58] Art Bell:  
-All right, we'll ask. What about it? Did any of the rest of you get the same feeling? I did. I did. I was a little in doubt of doing this interview tonight, frankly. I was a little in doubt, but I was intrigued enough to go ahead with it, and I now feel that I was absolutely correct to have gone ahead with it. No matter what you think of it, it was intriguing, very, very, very intriguing, and there are certain aspects of it that ring true to me. And the one with the baby got to me. I'll tell you, it stood the hair up on my arms too, because that is exactly what you would expect a child to say. What's that? I mean, you're holding a tape recorder in front of its little, little gurgling face, and so if it were to say something, that would be what it would say. The natural curiosity of a child. No, it was absolutely fascinating, and I bet a lot of other people feel just about the same way. You know, it's first exposure to something new. Wildcard line, you're on the air.
+All right, we'll ask. What about it? Did any of the rest of you get the same feeling? I did. I did. I was a little in doubt of doing this interview tonight, frankly. I was a little in doubt, but I was intrigued enough to go ahead with it, and I now feel that I was absolutely correct to have gone ahead with it. No matter what you think of it, it was intriguing, very, very, very intriguing, and there are certain aspects of it that ring true to me. And the one with the baby got to me. I'll tell you, it stood the hair up on my arms too, because that is exactly what you would expect a child to say. "What's that?" I mean, you're holding a tape recorder in front of its little, little gurgling face, and so if it were to say something, that would be what it would say. The natural curiosity of a child. No, it was absolutely fascinating, and I bet a lot of other people feel just about the same way. You know, it's first exposure to something new. Wildcard line, you're on the air.
 
 [02:28:05] Caller 14 (Mike):  
-Hi, Art. This Mike in Kansas.
+Hi, Art. This is Mike in Kansas.
 
 [02:28:08] Art Bell:  
 Hi, Mike.
@@ -2453,7 +2453,7 @@ Well, when I first encountered this, it was very scary. But I was able, you know
 Right.
 
 [02:30:15] Caller 14 (Mike):  
-If i concentrate it real, real hard, I mean, you know, it seemed like it would take forever to do it. I could concentrate real hard and say I'm going to throw myself off this couch and catch myself, you know, in order to come out of it. You know, I had to. It was such as I wanted to come out of it so bad, but yet I couldn't, you know, move. You know, if I concentrate real hard, I could throw myself off the couch and, if I catch myself and then wake up.
+If I concentrate it real, real hard, I mean, you know, it seemed like it would take forever to do it. I could concentrate real hard and say, "I'm going to throw myself off this couch and catch myself," you know, in order to come out of it. You know, I had to. It was such as I wanted to come out of it so bad, but yet I couldn't, you know, move. You know, if I concentrate real hard, I could throw myself off the couch and, if I catch myself and then wake up.
 
 [02:30:42] Art Bell:  
 Very scary.
@@ -2498,7 +2498,7 @@ I was kind of got into listening a little bit of you know back when the big rock
 The masking, yes.
 
 [02:35:13] Caller 15 (Matt):  
-Yeah, that was Stairway to Heaven. Had a couple interesting things.
+Yeah, that was "Stairway to Heaven." Had a couple interesting things.
 
 [02:35:17] Art Bell:  
 That's right.
@@ -2510,61 +2510,67 @@ That were quite clear.
 Yes.
 
 [02:35:19] Caller 15 (Matt):  
-But that was really interesting. The other thing, the main thing I wanted to touch on was living out here in conservative land. I'm kind of a rarity among a lot of my friends, but I really applauded his his deal to put aside some land in Utah, and I support that. And I also supported the oh, he kept that New World mine from Northern Yellowstone.
+But that was really interesting. The other thing, the main thing I wanted to touch on was living out here in conservative land. I'm kind of a rarity among a lot of my friends, but I really applauded his deal to put aside some land in Utah, and I support that. And I also supported the oh, he kept that New World mine from Northern Yellowstone.
 
 [02:35:45] Art Bell:  
 Oh, yep. Look, I'm not totally oblivious to environmental concerns, but I can't say that I know enough about the land in Utah to know that all of that should have been put away.
 
 [02:36:00] Caller 15 (Matt):  
-Yeah,
+Yeah.
 
 [02:36:00] Art Bell:  
 I know Bryce is one beautiful place. Oh, I wouldn't want to see it hurt.
 
 [02:36:04] Caller 15 (Matt):  
-And back to the thing about the the reverse speech. Don't you see that that sing-song quality? If you listen to it, doesn't it sound suspiciously like a whale song?
+And back to the thing about the reverse speech. Don't you think that sing-song quality, if you listen to it, doesn't it sound suspiciously like a whale song?
 
 [02:36:14] Art Bell:  
-Yes,
+Yes.
 
 [02:36:15] Caller 15 (Matt):  
 If you listen to it.
 
 [02:36:16] Art Bell:  
-Yes,
+Yes.
 
 [02:36:17] Caller 15 (Matt):  
 It's you know perhaps maybe you know scientists are going to have to look at the origins of speech going back a lot further than.
 
 [02:36:25] Art Bell:  
-I I think this is going to open up a line of research, and I I really think there may be something to this after listening to it, and after hearing reverse speech in that sing-songy fashion. Mm-hmm. It's there's something about it that rings true.
+I think this is going to open up a line of research, and I really think there may be something to this after listening to it, and after hearing reverse speech in that sing-songy fashion. Mm-hmm. It's there's something about it that rings true.
 
 [02:36:45] Caller 15 (Matt):  
-Well, with the like you said, the ones with the little kids, you know, you know, you listen to it, you think, oh, you know, what a bunch of gibberish. But it was so queer backwards, and yes, again that sing-song equality to it.
+Well, with the like you said, the ones with the little kids, you know, you listen to it, you think, "Oh, you know, what a bunch of gibberish." But it was so queer backwards, and yes, again that sing-songy quality to it.
 
 [02:36:59] Caller 15 (Matt):  
 Yes, was boy, I, you know, my thought was, boy, that almost sounds like a whale song.
 
 [02:37:04] Art Bell:  
-It's a good observation. It's a good observation, sir. I there's a lot of things. Thank you. and a lot of people who tuned in later aren't going to know what we're talking about, but it was the most remarkable couple of hours. If you don't get the first part of the program, you really need to contact your affiliate, whoever you're listening, whatever radio station you're listening to right now. Contact them and ask them to carry first part of the program because there are many times when we do that kind of thing. And this was one that should not have been missed. So contact your affiliate and politely request they carry more of the program. East of the Rockies, you're on the air. Hi. Hey there, Art.
+It's a good observation. It's a good observation, sir. I there's a lot of things. Thank you. And a lot of people who tuned in later aren't going to know what we're talking about, but it was the most remarkable couple of hours. If you don't get the first part of the program, you really need to contact your affiliate, whoever you're listening, whatever radio station you're listening to right now. Contact them and ask them to carry the first part of the program because there are many times when we do that kind of thing. And this was one that should not have been missed. So contact your affiliate and politely request they carry more of the program. East of the Rockies, you're on the air. Hi.
+
+[02:37:48] Caller 16:  
+Hey there, Art.
+
+[02:37:49] Art Bell:  
+Hi.
 
 [02:37:49] Caller 16:  
-Hi. What's up? I'd like to ask you if you're familiar with two different people and one organization. I'll start with the two different people. One is a guy named Truax a while back that was trying to build his own rocket and put a guy in space, and I never heard from him again.
+What's up? I'd like to ask you if you're familiar with two different people and one organization. I'll start with the two different people. One is a guy named Truax a while back that was trying to build his own rocket and put a guy in space, and I never heard from him again.
 
 [02:38:09] Art Bell:  
 Maybe he became his own test subject.
 
 [02:38:12] Caller 16:  
-Ah, no. I he up in Omni magazine and a couple other publications. He was he was buying used parts from the government.
+Ah, no. I... he was written up in Omni magazine and a couple other publications. He was buying used parts from the government.
 
 [02:38:24] Art Bell:  
-I don't think it's lawful to to launch your own spacecraft. You
+I don't think it's lawful to launch your own spacecraft.
 
 [02:38:27] Caller 16:  
-Know, I think I think that's what he ran into. I think that's probably why I never heard of him
+You know, I think that's what he ran into. I think that's probably why I never heard of him again.
 
 [02:38:31] Art Bell:  
-Again. Yeah, I think that NASA actually shut down a couple of efforts like that. Yeah,
+Yeah, I think that NASA actually shut down a couple of efforts like that. Yeah,
 
 [02:38:36] Caller 16:  
 We were talking about why it has no private enterprise done that. A caller was the other night asking about that.
@@ -2579,13 +2585,13 @@ And I just thought I'd mention his name again and see if anybody knew what happe
 All right.
 
 [02:38:48] Caller 16:  
-The other person is I'm not sure if it's male or female, but there was someone named T. B. Palwicki that wrote a book called How to Build a Flying Saucer.
+The other person is I'm not sure if it's male or female, but there was someone named T. B. Pawlicki that wrote a book called How to Build a Flying Saucer.
 
 [02:39:01] Art Bell:  
 Saucer. I've there was an article that appeared on the internet and I've got a copy of it. It's called How to Build a Flying Saucer, and by God it tells you how to build one.
 
 [02:39:09] Caller 16:  
-Yeah, and I had read it like a long time ago and had stuck the copy away and didn't think very much else about it. It's basically armchair physicist type stuff, but there's some interesting things in there about the pyramids, and there's also some interesting things in there about relating back to the disc and arts parts, the the laminated disc of magnesium and bismuth.
+Yeah, and I had read it like a long time ago and had stuck the copy away and didn't think very much else about it. It's basically armchair physicist type stuff, but there's some interesting things in there about the pyramids, and there's also some interesting things in there about relating back to the disc and Art's Parts, the laminated disc of magnesium and bismuth.
 
 [02:39:38] Art Bell:  
 Really?
@@ -2594,16 +2600,10 @@ Really?
 Well, no, not directly, but he does talk about rotating discs and mass moving in eccentric orbits.
 
 [02:39:50] Art Bell:  
-So, in other words, you related it to what we know about art's parts so far.
+So, in other words, you related it to what we know about Art's Parts so far?
 
 [02:39:54] Caller 16:  
-Yeah. Well, I went and picked it back up and read it again, and I'm not so sure if he knew what he was hitting on. I mean, we as humans with this technology, at least I feel kind of like a gorilla trying to play a
-
-[02:40:09] Art Bell:  
-Violin.
-
-[02:40:09] Caller 16:  
-But but it did interest me that the eccentric, erratic, supposedly erratic movement on the generator that this with the last test you did.
+Yeah. Well, I went and picked it back up and read it again, and I'm not so sure if he knew what he was hitting on. I mean, we as humans with this technology, at least I feel kind of like a gorilla trying to play a violin. But it did interest me that the eccentric, erratic, supposedly erratic movement on the generator that this with the last test you did.
 
 [02:40:22] Art Bell:  
 Yes, sir.
@@ -2612,7 +2612,7 @@ Yes, sir.
 The fact that it, the the motion, she was describing the motion. I'd like to see that video if there's video of it, because I would like to know if, like, perhaps it's doing an eccentric.
 
 [02:40:38] Art Bell:  
-All right. Well, I'll tell you what we'll do. Thank you. That video, I talked to Linda Moulton Howe earlier today. The video that was done at Redstone in alabama is in Linda's hands. It is being sent to me by a very fast method. Linda just got back home, and I will have that video in my hands shortly. The experiment done on the materials that were sent to me allegedly from the 1947 Roswell crash. It is a striking video. I am told when I get it, I am going to create some AVI files. I can do that and try and get them uploaded to the web page. I hope they can do that. I trust that it can be done. Nearly anything can these days, and I will create those AVI files and put them up there so you can all see the results of this experiment for yourself with one piece of arts parts. So I should have that in the next couple of days and might be able to get it up. Let's see today. Well, today is Friday, actually, isn't it? So I may not get it up until next week, but I guarantee you it is coming.
+All right. Well, I'll tell you what we'll do. Thank you. That video, I talked to Linda Moulton Howe earlier today. The video that was done at Redstone in alabama is in Linda's hands. It is being sent to me by a very fast method. Linda just got back home, and I will have that video in my hands shortly. The experiment done on the materials that were sent to me allegedly from the 1947 Roswell crash. It is a striking video. I am told when I get it, I am going to create some AVI files. I can do that and try and get them uploaded to the web page. I hope they can do that. I trust that it can be done. Nearly anything can these days, and I will create those AVI files and put them up there so you can all see the results of this experiment for yourself with one piece of Art's Parts. So I should have that in the next couple of days and might be able to get it up. Let's see today. Well, today is Friday, actually, isn't it? So I may not get it up until next week, but I guarantee you it is coming.
 
 [02:42:54] Art Bell:  
 West of the Rockies, you're on the air.
@@ -2621,16 +2621,16 @@ West of the Rockies, you're on the air.
 Hi, Art. This is nonpartisan Tim in San Diego.
 
 [02:42:59] Art Bell:  
-How you doing? A
+How you doing?
 
 [02:43:00] Caller 17 (Nonpartisan Tim):  
-Long time no talk.
+A long time no talk.
 
 [02:43:01] Art Bell:  
-It has been a while. I
+It has been a while.
 
 [02:43:03] Caller 17 (Nonpartisan Tim):  
-Wanted to discuss the whole thing about marriage, same sex and otherwise.
+I wanted to discuss the whole thing about marriage, same-sex and otherwise.
 
 [02:43:08] Art Bell:  
 All right.
