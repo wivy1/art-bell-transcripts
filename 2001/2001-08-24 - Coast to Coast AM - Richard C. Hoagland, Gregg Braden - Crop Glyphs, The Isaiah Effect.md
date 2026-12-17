@@ -5,10 +5,10 @@
 **Topics:** Crop Glyphs, The Isaiah Effect  
 
 [00:00:31] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you good evening, good morning, good afternoon, wherever you may be across the globe. I'm Art Bell, and this is Coast to Coast AM. Well, does it get any better than what we're doing? Since last night, I don't think so. Have you seen them yet? What am I talking about? In 1974, Arecibo sent the largest, strongest signal to deep space we've ever sent. It would appear as one possibility that a crop circle, or more accurately a crop glyph, that has just been laid down in a field in England near a deep space telescope, is the answer to that broadcast. That's certainly one possibility. The other is that the crop circle or crop glyph, if you will, is a hoax. Richard C. Hoagland with us in a moment to give us an update. Also caught up on this, and coming up in the next hour is Gregg Braden, author of The Isaiah Effect, and he says it kind of walks right with exactly what we're going to be talking about tonight. So, if either a you've only heard rumors about this because they've been flying all over the world today about this possible answer, or you didn't get a chance to hear it last night, tonight I suggest you get by your computer so that you can sort of follow right along with what we're doing as we continue to unfold what may be the largest story of the year, or the large, perhaps even the largest story of any year.
+From the High Desert and the Great American Southwest, I bid you good evening, good morning, good afternoon, wherever you may be across the globe. I'm Art Bell, and this is Coast to Coast AM. Well, does it get any better than what we're doing since last night? I don't think so. Have you seen them yet? What am I talking about? In 1974, Arecibo sent the largest, strongest signal to deep space we've ever sent. It would appear as one possibility that a crop circle, or more accurately a crop glyph, that has just been laid down in a field in England near a deep space telescope, is the answer to that broadcast. That's certainly one possibility. The other is that the crop circle or crop glyph, if you will, is a hoax. Richard C. Hoagland with us in a moment to give us an update. Also caught up on this, and coming up in the next hour is Gregg Braden, author of The Isaiah Effect, and he says it kind of walks right with exactly what we're going to be talking about tonight. So, if either a you've only heard rumors about this because they've been flying all over the world today about this possible answer, or you didn't get a chance to hear it last night, tonight I suggest you get by your computer so that you can sort of follow right along with what we're doing as we continue to unfold what may be the largest story of the year, or the large, perhaps even the largest story of any year.
 
 [00:02:36] Art Bell:  
-Now to the mountains of New Mexico, where for many of us this all began. With the explanation last night of Richard C. Hoagland, many of you I know have been told by your friends, better get up there and take a listen. Good for you, glad you're here. We're going to begin by catching you up. Richard C. Hoagland is a one time advisor to NASA, to Walter C. Cronkite. Certainly, Angstrom Science Award winner, and he's been on this program many times. You know him. If you missed it last night, get ready. We'll recap and then move quickly ahead. Richard,
+Now to the mountains of New Mexico, where for many of us this all began with the explanation last night of Richard C. Hoagland. Many of you I know have been told by your friends, better get up there and take a listen. Good for you, glad you're here. We're going to begin by catching you up. Richard C. Hoagland is a one-time advisor to NASA, to Walter C. Cronkite, certainly an Angstrom Science Award winner, and he's been on this program many times. You know him. If you missed it last night, get ready. We'll recap and then move quickly ahead. Richard?
 
 [00:03:10] Richard C. Hoagland:  
 Good evening, Art.
@@ -326,7 +326,7 @@ You spoke with Michael Glickman.
 Yes.
 
 [00:13:18] Art Bell:  
-Did he give you any stats
+Did he give you any stats?
 
 [00:13:21] Richard C. Hoagland:  
 In terms of sizes?
