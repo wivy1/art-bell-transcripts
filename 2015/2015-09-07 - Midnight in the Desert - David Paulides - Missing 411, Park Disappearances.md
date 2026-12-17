@@ -869,7 +869,7 @@ Roswell, Art. It's Michael from Virginia.
 Hi there,
 
 [01:30:09] Caller 3 (Michael):  
-David. You mentioned earlier in the show the difficulty you've had dealing with the U.S. Park Service and FOIA request. Have you contacted either your congressman or the Department of Interior's Inspector General for help in getting your FOIA request approved? Also, David, what's your personal theory for these disappearances? Thanks, Art, and hello to Belga.
+David, you mentioned earlier in the show the difficulty you've had dealing with the U.S. Park Service and FOIA request. Have you contacted either your congressman or the Department of Interior's Inspector General for help in getting your FOIA request approved? Also, David, what's your personal theory for these disappearances? Thanks, Art, and hello to BellGab.
 
 [01:30:29] Art Bell:  
 Okay, I don't think we're going to get a personal theory. We can try. What about the FOIA thing?
