@@ -504,7 +504,7 @@ And we're talking about alien bases on the moon. That's no small matter. Just a 
 
 So, that's one you should digest, think real hard about. Real hard about. We'll be right back with Glenn Steckling.
 
-You know, skeptic is probably the wrong word. The wrong word. I'm not really a skeptic about this thing, this sort of thing. Bases on the moon. I think I'm more like an agnostic on the subject. In other words, surely do see it's possible. I've seen and heard an awful lot of things over the years that make me suspicious, really suspicious. But I can't say that I've seen anything that's knocked me out. Anyway, back to the ants for a moment, Glenn. Surely a race of people who could get here from there, and we know there is a long way away at best, impossibly far away at worst. Might- I mean, that's a lot of power? They'd be a type two, type three civilization. They might regard us, I don't know, as an infestation. Why is that wrong thinking?
+You know, skeptic is probably the wrong word. The wrong word. I'm not really a skeptic about this thing, this sort of thing. Bases on the moon. I think I'm more like an agnostic on the subject. In other words, I surely do see it's possible. I've seen and heard an awful lot of things over the years that make me suspicious, really suspicious. But I can't say that I've seen anything that's knocked me out. Anyway, back to the ants for a moment, Glenn. Surely a race of people who could get here from there, and we know there is a long way away at best, impossibly far away at worst. Might- I mean, that's a lot of power? They'd be a type two, type three civilization. They might regard us, I don't know, as an infestation. Why is that wrong thinking?
 
 [00:59:57] Glenn Steckling:  
 Well, I'm not going to say that any thinking is wrong thinking. Let's look at this in a different fashion, so to speak. When we're talking about the complexities of space travel, the technology that's required is immense. We're so used to science fiction where we just say warp speed and everything happens, but it really belittles the immense technology that's required to travel space, to navigate magnetic storms, asteroid belts, gravitational fields. We are talking a type of advancement and scientific capability that is a great deal past where we are today. Now, why would we assume that any civilization could advance a thousand, two thousand, how many thousands of years ahead of us in order to be able to travel space in such a fashion, but still remain archaic or barbaric in their sociological or intellectual development? And I think that we need to equate the two. We don't go into the jungles of Papua New Guinea and expect to find NASA rocket scientists or engineers that build 747s. So technological development comes in conjunction to sociological development and education and awareness and thinking, and we shouldn't sell that division short.
@@ -540,7 +540,7 @@ No kidding, you served with John, huh?
 Yes, we have.
 
 [01:04:15] Art Bell:  
-John, as you know, is quite a good friend of mine. Did you ever have the opportunity, just offhand remark here, to hear the program I did with John, in which he did what I called the Lear test?
+John, as you know, is quite a good friend of mine. Did you ever have the opportunity, just an offhand remark here, to hear the program I did with John, in which he did what I called the Lear test?
 
 [01:04:29] Glenn Steckling:  
 No.
@@ -858,7 +858,7 @@ Well, yeah. Each one has to determine what they see in it, and then it also help
 My wish, I wish it wasn't like a Rorschach test. I wish that, you know -
 
 [01:24:47] Glenn Steckling:  
-Well, we have to remember too. I mean, we're talking about a body 250,000 miles away, and you're you know you're going there in orbit, and so and you have to get used to looking at things from above to look for the shadows where the sun reflects, where it's dark, and what have you. So it wouldn't be any different than flying at 70,000 feet or even much higher, and determining geological features here.
+Well, we have to remember it, too. I mean, we're talking about a body 250,000 miles away, and you're you know you're going there in orbit, and so and you have to get used to looking at things from above to look for the shadows where the sun reflects, where it's dark, and what have you. So it wouldn't be any different than flying at 70,000 feet or even much higher, and determining geological features here.
 
 [01:25:11] Art Bell:  
 Okay, this next one is really interesting. It's the last one in this series, and it says Lunar Orbiter Four cloud hanging over left side of crater. Now... It does look...
@@ -954,7 +954,7 @@ Well, they certainly wouldn't be pleased about it.
 Well, absolutely not. It would end life as they know it. So, do you believe that's a big enough reason?
 
 [01:32:22] Glenn Steckling:  
-I believe it's certainly a large, definitely a large percentage of that reason. Absolutely, and then we go a little bit further as well. Let's say that we become in contact with people who have explored greater parts of the universe, and we have greater insights into things. Right now, we are society of theory, and we theorize about everything, and we build theory upon theory until nobody can figure out what's real anymore. And we have we need to become more knowledgeable about what is reality, and what is truth, and stop theorizing about it.
+I believe it's certainly a large, definitely a large percentage of that reason. Absolutely, and then we go a little bit further as well. Let's say that we become in contact with people who have explored greater parts of the universe, and we have greater insights into things. Right now, we are a society of theory, and we theorize about everything, and we build theory upon theory until nobody can figure out what's real anymore. And we have we need to become more knowledgeable about what is reality, and what is truth, and stop theorizing about it.
 
 [01:32:55] Art Bell:  
 Do you believe that presidents know about this?
@@ -972,7 +972,7 @@ I've heard that term.
 Would that be your view that some presidents know and some don't, but there is a cabal that definitely knows? And
 
 [01:33:39] Glenn Steckling:  
-I would say that there are some elected officials that have had some exposure. For there were sightings in the fifties. I believe Truman and Eisenhower. There has been some reports about President Kennedy, Ronald Reagan, while he was governor, flying his jet in California, reportedly saw one and was a believer. Jimmy Carter put out a report when he was serving as a military officer, I believe, on a nuclear submarine, and so they have some type of insight as to how much information that they are allowed access to. Well, that we leave to the levels of government to determine.
+I would say that there are some elected officials that have had some exposure. For instance, there were sightings in the fifties. I believe Truman and Eisenhower. There has been some reports about President Kennedy, Ronald Reagan, while he was governor, flying his jet in California, reportedly saw one and was a believer. Jimmy Carter put out a report when he was serving as a military officer, I believe, on a nuclear submarine, and so they have some type of insight as to how much information that they are allowed access to. Well, that we leave to the levels of government to determine.
 
 [01:34:19] Art Bell:  
 Well, whatever else I think of Jimmy Carter, I think that if there had been free energy out there, Carter would have blown the whistle if he knew about it. So, it, so this goes back to some presidents perhaps know, and some don't. I would think those with a closer connection to the military-industrial complex would be perhaps aware of what's going on. Those considered unfriendly to the military-industrial complex probably well, it would be, I don't know, probably just not mentioned to them.
@@ -1011,7 +1011,7 @@ A little bit better. So, you know, sometime between now and when the Chinese mig
 That perhaps can be the case, and I would hope so for greater involvement and greater openness in this particular subject. It may take another generation, but hopefully sooner rather than later. We've waited long enough as it is.
 
 [01:40:04] Art Bell:  
-Well, the whole UFO world community could use more credibility, right?
+Well, the whole UFO world and community could use more credibility, right?
 
 [01:40:11] Glenn Steckling:  
 There's no doubt about that.
@@ -1086,13 +1086,13 @@ Yes, they limit the subject, and I think to some degree we also have we carry th
 Well, not so much the crowd you're talking to right now, to be sure, but yes, generally in society, certainly you're right.
 
 [01:45:43] Glenn Steckling:  
-And we're talking about we need have mass support in order to get something to change, and so we have to be able to appeal to the interests of the masses, and that's a very slow process.
+And we're talking about we need to have mass support in order to get something to change, and so we have to be able to appeal to the interests of the masses, and that's a very slow process.
 
 [01:45:55] Art Bell:  
 Talk to me about Adamski.
 
 [01:45:58] Glenn Steckling:  
-Well, we met George Adamski in 1963. Our family was downtown Washington, and we witnessed one of these saucer-shaped crafts hovering about 1,200 feet. It was reported in the Washington Daily News. There was a reporter also there at the same time. I have the article, and due to this sighting of this saucer-shaped craft, as you see on some of the pictures on the website, particularly that frame of one of the motion picture footage, my father went to the Library of Congress, saw Adamski's book, saw the same picture, contacted him, and George was coming out to lecture to the Air Force Reserves, we met him. We've become very close friends, and for the last two years of his life on the East Coast, we helped to arrange international press conferences and television and radio shows. And we were also witness and to some of the events that took around him as well. After George passed away, we inherited the mantle ship of the creation of the George Adamski Foundation, along with other co-workers, and we have carried that forth since that time.
+Well, we met George Adamski in 1963. Our family was in downtown Washington, and we witnessed one of these saucer-shaped crafts hovering about 1,200 feet. It was reported in the Washington Daily News. There was a reporter also there at the same time. I have the article, and due to this sighting of this saucer-shaped craft, as you see on some of the pictures on the website, particularly that frame of one of the motion picture footage, my father went to the Library of Congress, saw Adamski's book, saw the same picture, contacted him, and George was coming out to lecture to the Air Force Reserves, we met him. We've become very close friends, and for the last two years of his life on the East Coast, we helped to arrange international press conferences and television and radio shows. And we were also witness and to some of the events that took around him as well. After George passed away, we inherited the mantle ship of the creation of the George Adamski Foundation, along with other co-workers, and we have carried that forth since that time.
 
 [01:46:55] Art Bell:  
 That's quite a lot.
@@ -1371,7 +1371,7 @@ You guys are really buddies, aren't you? Yeah, you're really buddies, aren't you
 We met several years ago.
 
 [02:04:14] Caller 2 (Al):  
-Met several years ago. I'm 75 years old and an acoustic and vibration engineer specialist, and I've seen so many flying saucers that I was moved to visit George Adamski. And all I can say: wow! What a nice guy! What a personal, bold person and honest. He had a 15-inch dome for his 15-inch telescope in his backyard, and I was using his 6-inch telescope that he took the pictures of the flying saucers with. He also offered me his camera, which I didn't use. But one night, I saw a blue flash go over behind the dome where the 15-inch scope was, lit up, and there was a flying saucer sitting on the ground. So I headed for it. People from the restaurant, two men and two women, started screaming that there's a flying saucer on the ground.
+Met several years ago. I'm 75 years old and an acoustic and vibration engineer specialist, and I've seen so many flying saucers that I was moved to visit George Adamski. And all I can say is, wow! What a nice guy! What a personable person, and honest. He had a 15-inch dome for his 15-inch telescope in his backyard, and I was using his 6-inch telescope that he took the pictures of the flying saucers with. He also offered me his camera, which I didn't use. But one night, I saw a blue flash go over behind the dome where the 15-inch scope was, lit up, and there was a flying saucer sitting on the ground. So I headed for it. People from the restaurant, two men and two women, started screaming that there's a flying saucer on the ground.
 
 [02:05:08] Art Bell:  
 Yeah.
@@ -1554,7 +1554,7 @@ Yes.
 They absolutely love that, so they can get autographed copies. So to do that, where do they have to go?
 
 [02:13:51] Glenn Steckling:  
-They'd have to order directly from us because I don't think Amazon would forward it. So they could go to the website and order it from GAF International here in Vista, California.
+They'd have to order it directly from us because I don't think Amazon would forward it. So they could go to the website and order it from GAF International here in Vista, California.
 
 [02:14:03] Art Bell:  
 Cool. All right. Wanted to get that in. First-time caller line. You're on the air with Glenn Steckling. Hello.
@@ -1572,7 +1572,7 @@ Hi. Yeah, I had a question. Do you think that the Earth is like a quarantined pl
 Haha, and a good question it is. Yes, Glenn. What about it? Are we like Australia was?
 
 [02:14:23] Glenn Steckling:  
-Australia is a pretty nice place. I visited many times.
+Australia is a pretty nice place. I visited it many times.
 
 [02:14:28] Art Bell:  
 Well, it's okay now, but I mean, you know, crude beginnings.
