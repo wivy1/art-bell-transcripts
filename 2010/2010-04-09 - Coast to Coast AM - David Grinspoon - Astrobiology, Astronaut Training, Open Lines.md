@@ -125,7 +125,7 @@ That's like a Vatican Watergate.
 It is very much so. Or, well, we'll find out. But we'll see whether it goes all the way up to Pope John Paul II. Maybe he even knew about it. That's what the authors say, not just Ratzinger, but also all the way up to the first Pope John Paul II. So we'll find out more on Sunday.
 
 [00:24:57] Art Bell:  
-All right, Ian Punnett, thank you very much. Sounds like a wild weekend. Take care, buddy.
+All right, Ian Punnett, thank you very much. This sounds like a wild weekend. Take care, buddy.
 
 [00:25:01] Ian Punnett:  
 Should be. You too, buddy.
