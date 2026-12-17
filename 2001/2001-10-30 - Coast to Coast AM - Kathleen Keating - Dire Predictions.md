@@ -1799,7 +1799,13 @@ Well, I agree with that, and I didn't always agree. I didn't think we needed to 
 It does work. There is no question about it. I don't doubt it for one second. I know it to be true. I know it to be true. On the international line, you're on the air with Kathleen Keating. Where are you, please?
 
 [01:41:41] Caller 14:  
-Hi. I'm calling from La Paz, Mexico, and I'm Art. Yes. Yeah, La Paz. We just translated from the peace.
+Hi. I'm calling from La Paz, Mexico. And Art?
+
+[01:41:45] Art Bell:  
+Yes.
+
+[01:41:45] Caller 14:  
+Yeah, La Paz, which is translated from the peace.
 
 [01:41:48] Art Bell:  
 Yes.
