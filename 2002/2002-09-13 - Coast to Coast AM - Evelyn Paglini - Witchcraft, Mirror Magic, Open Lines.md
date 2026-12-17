@@ -755,7 +755,7 @@ I see.
 Again, it's the foundation that you need in magic because the power is so great. When you were doing your experiments with the collective consciousness of your audience, you saw the power demonstrated.
 
 [01:09:19] Art Bell:  
-Scared the hell out of me.
+It scared the hell out of me.
 
 [01:09:20] Evelyn Paglini:  
 It's awesome.
@@ -1421,7 +1421,7 @@ Well, Father Malachi Martin, when he was alive and on this program, said that ev
 He was talking about covens. He was talking about societies out there that have, again, been around for centuries, and what they do is they definitely practice the dark side of magic, and they are very proficient at it because they have had those centuries where they have been so secret, where no one has known about them, and so they have, let's say, fine-tuned their trade.
 
 [01:59:07] Art Bell:  
-All right. Look, I know that everybody will say, "Well, you know, everybody who comes on the show sell something." They do. People come on the program, sell books. That's fine. You know, that's how you get them on the program. In your case, I happen to know that you sell, you supply. I guess would be the right word. And have long before you were ever on this program. People who wish to begin to practice elements or aspects of the craft, you sell them things they will need to do that. Props, tools.
+All right. Look, I know that everybody will say, "Well, you know, everybody who comes on the show sells something." They do. People come on the program, sell books. That's fine. You know, that's how you get them on the program. In your case, I happen to know that you sell, you supply. I guess would be the right word. And have long before you were ever on this program. People who wish to begin to practice elements or aspects of the craft, you sell them things they will need to do that. Props, tools.
 
 [01:59:46] Evelyn Paglini:  
 I have a catalog on your website.
@@ -1625,7 +1625,7 @@ So definitely, you need a second opinion if you feel after you have taken an inv
 Right. Right. And it does seem.
 
 [02:13:30] Evelyn Paglini:  
-And you do have an affinity, honey, a natural talent, a natural affinity toward magic. And if I were you, I would definitely pursue it. But again, knowledge is something gained, and power, something should be owned by yourself.
+And you do have an affinity, honey, a natural talent, a natural affinity toward magic. And if I were you, I would definitely pursue it. But again, knowledge is something gained, and power is something should be owned by yourself.
 
 [02:13:43] Caller 8:  
 Right. And I notice, I have noticed there is a dark side, and there is, and I'm sure everybody has somewhat of a dark side. And I have noticed it ever since I was a kid. The only thing that I've ever done is I have a strong visualization.
@@ -1727,7 +1727,7 @@ I left Chicago in 1984. I founded IPC, which was the International Psychic Cente
 Where was the Mystic Eye? I'm not familiar with that.
 
 [02:19:33] Evelyn Paglini:  
-Was where people were able to come in if they were having paranormal experiences. It was like a school, so that they didn't think that they were crazy. They could come in and say, you know, I have just had a paranormal experience or a spirit vision or communication, and they would be able to get explanations and have understanding.
+That was where people were able to come in if they were having paranormal experiences. It was like a school, so that they didn't think that they were crazy. They could come in and say, you know, I have just had a paranormal experience or a spirit vision or communication, and they would be able to get explanations and have understanding.
 
 [02:19:54] Caller 10 (Sam):  
 I was so impressed with you.
@@ -2045,7 +2045,7 @@ I'm Bill from Anchorage, Alaska.
 Hi, Bill.
 
 [02:35:13] Caller 13 (Bill):  
-It's an honor, Art, and have a question for Evelyn.
+It's an honor, Art, and I have a question for Evelyn.
 
 [02:35:18] Art Bell:  
 Sure.
