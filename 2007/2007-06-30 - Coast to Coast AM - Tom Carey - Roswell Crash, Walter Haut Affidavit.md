@@ -29,7 +29,7 @@ I believe it. I I just don't. You know, if somebody wanted to tell a wild, what 
 Right?
 
 [00:18:40] Art Bell:  
-They'd tell it while they were alive. If they wanted to make something out of it, you know, they'd go on interview shows. They'd sell the story to God knows who, and they'd make money. But that isn't what the man did. He wrote it all down, and said, " This is not to be opened until I'm dead."
+They'd tell it while they were alive. If they wanted to make something out of it, you know, they'd go on interview shows. They'd sell the story to God knows who, and they'd make money. But that isn't what the man did. He wrote it all down, and said, "This is not to be opened until I'm dead."
 
 [00:18:56] Caller 1:  
 Yeah, exactly. And when he said that, it kind of reminded me of my grandfather. He worked at the Pentagon for a long time back in the ' 60s. He wrote a journal, and my mom still has it. And he told her that not to touch until 10 years after he died. So we haven't even still got a chance to look at it. But I'm wondering, you know, there might be something like this, and there's something pretty amazing. Because I mean, if you were to tell it when you were alive, you'd be trying to get all the fame, the glory, the money, sure, all that. But at the very end, to say it at the very end, I think that makes it totally different.
@@ -353,7 +353,7 @@ You're very welcome. No, even the the giant triangle I saw, I can't tell you tha
 Good morning, Art. Good to be with you.
 
 [00:41:30] Art Bell:  
-Great to have you. Now, listen, be aware. As you know, or I should inform the audience, I called you when I bumped into this news dot com dot au news story breaking dated July first. Now, I called you earlier in the evening, and I said, " Oh my God, this is pretty good timing." And you said, " Well, it's the last chapter in my book." I read it to the audience, not the chapter in your book, but the news news dot com dot au story in the first hour because I think it is really, really important. It's going to kind of jump ahead in terms of our interview, and I understand that, but my God, what a story!
+Great to have you. Now, listen, be aware. As you know, or I should inform the audience, I called you when I bumped into this news dot com dot au news story breaking dated July first. Now, I called you earlier in the evening, and I said, "Oh my God, this is pretty good timing." And you said, "Well, it's the last chapter in my book." I read it to the audience, not the chapter in your book, but the news news dot com dot au story in the first hour because I think it is really, really important. It's going to kind of jump ahead in terms of our interview, and I understand that, but my God, what a story!
 
 [00:42:17] Tom Carey:  
 Well, we we thought it was the the sealed statement was something that Walter Haut wanted to do in I'm sorry, in 2002.
@@ -380,7 +380,7 @@ His official story was that he was in his office on Tuesday, July the eighth, ni
 And that's what he maintained the whole time he was alive since the incident.
 
 [00:44:58] Tom Carey:  
-Yes. Occasionally, he would, you know, say something additional, like I believe it was a UFO. Just don't ask me why. Things like that. But if you knew Walter, and if you knew people, you knew, at least in my opinion, here was a man who was carrying a secret that he was not divulging. Whenever we would ask him questions, further questions about Roswell, this was before the sealed statement. He would say, in addition to that, you know, his story was whenever he was sort of pushed into a corner. He would say, " I I just can't remember. It was too long ago." So things he didn't want to answer. That that was his standard response.
+Yes. Occasionally, he would, you know, say something additional, like I believe it was a UFO. Just don't ask me why. Things like that. But if you knew Walter, and if you knew people, you knew, at least in my opinion, here was a man who was carrying a secret that he was not divulging. Whenever we would ask him questions, further questions about Roswell, this was before the sealed statement. He would say, in addition to that, you know, his story was whenever he was sort of pushed into a corner. He would say, "I I just can't remember. It was too long ago." So things he didn't want to answer. That that was his standard response.
 
 [00:45:55] Art Bell:  
 How old was he when he passed?
@@ -434,7 +434,7 @@ Did he ever make any reference to you, Tom, that he had signed some sort of a se
 Not threatened. I don't think Walter Haut is the kind of person you threaten. I think he would really tell you where to go, regardless of the rank. But we do know this: that William Blanchard, his commanding officer, and he had a very close relationship, like father, son, uncle, nephew, something like that-a very good relationship. And we had bandied it about, and we turned out to be right that he had promised Butch Blanchard's nickname that he would never talk about it. And Blanchard had asked him, and he promised that he would not talk about the Roswell incident. So he was keeping the secret for Butch all of these years. But in the end, before before he checked out. He did want to have a record of the truth about what went down at Roswell in 1947, and the sealed statement was his vehicle to give the truth, but also not tell it during his life, so he would keep the promise that he made to Butch.
 
 [00:51:21] Art Bell:  
-Understood. Well, when the Air Force had their now infamous-it was dummies that were dropped and tried to, you know, the Mogul and then the the whole Mogul business. If that had been the real cover story, certainly at that point he would have felt free to discuss any aspect of Roswell because the Air Force themselves were supposedly going public, saying, " Okay, finally, here is the real. We can finally now tell you the the real truth about what happened at Roswell. It was a secret project."
+Understood. Well, when the Air Force had their now infamous-it was dummies that were dropped and tried to, you know, the Mogul and then the the whole Mogul business. If that had been the real cover story, certainly at that point he would have felt free to discuss any aspect of Roswell because the Air Force themselves were supposedly going public, saying, "Okay, finally, here is the real. We can finally now tell you the the real truth about what happened at Roswell. It was a secret project."
 
 [00:52:00] Tom Carey:  
 That makes perfect sense. It reminds me of one of the pilots from Roswell in 1947, Pappy Henderson, when he was in the you know he was sworn to secrecy. He was in a supermarket in 1980 or 81, somewhere in there, and he saw a when one of the tabloids a story about the Roswell incident, and he told his wife Sappho, "Well, I guess I can tell you the story now. I see that the that it's out." Yes. So if Mogul had been the explanation, like you say, I would have thought that you know he would feel that okay, it's okay to to talk now.
@@ -659,7 +659,7 @@ That one we have. How long it lasted or how long it lived is a matter of conject
 Well, either way, if if if this is true, then through various means, including autopsy, and a lot more, we know an awful lot about these beings.
 
 [01:16:15] Tom Carey:  
-Well, we know we know what they looked like. We know where they were taken. In fact, one of the witnesses at the site, this is before it was removed to the hospital. His family asked him, " Well, did it talk to you? Did it speak to you?" And said yes. But in my head, you know, he didn't say anything about mental telepathy or anything like that. He he just said that the being talked to him in his head, and that that it told him not to worry, that it was all right, that there was nothing that he could do, that you know, he was he he was accepting his fate, something like that.
+Well, we know we know what they looked like. We know where they were taken. In fact, one of the witnesses at the site, this is before it was removed to the hospital. His family asked him, "Well, did it talk to you? Did it speak to you?" And said yes. But in my head, you know, he didn't say anything about mental telepathy or anything like that. He he just said that the being talked to him in his head, and that that it told him not to worry, that it was all right, that there was nothing that he could do, that you know, he was he he was accepting his fate, something like that.
 
 [01:16:54] Art Bell:  
 God. In other words, he he knew he was going to die.
@@ -863,7 +863,7 @@ And he has since passed.
 Oh yes, yes he he was long gone by the time the case became known to investigators. So we got the information from his daughter.
 
 [01:38:59] Art Bell:  
-All right, Tom, hold hold tight from his daughter. Wow, Tom Carey is my guest, and this is without a doubt a breaking news night from the High Desert and the Great American Southwest. I'm Art Bell. Isn't this Isn't this fascinating? I mean, this news has been out. It really has. It's in Tom Carey's book. Apparently, that was the first place, and it's really been sitting there since about oh December or so. But it didn't break. I mean, it it may have been recited by one person or another, and certainly appeared in the book. And now, all of a sudden, click. It's fascinating the way our press works. It really is. What a story! Tom Carey is my guest. He'll be right back. I don't know what's true. Maybe it's true that information gets out and and somehow it's not recognized for the the level of importance that it carries for some time. I I'm not sure. Let me ask you this. Scott sent me a message here from Texas, Humble, Texas. It says, " Art, for the sake of good record, do any medical records exist that show without any doubt that Colonel Haut was not suffering from some sort of senility or any other medical defect caused by old age on the date of twelve twenty two two thousand two when that affidavit was signed." Hello.
+All right, Tom, hold hold tight from his daughter. Wow, Tom Carey is my guest, and this is without a doubt a breaking news night from the High Desert and the Great American Southwest. I'm Art Bell. Isn't this Isn't this fascinating? I mean, this news has been out. It really has. It's in Tom Carey's book. Apparently, that was the first place, and it's really been sitting there since about oh December or so. But it didn't break. I mean, it it may have been recited by one person or another, and certainly appeared in the book. And now, all of a sudden, click. It's fascinating the way our press works. It really is. What a story! Tom Carey is my guest. He'll be right back. I don't know what's true. Maybe it's true that information gets out and and somehow it's not recognized for the the level of importance that it carries for some time. I I'm not sure. Let me ask you this. Scott sent me a message here from Texas, Humble, Texas. It says, "Art, for the sake of good record, do any medical records exist that show without any doubt that Colonel Haut was not suffering from some sort of senility or any other medical defect caused by old age on the date of twelve twenty two two thousand two when that affidavit was signed." Hello.
 
 [01:40:33] Tom Carey:  
 Yes. The. As a matter of fact, he had just had a medical examination, a physical, at that time, and he was in good health. So it was at that time, they said, " Let's let's do a sealed statement now, because he's feeling good. He just had you know medical a physical,
@@ -1055,7 +1055,7 @@ No, no, absolutely not talking about Walter Haut.
 Okay.
 
 [01:51:34] Tom Carey:  
-His his story was consistent over the years, but you had to believe he had to know more than just the original press release, just from where he was placed, and if you if you read his body language, his language was " I have, I am keeping a secret," yeah, and I'm not going to tell you what it is. And rather than lie about it, he would just when you pressed him, he would just say, " Oh, I, I, that was a long time ago." I
+His his story was consistent over the years, but you had to believe he had to know more than just the original press release, just from where he was placed, and if you if you read his body language, his language was " I have, I am keeping a secret," yeah, and I'm not going to tell you what it is. And rather than lie about it, he would just when you pressed him, he would just say, "Oh, I, I, that was a long time ago." I
 
 [01:52:07] Art Bell:  
 Did he ever allude to? Did he ever allude to what he signed?
@@ -1085,7 +1085,7 @@ Yes, he was keeping the oath, and more importantly, his his promise to to Blanch
 Did Blanchard ever make any statements?
 
 [01:53:23] Tom Carey:  
-Very few. In a few years after this happened, he was attending a function in Roswell, and he spoke to, I believe, it was Art McQuiddy, who was the publisher of the. I get confused if he was the publisher of the Roswell Morning Dispatch or he was one of the owners of KSWS, the radio station. But McQuiddy, McQuiddy asked him, " What was that stuff back in ' 47?" And Blanchard said was, " It was the strangest thing he'd ever seen. The strangest thing he'd ever seen."
+Very few. In a few years after this happened, he was attending a function in Roswell, and he spoke to, I believe, it was Art McQuiddy, who was the publisher of the. I get confused if he was the publisher of the Roswell Morning Dispatch or he was one of the owners of KSWS, the radio station. But McQuiddy, McQuiddy asked him, "What was that stuff back in ' 47?" And Blanchard said was, "It was the strangest thing he'd ever seen. The strangest thing he'd ever seen."
 
 [01:54:07] Art Bell:  
 And well, that certainly wouldn't be consistent with a balloon at all.
@@ -1106,7 +1106,7 @@ Wow. Certainly Edwin Easley, the
 Who said
 
 [01:55:16] Tom Carey:  
-Provost Marshal. Who, when Randle interviewed him, I think it was 1989. He just kept repeating, " I can't tell you anything. I'm still sworn to secrecy." Now, you know what kind of balloon. You know it just doesn't hold up that a rubber balloon is something that will cause you to be sworn to secrecy.
+Provost Marshal. Who, when Randle interviewed him, I think it was 1989. He just kept repeating, "I can't tell you anything. I'm still sworn to secrecy." Now, you know what kind of balloon. You know it just doesn't hold up that a rubber balloon is something that will cause you to be sworn to secrecy.
 
 [01:55:43] Art Bell:  
 Not at all, nor even. And what year was that that he said that?
@@ -1118,7 +1118,7 @@ Nineteen eighty nine, or even ninety in there.
 Yeah.
 
 [01:55:53] Tom Carey:  
-But later on, we found out that when he was on his deathbed, his granddaughter came in with a copy of Randle and Schmitt's. I don't know if it was their first book or their second book, but it was about Roswell, and she said, " Granddad, what about this?" Held up the book in front of him and he said, " Oh, the creatures! Oh, the creatures!" And we know from other witnesses that he was out at the crash site. They saw him out there. In fact, his daughter, who's a lawyer today, was part of the archaeological team. The volunteers digging in 2002 for the sci-fi documentary, " The Roswell Crash: Startling New Evidence." She was out there. She wanted to see where her father had been and if he had done a good job of cleaning up the site.
+But later on, we found out that when he was on his deathbed, his granddaughter came in with a copy of Randle and Schmitt's. I don't know if it was their first book or their second book, but it was about Roswell, and she said, "Granddad, what about this?" Held up the book in front of him and he said, "Oh, the creatures! Oh, the creatures!" And we know from other witnesses that he was out at the crash site. They saw him out there. In fact, his daughter, who's a lawyer today, was part of the archaeological team. The volunteers digging in 2002 for the sci-fi documentary, "The Roswell Crash: Startling New Evidence." She was out there. She wanted to see where her father had been and if he had done a good job of cleaning up the site.
 
 [01:56:55] Art Bell:  
 Apparently, so.
@@ -1253,13 +1253,13 @@ Great guy. We've talked too often, and his story is.
 I I'll tell you what. Why don't we ask since since we got his son on the line? Why don't we ask what your dad told you?
 
 [02:04:57] Caller 8 (John):  
-Well, he didn't talk about it. He was like all those other fellows. Nobody talked until 1989, and all of a sudden it broke. I was watching television one night and saw my dad on TV, and I went, " My God!" And I called him and I said, " What in the world is this?" And he laid it out to me and told me he had stood with Colonel Blanchard and watched them load the wreckage and told me what it looked like and said it was nothing none of them had ever seen before. And my dad was a pilot; he just happened to be the operations officer that night. They all traded jobs so everybody would know each other's job, you know. And he was a a pilot. And
+Well, he didn't talk about it. He was like all those other fellows. Nobody talked until 1989, and all of a sudden it broke. I was watching television one night and saw my dad on TV, and I went, "My God!" And I called him and I said, "What in the world is this?" And he laid it out to me and told me he had stood with Colonel Blanchard and watched them load the wreckage and told me what it looked like and said it was nothing none of them had ever seen before. And my dad was a pilot; he just happened to be the operations officer that night. They all traded jobs so everybody would know each other's job, you know. And he was a a pilot. And
 
 [02:05:31] Art Bell:  
 Do you remember his exact words when when he described what he saw?
 
 [02:05:35] Caller 8 (John):  
-He just told me he saw pieces of it looked like metal beams and it had strange writing on it and none of them knew what it was and it wasn't hieroglyphics and it wasn't anything that any of them had ever seen before. And Glenn Dennis, the man that sent the caskets to the funeral home, I've known him all my life. I was born in Roswell in 1949, and my family. We knew Glenn Dennis. He took care of the funerals for my grandparents and a lot of my relatives. And Walter Haut lived around the corner from my aunt and uncle. And I've known those men all my life, and they were just stand-up guys. And they they didn't all get together in a coffee shop one afternoon to say, " Hey, let's make a story."
+He just told me he saw pieces of it looked like metal beams and it had strange writing on it and none of them knew what it was and it wasn't hieroglyphics and it wasn't anything that any of them had ever seen before. And Glenn Dennis, the man that sent the caskets to the funeral home, I've known him all my life. I was born in Roswell in 1949, and my family. We knew Glenn Dennis. He took care of the funerals for my grandparents and a lot of my relatives. And Walter Haut lived around the corner from my aunt and uncle. And I've known those men all my life, and they were just stand-up guys. And they they didn't all get together in a coffee shop one afternoon to say, "Hey, let's make a story."
 
 [02:06:17] Art Bell:  
 Yeah, I hear you. So when you when you heard this affidavit of Walter Haut, it rang true to you?
@@ -1451,7 +1451,7 @@ All right, buddy. Thank you very very much for the call. Take care, Tom. We're u
 Oh, could I just make one one small correction? The full title of the book is " Witness to Roswell: Unmasking the 60-Year Cover-Up."
 
 [02:18:23] Art Bell:  
-I'm sorry, it wasn't here. Okay, " Witness to Roswell." Well, that'll help people in looking it up. " Witness to Roswell: Unmasking the 60-Year Cover-Up." That's quite a correction. All right, thank you. But aside from that, Tom, anything else that we should be getting on the air tonight that you wanted to get on that we haven't?
+I'm sorry, it wasn't here. Okay, "Witness to Roswell." Well, that'll help people in looking it up. "Witness to Roswell: Unmasking the 60-Year Cover-Up." That's quite a correction. All right, thank you. But aside from that, Tom, anything else that we should be getting on the air tonight that you wanted to get on that we haven't?
 
 [02:18:43] Tom Carey:  
 The reason we wrote the book, Art, was to put out most of the not most but many new witnesses to the case. Everybody knows the the original witnesses, but we we've been uncovering, prying loose, whatever you want to term it, new witnesses since we teamed up in 1998. And we wanted to give them a voice. We wanted to tell their story in their own words. It's not our interpretation of what they said. So that was the purpose in writing the book to get their their stories out.
@@ -1640,7 +1640,7 @@ Good morning, Art. Good morning, Tom. My name's Ed. Hey, show tonight. Thank you
 Oh, Richard Weaver or
 
 [02:32:40] Caller 15 (Ed):  
-I don't know. Yeah, bunch of decorations on his lapel. A lot of fruit salad, and she was interviewing him, and he was telling her about how the the dummies were found on Roswell, and that they the people the locals mistook the dummies for being aliens, and you know Joan Lunden even looked at him and said, " But excuse me, General Roswell, the dummies were part of the alleged Project Mogul, which took place in 1954, and Roswell was in 1947." And with a straight face, this general looked at her and he said, " Well, you know those old people-they get 1947 and 1954 confused." He said this on national television, and I taped it at the time. A lot of the media was like belittling the people that were celebrating the 50th anniversary.
+I don't know. Yeah, bunch of decorations on his lapel. A lot of fruit salad, and she was interviewing him, and he was telling her about how the the dummies were found on Roswell, and that they the people the locals mistook the dummies for being aliens, and you know Joan Lunden even looked at him and said, "But excuse me, General Roswell, the dummies were part of the alleged Project Mogul, which took place in 1954, and Roswell was in 1947." And with a straight face, this general looked at her and he said, "Well, you know those old people-they get 1947 and 1954 confused." He said this on national television, and I taped it at the time. A lot of the media was like belittling the people that were celebrating the 50th anniversary.
 
 [02:33:31] Tom Carey:  
 Yeah, of course. Yes, they were.

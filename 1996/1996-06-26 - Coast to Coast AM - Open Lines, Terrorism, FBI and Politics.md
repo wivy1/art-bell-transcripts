@@ -496,7 +496,7 @@ Well, rhetorically, with his rhetoric, he does.
 Yes. The in fact, the vision he has, I think, if it is enunciated at all, or it actually comes through pretty subtly, but it's dangerous to me. I mean, we know enough of his vision. I do that. I don't want it.
 
 [00:40:18] Art Bell:  
-Okay. Well, then, how do you account for the fact that seven out of ten Americans almost said, " Oh yes, you know, they were going after dirt." We believe that, but seventeen percent still separate Bill Clinton and Bob Dole. Now, how do you account for that?
+Okay. Well, then, how do you account for the fact that seven out of ten Americans almost said, "Oh yes, you know, they were going after dirt." We believe that, but seventeen percent still separate Bill Clinton and Bob Dole. Now, how do you account for that?
 
 [00:40:32] Caller 8:  
 Well, thank you. That's really what I wanted to call about initially. I think that more and more, and it's among younger people, but I think it's older people too. I think there's an apathy setting in.
@@ -551,7 +551,7 @@ Everybody knows that.
 All right. Yeah, you had a boy. I think he faxed you about having a middle-class person run for Congress.
 
 [00:49:40] Art Bell:  
-Well, he said, " Could somebody without a lot of money run?" Yes.
+Well, he said, "Could somebody without a lot of money run?" Yes.
 
 [00:49:44] Caller 9:  
 Right. Well, I am running for Congress, and I tell you, it's been quite an ordeal.
@@ -713,7 +713,7 @@ Who accepted that that that volunteer of Mr. Livingstone's?
 Well, that is a question.
 
 [00:57:43] Art Bell:  
-See, nobody. As long as I was watching, I couldn't discern that anybody admitted hiring him. The president's former attorney took responsibility for it, but he just sort of said, " Well, he was here when I got there."
+See, nobody. As long as I was watching, I couldn't discern that anybody admitted hiring him. The president's former attorney took responsibility for it, but he just sort of said, "Well, he was here when I got there."
 
 [00:57:58] Caller 11 (Jack):  
 Well, like I said, he did. He was accepted as a volunteer, and of course, you're going to say, " Mr. Foster's dead," but Vince Foster he recommended his hiring, the hiring of Mr. Livingstone, while FBI check was being done on him was when William Kennedy was hired, and at first, Mr. Kennedy said that he had hired him.
@@ -892,7 +892,7 @@ Sure.
 The other the other day, I think it was Monday or Tuesday, you had a fellow on air who was talking about confiscations.
 
 [01:08:56] Art Bell:  
-Yes. He was talking about- About, for example, an apartment building, a commercial building being confiscated because one tenant would have drugs, and I kind of poo-pooed that, and I said, " Show me an example." Show me an example, I said.
+Yes. He was talking about- About, for example, an apartment building, a commercial building being confiscated because one tenant would have drugs, and I kind of poo-pooed that, and I said, "Show me an example." Show me an example, I said.
 
 [01:09:11] Caller 15:  
 Okay, now what I want to do is I want to give you an example of buildings that are owned by landlords that are confiscated by because the tenants in it were dealing drugs. Okay.
@@ -921,7 +921,7 @@ No, no. This they never proved that the landlords were part of the setup or anyt
 Do I think it should be done? The answer is no. No.
 
 [01:10:40] Caller 15:  
-Yes. I think it should be done. But would you want to go to the house and say, " Hey, I'm going to throw you out. You're a drug dealer." No, I'd want the cops to do it. That's right, and that's whose responsibility it is. Right. And and they not only have the responsibility to evict them, but to arrest them. And they're negating their responsibility in the St. Louis area, anyway, because they're blaming it all on the landlords and they're bulldozing the homes. And the fact of the matter is, they have the responsibility if they know they're dealing drugs.
+Yes. I think it should be done. But would you want to go to the house and say, "Hey, I'm going to throw you out. You're a drug dealer." No, I'd want the cops to do it. That's right, and that's whose responsibility it is. Right. And and they not only have the responsibility to evict them, but to arrest them. And they're negating their responsibility in the St. Louis area, anyway, because they're blaming it all on the landlords and they're bulldozing the homes. And the fact of the matter is, they have the responsibility if they know they're dealing drugs.
 
 [01:11:10] Art Bell:  
 Yeah, I hear you. Why don't they arrest? It is a shifting of responsibility. I understand what you're saying. And it gets into a very gray area. I think, though, that as a general rule, landlords have not lost buildings because tenants have been dealing drugs when they were not aware of it. Now, if they were aware of it, or worse yet, part of it, then they deserve to lose those buildings, in my opinion. 
@@ -955,13 +955,13 @@ He says, " Well, our hearings are starting Friday in the Senate Judiciary Commit
 Making what the total about 900 now."
 
 [01:14:11] Caller 16 (Don):  
-Right. And Livingstone did answer the question. They showed where he did answer the question. They kept pressing him, and he tried to filibuster. He said, " All I want's a yes or no. All I want's a yes or no." And I said, " He said, ' Who hired you? Do you know who hired you?'" He said, " Yes." He says, " Who?" He says, " I believe it was Mr. Kennedy."
+Right. And Livingstone did answer the question. They showed where he did answer the question. They kept pressing him, and he tried to filibuster. He said, "All I want's a yes or no. All I want's a yes or no." And I said, "He said, ' Who hired you? Do you know who hired you?'" He said, "Yes." He says, "Who?" He says, "I believe it was Mr. Kennedy."
 
 [01:14:33] Art Bell:  
 Really?
 
 [01:14:33] Caller 16 (Don):  
-And then he turns over to Mr. Kennedy. He says, " Kennedy, Mr. Kennedy, did you hire this man?" And then Kennedy started to filibuster. He said, " I don't want to waste my time on your answer. Just yes or no." And Kennedy said, " Well, yeah, yes." He said, " Well, I take that as a yes."
+And then he turns over to Mr. Kennedy. He says, "Kennedy, Mr. Kennedy, did you hire this man?" And then Kennedy started to filibuster. He said, "I don't want to waste my time on your answer. Just yes or no." And Kennedy said, "Well, yeah, yes." He said, "Well, I take that as a yes."
 
 [01:14:51] Art Bell:  
 So I missed all that. Now, when did that occur? Was that late in the afternoon or something? I
@@ -1045,7 +1045,7 @@ Anyway, I'm calling regarding Bob Dole and his electability. First of all, I vot
 By the way, I I don't. By the way, I don't mind admitting it. I also voted for Bob Dole in the primaries.
 
 [01:17:54] Caller 17:  
-And you know, he's a great guy. You know, he's a superb guy. He served our country in the military. He's a war hero. Yes. Yet when it comes down to it, you know, he just says, " Well, Bob Dole stands for you know clean air and good schools." He never really goes into it. I know. He never really articulates what would make a person want to vote for him.
+And you know, he's a great guy. You know, he's a superb guy. He served our country in the military. He's a war hero. Yes. Yet when it comes down to it, you know, he just says, "Well, Bob Dole stands for you know clean air and good schools." He never really goes into it. I know. He never really articulates what would make a person want to vote for him.
 
 [01:18:14] Art Bell:  
 I know.
@@ -1160,7 +1160,7 @@ I don't. I
 Think it's the same story.
 
 [01:22:37] Art Bell:  
-I don't blame him. I don't blame him. People have called me and said, " Thank you. Why don't you run? Want to run? Don't want to be a politician. Wouldn't want to have to do what they do. Couldn't do what they do. And I'm far happier doing what I do."
+I don't blame him. I don't blame him. People have called me and said, "Thank you. Why don't you run? Want to run? Don't want to be a politician. Wouldn't want to have to do what they do. Couldn't do what they do. And I'm far happier doing what I do."
 
 [01:23:35] Art Bell:  
 And I bid you a very good morning. I'm Art Bell, and this is Coast to Coast AM. We are talking of many things. Actually, in a way, politics once again, but from a different slant. I'm kind of just all disgusted with everybody politically today. I watched the hearings yesterday, such as they were, in and out, preempted consistently on CNN by scenes of the president repeating again and again and again and again, saying, " When you attack one American, you attack them all." While true, didn't need to be said that many times. Didn't need to interrupt the hearing that many times. I saw that crater in Saudi Arabia about 25 times during the time I should have been able to see the hearings. And what I did see of the hearings, I thought was ridiculous, ridiculous. I never did really find out, and I've had a lot of different stories on who did hire Mr. Livingston, who yesterday, right in the middle of hearings, resigned from his White House position, followed by a statement of surprise, possibly even shock, from the White House.
@@ -1879,7 +1879,7 @@ Hi. Good morning, Mr. Bell. How are you?
 Fine.
 
 [02:17:13] Caller 30:  
-I I need to say hi to somebody real quick. I got pulled over, and the trooper in Texas asked me why I was pulled over, and I told him I was trying to get through on the Art Bell show. And honest to God, he had the same. He was listening to the show, and he said, " He said, ' Well, son, you just you just slow it down and reduce that speed dial.'" So I need to say hi to the wonderful Texas Department of Safety, and I appreciate their concern over my safety.
+I I need to say hi to somebody real quick. I got pulled over, and the trooper in Texas asked me why I was pulled over, and I told him I was trying to get through on the Art Bell show. And honest to God, he had the same. He was listening to the show, and he said, "He said, ' Well, son, you just you just slow it down and reduce that speed dial.'" So I need to say hi to the wonderful Texas Department of Safety, and I appreciate their concern over my safety.
 
 [02:17:40] Art Bell:  
 That's totally cool. So, in other words, you actually sort of got away with it.
@@ -2011,7 +2011,7 @@ Hi, Rex.
 Glad to have you.
 
 [02:22:18] Caller 31 (Rex):  
-Oh, great, great. Now, I just want to-I have a little, a few philosophies I'd like to express, and well, when was 25 years ago, when I got met my wife, I told her, " Well, maybe someday I'm going to rule the world." But times change, and I came up with an organization back in the '70s. I called Upbase. It stood for United United Peace Foundation and Cultural Exchange. That did that went nowhere. Then I came up with another idea called Ideas, which stood for International Democratization and Equality for All.
+Oh, great, great. Now, I just want to-I have a little, a few philosophies I'd like to express, and well, when was 25 years ago, when I got met my wife, I told her, "Well, maybe someday I'm going to rule the world." But times change, and I came up with an organization back in the '70s. I called Upbase. It stood for United United Peace Foundation and Cultural Exchange. That did that went nowhere. Then I came up with another idea called Ideas, which stood for International Democratization and Equality for All.
 
 [02:23:02] Art Bell:  
 Too too long an acronym. There's a problem with it right there.
@@ -2038,7 +2038,7 @@ Yes,
 And I contacted the police. I contacted the DA, the welfare office, and told everybody that we had the child. But they were still billing me for the child support and alimony. And anyways, I won the child.
 
 [02:24:25] Art Bell:  
-Well, so why don't you go back to court and say, " Look, here's the child. Here's my tax records. She's been in my custody all this time. I want the child support payments that have been made to be deducted from the future alimony payments."
+Well, so why don't you go back to court and say, "Look, here's the child. Here's my tax records. She's been in my custody all this time. I want the child support payments that have been made to be deducted from the future alimony payments."
 
 [02:24:41] Caller 32 (Clyde):  
 Well, the problem is, is that since since all these years, the mother's been in trouble twice with a welfare fraud in the state of New York. Has nothing to do with the
@@ -2232,7 +2232,7 @@ I'm just calling in. Yeah, those callers earlier are pretty funny. They sound li
 Yeah, I have.
 
 [02:35:14] Caller 36 (Karen):  
-Yeah, he asked all the questions, and he goes, " Oh, that was cool." I thought that was kind of funny.
+Yeah, he asked all the questions, and he goes, "Oh, that was cool." I thought that was kind of funny.
 
 [02:35:20] Art Bell:  
 Well, it reminded me of the hearing yesterday, frankly.
@@ -2424,7 +2424,7 @@ It was eating away at you.
 Yeah, it was.
 
 [02:41:51] Art Bell:  
-You started to say to yourself, " Why should I give away my soul for ten dollars?"
+You started to say to yourself, "Why should I give away my soul for ten dollars?"
 
 [02:41:55] Caller 39 (Bryant):  
 No, it's like not my soul; it's just my conscience because I know that that her register was going to come up short ten dollars.

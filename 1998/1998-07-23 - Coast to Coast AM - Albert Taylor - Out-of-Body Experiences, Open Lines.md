@@ -20,7 +20,7 @@ I enjoyed the disclosure yesterday. Excellent piece of work yesterday with Dr. J
 Thank you very much. I hope it tosses the ball back to the Air Force.
 
 [00:15:23] Caller 1 (Fritz):  
-That's what I wanted to say, Colonel Haynes. You've got to have a red face because I'm sure it's going to reach us the Pentagon because for Dr. Johnson to come out and say, " Hey, I took the pictures." That's pretty strong. We're getting inches by inches. We're getting closer.
+That's what I wanted to say, Colonel Haynes. You've got to have a red face because I'm sure it's going to reach us the Pentagon because for Dr. Johnson to come out and say, "Hey, I took the pictures." That's pretty strong. We're getting inches by inches. We're getting closer.
 
 [00:15:39] Art Bell:  
 I agree.
@@ -359,7 +359,7 @@ About that subject?
 Yes.
 
 [00:29:24] Art Bell:  
-Yes. Well, you know, it's very interesting. When I aired it, and I would say I was the first in the country to air it, every everybody sent me mail and said, " You are such a liar. There's no such thing." And now, of course, it's showing up in newspapers all over the country.
+Yes. Well, you know, it's very interesting. When I aired it, and I would say I was the first in the country to air it, every everybody sent me mail and said, "You are such a liar. There's no such thing." And now, of course, it's showing up in newspapers all over the country.
 
 [00:29:38] Caller 6:  
 Yeah. Well, well, this was out yesterday.
@@ -422,7 +422,7 @@ My granddaughter, our grandson's live with me, and they have a poodle, and the p
 I've never heard of that before. You would think a dog would kind of get ill.
 
 [00:32:11] Caller 7:  
-Well, she said somebody else came along with their dog, and they said, " Oh, do dogs like to swing?" And she says, " I don't know, but this one does." They put their dog in and their dog freaked out. But Louis loves to swing.
+Well, she said somebody else came along with their dog, and they said, "Oh, do dogs like to swing?" And she says, "I don't know, but this one does." They put their dog in and their dog freaked out. But Louis loves to swing.
 
 [00:32:24] Art Bell:  
 Well, there are animals that love to do weird things. I thank you. I saw some monkeys the other day water skiing. There was two monkeys water skiing, and then as a grand finale, one of the monkeys was pulled in and drove the boat while the other monkey water skied. I saw it on CNN. East of the Rockies, you're on the air. Hi.
@@ -521,7 +521,7 @@ Okay. And
 M. C. Escher, the Dutch artist. Are you familiar with him?
 
 [00:36:04] Art Bell:  
-No, and I don't have time to become familiar with him because we're coming up on the top of the hour. I appreciate the call. By the way, he began the call by saying, " How's your dash?" And if you've ever looked at a tombstone, you'll notice it gives the name and a year and the dash and then the year of death. The dash refers to that period of life, as in now. How's your dash? We'll be right back.
+No, and I don't have time to become familiar with him because we're coming up on the top of the hour. I appreciate the call. By the way, he began the call by saying, "How's your dash?" And if you've ever looked at a tombstone, you'll notice it gives the name and a year and the dash and then the year of death. The dash refers to that period of life, as in now. How's your dash? We'll be right back.
 
 [00:36:44] Network Announcer:  
 Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 1-800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
@@ -626,13 +626,13 @@ Well, I have listened academically, and been fascinated by the whole prospect, a
 Well, your body was asleep.
 
 [00:47:50] Art Bell:  
-Okay, but I've had plenty of flying dreams. I love flying, and I've had flying dreams. And I, when I wake up, I know that I have just had a flying dream. There is no question in my mind. I've never said to myself, " My God, I was out of my body." I've just said to myself, " Wow, what a cool dream!" Right. You know, I knew it was a dream. Right. But here I was laying there, and this is going to be hard, Albert, because it's hard to come up with the words to impart. I totally understand the profound feeling that I had, but all at once, with no notice whatsoever, no buzzing, no humming, no feeling of being paralyzed, Albert, I shot up like a rocket. I mean, straight up. That's wonderful. There absolutely, even though there was tremendous acceleration, there was no feeling of acceleration. In other words, you know when you accelerate, you expect to be pushed back in your seat, or you've seen the photographs of the astronauts with their lips beginning to curl back as the acceleration presses on them. Right. No physical feeling of acceleration whatsoever, but the acceleration was tremendous. Right. I just went whoosh right up, and Albert, I was above Paris. I was looking down on Paris. I was looking down on the Eiffel Tower. I was looking down on the hotel in the downtown section, and but that was all secondary. What I really felt, and this is where words begin to fail me, I felt this incredibly profound joy. Joy is not the right word. Right. Rapture. Right. A feeling of rapture. I mean, just a wondrous feeling, and it so surprised me, and it shocked me so much that I snapped right back.
+Okay, but I've had plenty of flying dreams. I love flying, and I've had flying dreams. And I, when I wake up, I know that I have just had a flying dream. There is no question in my mind. I've never said to myself, "My God, I was out of my body." I've just said to myself, "Wow, what a cool dream!" Right. You know, I knew it was a dream. Right. But here I was laying there, and this is going to be hard, Albert, because it's hard to come up with the words to impart. I totally understand the profound feeling that I had, but all at once, with no notice whatsoever, no buzzing, no humming, no feeling of being paralyzed, Albert, I shot up like a rocket. I mean, straight up. That's wonderful. There absolutely, even though there was tremendous acceleration, there was no feeling of acceleration. In other words, you know when you accelerate, you expect to be pushed back in your seat, or you've seen the photographs of the astronauts with their lips beginning to curl back as the acceleration presses on them. Right. No physical feeling of acceleration whatsoever, but the acceleration was tremendous. Right. I just went whoosh right up, and Albert, I was above Paris. I was looking down on Paris. I was looking down on the Eiffel Tower. I was looking down on the hotel in the downtown section, and but that was all secondary. What I really felt, and this is where words begin to fail me, I felt this incredibly profound joy. Joy is not the right word. Right. Rapture. Right. A feeling of rapture. I mean, just a wondrous feeling, and it so surprised me, and it shocked me so much that I snapped right back.
 
 [00:50:03] Albert Taylor:  
 Yeah.
 
 [00:50:04] Art Bell:  
-And so I immediately I woke up my wife. I woke up Ramona. I said, " My God, Ramona, you wouldn't believe what just happened." Yep. You're right, poor Ramona. Said, you wouldn't believe what just happened to me, and she's going, huh? You know, and I'm sort of laying this out for her, and even then, it was hard. I couldn't produce the words. I said, honey, it was so incredible, so amazing that I came right back to tell you, and I don't know what happened to me, Albert. I don't know what happened to me, but I know that it was no dream. It was no flying dream. I can assure you, this was something in a whole new realm.
+And so I immediately I woke up my wife. I woke up Ramona. I said, "My God, Ramona, you wouldn't believe what just happened." Yep. You're right, poor Ramona. Said, you wouldn't believe what just happened to me, and she's going, huh? You know, and I'm sort of laying this out for her, and even then, it was hard. I couldn't produce the words. I said, honey, it was so incredible, so amazing that I came right back to tell you, and I don't know what happened to me, Albert. I don't know what happened to me, but I know that it was no dream. It was no flying dream. I can assure you, this was something in a whole new realm.
 
 [00:50:49] Albert Taylor:  
 Right. It's what I've been talking about, Art. Yeah, but no very long.
@@ -836,7 +836,7 @@ Okay, excuse me a second. We are having we have a severe lightning and thunderst
 Sounds like a plan.
 
 [01:09:56] Art Bell:  
-All right, stay right there.        All right, we are going to we're going to try to stay on the air here. We have a very very very severe lightning storm directly above us, and we're taking hits very close to the house. And of course, as you know, I'm in radio, and I have towers high in the air, and it's probably inviting the lightning down. It's like saying, " Here you go, here's the place, fire away." And it's been doing that, and we've been getting strikes extremely close. But I guess we are still on the air. I think we're still on the air. My goodness, life is interesting. Albert, are you there?
+All right, stay right there.        All right, we are going to we're going to try to stay on the air here. We have a very very very severe lightning storm directly above us, and we're taking hits very close to the house. And of course, as you know, I'm in radio, and I have towers high in the air, and it's probably inviting the lightning down. It's like saying, "Here you go, here's the place, fire away." And it's been doing that, and we've been getting strikes extremely close. But I guess we are still on the air. I think we're still on the air. My goodness, life is interesting. Albert, are you there?
 
 [01:11:59] Albert Taylor:  
 Yes, I am.
@@ -1049,7 +1049,7 @@ Yes, good morning, Art. This is Chad in KEEL country, Louisiana.
 Yes, sir.
 
 [01:25:44] Caller 12 (Chad):  
-I'd like to relate an experience to Mr. Taylor that happened to me about a month ago. This was before I started listening to your show, and it was an out of body experience. And I think it was called. I had stayed up the night before, you know, on the computer on the internet. So I ended up going to bed around 4 a.m. Kind of late. So my dad came upstairs and was working on the computer, and I think you mentioned something about needing something to wake you up, like an alarm setting, an alarm clock to wake you up. I think this is what sparked this. So I remember coming to in sort of a dreamlike state, and I wasn't in. It was like my bed was made, but I wasn't in my physical body. You know, I couldn't feel the sheets around me or anything. And I heard you mention other people could sense other entities around them. Well, the way my bed's configured, I'm facing the door, and so over my bed, hovering about three feet over my bed, was you know something. It was a non-physical, but I could sense that it was evil, and it was almost so powerful. You know, at first I was convinced that this was Satan himself. It was very very odd, very disturbing. So immediately I was like, I defy you, get out. And then there was like an explosion, and this black entity just exploded and disappeared. And I woke up, and then I could feel others around me, and I said, " We beat it." I was trying to say, " We beat it, we beat it," but it was like I was paralyzed; my tongue was tied, I couldn't talk, and that's when I woke up. And this was about 6:00 a.m. I guess.
+I'd like to relate an experience to Mr. Taylor that happened to me about a month ago. This was before I started listening to your show, and it was an out of body experience. And I think it was called. I had stayed up the night before, you know, on the computer on the internet. So I ended up going to bed around 4 a.m. Kind of late. So my dad came upstairs and was working on the computer, and I think you mentioned something about needing something to wake you up, like an alarm setting, an alarm clock to wake you up. I think this is what sparked this. So I remember coming to in sort of a dreamlike state, and I wasn't in. It was like my bed was made, but I wasn't in my physical body. You know, I couldn't feel the sheets around me or anything. And I heard you mention other people could sense other entities around them. Well, the way my bed's configured, I'm facing the door, and so over my bed, hovering about three feet over my bed, was you know something. It was a non-physical, but I could sense that it was evil, and it was almost so powerful. You know, at first I was convinced that this was Satan himself. It was very very odd, very disturbing. So immediately I was like, I defy you, get out. And then there was like an explosion, and this black entity just exploded and disappeared. And I woke up, and then I could feel others around me, and I said, "We beat it." I was trying to say, "We beat it, we beat it," but it was like I was paralyzed; my tongue was tied, I couldn't talk, and that's when I woke up. And this was about 6:00 a.m. I guess.
 
 [01:27:17] Art Bell:  
 Well, that's nothing like what I had.
@@ -1277,7 +1277,7 @@ There is no time on the other side.
 Right.
 
 [01:40:11] Albert Taylor:  
-What now? Whether she has a knowledge of my life or not, that wasn't shared. What she did share was an incredible feeling of love, understanding, support, compassion, all kinds of things that that just really was overwhelming. Now she, I didn't sit there and ask her about what she thinks I should do or anything like that. It was more of, first of all, I have to tell you, it didn't happen where I just said, " Oh, this is my no big deal." I was totally shocked because no one ever told me about this. This was something, and I'm a recovering Catholic. I like to say, so no one ever explained to me that this was even possible. So the experience, I don't think I could have handled more than what she shared with me at that time.
+What now? Whether she has a knowledge of my life or not, that wasn't shared. What she did share was an incredible feeling of love, understanding, support, compassion, all kinds of things that that just really was overwhelming. Now she, I didn't sit there and ask her about what she thinks I should do or anything like that. It was more of, first of all, I have to tell you, it didn't happen where I just said, "Oh, this is my no big deal." I was totally shocked because no one ever told me about this. This was something, and I'm a recovering Catholic. I like to say, so no one ever explained to me that this was even possible. So the experience, I don't think I could have handled more than what she shared with me at that time.
 
 [01:40:58] Art Bell:  
 Okay. All right, all right. Thank you, caller. Take care. My, that's it's very interesting. I had a perception, or I perceived that what happened to me was really quick, Albert, in Paris. It was very fast. Boom! It just happened, and then I shocked myself back, almost sorrowfully back.
@@ -1472,7 +1472,7 @@ I felt all of a sudden like I was flying, and there was this-I felt like I was b
 That is wonderful.
 
 [01:50:03] Caller 19 (Marianne):  
-And then I had the feeling that we were going to go down, and so I think I said, " Hold on to me, so I don't get hurt."
+And then I had the feeling that we were going to go down, and so I think I said, "Hold on to me, so I don't get hurt."
 
 [01:50:13] Albert Taylor:  
 Right.
@@ -1856,7 +1856,7 @@ Yeah. Well, you mean what do you mean? The website?
 Yeah.
 
 [02:25:37] Art Bell:  
-I know. It's it. It can't take the traffic. That's the other thing. But there's something intrinsically wrong, I believe, with the software because when people go up there, I tried. You know, I would tell people to go up there, and all of a sudden, with all the traffic, my name would disappear. It would go to zeros. The website would stop working, and all the rest of it. So finally, in exasperation, I just said, " Go ahead and take your profit if you can get in there, sell it, and be done with it."
+I know. It's it. It can't take the traffic. That's the other thing. But there's something intrinsically wrong, I believe, with the software because when people go up there, I tried. You know, I would tell people to go up there, and all of a sudden, with all the traffic, my name would disappear. It would go to zeros. The website would stop working, and all the rest of it. So finally, in exasperation, I just said, "Go ahead and take your profit if you can get in there, sell it, and be done with it."
 
 [02:26:08] Caller 25:  
 But I think the whole thing is done. I don't think you're going to be able to get anything anymore out of it.
@@ -2276,7 +2276,7 @@ Well, it is mystifying, and also about the circuits. The only thing that I could
 Well, you heard the fax I just read. If you had a machine capable of doing what apparently they have now, and you had generations upon generations which learned. Eventually, you could end up with something that would take over.
 
 [02:45:12] Caller 31 (Ben):  
-Yeah, I guess that would be software driven because it would just go ahead and say, " Okay, this circuit is the voltage is not correct here," so it reroutes it. Maybe I don't know. I think that I'm kind of skeptic about things like that. But there's definitely some this new technology.
+Yeah, I guess that would be software driven because it would just go ahead and say, "Okay, this circuit is the voltage is not correct here," so it reroutes it. Maybe I don't know. I think that I'm kind of skeptic about things like that. But there's definitely some this new technology.
 
 [02:45:30] Art Bell:  
 Definitely good to be skeptical, but yeah, I'm hearing this from an awful lot of sources now, and I can imagine that one day a machine would take a look around the world and it would say, "Pollution, melting ice caps, deteriorating environment, too many people. What should we do?"
@@ -2816,7 +2816,7 @@ And I was just really shocked when I heard that, but not necessarily surprised b
 You did.
 
 [03:01:54] Caller 39 (Ruth):  
-And it was so strange. I mentioned it to my older son, and he said, " Well, that's really bizarre, Mom. You know, you have some really interesting dreams, but this is, you know, the most interesting yet." And I live about a mile from the beach in Santa Barbara, and in the dream. I was a dream that I was awakened and went out into the street where all the neighbors were, and you know there was this huge bright moon in the sky, and everyone was saying, " What happened to the moon? You know what's wrong? It looks like it's going to fall right into the street." And someone said, " No, that's the second moon." And then someone else pointed out our own moon, you know, much dimmer and smaller, off in another direction.
+And it was so strange. I mentioned it to my older son, and he said, "Well, that's really bizarre, Mom. You know, you have some really interesting dreams, but this is, you know, the most interesting yet." And I live about a mile from the beach in Santa Barbara, and in the dream. I was a dream that I was awakened and went out into the street where all the neighbors were, and you know there was this huge bright moon in the sky, and everyone was saying, "What happened to the moon? You know what's wrong? It looks like it's going to fall right into the street." And someone said, "No, that's the second moon." And then someone else pointed out our own moon, you know, much dimmer and smaller, off in another direction.
 
 [03:02:49] Art Bell:  
 Well, I guess if you can dream it, it can come true.
@@ -2828,7 +2828,7 @@ But the interesting thing is that we were all talking that we would have to leav
 Now, what does that have to do with the moon?
 
 [03:03:03] Caller 39 (Ruth):  
-Well, we were talking about it in the dream. We were out in the street saying, " You know, is it a tsunami or what is it?" And someone else said, " No, it has to do with the tide."
+Well, we were talking about it in the dream. We were out in the street saying, "You know, is it a tsunami or what is it?" And someone else said, "No, it has to do with the tide."
 
 [03:03:16] Art Bell:  
 Huh?
@@ -3200,7 +3200,7 @@ Yeah. See, I think they may have been testing something. The P-3 was supposed to
 Anything's possible.
 
 [03:15:50] Caller 45 (Phil):  
-Hey, one more quick thing, and I know I'm running out of time on UFOs and folding space. I get so tired hearing these scientists say, " No, you can't go faster than light," so they can't be traveling all the way to here to Earth. You know, folding space is possible.
+Hey, one more quick thing, and I know I'm running out of time on UFOs and folding space. I get so tired hearing these scientists say, "No, you can't go faster than light," so they can't be traveling all the way to here to Earth. You know, folding space is possible.
 
 [03:16:07] Art Bell:  
 Well, no, I don't. Well, I know that the best theoretical minds in America say that it probably is possible,

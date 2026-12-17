@@ -103,7 +103,7 @@ All right. Do that, and that'll help me remember. All right, coming up in a mome
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:40] Art Bell:  
-Oh baby, here they come. Darren in Lansing, Michigan writes, " Hey Art, you're really brilliant to insult your listeners, aren't you? Keep calling those of us names who believe September 11th was a U.S. government operation. Insulting your listeners is a sure way to keep folks tuning in." Oh, nonsense, Darren! That's nothing but a few out there with IQs approaching that of a, I don't know, an eggplant or something. And if they're gone, it won't be a substantive part of the audience at all. We'll be right back. All right, here we go. As research editor for Popular Mechanics, Benjamin Chertoff is responsible for upholding journalistic standards for the magazine, as well as ensuring all the stories in Popular Mechanics are reported completely and accurately. He is the senior reporter for the magazine's special March feature, " 9/11: Debunking the Myths," managing a team of dogged and intrepid professional researchers and reporters. Before he joined Popular Mechanics in the summer of 2004, Ben worked as a freelance reporter and researcher for a number of large circulation magazines and publications, most notably, rather, Men's Journal, where he specialized in verifying and bolstering reportage from the early days of the Iraq War. In addition to his reporting, Ben has written extensively about health and science news, as well as general interest features and profiles. And where I feel we should begin is with this article. And so, what I'm going to do, Ben, is I'm going to read it, and then on the air, and then let you respond to it before we even get started. All right?
+Oh baby, here they come. Darren in Lansing, Michigan writes, "Hey Art, you're really brilliant to insult your listeners, aren't you? Keep calling those of us names who believe September 11th was a U.S. government operation. Insulting your listeners is a sure way to keep folks tuning in." Oh, nonsense, Darren! That's nothing but a few out there with IQs approaching that of a, I don't know, an eggplant or something. And if they're gone, it won't be a substantive part of the audience at all. We'll be right back. All right, here we go. As research editor for Popular Mechanics, Benjamin Chertoff is responsible for upholding journalistic standards for the magazine, as well as ensuring all the stories in Popular Mechanics are reported completely and accurately. He is the senior reporter for the magazine's special March feature, "9/11: Debunking the Myths," managing a team of dogged and intrepid professional researchers and reporters. Before he joined Popular Mechanics in the summer of 2004, Ben worked as a freelance reporter and researcher for a number of large circulation magazines and publications, most notably, rather, Men's Journal, where he specialized in verifying and bolstering reportage from the early days of the Iraq War. In addition to his reporting, Ben has written extensively about health and science news, as well as general interest features and profiles. And where I feel we should begin is with this article. And so, what I'm going to do, Ben, is I'm going to read it, and then on the air, and then let you respond to it before we even get started. All right?
 
 [00:47:46] Ben Chertoff:  
 That would be fine.
@@ -141,7 +141,7 @@ No, wait a minute. You didn't even find out that you were related to Michael?
 I didn't know who Michael Chertoff was until the piece went to press, and I saw my last name on the cover of the New York Times. And of course, it's not a very common last name, so it jumps out at you on the subway.
 
 [00:52:52] Art Bell:  
-So what did you do? Call mom and say, " Hey, mom, what's the deal?"
+So what did you do? Call mom and say, "Hey, mom, what's the deal?"
 
 [00:52:56] Ben Chertoff:  
 Well, actually, I called my father, and we chatted about it. And you know, there aren't many Chertoffs; it's a very uncommon name. So, in all likelihood, there probably is a relation. I don't know if that's the case. I don't.
@@ -291,7 +291,7 @@ Yes,
 Right there, and the consensus was: Why would you want to do that? And B, it would be a real pain to do that, and you'd have to re-engineer the plane. I mean, I think one of our experts had said, you know, it's not just like you know throwing a suitcase in the trunk. You have to; these planes are very light. They're very highly engineered, and to hang something heavy off the bottom of the plane would take an enormous amount of restructuring of the actual wing.
 
 [01:03:28] Art Bell:  
-Even so, all of that said, your experts said, " Uh-uh." Here's the evidence. Here's the photograph. It wasn't. There's no pod there. There's no missile there. There's nothing. It's just a plane.
+Even so, all of that said, your experts said, "Uh-uh." Here's the evidence. Here's the photograph. It wasn't. There's no pod there. There's no missile there. There's nothing. It's just a plane.
 
 [01:03:38] Ben Chertoff:  
 Absolutely conclusively.
@@ -330,7 +330,7 @@ Which of course on the morning of September 11th was not the case because NORAD,
 Of course, but prior to September 11th, on that morning -
 
 [01:10:00] Ben Chertoff:  
-Yeah, exactly. On that morning, they had radar stations ringing the coast. There was no radar coverage inside. They relied on air traffic control to vector their fighter planes, and they only had in all of North America 20 planes on alert in the U.S. in the contiguous 48 states. There were only 14 fighter jets on alert, and those were two up in Otis Air Force Base. I mean, in terms of the ones that were close to the World Trade Center, there were two up in Otis Air Force Base, and of course, once the hijackings occurred, air traffic control for a long time was scratching their heads. They didn't know what was going on because if you talk to the FAA guys, and of course we talked, they were like our best friends at one point because we were on the phone almost every day with a new set of questions, and talked to the air traffic controllers, and also talked to the guys over at NORAD. Before September 11th, if you had simultaneous loss of transponder and radio contact, that meant one thing, and that was that the plane had crashed. So there was an initial lag time there, and NORAD got warning. I mean, the air traffic control literally had to pick up the phone and call NORAD directly and say, " Listen, there's something scurvy with this plane," because they were able to briefly pick it up on their primary radar. Air traffic control was and said, " You know, I think we have a hijack situation." And of course, there hadn't been a domestic hijack. I think there might have been. I think it was '91 or perhaps before. But I'm pretty confident that in that decade before 9/11, there hadn't been any domestic hijacks. And NORAD was postured to intercept planes coming in from the coast.
+Yeah, exactly. On that morning, they had radar stations ringing the coast. There was no radar coverage inside. They relied on air traffic control to vector their fighter planes, and they only had in all of North America 20 planes on alert in the U.S. in the contiguous 48 states. There were only 14 fighter jets on alert, and those were two up in Otis Air Force Base. I mean, in terms of the ones that were close to the World Trade Center, there were two up in Otis Air Force Base, and of course, once the hijackings occurred, air traffic control for a long time was scratching their heads. They didn't know what was going on because if you talk to the FAA guys, and of course we talked, they were like our best friends at one point because we were on the phone almost every day with a new set of questions, and talked to the air traffic controllers, and also talked to the guys over at NORAD. Before September 11th, if you had simultaneous loss of transponder and radio contact, that meant one thing, and that was that the plane had crashed. So there was an initial lag time there, and NORAD got warning. I mean, the air traffic control literally had to pick up the phone and call NORAD directly and say, "Listen, there's something scurvy with this plane," because they were able to briefly pick it up on their primary radar. Air traffic control was and said, "You know, I think we have a hijack situation." And of course, there hadn't been a domestic hijack. I think there might have been. I think it was '91 or perhaps before. But I'm pretty confident that in that decade before 9/11, there hadn't been any domestic hijacks. And NORAD was postured to intercept planes coming in from the coast.
 
 [01:11:43] Art Bell:  
 Well, we're getting a lot of static on this line for some reason.
@@ -378,7 +378,7 @@ I mean, there's what they would do is oftentimes during the Cold War intercept S
 All right. So who was actually scrambled? Who got where?
 
 [01:14:20] Ben Chertoff:  
-Well, what they did was Northam. I'm sorry. Northeast Air Defense Sector NORAD is divided into smaller segments, but Northeast Air Defense Sector, which is up in, I believe it's up in New York, upstate New York. New York. I'm sorry. Boston Air Traffic Control, Boston Center, called NEADS and said, " We've got a problem. You guys should scramble flights." So they scrambled. But the problem is standard operating procedure for NORAD, and this is still the case today. When you scramble a jet, the pilots are told to take off, and they're not given a location. They're told to get to the air, vector it out to a holding pattern, usually offshore, to keep them outside of the domestic traffic patterns because you remember that civilian airspace is extremely crowded, and of course, air traffic control has sovereignty over. I mean, civilian air traffic control has sovereignty over all of the civilian airspace, so they would be vectored usually offshore to kind of hang there and then told where to go. Now, at that point, they had had advance warning on one plane, and that was the plane that I believe it was the plane that hit the North Tower. They New York Air Traffic Control finally spotted United Airlines Flight 175, which is the plane that hit the South Tower. By this point, no, I'm sorry, I mixed that up slightly. No, they were informed that Flight 11 was hijacked, and then there was. I mean, you have to understand that as a civilian air traffic controller, having never had a situation like this before, it was very confusing, and there was.
+Well, what they did was Northam. I'm sorry. Northeast Air Defense Sector NORAD is divided into smaller segments, but Northeast Air Defense Sector, which is up in, I believe it's up in New York, upstate New York. New York. I'm sorry. Boston Air Traffic Control, Boston Center, called NEADS and said, "We've got a problem. You guys should scramble flights." So they scrambled. But the problem is standard operating procedure for NORAD, and this is still the case today. When you scramble a jet, the pilots are told to take off, and they're not given a location. They're told to get to the air, vector it out to a holding pattern, usually offshore, to keep them outside of the domestic traffic patterns because you remember that civilian airspace is extremely crowded, and of course, air traffic control has sovereignty over. I mean, civilian air traffic control has sovereignty over all of the civilian airspace, so they would be vectored usually offshore to kind of hang there and then told where to go. Now, at that point, they had had advance warning on one plane, and that was the plane that I believe it was the plane that hit the North Tower. They New York Air Traffic Control finally spotted United Airlines Flight 175, which is the plane that hit the South Tower. By this point, no, I'm sorry, I mixed that up slightly. No, they were informed that Flight 11 was hijacked, and then there was. I mean, you have to understand that as a civilian air traffic controller, having never had a situation like this before, it was very confusing, and there was.
 
 [01:16:05] Art Bell:  
 Sure was. I heard there was a great deal of confusion.
@@ -423,7 +423,7 @@ But they did call NORAD. They did call NORAD several times.
 They did, and they called also for Flight 11. At one point, they thought it was going to Washington because they didn't know where it was headed. And then New York Center, which is New York Terminal Approach. I'm sorry, not New York Center, but New York Terminal Approach at JFK actually called NEADS, and this is outside of the chain of command. This is completely outside of the chain of command. They were just picking up the phone and dialing the number
 
 [01:18:35] Art Bell:  
-Because there was really no precedent for this. None whatsoever. Picking up the phone, a regular old phone, and calling NORAD and saying, " Hey, trouble here." So anyway, we've got to jump to it. What happened to the jets that were scrambled? How far did they get? How close did they get?
+Because there was really no precedent for this. None whatsoever. Picking up the phone, a regular old phone, and calling NORAD and saying, "Hey, trouble here." So anyway, we've got to jump to it. What happened to the jets that were scrambled? How far did they get? How close did they get?
 
 [01:18:50] Ben Chertoff:  
 Well, what happened was they ended up out in a holding pattern over right over the Atlantic Ocean, off of Long Island, because nobody knew where these planes were. Because NORAD didn't have its own system of radar that could see effectively inside that air corridor, especially when you get into Western New York. And so these planes are being held out there. They're of course under the when if they're going to be vectored in after a flight, they're going to be vectored in by air traffic control because they're flying in one of the busiest air corridors in the country. And they so they're hanging out over the Atlantic Ocean. Air traffic control is scrambling to try to find these flights. They couldn't find the flights.
@@ -657,7 +657,7 @@ So you could I suppose you could cite it as evidence of explosives, but in fact 
 Exactly, exactly. It's really the simple answer that answers this question.
 
 [01:37:52] Art Bell:  
-No plane debris at the Pentagon. Let's jump over there very quickly. This one I've heard on my I've had people challenge me. There's no plane. They say that hit the Pentagon. This is ridiculous. There were no plane parts there. And then I usually ask the person. Well, then okay, what happened to that airplane and all those people? And they say, " Well, we don't know. Maybe it flew by, and something else-a missile hit it, or whatever." So, deal with the Pentagon thing.
+No plane debris at the Pentagon. Let's jump over there very quickly. This one I've heard on my I've had people challenge me. There's no plane. They say that hit the Pentagon. This is ridiculous. There were no plane parts there. And then I usually ask the person. Well, then okay, what happened to that airplane and all those people? And they say, "Well, we don't know. Maybe it flew by, and something else-a missile hit it, or whatever." So, deal with the Pentagon thing.
 
 [01:38:22] Ben Chertoff:  
 That's one of the most widespread.
@@ -666,7 +666,7 @@ That's one of the most widespread.
 Yes.
 
 [01:38:25] Ben Chertoff:  
-Yes. Came out in Thierry Meyssan's book, " The Big Lie," which was actually a bestseller in France for a period of time. The no plane theory comes from this perceived lack of debris, and of course, the World Trade Center was very well covered by the media. The Pentagon is a much more secure location. There are very few, many fewer cameras there. Of course. Get up close, and also just the nature of the crash. I mean, the planes that hit the World Trade Center were hitting into a at that level, it's fairly thin steel. The Pentagon is made out of reinforced concrete, and when a plane hits it, a plane is very, very thin aluminum, and the plane isn't going to leave, you know, a cartoon cutout of itself. There's not going to be a plane that's just sitting there intact. I mean, the thing was coming in upwards of 500 miles an hour and hit reinforced concrete. It literally disintegrated.
+Yes. Came out in Thierry Meyssan's book, "The Big Lie," which was actually a bestseller in France for a period of time. The no plane theory comes from this perceived lack of debris, and of course, the World Trade Center was very well covered by the media. The Pentagon is a much more secure location. There are very few, many fewer cameras there. Of course. Get up close, and also just the nature of the crash. I mean, the planes that hit the World Trade Center were hitting into a at that level, it's fairly thin steel. The Pentagon is made out of reinforced concrete, and when a plane hits it, a plane is very, very thin aluminum, and the plane isn't going to leave, you know, a cartoon cutout of itself. There's not going to be a plane that's just sitting there intact. I mean, the thing was coming in upwards of 500 miles an hour and hit reinforced concrete. It literally disintegrated.
 
 [01:39:22] Art Bell:  
 It also hit part of the ground first, apparently, right?
@@ -708,7 +708,7 @@ Yeah, it's called the bumblebee theory. We didn't so much get into that. The ide
 I hear you. The World Trade Center Building Seven. Now, that one seemed strange to me at the time a little bit. I didn't understand the whole thing either. I mean, the two buildings came down, and then later, another building came down that wasn't hit by an airplane. They make a big deal out of that, right?
 
 [01:42:28] Ben Chertoff:  
-Right, and that seems to be the one that at the end they'll say, " Well, okay, fine, all the other stuff, you know, whatever." But you have to admit that World Trade Center Seven was brought down with a controlled demolition. A lot of that stems from the FEMA report because the Federal Emergency Agency didn't have much time to spend on World Trade Center Seven, and they didn't do much investigating into it. Of course, National Institute of Standards and Technology is now working on that, and we were able to talk to their researchers about what they believe happened.
+Right, and that seems to be the one that at the end they'll say, "Well, okay, fine, all the other stuff, you know, whatever." But you have to admit that World Trade Center Seven was brought down with a controlled demolition. A lot of that stems from the FEMA report because the Federal Emergency Agency didn't have much time to spend on World Trade Center Seven, and they didn't do much investigating into it. Of course, National Institute of Standards and Technology is now working on that, and we were able to talk to their researchers about what they believe happened.
 
 [01:43:00] Art Bell:  
 And?
@@ -810,19 +810,19 @@ I would say, in the initial blast of emails, and this is before the story was ou
 Yes,
 
 [01:54:31] Ben Chertoff:  
-We get these emails from people who would say, " Well, you know, what about jet fuel? It doesn't burn hot enough to melt steel." And you know, you'd sit and kind of slap.
+We get these emails from people who would say, "Well, you know, what about jet fuel? It doesn't burn hot enough to melt steel." And you know, you'd sit and kind of slap.
 
 [01:54:39] Art Bell:  
 Been covered. Hey.
 
 [01:54:40] Ben Chertoff:  
-Yeah, and say, " Well, I guess you guys didn't read it yet." So I, you know, some of it was a knee jerk response. Others were long, in depth letters saying, " Well, okay, you guys answered these sixteen claims. Well, what about you know these 52 other?"
+Yeah, and say, "Well, I guess you guys didn't read it yet." So I, you know, some of it was a knee jerk response. Others were long, in depth letters saying, "Well, okay, you guys answered these sixteen claims. Well, what about you know these 52 other?"
 
 [01:54:57] Art Bell:  
 All right. Have there been any other significant claims made since the article that ought to be addressed?
 
 [01:55:07] Ben Chertoff:  
-You know, we were actually thinking of doing a follow up to this because a lot of these, a lot of the emails and letters and websites and responses said, " Well, you didn't address so and so." And our, you know, the point of our article wasn't to retell the story of 9/11. It wasn't to tell the whole story at all.
+You know, we were actually thinking of doing a follow up to this because a lot of these, a lot of the emails and letters and websites and responses said, "Well, you didn't address so and so." And our, you know, the point of our article wasn't to retell the story of 9/11. It wasn't to tell the whole story at all.
 
 [01:55:26] Art Bell:  
 Right.
@@ -870,7 +870,7 @@ Oh wow, there are plenty of them. The bumble planes one was one of the weirder o
 Homing in the planes.
 
 [02:01:10] Ben Chertoff:  
-Planes were completely remote controlled, which you know it speaks to a certain naivete about how airplanes work to a certain extent. That people look and they say, " Well, Global Hawk, you know, the technology of Global Hawk, the unmanned drone, you know, they can make a Global Hawk fly. Why couldn't they just slap that technology into what looks like a Boeing 767, have no passengers on board at all, and fly that in, you know, fill it with explosives or what have you?" And I mean, it just their levels of inherent complicity from you know everybody in the government. I mean, to make these plans work, you'd have to have thousands and thousands of people in on it.
+Planes were completely remote controlled, which you know it speaks to a certain naivete about how airplanes work to a certain extent. That people look and they say, "Well, Global Hawk, you know, the technology of Global Hawk, the unmanned drone, you know, they can make a Global Hawk fly. Why couldn't they just slap that technology into what looks like a Boeing 767, have no passengers on board at all, and fly that in, you know, fill it with explosives or what have you?" And I mean, it just their levels of inherent complicity from you know everybody in the government. I mean, to make these plans work, you'd have to have thousands and thousands of people in on it.
 
 [02:01:55] Art Bell:  
 Yeah, I'll say.
@@ -1062,7 +1062,7 @@ Well, shouldn't these people like Alex have to respond to this now?
 You would think, and that's you know as journalists, you know it's kind of our job to report what we see, but I think a lot of these sites come into the reporting of this stuff, and those who actually do go through at least some legwork of picking up a phone, which seems to be pretty rare. They come into it and they ask their questions with their minds already made up, and it's a lot of picking and choosing what sort of evidence you're going to put up, ignoring a massive ocean of evidence to the contrary.
 
 [02:17:01] Art Bell:  
-That's why I asked you about how long this is going to go on. I think forever. Frank in Tampa says, " What liars you both are! Shame on you! As you're both agents for the murders, agents for the murders, he calls us. You have lost your credibility, Art, and your guest doesn't have any. Liars. That's just what you are. Liars, liars, liars, liars, liars, liars." Nine times he says liars, and that's the message. These minds, if you wish to call them that, are not going to change.
+That's why I asked you about how long this is going to go on. I think forever. Frank in Tampa says, "What liars you both are! Shame on you! As you're both agents for the murders, agents for the murders, he calls us. You have lost your credibility, Art, and your guest doesn't have any. Liars. That's just what you are. Liars, liars, liars, liars, liars, liars." Nine times he says liars, and that's the message. These minds, if you wish to call them that, are not going to change.
 
 [02:17:30] Ben Chertoff:  
 It's amazing the liar argument. I mean, are they calling everyone we spoke to liars? I guess we couldn't find one person who gave any of these theories any thought whatsoever. I mean, it's just categorically the opposite. I mean, are they all liars?
@@ -1161,7 +1161,7 @@ Ben,
 Well, actually, to set up a controlled demolition, it can take, especially for buildings that size, it takes years sometimes. Then they have to pull out all the support structures inside. They essentially clean out the office. You got to run wiring over the entire thing. You can't do it wirelessly for because there's just too many signals to these charges. But I'm glad somebody brought up the Larry Silverstein comment because we certainly looked at that and that's a pretty simple one. What if you watch the documentary again? What he says is they decided to pull, which is referring to the fire department. And of course, us in some circles of the controlled demolition industry, pull is used to mean that you actually demolish a building. But of course, talk to any firefighter. Walk down the block. Talk to a firefighter. Ask them what it means when you're in a building and you pull. There are two things, and we did this, of course. There are two things pull means to a firefighter. It means you can pull hoses out of a truck, or it means you evacuate a building because it's probably going to collapse because it's dangerous. So when they made the decision to pull, they literally made the decision to leave the building, which they did.
 
 [02:24:48] Art Bell:  
-So they were saying, " Get out! She's not structurally stable, and we're going to go."
+So they were saying, "Get out! She's not structurally stable, and we're going to go."
 
 [02:24:53] Ben Chertoff:  
 Exactly, exactly.
@@ -1290,7 +1290,7 @@ It is indeed. Good morning, everybody. From Popular Mechanics, Ben Chertoff is h
 Great.
 
 [02:35:47] Art Bell:  
-He says, " Art conspiracy proven under Windows 95 Word program. Set font to Windings. Plug in QNY 22, the tail of Flight 11, and see what symbols you see. This program was made in 1995." Have you seen that?
+He says, "Art conspiracy proven under Windows 95 Word program. Set font to Windings. Plug in QNY 22, the tail of Flight 11, and see what symbols you see. This program was made in 1995." Have you seen that?
 
 [02:36:09] Ben Chertoff:  
 I have. I love those. I mean, that's like one of the ones that came out right afterwards. I mean,
@@ -1302,7 +1302,7 @@ I know.
 I mean, there's no obviously there's no conspiracy there, but it's really funny. And of course, that doesn't work if you actually try it. I don't think it works. I haven't tried it.
 
 [02:36:26] Art Bell:  
-Well, then there's somebody else here who says, " Look, great program, but sorry, I like conspiracies too much." Maybe there's some truth in that. You know,
+Well, then there's somebody else here who says, "Look, great program, but sorry, I like conspiracies too much." Maybe there's some truth in that. You know,
 
 [02:36:34] Ben Chertoff:  
 They're fun. You know, I love reading around this stuff, and but I mean, just this 9/11 stuff.
@@ -1419,7 +1419,7 @@ Okay, my angle starts with the before 9/11 knowledge. Who had knowledge and so o
 Doctor Scott rest his soul. Now this phone call said what? What all this was going to happen?
 
 [02:43:24] Caller 10 (Travis):  
-Willie Brown got a phone call said, " Don't fly to New York."
+Willie Brown got a phone call said, "Don't fly to New York."
 
 [02:43:29] Art Bell:  
 Don't fly to New York?
