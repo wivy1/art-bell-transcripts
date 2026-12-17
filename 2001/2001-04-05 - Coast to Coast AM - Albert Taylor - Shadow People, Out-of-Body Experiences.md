@@ -2567,13 +2567,13 @@ And well, the one thing you can always do if the situation turns out to be more 
 Okay. East of the Rockies, you're on the air with Doctor Taylor. Hello.
 
 [02:30:17] Caller 19:  
-Hi. Hi. Yes, Doctor Taylor, I purchased your book about a year ago, Soul Traveler, and thoroughly enjoyed it. Okay. And I am a second initiate in Eckankar. Okay. So enjoyed your references to going to the Los Angeles seminar some time ago and making the reference that the people in Eckankar did not say they had a soul, but said they were soul.
+Hi. Hi. Yes, Doctor Taylor, I purchased your book about a year ago, Soul Traveler, and thoroughly enjoyed it. Okay. And I am a second initiate in Eckankar. Okay. So I enjoyed your references to going to the Los Angeles seminar some time ago and making the reference that the people in Eckankar did not say they had a soul, but said they were soul.
 
 [02:30:38] Albert Taylor:  
 Mm-hmm.
 
 [02:30:38] Caller 19:  
-I found difficulty as to why that's so hard to understand. It's just a simple measure of believing that you're a soul inhabits a body, instead of a body that has a soul, like go into the store and get a piece of lawn furniture or something. It's a viewpoint. But what I wanted to mention, excuse me, was in reference to people who are worried about demons. You mentioned earlier about thought forms. Whenever you transcend to a higher state of consciousness, for instance, going from the physical to the astral to the mental, the causal, the etheric, each one just a more refined state of vibrations. So thus the thought forms manifest more easily. So if I use the excuse me the analogy when you're a kid and you see you're worried about the boogeyman in your dreams, that when you wake up, you-I mean, when you grow older and you're an adult, you find out that the evil that exists is in the minds of men. Use the pronoun consolidation. In other words, the analogy is that the evil comes from the thought forms that the demon self-made. Mm-hmm.
+I found difficulty as to why that's so hard to understand. It's just a simple measure of believing that you're a soul that inhabits a body instead of a body that has a soul, like to go into the store and get a piece of lawn furniture or something. It's a viewpoint. But what I wanted to mention, excuse me, was in reference to people who are worried about demons. You mentioned earlier about thought forms. Whenever you transcend to a higher state of consciousness, for instance, going from the physical to the astral to the mental, the causal, the etheric, each one just a more refined state of vibrations. So thus the thought forms manifest more easily. So if I use the excuse me the analogy when you're a kid and you see you're worried about the boogeyman in your dreams, that when you wake up, you-I mean, when you grow older and you're an adult, you find out that the evil that exists is in the minds of men. Use the pronoun consolidation. In other words, the analogy is that the evil comes from the thought forms that the demon self-made. Mm-hmm.
 
 [02:31:48] Albert Taylor:  
 Mm-hmm.
@@ -2609,7 +2609,7 @@ Yeah. So we're only limited with- there's- we're only limited by our own limit- 
 I. I'm not sure he was disputing anything. No, he really wasn't. West of the Rockies, You're on the air with Dr. Albert Taylor. Hi.
 
 [02:33:36] Caller 20 (Harlan):  
-Hey, Art. Dr. Taylor.
+Hey, Art. Dr. Taylor?
 
 [02:33:37] Art Bell:  
 Yes, sir.
@@ -2621,7 +2621,7 @@ It's good to be on the show. I listen all the time. This is Harlan out in Grand 
 Hi, Harlan.
 
 [02:33:45] Caller 20 (Harlan):  
-Couple questions, a few comments, and a question. You say that this is- it's more than just like a little day trip through your imagination. It's an actual travel, spiritual travel.
+Couple questions, a few comments, and a question. You say that this is... it's more than just like a little day trip through your imagination. It's an actual travel, spiritual travel.
 
 [02:33:56] Albert Taylor:  
 Okay.
@@ -2717,7 +2717,7 @@ Have you been up there?
 I have been past the moon. I wrote it in my book.
 
 [02:38:17] Caller 21:  
-I mean, have you seen these actual Apollo landing sites, or did you find?
+I mean, have you seen these actual Apollo landing sites? Or did you find that?
 
 [02:38:22] Albert Taylor:  
 No, because I've seen that video. Now I think I it's on my list of things to do.
@@ -2726,7 +2726,7 @@ No, because I've seen that video. Now I think I it's on my list of things to do.
 You know, actually, I'm told you don't really consider that sort of specific thing. That if you made it to the moon, you'd probably have other things on your mind.
 
 [02:38:35] Albert Taylor:  
-Yeah, probably wouldn't think about that. I would. Also, it takes a lot to focus on the same things that the personality, the earthbound personality, self defines important.
+Yeah, you probably wouldn't think about that. I would... Also, it takes a lot to focus on the same things that the personality, the earthbound personality, self defines important.
 
 [02:38:46] Caller 21:  
 Also, a lot. A few years ago, my- an old friend of mine, she said her aunt was kind of like did drumming's and that into this field, and that they would all meet down in the center of the earth. I don't know where that would be. If that would be center of-
