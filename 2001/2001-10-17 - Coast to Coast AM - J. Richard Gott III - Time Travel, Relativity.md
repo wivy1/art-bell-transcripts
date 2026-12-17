@@ -1313,7 +1313,7 @@ As a physicist,
 Yes.
 
 [01:32:07] Art Bell:  
-If I were to ask you to consider the possibility that, after all, there are some amazing things going on. There's some amazing research going on right now at Princeton with random number generators that I'm going to be spending some time on. There are many who believe that remote viewing is real, and that there is a collective out there, and that maybe it has something to do with another dimension. I don't have the slightest idea, Professor. I just know remote viewing certainly appears real. A lot of the work going on at Princeton seems real. A lot of it seems related to this thing that a lot of the mystics are calling this collective. And I understand as a physicist, it's hard for you to probably grasp. But do you imagine time travel to be possible in the manner described in that movie, or something very much like it, can you even consider it?
+If I were to ask you to consider the possibility that, after all, there are some amazing things going on. There's some amazing research going on right now at Princeton with random number generators that I'm going to be spending some time on. There are many who believe that remote viewing is real, and that there is a collective out there, and that maybe it has something to do with another dimension. I don't have the slightest idea, Professor. I just know remote viewing certainly appears real. A lot of the work going on at Princeton seems real. A lot of it seems related to this thing that a lot of the mystics are calling this collective. And I understand as a physicist, it's hard for you to probably grasp. But do you imagine time travel to be possible in the manner described in that movie, or something very much like it? Can you even consider it?
 
 [01:33:05] J. Richard Gott III:  
 Well, I mean, I'm interested in actually doing the physical time travel.
@@ -1334,7 +1334,7 @@ Yeah.
 You, I think the answer is probably you cannot consider that, can you?
 
 [01:34:09] J. Richard Gott III:  
-I haven't been. No.
+I haven't been, no.
 
 [01:34:10] Art Bell:  
 Okay.
@@ -1346,7 +1346,7 @@ Well, I'm looking. I'm looking at actually doing it with using the laws of physi
 All right, so I'll just leave that alone. Obviously, you're not going to consider it. Let's see where to go. I where is there any research that you would suspect be that might be going on right now, in say private labs or even secret government labs for that matter, in into this whole question of time travel. In other words, could there be active research going on that we're not aware of?
 
 [01:35:31] J. Richard Gott III:  
-I would suspect not because the again Einstein's equations tell you that twisting space and time takes a certain amount of energy. His equations of general relativity say that mass and energy creates curvature of space time. So if you want to have a time machine of a certain size, if you want it to go back a certain amount of time, if you want to have build any of these things that a human being could go through and so forth. These must necessarily involve large amounts of energy, and it's you know again like I said for some of these are like hundreds of millions of times the mass of the sun. So it's hard to hide large amounts of energy or get it.
+I would suspect not because, again, Einstein's equations tell you that twisting space and time takes a certain amount of energy. His equations of general relativity say that mass and energy creates curvature of space time. So if you want to have a time machine of a certain size, if you want it to go back a certain amount of time, if you want to have build any of these things that a human being could go through and so forth. These must necessarily involve large amounts of energy. And it's, you know, again, like I said, for some of these, these are like hundreds of millions of times the mass of the sun. So it's hard to hide large amounts of energy or get it.
 
 [01:36:35] Art Bell:  
 Well, it is, but amazingly, every now and then the human race discovers a new form of energy. After all, nuclear energy it's here now.
