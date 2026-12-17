@@ -2180,7 +2180,7 @@ Right.
 [02:16:02] Caller 31 (the Shadow):  
 And so, to me, when I heard that, this only gave more proof to my own belief in creationism.
 
-[02:16:08] Unknown Speaker 14:  
+[02:16:08] Art Bell:  
 Well,
 
 [02:16:08] Art Bell:  
@@ -2459,7 +2459,7 @@ Sorry. Number one, always number one.
 [02:26:43] Caller 34:  
 And then I remembered something that my dad had told me about. Now they live back in Northern Indiana, and if there's ever an expert on fishing, it's my dad.
 
-[02:26:52] Unknown Speaker 15:  
+[02:26:52] Unknown Speaker 14:  
 Mm-hmm.
 
 [02:26:54] Caller 34:  
@@ -2780,7 +2780,7 @@ It's the revenge of the frogs.
 [02:39:35] Caller 39:  
 No, not the revenge of frogs. No, no, no,
 
-[02:39:38] Unknown Speaker 16:  
+[02:39:38] Unknown Speaker 15:  
 No, no.
 
 [02:39:38] Art Bell:  
