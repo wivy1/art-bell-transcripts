@@ -8,13 +8,13 @@
 Want to take a ride? From the high desert and the great American Southwest, exclusively on Sirius XM Radio. This is Dark Matter with your host Art Bell. Now here's Art.
 
 [00:01:38] Art Bell:  
-Oh, thank God! I'm finally on. Hi, everybody. This is Dark Matter. It's a brand new program. There will be listeners from Sirius XM, new ones, and they're probably going, " What's this all about?" And then there's going to be my group that's probably come over from Terrestrial Radio. Well, welcome, ladies and gentlemen, to Extra Terrestrial Radio. This is going to be fun. It's strange because before the show began, and for days or maybe weeks now, I've been sweating it, really sweating it. But just before the program tonight, a half hour, an hour before, I began, you know, pacing back and forth, sweat breaking out on my forehead, sweat breaking out all over me. But just before it began, I just played some music that I love. You know, I'm a music nut, as most of you know, and a strange kind of calm descended on me. And so now I'm calm. Now I've got something I've got to do tonight. We're going to have Michio Kaku, Professor Kaku, on. He is probably America's premier theoretical physicist, and it's really, really, really interesting stuff. I'm sure a lot of you have seen Michio on TV, various science shows. In fact, actually, he's all over TV. We're going to talk to him about that. But there's something I've got to do at the beginning of the show, and I promised my listeners I would do this. So some of you here on SiriusXM may not digest this very well, but it won't be long, and then we'll begin the regular show. Yeah, here I am back, and of course the question is: everybody who's wanted to interview me is why are you back? Why? And so I'm here tonight to answer that. But to answer it, I need to relate a little bit of history. Something I've never talked about. Something I've wanted to talk about for years now. So, a little history. I've been called a serial retiree, and some of it is a you know fair wrap. There were short periods where I left broadcasting because of the events that occurred to my family and my life. In my life, my son was attacked. There were false allegations that were made about me. Then I had to take legal action over it. My wife of 16 years, dear Ramona, died unexpectedly. These sorts of things that come along in life-they're big things too. Would stop most people, I think, in their tracks, and they stop me. In each case, though, I did return to broadcasting as soon as I could. In some cases, you know, like the my son and so forth and so on. It was a matter of days before I got back. There was one long period of time when I was gone, and this is the one that I have never talked about. I'm going to tonight. That was nine months to a year, somewhere in there, that I was gone, and that fairly is a retirement. The reason for it is the reason for my falling out with Premiere Radio and Clear Channel. For years now, I've held something inside of me that to move forward, I'm going to have to get out. So here it comes. I've got a lot of anger, institutional hatred, actually, for Premiere Radio. That if anything has grown in recent weeks and days. So tonight, I guess I want to tell you why and clear the air, and then I'll be done with it. Back in ' 98, my son was sexually assaulted by his high school teacher, who was HIV positive. That man is now serving a prison sentence for that attack, and my son, to this day, suffers deep scars which have never healed and never may. Thank God, of course, he's not a HIV positive or has AIDS or anything like that. Anyway, while trying to deal with all of that, a couple of radio hosts went on international radio. And said there was a secret sealed indictment here in Pahrump, Nevada, charging me, Art Bell, with child molestation. My God, a more horrible thing I can't imagine. It's right on up there with murder, maybe worse. Right? I think murderers are treated better in prison, so it's really an awful allegation. Then others began repeating it, and worse. To be very, very clear, and I want to be, there was an indictment, not naming me. Oh no! But of course, the teacher who had attacked my son. Well, I immediately contacted Premiere Radio, and requested their legal help in defending my reputation as well as that of the companies. Right? It's their reputation that's on the line too, wouldn't you think? Anyway, at the time, my show was clearing. I think more affiliates than Rush Limbaugh's. Not more. I'm sorry. More than anybody save Rush Limbaugh. So I assumed that the company would leap to our collective defense. I mean, that's a horrible allegation, right? Boy, was I wrong. I had gone to the top management for help. I received a memo shortly thereafter, which I'm sure they didn't intend for me to get, but I-I got it. I've still got it. It was from a manager at Premiere to another manager, actually vice president, that said, in part, " Get this: it was a worthless lawsuit, and besides, Premiere had not been defamed." I went nuts. To me, then and now, it's totally beyond incredible that any company could not act to protect one of their big assets, their host, and their own reputation. How could it be? How could it be? I just seethed about it inside for years, and until now, that they could let me, you know, sort of slowly twist in the wind like that. Some of it's really hard to put into words. It affected me so heavily. Of course, I pursued the legal case myself, my own cost. And then, in two thousand, not quite yet through the legal case. You know, I said to them. Buy. You know, I'm just not dealing with this buy, and that's why I left. Well, finally, after a long absence, the show, I guess, was in some distress. It had lost affiliates, and so the president of Premiere Radio at that time, as well as the CEO of Clear Channel, the big guy himself, both came a call and they sat on my couch. And they said, " We want you back. Name your price." Now, bear in mind, these are two guys who could have, you know, stepped in and said, you know, forget this memo, forget this lawyer. We're going to back this guy up and ourselves at the same time. They could have, but they didn't. So I think I may have initially suggested that they do some sort of procreation calisthenics with each other or something. I said, look, you know, if name your price. I said you don't have enough money. I said things that can't be repeated here, and well, actually, on SiriusXM they could, but we're not doing that on this show. By the way, we'll get to that here in a minute. So they sat there and said, "Well, look, we screwed up big time. We're prepared to pay your legal costs." Then I said more things that shouldn't be repeated. That amounted to hell. No, you know, no way. Finally, though, you know, after some days of reflection, I relented for a good reason. I had a contract with them, and I had a non compete, which means I couldn't go back on the air, and I wanted to get back on the air. That's what I do all this for is to, you know, is to have fun, to be on the air. And so, with a non compete, well, you know, if I didn't go back to them, I didn't go back. So, I finally came up with my price. My price was that they drop four minutes of commercial time every single hour. They met my price, so I went back because it was the only thing I could do. You know, I wanted that. I wanted my show. So there you have it. Oh, and by the way, that decision-if anybody ever says to you, " Name your price," do it. That's what I would say. Because, in retrospect, my price, though it was good for the show, genuinely good for the show. You know, they put those commercials back when I was gone. When I left, they put the commercials back. Plus, so I should have named my price, and it should have been a high one. But there you have it-the story of my big retirement and I think Premiere's monumental lack of support. So you know, I needed to get all of that off my chest and out of my gut. That's it. There's lots of good reasons, though, that I am back. I love radio. I mean, I really love it. I've been in radio all my life. Began with ham radio, went to rock and roll radio. Spent a lot of years there. Talk radio. You name it, radio. That's all I've ever done. So that's all I know, and that's why I'm here. Now I've got a very wonderful wife right now. By the way, not 13 years of age, as the internet seems to suggest, but twenty nine be thirty March first. Who's very very supportive? That's Airyn, my wife, now seven years. We've got a wonderful six year old, proud to be in the first grade, daughter named Asia. So, Airyn and Asia now get up early at about six in the morning for school every day. Well, I'm a nocturnal being, and I've been one all my life. I can't do that. So here I am with a stable, happy family. I get a message on Facebook from a guy named Jeremy Coleman, and that was pretty cool because he had to pay five bucks because I've got five thousand members in Facebook, so he had to pay five bucks. And I called him, and he said, " You know, why don't you come to?" And I've had terrestrial offers all over the place, couple of really big ones, turned them down, but here is Jeremy saying, " Come to Sirius XM and just have fun." Do you know, like three three hours, four days a week, and just do what you want, have fun. That was it. I'm like an old radio pirate. That was too much for me, so I rounded up some old buddies, Keith Rowland, did `ArtBell.com` way back when. Keith Rowland's doing `ArtBell.com` now. Fact: If you don't believe it, go over there and take a look. `ArtBell.com`. You've got a good reason to go over there because we've got something called the wormhole. No, not fast blast. That was yesterday. Today, with a name like dark matter, the way you can send a message to me is pretty cool. You can do it by going to `artbell.com`. Look for the wormhole, and then if you have a question from me, a comment for me, or my guest, the wormhole will digest it in Arizona. It with what the website is. It will come whizzing all the way over here to Nevada and appear magically on my screen. And you don't have to be any special kind of anything to use the wormhole. You can all use it. So, how many of you guessed what my bumper music theme would be? Everybody was trying. Ride my seesaw was such an obvious choice. Want to take a ride, right? And a ride is what it's going to be. This is going to be an awful lot of fun. Anyway, here I am on Sirius XM. There's no rules, folks. Oh, well, there's one. No bad language. Now I know to the Sirius XM crowd that may seem, you know, like anti Fourth Amendment or something. I don't but we don't need bad language here to do what we do. And besides, we serve up an audience that's somewhere between you know twelve and eighty, maybe more. So there is no point in antagonizing them with bad language, and there's no need, you know, because you can convey information, surprise, shock, whatever, without resorting to bad language. We never did, and I wouldn't want it now. So no bad language. Restrain thyself. Now I did, and oh, by the way, when we do open lines, they are going to be unscreened open lines, Right, unscreened. That means you just let it ring, and I'll pick it up. Now, don't call right now because I'm not ready for calls. But when we do do open lines, they're going to be unscreened. We have a guest, yes. We'll screen just to the degree that we'll make sure you have a relevant question for the guest. But otherwise, uh huh. Otherwise, we'll not screen. Let's see anything. Oh, politics! I said we wouldn't talk about politics, but you know, it'll sneak in a little bit. There's no way to avoid it. If you talk about global warming or cooling as latest news, you know it's going to get a little political. I mean, some topics just you can't avoid. That's all there is to it. So there'll be a little bit of that. But I have interests that lie in other areas, you know. Science, the paranormal, our very existence, stuff like that. So we're about to get underway. I think it seems to me there's something else I wanted to tell you, and it's skipping my mind right now. So that's kind of it. A little bit of politics, only when it relates. Oh, I know what it was. Last night I was sitting in this studio, listening to whoever was on around like midnight or one a.m., and it was hilarious because it was one talk talker's talking to another, and he was saying, you know, are you going to listen tomorrow night? You know, this guy talks about aliens. Are you going to listen to that? Of course, we talk about much more than aliens, but they come up. And they were joking about and having good old time at my expense. And so I sat and listened. You know, it kind of piqued my interest. So I sat and listened a little bit. And I guess I listened for an hour because they started taking calls. They tried to go off to some other topic, you know, but they began taking calls on whatever show this was, and every single call was about aliens. Totally cracked me up. I mean, here they were having a few jokes at my expense. Hey, he's coming on tomorrow night. He's going to talk about aliens. Why don't they just float down? I heard, and then they began going to the phones, and every single call was about aliens. And I think I may have heard a crack toward the end of it. Well, maybe we ought to be talking about aliens. Anyway, we're going to take a quick break here. My old friends at C. Crane are back. The C. Crane Company with the best electronics the world has ever seen, and here comes the first one tonight. It's the Super USB Wi-Fi Antenna Three. Now we live in a Wi-Fi world. Now everybody's got it, right? And by the way, if you've got a, if you if you've got Wi-Fi, then you might want to make really sure that you get everything, you know, like your router as high as you can, because you get a better signal that way. And then they make antennas too to make your router a little stronger. But I mean, if you want good Wi-Fi, I've got a product here that man, you've got to have. It's only $99.95, and wait, and I'm supposed to give the price at the end, right? But it's worth every penny. It's the Super USB Wi-Fi Antenna Three. You plug it into your computer via the USB port, right? Load a little software, and now you have this incredible super duper Receiver that will receive internet from. Believe me, far, far away. In fact, if you're a trucker, do me a favor and ask another trucker by CB if they've got the USB Wi-Fi antenna from C. Crane. If they do, they'll give you the recommendation. I don't care what kind of truck stop you're at, or you know, if you're near a Starbucks or whatever with Wi-Fi, this thing will pull it in like two or three times further than your laptop's natural Wi-Fi connection. This thing is incredible. It's kind of skinny. It's got a couple suction cups on it, so you can put it. For example, if you're in a truck, you can put it on the window. If you're in an apartment, you can put it on your window. I was in Manila. I got three other services. When I plugged in the USB, a Wi-Fi antenna, I got like eighty-two, and this thing is awesome. So $99.95. You can see it at `ccrane.com`, and better yet, you can order it right now at 800-522-8863. That's 800-522-8863. The C. Crane Company. They make the wildest, best electronics in the world. Short break, and we'll be right back.
+Oh, thank God! I'm finally on. Hi, everybody. This is Dark Matter. It's a brand new program. There will be listeners from Sirius XM, new ones, and they're probably going, "What's this all about?" And then there's going to be my group that's probably come over from Terrestrial Radio. Well, welcome, ladies and gentlemen, to Extra Terrestrial Radio. This is going to be fun. It's strange because before the show began, and for days or maybe weeks now, I've been sweating it, really sweating it. But just before the program tonight, a half hour, an hour before, I began, you know, pacing back and forth, sweat breaking out on my forehead, sweat breaking out all over me. But just before it began, I just played some music that I love. You know, I'm a music nut, as most of you know, and a strange kind of calm descended on me. And so now I'm calm. Now I've got something I've got to do tonight. We're going to have Michio Kaku, Professor Kaku, on. He is probably America's premier theoretical physicist, and it's really, really, really interesting stuff. I'm sure a lot of you have seen Michio on TV, various science shows. In fact, actually, he's all over TV. We're going to talk to him about that. But there's something I've got to do at the beginning of the show, and I promised my listeners I would do this. So some of you here on SiriusXM may not digest this very well, but it won't be long, and then we'll begin the regular show. Yeah, here I am back, and of course the question is: everybody who's wanted to interview me is why are you back? Why? And so I'm here tonight to answer that. But to answer it, I need to relate a little bit of history. Something I've never talked about. Something I've wanted to talk about for years now. So, a little history. I've been called a serial retiree, and some of it is a you know fair wrap. There were short periods where I left broadcasting because of the events that occurred to my family and my life. In my life, my son was attacked. There were false allegations that were made about me. Then I had to take legal action over it. My wife of 16 years, dear Ramona, died unexpectedly. These sorts of things that come along in life-they're big things too. Would stop most people, I think, in their tracks, and they stop me. In each case, though, I did return to broadcasting as soon as I could. In some cases, you know, like the my son and so forth and so on. It was a matter of days before I got back. There was one long period of time when I was gone, and this is the one that I have never talked about. I'm going to tonight. That was nine months to a year, somewhere in there, that I was gone, and that fairly is a retirement. The reason for it is the reason for my falling out with Premiere Radio and Clear Channel. For years now, I've held something inside of me that to move forward, I'm going to have to get out. So here it comes. I've got a lot of anger, institutional hatred, actually, for Premiere Radio. That if anything has grown in recent weeks and days. So tonight, I guess I want to tell you why and clear the air, and then I'll be done with it. Back in ' 98, my son was sexually assaulted by his high school teacher, who was HIV positive. That man is now serving a prison sentence for that attack, and my son, to this day, suffers deep scars which have never healed and never may. Thank God, of course, he's not a HIV positive or has AIDS or anything like that. Anyway, while trying to deal with all of that, a couple of radio hosts went on international radio. And said there was a secret sealed indictment here in Pahrump, Nevada, charging me, Art Bell, with child molestation. My God, a more horrible thing I can't imagine. It's right on up there with murder, maybe worse. Right? I think murderers are treated better in prison, so it's really an awful allegation. Then others began repeating it, and worse. To be very, very clear, and I want to be, there was an indictment, not naming me. Oh no! But of course, the teacher who had attacked my son. Well, I immediately contacted Premiere Radio, and requested their legal help in defending my reputation as well as that of the companies. Right? It's their reputation that's on the line too, wouldn't you think? Anyway, at the time, my show was clearing. I think more affiliates than Rush Limbaugh's. Not more. I'm sorry. More than anybody save Rush Limbaugh. So I assumed that the company would leap to our collective defense. I mean, that's a horrible allegation, right? Boy, was I wrong. I had gone to the top management for help. I received a memo shortly thereafter, which I'm sure they didn't intend for me to get, but I-I got it. I've still got it. It was from a manager at Premiere to another manager, actually vice president, that said, in part, "Get this: it was a worthless lawsuit, and besides, Premiere had not been defamed." I went nuts. To me, then and now, it's totally beyond incredible that any company could not act to protect one of their big assets, their host, and their own reputation. How could it be? How could it be? I just seethed about it inside for years, and until now, that they could let me, you know, sort of slowly twist in the wind like that. Some of it's really hard to put into words. It affected me so heavily. Of course, I pursued the legal case myself, my own cost. And then, in 2000, not quite yet through the legal case. You know, I said to them. Buy. You know, I'm just not dealing with this buy, and that's why I left. Well, finally, after a long absence, the show, I guess, was in some distress. It had lost affiliates, and so the president of Premiere Radio at that time, as well as the CEO of Clear Channel, the big guy himself, both came a call and they sat on my couch. And they said, "We want you back. Name your price." Now, bear in mind, these are two guys who could have, you know, stepped in and said, you know, forget this memo, forget this lawyer. We're going to back this guy up and ourselves at the same time. They could have, but they didn't. So I think I may have initially suggested that they do some sort of procreation calisthenics with each other or something. I said, look, you know, if name your price. I said you don't have enough money. I said things that can't be repeated here, and well, actually, on SiriusXM they could, but we're not doing that on this show. By the way, we'll get to that here in a minute. So they sat there and said, "Well, look, we screwed up big time. We're prepared to pay your legal costs." Then I said more things that shouldn't be repeated. That amounted to hell. No, you know, no way. Finally, though, you know, after some days of reflection, I relented for a good reason. I had a contract with them, and I had a non compete, which means I couldn't go back on the air, and I wanted to get back on the air. That's what I do all this for is to, you know, is to have fun, to be on the air. And so, with a non compete, well, you know, if I didn't go back to them, I didn't go back. So, I finally came up with my price. My price was that they drop four minutes of commercial time every single hour. They met my price, so I went back because it was the only thing I could do. You know, I wanted that. I wanted my show. So there you have it. Oh, and by the way, that decision-if anybody ever says to you, "Name your price," do it. That's what I would say. Because, in retrospect, my price, though it was good for the show, genuinely good for the show. You know, they put those commercials back when I was gone. When I left, they put the commercials back. Plus, so I should have named my price, and it should have been a high one. But there you have it-the story of my big retirement and I think Premiere's monumental lack of support. So you know, I needed to get all of that off my chest and out of my gut. That's it. There's lots of good reasons, though, that I am back. I love radio. I mean, I really love it. I've been in radio all my life. Began with ham radio, went to rock and roll radio. Spent a lot of years there. Talk radio. You name it, radio. That's all I've ever done. So that's all I know, and that's why I'm here. Now I've got a very wonderful wife right now. By the way, not 13 years of age, as the internet seems to suggest, but 29, be 30 March 1st. Who's very very supportive? That's Airyn, my wife, now seven years. We've got a wonderful six year old, proud to be in the first grade, daughter named Asia. So, Airyn and Asia now get up early at about six in the morning for school every day. Well, I'm a nocturnal being, and I've been one all my life. I can't do that. So here I am with a stable, happy family. I get a message on Facebook from a guy named Jeremy Coleman, and that was pretty cool because he had to pay five bucks because I've got 5,000 members in Facebook, so he had to pay five bucks. And I called him, and he said, "You know, why don't you come to?" And I've had terrestrial offers all over the place, couple of really big ones, turned them down, but here is Jeremy saying, "Come to Sirius XM and just have fun." Do you know, like three hours, four days a week, and just do what you want, have fun. That was it. I'm like an old radio pirate. That was too much for me, so I rounded up some old buddies, Keith Rowland, did `artbell.com` way back when. Keith Rowland's doing `artbell.com` now. Fact: If you don't believe it, go over there and take a look. `artbell.com`. You've got a good reason to go over there because we've got something called the wormhole. No, not fast blast. That was yesterday. Today, with a name like dark matter, the way you can send a message to me is pretty cool. You can do it by going to `artbell.com`. Look for the wormhole, and then if you have a question from me, a comment for me, or my guest, the wormhole will digest it in Arizona. It with what the website is. It will come whizzing all the way over here to Nevada and appear magically on my screen. And you don't have to be any special kind of anything to use the wormhole. You can all use it. So, how many of you guessed what my bumper music theme would be? Everybody was trying. Ride my seesaw was such an obvious choice. Want to take a ride, right? And a ride is what it's going to be. This is going to be an awful lot of fun. Anyway, here I am on Sirius XM. There's no rules, folks. Oh, well, there's one. No bad language. Now I know to the Sirius XM crowd that may seem, you know, like anti Fourth Amendment or something. I don't but we don't need bad language here to do what we do. And besides, we serve up an audience that's somewhere between you know 12 and 80, maybe more. So there is no point in antagonizing them with bad language, and there's no need, you know, because you can convey information, surprise, shock, whatever, without resorting to bad language. We never did, and I wouldn't want it now. So no bad language. Restrain thyself. Now I did, and oh, by the way, when we do open lines, they are going to be unscreened open lines, Right, unscreened. That means you just let it ring, and I'll pick it up. Now, don't call right now because I'm not ready for calls. But when we do do open lines, they're going to be unscreened. We have a guest, yes. We'll screen just to the degree that we'll make sure you have a relevant question for the guest. But otherwise, uh huh. Otherwise, we'll not screen. Let's see anything. Oh, politics! I said we wouldn't talk about politics, but you know, it'll sneak in a little bit. There's no way to avoid it. If you talk about global warming or cooling as latest news, you know it's going to get a little political. I mean, some topics just you can't avoid. That's all there is to it. So there'll be a little bit of that. But I have interests that lie in other areas, you know. Science, the paranormal, our very existence, stuff like that. So we're about to get underway. I think it seems to me there's something else I wanted to tell you, and it's skipping my mind right now. So that's kind of it. A little bit of politics, only when it relates. Oh, I know what it was. Last night I was sitting in this studio, listening to whoever was on around like midnight or one a.m., and it was hilarious because it was one talk host talking to another, and he was saying, you know, are you going to listen tomorrow night? You know, this guy talks about aliens. Are you going to listen to that? Of course, we talk about much more than aliens, but they come up. And they were joking about and having good old time at my expense. And so I sat and listened. You know, it kind of piqued my interest. So I sat and listened a little bit. And I guess I listened for an hour because they started taking calls. They tried to go off to some other topic, you know, but they began taking calls on whatever show this was, and every single call was about aliens. Totally cracked me up. I mean, here they were having a few jokes at my expense. Hey, he's coming on tomorrow night. He's going to talk about aliens. Why don't they just float down? I heard, and then they began going to the phones, and every single call was about aliens. And I think I may have heard a crack toward the end of it. Well, maybe we ought to be talking about aliens. Anyway, we're going to take a quick break here. My old friends at C. Crane are back. The C. Crane Company with the best electronics the world has ever seen, and here comes the first one tonight. It's the Super USB Wi-Fi Antenna 3. Now we live in a Wi-Fi world. Now everybody's got it, right? And by the way, if you've got a, if you if you've got Wi-Fi, then you might want to make really sure that you get everything, you know, like your router as high as you can, because you get a better signal that way. And then they make antennas too to make your router a little stronger. But I mean, if you want good Wi-Fi, I've got a product here that man, you've got to have. It's only $99.95, and wait, and I'm supposed to give the price at the end, right? But it's worth every penny. It's the Super USB Wi-Fi Antenna 3. You plug it into your computer via the USB port, right? Load a little software, and now you have this incredible super duper Receiver that will receive internet from. Believe me, far, far away. In fact, if you're a trucker, do me a favor and ask another trucker by CB if they've got the USB Wi-Fi antenna from C. Crane. If they do, they'll give you the recommendation. I don't care what kind of truck stop you're at, or you know, if you're near a Starbucks or whatever with Wi-Fi, this thing will pull it in like two or three times further than your laptop's natural Wi-Fi connection. This thing is incredible. It's kind of skinny. It's got a couple suction cups on it, so you can put it. For example, if you're in a truck, you can put it on the window. If you're in an apartment, you can put it on your window. I was in Manila. I got three other services. When I plugged in the USB, a Wi-Fi antenna, I got like eighty-two, and this thing is awesome. So $99.95. You can see it at `ccrane.com`, and better yet, you can order it right now at 800-522-8863. That's 800-522-8863. The C. Crane Company. They make the wildest, best electronics in the world. Short break, and we'll be right back.
 
 [00:23:11] Ross Mitchell:  
-It's XM, baby, and we're very serious To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
+It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:23:25] Art Bell:  
-All right. A little note about that those phone numbers. All right. We're not ready to take calls. Do not call now. Do not call now. And the reason is, if you do, it'll only ring twenty times, and then we'll hang up on you. And that will probably frustrate you and make you angry. So that's it. I'm watching the lines. Hang up and wait. We're going to interview Dr. Kaku, and then at some point, if he so desires, we will take calls. And then, if he's only here for you know two and a half hours. Then we'll take an hour of open lines, unscreened. All right, let's do it. Dr. Michio Kaku is an internationally recognized authority in theoretical physics and the environment. He holds the Henry Semat Professorship in theoretical physics at the City College and the Graduate Center of the City University of New York. It's quite a sentence. He has lectured around the world, and his Ph.D. level textbooks are actually required reading at many of the top physics labs. Dr. Kaku graduated from Harvard in 1968, summa cum laude, number one in his physics class. No surprise, huh? Received his Ph.D. from the University of California at Berkeley Radiation Lab in 1972. There's a place for you. That there are stories. He held a lectureship at Princeton University in 1973. Joined the faculty at the City University of New York, where he has been a professor of theoretical physics now for 25 years. His goal is to help complete Einstein's dream of a theory of everything-a single equation, he likes to say, no bigger perhaps than your thumb, which would unify all the fundamental forces in the universe. My God, Dr. Kaku, welcome.
+All right. A little note about that those phone numbers. All right. We're not ready to take calls. Do not call now. Do not call now. And the reason is, if you do, it'll only ring 20 times, and then we'll hang up on you. And that will probably frustrate you and make you angry. So that's it. I'm watching the lines. Hang up and wait. We're going to interview Dr. Kaku, and then at some point, if he so desires, we will take calls. And then, if he's only here for you know two and a half hours. Then we'll take an hour of open lines, unscreened. All right, let's do it. Dr. Michio Kaku is an internationally recognized authority in theoretical physics and the environment. He holds the Henry Semat Professorship in theoretical physics at the City College and the Graduate Center of the City University of New York. It's quite a sentence. He has lectured around the world, and his Ph.D. level textbooks are actually required reading at many of the top physics labs. Dr. Kaku graduated from Harvard in 1968, summa cum laude, number one in his physics class. No surprise, huh? Received his Ph.D. from the University of California at Berkeley Radiation Lab in 1972. There's a place for you. That there are stories. He held a lectureship at Princeton University in 1973. Joined the faculty at the City University of New York, where he has been a professor of theoretical physics now for 25 years. His goal is to help complete Einstein's dream of a theory of everything-a single equation, he likes to say, no bigger perhaps than your thumb, which would unify all the fundamental forces in the universe. My God, Dr. Kaku, welcome.
 
 [00:25:30] Michio Kaku:  
 Welcome. Well, I'm glad to be on your show, Art. It's been a while, huh?
@@ -62,7 +62,7 @@ Okay, but nobody understands. What it comes down to is this, really, folks. If y
 That's right. If you take two electrons and bring them together so they vibrate in unison, and then you separate them, an invisible umbilical cord connects them. No matter how far they are separated, you can separate them to the ends of the galaxy, and you vibrate one, and in some sense, the other one is aware of the fact that it's attached to an object on the other side of the galaxy. Amazing. That's
 
 [00:28:18] Art Bell:  
-Well, more than amazing. I think Einstein said, " Spooky, something at a distance."
+Well, more than amazing. I think Einstein said, "Spooky, something at a distance."
 
 [00:28:24] Michio Kaku:  
 Yeah, spooky action at a distance, said Einstein.
@@ -74,7 +74,7 @@ Okay, but it's not possible. I mean, without communication of A and B, how would
 Well, in some sense, they are. Electrons spin up and down. So, if you know that one electron is spin up, then its partner is going to be spin down. But if you separate them and you measure the spin of one electron and it's down, then instantly, faster than the speed of light, you now know that an object on the other side of the galaxy is spin up, which is amazing. It's astounding, but
 
 [00:29:03] Art Bell:  
-It's amazing and astounding. But professor, I'm a ham radio operator, and I can transmit fifteen hundred watts through a very effective antenna from here to Moscow. Let's say. And I'm going sublight, not light speed, but sublight, little bit. And so there is communication, but it takes me a big transmitter, a giant antenna, and I may or may not be heard in Moscow. My point is, how are these things? How are they talking?
+It's amazing and astounding. But professor, I'm a ham radio operator, and I can transmit 1,500 watts through a very effective antenna from here to Moscow. Let's say. And I'm going sublight, not light speed, but sublight, little bit. And so there is communication, but it takes me a big transmitter, a giant antenna, and I may or may not be heard in Moscow. My point is, how are these things? How are they talking?
 
 [00:29:39] Michio Kaku:  
 Well, we don't know. We just know that spin is conserved, so that if one electron is spin up, the other one is spin down, so the total sum is zero. But if you separate them, the memory of them being attached, stays with them, even though you separate them over light years. And if you measure one being spin up, the other one is automatically spin down, and you now know that faster than the speed of light. Now Einstein, of course, hated that idea going faster than the speed of light, but we do this in the laboratory. Now there is a catch, however. Einstein, in some sense, has the last laugh. It turns out that the information you send across this process is random information. That is, you cannot send Morse code this way. But in some sense, everything is entangled. Every atom of your body, in some sense, is entangled with another atom on the other side of the galaxy, which is amazing if you think about it.
@@ -101,7 +101,7 @@ Well, you know some of the greatest minds of quantum mechanics, like Eugene Wign
 Right.
 
 [00:33:00] Michio Kaku:  
-So the observation process, in some sense, determines its state, and this means that since observation requires consciousness, only conscious beings can make measurements. We think right. This means that consciousness is required to make an observation, and this goes back to what is called the Schrödinger cat problem, where if I put a cat in a box and I attach a gun to the cat so the gun can kill the cat, is the cat dead or alive? Well, before you open the box, we physicists have to add the wave function of a dead cat to the wave function of a live cat. The cat is neither dead nor alive. When you open the box, then you say, " Aha, the cat is alive." So this means that observation that is opening the box, in some sense, determined that the cat was alive.
+So the observation process, in some sense, determines its state, and this means that since observation requires consciousness, only conscious beings can make measurements. We think right. This means that consciousness is required to make an observation, and this goes back to what is called the Schrödinger cat problem, where if I put a cat in a box and I attach a gun to the cat so the gun can kill the cat, is the cat dead or alive? Well, before you open the box, we physicists have to add the wave function of a dead cat to the wave function of a live cat. The cat is neither dead nor alive. When you open the box, then you say, "Aha, the cat is alive." So this means that observation that is opening the box, in some sense, determined that the cat was alive.
 
 [00:33:51] Art Bell:  
 I don't. I follow everything up to the point where you said it determined.
@@ -122,7 +122,7 @@ Right.
 When you open the box, the so-called wave function collapses, so it then degenerates into a live cat or a dead cat. Before it has a choice. Once you open the box, it's either dead or alive. So the observation process determined the fact that it exists in a certain state. So, even though this sounds bizarre, this is the way electrons work, and that's why we have laser beams. Laser beams are a direct consequence of this. You know why are laser beams so bizarre and so strange? It's precisely because the laser beam is a quantum effect.
 
 [00:34:57] Art Bell:  
-All right, but I hate this, but I still don't get how my opening the box and observing that the cat was alive helped the cat be alive. It's a fifty-fifty prop. It could have been dead too, right? And I observed that.
+All right, but I hate this, but I still don't get how my opening the box and observing that the cat was alive helped the cat be alive. It's a 50-50 prop. It could have been dead too, right? And I observed that.
 
 [00:35:13] Michio Kaku:  
 That's right. It could have been dead as well, but the fact that when you open the box, you now know the state of the cat. Okay, that means that observation collapses the wave, so the wave is no longer oscillating between being dead and alive. The wave has to choose. The wave has to choose whether the cat is dead or alive.
@@ -131,10 +131,10 @@ That's right. It could have been dead as well, but the fact that when you open t
 Well, that would be the wave choosing, not me.
 
 [00:35:35] Michio Kaku:  
-Ah, yeah, we don't choose ahead of time the fact that the cat is alive. We don't choose; it's the observation process that that chooses it. So, by opening the box, you now know the cat is, let's say, alive. We can't choose that it's alive. It's a fifty-fifty either alive or
+Ah, yeah, we don't choose ahead of time the fact that the cat is alive. We don't choose; it's the observation process that that chooses it. So, by opening the box, you now know the cat is, let's say, alive. We can't choose that it's alive. It's a 50-50 either alive or dead.
 
 [00:35:50] Art Bell:  
-Dead. Okay, now I get it.
+Okay, now I get it.
 
 [00:35:53] Michio Kaku:  
 Right, and this works for electrons, and it works for transistors, and that's why your laptop works. You know why is it that transistors and laptops are so miraculous and do so many crazy things? It's precisely because of this effect. If quantum mechanics were turned off, lasers would no longer work. The satellites we have in outer space wouldn't work. The internet would collapse. All modern electronics would grind to a halt if the quantum mechanical interpretation is turned off. So we live the quantum theory every single second. You're online.
@@ -143,7 +143,7 @@ Right, and this works for electrons, and it works for transistors, and that's wh
 Wow. Okay. All right. Let's change gears. I'm sorry. I just had to ask about that. And there's one one other thing. Remember, we've got a big new audience here. We're on Sirius XM. So if you would run through the various types of civilizations that that I know you measure or it's a way of measuring, I guess. And again, we are before we even begin, we remain. I take it a type zero.
 
 [00:36:57] Michio Kaku:  
-That's right. We physicists like to measure everything in terms of energy. That's how we quantify things, including civilizations in outer space. So if you look at outer space, there must be three types of civilizations: type one, type two, type three, depending on energy output. Eventually, a civilization becomes planetary. They control the oceans. They mine the. They can mine the earth. They can mine the oceans. They control the weather, so they control all planetary energy, like volcanoes and earthquakes. That's type one. Type two is they've exhausted the power of a planet, and they start to mobilize the power of a star. They play with stars, like Star Trek. The Federation of planets would be a very typical type two civilization, where they've colonized just a few star systems. Then eventually you exhaust the power of a star, and you go to the galaxy. That's type three, where you roam the galactic space lanes, like the Empire of Empire Strikes Back. So we have planets, stars, and galaxies. But recently I was speaking in London, and a little kid comes up to me, and he says, " Professor, you're wrong. There's got to be type four." And I said, " Well, you're crazy. There's no such thing as type four. They're only planets, stars, and galaxies." And he said, " No, this is type four. The power of the continuum." And then I realized, yeah, there is something beyond galactic power, and that's dark energy, and that's the continuum. That's the power of the Q. And I realized, oh my God, there really is an extragalactic source of energy out there-dark energy-which actually makes up about seventy-three percent of the universe's energy.
+That's right. We physicists like to measure everything in terms of energy. That's how we quantify things, including civilizations in outer space. So if you look at outer space, there must be three types of civilizations: type one, type two, type three, depending on energy output. Eventually, a civilization becomes planetary. They control the oceans. They mine the. They can mine the earth. They can mine the oceans. They control the weather, so they control all planetary energy, like volcanoes and earthquakes. That's type one. Type two is they've exhausted the power of a planet, and they start to mobilize the power of a star. They play with stars, like Star Trek. The Federation of planets would be a very typical type two civilization, where they've colonized just a few star systems. Then eventually you exhaust the power of a star, and you go to the galaxy. That's type three, where you roam the galactic space lanes, like the Empire of Empire Strikes Back. So we have planets, stars, and galaxies. But recently I was speaking in London, and a little kid comes up to me, and he says, "Professor, you're wrong. There's got to be type four." And I said, "Well, you're crazy. There's no such thing as type four. They're only planets, stars, and galaxies." And he said, "No, this is type four. The power of the continuum." And then I realized, yeah, there is something beyond galactic power, and that's dark energy, and that's the continuum. That's the power of the Q. And I realized, oh my God, there really is an extragalactic source of energy out there-dark energy-which actually makes up about 73% of the universe's energy.
 
 [00:38:45] Art Bell:  
 So, dark matter.
@@ -179,7 +179,7 @@ Well, this is the most historic transition in the history of our civilization: t
 I should say that's a big change. Yeah, that makes me feel better. I feel a lot better now.
 
 [00:41:38] Michio Kaku:  
-Yeah, and I think fifty that you know we have a fighting chance that that we'll make it to type one.
+Yeah, and I think 50-50, you know, we have a fighting chance that we'll make it to type one.
 
 [00:41:43] Art Bell:  
 Okay, look, it wasn't that long ago that we spoke. Now between then and now, what's encouraged you?
@@ -221,10 +221,10 @@ Three of them, right? Three liquefactions of molten uranium, and you realize tha
 Professor. Hold tight, right there. I'm going to hold you right there for a second and talk about one other C. Crane product. This is it. We have like two breaks in an hour, or something like that. This is a Senta Ally, and boy, it is your friend. It is your ally. It's really hard to describe. This baby is about I don't know about 14 inches, I would guess, long. It's sort of round. It's a stereo portable speaker, ladies and gentlemen. And you can connect it to your cell phone. You can pair it to your cell phone, and when you do, you can play the tunes on your cell phone, and they come out sounding like a symphony orchestra. I mean, really excellent stereo, loud too. Now the Senta is rechargeable. It accepts Bluetooth, USB thumb drive, an SD card, an eighth-inch patch cord. If you want to go that old way, and it's got a built-in FM radio. This is like everything in a little. Well, put it this way: when it was demonstrated to me by Bob Crane a few months ago, when I was up visiting him, I went, I've got to have one. And then I've shown it to other people, and they have all gone. I've got to have one. Go to `ccrane.com` and look at it. You've got to see it for yourself. You can use it, for example, have it in the kitchen, have your cell phone in the living room. It's great for barbecues. You can take it anywhere you want out to the lake, your kitchen counter, anywhere doesn't matter. Fantastic stereo sound compared to what otherwise comes out of a cell phone, which is tinny and well, you know. How much? Always an important question. $69.95 on sale right now. Call C. Crane right now. They have operators sitting by. They don't stand. They sit. I would two thousand operator. 1-800-522-8863. That's 1-800-522-8863. The C. Crane Company. They make the best electronics in the world. I'm Art Bell, and you're listening to Dark Matter.
 
 [00:47:54] Ross Mitchell:  
-The new frontier for art. Bell's dark matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836. Boy,
+Space, the new frontier for Art Bell's Dark Matter. To call the show, please dial 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:48:04] Art Bell:  
-It's good to be back. It's great to be back. My guest is Professor Michio Kaku. I think our nation's premier physics explainer, also the co-discoverer of string theory. Just so you know, the amount of weight you're in the presence of. Good morning, afternoon, evening. Dark matter in progress. I'm Art Bell. I want to note the passing of a friend, Wayne Green. He's a ham radio guy, the originator of 73 Magazine, so much more in electronics. Passed, I think, on the fourteenth. Take care, buddy. See you eventually. Dark matter. The premier broadcast underway right now. My guest, Dr. Michio Kaku, and we're back, Professor. Before Fukushima, what are the possibilities, both you know, good and bad?
+Boy, it's good to be back. It's great to be back. My guest is Professor Michio Kaku. I think our nation's premier physics explainer, also the co-discoverer of string theory. Just so you know, the amount of weight you're in the presence of. Good morning, afternoon, evening. Dark Matter in progress. I'm Art Bell. I want to note the passing of a friend, Wayne Green. He's a ham radio guy, the originator of 73 Magazine, so much more in electronics. Passed, I think, on the 14th. Take care, buddy. See you eventually. Dark Matter. The premiere broadcast underway right now. My guest, Dr. Michio Kaku, and we're back, Professor. Before Fukushima, what are the possibilities, both you know, good and bad?
 
 [00:49:12] Michio Kaku:  
 Well, you know, nuclear energy had so much promise decades ago. Many futurists predicted that by the year two thousand, we would have a thousand reactors and a thousand breeder reactors in the United States. Now we're lucky to just have a hundred ordinary reactors, and we have zero breeder reactors, so there's been a collapse of nuclear energy in the United States. However, in Japan, we have something even worse. Right now, we have this raging meltdown that's in a temporary stasis. Right now, every single nuclear power plant in Japan is shut down, every single one. Zero energy output from nuclear energy right now.
@@ -260,7 +260,7 @@ So, is that what they're facing in Japan? I mean, are there some jobs that are s
 Yeah. Well, at Chernobyl, many people were sent in just for a few minutes, just for a few minutes to do these very important tasks. Robots, for example, cannot do these tasks. No matter how many science fiction movies we've seen with robots in them, robots can barely turn a screwdriver, and so robots have been a total failure at Fukushima. And as a consequence, the Pentagon, the U.S. Pentagon, has now set up a crash program to develop robots that can actually turn screws and turn valves.
 
 [00:53:38] Art Bell:  
-Robots have been a giant failure worldwide anyway. I mean, when I was a kid, we all thought, " Oh man, robots will be doing the dishes and cleaning the rugs and everything else." By the time we're grown up,
+Robots have been a giant failure worldwide anyway. I mean, when I was a kid, we all thought, "Oh man, robots will be doing the dishes and cleaning the rugs and everything else." By the time we're grown up,
 
 [00:53:50] Michio Kaku:  
 Yeah, no, robots have the intelligence of an insect, like a cockroach, a retarded lobotomized cockroach. They're very slow. The robots we have at MIT. Okay, and you know you put them inside Chernobyl and all they do is get lost.
@@ -269,10 +269,10 @@ Yeah, no, robots have the intelligence of an insect, like a cockroach, a retarde
 Can I stop you for one second and ask why? Why have we made not made more strides in robotics?
 
 [00:54:13] Michio Kaku:  
-We made a mistake fifty years ago. We thought that the brain is a computer, but you see, the brain is not a digital computer. There is no Windows. There is no Pentium chip. There is no software. There is no programming. There is no subroutines. The brain is not a digital computer. It's a learning machine. It's called a neural network. It learns and it changes itself after it learns. Right now, your laptop today is just as stupid as it was yesterday because laptops never change. They never learn anything, and that's the difference between a digital computer robot and a human brain. The brain does one thing: learn. Okay? It doesn't compute. It doesn't add. It doesn't subtract like what ordinary robots do. Robots
+We made a mistake 50 years ago. We thought that the brain is a computer, but you see, the brain is not a digital computer. There is no Windows. There is no Pentium chip. There is no software. There is no programming. There is no subroutines. The brain is not a digital computer. It's a learning machine. It's called a neural network. It learns and it changes itself after it learns. Right now, your laptop today is just as stupid as it was yesterday because laptops never change. They never learn anything, and that's the difference between a digital computer robot and a human brain. The brain does one thing: learn. Okay? It doesn't compute. It doesn't add. It doesn't subtract like what ordinary robots do. Robots are adding-
 
 [00:54:58] Art Bell:  
-Are adding. My Windows Seven does not learn.
+My Windows 7 does not learn.
 
 [00:55:01] Michio Kaku:  
 Right. And you know, robots are adding machines, very sophisticated. So it gives you the appearance that it's thinking, but it's actually not thinking at all; just adding. While we are learning machines, and that's why at Fukushima, we have robots that can't even turn a screwdriver. That bad.
@@ -353,10 +353,10 @@ Yeah,
 And that means somewhat Earth-like, yes.
 
 [01:02:16] Michio Kaku:  
-Yeah, that's right. Last time we talked, you know, we were just hoping that we would be able to identify planets way out there orbiting other stars. Now we've identified two thousand planets, and now we can take a census of the Milky Way galaxy. This is a first. We've never been able to do this before. We now realize that over fifty percent of all stars at night you see in the Milky Way have planets of some sort. Over fifty percent of all stars have planets, and of them, we think that maybe one out of every two hundred has an Earth-like planet. That means in our own backyard, the Milky Way galaxy, with about two hundred billion stars, we have about a billion Earth-like planets in our own backyard. This is astounding. It
+Yeah, that's right. Last time we talked, you know, we were just hoping that we would be able to identify planets way out there orbiting other stars. Now we've identified 2,000 planets, and now we can take a census of the Milky Way galaxy. This is a first. We've never been able to do this before. We now realize that over 50% of all stars at night you see in the Milky Way have planets of some sort. Over 50% of all stars have planets, and of them, we think that maybe one out of every 200 has an Earth-like planet. That means in our own backyard, the Milky Way galaxy, with about 200 billion stars, we have about a billion Earth-like planets in our own backyard. This is astounding.
 
 [01:03:05] Art Bell:  
-Is astounding, and it begs the question: Where the hell are they?
+It is astounding, and it begs the question: Where the hell are they?
 
 [01:03:11] Michio Kaku:  
 Yeah, well, that's the Fermi paradox. I have my own point of view, and that is: if they can visit us from these fantastic distances, right, hundreds and hundreds of light years, they're probably Type II or more likely Type Three. And you know, our galaxy could be teeming with information being exchanged by different Type Three civilizations. Right? There could be a galactic empire. We could be in the middle of it,
@@ -371,16 +371,16 @@ That's right. We could be in the middle. We could be in the middle of this inter
 So sad. Yeah, they passed this little green blue orb and just kept on going. Nothing there. Nothing of significance. Anyway.
 
 [01:04:02] Michio Kaku:  
-Yeah, I mean, what makes us think that we are so arrogant that they're going to want to land on the White House lawn? Give me
+Yeah, I mean, what makes us think that we are so arrogant that they're going to want to land on the White House lawn? Give me a break.
 
 [01:04:09] Art Bell:  
-A break. There is one other somewhat negative possibility, though, Professor, and that is that nobody ever gets to be a Type One.
+There is one other somewhat negative possibility, though, Professor, and that is that nobody ever gets to be a Type One.
 
 [01:04:20] Michio Kaku:  
 Yeah. The other flip side of this is that perhaps Type Zero civilizations are common like us, but they never make it to Type One. They self destruct. So when we have starships and visit these planets one day, we may see atmospheres that are radioactive, atmospheres that are super hot, atmospheres with germs in them, because they had warfare and they polluted their planet, and perhaps that's a warning that we are now on the verge of becoming Type One. We're making the historic transition, the first time in civilization, from one type to another type, and we may not make it.
 
 [01:04:59] Art Bell:  
-I, you know, at best, you're giving us fifty-fifty to make it to Type One now, and that's pretty good compared to what you were giving.
+I, you know, at best, you're giving us 50-50 to make it to Type One now, and that's pretty good compared to what you were giving.
 
 [01:05:07] Michio Kaku:  
 Oh yeah.
@@ -392,7 +392,7 @@ One in a hundred.
 Right.
 
 [01:05:10] Art Bell:  
-One in a hundred. So we certainly made progress, but I don't know. I mean, on a good day, I'm with you, fifty-fifty. On a bad day, no way.
+One in a hundred. So we certainly made progress, but I don't know. I mean, on a good day, I'm with you, 50-50. On a bad day, no way.
 
 [01:05:19] Michio Kaku:  
 Yeah, but you know, look at the spread of democracy. I mean, you know, when I open the newspaper, I can't believe what's happening. People taking to the streets. I mean, people taking control over their own future. You know, I mean, this was unheard of during the Cold War. During the Cold War, the world was frozen solid. During the Cold War, right?
@@ -431,10 +431,10 @@ That's also possible because you know the way in which we send information may n
 But that's what we do. If you had one opportunity, Professor, to communicate something to life that might be out there, what would you tell them about the human race?
 
 [01:09:18] Michio Kaku:  
-Well, first of all, I would not do what other scientists have done, and that is to advertise our existence and to give our exact coordinates in outer space with regards to the nearby stars. We don't know their intentions. I think their intentions are going to be good because, of course, if they're that advanced, there's plenty of uninhabited planets to plunder for natural resources. They don't have to bother with us, so I think they're going to be peaceful. However, on the small chance that they're not peaceful, I don't think we should advertise our existence. Where they may pick up a medallion and say to themselves, " Lunch, let's go have lunch."
+Well, first of all, I would not do what other scientists have done, and that is to advertise our existence and to give our exact coordinates in outer space with regards to the nearby stars. We don't know their intentions. I think their intentions are going to be good because, of course, if they're that advanced, there's plenty of uninhabited planets to plunder for natural resources. They don't have to bother with us, so I think they're going to be peaceful. However, on the small chance that they're not peaceful, I don't think we should advertise our existence. Where they may pick up a medallion and say to themselves, "Lunch, let's go have lunch."
 
 [01:09:57] Art Bell:  
-Yes, I remember that. I think it was a Twilight Zone. All right, hold it right there, Professor, and we'll be right back. We're going to take one of our two hourly breaks. I guess I can do a third if I want to, but I don't have to. So we'll break here. We'll be right back with Professor Michio Kaku on dark matter. I'm Art Bell.
+Yes, I remember that. I think it was a Twilight Zone. All right, hold it right there, Professor, and we'll be right back. We're going to take one of our two hourly breaks. I guess I can do a third if I want to, but I don't have to. So we'll break here. We'll be right back with Professor Michio Kaku on Dark Matter. I'm Art Bell.
 
 [01:11:55] Ross Mitchell:  
 Wanna take a ride? To initiate a dialogue sequence with Art Bell, please call 1-855-REAL-UFO. That's 1-855-732-5836.
@@ -452,10 +452,10 @@ Well, it's an honor to have you. Higgs boson, the Higgs particle. I saw a specia
 That's right.
 
 [01:13:28] Art Bell:  
-But. How they found it was really weird. In other words, the giant hadron collider or large one, I guess they call it, found it. But they found it not by seeing it, but like seeing where it was. In other words, they made it and it existed for a zillionth of a second and disappeared. So all they did was look at the clutter around it and said, " Ah ha ha ha!" There was Higgs. Is that about right?
+But. How they found it was really weird. In other words, the giant hadron collider or large one, I guess they call it, found it. But they found it not by seeing it, but like seeing where it was. In other words, they made it and it existed for a zillionth of a second and disappeared. So all they did was look at the clutter around it and said, "Ah ha ha ha!" There was Higgs. Is that about right?
 
 [01:13:59] Michio Kaku:  
-Yeah, it's like taking a piano and throwing it out of a ten story building and listening to the crash of the piano, and then from the sound reconstructing what the piano was made of. That's what we physicists have to do. We take protons, smash them like a piano thrown from a ten story building, look at the debris, and then run the videotape backwards. When you run the videotape backwards, then you try to reassemble the piano as it impacts on the ground to reconstruct what the piano looks like. That's how we found the Higgs boson. We smash protons together at trillions of electron volts. Look at all the garbage coming out. Run the videotape backwards to the instant of the collision, and then we say, " Aha, bingo! We see it. There's the Higgs boson."
+Yeah, it's like taking a piano and throwing it out of a ten story building and listening to the crash of the piano, and then from the sound reconstructing what the piano was made of. That's what we physicists have to do. We take protons, smash them like a piano thrown from a ten story building, look at the debris, and then run the videotape backwards. When you run the videotape backwards, then you try to reassemble the piano as it impacts on the ground to reconstruct what the piano looks like. That's how we found the Higgs boson. We smash protons together at trillions of electron volts. Look at all the garbage coming out. Run the videotape backwards to the instant of the collision, and then we say, "Aha, bingo! We see it. There's the Higgs boson."
 
 [01:14:49] Art Bell:  
 Okay, so it's definitely found. You have no doubt in your mind.
@@ -464,7 +464,7 @@ Okay, so it's definitely found. You have no doubt in your mind.
 Yeah, no doubt in my mind. And the next particle to be bagged, I should point out, beyond the Higgs boson is da da dark matter. We hope to actually create dark matter in the laboratory with the Large Hadron Collider. That's the next big animal that we're going to bag. We hope.
 
 [01:15:13] Art Bell:  
-Can you actually? I mean, you can't really. Well, I guess " bag" is a loose term, but you couldn't take a bunch of Higgs particles and bag them at all because you'd just be empty, right?
+Can you actually? I mean, you can't really. Well, I guess "bag" is a loose term, but you couldn't take a bunch of Higgs particles and bag them at all because you'd just be empty, right?
 
 [01:15:28] Michio Kaku:  
 Yeah, and dark matter, as you know, is the strangest form of matter that we've ever, ever even conceived of. First of all, it's invisible, so that if you held dark matter in your hand, it'd be invisible. Second of all, it goes right through you like a ghost. If you held dark matter in your hand, it would literally filter right through your fingers and go through the floor. It would go all the way.
@@ -488,13 +488,13 @@ Wait, wait. Why would it do that?
 Because of gravity. It has no electric charge and therefore it goes right through matter as if it was a ghost. However, it does obey gravity, and so like a ball bouncing back and forth, it'll go all the way to China, stop, reverse itself, and come all the way back to well New York where I am, and oscillate between New York and China, as if the Earth weren't there. That's amazing. Dark matter is some pretty freaky stuff.
 
 [01:16:50] Art Bell:  
-Yes, it is, and it's a perfect title for this program, I thought. So, you actually think we're going to be able to create
+Yes, it is, and it's a perfect title for this program, I thought. So, you actually think we're going to be able to create dark matter?
 
 [01:16:59] Michio Kaku:  
-That's the whole matter? Yes, we're not sure that the Large Hadron Collider is powerful enough because we are, in fact, you know, we're recreating Genesis. We're recreating the instant of the creation of the universe with this machine, and we're not clear that the Large Hadron Collider is large enough to do this, but you know we have our hopes, and we think that the next animal we want to bag beyond the Higgs boson is dark matter. And there's a whole shelf full of Nobel prizes waiting for the young physicists who can figure out what dark matter is. You know, every high school textbook is wrong when they say that the universe is mainly made out of atoms. We now know that's wrong. The universe, as far as matter is concerned, is mainly made out of dark matter. Is it
+Yes, we're not sure that the Large Hadron Collider is powerful enough because we are, in fact, you know, we're recreating Genesis. We're recreating the instant of the creation of the universe with this machine, and we're not clear that the Large Hadron Collider is large enough to do this, but you know we have our hopes, and we think that the next animal we want to bag beyond the Higgs boson is dark matter. And there's a whole shelf full of Nobel prizes waiting for the young physicists who can figure out what dark matter is. You know, every high school textbook is wrong when they say that the universe is mainly made out of atoms. We now know that's wrong. The universe, as far as matter is concerned, is mainly made out of dark matter.
 
 [01:17:42] Art Bell:  
-Possible? I'm sorry. Is it possible, Professor, that dark matter would be a component of or part of the Higgs?
+Is it possible? I'm sorry. Is it possible, Professor, that dark matter would be a component of or part of the Higgs?
 
 [01:17:54] Michio Kaku:  
 We think that the Higgs is ordinary matter in the sense it interacts with the other particles in a very standard way. We think that dark matter is stable, but it has neutral charge, sort of like the neutron. The neutron also has neutral charge. It's unstable, so it disintegrates. However, dark matter is stable. You could, you know, put on your table; it'll fall through the table. But you know, you can temporarily put it on your table. Neutrons are unstable, but neutrons would also be very ghost-like. Neutrons also have zero charge. Neutrons also would just filter right through objects as if they didn't exist because they don't have any charge.
@@ -503,7 +503,7 @@ We think that the Higgs is ordinary matter in the sense it interacts with the ot
 So, with a big enough collider, we're essentially we are creating. I guess it'd be the way to put it. When you bang these together hard enough, eventually, you're going to possibly end up with something that approximates creation. Is that correct?
 
 [01:18:52] Michio Kaku:  
-That's right. We were supposed to have our machine outside Dallas, Texas, the Super Collider, but it was canceled because one congressman asked a physicist, among other things, " Will we find God with your Super Collider?" And the physicist says, " No, we won't find God, but we'll find the Higgs boson." Well, all the jaws hit the floor in Congress. What? $10 billion for a goddamn subatomic particle, and they canceled our machine. Now, I would have answered it differently. I would have said, " God," by whatever signs or symbols you ascribe to the deity. This machine, the super collider, will take us as close as humanly possible to his greatest creation, and that is genesis. This is a genesis machine. It'll recreate on a tiny, microscopic scale the instant of creation. That's what I would have said. However, we said Higgs boson, and machine was canceled.
+That's right. We were supposed to have our machine outside Dallas, Texas, the Super Collider, but it was canceled because one congressman asked a physicist, among other things, "Will we find God with your Super Collider?" And the physicist says, "No, we won't find God, but we'll find the Higgs boson." Well, all the jaws hit the floor in Congress. What? $10 billion for a goddamn subatomic particle, and they canceled our machine. Now, I would have answered it differently. I would have said, "God," by whatever signs or symbols you ascribe to the deity. This machine, the super collider, will take us as close as humanly possible to his greatest creation, and that is genesis. This is a genesis machine. It'll recreate on a tiny, microscopic scale the instant of creation. That's what I would have said. However, we said Higgs boson, and machine was canceled.
 
 [01:19:50] Art Bell:  
 Are we really sure, Professor, that when we get really creative with one of these big colliders, we're not going to do something that we regret?
@@ -554,7 +554,7 @@ It is, and but when you talk about the match, that really makes it sound like, w
 Yeah, but you have to realize that when the universe was set off, it was a pretty big lump of matter that that detonated to create the universe. We're talking about itty bitty little teeny weeny large hadron collider compared to the universe.
 
 [01:24:53] Art Bell:  
-You're absolutely sure, professor, that it wasn't some point nine civilization pushing the button on the big new shiny toy, really big collider, and then you know I mean what if that's how come we're here?
+You're absolutely sure, professor, that it wasn't some 0.9 civilization pushing the button on the big new shiny toy, really big collider, and then you know I mean what if that's how come we're here?
 
 [01:25:10] Michio Kaku:  
 Well, like I said before, Mother Nature is the biggest accelerator of particles that we know of. The Mother Nature has created an accelerator much bigger than the Large Hadron Collider, and it's called the Big Bang. The Big Bang is the biggest accelerator known to science, created by Mother Nature.
@@ -584,7 +584,7 @@ Yes,
 That's how we know that these wandering black holes exist. That I would worry about.
 
 [01:27:14] Art Bell:  
-All right. So let's say you wake up one morning, you get a call from an astronomer who, or many astronomers, who are suddenly saying, " Look, we have an increasingly large number of stars disappearing from the field that we're capable of viewing." In other words, something's headed apparently directly toward us.
+All right. So let's say you wake up one morning, you get a call from an astronomer who, or many astronomers, who are suddenly saying, "Look, we have an increasingly large number of stars disappearing from the field that we're capable of viewing." In other words, something's headed apparently directly toward us.
 
 [01:27:36] Michio Kaku:  
 Yeah, I would worry about that. And another worry is that when stars collide, they can release a burst of radiation called a gamma ray burst, and there's one a potential gamma ray burster headed our way, wr one hundred four, and we think that we are within the kill radius. We're within the kill radius of this gigantic cosmic firecracker when it goes off. Just Google it wr one hundred four. Google it.
@@ -617,7 +617,7 @@ Well, it would not be pleasant. It would destroy not just the Earth. It would de
 Back. I haven't heard about this debate. In fact, I haven't heard of WR104 or anything until just now. You're the one telling me about this.
 
 [01:29:32] Michio Kaku:  
-Yes, it's something that we have to look at seriously. It's thousands of light years away. However, a gamma ray burst will go across six to eight thousand light years, and anything in its path will be incinerated. The ozone layer of the atmosphere will be blown off, and life forms will be scorched by ultraviolet radiation from the sun. So it's not going to be pleasant, and we don't know when it's going to go off. Some people think that maybe it has already gone off, but you know it takes thousands of years for the light to hit us. But when the light hits us, it's going to scorch the earth.
+Yes, it's something that we have to look at seriously. It's thousands of light years away. However, a gamma ray burst will go across 6,000 to 8,000 light years, and anything in its path will be incinerated. The ozone layer of the atmosphere will be blown off, and life forms will be scorched by ultraviolet radiation from the sun. So it's not going to be pleasant, and we don't know when it's going to go off. Some people think that maybe it has already gone off, but you know it takes thousands of years for the light to hit us. But when the light hits us, it's going to scorch the earth.
 
 [01:30:10] Art Bell:  
 So in other words, it would basically sterilize. Well, or even that's right.
@@ -647,10 +647,10 @@ However, you know there is debate among astronomers back and he goes back and fo
 Would there be? I mean, it's radiation, right? Yep, it's that gamma radiation. Okay, radiation. So would could there be a project where the United States would dig under I don't know Ohio and we'd have some great underground shelter to try to continue humanity? Gee, just like a movie.
 
 [01:32:00] Michio Kaku:  
-Well, that's the only way of escape. You cannot go into outer space because it'll score the entire solar system. You know, the gamma ray burst is going to be huge. These are stars. Our space
+Well, that's the only way of escape. You cannot go into outer space because it'll score the entire solar system. You know, the gamma ray burst is going to be huge. These are stars.
 
 [01:32:12] Art Bell:  
-Program isn't up to it anyway,
+Our space program isn't up to it anyway.
 
 [01:32:15] Michio Kaku:  
 Right? So yeah, you're right. The only solution would be to go underground. And again, we don't know when it's going to. We don't know when it's going to fire, so we don't want to cause a panic. It may not fire for thousands of years, maybe millions of years.
@@ -698,10 +698,10 @@ All right. So you're saying that these two stars that are coming together, and w
 That's right.
 
 [01:37:41] Art Bell:  
-How far, roughly, away from us are they? They
+How far, roughly, away from us are they?
 
 [01:37:47] Michio Kaku:  
-Are about what seven, eight thousand light years, and so we're within the kill radius of the gamma ray burst. So a gamma ray burst, first of all, an ordinary supernova would have to be maybe within ten light years of the Earth to cause damage. However, a gamma ray burster is the second largest explosion known to science, other than the Big Bang itself. The energy output will outshine an entire galaxy, and so the energy output he just calculated would be enough to incinerate anything in its path for thousands of light years. And so we are in the kill zone of WR 104. That's why we're tracking it. That's why we're looking at it, and that's why scientists write papers trying to estimate the angle at which the beam is going to come out when it comes out, and whether or not we are in the beam or slightly outside the beam.
+They are about, what, 7,000, 8,000 light years, and so we're within the kill radius of the gamma ray burst. So a gamma ray burst, first of all, an ordinary supernova would have to be maybe within ten light years of the Earth to cause damage. However, a gamma ray burster is the second largest explosion known to science, other than the Big Bang itself. The energy output will outshine an entire galaxy, and so the energy output he just calculated would be enough to incinerate anything in its path for thousands of light years. And so we are in the kill zone of WR 104. That's why we're tracking it. That's why we're looking at it, and that's why scientists write papers trying to estimate the angle at which the beam is going to come out when it comes out, and whether or not we are in the beam or slightly outside the beam.
 
 [01:38:44] Michio Kaku:  
 This is a matter of scientific debate.
@@ -719,19 +719,19 @@ Let's talk about the upside of this. Let's say it's already happened, and that I
 Yes, not going to be pretty much pretty.
 
 [01:39:27] Art Bell:  
-Well, maybe it would be. I mean, would we die slowly or would we just blink out? It
+Well, maybe it would be. I mean, would we die slowly or would we just blink out?
 
 [01:39:37] Michio Kaku:  
-Would take place over a matter of weeks. First of all, the ozone layer, which surrounds the Earth, is very sensitive to radiation. It protects us. Without the ozone layer, we would get sun sunburn very rapidly going outside. So if the gamma ray bursts were to hit us, it would knock out maybe fifty percent of the ozone layer, depending upon which calculation you look at. But you know, if fifty percent of the ozone layer is knocked out, that's a huge amount of X rays coming from the sun, just bathing all life forms on the planet Earth.
+It would take place over a matter of weeks. First of all, the ozone layer, which surrounds the Earth, is very sensitive to radiation. It protects us. Without the ozone layer, we would get sunburned very rapidly going outside. So if the gamma ray bursts were to hit us, it would knock out maybe 50% of the ozone layer, depending upon which calculation you look at. But you know, if 50% of the ozone layer is knocked out, that's a huge amount of X rays coming from the sun, just bathing all life forms on the planet Earth.
 
 [01:40:11] Art Bell:  
 Oh my God!
 
 [01:40:12] Michio Kaku:  
-So it would not be slow
+So it would not be-
 
 [01:40:12] Art Bell:  
-Roast. Slow roast.
+Slow roast. Slow roast.
 
 [01:40:14] Michio Kaku:  
 It would not be pleasant, right? However, as some people have pointed out, it means that we humans, because we're intelligent, would have to live underground. We would have to put cities underground in order to survive the scorching radiation coming from the sun.
@@ -755,10 +755,10 @@ So any big sun flare, any sort of radiation at all after that would get us.
 That's right. We'd be constantly bathed by intense X rays, which would kill off vegetation, kill off animals, blind animals with eyes. It's not going to be pleasant, and so it means that the population that survived underground is going to have a food crisis. They may have to grow food under underground, you know, using hydroponics, basically to create a whole civilization underground in order to grow food that is not going to be hit with all the X rays coming from the sun. So civilization, as we know it, would shrink enormously, because we would have to create an entire agriculture underground to survive, because it would be permanently too radioactive outside. That is too much X rays bathing the surface outside.
 
 [01:43:01] Art Bell:  
-Wow, that that would change everything. Even if you got underground, and you were under Cincinnati or whatever, as you point out, you need food. All the green stuff would be gone. You'd need hydroponics. You'd need to plan ahead for this by years and years. I wonder, Professor, will there come a time when the world scientists will say, " Hey, this is happening," or we just observed a bright flash, and it's about to happen, or it's happening. However, the word will come down. Will there come a time that people like yourself will inform governments like ours that okay, it's a sink or swim, so to speak?
+Wow, that that would change everything. Even if you got underground, and you were under Cincinnati or whatever, as you point out, you need food. All the green stuff would be gone. You'd need hydroponics. You'd need to plan ahead for this by years and years. I wonder, Professor, will there come a time when the world scientists will say, "Hey, this is happening," or we just observed a bright flash, and it's about to happen, or it's happening. However, the word will come down. Will there come a time that people like yourself will inform governments like ours that okay, it's a sink or swim, so to speak?
 
 [01:43:45] Michio Kaku:  
-Well, we used to be worried about stars like Betelgeuse. That is, we used to catalog all the nearby unstable stars that are red giants that will pop and become a supernova. However, Betelgeuse is far enough away that a conventional supernova at that scale will not affect the Earth that much. It'll light up the night sky. It'll probably be as bright as the moon, but it's not going to kill the Earth with this radiation. Now, a gamma ray reverse is a game changer? It's a game changer because now we're talking about you know the formation of a black hole. Now we're talking about the largest energy source that we can conceive of in after the Big Bang, and so and their kill radius can go to thousands of light years. And so all of a sudden now we're scanning the heavens to see if there are any other WR one hundred fours out there within the Milky Way.
+Well, we used to be worried about stars like Betelgeuse. That is, we used to catalog all the nearby unstable stars that are red giants that will pop and become a supernova. However, Betelgeuse is far enough away that a conventional supernova at that scale will not affect the Earth that much. It'll light up the night sky. It'll probably be as bright as the moon, but it's not going to kill the Earth with this radiation. Now, a gamma ray reverse is a game changer? It's a game changer because now we're talking about you know the formation of a black hole. Now we're talking about the largest energy source that we can conceive of in after the Big Bang, and so and their kill radius can go to thousands of light years. And so all of a sudden now we're scanning the heavens to see if there are any other WR104s out there within the Milky Way.
 
 [01:44:40] Art Bell:  
 Again, Professor, you didn't answer. Now, do people like yourself talk to policymakers, top government people about? Are you ever invited to lunch? You know, let's talk about what if. Do you ever have those conversations with government, or can you not say?
@@ -773,10 +773,10 @@ Depending on how sure you become.
 Well, we're pretty sure that it has to be monitored very carefully. You know, we are talking about life and death in the solar system, not just the planet Earth, right? So it's something that you know people will write scientific papers about. But like I said, it's like Yellowstone. You know, we know Yellowstone's going to pop one day and you know take most of the United States with it, but we don't know when. You know. It's one of those things.
 
 [01:45:46] Art Bell:  
-Yeah, but there'd be people in Tahiti left. I mean, with what you're talking about, it would be sterilization of the planet, the whole
+Yeah, but there'd be people in Tahiti left. I mean, with what you're talking about, it would be sterilization of the planet.
 
 [01:45:54] Michio Kaku:  
-Planet. That's right,
+Of the whole planet, that's right.
 
 [01:45:55] Art Bell:  
 Right. And I would think this would be something that you would talk, I mean, reasonably talk to secretly, perhaps government leaders about.
@@ -818,13 +818,13 @@ Yeah, well, like I said, you have to tell people the reality that you know there
 Yes. Speaking of life as we know it, I want to promo this for you. You're they say, what is it, publish or perish? Well, you're nowhere near perishing. You sure do publish. You've got a new book coming out, right?
 
 [01:48:14] Michio Kaku:  
-Yeah, that's right. In February, I've always been fascinated by the mind ever since I was a child reading science fiction. You know, telepathy, telekinesis, uploading memories and stuff. We can begin to do these things now. It's absolutely stunning progress in neuroscience. So the new book is called " Future of the Mind," coming out in February. Doubleday is the publisher, and I get a chance to you know interview these people, talk to them, go to their laboratories and stuff, and it's just staggering what we can do when you connect the mind to a computer. The mind connected to a computer can now move objects around, like telekinesis. Oh, on move wheelchairs, household appliances. We can move the cursor on a computer screen. Anything you can do on a computer can be done by the brain connected to a laptop computer. And so we can now even read certain thoughts. Certain thoughts can be transmitted from brain to brain. So telepathy is not totally out of the question.
+Yeah, that's right. In February, I've always been fascinated by the mind ever since I was a child reading science fiction. You know, telepathy, telekinesis, uploading memories and stuff. We can begin to do these things now. It's absolutely stunning progress in neuroscience. So the new book is called "Future of the Mind," coming out in February. Doubleday is the publisher, and I get a chance to you know interview these people, talk to them, go to their laboratories and stuff, and it's just staggering what we can do when you connect the mind to a computer. The mind connected to a computer can now move objects around, like telekinesis. Oh, on move wheelchairs, household appliances. We can move the cursor on a computer screen. Anything you can do on a computer can be done by the brain connected to a laptop computer. And so we can now even read certain thoughts. Certain thoughts can be transmitted from brain to brain. So telepathy is not totally out of the question.
 
 [01:49:22] Art Bell:  
-Why does the computer help? I mean, a little while ago you were complaining of the stupidity of computers. Yeah,
+Why does the computer help? I mean, a little while ago you were complaining of the stupidity of computers.
 
 [01:49:28] Michio Kaku:  
-Computers cannot create original thoughts or learn anything. However, they're good adding machines, and what they do is they take the electrical signals of the brain, and we write a subroutine that then decodes them and translates these signals of the brain into something that's recognizable, which can then be used to drive a wheelchair, an appliance, a mechanical arm, and so people who are totally paralyzed, who are vegetables, can now live a reasonably normal life, communicating, playing video games, and interacting with the world.
+Yeah, computers cannot create original thoughts or learn anything. However, they're good adding machines, and what they do is they take the electrical signals of the brain, and we write a subroutine that then decodes them and translates these signals of the brain into something that's recognizable, which can then be used to drive a wheelchair, an appliance, a mechanical arm, and so people who are totally paralyzed, who are vegetables, can now live a reasonably normal life, communicating, playing video games, and interacting with the world.
 
 [01:50:07] Art Bell:  
 So we would be using a computer then as sort of a bridge to whatever we want to happen.
@@ -842,10 +842,10 @@ Yeah. Already, we can videotape people's thoughts, so that if you are thinking a
 A little worrisome, actually. So, well, I mean, are we going to get to the point where somebody's dream is going to be available to us in 1080p?
 
 [01:51:29] Michio Kaku:  
-Well, we have to make sure that privacy is enforced, so that you know you don't want other people to watch your dreams, right? You want to be able to wake up one day and watch the dream you had the previous night, not someone. However,
+Well, we have to make sure that privacy is enforced, so that you know you don't want other people to watch your dreams, right? You want to be able to wake up one day and watch the dream you had the previous night, not someone else.
 
 [01:51:41] Art Bell:  
-I would say this: yes, if you could sort of store them like on a DVR, oh, I'm all for that. I've had some doozers.
+However, I would say this: yes, if you could sort of store them like on a DVR, oh, I'm all for that. I've had some doozers.
 
 [01:51:50] Michio Kaku:  
 Yeah, and you know, you forget them within a few minutes after you wake up, and also there's something called lucid dreaming where you actually can control the direction of your dream. And this is now in Germany; they've actually took patients who are lucid dreamers who can who are conscious while they dream, and they hooked them up to an MRI machine, and sure enough, they were able to actually control their dream.
@@ -881,7 +881,7 @@ Yes, yes, and so far the lid's off.
 Yeah. Well, you know, hopefully democracy has checks and balances, so we make sure that we don't get into a 1984 situation where we have you know Big Brother watching us all the time. That's one of the advantages. The fact that the internet it makes information so freely available is one of the reasons why everybody knows about the problem so quickly.
 
 [01:55:50] Art Bell:  
-A lot of people would say, " Look, 1984 was a long time ago, brother."
+A lot of people would say, "Look, 1984 was a long time ago, brother."
 
 [01:55:55] Michio Kaku:  
 Yeah.
@@ -941,13 +941,13 @@ Okay, so I've never seen one of these little things, but you're saying they defi
 It's possible. These are called third generation hydrogen warheads. Several of my friends actually design hydrogen warheads. They tell me that first generation warheads were huge, gigantic objects. They couldn't barely fit into the bomb bay of a B twenty nine bomber. Second generation are the MIRVs. You could put ten of them inside a nose cone of a missile. Miniature bombs are the second generation hydrogen warheads. Third generation are custom-made designer warheads, Star Wars, for example, nukes in space. They could be used in the jungle. They could be used in the desert. Earth penetrators that that detonate underground to knock out bunkers. So these are third-generation warheads, which are designer warheads, and yet some of them can be miniaturized down to the point where they can be put into a suitcase. Now I don't think that the adversaries of the United States can do that. They're not at the first generation level. They're still at the first generation level, but sooner or later, you know, they may get the capability of miniaturizing these nuclear weapons.
 
 [02:03:38] Art Bell:  
-Oh, you're saying we can we can do it right? We can do it. We can
+Oh, you're saying we can do it right? We can do it.
 
 [02:03:41] Michio Kaku:  
-Do it right.
+We can do it right.
 
 [02:03:42] Art Bell:  
-Uh-huh. What about the Russians.
+Uh-huh. What about the Russians?
 
 [02:03:45] Michio Kaku:  
 Oh yeah, the Russians can do it as well, right? They have physicists there as well.
@@ -962,7 +962,7 @@ Probably the sub-megaton region. I mean, probably in the order of well, Hiroshim
 Wow. That's so. That's a whole city.
 
 [02:04:24] Michio Kaku:  
-Right, and so again, people are worried about a nation's developing missile technology, but even without missiles, a suitcase bomb can do a lot of damage. Especially blackmail-you know-they put one in your sewer system and say, " Okay, give up," or else we'll blow up San Francisco or whatever. And so, you know, these are things to worry about with the proliferation of these nuclear weapons.
+Right, and so again, people are worried about a nation's developing missile technology, but even without missiles, a suitcase bomb can do a lot of damage. Especially blackmail-you know-they put one in your sewer system and say, "Okay, give up," or else we'll blow up San Francisco or whatever. And so, you know, these are things to worry about with the proliferation of these nuclear weapons.
 
 [02:04:47] Art Bell:  
 I'm worried. I wouldn't have thought that something that small would have yielded that kind of yield. So, did you have any idea how many we made, how many they made, how many are hanging around somewhere?
@@ -1079,7 +1079,7 @@ Right, you know I'm sure you scientists get very tired of getting chuckled at.
 Yes, yes.
 
 [02:15:25] Art Bell:  
-All right, Professor. I want to this be my first call that I'm going to take. So if you wouldn't mind, let's see what's out there. Good evening, or morning, or whatever it is, wherever you are, you're on the air. Dark matter. I'm Art Bell with Dr. Kaku. Hi.
+All right, Professor. I want to this be my first call that I'm going to take. So if you wouldn't mind, let's see what's out there. Good evening, or morning, or whatever it is, wherever you are, you're on the air. Dark Matter. I'm Art Bell with Dr. Kaku. Hi.
 
 [02:15:41] Caller 1:  
 Hey, Art. Wow. Good evening. Incredible to hear you on the air again. My wife and I joked. I found out. I heard, or I guess I read on the internet, that you were coming back to the air while she was in active labor in late July. And she joked with me that if it were not for the fact that we were about to have our first child, a little girl, just as I know you've had a blessing in your life the past few years, she joked that if that weren't the case, that your news of coming back would be the biggest thing I'd be talking about for months. So I'm really excited to hear you back on the air. And also, by the way, I don't think you have any need to do any pacing around. You're absolutely knocking it out of the park tonight with Dr. Kaku. So
@@ -1148,10 +1148,10 @@ Yes, I do. By the way, one of my RV and ham buddies and I both have volunteered 
 Okay, you're not like the crazy guy in 2012, are you?
 
 [02:22:05] Caller 2:  
-No, sir, not
+No, sir, not today.
 
 [02:22:06] Art Bell:  
-Today. Right, yeah, the radio broadcaster, anyway, professor. Okay,
+Right, yeah, the radio broadcaster, anyway, professor. Okay,
 
 [02:22:12] Michio Kaku:  
 Well, first of all, when people think of Yellowstone, they think of Yogi Bear and the cartoons and stuff like that. But we have to realize that Yellowstone Park is at the tip, the very tip, of a supervolcano. Most of it is underground, and it last erupted on the scale of hundreds of thousands of years ago. So the cycle time for these eruptions is measured in thousands of years. So, however, you know, according to one calculation, we are more or less due for another eruption. And when that happens, it could tear the guts out of the United States of America. Now, to look for telltale signs, it turns out that volcano eruptions do have warning signs, unlike earthquakes. Earthquakes can happen with very little warning. However, with volcanoes, you have rumblings. You have stirrings within the volcano, and so with seismographs and with different chemical detectors to look for different kinds of materials coming out of the volcano, you have telltale signs that something is happening. Okay,
@@ -1208,7 +1208,7 @@ I have a question for Doctor Kaku relative to the theory of relativity, and I th
 Right,
 
 [02:26:15] Caller 3:  
-Long time ago, Art and I asked him if he remembered that, and he says, " Yes, I do remember being on that show." But anyway, I'm always-I've never. I'm a math major, but I've never understood the theory of relativity.
+Long time ago, Art and I asked him if he remembered that, and he says, "Yes, I do remember being on that show." But anyway, I'm always-I've never. I'm a math major, but I've never understood the theory of relativity.
 
 [02:26:28] Art Bell:  
 Okay, all right. Well, we'll see what we can do here. Thank you very much for the call. Where are you, by the way?
@@ -1244,16 +1244,16 @@ As you go to the speed of light, of course, you can time travel much faster into
 All right. Hold it right there. We'll take a break, and we'll come back with Professor Kaku and see how many more questions he's good for. This is Dark Matter.
 
 [02:31:03] Ross Mitchell:  
-The area of fifty one, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836. Speaking
+From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:31:16] Art Bell:  
-Of the area of fifty one, not very long ago, our government said it's true. Everybody, Area 51 is real. We now admit it. So I'm curious, Professor Kaku, when our government came out and said, " Yeah, it's real. We really do have an area fifty one." Were you? I don't know. I just laughed. I wonder how you reacted.
+Speaking of the area of 51, not very long ago, our government said it's true. Everybody, Area 51 is real. We now admit it. So I'm curious, Professor Kaku, when our government came out and said, "Yeah, it's real. We really do have an Area 51." Were you? I don't know. I just laughed. I wonder how you reacted.
 
 [02:31:51] Michio Kaku:  
 In the same way, this must have been the worst kept secret of modern history.
 
 [02:31:57] Art Bell:  
-At least
+At least.
 
 [02:31:58] Michio Kaku:  
 Everybody knew about it. There were eyewitness accounts. There were maps. There were documents. This was a very badly kept secret, right? However, I think what is more important is what they didn't reveal. Now, obviously, every nation develops weapons at the cutting edge of what their technology will support. Every nation does that, right?
@@ -1280,10 +1280,10 @@ Yeah, it'd be a game changer too, right? Can imagine invisible soldiers, invisib
 Then they must have it.
 
 [02:34:42] Michio Kaku:  
-Well, I'm sure they're working on it. I'm sure they're spending you know billions trying to perfect true invisibility, and that's one thing I would suspect that they're working on in Area 51. Well,
+Well, I'm sure they're working on it. I'm sure they're spending you know billions trying to perfect true invisibility, and that's one thing I would suspect that they're working on in Area 51.
 
 [02:34:52] Art Bell:  
-That's very disappointing if true, because used to be you could go up by the mailbox, not too far from me here, and look at what they were thrusting into the air. Now, with invisibility, that's going to make viewing much less pleasurable.
+Well, that's very disappointing if true, because used to be you could go up by the mailbox, not too far from me here, and look at what they were thrusting into the air. Now, with invisibility, that's going to make viewing much less pleasurable.
 
 [02:35:07] Michio Kaku:  
 Yes, that's right. And all you can look for is the exhaust of the rocket as it goes by.
@@ -1337,10 +1337,10 @@ But something's changed, Professor. We've always in this country had access to g
 Okay, my pleasure.
 
 [02:38:40] Art Bell:  
-Really, you're going to have people thinking about this for a long, long time, particularly wr104. I'm honored
+Really, you're going to have people thinking about this for a long, long time, particularly WR104.
 
 [02:38:46] Michio Kaku:  
-To be on your show.
+I'm honored to be on your show.
 
 [02:38:47] Art Bell:  
 Thank you, my friend, and good night.
@@ -1349,7 +1349,7 @@ Thank you, my friend, and good night.
 Okay, good night.
 
 [02:38:50] Art Bell:  
-All right, good night. All right, that's it. Professor Kaku has gone to rest, and I don't blame him. That was pretty heady stuff, but I'm not gone. I'm not gone, and what I'm going to do is an hour of open lines, and that means unscreened open lines. Now I will go through the remainder of the calls, and people will go, " Ah, I was on hold for Dr. Kaku," and then you can sort of project if you wish, because I'll leave you on hold, and then after that, what's going to happen? Now listen to me very carefully, because this is really important. When you call and I'm in open lines, it's going to ring for twenty rings. If you don't get through, then it's going to disconnect you. You have to dial again. I'm sorry, but that's the way it is, and hopefully, I will pick up your call. Just keep trying; you will get through. I can't promise that, but I think you know the effort will probably reward you with a connection eventually. In the meantime, let's do it. Good morning or evening, whatever it is, wherever you are, you're on the air. I'm Art Bell.
+All right, good night. All right, that's it. Professor Kaku has gone to rest, and I don't blame him. That was pretty heady stuff, but I'm not gone. I'm not gone, and what I'm going to do is an hour of open lines, and that means unscreened open lines. Now I will go through the remainder of the calls, and people will go, "Ah, I was on hold for Dr. Kaku," and then you can sort of project if you wish, because I'll leave you on hold, and then after that, what's going to happen? Now listen to me very carefully, because this is really important. When you call and I'm in open lines, it's going to ring for twenty rings. If you don't get through, then it's going to disconnect you. You have to dial again. I'm sorry, but that's the way it is, and hopefully, I will pick up your call. Just keep trying; you will get through. I can't promise that, but I think you know the effort will probably reward you with a connection eventually. In the meantime, let's do it. Good morning or evening, whatever it is, wherever you are, you're on the air. I'm Art Bell.
 
 [02:40:03] Caller 5 (Mike):  
 Hi, Art. This is Mike calling from Fresno, California.
@@ -1370,10 +1370,10 @@ My late grandmother introduced me to your show back in the ' 90s, and been liste
 Okay, I'll sort of answer that. The answer is no, they haven't all been destroyed. Yes, there are suitcase nukes out there. That's what he said. They do exist, and we need to fear them because one of them is enough to destroy an entire city. Boom, gone.
 
 [02:41:10] Caller 5 (Mike):  
-Yeah, that's not good. Not good. All right. Well, love that you're back on the air, Art. Great to talk to you. I tried to talk to you on the airways, but my little setup isn't quite powerful enough to get through the pileup. Whenever you're on, so love hearing you. And seven three, Art.
+Yeah, that's not good. Not good. All right. Well, love that you're back on the air, Art. Great to talk to you. I tried to talk to you on the airwaves, but my little setup isn't quite powerful enough to get through the pileup. Whenever you're on, so love hearing you. And 73, Art.
 
 [02:41:27] Art Bell:  
-Seven three, thank you. Seven three is ham parlance for you know best wishes and see you later and all of that sort of thing. So when you hear people throwing that around, it means it's another ham operator out there of some sort. And hello, you are now on the air. This is Dark Matter. I'm Art Bell. Hello.
+73, thank you. 73 is ham parlance for you know best wishes and see you later and all of that sort of thing. So when you hear people throwing that around, it means it's another ham operator out there of some sort. And hello, you are now on the air. This is Dark Matter. I'm Art Bell. Hello.
 
 [02:41:49] Caller 6:  
 Hello, Art.
@@ -1382,7 +1382,7 @@ Hello, Art.
 Okay, there you are.
 
 [02:41:52] Caller 6:  
-Sorry, I just wanted to say welcome back, seventy three, and I'm sorry I got it in the tail end, but it's a pleasure to talk with you. I was fortunate enough to work on the IceCube neutrino telescope at the South Pole for three seasons. And one of the things one of the things that that Dr. Kaku was mentioning that was unfortunate about some of these cosmic events, which might give us a gamma ray burst, etc., or a supernova, that we would only find out about it after it was too late. One of the things that we were working on, I wrote software for the detector, was a background kind of neutrino function that would trigger and monitor a background noise kind of thing, looking for the background neutrino input, so to speak, and what they were looking for was a buildup of neutrino stream, and that's what happened in the early stages of the collapse of a star about to go supernova, and so it was the all the neutrino detectors around the world were linked, and that the they had a network called the SNEWS network, including IceCube, which is a cubic kilometer embedded in the ice underneath the South Pole, but the idea was is if you could detect the stream of neutrinos, then everybody could get this heads up and aim their telescopes and radio telescopes and optical telescopes at a particular place in the sky and measure this thing as it went off, and the question I had related to the first thing you started talking to me about quantum entanglement. And so I just it was curious. Maybe if you had a chance to ask him at some point, if it was possible to study the entanglement of particles, because if you had one process that was captured in the in like the binary black hole system you were talking about, where one of the entangled particles escaped and the other stayed in the system or a stream of them, then perhaps you could study the escaped entangled particle faster than the speed of light and detect something that was going on, you know, before way before it happened. So that was my question for Dr. Kaku about the ether.
+Sorry, I just wanted to say welcome back, 73, and I'm sorry I got it in the tail end, but it's a pleasure to talk with you. I was fortunate enough to work on the IceCube neutrino telescope at the South Pole for three seasons. And one of the things one of the things that that Dr. Kaku was mentioning that was unfortunate about some of these cosmic events, which might give us a gamma ray burst, etc., or a supernova, that we would only find out about it after it was too late. One of the things that we were working on, I wrote software for the detector, was a background kind of neutrino function that would trigger and monitor a background noise kind of thing, looking for the background neutrino input, so to speak, and what they were looking for was a buildup of neutrino stream, and that's what happened in the early stages of the collapse of a star about to go supernova, and so it was the all the neutrino detectors around the world were linked, and that the they had a network called the SNEWS network, including IceCube, which is a cubic kilometer embedded in the ice underneath the South Pole, but the idea was is if you could detect the stream of neutrinos, then everybody could get this heads up and aim their telescopes and radio telescopes and optical telescopes at a particular place in the sky and measure this thing as it went off, and the question I had related to the first thing you started talking to me about quantum entanglement. And so I just it was curious. Maybe if you had a chance to ask him at some point, if it was possible to study the entanglement of particles, because if you had one process that was captured in the in like the binary black hole system you were talking about, where one of the entangled particles escaped and the other stayed in the system or a stream of them, then perhaps you could study the escaped entangled particle faster than the speed of light and detect something that was going on, you know, before way before it happened. So that was my question for Dr. Kaku about the ether.
 
 [02:44:08] Art Bell:  
 I'm not yet comfortable with the whole entanglement thing. I mean, it's like two things are close together. They learn about each other, and then no matter how far away you move them from each other, they act the same way, and they do so communicating at faster than the speed of light. I mean, I'm just not getting it yet. Are you?
@@ -1394,22 +1394,22 @@ No, I don't get it.
 All right, I have one question for you. What's it like to work at the South Pole?
 
 [02:44:36] Caller 6:  
-Oh, it's a marvelous experience. It's eleven thousand five hundred feet barometrically, and it's a continuous thing. You it's quite cold and dry, and you're never can sleep quite enough. But the experience is absolutely amazing, and the people are hearty, and you have to sink on your feet, and you never, you're never quite comfortable while you're there. And I wouldn't have traded it for anything. But when you come out of the South Pole, you go into Christchurch, New Zealand, which is just paradise. So it's I'm sure
+Oh, it's a marvelous experience. It's 11,500 feet barometrically, and it's a continuous thing. You it's quite cold and dry, and you're never can sleep quite enough. But the experience is absolutely amazing, and the people are hearty, and you have to sink on your feet, and you never, you're never quite comfortable while you're there. And I wouldn't have traded it for anything. But when you come out of the South Pole, you go into Christchurch, New Zealand, which is just paradise. So it's-
 
 [02:45:15] Art Bell:  
-Compared to the South Pole, most things are. What was the biggest fear down there?
+I'm sure compared to the South Pole, most things are. What was the biggest fear down there?
 
 [02:45:22] Caller 6:  
-For getting injured, one of the guys, for instance, on the ice cube drill rigs, we drilled with hot water using car wash heaters at a hundred degrees C at a thousand psi, and one of the guys, a Swedish man, Sven, got hung up in one of the hoses, and the drill rig had gone into free fall, and the you know you have to not grab a hold of things, and his reaction was to grab a hold of it, and he got pulled up onto the rig, and slammed against the top of the rig instead of free fall. Thank God he didn't free fall into this you know meter diameter hole that went down two and a half kilometers and into the ice.
+For getting injured, one of the guys, for instance, on the IceCube drill rigs, we drilled with hot water using car wash heaters at 100 degrees C at 1,000 psi, and one of the guys, a Swedish man, Sven, got hung up in one of the hoses, and the drill rig had gone into free fall, and the you know you have to not grab a hold of things, and his reaction was to grab a hold of it, and he got pulled up onto the rig, and slammed against the top of the rig instead of free fall. Thank God he didn't free fall into this you know meter diameter hole that went down two and a half kilometers and into the ice.
 
 [02:46:11] Art Bell:  
 That must have been some adventure. That's all I can say.
 
 [02:46:14] Caller 6:  
-It was, but he slammed it, his lung collapsed, and then he it was almost a week before he could get medical attention, and even though they had a doctor there, it was a harrowing experience. So safety was a big problem. And then I'll say one other thing is is that it's very isolating being even though it's a it's an active station when you're there you really know that you're very very remote from civilization but they do have a ham station there NPX
+It was, but he slammed it, his lung collapsed, and then he it was almost a week before he could get medical attention, and even though they had a doctor there, it was a harrowing experience. So safety was a big problem. And then I'll say one other thing is that it's very isolating being-even though it's a-it's an active station. When you're there, you really know that you're very, very remote from civilization. But they do have a ham station there, NPX.
 
 [02:46:45] Art Bell:  
-Oh they do I know I've spoken to them I have talked to them all right thank you very much for the call usually on TV anyway when a lung collapses somebody whips out a ballpoint pen unscrews the end and goes into the guy and you hear and he's been saved somehow I have a feeling there may be a little more to it than that good evening I never know what to say it depends on what part of the country you're in but you're on the air on dark matter. I'm Art Bell.
+Oh, they do? I know. I've spoken to them. I have talked to them. All right, thank you very much for the call. Usually on TV, anyway, when a lung collapses somebody whips out a ballpoint pen unscrews the end and goes into the guy and you hear and he's been saved. Somehow I have a feeling there may be a little more to it than that. Good evening. I never know what to say. It depends on what part of the country you're in, but you're on the air on Dark Matter. I'm Art Bell.
 
 [02:47:17] Caller 7 (Rafael):  
 How you doing, Art? This is Rafael from Colorado Springs. Hello. How you doing? It's good to hear you again. I've been listening to you since ' 94, and it's good to have you back. And I had a question for the professor, but with your vast knowledge and years of having so many guests, maybe you can answer my question too. Who knows? Well, my question is: is with the wr104 and the gamma rays, the gamma ray output when they both collide? Do you think, if hypothetically we had the time and the technology, do you think it would be possible to build a Dyson sphere in order to protect us from the gamma ray outburst?
@@ -1454,10 +1454,10 @@ Oh, the rain has finally stopped. It just kept raining and raining, and it final
 I understand. Well, hopefully everything will be okay. Some of the video coming out of that area has been unbelievable. And by the way, referencing only briefly the incident that occurred back in Washington, the shooting. I was watching CNN today earlier today as the news broke, and I really, really found it interesting. The there was a medical news conference some hours after this occurred, and that the head of I don't know the hospital there was describing the condition of various people who had been brought to the hospital, and I don't know if any of the rest of you noticed this or not. And it perhaps it was appropriate that CNN did it. But just as this lady had sort of finished up with the medical condition of the people, and she'd begun to talk about, you know, in our society, something has got to be done. There have been changes in our society. Something that's bringing this sort of thing about. She didn't say all that, but she was headed down that road. And the moment she did, CNN yanked her off like yesterday's dream. I mean, really yanked her off. Just sort of okay, on to the next show, and she's out of here. Maybe it was appropriate because she was speculating a little bit. But it's a question that really needs an answer. What's going on in our society? I'm Art Bell, and this is Dark Matter.
 
 [02:52:43] Ross Mitchell:  
-It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836. I
+It's XM, baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:52:58] Art Bell:  
-Love that one. It's XM, baby, and we're really serious. Dark matter. This is dark matter, and I'm Art Bell. Anything you want to talk about is fair game. I've still got a group of folks that are on hold that were at least screened for a question for the professor, and I'm going to take those calls before I move into the ones that are just ringing, reminding you that it will do that. Ring for 20 times and then disconnect you. Not my fault. That's phone company stuff. The number is 1-855-REAL-UFO seven three two five eight three six. And with that in mind, here we go. Anything's fair game. You're on the air. Good evening or morning or whatever,
+I love that one. It's XM, baby, and we're really serious. Dark Matter. This is Dark Matter, and I'm Art Bell. Anything you want to talk about is fair game. I've still got a group of folks that are on hold that were at least screened for a question for the professor, and I'm going to take those calls before I move into the ones that are just ringing, reminding you that it will do that. Ring for 20 times and then disconnect you. Not my fault. That's phone company stuff. The number is 1-855-REAL-UFO, 732-5836. And with that in mind, here we go. Anything's fair game. You're on the air. Good evening or morning or whatever,
 
 [02:53:45] Caller 8:  
 Mister Arthur William Bell III. It is so great to have you back on the air, sir. And I would like to say that W6OBB coming in loud and clear tonight.
@@ -1481,7 +1481,7 @@ You really think there is an Antichrist?
 You know, I do believe that. Yeah, I do. Okay. There will be if there's not one now. But I'll tell you the question that I have is, and I'm as we're listening on the air, I'm looking at an AP wire from last night that came in at eleven, about eleven thirty-five by two. Two guys that work for the AP, the Daily Courier and ABC News, and that came in last night at 11:31. To your point, it is on the shooter that occurred this morning at 8:20 a.m. that they released last night on the AP, and I'm staring at both of these, scratching my head, trying to figure out how it is that this would be leaked on the AP before it actually occurred.
 
 [02:56:04] Art Bell:  
-Well, all right. If you have a hard wire copy of that story, send it to me, and I'll take it from there. That's the only thing I can say to that. I'm not saying it is not so, because you are saying it so. So, the way to prove it is send me a copy of the hardwire feed. I find it beyond all reason that it would be so, but you know, you never know about these things. So, if you have a, I've seen pretty weird stuff occur on the wires. So, I'm not going to rule it out. I'm just going to say, send it to me. We'll go from there. And you are now on the air on dark matter. Hello.
+Well, all right. If you have a hard wire copy of that story, send it to me, and I'll take it from there. That's the only thing I can say to that. I'm not saying it is not so, because you are saying it so. So, the way to prove it is send me a copy of the hardwire feed. I find it beyond all reason that it would be so, but you know, you never know about these things. So, if you have a, I've seen pretty weird stuff occur on the wires. So, I'm not going to rule it out. I'm just going to say, send it to me. We'll go from there. And you are now on the air on Dark Matter. Hello.
 
 [02:56:43] Caller 9:  
 Hello, Art. How are you doing?
@@ -1502,22 +1502,22 @@ I am on the campus of the University of Delaware.
 Okay.
 
 [02:56:59] Caller 9:  
-Well, my initial question I was going to ask Dr. Michio Kaku about your notion of the quickening from one of your books. Oh,
+Well, my initial question I was going to ask Dr. Michio Kaku about your notion of The Quickening from one of your books.
 
 [02:57:06] Art Bell:  
-Yes,
+Oh, yes.
 
 [02:57:07] Caller 9:  
-The acceleration of time. But I think
+The acceleration of time. But I think-
 
 [02:57:10] Art Bell:  
-That that was one of my books, the quickening, and I would say that most of it has come true, and that we are still accelerating, and I am in not such a spiffy way, mind you. A lot of what's going on scares the hell out of me.
+That that was one of my books, The Quickening, and I would say that most of it has come true, and that we are still accelerating, and I am in not such a spiffy way, mind you. A lot of what's going on scares the hell out of me.
 
 [02:57:31] Caller 9:  
-Baker Todd. Well, I was going to talk about that art, but I think I don't know what Michio Kaku would have to say about that. I don't know in terms of accelerating time if that's been looked at in physics, are you aware of that at all? If that's been looked at in terms of complexity,
+Baker Todd. Well, I was going to talk about that, Art, but I think I don't know what Michio Kaku would have to say about that. I don't know in terms of accelerating time if that's been looked at in physics, are you aware of that at all? If that's been looked at in terms of complexity,
 
 [02:57:52] Art Bell:  
-I have no idea. There may be that there may be an answer in mathematics somewhere or another. I don't know. But the look, the quickening was a kind of a concept that I had that things were accelerating and accelerating beyond our control. And I think today was another example of it. I used to call them headshakers, but you've got to admit, you've really got to admit. Earlier, Dr. Kaku said, " Well, you know, people are Crazy people have guns, and they're crazy, and they're doing this stuff. Well, people in the United States have always had guns. We haven't always been as crazy as we apparently are right now. Is this part of the quickening that people are losing it more easily? Maybe it is. Certainly, it's an accelerating phenomenon, and I don't know what to attribute it to. I, as you know, I lived for quite a number of years in the Philippines, and things are very, very different there. That's not to say that somebody may not pick your pocket, because it happens. It's not to say that there may not be some scam that goes on. It happens, but short of what goes on in the Southern Island where there are virtual wars going on, other than that, in the rest of the nation, society is pretty much at rest. And by that I mean very, very few murders. Never a serial murder that I'm aware of. All kinds of things are different. It's just a different society, and the things that are going on here that appear to be part of the quickening are not happening there. And you have to ask why. What's the difference? I think it's worth a fair amount of study to find out why in some societies and Japan is another example, although they don't particularly have guns there. Anyway, it's something that I've spent a lot of time thinking about. You're on the air on Dark Matter. Welcome,
+I have no idea. There may be that there may be an answer in mathematics somewhere or another. I don't know. But the look, the quickening was a kind of a concept that I had that things were accelerating and accelerating beyond our control. And I think today was another example of it. I used to call them headshakers, but you've got to admit, you've really got to admit. Earlier, Dr. Kaku said, "Well, you know, people are crazy. People have guns, and they're crazy, and they're doing this stuff." Well, people in the United States have always had guns. We haven't always been as crazy as we apparently are right now. Is this part of the quickening that people are losing it more easily? Maybe it is. Certainly, it's an accelerating phenomenon, and I don't know what to attribute it to. I, as you know, I lived for quite a number of years in the Philippines, and things are very, very different there. That's not to say that somebody may not pick your pocket, because it happens. It's not to say that there may not be some scam that goes on. It happens, but short of what goes on in the Southern Island where there are virtual wars going on, other than that, in the rest of the nation, society is pretty much at rest. And by that I mean very, very few murders. Never a serial murder that I'm aware of. All kinds of things are different. It's just a different society, and the things that are going on here that appear to be part of the quickening are not happening there. And you have to ask why. What's the difference? I think it's worth a fair amount of study to find out why in some societies and Japan is another example, although they don't particularly have guns there. Anyway, it's something that I've spent a lot of time thinking about. You're on the air on Dark Matter. Welcome,
 
 [03:00:17] Caller 10:  
 Art. Welcome back.
@@ -1529,13 +1529,13 @@ Thank you.
 I renewed my XM subscription after seven years just to listen to your show. I was like you. I was wanting to ask Dr. Kaku about the entanglement of particles. That that is that's just the brain killer there.
 
 [03:00:35] Art Bell:  
-Well, it is, and yet it's true though. It's absolutely true. You know, those two particles once they've met will behave the same way every single time at any given distance, you know, what did Einstein call it? The exact quote is "
+Well, it is, and yet it's true though. It's absolutely true. You know, those two particles once they've met will behave the same way every single time at any given distance, you know, what did Einstein call it? The exact quote is-
 
 [03:00:52] Caller 10:  
-Spooky action at a distance." Is
+"Spooky action at a distance." Is-
 
 [03:00:54] Art Bell:  
-What that's what he called it. That's right. That's right. And it sure is. That's spooky. It's so spooky that I don't think that science honestly can explain it at all. Not in a way I've understood.
+What-that's what he called it. That's right. That's right. And it sure is. That's spooky. It's so spooky that I don't think that science honestly can explain it at all. Not in a way I've understood.
 
 [03:01:07] Caller 10:  
 Well, what I wonder is if they've ever had any experimental data showing that if you affect, like, the spin of one entangled particle, it affects the other.
@@ -1637,19 +1637,13 @@ So in that sense, that's right. Facebook is the reason I'm here.
 A few things I wanted to kind of go over with you since you seem to be very open. I just kind of would like to kind of get your. You've talked about George a little bit on Facebook, and I mean, are you at odds with him, or is is it all Premiere?
 
 [03:07:28] Art Bell:  
-No, I'm not at odds with him. It's as far as I'm concerned. In terms of what anger I had, it was all Premiere. You know, George did something that disappointed me, but you know that's small potatoes. And
+No, I'm not at odds with him. It's as far as I'm concerned. In terms of what anger I had, it was all Premiere. You know, George did something that disappointed me, but you know that's small potatoes.
 
 [03:07:43] Caller 12:  
-Do you think that was because of the show? With the what happened about a week or so ago?
+And do you think that was because of the show? With the what happened about a week or so ago?
 
 [03:07:54] Art Bell:  
-I think he's the one who says there's no such thing as coincidences.
-
-[03:07:58] Caller 12:  
-I'll
-
-[03:07:59] Art Bell:  
-Leave it there.
+I think he's the one who says there's no such thing as coincidences. I'll leave it there.
 
 [03:08:00] Caller 12:  
 Okay, got you. Well, since you've been gone, a few things have happened, and you just mentioned one with Fukushima. But I'd be very curious to what your opinion is on Sandy Hook.
@@ -1700,19 +1694,19 @@ No, absolutely not. Absolutely not. Good. The sound difference between the AM si
 Oh, I bet it is.
 
 [03:10:34] Caller 13:  
-It sounds so good, and that that makes me also want to know what kind of a microphone you are using.
+It sounds so good, and that makes me also want to know what kind of a microphone you are using.
 
 [03:10:39] Art Bell:  
-Beyer, I always use a yeah buyer mic. They're German, and love them.
+Beyer. I always use a-yeah, Beyer mic. They're German, and love them.
 
 [03:10:47] Caller 13:  
-And are you processing in the studio there or a
+And are you processing in the studio there or-
 
 [03:10:50] Art Bell:  
-Little bit, a little bit, very lightly.
+A little bit, a little bit, very lightly.
 
 [03:10:53] Caller 13:  
-Gotcha. We sound great. I'm so happy to hear you back.
+Gotcha. You sound great. I'm so happy to hear you back.
 
 [03:10:57] Art Bell:  
 Well, thank you, and it's very kind of you to call. Do it again.
@@ -1727,16 +1721,16 @@ Take care. Unscreened. Oh, open lines, and you are now on the air on Dark Matter
 Hi. How are you tonight, Art?
 
 [03:11:12] Art Bell:  
-Just biffy.
+Just spiffy.
 
 [03:11:13] Caller 14:  
-That's great. I'll tell you, it's been a long time coming. I guess it's been about, oh, 2 million miles since I started listening to you. One of the over-the-road drivers, and just wanted to call and say, " Hey, great to have you back."
+That's great. I'll tell you, it's been a long time coming. I guess it's been about, oh, 2 million miles since I started listening to you. One of the over-the-road drivers, and just wanted to call and say, "Hey, great to have you back."
 
 [03:11:29] Art Bell:  
 2 million miles, huh?
 
 [03:11:30] Caller 14:  
-Ah, well, it's substantially more than that. That's when I started listening to you was back in about ninety five.
+Ah, well, it's substantially more than that. That's when I started listening to you was back in about '95.
 
 [03:11:37] Art Bell:  
 That's a lot of miles.
@@ -1760,7 +1754,7 @@ Hi there, Art.
 Hello.
 
 [03:13:08] Caller 15:  
-Hi there. I was wondering, are you going to be doing the ghost to ghost, but ex and serious dark matter style?
+Hi there. I was wondering, are you going to be doing the Ghost to Ghost, but XM Sirius Dark Matter style?
 
 [03:13:15] Art Bell:  
 You better believe it. I don't know what I'm going to do just yet, but the answer to that is yes.
@@ -1811,10 +1805,10 @@ Oh, just fine, sir.
 Hey, welcome back.
 
 [03:16:20] Art Bell:  
-Thank you. Everybody's going to say that, so. Everybody's
+Thank you. Everybody's going to say that, so-
 
 [03:16:25] Caller 17:  
-Going to say that.
+Everybody's going to say that.
 
 [03:16:26] Art Bell:  
 Yeah. Yeah.
@@ -1826,16 +1820,16 @@ Do you like being? Do you like what you do?
 I love what I do. I love what I do.
 
 [03:16:34] Caller 17:  
-You're good at it. Well,
+You're good at it.
 
 [03:16:38] Art Bell:  
-I hope so. I hope so. You know, I actually I sweat it. I worried that I couldn't do it anymore.
+Well, I hope so. I hope so. You know, I actually I sweat it. I worried that I couldn't do it anymore.
 
 [03:16:48] Caller 17:  
-Oh, you're doing it. You're doing it, and that was a great gift. That was a great gift. I love that gift. You know, I wanted to ask him a question. I wanted to ask him a question. This is important about H three as an energy source. Helium three.
+Oh, you're doing it. You're doing it, and that was a great gift. That was a great gift. I love that gift. You know, I wanted to ask him a question. I wanted to ask him a question. This is important about H3 as an energy source. Helium-3.
 
 [03:17:04] Art Bell:  
-Helium three, huh? I understand. There's quite a bit of H three on the moon, isn't there?
+Helium-3, huh? I understand. There's quite a bit of H3 on the moon, isn't there?
 
 [03:17:11] Caller 17:  
 Yeah, that's I've heard. I don't know.
@@ -1844,7 +1838,7 @@ Yeah, that's I've heard. I don't know.
 Okay, well, that's one good reason to go to the moon, but apparently we're going to bypass it.
 
 [03:17:19] Caller 17:  
-Oh, we should get H three and use that as an energy source. I think.
+Oh, we should get H3 and use that as an energy source. I think.
 
 [03:17:23] Art Bell:  
 Well, we need something. That's for sure.
@@ -1856,7 +1850,7 @@ That's for sure. I almost met you in Las Vegas once.
 You almost met me.
 
 [03:17:33] Caller 17:  
-You were sitting eight feet from me, but I was having such a good night. I went on a real run, and I ran out of it with my money. That half an hour later, I was like, " Oh, I was going to talk to him."
+You were sitting eight feet from me, but I was having such a good night. I went on a real run, and I ran out of it with my money. That half an hour later, I was like, "Oh, I was going to talk to him."
 
 [03:17:49] Art Bell:  
 So you were on a bender in Vegas, and I see.
@@ -1868,7 +1862,7 @@ Well,
 I've always enjoyed meeting people. I don't get out that much, but I've always enjoyed meeting people and meeting listeners. It's quite an experience, let me tell you. And hello there, you're on the air on Dark Matter with Art Bell.
 
 [03:18:11] Caller 18:  
-Art, it's such a pleasure to speak to you. I've been a fan since the early nineties.
+Art, it's such a pleasure to speak to you. I've been a fan since the early '90s.
 
 [03:18:16] Art Bell:  
 Thank you. Where are you?
@@ -1916,10 +1910,10 @@ Okay, and I'm a friend of yours on Facebook. I got in there just at the right ti
 They took care of you, okay?
 
 [03:19:47] Caller 18:  
-They did. They did. Yeah. Well, yesterday they told me you were going to be on at six fifteen. They told me nine fifteen. Really? It was a little crazy, but I finally got somebody who understood who Art Bell was.
+They did. They did. Yeah. Well, yesterday they told me you were going to be on at 6:15. They told me 9:15. Really? It was a little crazy, but I finally got somebody who understood who Art Bell was.
 
 [03:20:01] Art Bell:  
-My goodness! And you know, in what time zone in the world do I come on at six fifteen or nine fifteen? It's always it's going to be on the hour.
+My goodness! And you know, in what time zone in the world do I come on at 6:15 or 9:15? It's always it's going to be on the hour.
 
 [03:20:08] Caller 18:  
 It didn't make any sense.
@@ -1931,7 +1925,13 @@ It doesn't make any sense to you either. All right, listen. Thank you very much.
 From the area of 51, this is Dark Matter with Art Bell. To join the show, please call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [03:21:58] Art Bell:  
-We are doing unscreened open lines, which means exactly what it sounds like. They're just ringing, and I'm just picking them up like this. You're on the air. This is Dark Matter. Hi. No, just Art Bell.
+We are doing unscreened open lines, which means exactly what it sounds like. They're just ringing, and I'm just picking them up like this. You're on the air. This is Dark Matter. Hi.
+
+[03:22:10] Caller 19:  
+Oh, my God.
+
+[03:22:12] Art Bell:  
+No, just Art Bell.
 
 [03:22:15] Caller 19:  
 This is Art Bell?
@@ -1946,13 +1946,13 @@ Oh my gosh, Art Bell! Don't ever do that to us again.
 Well, I hope I adequately explained it to you in the beginning.
 
 [03:22:32] Caller 19:  
-Well, I honestly have to tell you, I missed the first twelve minutes, so I think I probably missed the explanation. But I'm going to tell you, I'm so happy to have you back on the air. I don't care.
+Well, I honestly have to tell you, I missed the first 12 minutes, so I think I probably missed the explanation. But I'm going to tell you, I'm so happy to have you back on the air. I don't care.
 
 [03:22:45] Art Bell:  
-Thank you. I
+Thank you.
 
 [03:22:46] Caller 19:  
-Felt like a prophet. I left at the altar.
+I felt like a prophet. I left at the altar.
 
 [03:22:50] Art Bell:  
 If you listen as we end up the show, coming up shortly, I mean you're right on the tail end of it here. It will repeat in its entirety.
@@ -1994,10 +1994,10 @@ Yes, and I've been watching some of that, and I came across some interesting inf
 Well, I didn't exactly what I said was that there is a report out right now saying that the global warming that they were talking about is not occurring at the pace they talked about. That might be due, you know, if you're one of those people who believes that solar activity relates to weather here on Earth, then you might be onto something.
 
 [03:24:55] Caller 20 (John):  
-Yes, yes, that's exactly what I found recently online. I'm not going to plug the website; that would be rude of me. But if you do have a show on the sun, hopefully soon, could you please discuss this with your guests if it comes up as far as cosmic rays coming? If you're
+Yes, yes, that's exactly what I found recently online. I'm not going to plug the website; that would be rude of me. But if you do have a show on the sun, hopefully soon, could you please discuss this with your guests if it comes up as far as cosmic rays coming?
 
 [03:25:14] Art Bell:  
-Listening, if you want to plug a website, go ahead. I don't care.
+If you're listening, if you want to plug a website, go ahead. I don't care.
 
 [03:25:17] Caller 20 (John):  
 All right, now I-it's offhand. I can't remember the damn thing.
@@ -2048,4 +2048,4 @@ You know who that is, right?
 This is Crystal Gayle, and this is how we close the show.
 
 [03:27:13] Art Bell:  
-What a sweetheart! She gave this to me, came out to Nevada, and actually handed me the song and said, " Art, this is for you." We'll do this again tomorrow night. Until then, I see that I've survived it. Good night, everybody, and thank you for being here.
+What a sweetheart! She gave this to me, came out to Nevada, and actually handed me the song and said, "Art, this is for you." We'll do this again tomorrow night. Until then, I see that I've survived it. Good night, everybody, and thank you for being here.
