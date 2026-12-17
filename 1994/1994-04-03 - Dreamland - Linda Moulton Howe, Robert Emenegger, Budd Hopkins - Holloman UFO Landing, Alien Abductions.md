@@ -638,7 +638,7 @@ You mean you had a missing missing memory about a book, right?
 [00:57:17] Caller 3 (Bill):  
 Yeah, about your book. About your book. No, my question is, brief. I want to know if you think that we have experimental aircraft that flies as fast as the speed of light.
 
-[00:57:32] Unknown Speaker 1:  
+[00:57:32] Caller 3 (Bill):  
 All right, all right, Mr. Bell. Guess I
 
 [00:57:35] Budd Hopkins:  
@@ -1007,7 +1007,7 @@ Yeah. Well, that's a classic account. yeah. What was your experience, sir?
 [01:16:31] Caller 8 (Simon):  
 Well, I woke up. I called before and talked to Linda Moulton Howe about this, and also Mr. Bell. But I woke up to a droning, whirring noise in the room, just whirring, you know, a mechanical droning. That woke me up, and I looked up and had a gigantic crucifix on the wall, and the ball of light came out the crucifix, and it just pulsated there, about the size of a baseball.
 
-[01:16:52] Unknown Speaker 2:  
+[01:16:52] Unknown Speaker 1:  
 Huh.
 
 [01:16:53] Caller 8 (Simon):  
@@ -1475,7 +1475,7 @@ Okay, I was leaving. I live on the Olympic Peninsula, Gig Harbor. I was going to
 
 A very odd thing. It was about 110 degrees out, middle of summer, very hot area.
 
-[01:47:50] Unknown Speaker 3:  
+[01:47:50] Unknown Speaker 2:  
 Mm-hmm.
 
 [01:47:50] Caller 15:  
