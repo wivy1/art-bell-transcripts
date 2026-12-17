@@ -187,7 +187,7 @@ Okay.
 [00:23:41] John Anthony West:  
 However, they are built. They they either replace or, in one case, certainly, are superimposed upon earlier structures. And the Sphinx, of course, which is central to this whole to this whole investigation, dates almost certainly from.
 
-[00:24:35] Ross Mitchell:  
+[00:24:35] Ross Mitchell (recording):  
 Talk with Art Bell. First time callers to Dreamland dialed 702-727-1222. This is Dreamland on the CBC Radio Network.
 
 [00:24:45] Art Bell:  
@@ -672,7 +672,7 @@ Yeah, I'm pretty sure there will be. Actually, I mean, just even even I mean, ou
 [01:17:15] Art Bell:  
 Blows all of history out. All right. Well, there's, there's a good line to hang on. We are at the break point. You've got about four minutes. We'll be right back. This is Dreamland.
 
-[01:17:38] Ross Mitchell:  
+[01:17:38] Ross Mitchell (recording):  
 We're at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:18:03] Art Bell:  
