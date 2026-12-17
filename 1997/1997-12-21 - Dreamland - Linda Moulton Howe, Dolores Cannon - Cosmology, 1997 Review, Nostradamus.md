@@ -155,10 +155,10 @@ Oh, absolutely, absolutely.
 Uh huh. And like you said, I consider myself a reporter, a researcher of lost knowledge, and I like to find out all the strange and the unusual.
 
 [00:23:40] Art Bell:  
-Well, there's plenty lost knowledge out there, Dolores. Why don't you tell us how you began with Nostradamus?
+Well, there's plenty of lost knowledge out there, Dolores. Why don't you tell us how you began with Nostradamus?
 
 [00:23:48] Dolores Cannon:  
-Okay, so I was thinking because I have written ten books, you do want to focus on Nostradamus tonight, so that's what we'll do. All right. First of all, I want to make it very clear that I am not a channeler and I am not a psychic in my own right. I am a hypnotist, a hypnotherapist, and I have been doing past life regression, past life therapy for almost 20 years. This is where you take the person into the other lifetimes to find the answers to the problems in this lifetime. You probably had many people that do that on your show.
+Okay, that's what I was thinking. Because I have written ten books, you do want to focus on Nostradamus tonight, so that's what we'll do. All right. First of all, I want to make it very clear that I am not a channeler and I am not a psychic in my own right. I am a hypnotist, a hypnotherapist, and I have been doing past life regression, past life therapy for almost 20 years. This is where you take the person into the other lifetimes to find the answers to the problems in this lifetime. You probably had many people that do that on your show.
 
 [00:24:19] Art Bell:  
 I have, and I have a question already. May I ask it?
@@ -449,7 +449,7 @@ France, and it was very dangerous to be doing what he was.
 Very dangerous.
 
 [00:44:08] Dolores Cannon:  
-That's why he devised this code. And when this happened, I didn't even know what a quatrain was. Quatrain is a four-line poem, but in the case of Nostradamus, it's a four-line prophecy. Our puzzle, and he wrote almost one thousand of these that have come down to our time.
+That's why he devised this code. And when this happened, I didn't even know what a quatrain was. A quatrain is a four-line poem, but in the case of Nostradamus, it's a four-line prophecy, or puzzle. And he wrote almost one thousand of these that have come down to our time.
 
 [00:44:26] Art Bell:  
 One thousand,
@@ -461,7 +461,7 @@ Almost one thousand. He told me later he actually wrote fifteen hundred of them,
 Objectively, with what we know of the thousand that he did write, objectively, how many have come true?
 
 [00:44:44] Dolores Cannon:  
-Oh, I would gather to say maybe half or more, because see in my work with him, this is the first time in history all of these have been interpreted, and translated, and put into their proper little niche. It has never been done before. All the other books will explain what the words mean because he has strange words as well as symbols and uses many different languages. There are many books that will tell you what the words mean, but not what the prophecy means. And when we were finished, well, I do want to finish with this girl because it was very interesting what happened when she woke up. But anyway, all this is on my computer, and took a computer to put the entire thing together. It is so much information. But he told me he wanted me to get the book and to read them to him, and it would be put into everyday language that people would understand. And well, naturally, I this was quite astounding. I was thinking, what's going on here? So when the woman woke up, and I told her what she had said. She was so frightened. She moved to Alaska.
+Oh, I would gather to say maybe half or more, because see in my work with him, this is the first time in history all of these have been interpreted, and translated, and put into their proper little niche. It has never been done before. All the other books will explain what the words mean because he has strange words as well as symbols and uses many different languages. There are many books that will tell you what the words mean, but not what the prophecy means. And when we were finished, well, I do want to finish with this girl because it was very interesting what happened when she woke up. But anyway, all this is on my computer, and it took a computer to put the entire thing together. It is so much information. But he told me he wanted me to get the book and to read them to him, and it would be put into everyday language that people would understand. And well, naturally, I this was quite astounding. I was thinking, what's going on here? So when the woman woke up, and I told her what she had said. She was so frightened. She moved to Alaska.
 
 [00:45:49] Art Bell:  
 Really?
@@ -566,7 +566,7 @@ And I would begin to talk to my listeners about this, and many would call in, an
 Oh yes, I do. And he even backed that up because he said the main thing we have to do is get through the decade of the 90s. He said there will be more tremendous events happening during the decade of the 90s than ever in the history of man before. But he said you chose to live in this time and you can work off more karma by living in this time in one life than you normally would take 10. So you could see that things are speeded up. They would have to be, and we have so many things coming at us. Used to be we could work on one problem at a time, but now it's all coming at us all at once.
 
 [00:51:35] Art Bell:  
-1997 for me personally has been the best and worst year of my entire life. Both, both Dolores, both, and I believe that the world, for the nation, it is the best and worst of times.
+1997 for me personally has been the best and worst year of my entire life. Both, both Dolores, both, and I believe that for the world, for the nation, it is the best and worst of times.
 
 [00:51:50] Dolores Cannon:  
 Yes.
@@ -809,7 +809,7 @@ Yes, and this sounds like what he was describing. He said he saw something being
 Well, all of that would spring from Tesla technology.
 
 [01:09:41] Dolores Cannon:  
-Yes, yes, it would, and you know when I first began the books and giving the lectures, I was like a blank piece of paper. I had never done a lot of research, and maybe that was the way it was supposed to be. I couldn't censor it, I couldn't change it in any way. And I began doing the lectures. People began telling me, "You don't know what you're talking about. That this is real. It's not fiction." And people began calling me and say, "I know what you're saying is true because I'm working on it."
+Yes, yes, it would, and you know when I first began writing the books and giving the lectures, I was like a blank piece of paper. I had never done a lot of research, and maybe that was the way it was supposed to be. I couldn't censor it, I couldn't change it in any way. And I began doing the lectures. People began telling me, "You don't know what you're talking about. That this is real. It's not fiction." And people began calling me and say, "I know what you're saying is true because I'm working on it."
 
 [01:10:11] Art Bell:  
 Right.
@@ -941,7 +941,7 @@ Well, like I said in the beginning, when I'm speaking to Nostradamus, he is not 
 Wow, I think that.
 
 [01:18:25] Dolores Cannon:  
-And toward in the second volume, even began to I began to wonder if we were helping him write the quatrains. Became very confusing. So that's a different thing, I think, than a collective consciousness.
+And toward in the second volume, even began to I began to wonder if we were helping him write the quatrains. It became very confusing. So that's a different thing, I think, than a collective consciousness.
 
 [01:18:37] Art Bell:  
 All right, there you are. Well, you mentioned cellular memory. Yeah. I interviewed a very very nice lady who had a heart and lungs from a young teenage boy transplanted into her? You may know of this story.
@@ -1088,7 +1088,7 @@ All right. And that number is.
 1-800-935-0045. Is that a 24-hour number?
 
 [01:25:57] Dolores Cannon:  
-Well, we get asleep sometimes, but I do have another number if that one is busy. Can I give both of them?
+Well, we get to sleep sometimes, but I do have another number if that one is busy. Can I give both of them?
 
 [01:26:04] Art Bell:  
 I take it that 800 number is actually there where you are.
