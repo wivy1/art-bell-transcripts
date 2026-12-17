@@ -561,7 +561,7 @@ Now we're gonna find out later.
 Hold on, Neal. Hold on. We're at the bottom of the hour. We'll be right back. Neal Sibley is my guest. Subject: the Bell witch.
 
 [01:03:06] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:03:41] Art Bell:  
 You know some of you may be aware, others not, that my wife Ramona has been known to perhaps dabble in the craft a bit, and that would make her the Bell Witch, right? This is a pretty sensitive topic for both of us in a lot of ways. Well, this is really puzzling to me, really, really puzzling. It says here the Bell Witch eventually killed John Bell in December of 1821. It refused to say why. Remember, this thing could talk, saying only that God allowed it to do so to benefit future generations. Now that's about one of the craziest things I've ever heard. God would send an entity to Earth to kill someone to benefit future generations. How did? Well,
