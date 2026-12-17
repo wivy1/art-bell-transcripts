@@ -234,7 +234,7 @@ Doctor Goldberg has appeared on a lot of television and radio shows throughout t
 
 So if you've ever wondered whether you lived before and may live again, this is going to be an evening you're not going to want to miss. He just had a CBS movie entitled The Search for Grace. I know he's proud of it. He should be. I saw it. It was a wonderful movie. Dr. Goldberg is next.
 
-[00:23:51] Ross Mitchell:  
+[00:23:51] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Dreamland with Art Bell on the CBC Radio Network.
 
 [00:23:58] Art Bell:  
@@ -467,7 +467,7 @@ I really don't. I read the original study years ago, about twenty years ago. But
 [00:46:16] Art Bell:  
 That's incredible. All right, we're at the top of the hour, so I've got to pause here. Dr. Bruce Goldberg is my guest. Past lives, future lives-that incidentally, title of a book he's also written. We'll be back.
 
-[00:46:33] Ross Mitchell:  
+[00:46:33] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:47:08] Art Bell:  
@@ -664,7 +664,7 @@ So I had to wait until the new book. The Search for Grace has three appendices i
 [01:07:14] Art Bell:  
 All right, hold it. We'll tackle this when we come back. We've got a bottom of the hour break right now. Dr. Bruce Goldberg is my guest. His book, his latest book, The Search for Grace, was recently a CBS movie. I hope you had an opportunity to see it. We will be opening the telephone lines and taking questions for Doctor Goldberg. So if you're of a mind to ask one, put your dialing finger up to the telephone and get going. Coming up shortly.
 
-[01:07:47] Ross Mitchell:  
+[01:07:47] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:08:28] Art Bell:  
@@ -1157,7 +1157,7 @@ All right, we'll have to hold it there. Thank you very much, caller, doctor. Hol
 [01:44:15] Unknown Speaker 4:  
 Four.
 
-[01:44:26] Ross Mitchell:  
+[01:44:26] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll-free at 1-800-618-8255. 1-800-618-TALK. First-time callers 702-727-1222. 702-727-1222. Or use the wild card line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:45:01] Art Bell:  
