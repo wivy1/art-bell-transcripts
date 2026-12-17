@@ -2420,16 +2420,16 @@ Good morning, Mr. Bell.
 It's Leonard.
 
 [02:50:27] Caller 23 (Leonard):  
-I wish you and your listeners could have been enjoying their select antenna like I have tonight. It's really interesting what I've discovered.
+I wish you and your listeners could have been enjoying their Select-A-Tenna like I have tonight. It's really interesting what I've discovered.
 
 [02:50:39] Art Bell:  
-Well, Leonard, you're constantly calling us with new discoveries made via the select antenna.
+Well, Leonard, you're constantly calling us with new discoveries made via the Select-A-Tenna.
 
 [02:50:45] Caller 23 (Leonard):  
 Now let me show you what I've got tonight. The thing that we need to be looking for the most is what is going to bring democide on America, like it did Russia.
 
 [02:50:56] Art Bell:  
-Now, how did you get that out of the select antenna, Leonard?
+Now, how did you get that out of the Select-A-Tenna, Leonard?
 
 [02:50:59] Caller 23 (Leonard):  
 Because as I was listening to different radio stations, and I could pick out the different stations, if I was just trying to pick out some certain thing, like you got over the air tonight,
