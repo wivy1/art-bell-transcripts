@@ -1550,7 +1550,7 @@ Okay.
 The last thing I heard.
 
 [02:14:49] Jack Ashcraft:  
-I apologize. I apologize for these drops. I don't know what's going on with this. Macroevolution violates scientific laws. The very first one that it violates is the law of biogenesis, and the law of biogenesis tells us that life comes from life. Science has no evidence of life coming from nothing. Essentially, evolution must be taken on faith because it cannot prove its beginning point whatsoever. It is evolution is essentially a religion that relies on scientific language for its substance, but it has no real substance in and of itself.
+I apologize. I apologize for these drops. I don't know what's going on with this. Macroevolution violates scientific laws. The very first one that it violates is the law of biogenesis, and the law of biogenesis tells us that life comes from life. Science has no evidence of life coming from nothing. Essentially, evolution must be taken on faith because it cannot prove its beginning point whatsoever. It is- evolution is essentially a religion that relies on scientific language for its substance, but it has no real substance in and of itself.
 
 [02:15:38] Art Bell:  
 All right, that is going to take another show to properly digest. We could talk a great deal about this. Do you believe, Father, just sort of at the end of the program here, that God-and I'm sure you do-created the world as suggested in Genesis in a matter of days?
@@ -1571,7 +1571,7 @@ Well, despite that lack of evidence, if I concede that point, that still doesn't
 Well, if you remove macroevolution,
 
 [02:16:59] Art Bell:  
-Then you take it all away.
+Then you take it all away?
 
 [02:17:00] Jack Ashcraft:  
 Then you remove the evolution of man.
