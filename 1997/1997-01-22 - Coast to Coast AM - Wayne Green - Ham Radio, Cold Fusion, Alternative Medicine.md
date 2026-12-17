@@ -281,7 +281,7 @@ Yeah, quite a stroke, and it never recovered.
 [00:19:22] Art Bell:  
 I was never so angry in my whole life. I've been on Okinawa as KR6BK, and I had all these privileges, and I came home, found out about incentive licensing, and almost went out of my mind.
 
-[00:20:22] Ross Mitchell:  
+[00:20:22] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:43] Art Bell:  
@@ -928,7 +928,7 @@ I know, and we'll talk about that in a moment. Stay right there.
 [01:01:53] Unknown Speaker 3:  
 This is CBC.
 
-[01:02:15] Ross Mitchell:  
+[01:02:15] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:02:39] Art Bell:  
@@ -1961,7 +1961,7 @@ You ask a ham where Spratly Island is, and he'll tell you.
 [02:02:13] Art Bell:  
 There you go. All right, Wayne, hold on. We'll be right back to you. My guest is 73 Magazine’s Wayne Green. He's a rebel, but so are we. We'll be back.
 
-[02:02:58] Ross Mitchell:  
+[02:02:58] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:03:19] Art Bell:  
@@ -2303,7 +2303,7 @@ Yes.
 [02:21:09] Art Bell:  
 Wow. I want to hear more about the scooter too. So hold on. We're at the bottom of the hour. My guest is 73 Magazine’s Wayne Green. Really saying that does not do justice to what he has done. Byte magazine. He's had so many magazines, so many publications on so many topics. He's a rebel, and he's here this morning. He's Wayne Green. I'm Art Bell, and this is the American CBC Radio Network.
 
-[02:21:44] Ross Mitchell:  
+[02:21:44] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:22:36] Art Bell:  
