@@ -7,7 +7,7 @@
 [00:00:01] Art Bell:  
 I'm on AM 1500 KSTP.
 
-[00:00:19] Ross Mitchell:  
+[00:00:19] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:00:35] Art Bell:  
@@ -181,7 +181,7 @@ Okay. The first line, when he says "to hell with the earth," has been interprete
 [00:19:39] Art Bell:  
 Sorry, sorry, got a break. All right, hold on, Jim. We'll be right back to you. Jim Marrs is my guest. This is Coast to Coast AM.
 
-[00:20:14] Ross Mitchell:  
+[00:20:14] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:21:00] Art Bell:  
@@ -337,8 +337,8 @@ Well, I don't know. I've only heard the headlines. I would have to really study 
 [00:40:52] Art Bell:  
 Even their technology. All right, Jim, hold on. When we come back, we're going to open the telephone lines. My guest is Jim Marrs. His latest book is Alien Agenda, and we are talking about that and our secret government in the face of a withering news story about the president this morning.
 
-[00:41:18] Ross Mitchell:  
-Talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+[00:41:18] Ross Mitchell (recording):  
+To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A., then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:42:13] Art Bell:  
 It is, and the news this morning is Lewinsky offers to cooperate with Kenneth Starr. The Dallas Morning News had run a story indicating a Secret Service agent ready to come forward and indicate that he had seen the president in action. That story is being withdrawn, retracted, and so apparently is untrue. Otherwise, the Clinton story remaining fairly static this morning, still very much on top of the news. The president's denial yesterday, hardly anything else is being talked about. However, here we are talking about other things. My guest is Jim Marrs. He's author of Alien Agenda. He was a one-time employee reporter, investigative reporter for the Fort Worth Star-Telegram. As a matter of fact, a competitor of the Dallas Morning News. So we'll get back to him in a moment.
@@ -562,8 +562,8 @@ Well, see, there you just put your finger, I think, on what may be the real deal
 [01:01:07] Art Bell:  
 All right, Jim, hold tight. We'll be right back to you. Are we puppets? Are we players? Are our strings being yanked? This is Coast to Coast AM.
 
-[01:02:14] Ross Mitchell:  
-This is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
+[01:02:14] Ross Mitchell (recording):  
+From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here's Art.
 
 [01:04:25] Art Bell:  
 Back now to Jim Marrs, and Jim, you're not going to believe who I've got on the line from Washington D.C., here is Steve Bassett. Steve,
@@ -847,7 +847,7 @@ Probably so. You're talking about you're about the people with the heavy bucks a
 [01:44:28] Art Bell:  
 All right, Jim, hold on. We're at the bottom of the hour. Time flies. This is Coast to Coast AM.
 
-[01:45:16] Ross Mitchell:  
+[01:45:16] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from outside the U.S., first dial your access number to the U.S.A. Then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:46:01] Art Bell:  
@@ -1162,7 +1162,7 @@ It's occurred to me too. So I seriously considered that for years. But I'll tell
 [02:17:19] Art Bell:  
 All right. Well, a lot of what you're saying sounds a lot like what Sheldan Nidle says. Are you familiar with him? Perhaps not. The Galactic Federation, I believe. All right. Hold on, Jim. We'll get right back to you. I'm Art Bell, and from the High Desert, this is Coast to Coast AM. We're talking with Jim Marrs, who's written Alien Agenda, and is now talking about it. Stay right where you are.
 
-[02:18:00] Ross Mitchell:  
+[02:18:00] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. Now again, here's Art Bell.
 
 [02:18:50] Art Bell:  
