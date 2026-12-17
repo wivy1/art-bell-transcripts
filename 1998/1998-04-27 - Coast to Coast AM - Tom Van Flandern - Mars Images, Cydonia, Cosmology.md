@@ -130,7 +130,7 @@ Yes, and there are lots of things like that around here. But I have to, because 
 [00:20:03] Art Bell:  
 Still a possibility. All right. On that note, we'll break and be right back. My guest is Professor Tom Van Flandern. We're talking about Mars and what's on Mars in the region of Cydonia, and we'll bore in on that more in a moment. Now, once again, folks, bear with us. We're working with the website. I know a lot of you are trying to hit it, and it's like a wounded animal at the moment, taking all it can take. I'm Art Bell from the High Desert. This is Coast to Coast AM.
 
-[00:20:55] KSTP Station ID:  
+[00:20:55] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP. 1500 KSTP.
 
 [00:21:01] Art Bell (recording):  
