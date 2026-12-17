@@ -1697,10 +1697,10 @@ Have you checked with a physician? I mean, obviously, if you have bloody noses a
 They said it was just this little blood vessel thing, but they didn't really check anything. But I have a lot of different stories that I'll probably call back for.
 
 [02:57:08] Art Bell:  
-All right, Holly. Thank you. She had she was pretty hesitant to talk about that, but when she was first on the line, she said something was put up my nose. Now she finally broke down and told us here, but she obviously didn't want to talk too much about it for whatever reason. She said, "Oh, that's too gross." First time on the line, you're on the air. Good morning. Hello. Hello.
+All right, Holly. Thank you. She had she was pretty hesitant to talk about that, but when she was first on the line, she said something was put up my nose. Now she finally broke down and told us here, but she obviously didn't want to talk too much about it for whatever reason. She said, "Oh, that's too gross." First time on the line, you're on the air. Good morning.
 
 [02:57:34] Caller 13:  
-Hello. Good to see you on the air again, Art.
+Hello. Hello. Hello. Good to see you on the air again, Art.
 
 [02:57:37] Art Bell:  
 Well, you can't actually see me unless you're looking at the webcam, but here I am.
