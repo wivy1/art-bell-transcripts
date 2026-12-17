@@ -1221,14 +1221,14 @@ Oh yeah, well, it sounds to me like he's figured out a way to jam the thing up.
 [02:13:06] Amelia Kinkade:  
 Pretty hilarious.
 
-[02:13:08] Art Bell:  
+[02:13:08] Amelia Kinkade:  
 What a smart guy,
 
 [02:13:09] Amelia Kinkade:  
 Huh?
 
 [02:13:10] Art Bell:  
-Yeah, what a smart guy, Lee in Columbus, Georgia. You're on with Amelia.
+Yeah, what a smart guy. Lee in Columbus, Georgia, you're on with Amelia.
 
 [02:13:14] Caller 12 (Lee):  
 Hi, Amelia. Hi, Art. How you doing?
@@ -1442,10 +1442,10 @@ Well, I guess Amelia, somebody in her condition, if they could learn to do what 
 Yeah,
 
 [02:28:56] Art Bell:  
-Could actually see through the eyes of their companion.
+Could actually see through the eyes of their companion, yes?
 
 [02:28:59] Amelia Kinkade:  
-Yes, right. Yeah, I worked with children in Mexico City this last summer that were not only blind but they were also deaf, and there are animals that can help guide these kids, and if the children can actually learn how to be more in tune telepathically with the animal, of course that child's going to be safer.
+Right. Yeah, I worked with children in Mexico City this last summer that were not only blind but they were also deaf, and there are animals that can help guide these kids, and if the children can actually learn how to be more in tune telepathically with the animal, of course that child's going to be safer.
 
 [02:29:27] Art Bell:  
 What else? All right, Kathleen in Applegate, Oregon. You're on with Amelia. Hi.
@@ -1544,7 +1544,7 @@ It's a Maine Coon trait too.
 Well, thank you, and I just wanted to let everyone know out there that they're the perfect toys.
 
 [02:35:40] Amelia Kinkade:  
-Oh gosh, we'll enjoy her.
+Oh, gosh. Well, enjoy her.
 
 [02:35:43] Caller 18 (Ashley):  
 Well, thank you.
