@@ -308,7 +308,7 @@ Hey, this is Wayne in San Antonio.
 Hello, Wayne.
 
 [00:28:15] Caller 7 (Wayne):  
-First of all, I do think that you and George put on a great show, and it's nice to have something out there that us insomniacs can be entertained with. And what I want to get to is, my friend and I are really avid lovers of conspiracies and of supernatural phenomena, and we both have a crux for the Jersey Devil, and we.
+First of all, I do think that you and George put on a great, great show, and it's nice to have something out there that us insomniacs can be entertained with. And what I want to get to is, my friend and I are really avid lovers of conspiracies and of supernatural phenomena, and we both have a crux for the Jersey Devil, and we.
 
 [00:28:36] Art Bell:  
 Oh, the Jersey Devil!
@@ -437,7 +437,7 @@ Oh.
 And I think it is from what I understand there is little or no volcanic activity on Mars. Am I correct about that?
 
 [00:32:40] Art Bell:  
-I'm not answering quickly because I'm not sure the last word on that is in. There's no real obvious volcanic current activity going on. Would be fair to say, I guess.
+I'm not answering quickly because I'm not sure the last word on that is in. There's no real obvious volcanic current activity going on. That would be fair to say, I guess.
 
 [00:32:52] Caller 10 (Roger):  
 Well, that seems to tell me that Mars, the core of Mars, would be colder than the core of Earth.
@@ -854,7 +854,7 @@ Well, I can give you a hundred arguments. The first of all, they don't do it mor
 The machines.
 
 [00:57:57] Robert Zimmerman:  
-Yeah, I mean, you said yourself, we have to have dreams greater than ourselves. I said exactly those same words in Leaving Earth.
+Yeah, I mean, you said it yourself, we have to have dreams greater than ourselves. I said exactly those same words in Leaving Earth.
 
 [00:58:03] Art Bell:  
 We do.
@@ -1052,7 +1052,7 @@ Oh, I've heard -
 The Hubble Origins Probe pictured, and they've got a picture of the proposed lightweight space telescope developed by an international team led by Johns Hopkins University astronomers, supposedly with instruments that would have been the fourth Hubble servicing mission. All the new instruments with Japanese collaborators, blah blah blah. Is that true?
 
 [01:19:06] Robert Zimmerman:  
-That they have made this proposal. It is a much more expensive and less capable instrument that could not get launched very quickly, and probably there'd be a gap before it's launched and the Hubble that's in orbit right now fails. It is not the simple bottom line thing here is that the cheapest, most effective way and quickest way to keep Hubble running when its gyros before its gyros and batteries fail in around 2008 is to just simply send shuttle astronauts to do it. Every other solution will cost more money that NASA does not have and provide less capabilities. The robot mission it steps out the window. By the way, your that what you're reading is incorrect. Congress has not scrapped money for Hubble. In fact, Congress has allocated in last year's budget that NASA is to spend $300 million on a rescue servicing mission of Hubble, and that money is still allocated and Congress is auditing it. So now, so NASA is saying we're not going to spend that money. They don't really. They're not the ones to make the decision. NASA is the one that says we want to drop that any spending for servicing of Hubble. Why that budget hasn't been approved?
+That they have made this proposal. It is a much more expensive and less capable instrument that could not get launched very quickly, and probably there'd be a gap before it's launched and the Hubble that's in orbit right now fails. It is not the simple bottom line thing here is that the cheapest, most effective way and quickest way to keep Hubble running when its gyros before its gyros and batteries fail in around 2008 is to just simply send shuttle astronauts to do it. Every other solution will cost more money that NASA does not have and provide less capabilities. The robot mission it steps out the window. By the way, your that what you're reading is incorrect. Congress has not scrapped money for Hubble. In fact, Congress has allocated in last year's budget that NASA is to spend $300 million on a rescue servicing mission of Hubble, and that money is still allocated and Congress is auditing it. So now, so NASA is saying we're not going to spend that money. They don't really. They're not the ones to make the decision. NASA is the one that says we want to drop that any spending for servicing of Hubble. That budget hasn't been approved yet.
 
 [01:20:17] Art Bell:  
 Why is NASA making that decision?
@@ -1079,7 +1079,7 @@ Well, you wouldn't.
 We're just a prototype spaceship, and we only lose 2%. It's a great safety record.
 
 [01:21:40] Art Bell:  
-You wouldn't expect this kind of sentiment from NASA. I mean, its leader. I mean, NASA, after all, is a space agency. Who would better understand the risks and be prepared and willing to take them than all the people? The right stuff, you know.
+You wouldn't expect this kind of sentiment from NASA. I mean, its leader. I mean, NASA, after all, is a space agency. Who would better understand the risks and be prepared and willing to take them than all the people with the right stuff, you know?
 
 [01:21:58] Robert Zimmerman:  
 No, they don't have the right stuff. They're no. It's one thing. It's a government agency. The prob the biggest problem NASA has right now, and this has to do with the CEV and Bush's proposal, is they it often strikes me that they don't have the right stuff. That they are timid. That they are fearful. That they want to try to cover their behinds in every way possible to try to avoid anything going wrong. Now, granted, you do want to do that on this stuff. It's dangerous stuff, and you want to try to do as best as possible. But they sometimes take an attitude that prevents them from accomplishing anything, and this attitude in terms of Hubble is an example of that. Because if you're going to go to the moon, back to the moon, how can you convince anyone that you're going to do it, including Congress, where they need the money, if you're afraid to send humans to Hubble? The risk is infinitely not infinitely. I'm sorry.
@@ -1136,7 +1136,7 @@ Well, can they maintain it? I can explain that in some technical detail, actuall
 Right.
 
 [01:24:46] Robert Zimmerman:  
-They have tested and have actually done some tests that can do some science, reasonable science, with two gyros. Those gyros only have such a certain life expectancy, and they've done a lot of tests and they've had a lot of experience with this already. With the 15 years it's been up, they expect that they will be down to two or one gyro by 2000- end of 2007, almost certainly. The other problem is batteries. The batteries on Hubble they have slow. They're the most. They're the greatest. As one engineer told me in the Hubble control room, these are the greatest battery rechargeable batteries ever made. They've been recharging the Hubble every orbit since 1990. So you're talking about
+They have tested and have actually done some tests that can do some science, reasonable science, with two gyros. Those gyros only have such a certain life expectancy, and they've done a lot of tests and they've had a lot of experience with this already. With the 15 years it's been up, they expect that they will be down to two or one gyro by 2000- end of 2007, almost certainly. The other problem is batteries. The batteries on Hubble they have slow. They're the most. They're the greatest. As one engineer told me in the Hubble control room, these are the greatest battery rechargeable batteries ever made. They've been recharging the Hubble in every orbit since 1990. So you're talking about
 
 [01:25:28] Art Bell:  
 Pretty good.
@@ -1376,7 +1376,7 @@ No, no, no, no, no. As I was, as I said, with the gyros and batteries, we have u
 Well, you were aware of the rumors that they're about to do away with it, let it go, let it deorbit, all the rest of that.
 
 [01:44:12] Robert Zimmerman:  
-Well, you see, now that's what that is. Is that's like taking what's going on and kind of like simplifying in a way that's not really accurate. What NASA has done is they said they've deleted any money they would like not to spend any money on servicing Hubble anymore. They only want to spend money to send up a deorbiting mission sometime around 2011. That's what NASA has requested from Congress. Congress is questioning that. A lot of other people are questioning that. What will actually happen? We still don't know. The Hubble telescope itself will function through 2007 at a minimum without doing anything, unless there could be a mechanical failure. But you know,
+Well, you see, now that's what that is. Is that's like taking what's going on and kind of like simplifying it in a way that's not really accurate. What NASA has done is they said they've deleted any money they would like not to spend any money on servicing Hubble anymore. They only want to spend money to send up a deorbiting mission sometime around 2011. That's what NASA has requested from Congress. Congress is questioning that. A lot of other people are questioning that. What will actually happen? We still don't know. The Hubble telescope itself will function through 2007 at a minimum without doing anything, unless there could be a mechanical failure. But you know,
 
 [01:44:45] Art Bell:  
 Right? Is there any legitimate argument that we have seen a lot or a high percentage of what's worth taking photographs of, and that's why we don't need Hubble anymore?
@@ -1523,7 +1523,7 @@ Well, there was quite a flurry about the methane.
 Yes, methane is- It's a marker. It says. Well, gee, what else could it be? But it's not proof, and it's very dangerous in science to jump to those kind of conclusions. It just means we got to go back and do more research, and that's the exciting part.
 
 [01:58:00] Art Bell:  
-And the water. Some of the photographs I saw, and many in the audience saw, had what appeared to be, I don't know, channels where water had obviously eroded away. Geography, that kind of thing, is that a sure thing, or they not sure about that either?
+And the water. Some of the photographs I saw, and many in the audience saw, had what appeared to be, I don't know, channels where water had obviously eroded away. Geography, that kind of thing, is that a sure thing, or are they not sure about that either?
 
 [01:58:18] Robert Zimmerman:  
 No, well, you know, the original orbital pictures from Mariner 9 and followed by Viking showed all these meandering streams. It looked like -
@@ -1682,7 +1682,7 @@ Power.
 Power.
 
 [02:09:32] Robert Zimmerman:  
-Power. It's power grab. They don't want to give up control. NASA has controlled American space program for decades. They have determined who can go into space, and they don't. They can't. It's the way government bureaucracies work. They don't like the idea that someone else is going to go do something that they have no say in, and so that's what's really going on. And when it came to you know the Mir flight of Dennis, I'm sorry, Dennis Tito's flight to the International Space Station,
+Power. It's power grab. They don't want to give up control. NASA has controlled the American space program for decades. They have determined who can go into space, and they don't. They can't. It's the way government bureaucracies work. They don't like the idea that someone else is going to go do something that they have no say in, and so that's what's really going on. And when it came to you know the Mir flight of Dennis, I'm sorry, Dennis Tito's flight to the International Space Station,
 
 [02:10:04] Art Bell:  
 Yes.
@@ -1709,7 +1709,7 @@ It is indeed. Robert Zimmerman is here. He's certainly an optimist about space a
 Robert? I wonder if you think that characterization I just made of you as a very strong space advocate, but not necessarily one of NASA, is generally fair.
 
 [02:13:58] Robert Zimmerman:  
-Yes, it is fair. The other thing about my approach is I like to take as an objective and clear-minded, thoughtful look at the situation, rather than just be an advocate for this agency or this agenda or this company. So you know, if NASA can get it to happen, great. But I look at them very with a cold eye, and I especially look at them a cold eye because as bureaucrats, they do the agency does tend to play games with the truth.
+Yes, it is fair. The other thing about my approach is I like to take as an objective and clear-minded, thoughtful look at the situation, rather than just be an advocate for this agency or this agenda or this company. So you know, if NASA can get it to happen, great. But I look at them very with a cold eye, and I especially look at them with a cold eye because as bureaucrats, they do the agency does tend to play games with the truth.
 
 [02:14:25] Art Bell:  
 People do that.
@@ -1733,7 +1733,7 @@ To say that the politics will never be there at all is silly and naive. Human so
 Well, you just know the Moonites are going to eventually do that. They're going to say those damn Earthlings-they don't know what we need. They don't. They're a far. They're a long ways away. You know. They just. We need to be free, and there's going to be a Moon revolt.
 
 [02:15:40] Robert Zimmerman:  
-You know, it's an interesting thing, Art. But in doing my research on Leaving Earth, we've already see that pattern going on with the space stations that have been built, because there's a consistent pattern with every space station that the people on the ground do not understand what it's like in orbit, and they try to tell the people in orbit how to do things, and the people in orbit eventually tell them to go jump in a lake because they know better.
+You know, it's an interesting thing, Art. But in doing my research on Leaving Earth, we've already see that pattern going on with the space stations that have been built, because there's a consistent pattern with every space station that the people on the ground do not understand what it's like to be in orbit, and they try to tell the people in orbit how to do things, and the people in orbit eventually tell them to go jump in a lake because they know better.
 
 [02:16:01] Art Bell:  
 There has been a lot of that, hasn't there?
@@ -1745,7 +1745,7 @@ Yeah, a lot. Russians,
 A lot, not so publicized, some publicized, but a lot of it not.
 
 [02:16:07] Robert Zimmerman:  
-Well, a lot of it actually is has been both. Yes, both the Americans when they went to Mir, especially NASA people, it was like they had no idea what happened on Skylab, and they made all the same mistakes again. The Russians have spent a lot of years learning these mistakes, and they've kept at least at this point they seem to understand what to do, and they let the people in space station run their situation. But I will say that we already see indications of that. It's very difficult for us on Earth to dictate to the people in space, and sooner or later they're going to tell us to go jump in a lake, without question.
+Well, a lot of it actually is has been both. Yes, both the Americans when they went to Mir, especially NASA people, it was like they had no idea what happened on Skylab, and they made all the same mistakes again. The Russians have spent a lot of years learning these mistakes, and they've kept at least at this point they seem to understand what to do, and they let the people in the space station run their situation. But I will say that we already see indications of that. It's very difficult for us on Earth to dictate to the people in space, and sooner or later they're going to tell us to go jump in a lake, without question.
 
 [02:16:37] Art Bell:  
 Well, at least we can say, well, then at least we've got a lake.
