@@ -2813,7 +2813,7 @@ And also this September thing.
 Yes.
 
 [02:16:25] Caller 26:  
-Blow out of proportion. Just.
+Blown out of proportion. Just.
 
 [02:16:27] Art Bell:  
 I hope so.
