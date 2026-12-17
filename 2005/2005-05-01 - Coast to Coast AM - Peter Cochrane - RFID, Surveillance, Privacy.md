@@ -11,13 +11,25 @@ There's been this giant advance in ham radio, and by the way, through the years,
 
 So, hams have always been first, and they're first again. There's something new under the sun. It's that simple. Big advance. It's a gigantic advance in single sideband communications. We used to have AM, like you're listening to on the AM band, and they decided, well, that was too wide. Still, some do it, but they decided that was too wide, and single sideband would be the way to go. And frankly, single sideband has always sort of sounded like Donald Duck. You've probably seen movies, you know, and they a lot of times will show ham operators in movies, and it sounds a little like Donald Duck, right? Single sideband. Well, guess what? It doesn't have to. It can actually sound good without taking up anywhere near the bandwidth of the old AM signals. Hams have found that it can sound really good. It's called ESSB. That's what it's called, ESSB. Better sideband, if you will. And indeed, to just the average ear, and I'll ask you all: you're about to get a demonstration, and you tell me which is easier to listen to, which would be less fatiguing to listen to if you had to listen to it for a long time.
 
-Both of these demonstrations, just for clarity, are me, my voice, recorded by the same station, who's located about 900 miles away from me in Salem, Oregon. Ben recorded this. The first is standard, old-fashioned single-sideband at 2.4 kilohertz, and frankly, it sounds a little tinny, a little Donald Duckish, right? But then the second one you're going to hear is this new ESSB, which, oh, granted, takes up a tiny bit more bandwidth, not much, a little. But it sounds so much better. In fact, so much better it may induce some people to want to get into ham radio. Listen to the difference. Here's again, this is recorded 900 miles away. My voice. Here it is, the way it usually is broadcast. All right, this is W6OBB in Pahrump, Nevada, with a brief recording at standard bandwidth of 2.4. Hello, test one two three four. Once again, this is a recording at a standard bandwidth generally used. I think you get the idea, right? Skinny W6OBB. All right, here now is the way it can sound. Good evening, this is W6 Oscar Bravo Bravo, located in Pahrump, Nevada, where it is a beautiful evening at about 65 degrees right now on a Saturday night. Absolutely wonderful, and I'm giving you a demonstration of what audio at 3.6 sounds like. So. There you have it, from Pahrump, Nevada. I'm Art Bell. W6OBB. There you have it. All right.
+Both of these demonstrations, just for clarity, are me, my voice, recorded by the same station, who's located about 900 miles away from me in Salem, Oregon. Ben recorded this. The first is standard, old-fashioned single-sideband at 2.4 kilohertz, and frankly, it sounds a little tinny, a little Donald Duckish, right? But then the second one you're going to hear is this new ESSB, which, oh, granted, takes up a tiny bit more bandwidth, not much, a little. But it sounds so much better. In fact, so much better it may induce some people to want to get into ham radio. Listen to the difference. Here's again, this is recorded 900 miles away. My voice. Here it is, the way it usually is broadcast. All right, this is W6OBB in Pahrump, Nevada, with a brief recording at standard bandwidth of 2.4. Hello, test one two three four. Once again, this is a recording at a standard bandwidth generally used. I think you get the idea, right? Skinny W6OBB. All right, here now is the way it can sound.
+
+[00:05:42] Art Bell (recording):  
+Good evening, this is W6 Oscar Bravo Bravo, located in Pahrump, Nevada, where it is a beautiful evening at about 65 degrees right now on a Saturday night. Absolutely wonderful, and I'm giving you a demonstration of what audio at 3.6 sounds like. So there you have it, from Pahrump, Nevada. I'm Art Bell, W6OBB.
+
+[00:06:05] Art Bell:  
+There you have it. All right.
 
 So that's how it can sound that way or better. That was 900 miles away. So it's quite remarkable. It's exciting, and it has the whole ham community kind of jumping up and down. To be honest with you, in fact, it's such a big advance that already, as usual, hams developed it. But now the FCC just authorized the shortwave broadcasters. You know, like Radio Brazil or whatever, Radio Moscow, whatever. They're going to start using it now because it works so well. Plus, you know, the FCC in a recent ruling said that it would not regulate ham radio by bandwidth. So we hope it doesn't. I mean, what we want to happen here is nothing. Here's the bottom line. Ham radio is and has always been, and must always be, in my opinion, an experimental radio service. Hello out there, experimental. And so, this American Radio Relay League proposal to regulate by bandwidth is going to handcuff amateur radio operators. Come on, folks, we're experimental here. If you regulate us like you do broadcast stations or two way services, then we can't experiment. It cuts off part of our ability to experiment. We don't want that. So well intentioned as it may be, the American Radio Relay League. This proposal of the FCC to handcuff the hams by cutting off their bandwidth is crazy, absolutely crazy, and I hope they think better of it and just don't even submit the proposal. That would be best of all. But if they do, I don't think the FCC is going to pass. They've already said they wouldn't do it. Anyway, anybody interested in you know in knowing more about this?
 
-Here's one more thing. Just before I leave it, you know, in this proposal, it sort of forgets we're experimental. I mean, what if two or three years from now we come up with this really cool new voice digital mode, but oh, it takes four kilohertz? Then we would have shot ourselves in the foot. So all we're asking for is no new law, no new regulation. Leave things as they are. Ham operators have always got along just fine in the bands, and they're gentlemen. They'll find a way to do it here. And additionally, we're not talking about much more bandwidth, but just a little more bandwidth, right? Just a little more makes so much difference. And what you heard was recorded on a standard ICOM receiver, 3.6, and the difference between this and between this. Good evening. This is W6 Oscar. There you go. So that's the difference, and it's striking. And hopefully, you can hear it on your AM or FM radios.
+Here's one more thing. Just before I leave it, you know, in this proposal, it sort of forgets we're experimental. I mean, what if two or three years from now we come up with this really cool new voice digital mode, but oh, it takes four kilohertz? Then we would have shot ourselves in the foot. So all we're asking for is no new law, no new regulation. Leave things as they are. Ham operators have always got along just fine in the bands, and they're gentlemen. They'll find a way to do it here. And additionally, we're not talking about much more bandwidth, but just a little more bandwidth, right? Just a little more makes so much difference. And what you heard was recorded on a standard ICOM receiver, 3.6, and the difference between this and between this.
 
-One last thing for anybody wanting to know more about ESSB, the better way to do sideband, I would like you to go to a website. It's NU9N. That's Nancy United Nine Nancy dot com. Very easy. You can do it right now. NU9N. Nancy United Nine Nancy. NU9N. And when you get there, you'll see NU9 AM and ESSB hi-fi audio, and just click on MPEG-3, MP3, and it's pull-down menu, and you can hear different examples of how much better sideband really can sound. So again, like so many things these days, all we're asking is that nothing happen, no new draconian rules or regulations, or any of that, be imposed. And so I hope the average person was able to bear with me through this. And I hope the hams out there who heard it get excited and give it a try. And again, if you want to and you want to learn more about what it takes, NU9N, Nancy United Nine Nancy dot com is the place to go. We'll be right back, and we'll explore the well not wonderful world news. Again and one last time, amateur radio operators, hams, are experimenters. Don't change that. A lot of technical advances have come our way because of experimenters and people who would change that. I don't know.
+[00:08:48] Art Bell (recording):  
+Good evening. This is W6 Oscar.
+
+[00:08:51] Art Bell:  
+There you go. So that's the difference, and it's striking. And hopefully, you can hear it on your AM or FM radios.
+
+One last thing for anybody wanting to know more about ESSB, the better way to do sideband, I would like you to go to a website. It's NU9N. That's Nancy United Nine Nancy dot com. Very easy. You can do it right now. NU9N. Nancy United Nine Nancy. NU9N. And when you get there, you'll see NU9N AM and ESSB hi-fi audio, and just click on MPEG-3, MP3, and it's a pull-down menu, and you can hear different examples of how much better sideband really can sound. So again, like so many things these days, all we're asking is that nothing happen, no new draconian rules or regulations, or any of that, be imposed. And so I hope the average person was able to bear with me through this. And I hope the hams out there who heard it get excited and give it a try. And again, if you want to and you want to learn more about what it takes, NU9N, Nancy United Nine Nancy dot com is the place to go. We'll be right back, and we'll explore the well not wonderful world news. Again and one last time, amateur radio operators, hams, are experimenters. Don't change that. A lot of technical advances have come our way because of experimenters and people who would change that. I don't know.
 
 All right, let's see. A car bomb. Almost always, when you start the news, you start this way. A car bomb obliterated a tent packed with mourners at the funeral of a Kurdish officer in northern Iraq on Sunday, killing 25, wounding more than 50, in the single deadliest attack since the insurgents started bearing down on Iraq's newly formed government last week. It's been several really bloody days in a row in Iraq, and one wonders when and if this will ever end. On what was supposed to be her wedding day, Jennifer Wilbanks wore not a white veil, but an orange towel over her head to prevent the media from taking her picture. Instead of being led down the aisle by her dad, she's led by police to an airplane that flew the runaway bride home. Now, officials say the 32-year-old woman's cold feet may have gotten her in hot water on Sunday. Gwinnett County District Attorney Danny Porter vowed to look into whether she had violated the law by reporting a crime that didn't exist, I guess she said she was, you know, kidnapped and couldn't get married as a result. Cold feet, bad move.
 
@@ -39,10 +51,10 @@ Oh, here's a good one. A state senate committee approved a proposal Tuesday that
 I don't know about a new religion that'll bring you to your knees, but we'll certainly try to have something interesting as the evening progresses. Now the numbers are a little different on the weekend as we get ready to head into open lines. So please listen very carefully.
 
 [00:23:26] Ross Mitchell:  
-To talk with Art Bell. Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:07] Art Bell:  
-It is indeed top of the morning, everybody. Listen, I've got a lot of requests to do it, so here it is one more time. That website on ESSB is `nu9n.com`. Very simple, `nu9n.com`. Nancy United Nine, Nancy dot com. Go on over there and go to the MPEG three pull down menu and listen to some of that stuff. It's pretty cool. All right, we'll be right back. All right, let's rock with open lines, shall we? First time caller line seems like a good place to start. You're on the air, hi.
+It is indeed top of the morning, everybody. Listen, I've got a lot of requests to do it, so here it is one more time. That website on ESSB is `nu9n.com`. Very simple, `nu9n.com`. Nancy United Nine, Nancy dot com. Go on over there and go to the MPEG-3 pull-down menu and listen to some of that stuff. It's pretty cool. All right, we'll be right back. All right, let's rock with open lines, shall we? First-time caller line seems like a good place to start. You're on the air, hi.
 
 [00:25:01] Caller 1 (Gary):  
 Oh, hi, it's Gary from Pomona, California.
@@ -90,13 +102,19 @@ Yes.
 Ah, real quick question. It's a kind of off the beaten path tonight. What you're talking about? A supernatural question there. The Amityville house out there in Amityville, Long Island. What do you know about that?
 
 [00:27:37] Art Bell:  
-Well, I know it's still standing, sir. It is still standing. Yes, and the rest of what I know about it will be broadcast May seventh. We're going to have the George Lutz show on May seventh. Now,
+Well, I know it's still standing, sir.
+
+[00:27:40] Caller 2:  
+Is it still standing?
+
+[00:27:41] Art Bell:  
+Yes, and the rest of what I know about it will be broadcast May 7th. We're going to have the George Lutz show on May 7th. Now -
 
 [00:27:50] Caller 2:  
-May seventh-
+May 7th -
 
 [00:27:51] Art Bell:  
-That's really important. That's going to be what is. I think the seventh is Saturday night, isn't it?
+That's really important. That's going to be what is - I think the 7th is Saturday night, isn't it?
 
 [00:27:57] Caller 2:  
 Yeah.
@@ -105,7 +123,7 @@ Yeah.
 Yeah.
 
 [00:27:58] Caller 2:  
-I heard someone say that the man that owns the house now is conducting tours through it, and I guess pretty wild stuff happens, you know, while you're in there. So. I don't know if there's any truth to that, but maybe we'll find out. There on the seventh, huh?
+I heard someone say that the man that owns the house now is conducting tours through it, and I guess pretty wild stuff happens, you know, while you're in there. So. I don't know if there's any truth to that, but maybe we'll find out there on the 7th, huh?
 
 [00:28:14] Art Bell:  
 Well, I don't know about that. I think there was some reference to the current owners, but the show, the real Amityville Horror, you know, the movie is out again. It's a big deal. I had the good fortune to interview George Lutz, the guy right in the middle of the real McCoy, the real Amityville horror, and so we are going to re-air that show next Saturday. That's something you want to make note of. East of the Rockies, you're on the air. Hi.
@@ -180,13 +198,13 @@ A lot of times, sir. People have when they're in the hospital for something as s
 Yeah, that's not how it came across.
 
 [00:31:10] Art Bell:  
-Or a series of mini strokes
+Or a series of mini-strokes.
 
 [00:31:10] Caller 4:  
-It came across- brain damage from the wreck.
+It came across - brain damage from the wreck.
 
 [00:31:12] Art Bell:  
-Well, we didn't ask about that part, so that's the answer to your question. But that's very common in a situation like that. That if you're in for something very serious, you can experience a series of strokes, mini strokes, or a big stroke, and have trouble for some time. Now, Sarah was. Sarah, I thought was without question, the most interesting near-death story. Or actually, I guess it ought to be called a death story, because clinically she was deader than a doornail, that I've ever heard, bar none. It just, you know, it just riveted me to the seat, and I hope one day you'll get a chance to hear it. You're on the air, Coast to Coast AM with Art Bell. Good morning. Where are you calling from, please? Hello. Going once, going twice, gone. First time caller line. You're on the air. Hi. Am I not pushing something? Here we go. All right. Now you're on the air. Hi.
+Well, we didn't ask about that part, so that's the answer to your question. But that's very common in a situation like that. That if you're in for something very serious, you can experience a series of strokes, mini strokes, or a big stroke, and have trouble for some time. Now, Sarah was. Sarah, I thought was without question, the most interesting near-death story. Or actually, I guess it ought to be called a death story, because clinically she was deader than a doornail, that I've ever heard, bar none. It just, you know, it just riveted me to the seat, and I hope one day you'll get a chance to hear it. You're on the air, Coast to Coast AM with Art Bell. Good morning. Where are you calling from, please? Hello. Going once, going twice, gone. First-time caller line. You're on the air. Hi. Am I not pushing something? Here we go. All right. Now you're on the air. Hi.
 
 [00:32:13] Caller 5:  
 Oh my gosh, Art Bell. It's so good to talk to you. I've been a listener for the last eleven years, and I'm finally getting to talk to the man.
@@ -195,7 +213,7 @@ Oh my gosh, Art Bell. It's so good to talk to you. I've been a listener for the 
 Well, here we are.
 
 [00:32:21] Caller 5:  
-So I just wanted to-I caught a little of the show last night, and it's kind of funny because I started to get interested in ham radio, and I set foot into a ham radio store yesterday. And
+So I just wanted to-I caught a little of the show last night, and it's kind of funny because I started to get interested in ham radio, and I set foot into a ham radio store yesterday. And -
 
 [00:32:34] Art Bell:  
 Oh, you did!
@@ -273,7 +291,7 @@ Well, I'm the one that Fast Blasted you probably about three months ago or so. I
 Ah, so how many does that give you now?
 
 [00:35:02] Caller 6 (Dan):  
-Well, I don't know. I haven't been counting down. I got a little over a year, but I knew that, you know, I instantly knew that it meant to live, and it worries me, and I guess pretty much what I'd like to know is, you know, even if your callers could call in through the week, I listen, you know, during the first hour, and if anybody knows anything about that, I'd appreciate it if they could comment.
+Well, I don't know. I haven't been counting down. I know I got a little over a year, but I knew that, you know, I instantly knew that it meant to live, and it worries me, and I guess pretty much what I'd like to know is, you know, even if your callers could call in through the week, I listen, you know, during the first hour, and if anybody knows anything about that, I'd appreciate it if they could comment.
 
 [00:35:27] Art Bell:  
 Well, how could they know about your dream?
@@ -294,7 +312,7 @@ Okay.
 And right before you started speaking, something was captured, and it said: "Here's Art."
 
 [00:35:56] Art Bell:  
-Okay, I don't know about that, but because there's nobody to say, "Here's Art," I'm just here, all by my lonesome, save my beautiful wife in the adjacent room. I'm all by myself. East of the Rockies, you're here's Art.
+Okay, I don't know about that, but because there's nobody to say, "Here's Art," I'm just here, all by my lonesome, save my beautiful wife in the adjacent room. I'm all by myself. East of the Rockies, you're - "Here's Art."
 
 [00:36:12] Caller 7:  
 Yes, sir.
@@ -453,7 +471,7 @@ A brief.
 Brief.
 
 [00:42:39] Caller 9 (Erin):  
-I see. I pictured you as like
+I see. I pictured you as like -
 
 [00:42:41] Art Bell:  
 A boxer?
@@ -477,7 +495,7 @@ Okay.
 Later. All right. We're going to take a break. Then we're going all the way to Great Britain for some very uncommon sense.
 
 [00:44:56] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295, the first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:37] Art Bell:  
 It is. Good morning, everybody. How you doing? One last time because I'm getting so many requests on the Fast Blast this ESSB that I've been talking about in the first hour. If you want to know more about it, go to a website called NU9N. That's the letters N U nine N as in Nancy. Nancy United Nine Nancy dot com. So it's easy `nu9n.com` and go up there to the MP3 area. It's pull down menu and you can listen to what some of that stuff sounds like. It's incredible, absolutely incredible. All right, coming up in a moment. Peter Cochrane was head of British Telecom Research. This will fit right in from 1993 to 99. Then in 1999 he was appointed chief technologist. In November of 2000, Peter retired from British Telecom to join his own startup company called ConceptLabs, which he founded with a group of people from Apple Computers in 1998. Peter is a graduate of Trent Polytechnic and Essex University, and was the Collier Chair for the Public Understanding of Science and Technology at the University of Bristol from 1999 to 2000. Peter is a Fellow of the IEE, IEEE, Royal Academy of Engineering and a member of the New York Academy of Sciences. He has lectured widely on technology and the implications of it, and was awarded an OBE. That's not out of body in this case. An OBE in 1999 for his contribution to international communications, the IEEE Millennium Medal in 2000, and the City and Guilds Prince Philip Medal in 2001. The fellow knows a lot about technology, and that's what we'll talk about in a moment. And indeed, for this interview, we go all the way across this land, then across the Atlantic to Peter Cochrane in Great Britain. Peter, welcome to the program.
@@ -711,7 +729,7 @@ Yep, they're all over the place. It's difficult not to be on camera. The British
 Peter, hold on, we're here at the bottom of the hour. Well, yes, and I can certainly agree with that, Peter. We'll talk about that. I mean, facial identification and cameras everywhere. Peter says in Great Britain they do now have cameras everywhere, and it's hard not to be on camera. I wonder if that's where we're headed, and I wonder if the American psyche can handle that, you know. Being identified wherever you are, having your picture taken wherever you are, could you all handle that? We'll be right back.
 
 [01:06:52] Ross Mitchell:  
-To talk with Art Bell, call a wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:33] Art Bell:  
 Top of the darkness, everybody. From Great Britain, Peter Cochrane is here. He tells us in Great Britain, there's cameras virtually everywhere, and it's hard not to be on camera. And we're talking about, I guess, privacy issues, the state of electronics, and it's amazing what they can know about you. And more and more every day, they know more and more about you until eventually they'll know it all. Is that where we're headed? Probably so. We'll be right back and talk more about it. Wonder how many of you are aware of that-that your cell phone IDs you. It tells you where. It tells the company, if necessary, where you are, and that occurs whether or not you're actually making a phone call. It's always staying in a sort of a ping type configuration with the cell site, so it does indeed identify where you are. And if it were combined with GPS, which in some cases it may already be or is on the way, then they know exactly where you are. Now, is that a problem? Well, no, not really. Not if you're not doing anything wrong. But there is this privacy issue business, and so the further we go with this, more of a problem we're going to have with it. Peter, welcome back to the program.
@@ -909,7 +927,7 @@ More money.
 Peter. You're so correct. We're at the top of the hour. You hear that? In telecommunications, they throw away the quality, throw away the bandwidth, and that that relates to what I was talking about in the first hour. It all relates to bandwidth. Good morning, everybody. In the middle of the night, which is where we do biz. I'm Art Bell with Peter Cochrane in Great Britain. Don't touch that dial.
 
 [01:28:56] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:37] Art Bell:  
 It is. Most of these wondrous new things that we're going to talk about-the conveniences of modern life, mobile phones, cameras, camcorders, PDAs, MPEG three players, laptops, that sort of thing. They're coming more and more, and there's really not a whole lot we can do about it. Some of us enjoy the technology. Some of us fear the technology, and I guess that's what it's all about. Peter Cochrane is here talking about all of this. We'll get right back to him.
@@ -951,13 +969,13 @@ The camera slash camcorder. We now live in a very different world, Peter. That I
 It's going everywhere, you know. And a lot of automobiles now that you buy at the top end in Europe, certainly, and coming out of Japan, there are several cameras in the cars for spotting people who shouldn't be in the car, recording their actions so you can film the thieves. Systems are being worked on where you have cameras at six points in your car. There's a sideward-looking camera on each side. There's a forward and backward-looking camera, and then there's a camera on each corner of the car, looking outwards. And we're heading towards the black box, the flight recorder black box in the automobile that records the last 15 minutes of a journey and the next 15 minutes after the accident. So, if you like, the half an hour that is bridging some traffic incident, your driving is recorded. The actual incident of the accident itself is recorded, and then what ensues immediately after the accident is recorded. So I think that in it's not just in buildings and it's not just for pedestrians, but for drivers. In every aspect of life, these cameras are starting to arrive and will be deployed. And the reason is they don't cost thousands of dollars anymore; they cost $5, so they can be placed everywhere.
 
 [01:35:40] Art Bell:  
-Little CCDs that just
+Little CCDs that just -
 
 [01:35:42] Peter Cochrane:  
 Little CCDs, yeah.
 
 [01:35:44] Art Bell:  
-That can go anywhere, all around your car, and all of that then gets recorded in some kind of black box in the car. Oh my,
+That can go anywhere, all around your car, and all of that then gets recorded in some kind of black box in the car. Oh my.
 
 [01:35:50] Peter Cochrane:  
 Yep, yep. Also, there are systems being developed that will allow the police on a chase or on trying to apprehend a driver, being able to look at the number plate, go onto a database, call up that car on a network, and disable that car progressively and bring it to a halt. The hand of Big Brother.
@@ -975,13 +993,13 @@ Well, as all of this matures and it's happening quickly now, is our privacy just
 Absolutely, I always think now in terms of driving. For the listeners' benefits, let me reveal that I'm in my 59th year. I've been driving in the UK since I was seventeen. I've been driving in the United States for the last thirty years, and I've always felt relatively relaxed about driving. You know, I try not to break the law. I try to be a reasonable driver, but increasingly, I'm finding it difficult to drive. I think within the law, in that as more and more cars, more and more automobiles are being put on the roads, especially in Europe, in the UK, and it's become more and more crowded. There's more and more signage on the roads. There's more cameras. There's more restrictions. There's more controls. And I am personally finding that it's getting increasingly difficult to drive within the letter of the law. The new drivers that are coming along, the new, the young people who are 17 who are coming on, that is the norm. That is where they start. So there are a lot of things that are analogies to that, where you say, "Well, when I was born, there were no cameras, and am I worried about cameras?" For the young people, they've never known a life without the cameras. So what's the big deal?
 
 [01:39:04] Art Bell:  
-The big deal is that
+The big deal is that -
 
 [01:39:06] Peter Cochrane:  
 No, what I mean, Art, is for them.
 
 [01:39:08] Art Bell:  
-Yes,
+Yes.
 
 [01:39:09] Peter Cochrane:  
 Is what the big. You and I know what the big deal is, but the question never actually prompts in their mind, I don't think. That's what I'm trying to point out. Because it's-
@@ -1068,7 +1086,7 @@ I think it makes you think metaphorically on your seat. You have to be really re
 Well, still, that is spectacular. The fact that Peter, hold on, we're at the bottom of the hour. The fact that those playing computer games are scoring a 10- to 15-point higher IQ is absolutely remarkable and kind of good news in a lot of ways. Are you a computer gamer? Does it make sense to you that such survey would come out that way? Want to increase your IQ? Play computer games is what that survey says. From the high desert in the middle of the night, which is truly where we do our best work. This is revolutionary. Ten to fifteen points in your IQ? Just play computer games. This is Coast to Coast AM. Do not touch that dial.
 
 [01:50:52] Ross Mitchell:  
-With Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:33] Art Bell:  
 It is. With RFIDs on the products you buy to tracking on the cell phone you use and cameras in your face as you walk down or drive down the street. To all of this and all this technology we have today in the world, can you opt out of it, or is it here and you have no choice whatsoever? And how do you feel about it? In a moment, we'll be taking questions for Peter Cochrane, out of allowing some of you to supply a little of your own input and questions. So pick one of those numbers and line up, and I'll put you together with the man on the other side of the Atlantic. Doug in Colorado Springs asks a pretty good question of Peter, and it is: I guess my question is, does playing computer games actually make you smarter, or do smarter people tend to play more computer games?
@@ -1257,7 +1275,7 @@ Oh yeah. Well. Oh yeah. Yeah, and why, why, why? The reason is that the scan rat
 Well, there you are. Hold tight. We're at the top of the hour. We'll be right back. I'm Art Bell.
 
 [02:12:52] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:32] Art Bell:  
 Indeed, so I mean, just to be able to say that from coast to coast and worldwide on the internet tells you where we are in our world. Peter Cochrane's book, Uncommon Sense, in the back says, "Uncommon Sense. It's a series of remarkable insights into work, communication, the family, communities, and just about everything else touched or yet to be touched by the world of technology. It'll help you live in an increasingly digital world, which continues to move at an accelerating pace. Make sense of the what and why of events created by the chaos of rapid and universal communication. Use inverted, out of the box thinking to see solutions and find value in life and business that previously seemed impossible." Again, the name of the book is "Uncommon Sense" by Peter Cochrane, and we'll get right back to him.
@@ -1269,7 +1287,7 @@ Well, we do live in a very different world from a technological point of view. T
 Don't buy mobile phone and just make sure that when RFID tags arrive in everything that you buy, get the tags disabled. Apart from that, you could wrap yourself in Bacofoil, I guess.
 
 [02:15:44] Art Bell:  
-Right you are. All right. Back to the lines. First time caller line. You're on the air with Peter Cochrane. Good morning.
+Right you are. All right. Back to the lines. First-time caller line. You're on the air with Peter Cochrane. Good morning.
 
 [02:15:51] Caller 13:  
 Good morning, gentlemen. I was hearing all of the RFID talk, and I am involved in the RFID industry.
@@ -1290,7 +1308,7 @@ And I just wanted to take the opportunity to try to dispel some of the rumors th
 For example?
 
 [02:16:26] Caller 13:  
-For example, the tracking of you and linking it up with the products that you buy
+For example, the tracking of you and linking it up with the products that you buy.
 
 [02:16:34] Art Bell:  
 Just can't be done, huh?
@@ -1329,7 +1347,7 @@ Currently, in a lot of stores here in the U.S., I don't think it's RFID. It migh
 Yep.
 
 [02:19:54] Art Bell:  
-And you know, they look at you like you're Bonnie and Clyde, and so
+And you know, they look at you like you're Bonnie and Clyde, and so -
 
 [02:20:00] Peter Cochrane:  
 That happens in the UK too.
@@ -1437,7 +1455,7 @@ So you're really saying that once they've seen it, their illegal copy of it then
 No, it's very difficult to get actual numbers, but I've been involved in a number of studies and observational sessions looking at what people do, and I'm intrigued. The number of people that download music and then buy the CD, the number of people who download movies and then buy the DVD, because what they want is the real quality recording.
 
 [02:31:36] Art Bell:  
-All right, I guess, but you know,
+All right, I guess, but you know -
 
 [02:31:38] Peter Cochrane:  
 No, I'm not sure it's all right, Art, because it's a very disruptive force.
@@ -1464,13 +1482,13 @@ Yep. Go on `www.405themovie`, and just download that, and you will see a very am
 Okay.
 
 [02:32:35] Peter Cochrane:  
-Now the other day,
+Now the other day -
 
 [02:32:37] Art Bell:  
-Peter, hold on, we're at a break point, and we'll pick up on this as soon as we get back. The most watched movie? No kidding. 405: The Movie. Really? I had no idea. I'm Art Bell from the High Desert in the middle of the night. Ah, what motivates people? What people want? This song says it ever so well. Stay right where you are.
+Peter, hold on, we're at a breakpoint, and we'll pick up on this as soon as we get back. The most watched movie? No kidding. 405: The Movie. Really? I had no idea. I'm Art Bell from the High Desert in the middle of the night. Ah, what motivates people? What people want? This song says it ever so well. Stay right where you are.
 
 [02:34:09] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:56] Art Bell:  
 Speaking of all this technology, should you desire to communicate with me by email, you may do so ever so easily. I am Art Bell, A-R-T-B-E-L-L at AOL dot com or Art Bell at MindSpring dot com. Either way, it'll get to me roughly the speed of light. That's Art Bell at AOL dot com or Art Bell at MindSpring dot com. Well, like it or not, this is the world we live in, and Peter Cochrane, my guest, has described it, and I guess come up with ways to help you live in it in a book called "Uncommon Sense: Out of the Box Thinking for an In the Box World," and that would be available at most of your local bookstores and so forth. We were talking, and I want to finish that up. It's so important, you know. The movie makers, for example, when it gets to the point where these movies can be duplicated and then passed on for free in high quality, it seems to me that industry is in desperate trouble. And America is the world's biggest movie maker. And so, what new business model do you imagine, Peter, that would be successful for them in under conditions like that?
@@ -1694,7 +1712,7 @@ So, Peter, all in all, with this emerging technology, do you think that it is mo
 Yeah, I think the upside to me is so enormous. Just to add another strap line for your caller there, quite a number of convictions in the UK have been made on the basis that some criminals said it wasn't me, I wasn't there, but their mobile phone was, and they've been connected. They've been actually convicted on the basis that they've been able to say that their mobile phone was actually in the area where the crime was committed, and that's just blown their alibi out of the water. So, you know, that gives me a deal of joy, if you like, that the bad guys get it. But I just look at the upside. There's all of the worries about the technology. My favourite one is cooking your brain with a mobile phone. You know, no evidence to support that. The number of people survive tremendous medical problems, accidents, and what have you, and have been saved by mobile phones.
 
 [02:53:55] Art Bell:  
-All right, there you are. We're way out of time. We're out of time, Peter. Your book, Uncommon Sense, available generally, `Amazon.com`, I'm sure?
+All right, there you are. We're way out of time. We're out of time, Peter. Your book, Uncommon Sense, available generally, `amazon.com`, I'm sure?
 
 [02:54:03] Peter Cochrane:  
 Indeed, it is.
