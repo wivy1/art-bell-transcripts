@@ -560,7 +560,7 @@ Well, you don't need much compassion to know about oil, and he's already kissing
 You can, and you are. I just did. But you can't keep doing it because we've got a break. You can do it tomorrow when we get back. Good morning. Well, I told you, be wild, one. Patch Adams is my guest. I'm Art Bell. This is Coast to Coast AM in the night time.
 
 [00:44:54] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255, east of the Rockies. 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell from the Kingdom of Nye.
 
 [00:45:31] Art Bell:  
 My guest is the real Patch Adams, the real Patch Adams. You may have seen the movie with Robin Williams, and I guess to some degree that was representative. And we're finding out how representative, because we're talking to the real guy right now. We'll keep that up in a moment. Once again, here is Patch Adams. Patch, welcome back.
