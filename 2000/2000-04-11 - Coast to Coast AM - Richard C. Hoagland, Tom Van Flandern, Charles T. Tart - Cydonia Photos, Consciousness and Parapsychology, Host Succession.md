@@ -95,7 +95,7 @@ Well, it's important to know this is a drama that's been going on for 20-some ye
 Mm-hmm.
 
 [00:01:28] Richard C. Hoagland:  
-And showed the face in close-up, and it was blotchy, and it had noise in it, and it had pixel dropouts and transmission errors, and I mean, it just looked like crud. And we all said, "Ha!" It went away. And he said at the same time, "Oh, by the way, when we took a picture a few hours later, the whole thing was just a trick of light and shadow. It had all gone away." Well, many, many years later, and I've written an entire book describing this in exquisite, excruciating detail called The Monuments of Mars: A City on the Edge of Forever, which you can get at Amazon. Anyway, I describe the process of investigation by DiPietro and Molenaar and the teams I put together, people like Mark Carlotto and, of course, Van Flandern and, you know, Erol Torun and a whole bunch of scientists, really solid people, who basically have said over the last generation, Art, "Wait a minute, NASA. You're not playing with a full deck here. This is an extraordinarily interesting and important problem. If those of us that have looked at this are right, then everything changes." And Stan McDaniel, who of course was at that time the head of the philosophy department at Sonoma State University, wrote a 300- or 400-page report with exquisite, careful, meticulous footnotes, which was sent to NASA a couple of days before the next mission after Viking, Mars Observer, was supposed to go and maybe take new pictures. And the day or two after that report arrived, where there was a scathing indictment in McDaniel's report that NASA was about to commit the most egregious crime against science in the history of science by ignoring Cydonia, the whole spacecraft disappeared. And Dr. Tom- Michael Malin, rather, was the principal investigator on the camera on that mission. He was as resolute then as he apparently is now that this is all nonsense. It's not science. It's not real. Why are you bothering me? Go away. And so-
+And showed the face in close-up, and it was blotchy, and it had noise in it, and it had pixel dropouts and transmission errors, and I mean, it just looked like crud. And we all said, "Ha! It went away." And he said at the same time, "Oh, by the way, when we took a picture a few hours later, the whole thing was just a trick of light and shadow. It had all gone away." Well, many, many years later, and I've written an entire book describing this in exquisite, excruciating detail called The Monuments of Mars: A City on the Edge of Forever, which you can get at Amazon. Anyway, I describe the process of investigation by DiPietro and Molenaar and the teams I put together, people like Mark Carlotto and, of course, Van Flandern and, you know, Erol Torun and a whole bunch of scientists, really solid people, who basically have said over the last generation, Art, "Wait a minute, NASA. You're not playing with a full deck here. This is an extraordinarily interesting and important problem. If those of us that have looked at this are right, then everything changes." And Stan McDaniel, who of course was at that time the head of the philosophy department at Sonoma State University, wrote a 300- or 400-page report with exquisite, careful, meticulous footnotes, which was sent to NASA a couple of days before the next mission after Viking, Mars Observer, was supposed to go and maybe take new pictures. And the day or two after that report arrived, where there was a scathing indictment in McDaniel's report that NASA was about to commit the most egregious crime against science in the history of science by ignoring Cydonia, the whole spacecraft disappeared. And Dr. Tom- Michael Malin, rather, was the principal investigator on the camera on that mission. He was as resolute then as he apparently is now that this is all nonsense. It's not science. It's not real. Why are you bothering me? Go away. And so-
 
 [00:03:21] Art Bell:  
 Now this was the same Dr. Malin who had said earlier, "I will keep taking photographs of Cydonia until everybody is satisfied." Same guy.
@@ -446,7 +446,7 @@ That's probably of the order of half a kilometer to a kilometer in diameter.
 Oh no, not the entrance on the tholus. The whole tholus itself is only a mile across. Okay. So look at the size of the hole, Art, compared to the diameter of the structure, and that'll give you a rough rule of thumb.
 
 [00:25:16] Art Bell:  
-Okay, well then bring it down size for me. How big?
+Okay, well then bring it down to size for me. How big?
 
 [00:25:20] Richard C. Hoagland:  
 Oh, it's on the order of 100, maybe 75 feet. So the things we're seeing in there are structural kind of supports we're familiar with.
@@ -596,19 +596,19 @@ That's all in that one mosaic. There's another set of mosaics that we're uploadi
 Yeah.
 
 [00:36:08] Richard C. Hoagland:  
-There'll be more pictures, folks. Don't be greedy. You know, let everybody have a chance here. And then you'll see there are things that I'm calling domes. I sent them to Tom earlier this afternoon because Tom's kind of like our anchor. You know, he keeps us grounded.
+There'll be more pictures, folks. Don't be greedy. You know, let everybody have a chance here. And then you'll see there are things that I'm calling domes. Now, I sent them to Tom earlier this afternoon because Tom's kind of like our anchor. You know, he keeps us grounded.
 
 [00:36:20] Art Bell:  
 Yeah, he's good. He's good for you.
 
 [00:36:22] Richard C. Hoagland:  
-They're thank you. They're very geometric. They're very regular. They're all the same size. They're highly polished. They're glinting in the sun. They look metallic, and one of them, the one that's most well preserved, which is maybe 100 feet across, if not a little bigger, has regular arches around the bottom, like it was standing on legs, and there were you could walk under it.
+They're thank you. They're very geometric. They're very regular. They're all the same size. They're highly polished. They're glinting in the sun. They look metallic, and one of them, the one that's the most well-preserved, which is maybe 100 feet across, if not a little bigger, has regular arches around the bottom, like it was standing on legs, and there were you could walk under it.
 
 [00:36:44] Art Bell:  
 Yes.
 
 [00:36:45] Richard C. Hoagland:  
-I mean, it's the damnedest things you've ever seen, and again, everybody has to make their own mind up. At least you're going to have a chance.
+I mean, it's the damnedest things you've ever seen, and again, everybody has to make their own mind up, but at least you're going to have a chance.
 
 [00:36:51] Art Bell:  
 Tom, do you see them the same way?
