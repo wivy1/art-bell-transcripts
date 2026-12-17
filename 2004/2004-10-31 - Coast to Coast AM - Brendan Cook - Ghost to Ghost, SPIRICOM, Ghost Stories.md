@@ -35,7 +35,7 @@ Actually, some of it back in the 70s, I think, if I remember.
 It started in the 70s, but the actual machine was pretty much built and fully functioning in the 80s.
 
 [00:05:48] Art Bell:  
-And there are schematics, pictorials, the whole business up there of the equipment used. By the way, this whole thing eventually, apparently, became book, a very famous book called "The Ghost of Twenty Nine Megahertz." It's based on experiments by John G. Fuller. And so, what you're about to hear, at first when you listen to it, the very first part of the recording, you're going to go, "Ah, what a bunch of baloney!" It's very hard to hear, but stick with it. Trust me on this. After the little commercial break we do here, get a recorder if you can, turn your radio up, and pay strict attention to what you're about to hear because I think it is, well, for Halloween, if this one doesn't stand the hair on the back of your head up, nothing will. What do you think, Brendan?
+And there are schematics, pictorials, the whole business up there of the equipment used. By the way, this whole thing eventually, apparently, became a book, a very famous book called "The Ghost of Twenty Nine Megahertz." It's based on experiments by John G. Fuller. And so, what you're about to hear, at first when you listen to it, the very first part of the recording, you're going to go, "Ah, what a bunch of baloney!" It's very hard to hear, but stick with it. Trust me on this. After the little commercial break we do here, get a recorder if you can, turn your radio up, and pay strict attention to what you're about to hear because I think it is, well, for Halloween, if this one doesn't stand the hair on the back of your head up, nothing will. What do you think, Brendan?
 
 [00:06:38] Brendan Cook:  
 Oh yeah, yeah, definitely. I mean, you know, I've been into EVP for a long time, and even this one got me.
@@ -293,13 +293,13 @@ Okay, now my story goes back to mid 1980s. I was studying abroad in Athens, Gree
 Sure.
 
 [01:09:24] Caller 2 (Gregory):  
-And before returning back to New York, I went to go say goodbye to my uncle and my grandmother. They lived down in southern Greece near Sparta. I stayed with them many many times in this house, and nothing ever happened. So I didn't expect anything to happen. I arrived. It was pretty late at night, and there were some relatives visiting from the states, and they were all sleeping downstairs in the one room, there's no central heat, so they all there was a portable heater, so they all sleeping in that room. So they put me upstairs by myself. So now to go upstairs, you have to go from the outside. There's an outside staircase, and there's a separate door which I locked, and you go into a foyer, and then you go into the bedroom. There's two French doors which I lock with the latch. So I, you know, I go to bed. I'm lying in bed and I fall asleep. Now the bed is facing the latch, the doors that are latched close.
+And before returning back to New York, I went to go say goodbye to my uncle and my grandmother. They lived down in southern Greece near Sparta. I stayed with them many many times in this house, and nothing ever happened. So I didn't expect anything to happen. I arrived. It was pretty late at night, and there were some relatives visiting from the states, and they were all sleeping downstairs in the one room, there's no central heat, so they all there was a portable heater, so they were all sleeping in that room. So they put me upstairs by myself. So now to go upstairs, you have to go from the outside. There's an outside staircase, and there's a separate door which I locked, and you go into a foyer, and then you go into the bedroom. There's two French doors which I lock with the latch. So I, you know, I go to bed. I'm lying in bed and I fall asleep. Now the bed is facing the latch, the doors that are latched close.
 
 [01:10:14] Art Bell:  
 Right.
 
 [01:10:15] Caller 2 (Gregory):  
-And I wake up in the middle of the night and I hear a knock on the door, which I thought was must been three o'clock in the morning, and I thought, oh, you know, the outside door was locked. Who can this be? So I, you know, I said, who is it? Nothing. They just kept on knocking on the door. It just got louder and louder and louder. I thought maybe it was an animal or something, so I picked up my sneaker ready to throw it.
+And I wake up in the middle of the night and I hear a knock on the door, which I thought was must have been three o'clock in the morning, and I thought, oh, you know, the outside door was locked. Who can this be? So I, you know, I said, who is it? Nothing. They just kept on knocking on the door. It just got louder and louder and louder. I thought maybe it was an animal or something, so I picked up my sneaker ready to throw it.
 
 [01:10:37] Art Bell:  
 And
@@ -443,7 +443,7 @@ Thank you very much for all the entertainment.
 You're very welcome.
 
 [01:16:25] Caller 4 (John):  
-Okay. And the door was locked in my bedroom, and I was sleeping on the floor because it was a hot summer night and it was beginning the break of dawn, so the light was coming through the window, and I feel kicked on my side, which wakes me up. And the light comes and it hits my pillow. This is important that I can see my pillow after I was woken up by a kick on my side. Okay.
+Okay. And the door was locked in my bedroom, and I was sleeping on the floor because it was a hot summer night and it was beginning the break of dawn, so the light was coming through the window, and I feel a kick on my side, which wakes me up. And the light comes and it hits my pillow. This is important that I can see my pillow after I was woken up by a kick on my side. Okay.
 
 [01:16:53] Art Bell:  
 Yes.
@@ -479,7 +479,7 @@ That land on the pillow, the larger than the size of silver dollars, if you will
 Wonderful.
 
 [01:17:25] Caller 4 (John):  
-And I see, I first I saw one that was on the pillow, and I saw the next one come and hit the pillow and actually land on the pillow.
+And I see, I first I saw one that was on the pillow, and then I saw the next one come and hit the pillow and actually land on the pillow.
 
 [01:17:33] Art Bell:  
 Yes, sir.
@@ -545,7 +545,7 @@ Regarding an experience I had when I was about 14.
 Sure. Fire away. You're on the air. That is it.
 
 [01:23:08] Caller 6:  
-Oh, I'm sorry. Yeah, I'm in San Diego, California. This happened in a small town in Missouri, I was about 14. My sister, myself, and my mother lived in a small two-bedroom home. I had my own room, and my sister, my mother, had their own room down the hall from each other. And in the middle of the night, in the dead of sleep, my mother yelled out for me, and I yelled out for her at the same time. We each tried to get up, but we were held down by something. I don't know what. Every part of our body, we couldn't move at all.
+Oh, I'm sorry. Yeah, I'm in San Diego, California. This happened in a small town in Missouri, I was about 14. My sister, myself, and my mother lived in a small two-bedroom home. I had my own room, and my sister and my mother had their own room down the hall from each other. And in the middle of the night, in the dead of sleep, my mother yelled out for me, and I yelled out for her at the same time. We each tried to get up, but we were held down by something. I don't know what. Every part of our body, we couldn't move at all.
 
 [01:23:46] Art Bell:  
 Here we go again. So paralyzed, virtually, both you and your mother.
@@ -584,7 +584,7 @@ Thank you. There's the second case of not one but two people being paralyzed, he
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:53] Art Bell:  
-It's either Halloween or it's the Day of the Dead. Either way, this is Ghost to Ghost AM. I'm Art Bell. In a moment, we'll continue with your stories. Generally, looking for entity attack stories, actual rather negative experiences with entities. We ask that if possible, you not use cell phone so that we might clearly hear every word. We'll be right back, hopefully with you. Top of the darkness from the high desert. As we continue with your calls this evening, east of the Rockies, you're on the air. Hello.
+It's either Halloween or it's the Day of the Dead. Either way, this is Ghost to Ghost AM. I'm Art Bell. In a moment, we'll continue with your stories. Generally, looking for entity attack stories, actual rather negative experiences with entities. We ask that if possible, you not use a cell phone so that we might clearly hear every word. We'll be right back, hopefully with you. Top of the darkness from the high desert. As we continue with your calls this evening, east of the Rockies, you're on the air. Hello.
 
 [01:29:45] Caller 7 (Scott):  
 Hello, Art.
@@ -725,7 +725,7 @@ But about a week later, this thing came to me.
 Came to you.
 
 [01:35:50] Caller 8:  
-Came to me, and it was almost like because I mocked it, came to say, "Well, you don't think that I exist? Well, I exist." But it's almost like it was two, two things in one.
+Came to me, and it was almost like because I mocked it, it came to say, "Well, you don't think that I exist? Well, I exist." But it's almost like it was two, two things in one.
 
 [01:36:04] Art Bell:  
 Was it a sexual assault?
@@ -995,7 +995,7 @@ Dwight. Dwight. We're in Colorado Springs, and we listen to you on KVOR 740.
 All right. Excellent. Proceed.
 
 [01:51:28] Caller 13 (Dwight):  
-We thank you. And yeah, it's rather strange. It started as a child. I have a twin brother, and my mother had tried to commit suicide, and we were clear at the other end of the house. It's sleeping, and we both got up, went to the door, and saw her in there. And we went out to shake her, and she kind of looked at both of us, and then just dropped her head. And being kids, we didn't know what the hell to do except Brendan and, you know, hey, Dad, Mom said I think you know, and that during that period of time, we went to family and friends, and that night we came back home, and we're laying there in bed, and I'm looking in the hallway. I mean, I just couldn't sleep, and I seen the head of my mother, no lower, no nothing below the neck, just the head, and it comes right at me, and I didn't even find out till just recently. My twin brother saw the same thing.
+We thank you. And yeah, it's rather strange. It started as a child. I have a twin brother, and my mother had tried to commit suicide, and we were clear at the other end of the house. It's sleeping, and we both got up, went to the door, and saw her in there. And we went out to shake her, and she kind of looked at both of us, and then just dropped her head. And being kids, we didn't know what the hell to do except run in and, you know, hey, Dad, Mom said I think you know, and that during that period of time, we went to family and friends, and that night we came back home, and we're laying there in bed, and I'm looking in the hallway. I mean, I just couldn't sleep, and I seen the head of my mother, no lower, no nothing below the neck, just the head, and it comes right at me, and I didn't even find out till just recently. My twin brother saw the same thing.
 
 [01:52:32] Art Bell:  
 Really, really, that's like the third story like this tonight. You both saw the same thing.
@@ -1355,7 +1355,7 @@ I'm Robert, and I'm in Pennsylvania.
 Okay, right.
 
 [02:16:37] Caller 21 (Robert):  
-And I had just gone to Dubuque, Iowa, with some friends. We were working on the '96 presidential election, and over the course of a few days, I heard all of these people talking about a guy named George. And they didn't really clue me in the beginning, but I figured out that George was a ghost that lived in one of lived in one of the people's homes, and apparently George followed them around and rode around in the car. And sometimes they could see George, and sometimes they couldn't. And they talked about this consistently. I was raised very fundamental Christian. I don't. I didn't believe such things were possible. I still retain my beliefs, except on this particular subject, and I just felt compelled to tell them that you know stuff like that can't happen, and I mocked them and I did it pretty much in an arrogant, not nice way, and I didn't believe them at all, and then one night we were doing some election work and they ran out for pizza, and I was watching some news station, and there was a stack of papers that that we had near the entertainment center, and they started to I can't even explain what happened. It sounds like it's out of Ghostbusters, but these papers raised up on the side and they started flying around and swirling and going. And I thought it was a joke. I thought you know there's candid camera around here. These people are playing a joke on me, and I don't remember exactly what I said, but I said something to the effect of, you know, stop playing around, guys, or what kind of joke. And where is
+And I had just gone to Dubuque, Iowa, with some friends. We were working on the '96 presidential election, and over the course of a few days, I heard all of these people talking about a guy named George. And they didn't really clue me in in the beginning, but I figured out that George was a ghost that lived in one of lived in one of the people's homes, and apparently George followed them around and rode around in the car. And sometimes they could see George, and sometimes they couldn't. And they talked about this consistently. I was raised very fundamental Christian. I don't. I didn't believe such things were possible. I still retain my beliefs, except on this particular subject, and I just felt compelled to tell them that you know stuff like that can't happen, and I mocked them and I did it pretty much in an arrogant, not nice way, and I didn't believe them at all, and then one night we were doing some election work and they ran out for pizza, and I was watching some news station, and there was a stack of papers that that we had near the entertainment center, and they started to I can't even explain what happened. It sounds like it's out of Ghostbusters, but these papers raised up on the side and they started flying around and swirling and going. And I thought it was a joke. I thought you know there's candid camera around here. These people are playing a joke on me, and I don't remember exactly what I said, but I said something to the effect of, you know, stop playing around, guys, or what kind of joke. And where is
 
 [02:18:10] Art Bell:  
 Allen Funt?
@@ -1631,7 +1631,7 @@ My first name is Clint.
 Clint. Okay, Clint. What's up?
 
 [02:36:30] Caller 25 (Clint):  
-All right. Okay. Well, here's my story. I've been told it for a long time, so see if I can remember it. This happened to me back in high school. I'm 35 now, so it's been a while. But as I got older and I realized that more people probably wouldn't believe me, I stopped telling it. So in high school, I had some friends that lived out of town. We lived in a small town in northern Canada, and I had some friends that their father was a guide, and he would go out in the woods and hunt for animals with you know people that came into town or whatever. And he was out of town, so we were staying with my friends, and we were going into town to pick up some groceries and whatnot one late night. And as we were driving, I started feeling really panicky and really nervous. So I said, "Can you stop the car for a second? I think I'm having a panic attack or something, and I've never had one before, so I didn't know what was wrong."
+All right. Okay. Well, here's my story. I haven't told it for a long time, so I'm going to see if I can remember it. This happened to me back in high school. I'm 35 now, so it's been a while. But as I got older and I realized that more people probably wouldn't believe me, I stopped telling it. So in high school, I had some friends that lived out of town. We lived in a small town in northern Canada, and I had some friends that their father was a guide, and he would go out in the woods and hunt for animals with you know people that came into town or whatever. And he was out of town, so we were staying with my friends, and we were going into town to pick up some groceries and whatnot one late night. And as we were driving, I started feeling really panicky and really nervous. So I said, "Can you stop the car for a second? I think I'm having a panic attack or something, and I've never had one before, so I didn't know what was wrong."
 
 [02:37:16] Art Bell:  
 Right.
