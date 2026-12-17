@@ -235,7 +235,7 @@ And let me mention what that is. I mean, we know there's nine planets, but the s
 [00:19:39] Art Bell:  
 Well, that's big junk, John. I'm going to ask that you hold on. We're at the bottom of the hour, so we're going to do that break, and we'll come right back to you. My guest is John Zajac, and he's got quite a story to tell.
 
-[00:20:06] Ross Mitchell:  
+[00:20:06] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:20:29] Art Bell:  
@@ -461,7 +461,7 @@ They're not looking for it. No, their budget is to go go find life on distant pl
 [00:41:35] Art Bell:  
 John, John, John. You got to freeze it right there. We're out of time at the top of the hour. Relax for about six minutes. We'll be right back, Jack, on the CBC Radio Network.
 
-[00:42:00] Ross Mitchell:  
+[00:42:00] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:42:34] Art Bell:  
@@ -701,7 +701,7 @@ Once again, I'll quickly announce my picture now is on AOL for all of you who as
 
 You're listening to the CBC Radio Network. This is -
 
-[01:01:14] Ross Mitchell:  
+[01:01:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll-free 1-800-618-8255, 1-800-618-8255. First-time callers, area code 702-727-1222, or the wild card line at 702-727-1295. This is the CBC Radio Network.
 
 [01:01:38] Art Bell:  
