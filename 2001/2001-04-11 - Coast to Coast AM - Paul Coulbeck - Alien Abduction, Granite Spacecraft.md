@@ -398,7 +398,7 @@ All right, take care. Well, there's somebody at least who took it to a lab, huh?
 Well, I don't know where we're about to go. Paul Coulbeck, who is an average kind of guy in a lot of ways, and is I think he's right now he's pretty nervous. He interviewed a man, actually went and took photographs of a man who was- who had been abducted, and is building a spaceship. I'm not kidding you. He's really building a spaceship, and he wrote a book about it. And we've got photographs of the initial stages, anyway, of the building of this spacecraft. No doubt, instructions received or somehow obtained during the abduction. It's a pretty wild story, and we've got the photographs up on my website. And as I said, I don't know where we're going with this. You're about to find out, and so am I. But if you'll go to tonight's guest info, well, first you go to the website `www.artbell.com`, click on program tonight's guest info, and then you'll see it'll say images, video snapshots, and we have got 11 photographs up there of this guy who's building a spaceship from plans that he got from aliens. And it's going to take obviously it's going to take explanation, but I mean this guy has a whole what looks like a hangar. I guess it's a hangar workshop you could call it, but more like a hangar. And here he's putting this monstrous thing together. And then at the bottom, there's a picture of what it would look like when finished. Now it's not really a picture. This was taken of microfilm, so it's kind of just a grayscale thing of what it'll look like when it's done. But we've got actual photographs of the construction up there. So, what did I say? How did I say to do it? I know everybody's going to be asking, and I don't want to keep giving the instructions again and again. Go to program on the left there, tonight's guest info, and then click on video snapshots, and we'll talk about those with Paul coming up shortly. The weather across the nation is scary. U.S. News & World Report had it right. Scary weather. This is from Dano in Windsor, Windsor, mind you. This is April, right? This is early April yet. Art, there has been a severe storm alert for an area just outside of Detroit, complete with tornado and hail warnings. This is very, very odd for mid-April in this neck of the woods. The time of the warning is from midnight to 5:00 a.m. Eastern time, so they're in it right now. He includes a JPEG, a photograph, of what the map looks like at 12:31 Eastern time, and it didn't look good at all. So all across the nation, I mean all across the middle part of the country, it's bad. Tornadoes have killed people, and our weather is going to continue to get more severe all the time. It's just going to keep on happening, folks. So, as I told the earlier audience, batten down the hatches. Not much you can do if a tornado gets you, but short of that, you prepare everything for wind and hail because there's a lot of it out there.
 
 [00:48:02] Art Bell:  
-Well, this is going to be interesting. Now comes Paul Coulbeck. I pronounce that. Oh, that is interesting. Two in a row. Wow. Maybe that's a sign. I didn't do that. The computer did that. Maybe that's some kind of sign that this is going to be wild. Paul Coulbeck. Pronounce Cole Beck, as in Cole, and then B E C Beck. Writer, editor, publisher, videographer, web learner since '95, and brand new television program producer. Paul had himself a life-changing near-death experience in 1979, but that's not really why he's here. He's here because he's written a book called Granite Starship: Conversations with an Alien Concerning the Nature and the Secrets of the Universe. Wow, what a title! Conversations with an Alien Concerning the Nature and Secrets of the Universe. Serious stuff. And part of this led to his encounter with a man building a spaceship, an interstellar spacecraft, and we've got the actual photographs of it. Check it out. Go to my website, as I told you a minute ago, and we're going to be discussing these photographs as the program goes on tonight. So get to my website and take a look. Here we go. How you doing, Paul?
+Well, this is going to be interesting. Now comes Paul Coulbeck. I pronounce that. Oh, that is interesting. Two in a row. Wow. Maybe that's a sign. I didn't do that. The computer did that. Maybe that's some kind of sign that this is going to be wild. Paul Coulbeck. Pronounced Cole Beck, as in Cole, and then B-E-C, Beck. Writer, editor, publisher, videographer, web learner since '95, and brand new television program producer. Paul had himself a life-changing near-death experience in 1979, but that's not really why he's here. He's here because he's written a book called Granite Starship: Conversations with an Alien Concerning the Nature and the Secrets of the Universe. Wow, what a title! Conversations with an Alien Concerning the Nature and Secrets of the Universe. Serious stuff. And part of this led to his encounter with a man building a spaceship, an interstellar spacecraft, and we've got the actual photographs of it. Check it out. Go to my website, as I told you a minute ago, and we're going to be discussing these photographs as the program goes on tonight. So get to my website and take a look. Here we go. How you doing, Paul?
 
 [00:49:45] Paul Coulbeck:  
 I'm doing fine, Art. How are you?
@@ -1868,7 +1868,7 @@ Yep. That have been building for quite some time, and I- I'm- I have still been 
 Yeah. Let me tell you something, Paul. If it wasn't for the fact that so much of what you're saying in a kind of a eerie way absolutely makes sense. If it weren't for the fact that you're a Canadian, and I know Canadians are pretty laid back and not given to this sort of thing very much-no, these kind of wild stories-no, and if it weren't for the photographs and just some nugget inside of me that's saying, you know, it feels like there's something to everything you're saying, I'd say you're crazy as a loon and so's Daniel Hammer. But I actually don't feel that, Paul. Wild as this story is, I don't feel that.
 
 [02:02:46] Paul Coulbeck:  
-Well, it took me a while to decide I was going to. Well, I start- this book started out as an article, and then it turned into like a 400-page book that was- it was awful, and so I rewrote it all again.
+Well, it took me a while to decide I was going to… well, I start… this book started out as an article, and then it turned into like a 400-page book that was… it was awful, and so I rewrote it all again.
 
 [02:03:01] Art Bell:  
 Yeah, how does Daniel feel about your writing this book? Is he okay with that?
@@ -1991,10 +1991,10 @@ So only the 800 number right now, okay?
 Yes.
 
 [02:07:56] Art Bell:  
-Right. And so he's again, he's not uncomfortable with the fact that you've written this book, and there's a lot more photographs than we've got on the website in the book, right?
+Right. And so he's… again, he's not uncomfortable with the fact that you've written this book. And there's a lot more photographs than we've got on the website in the book, right?
 
 [02:08:05] Paul Coulbeck:  
-Actually, there's no actual no photographs in the book.
+Actually, there's no actual… no photographs in the book.
 
 [02:08:10] Art Bell:  
 Really?
@@ -2009,7 +2009,7 @@ Why didn't you put pictures in there?
 I'm kicking myself for not doing that.
 
 [02:08:21] Art Bell:  
-I bet you are. All right, hold on, Paul. We got a break right here. Hold on. What a story!
+I bet you are. All right, hold on, Paul. We've got a break right here. Hold on. What a story!
 
 [02:10:56] Art Bell:  
 Why can they belt out a song? Well, well, well. This story is getting deeper and deeper as we go. Huh? I just got to the bottom of some information which actually confirms this story now more than ever. Just wait till you hear what's coming up.
