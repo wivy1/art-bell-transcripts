@@ -5,9 +5,9 @@
 **Topics:** Private Aerospace Projects, Nanotechnology  
 
 [00:00:01] Art Bell:  
-Coming to you live from the Southeast Asian capital city of the Philippines, the land of 7,107 islands. I'm Art Bell, and this is Coast to Coast AM, escorting you through the weekend. It is my honor and my privilege to be escorting you through the weekend, and what a weekend it is tonight, particularly so. My guest this first hour, we are going to have a guest, is a very old friend of mine. Now we've collaborated on any number of projects over the years, a few, and I knew what he was doing. I was sort of sworn to secrecy for a long time about Robert's project. I've compared Robert Bigelow over the years to the older gentleman in the Russian space capsule, you know the one in Contact, the one who issued the famous line, "Want to take a ride?" That's Robert to me. Anyway, Robert Bigelow graduated from Arizona State University with a Bachelor of Science degree in Business Admin in 1999. In 1999, he founded Bigelow Aerospace, BA, if you will, is a general contracting, investment, research, and development company that concentrates on achieving economic breakthroughs in the costs, and there are plenty of those associated with the design, development, and construction of habitable space stations, space transportation and launch facilities, to the extent that they will be affordable for private enterprise use. Robert Bigelow is active and a member in various business, scientific and community organizations. He is a member of the UNLV Foundation and an associate member of the Society for Scientific Exploration. He has launched a spacecraft. We'll tell you all about it when we get back. Here's another little quick secret.
+Coming to you live from the Southeast Asian capital city of the Philippines, the land of 7,107 islands. I'm Art Bell, and this is Coast to Coast AM, escorting you through the weekend. It is my honor and my privilege to be escorting you through the weekend, and what a weekend it is tonight, particularly so. My guest this first hour, we are going to have a guest, is a very old friend of mine. Now we've collaborated on any number of projects over the years, a few, and I knew what he was doing. I was sort of sworn to secrecy for a long time about Robert's project. I've compared Robert Bigelow over the years to the older gentleman in the Russian space capsule, you know the one in *Contact*, the one who issued the famous line, "Want to take a ride?" That's Robert to me. Anyway, Robert Bigelow graduated from Arizona State University with a Bachelor of Science degree in Business Admin in 1999. In 1999, he founded Bigelow Aerospace. BA, if you will, is a general contracting, investment, research, and development company that concentrates on achieving economic breakthroughs in the costs, and there are plenty of those associated with the design, development, and construction of habitable space stations, space transportation and launch facilities, to the extent that they will be affordable for private enterprise use. Robert Bigelow is active and a member in various business, scientific and community organizations. He is a member of the UNLV Foundation and an associate member of the Society for Scientific Exploration. He has launched a spacecraft. We'll tell you all about it when we get back. Here's another little quick secret as we bring Robert on.
 
-As we bring Robert on, Bob Bigelow. Just prior, when I was getting ready to come back to the Philippines, I was really in a rush, going to embassies, doing all kinds of preparatory work to get back here to the Philippines. And Bob called me up one evening and said, "Hey Art, how about if I send a helicopter to your house and pick you up and just show you Bigelow Aerospace, give you a big tour?" Well, I was on my way, I think, to the embassy the following day, so I couldn't do it. But that's the kind of guy he is. That's why he reminds me of the man on the movie Contact. I'll always think of him that way. And then to follow it up, Bob sent flowers here. That was I don't know a couple of weeks ago now, and they were absolutely spectacular. Bob, welcome to the program.
+Bob Bigelow, just prior, when I was getting ready to come back to the Philippines, I was really in a rush, going to embassies, doing all kinds of preparatory work to get back here to the Philippines. And Bob called me up one evening and said, "Hey, Art, how about if I send a helicopter to your house and pick you up and just show you Bigelow Aerospace, give you a big tour?" Well, I was on my way, I think, to the embassy the following day, so I couldn't do it. But that's the kind of guy he is. That's why he reminds me of the man on the movie *Contact*. I'll always think of him that way. And then to follow it up, Bob sent flowers here. That was, I don't know, a couple of weeks ago now, and they were absolutely spectacular. Bob, welcome to the program.
 
 [00:03:08] Robert Bigelow:  
 Hi, Art. How are you?
@@ -22,7 +22,7 @@ Well, my good friend, we wish you the absolute very best in your new adventure.
 Well, thank you so much. And speaking of adventures, yikes! You've gone and done it, huh? You've launched.
 
 [00:03:45] Robert Bigelow:  
-We are blessed. We are extremely- We feel very fortunate that so many things have gone well on this spacecraft. And believe me, we have many a tremendous number, a wide variety of hardware, software items that could have caused us significant grief. And up to this point in time, she's behaving perfectly.
+We are blessed. We are extremely - We feel very fortunate that so many things have gone well on this spacecraft. And believe me, we have many a tremendous number, a wide variety of hardware, software items that could have caused us significant grief. And up to this point in time, she's behaving perfectly.
 
 [00:04:15] Art Bell:  
 All right. Describe for everybody and for me too exactly what it is you've launched, what's in it, and what kind of data you're getting back.
@@ -46,10 +46,10 @@ I think it's about a 61-degree inclination.
 Okay. All right, so it passes over the U.S. How frequently?
 
 [00:05:39] Robert Bigelow:  
-In a 24-hour period, it will acquire fifteen orbits and roughly a hundred minutes to circle the Earth. And so, in a 24-hour period, it's about fifteen orbits, and it's in an irregular- the parabolic path is an irregular kind of path, and so Las Vegas, for example, is where our mission control facility is in North Las Vegas, and some passes might be too far to the north or the south, and we may miss those passes. We have two other antennas under construction, one in Hawaii and one in Fairbanks, Alaska, which should be online in about three or four months.
+In a 24-hour period, it will acquire 15 orbits and roughly 100 minutes to circle the Earth. And so, in a 24-hour period, it's about 15 orbits, and it's in an irregular - the parabolic path is an irregular kind of path, and so Las Vegas, for example, is where our mission control facility is in North Las Vegas, and some passes might be too far to the north or the south, and we may miss those passes. We have two other antennas under construction, one in Hawaii and one in Fairbanks, Alaska, which should be online in about three or four months.
 
 [00:06:29] Art Bell:  
-Okay, well that'll certainly greatly expand your communication capability. With-
+Okay, well that'll certainly greatly expand your communication capability. With -
 
 [00:06:33] Robert Bigelow:  
 Indeed it will.
@@ -64,19 +64,19 @@ This structure is Fairly similar to what the full scale would be. It's not as- T
 I see. All right, I'm curious. I know that there's a flying, literally a flying junkyard up there in the low Earth orbit area, and I wonder how concerned you all are that something is going to come along at a very high velocity and just slam into it.
 
 [00:08:10] Robert Bigelow:  
-It definitely can. We have sufficient protection for small objects that may hit at oblique angles, or if it hits straight on, then that's about 35,000 miles an hour of impact. We're going about seventeen five, and it depends on the size of those objects. And there are about 14,000 of those that NORAD tracks from golf ball size and above. And any of those would be devastating for both the International Space Station or other structures up there. The interesting thing about our shields is that through a lot of our hypervelocity impact tests, we have demonstrated that those architectures are much more Protective than the aluminum structures are, and to space debris like that.
+It definitely can. We have sufficient protection for small objects that may hit at oblique angles, or if it hits straight on, then that's about 35,000 miles an hour of impact. We're going about seventeen five, and it depends on the size of those objects. And there are about 14,000 of those that NORAD tracks from golf ball size and above. And any of those would be devastating for both the International Space Station or other structures up there. The interesting thing about our shields is that through a lot of our hypervelocity impact tests, we have demonstrated that those architectures are much more protective than the aluminum structures are, and to space debris like that.
 
 [00:09:07] Art Bell:  
 Do you know offhand? Do you have instrumentation that would tell you if you have yet encountered anything at all?
 
 [00:09:13] Robert Bigelow:  
-Oh, definitely. We would know the minute that that happens. And our profile is that the spacecraft should fly. Our engineers are saying now that it could be as long as 13 years. Initially, I was told between three and a half and seven years. And so, if all goes well, and there it doesn't encounter a- And by the way, the odds of hitting something are very small. It's a very large area at that level of altitude, and it's an awful lot of room up there. So the odds are- In fact, I think I remember the Mir space station was calibrated to hit, to have to suffer a fairly severe hit within once in every seventy years. Gives you some idea. Of course, we're significantly smaller than the Mir space station.
+Oh, definitely. We would know the minute that that happens. And our profile is that the spacecraft should fly. Our engineers are saying now that it could be as long as 13 years. Initially, I was told between three and a half and seven years. And so, if all goes well, and there it doesn't encounter a - And by the way, the odds of hitting something are very small. It's a very large area at that level of altitude, and it's an awful lot of room up there. So the odds are - In fact, I think I remember the Mir space station was calibrated to hit - to have to suffer a fairly severe hit within once in every 70 years. Gives you some idea. Of course, we're significantly smaller than the Mir space station.
 
 [00:10:03] Art Bell:  
 Well, sure. I guess you have some small biological entities on board.
 
 [00:10:11] Robert Bigelow:  
-We do. We flew some Madagascar and some American type of roaches and the Madagascar hissing beetles are extremely durable, unbelievably durable little buggers. And then flew some Mexican jumping beans, and just kind of for fun, we put other things on board as well: photographs of people, our own staff, and little toys and things that we put into a box so we could watch those float around.
+We do. We flew some Madagascar and some American type of roaches and the Madagascar hissing beetles are extremely durable, unbelievably durable little buggers. And then we flew some Mexican jumping beans, and just kind of for fun, we put other things on board as well: photographs of people, our own staff, and little toys and things that we put into a box so we could watch those float around.
 
 [00:10:45] Art Bell:  
 You've been doing that, I take it.
@@ -85,7 +85,7 @@ You've been doing that, I take it.
 We have, and we have our second flight coming up in January, and we are going to be flying a number of other little critters, scorpions, and ants, and other kinds of things, and along with people's photographs and little personal items that they might want to fly.
 
 [00:11:04] Art Bell:  
-My God, that's ambitious! January, huh? All of this, of course, ultimately someday is headed toward- I think you have visions of I don't know extending your hotel motel business to space, yes?
+My God, that's ambitious! January, huh? All of this, of course, ultimately someday is headed toward - I think you have visions of, I don't know, extending your hotel-motel business to space, yes?
 
 [00:11:19] Robert Bigelow:  
 Well, Art, the concept we have is actually to build a generic kind of structure that would be interpreted as a space complex that would be accommodating multiple kinds of uses. And so, what we might do is say to the MGM Corporation or Hilton Hotels or Harrah's or Richard Branson, well, look, we have a facility. If you're interested in the hotel business, then we can provide you with that kind of an accommodation. Along with Mitsubishi wanting to set up a material science lab, or perhaps Pfizer wanting to set up a pharmaceutical facility.
@@ -97,7 +97,7 @@ Have you spoken with some of these entities already?
 No, we have not. We have not. We feel it's premature. We think we have a lot of things that we need to demonstrate, and we've taken a really important first step that we feel blessed to have achieved this far. And now we're very focused on our second flight in January, and keeping our fingers crossed that that is successful.
 
 [00:12:26] Art Bell:  
-My God, this is really exciting. I mean, it really is. You hear a lot of talk, but here you've gone and actually done it. I just- You know, I guess I had my mind on so many other things, Bob, that when I heard that the launch had happened, I just went into shock. I kind of went into shock for a little while.
+My God, this is really exciting. I mean, it really is. You hear a lot of talk, but here you've gone and actually done it. I just - You know, I guess I had my mind on so many other things, Bob, that when I heard that the launch had happened, I just went into shock. I kind of went into shock for a little while.
 
 [00:12:46] Robert Bigelow:  
 Well, we kind of kept a low profile for the last year and a half, and that was a conscious effort to not distract ourselves or to prematurely discuss things, perhaps. And of course, Art, you and I have that other commonality, that other interest in UFOs, and we know how extraordinarily behind our species is compared to that other phenomena.
@@ -106,7 +106,7 @@ Well, we kind of kept a low profile for the last year and a half, and that was a
 We certainly are. By the way, what kind of video capability is on board the spacecraft? Since we're going to touch on that subject, and anything external, Bob?
 
 [00:13:28] Robert Bigelow:  
-We have- Yes, we do. We have thirteen cameras on this one on Genesis I. Seven of those are outside and six are interior. All the interior is lit, of course, so that we can have good quality resolution and we've- And our Genesis II in January we will have 18 cameras. So we are ramping up the video. Of course, is terribly important.
+We have - Yes, we do. We have 13 cameras on this one, on Genesis I. Seven of those are outside and six are interior. All the interior is lit, of course, so that we can have good quality resolution and we've - And our Genesis II in January we will have 18 cameras. So we are ramping up. The video, of course, is terribly important.
 
 [00:13:52] Art Bell:  
 What kind of quality are you getting, Bob? And I ask this because you know NASA of course has made most of the STS video available, but there have been any number of things during a number of the STS missions that are more than mildly interesting that they caught on camera. So I wonder if you have yet caught anything on camera that made you go, "What the hell is that?"
@@ -118,7 +118,7 @@ Not as yet. We have a long time in which to make these observations. We for the 
 Of course.
 
 [00:15:05] Robert Bigelow:  
-And even though we have captured a thousand or fifteen hundred images, a lot of those are internal images, and so we are just again starting to understand how to administer the behavior of the spacecraft, how to function as a mission control facility. We've never been here before. We've never done this before, and in a short time, we will have hopefully two spacecraft that we can monitor simultaneously and be able to maybe capture something external to the spacecraft that would be fun to look at and so.
+And even though we have captured 1,000 or 1,500 images, a lot of those are internal images, and so we are just again starting to understand how to administer the behavior of the spacecraft, how to function as a mission control facility. We've never been here before. We've never done this before, and in a short time, we will have hopefully two spacecraft that we can monitor simultaneously and be able to maybe capture something external to the spacecraft that would be fun to look at and so.
 
 [00:15:41] Art Bell:  
 Well, Bob, how recently did you get the spacecraft oriented properly with respect to the Earth? When did you actually get it done?
@@ -154,7 +154,7 @@ Well, they're in a closed environment. They are- The spacecraft's avionic system
 All right, with respect again to the bugs, if they did not survive, what stage of the mission probably would have done them in?
 
 [00:18:25] Robert Bigelow:  
-Well, possibly the stage prior to launch, because we had to package the spacecraft up a month before shipping to Russia, and then it sat for a month before launch. So actually, and actually, it was more than that. So, in the order of about seventy or seventy-five days from the time that they were actually packaged into the spacecraft and that payload integration occurred, until launch is what they had to endure. And launch is no fun in this case either. It's an eight G situation, very violent shaking. But we tested a lot of these things terrestrially first, and they survived that, and they survived a complete vacuum, which was amazing. For one little bug, Madagascar hissing beetle survived a two-hour vacuum and then came back to life, which just blew us all away. We couldn't believe it.
+Well, possibly the stage prior to launch, because we had to package the spacecraft up a month before shipping to Russia, and then it sat for a month before launch. So actually, and actually, it was more than that. So, in the order of about 70 or 75 days from the time that they were actually packaged into the spacecraft and that payload integration occurred, until launch is what they had to endure. And launch is no fun in this case either. It's an eight G situation, very violent shaking. But we tested a lot of these things terrestrially first, and they survived that, and they survived a complete vacuum, which was amazing. For one little bug, Madagascar hissing beetle survived a two-hour vacuum and then came back to life, which just blew us all away. We couldn't believe it.
 
 [00:19:24] Art Bell:  
 Actually survived a vacuum. I'm not sure how that's possible.
@@ -190,13 +190,13 @@ Well, it's not only many times. It's not only many times a factor of quite a sig
 When you look ahead and beyond the shuttle, with respect to America's current space program, are you saddened by what you see? In other words, once we're done with the shuttle, which may be earlier than we imagine, is what is coming next viable or just not well thought out?
 
 [00:25:39] Robert Bigelow:  
-It's we've been very close to the CEV Crew Exploration Vehicle and Crew Launch Vehicle program, and as you know, those awards are going to be granted in September by September seventh. The companies are going to be nominated to who wins those awards, whether it's Northrop Grumman or it's Lockheed Martin. And as you alluded to, the shuttle program is really on its last legs. We only have two out of the five out of the fleet of five that this country started with. We only have the Atlantis and Discovery that are left, and yet they've got 16 more missions facing them between now and 2010, and it's a very dangerous risk that that's being played on these machines. They're very complicated. They have a lot of points of failure, and even though they've been refurbished, it's there are a lot of folks that are not comfortable with that kind of number of flights, 16 flights as a demand. So beyond 2010, this country will not have a transportation system. It will cease to exist when the shuttle fleet is finished by 2010. Then we will have nothing until at least 2014, if the Crew Exploration Vehicle program is successful, and a lot of folks think it will not be successful, right? And even if it were, the costs are so prodigious that there is no way that we can forecast, and others that we deal with, that there's going to be a knockoff of that kind of propulsion system and module that the private sector could ever afford. So again, we look to overseas more than likely as to the future.
+It's we've been very close to the CEV Crew Exploration Vehicle and Crew Launch Vehicle program, and as you know, those awards are going to be granted in September - by September 7th. The companies are going to be nominated to who wins those awards, whether it's Northrop Grumman or it's Lockheed Martin. And as you alluded to, the shuttle program is really on its last legs. We only have two out of the five out of the fleet of five that this country started with. We only have the Atlantis and Discovery that are left, and yet they've got 16 more missions facing them between now and 2010, and it's a very dangerous risk that that's being played on these machines. They're very complicated. They have a lot of points of failure, and even though they've been refurbished, it's there are a lot of folks that are not comfortable with that kind of number of flights, 16 flights as a demand. So beyond 2010, this country will not have a transportation system. It will cease to exist when the shuttle fleet is finished by 2010. Then we will have nothing until at least 2014, if the Crew Exploration Vehicle program is successful, and a lot of folks think it will not be successful, right? And even if it were, the costs are so prodigious that there is no way that we can forecast, and others that we deal with, that there's going to be a knockoff of that kind of propulsion system and module that the private sector could ever afford. So again, we look to overseas more than likely as to the future.
 
 [00:27:33] Art Bell:  
 Well, that's going to be one hell of a window of opportunity for you, isn't it?
 
 [00:27:37] Robert Bigelow:  
-Well, there is a wild card to that. The wild one of the wild cards, at least there might be more than one, but one wild card is what SpaceX might do, and over in El Segundo, with Elon Musk, runs that company. He's trying to perfect the Falcon One, and he's starting to initiate a second launch in a few months, in November, and he wants to work his way up to larger launch vehicles. Now, if he succeeds, he could wind up being this country's answer to competitive launch, expendable launch vehicles, and possibly a transportation system that might be competitive to what Russia and other countries are going to have.
+Well, there is a wild card to that. The wild - one of the wild cards, at least - there might be more than one, but one wild card is what SpaceX might do, and over in El Segundo, with Elon Musk, runs that company. He's trying to perfect the Falcon One, and he's starting to initiate a second launch in a few months, in November, and he wants to work his way up to larger launch vehicles. Now, if he succeeds, he could wind up being this country's answer to competitive launch, expendable launch vehicles, and possibly a transportation system that might be competitive to what Russia and other countries are going to have.
 
 [00:28:24] Art Bell:  
 Are you in close communication with him?
@@ -217,7 +217,7 @@ Well, it's a simple, small, weight-efficient little thing that would allow amate
 I am making a note as we speak, and I will bring this up Monday to my folks and see what we might be able to do.
 
 [00:29:51] Art Bell:  
-Bless you. We just haven't been able to really get much space. Occasionally, there's been a little activity on the space station with ham radio, but not all that much, and we'd love to have something up there. Anyway, this is as exciting as it gets, Robert, and I can only imagine the amount of excitement you felt coming up toward and then finally seeing the launch go and succeed. It just-it must have been an amazing moment. Do you recall it?
+Bless you. We just haven't been able to really get much space. Occasionally, there's been a little activity on the space station with ham radio, but not all that much, and we'd love to have something up there. Anyway, this is as exciting as it gets, Robert, and I can only imagine the amount of excitement you felt coming up toward and then finally seeing the launch go and succeed. It just - it must have been an amazing moment. Do you recall it?
 
 [00:30:17] Robert Bigelow:  
 Oh yeah, I'm walking around saying, "Is this us?" I mean, I'm looking at our screen, I can see the, you know, the trajectory, and here's this object going along, and I see the data start to come down. I'm saying, "Is this for real?" I mean, this isn't, you know, when somebody's playing a joke on me, are you? So, yes, it was. It was a time when we're walking around pinching ourselves because I personally thought, oh well, you know, there are a number of things. Just so long as it's not a silver bullet, not a major item. I was prepared mentally for a number of different points of failure, but it has exceeded all of our hopes.
@@ -226,7 +226,7 @@ Oh yeah, I'm walking around saying, "Is this us?" I mean, I'm looking at our scr
 Robert, is there any way that anybody has yet managed a visual on the spacecraft on a nice clear day in the desert or something?
 
 [00:31:05] Robert Bigelow:  
-You know, actually, yes. In the first after the first couple of days, it reached orbit. Somebody had captured on a telescope, and they took a picture of it streaking by, and that was emailed to us, and then we published on our website. There is a I think a website called Heavens-Above, and they project out all different orbiting kinds of structures, and ours is one of the ones on their menu. And we publish, I believe, orbiting times, and or we have a map on that people can refer to as to when it might be crossing over Las Vegas or Los Angeles or Manila or wherever.
+You know, actually, yes. In the first - after the first couple of days, it reached orbit. Somebody had captured on a telescope, and they took a picture of it streaking by, and that was emailed to us, and then we published on our website. There is a, I think, a website called Heavens-Above, and they project out all different orbiting kinds of structures, and ours is one of the ones on their menu. And we publish, I believe, orbiting times, and/or we have a map on that people can refer to as to when it might be crossing over Las Vegas or Los Angeles or Manila or wherever.
 
 [00:31:54] Art Bell:  
 Where is that map available?
@@ -277,10 +277,10 @@ Oh no, that's great. Now, what I really meant was with respect to future launche
 Oh, we're out fairly well over for the next five years. We have an agenda that we're fairly comfortable with for the next five years. And of course, in the more immediate future, we're very focused on the second one. We're trying not to be a one-hit wonder, and so we desperately are hoping that our second flight is successful.
 
 [00:34:31] Art Bell:  
-You are putting- It's Jess here. You're putting about $500 million of your own money in. Is that roughly accurate?
+You are putting - It's Jess here. You're putting about $500 million of your own money in. Is that roughly accurate?
 
 [00:34:38] Robert Bigelow:  
-It is, yeah. Over a period of years, uh huh.
+It is, yeah. Over a period of years, uh-huh.
 
 [00:34:42] Art Bell:  
 Boy, that's a lot of money, Bob. Are you getting any help with this? Are you beginning to get any help? Is there beginning to be any interest shown in what you're doing that goes beyond vocal support?
@@ -298,7 +298,7 @@ Well, the decision actually was to try to acquire a sufficient capital base to s
 Okay. When all is said and done, and if it keeps going as well as it is now, is the day going to come, Bob? And when might that day be? When the first space tourists can plunk down however much money it's going to be and take a ride?
 
 [00:37:07] Robert Bigelow:  
-Well, I think. Well, it's going. First of all, I think that our intent is probably to validate the functionality of the systems with professional astronauts on board for a period of time. And first, they would be functioned robotically. Then, when we think that they're maintaining their life support systems are functioning and other signals tell us that the spacecraft is healthy. Then and if you have the transportation system and autonomous docking rendezvous capabilities, then which this country by the way does not have at the moment. That here again comes in the Russians, you know. So I think we're looking at, the very earliest in terms of time frame, perhaps around 2011 time frame. In terms of dollars, it's going to be frightfully expensive. It's going to be terrible, as the first things usually are in something of this sort. But eventually, through volume, volume transportation with enough launches that those costs can really drop down. Also, I would think if the people that are going can contribute a value-added service of some sort. Let's suppose they are a movie actor or actress. Let's suppose they are a scientist. Let's suppose that they have some function that they can bring to the complex, the space complex. Then it may not be just money alone that is the factor.
+Well, I think. Well, it's going to - first of all, I think that our intent is probably to validate the functionality of the systems with professional astronauts on board for a period of time. And first, they would be functioning robotically. Then, when we think that they're maintaining - their life support systems are functioning and other signals tell us that the spacecraft is healthy. Then - and if you have the transportation system and autonomous docking rendezvous capabilities, then - which this country, by the way, does not have at the moment. That here again comes in the Russians, you know. So I think we're looking at, the very earliest in terms of time frame, perhaps around 2011 time frame. In terms of dollars, it's going to be frightfully expensive. It's going to be terrible, as the first things usually are in something of this sort. But eventually, through volume, with volume transportation with enough launches that those costs can really drop down. Also, I would think if the people that are going can contribute a value-added service of some sort. Let's suppose they are a movie actor or actress. Let's suppose they are a scientist. Let's suppose that they have some function that they can bring to the complex, the space complex. Then it may not be just money alone that is the factor.
 
 [00:38:52] Art Bell:  
 Okay. Well, this is absolutely as exciting as it gets. If you could say anything, and you can right now, to the American aerospace industry and to our own government, what would it be?
@@ -313,9 +313,9 @@ And of course, taking that risk and taking that jump is exactly what you have do
 Thank you, Art, my friend. Any time.
 
 [00:40:03] Art Bell:  
-Okay, ladies and gentlemen, that's Bob Bigelow, who again is a very good friend of mine, has been for a number of years, and I knew all of this was coming, but I was sort of I don't know sworn to secrecy. I'm pretty good at keeping secrets, and I've tracked this over the years. But the actual launch caught me as much by surprise as I'm sure it did many of you. So there you've got it. One single individual dedicated with the resources and the vision to do what Bob Bigelow has done. From a high-rise in Manila, the Philippines. I'm Art Bell. Wanna take a ride? Boy, I'll tell you what. Congratulations, Bob Bigelow. What a story. He's got his own spacecraft in orbit. One man with a big staff, of course, but one man dedicated with the money, the resources, the will to do what he did. It's just an astounding story.
+Okay, ladies and gentlemen, that's Bob Bigelow, who again is a very good friend of mine, has been for a number of years, and I knew all of this was coming, but I was sort of, I don't know, sworn to secrecy. I'm pretty good at keeping secrets, and I've tracked this over the years. But the actual launch caught me as much by surprise as I'm sure it did many of you. So there you've got it. One single individual dedicated with the resources and the vision to do what Bob Bigelow has done. From a high-rise in Manila, the Philippines. I'm Art Bell. Wanna take a ride? Boy, I'll tell you what. Congratulations, Bob Bigelow. What a story. He's got his own spacecraft in orbit. One man with a big staff, of course, but one man dedicated with the money, the resources, the will to do what he did. It's just an astounding story.
 
-Hi, everybody. I'm Art Bell, coming to you from the other side of the globe. If you doubt that, get it out. Take a look. Is indeed the other side. About seven thousand seven hundred some odd miles from my Previous home and one I still maintain, I might add, in the high desert. Coming up in a moment, Sir Charles Shults. We're going to be talking about nanotechnology, which happens to be one of my favorite topics. Sir Charles Shults worked at Martin Marietta, the aerospace company, of course, for ten years on weapon systems and computer-based automated test equipment. He wrote, get this-he wrote the nuclear EMP test software for the Pershing II missile system. Worked on Patriot, the Copperhead tank killer, and advanced attack helicopter systems. Charles has performed research under grants on nuclear fusion, was knighted, and received a long-term grant for his present research in robotics and artificial intelligence. He has written many technical publications and magazine articles on space. Coming up in just a moment, Sir Charles Shults III. All right, definitely one of my favorite topics in all the world, Sir Charles Shults III. Welcome back to the program.
+Hi, everybody. I'm Art Bell, coming to you from the other side of the globe. If you doubt that, get it out. Take a look. Is indeed the other side. About 7,700-some-odd miles from my previous home and one I still maintain, I might add, in the high desert. Coming up in a moment, Sir Charles Shults. We're going to be talking about nanotechnology, which happens to be one of my favorite topics. Sir Charles Shults worked at Martin Marietta, the aerospace company, of course, for ten years on weapon systems and computer-based automated test equipment. He wrote, get this-he wrote the nuclear EMP test software for the Pershing II missile system. Worked on Patriot, the Copperhead tank killer, and advanced attack helicopter systems. Charles has performed research under grants on nuclear fusion, was knighted, and received a long-term grant for his present research in robotics and artificial intelligence. He has written many technical publications and magazine articles on space. Coming up in just a moment, Sir Charles Shults III. All right, definitely one of my favorite topics in all the world, Sir Charles Shults III. Welcome back to the program.
 
 [00:42:39] Charles Shults III:  
 Well, thank you, Art. It's always a pleasure.
@@ -456,7 +456,7 @@ Well, yes. Some of the fastest chips right now are a little over four gigahertz.
 Well, it's still nothing more than yes, no, yes, no, yes, no, all the way through, right?
 
 [01:03:42] Charles Shults III:  
-Well, that's correct, and some systems have been suggested that would use more than binary, that would use multiple state logic, and they would move faster. But it makes the design far more complicated. So binary seems to be the rule for now, and probably will be for quite a long time. Yes and no, all the way from top to bottom. But the ability to make them smaller and faster, and even you know more powerful by putting more in parallel, is what we're going to gain. After all, the human brain doesn't use very fast units; they switch in the scale, you know, on the scale of milliseconds, thousandths of a second. Whereas processors are generally running in the billionths of a second, and yet we don't see processors running around shaking your hand and ordering things on you know online and eating lunch with you. And then probably-
+Well, that's correct, and some systems have been suggested that would use more than binary, that would use multiple state logic, and they would move faster. But it makes the design far more complicated. So binary seems to be the rule for now, and probably will be for quite a long time. Yes and no, all the way from top to bottom. But the ability to make them smaller and faster, and even you know more powerful by putting more in parallel, is what we're going to gain. After all, the human brain doesn't use very fast units; they switch in the scale, you know, on the scale of milliseconds, thousandths of a second. Whereas processors are generally running in the billionths of a second, and yet we don't see processors running around shaking your hand and ordering things on you know online and eating lunch with you. And then probably -
 
 [01:04:23] Art Bell:  
 Will we someday? Is a very important question.
@@ -465,7 +465,7 @@ Will we someday? Is a very important question.
 Well, we probably will. I certainly do expect that we will. And the reason is, we're going to be doing things differently-not just switching things on and off, but doing it in a massively parallel fashion. And so, nanotechnology gives you the ability to create thousands or millions or billions of processors that work in parallel, and each of them would be very simple, but altogether, as an aggregate, they can outperform the human brain certainly.
 
 [01:04:51] Art Bell:  
-Okay, Sir Charles, I know that you have your fingers into artificial intelligence, and this is a question I've always wanted to have somebody answer. And I guess there's probably not an answer to it, but as a processor becomes faster, and storage becomes cheaper and more abundant, at some point-and I wonder if you would like to make a guess where that point is - isn't a processor, a computer, perhaps a nanotechnological computer, going to achieve some kind of consciousness?
+Okay, Sir Charles, I know that you have your fingers into artificial intelligence, and this is a question I've always wanted to have somebody answer. And I guess there's probably not an answer to it, but as a processor becomes faster, and storage becomes cheaper and more abundant, at some point - and I wonder if you would like to make a guess where that point is - isn't a processor, a computer, perhaps a nanotechnological computer, going to achieve some kind of consciousness?
 
 [01:05:26] Charles Shults III:  
 Well, that's going to occur due to organization of software and hardware, not just due to hardware itself. You see, part of what makes us conscious apparently is not just how our hardware is arranged, but a lot of what we learn and how we experience things. We have an internal theater in our minds that allows us a picture of reality, and that theater is a piece of hardware, but it's got a lot of software running in it too. And how you learn to perceive things changes how you think. We're going to have to really put a great deal of work into the discipline of software in order to make the hardware reach a state where we could call it conscious.
@@ -489,7 +489,7 @@ Well, wouldn't we almost have to inculcate into such a machine what we know of t
 Well, it would, but understand that a machine that's capable of understanding what those laws mean might decide not to follow them. I think that the only safe way to do it is to incorporate some sort of a dead man switch in it, where you literally can deactivate it remotely.
 
 [01:07:59] Art Bell:  
-Huh. Yeah. But of course, such a machine would be perhaps so bright that it would have a way around that. I mean, it's just- It's a really scary proposition putting that kind of power in a machine's hands.
+Huh. Yeah. But of course, such a machine would be perhaps so bright that it would have a way around that. I mean, it's just - It's a really scary proposition putting that kind of power in a machine's hands.
 
 [01:08:10] Charles Shults III:  
 Yes, it is. But you know, it's like many of the things we do; they creep up on us. We accept a little here and a little there, and before you know it, the full-blown problem is sitting in our laps.
@@ -708,7 +708,7 @@ The ultimate welfare trip.
 That's right. And of course, a lot of people have talked about the nanotubes that are now reality, becoming this space elevator. Now, I just finished talking to Bob Bigelow, who's launched his first private sector spacecraft, and I know there are plans on the table for this space elevator made of nanotubes that would allow us to literally take an elevator into space. Is that idea now dead? Still on the table? Underway? What's going on?
 
 [01:34:48] Charles Shults III:  
-Actually, it's still under development, and there's even one company called LiftPort that is making hardware that will allow them to test out some of the systems that will be necessary for a space elevator. They have a balloon system with a cable that can be climbed by something that is effectively just like the climber on a space elevator that can carry hardware for communications, and they're even working on contracts to do wireless internet service. So they'll be using their systems to do research on the space elevator hardware at the same time making money by selling wireless internet systems where you don't have satellites. So they'll- And then-
+Actually, it's still under development, and there's even one company called LiftPort that is making hardware that will allow them to test out some of the systems that will be necessary for a space elevator. They have a balloon system with a cable that can be climbed by something that is effectively just like the climber on a space elevator that can carry hardware for communications, and they're even working on contracts to do wireless internet service. So they'll be using their systems to do research on the space elevator hardware at the same time making money by selling wireless internet systems where you don't have satellites. So they'll - And then -
 
 [01:35:23] Art Bell:  
 Wait a minute. I cannot picture this in my mind. Describe to me how the wireless internet aspect of this would work.
@@ -723,7 +723,7 @@ Wow.
 So it's a tethered balloon with a cable climber on it and communications hardware, and the nanotubes themselves are making a lot. You know they're making a lot of progress in making the material in bulk. Now, recently there was a critique that said, well, the machines making these don't make them perfectly, and a flaw here and there, a missing carbon atom in places here and there, would cause the material not to be strong enough. But I think that this can actually be overcome, just like we anneal metals to change their properties and harden them. I think we're going to find an annealing process that'll allow us to repair damaged nanotubes, and you know, the manufacture will go on. I don't really see any showstoppers to the space elevator.
 
 [01:36:32] Art Bell:  
-Huh. That would, of course, this would change. Nanotechnology would change virtually everything. It would replace our economy. It would- I don't know. It would turn it into sort of a. It would be dangerous, Sir Charles. There are people who would probably go to great lengths to stop any such progress, wouldn't they?
+Huh. That would, of course, this would change. Nanotechnology would change virtually everything. It would replace our economy. It would - I don't know. It would turn it into sort of a. It would be dangerous, Sir Charles. There are people who would probably go to great lengths to stop any such progress, wouldn't they?
 
 [01:36:57] Charles Shults III:  
 Well, yes. I can imagine a lot of things that we do today that would have direct applications to it. For instance, imagine a medication that you have to pay a subscription for, for it to work. You know, there will be stumbling blocks put in the way. They will try to regulate it using your money, and I think that that's going to be one of the things that will slow the development to you know to a crawl in many places.
@@ -810,7 +810,7 @@ Oh, this is Ronnie. I'm from Pennsylvania.
 Yes.
 
 [01:46:11] Caller 1 (Ronnie):  
-And hi, hi, everybody. Sir Charles, you made my mind spin. I have a degree in biology, and in the '70s, I wrote a book. I didn't publish this book. It- I studied cells. At pond cells, I took every biology course I could find. I told my son, I said, Michael, I said, everything is made of molecules. I said, compressed molecules and atoms. I said, and one day, people are going to be thinking more on the atomic, the little atom, and I said, it's coming in the future. I said, and now, when you were on tonight, my mind was spinning. I should copy this book and send it to you. I didn't publish it because I'm a- I have- I'm an ecologist and I think, on the scientific level, that pay- The- In 1947, when we found the crash out in the desert from the extraterrestrials, the silver paper that they found that you could crumple up and open up that was all on the atomic level that the atoms would realign themselves and the paper would open again.
+And hi, hi, everybody. Sir Charles, you made my mind spin. I have a degree in biology, and in the '70s, I wrote a book. I didn't publish this book. It - I studied cells. At pond cells, I took every biology course I could find. I told my son, I said, Michael, I said, everything is made of molecules. I said, compressed molecules and atoms. I said, and one day, people are going to be thinking more on the atomic, the little atom, and I said, it's coming in the future. I said, and now, when you were on tonight, my mind was spinning. I should copy this book and send it to you. I didn't publish it because I'm a - I have - I'm an ecologist and I think, on the scientific level, that pay - The - In 1947, when we found the crash out in the desert from the extraterrestrials, the silver paper that they found that you could crumple up and open up that was all on the atomic level that the atoms would realign themselves and the paper would open again.
 
 [01:47:35] Art Bell:  
 Actually, Ronnie, that's a pretty good point, Ronnie. We don't know whether that's science fiction or science fact, Sir Charles. But the fact of the matter is what she just described that aluminum that could be crumpled and then would return to its regular form. That sounds like a nanotechnological application to me.
@@ -822,13 +822,13 @@ Well, yes, it does. You know, we can think of a lot of materials that would repa
 It's just hard to imagine the world we're about to enter. East of the Rockies, you're on the air with Sir Charles. Hello.
 
 [01:48:29] Caller 2 (Randy):  
-Hi. How you doing? This is Randy from Memphis.
+Hi. How are you doing? This is Randy from Memphis.
 
 [01:48:32] Art Bell:  
 Yes, Randy.
 
 [01:48:33] Caller 2 (Randy):  
-When you were talking about the gray goo, it really reminded me of a book I read in college called Kurt Vonnegut's Cat's Cradle and the ice-nine. Are you familiar with that?
+When you were talking about the gray goo, it really reminded me of a book I read in college called Kurt Vonnegut's *Cat's Cradle* and the ice-nine. Are you familiar with that?
 
 [01:48:46] Art Bell:  
 I am not. Sir Charles?
@@ -876,7 +876,7 @@ Art?
 Yes?
 
 [01:50:16] Caller 3:  
-A pleasure talking to you, Sir Charles.
+A pleasure talking to you. Sir Charles?
 
 [01:50:20] Charles Shults III:  
 Yes.
@@ -936,7 +936,7 @@ My name is John. I'm calling from the Gulf Coast, Sir Charles. My question is th
 Well, yes, we would have a utopian society, but understand that utopia doesn't come from having things; it comes from a state of mind. People achieve happiness by the achievement of goals, not from the acquisition of things. So, no matter if everybody has everything they want, you really have to undergo adversity to understand the other man's position and how tough life can be. And you really have to have problems in your life in order to understand how good things can be.
 
 [01:55:58] Art Bell:  
-Well, yes, but doesn't this technology remove the adversity that-
+Well, yes, but doesn't this technology remove the adversity that we have?
 
 [01:56:02] Charles Shults III:  
 Well, yes, it does, and that's a real concern. You see, the people who you know who are truly of character are those who have been through very tough times.
@@ -966,7 +966,7 @@ Well, then, wouldn't that really mean that you would have to, in some way, not b
 I think that's true. One thing that many people very conveniently forget is that freedom isn't free. Everything has a cost, and everything that you do, you must earn. You must work for in some manner.
 
 [01:57:56] Art Bell:  
-Yeah, that's exactly right. First- No, wildcard line. You're on the air with Sir Charles. Hi.
+Yeah, that's exactly right. First - No, wildcard line. You're on the air with Sir Charles. Hi.
 
 [01:58:01] Caller 5 (James):  
 Hello, my name is James. I'm from Salinas, California.
@@ -990,7 +990,7 @@ Well, and again, you know, when the conduction properties of nanotubes are bette
 We certainly would. How close are we to nanotubes that would allow superconducting at room temperature? Have they actually experimented with this? Have they done it?
 
 [01:59:33] Charles Shults III:  
-Well, they're getting fairly close. They haven't, to my mind, done any cryogenic experiments with nanotubes, which would give you some means of qualifying how well they were performing. But estimates are that room temperature conduction in nanotubes could reach over a thousand amps per square centimeter, which is very, very favorable, and we could eventually end up replacing a lot of power lines with this stuff. I think that it's going to be probably five or six more years of development of the metamaterials phase before we see real, true room temperature superconductors.
+Well, they're getting fairly close. They haven't, to my mind, done any cryogenic experiments with nanotubes, which would give you some means of qualifying how well they were performing. But estimates are that room temperature conduction in nanotubes could reach over 1,000 amps per square centimeter, which is very, very favorable, and we could eventually end up replacing a lot of power lines with this stuff. I think that it's going to be probably five or six more years of development of the metamaterials phase before we see real, true room temperature superconductors.
 
 [02:00:04] Art Bell:  
 There's also going to have to be, at least in the beginning, a gigantic manufacturing process underway to do this, right?
@@ -999,7 +999,7 @@ There's also going to have to be, at least in the beginning, a gigantic manufact
 Well, yes. Right now, the material is processed in huge ovens, and special chemicals and pressures and temperatures are used. So, right now, it's a factory job. Yes.
 
 [02:00:20] Art Bell:  
-Got it. All right, Sir Charles, hold on. We're at the top of yet another hour taking questions for Sir Charles on probably one of the wildest things you've ever heard in your whole life. It's called nanotechnology. From Manila in the Philippines, where the rain falls and falls and falls. I'm Art Bell. Right on the money. Your arms hanging by your sides. We're not ready for that just yet? Are we? Are we really ready for a world where anything you want can become reality, where anything you need is produced as soon as you think about it? I'm not so sure. Anybody out there remember Forbidden Planet? I think we'll ask about exactly that in a moment. My guest is Sir Charles Shults III. We'll get back to him in a moment. I would like to remind everybody out there that I am as close as your keyboard. You can get hold of me by email in the following manners. I am Art Bell, `artbell@aol.com`. That's `artbell@aol.com`, or perhaps better `artbell@mindspring.com`. That's `artbell@mindspring.com`. And I welcome any input anybody has, any questions about the Philippines, for example. A lot of people sending me questions about the Philippines. Be glad to answer what I can. Certainly, any stories, strange, the unusual, the kind of thing we cover here on Coast. I'd appreciate any links or any information anybody has. You can be pretty sure if it's good, it's going to get aired. Sir Charles, welcome back to the program.
+Got it. All right, Sir Charles, hold on. We're at the top of yet another hour taking questions for Sir Charles on probably one of the wildest things you've ever heard in your whole life. It's called nanotechnology. From Manila in the Philippines, where the rain falls and falls and falls. I'm Art Bell. Right on the money. Your arms hanging by your sides. We're not ready for that just yet? Are we? Are we really ready for a world where anything you want can become reality, where anything you need is produced as soon as you think about it? I'm not so sure. Anybody out there remember *Forbidden Planet*? I think we'll ask about exactly that in a moment. My guest is Sir Charles Shults III. We'll get back to him in a moment. I would like to remind everybody out there that I am as close as your keyboard. You can get hold of me by email in the following manners. I am Art Bell, `artbell@aol.com`. That's `artbell@aol.com`, or perhaps better `artbell@mindspring.com`. That's `artbell@mindspring.com`. And I welcome any input anybody has, any questions about the Philippines, for example. A lot of people sending me questions about the Philippines. Be glad to answer what I can. Certainly, any stories, strange, the unusual, the kind of thing we cover here on Coast. I'd appreciate any links or any information anybody has. You can be pretty sure if it's good, it's going to get aired. Sir Charles, welcome back to the program.
 
 [02:02:13] Charles Shults III:  
 Well, thank you.
@@ -1044,7 +1044,7 @@ All right. Sounds great. I'm a long-time listener. Love the show. One thing, a q
 I saw it many years ago.
 
 [02:06:26] Caller 6 (Justin):  
-Yes, that's kind of like a way that you said if somebody had that kind of power, that it could possibly be abused that way as well. But I just wanted to know your take on that. Does that- It may be religious and then scientific, but does that mean that we would no longer have a soul?
+Yes, that's kind of like a way that you said if somebody had that kind of power, that it could possibly be abused that way as well. But I just wanted to know your take on that. Does that - It may be religious and then scientific, but does that mean that we would no longer have a soul?
 
 [02:06:44] Charles Shults III:  
 Okay, that's a very good question. I guess I could counter with another question. First of all, I don't think that we would lose our humanity just because we had used nanotech to repair any damage. I mean, presently we use a lot of medical technologies that never existed, you know, in the wild, to perform treatment and to help us through our lives. But we don't consider ourselves less than human. If you, however, used nanotechnology to make an exact duplicate of yourself that had all of your memories and everything, would the duplicate have no soul? If you could tell, if you couldn't tell the two apart, how could you tell who did and did not have a soul? It raises some very interesting theological questions because it comes right down to what is a soul and where does it come from. As far as resurrection of the dead, it's all going to depend on how well your nanotech works and how much damage has been inflicted on the dead. You know, it may be very possible to repair the body no matter what's been done to it, but if you can't get the brain to work properly, I don't think you'd want an immortal maniac on your hands.
@@ -1086,7 +1086,7 @@ Ah, well, you know there are some possibilities of enhanced ability through nano
 Oh my God, the whole thing is hard to imagine. First-time caller line, your turn with Sir Charles.
 
 [02:11:30] Caller 8:  
-Yes, Art, it's good to talk to you and Sir Charles. Very, very good. Physics problem. I was wondering if it would be possible to- David Sereda had talked about raising the resonance of a structure or ship so that it could overcome inertia. So 90-degree turns would no longer be a problem because we'd no longer be a part of this.
+Yes, Art, it's good to talk to you and Sir Charles. Very, very good. Physics problem. I was wondering if it would be possible to - David Sereda had talked about raising the resonance of a structure or ship so that it could overcome inertia. So 90-degree turns would no longer be a problem because we'd no longer be a part of this pattern.
 
 [02:11:56] Charles Shults III:  
 Okay, inertia, as many people may know, is the resistance to change in movement or the change in velocity. Any material object has mass and, as a consequence, has inertia. If you were to have like a wagon and put a ball in the wagon and then pull the wagon, the ball would roll back momentarily because it resists the acceleration. That's inertia. Well, we don't really know exactly what causes inertia in terms of physics. Some people feel that it's caused by something called the Higgs vector boson, a particle that may be the cause of mass in solid objects or in any material object. Until we truly understand where the origin of inertia is, and it seems to be linked somehow with mass and gravitation, until we truly understand it, we couldn't really make a projection about what nanotech could do for us in that regime.
@@ -1098,7 +1098,7 @@ So, we first have to understand the effect itself, and then there might or might
 Well, I believe that's going to depend on what aspects we're looking at. When it comes to materials and medications and products, we're going to see extremely rapid development of some of those things. When it comes to nanorobotics, that's an entirely different thing. Robotics itself is in a tough field. You can make any sort of robotic manipulator or sensor you can imagine, and with nanotech, it means you can do even more of the same. But again, we're right up against the intelligence end of it. You know, the software wall. Until people get their act together on exactly what thinking is and get some agreement on the definitions, they can't make any real progress in it. Whether we have nanotech or not.
 
 [02:13:41] Art Bell:  
-All right, first-time caller- No, wildcard line. I'm sorry, you're on the air with Sir Charles.
+All right, first-time caller - No, Wildcard line. I'm sorry, you're on the air with Sir Charles.
 
 [02:13:47] Caller 9:  
 Hello, Art. Hi, Sir Charles. Hey, my question runs along the lines of the way people think. We obviously would have a wonderful society if everybody thought positively and if everybody abided by the rules and you know things like that. But what about people that are violent and things like that? How do you think nanotechnology would work to curb that kind of behavior?
@@ -1110,16 +1110,16 @@ I have a very good suggestion about that. When it comes down to allowing people 
 Ah, repaired.
 
 [02:14:39] Charles Shults III:  
-That's a very broad term. The problem is there's a possibility of great abuse with that, as with anything. So it's hard to say. I mean, if we can arrive at a point where we trust what nanotech is going to do for us and it's able to do what we want, and somebody says, you know, I want to live a thousand years or a million years, and I want the treatment, you're going to have to find out a lot about them psychologically, and I think nanotech will allow us to do that-to see exactly what they're thinking and how-and then some sort of judgment process will have to be applied to see whether they're allowed to do it or whether they need to have themselves edited in some way to be socially acceptable, so they're not violent.
+That's a very broad term. The problem is there's a possibility of great abuse with that, as with anything. So it's hard to say. I mean, if we can arrive at a point where we trust what nanotech is going to do for us and it's able to do what we want, and somebody says, you know, I want to live 1,000 years or a million years, and I want the treatment, you're going to have to find out a lot about them psychologically, and I think nanotech will allow us to do that - to see exactly what they're thinking and how - and then some sort of judgment process will have to be applied to see whether they're allowed to do it or whether they need to have themselves edited in some way to be socially acceptable, so they're not violent.
 
 [02:15:15] Art Bell:  
-Edited-that's interesting. Yeah, perhaps a bit of attendance at some sort of nanotechnological re-education farm.
+Edited - that's interesting. Yeah, perhaps a bit of attendance at some sort of nanotechnological re-education farm.
 
 [02:15:22] Charles Shults III:  
 Quite possibly, or some regulator installed in the brain.
 
 [02:15:26] Art Bell:  
-Oh boy, wildcard line-you're on the air with Sir Charles. Hi.
+Oh boy, Wildcard line - you're on the air with Sir Charles. Hi.
 
 [02:15:31] Caller 10:  
 Art, Sir Charles. I heard you mention a doctor's name that was treating Alzheimer's with gold. Could you repeat that to me, please?
@@ -1149,7 +1149,7 @@ And the first name?
 Marcelo, M-A-R-C-E-L-O.
 
 [02:16:08] Caller 10:  
-And this was at the University where?
+And this was at the university where?
 
 [02:16:11] Charles Shults III:  
 Santiago in Chile. Chile in Santiago.
@@ -1158,13 +1158,13 @@ Santiago in Chile. Chile in Santiago.
 So I would presume he can probably go input that name to Google and be on his way. Is there something on the web about it?
 
 [02:16:24] Charles Shults III:  
-Yes, there is. In fact, there's an article published in `PhysOrg.com`, and if he puts it in Google, he'll find the article. I'm sure.
+Yes, there is. In fact, there's an article published in `physorg.com`, and if he puts it in Google, he'll find the article. I'm sure.
 
 [02:16:33] Art Bell:  
 Good enough. West of the Rockies, you're on the air with Sir Charles Shults. Hi.
 
 [02:16:38] Caller 11 (Jeff):  
-Hello, Art. This is Jeff from Portland, Oregon. Hello, Sir Charles. Yeah, we've got two real quick questions. One is, what's the relationship between quantum physics and nanotechnology? And you'd indicated that once these little factories get running, that it would be almost impossible to distinguish the originals from copies. And I remember listening to Art and when he was interviewing Michio, uh, or-
+Hello, Art. This is Jeff from Portland, Oregon. Hello, Sir Charles. Yeah, we've got two real quick questions. One is, what's the relationship between quantum physics and nanotechnology? And you'd indicated that once these little factories get running, that it would be almost impossible to distinguish the originals from copies. And I remember listening to Art and when he was interviewing Michio, uh, or -
 
 [02:17:14] Art Bell:  
 Dr. Kaku? Yes.
@@ -1179,7 +1179,7 @@ Well, it's a possibility. The only thing is, you'd have to have some way of putt
 Well, how does a single cell, a single atom, act as a transistor without a base, collector, and you know the three?
 
 [02:18:46] Charles Shults III:  
-Actually, they change. For instance, the spin of the electron in its orbital, or the energy state it's in, and so you can affect the state that the transistor is in. The electron spins can be changed or tagged. In fact, they found a way to store up to a thousand different states on a single transistor by changing the spin states of the electrons.
+Actually, they change. For instance, the spin of the electron in its orbital, or the energy state it's in, and so you can affect the state that the transistor is in. The electron spins can be changed or tagged. In fact, they found a way to store up to 1,000 different states on a single transistor by changing the spin states of the electrons.
 
 [02:19:06] Art Bell:  
 This is it's really moving us into an entirely new area of physics altogether, isn't it?
@@ -1200,7 +1200,7 @@ Well, whether your Britney had a soul or not might not be important.
 I guess it depends on what your application for one is.
 
 [02:21:48] Art Bell:  
-Yeah, I guess it is. Wildcard line, you're on the air with Charles Shults. Hello.
+Yeah, I guess it is. Wildcard line, you're on the air with Sir Charles Shults. Hello.
 
 [02:21:55] Caller 12 (Wade):  
 Hello. That was interesting. This is Wade, and I'm calling from Kansas. Yeah. I'm thinking that there's a good possibility that the developers of this technology would want to kind of keep this as a part of an elite society. They might be greedy and not let other people get hold of it. So you'd have utopia for some and not for others.
@@ -1212,7 +1212,7 @@ Uh huh. It really is a very good point, Sir Charles. I, you know, that would be 
 Well, you know, everything can be hacked, and anybody who knows anything about it knows that no matter what you build, somebody else can make something else out of it. Whatever you can conceive of, somebody with the right tools will be able to modify it or make their own, and it happens all the time. Look at video games alone and how complex they are, and people hack them.
 
 [02:23:09] Art Bell:  
-It's-
+It's -
 
 [02:23:09] Charles Shults III:  
 Nanotech is just the ultimate video game.
@@ -1281,10 +1281,10 @@ Well, once again, it's all going to depend on your application. You know, I imag
 Okay, I hope that that answers your question. So eventually, and not too far in the future, we are going to be able to go in, and we're going to actually be able to buy something or another, right?
 
 [02:28:48] Charles Shults III:  
-Yes, absolutely. I expect it's going to be out pretty soon. Already, people are injecting tagging chips in their animals, and so I do expect that we're going to see it. It'll probably be one of the standard tools that law enforcement or animal control have within a few years.
+Yes, absolutely. I expect that it's going to be out pretty soon. Already, people are injecting tagging chips in their animals, and so I do expect that we're going to see it. It'll probably be one of the standard tools that law enforcement or animal control will have within a few years.
 
 [02:29:03] Art Bell:  
-Okay, let's go to one of the wild card lines. Hello there, you're on the air with Sir Charles Shults.
+Okay, let's go to one of the Wildcard lines. Hello there, you're on the air with Sir Charles Shults.
 
 [02:29:11] Caller 15 (Freddie):  
 Hi, my name is Freddie, and I'm from Austin, Texas.
@@ -1293,7 +1293,7 @@ Hi, my name is Freddie, and I'm from Austin, Texas.
 Yes, sir.
 
 [02:29:15] Caller 15 (Freddie):  
-I had a question. If humans were allowed to live forever, like you were talking about, that would mean that our brains would stop evolving, and we possibly couldn't get any smarter. And what would happen if, say, we lived for a million years? What would happen to the hard drive in our head once it got full? Would it just- Would we forget things, or would we not be able to learn more?
+I had a question. If humans were allowed to live forever, like you were talking about, that would mean that our brains would stop evolving, and we possibly couldn't get any smarter. And what would happen if, say, we lived for a million years? What would happen to the hard drive in our head once it got full? Would it just - Would we forget things, or would we not be able to learn more?
 
 [02:29:44] Charles Shults III:  
 Okay, that's a very good question, and it's one that I've actually given some thought to. As we experience things, we often forget a lot of our earlier memories, or they become fuzzier. As we refine our knowledge of things, we reach a point where we get a better understanding, but if we lived so long that the number of experiences we had exceeded our storage, we really wouldn't have a place to put it, and we probably would become quite forgetful about it. Now, yes, the evolution of the brain stops, but with nanotechnology, you have the ability to install memory upgrades or expansion or download what you know and save it somewhere. So it really doesn't mean that it's an end as far as your understanding and intelligence goes. I would well imagine that we'd end up like with a personal digital assistant in our head that has the storage capacity of a thousand lifetimes, perhaps.
@@ -1335,25 +1335,25 @@ The laws of physics don't change. Let me give you an example: the radiodurans. T
 Well, but nothing says that nano can't use the same forces of physics.
 
 [02:36:22] Caller 17:  
-Yeah, it would take a hundred years to do it.
+Yeah, it would take 100 years to do it.
 
 [02:36:22] Charles Shults III:  
-And consider that-
+And consider that -
 
 [02:36:23] Caller 17:  
 It'll take 100 years for those little nanobots to split that thing. I don't buy it. I just don't.
 
 [02:36:28] Charles Shults III:  
-But consider that you can have an almost unlimited number of them working on the project simultaneously. So that there are some advantages to either process, absolutely. But you can bet that as we make progress, we're going to discover new things we never understood by studying nanotechnology. And-
+But consider that you can have an almost unlimited number of them working on the project simultaneously. So that there are some advantages to either process, absolutely. But you can bet that as we make progress, we're going to discover new things we never understood by studying nanotechnology. And -
 
 [02:36:45] Caller 17:  
-Materials, maybe in a very controlled environment, you try to put them out there by themselves, and just be like you know, trying to get a hundred five-year-olds trying to dig a mountain in two. They just can't do it.
+Materials, maybe in a very controlled environment, you try to put them out there by themselves, and just be like, you know, trying to get 100 five-year-olds trying to dig a mountain in two. They just can't do it.
 
 [02:36:57] Charles Shults III:  
 Well, you know, if it turns out that nanotech is not a viable technology, we'll find out real fast. And if it's something that doesn't survive in the world as a whole and in the environment, that might actually be to our advantage because it could prevent the gray goo scenario.
 
 [02:37:12] Art Bell:  
-How much of a- Caller, Hold on a sec. How much of a possibility, Sir Charles, is it that nanotech is just flat gonna fail? I mean, obviously, this caller's a doubter. How much of a possibility is there?
+How much of a - caller, hold on a sec. How much of a possibility, Sir Charles, is it that nanotech is just flat gonna fail? I mean, obviously, this caller's a doubter. How much of a possibility is there?
 
 [02:37:25] Charles Shults III:  
 Well, consider that we can make machines using metals and ceramics that can survive conditions that organic molecules will not. If we convert that sort of information and structure down to the nanoscale, we could make microscopic robots that are far more durable than cells. And you know, the bottom line is we're going to find out what's going to work best. And I do believe that nanotech will work because it works at the very fundamental level. Consider that to split a boulder in half, you don't have to take a three-centimeter-wide strip out of it. You only need to take a few molecule-wide strip right out of the middle. And nano is very suited for that.
