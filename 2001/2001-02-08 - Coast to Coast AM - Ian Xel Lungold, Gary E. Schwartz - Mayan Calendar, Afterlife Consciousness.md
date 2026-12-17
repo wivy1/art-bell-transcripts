@@ -719,16 +719,16 @@ It certainly is.
 Hi. Nice to speak with you.
 
 [00:48:12] Art Bell:  
-Good to speak with you as well. I just read your whole bio and a little bit about the living energy universe, which I'm trying to grasp.
+Good to speak with you as well. I just read your whole bio and a little bit about The Living Energy Universe, which I'm trying to grasp.
 
 [00:48:21] Gary E. Schwartz:  
 Okay.
 
 [00:48:24] Art Bell:  
-So let's see what we can do with this. This is quite a theory you have in this book. Explain it to me. That everything has memory. Basically, is it right?
+So let's see what we can do with this. This is quite a theory you have in this book. Explain it to me. That everything has memory, basically, is it, right?
 
 [00:48:36] Gary E. Schwartz:  
-That's correct. Now there are two parts in order to explain this in simple language. The first is the realization that information, as well as energy, does not disappear when it goes out into space. And as we describe in the book, I tell this story of me sitting out in the in Vancouver. I don't know if you remember this, but where the light is coming off my body, and I'm had this realization. This is in the early 1980s when I was a professor at Yale, and I was reading this book about modern physics, and I was very confused about it. And I was in Vancouver, British Columbia, at the time. And anyway, it was two o'clock in the morning, and I'm sitting out pondering the nature of light, and the moon is shining, and I'm standing near to the window, and I can see thousands of houses to the light to the right that have lights on, and also thousands of houses to the left because I'm way up on a penthouse. And I realized that if I looked into those windows with a telescope, I could see what was happening in each of those.
+That's correct. Now there are two parts in order to explain this in simple language. The first is the realization that information, as well as energy, does not disappear when it goes out into space. And as we describe in the book, I tell this story of me sitting out in Vancouver. I don't know if you remember this, but where the light is coming off my body. And I had this realization. This is in the early 1980s when I was a professor at Yale, and I was reading this book about modern physics, and I was very confused about it. And I was in Vancouver, British Columbia, at the time. And anyway, it was two o'clock in the morning, and I'm sitting out pondering the nature of light, and the moon is shining, and I'm standing near to the window, and I can see thousands of houses to the right that have lights on, and also thousands of houses to the left because I'm way up on a penthouse. And I realized that if I looked into those windows with a telescope, I could see what was happening in each of those.
 
 [00:49:48] Art Bell:  
 Might not want to, but yeah, right.
