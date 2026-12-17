@@ -654,7 +654,7 @@ Well, if you okay, if you believe, professor, as you do, then would you say that
 Very much so. The really exciting thing about the discoveries of planets that you've mentioned is that there are so many. I mean, every time the technology improves, we find more planets. And the latest ones, the discoveries that have been coming in the past couple of months or so, are planetary systems that are much more like our solar system. The first ones that were discovered had big planets bigger than Jupiter close to the stars, close to their parent suns, which are very different from our solar system. But they're the ones that were easy to find. The techniques have improved, and we're now finding planets about the same size as Jupiter orbiting about the same distance from their suns that Jupiter orbits our sun, and in more or less circular orbits. And that suggests that we've got planetary systems very much like our own, with big planets far out and almost certainly small planets close in, and I think the whole SETI program has received a huge boost from this, and it's probably the most cost-effective science you can imagine doing because it's only got to work once, you know, and it just transforms everything about human society.
 
 [01:37:46] Art Bell:  
-Is it not? Is it not, Professor? Almost inevitable. We've got a little time delay between here in England. Almost inevitable that, obviously, we're seeing the big ones because as our technology improves, we see the big ones first. Absolutely, planets are hard to find, but is it not almost inevitably probable? I'm not sure that phrase works. Inevitably probable, but certainly a probable that there are smaller planets, ones very nearly the size of ours, and again, inevitably, at about a point from whatever sun they might be near, that would support conditions and climate similar to that which we have here on Earth.
+Is it not? Is it not, Professor? Almost inevitable. We've got a little time delay between here and England. Almost inevitable that, obviously, we're seeing the big ones because as our technology improves, we see the big ones first. Absolutely, planets are hard to find, but is it not almost inevitably probable? I'm not sure that phrase works. Inevitably probable, but certainly probable that there are smaller planets, ones very nearly the size of ours, and again, inevitably, at about a point from whatever sun they might be near, that would support conditions and climate similar to that which we have here on Earth.
 
 [01:38:26] John Gribbin:  
 Yes, I agree entirely. And there's a very exciting proposal, which is very likely to get funded, I think, for a telescope to be put in space, which would be able to detect other Earths out to quite a reasonable distance. So we may actually, within 20, 30 years, I mean, well within a human lifetime, we may actually be able to have images of these other planets, the size of the Earth, orbiting nearby stars. And if you can do that, then it's a very simple trick using spectroscopy. You know, the different colours of light from different elements and so on. It's a very simple trick to see if those planets have got carbon dioxide, water vapor, oxygen in their atmospheres, which would be signs that there are there is life there. So we could know in a very short time if there are planets with life elsewhere in the universe. And from that, obviously, then the next step is to look for intelligence.
@@ -663,7 +663,7 @@ Yes, I agree entirely. And there's a very exciting proposal, which is very likel
 Have you considered the impact on our world of contact?
 
 [01:39:24] John Gribbin:  
-Well, I personally I sort of shy away from it. It's rather like the way I shied away from getting involved in the politics of global warming and climate change. It needs experts to worry about this, but there are experts, as I mentioned, psychologists, sociologists. There are people who do seriously consider these problems and what the effect would be? Whether, if a contact is made, it should be announced to the public straight away, or somehow people should be prepared for it.
+Well, I personally I sort of shy away from it. It's rather like the way I shied away from getting involved in the politics of global warming and climate change. It needs experts to worry about this, but there are experts, as I mentioned, psychologists, sociologists. There are people who do seriously consider these problems and what the effect would be, whether, if a contact is made, it should be announced to the public straight away, or somehow people should be prepared for it.
 
 [01:39:54] Art Bell:  
 If, Professor, you were the one to perhaps, with others, make this discovery, you would have thrust upon you the responsibility of deciding what to do with that information. What would you do?
@@ -672,7 +672,7 @@ If, Professor, you were the one to perhaps, with others, make this discovery, yo
 My instinct would be to tell the world at once, because I've got great faith in human nature, and I think that although it's correct for people to worry about the problems, I think that people would rise to the occasion, and it would be, I mean, an uplifting experience for everybody to know that we're not alone. In the same way that the pictures that came back from the Apollo missions showed us the Earth as a little oasis in space, and that was a profound experience, which was basically beneficial to humankind. I think knowing we're not alone would be equally beneficial.
 
 [01:40:43] Art Bell:  
-Well, I guess it would depend if what we found was a hundred light years away. I think people could handle that news. If what we found was, for example, much closer, let's say we detected a spacecraft on the way or something like that.
+Well, I guess it would depend. If what we found was a hundred light years away, I think people could handle that news. If what we found was, for example, much closer, let's say we detected a spacecraft on the way or something like that.
 
 [01:40:59] John Gribbin:  
 Oh, yeah, no,
@@ -684,7 +684,7 @@ That would be a bit of a different sort of thing to break to the public, wouldn'
 Sure. No, I was thinking in terms of making contact with life on a planet orbiting another star, not somebody sort of knocking on the back door of the solar system. I think in that case, I would gladly hand over the responsibility to the government or the United Nations or whatever the appropriate body was to decide what to do next.
 
 [01:41:24] Art Bell:  
-And you'd be comfortable that, as you handed it over to the government or the UN, they'd handle it just fine.
+And you'd be comfortable that, as you handed it over to the government or the UN, they'd handle it just fine?
 
 [01:41:30] John Gribbin:  
 I think so. I mean, I maybe I'm a naive optimist, but as I said, I've got pretty good faith in human nature, and I think that these
