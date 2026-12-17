@@ -876,7 +876,7 @@ So far, I don't have any.
 [01:06:11] Art Bell:  
 All right. Thank you very much. You know, one of the cool things about being on the program is that there is about a 30-second time differential between when we actually talk to you live and then when you finish your call. If you turn your radio on or your stream or whatever, you will hear your call. You'll hear the last at least 30 seconds of your call. So once again, that gentleman from Ireland, if you're outside the country, we'd love to have you. You're probably, if it's in Europe, having a cup of coffee right now or tea, and you're welcome to call us at MITD 55 on Skype. MITD 55. Let us go to. Well, no, we better not. I guess I better get it out of the way. We've got a break coming up, so let me do that. We're in open lines, and we're talking about anything you want. Now, I did bring up the subject of shadow people because I just couldn't keep it inside any longer. I'm Art Bell. This is Midnight in the Desert.
 
-[01:08:44] Ross Mitchell:  
+[01:08:44] Ross Mitchell (recording):  
 In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [01:08:52] Art Bell:  
@@ -1573,7 +1573,7 @@ Then local communities could set up their own downlink and an internet service p
 [01:45:24] Art Bell:  
 All right, buddy, I've got to go. I'm at break. Thank you very very much. Thanks. Bye. Take care. He's right, and I'm right too. We'll talk about bandwidth. It's not really so bad for this show.
 
-[01:47:18] Ross Mitchell:  
+[01:47:18] Ross Mitchell (recording):  
 This is Midnight in the Desert. To call the show, if you're east of midnight, call 1-952-CALL-ART. If you're west of midnight, call 1-952-225-5278.
 
 [01:47:31] Art Bell:  
