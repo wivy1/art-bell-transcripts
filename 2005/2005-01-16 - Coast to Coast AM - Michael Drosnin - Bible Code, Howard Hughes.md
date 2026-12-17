@@ -105,7 +105,7 @@ Such as the La Conchita area, they said something about eight to nine inches, an
 [00:20:00] Art Bell:  
 Well, you know, we can, in a way, in a lot of ways, we should thank our lucky stars that it was not worse, and it surely could have been worse. In other words, with all of that rain, with the fires having occurred the previous year, and that amount of rain, frankly, I expected bad as it is, and tragic as what happened is, I expected a lot worse. And I thought a lot of the areas that had burned, just incredibly burned, maybe we got slightly lucky. In other words, perhaps there was just enough time for a little bit of greenery to sprout out after the fires and before the rain, just enough greenery to keep a real disaster from having occurred. I don't know. Well, what happened certainly is a real disaster, but it could have been worse. We're going to take a quick break here at the bottom of the hour, and then I'm going to fulfill a promise. No, we don't want that. We want to rock like that. Anyway, from the high desert, everybody, where I'm happy to say it's now dry and the humidity is down. I'm Art Bell, and this is Coast to Coast AM. In the darkness.
 
-[00:22:23] Ross Mitchell:  
+[00:22:23] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:32] Ramona Bell:  
@@ -405,7 +405,7 @@ Yes, chemtrails. That's exactly it. First time I have seen them. I have heard yo
 [00:40:27] Art Bell:  
 All right. All right. Let me do the best I can to give you a guess. There's no way to know. We've been told that there is aluminum particulate in whatever is being sprayed. I have no absolute evidence that they're really doing this. I, you know, it would appear as though they are. It would appear as though chemtrails are real. There really is something to this. Now, what are they doing? One could imagine all sorts of things. Perhaps they're vaccinating us against something they know might come around and get us. That would be sort of benign, right? Or another idea is that they are putting material into the atmosphere to then be affected in some manner by HAARP, that's H-A-A-R-P, which radiates intense RF energy from Alaska and they think that perhaps some chemical combined with the intense radiation coming back off the ionosphere would in some manner affect our weather. Now all of this is not that far out on a limb, even though it sounds that way and weather control and all that sort of thing. Not when you consider that those who actually work in the HAARP project have suggested that what they're doing may indeed be able to affect the weather in some manner or another. So, I don't dismiss it. And with the strange HF conditions, and baby, they are strange. We have experienced months now of the ionosphere not being, as we all remember, the ionosphere being. That is very, very reliable at certain frequencies. It's been non-existent. I mean, as I mentioned last night, within an hour of sunset, you can't talk to the people you normally talk to. Something is wrong with the ionosphere. Now, could it be HAARP? That's it's got to be considered a good and educated guess. Well, coming up in a moment, Michael Drosnin, author of The Bible Code, and now Citizen Hughes, all about Howard Hughes. We'll be right back.
 
-[00:44:16] Ross Mitchell:  
+[00:44:16] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:58] Art Bell:  
@@ -603,7 +603,7 @@ No, of course not. I talk about that with people who run countries and people wh
 [01:04:12] Art Bell:  
 Some you never do. Michael, hold on, we're at the bottom of the hour. This is. Yeah, the perfect book. Designed to be deciphered 3,000 years later. I wonder what's in the third book. I worry about that. I think. This is Coast to Coast AM. We'll be right back.
 
-[01:06:33] Ross Mitchell:  
+[01:06:33] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:14] Art Bell:  
@@ -807,7 +807,7 @@ So it has both sides to it, certainly. This kind of talk gets me in trouble, but
 [01:25:26] Art Bell:  
 Do me a favor, as a reporter, go look into something called the Human Consciousness Project at Princeton. This is using computers. They've got computers scattered all over the world, and Michael, they've shown the graph. These computers all report back to Princeton, and the computer at Princeton, you know, normally spitting out random numbers. Thirty minutes before 9/11, it went off the charts. Looking at other big human events prior to their actual occurrence, these like a seismograph, it goes off the charts. This is verifiable, Michael, and it's through time. It's through time, so it's worth looking at as a reporter when you're talking about consciousness and prayer and all the rest of that. This thing at Princeton is worth your investigation, and that that might modify some of your views in this area, only because it's scientifically verifiable. Listen, hold on. When we come back, we're going to move on to Howard Hughes. God, what a fascinating, absolutely fascinating man Howard Hughes was, and how much influence he had. Here, in fact, I'll read you the back of Citizen Hughes when we get back from the High Desert. Stay right where you are.
 
-[01:28:15] Ross Mitchell:  
+[01:28:15] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:56] Art Bell:  
@@ -1033,7 +1033,7 @@ He tried to bribe the government into doing what was right.
 [01:47:47] Art Bell:  
 All right, hold it right there. We'll be right back. It's the bottom of the hour. Unbelievable stuff. And I think this song sings it just the right way. Actually, as you're thinking about a man like Howard Hughes and what you've heard so far.
 
-[01:49:47] Ross Mitchell:  
+[01:49:47] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:50:28] Art Bell:  
@@ -1483,7 +1483,7 @@ This is like the Nixon tapes, the Watergate tapes, from the other side of the le
 [02:09:29] Art Bell:  
 Exactly. Yeah, it actually kills me to hear that. And that's what brought on the cynical question: if everybody can be bought, everybody can be bought, or if they're not bought, something can be bought to make them do what you want them to do anyway. In other words, ultimately there's a way to absolutely get it. Everybody, we're at a break point. Hold on, Michael. Man, if that doesn't make you cynical, I don't know what would, realizing that if you have enough money, there's nothing on earth that could stop you. Nothing. Very thought provoking. More about Howard Hughes with Michael Drosnin in a moment or so. Ah.
 
-[02:11:31] Ross Mitchell:  
+[02:11:31] Ross Mitchell (recording):  
 Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:12:10] Art Bell:  
@@ -1792,7 +1792,7 @@ All right, hold it right there. We're at the bottom of the hour, and it's a good
 [02:31:20] Art Bell:  
 Anyway, listen, everybody, stay right where you are. My guest is a very shocking Michael Drosnin. We spent the first hour with Bible Code. You're going to be able to hear that coming up in repeat in the next hour. That is totally worth hearing. And of course, what we're doing right now with respect to Howard Hughes, well, it's beginning to worry me, and I don't worry easily. We'll be right back.
 
-[02:33:30] Ross Mitchell:  
+[02:33:30] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:11] Art Bell:  
