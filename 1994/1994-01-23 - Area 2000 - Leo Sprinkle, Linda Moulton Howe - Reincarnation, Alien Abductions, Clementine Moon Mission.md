@@ -5,7 +5,7 @@
 **Topics:** Reincarnation, Alien Abductions, Clementine Moon Mission  
 
 [00:00:01] Unknown Speaker 1:  
-[The following program is made possible by a] grant from the Bigelow Foundation. Welcome to Area 2000. This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near death and after death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
+The following program is made possible by a grant from the Bigelow Foundation. Welcome to Area 2000. This program introduces our listeners to the scientific approach to discussion of two particular subjects: UFOs and near death and after death experiences. To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:40] Art Bell:  
 Good evening. Welcome to another Area 2000. I'm Art Bell, and I want to remind our audience. Following this Area 2000, there will only be two more. They will occur on January 30th and February 6th. And what's going to occur next is going to be, we're going to do another show, which we have now named Dreamland, and it will be a syndicated program. And you should contact your local affiliates about that. It'll be available toward the end of February.
