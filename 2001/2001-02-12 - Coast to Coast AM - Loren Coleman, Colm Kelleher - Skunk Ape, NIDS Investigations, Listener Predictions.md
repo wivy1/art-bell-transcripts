@@ -365,7 +365,7 @@ No, I think all I've read and heard and interviewed witnesses for the last 40 ye
 Well, if it beat its chest or rushed toward me, I'd be going. It would work. Yes, exactly. What further study are you going to be able to do with these photographs, or have you now gone as far as you can go?
 
 [00:38:43] Loren Coleman:  
-No, no. There's some wonderful pixel analysis people working around the country and in other countries on this photograph, looking at minute details of the fingernails, whether or not there's spaces in some of the teeth. It's getting down to a very fine point,
+No, no. There's some wonderful pixel analysis people working around the country and in other countries on this photograph, looking at minute details of the fingernails, whether or not there's spaces in some of the teeth. It's getting down to a very fine point.
 
 [00:39:01] Art Bell:  
 And so far it's holding up?
@@ -377,13 +377,13 @@ So far it's holding up. People who have gone into this, looking at this picture 
 This really is an exciting photograph. I thought so when I first saw it, but I've been dealing with the pixel people so long that I just… I sort of reserve comment, and I say, "Go ahead, tear it apart. Have at it. Here are the photographs. See what you can do."
 
 [00:39:33] Loren Coleman:  
-Exactly. We have to do that, and I've been real happy and surprised with what's what have been the initial results.
+Exactly. We have to do that, and I've been real happy and surprised with what's—what have been the initial results.
 
 [00:39:41] Art Bell:  
 If this creature exists, then isn't there some reason to go ahead and believe that Bigfoot could just as easily be as real as this creature?
 
 [00:39:52] Loren Coleman:  
-Well, I think that we have to look at the predominance of evidence. You know that we have to accept the building body of evidence of footprints, of photographs, and it's quite remarkable. Once again, I overuse word I guess for me tonight, but this is a remarkable photograph, and I think it lends much to all of our hopes for other cryptozoological discoveries around America and the world.
+Well, I think that we have to look at the predominance of evidence. You know, we have to accept the building body of evidence, of footprints, of photographs, and it's quite remarkable. Once again, an overused word, I guess, for me tonight, but this is a remarkable photograph, and I think it lends much to all of our hopes for other cryptozoological discoveries around America and the world.
 
 [00:40:20] Art Bell:  
 That is really then exciting stuff, Loren. Do you plan, by the way, to go to Florida at all? Or I suppose obviously if they suddenly were to capture one, I'm sure you'd be down there in a flash.
@@ -404,13 +404,13 @@ I know, and they can't help themselves.
 The poor woman, she knows that's probably going to be part of it. We're hoping that she does at least anonymously or you know confidentially identify herself so that we can talk to her about and look at the negatives. We need to look at the negatives of this.
 
 [00:41:43] Art Bell:  
-Of course. How did you like their headline? Absolute, kinda irrefutable proof of skunk ape.
+Of course. How did you like their headline? “Absolute, kinda irrefutable proof of skunk ape.”
 
 [00:41:49] Loren Coleman:  
 Well, a pretty good, you know, like they say, sometimes it's easier to laugh than to think.
 
 [00:41:55] Art Bell:  
-That's right. So they should have really the with this photograph, of course, they're not a good judge of that, but they really should have treated this a little more seriously.
+That's right. So they should have really—with this photograph, of course, they're not a good judge of that, but they really should have treated this a little more seriously.
 
 [00:42:06] Loren Coleman:  
 Yeah, well, and at least they published it, and at least they're talking about it. So maybe somebody, you know, I really respect how you seriously deal with things, and I think that our hope is that more people will look at this in a serious way, so that we can get to the bottom of it.
@@ -425,10 +425,10 @@ Okay, thank you,
 Loren. Good night, and thanks for being on so late from Maine.
 
 [00:42:34] Loren Coleman:  
-Okay, take care.
+Okay.
 
 [00:42:35] Art Bell:  
-All right, folks, that's Loren Coleman, and as I said earlier, if Loren's excited, being one of the world's leading cryptozoologists, I certainly am. If you want to see the photographs, go to my website. And after this, I don't see how you could not want to see the photographs. `www.artbell.com` and be sure to zip over. You'll see the link to Loren's website and see the new enhancements. This is some kind of weird creature. I'll tell you that. Coming up, Colm Kelleher from NIDS. It should be quite a night. I'm Art Bell. This is Coast to Coast AM.
+Take care. All right, folks, that's Loren Coleman, and as I said earlier, if Loren's excited, being one of the world's leading cryptozoologists, I certainly am. If you want to see the photographs, go to my website. And after this, I don't see how you could not want to see the photographs. `www.artbell.com` and be sure to zip over. You'll see the link to Loren's website and see the new enhancements. This is some kind of weird creature. I'll tell you that. Coming up, Colm Kelleher from NIDS. It should be quite a night. I'm Art Bell. This is Coast to Coast AM.
 
 [00:44:33] Art Bell:  
 Good morning, and if you missed the first hour, you missed something really important. One of the world's leading cryptozoologists, Loren Coleman, was here because this skunk ape thing, the photographs we've got of this so-called skunk ape in Florida, have really blown up since we got them up last week. Loren Coleman had already been working on all of this in private, and he's a heavyweight. He thinks it may be the real thing. So we talked about that for an hour. You may want to go take a look. We've got a link to Loren Coleman's website. He's got enhanced photographs of this whatever it is, this skunk ape, and you may be seeing something for the first time. That's worth seeing. So if you get an opportunity, go to my website right now at `www.artbell.com` and take a look at this creature, or take another look, or take a look at the enhanced photographs. They're available if you go to you know who's on tonight. You'll see Loren Coleman was kind of shoved in there at the last moment. Bless his heart, all the way from Maine, and he commented for an hour on these photographs, and it's an incredible story, and it's absolutely an incredible creature. There's no question about it. So, you want to see something you never saw before that Loren is leaning toward believing may be real? It's all on my website right now at `www.artbell.com`. This hour, we turn our attention in a new and very exciting direction. National Institute for Discovery Science. What is that? We'll find out. My guest is Colm Kelleher. He's Deputy Administrator of NIDS and oversees day-to-day investigations, research projects, reports, and NIDS staff. That's a lot to do. He has a Ph.D. in biochemistry with multiple years' experience in biomedical research, including genetic engineering, viruses, immunology, and brain immune crosstalk, and he's got a lot to talk to us about because it's been a long time. He's backed by the Bigelow Foundation, and Bob Bigelow is a good friend. Bob Bigelow, he never likes me to say it, he's a gazillionaire, which is just sort of a term. He doesn't actually have a gazillion. Not that there is such a thing as a gazillion, but he's got a bunch, and he uses it in areas that should interest all of you, and I know do interest all of you, in trying to root out scientifically answers to so many of the things that we're puzzled by on this program and that we deal with. So coming up in a moment, Colm Kelleher.
