@@ -934,7 +934,7 @@ You know, I don't. I don't like to cast aspersions, but look, when I watch, when
 Okay, to you, yeah. All right, yeah, and you know, I mean, I'm not. I really don't want to get on the Bush thing. He's going to be out regardless. You know.
 
 [00:49:18] Art Bell:  
-Well, it's fair to be on the Bush thing because look, we're in a really screwed up mess right now, and it's fair to suggest, you know, that he's been the guy that's been there for the last eight years. So if a president, you know, can get us in trouble or can get us out of trouble, then it's fair to suggest that he got us in trouble.
+Well, it's fair to be on the Bush thing because look, we're in a really screwed up mess right now, and it's fair to suggest, you know, that he's been the guy that's been there for the last eight years. So if a president, you know, can get us in trouble or it can get us out of trouble, then it's fair to suggest that he got us in trouble.
 
 [00:49:38] Caller 17:  
 Oh, okay. So, can you explain to me what Obama is going to do to get us out of this mess?
@@ -1078,7 +1078,7 @@ Well, I certainly hope you're wrong. So again, nothing. Nothing specific. You ju
 Something like that. Yeah.
 
 [00:57:36] Art Bell:  
-How do these things come to you? Do you see visions, or is it something that suddenly enters your mind?
+How do these things come to you? Do you see visions, or is it just something that suddenly enters your mind?
 
 [00:57:42] Caller 20 (Rebecca):  
 Sometimes it enters my mind. I've had a few precognitive dreams. Sometimes I just am led in a general direction to study certain things, and as conclusions that I come to.
@@ -1495,7 +1495,7 @@ See, that's my best J.C. impression I have.
 Oh, it's not J.C. It's just an imposter. Okay, you had me.
 
 [01:15:28] Caller 27:  
-No, I just I had to throw that in there, little comedy bit there.
+No, I just I had to throw that in there as a little comedy bit there.
 
 [01:15:32] Art Bell:  
 Okay.
@@ -1624,7 +1624,7 @@ Yeah, here it comes, big time. All right, thank you, my dear. See you later. All
 Happy New Year, to all.
 
 [01:19:14] Art Bell:  
-There you go. All right, that's Airyn, and let's get back to it. We're doing predictions for 2009, which now is as I sit here. And again, goodbye and good riddance to 2008. It was not that hot a year, frankly. It was kind of a mess in most ways, and you never know. There's always hope. 2009 could be better. At this hour, before anything really has happened to mar the year in any way, we can certainly hope. In a moment, we continue with your predictions. Happy New Year, everybody! Again, there is a now a picture of the three of us up there, a small one. So, if you go and click on Art's webcam, which is sort of toward the center as you load `coasttocoastam.com`, you might have to hit refresh, and it will change from the picture of just Asia to the three of us taken a few moments ago. All right, back to it. We go. Wildcard line, you are on the air. Good morning.
+There you go. All right, that's Airyn, and let's get back to it. We're doing predictions for 2009, which it now is as I sit here. And again, goodbye and good riddance to 2008. It was not that hot a year, frankly. It was kind of a mess in most ways, and you never know. There's always hope. 2009 could be better. At this hour, before anything really has happened to mar the year in any way, we can certainly hope. In a moment, we continue with your predictions. Happy New Year, everybody! Again, there is a now a picture of the three of us up there, a small one. So, if you go and click on Art's webcam, which is sort of toward the center as you load `coasttocoastam.com`, you might have to hit refresh, and it will change from the picture of just Asia to the three of us taken a few moments ago. All right, back to it. We go. Wildcard line, you are on the air. Good morning.
 
 [01:20:16] Caller 29:  
 Hello.
@@ -1864,7 +1864,7 @@ All right. Good prediction, actually. Number 75.
 Thanks.
 
 [01:27:07] Art Bell:  
-Thank you very much, and take care. Oh, the Wii is a blast. We did. We did recently get into the Wii, and oh my, tennis is just. We thought we were going to, you know, it comes with the various sports, right? Bowling and baseball, and on and on and on and on. But the tennis is what sort of got into our blood, and we've just played that for hours and hours and hours, and you can get quite good at it. Although I must admit, my wife is just killing me, and again, I think I'm. I've got a. Those of you have the game will know, but my first player, you know, the one closest to the net, is just not as active as her. As I'm convinced of that fact, and it's anyway. You're on the air on the wild card line. Good morning.
+Thank you very much, and take care. Oh, the Wii is a blast. We did. We did recently get into the Wii, and oh my, tennis is just. We thought we were going to, you know, it comes with the various sports, right? Bowling and baseball, and on and on and on and on. But the tennis is what sort of got into our blood, and we've just played that for hours and hours and hours, and you can get quite good at it. Although I must admit, my wife is just killing me, and again, I think I'm. I've got a. Those of you who have the game will know, but my first player, you know, the one closest to the net, is just not as active as her. As I'm convinced of that fact, and it's anyway. You're on the air on the wild card line. Good morning.
 
 [01:27:51] Caller 32 (Alan):  
 Good morning. This is Alan out of Rosemont, California.
@@ -2227,7 +2227,7 @@ So I think it's going to be good. Oh, Nancy Talbott, by the way, was at Chet and
 All right, I'll sort of go back and review that. They talked about many crop circles up there.
 
 [01:44:09] Caller 38 (Blair):  
-Well, this was yeah, this was one that was interesting because she says part the indigenous grass did not bend down, but the cultivated grass, the man-made cultivation, bent down in the circle. So that was sort of interesting.
+Well, this was yeah, this was one that was interesting because she says part of the indigenous grass did not bend down, but the cultivated grass, the man-made cultivation, bent down in the circle. So that was sort of interesting.
 
 [01:44:21] Art Bell:  
 Oh, that's fascinating! Yes. All right, listen, Blair. Thank you very much. Prediction number 82. It is.
@@ -3161,7 +3161,7 @@ I actually have children in that age group, so
 I see. So if it were to form, if it really happened, would you be suspicious?
 
 [02:27:29] Caller 54 (Catherine):  
-Would I be suspicious? I would try to understand. I think that that's always the most important thing: is try to understand where it's coming from, what it's about, and not be afraid of it straight out.
+Would I be suspicious? I would try to understand. I think that that's always the most important thing is to try to understand where it's coming from, what it's about, and not be afraid of it straight out.
 
 [02:27:42] Art Bell:  
 Well, one thing that I guess I could say is that the older people certainly have screwed it up. We have screwed up the world.
@@ -3242,7 +3242,7 @@ Right, it's going to be there.
 There's going to be all the ingredients of life is out there.
 
 [02:30:06] Art Bell:  
-Sure, and there's going to be life found on other planets. I may not be alive to see it. You may not, but it'll be found
+Sure, and there's going to be life found on other planets. I may not be alive to see it, and you may not, but it'll be found
 
 [02:30:12] Caller 55:  
 Definitely within the next 10 years. But I think most probably we'll probably see that coming out in the next year.
