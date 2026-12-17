@@ -1015,34 +1015,22 @@ Hello. I think it has something to do with garbage in and garbage out. When you 
 All right, caller, pause for a moment. Here we've got a good one, Harry. This sounds like Bill Clinton in a debate with you.
 
 [02:20:59] Caller 10:  
-No, it's not Bill Clinton. Bill
-
-[02:21:01] Art Bell:  
-Clinton
-
-[02:21:01] Caller 10:  
-Is right wing himself. The Republicans are to the right. I think.
+No, it's not Bill Clinton. Bill Clinton is right wing himself. The Republicans are to the right. I think.
 
 [02:21:04] Art Bell:  
-All
-
-[02:21:04] Caller 10:  
-Right,
-
-[02:21:04] Art Bell:  
-All right, all right, all right. So you're left of Bill Clinton. Good enough. All right, Harry, go ahead.
+All right, all right, all right, all right. So you're left of Bill Clinton. Good enough. All right, Harry, go ahead.
 
 [02:21:09] Harry Browne:  
 Okay. Well, first of all, you said that big business is is using government to impose its way upon us, and I I agree with you. In many cases, that's true. Big business is milking the taxpayer dry. Archer Daniels Midland gets a subsidy. It seems like in every bill that passes in Congress, whether it's to do away with discrimination or something to do with health care or whatever it may be, there's always a subsidy in there for certain companies. And the answer is to take government out of the picture. Then you say big business will dominate us directly. But you don't have to do business with big business. You can refuse to buy from any company that you want to. You cannot refuse to buy from the government. When the government says you're going to pay this tax, you pay the tax. When the government says you must provide family leave for your employees, you must provide it, even if your employees want something more with their employee money than family leave. You are given no choice when the government makes the decisions. But when big business makes bad decisions, you just simply say, I'm not going to buy from those people anymore.
 
 [02:22:08] Caller 10:  
-We have to buy from somebody and we have to work for somebody. They would have absolutely even the greater control rather than the government, which is controlled 95% by big business and an influence 5 percent by the voter. We wouldn't even have that electoral slight influence over big business. We would be total dictatorship of the CEOs by the CEOs. All right,
+We have to buy from somebody and we have to work for somebody. They would have absolutely even the greater control rather than the government, which is controlled 95% by big business and an influence 5 percent by the voter. We wouldn't even have that electoral slight influence over big business. We would be total dictatorship of the CEOs by the CEOs.
 
 [02:22:31] Art Bell:  
-Caller. The question
+All right, caller.
 
 [02:22:31] Harry Browne:  
-Is. You say they would have this control over us. Who is they? You're talking as though General Motors and Ford and Chrysler get together and decide exactly what the automobile market is going to be. That Microsoft and WordPerfect and all of its competitors get together and impose something upon you. They don't. They're struggling against each other and they're competing with each other to try to get you to buy from them. A Ford is very unhappy when you buy a General Motors car. Microsoft is very upset when you buy WordPerfect instead of Microsoft Word. Federal Express gets very, very antsy when you start doing business with UPS. We don't get together with UPS and decide how to divide up the market.
+The question is: You say they would have this control over us. Who is they? You're talking as though General Motors and Ford and Chrysler get together and decide exactly what the automobile market is going to be. That Microsoft and WordPerfect and all of its competitors get together and impose something upon you. They don't. They're struggling against each other and they're competing with each other to try to get you to buy from them. A Ford is very unhappy when you buy a General Motors car. Microsoft is very upset when you buy WordPerfect instead of Microsoft Word. Federal Express gets very, very antsy when you start doing business with UPS. We don't get together with UPS and decide how to divide up the market.
 
 [02:23:10] Caller 10:  
 We have no power as as consumers to any significant extent. We're totally at their mercy as working people, and this idea that we're not going to be paying taxes under your regime is ridiculous. Because if the theoretical tax on our check is reduced, the business men will simply reduce our net pay by that much, so we come back with that same amount. This is really an attempt to save, as usual, the Republican tax mantra of giving even more of a huge windfall tax windfall to big business and to suck the working man into thinking that he's exploited by taxes rather than as a wage worker with his wages being constantly slashed.
