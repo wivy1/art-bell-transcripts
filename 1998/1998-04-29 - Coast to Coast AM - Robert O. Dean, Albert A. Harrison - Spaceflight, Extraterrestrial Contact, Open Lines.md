@@ -86,7 +86,7 @@ You know, I've listened to a lot of preachers, and all the people would have tal
 Uh huh.
 
 [00:13:54] Caller 1 (Ken):  
-See, right in the Bible, I've heard him read it. It says at the judgment, the grave shall give up its dead, and hell shall give up its dead to be judged.
+See, right in the Bible, I've heard them read it. It says at the judgment, the grave shall give up its dead, and hell shall give up its dead to be judged.
 
 [00:14:06] Art Bell:  
 Well, yeah, but how do you know we weren't monitoring the waiting room?
@@ -233,7 +233,7 @@ No doubt. I just got a chance to hear the Area 51 caller confess.
 Oh yes,
 
 [00:25:41] Caller 3 (Ken):  
-And yeah. Oh, I'm telling you, make my it really made my day. And just you know, Art, do you remember the old I Love Lucy shows?
+And yeah. Oh, I'm telling you, it really made my day. And I just, you know, Art, do you remember the old I Love Lucy shows?
 
 [00:25:51] Art Bell:  
 I do.
@@ -503,7 +503,7 @@ Thank you. Thanks, Robert.
 And I'll be in touch.
 
 [00:43:25] Art Bell:  
-Take care. That's Robert O. Dean, folks, still with us. And in fact, we'll be doing a program with this next Wednesday. See, that shows you how people misread things. All right, now I've got a real treat for you. We normally examine sightings, fast walkers, things traversing our atmosphere at 24,000 miles an hour, that sort of thing, all sorts of areas in the paranormal. We anticipate the possibility of extraterrestrial contact, but rarely, rarely, in fact, never have we interviewed somebody like we're about to interview Albert A. Harrison, who has written a book called "After Contact: The Human Response to Extraterrestrial Life." Al Harrison received his B.A. and M.A. in psychology from the University of California, Santa Barbara, and his Ph.D. in social psychology from the University of Michigan. He is currently a professor of psychology and director of the Internship and Career Center at the University of California, Davis. He is co-author of Check this out: Living Aloft: Human Requirements for Extended Spaceflight, as well as From Antarctica to Outer Space: Life in Isolation and Confinement. His articles on space exploration have appeared in such different publications as the American Psychologist, the Journal of the British Interplanetary Society, the Journal of Spacecraft and Rockets, the Case for Mars, aha, and Behavioral Science. A member of the American Psychological Association and the American Psychological Society. Al is currently deputy U.S. editor for Systems Research and Behavioral Science. He is also a member of the SETI committee of the International Academy of Aeronautics. I guess it is aeronautics. I think that's right. Al, welcome to the program.
+Take care. That's Robert O. Dean, folks, still with us. And in fact, we'll be doing a program with this next Wednesday. See, that shows you how people misread things. All right, now I've got a real treat for you. We normally examine sightings, fast walkers, things traversing our atmosphere at 24,000 miles an hour, that sort of thing, all sorts of areas in the paranormal. We anticipate the possibility of extraterrestrial contact, but rarely, rarely, in fact, never have we interviewed somebody like we're about to interview Albert A. Harrison, who has written a book called "After Contact: The Human Response to Extraterrestrial Life." Al Harrison received his B.A. and M.A. in psychology from the University of California, Santa Barbara, and his Ph.D. in social psychology from the University of Michigan. He is currently a professor of psychology and director of the Internship and Career Center at the University of California, Davis. He is co-author of Check this out: Living Aloft: Human Requirements for Extended Spaceflight, as well as From Antarctica to Outer Space: Life in Isolation and Confinement. His articles on space exploration have appeared in such different publications as the American Psychologist, the Journal of the British Interplanetary Society, the Journal of Spacecraft and Rockets, the Case for Mars, aha, and Behavioral Science. A member of the American Psychological Association and the American Psychological Society. Al is currently deputy U.S. editor for Systems Research and Behavioral Science. He is also a member of the SETI committee of the International Academy of Astronautics. I guess it is astronautics. I think that's right. Al, welcome to the program.
 
 [00:45:38] Albert A. Harrison:  
 Well, Art, thanks for having me, and congratulations on being number one.
@@ -1664,10 +1664,10 @@ So it's a fairly easy read.
 I-I think that people will find it accessible and informative.
 
 [02:39:37] Art Bell:  
-It sure has been fun having you on the radio. I hope that I have not kept you up too late. Do you have to? Do you teach later this morning?
+It sure has been fun having you on the radio. I hope that I have not kept you up too late. Do you have to... Do you teach later this morning?
 
 [02:39:47] Albert A. Harrison:  
-Yeah, but what the heck? I don't have to get up for another three or four hours. I have an eight o'clock class. I will be there and do a great job for him.
+Yeah, but what the heck? I don't have to get up another three or four hours. I have an eight o'clock class. I will be there and do a great job for him.
 
 [02:39:54] Art Bell:  
 Professor, thank you so much.
@@ -1676,4 +1676,4 @@ Professor, thank you so much.
 Thanks so much. I enjoyed talking to you and the callers, and it was very stimulating and enlightening. Thanks a lot.
 
 [02:40:01] Art Bell:  
-Take care, sir. All right, folks. Well, that's it. We are grossly out of time. It was a very interesting night. The week ahead, the remainder of this week, and the week ahead promise to be real zingers. Keep it right where you've got it. From Art Bell and the High Desert. Good night.
+Take care, sir. All right, folks. Well, that's it. We are grossly out of time. It was a very interesting night. The week ahead, the remainder of this week, and the week ahead promise to be real zingers. Keep it right where you've got it. From Art Bell in the High Desert. Good night.
