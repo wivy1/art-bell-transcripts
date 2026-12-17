@@ -309,7 +309,7 @@ It would not. It would take care of your original thing you talked about tonight
 [00:39:53] Art Bell:  
 Oh no! Actually, it's the key to everything. If we get fiber, and that originally was the intent. I mean, if you want to deliver real bandwidth, you don't screw around with trying to put you know RF onto that's radio frequency onto the power lines, interfere with, destroy shortwave. That is not the way to get broadband to the American people. As a matter of fact, it won't even be that broad, to be honest with you. Nor will it be delivered as promised to the rural folk right away. Just like cable, it will go into the cities, follow the money. That's where the people are. That's where the money is. That's where it'll be deployed. The real way to do it is, as this gentleman said, get fiber optic cable into every house in America, and that's the end of the story. You can then deliver everything you want. There'll be enough bandwidth to literally change the entire world. Yes, get fiber to homes.
 
-[00:40:50] Ross Mitchell:  
+[00:40:50] Ross Mitchell (recording):  
 West of the Rockies, call toll free 1-800-618-8255.
 
 [00:40:56] Art Bell:  
