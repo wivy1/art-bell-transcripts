@@ -587,7 +587,7 @@ Absolutely, yeah, but that's a very expensive way of making hydrogen. And while 
 Well, I believe our president just recently made a speech in which he committed the United States to the hydrogen path. Did he not?
 
 [01:02:05] Richard Heinberg:  
-Yes, he did. Yes, and our governor here in California has made similar noises. But you know the I think they do these things without ever talking to a single engineer, because the reality of hydrogen is that it will be useful in niche applications. I'm not saying that hydrogen will have no uses whatsoever in our future energy mix, but the idea that we can simply and easily transition to a hydrogen economy, I'm afraid, is so much hot air.
+Yes, he did. Yes, and our Governator here in California has made similar noises. But you know the I think they do these things without ever talking to a single engineer, because the reality of hydrogen is that it will be useful in niche applications. I'm not saying that hydrogen will have no uses whatsoever in our future energy mix, but the idea that we can simply and easily transition to a hydrogen economy, I'm afraid, is so much hot air.
 
 [01:02:39] Art Bell:  
 Hot air. So you see the future in solar and wind and other methods, or what?
@@ -623,7 +623,7 @@ That's right. Yeah, we get about 40% of our total energy from oil, but when you 
 Indeed, so. Your book, how's it been received? Who reads it? What kind of feedback do you get?
 
 [01:08:30] Richard Heinberg:  
-I've generally gotten excellent feedback on it, and very gratified to say that I get phone calls and emails quite regularly from engineers and petroleum geologists who are saying, "Well, you know, this is stuff that we've known for some time, and we talk about it amongst ourselves, but we've never really been allowed to come out in public and say these things." And good for you for doing that.
+I've generally gotten excellent feedback on it, and I was very gratified to say that I get phone calls and emails quite regularly from engineers and petroleum geologists who are saying, "Well, you know, this is stuff that we've known for some time, and we talk about it amongst ourselves, but we've never really been allowed to come out in public and say these things." And good for you for doing that.
 
 [01:08:56] Art Bell:  
 All right. Well, let's see if I can get you in some trouble here, and I assure you, I can. What do you? I mean, we're involved now in this horrid thing in Iraq, which I don't know. When we went into Iraq, we said it was because we thought they had weapons of mass destruction. Now, turns out that intelligence was flawed, according to our Secretary of State. That isn't why we went. My suspicion is that you imagine we went because of oil, Richard. Is that right?
@@ -818,7 +818,7 @@ It is indeed, and I wonder if I were to tell Richard that I'm really just drooli
 Well, I think if you could wait a few years, you'll probably be able to buy a used one really cheap.
 
 [01:29:18] Art Bell:  
-Actually, yeah, that's what I was wondering. I can recall the '70s oil crisis, and an awful lot of really big American cars went on the market for very small amount of money, and we all fell in love with small Japanese cars, and that happened until the oil came back.
+Actually, yeah, that's what I was wondering. I can recall the '70s oil crisis, and an awful lot of really big American cars went on the market for a very small amount of money, and we all fell in love with small Japanese cars, and that happened until the oil came back.
 
 [01:29:36] Richard Heinberg:  
 That's right.
@@ -1115,7 +1115,7 @@ Thank you, sir. I'm reading out of the newsletter this month's publication from 
 Oh, a subscriber to your newsletter.
 
 [01:54:26] Caller 9 (Neil):  
-From the March edition called Götterdämmerung, he brings up some very interesting points. That one is that our economy is being undermined from a lot of borrowed money, and this seemed the energy crisis is symptomatic of the whole borrowed energy, borrowed money syndrome, and I'm wondering if Mr. Heinberg has a different model, a different social model. I was lucky enough to go overseas and live as a military dependent when I was a juvenile, and then again as a soldier, and I saw the European system, which was, well, gas was $4 or $5 a gallon, and people used mass transit more. They still do. We haven't adapted that model. We probably can't adapt that model just because of our social things. You did mention the earlier points, Richard, which were farm your own food at home, something I strongly believe in. Walk whenever possible. Use less fossil fuel. Use less energy consumptive, but my question is, what social model could you pick out of anywhere in the world? Should say they're doing it right, or they're doing it so well? And the other question is, why has our government, our current government, made such a colossal failure? Not only of wasting our money, but of wasting all the energy.
+From the March edition called Götterdämmerung, he brings up some very interesting points. That one is that our economy is being undermined from a lot of borrowed money, and this seemed the energy crisis is symptomatic of the whole borrowed energy, borrowed money syndrome, and I'm wondering if Mr. Heinberg has a different model, a different social model. I was lucky enough to go overseas and live as a military dependent when I was a juvenile, and then again as a soldier, and I saw the European system, which was, well, gas was $4 or $5 a gallon, and people used mass transit more. They still do. We haven't adapted that model. We probably can't adapt that model just because of our social things. You did mention the earlier points, Richard, which were farm your own food at home, something I strongly believe in. Walk whenever possible. Use less fossil fuel. Use less energy consumptive, but my question is, what social model could you pick out of anywhere in the world? Should say they're doing it right, or they're doing it so well? And the other question is, why has our government, our current government, made such a colossal failure of, not only of wasting our money, but of wasting all the energy?
 
 [01:55:49] Art Bell:  
 All right, last one first, I guess.
@@ -1361,7 +1361,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 That's such a pretty song, isn't it? Good morning, everybody. My guest is a realist. He's Richard Heinberg, who's written a book called "The Party's Over: Oil, War and the Fate of Industrial Societies," and it's something we're going to have to face up to. There's no question about it. It's coming. It's here, and soon it'll be gone. Wonder when we start planning.
 
 [02:11:35] Art Bell:  
-Richard Heinberg, once again, "The Party's Over," his book. Richard, your book, "The Party's Over." In your book, did you, in what way did you lay it out? Was your main intent exactly that, to have your readers understand the party is really over? Is it documenting that, or does it go forward into, you know, into other areas like where, or all areas, how people can conserve themselves? And by the way, I have questions wanting to go further than you did with the, you know, the personal advice.
+Richard Heinberg, once again, "The Party's Over," his book. Richard, your book, "The Party's Over." In your book, did you, in what way did you lay it out? Was your main intent exactly that, to have your readers understand the party is really over? Is it documenting that, or does it go forward into, you know, into other areas like where, or all areas, how people can conserve themselves? And by the way, I have questions wanting you to go further than you did with the, you know, the personal advice.
 
 [02:12:08] Richard Heinberg:  
 Right. Yeah, I try to do all of that. You know, it's not a pleasant message. It's a-
@@ -1736,7 +1736,7 @@ Well, they do subsidize farmers to just leave.
 Yeah, oh, definitely with agriculture. But the question about the oil well in West Virginia, I yeah, I don't know about that.
 
 [02:27:53] Art Bell:  
-Right, but gee, Richard, farmers to not grow stuff, you were saying we were already at the peak of agriculture, right?
+Right, but gee, Richard, if they subsidize farmers to not grow stuff, you were saying we were already at the peak of agriculture, right?
 
 [02:28:05] Richard Heinberg:  
 Right.
@@ -1790,7 +1790,7 @@ All good things eventually have to end. That's what the party's over is all abou
 Well, I live near one of the country's biggest geothermal stations, The Geysers here in Northern California, and it's it supplies a certain percentage of California electricity. It's not a large percentage. It's down in the single digits. I'm not quite sure what the exact number is. Geothermal is site-specific. There are only certain places that have the resource, and then it's actually not renewable, unfortunately, because once you sink the pipe down and get that hot water up and take the heat out of water to turn turbines and generate electricity, well, that resource of hot underground water tends to deplete over time, and most geothermal sites are exhausted within a matter of a few decades.
 
 [02:34:28] Art Bell:  
-Ah, let me get your opinion on this. We have well several currently at least viable technologies, including the sun and conversion of that energy. People have had thoughts about putting up satellites and capturing energy in space at a much larger efficiency, and then transmitting it to Earth with microwaves. What else is with the wind? Certainly, in fact, the wind I understand is actually per kilowatt the cheapest right now. Where should we be going, Richard?
+Ah, let me get your opinion on this. We have well several currently at least viable technologies, including the sun and conversion of that energy. People have had thoughts about putting up satellites and capturing energy in space at a much larger efficiency, and then transmitting it to Earth with microwaves. What else is possible with the wind? Certainly, in fact, the wind I understand is actually per kilowatt the cheapest right now. Where should we be going, Richard?
 
 [02:35:08] Richard Heinberg:  
 Well, wind is a good investment. There's no doubt about it. As you say, it is relatively inexpensive, and it can be brought online quite quickly. Unlike nuclear, for example, nuclear power plants take a long time to design and install, and they're very expensive. Whereas wind turbines can go up quite rapidly, I think that's where we should be putting most of our investment right now. But there's no single silver bullet. There's no one size fits all for our national energy policy in the future. We're going to have to explore a whole range of alternatives, and all of them together are not going to be able to supply the same kind of continually growing cheap energy supply that we've become used to. So we'll have to change the way we use energy and use it much more efficiently and miserly.
@@ -1805,10 +1805,10 @@ That's true.
 Quite quickly.
 
 [02:36:06] Richard Heinberg:  
-Yeah, we'll have to move producers and consumers closer together. All of this business of you know driving an hour or two every day to go into and from work or to stores to shop and so on, that is going to have to change. And we're also going to have to find ways to do with fewer personal cars. I mean, the idea of car co-ops is, I think, a good one. And also building more public transportation infrastructure, the way they have in Europe. In many ways, I think the Europeans are much better positioned to handle the energy crunch than we are in the U.S.
+Yeah, we'll have to move producers and consumers closer together. All of this business of you know driving an hour or two every day to go to and from work or to stores to shop and so on, that is going to have to change. And we're also going to have to find ways to do with fewer personal cars. I mean, the idea of car co-ops is, I think, a good one. And also building more public transportation infrastructure, the way they have in Europe. In many ways, I think the Europeans are much better positioned to handle the energy crunch than we are in the U.S.
 
 [02:36:45] Art Bell:  
-You know, it's funny. I listen to this, and even in my own mind, I'm really not ready for the party to be over. That's the truth. Yeah. I'm not. I mean, I understand what we're facing and what you're saying. I believe to be true, but I'm not ready for party be over. I can't imagine living the kind of life that you're really talking about. I can't imagine that. You know, my car in a car co-op. Give me a break.
+You know, it's funny. I listen to this, and even in my own mind, I'm really not ready for the party to be over. That's the truth. Yeah. I'm not. I mean, I understand what we're facing and what you're saying. I believe to be true, but I'm not ready for the party to be over. I can't imagine living the kind of life that you're really talking about. I can't imagine that. You know, my car in a car co-op. Give me a break.
 
 [02:37:14] Richard Heinberg:  
 Yeah.
@@ -2000,7 +2000,7 @@ Richard,
 I'm not quite sure how to answer that. I think I followed it, but it
 
 [02:47:59] Art Bell:  
-Was sort of a, I guess, damned if we do and damned if we don't kind of thing. And if we come up with something to change the infrastructure, is itself going to be
+It was sort of a, I guess, damned if we do and damned if we don't kind of thing. And if we come up with something to change the infrastructure, is itself going to be
 
 [02:48:11] Richard Heinberg:  
 Itself will require
