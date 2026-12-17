@@ -1232,7 +1232,7 @@ Yeah, it's a great point, and actually, I was thinking about this the same thing
 That's quite true.
 
 [01:49:18] Peter Ward:  
-Short, so it doesn't work out.
+It's short, so it doesn't work out.
 
 [01:49:20] Art Bell:  
 Caller, you might not have thought of that, but if you take a trip far up north, you'll find out he's quite right, and the growing season is horrendously short. So, I'm not sure it would be a case where we could just say, "Well, all right, we can't grow this in the U.S. anymore, but we'll grow it up in northern Canada or Greenland or whatever."
