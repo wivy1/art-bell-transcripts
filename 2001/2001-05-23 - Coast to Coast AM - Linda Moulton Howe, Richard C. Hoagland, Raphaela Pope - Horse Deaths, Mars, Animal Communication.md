@@ -266,7 +266,7 @@ He sent it from his JSC account. That's the Johnson Space Center.
 Right.
 
 [00:23:37] Richard C. Hoagland:  
-He said, since I thought that maybe there'd be a better chance of getting response, and he asked him about the alleged new face images.
+He said, "Since I thought that maybe there'd be a better chance of getting a response," and he asked him about the alleged new face images.
 
 [00:23:42] Art Bell:  
 Yes.
@@ -338,7 +338,7 @@ It's looking more and more like it's going to be a bit of A.
 Really?
 
 [00:27:42] Richard C. Hoagland:  
-At NASA, may officially downplay. Remember what Weiler said in the letter. He said we got this great image, exactly what you want, and it's a mesa, right?
+NASA may officially downplay it. Remember what Weiler said in the letter. He said we got this great image, exactly what you want, and it's a mesa, right?
 
 [00:27:50] Art Bell:  
 Right.
@@ -386,7 +386,7 @@ The data now coming from two sources, from a source within the Malin camp, and m
 Yes.
 
 [00:30:23] Richard C. Hoagland:  
-Confirmed that about a month ago in mid-April, a set of images was acquired. And so that seems to confirm that they are moving in pursuance to the FACETS request.
+Confirmed that about a month ago in mid-April, a set of images was acquired. And so that seems to confirm that they are moving in pursuance to the FACETS' request.
 
 [00:30:35] Art Bell:  
 Right, but what happened with Ah?
@@ -422,7 +422,7 @@ And my sourcing has told me from December on that there has been serious conside
 Yes.
 
 [00:32:10] Richard C. Hoagland:  
-And announced the Moon Mars Initiative, right? I was for the one of the few times I was away from a telephone, I was literally in the middle of Yosemite National Park. In- I'm sorry, Yellowstone. All right, in Northern California, I was tracked down by CNN that night and asked if I would be on Crossfire to represent President Bush Senior's reasons for going to Mars. Now, think about this: the White House had any number of people they could have called to be on CNN to talk about the president's new initiative, right?
+And announced the Moon Mars Initiative, right? I was- one of the few times I was away from a telephone, I was literally in the middle of Yosemite National Park. In- I'm sorry, Yellowstone. All right, in Northern California, I was tracked down by CNN that night and asked if I would be on Crossfire to represent President Bush Senior's reasons for going to Mars. Now, think about this: the White House had any number of people they could have called to be on CNN to talk about the president's new initiative, right?
 
 [00:32:45] Art Bell:  
 Well, sure.
@@ -563,4 +563,4 @@ You mean 2001? 2001. Well, I mean you were really correct because 2000 itself wa
 Take care. Good night, my friend.
 
 [00:38:53] Art Bell:  
-Yeah, stay tuned is right. Night, my friend. A press conference to be announced tomorrow. We believe- about the face on Mars. Oh, my, my.
+Yeah, stay tuned is right. Night, my friend. A press conference to be announced tomorrow, we believe, about the face on Mars. Oh, my, my.
