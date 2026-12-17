@@ -42,7 +42,7 @@ Well, all right. Coming up in a moment, Matthew Alper.
 
 Yes, isn't this nice? Coming up in a moment, it's Matthew Alper, and Matthew will challenge your beliefs. So as I said at the beginning of the program, if you don't want your beliefs challenged, you should go away now.
 
-[00:17:19] Ross Mitchell:  
+[00:17:19] Ross Mitchell (recording):  
 It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [00:17:33] Art Bell:  
@@ -1170,7 +1170,7 @@ Okay.
 [02:02:36] Art Bell:  
 And would love to have you call now. I am going to go to the extra, extra mile here to ask you to be polite. In other words, argue with Matthew all you want, but try and be civil. All right. Here are the numbers for Dark Matter, and I'm sure you would like to get to Matthew. The number, and get this, Matthew, is 1-855-REAL-UFO. I say again 855-REAL-UFO or 855-732-5836. So there you have it. Come get him, Matthew Alper will be all yours. I've had him for a couple hours now. It's your turn from the High Desert, the Great American Southwest. Dark Matter raging in the nighttime.
 
-[02:04:41] Ross Mitchell:  
+[02:04:41] Ross Mitchell (recording):  
 It's XM baby, and we're very serious. To call Art Bell, please manipulate your communication device and call 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:04:56] Art Bell:  
@@ -1527,8 +1527,8 @@ That statistic was from. There's a. If you go on the UN report, basically the UN
 [02:27:18] Art Bell:  
 That's an amazing stat. All right, thank you very much. Hold it right there. We're at a break, and I can use it too. This is real radio, folks. Dark Matter in the nighttime. Matthew Alper is my guest. Has your brain yet exploded?
 
-[02:29:52] Ross Mitchell:  
-From geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
+[02:29:52] Ross Mitchell (recording):  
+Coming to you from geosynchronous orbit at the speed of light. This is Dark Matter with Art Bell. To call Art, please light up the lines at 1-855-REAL-UFO. That's 1-855-732-5836.
 
 [02:30:05] Art Bell:  
 Well, you certainly have lit up the lines; they're blazing, and so we're going to get right back to it. Matthew Alper is my guest. His book is one that you're going to want to check out if you're not afraid to be challenged. Then I would say The God Part of the Brain is for you, Matthew. Where is your book available now?
