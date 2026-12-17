@@ -477,7 +477,7 @@ Yeah, fire away.
 There's 50 manuscripts left. Fifty manuscripts. Fifty manuscripts left, and they can get that up on my website.
 
 [01:35:20] Art Bell:  
-His manuscript are the single most beautiful thing that has ever been delivered under my hands. I'm not kidding, folks. These are beautiful, but there's only fifty. There's fifty left, and then they're going to have to wait for the book.
+His manuscripts are the single most beautiful thing that has ever been delivered under my hands. I'm not kidding, folks. These are beautiful, but there's only fifty. There's fifty left, and then they're going to have to wait for the book.
 
 [01:35:32] Robert Ghost Wolf:  
 Huh? All right. Maybe I could just tell them where they can contact us on that.
@@ -510,7 +510,7 @@ Each one's put together by hand, and the book took five years in the making.
 I've never seen, and I've seen a lot of very good stuff, but I've never seen anything of that kind of quality. It was amazing. I mean, I just sat there and I went, wow.
 
 [01:36:32] Robert Ghost Wolf:  
-Well, anybody who calls up tonight and lets us mentions your name, we're going to include special section in there on the Ghost Dance, which will have the whole story of the Ghost Dance, which basically has not been told. So that'll be, and the ghost dance, by the way, is a story of the quickening.
+Well, anybody who calls up tonight and lets us mentions your name, we're going to include a special section in there on the Ghost Dance, which will have the whole story of the Ghost Dance, which basically has not been told. So that'll be, and the ghost dance, by the way, is a story of the quickening.
 
 [01:36:52] Art Bell:  
 When oh I hear you. When can they call this number?
@@ -738,7 +738,7 @@ You really only have fifty left.
 We really only have fifty left.
 
 [02:33:18] Art Bell:  
-Well, my advice to you is to, if you're talking about ordering manuscripts, there's no point giving out an address. They're
+Well, my advice to you is to, if you're talking about ordering manuscripts, there's no point in giving out an address. They're
 
 [02:33:27] Robert Ghost Wolf:  
 Probably gone already.
@@ -771,7 +771,7 @@ Sure.
 All right. East of the Rockies. You're on the air with Robert Ghost Wolf. Where are you, please?
 
 [02:34:20] Caller 1 (Maria):  
-Is this the art show?
+Is this the Art Bell show?
 
 [02:34:22] Art Bell:  
 Yes, it is.
@@ -783,7 +783,7 @@ Okay. My name is well.
 Just give us your first name.
 
 [02:34:28] Caller 1 (Maria):  
-Okay. My name is Maria, and I'm live in Texas.
+Okay. My name is Maria, and I live in Texas.
 
 [02:34:31] Art Bell:  
 Okay.
@@ -1292,13 +1292,13 @@ We differ on different issues, but I think we have a commonality in a message an
 Two Roberts, but a similar, or at least some commonality, just a slightly different approach. Then, huh?
 
 [03:32:15] Robert Ghost Wolf:  
-Slightly different approach, and again, that's part of what makes music in the symphony, isn't it?
+Slightly different approach, and again, that's part of what makes the music in the symphony, isn't it?
 
 [03:32:19] Art Bell:  
 That's right.
 
 [03:32:20] Robert Ghost Wolf:  
-It's like there's so many things that that not one of us can speak about it, and yet we all have to speak a little pieces of it.
+It's like there's so many things that that not one of us can speak about it, and yet we all have to speak of little pieces of it.
 
 [03:32:26] Art Bell:  
 Well, let's talk symphonies for a moment and music. The caller asked about drums and music.
@@ -1511,7 +1511,7 @@ Robert, can you do one more hour?
 Yeah, we go all the way, Lord.
 
 [03:48:51] Art Bell:  
-Ah, so we shall then. Absolutely fresh flowers. Here's a flower farm in Southern California. The only thing they do is grow miniature carnations. They ship them out by FedEx, so they arrive next day at their intended destination. No doubt, your dancing queen. Inside, a note from you with your message of love. That is what we've been talking about this night, you know, love, really. Your message of love and your name at the bottom. Try it. Believe me, it works. The number is one. Oh, it's $42.95, tax in California, no tax anywhere else. $42.95. Absolutely fresh flowers. The number is 1-800-562-6438. That's 1-800-562-6438. I'm Art Bell. Robert Ghost Wolf is my guest, and this is Ghost-
+Ah, so we shall then. Absolutely Fresh Flowers is a flower farm in Southern California. The only thing they do is grow miniature carnations. They ship them out by FedEx, so they arrive next day at their intended destination. No doubt, your dancing queen. Inside, a note from you with your message of love. That is what we've been talking about this night, you know, love, really. Your message of love and your name at the bottom. Try it. Believe me, it works. The number is one. Oh, it's $42.95, tax in California, no tax anywhere else. $42.95. Absolutely fresh flowers. The number is 1-800-562-6438. That's 1-800-562-6438. I'm Art Bell. Robert Ghost Wolf is my guest, and this is Ghost-
 
 [03:53:31] Heather Fraley:  
 USA Radio Network News. This is Heather Fraley. A federal express airplane crashed on landing at Newark International Airport around 1:30 this morning. All seven on board did get out alive. Two pilots and five other people suffered unspecified injuries and were taken to local hospitals. The airport was closed immediately as rescue crews raced to the crash site. Cause of the crash has not yet been determined. Israel has called a halt to peace talks with Palestinians following a double suicide bombing which killed 15 people. World leaders are calling for the work to continue. On the House floor, Speaker Newt Gingrich pointed the finger at Palestinian President Yasser Arafat for failing to rein in terrorists.
@@ -1735,7 +1735,7 @@ Robert. You're precious. Thank you very much, and Art. I you're so in tune. I re
 Thank you.
 
 [04:16:57] Caller 16:  
-I'm real nervous tonight. I think I'm kind of misreading some things that you already said, but Robert, a history is kept of people who lived in the American continent many years ago, and was destroyed, and they were destroyed, and it was just a scripture. So Columbus came, and about 150 years ago, it was found and translated, and it's called the Book of Mormon. And I'm wondering, have you read any of the information? It was written basically so that we wouldn't repeat the same mistakes that they made, as far as spiritually and different things. And I was wondering, do you have any comment on that? Have you read it or heard about it or anything?
+I'm real nervous tonight. I think I'm kind of misreading some things that you already said, but Robert, a history is kept of people who lived in the American continent many years ago, and was destroyed, and they were destroyed, and it was before Christopher Columbus came, and about 150 years ago, it was found and translated, and it's called the Book of Mormon. And I'm wondering, have you read any of the information? It was written basically so that we wouldn't repeat the same mistakes that they made, as far as spiritually and different things. And I was wondering, do you have any comment on that? Have you read it or heard about it or anything?
 
 [04:17:43] Robert Ghost Wolf:  
 I haven't read the Book of Mormon.
@@ -1964,7 +1964,7 @@ Okay.
 One of the thing of the ghost dance is that when the ghost dance was performed, it was believed that the buffalo would return. And one of the other prophecies that I speak about a lot, and it's in my book and it's up on my website, is about the white buffalo calf woman, and something that I can't disclose where, but I've got it now from twelve different sources that the fourth white buffalo calf has been born.
 
 [04:48:08] Caller 21:  
-Really? So there was one that happened just south of where I live currently, which is Madison, Wisconsin. I think it was in Beloit or Jamestown about two years ago. There was a white buffalo calf born, and it was a popular news item among the novelty journalists and the Native Americans who truly felt the meaning of the prophecy.
+Really? So there was one that happened just south of where I live currently, which is in Madison, Wisconsin. I think it was in Beloit or Janesville about two years ago. There was a white buffalo calf born, and it was a popular news item among the novelty journalists and the Native Americans who truly felt the meaning of the prophecy.
 
 [04:48:33] Robert Ghost Wolf:  
 One of the earlier terms for the ghost dance was the buffalo dance.
