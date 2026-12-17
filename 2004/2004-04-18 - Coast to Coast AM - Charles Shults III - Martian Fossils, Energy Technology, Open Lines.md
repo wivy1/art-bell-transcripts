@@ -857,7 +857,7 @@ Would that detail be classified?
 No, not necessarily. It's just really a matter of economics and physics, and, you know, who's willing to pay more money to make denser chips and still make a buck off of it. That's the real limiting factor here, physics and economics. But when you start looking at how a system is meant to function, we're slaves to the software still, and there's, let me tell you, some pretty pitiful software out there. I think the real solution is not going to be faster and better hardware. It's going to be in our software, the sorts of methods we use to determine things, how we store information.
 
 [01:21:03] Art Bell:  
-So you're saying it's not, okay, it's not just a matter then of speed and storage, but-
+So you're saying it's not, okay, it's not just a matter then of speed and storage, but of software.
 
 [01:21:09] Charles Shults III:  
 That's correct.
@@ -1328,7 +1328,7 @@ Well, we find that in storing the material away, we can store terabytes, huge am
 But he said you're operating with less than a DVD there, buddy.
 
 [01:57:03] Caller 2 (Daniel):  
-Yeah, but I'm talking about terabytes. If you wanted, we pick up so much information every day in our with our brain and our eyes and our sensory system that there's no place to store it.
+Yeah, but I'm talking about terabytes if you wanted to. We pick up so much information every day in our with our brain and our eyes and our sensory system that there's no place to store it.
 
 [01:57:13] Art Bell:  
 Uh-huh.
@@ -1358,7 +1358,7 @@ By the way, you wouldn't have a back problem if you walked on all four legs. The
 I'll bear it in mind. Thanks a lot. Yeah. Just crawl along like one of my four cats. Well, I'd get to know them better, wouldn't I? Back problems. I'm telling you, the man did not design the human back. I mean, you look at the rest of it, us, and it's exquisite, really. It is the arms, legs, everything else seems to have form, function, and do its job admirably. But the human back, no, it develops inevitably problems, particularly down around L4 and L5, where all the weight of the human body is held. And by the way, I must say, I've trimmed way down weight-wise, so that's not a problem anymore, not at all. East of the Rockies, you're on the air.
 
 [01:58:31] Caller 3:  
-Hi. Oh yes, I'm sorry. I just like, I love the show, and I love the thirst for knowledge, you know, and the truth. And
+Hi. Oh yes, I'm sorry. I just like to say, I love the show, and I love the thirst for knowledge, you know, and the truth. And
 
 [01:58:37] Art Bell:  
 Me too.
