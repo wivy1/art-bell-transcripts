@@ -644,7 +644,7 @@ That is a possibility. It's a pretty extreme possibility, but you know, extreme 
 Did happen.
 
 [00:51:27] Ramon E. Lopez:  
-Yeah, in fact, there was one. The flare you're talking about was March 31st of 2001, I believe, and that's the one that reset the whole flare scale. It was off scale, so they had to recalibrate.
+Yeah, in fact, there was one. The flare you're talking about was March 31st of 2001, I believe, and that's the one that reset the whole flare scale. It was off scale, so they had to recalibrate the scale.
 
 [00:51:43] Art Bell:  
 It actually went off scale?
@@ -833,7 +833,7 @@ It just got wounded.
 It got wounded. It lost its communications and some of its scientific instruments were short circuited, but they they have been able to restore communication and some functioning of that particular probe. But that got zapped by a solar flare that went off on the sun.
 
 [01:06:34] Art Bell:  
-Oh well, then here's an interesting question. We're contemplating, in fact, we're talking about in the first hour of Richard C. Hoagland, the possibility of a manned mission to Mars. Now, if there had been men in a rocket on the way to Mars, and they had been roughly where that Japanese satellite was. What would be the probable biological effect on men?
+Oh well, then here's an interesting question. We're contemplating, in fact, we're talking about in the first hour with Richard C. Hoagland, the possibility of a manned mission to Mars. Now, if there had been men in a rocket on the way to Mars, and they had been roughly where that Japanese satellite was. What would be the probable biological effect on men?
 
 [01:06:57] Ramon E. Lopez:  
 Very nasty, unless you've got a good storm shelter. That's something that you're going to have to have if you go to Mars. You're going to have to have some place to hide out with thick walls that will stop the radiation.
@@ -890,7 +890,7 @@ No, no. Magnetic fields are set up by currents that are flowing internal in the 
 Well, now wait a minute. If it doesn't have, if these planets don't have a magnetic field, then presumably you could not launch a satellite, which would orbit around one of those planets minus a magnetic field, because there would be nothing to, to, to there would be no, there'd be nothing to orbit around. There'd be no magnetic field from which you could fix a satellite at a certain distance to orbit.
 
 [01:10:05] Ramon E. Lopez:  
-No, you don't need a magnetic field to navigate. You can navigate with a star tracker that keeps a particular star in a field of view, and magnetic fields really have no impact on orbital dynamics, on the physics of the motion.
+No, you don't need a magnetic field to navigate. You can navigate with a star tracker that keeps a particular star in a field of view, and magnetic fields really have no impact on orbital dynamics, on the physics of the motion of the satellite.
 
 [01:10:18] Art Bell:  
 They don't.
@@ -1130,7 +1130,7 @@ You know, it used to be we had something to think about. So I'm hoping for a Mar
 That's right, and there are a lot of other difficulties as well. How do you keep these people from going crazy, being locked up in a small group, you know, in confined quarters for such a long time? How do you keep them alive? I mean, there are just so many problems. I would also love to see a Mars mission. I think that we will go there, and I think that when we get there, we're going to find evidence of early life on Mars. You know, if there was water on Mars, the conditions were right. I think we're going to find some evidence, and it's going to be a huge discovery.
 
 [01:33:05] Art Bell:  
-There are, yeah, there's a lot of people think there's there's evidence of the fact that there was life on Mars, and that we're seeing that now in satellite photography, which is getting better and better and better with more missions, non non manned missions to Mars. And of course, we have some wonderful controversies going. But you really do think we will find that there was life or is life?
+There are, yeah, there's a lot of people who think there's there's evidence of the fact that there was life on Mars, and that we're seeing that now in satellite photography, which is getting better and better and better with more missions, non non manned missions to Mars. And of course, we have some wonderful controversies going. But you really do think we will find that there was life or is life?
 
 [01:33:26] Ramon E. Lopez:  
 Was or is? Yeah, bacterial life. I I would be surprised if there was anything that would leave large fossils. But bacteria leave their own kind of fossils, and I think that we will find that there was bacterial life on Mars, and there may still be bacterial life on Mars. I think that when we go to Europa, one of the moons of Jupiter, that has an ocean underneath a layer of ice, we we are going to go there. We are going to get something to drill through the ice or melt its way through the ice and explore that ocean. I think we're going to find life there too.
@@ -1178,7 +1178,7 @@ Absolutely,
 Same principle. Yeah,
 
 [01:38:08] Ramon E. Lopez:  
-Yeah, and it happens with our all of our communication satellites that when they're right along the line with the Earth and the sun, they get swamped by the solar radio noise, and so that you know the same thing will happen with cell phones. So a lot of our technology, you know, I've become very dependent on my cell phone. Both my wife and I have one, and we use it to communicate all the time. And you know, who's going to pick up the kids?
+Yeah, and it happens with our all of our communication satellites that when they're right along the line with the Earth and the sun, they get swamped by the solar radio noise, and so that you know the same thing will happen with cell phones. So a lot of our technology, you know, I've become very dependent on my cell phone. Both my wife and I have one, and we use it to communicate all the time. And you know, who's going to pick up the kids and do this?
 
 [01:38:30] Art Bell:  
 I take it you're not worried it's rotting your brain away, huh? No,
@@ -1724,7 +1724,7 @@ Well, if you take the four rocky planets, the four inner planets,
 Yes,
 
 [02:23:56] Ramon E. Lopez:  
-And look at those, there's no relationship between planetary magnetism and no clear relationship between planetary magnetism and the size of the planet, because you've got Earth and Mercury with magnetic fields, you've got Venus and Mars without. So there's there's something else that's going on. Magnetism is generated by electric current, and it's not generated by mass, which creates gravity.
+And look at those, there's no relationship between planetary magnetism and no clear relationship between planetary magnetism and the size of the planet, because you've got Earth and Mercury with magnetic fields, you've got Venus and Mars without. So there's there's something else that's going on. Magnetism is generated by electric current, and it's not generated by mass, which creates gravity as we understand it.
 
 [02:24:25] Art Bell:  
 But there are many who feel that the planetary mechanics, in other words, the bodies going about each other, create that or create that that energy that the motion itself, the motion itself creates that energy.
@@ -1934,7 +1934,7 @@ Well, my my personal view is that it would not be a smart thing to impose, essen
 What do you say to the people who say yes, but by the time we conclusively prove it scientifically, it will be too late.
 
 [02:40:26] Ramon E. Lopez:  
-I my personal feeling is that right now it's not necessarily the time to have a major restructuring of our economy to deal with this issue. I mean, that's that's a but that. See, now I've stepped away from myself as a scientist, and I'm talking is just an ordinary citizen with political views.
+I my personal feeling is that right now it's not necessarily the time to have a major restructuring of our economy to deal with this issue. I mean, that's that's a but that. See, now I've stepped away from myself as a scientist, and I'm talking as just an ordinary citizen with political views.
 
 [02:40:47] Art Bell:  
 That's fine.
