@@ -157,7 +157,7 @@ Now I wouldn't rule out the possibility of at least some, but I'm saying like it
 Oh, you certainly are not. Listen, the guest I've got coming up tonight, in order to recall everything or to get every bit of information, went to John Mack, the renowned fellow who regresses people like yourself. Have have you done anything like that? Have you gone to any researchers?
 
 [00:28:07] Caller 2:  
-No, because to put it simply, I think that the human mind is a very fragile thing, and I don't like people tampering with mine. And if there indeed outside alien forces tampering with it, that's enough. You know, I I have enough problem keeping my mind balanced as it is. So, especially with a certain knowledge of certain things that are happening in the world and going to happen to
+No, because to put it simply, I think that the human mind is a very fragile thing, and I don't like people tampering with mine. And if there are indeed outside alien forces tampering with it, that's enough. You know, I I have enough problem keeping my mind balanced as it is. So, especially with a certain knowledge of certain things that are happening in the world and going to happen to Earth.
 
 [00:28:29] Art Bell:  
 Like what, please?
@@ -317,7 +317,7 @@ I die at one one time there? I have a very weird family.
 Well, many of us
 
 [00:36:19] Caller 5 (Charlie):  
-Tells me nothing, you know.
+Nobody tells me nothing, you know.
 
 [00:36:20] Art Bell:  
 Uh huh. Many of us have weird families, sir. It's an American tradition, I think. Actually, not just America. I think more families than not are you know fight, and are somewhat dysfunctional. But but of course, blood is thicker than water. But but basically, bottom line, most most families are somewhat dysfunctional. Ah, a wild card line. Oh, I say, that's right. I've done it again. See, I get wound up with what I'm doing. All right, let's take a break, and we'll be right back. Very quickly, let's go to Sedona, Arizona. We've got another abductee, Keith. You're on the air.
@@ -602,7 +602,7 @@ And then I didn't respond fast because I don't. I've learned to certain degrees 
 No more football. Yeah. All right. You wrote a book called You wrote a book called The Keepers. How long ago did you write this book?
 
 [01:22:37] Jim Sparks:  
-I started it in I started it almost ten years ago, and it went to. Took a couple years to write, and it took about a year editing, and then it. I wasn't really strong about trying to to move it, and Random House bought it, and they held it for three years, but they never published it, and then. John, as in John Mack, introduced
+I started it in I started it almost ten years ago, and it went to. Took a couple years to write, and it took about a year editing, and then it. I wasn't really strong about trying to to move it, and Random House bought it, and they held it for three years, but they never published it, and then John, as in John Mack, introduced
 
 [01:23:06] Jim Sparks:  
 The book here a couple years ago to, or the manuscript at the time to Granite Publishing, and they're the ones that have it now, and it's published.
@@ -617,7 +617,7 @@ Sure,
 Sure, stop and describe these two creatures and the differences between them and what you think of them. I'd appreciate.
 
 [01:23:47] Jim Sparks:  
-Sure, the the Greys are are non emotional. They're like I just mentioned earlier. They're totally telepathic. They they think at least a hundred times faster. they process information. Hundred times faster. That's another reason why it's just can't have a conversation with them. The Greys also, when one thing about a human being is that we all have our our our false faces or our facade, which is perfectly normal. Meaning that if I first meet you, I don't know you, and I put up sort of a fence until I get to know you, and then I kind of let my guard down if I feel comfortable. Well, with these guys, when they communicate, they rip right through it, and they know everything about you. And I'm talking about the way the Greys are. Then I'm going to talk about the reptilians because I think the reptilians get a bad rap. Am I am I okay with the details so far?
+Sure, the the Greys are are non emotional. They're like I just mentioned earlier. They're totally telepathic. They they think at least a hundred times faster. they process information. Hundred times faster. That's another reason why it's difficult. You just can't have a conversation with them. The Greys also, when one thing about a human being is that we all have our our our false faces or our facade, which is perfectly normal. Meaning that if I first meet you, I don't know you, and I put up sort of a fence until I get to know you, and then I kind of let my guard down if I feel comfortable. Well, with these guys, when they communicate, they rip right through it, and they know everything about you. And I'm talking about the way the Greys are. Then I'm going to talk about the reptilians because I think the reptilians get a bad rap. Am I am I okay with the details so far?
 
 [01:24:39] Art Bell:  
 Sure.
@@ -707,7 +707,7 @@ Yeah
 In other words, some of their, some of their technical equipment.
 
 [01:33:15] Jim Sparks:  
-Yeah thought the thought activated technology intrigued me and see gosh you know this is eighteen years ago seventeen sixteen years ago Art and I'm seeing things develop now even like I was saying even eighteen years ago that a time would come see I didn't even know what Windows was and all this stuff but you know I'd seen things akin to that and I'm saying we got that from them but just little hints of what we have today and we're talking eighteen years ago seventeen sixteen
+Yeah thought the thought activated technology intrigued me and see gosh you know this is eighteen years ago seventeen sixteen years ago Art and I'm seeing things develop now even like I was saying even eighteen years ago that a time would come see I didn't even know what Windows was and all this stuff but you know I'd seen things akin to that, and I'm not saying we got that from them but just little hints of what we have today and we're talking eighteen years ago seventeen sixteen
 
 [01:33:42] Art Bell:  
 Right
@@ -1146,7 +1146,7 @@ So their their interest is somewhat selfish.
 Yes, but not totally. But it benefits all of us.
 
 [02:38:13] Art Bell:  
-Uh huh. Do you do you have the feeling that they have our best interests at heart? Hold your answer to that. We're already at the top of the hour. Right, we're going into an extended live hour. Hold tight, Jim from Manila, Philippines, basically the other side of the world. I'm Art Bell. Easily the most descriptive, detailed recitation of years and years of abduction that we've ever had on this program. My guest is Jim Sparks. Now those are the portals and numbers for you to come and ask a question. I've dominated this now for hours. It's going to be your turn shortly. I've got a few more questions, but if you've got a question for Jim Sparks, by all means, let's hear from you. With this much detail, his book, The Keepers: An Alien Message for the Human Race, has got to be a real winner. And I'm sure there's much detail in there that we're obviously not getting to tonight. So, make it Amazon or whatever, and grab a copy of The Keepers. Jim, welcome back.
+Uh huh. Do you do you have the feeling that they have our best interests at heart? Hold your answer to that. We're already at the top of the hour. Right, we're going into an extended live hour. Hold tight, Jim from Manila, Philippines, basically the other side of the world. I'm Art Bell. Easily the most descriptive, detailed recitation of years and years of abduction that we've ever had on this program. My guest is Jim Sparks. Now those are the portals and numbers for you to come and ask a question. I've dominated this now for hours. It's going to be your turn shortly. I've got a few more questions, but if you've got a question for Jim Sparks, by all means, let's hear from you. With this much detail, his book, The Keepers: An Alien Message for the Human Race, has got to be a real winner. And I'm sure there's much detail in there that we're obviously not getting to tonight. So, make it to Amazon or whatever, and grab a copy of The Keepers. Jim, welcome back.
 
 [02:39:41] Jim Sparks:  
 Oh, thank you.
