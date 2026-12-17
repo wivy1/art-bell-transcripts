@@ -5,7 +5,7 @@
 **Topics:** UFO Investigations, UFO Disclosure, Infrared Satellite Imagery  
 
 [00:00:00] Unknown Speaker 1:  
-[To contact the Bigelow Foundation during] the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
+To contact the Bigelow Foundation during the work week, call Angela Thompson between 9 a.m. and 5 p.m. at area code 702-456-1606. That's Angela Thompson at area code 702-456-1606. And now, Area 2000.
 
 [00:00:21] Art Bell:  
 Good evening, everybody. Welcome to Area 2000. I'm Art Bell, and you're now listening to the next to the last Area 2000. Sad.
