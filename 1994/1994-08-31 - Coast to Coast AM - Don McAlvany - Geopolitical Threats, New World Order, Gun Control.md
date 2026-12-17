@@ -739,13 +739,13 @@ So the crunch point, it's coming, and in the next few years, if not sooner, in y
 Indeed, indeed. And watch, watch for a state of national emergency. Watch and see if they try to impose a state of national emergency. The the biggest dilemma that they've got is not just your talk shows and my newsletters. It it the biggest dilemma they've got is is the American people being armed.
 
 [01:26:35] Art Bell:  
-All right, hold hold that thought. Don McAlvany is my guest. This is pretty hot stuff. Hope you're listening. We'll tell you how to get tapes if you need them. You're listening to the best, largest, fastest growing live all-night talk show in America. This is Coast-
+All right, hold that thought. Don McAlvany is my guest. This is pretty hot stuff. Hope you're listening. We'll tell you how to get tapes if you need them. You're listening to the best, largest, fastest growing live all-night talk show in America. This is Coast to Coast AM.
 
 [01:27:18] Ross Mitchell:  
-Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll-free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
+From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show. To participate in the program, call toll-free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:27:37] Art Bell:  
-Radio in the nighttime from the High Desert. Good morning, everybody. These are some of the most precious hours that I can recall spending in radio. My guest is Don McAlvany, and what a story it's been! If you if you have not heard the first two hours, all I can do is implore you to order a tape of these two hours, and we'll tell you how how as the morning wears on. But whatever you do, you've really got to get this information and act on it.
+Radio in the nighttime from the High Desert. Good morning, everybody. These are some of the most precious hours that I can recall spending in radio. My guest is Don McAlvany, and what a story it's been! If you have not heard the first two hours, all I can do is implore you to order a tape of these two hours, and we'll tell you how as the morning wears on. But whatever you do, you've really got to get this information and act on it.
 
 All right, brace yourself. Don McAlvany is about to come back, and he's not pulling any punches this morning with regard to the advice he's giving out with regard to what he feels is coming. And as I said, if you have missed the previous two hours, you've got to get hold of a tape.
 
