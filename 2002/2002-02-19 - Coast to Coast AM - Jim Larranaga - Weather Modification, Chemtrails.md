@@ -745,7 +745,7 @@ I agree. So, even though it's frustrating, it is, it is, it's true. I mean, if t
 Mm-hmm. One thing that's making this technology so much easier to work with. I mean, people ask me, you know, okay, give us a scenario. How do you actually monitor and control and do global weather? And what they're trying to set up, and they're probably pretty far along by this point, is what they call the Global Weather Network, the GWN, is a combination of using the hundred National Weather Service stations we already have in this country, and then using across the globe both military and civilian posts, where we're collecting and monitoring weather data all across the globe. Now we have satellites that can watch this from a distance, but you have to have people on the ground to collect it. They feed that information via a network, just like the internet. It's very nodal in that nature. They feed the data back into a mainframe computer, and they have something along the terms of a you know a Cray C90 that's just cranking out all the data and saying, here's what the weather's like in these. Here are the wind patterns. Here are the moisture patterns. If you want a specific outcome, here's the most likely events you need to put into place to make that happen. GWN, Global Weather Network.
 
 [01:23:14] Art Bell:  
-Global Weather Network. And you're saying all of these computers feed some big Cray someplace that then decides. Yeah, that's very interesting. That if you want to if you want to control things, here is your trigger point.
+Global Weather Network. And you're saying all of these computers feed some big Cray someplace that then decides. Yeah, that's very interesting. That if you want to control things, here is your trigger point.
 
 [01:23:27] Jim Larranaga:  
 Yes, here's your most like likely outcome. It's not 100, of course. Yeah, yeah. They're using chaos theory and these nonlinear mathematical algorithms that just crank and just say, okay, here's the most likely outcome. Of course, this is the danger of it, but put a chemtrail here, put a chemical there, and boom, you've got and boom, you order weather.
@@ -940,7 +940,7 @@ Sure.
 Did you say pave roads across lakes?
 
 [01:39:17] Caller 6:  
-Right. If you look at if you look at Manitoba and around the Hudson Bay area, you'll see a lot of lakes, and there's so many lakes, in fact, that road access to a lot of the communities just isn't there. And the only way really to get a road in is to wait until the middle of the winter, and then they'll actually take heavy equipment out on the ice and pave a road.
+Right. If you look at Manitoba and around the Hudson Bay area, you'll see a lot of lakes, and there's so many lakes, in fact, that road access to a lot of the communities just isn't there. And the only way really to get a road in is to wait until the middle of the winter, and then they'll actually take heavy equipment out on the ice and pave a road.
 
 [01:39:40] Art Bell:  
 Incredible! I had no idea they were doing that, and you're saying they're able to do it now less and less.
@@ -1282,7 +1282,7 @@ Is this right?
 Yes.
 
 [02:03:51] Caller 12 (Art):  
-Hi, my name's Art. Also.
+Hi, my name's Art also.
 
 [02:03:52] Art Bell:  
 Okay.
