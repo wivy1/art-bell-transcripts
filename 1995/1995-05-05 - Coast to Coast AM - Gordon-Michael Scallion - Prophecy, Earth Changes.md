@@ -33,7 +33,7 @@ About 100 miles from the coast.
 
 By the way, I'm flattered. You're you're a ham radio operator, and so am I. And earlier in the day when we talked, you told me you heard me on 75 on the 85, right?
 
-[00:01:10] Unknown Speaker 1:  
+[00:01:10] Art Bell:  
 30\. 38.
 
 [00:01:12] Art Bell:  
@@ -1138,7 +1138,7 @@ Yeah, that occurs before the year 2012. I think the inauguration of that is 2011
 [01:49:15] Art Bell:  
 Underwater.
 
-[01:49:15] Unknown Speaker 2:  
+[01:49:15] Unknown Speaker 1:  
 Underwater.
 
 [01:49:16] Gordon-Michael Scallion:  
@@ -1225,7 +1225,7 @@ The southeast portion of the United States is excellent, some of the best portio
 [01:57:37] Art Bell:  
 Gordon, you can almost close your eyes, and as you picture the fracture you talk about in the big one in the center of the United States, you can easily see why what you're saying would occur to the coasts would occur. I can picture that in my mind. Gordon, stay right where you are. Gordon-Michael Scallion is my guest. It's a rough message. If you want more, there'll be more in a moment.
 
-[01:58:09] Unknown Speaker 3:  
+[01:58:09] Unknown Speaker 2:  
 You're listening to Coast to Coast A.M. with Art Bell, live on the CBC Radio Network. To call the show toll free from across the nation, dial 1-800-618-8255. That's 1-800-618-8255. The Wildcard Direct Lines are area code 702-727-1295. That's 702-727-1295. And if you've never called the show, try the first-time caller line at 702-727-1222. Anybody east of the Rocky Mountains can use the first-time caller line at 702-727-1222.
 
 When your call is answered, please turn your radio down. Each caller will be allowed up to three minutes, giving more listeners a chance to join in. And now, enjoy Coast to Coast AM with Art Bell.
@@ -1460,7 +1460,7 @@ Do you? Can you? Can excuse me. Can you tell us where?
 [02:18:44] Gordon-Michael Scallion:  
 I don't know. The only thing I saw in the vision is that I was on the other side of the Rockies. In fact, I was at the foothills of the Rockies, looking east. So the only thing that I that I knew from the vision was that it was somewhere east of the Rockies.
 
-[02:18:57] Unknown Speaker 4:  
+[02:18:57] Unknown Speaker 3:  
 Okay.
 
 [02:18:59] Gordon-Michael Scallion:  
