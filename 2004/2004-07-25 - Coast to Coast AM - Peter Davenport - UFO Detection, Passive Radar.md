@@ -134,7 +134,7 @@ Now, now, given the fact, you know, that I have not heard anybody else. None of 
 Well, but wait a minute now. I've interviewed most of the major, you know, known remote viewers in the country, the big names, and they don't look or even try to look at the stuff that Ed Dames looks at.
 
 [00:26:42] Caller 2 (John):  
-Well, even Aaron Donahue, when you had him on, a lot of stuff he says is highly questionable. But he did say Ed Dames is the best remote viewing teacher out there. But then he went on to say that he was all wet on Planet X, and I believe he said that he looked high and low for this, you know, his claims on Planet X, and he said it's just not out there.
+Well, even Aaron Donahue, when you had him on, a lot of the stuff he says is highly questionable. But he did say Ed Dames is the best remote viewing teacher out there. But then he went on to say that he was all wet on Planet X, and I believe he said that he looked high and low for this, you know, his claims on Planet X, and he said it's just not out there.
 
 [00:27:04] Art Bell:  
 It does seem like they ought to, you know, if remote viewing is accurate, then they should agree. But you know, I guess there's human aspects of this that are interjected into it all. I will say this, though, Ed has been consistent in what he said over the years. Timelines, everybody expects something said to occur tomorrow. Well, it doesn't work that way. But with the way the sun has been behaving lately, I think people would do well to remember what Ed's been saying for years.
@@ -188,7 +188,7 @@ Hi, this is Mark from Victoria, British Columbia, Canada.
 Hey, buddy.
 
 [00:31:39] Caller 4 (Mark):  
-Yeah, I just wanted to make a comment, inform you about the weather. We just came off a heat wave, which hit 34 degrees Celsius, which is 100 degrees Fahrenheit, when normal temperatures are like 75 degrees Fahrenheit.
+Yeah, I just wanted to make a comment and inform you about the weather. We just came off a heat wave, which hit 34 degrees Celsius, which is 100 degrees Fahrenheit, when normal temperatures are like 75 degrees Fahrenheit.
 
 [00:31:50] Art Bell:  
 I know. I've been. I have a lot of friends in BC. I talk to them every day, and what's going on weather-wise is way upside down.
@@ -338,7 +338,7 @@ When I was 15 years old, my grandma lived with me, and she pretty much raised me
 Well, that's you know that's one of the things that I wonder so much about with these dreams and supposed insights and things that we have. On the one hand, they might be real, and on the other, they may be a protective device of the mind. I mean, when something very tragic occurs to you, like a relative or somebody very close to you dying, your mind is trying to find a way, as it does with dealing with death, dealing with mortality. And so it may well be that the mind can concoct its own dream, particularly or its own version of events in a way that you can understand and comfort you. And somebody getting up out of their casket, shocking as it may be, hugging you, giving a little kiss, and saying, "All's going to be all right," may be your brain's way of dealing you a way you can handle this. I don't know. Big question. East of the Rockies, you're on the air. Hello.
 
 [00:41:02] Caller 9:  
-Yes. Hi, Art. I've been trying to get hold of you for a few months. Back in late April, I was in Los Angeles, and I saw three black helicopters at about 7 a.m. fly over Hollywood, and about two hours later, they were flying in the same formation, the same way over the city of Los Angeles. I called my wife back here on the East Coast. I'm listening from Albany, WGY, by the way, and she said she observed the same, not the same, but three helicopters flying in a formation at approximately the same time, East Coast time.
+Yes. Hi, Art. I've been trying to get a hold of you for a few months. Back in late April, I was in Los Angeles, and I saw three black helicopters at about 7 a.m. fly over Hollywood, and about two hours later, they were flying in the same formation, the same way over the city of Los Angeles. I called my wife back here on the East Coast. I'm listening from Albany, WGY, by the way, and she said she observed the same, not the same, but three helicopters flying in a formation at approximately the same time, East Coast time.
 
 [00:41:40] Art Bell:  
 Yes. Okay.
@@ -380,7 +380,7 @@ It has been.
 So, how's the world of ufology?
 
 [00:47:19] Peter Davenport:  
-Boy, it is booming, Art. For a host of reasons, we're getting many more reports than we've gotten in the past. Many of them good reports. In fact, our audience will hear one of the best I think we've gotten in the last six months or so tonight with a witness. I'm looking forward to bringing him on. But the world of ufology is- it's kept me very busy, more busy than I ever thought I would be in this job. But things are going on, that's for sure.
+Boy, it is booming, Art. For a host of reasons, we're getting many more reports than we've gotten in the past. Many of them good reports. In fact, our audience will hear one of the best I think we've gotten in the last six months or so tonight with a witness. I'm looking forward to bringing him on. But the world of ufology is- it's kept me very busy, more busy than I ever, ever thought I would be in this job. But things are going on, that's for sure.
 
 [00:47:53] Art Bell:  
 Well, I'm hearing that from all corners. That all of a sudden, across a lot of the world, we're in the middle of a flap, I guess that's the old word, right?
@@ -608,7 +608,7 @@ Well, it's worth. In other words, we're going to continue to get them. I guess f
 I suspect that's the case. We've been collecting eyewitness reports of alleged UFO sightings easily since 1947, and in point of fact, it probably goes back to the World War II days when aviators over Europe were reporting these things that they called "foo fighters" that were accompanying their bombers on bombing raids over to the continent.
 
 [01:11:25] Art Bell:  
-Yes, and we've had some of the most dramatic tape and sightings that a person could ask for, involving you know people in control towers, police officers, firefighters, public service people who are supposed to know what they see and remember what they see to report accurately. Thousands and thousands of them.
+Yes, and we've had some of the most dramatic tape and sightings that a person could ask for, involving you know people in control towers, police officers, firefighters, public service people, people who are supposed to know what they see and remember what they see to report accurately. Thousands and thousands of them.
 
 [01:11:45] Peter Davenport:  
 Absolutely.
@@ -950,7 +950,7 @@ Probably.
 He's a regular listener to Coast. This gentleman who had called from the East Coast said that he was calling because the field that I was proposing, namely passive radar, had been an interest of his, a professional interest on behalf of this intelligence organization. For I gather something on the order of thirty years, and he seemed very interested in what I was proposing. Very interesting guy. Very pleasant to talk with. Very sharp. I presume that he is a Ph.D. level researcher for one of our intelligence organizations.
 
 [01:57:01] Art Bell:  
-Do you think he was probing, trying to find out how far down this trail you had come, or sort of just trying to tell you're on an interesting road, or you know the purpose of the call?
+Do you think he was probing, trying to find out how far down this trail you had come, or sort of just trying to tell you you're on an interesting road, or you know the purpose of the call?
 
 [01:57:14] Peter Davenport:  
 I think the latter, Art, principally because his son, who appears to be following in the father's footsteps in technology, apparently has already built one of these systems, at least a primitive version of it, of a passive radar, and this young lad is still a high school student. So I think he may have been calling because he knew what his son was doing, and suddenly he's confronted with this abstract from my paper, proposing that we do exactly the same, and he's given me a great deal of information. He's directed me. We've had a number of correspondences since that first conversation on the sixth of July, and he's pointed me in the direction of a number of people who have been working in passive radar for many, many decades. Interestingly, this individual also pointed out that the first patent for a passive radar system was applied for in England in, this is shocking to me, the year 1927 A.D. So people have been thinking about this for a long time.
