@@ -490,7 +490,7 @@ Well, those who practice what's called Wicca are the first to step forward and s
 [00:51:33] Harlot the Witch:  
 Well, I'm not surprised. I have encountered many of them here where I live. I have encountered them over the span of my years, even when I was a young child. I have pretty much been from coast to coast. I haven't made it from border to border yet. I'm one border minus, but I'm going to get there soon. And I have encountered them everywhere. And the thing that I find interesting about it is, is that once the topics come up and once it becomes an open discussion, I'm always left standing alone, and I always get these little word of mouth things coming back from them, passed to this person, and so on and so on. But it seems to me I can't find one.
 
-[00:52:16] Art Bell:  
+[00:52:16] Art Bell (recording):  
 Call toll free 1-800-618-8255.
 
 [00:52:22] Harlot the Witch:  
