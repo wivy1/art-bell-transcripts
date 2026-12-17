@@ -244,7 +244,7 @@ Yes, Yes, I will be here.
 [00:17:16] Art Bell:  
 All right, talk to you then. Nine eight four two.
 
-[00:17:30] Ross Mitchell:  
+[00:17:30] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:17:58] Art Bell:  
@@ -667,7 +667,7 @@ Absolutely.
 [00:50:38] Art Bell:  
 Uh huh. All right. Well, this is really something. Elton, stand by. We're headed again toward the top of the hour. I'm Art Bell, and this is a program called Dreamland, dealing with things like you're hearing this evening. That's why we're here. Happy to be here. So, from the high desert, don't go away. We'll be right back.
 
-[00:51:10] Ross Mitchell:  
+[00:51:10] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:51:35] Art Bell:  
