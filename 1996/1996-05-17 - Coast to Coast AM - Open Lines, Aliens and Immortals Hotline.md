@@ -4,7 +4,7 @@
 **Topics:** Open Lines, Aliens and Immortals Hotline  
 
 [00:00:18] Art Bell:  
-From the High Desert and the Great American Southwest. I bid you all good evening. It's a Friday night, Saturday morning program, or maybe it's Monday night, Sunday night, Monday morning. I don't know. Anyway, welcome to the best in live overnight talk radio. That's right, live, unscreened calls. It gets pretty wild in here, so buckle in for the ride. From the Tahitian and Hawaiian Islands all the way out across Flyover Country to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to Santa Country in the Pole. This is coast to coast AF, and I'm Art Bell. It's good to be here. We will do many strange and unusual things during the night tonight. It's going to be open lines. We may play a little truth or trash. I do that once every week or two, whether I need it or not. I'd like to welcome a new affiliate. Two hundred and seventy-one affiliates now. It is KAZM in check it out, folks, Sedona, Arizona. chanting country. We'll we'll ask them if how they feel about that. Seven eighty on the dial, same as K O H up in Reno, and covers Sedona like a blanket. They will be with us for the entire program, and it will take them a while to figure out what we do here. It's a different kind of talk radio, that's for sure. Anyway, welcome to the network in Sedona, and I want to take a second out to congratulate the man who runs my web page, Keith Roland. I got a fax. Actually, I got a ton of them. Email earlier today. This one, Robin from Houston, Texas, just wanted to take a second to congratulate all involved in the Art Bell web page. It appears that all the hard work going into the site is paying off. Guess what? You are now members of an elite class of websites that make up the top five percent of all sites on the internet. This is not an easy task. I've been developing web pages for a long time, and still have not been able to break into the top five percent. Keep up the good work and effort, Robin from Houston. Thank you, Robin. And Keith Rowland is the guy who does the magic up there. I supply some photographs and information as it comes in, but Keith Rowland is the magic behind that, and it is an honor to be named top five percent. It's kind of like going to the head of the class or something. There is a wealth of information on that page. Everything we talk about and photographs of just about all the anomalous things we talk about and strange things and you name it, it's up there. Real talk, real audio, so you can listen to the program worldwide on the internet. Three different sites for that, and it just keeps you right up with everything that's going on. So, you want to visit the award-winning web page? It is `www.artbell.com`. `www.artbell.com`, and I suggest you go take a look. Boy, is there a lot up there! Now, the news, such as it is: the Navy's top officer, Admiral Jeremy Boorda, as you know, a suicide, said to be. And it is over apparently honor. Honor. This is the man. This is the man. The first man ever to come from enlisted ranks to the top job in the Navy. His friends, his associates are shocked and grieving, and there is a great debate underway. He received a burial with full military honors at Andrews Air Force Base. One of the notes that he left, he left two notes, and we know partially of the contents of one. He left to the enlisted ranks in the Navy, and he said he would end his life rather than allow controversy over his medals and any harm to come to the Navy. It involved two V medals that he wore, indicating combat in Vietnam. To wear the medals required a specific citation, and the part of this that I don't quite understand is that of the higher-level Navy people that NBC interviewed last night about all of this, they said, " You know, he has a right to wear those medals. He had every right to wear them." There was an investigation underway by media publication. I think it was Newsweek, and he decided to end his life. That's really something to think about, isn't it? But honor in the military is honor, and I don't know. In a strange kind of way, it's kind of nice to know there is still honor out there. Not nice to hear about a death, and frankly, not. I don't fully understand it because they inter the people they interviewed, perhaps not wanting to speak ill of the dead. I don't know, but they said he had won the right to wear those. So you're tempted to say, " Boy, there's got to be more." Did he really kill himself over just this? Anyway, there it is. The value jet crash continuing in the news. Flight 592. By now, you know all about it. They're trying to put the pieces back together. So far, not many, and what they have is small-four percent of the airplane recovered. We may never know what happened. ValueJet has cut their schedule in half, causing havoc. The FAA says they are safe, and you can continue to fly. The military is not, and now half their flights are canceled. It looks like there was an explosion and possibly fire-maybe not-shortly after takeoff. Most of that airplane is buried very deeply in the swamp as she went nosing into that swamp and probably dug a hole. They may never get it. Another day of talks scheduled between the free men and the FBI, with a Colorado senator acting as middleman. His comments after a couple of days of talks, much like, not quite as dramatic as Bo Grites, but he says they're a long way apart. And I'm getting a lot of correspondence about the Free Men. Here's typical: the Free Men should have been overrun within the first few hours. Delay gives them control of the situation. If the Justice Department gives in to one demand, they'll not be satisfied. There will be more. There are no more. They're no more reliable than Hitler was regarding his promises. Well, I don't know about that. There was one time you recall they promised to come out when the state of Montana said they'd drop charges. They did within 24 hours, and they initially said, " Oh yes, celebrated." I think they thought that meant all charges would be dropped. Well, the answer to that is no, and I don't. I just I hope that this does not end poorly, and I am willing to interview anybody who can get to me from the freemen, and give them a fair shake here on the air. You know my general view about it. It is not favorable to the freemen. With what I know, and I've I've looked into this as carefully as I can. They are lawbreakers, and I believe they are lawbreakers using the shield of the patriot movement to hide behind. Frankly, that's my view. However, I'm more than willing to be fair and to give them an even shot as I would any guest I'd have on the program. And my guess would be they don't much like my tail end, but that's all right. They need not like me. They need only to understand that I give my guests a fair break, and that this is the largest live overnight talk show in the country and beyond in the world. And if they want a fair shake, I promise them that my attitude does not bear on my sense of professional conduct. And you know what that is with regard to guests. I like them to be able to say what they want to say, no matter where it goes, and no matter what eggs get broken along the way. I'll let them have their say, and I would do that. You can be sure with the Freeman. And I have had numerous debates on the topic. Okay, other news is something I want to talk to you about that we talked about yesterday morning, and I'm really serious about this. I am a gun advocate, a gun owner. I've owned guns all my life. I've trained with them. I've been to courses. I qualified and carried a concealed weapon for six years, and I wouldn't be without guns. But there's something I want to say. Lately, I've noticed a trend among callers, and that is that they have begun to regard the gun first, And the gun as the only protectorate of our freedoms. Well, it ain't so. The gun is our final protector of freedoms. A gun is our final resort in America. And toward that end, I thought it might be important, and we began to do it yesterday. And it occurred to me that it would make a very productive conversation to ask you what it is that makes us what we are. We are America. Who was it? Ronald Reagan said. You know, you can go to Japan or you can go to Germany, but you can never be a German, and you can never be a Japanese. You can be there, but you can't be that. In America, you can come and you can be an American. So the gun is not the only guardian of our freedom. What we are and what we believe about our country, the liberty we have, the aggressiveness, our aggressive nature. Was it? It was Patton. They were showing last night on NBC saying Americans love to fight. Any good red-blooded American loves to have a go to war to have a fight. That's aggressiveness. We traditionally have been a very independent group of people, rebellious. yes, we're rebellious. Yes, we're fighters. Yes, we're violent. The rest of the world looks at America and thinks of it as the Wild West. And compared to the rest of the world, it is. But it is part of what we are. We're inventive. We're entrepreneurs. We're not like the Japanese. Much as I like the Japanese, they're worker bees. They're almost a central consciousness. They are so homogenous. We are not. We're divergent. We're fighters. We get on here on the radio and we tear into each other six ways from Sunday. So you know we're a lot of things. Americans are a lot of things, and those things are not just protected by a gun. The gun is the last resort. What we are is protected by who we are, and if we lose our way, we'll lose our country. And I'll tell you something: if we lose who we are, we're not going to be able to get it back with guns. Are you following me here? The guns are a protection ultimately against the government gone wild, a suddenly oppressive government that would take our freedoms and our liberties-truly take them-some sort of police state. Then, yes, to hell with them. At that point, you grab a gun and you change it. That is not arguably what we have now, despite Freeman's claims and other things. That is not what we have now. We have freedom of travel. First Amendment is alive and well. Even the right to privacy, though infringed to some degree by the various wars we have underway, drugs, and the rest of them, still basically intact. Trial by jury, still, still available. If you need it, boy, if you need it, you really need it. So, I've noticed a trend of people beginning to suggest that the gun is the only avenue to freedom. Well, it's not. It's the final avenue, and what really, in my opinion, makes America sovereign and free-it's us, us-and if we change beyond deserving this, then we're going to lose it. I hope that I'm making some sense to you,
+From the High Desert and the Great American Southwest. I bid you all good evening. It's a Friday night, Saturday morning program, or maybe it's Monday night, Sunday night, Monday morning. I don't know. Anyway, welcome to the best in live overnight talk radio. That's right, live, unscreened calls. It gets pretty wild in here, so buckle in for the ride. From the Tahitian and Hawaiian Islands all the way out across Flyover Country to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to Santa Country in the Pole. This is coast to coast AF, and I'm Art Bell. It's good to be here. We will do many strange and unusual things during the night tonight. It's going to be open lines. We may play a little truth or trash. I do that once every week or two, whether I need it or not. I'd like to welcome a new affiliate. Two hundred and seventy-one affiliates now. It is KAZM in check it out, folks, Sedona, Arizona. chanting country. We'll we'll ask them if how they feel about that. Seven eighty on the dial, same as K O H up in Reno, and covers Sedona like a blanket. They will be with us for the entire program, and it will take them a while to figure out what we do here. It's a different kind of talk radio, that's for sure. Anyway, welcome to the network in Sedona, and I want to take a second out to congratulate the man who runs my web page, Keith Roland. I got a fax. Actually, I got a ton of them. Email earlier today. This one, Robin from Houston, Texas, just wanted to take a second to congratulate all involved in the Art Bell web page. It appears that all the hard work going into the site is paying off. Guess what? You are now members of an elite class of websites that make up the top five percent of all sites on the internet. This is not an easy task. I've been developing web pages for a long time, and still have not been able to break into the top five percent. Keep up the good work and effort, Robin from Houston. Thank you, Robin. And Keith Rowland is the guy who does the magic up there. I supply some photographs and information as it comes in, but Keith Rowland is the magic behind that, and it is an honor to be named top five percent. It's kind of like going to the head of the class or something. There is a wealth of information on that page. Everything we talk about and photographs of just about all the anomalous things we talk about and strange things and you name it, it's up there. Real talk, real audio, so you can listen to the program worldwide on the internet. Three different sites for that, and it just keeps you right up with everything that's going on. So, you want to visit the award-winning web page? It is `www.artbell.com`. `www.artbell.com`, and I suggest you go take a look. Boy, is there a lot up there! Now, the news, such as it is: the Navy's top officer, Admiral Jeremy Boorda, as you know, a suicide, said to be. And it is over apparently honor. Honor. This is the man. This is the man. The first man ever to come from enlisted ranks to the top job in the Navy. His friends, his associates are shocked and grieving, and there is a great debate underway. He received a burial with full military honors at Andrews Air Force Base. One of the notes that he left, he left two notes, and we know partially of the contents of one. He left to the enlisted ranks in the Navy, and he said he would end his life rather than allow controversy over his medals and any harm to come to the Navy. It involved two V medals that he wore, indicating combat in Vietnam. To wear the medals required a specific citation, and the part of this that I don't quite understand is that of the higher-level Navy people that NBC interviewed last night about all of this, they said, " You know, he has a right to wear those medals. He had every right to wear them." There was an investigation underway by media publication. I think it was Newsweek, and he decided to end his life. That's really something to think about, isn't it? But honor in the military is honor, and I don't know. In a strange kind of way, it's kind of nice to know there is still honor out there. Not nice to hear about a death, and frankly, not. I don't fully understand it because they inter the people they interviewed, perhaps not wanting to speak ill of the dead. I don't know, but they said he had won the right to wear those. So you're tempted to say, " Boy, there's got to be more." Did he really kill himself over just this? Anyway, there it is. The value jet crash continuing in the news. Flight 592. By now, you know all about it. They're trying to put the pieces back together. So far, not many, and what they have is small-four percent of the airplane recovered. We may never know what happened. ValueJet has cut their schedule in half, causing havoc. The FAA says they are safe, and you can continue to fly. The military is not, and now half their flights are canceled. It looks like there was an explosion and possibly fire-maybe not-shortly after takeoff. Most of that airplane is buried very deeply in the swamp as she went nosing into that swamp and probably dug a hole. They may never get it. Another day of talks scheduled between the Freemen and the FBI, with a Colorado senator acting as middleman. His comments after a couple of days of talks, much like, not quite as dramatic as Bo Gritz, but he says they're a long way apart. And I'm getting a lot of correspondence about the Freemen. Here's typical: the Freemen should have been overrun within the first few hours. Delay gives them control of the situation. If the Justice Department gives in to one demand, they'll not be satisfied. There will be more. There are no more. They're no more reliable than Hitler was regarding his promises. Well, I don't know about that. There was one time you recall they promised to come out when the state of Montana said they'd drop charges. They did within 24 hours, and they initially said, " Oh yes, celebrated." I think they thought that meant all charges would be dropped. Well, the answer to that is no, and I don't. I just I hope that this does not end poorly, and I am willing to interview anybody who can get to me from the Freemen, and give them a fair shake here on the air. You know my general view about it. It is not favorable to the Freemen. With what I know, and I've I've looked into this as carefully as I can. They are lawbreakers, and I believe they are lawbreakers using the shield of the patriot movement to hide behind. Frankly, that's my view. However, I'm more than willing to be fair and to give them an even shot as I would any guest I'd have on the program. And my guess would be they don't much like my tail end, but that's all right. They need not like me. They need only to understand that I give my guests a fair break, and that this is the largest live overnight talk show in the country and beyond in the world. And if they want a fair shake, I promise them that my attitude does not bear on my sense of professional conduct. And you know what that is with regard to guests. I like them to be able to say what they want to say, no matter where it goes, and no matter what eggs get broken along the way. I'll let them have their say, and I would do that. You can be sure with the Freemen. And I have had numerous debates on the topic. Okay, other news is something I want to talk to you about that we talked about yesterday morning, and I'm really serious about this. I am a gun advocate, a gun owner. I've owned guns all my life. I've trained with them. I've been to courses. I qualified and carried a concealed weapon for six years, and I wouldn't be without guns. But there's something I want to say. Lately, I've noticed a trend among callers, and that is that they have begun to regard the gun first, And the gun as the only protectorate of our freedoms. Well, it ain't so. The gun is our final protector of freedoms. A gun is our final resort in America. And toward that end, I thought it might be important, and we began to do it yesterday. And it occurred to me that it would make a very productive conversation to ask you what it is that makes us what we are. We are America. Who was it? Ronald Reagan said. You know, you can go to Japan or you can go to Germany, but you can never be a German, and you can never be a Japanese. You can be there, but you can't be that. In America, you can come and you can be an American. So the gun is not the only guardian of our freedom. What we are and what we believe about our country, the liberty we have, the aggressiveness, our aggressive nature. Was it? It was Patton. They were showing last night on NBC saying Americans love to fight. Any good red-blooded American loves to have a go to war to have a fight. That's aggressiveness. We traditionally have been a very independent group of people, rebellious. yes, we're rebellious. Yes, we're fighters. Yes, we're violent. The rest of the world looks at America and thinks of it as the Wild West. And compared to the rest of the world, it is. But it is part of what we are. We're inventive. We're entrepreneurs. We're not like the Japanese. Much as I like the Japanese, they're worker bees. They're almost a central consciousness. They are so homogenous. We are not. We're divergent. We're fighters. We get on here on the radio and we tear into each other six ways from Sunday. So you know we're a lot of things. Americans are a lot of things, and those things are not just protected by a gun. The gun is the last resort. What we are is protected by who we are, and if we lose our way, we'll lose our country. And I'll tell you something: if we lose who we are, we're not going to be able to get it back with guns. Are you following me here? The guns are a protection ultimately against the government gone wild, a suddenly oppressive government that would take our freedoms and our liberties-truly take them-some sort of police state. Then, yes, to hell with them. At that point, you grab a gun and you change it. That is not arguably what we have now, despite Freemen's claims and other things. That is not what we have now. We have freedom of travel. First Amendment is alive and well. Even the right to privacy, though infringed to some degree by the various wars we have underway, drugs, and the rest of them, still basically intact. Trial by jury, still, still available. If you need it, boy, if you need it, you really need it. So, I've noticed a trend of people beginning to suggest that the gun is the only avenue to freedom. Well, it's not. It's the final avenue, and what really, in my opinion, makes America sovereign and free-it's us, us-and if we change beyond deserving this, then we're going to lose it. I hope that I'm making some sense to you,
 
 [00:16:50] Unknown Speaker 1:  
 Is it too late to establish the new version?
@@ -13,7 +13,7 @@ Is it too late to establish the new version?
 Listen, Coming up Sunday, this coming Sunday, on Dreamland, Brad Steiger and Sherry Steiger. You know who Brad Steiger is. If you don't, you should listen in and find out. He is a remarkably brilliant fellow. Sherry is, I am told, brilliant as well as beautiful. And they'll be here talking about many things, including animal intelligence and the nature of animals. It should be a remarkable, interesting program. That's coming up this Sunday on Dreamland. Brad Steiger has written well over 200 books. He should be known to you. We are going to take a break here at the bottom of the hour, and then we're going to come back and open the lines. and You can talk about anything you want to talk about. And if I, if I get in the mood, we may do a little truth or trash. Plus, oh yes, I want to hear from somebody in Sedona tonight. So if you can get through, if you're in Sedona and you can get through, I want to talk to you. I've always wanted to talk to the people of Sedona and find out if it's really a magical place. Chupacabra update right after the break.
 
 [00:21:05] Art Bell:  
-Morning, all. It's good to be here. It'll be open lines, and we'll do whatever it is that that you guys want to do. How's that, dear Art? CBS News at the top of the hour is quoting Bo Grites as saying four leaders of the Freemen are forcing people. Did you hear me? Forcing people to stay at the compound against their will, including women and children. Other militias should think twice about people. People they are considering going to war for. These men sound like thugs to me. Think people, Debbie in Baton Rouge, Louisiana. Well, I cannot confirm that story, but if it is true, it sure as hell puts a different light on things, doesn't it? So CBS News reporting that many of those inside are virtual hostages. I would imagine that would, if true, certainly affect many of you, you and your thinking as well. It does put a different light on it, doesn't it?
+Morning, all. It's good to be here. It'll be open lines, and we'll do whatever it is that that you guys want to do. How's that? "Dear Art, CBS News at the top of the hour is quoting Bo Gritz as saying four leaders of the Freemen are forcing people." Did you hear me? "Forcing people to stay at the compound against their will, including women and children. Other militias should think twice about people. People they are considering going to war for. These men sound like thugs to me. Think, people. Debbie in Baton Rouge, Louisiana." Well, I cannot confirm that story, but if it is true, it sure as hell puts a different light on things, doesn't it? So CBS News reporting that many of those inside are virtual hostages. I would imagine that would, if true, certainly affect many of you, you and your thinking as well. It does put a different light on it, doesn't it?
 
 [00:22:18] Unknown Speaker 2:  
 Coast to coast AM sure sounds great in the middle of the night, but you know you don't have to be nocturnal to enjoy this amazing show.
@@ -268,7 +268,7 @@ Never heard of it.
 Oh man! All right. Well, then you'll enjoy it.
 
 [00:31:46] Caller 4:  
-Okay, but other than that, I'm kind of tired hearing about the Freeman.
+Okay, but other than that, I'm kind of tired hearing about the Freemen.
 
 [00:31:53] Art Bell:  
 Oh yes.
@@ -376,7 +376,7 @@ No.
 You know what I heard about it?
 
 [00:37:32] Caller 6 (Barbie):  
-What
+What?
 
 [00:37:33] Art Bell:  
 I read this earlier today in a Mexican paper.
@@ -526,7 +526,7 @@ But I couldn't believe he him being this close to St. Louis that there wasn't so
 Well, we announced it on Dreamland. Listen, I've got to run. I'm really sorry, hon. I'm close to the top of the hour, and I have work to do. The
 
 [00:41:51] Art Bell:  
-Nineteen ninety six. Welcome back to the largest live overnight talk show in America. On screen calls, you name it, we'll talk about it. Lots in the news to talk about. Lots not in the news to talk about. And we are not restricted to specifically either one of those categories. Anything you want to talk about is fair game. West of the Rockies, you're on the air.
+Nineteen ninety six. Welcome back to the largest live overnight talk show in America. Unscreened calls, you name it, we'll talk about it. Lots in the news to talk about. Lots not in the news to talk about. And we are not restricted to specifically either one of those categories. Anything you want to talk about is fair game. West of the Rockies, you're on the air.
 
 [00:42:15] Caller 9:  
 Yes, Art. This is your first caller 14 years ago down in Las Vegas. How are you doing?
@@ -547,10 +547,10 @@ That's right. Well, that was in those days. Now it's the new plaza.
 Yes, indeed.
 
 [00:42:38] Caller 9:  
-Yeah, I just couldn't resist calling in tonight to say keep up the good work, Art. And I was one of the first people that ordered your book on nine eighteen of ninety five. By the way, well, I'll be darned, my
+Yeah, I just couldn't resist calling in tonight to say keep up the good work, Art. And I was one of the first people that ordered your book on nine eighteen of ninety five, by the way.
 
 [00:42:54] Art Bell:  
-Friend. I thank you, and I remember our breakfast very well indeed.
+Well, I'll be darned, my friend. I thank you, and I remember our breakfast very well indeed.
 
 [00:42:57] Caller 9:  
 Okay, one of these days I'll get up to the high desert there, and we'll have a nice chat, maybe lunch.
@@ -559,19 +559,10 @@ Okay, one of these days I'll get up to the high desert there, and we'll have a n
 Okay.
 
 [00:43:04] Caller 9:  
-See
-
-[00:43:04] Art Bell:  
-You
-
-[00:43:05] Caller 9:  
-Later.
+See you later.
 
 [00:43:05] Art Bell:  
-You take care. That's right. About ooh thirteen. Anyway, thirteen years ago, I would say. Kind
-
-[00:43:15] Unknown Speaker 3:  
-Of a long time, huh?
+You take care. That's right. About ooh thirteen. Anyway, thirteen years ago, I would say. Kind of a long time, huh?
 
 [00:43:16] Art Bell:  
 East of the Rockies, you're on the air. Hi. Hello.
@@ -595,7 +586,7 @@ Something.
 Yes.
 
 [00:43:28] Caller 10:  
-About the Freeman.
+About the Freemen.
 
 [00:43:29] Art Bell:  
 What are you going to tell me?
@@ -655,7 +646,7 @@ No, we shouldn't, sir. Is the answer?
 Well, I think that they should do something because they shouldn't be able to just sit there and hold the United States government at bay.
 
 [00:45:07] Art Bell:  
-Well, there you and I absolutely agree. Thank you. And if this latest facts is true, CBS is reporting that the freedmen are holding people there against their will. I have no way of knowing if that's so. Just that apparently CBS reported that. That's from Debbie in Baton Rouge, and that certainly casts a new light on the whole thing. Can anybody confirm that report? I think it's fairly important that we get that confirmed, denied, or admitted to, or whatever.
+Well, there you and I absolutely agree. Thank you. And if this latest fax is true, CBS is reporting that the Freemen are holding people there against their will. I have no way of knowing if that's so. Just that apparently CBS reported that. That's from Debbie in Baton Rouge, and that certainly casts a new light on the whole thing. Can anybody confirm that report? I think it's fairly important that we get that confirmed, denied, or admitted to, or whatever.
 
 [00:46:10] Art Bell:  
 West of the Rockies, you're on the air. Good morning,
@@ -682,7 +673,7 @@ Yes, sir.
 Southern California.
 
 [00:46:23] Caller 11 (Mitch):  
-Your facts, or whatever it was you're reading from last night about the bubonic plague, fleas.
+Your fax, or whatever it was you're reading from last night about the bubonic plague, fleas.
 
 [00:46:31] Art Bell:  
 Oh yes. By Ojai.
@@ -952,10 +943,10 @@ Yes, sir.
 Listen to KFAB. Of course. Fifty thousand watt blowtorch.
 
 [00:57:23] Art Bell:  
-It is from Omaha. I think it goes right over. If there's
+It is from Omaha. I think it goes right over.
 
 [00:57:25] Caller 14 (John):  
-Intelligent life out there, you know they'll be listening.
+If there's intelligent life out there, you know they'll be listening.
 
 [00:57:28] Art Bell:  
 I think KFAB on a regular basis goes right over the pole.
@@ -970,19 +961,19 @@ Oh yes.
 And I did hear it on CBS News an hour ago, and it is true. And they're also talking about there's children there that. In
 
 [00:57:58] Art Bell:  
-Bo Grites said this.
+Bo Gritz said this.
 
 [00:58:00] Caller 14 (John):  
 What's that?
 
 [00:58:01] Art Bell:  
-I said Bo Grites said this.
+I said Bo Gritz said this.
 
 [00:58:03] Caller 14 (John):  
 I don't recall who it was, but.
 
 [00:58:07] Art Bell:  
-All right, here's the facts I got from Baton Rouge. It says, " Are at CBS News top of the hour is quoting Bo Grites as saying four leaders, the Freemen, are forcing people to stay at the compound against their will, including women and children."
+All right, here's the fax I got from Baton Rouge. It says, "Art, CBS News top of the hour is quoting Bo Gritz as saying four leaders, the Freemen, are forcing people to stay at the compound against their will, including women and children."
 
 [00:58:23] Caller 14 (John):  
 Yes, that's exactly what they said, and they said they're kind of split, and.
@@ -1078,10 +1069,10 @@ You
 Know. Well, that's an awful thought that somebody would move to a county so they could get away with as much abuse as they could.
 
 [01:01:53] Caller 15 (Laurie):  
-Well, yeah, that's
+Well, yeah, that's true.
 
 [01:01:55] Art Bell:  
-True. All right. Well, thank you very much for the call. Let's just say hi to somebody east of the Rockies. You're on the air.
+All right. Well, thank you very much for the call. Let's just say hi to somebody east of the Rockies. You're on the air.
 
 [01:02:02] Caller 16 (Stephen):  
 Hello, Art. How you doing? This is Stephen from Baton Rouge, Louisiana.
@@ -1363,13 +1354,7 @@ Well,
 I suffer from lupus, and it really helps me.
 
 [01:16:00] Art Bell:  
-Oh
-
-[01:16:00] Caller 20:  
-Well, I've
-
-[01:16:01] Art Bell:  
-Heard that there are a lot. I know, I know, I know. Thank you. There are a lot of people who claim medical benefit from it, and I think that's a controversial argument. And a lot of doctors claim that there are drugs that better control nausea, better control glaucoma, and that may or that may not be. It is controversial, but there may be medical benefit. And I do say it is probably truth be known, less harmful to society, less costful, costful of less cost to society than alcohol. However, it doesn't mean that it's harmless. Marijuana upon the lungs is a very harsh substance. That might be somewhat modified if it were commercially produced with filters, as cigarettes have. But it is it is very harsh, and there is nothing that you do of that sort that is without effect. All I say is we should not lie about it to our nation's children, because we do more harm than good When we do, we'll be right back.
+Oh. Well, I've heard that there are a lot. I know, I know, I know. Thank you. There are a lot of people who claim medical benefit from it, and I think that's a controversial argument. And a lot of doctors claim that there are drugs that better control nausea, better control glaucoma, and that may or that may not be. It is controversial, but there may be medical benefit. And I do say it is probably truth be known, less harmful to society, less costful, costful of less cost to society than alcohol. However, it doesn't mean that it's harmless. Marijuana upon the lungs is a very harsh substance. That might be somewhat modified if it were commercially produced with filters, as cigarettes have. But it is it is very harsh, and there is nothing that you do of that sort that is without effect. All I say is we should not lie about it to our nation's children, because we do more harm than good when we do. We'll be right back.
 
 [01:17:42] Art Bell:  
 West of the Rockies, you're on the air.
@@ -1453,16 +1438,10 @@ Apparently, yes. Apparently, I'm sensitive to that, and apparently, there are ma
 Yes.
 
 [01:20:24] Caller 21 (Kathy):  
-And I tried to tell this to some of the doctors, and they acted like I was crazy. And I really thought I was for a while, until I started getting some affirmation. And I'm wondering, is there a group or organization or someone I can talk to about this? Because I've had
-
-[01:20:41] Art Bell:  
-This
-
-[01:20:41] Caller 21 (Kathy):  
-Kind of thing happen, and I seem to be sensitive to this. No,
+And I tried to tell this to some of the doctors, and they acted like I was crazy. And I really thought I was for a while, until I started getting some affirmation. And I'm wondering, is there a group or organization or someone I can talk to about this? Because I've had this kind of thing happen, and I seem to be sensitive to this.
 
 [01:20:44] Art Bell:  
-I, no, ma'am, I understand. Let's ask, and I will do that on the air right now. I have talked to many people who feel as that lady does, and that the pressures have been increasing. And I think it perfectly reasonable that some of you out there who are sensitive to these kinds of pressures feel them, and I would think that if you were subject to something like migraines, these kinds of pressures could easily be a trigger for that sort of thing. So I don't reject that at all, and I have had many similar calls. And if I don't know if there's a group, I would think that a lot of people would simply not relate what they're going through to anything of that sort. Any of the rest of you have anything to offer that lady? West of the Rockies, you're on the air. Hi.
+No, I, no, ma'am, I understand. Let's ask, and I will do that on the air right now. I have talked to many people who feel as that lady does, and that the pressures have been increasing. And I think it perfectly reasonable that some of you out there who are sensitive to these kinds of pressures feel them, and I would think that if you were subject to something like migraines, these kinds of pressures could easily be a trigger for that sort of thing. So I don't reject that at all, and I have had many similar calls. And if I don't know if there's a group, I would think that a lot of people would simply not relate what they're going through to anything of that sort. Any of the rest of you have anything to offer that lady? West of the Rockies, you're on the air. Hi.
 
 [01:21:43] Caller 22 (Chris):  
 Good morning, Art. This is Chris from Dawson Creek calling.
@@ -1543,10 +1522,10 @@ Yeah, well, that's really not my attitude, because it would really split up our 
 Would you say Quebec, stay? We love you.
 
 [01:24:30] Caller 22 (Chris):  
-I don't know if I would go that
+I don't know if I would go that far.
 
 [01:24:31] Art Bell:  
-Far. Like after the listen, I gotta go. I gotta go. We're at the news.
+Like after the listen, I gotta go. I gotta go. We're at the news.
 
 Thanks for the call. You take care. Thanks for talking to you.
 
@@ -1554,7 +1533,7 @@ Thanks for the call. You take care. Thanks for talking to you.
 We'll be back.
 
 [01:25:56] Art Bell:  
-What we are-live, unscreened, anything goes talk radio. And I never know what we're going to do here. We just sort of do it. So welcome. Remember, if you're outside the USA, you can still call us toll free. Get hold of the AT&T operator or the AT&T USA direct access number for your country. Dial it, or have the operator dial eight hundred eight nine three zero nine zero three. That's don't put the one in there. Just eight hundred eight nine three zero nine zero three. Internationally, I think that I will follow the advice of or the plea for an unusual line. So I am going to establish, instead of my first-time caller line, I'm now going to restrict that single number to two two categories of people, both of them very interesting: aliens and immortals. The A and I line, the A and I line, aliens and immortals. Now, what do we mean? Well, first of all, when we say aliens, we mean people who are not from this planet. We don't mean people who think they might be descendant of an alien or something. We mean real aliens. Them, those guys or gals, actually from somewhere else on a mission here to Earth, or sometimes they claim to be stranded here on Earth. So that that would qualify you as an alien from another star system, not another country. We've got plenty of those. Another star system, or even a nearby planet. I mean, who knows? And then the second category of people would be immortals. I've not heard from an immortal in, I don't know, a good three weeks. These would be people who don't die. Not those of you who don't think you're going to die, but those of you who have been around for at least what do you say, folks? 150 years minimum, 200 years, something beyond reasonably beyond the normal span of life. There are many out there who claim, who actually claim that they have lived that long? Some of them even thousands of years. So I hereby restrict the following number to aliens and/or immortals. Area code 702-727-1222. You'd be very surprised how many people claim to be in one of these categories these days, and we always question them and interview them about why they're here and what they're doing and how long they've been here, and if they're immortal, we try and pin down how they've done it. We've had some pretty gory descriptions of how they've done it, but anyway, aliens and Immortals, the A and E line at area code 702-727-1222. East of the Rockies, your call the Wild Card lines, area 702-727-1295. Okay, we're going to have to start again, partner, because you're not allowed to give your last name on the air. That's one of our only rules: no last name.
+What we are-live, unscreened, anything goes talk radio. And I never know what we're going to do here. We just sort of do it. So welcome. Remember, if you're outside the USA, you can still call us toll free. Get hold of the AT&T operator or the AT&T USA direct access number for your country. Dial it, or have the operator dial 800-893-0903. That's don't put the one in there. Just 800-893-0903. Internationally, I think that I will follow the advice of or the plea for an unusual line. So I am going to establish, instead of my first-time caller line, I'm now going to restrict that single number to two two categories of people, both of them very interesting: aliens and immortals. The A and I line, the A and I line, aliens and immortals. Now, what do we mean? Well, first of all, when we say aliens, we mean people who are not from this planet. We don't mean people who think they might be descendant of an alien or something. We mean real aliens. Them, those guys or gals, actually from somewhere else on a mission here to Earth, or sometimes they claim to be stranded here on Earth. So that that would qualify you as an alien from another star system, not another country. We've got plenty of those. Another star system, or even a nearby planet. I mean, who knows? And then the second category of people would be immortals. I've not heard from an immortal in, I don't know, a good three weeks. These would be people who don't die. Not those of you who don't think you're going to die, but those of you who have been around for at least what do you say, folks? 150 years minimum, 200 years, something beyond reasonably beyond the normal span of life. There are many out there who claim, who actually claim that they have lived that long? Some of them even thousands of years. So I hereby restrict the following number to aliens and/or immortals. Area code 702-727-1222. You'd be very surprised how many people claim to be in one of these categories these days, and we always question them and interview them about why they're here and what they're doing and how long they've been here, and if they're immortal, we try and pin down how they've done it. We've had some pretty gory descriptions of how they've done it, but anyway, aliens and Immortals, the A and E line at area code 702-727-1222. East of the Rockies, your call the Wild Card lines, area 702-727-1295. Okay, we're going to have to start again, partner, because you're not allowed to give your last name on the air. That's one of our only rules: no last name.
 
 [01:29:36] Caller 23 (Al):  
 Okay, sorry about that.
@@ -1722,25 +1701,19 @@ Yeah.
 Okay, well, you got to put the decimal in there, or we don't know what you're talking about. Ah, thirty eight ninety four point five. Why are they? Oh,
 
 [01:35:42] Caller 25:  
-Every single night they're out there playing music and noise and really computer game noises, and it's just sickening. And I've I've written to the FCC, but they don't seem
-
-[01:35:56] Caller 25:  
-To care. A friend of mine says they've been out there for
-
-[01:35:59] Caller 25:  
-Years on that frequency.
+Every single night they're out there playing music and noise and really computer game noises, and it's just sickening. And I've I've written to the FCC, but they don't seem to care. A friend of mine says they've been out there for years on that frequency.
 
 [01:36:00] Art Bell:  
-Yeah. Well, the FCC has reduced its monitoring, as you know. Yeah. And so I, I don't know. I think the best thing to do is to sort of just shame them into good behavior. Well,
+Yeah. Well, the FCC has reduced its monitoring, as you know. Yeah. And so I, I don't know. I think the best thing to do is to sort of just shame them into good behavior.
 
-[01:36:15] Unknown Speaker 4:  
-This is a good way to do it.
+[01:36:15] Caller 25:  
+Well, this is a good way to do it.
 
 [01:36:15] Art Bell:  
-I'm sure that's what you had in mind when you. That's exactly
+I'm sure that's what you had in mind when you.
 
 [01:36:18] Caller 25:  
-What I had in mind.
+That's exactly what I had in mind.
 
 [01:36:20] Art Bell:  
 All right, thirty-eight ninety-four point five. Shame, shame, shame.
@@ -1754,23 +1727,20 @@ All right. All right, sir. Go and take a look. Yeah, I will. Thank you for the c
 [01:37:10] Ross Mitchell:  
 The new version of the Coast to Coast AM app is here now, available for Android as well as iPhone. For coast insiders, it offers the ability to download the most recent shows, so you can listen to them at your leisure. The new app also has listen live and streaming features, plus recaps, contacts, and upcoming show info. Coast insiders with Android System 4.0 and above, or iPhone, check out our new app at the Google Play or iTunes stores, or link from the Coast website. Looking for the truth, you'll find it on Coast to Coast AM.
 
-[01:37:45] Unknown Speaker 5:  
+[01:37:45] Unknown Speaker 3:  
 You and I have talked about the possibility of some nation getting very close to the United States with portable missile launchers, and then you know you launch a nuke into the atmosphere, it detonates, and it's history for us technologically, isn't it?
 
-[01:38:00] Unknown Speaker 6:  
+[01:38:00] Unknown Speaker 4:  
 Absolutely. Anybody that's involved in this issue asks, why have we not been thinking about this? I hope we straighten it out before we have to pay a terrible price.
 
-[01:38:08] Unknown Speaker 7:  
+[01:38:08] Unknown Speaker 5:  
 Well, I hope so too.
 
 [01:38:18] Art Bell:  
-West
-
-[01:38:31] Art Bell:  
-Of the Rockies, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
+West of the Rockies, you're on the air. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [01:38:38] Caller 26 (War Dancer 492):  
-Oh, hey, Ark. Yeah, this is War Dancer four nine two out here in Portland, Oregon, not Oregon.
+Oh, hey, Art. Yeah, this is War Dancer four nine two out here in Portland, Oregon, not Oregon.
 
 [01:38:44] Art Bell:  
 I have got you.
@@ -1830,7 +1800,7 @@ Chuck from San Diego.
 Hi, Chuck.
 
 [01:40:44] Caller 27 (Chuck):  
-Hey, I was trying to call last night. We were doing all the Freeman stuff. I had a really a really good conundrum posed to me, and let me pose it to you. Three questions. If we had to choose between life and death, by the way, there's no right answers here. You're not being trapped. Between life and death, what would we choose? What would you choose?
+Hey, I was trying to call last night. We were doing all the Freemen stuff. I had a really a really good conundrum posed to me, and let me pose it to you. Three questions. If we had to choose between life and death, by the way, there's no right answers here. You're not being trapped. Between life and death, what would we choose? What would you choose?
 
 [01:41:07] Art Bell:  
 I am not sure of the circumstance that that that.
@@ -1920,7 +1890,7 @@ The way, this is Mark from Missouri.
 Yes, Mark.
 
 [01:44:08] Caller 28 (Mark):  
-Oh man, now I forgot. First, I was well. Here's one of the things. you know like the the freemen are talking about you know how they you know they think the Fed is doing you know something wrong. What is what is that exactly that the Fed is supposed to be doing?
+Oh man, now I forgot. First, I was well. Here's one of the things. you know like the the Freemen are talking about you know how they you know they think the Fed is doing you know something wrong. What is what is that exactly that the Fed is supposed to be doing?
 
 [01:44:29] Art Bell:  
 Well, they yes they yes sir they would take the position that constitutionally the Fed has no place printing money creating money without backing blah blah blah that the Constitution says that Congress shall be the only institution to coin money and that it shall be backed by gold and so forth and so on.
@@ -1956,10 +1926,7 @@ Yeah, I think I understand now. I I just wasn't sure about you know why they I I
 Well, that's it. Thank you very much. And that controversy aside, you know, even if they're right technically, and they technically are correct, one wrong does not justify another. It's as simple as that. It never does. Never, never, never. We'll be back.
 
 [01:47:56] Art Bell:  
-Normally that would be true, but I am reserving what would normally be my first-time caller line for aliens and immortals? Now, let us qualify what we mean by aliens: people not of Earth. People not of Earth. And with regard to immortals, I don't want to hear from anybody who says, "Oh well, I've been back several times. I'm immortal. My soul goes from person to person. I'm reincarnated." Now, we're talking
-
-[01:48:25] Art Bell:  
-Really mortals here. People have lived 150, 200, 500, a thousand years. There are many out there who claim this. So, aliens and/or immortals only at area code 702-727-1222. And I'm qualifying people on that line, so don't think you can call and just sort of wiggle your way in. East of the Rockies, you're on the air. Hello.
+Normally that would be true, but I am reserving what would normally be my first-time caller line for aliens and immortals? Now, let us qualify what we mean by aliens: people not of Earth. People not of Earth. And with regard to immortals, I don't want to hear from anybody who says, "Oh well, I've been back several times. I'm immortal. My soul goes from person to person. I'm reincarnated." Now, we're talking real immortals here. People have lived 150, 200, 500, a thousand years. There are many out there who claim this. So, aliens and/or immortals only at area code 702-727-1222. And I'm qualifying people on that line, so don't think you can call and just sort of wiggle your way in. East of the Rockies, you're on the air. Hello.
 
 [01:48:56] Caller 29:  
 Hello. Hello. Hello. Hi. I'm calling about the Chupacabra.
@@ -2022,13 +1989,7 @@ And I have something to say about the Chupacabra.
 All right.
 
 [01:51:52] Caller 30 (Wendy):  
-When I was when I was going to college, I took a history class,
-
-[01:51:54] Art Bell:  
-And
-
-[01:51:55] Caller 30 (Wendy):  
-They told us when the Spanish were searching for gold.
+When I was when I was going to college, I took a history class, and they told us when the Spanish were searching for gold.
 
 [01:51:58] Art Bell:  
 Yes.
@@ -2106,19 +2067,13 @@ Well, we-I work with a large telecommunications company, and they have been impl
 Other words, you're trying to suggest that a machine may be making decisions on its own.
 
 [01:54:07] Caller 31:  
-It's actually getting consciousness. They think the best
-
-[01:54:11] Art Bell:  
-They
-
-[01:54:11] Caller 31:  
-Can figure out. It's just okay. Where is where
+It's actually getting consciousness. They think the best they can figure out. It's just okay. Where is where
 
 [01:54:14] Art Bell:  
 Is no? This is fascinating. Where is this again, please?
 
 [01:54:17] Caller 31:  
-Well, it's happened at several places. The lab guys that come from well, it used to be AT and T. It's Lucent now.
+Well, it's happened at several places. The lab guys that come from well, it used to be AT&T. It's Lucent now.
 
 [01:54:24] Art Bell:  
 Uh huh.
@@ -2196,22 +2151,19 @@ Not even to try it. No. I'm not talking. That's disgusting. You mean? No, it's n
 They do not.
 
 [01:58:29] Caller 33 (TJ):  
-They do. They do
+They do.
 
 [01:58:30] Art Bell:  
-Not.
-
-[01:58:30] Unknown Speaker 8:  
-It's
+They do not.
 
 [01:58:30] Caller 33 (TJ):  
-Sauteed in a cream sauce. It's very good.
+It's sauteed in a cream sauce. It's very good.
 
 [01:58:33] Art Bell:  
-No, they don't. Yes,
+No, they don't.
 
 [01:58:35] Caller 33 (TJ):  
-It comes to Minneapolis.
+Yes, it comes to Minneapolis.
 
 [01:58:36] Art Bell:  
 No, oh, come on.
@@ -2505,7 +2457,7 @@ Wait.
 Do you have a copy of it? No, I don't. But this newspaper is on the internet, So perhaps we could find out more from that on that. Well, I don't have a computer.
 
 [02:15:05] Art Bell:  
-All right, I appreciate I appreciate the call, and we'll look for some cooperating evidence of that. That's horrible if it's true. Horrible if it's true. Why would anybody publish the names and addresses of jurors? I will take that with a grain of salt until I know otherwise. I just I I I just can't imagine why anybody would do that. Hi, or tonight on pay per view was the Ultimate Fighting Championship nine. It was the most boring one I've seen yet. Yeah, see, they started to get boring. I told you, I've seen better fights at the Bingo Parlor on our local Senior Citizens Center night. I've had root canals that were bloodier. I'm sure a chupacabra would starve to death on the amount of bloodshed in this competition. I can't wait till UFC 10. Daryl from Portland. Well, I'm glad that I didn't buy it. I watched one of the early ones and it was really cool. But as the UFC has progressed, it's becoming, it seems to me, more mainline, sort of more rules, you know, and less blood and gore and less, less really, let's get it on and until somebody drops. That's what it seemed like in the beginning, and then they moved away from that. It got boring, so I haven't paid my money for it recently. I mean, they ought to just-they ought to just keep it the way they began it. So many things are ruined, it seems to me, by change. Hiart. On the surface, the Argus project to listen for extraterrestrial radio signals sounds interesting, but the odds of hearing any sort of off-world signals are nearly beyond calculation. I don't know. Here on Earth, and through the millions of years of Earth's history, we've been reliably using radio for a mere 70 to 80 years. At this point in time, we're on the brink of moving to digital communication modes that sound just like normal background noise and are indecipherable if you don't have the proper decoding equipment. Now that's true. Conventional radio may be around another seventy or eighty years. What are the chances of our use of conventional radio technology for a hundred and fifty years or so, overlapping with some off-world civilization's use of the same type of technology at some point in the millions of years of their planet's history? Moreover, do we really want anyone out there to know we're here? I understand the Arecibo radio telescope in Puerto Rico has been used to transmit radio signals to deep space in recent years. Could this be the reason unearthly, leathery-looking little fellows with red eyes have been flocking to Puerto Rico and the Americas have the chupacabras locked on to the welcoming Arecibo beacon and followed it to Earth, where they found a motherload of warm-blooded creatures to feed upon. Instead of trying to contact extraterrestrial life forms, I think we need to shut off all these radio beacons with their sappy, touchy-feely welcome messages. You never know what kind of scumbags, freeloaders, and/or bloodsuckers might show up if you leave your door open and ask anyone to feel free to drop in. Bob in Catch Can, Alaska. Bob, that that that bears some serious thought, and I appreciate that. Facts. Good morning. You're on the air, coast to coast AM with Art Bell.
+All right, I appreciate I appreciate the call, and we'll look for some corroborating evidence of that. That's horrible if it's true. Horrible if it's true. Why would anybody publish the names and addresses of jurors? I will take that with a grain of salt until I know otherwise. I just can't imagine why anybody would do that. Hi, Art. Tonight on pay per view was the Ultimate Fighting Championship nine. It was the most boring one I've seen yet. Yeah, see, they started to get boring. I told you, I've seen better fights at the Bingo Parlor on our local Senior Citizens Center night. I've had root canals that were bloodier. I'm sure a chupacabra would starve to death on the amount of bloodshed in this competition. I can't wait till UFC 10. Daryl from Portland. Well, I'm glad that I didn't buy it. I watched one of the early ones and it was really cool. But as the UFC has progressed, it's becoming, it seems to me, more mainline, sort of more rules, you know, and less blood and gore and less, less really, let's get it on and until somebody drops. That's what it seemed like in the beginning, and then they moved away from that. It got boring, so I haven't paid my money for it recently. I mean, they ought to just-they ought to just keep it the way they began it. So many things are ruined, it seems to me, by change. Hi, Art. On the surface, the Argus project to listen for extraterrestrial radio signals sounds interesting, but the odds of hearing any sort of off-world signals are nearly beyond calculation. I don't know. Here on Earth, and through the millions of years of Earth's history, we've been reliably using radio for a mere 70 to 80 years. At this point in time, we're on the brink of moving to digital communication modes that sound just like normal background noise and are indecipherable if you don't have the proper decoding equipment. Now that's true. Conventional radio may be around another seventy or eighty years. What are the chances of our use of conventional radio technology for a hundred and fifty years or so, overlapping with some off-world civilization's use of the same type of technology at some point in the millions of years of their planet's history? Moreover, do we really want anyone out there to know we're here? I understand the Arecibo radio telescope in Puerto Rico has been used to transmit radio signals to deep space in recent years. Could this be the reason unearthly, leathery-looking little fellows with red eyes have been flocking to Puerto Rico and the Americas? Have the chupacabras locked on to the welcoming Arecibo beacon and followed it to Earth, where they found a mother lode of warm-blooded creatures to feed upon? Instead of trying to contact extraterrestrial life forms, I think we need to shut off all these radio beacons with their sappy, touchy-feely welcome messages. You never know what kind of scumbags, freeloaders, and/or bloodsuckers might show up if you leave your door open and ask anyone to feel free to drop in. Bob in Ketchikan, Alaska. Bob, that bears some serious thought, and I appreciate that fax. Good morning. You're on the air, Coast to Coast AM with Art Bell.
 
 [02:18:46] Caller 36:  
 Good evening. Is that Art?
@@ -2577,25 +2529,19 @@ Okay.
 Ah, first briefly, did you come to any conclusions as to if Edgar Mitchell convinced Richard Hoagland or vice versa? In either way.
 
 [02:24:28] Art Bell:  
-Well, the interview was absolutely incredible, and I'm still digesting the way it went. How much of it did you get to hear? I heard all, but it kind of faded in and out. I
+Well, the interview was absolutely incredible, and I'm still digesting the way it went. How much of it did you get to hear?
 
 [02:24:41] Caller 37:  
-Have you on WHAM, which is
+I heard all, but it kind of faded in and out. I have you on WHAM, which is
 
 [02:24:44] Art Bell:  
 In Rochester.
 
 [02:24:45] Caller 37:  
-Yeah, and it kind of goes in and out at that time of the
+Yeah, and it kind of goes in and out at that time of the day. Yes, but I heard all but like the last five minutes of it.
 
 [02:24:48] Art Bell:  
-Day. Yes, but I heard all but like the last five minutes of it. All right, what we're going to do tomorrow night, and I believe WHAM does carry it. We're going to repeat the interview beginning in the first hour, so that the three hours of interview will be carried in total by those radio stations that that carry the first three hours. Typically, WHAM, for example. Yeah, it was magical, is all I can say, and I think that Gordon Edgar, rather not Gordon Cooper, Edgar Mitchell. I guess if you want my assessment, over the three hours they found more to agree on than I would have thought they could have in a million years,
-
-[02:25:34] Caller 37:  
-And
-
-[02:25:34] Art Bell:  
-Edgar Mitchell, by the end of it, it's a remarkable thing to hear. Agreed to look more closely at Mr. Hoagland's evidence.
+All right, what we're going to do tomorrow night, and I believe WHAM does carry it. We're going to repeat the interview beginning in the first hour, so that the three hours of interview will be carried in total by those radio stations that that carry the first three hours. Typically, WHAM, for example. Yeah, it was magical, is all I can say, and I think that Gordon Edgar, rather not Gordon Cooper, Edgar Mitchell. I guess if you want my assessment, over the three hours they found more to agree on than I would have thought they could have in a million years, and Edgar Mitchell, by the end of it, it's a remarkable thing to hear, agreed to look more closely at Mr. Hoagland's evidence.
 
 [02:25:45] Caller 37:  
 Great.
@@ -2622,13 +2568,7 @@ I have thought for some time that there have been has been like an increase in t
 Right.
 
 [02:26:04] Caller 37:  
-And I think that the the effect in the earth plane, if you will, that that happens is that if you have been searching for the truth and if your consciousness has been raised because of it, I think that the quickening will enlighten you more and more, make you more and more aware of the truth. And I think that if you have not been, if you've been dodging the truth,
-
-[02:26:29] Art Bell:  
-And
-
-[02:26:29] Caller 37:  
-If you've been not really doing what you're supposed to do in the Earth existence, and that is to learn and to be, I think that it'll have a destructive effect on you, where you become out of control and perhaps flip out, if you will, and and you know just commit mayhem, you know, go nuts, get on drugs.
+And I think that the the effect in the earth plane, if you will, that that happens is that if you have been searching for the truth and if your consciousness has been raised because of it, I think that the quickening will enlighten you more and more, make you more and more aware of the truth. And I think that if you have not been, if you've been dodging the truth, and if you've been not really doing what you're supposed to do in the Earth existence, and that is to learn and to be, I think that it'll have a destructive effect on you, where you become out of control and perhaps flip out, if you will, and and you know just commit mayhem, you know, go nuts, get on drugs.
 
 [02:26:55] Art Bell:  
 No, we've got a lot of people doing all of the latter, don't we?
@@ -2658,13 +2598,7 @@ Well, they don't, but we force them to.
 You force them to.
 
 [02:28:28] Caller 38:  
-Yes, sir. And and a a a rum and coke on another planet is called a kubur labre. Every time you guys say that word,
-
-[02:28:37] Art Bell:  
-I
-
-[02:28:37] Caller 38:  
-Think I can never say the correct pronunciation of that alien because I'm going to say it's a kubur labre, and then I'm going to call in and say it. And I just want to start off with saying I cannot pronounce that word.
+Yes, sir. And a rum and coke on another planet is called a kubur labre. Every time you guys say that word, I think I can never say the correct pronunciation of that alien because I'm going to say it's a kubur labre, and then I'm going to call in and say it. And I just want to start off with saying I cannot pronounce that word.
 
 [02:28:49] Art Bell:  
 Well, that's all right. I can barely pronounce it myself.
@@ -2760,7 +2694,7 @@ Well, that's proof to the proof that what people were saying before that they we
 Well, I think, sir, what's actually going to happen is that there is going to be a devaluation. There has to be a devaluation. The only way we're ever going to handle the the debt, you know, and the interest on the debt, which will eventually take over every spare dollar we have, is clearly going to be a devaluation. That's where it's headed. It
 
 [02:33:13] Caller 39 (Gary):  
-Seems like inflation makes the makes it worse. But anyway, I wanted to get to the freemen and the way people seem to want to go in with some kind of a dynamic entry. First of all, I consider these people inconsiderate of the others of the innocents who are in there.
+Seems like inflation makes the makes it worse. But anyway, I wanted to get to the Freemen and the way people seem to want to go in with some kind of a dynamic entry. First of all, I consider these people inconsiderate of the others of the innocents who are in there.
 
 [02:33:30] Art Bell:  
 I do too.
@@ -2810,7 +2744,7 @@ Oh, I did. It was really cool. I don't think that it does, or other people will 
 [02:36:46] Caller 40:  
 Well, speaking of natural disasters, we had the military helicopters crash a while back. We we had the crash of that little girl Cessna and many others. The one recently down in Florida is it like an extended Bermuda Triangle? Is that a plausible theory?
 
-[02:37:03] Caller 40:  
+[02:37:03] Art Bell:  
 I don't think so. And you know, you cited several air crashes, but still, you know, I mean, they're so correct when they say it's the safest way to travel. Even if it's white, I'm a white knuckle flyer. I don't mind telling you, I am, and it's because I'm not in control-just absolutely not in control. No parachutes, plane goes down, crashes. That's it, baby. You're with it. So I'm a white knuckle flyer, takeoffs, landings, particularly, but white knuckle period. Man, we were coming back from Tokyo last year. Oh, boy, did we hit some rough air. I mean, and I was in a big 747. I thought the wings were going to come off that thing. It was like buckle in, or you're going to hit the ceiling, and you would have. It's still the safest way to fly. There's what 50,000 people killed on the highways. That's where most of the people are dying. You're talking about 100, 200, 300, 400 people dying, 500 a year in airplanes compared to what 50,000 or more on the highways. doesn't doesn't help me though. I'm still I'm white knuckle flyer.
 
 [02:38:52] Art Bell:  
@@ -2828,11 +2762,8 @@ Okay, how's that?
 [02:39:06] Art Bell:  
 That's better.
 
-[02:39:07] Unknown Speaker 9:  
-That's
-
-[02:39:08] Art Bell:  
-Better. Now you sound like a real immortal.
+[02:39:07] Art Bell:  
+That's better. Now you sound like a real immortal.
 
 [02:39:10] Caller 41:  
 Yeah.
@@ -2841,10 +2772,10 @@ Yeah.
 How long have you been around?
 
 [02:39:12] Caller 41:  
-How long have I been around? Since nineteen
+How long have I been around? Since 1919.
 
 [02:39:16] Art Bell:  
-Nineteen. Nineteen nineteen. Mm hmm. And and yet you sound, well, like you might be in your thirties.
+1919. Mm hmm. And and yet you sound, well, like you might be in your thirties.
 
 [02:39:22] Caller 41:  
 No, I'm seventy-seven.
@@ -2966,11 +2897,8 @@ Hello, Mister Arkell. This is your alien friend.
 [02:47:10] Art Bell:  
 Oh, now I like this voice.
 
-[02:47:11] Caller 45:  
-I
-
-[02:47:12] Art Bell:  
-Like this voice.
+[02:47:11] Art Bell:  
+I like this voice.
 
 [02:47:13] Caller 45:  
 I sent you many Do you remember me with my big eyes that I draw, and my brows that hang far and long like antennas?
