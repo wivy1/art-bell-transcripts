@@ -32,7 +32,7 @@ It's breathtaking, and it never gets old.
 All right, so here we go. I did see you, by the way, on the World Series of Poker. That was fascinating. They showed you rattling off five miles a minute, and you know. But I want to know. I guess everybody wants to know how you do it.
 
 [00:02:31] Scott Flansburg:  
-Well, if I would have met you or interviewed with you years ago, I would have just told you I had all kinds of shortcuts and tricks and ideas on how to make mental math fun and easy. And that's what I was selling for years. And a few years ago, I had an epiphany about numbers and the secret of numbers revealed itself to me. And I would love to share it with you tonight.
+Well, if I would have met you or interviewed with you years ago, I would have just told you that I had all kinds of shortcuts and tricks and ideas on how to make mental math fun and easy. And that's what I was selling for years. And a few years ago, I had an epiphany about numbers and the secret of numbers revealed itself to me. And I would love to share it with you tonight.
 
 [00:02:52] Art Bell:  
 The secret of numbers revealed itself to you.
@@ -218,7 +218,7 @@ I can't. You know, it's consuming sometimes. People, you know, it's like everybo
 Well, sure.
 
 [00:16:11] Scott Flansburg:  
-But if you're innumerate, which is illiterate with numbers, which a lot of people have because they've just never tried, I believe that's contagious. You know, kids are getting it from parents every day. It's perpetuating itself, and the only difference that ever is going to occur is when people have a new opportunity and a new way see numbers.
+But if you're innumerate, which is illiterate with numbers, which a lot of people have because they've just never tried, I believe that's contagious. You know, kids are getting it from parents every day. It's perpetuating itself, and the only difference that ever is going to occur is when people have a new opportunity and a new way to see numbers.
 
 [00:16:30] Art Bell:  
 All right. Well, here's a question for you. Music, beyond any question, is mathematical.
@@ -407,7 +407,7 @@ It might. Scott, here's another one for you. With really, really brilliant peopl
 Well, mine was 36, where my calendar and the nine theory and the matrix. I discovered what's called the math matrix, and people can see that. The site that you have is connected to, and it's a grid that goes 0 through 99, and I woke up with that one night, and that's going to be in every classroom in the country within the next year. It's called the Math Matrix, and it's just a grid that 0 through 99, and it reveals nine patterns in numbers that nobody ever noticed. And I introduced it at the National Math Convention, Art, where there were 500 math teachers that teach teachers math and write curriculum standards, and I showed them that every number in the universe goes down to nine. And I turned around and I said, "How many of you knew that before you walked in the room today?" And not one teacher raised their hand, and so that just blew my mind. And then I was the keynote speaker in Amsterdam at the National Math Convention there, and I went to the World Mental Math Championships in Germany last year and met the top seventeen human calculators in the world. It was the funnest four days of my life. It was amazing to talk to guys that think like I do. And yeah.
 
 [00:31:37] Art Bell:  
-What was that like? I mean, you meet another person who can do. And by the way, was it all guys?
+What was that like? I mean, you meet another person who can do it. And by the way, was it all guys?
 
 [00:31:43] Scott Flansburg:  
 No, great question. One girl. She was from Germany and was held in Germany. And there was three or four German guys, people from India, Pakistan, Libya. You know, the square root king. Yeah, but
@@ -416,7 +416,7 @@ No, great question. One girl. She was from Germany and was held in Germany. And 
 There's just one girl.
 
 [00:31:56] Scott Flansburg:  
-One girl from Germany, and she was amazing. She did. She went for the overall. There were six contests. I just set my world record for my counting skills at 36, and nobody could beat that. I met the multiplication king, the guy from Germany who can multiply two eight-digit numbers together in less than 30 seconds, which is no big deal to most people, but it's mind-boggling because I, you know, I was there, knew what he was doing, and we. The other thing we had was a human calendar contest. There was about a half dozen of us that could all calculate the days of the week instantly, and so they have six people lined up, and a judge yell out a date, and six people yell the date, and the girl was part of that too. It was just fascinating, and we learned so much about each other about how we see numbers and why we think the way we do. And I introduced the nine thing to everybody from every country, and they all took it back with them, and none of them have sent me anything to show me documentation that it existed there before.
+One girl from Germany, and she was amazing. She did. She went for the overall. There were six contests. I just set my world record for my counting skills at 36, and nobody could beat that. I met the multiplication king, the guy from Germany who can multiply two eight-digit numbers together in less than 30 seconds, which is no big deal to most people, but it's mind-boggling because I, you know, I was there, knew what he was doing, and we. The other thing we had was a human calendar contest. There was about a half dozen of us that could all calculate the days of the week instantly, and so they have six people lined up, and a judge yell out a date, and six people yell out the date, and the girl was part of that too. It was just fascinating, and we learned so much about each other about how we see numbers and why we think the way we do. And I introduced the nine thing to everybody from every country, and they all took it back with them, and none of them have sent me anything to show me documentation that it existed there before.
 
 [00:32:50] Art Bell:  
 Huh?
@@ -590,7 +590,7 @@ You know, that's a fascinating reality is the consciousness.
 Do you want to take? I frequently ask guests to take a stab at what consciousness is to define it.
 
 [00:41:35] Albert Taylor:  
-Well, I have to come from my experience in and having these out-of-body experiences because I believe truly that it is independent of the physical body because I have traveled out of the body so many times and I consciously control where I've been going and have been places and verified it later on. So I believe, like the title of my book, maybe that is truly what the soul is. Maybe that consciousness and everything that we are is that mind and that consciousness. So maybe it is the soul, and that's the best way I can understand, and it makes sense to me.
+Well, I have to come from my experience in and having these out-of-body experiences because I believe truly that it is independent of the physical body because I have traveled out of the body so many times and I consciously control where I've been going and have been places and verified it later on. So I believe, like the title of my book, maybe that is truly what the soul is. Maybe that consciousness and everything that we are is that mind and that consciousness. So maybe it is the soul, and that's the best way I can understand it, and it makes sense to me.
 
 [00:42:10] Art Bell:  
 Yeah, I you know, it's that's as good as any, as far as I'm concerned, as good as any.
@@ -752,13 +752,13 @@ Are really amazing.
 Please do it.
 
 [00:52:28] Albert Taylor:  
-The second one was - by this time I thought, well, I want - I mentioned to a friend of mine at the space station division, and she was a metaphysician at that time. I didn't know what that was. I'd never heard of because you know I was Catholic, and she said, "Well, you know, I think you're having you're astrally projecting," and I didn't know what astral projection was. I thought it was Astro, like the dog on the Jetsons. I had no idea what that meant.
+The second one was - by this time I thought, well, I want - I mentioned to a friend of mine at the space station division, and she was a metaphysician at that time. I didn't know what that was. I'd never heard of it because you know I was Catholic, and she said, "Well, you know, I think you're having you're astrally projecting," and I didn't know what astral projection was. I thought it was Astro, like the dog on the Jetsons. I had no idea what that meant.
 
 [00:52:51] Art Bell:  
 Yes.
 
 [00:52:51] Albert Taylor:  
-And she said, "You can leave your body and visit people." I said, "Well, I think I had an experience with this doctor," but she said, "I tell you what, next time come visit me." And I thought, "Okay." So the same sequence of events happened before. I floated out of body. I made my request. I want to see my friend. And the next thing I had these hands grab me the same way, push pull me through the air. I ended up the location I ended up in was this apartment in a dining room, and I looked around, and the first thing I noticed was that in the dining room there was this humongous chandelier. I mean, it was it dwarfed the dining room, and it literally didn't look like it belonged. And I thought, okay, that's a good thing to remember. Then I moved down the hallway, and there was last door on the right. I moved into that bedroom, and the strangest thing is that normally when you have twin beds in a room, the window's in the center, and the twin beds on either side. But this window was in the corner of the room, and I thought, well, that's kind of strange. And I looked out the window, and half of it was blocked by a telephone pole. And then I looked out, and I could see the alleyway below and an apartment building across the way. So I returned exactly the way I did on the night that I saw the doctor. Literally was slammed in my body again, or under the bed, jumped up and wrote all this down.
+And she said, "You can leave your body and visit people." I said, "Well, I think I had an experience with this doctor," but she said, "I tell you what, next time come visit me." And I thought, "Okay." So the same sequence of events happened before. I floated out of body. I made my request. I want to see my friend. And the next thing I had these hands grab me the same way, push pull me through the air. I ended up the location I ended up in was this apartment in a dining room, and I looked around, and the first thing I noticed was that in the dining room there was this humongous chandelier. I mean, it was it dwarfed the dining room, and it literally didn't look like it belonged. And I thought, okay, that's a good thing to remember. Then I moved down the hallway, and there was the last door on the right. I moved into that bedroom, and the strangest thing is that normally when you have twin beds in a room, the window's in the center, and the twin beds on either side. But this window was in the corner of the room, and I thought, well, that's kind of strange. And I looked out the window, and half of it was blocked by a telephone pole. And then I looked out, and I could see the alleyway below and an apartment building across the way. So I returned exactly the way I did on the night that I saw the doctor. Literally was slammed in my body again, or under the bed, jumped up and wrote all this down.
 
 Well, when I went to work, I got a chance to see my friend, and I said, you know, I think I had another one of those lucid dream-like experiences. But I said I ended up in this dining room with this humongous chandelier, and she said, you know, I bought that chandelier, I bought this huge chandelier at a swap meet, and it's really too big for my dining room. But I couldn't bear to let it sit in the box and get dusty, so I decided to hang it up. And I thought, well, okay, that's an interesting coincidence. Then I said, you know, I went down to this room, the third one on the right, and I went in, and it had a really odd window in the corner. And she said, before I could even tell her anymore, she said, I don't. She said that's the strangest room in my apartment. I don't know why they put the window in the corner because you can't see out of it very well because half of it is blocked by a telephone pole. And I thought, oh my god,
 
@@ -913,7 +913,7 @@ Yeah.
 I think that was amazing.
 
 [01:04:08] Art Bell:  
-Well, it was an amazing, truly amazing experience, Albert. I was outside my body for just what seemed to be a very few instants, but oh man, there was no question about it. I absolutely was outside my body. I was within visual distance out my hotel room of the Eiffel Tower, and with Ramona in bed and asleep, and all of a sudden, just for no apparent reason whatsoever, kaboom! I was up above it. I was in. I can only remember it as absolute, indescribable joy.
+Well, it was an amazing, truly amazing experience, Albert. I was outside my body for just what seemed to be a very few instants, but oh man, there was no question about it. I absolutely was outside my body. I was within visual distance out of my hotel room of the Eiffel Tower, and with Ramona in bed and asleep, and all of a sudden, just for no apparent reason whatsoever, kaboom! I was up above it. I was in. I can only remember it as absolute, indescribable joy.
 
 [01:04:46] Albert Taylor:  
 Yeah.
@@ -925,7 +925,7 @@ It was. It was total contentment and joy, and it lasted about that long.
 Right.
 
 [01:04:53] Art Bell:  
-And I was back, and I was scared, and I woke Ramona, and I said, "My God, what? You're not going to believe this. You've got to wake up, and I've got to tell you about this." And I was extremely excited.
+And I was back, and I was scared, and I woke Ramona up, and I said, "My God, what? You're not going to believe this. You've got to wake up, and I've got to tell you about this." And I was extremely excited.
 
 [01:05:03] Albert Taylor:  
 I know you were so excited. You called me.
@@ -1378,7 +1378,7 @@ I've been able to leave the astral body behind and travel in what I call the lig
 Okay, so you're like a black belt soul traveler.
 
 [01:28:52] Albert Taylor:  
-I never heard that term before, but -
+I never heard that term before, but I think I'll use it.
 
 [01:28:54] Art Bell:  
 I just made it up. I just made it up. I mean, obviously, you are able to go on these higher planes.
@@ -2416,7 +2416,7 @@ Hello. How are you both doing tonight?
 Quite well, thank you.
 
 [02:13:31] Caller 6:  
-Okay, I would like to relate some of my experiences and then get your input on, if that's okay.
+Okay, I would like to relate some of my experiences and then get your input on them, if that's okay.
 
 [02:13:35] Art Bell:  
 If you can do it fairly quickly.
