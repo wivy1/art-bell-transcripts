@@ -2557,7 +2557,7 @@ Oh yeah, we've definitely heard of that, and you know I really think that plays 
 [02:52:02] Art Bell:  
 That the location retains. Well, is there any way of going back to find out if there ever was a bathtub in that room, a pool in that room, something?
 
-[02:52:12] Unknown Speaker 15:  
+[02:52:12] Barbara McBeath:  
 I'm researching that now.
 
 [02:52:14] Art Bell:  
