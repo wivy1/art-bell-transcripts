@@ -649,7 +649,7 @@ We find that out of every hundred, between anywhere between seventy-nine and eig
 [00:58:31] Art Bell:  
 All right, that's exactly where we're going to stop, and that will set up what you're about to hear. Good morning, Gordon-Michael Scallion is here. This is CBC.
 
-[00:59:01] Ross Mitchell:  
+[00:59:01] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:59:27] Art Bell:  
@@ -852,7 +852,7 @@ It's just the beginning. It's, it's, you know, it's, it's like, you know, the 32
 [01:19:05] Art Bell:  
 The beginning is now. Gordon, stay there. We'll be right back to you. This is CBC.
 
-[01:19:18] Ross Mitchell:  
+[01:19:18] Ross Mitchell (recording):  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [01:19:49] Art Bell:  
@@ -1058,7 +1058,7 @@ And so I think as I develop and I get more more background information and more 
 [01:40:32] Art Bell:  
 All right, Gordon, that's a good place to hold it. Hold it right there. Gordon-Michael Scallion is my guest. You can order a copy of this program beginning now by calling 1-800-917-4278. That's 1-800-917-4278. We'll be right back.
 
-[01:41:00] Ross Mitchell:  
+[01:41:00] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:41:22] Art Bell:  
