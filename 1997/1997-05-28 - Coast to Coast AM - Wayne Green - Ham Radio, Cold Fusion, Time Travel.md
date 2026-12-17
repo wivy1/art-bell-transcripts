@@ -20,7 +20,7 @@ That's a thousand editorials.
 A thousand editorials. Yeah. Thousand editorials. Having just done even the third of the things that I read on this list, you should be at least as rich as Bill Gates.
 
 [00:03:17] Wayne Green:  
-Well, I have never had any interest in money. It's always kind of come by accident and surprise me. And I've never done any of these things with the purpose of making money. I've done things because I look around, somebody ought to do that, and I give up and I say, "Okay, I'll do it."
+Well, I have never had any interest in money. It's always kind of come by accident and surprised me. And I've never done any of these things with the purpose of making money. I've done things because I look around, somebody ought to do that, and I give up and I say, "Okay, I'll do it."
 
 [00:03:38] Art Bell:  
 You know what I think your problem is, Wayne? You do it before anybody else does it. You get done with it, go on to something else. Then somebody else comes along and says, "Ooh, look at that!" And they get into the business. They begin to market whatever it was, and they get rich.
@@ -635,7 +635,7 @@ Well, it's a little difficult because you need a calorimeter and you need a way 
 All right, well hold that description and we'll get into it when we get back. Wayne Green is my guest, publisher of 73 Magazine, and generally considered to be a boil on the butt of the ARRL. Inside stuff. I'm Art Bell.
 
 [00:41:50] Art Bell:  
-One thing I figured out is we're not going to go back where we came from, and we're about to go on to whatever is next. Subject of my book, and the only time you're going to hear about it tonight, I think, it's called The Quickening. The first edition, the first printing, never get it right. First printing of my book sold out in two weeks, and then I didn't have it for a month. We finally got it again for immediate shipment. You can get an autographed copy of The Quickening, and they tell me it's going very quickly now. Hence, not much advertising. If you want a first edition signed copy of The Quickening, pay close attention because I may not mention it again tonight. And they're just they're going past again. It's great in one way, and it's a drag in another.
+One thing I figured out is we're not going to go back where we came from, and we're about to go on to whatever is next. The subject of my book, and the only time you're going to hear about it tonight, I think, it's called The Quickening. The first edition, the first printing, never get it right. First printing of my book sold out in two weeks, and then I didn't have it for a month. We finally got it again for immediate shipment. You can get an autographed copy of The Quickening, and they tell me it's going very quickly now. Hence, not much advertising. If you want a first edition signed copy of The Quickening, pay close attention because I may not mention it again tonight. And they're just they're going fast again. It's great in one way, and it's a drag in another.
 
 And by the way, in the category, the continuing category of things quickening, the tornadoes just experienced near Austin are probably the worst I've ever seen. I'm sure a lot of you have seen the photographs by now. Many dead, many missing. Most of the missing, unless there is a miracle, are presumed dead. Our weather is worsening. The National Weather Service now says to expect a horrendous hurricane season. That's on the way. The bad news, really, or the quickening news, if you will, just keeps coming. There is a new staph infection I'll read a little bit about this as we go on this morning with Wayne. There is a new staph infection for which there is apparently no cure. For the first time in all of history, they are now saying that they have one now that may be unstoppable. It's a brand new strain that was discovered in a Japanese infant showing resistance for the first time against the very best antibiotic we've got-the one they use as an antibiotic of last resort. This may be very bad news, folks, and it eats it alive. So there are samples on the way to the CDC in Atlanta right now, and they're going to take a look. But it may be that in the race of antibiotics versus little things that will get us, the little things which I try never to let bother me may be winning at the moment or about to.
 
@@ -1025,7 +1025,7 @@ All right. What I do is explain. Look, find out some field that is so much fun t
 Right.
 
 [01:07:56] Wayne Green:  
-And find an entrepreneur in that field with a small company, and go in there and say, "Look, you have a bunch of things that need to be done that nobody's doing. I will do them, and if I don't know how to do them, I'll learn." And you have a job right then and there. I don't care whether you're years old or 70, you've got a job because that fellow has a bunch of things that he needs done, and he has nobody to do them. And then what you do is learn the fundamentals of entrepreneurialism on his money. OPM, it's called other people's money.
+And find an entrepreneur in that field with a small company, and go in there and say, "Look, you have a bunch of things that need to be done that nobody's doing. I will do them, and if I don't know how to do them, I'll learn." And you have a job right then and there. I don't care whether you're 17 years old or 70, you've got a job because that fellow has a bunch of things that he needs done, and he has nobody to do them. And then what you do is learn the fundamentals of entrepreneurialism on his money. OPM, it's called other people's money.
 
 [01:08:33] Art Bell:  
 Right.
@@ -1052,7 +1052,7 @@ Yes.
 He's got a job. I have not. I don't think I've ever had an employee like that. I have tried real hard, and I've had a couple thousand employees down through the years, and I have tried everything that I know to motivate them and say, "Look, golly, if you'll read some books on how to sell, just think how much better you'll be able to sell advertising or be able to sell this product." And I can't get them to do it. I go to conferences and make tape recordings of people that are telling how to do these various things, how to sell, how to you know, how to get subscriptions and so forth. And I say, "I have all these tapes here. Listen to the tapes." I can't get them to listen to the tapes.
 
 [01:09:36] Art Bell:  
-I know. One other thing I found out is that regarding motivation, money is not really an answer that. In other words, if you have an employee and you give them a substantial raise, there will be a short spike in their productivity, and it will fall right back down very shortly to the same level it was at before.
+I know. One other thing I found out is that regarding motivation, money is not really an answer to that. In other words, if you have an employee and you give them a substantial raise, there will be a short spike in their productivity, and it will fall right back down very shortly to the same level it was at before.
 
 [01:09:59] Wayne Green:  
 This applies to every person that's listening right now. And the last time I was on, I got an awful lot of response. You know, really amazing. But I just did a survey to find out, and I found out that eighty-eight percent of those people never went to step two. In other words, I sent them a list of the booklets that I have.
@@ -1568,7 +1568,7 @@ That's your answer, Colin.
 Well, I am pursuing it in college, as in that way. So there are certain opportunities.
 
 [01:39:36] Wayne Green:  
-Forbes magazine published an article, very well-researched article, showing that less than two percent of the artists on the major labels ever make a nickel of royalties.
+Forbes magazine published an article, a very well-researched article, showing that less than two percent of the artists on the major labels ever make a nickel of royalties.
 
 [01:39:48] Art Bell:  
 All right, you better ask your esoteric question.
@@ -1759,7 +1759,7 @@ And I do wish that people wouldn't ask for the list unless they really want to d
 But the offer is, if they will send you a self-addressed-
 
 [01:49:12] Wayne Green:  
-So they don't even have to do that. Just send me their name and address, and I send them a list.
+So they don't even have to do that. Just send me their name and address, and I'll send them a list.
 
 [01:49:16] Art Bell:  
 Really?
@@ -1927,7 +1927,7 @@ Enterprise, Oregon.
 Okay.
 
 [01:55:27] Caller 4 (Joy):  
-My name is Joy. It's a great show, you guys. Your laughter is just wonderful. To make a great team, I've got a couple things for you, Art. Congratulations on your book and-
+My name is Joy. It's a great show, you guys. Your laughter is just wonderful. You two make a great team. I've got a couple things for you, Art. Congratulations on your book and-
 
 [01:55:37] Art Bell:  
 Thank you.
@@ -2542,7 +2542,7 @@ Been a real pleasure to talk to you, Art. I've been trying ever since Mel's Hole
 That's a long time. Ever since Mel's Hole, my.
 
 [02:28:48] Caller 9:  
-It's been a like pulling hen's teeth to get in, but your phone system is really great.
+It's been a like pulling hen's teeth to get in, but your new phone system is really great.
 
 [02:28:54] Art Bell:  
 No more tooth pulling, please.
