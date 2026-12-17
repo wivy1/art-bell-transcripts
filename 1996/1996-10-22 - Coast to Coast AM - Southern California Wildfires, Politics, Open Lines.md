@@ -232,10 +232,10 @@ All right, right. Thank you. Wildcard line, you're on the air. Good morning.
 Hey, Art, how you doing?
 
 [00:21:34] Art Bell:  
-I'm doing
+I'm doing good.
 
 [00:21:36] Caller 3:  
-Good. Hey, the deal with the calls that was chupacabras.
+Hey, the deal with the calls that was chupacabras.
 
 [00:21:40] Art Bell:  
 Ah, now how do you know that?
@@ -322,7 +322,7 @@ No. Are you a white supremacist, sir?
 No, I'm not.
 
 [00:22:57] Art Bell:  
-Are you Are you worried that they're going to take over the country?
+Are you worried that they're going to take over the country?
 
 [00:23:01] Caller 4:  
 Well, I'm a little concerned about it. They've been caught in all these places, blowing up in Oklahoma City,
@@ -396,7 +396,7 @@ No, I was hoping maybe you had heard about it or heard something about it, you k
 [00:24:45] Art Bell:  
 No, it's a good experiment for people to try, though. If your water ignites, gee, I'd you need a filtering system.
 
-[00:24:56] Unknown Speaker 2:  
+[00:24:56] Caller 5 (Rob):  
 Yeah.
 
 [00:24:57] Art Bell:  
@@ -411,7 +411,7 @@ Well, we're doing the best we can, sir.
 [00:25:16] Caller 5 (Rob):  
 It's just an idea, and one last little quick thing. Have you ever heard? There's a band called Dead Can Dance. Yeah, I know you did the reverse speech.
 
-[00:25:25] Unknown Speaker 3:  
+[00:25:25] Art Bell:  
 Yes.
 
 [00:25:25] Caller 5 (Rob):  
@@ -466,7 +466,7 @@ Well, you know what happens? The satellite dishes fill up with snow, and when th
 Well, I was trying to catch you here on another one, and I'm catching you out of San Antonio.
 
 [00:27:15] Art Bell:  
-WAI.
+WOAI.
 
 [00:27:16] Caller 6 (Rusty):  
 Okay, but it does not seem that I'm hearing the same program as I just clicked in, and you were still talking. I just flipped my
@@ -487,7 +487,7 @@ And said that the quickening was the Earth's reaction to the blemishes of man.
 That's pretty much right on.
 
 [00:27:48] Caller 6 (Rusty):  
-I believe. Two things that I wanted to ask you, or one thing I wanted to ask you about, and the other one is I wanted to comment on. One was is Miss Linda Howell that you have on Sunday nights. I don't get to hear Dreamland each Sunday. I'm trying to get me a Reel-Talk,
+I believe. Two things that I wanted to ask you, or one thing I wanted to ask you about, and the other one is I wanted to comment on. One was is Miss Linda Howe that you have on Sunday nights. I don't get to hear Dreamland each Sunday. I'm trying to get me a Reel-Talk,
 
 [00:28:02] Art Bell:  
 Right?
@@ -570,13 +570,7 @@ That was the title, and a lot of possible reasons is because the mainstream medi
 Intellectual elite is what you're trying to say.
 
 [00:30:29] Caller 7 (Ken):  
-Intellectual elite, ivory tower. And my my question to you, since you're also you know you're a major member of the media,
-
-[00:30:38] Art Bell:  
-Do
-
-[00:30:39] Caller 7 (Ken):  
-You think the man the media elite, the Washington type media, you know the major networks. Do you think the media elite are out of touch with the needs, with the concerns of the people? In other words,
+Intellectual elite, ivory tower. And my my question to you, since you're also you know you're a major member of the media, do you think the man the media elite, the Washington type media, you know the major networks. Do you think the media elite are out of touch with the needs, with the concerns of the people? In other words,
 
 [00:30:56] Art Bell:  
 No, I don't think it is the job of the media to be in touch with the needs of the people. That is the job of our politicians. They are definitely out of touch. The media is hated for many reasons. I don't hate the media. I don't necessarily praise the media, but I think they do an okay job, for the most part. I watch most of the major media, read most major newspapers, and I think they do a pretty good job. Myself, I think a lot of this so-called hatred comes from the fact that a lot of the people disagree with whatever is being said in whatever major media. They disagree with it, so they hate it. First-time caller line, you're on the air. Hello.
@@ -810,10 +804,10 @@ Really?
 And it said something about vote. Is about voting, and it was like I think somebody made it themselves print shop and said, "Don't vote, not don't vote, but none of the above."
 
 [00:38:20] Art Bell:  
-None of the
+None of the above.
 
 [00:38:21] Caller 11 (John):  
-Above. Said the Art Bell party. Art Bell party. None of the above.
+Said the Art Bell party. Art Bell party. None of the above.
 
 [00:38:25] Art Bell:  
 Yep. Well, you got a movement. That's that's what I'm doing. You're revolutionary. Well, yeah, but see, not every state has that option. Here in Nevada, we have that option.
@@ -906,31 +900,19 @@ Right.
 So you're right. I was a zombie.
 
 [00:42:52] Caller 12:  
-I saw you at eight o'clock, and you two were just
-
-[00:42:55] Art Bell:  
-Wonderful to the
-
-[00:42:56] Caller 12:  
-Public.
+I saw you at eight o'clock, and you two were just wonderful to the public.
 
 [00:42:57] Art Bell:  
-We were like wet noodles at that point. It
+We were like wet noodles at that point.
 
 [00:42:59] Caller 12:  
-Was great. I have two things to mention: the flammable water.
+It was great. I have two things to mention: the flammable water.
 
 [00:43:04] Art Bell:  
 Oh yes.
 
 [00:43:05] Caller 12:  
-In Washington State, a year or two ago, I I heard on the news where they had built a park over a landfill,
-
-[00:43:14] Art Bell:  
-And
-
-[00:43:15] Caller 12:  
-Because of the gases underneath in the ground, when they turned the water fountain on, they had flammable water.
+In Washington State, a year or two ago, I I heard on the news where they had built a park over a landfill, and because of the gases underneath in the ground, when they turned the water fountain on, they had flammable water.
 
 [00:43:20] Art Bell:  
 Not good.
@@ -1035,22 +1017,16 @@ Big bird,
 Big hawk, big bird.
 
 [00:47:50] Art Bell:  
-Well, look, they're fighting for their lives. Cornered, that's what they do. You know. Thanks
+Well, look, they're fighting for their lives. Cornered, that's what they do. You know.
 
 [00:47:55] Caller 13:  
-Very much.
+Thanks very much.
 
 [00:47:55] Art Bell:  
 All right, thank you, sir, for the call. And with respect to the the cranky caller a little while ago, it's all right. Don't don't let it bother you all. It does not bother me. I'm used to it over the last 13 years now of doing this program. I've had lots of them, and I include them in. As far as I'm concerned, talk radio should be free, open, unlimited, and those who want to come along and take a shot at me are perfectly welcome to do it. I don't mind a bit. That's that's part of what open lines is all about, and if it's not, then it's not open lines, and I happen to believe in it. West of the Rockies, you're on the air. Hello.
 
 [00:48:36] Caller 14 (Dorothy):  
-Well, hello, Art. This is your old friend Dorothy. Hi, Dorothy. Formerly from the land of Oz,
-
-[00:48:42] Art Bell:  
-Now from
-
-[00:48:43] Caller 14 (Dorothy):  
-The land of make believe.
+Well, hello, Art. This is your old friend Dorothy. Hi, Dorothy. Formerly from the land of Oz, now from the land of make believe.
 
 [00:48:44] Art Bell:  
 That would be us, I guess.
@@ -1098,10 +1074,10 @@ Yes.
 I think I might have a picture of one.
 
 [00:49:34] Art Bell:  
-Oh, I want it! I want
+Oh, I want it! I want it!
 
 [00:49:35] Caller 14 (Dorothy):  
-It. Well, let me finish. It was dug up in Mexico back in the forties.
+Well, let me finish. It was dug up in Mexico back in the forties.
 
 [00:49:41] Art Bell:  
 Wow.
@@ -1113,22 +1089,22 @@ And it is a statue, and I have the original pictures.
 Well, you have the pictures of the statue or of the creature.
 
 [00:49:51] Caller 14 (Dorothy):  
-The statue. Oh,
+The statue.
 
 [00:49:52] Art Bell:  
-I need I need a picture of the creature.
+Oh, I need a picture of the creature.
 
 [00:49:54] Caller 14 (Dorothy):  
-Okay, I have shown this picture to some local folk here who are from close by the area where this came from, and they says that's
+Okay, I have shown this picture to some local folk here who are from close by the area where this came from, and they says that's a chupacabra.
 
 [00:50:03] Art Bell:  
-A chupacabra. Well, you send it along.
+Well, you send it along.
 
 [00:50:05] Caller 14 (Dorothy):  
-I will do that. When are you going to have Daryl Sims on again?
+I will do that. When are you going to have Derrel Sims on again?
 
 [00:50:09] Art Bell:  
-Daryl Sims.
+Derrel Sims.
 
 [00:50:10] Caller 14 (Dorothy):  
 Mm-hmm. From Houston.
@@ -1212,10 +1188,10 @@ But it was like he was saying, you know, you've got thousands of bombs dropping,
 Well, again, as far as war is concerned, Peter Arnett is like the canary that you take down into the mines. You know,
 
 [00:52:44] Caller 15 (Matt):  
-He is. He
+He is. He is.
 
 [00:52:45] Art Bell:  
-Is. I appreciate your call, sir. I'd love to interview Peter Arnett. He'd be a good one. But the minute you ever see Peter Arnett, know that on CNN, standing on top of a building or rushed over to report from some city, soon the bombs will fall in that city, whatever it is. Wildcard line, you're on the air. Hi.
+I appreciate your call, sir. I'd love to interview Peter Arnett. He'd be a good one. But the minute you ever see Peter Arnett, know that on CNN, standing on top of a building or rushed over to report from some city, soon the bombs will fall in that city, whatever it is. Wildcard line, you're on the air. Hi.
 
 [00:53:04] Caller 16:  
 All right. How you doing from Dole Country?
@@ -1230,13 +1206,7 @@ This, I'm going to tell you.
 Actually, actually, actually, sir, this is not Dole Country. I saw. I know. I saw a map the other day that showed the states leaning toward Clinton, leaning toward Dole, and those that were in the middle. And Nevada was shown as one that was kind of in the middle.
 
 [00:53:27] Caller 16:  
-Well, I'm sure that that map was in the liberal media.
-
-[00:53:31] Art Bell:  
-The
-
-[00:53:31] Caller 16:  
-Same, the same liberal media, which when Dan Quayle said that potato was spelled with an e on the end, which by the way is one of the two accepted spellings within the English language, they harped on him for weeks on end.
+Well, I'm sure that that map was in the liberal media. The same, the same liberal media, which when Dan Quayle said that potato was spelled with an e on the end, which by the way is one of the two accepted spellings within the English language, they harped on him for weeks on end.
 
 [00:53:47] Art Bell:  
 No, they ruined him.
@@ -1341,13 +1311,7 @@ Oh my gosh.
 Oh my gosh.
 
 [01:01:25] Caller 19:  
-I'm enjoying you. My heart just goes. I don't
-
-[01:01:28] Art Bell:  
-Know.
-
-[01:01:29] Caller 19:  
-You're just dialing and dialing.
+I'm enjoying you. My heart just goes. I don't know. You're just dialing and dialing.
 
 [01:01:30] Art Bell:  
 Where are you calling from?
@@ -1356,10 +1320,10 @@ Where are you calling from?
 Oklahoma City.
 
 [01:01:33] Art Bell:  
-All right. And
+All right.
 
 [01:01:34] Caller 19:  
-I wanted to ask you. I missed the night with Chuck Carter. Can you, like, sum it up in five words or something? What happened? I know you probably don't want to.
+And I wanted to ask you. I missed the night with Chuck Harder. Can you, like, sum it up in five words or something? What happened? I know you probably don't want to.
 
 [01:01:47] Art Bell:  
 He's back on the air. That's five words. He's. Oh. I think he's on Talk America Two. What's called Talk America Two, and he went back on the air two days ago.
@@ -1455,13 +1419,10 @@ The man, you know, the man has devoted his whole life for this country.
 Yes, he has.
 
 [01:03:28] Caller 20 (Ed):  
-And, you know, I mean, what else can you say? What what what what else does a president make?
+And, you know, I mean, what else can you say? What else does a president make?
 
-[01:03:36] Unknown Speaker 4:  
-Okay.
-
-[01:03:37] Art Bell:  
-What else? Excuse me. What else does a president make?
+[01:03:36] Art Bell:  
+Okay. What else? Excuse me. What else does a president make?
 
 [01:03:40] Caller 20 (Ed):  
 Yes.
@@ -1554,16 +1515,10 @@ Hi, this is Bill in Portland.
 Hi, Bill.
 
 [01:07:36] Caller 22 (Bill):  
-I was listening to Rush this morning, and he was talking about somebody from the Democratic Party was saying that Medicare is going to go bankrupt within four years, and they want to get together with the Republicans and cut it more than the Republicans
-
-[01:07:51] Art Bell:  
-Say
-
-[01:07:51] Caller 22 (Bill):  
-They
+I was listening to Rush this morning, and he was talking about somebody from the Democratic Party was saying that Medicare is going to go bankrupt within four years, and they want to get together with the Republicans and cut it more than the Republicans say they are.
 
 [01:07:53] Art Bell:  
-Are. Ah, well, I tell-I guess I've got to say this. I have pretty much stopped believing proclamations about our deficit, our debt, Medicare, Medicaid, where that's going to take us, and a lot of other things. I don't believe either side, my friend.
+Ah, well, I tell-I guess I've got to say this. I have pretty much stopped believing proclamations about our deficit, our debt, Medicare, Medicaid, where that's going to take us, and a lot of other things. I don't believe either side, my friend.
 
 [01:08:12] Caller 22 (Bill):  
 And you know, I really get mad that they keep talking about, they cut the deficit, and they don't talk about how much our country is in debt.
@@ -1572,19 +1527,13 @@ And you know, I really get mad that they keep talking about, they cut the defici
 No, they don't,
 
 [01:08:20] Caller 22 (Bill):  
-And that is the big problem
+And that is the big problem here.
 
 [01:08:22] Art Bell:  
-Here. Yes, sir, it is. And what's going to get us a few years out is going to be the debt, and nobody even uttered those words. That's
+Yes, sir, it is. And what's going to get us a few years out is going to be the debt, and nobody even uttered those words.
 
 [01:08:30] Caller 22 (Bill):  
-Right. They need
-
-[01:08:31] Art Bell:  
-To
-
-[01:08:31] Caller 22 (Bill):  
-Bring that up.
+That's right. They need to bring that up.
 
 [01:08:32] Art Bell:  
 Well, they certainly do, and that that accounts for a lot of my disgust with both candidates and, frankly, both parties.
@@ -1641,25 +1590,25 @@ Yeah, yeah,
 That is our best hope.
 
 [01:10:51] Caller 23 (Brett):  
-Right, right. Another thing I wanted to cover with you real quick is Robert Morning's guy. He he now has a program on shortwave, and I thought maybe some of your listeners would be interested in knowing about it.
+Right, right. Another thing I wanted to cover with you real quick is Robert Morning Sky. He now has a program on shortwave, and I thought maybe some of your listeners would be interested in knowing about it.
 
-[01:11:05] Unknown Speaker 5:  
+[01:11:05] Art Bell:  
 Sure.
 
 [01:11:06] Caller 23 (Brett):  
-He's on nine point nine five five at five five p.m. in the afternoon.
+He's on 9.955 at 5 p.m. in the afternoon.
 
 [01:11:16] Art Bell:  
 5 p.m. Universal?
 
 [01:11:19] Caller 23 (Brett):  
-No, 5 p.m. Eastern time. I'm
+No, 5 p.m. Eastern time. I'm sorry.
 
 [01:11:21] Art Bell:  
-Sorry. Eastern time, all right?
+Eastern time, all right?
 
 [01:11:22] Caller 23 (Brett):  
-Yeah, that'd be 2 2 p.m. on the West Coast.
+Yeah, that'd be 2 p.m. on the West Coast.
 
 [01:11:25] Art Bell:  
 Oh, I'm gonna have to check it out. 9.955, huh?
@@ -1688,7 +1637,7 @@ I wonder why your buddy Ross Perot didn't come on the air with you like you aske
 [01:13:00] Art Bell:  
 Well, I issued in the last election, sir, an invitation to Ross Perot.
 
-[01:13:06] Unknown Speaker 6:  
+[01:13:06] Caller 24:  
 Uh huh.
 
 [01:13:06] Art Bell:  
@@ -1764,13 +1713,7 @@ Fire and Rain.
 Yeah.
 
 [01:16:05] Art Bell:  
-Okay. Well, that's all
-
-[01:16:06] Caller 25 (Steve):  
-I
-
-[01:16:06] Art Bell:  
-Got. That certainly would fit. Thank you very much. Yeah, Fire and Rain. The East Coast absolutely flooding. I think quite a number of deaths on the East Coast due to the flooding. And of course, on the West Coast, the fires even at this hour continue, and I hope they're getting under control. Wildcard line, you're on the air. Hi.
+Okay. Well, that's all I got. That certainly would fit. Thank you very much. Yeah, Fire and Rain. The East Coast absolutely flooding. I think quite a number of deaths on the East Coast due to the flooding. And of course, on the West Coast, the fires even at this hour continue, and I hope they're getting under control. Wildcard line, you're on the air. Hi.
 
 [01:16:27] Caller 26 (John):  
 Well, good morning, Mr. Bell.
@@ -1821,19 +1764,7 @@ Oh, okay. Just that. Did it strike you strange at all?
 Yes.
 
 [01:17:28] Caller 26 (John):  
-Yeah, because I thought I read something that occurred to another student in a different school that was either Tylenol or Advil or something like that, and
-
-[01:17:37] Art Bell:  
-They suspended
-
-[01:17:38] Caller 26 (John):  
-That student too. They well, I think they found it in her locker,
-
-[01:17:42] Art Bell:  
-And
-
-[01:17:42] Caller 26 (John):  
-I thought, well, I can imagine you know doing it if they found pot or heroin or something like that in there. But I
+Yeah, because I thought I read something that occurred to another student in a different school that was either Tylenol or Advil or something like that, and they suspended that student too. They well, I think they found it in her locker, and I thought, well, I can imagine you know doing it if they found pot or heroin or something like that in there. But I
 
 [01:17:50] Art Bell:  
 Know aspirin seems radical.
@@ -1875,10 +1806,10 @@ That's true. My question is, maybe next time you have guests of that ilk on, may
 Well, look, I'll tell you how I deal with it. And the way I deal with it is one day at a time. And no matter what anybody predicts for the future, I am going to continue living my life and enjoying my life as fully as I can for every day that I have left. and really, in the end, sir, when you've thought it through and you've listened to everybody, that's all you can do.
 
 [01:20:21] Caller 27:  
-That's
+That's true.
 
 [01:20:21] Art Bell:  
-True. You know, life goes on, right?
+You know, life goes on, right?
 
 [01:20:23] Caller 27:  
 That's true.
@@ -1887,28 +1818,25 @@ That's true.
 All right.
 
 [01:20:24] Caller 27:  
-One other quick thing. I will send you a picture of my baby, who's going to be a baby Tupacabera for Halloween. We're doing fangs and a long tongue on his pacifier.
+One other quick thing. I will send you a picture of my baby, who's going to be a baby chupacabra for Halloween. We're doing fangs and a long tongue on his pacifier.
 
 [01:20:36] Art Bell:  
-Send me the photo. I
+Send me the photo.
 
 [01:20:37] Caller 27:  
-Will.
+I will.
 
 [01:20:37] Art Bell:  
 All right. Take care. Thank you. Pacifier.
 
-[01:20:39] Unknown Speaker 7:  
-All
+[01:20:39] Art Bell:  
+All right. We'll be right back.
 
-[01:20:40] Art Bell:  
-Right. We'll be right back.
-
-[01:20:59] Unknown Speaker 8:  
+[01:20:59] Unknown Speaker 2:  
 You're
 
 [01:21:30] Art Bell:  
-Carol, listening to KK EY, says Art Chuck Carter is back. He wanted us to forward his appreciation for your interview. He also thinks you were very gracious to have him on. Moreover, he wants to know how many of his forty-eight cats he can ship to you. Yeah, that's my understanding. He has forty-eight cats. Forty-eight cats. I cannot imagine in my wildest dreams forty-eight cats. I have three, and they represent a definite household. Believe me, my three, three cats are an interesting combination. Two cats are one thing, but when you get three cats, there's a different dynamic that takes hold, a different kind of pecking order, and different behavior altogether ensues. It's really weird. Dear Art, to correct a mistake you're relaying to your listeners, "Dark Skies" is on NBC. The World Series games are on Fox. That's right. I had it wrong. Only during the playoffs was Dark Skies preempted, and as your recent guest stated, the producer of Dark Skies, they are returning to the regular program schedule as of last Saturday. In other words, there will be no more preemptions due to baseball. Thanks, Chris from Las Vegas. Yes, you are correct. You are correct. Aren't I? Believe that you are not being responsible to your God-given right as a resident of the U.S. to cast a vote for a valid candidate. Your constant statements about this election being over are foolish. You do not remember the 1994 election, and the polls all said the Republicans would make little or no gains in either the House or the Senate, but alas, they were proven wrong. Well, and maybe they will be this time. The key word, though, is valid candidate, sir. I don't like either one of these candidates. It's Chris. Chris, I don't like either one of these candidates. I'm going to be absolutely honest with you. I think Bob Dole is not as good as the Republicans think he is. Nor is Bill Clinton as bad as the as many of you think that he is. He is not evil incarnate. But both of them are not to my taste at all. And I've thought this over very carefully. I am fortunate in my state in that I have a an option to vote for none of the above, and that is exactly what I intend to do. And then I'm going to vote right down the line for a Republican House and Senate, as I am able to do so. And I think that's, and I hope that's what's going to happen. In fact, I predict that is what's going to occur. President Clinton is going to be reelected, I believe, and there'll be a bare majority retained in the House, I hope, and a majority retained in the Senate, I trust. And then I think in the year that follows the election, Bill Clinton is going to find himself in quite serious trouble. That's my forecast. All right, first-time caller line, you're on the air. Good morning.
+Carol, listening to KKEY, says, "Art, Chuck Harder is back. He wanted us to forward his appreciation for your interview. He also thinks you were very gracious to have him on. Moreover, he wants to know how many of his forty-eight cats he can ship to you." Yeah, that's my understanding. He has forty-eight cats. Forty-eight cats. I cannot imagine in my wildest dreams forty-eight cats. I have three, and they represent a definite household. Believe me, my three, three cats are an interesting combination. Two cats are one thing, but when you get three cats, there's a different dynamic that takes hold, a different kind of pecking order, and different behavior altogether ensues. It's really weird. Dear Art, to correct a mistake you're relaying to your listeners, "Dark Skies" is on NBC. The World Series games are on Fox. That's right. I had it wrong. Only during the playoffs was Dark Skies preempted, and as your recent guest stated, the producer of Dark Skies, they are returning to the regular program schedule as of last Saturday. In other words, there will be no more preemptions due to baseball. Thanks, Chris from Las Vegas. Yes, you are correct. You are correct. Art, I believe that you are not being responsible to your God-given right as a resident of the U.S. to cast a vote for a valid candidate. Your constant statements about this election being over are foolish. You do not remember the 1994 election, and the polls all said the Republicans would make little or no gains in either the House or the Senate, but alas, they were proven wrong. Well, and maybe they will be this time. The key word, though, is valid candidate, sir. I don't like either one of these candidates. It's Chris. Chris, I don't like either one of these candidates. I'm going to be absolutely honest with you. I think Bob Dole is not as good as the Republicans think he is. Nor is Bill Clinton as bad as the as many of you think that he is. He is not evil incarnate. But both of them are not to my taste at all. And I've thought this over very carefully. I am fortunate in my state in that I have a an option to vote for none of the above, and that is exactly what I intend to do. And then I'm going to vote right down the line for a Republican House and Senate, as I am able to do so. And I think that's, and I hope that's what's going to happen. In fact, I predict that is what's going to occur. President Clinton is going to be reelected, I believe, and there'll be a bare majority retained in the House, I hope, and a majority retained in the Senate, I trust. And then I think in the year that follows the election, Bill Clinton is going to find himself in quite serious trouble. That's my forecast. All right, first-time caller line, you're on the air. Good morning.
 
 [01:24:36] Caller 28:  
 Good morning. Wow, I've been trying for so long to get through.
@@ -2031,10 +1959,10 @@ Good morning.
 Good morning.
 
 [01:29:18] Caller 29 (Kevin):  
-How are you
+How are you today?
 
 [01:29:19] Art Bell:  
-Today? I am fine.
+I am fine.
 
 [01:29:20] Caller 29 (Kevin):  
 My name's Kevin. I'm calling from LaFountain, Indiana.
@@ -2094,16 +2022,13 @@ No, I appreciate it.
 One other thing, Art.
 
 [01:31:25] Art Bell:  
-Yes, sir. I
+Yes, sir.
 
 [01:31:26] Caller 29 (Kevin):  
-Understand that you've been looking for a witch to interview.
-
-[01:31:29] Unknown Speaker 9:  
-Oh
+I understand that you've been looking for a witch to interview.
 
 [01:31:29] Art Bell:  
-Yes.
+Oh yes.
 
 [01:31:31] Caller 29 (Kevin):  
 There's a lady that I seen on on the 700 Club about a year ago, and she was she's no longer a witch today, but she was heavily involved in it.
@@ -2118,7 +2043,7 @@ Yeah. Well.
 See, I want a real. I know I'm going to catch a lot of flack for this. Every time I say it, I want a real, wicked broom riding, house crunched, serious witch.
 
 [01:32:01] Caller 29 (Kevin):  
-Well, see this this lady here. She was the queen of all the the the witches involved in black witchcraft in Europe for for several years there. So she was heavily involved in it several years ago, and I, I just thought I'd mention that to you.
+Well, see this this lady here. She was the queen of all the witches involved in black witchcraft in Europe for several years there. So she was heavily involved in it several years ago, and I, I just thought I'd mention that to you.
 
 [01:32:17] Art Bell:  
 All right. Well, I'm glad you did. Thank you very much. And I will now immediately get faxes saying there is no such thing. There is Wicca, but we're nice witches, and I, I know, I know. I am convinced, nevertheless, that if I keep looking, eventually I will find a real broom riding wicked witch of the north, and I'm going to interview one if it kills me. Well, it just might. First time caller line, you're on the air. Hello.
@@ -2256,7 +2181,7 @@ I make weird radio, actually.
 Yeah, yeah, and I thank you for it. Yeah, we're listening to Dreamland with Linda Sunday night.
 
 [01:35:22] Art Bell:  
-Linda Walton Howe, yeah. Yeah,
+Linda Moulton Howe, yeah. Yeah,
 
 [01:35:23] Caller 31 (Alan):  
 Good show.
@@ -2277,10 +2202,10 @@ And I'm pretty good friends with a lot of the Chumash people down there.
 Ah.
 
 [01:35:36] Caller 31 (Alan):  
-And you know where Point Conception
+And you know where Point Conception is?
 
 [01:35:38] Art Bell:  
-Is? Sure.
+Sure.
 
 [01:35:39] Caller 31 (Alan):  
 Okay, Point Conception is is called the Western Gate. It's the departing place for souls.
@@ -2300,32 +2225,20 @@ And when I heard about that crop circle, I just said, "Oh, geez, I wonder what i
 [01:36:16] Art Bell:  
 You know. you would. I guess you'd be able to see that from the aircraft. I
 
-[01:36:19] Unknown Speaker 10:  
+[01:36:19] Unknown Speaker 3:  
 Think that might catch somebody's attention. Yeah.
 
 [01:36:21] Art Bell:  
-You know, I had a fax from somebody the other day who claimed to have a crop circle. Are you ready for this? On her rug. Now you watch. We'll start something. We'll start with the rug circles. How many of you monitor your carpets, folks? And let's see how many rug circles we get out there. I mean, after all, if you can have if you can have a crop circle in wheat, if you can have one on grass, even bare ground, then why not on wall to wall carpeting? East of the Rockies, you're on the air. Hi. Oh,
+You know, I had a fax from somebody the other day who claimed to have a crop circle. Are you ready for this? On her rug. Now you watch. We'll start something. We'll start with the rug circles. How many of you monitor your carpets, folks? And let's see how many rug circles we get out there. I mean, after all, if you can have if you can have a crop circle in wheat, if you can have one on grass, even bare ground, then why not on wall to wall carpeting? East of the Rockies, you're on the air. Hi.
 
 [01:37:15] Caller 32:  
-For
-
-[01:37:15] Art Bell:  
-Crying
-
-[01:37:16] Caller 32:  
-Out
-
-[01:37:16] Art Bell:  
-Loud!
-
-[01:37:16] Caller 32:  
-I gave up on you two hours ago.
+Oh, for crying out loud! I gave up on you two hours ago.
 
 [01:37:18] Art Bell:  
-Well, then, then how did you just now get
+Well, then, then how did you just now get through?
 
 [01:37:20] Caller 32:  
-Through? The phone hit redial, man.
+The phone hit redial, man.
 
 [01:37:22] Art Bell:  
 Oh.
@@ -2373,10 +2286,10 @@ Right? I understand.
 Understand what they will do. Do you do you believe that to be correct or incorrect?
 
 [01:38:29] Caller 32:  
-I understand what you're saying. Okay, but issues are issues. You can't please all the people, you know, all the time. Say both of these candidates were just cheerio, Democratic or Republican. There was no scandalism, no nothing. Scandalism. Nothing in the media that's been you know tearing Clinton down and getting people you know hyped up or whatnot. Say they were both, you
+I understand what you're saying. Okay, but issues are issues. You can't please all the people, you know, all the time. Say both of these candidates were just cheerio, Democratic or Republican. There was no scandalism, no nothing. Scandalism. Nothing in the media that's been you know tearing Clinton down and getting people you know hyped up or whatnot. Say they were both, you know.
 
 [01:38:55] Art Bell:  
-Know. In other words, if it was a perfect world,
+In other words, if it was a perfect world,
 
 [01:38:58] Caller 32:  
 Right? Well, something like that.
@@ -2412,7 +2325,7 @@ I just don't do that. I vote for the person.
 Hey, has anybody ever asked you this question? What kind of car do you have? Our vehicles, cars.
 
 [01:39:40] Art Bell:  
-I have two Geometros.
+I have two Geo Metros.
 
 [01:39:43] Caller 32:  
 Two Geo.
@@ -2436,28 +2349,25 @@ Sir, I have clocks on everything.
 I know. Sixteen hundred square foot home, and you got a good forty clocks.
 
 [01:40:11] Art Bell:  
-Okay. You
+Okay.
 
 [01:40:12] Caller 32:  
-Got a tight. You got a tight squeeze,
+You got a tight. You got a tight squeeze, man.
 
 [01:40:13] Art Bell:  
-Man. I got a good forty clocks. There's no question about it. Maybe fifty. As a matter of fact, I'll tell you what I'll do. This time, I will count the clocks. How's that?
+I got a good forty clocks. There's no question about it. Maybe fifty. As a matter of fact, I'll tell you what I'll do. This time, I will count the clocks. How's that?
 
 [01:40:23] Caller 32:  
-No wonder comments bouncing off the walls. I'll
+No wonder Comet's bouncing off the walls. I'll talk to you later.
 
 [01:40:27] Art Bell:  
-Talk to you later. All right. Bye. Take care. I will count the clocks this time, and I'll let you know. There's clocks and everything. See, I like electronic gizmos, and they are all over my house. And each one has a clock. Believe me, each one has a clock. Radios everywhere. They all have clocks. Ham radios, they have clocks. VCRs have clocks. Televisions have clocks.
+All right. Bye. Take care. I will count the clocks this time, and I'll let you know. There's clocks and everything. See, I like electronic gizmos, and they are all over my house. And each one has a clock. Believe me, each one has a clock. Radios everywhere. They all have clocks. Ham radios, they have clocks. VCRs have clocks. Televisions have clocks.
 
-[01:40:49] Unknown Speaker 11:  
-Clocks,
-
-[01:40:50] Art Bell:  
-Clocks, clocks.
+[01:40:49] Art Bell:  
+Clocks, clocks, clocks.
 
 [01:41:30] Art Bell:  
-Once again, here I am. Hi, Art. I understand you would like a real broom riding wicked witch from the north. I can put you in touch with my mother in law up in Canada. I'll not sign this for obvious reasons. Coward! Art. Nearly four weeks ago, I called for information on your cruise to Egypt and other interesting places. I have received nothing. They have processed thousands and thousands of requests for information, so maybe yours got lost. Call them again. West of the Rockies, you're on the air. Hello.
+Once again, here I am. "Hi, Art. I understand you would like a real broom riding wicked witch from the north. I can put you in touch with my mother in law up in Canada. I'll not sign this for obvious reasons." Coward! "Art, nearly four weeks ago, I called for information on your cruise to Egypt and other interesting places. I have received nothing." They have processed thousands and thousands of requests for information, so maybe yours got lost. Call them again. West of the Rockies, you're on the air. Hello.
 
 [01:42:09] Caller 33 (Roberta):  
 Good morning, Art.
@@ -2594,7 +2504,7 @@ Malachi Martin.
 [01:46:25] Caller 34:  
 Yeah, that was very, very chilling and very fascinating. I think he was right on about a lot of stuff. When you asked him about the Antichrist and all that, that was really my radio started fading really bad in and out when he started answering that question, started banging on my radio and everything.
 
-[01:46:43] Unknown Speaker 12:  
+[01:46:43] Art Bell:  
 Really?
 
 [01:46:43] Caller 34:  
@@ -2665,7 +2575,7 @@ Charlie, liberal in California.
 [01:49:10] Art Bell:  
 Well,
 
-[01:49:11] Unknown Speaker 13:  
+[01:49:11] Unknown Speaker 4:  
 Well, well. Well,
 
 [01:49:12] Caller 36:  
@@ -2687,19 +2597,13 @@ Well, well, that'd probably be right, right in the top ten. You're right, but th
 Well, you just said it yourself, Charles. Most people believe that they're all muddy now; they're all dirty, and for the most part, I agree with those people, and apparently you do too, and that would include your candidate, would it not?
 
 [01:50:50] Caller 36:  
-Well, the thing-the thing-the thing about Bill Clinton, though, is that he's never been attracted to money. Now, the thing-Bill Clinton is an extremely aggressive politician. Make no mistake about
+Well, the thing-the thing-the thing about Bill Clinton, though, is that he's never been attracted to money. Now, the thing-Bill Clinton is an extremely aggressive politician. Make no mistake about that.
 
 [01:51:01] Art Bell:  
-That. Charlie, if he's not attracted to money, what was he doing with Whitewater?
+Charlie, if he's not attracted to money, what was he doing with Whitewater?
 
 [01:51:07] Caller 36:  
-Well, I think his wife. I think his wife. I think has more to do with that than he does. But the whole, the whole thing of it is, is that Bill Clinton is probably the most ruthless politician, other than maybe Richard Nixon,
-
-[01:51:19] Art Bell:  
-I've ever
-
-[01:51:20] Caller 36:  
-Seen.
+Well, I think his wife. I think his wife. I think has more to do with that than he does. But the whole, the whole thing of it is, is that Bill Clinton is probably the most ruthless politician, other than maybe Richard Nixon, I've ever seen.
 
 [01:51:20] Art Bell:  
 He is. He is ruthless. You're right. He's
@@ -2707,11 +2611,8 @@ He is. He is ruthless. You're right. He's
 [01:51:21] Caller 36:  
 Absolutely ruthless.
 
-[01:51:22] Unknown Speaker 14:  
-Yes,
-
-[01:51:23] Art Bell:  
-He is.
+[01:51:22] Art Bell:  
+Yes, he is.
 
 [01:51:23] Caller 36:  
 Very, very cunning.
@@ -2783,16 +2684,13 @@ Yeah.
 Right. So maybe those who are learning and becoming wiser because of reincarnation, if it does exist, are being in effect outvoted by the new souls coming along who don't know a damn thing.
 
 [01:56:37] Caller 37:  
-I don't know. That's why I would like. Now, when you first came on this radio station, when you left the other station, I remember hearing you say that you intended to have Roy Masters as a guest, and I don't know. Maybe you changed your mind, but I would like to hear him talk about it for a few minutes. No, I
+I don't know. That's why I would like. Now, when you first came on this radio station, when you left the other station, I remember hearing you say that you intended to have Roy Masters as a guest, and I don't know. Maybe you changed your mind, but I would like to hear him talk about it for a few minutes.
 
 [01:56:55] Art Bell:  
-Haven't changed my mind at all. I had Roy several times, as you know.
-
-[01:56:59] Unknown Speaker 15:  
-Oh,
+No, I haven't changed my mind at all. I had Roy several times, as you know.
 
 [01:56:59] Caller 37:  
-And then I must have missed. I hear you. I I seldom miss your program, but I I never heard him on your program.
+Oh, and then I must have missed. I hear you. I seldom miss your program, but I never heard him on your program.
 
 [01:57:07] Art Bell:  
 Oh my!
@@ -2843,16 +2741,10 @@ Would it surprise you if you found out he did?
 Yeah, yes, it would. I think I heard him a long. I've listened to him for thirty years, and a long time ago, I heard him say something about that this would be something the devil would want because people could keep messing up their lives each time, and they say, "Well, I got another chance. I'll reincarnate and I'll I'll do better the next time," and they never do. This was an argument I heard him give a long time ago.
 
 [01:58:29] Art Bell:  
-I see. All right. Well, maybe I'll have him on. How about that? Oh,
+I see. All right. Well, maybe I'll have him on. How about that?
 
 [01:58:33] Caller 37:  
-I'm going to make sure I never miss your program because I won't know ahead of time
-
-[01:58:38] Art Bell:  
-Unless
-
-[01:58:39] Caller 37:  
-You announce it.
+Oh, I'm going to make sure I never miss your program because I won't know ahead of time unless you announce it.
 
 [01:58:39] Art Bell:  
 Well, I usually do announce guests ahead of time.
@@ -2864,10 +2756,10 @@ Oh, thank you very much, Art.
 You're welcome. Take care. Glad you called. And that was Las Vegas, indeed. East of the Rockies, you're on the air. Hello.
 
 [01:58:51] Caller 38 (Mike):  
-Hello, Art. Mike in Nashville. Hi,
+Hello, Art. Mike in Nashville.
 
 [01:58:53] Art Bell:  
-Mike.
+Hi, Mike.
 
 [01:58:54] Caller 38 (Mike):  
 How you doing?
@@ -2882,22 +2774,10 @@ Listen, I tried to get through Friday when you had Father Martin on.
 Yes, sir.
 
 [01:58:59] Caller 38 (Mike):  
-I was unable to, and all. I had a couple of questions I wanted to ask him, but I know this had to be pumping through your mind. Did you catch all of the parallels? I mean, almost right down to the T of the things
-
-[01:59:12] Art Bell:  
-He saw
-
-[01:59:13] Caller 38 (Mike):  
-In the next three or four years that Major Dames has already talked about
+I was unable to, and all. I had a couple of questions I wanted to ask him, but I know this had to be pumping through your mind. Did you catch all of the parallels? I mean, almost right down to the T of the things he saw in the next three or four years that Major Dames has already talked about?
 
 [01:59:16] Art Bell:  
-Stopped me cold.
-
-[01:59:18] Caller 38 (Mike):  
-Man, I
-
-[01:59:20] Art Bell:  
-Mean, I I knew to the audience that listens to my show, I really didn't even have to say anything. I knew all of you were catching it.
+Stopped me cold. Man, I mean, I knew to the audience that listens to my show, I really didn't even have to say anything. I knew all of you were catching it.
 
 [01:59:26] Caller 38 (Mike):  
 Oh golly, boy! I mean, it was it was right down to the t. But he said one thing that jumped out at me when we started talking about the Antichrist, whether he is yet to come or may already be here.
@@ -2932,32 +2812,20 @@ And then to have somebody of the the church on who I just it stopped me cold, an
 [02:00:28] Caller 38 (Mike):  
 Well, I tell you what, Art. Hey, I've turned fifty years old August first, and I don't know whether this comes with getting older or what, but I know that something has changed in my life just in the last four or five years. I think when you get older, you get more spiritual.
 
-[02:00:41] Unknown Speaker 16:  
+[02:00:41] Art Bell:  
 Mm-hmm.
 
 [02:00:42] Caller 38 (Mike):  
-You get more introspective, within you know, looking into yourself, and I've become aware of a lot of things that are happening around me and around the world that I never have been concerned about before.
-
-[02:00:54] Art Bell:  
-I haven't
-
-[02:00:55] Caller 38 (Mike):  
-You know concerned myself about them enough to put these things together.
+You get more introspective, within you know, looking into yourself, and I've become aware of a lot of things that are happening around me and around the world that I never have been concerned about before. I haven't, you know, concerned myself about them enough to put these things together.
 
 [02:00:58] Art Bell:  
-I hear you. I'm 51 years old, and I have begun to awaken to many of the same things, sir. It it
+I hear you. I'm 51 years old, and I have begun to awaken to many of the same things, sir.
 
 [02:01:03] Caller 38 (Mike):  
 It is really an adventure, and I I think that we might see a wave of more of this. But if anybody was ever the conduit to bring these things to the attention of people, I think you're doing a wonderful job of it. As a matter of fact, I bought me an espresso machine.
 
 [02:01:21] Art Bell:  
-All right, look, I got to run. We're at the news here. All
-
-[02:01:23] Caller 38 (Mike):  
-Righty,
-
-[02:01:23] Art Bell:  
-You take care, my friend.
+All right, look, I got to run. We're at the news here. All righty, you take care, my friend.
 
 [02:02:07] Art Bell:  
 Welcome to the program, those of you who join at this hour. Anything is possible tonight, anything at all. Who knows? But then again, that's kind of the way I like it. All right. Since I tell you folks everything, and I try to, I'm going to tell you something now because there's about to be a change on the air. Since before I went on the air this evening, my wife has been having a severe asthma attack, and it is particularly severe right now. So I'm sorry, but at this point, I'm going to bail out, folks, and I'm going to go help her. She's having a difficult time breathing. So, if you're listening up there at the network, on my mark, please roll the tape. That's it, folks. Mark. See you tomorrow. No, Richard Nixon.
@@ -3029,106 +2897,100 @@ Personally, be one?
 Yeah.
 
 [02:05:14] Charlie (recording):  
-No, but I I I I I think what we can do is have if we had people who were who are strong anti on an anti smoking scale as they did some of these religious anti abortion people we could get some we could get a lot of things done because those people even though I hate their guts those people know know what to do if we got some people out with signs who are willing to go and break into some of these places and do some aggressive stuff then we then I think we could get something done on that anti on that anti smoking level because that's what it's going to take.
+No, but I think what we can do is have if we had people who were who are strong anti on an anti smoking scale as they did some of these religious anti abortion people we could get some we could get a lot of things done because those people even though I hate their guts those people know know what to do if we got some people out with signs who are willing to go and break into some of these places and do some aggressive stuff then we then I think we could get something done on that anti on that anti smoking level because that's what it's going to take.
 
 [02:05:45] Art Bell (recording):  
 All right, Charles. Thank you. There's been missing for a while. There he is back. Like bad weather. Wildcard line. You're on the air. Hello.
 
-[02:05:56] Caller 39 (recording):  
+[02:05:56] Caller 39 (Rittmeister Gerhard) (recording):  
 Rittmeister Gerhard, Oakland, California.
 
 [02:05:59] Art Bell (recording):  
 When rolls, it rolls.
 
-[02:06:01] Caller 39 (recording):  
+[02:06:01] Caller 39 (Rittmeister Gerhard) (recording):  
 I tell you, it's not every day I get to follow Charlie.
 
 [02:06:05] Art Bell (recording):  
-It's true. It's true, Hickmeister. So what's on your mind?
+It's true. It's true, Rittmeister. So what's on your mind?
 
-[02:06:08] Caller 39 (recording):  
+[02:06:08] Caller 39 (Rittmeister Gerhard) (recording):  
 Well, I tell you, if if I had to put an angel and Richard Nixon and Billary Clinton in a line,
 
 [02:06:18] Art Bell (recording):  
 Yeah,
 
-[02:06:18] Caller 39 (recording):  
+[02:06:18] Caller 39 (Rittmeister Gerhard) (recording):  
 I think Richard Nixon would somewhere be in the middle between Billary and the angel, because you know we had people who went to jail for three years for looking at one or two files. The Clintonistas have had nine hundred count them, folks, nine hundred files of FBI confidential files of people that they have been looking at, and this is not going near the Whitewater scam that he was running.
 
 [02:06:54] Art Bell (recording):  
 Why do you think there has not been a similar ruckus, or even greater, considering the number of files raised?
 
-[02:07:01] Caller 39 (recording):  
+[02:07:01] Caller 39 (Rittmeister Gerhard) (recording):  
 Because the media is run by the the liberals. That's why.
 
 [02:07:06] Art Bell (recording):  
 Well, yeah, but I mean, you don't even see sound clips of Republicans screeching and yelping and jumping up and down.
 
-[02:07:13] Caller 39 (recording):  
+[02:07:13] Caller 39 (Rittmeister Gerhard) (recording):  
 Now, if we had a real, true conservative like Pat Buchanan who was running,
 
 [02:07:18] Art Bell (recording):  
 But you don't.
 
-[02:07:19] Caller 39 (recording):  
+[02:07:19] Caller 39 (Rittmeister Gerhard) (recording):  
 He would be chewing up and spitting out not only the liberal media,
 
 [02:07:24] Art Bell (recording):  
-But Hype Meister. You don't. He didn't win. Bob Dole won.
+But Rittmeister, you don't. He didn't win. Bob Dole won.
 
-[02:07:27] Caller 39 (recording):  
-Well, that's why we have to vote for Bob Dole, okay, it's like going up on top of a mountain and pointing your hands in two opposite directions. On one hand, you have a mountain range fifty miles to the left, and you look to your right fifty miles, and you'll see Las Vegas. Even though those two things that you're pointing at are a hundred miles apart,
-
-[02:07:52] Art Bell (recording):  
-You
-
-[02:07:52] Caller 39 (recording):  
-Know, the hands that are pointing at them are relatively close together.
+[02:07:27] Caller 39 (Rittmeister Gerhard) (recording):  
+Well, that's why we have to vote for Bob Dole, okay, it's like going up on top of a mountain and pointing your hands in two opposite directions. On one hand, you have a mountain range fifty miles to the left, and you look to your right fifty miles, and you'll see Las Vegas. Even though those two things that you're pointing at are a hundred miles apart, you know, the hands that are pointing at them are relatively close together.
 
 [02:07:56] Art Bell (recording):  
-Slymeister, the way I think about it is, it's like going up to the top of a mountain to use your analogy.
+Rittmeister, the way I think about it is, it's like going up to the top of a mountain to use your analogy.
 
-[02:08:03] Caller 39 (recording):  
+[02:08:03] Caller 39 (Rittmeister Gerhard) (recording):  
 Why
 
 [02:08:03] Art Bell (recording):  
 I'm not done with you? And standing on the very top and jumping off in any direction.
 
-[02:08:07] Caller 39 (recording):  
+[02:08:07] Caller 39 (Rittmeister Gerhard) (recording):  
 No, no,
 
 [02:08:07] Art Bell (recording):  
 You're dead, no matter what you do.
 
-[02:08:09] Caller 39 (recording):  
+[02:08:09] Caller 39 (Rittmeister Gerhard) (recording):  
 The two hands are relatively close together. However, they are pointing in absolutely different directions. See, we need a Republican president to go with a Republican Congress, so we can undo the damage that has been done to this country, the damage that has been done to our Constitution by forty years.
 
 [02:08:32] Art Bell (recording):  
 What what damage? What damage would you are you referring to?
 
-[02:08:36] Caller 39 (recording):  
+[02:08:36] Caller 39 (Rittmeister Gerhard) (recording):  
 I'm referring to gun control. I'm referring to the damage.
 
 [02:08:40] Art Bell (recording):  
 Well, but wait a minute. Wait, wait a minute now. Gun control. All right. That's one. Bob Dole. Bob Dole, after all, signed off on an awful lot of gun control, and you know it.
 
-[02:08:49] Caller 39 (recording):  
+[02:08:49] Caller 39 (Rittmeister Gerhard) (recording):  
 The
 
 [02:08:50] Art Bell (recording):  
 So how's he going to undo it? I mean, he was part of the doing it.
 
-[02:08:55] Caller 39 (recording):  
+[02:08:55] Caller 39 (Rittmeister Gerhard) (recording):  
 Ah, did he vote for the Brady Bill?
 
 [02:08:57] Art Bell (recording):  
 Yeah, he did. Yeah, he sure did.
 
-[02:09:00] Caller 39 (recording):  
+[02:09:00] Caller 39 (Rittmeister Gerhard) (recording):  
 Hey, well that's. Well, all right,
 
 [02:09:03] Art Bell (recording):  
-Heitmeister. Thank you for the call. But I mean, that's the truth. You know, you better look into it. Before you get too carried away, you better look into. That's why I say it's like going up on top of a mountain. Doesn't matter which way you jump, you're going to be dead when you hit the rocks. East of the Rockies, you're on the air. Good morning,
+Rittmeister. Thank you for the call. But I mean, that's the truth. You know, you better look into it. Before you get too carried away, you better look into. That's why I say it's like going up on top of a mountain. Doesn't matter which way you jump, you're going to be dead when you hit the rocks. East of the Rockies, you're on the air. Good morning,
 
 [02:09:21] Caller 40 (recording):  
 Arthur. How are you today?
@@ -3155,7 +3017,7 @@ God, I grew up in Oceanside, and in Oceanside in 1979, I reported to KUDE that t
 No kidding.
 
 [02:09:49] Caller 40 (recording):  
-No kidding. My sister and I both called K U D E, and we called the Vista Sheriff's Department, or you know, actually San Diego Sheriff's Department, and the Oceanside Police Department, and it was just like anomalous. Didn't even dawn on me when it was.
+No kidding. My sister and I both called KUDE, and we called the Vista Sheriff's Department, or you know, actually San Diego Sheriff's Department, and the Oceanside Police Department, and it was just like anomalous. Didn't even dawn on me when it was.
 
 [02:10:02] Art Bell (recording):  
 Actually, I was both. I was an engineer, and I was on the air there as well.
@@ -3166,11 +3028,8 @@ Oh no kidding! Yeah, it was just unbelievable. Do you remember the airplane that
 [02:10:13] Art Bell (recording):  
 I'm sorry, I don't know.
 
-[02:10:14] Unknown Speaker 17 (recording):  
-You don't?
-
-[02:10:15] Caller 40 (recording):  
-Oh, this there was a little. I don't know.
+[02:10:14] Caller 40 (recording):  
+You don't? Oh, this there was a little. I don't know.
 
 [02:10:18] Art Bell (recording):  
 I might not have been there then.
@@ -3200,13 +3059,7 @@ You know, for Oceanside, it was just way ahead of its time. It was unbelievable.
 No question about it. We rocked.
 
 [02:11:02] Caller 40 (recording):  
-Oh yeah, God, it really did. You know, compared
-
-[02:11:05] Art Bell (recording):  
-To what
-
-[02:11:05] Caller 40 (recording):  
-Was that guy's name down in Santa with the big beard, and can't think of this guy's name down at KTB.
+Oh yeah, God, it really did. You know, compared to... What was that guy's name down in Santa with the big beard, and can't think of this guy's name down at KTB.
 
 [02:11:12] Art Bell (recording):  
 You're not talking about Wolfman.
@@ -3359,31 +3212,31 @@ Oh, that was that was fantastic.
 Well, it was. A lot of people misunderstood. It was such a critical, important thing that was actually being argued. They thought we should have done the show on what might have been under the Sphinx or in the pyramids or whatever. But what was being argued was near-term, extremely important. And so some people were disappointed. They said, "Well, they want to talk about what was in there, not the politics of what was going to be done to get in there." But it's so right on top of us that it was an important argument, very important.
 
 [02:20:53] Caller 43 (recording):  
-Oh, right. But I had kind of a philosophy question for you. If you held a conference call and you had like Wayne Green, Richard Hoagland, Stan Dale, and then threw Bill Wattenberg in there just for a little reality. When when the conversation got away from you, it
+Oh, right. But I had kind of a philosophy question for you. If you held a conference call and you had like Wayne Green, Richard Hoagland, Stan Dale, and then threw Bill Wattenburg in there just for a little reality. When when the conversation got away from you, it
 
 [02:21:11] Art Bell (recording):  
-Would it would quickly. Bill Wattenberg would be so angry.
+Would it would quickly. Bill Wattenburg would be so angry.
 
 [02:21:14] Caller 43 (recording):  
 Would there? My my philosophy question is: Would there be a sound associated with that many eyes glazing over at the same time?
 
 [02:21:23] Art Bell (recording):  
-Ah, yes. Bill Wattenberg exploding. Boom! Thank you very much, sir. Have a
+Ah, yes. Bill Wattenburg exploding. Boom! Thank you very much, sir. Have a
 
 [02:21:31] Caller 43 (recording):  
 Good one, Art.
 
 [02:21:31] Art Bell (recording):  
-Take care. Yeah, the explosion of Bill Wattenberg. First time caller line, you're on the air. Hello,
+Take care. Yeah, the explosion of Bill Wattenburg. First time caller line, you're on the air. Hello,
 
 [02:21:39] Caller 44 (Scott) (recording):  
-Arden Prump.
+Art in Pahrump?
 
 [02:21:40] Art Bell (recording):  
-Arden Prump. Yes. This
+Art in Pahrump. Yes.
 
 [02:21:42] Caller 44 (Scott) (recording):  
-Is this is Scott in Reno.
+This is Scott in Reno.
 
 [02:21:43] Art Bell (recording):  
 All right, Scott.
@@ -3407,16 +3260,16 @@ This. Yeah, apparently I'm picking up the show in the background of my my teleph
 Oh, you mean it's actually on your phone?
 
 [02:22:16] Caller 44 (Scott) (recording):  
-On the
+On the phone.
 
 [02:22:16] Art Bell (recording):  
-Phone. Oh. Oh well, of course I can't hear it because I'm doing it. So. Right. Yes. Where Where are you calling from?
+Oh. Oh well, of course I can't hear it because I'm doing it. So. Right. Yes. Where are you calling from?
 
 [02:22:25] Caller 44 (Scott) (recording):  
 Reno.
 
 [02:22:26] Art Bell (recording):  
-Reno. how far from KOH's towers are you?
+Reno. How far from KOH's towers are you?
 
 [02:22:30] Caller 44 (Scott) (recording):  
 Well, I'm in Northwest Reno. I'm not quite sure where they're located.
@@ -3520,11 +3373,8 @@ Yes, I got a comment about that smoky thing in Maryland.
 [02:25:00] Art Bell (recording):  
 Yes.
 
-[02:25:02] Unknown Speaker 18 (recording):  
-What
-
-[02:25:03] Caller 46 (recording):  
-About it's your own private property? How come you can't smoke on that?
+[02:25:02] Caller 46 (recording):  
+What about it's your own private property? How come you can't smoke on that?
 
 [02:25:06] Art Bell (recording):  
 Because it's outside.
@@ -3590,13 +3440,7 @@ Yes, Art. It's funny because I was just going to call and tell you about my Reel
 Oh yes, really.
 
 [02:26:58] Caller 47 (recording):  
-I love it.
-
-[02:26:59] Art Bell (recording):  
-I
-
-[02:26:59] Caller 47 (recording):  
-Have had it for about a year now, and I love it. And I've got the best library in the world of tape.
+I love it. I have had it for about a year now, and I love it. And I've got the best library in the world of tape.
 
 [02:27:05] Art Bell (recording):  
 Well, anybody who's got Reel-Talk loves it. You know, I mean, it's just a hot item to have.
