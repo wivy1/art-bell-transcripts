@@ -593,10 +593,10 @@ And the third is we have a government that is- does not respond to the disaster 
 Yeah, I know, but you know, none of that. Whatever it is, we can argue that until we're blue in the face about what's doing this. I don't care if we began to put up alternative power; it wouldn't mess. Everything in the world is supply and demand.
 
 [00:39:32] Caller 11:  
-Just a point: is if the state of California decides to seize back the power companies here that are transferring power to other states, it's all on you, people.
+Just a point is, if the state of California decides to seize back the power companies here that are transferring power to other states, it's all on you, people.
 
 [00:39:41] Art Bell:  
-Well, that may be, but you're still you're missing my point. I mean, you are so what? Well, we are everybody. If everybody begins to put a little bit alternative power onto the grid,
+Well, that may be, but you're still- you're missing my point. I mean, you are so what? Well, we are everybody. If everybody begins to put a little bit of alternative power onto the grid,
 
 [00:39:52] Caller 11:  
 We are doing that. Anyone in the state of California who does any type of solar, any type of their own generating through natural gas, et cetera, et cetera, the state is already covering costs for 50% of that conversion.
@@ -605,13 +605,13 @@ We are doing that. Anyone in the state of California who does any type of solar,
 Yeah, I know. I know.
 
 [00:40:03] Caller 11:  
-I don't know what else they can do, but we have a bunch of rip-off, shyster artists that are doing this, and they're always. It's all in the name of free markets, but there are no free markets. The market is busted.
+I don't know what else they can do, but we have a bunch of rip-off, shyster artists that are doing this, and they're always- it's all in the name of free markets, but there are no free markets. The market is busted.
 
 [00:40:14] Art Bell:  
 Yeah, but the people can affect supply and demand.
 
 [00:40:17] Caller 11:  
-We are the number one. As of today, we're the number one conservation state in the nation. I don't know what else we can do.
+We are the number one- as of today, we're the number one conservation state in the nation. I don't know what else we can do.
 
 [00:40:23] Art Bell:  
 Well, we can begin generating power. That's what we can do. We can begin talking to people. This is something people can do.
@@ -632,13 +632,13 @@ Well, you're talking about deregulation, right?
 Absolutely.
 
 [00:40:43] Art Bell:  
-Yeah, I obviously it didn't work there in California. Obviously, there's a lot of other states that are considering deregulation, and they're still considering it. And what they're saying is, well, you know, California had the right idea; they just didn't do it the right way. But we're going to do it the right way.
+Yeah, I- obviously, it didn't work there in California. Interestingly, there's a lot of other states that are considering deregulation, and they're still considering it. And what they're saying is, well, you know, California had the right idea; they just didn't do it the right way. But we're going to do it the right way.
 
 [00:41:00] Caller 11:  
 Well, you know you got it right though. We've got a bunch of idiots managing the power grid.
 
 [00:41:04] Art Bell:  
-Yeah, unbelievable. Well, I know the idiocy. It's from the it's the idiocy follows from the top down. I appreciate your call, sir, and believe me, it's all the way through the grid. There's no question about it. But just to emphasize one more time, I'm not just talking about George Bush. Although, obviously, the news is about him because he's the current president. But Clinton sat on his butt for eight years, eight years, eight long years. He sat on his butt on this issue. Anyway, we're going to turn our attention to other things, to Florida, and a couple of young ladies and what they have to say about ghosts.
+Yeah, unbelievable. Well, I know the idiocy. It's from the- it's- the idiocy follows from the top down. I appreciate your call, sir, and believe me, it's all the way through the grid. There's no question about it. But just to emphasize one more time, I'm not just talking about George Bush. Although, obviously, the news is about him because he's the current president. But Clinton sat on his butt for eight years, eight years, eight long years. He sat on his butt on this issue. Anyway, we're going to turn our attention to other things, to Florida, and a couple of young ladies and what they have to say about ghosts.
 
 [00:43:23] Ross Mitchell:  
 Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
