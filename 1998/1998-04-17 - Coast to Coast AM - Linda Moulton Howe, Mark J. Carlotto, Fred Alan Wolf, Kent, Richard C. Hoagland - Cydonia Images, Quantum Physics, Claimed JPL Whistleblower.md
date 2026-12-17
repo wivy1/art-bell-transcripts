@@ -107,7 +107,7 @@ Absolutely, and this story is going to ramify for a long time.
 I know. All right, Linda Moulton Howe, hold on. We'll break here at the bottom of the hour. Listen very carefully, folks, to what's coming. This is Coast to Coast AM.
 
 [00:18:44] Ross Mitchell:  
-Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. One eight hundred six one eight six one eight eight two five five. Now again, here's Art Bell.
+Kingdom of Nye, from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [00:19:33] Art Bell:  
 Before this night is over, I think we're probably going to make some people angry. Linda Moulton Howe is my guest right now. She is in the middle of an interview with Dr. Mark Carlotto, and he'll be right back. Back now to Philadelphia and the Cliffhanger with Dr. Mark Carlotto. Here is Linda Moulton Howe. Linda.
