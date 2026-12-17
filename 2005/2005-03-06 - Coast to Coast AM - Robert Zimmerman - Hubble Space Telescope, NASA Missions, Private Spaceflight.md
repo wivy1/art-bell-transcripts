@@ -32,7 +32,7 @@ He was like an explorer using the mind, you know, outer space going through inne
 Well, he wasn't a very good advert for the war against drugs. That's for damn sure. He was so brilliant,
 
 [00:09:18] Caller 1 (Blair):  
-Yeah,
+Yeah.
 
 [00:09:18] Art Bell:  
 So incredibly brilliant and fast and sharp that if the drugs did him any harm, well, you couldn't tell, and so that didn't make him a very good advertisement for the war against.
@@ -224,7 +224,7 @@ I don't know whether he knew or not, but I believe it's very possible that peopl
 All right, all right. I already got that. Thank you very much. I'm going to show you something. I think it's reprehensible. Those people, as a matter of fact, is absolutely reprehensible. Those people who think that Bush ordered somehow this whole operation and the airplanes-I might add-to attack and kill thousands of Americans-that our own president did that. I'm not a big Bush fan at all. On the other hand, I'm not a big Bush opponent either. However, as I said last night, and I'll reiterate right now, I don't for one second think that this president or any other president ordered an attack that would kill thousands of Americans. And I think it's sad for those who did die that it is represented by some. I mentioned the Rense site last night, so I'm going to carry through with it right now. This is the kind of thing that I'm talking about. I just took a picture of a headline from a story that came from the Rense site. That's why I mentioned it last night. This was originally printed 9/17/04, and you'll be able to read the headline for yourself. Government insider says Bush authorized 9/11 attacks. I think the headline should be clearly legible for you to read. So if you go to `coasttocoastam.com` right now, you'll be able to see exactly what I mean in a moment or so. From the High Desert, this is Coast to Coast AM.
 
 [00:23:14] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:55] Art Bell:  
 It is indeed, and there I've got it up on my webcam right now. You go to `coasttocoastam.com` and click in the upper left hand corner. You'll see our webcam. And I want to tell you, I could not be prouder to not be associated with anybody who would print anything like you see right there. We'll be right back. Well, all right, back to the phones we go. Wildcard line, you're on the air. Good morning.
@@ -350,7 +350,7 @@ Yeah. Well, they found that they had convolutions of the brain, which means adva
 Where'd you get all this?
 
 [00:30:22] Caller 8:  
-Well, there was a guy that was on KISN radio station K I S N here in Portland.
+Well, there was a guy that was on KISN radio station K-I-S-N here in Portland.
 
 [00:30:27] Art Bell:  
 Yes.
@@ -374,7 +374,7 @@ Yeah, but anyway, I live for the weekend to hear you, Art, and you just keep me 
 Two nights is fine.
 
 [00:30:52] Caller 8:  
-You have a good day,
+You have a good day.
 
 [00:30:53] Art Bell:  
 And you as well. Thank you. You're on the air, Coast to Coast AM with Art Bell. Where are you calling from, please?
@@ -413,13 +413,13 @@ Yes, well it does.
 I mean, you know, I called about three times on that, and finally I got my answer. I read something in Scientific American was possible. That where you have some, you know, you have some solar, you know, batteries and solar power that you can get it up to that speed.
 
 [00:31:40] Art Bell:  
-Well,
+Well -
 
 [00:31:41] Caller 9 (Tremein):  
 He confirmed it.
 
 [00:31:43] Art Bell:  
-Well, in a way, yes. In other words, any propulsive propulsion system in space, even an ion generator, right, is eventually going to get something up near the speed of sound. What, of course, is going to be most interesting is to see whether the speed of sound ultimately can be exceeded. But any sort of even fairly minor but constant propulsion system is going to continue to build the velocity of the craft that it's propelling. First time caller line, you're on the air. Hi.
+Well, in a way, yes. In other words, any propulsive propulsion system in space, even an ion generator, right, is eventually going to get something up near the speed of sound. What, of course, is going to be most interesting is to see whether the speed of sound ultimately can be exceeded. But any sort of even fairly minor but constant propulsion system is going to continue to build the velocity of the craft that it's propelling. First-time caller line, you're on the air. Hi.
 
 [00:32:16] Caller 10 (Roger):  
 Hello, Art. This is Roger near Fort Wayne.
@@ -464,7 +464,7 @@ Hello.
 Hi. Turn your radio off, please.
 
 [00:34:34] Caller 11 (Elizabeth):  
-Seven eight.
+Yes, certainly.
 
 [00:34:34] Art Bell:  
 That's very important.
@@ -524,7 +524,7 @@ No, well, exactly. But one strange thing did happen to me. My internet dialed up
 I don't know. Maybe the world government wanted you online for some reason.
 
 [00:37:07] Caller 12 (Mike):  
-Well,
+Well -
 
 [00:37:09] Art Bell:  
 Yeah. Take a look at this headline. I mean, this is really the kind of crap that I'm talking about. I'm willing to buy and think about some things. And you know, almost every president that's come along has been accused of something horrible, and this I guess is no exception. But it doesn't make it any more palatable or any better journalism of any sort. Government insider says Bush authorized 9/11 attacks. Give me a break. West of the Rockies, you're on the air. Hello.
@@ -560,7 +560,7 @@ Yeah, the pictures that are on the computer on Richard Hoagland's page.
 Oh, I remember. Yes.
 
 [00:38:16] Caller 13 (Gene):  
-Yeah, and I sent them to him. And if you
+Yeah, and I sent them to him. And if you -
 
 [00:38:19] Art Bell:  
 And how did he react?
@@ -587,7 +587,7 @@ Uh huh.
 All the pictures of things that I had found, and I like to find out if I'm really right in what I have found that alien dead body in the city square, or if it's a statue. It could be a statue that has fallen over.
 
 [00:38:41] Art Bell:  
-Well, okay, sir. I wouldn't have any way of confirming for you, of course, what it is or isn't. That would be up to Richard C. Hoagland. So you're going to have to await a reply from him. But I can assure you that if what you sent Richard actually looked like an alien dead body, he'd be hot on the case, would be my guess. First time caller line, you're on the air. Hello. In a minute, I didn't push the button. Now you're on the air. Hello. Hello there.
+Well, okay, sir. I wouldn't have any way of confirming for you, of course, what it is or isn't. That would be up to Richard C. Hoagland. So you're going to have to await a reply from him. But I can assure you that if what you sent Richard actually looked like an alien dead body, he'd be hot on the case, would be my guess. First-time caller line, you're on the air. Hello. In a minute, I didn't push the button. Now you're on the air. Hello. Hello there.
 
 [00:39:10] Caller 14 (John):  
 John from Boise, Idaho.
@@ -650,7 +650,7 @@ I was wondering, what is the name of that song, and where's it from? That goes, 
 It's called "One Velvet Morning" by Lee Hazlewood and Nancy Sinatra.
 
 [00:41:10] Caller 16 (Jesse):  
-Lee Hazlewood
+Lee Hazlewood?
 
 [00:41:12] Art Bell:  
 And Nancy Sinatra.
@@ -662,7 +662,7 @@ Oh.
 Right.
 
 [00:41:16] Caller 16 (Jesse):  
-I've heard it before.
+I've never heard it before.
 
 [00:41:17] Art Bell:  
 Well, obviously you have, or you couldn't have sung me a line from it. Thank you. West of the Rockies, you're on the air. Hello.
@@ -704,7 +704,7 @@ Not a clue at all. Well, thank you, Art, and keep up the good work.
 Okay. Well, thank you very much for the call. And by the way, coming up in a moment, in a very few moments, is Robert Zimmerman, who wrote among other things, a book called Leaving Earth. Some we may have to do sooner or later. Some of us perhaps a little bit sooner. That's Robert Zimmerman and Leaving Earth: Space Stations, Rival Superpowers, and the Quest for Interplanetary Travel. Let's rock.
 
 [00:45:01] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:42] Art Bell:  
 It certainly is. Good morning, everybody. You're in the right place for a ride. All right, coming up in a moment. Robert Zimmerman. He's an award-winning space historian, writing articles and books on issues of science, history, technology, and culture. He also writes a weekly column on the aerospace industry called Space Watch for United Press International. That's prestigious. His most recent book, Leaving Earth: Space- Hello. Space Stations, Rival Superpowers, and the Quest for Interplanetary Travel, was awarded the Eugene M. Emme Award by the American Astronautical Society for the best popular space history in 2003. In 2000, he was co-winner of the David N. Schramm Award, given by the High Energy Astrophysics Division of the American Astronomical Society for science journalism. In a moment, Robert Zimmerman. Well, all right. Here is a space historian, Robert Zimmerman. Welcome to the program.
@@ -731,7 +731,7 @@ Right.
 And I have no reason not to believe them. Two-man mission for at least five days. At the truth, right now they have the best manned space capsule of any nation because we don't have anything, and the Russians is not as good as theirs. Russia just last week said they're going to try to do a flyby of Mars by 2014, and based on what I wrote about in Leaving Earth, they have all the pieces in place. They understand how to do it much better.
 
 [00:48:23] Art Bell:  
-Why do a flyby of Mars? I mean, it's going to take a long time and a lot of resources to get to Mars. Arguably, in a flyby, they're not going to gather any more information certainly than our photographic robots and or our little creepy crawlies have gathered by flying by Mars. So
+Why do a flyby of Mars? I mean, it's going to take a long time and a lot of resources to get to Mars. Arguably, in a flyby, they're not going to gather any more information certainly than our photographic robots and or our little creepy crawlies have gathered by flying by Mars. So -
 
 [00:48:43] Robert Zimmerman:  
 You see, you have to distinguish between two forms of knowledge, the robots and a landing. If your goal is just scientific knowledge, then you're right; they won't be gaining much knowledge. But if your goal is the engineering knowledge necessary to learn how to settle the solar system, travel to other planets, then the flyby is priceless because it teaches you how to live in space long enough to get from one point to another. Not just how to live there, but how to build a vessel that can keep you...
@@ -770,7 +770,7 @@ And the actual hull of Mir II is what they used for the habitation modules, Zvez
 You know, upgrading that seems to get us to do things in space is competitiveness. That got us to the moon. We were competitive then, and now maybe there's a little more competition building, as you just articulated, and maybe that'll get someone somewhere. Otherwise, we don't seem to go unless it's like we're going to beat the other guy.
 
 [00:52:06] Robert Zimmerman:  
-It's the only way it works. Cooperation doesn't do anything. It slows things down. And things become bloated and not very effective, as is in the International Space Station. And you actually end up building up friction between people and hostilities and resentments because people are trying to work together and neither is getting anything accomplished. But competition, peaceful competition, such as capitalism, really gets the engines fired, and you could see that with the X Prize last year, and
+It's the only way it works. Cooperation doesn't do anything. It slows things down. And things become bloated and not very effective, as is in the International Space Station. And you actually end up building up friction between people and hostilities and resentments because people are trying to work together and neither is getting anything accomplished. But competition, peaceful competition, such as capitalism, really gets the engines fired, and you could see that with the X Prize last year, and -
 
 [00:52:33] Art Bell:  
 Oh, that was cool.
@@ -791,7 +791,7 @@ Yes. Well, Bigelow Aerospace.
 Well, I mean he's got lots of stuff. He's very he doesn't want to be the man to put people in orbit. I mean to launch them into orbit. He's looking for someone else to do that. But he absolutely wants to have hotels.
 
 [00:53:01] Art Bell:  
-Oh yes,
+Oh yes.
 
 [00:53:02] Robert Zimmerman:  
 Yes indeed. He's going to do it. He's going to do it. I mean I've talked to his company and the people that work for him. They've got the habitat, the module is actually built. They've got a prototype. They've got a small scale model ready to launch. Almost all they need is a cheap launch facility.
@@ -806,7 +806,7 @@ Oh well, you know, you actually might have more information than me. I do know t
 Then there's Gene Meyers, Space Island Group.
 
 [00:53:49] Robert Zimmerman:  
-Yes,
+Yes.
 
 [00:53:50] Art Bell:  
 You know about them. So there are a number of.
@@ -833,7 +833,7 @@ But that's right.
 That's changing. I have looked into. I've talked to a lot of astronomers and a lot of scientists, and there's still that knee jerk opposition.
 
 [00:57:23] Art Bell:  
-Well,
+Well -
 
 [00:57:23] Robert Zimmerman:  
 Instead, I get a lot of guys and gals who say to me, "Well, you know, we're curious. Maybe this is not a bad thing."
@@ -857,7 +857,7 @@ The machines.
 Yeah, I mean, you said yourself, we have to have dreams greater than ourselves. I said exactly those same words in Leaving Earth.
 
 [00:58:03] Art Bell:  
-We do,
+We do.
 
 [00:58:03] Robert Zimmerman:  
 And that's the reason to send humans. Now, I'll give you a more pragmatic reason.
@@ -875,13 +875,13 @@ Right.
 They haven't lost that generation for decades in terms of science education and new scientists. America is booming, but what you do have in the United States, because we haven't pursued the engineering knowledge I mentioned earlier.
 
 [00:58:31] Art Bell:  
-Right,
+Right.
 
 [00:58:32] Robert Zimmerman:  
 Going to Mars, we have had a terrible gap in engineers now for the last fifteen years.
 
 [00:58:37] Art Bell:  
-Man, I just
+Man, I just -
 
 [00:58:37] Robert Zimmerman:  
 There's a terrible deficit.
@@ -893,7 +893,7 @@ Robert, I don't talk to any young people who say I want to be a rocket scientist
 You don't have it anymore. But they don't have what they see Hubble pictures and the astronomical discoveries, and that gets them excited to be astronomers. And you have that, but they don't have manned space exploration and the engineering innovativeness that makes people excited about becoming a rocket scientist. Well, if you shift to the manned program, you bring that back. And the truth is, the scientists cannot do any of their work without the engineers. The engineers have to come first.
 
 [00:59:09] Art Bell:  
-Right,
+Right.
 
 [00:59:09] Robert Zimmerman:  
 And though the scientists say we need the scientists, they tend to they have tend to be a little short-sighted about the need for engineers, and this is one of the things I've noticed. It's changing. They're beginning to recognize that maybe they shouldn't be so focused on just their own needs. That there's a grander, wider vision necessary to explore things. So once again, I see we're about to you know, and then the robots that are bringing back data are just invigorating the whole world, the whole world. And so no, I'm extremely optimistic about the next few decades. Whether it'll be Americans first, I don't know, but the competition is absolutely gearing up, and it's a great thing.
@@ -938,7 +938,7 @@ The shuttle is one of the most brilliantly designed first generation, first reus
 Exactly. Hold on, we're at the bottom there. He was exactly right. That's what the shuttle was. I mean, so serviceable, kind of like the B-52 in its time. My God, what a bomber! What a bomber! What a whale of a bomber! And the shuttle was great, but folks, it's time we moved on to something else. Past time we moved on something else. We'll be right back.
 
 [01:06:58] Ross Mitchell:  
-To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:07:39] Art Bell:  
 And this night with Robert Zimmerman, who is a space historian. We're kind of touching on the shuttle right now, and I'm going to resume with that, and then we're going to talk a little bit about Hubble. A lot of controversy about Hubble and whether it's going to stay up there or deorbit and burn to a cinder. All right, Robert, let's talk about the shuttle a bit. Everybody, I think, agrees it is old and not what it once was, and we would all hope that we're working on or have the next generation all set to go. Where are we?
@@ -977,7 +977,7 @@ I see.
 But this way, because it's competitive and they both want to get the full or long term contract, NASA is more likely to get a successful vehicle flown in '08 rather than something like the X-33, where NASA spent more than a billion dollars and giving it to Lockheed Martin.
 
 [01:11:54] Art Bell:  
-Okay,
+Okay.
 
 [01:11:55] Robert Zimmerman:  
 But really got zero.
@@ -1040,13 +1040,13 @@ We won't do that. But I can give you some basics. One, the scientific community 
 So you're saying we still need Hubble?
 
 [01:18:23] Robert Zimmerman:  
-We- Until- It says I'm not a Hubble hugger. We can replace. I very gladly let Hubble fall into the ocean at the right time when we have something to replace it. We have nothing at the moment to replace it.
+We- Until- It says I'm not a Hubble hugger. We can replace it. I would very gladly let Hubble fall into the ocean at the right time when we have something to replace it. We have nothing at the moment to replace it.
 
 [01:18:32] Art Bell:  
 I've got a little story here sent to me. It says "A New Hubble," question mark. While Congress appears to be scrapping the funding for a costly manned or even robotic repair mission for the Hubble telescope, a new option has arisen, dubbed the third way.
 
 [01:18:47] Robert Zimmerman:  
-Oh, I've heard
+Oh, I've heard -
 
 [01:18:48] Art Bell:  
 The Hubble Origins Probe pictured, and they've got a picture of the proposed lightweight space telescope developed by an international team led by Johns Hopkins University astronomers, supposedly with instruments that would have been the fourth Hubble servicing mission. All the new instruments with Japanese collaborators, blah blah blah. Is that true?
@@ -1058,7 +1058,7 @@ That they have made this proposal. It is a much more expensive and less capable 
 Why is NASA making that decision?
 
 [01:20:20] Robert Zimmerman:  
-Fear,
+Fear.
 
 [01:20:21] Art Bell:  
 Fear of?
@@ -1067,7 +1067,7 @@ Fear of?
 Fear of failure, of astronauts dying. You see, that NASA administrator right now, the acting NASA administrator, is a man by Fred Gregory. He's a former astronaut.
 
 [01:20:34] Art Bell:  
-Yeah,
+Yeah.
 
 [01:20:34] Robert Zimmerman:  
 He was testifying in front of Congress, and he was the one who said, used these words: "Absolute, we want to have absolute safety when we launch our astronauts." And of course, that's absurd. You can't have absolute safety. And they have taken the attitude; they are fearful of the shuttle. They treat it like it's deathly, deathly to send men up in the shuttle, and it's an absurd thing. For a prototype, first-generation reusable spaceship, the first ever built, they have an incredible safety record. They flew over a hundred missions and lost two, two. That's a less than two percent failure rate. And I've said this on the air before, but I'll say it again. It bears repeating. The clipper ship was the Everest of sailing ship technology. It was the end result of five thousand years of evolutionary sailing ship design. It was a brilliant ship. They routinely lost five percent per year of all sailing ships, including the clipper ship, when the clipper ship was at its heyday, five percent a year, and that was the ordinary loss rate for sailing ships.
@@ -1076,7 +1076,7 @@ He was testifying in front of Congress, and he was the one who said, used these 
 Well, you wouldn't.
 
 [01:21:35] Robert Zimmerman:  
-We're just a prototype spaceship, and we only lose two percent. It's a great safety record.
+We're just a prototype spaceship, and we only lose 2%. It's a great safety record.
 
 [01:21:40] Art Bell:  
 You wouldn't expect this kind of sentiment from NASA. I mean, its leader. I mean, NASA, after all, is a space agency. Who would better understand the risks and be prepared and willing to take them than all the people? The right stuff, you know.
@@ -1085,7 +1085,7 @@ You wouldn't expect this kind of sentiment from NASA. I mean, its leader. I mean
 No, they don't have the right stuff. They're no. It's one thing. It's a government agency. The prob the biggest problem NASA has right now, and this has to do with the CEV and Bush's proposal, is they it often strikes me that they don't have the right stuff. That they are timid. That they are fearful. That they want to try to cover their behinds in every way possible to try to avoid anything going wrong. Now, granted, you do want to do that on this stuff. It's dangerous stuff, and you want to try to do as best as possible. But they sometimes take an attitude that prevents them from accomplishing anything, and this attitude in terms of Hubble is an example of that. Because if you're going to go to the moon, back to the moon, how can you convince anyone that you're going to do it, including Congress, where they need the money, if you're afraid to send humans to Hubble? The risk is infinitely not infinitely. I'm sorry.
 
 [01:22:48] Art Bell:  
-Have they
+Have they -
 
 [01:22:49] Robert Zimmerman:  
 The risk for going to Hubble is much less.
@@ -1160,7 +1160,7 @@ And in fact, the astronauts could even repair some of its other capabilities.
 All right, Robert, hold it right there. We're at the top of the hour, and we'll be right back. We'll continue with the current Hubble trouble. Hubble's been troubled since it's been up there. Remember all the Hubble trouble headlines. Cute, huh? Anyway, to let it deorbit, to let it fail, or to get a replacement up. What do you think we ought to do? It's money out of your pocket too. From the high desert in the middle of the night, where we do biz. This is Coast to Coast AM.
 
 [01:28:38] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:20] Art Bell:  
 Robert Zimmerman is here, and by the way, his new book is Leaving Earth: Space Stations, Rival Superpowers, and the Quest for Interplanetary Travel. It's dream stuff, or is it dream stuff? Is it something perhaps we ought to be doing right now? Reverence for the horn. Good morning, everybody. We'll get back to it in a moment. Now. Oh, I tell you, there are some jewels out there. Somebody calling himself Reggie says, "Hey, attention, Art! Young boys and girls are dying right now, so that you can have fun in the desert. I think your mission to Mars is total BS. In fact, you are a real ass, a BS artist, punk." How much of that kind of craziness do you run into, Robert?
@@ -1232,19 +1232,19 @@ Yeah, it was, and that's changed. They're happening, so I can name a bunch of co
 A lunch, yeah.
 
 [01:34:23] Robert Zimmerman:  
-Expensive restaurant, hundred-dollar lunch if someone wants to bet me. But, you know, I'll pick my- who I want to bet.
+Expensive restaurant, $100 lunch if someone wants to bet me. But, you know, I'll pick my- who I want to bet.
 
 [01:34:29] Art Bell:  
 I hope you're right. I mean, is this going to turn into? Are we more likely to have a space industry with hotels where, for a medium kind of price, eventually you'll be able to, I don't know, spend a weekend in orbit or a week in orbit or something like that? Enough rooms in space to accommodate something like that, or are we going to have a real mission to Mars and or beyond? Which is more likely?
 
 [01:34:54] Robert Zimmerman:  
-Well, I think the suborbital touristings are actually much more likely than anything NASA's planning right now, as far as I'm concerned. Followed by the private orbital missions, I think are also much more likely than anything NASA's building right now. Because once again, these private missions, it's private enterprise, it's freedom. People put their money down voluntarily to do it if the company can demonstrate it has the ability to. And there's a very clear evidence of a market for the capability. And there's very clearly now evidence of the capability developing. So you put the two together. There's no you don't have to negotiate with Congress about getting the money. The money is there and the it goes. So I think that more than anything else is increasingly likely. The bottom line, without question, is selling the first ticket. When is someone going to have the courage to say, okay, I take your money, I put you on the ship, and you put you in a suborbital flight?
+Well, I think the suborbital tourist things are actually much more likely than anything NASA's planning right now, as far as I'm concerned. Followed by the private orbital missions, I think are also much more likely than anything NASA's building right now. Because once again, these private missions, it's private enterprise, it's freedom. People put their money down voluntarily to do it if the company can demonstrate it has the ability to. And there's a very clear evidence of a market for the capability. And there's very clearly now evidence of the capability developing. So you put the two together. There's no you don't have to negotiate with Congress about getting the money. The money is there and it goes. So I think that more than anything else is increasingly likely. The bottom line, without question, is selling the first ticket. When is someone going to have the courage to say, okay, I take your money, I put you on the ship, and you put you in a suborbital flight?
 
 [01:35:51] Art Bell:  
 Right.
 
 [01:35:51] Robert Zimmerman:  
-That hasn't happened yet. That's the bottom line. Someone's going to have to have the courage to bite the bullet and actually do it.
+That hasn't happened yet. That's the bottom line. Someone's going to have to have the courage to bite the bullet and actually do it. Take the risk.
 
 [01:35:57] Art Bell:  
 So all in all, though, you think we're likely to end up with some sort of space tourist industry long before we tackle the long flights.
@@ -1265,7 +1265,7 @@ Those would be the basics, all right.
 That's all the basics.
 
 [01:37:31] Art Bell:  
-Yeah,
+Yeah.
 
 [01:37:32] Robert Zimmerman:  
 And the water will provide you. And they have estimated from the previous probes the U.S. sent orbiting the moon, you could have 6.6 trillion tons of water. That's a lot.
@@ -1301,7 +1301,7 @@ Okay, but like all the TV ads I've ever seen, Robert, they say that at the botto
 No, no, this is they would tell it very clearly up front because you know there's actually safety issues here. You have to let people know, and there's now a congressional there's now a law that says you have to let them know. So they're going to tell them it's as nauseous possibilities. You have issues, you know, you have to adapt to weightlessness. These are the bad things, you know. If you go for a week, those are basically the only issues that you have to worry about. If you go for a week, though, you will experience weightlessness in a long term, which is in itself a great, interesting. And Dennis Tito had none of those problems. He had a great time from day one and right to the end. You will be able to look at the Earth from space, and that is something that everyone who's been in space cannot express clearly how incredible that view is.
 
 [01:40:07] Art Bell:  
-I know,
+I know.
 
 [01:40:08] Robert Zimmerman:  
 You know, they just can't, and they all talk about it, and they all talk about how they can't help but just keep looking at the Earth all the time when they're in space. So those are two things, and then you get to participate in this great adventure. You help not only finance it so it goes forward, but you get to be a very unique individual. You've been in space, and I think those are the main points, the very main stroke points. You're going to have to get some training, because there's no way you can go to these kind of habitats without having some understanding of the safety issues, so you can help yourself or the crew if something goes wrong.
@@ -1319,7 +1319,7 @@ $200,000, okay.
 That's and that's that seems like a lot.
 
 [01:41:00] Art Bell:  
-Well,
+Well -
 
 [01:41:00] Robert Zimmerman:  
 When you think about it, it's not that much.
@@ -1385,7 +1385,7 @@ Right? Is there any legitimate argument that we have seen a lot or a high percen
 There are actually people who have made that argument, and it's the most absurd argument I have ever heard on this subject.
 
 [01:45:05] Art Bell:  
-Good,
+Good.
 
 [01:45:05] Robert Zimmerman:  
 It's absolutely ridiculous, and the scientists know it. What scientists did, the astronomy community did. The science astronomy community does these decadal surveys every decade or so. They put they get together their biggest, most important people, and they sit down in a committee and they try to figure out how they should structure the program over the next decade, and then they make recommendations to NASA and the National Science Foundation. And most of their recommendations are accepted. And in the '90s, they made a decision that they didn't want to focus on optical telescope work. They thought that Hubble would be maintained through at least 2010, and they thought they could live without it after that point. Or they didn't even think clearly about the lack. And now suddenly that they realize they're going to lose an optical telescope, they are gathering together a lobbying effort to try to save it because they realize they need that ability. You can't understand much else of what's going on in the other wavelengths in astronomy without having the optical image to give us something to look at. We really need that, and it gives you a perspective. So it's absolutely silly, and I've seen this kind of comment from scientists repeatedly, and it's like it's laughable. You know, you take one Hubble Deep Field in the northern hemisphere; it looks at a speck the size of a sand a grain of sand from like six feet away in the sky, and that tells you what the rest of the sky at that depth looks like. And it's absurd because then they did it one in the southern hemisphere, and they found it wasn't quite the same.
@@ -1397,7 +1397,7 @@ Well, I can tell you this: I have been awed beyond belief by a very great deal o
 It has changed our view. What a lot of us have completely forgotten what it was like before 1993, before Hubble was fixed. And one of the reasons it was all the disappointment as well as excitement when Hubble was launched, because everyone understood then having have it's like we never saw the far side of the moon until the Apollo 8 mission to the moon. This is the same thing: we'd never really seen the stars and the galaxies clearly until Hubble got into orbit, and everyone knew it.
 
 [01:47:16] Art Bell:  
-Well, all right,
+Well, all right.
 
 [01:47:16] Robert Zimmerman:  
 We've taken that for granted.
@@ -1436,7 +1436,7 @@ Exactly.
 All right, hold on. We're here at the bottom of the hour, Robert. When we get back, I want the latest on the rovers, those machines that we have on Mars. I know they've lasted a lot longer than anybody thought they would. In fact, there's been some strange news about the panels getting somehow magically washed off and cleaned up. Maybe the wind, maybe somebody on a corner somewhere trying to earn a couple of bucks wiping the windshield. I have no idea. We'll ask when we get back.
 
 [01:50:46] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:27] Art Bell:  
 Not necessarily a NASA guy, but definitely a very strong space advocate. My guest is Robert Zimmerman, and we'll get back to him in a moment. Don't go anywhere. All right, let's take a moment and catch up on the rovers. It's certainly a recent, tremendous success of NASA, no question about it. Where are we now, Robert, with the rovers?
@@ -1463,13 +1463,13 @@ What have we learned?
 Well, they have confirmed without question that Mars is a place that had water, significant liquid water on its surface in the past, and that's a fundamentally important discovery because it means that geologically the planet has changed over time. It also means that it very likely, well, how can I phrase this properly in terms of science? Because we don't know yet. It very possibly had life once, and almost possibly has life now. The Europeans have an orbiter right now called Mars Express, which recently took these incredible pictures of an area in on Mars called Elysium, and it's in the northern lowlands of Mars. If Mars is half of its planet is very low and smooth and flat, and the north the southern hemisphere is kind of higher and rough. And the theory by many scientists is that there might have once been an ocean on the northern hemisphere. Well, Elysium is kind of off the coast, but in the ocean section of the northern hemisphere, about five degrees north of the equator, and they took photos and they saw what looked like a field of frozen icebergs trapped in frozen, a frozen lake, a frozen sea, that's now kind of coated with volcanic ash, which kind of protects it from sublimating away. Now, what's important about this? The reason I bring it up is because there was a recent conference about Mars Express's discoveries, and they polled the scientists at this conference.
 
 [01:54:17] Art Bell:  
-Yes,
+Yes.
 
 [01:54:17] Robert Zimmerman:  
 75% of them said they think that Mars once had life, and 35% of them at the conference said, you know, it still probably it probably has life now based on the data they're getting. That's incredible. And that same place in Elysium is where they're getting Mars Express is getting readings of methane,
 
 [01:54:34] Art Bell:  
-Methane,
+Methane.
 
 [01:54:34] Robert Zimmerman:  
 Right? Peaks of methane, and methane is something you know it can be formed in a lot of ways. Volcanoes produce it. It doesn't have to be life, but it gets dissipated very, very quickly by sunlight and other chemical processes. So you need to renew it to get evidence of it.
@@ -1526,10 +1526,10 @@ Yes, methane is- It's a marker. It says. Well, gee, what else could it be? But i
 And the water. Some of the photographs I saw, and many in the audience saw, had what appeared to be, I don't know, channels where water had obviously eroded away. Geography, that kind of thing, is that a sure thing, or they not sure about that either?
 
 [01:58:18] Robert Zimmerman:  
-No, well, you know, the original orbital pictures from Mariner 9 and followed by Viking showed all these meandering streams. It looked like
+No, well, you know, the original orbital pictures from Mariner 9 and followed by Viking showed all these meandering streams. It looked like -
 
 [01:58:25] Art Bell:  
-That's right,
+That's right.
 
 [01:58:26] Robert Zimmerman:  
 Like similar on Earth, not quite the same. What the rovers have found-the rovers landed. Both rovers landed in places which looked like might have had water because of those streams, those meandering streams. The Spirit landed in the middle of a crater that looked, by orbital pictures, like it once had been a lake. It had a meandering stream flowing into it, and because of elevation change, it looked like that stream had once filled the crater.
@@ -1541,7 +1541,7 @@ Right.
 The irony is that at the base of the at the lowest points where the Spirit was, they found it's just lava. It's a lava bed. It doesn't show any evidence of water. But as Spirit climbed up the hills, up Husband Hill, named after one of the Columbia astronauts, it immediately crossed a geological barrier that was a change less than two feet across, actually, and it's now once it gets higher up, it's finding evidence of water, evidence not of water, but of water processes that produced the geology we see today. And in fact, recently they found evidence of what looks like salt, which would be a leftover from water,
 
 [01:59:32] Art Bell:  
-Sure would
+Sure would.
 
 [01:59:32] Robert Zimmerman:  
 Left behind by evaporated water.
@@ -1577,7 +1577,7 @@ Right.
 And Jupiter and Saturn are far beyond. It's going to be a while. Mars though is beginning to gear up to much more realistic because we're now beginning to get an armada of satellites in orbit and on the ground studying the planet, and so we have a much better, fuller understanding of the whole planet, and that puts us in a better position to go there. And so once again, to get there, once what a lot of people don't understand is that there are two things you need to learn how to do to be able to go to Mars and land on it. You first need to learn how to build the vessel to get there, and that's what I talk about in Leaving Earth. It's you need to understand how to build those long term interplanetary spaceships.
 
 [02:01:47] Art Bell:  
-Yes,
+Yes.
 
 [02:01:47] Robert Zimmerman:  
 That's what space stations will give you that knowledge to do. The other thing you need to do is how to learn to live on another planet, and that's why going to the moon again right away makes sense because then you can get it's a short trip. You can start to learn the technologies for establishing bases on other worlds.
@@ -1607,7 +1607,7 @@ Well, it is. I mean, it's three little wheels that we can get started with. So y
 Well, once again, Bush's proposal is return to the moon sometime between 2015 and '20. Whether NASA will do that or not, you know, can be argued.
 
 [02:03:40] Art Bell:  
-All right,
+All right.
 
 [02:03:41] Robert Zimmerman:  
 They are-
@@ -1631,13 +1631,13 @@ The moon will never belong to any one nation, will it? Will it?
 Well, no. I let me answer the question. I think that assumption is a mistake. The law, according to the UN, right now is no, no nation can claim territory. But let's be realistic. When the time comes that people are starting to possess territory, that law will people can step out, back out of that law, and countries will start to do it. Secondly, if you start to have a thriving colony on the planet, the colonists are at some point going to say, we don't care what the UN and new Earth countries, decided we want to have our own nation.
 
 [02:05:18] Art Bell:  
-Yes,
+Yes.
 
 [02:05:18] Robert Zimmerman:  
 And they might be multiple different nations who compete with each other. So that law, I actually think the UN law is a hindrance to the future. I think it would be much better if the United States got out of that law and said we're going to the moon to claim territory, and that not only would increase the competition, but then it would protect the American citizens that are eventually there because they know they're going to be part of the United States and of our laws to back them up. Right now, based on the UN treaties that we have signed, American citizens on the moon are really almost forced to live under UN jurisdiction.
 
 [02:05:52] Art Bell:  
-Ooh,
+Ooh.
 
 [02:05:53] Robert Zimmerman:  
 Yeah. So let's just leave it at that. It's not a great thing, but in the end, it's going to go away. It's going to be one of these things that'll last for a while, but sooner or later, push will come to shove.
@@ -1676,16 +1676,16 @@ Yeah, and this is really cool because that means some of the guys who are trying
 Why was NASA and why was in fact our government so freaked out over the possibility of civilians, just regular people, getting a few days on the shuttle? Why was that such a big damn deal?
 
 [02:09:30] Robert Zimmerman:  
-Power,
+Power.
 
 [02:09:31] Art Bell:  
-Power,
+Power.
 
 [02:09:32] Robert Zimmerman:  
 Power. It's power grab. They don't want to give up control. NASA has controlled American space program for decades. They have determined who can go into space, and they don't. They can't. It's the way government bureaucracies work. They don't like the idea that someone else is going to go do something that they have no say in, and so that's what's really going on. And when it came to you know the Mir flight of Dennis, I'm sorry, Dennis Tito's flight to the International Space Station,
 
 [02:10:04] Art Bell:  
-Yes,
+Yes.
 
 [02:10:04] Robert Zimmerman:  
 NASA looked like a fool.
@@ -1700,7 +1700,7 @@ It was absolutely crazy. And what was more disgraceful is there were actually pe
 Let him do it. All right, let's rocket to the top of the hour, shall we? My guest is Robert Zimmerman. I'm Art Bell, and this is Coast to Coast AM.
 
 [02:12:39] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:20] Art Bell:  
 It is indeed. Robert Zimmerman is here. He's certainly an optimist about space and an advocate of getting on up there, but not necessarily of NASA. We'll be right back.
@@ -1724,7 +1724,7 @@ I know. Miguel of Nuevo Laredo, Mexico, says, "I'm disappointed with Robert. Why
 You know, in the end, that's going to happen because in the end, just like the United States revolted from England, and so did all the other countries. Sooner or later, the citizens of the planets that are out there are going to say we're going to set up our own sovereign nations.
 
 [02:15:02] Art Bell:  
-The people
+The people -
 
 [02:15:02] Robert Zimmerman:  
 To say that the politics will never be there at all is silly and naive. Human society needs some form of governmental structure to make a civilization function, and it's better to recognize that and be honest and objective about it and thoughtful about it than to just make believe. No, no, no. We can live in a fantasy land, which is what the Soviet Union tried to do, and that sure didn't work.
@@ -1796,13 +1796,13 @@ All right.
 And I think it's a terrible mistake.
 
 [02:22:03] Art Bell:  
-All right. Listen, your book is available at `Amazon.com` and such. It's
+All right. Listen, your book is available at `amazon.com` and such. It's -
 
 [02:22:07] Robert Zimmerman:  
 Yeah, it's available on the website. It's absolutely you know, and if you go in the bookstores, you can if they don't have it, and they should. But if they don't, you just demand that they order it.
 
 [02:22:15] Art Bell:  
-All right. We're going to the phone. First time caller line. You're on the air with Robert Zimmerman. Hello.
+All right. We're going to the phone. First-time caller line. You're on the air with Robert Zimmerman. Hello.
 
 [02:22:21] Caller 18:  
 Hi there. I wanted to bring up some points that you're. I didn't hear the beginning of your guest talk, but I- when he was talking about the role of business, I guess, and I think we're all skeptical about NASA and its ability to bring us into space. But I'm just concerned because I mean we're literally talking about the future of billions of people for thousands of years, the you know future of our species.
@@ -1829,7 +1829,7 @@ You know, freedom once again, freedom. You know, America used to be proud of the
 Okay, then Robert, if somebody figured out how to float a Coca-Cola sign so that it was like a neon sign in the sky,
 
 [02:26:00] Robert Zimmerman:  
-Yeah,
+Yeah.
 
 [02:26:01] Art Bell:  
 That'd be all right?
@@ -1838,7 +1838,7 @@ That'd be all right?
 Well, it might be all right with me, except in this case, it I don't have a say in a matter, and no one else does. Congress passed a law a few years ago that makes it illegal for Americans to do that.
 
 [02:26:11] Art Bell:  
-Oh,
+Oh.
 
 [02:26:12] Robert Zimmerman:  
 They did. It's part of the Commercial Space Act. There actually is restrictions in the Commercial Space Act, which says that Americans cannot do that kind of commercial advertising from space. So it's almost a moot point. It brings up to me a certain aspect of American culture today that worries me, which is we kind of like to immediately jump in and restrict the freedoms of others.
@@ -1859,7 +1859,7 @@ They're not under our law.
 They might, and they might get some American company that'll pay them to do it.
 
 [02:26:48] Robert Zimmerman:  
-That's right. That's right. You're absolutely correct. And what it'll do is there'll be a lot of whining and complaining on the Earth, and it might not be a great thing. But if it finances the exploration of space, they're going to thumb their noses as they wave as they at us as they go by.
+That's right. That's right. You're absolutely correct. And what it'll do is there'll be a lot of whining and complaining on the Earth, and it might not be a great thing. But if it finances the exploration of space, they're going to thumb their noses at us as they wave at us as they go by.
 
 [02:27:03] Art Bell:  
 Well, you know that's money. That's big money. You get a sign up there, you know, in the night sky, and that's pretty hard to beat. In terms of advertising.
@@ -1868,13 +1868,13 @@ Well, you know that's money. That's big money. You get a sign up there, you know
 Now, I think that it's much that kind of thing is not a real worry for a lot of technical engineering reasons.
 
 [02:27:19] Art Bell:  
-Well, there
+Well, there -
 
 [02:27:19] Robert Zimmerman:  
 There are other things they can do that are more effective, and have been doing. Like Coca-Cola and Pepsi have done repeated commercials in orbit with the Russians.
 
 [02:27:26] Art Bell:  
-Yes,
+Yes.
 
 [02:27:26] Robert Zimmerman:  
 And they've made a lot of publicity from it. One of the great stories I tell in Leaving Earth is that in August of 1991, the two guys on Mir were doing a Coke commercial in orbit. At the same time, the August coup was taking place that ended the Soviet Union.
@@ -1922,7 +1922,7 @@ Yeah. Why is it, Robert, that people don't recognize these things? They say, "We
 Well, you know, the truth of the matter. This is once again getting back to what I said to you earlier. I think things are changing. I don't get that kind of question that often anymore. You get more questions like the caller just had, where they're asking about a disease. Now, I'm not familiar with this. I'm sorry, I am actually unfamiliar. It sounded like a bone. But it sounds interesting. Actually, to be used to maybe solve the bone density loss problem in space. If you can figure out what causes the density increase in the disease, you can maybe apply that to preventing density loss.
 
 [02:29:50] Art Bell:  
-She might have been thinking space would be just a great place for if she had over dense bones.
+She might have been thinking space would be just a great place for her if she had overdense bones.
 
 [02:29:55] Robert Zimmerman:  
 Yes, and that may be the case too. I mean, you know, the legs are pretty useless in space. Someone who's lost both their legs would suddenly become equal, or maybe even superior, to everybody else in orbit. It's a place for those people. So you know, once again, these why people don't recognize the connection, I think, is not as much of an issue as it used to be. I think people are much more aware of it. I mean, you know, people own GPS. They watch the Weather Channel. They are in hospitals with all the medical sensors that all basically come from the space program. People recognize that,
@@ -1967,7 +1967,7 @@ So you do a space program, you inspire a whole new generation to do that, and th
 All right. There is your answer. Robert Zimmerman is my guest from the desert, in the middle of the night. This is Coast to Coast AM. Good morning.
 
 [02:34:50] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:35:31] Art Bell:  
 My guest this night, Robert Zimmerman. You could say he's very up on space travel. It's been fascinating. If you have a question, we're going right back to the phone. All right, it's back to the phones with Robert Zimmerman. Robert, are you there?
@@ -1994,7 +1994,7 @@ Robert, hold on one second. A couple of questions I'd like to ask you. How in th
 Some guy's playing it over our CB radio here. I'm with a trucking firm called Brown and Roots doing some contracting over here, and they just played over the two-way on channel 18.
 
 [02:36:30] Art Bell:  
-You know, I heard they were doing that over there. I
+You know, I heard they were doing that over there. I -
 
 [02:36:33] Caller 21:  
 It's really cool. I never heard the show before, like two weeks ago, and both I like both you, Mister Bell, and Mister Noory. You guys are just cool. You're totally different, and you're pretty cool. It's kind of a neat show.
@@ -2069,7 +2069,7 @@ Very strategic is what it boils down to. Is what they were saying, and the reaso
 The moon has strategic value, but not militarily. It has no tactical military value at this stage.
 
 [02:40:20] Art Bell:  
-All right,
+All right.
 
 [02:40:20] Robert Zimmerman:  
 Strategically it does. You want to be on the moon so that you can possess it, but that can be done by the civilian.
@@ -2087,7 +2087,7 @@ That's true.
 So the moon has strategic value, but from a civilian perspective now, and I was talking about that early. You know, the competition to gain territory, but that's not necessarily military at this stage of the game. No, not at all.
 
 [02:41:04] Art Bell:  
-Okay. First time caller line. You're on the air with Robert Zimmerman. Good morning.
+Okay. First-time caller line. You're on the air with Robert Zimmerman. Good morning.
 
 [02:41:09] Caller 22 (Michael):  
 Hello. This is Michael. Hi, Robert.
@@ -2180,7 +2180,7 @@ East- Yes, sir. You are there.
 This is Elbert. How you doing?
 
 [02:46:03] Art Bell:  
-Okay,
+Okay.
 
 [02:46:04] Caller 24 (Elbert):  
 Am I on the air?
@@ -2204,7 +2204,7 @@ Ha ha.
 It's a good question.
 
 [02:46:24] Art Bell:  
-Yeah, it is
+Yeah, it is.
 
 [02:46:24] Robert Zimmerman:  
 It's a good question.
@@ -2225,7 +2225,7 @@ It makes it hard to push them away.
 Let me throw a scenario at you, and let's see how you handle it.
 
 [02:47:03] Robert Zimmerman:  
-All right,
+All right.
 
 [02:47:03] Art Bell:  
 Robert. Tomorrow, some astronomical observatory gets confirmation, and they would never announce this without it from another or multiple observatories that in five years something, a mile wide to five miles wide, is going to have a high probability of hitting the Earth? Could we stop it? Could we stop calamity, the end of life on Earth, virtually?
@@ -2234,7 +2234,7 @@ Robert. Tomorrow, some astronomical observatory gets confirmation, and they woul
 Five years. Five years. That would be really difficult.
 
 [02:47:36] Art Bell:  
-Boy,
+Boy.
 
 [02:47:36] Robert Zimmerman:  
 The odds of ask. I'll tell you. Let me inject some knowledge into this.
