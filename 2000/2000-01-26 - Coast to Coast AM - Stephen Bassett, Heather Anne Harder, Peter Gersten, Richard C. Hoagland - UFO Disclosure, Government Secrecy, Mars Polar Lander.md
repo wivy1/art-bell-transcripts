@@ -1029,10 +1029,10 @@ Oh my.
 All right. I'm going to lay a bombshell about missing missions after the top of the hour. All right. I got a couple of things.
 
 [01:48:13] Art Bell:  
-All right. All right. Stephen, then hold on. Peter, thank you very much and good night. Okay.
+All right. All right. Stephen, then hold on. Peter, thank you very much and good night.
 
 [01:48:17] Peter Gersten:  
-I'll keep you informed about February seventh.
+Okay, I'll keep you informed about February seventh.
 
 [01:48:19] Art Bell:  
 Please do.
