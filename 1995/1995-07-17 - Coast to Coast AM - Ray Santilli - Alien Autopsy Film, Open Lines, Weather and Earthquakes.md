@@ -2837,4 +2837,4 @@ Yep.
 Probably about the third week in September would be real nice.
 
 [02:49:48] Art Bell:  
-All right. Great advice and the final advice for the night because we are out of time. Good night, everybody. Boy, what an interesting evening it has been. We'll gather tomorrow at about same time, same station. Till then, from America's high desert. Good night.
+All right. Great advice and the final advice for the night because we are out of time. Good night, everybody. Boy, what an interesting evening it has been. We'll gather tomorrow at about the same time, same station. Till then, from America's high desert. Good night.
