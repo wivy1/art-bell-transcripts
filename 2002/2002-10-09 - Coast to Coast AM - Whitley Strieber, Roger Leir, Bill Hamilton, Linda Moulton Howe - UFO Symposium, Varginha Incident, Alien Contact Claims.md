@@ -1220,7 +1220,7 @@ Good night, and we'll be back with Whitley and Bill Hamilton coming up next from
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:45:33] Art Bell:  
-It is. My guest is Whitley Strieber, and if you found that last story was something, stick around because we've got another one just like it, in many ways, in terms of magnitude. Coming up with Bill Hamilton next. Once again, we plunge into the night. Here is Whitley Strieber coming up in a moment. Bill Hamilton. I'll let Whitley set it up a little bit. Whit.
+It is. My guest is Whitley Strieber, and if you thought that last story was something, stick around because we've got another one just like it, in many ways, in terms of magnitude. Coming up with Bill Hamilton next. Once again, we plunge into the night. Here is Whitley Strieber coming up in a moment. Bill Hamilton. I'll let Whitley set it up a little bit. Whit.
 
 [01:45:54] Whitley Strieber:  
 Yeah. Well, the next one we're going to go to is also part of this communication. You have been talking about being in contact. We are in contact, and what I set up tonight was a show that would express some of the ideas that are coming across. I'd like to now, before we go to Bill, to return to the Crabwood formation on Unknown Country. If you go to `unknowncountry.com` and put Crabwood in the search engine, which is about two-thirds of the third of the way down the page on the left-hand side, you will come up with a story that leads to a long article by a one of the great crop circle researchers, Lucy Pringle.
@@ -1445,7 +1445,7 @@ Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255, 
 Right, sure. Not a whole lot of point in fearing the reaper, is there? Because I just happened to listen to this last newscast this last hour. I try not to because they're so depressing. But the FBI has a warning out that you know Al Qaeda is planning another attack. Meanwhile, sources in Washington talk about humans losing their way. Sources in Washington are unable to confirm or deny, I suppose, that the sniper attacks, picking people off one at a time, may not be connected to international terrorism. That's the first time I've heard that one mentioned. We'll be right back. Bill Hamilton, Whitley Strieber, and I'm Art Bell. It's all directly ahead. Once again, ladies and gentlemen, here is Bill Hamilton along with Whitley Strieber. And Bill, you had we sort of left off at time travel. In other words, these beings are us.
 
 [02:07:26] Bill Hamilton:  
-Yes, and I think what I would like to do now I usually don't do this, but I haven't. If I,
+Yes, and I think what I would like to do now is, and I usually don't do this, but I haven't. If I,
 
 [02:07:35] Whitley Strieber:  
 Bill, I just want to interrupt for a moment because I misstated Bill's website address.
