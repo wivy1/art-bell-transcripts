@@ -35,37 +35,37 @@ Numbers. Well, if if and this is we're going to have a meeting in Washington soo
 Oh, that's very serious. Very serious.
 
 [00:08:22] Steven M. Greer:  
-That's very serious. And my problem is that, quite frankly, and one of the difficult things I've had to deal with is that having been the first point of contact to several dozen of these type of people, I'm now the person who's sitting on an extraordinary amount of information, and I hate to say it, secrets which I think should not be held secret. And so, what we want to do is to move this forward at the highest possible level in a setting that has the gravitas and the credibility, so that a definitive disclosure on the subject could be effected in the very near future. Now, we feel that for this to happen in the best way possible, it would occur through open hearings in the Congress, and emphasize the word " open." It's not going to do any good to have a covert hearing process or a secret hearing process, so that this can just be vetted by by members of Congress. It would be educational for them, but the rest of the world would remain uninformed. What we feel needs to happen is perhaps a period of behind the doors vetting of the subject, followed by an open disclosure process and hearing process, either through the Congress or through the United Nations. And we are currently working on both of these fronts, both with UN officials and in the Congress.
+That's very serious. And my problem is that, quite frankly, and one of the difficult things I've had to deal with is that having been the first point of contact to several dozen of these type of people, I'm now the person who's sitting on an extraordinary amount of information, and I hate to say it, secrets which I think should not be held secret. And so, what we want to do is to move this forward at the highest possible level in a setting that has the gravitas and the credibility, so that a definitive disclosure on the subject could be effected in the very near future. Now, we feel that for this to happen in the best way possible, it would occur through open hearings in the Congress, and emphasize the word " open." It's not going to do any good to have a covert hearing process or a secret hearing process, so that this can just be vetted by members of Congress. It would be educational for them, but the rest of the world would remain uninformed. What we feel needs to happen is perhaps a period of behind the doors vetting of the subject, followed by an open disclosure process and hearing process, either through the Congress or through the United Nations. And we are currently working on both of these fronts, both with UN officials and in the Congress.
 
 [00:09:43] Art Bell:  
-Of the two, which do you consider to be likely the more receptive.
+Of the two, which do you consider to be likely the more receptive?
 
 [00:09:47] Steven M. Greer:  
 It's very difficult. I believe that if it were not for interference from covert projects that have a very long arm, we would probably be able to do this most readily through the United Nations. But I do know personally, and without question, unambiguously, that there has been attempts to thwart, squash, and derail any such event through the United Nations. And quite frankly, it's the first time I've said this publicly. We're very concerned about that, and if not a little dismayed.
 
 [00:10:20] Art Bell:  
-Can you give us any details of that behind the scenes manipulation?
+Can you give us any details of that behind-the-scenes manipulation?
 
 [00:10:25] Steven M. Greer:  
-Well, let's just put it this way: there have been discussions which have been promising in the direction of at the very highest levels in the United Nations community to to have a disclosure conference at the United Nations, but unfortunately there has been interference where some of these officials have been visited and shown materials where they are being instructed not to do anything on this subject, and I find that deplorable but predictable. I you know a couple of years ago, I don't think the UFO community knows this, and certainly the public doesn't. I was invited to give an address at the UN on this subject, and the topic that I chose was the foundations of interplanetary peace and how you might create interplanetary relations, and some very high level UN people were coming to this, and it was interesting because a couple days before the event, there were some notices put inside the offices at the UN, and they were all torn down within hours. And nobody knows what happened to them or who did this. But we know that that has happened, and it's very disconcerting. But it's also very predictable because anyone who has any insight into the subject realizes this is one of the great secrets of the century, if not the millennium.
+Well, let's just put it this way: there have been discussions which have been promising in the direction of at the very highest levels in the United Nations community to have a disclosure conference at the United Nations, but unfortunately there has been interference where some of these officials have been visited and shown materials where they are being instructed not to do anything on this subject, and I find that deplorable but predictable. I you know a couple of years ago, I don't think the UFO community knows this, and certainly the public doesn't. I was invited to give an address at the UN on this subject, and the topic that I chose was the foundations of interplanetary peace and how you might create interplanetary relations, and some very high level UN people were coming to this, and it was interesting because a couple days before the event, there were some notices put inside the offices at the UN, and they were all torn down within hours. And nobody knows what happened to them or who did this. But we know that that has happened, and it's very disconcerting. But it's also very predictable because anyone who has any insight into the subject realizes this is one of the great secrets of the century, if not the millennium.
 
 [00:11:48] Art Bell:  
-Without naming these people, do you do you have any sense of the kind of material they're being shown that would convince them that any public exposure is a bad idea?
+Without naming these people, do you have any sense of the kind of material they're being shown that would convince them that any public exposure is a bad idea?
 
 [00:12:01] Steven M. Greer:  
-I don't think they're being shown that it's a bad idea from the point of view of the ramifications of a disclosure. I believe that they're simply being told, "Don't do it,"
+I don't think they're being shown that it's a bad idea from the point of view of the ramifications of a disclosure. I believe that they're simply being told, "Don't do it."
 
 [00:12:11] Art Bell:  
-Or
+Or else.
 
 [00:12:11] Steven M. Greer:  
-Else. And yes, well, with some implied negative ramifications if they were to. And so there's some discouragement going on on that level, and this is very worrisome because we have been briefing senior Clinton administration and congressional people since December of 1993, and this may be a shock to some of your listeners, but this has been a very intense, long-term behind-the-scenes project.
+And yes, well, with some implied negative ramifications if they were to. And so there's some discouragement going on on that level, and this is very worrisome because we have been briefing senior Clinton administration and congressional people since December of 1993, and this may be a shock to some of your listeners, but this has been a very intense, long-term behind-the-scenes project.
 
 [00:12:39] Art Bell:  
 What kind of reception? What kind of reception, Doctor, have you been getting from the Clinton administration?
 
 [00:12:44] Steven M. Greer:  
-Well, the people that that I have met with, and that people on my team have met with, have been open to hearing about the subject. And to be honest with you, there's not a question of whether or not the subject is true. And this may be a shock to some people, contrary to some public statements that have been made. There's no question that the matter is real. The question is, what do we do about it, and how do you get this thing resolved, and how do you resolve the complex issues surrounding covert management and extra, extra secret, super secret management of something, which, in the words of Barry Goldwater, when when I met with him, said it should have never been handled this way, but now that it has been, you you have a conundrum insofar as as you have programs and infrastructure which is in place, which arguably is sitting on extraordinary technologies and also extraordinary power, and how do you get that turned around and put back into a normal oversight process in our government with the proper checks and balances that you would expect in a republic and a democratic government?
+Well, the people that I have met with, and that people on my team have met with, have been open to hearing about the subject. And to be honest with you, there's not a question of whether or not the subject is true. And this may be a shock to some people, contrary to some public statements that have been made. There's no question that the matter is real. The question is, what do we do about it, and how do you get this thing resolved, and how do you resolve the complex issues surrounding covert management and extra, extra secret, super secret management of something, which, in the words of Barry Goldwater, when I met with him, said it should have never been handled this way, but now that it has been, you have a conundrum insofar as you have programs and infrastructure which is in place, which arguably is sitting on extraordinary technologies and also extraordinary power, and how do you get that turned around and put back into a normal oversight process in our government with the proper checks and balances that you would expect in a republic and a democratic government?
 
 [00:13:59] Art Bell:  
 Well, to a degree, our government's power comes from the maintenance of secrets.
@@ -74,13 +74,13 @@ Well, to a degree, our government's power comes from the maintenance of secrets.
 Well, that may be true at this juncture, but I think that being the descendant of one of the founders of the United States, people who fought in the American Revolution, and and and somewhat of a student of the Constitution, I I differ with those who say that that is, is something which has evolved, and I think Eisenhower warned us of this when he gave his speech where he he said, "Beware the military-industrial complex." But I I think that in a certain degree of secrecy, you would always expect in an advanced society and even in ancient societies. But when you have a subject like this, which is is of immense importance to the world, and which is being seen by people of the world, and yet which continues to be shrouded in the most extraordinary layers of secrecy, so much so that, and if I can share this little anecdotal story, imagine sitting across the conference table at a at a meeting which has been set up with a sitting and current member of the Senate Intelligence Committee and briefing this individual on the subject. And the person blinks and looks at you and says, "Doctor, I have no doubt that what you're saying is true, but in my many years of being on the Senate Intelligence Committee, I have never heard of this matter, and I have never been briefed about this matter." Now there's a problem here, and the man I I felt there was no prevarication, you know, in these statements. and and I'll say something else which may be equally startling to people is that, and I'll say this with some confidence. I'm quite sure that I'm the only UFO researcher in the world who has had a nearly three-hour meeting with a sitting and empowered director of central intelligence, and I have
 
 [00:15:56] Art Bell:  
-On this subject.
+On this subject?
 
 [00:15:57] Steven M. Greer:  
-On this subject, specifically before this subject, and I know that this is an extraordinary statement. I have the bona fides to back this up, and someday it should all come out in a very interesting book and movie. But without going any further into who and which one and at what time, let me just say that the subject is taken very seriously. The problem is, is that how how do you put people back in the loop on this, and how do you get a disclosure on this done so that it, on the one hand, is credible and scientific. On the other hand, does not cause a constitutional crisis and does not cause undue alarm in the populace. I think it can be done. That's what the strategy that we have put together is intended to do. That.
+On this subject, specifically for this subject, and I know that this is an extraordinary statement. I have the bona fides to back this up, and someday it should all come out in a very interesting book and movie. But without going any further into who and which one and at what time, let me just say that the subject is taken very seriously. The problem is, is that how do you put people back in the loop on this, and how do you get a disclosure on this done so that it, on the one hand, is credible and scientific, on the other hand, does not cause a constitutional crisis and does not cause undue alarm in the populace? I think it can be done. That's what the strategy that we have put together is intended to do that.
 
 [00:16:45] Art Bell:  
-All right. Can we back? Can we, Doctor? Can we back up just a little bit? You said something that was quite extraordinary. You said that it is simply a given that they exist, that contact has been made, and you can prove that through a series of witnesses. Fine. That's a given for you, but perhaps not the audience, and that bears at least a question or two.
+All right. Can we back- Can we, Doctor, can we back up just a little bit? You said something that was quite extraordinary. You said that it is simply a given that they exist, that contact has been made, and you can prove that through a series of witnesses. Fine. That's a given for you, but perhaps not the audience, and that bears at least a question or two.
 
 [00:17:04] Steven M. Greer:  
 Sure, of course.
@@ -98,37 +98,34 @@ Are these people who are under penalty of going to jail if they tell the truth a
 Well, yes, but as you know, or you may know this, that in November we wrote a position paper stating that those security oaths were null and void, and we are taking the specific legal position that these people now should come forward and join together in a coalition to speak what they know about this subject in a public setting, choosing it very carefully, of course, because the nature of these programs are such that they are outside of the legal bounds of the Constitution. They are extratextual because they do not have the proper checks, balances, and oversight required by the U.S. Constitution. Ergo, any security oaths which have been taken in support of such an illegal operation are themselves illegal. Perforce, they are non-binding, and this is the position that we are making: is that essentially these security oaths are at this juncture not or null and void. And we have written this in a position paper, sent it to the White House and to the CIA director, amongst others, and asked them to correct us if we were wrong in this assessment by the first of January of ninety-seven. And that if they did not correct that position, that we would move forward with efforts to disclose the testimony of these witnesses. Now, January first, nineteen ninety-seven came and went. There was no corrective position issued. We did hear through contacts and sources that there would be no response to that, and that they would allow us to pretty much go forward and just observe what kind of progress we could make on our own. And I think that this is rather encouraging, by the way, because this went not only through the back door into the White House, but it also went through the front door. Return receipt requested. It went to the CIA director, the Secretary of Defense, the head of the Intelligence Committee, and the Senate.
 
 [00:20:39] Art Bell:  
-Do you do you generally take that to mean that they are prepared to proceed with disclosure, and they're going to allow you to be the point man in that?
+Do you generally take that to mean that they are prepared to proceed with disclosure, and they're going to allow you to be the point man in that?
 
 [00:20:49] Steven M. Greer:  
-Well, we we take it to mean that they chose not to say that these people could not a step forward, and I think that's very significant.
+Well, we take it to mean that they chose not to say that these people could not step forward, and I think that's very significant.
 
 [00:20:57] Art Bell:  
-So do I. All right, Doctor. Hold on. We'll be right back to you, Doctor Steven Greer from CSETI is my guest. Some pretty heady stuff.
+So do I. All right, Doctor. Hold on. We'll be right back to you. Doctor Steven Greer from CSETI is my guest. Some pretty heady stuff.
 
 [00:22:45] Art Bell:  
 My guest is Dr. Steven Greer. CSETI’s Steven Greer, and Dr. Greer is preparing to go in front of congressional representatives this spring with literally an army of people who have been on the inside, who have worked on craft, who have evidence that they, whoever they are, are here. We'll talk a little bit about that in a moment.
 
 [00:23:38] Art Bell:  
-Back now to Doctor Steven Greer. Doctor, here's a fax that just came in. Yes. Art, I'm very encouraged to hear what your guest is describing, but I have two questions. One, our elected officials are idiots. They're politicians. All they care about is getting reelected. Why does Doctor Greer believe that any of them would risk looking silly by talking about the UFO subject. I have a very hard time believing they would actually hold hearings.
+Back now to Doctor Steven Greer. Doctor, here's a fax that just came in. Yes. "Art, I'm very encouraged to hear what your guest is describing, but I have two questions. One, our elected officials are idiots. They're politicians. All they care about is getting reelected. Why does Doctor Greer believe that any of them would risk looking silly by talking about the UFO subject? I have a very hard time believing they would actually hold hearings."
 
 [00:24:09] Steven M. Greer:  
-Well, of course, historically they have in the past, both in sixty six nineteen sixty six and nineteen sixty eight. Now, you know, your your listener may be quite correct. There may be no one willing to do this. And and let me say what we have in store in case that happens. All right. If the Congress and the White House do not do something constructive on this subject, we will do everything we can to see that either through the UN or some other suitable international event, the same information, witnesses, and data are presented to the public and to the public media. Now, there are ramifications to that. Obviously, if it goes outside of the chain of command and outside of the channels of the U.S. government, there could be concerns about the effect it would have on our government. But I think you know you have to understand we have been working on this for over three years, three and a half years, and we have concluded that if in 1997 there's not positive forward momentum in the Congress and in the administration to do something definitive on this subject, then we will need to take it to the public through some other venue. But we feel that for for the sake of doing this well and doing it in the safest and highest way possible, that we need to give our elected officials a chance to respond and a chance to regain control of the subject and to be involved in a disclosure of this magnitude. Now, if they choose not to, then that's their choice. We can't control that, and I think you have to be somewhat detached from that and say, well, it's up to them. We're going to do the best we can and make the most convincing case we can, and beyond that, there's really not much we can do. We can't force them to do this, and what we can do is resolve both as a group of witnesses who are government witnesses who know about the UFO subject, as well as a group of researchers who have a great deal of evidence on the matter, is to then take it either through the UN or through some other nation or through some other public disclosure event, even if it has to be a privatized event in conjunction with other think tanks or some other institute of of some renown.
-
-[00:26:22] Art Bell:  
-So,
+Well, of course, historically they have in the past, both in '66, 1966 and 1968. Now, you know, your listener may be quite correct. There may be no one willing to do this. And let me say what we have in store in case that happens. All right. If the Congress and the White House do not do something constructive on this subject, we will do everything we can to see that either through the UN or some other suitable international event, the same information, witnesses, and data are presented to the public and to the public media. Now, there are ramifications to that. Obviously, if it goes outside of the chain of command and outside of the channels of the U.S. government, there could be concerns about the effect it would have on our government. But I think you know you have to understand we have been working on this for over three years, three and a half years, and we have concluded that if in 1997 there's not positive forward momentum in the Congress and in the administration to do something definitive on this subject, then we will need to take it to the public through some other venue. But we feel that for the sake of doing this well and doing it in the safest and highest way possible, that we need to give our elected officials a chance to respond and a chance to regain control of the subject and to be involved in a disclosure of this magnitude. Now, if they choose not to, then that's their choice. We can't control that, and I think you have to be somewhat detached from that and say, well, it's up to them. We're going to do the best we can and make the most convincing case we can, and beyond that, there's really not much we can do. We can't force them to do this, and what we can do is resolve both as a group of witnesses who are government witnesses who know about the UFO subject, as well as a group of researchers who have a great deal of evidence on the matter, is to then take it either through the UN or through some other nation or through some other public disclosure event, even if it has to be a privatized event in conjunction with other think tanks or some other institute of some renown.
 
 [00:26:22] Steven M. Greer:  
-I mean, there there are other ways this can be done. And your your listener actually was very wise to make that point. But what I would say is that we want to at first give them the chance to to say no, and they can't say no until they at least have heard the truth and met these witnesses and seen the evidence. Then, if they turn their back on the subject, then we can say, look, I will be able with a clear conscience get on Larry King or Ted Koppel and say, look, we offered this to the White House and to the Congress. They met these people. They knew they were real. They saw the evidence. They saw the documents. They saw the photographs and videotapes and analysis of metal samples and everything else, and they still chose to do nothing. And now we're taking it to another venue. But see, what I don't want to be accused of is trying to grandstand the U.S. government. I would rather see this done through the appropriate channels in the highest and best and safest way possible. But you know, again, I think your your listener is very sort of prescient in the sense that the point, one of the points I was going to make next, is that we need to resolve to get this information out by whatever means we can, and that we need to triage this like I do in the emergency department. Okay, here's the Congress and White House. If they won't act, the UN offer there. If they won't act, offer it to some other nation or some other prestigious institute or think tank. If that can't happen, Privatize it totally. Now you know, but it's something that you you you have to give people a chance to respond by educating them, and that's what we're trying to do this spring. We're trying to set up a situation where these members of Congress who have not been informed on this subject can be given extraordinary evidence, but also meet these extraordinary witnesses. And then, if they choose to turn their back on the subject, that's their choice.
+So, I mean, there are other ways this can be done. And your listener actually was very wise to make that point. But what I would say is that we want to at first give them the chance to say no, and they can't say no until they at least have heard the truth and met these witnesses and seen the evidence. Then, if they turn their back on the subject, then we can say, look, I will be able with a clear conscience get on Larry King or Ted Koppel and say, look, we offered this to the White House and to the Congress. They met these people. They knew they were real. They saw the evidence. They saw the documents. They saw the photographs and videotapes and analysis of metal samples and everything else, and they still chose to do nothing. And now we're taking it to another venue. But see, what I don't want to be accused of is trying to grandstand the U.S. government. I would rather see this done through the appropriate channels in the highest and best and safest way possible. But you know, again, I think your listener is very sort of prescient in the sense that the point, one of the points I was going to make next, is that we need to resolve to get this information out by whatever means we can, and that we need to triage this like I do in the emergency department. Okay, here's the Congress and White House. If they won't act, the UN offer there. If they won't act, offer it to some other nation or some other prestigious institute or think tank. If that can't happen, Privatize it totally. Now you know, but it's something that you have to give people a chance to respond by educating them, and that's what we're trying to do this spring. We're trying to set up a situation where these members of Congress who have not been informed on this subject can be given extraordinary evidence, but also meet these extraordinary witnesses. And then, if they choose to turn their back on the subject, that's their choice.
 
 [00:28:11] Art Bell:  
-But at least you've moved to the inside first. All right. At least
+But at least you've moved to the inside first. All right.
 
 [00:28:14] Steven M. Greer:  
-We've tried to do it the correct way.
+At least we've tried to do it the correct way.
 
 [00:28:15] Art Bell:  
-All right. First time caller line, you're on the air with Dr. Steven Greer. Where are you, please?
+All right. First-time caller line, you're on the air with Dr. Steven Greer. Where are you, please?
 
 [00:28:19] Caller 1 (Bruce):  
 This is Bruce calling in KPNW.
@@ -149,28 +146,28 @@ Well, I'm calling from KPNW country up in Oregon.
 Yes, sir.
 
 [00:28:31] Caller 1 (Bruce):  
-Question for Doctor Greer: It would seem to me that it's unclear as to your purpose and objective of going forward with specifically the Congress. It would seem that if there indeed had been some covert plan of government to keep this contact with extraterrestrials secret, that that could have occurred with other nations of the world. It appears to be rather a peculiar view to think only the U.S. government has done that. Now, you alluded briefly to the fact that you would be going to the UN if if we're not able to get any productive results before Congress. Do you have any indication that other governments may indeed have had some contact with extraterrestrials, and we know they have.
+Question for Doctor Greer: It would seem to me that it's unclear as to your purpose and objective of going forward with specifically the Congress. It would seem that if there indeed had been some covert plan of government to keep this contact with extraterrestrials secret, that that could have occurred with other nations of the world. It appears to be rather a peculiar view to think only the U.S. government has done that. Now, you alluded briefly to the fact that you would be going to the UN if we're not able to get any productive results before Congress. Do you have any indication that other governments may indeed have had some contact with extraterrestrials?
 
 [00:29:19] Steven M. Greer:  
-Yeah, that's a good question. Good point. It is not a U.S. phenomenon; it is a global phenomenon. However, the U.S. number one is the last remaining superpower. Number two has been in the catbird seat on this subject for a very long time. Number three, I need to clarify. I don't believe the U.S. or any other government, in the sense of of the normal chain of command and elected officials, have been particularly involved in this. I mean, this is the point I make to UFO researchers, and they say, "Oh my God, the Air Force is hiding stuff from them." I got news for them: 99% of the people associated with the Air Force don't know anything about this subject in terms of of any of these projects, and we'll never know anything about them, you know. It's like a guy I talked to with a big electronics corporation that does a lot of top secret work. He pointed out to me that the tank that one would go in to learn about this ain't on Capitol Hill, and it's not even in Washington. And so you have to be very careful about these sort of sweeping generalizations about the quote government. Now I have met with officials in the United Kingdom and in other governments, and I know that that yes, there have been super secret projects in other countries, but they have not had they've had the same kind of dysfunction in terms of lack of oversight and lack of knowledge. For example, I met personally with a former head of the Ministry of Defense in Great Britain, who was involved in that capacity for years, he was head of the NATO committee, the military committee for NATO. I'm sorry, and he told me very directly that he had never had this subject cross his radar screen, even though he was head of MI5 and MI6 and the MOD. And he only found about out about it accidentally after he left that position, and then started looking into it and found out that it was very real. So, I mean, people have to be a little more sophisticated in how they regard this. But I would say that the U.S. is a prime place to have this happen. It is the most media-rich country in the world in terms of the media covering an event like this. It certainly is the last remaining superpower, and many, many of the witnesses we have, not all of them, are from the United States, and it would be safest and best for them to be able to provide this testimony through Congress, so that's our rationale at going through Congress. But certainly, as backup positions, as I said earlier, or as I should say, not backup, but as the parallel tracks, we have been investigating the cooperation of other nations as well as the United Nations on this issue.
+And we know they have. Yeah, that's a good question. Good point. It is not a U.S. phenomenon; it is a global phenomenon. However, the U.S. number one is the last remaining superpower. Number two has been in the catbird seat on this subject for a very long time. Number three, I need to clarify. I don't believe the U.S. or any other government, in the sense of of the normal chain of command and elected officials, have been particularly involved in this. I mean, this is the point I make to UFO researchers, and they say, "Oh my God, the Air Force is hiding stuff from them." I got news for them: 99% of the people associated with the Air Force don't know anything about this subject in terms of of any of these projects, and we'll never know anything about them, you know. It's like a guy I talked to with a big electronics corporation that does a lot of top secret work. He pointed out to me that the tank that one would go in to learn about this ain't on Capitol Hill, and it's not even in Washington. And so you have to be very careful about these sort of sweeping generalizations about the quote government. Now I have met with officials in the United Kingdom and in other governments, and I know that that yes, there have been super secret projects in other countries, but they have not had they've had the same kind of dysfunction in terms of lack of oversight and lack of knowledge. For example, I met personally with a former head of the Ministry of Defense in Great Britain, who was involved in that capacity for years, he was head of the NATO committee, the military committee for NATO. I'm sorry, and he told me very directly that he had never had this subject cross his radar screen, even though he was head of MI5 and MI6 and the MOD. And he only found about out about it accidentally after he left that position, and then started looking into it and found out that it was very real. So, I mean, people have to be a little more sophisticated in how they regard this. But I would say that the U.S. is a prime place to have this happen. It is the most media-rich country in the world in terms of the media covering an event like this. It certainly is the last remaining superpower, and many, many of the witnesses we have, not all of them, are from the United States, and it would be safest and best for them to be able to provide this testimony through Congress, so that's our rationale at going through Congress. But certainly, as backup positions, as I said earlier, or as I should say, not backup, but as the parallel tracks, we have been investigating the cooperation of other nations as well as the United Nations on this issue.
 
 [00:31:47] Art Bell:  
 All right. If all else failed, Congress, the UN, I take it then the change venue you would seek would be directly to the media.
 
 [00:31:55] Steven M. Greer:  
-Yes, and and one of the things I would love to see happen is is somebody who could understand the implications of this be willing to work with us in partnership in doing a world expose and documentary on the subject, which could be aired. Number one, putting out similarly a book of testimony and evidence on the subject, and that's number two, and then number three, having various people help us in networking with other think tanks and other institutes, which could help make this thing come out. In the event that the governments become irrelevant, and I hate to use it that word that way, but your your guy who said you know our elected officials are this and that, and I'm actually a cautious optimist about our elected officials. I think that if given the chance, some of them will want to do the right thing, but maybe not enough to make a difference. In which case, if the governments choose not to get involved with this because it's too hot a potato to handle, then I think we need to start looking at networking with other institutions and entities, and we have been doing that for about three years, but we want to do more of that, and that's why I'm discussing this on your show publicly.
+Yes, and one of the things I would love to see happen is somebody who could understand the implications of this be willing to work with us in partnership in doing a world exposé and documentary on the subject, which could be aired. Number one, putting out similarly a book of testimony and evidence on the subject, and that's number two, and then number three, having various people help us in networking with other think tanks and other institutes, which could help make this thing come out. In the event that the governments become irrelevant, and I hate to use it that word that way, but your guy who said you know our elected officials are this and that, and I'm actually a cautious optimist about our elected officials. I think that if given the chance, some of them will want to do the right thing, but maybe not enough to make a difference. In which case, if the governments choose not to get involved with this because it's too hot a potato to handle, then I think we need to start looking at networking with other institutions and entities, and we have been doing that for about three years, but we want to do more of that, and that's why I'm discussing this on your show publicly.
 
 [00:33:04] Art Bell:  
 All right, good. Wildcard line, you're on the air with Dr. Steven Greer. Hello.
 
 [00:33:08] Caller 2:  
-Hello, Eric.
+Hello, Art.
 
 [00:33:08] Art Bell:  
 Hi, where are you?
 
 [00:33:09] Caller 2:  
-In Redding,
+In Redding.
 
 [00:33:10] Art Bell:  
 California. All right, go ahead.
@@ -182,31 +179,31 @@ Well, I can give you the names of six people right now who know for a fact that 
 Well, please give me a call and share those with me directly.
 
 [00:33:26] Caller 2:  
-Sure, have your number. As far as the media coverage is concerned, if the American media won't even cover the almost daily UFO sightings that occur in Mexico City, how would you expect that they would be willing to cover this?
+Sure, I have your number. As far as the media coverage is concerned, if the American media won't even cover the almost daily UFO sightings that occur in Mexico City, how would you expect that they would be willing to cover this?
 
 [00:33:41] Art Bell:  
 Ah, good point.
 
 [00:33:41] Steven M. Greer:  
-That is a very good point, and the media, As as a member of our team, who was once the Time Bureau Chief for Time Magazine, has said, has really fallen asleep at the wheel. The Fourth Estate is is almost totally dysfunctional at this point. But what I would say to people, however, is that the media need to have something to focus on, and this is why either congressional hearings or a UN conference or something like that. You can't just have another UFO conference in the Holiday Inn in Poughkeepsie and expect the world media to take that seriously, where you sell tickets for ten dollars a pop. Well, I'm also it's got to be done in a way that is world class, that that has extraordinary evidence and extraordinary whistleblowers and witnesses stepping forward. I think if you meet those criteria and you have any media savvy at all, the media will cover it, but it's got to be something where you know. Carl Sagan said something which many people have gotten furious about, and I agree with him. Extraordinary claims require extraordinary evidence. Indeed. And so we, it is the onus is on us in the civilian sector to collect the extraordinary evidence, both in the way of witness testimony and in the form of videotape, photographic evidence. And that's what I was going to say before the break. Anyone out there who has evidence, not just witnesses, but other types of evidence which they think would be helpful in convincing these members of Congress or the public that this subject is real, please contact us. Because what we want to do is put this in our briefing documents and in our evidential pool.
+That is a very good point, and the media, as a member of our team, who was once the Time Bureau Chief for Time Magazine, has said, has really fallen asleep at the wheel. The Fourth Estate is almost totally dysfunctional at this point. But what I would say to people, however, is that the media need to have something to focus on, and this is why either congressional hearings or a UN conference or something like that. You can't just have another UFO conference in the Holiday Inn in Poughkeepsie and expect the world media to take that seriously, where you sell tickets for $10 a pop. Well, I'm also- It's got to be done in a way that is world-class, that has extraordinary evidence and extraordinary whistleblowers and witnesses stepping forward. I think if you meet those criteria and you have any media savvy at all, the media will cover it, but it's got to be something where you know. Carl Sagan said something which many people have gotten furious about, and I agree with him. "Extraordinary claims require extraordinary evidence." Indeed. And so we, it is the onus is on us in the civilian sector to collect the extraordinary evidence, both in the way of witness testimony and in the form of videotape, photographic evidence. And that's what I was going to say before the break. Anyone out there who has evidence, not just witnesses, but other types of evidence which they think would be helpful in convincing these members of Congress or the public that this subject is real, please contact us. Because what we want to do is put this in our briefing documents and in our evidential pool.
 
 [00:35:11] Art Bell:  
 Doctor, how much physical evidence do you now have?
 
 [00:35:18] Steven M. Greer:  
-The people I'm working with possess a substantial number of cases where there is physical evidence and they are unambiguous. This is a hot potato. I can't go into a lot of detail, but let me just say, if there's a congressional hearing or a scientific inquiry at the National Academy of Sciences, we've got a freight train full of evidence. I think that can be driven through any door that cracks open, and it and it will be definitive. But the problem is, is that again, where do you where do you present that? You present that at the next UFO conference? I don't think so. I don't cover it. You end up first of all, and that's the other problem with the subject. You've got to think strategically. Where do you position something this big so it gets taken seriously?
+The people I'm working with possess a substantial number of cases where there is physical evidence and they are unambiguous. This is a hot potato. I can't go into a lot of detail, but let me just say, if there's a congressional hearing or a scientific inquiry at the National Academy of Sciences, we've got a freight train full of evidence. I think that can be driven through any door that cracks open, and it will be definitive. But the problem is, is that again, where do you present that? You present that at the next UFO conference? I don't think so. I don't cover it. You end up first of all, and that's the other problem with the subject. You've got to think strategically. Where do you position something this big so it gets taken seriously?
 
 [00:36:03] Art Bell:  
-All right, look, even even with all deference, Doctor, given to Larry King, Larry King has done programs in which he sat out in the middle of the desert near.
+All right, look, even with all deference, Doctor, given to Larry King, Larry King has done programs in which he sat out in the middle of the desert near-
 
 [00:36:11] Steven M. Greer:  
 I was on that program.
 
 [00:36:13] Art Bell:  
-Exactly, but the world did not suddenly sit up and take notice after that program, so I'm not sure Larry King is the right.
+Exactly, but the world did not suddenly sit up and take notice after that program, so I'm not sure Larry King is the right-
 
 [00:36:21] Steven M. Greer:  
-No, but that program was not designed to gather together the definitive evidence and have it presented because at that time we weren't ready to do that, and I don't think it would have been appropriate to do it. We were still exploring avenues and are still exploring avenues with the government and elsewhere, but I think that the time for that is coming very quickly. I would like to see this completed during 1997 or 98 at the latest, and I think it can be. Again, it's a matter of people pulling together and doing this. There's another way of approaching this, and this is another point I'd like to make quickly: is that you can also take this to the people by saying that. And the other part of what CSETI is doing is training people to go out to the desert or out to the volcanic zone in Mexico and use technologies to attempt to interact with these spacecraft directly. And on a number of occasions, we've had near landing situations where these things have been 10 feet above the ground or hovering three or four hundred feet above us. And I think that this is something people can begin to do because these objects are being seen all over the world all the time. And we're going to have a training for people interested in this in the high desert of Colorado in June, from June 12th until the 17th of this year, where we're going to train people in these research protocols. So anyone who might be interested in that also should contact us or look at our website, and they'll see there's a notice on there about this training. And I will be there personally there to train people in doing this. And we involve we we do this through a number of modalities that include the the uses of high powered lights, electromagnetic signals, remote viewing, and remote vectoring, and some other high strangeness techniques that are controversial, but which appear to be effective. And what I'm saying to folks is that that's another grassroots. People listening to the show say, " Gee, you know, what can I do? I don't know a witness." I tell them, " Look, if you live in anywhere on this planet, you can learn to go out and do real time observation, and take it one step further. Try to establish some kind of contact or dialogue with these objects, and see what happens. Now, you know it's not for the faint of heart because you don't know what's going to happen. It might be something you're not quite ready for. But I mean, if you if you're someone who is somewhat adventurous and willing to go out and investigate this, we have developed a series of protocols which I think will facilitate people being able to do that effectively out in the field and actually establish some type of preliminary contact with these objects. And if this is done by enough people all over the world, I think the day will come when a definitive and unambiguous event will take place that will be filmed and will be witnessed by a dozen or several dozen people, and it simply won't be able to keep the genie in the bottle any longer.
+No, but that program was not designed to gather together the definitive evidence and have it presented because at that time we weren't ready to do that, and I don't think it would have been appropriate to do it. We were still exploring avenues and are still exploring avenues with the government and elsewhere, but I think that the time for that is coming very quickly. I would like to see this completed during 1997 or '98 at the latest, and I think it can be. Again, it's a matter of people pulling together and doing this. There's another way of approaching this, and this is another point I'd like to make quickly: is that you can also take this to the people by saying that. And the other part of what CSETI is doing is training people to go out to the desert or out to the volcanic zone in Mexico and use technologies to attempt to interact with these spacecraft directly. And on a number of occasions, we've had near-landing situations where these things have been 10 feet above the ground or hovering 300 or 400 feet above us. And I think that this is something people can begin to do because these objects are being seen all over the world all the time. And we're going to have a training for people interested in this in the high desert of Colorado in June, from June 12th until the 17th of this year, where we're going to train people in these research protocols. So anyone who might be interested in that also should contact us or look at our website, and they'll see there's a notice on there about this training. And I will be there personally there to train people in doing this. And we involve- We do this through a number of modalities that include the uses of high powered lights, electromagnetic signals, remote viewing, and remote vectoring, and some other high strangeness techniques that are controversial, but which appear to be effective. And what I'm saying to folks is that that's another grassroots. People listening to the show say, " Gee, you know, what can I do? I don't know a witness." I tell them, " Look, if you live in anywhere on this planet, you can learn to go out and do real time observation, and take it one step further. Try to establish some kind of contact or dialogue with these objects, and see what happens. Now, you know it's not for the faint of heart because you don't know what's going to happen. It might be something you're not quite ready for. But I mean, if you're someone who is somewhat adventurous and willing to go out and investigate this, we have developed a series of protocols which I think will facilitate people being able to do that effectively out in the field and actually establish some type of preliminary contact with these objects. And if this is done by enough people all over the world, I think the day will come when a definitive and unambiguous event will take place that will be filmed and will be witnessed by a dozen or several dozen people, and it simply won't be able to keep the genie in the bottle any longer.
 
 [00:39:04] Art Bell:  
 All right, east of the Rockies, you're on the air with Doctor Steven Greer. Hi.
@@ -230,7 +227,7 @@ And my question: Have you had any contact with Representative Stephen Schiff fro
 Good question.
 
 [00:39:34] Caller 3 (Jack):  
-And is there any truth to the stories about Majestic Twelve? And also, are you going to involve arts parts?
+And is there any truth to the stories about Majestic 12? And also, are you going to involve Art's Parts?
 
 [00:39:41] Art Bell:  
 All right.
@@ -245,19 +242,13 @@ I should say that there there are members of our team, close members of our team
 All right. I know that it's getting very late back east.
 
 [00:41:00] Steven M. Greer:  
-Yes,
-
-[00:41:00] Art Bell:  
-And I'm getting
-
-[00:41:01] Steven M. Greer:  
-Tired. I'm going to have to sign off here.
+Yes, and I'm getting tired. I'm going to have to sign off here.
 
 [00:41:03] Art Bell:  
 Exactly, and we're coming to the end of the hour. So give them your contact information one more time, Doctor. Please.
 
 [00:41:09] Steven M. Greer:  
-Yes, our website is www. Cseti. Cseti. our phone number is area code seven zero four two seven four five six seven one. And if they want to write us, a snail mail, it's P.O. Box one five four zero one, Asheville, A S H E V I L L E, North Carolina two eight eight one three. And again, people calling, please restrict your calls to those who have evidence or government witnesses that they would like to network into this project, because we simply, you know, are trying to focus on that right now. If people are interested in attending the training in Colorado in June, information on that is available on the website, or they can write us and we'll send them information about it.
+Yes, our website is www.cseti.org, C-S-E-T-I, O-R-G. And our phone number is area code 704-274-5671. And if they want to write us, a snail mail, it's P.O. Box 15401, Asheville, A-S-H-E-V-I-L-L-E, North Carolina 28813. And again, people calling, please restrict your calls to those who have evidence or government witnesses that they would like to network into this project, because we simply, you know, are trying to focus on that right now. If people are interested in attending the training in Colorado in June, information on that is available on the website, or they can write us and we'll send them information about it.
 
 [00:42:01] Art Bell:  
 Okay, Doctor, I would hope that somewhere down the line you would give me a call and let me know how you do, how the response goes. Would you do that?
@@ -269,13 +260,13 @@ Well, maybe we can get back together after this meeting this spring and we'll ta
 Sounds good to me.
 
 [00:42:17] Steven M. Greer:  
-All right,
+All right.
 
 [00:42:18] Art Bell:  
 Doctor Greer, thank you.
 
 [00:42:19] Steven M. Greer:  
-Thank you,
+Thank you.
 
 [00:42:20] Art Bell:  
 Doctor Steven Greer from CSETI, and there you have it. A lot set up to occur this spring, isn't there? All right, everybody. When we come back, and we will open lines. Anything can and will happen. Stay right where you are.
@@ -305,19 +296,19 @@ Oh, okay. I want to ask you something.
 All right.
 
 [00:57:50] Caller 4:  
-Previous guest. I'm a first time caller.
+From your previous guest. I'm a first-time caller.
 
 [00:57:52] Art Bell:  
 Yes, sure.
 
 [00:57:52] Caller 4:  
-I don't know if you've ever heard this story that has been on all the news last month, and and they did a fighting show on it about these children that had, I think it was England, that they had seen this UFO. There was over twenty eight little kids, elementary, and they went out and interviewed them. I saw and I've seen it twice on. Yeah,
+I don't know if you've ever heard this story that has been on all the news last month, and they did a Sightings show on it about these children that had, I think it was England, that they had seen this UFO. There was over 28 little kids, elementary, and they went out and interviewed them. I saw- And I've seen it twice on-
 
 [00:58:09] Art Bell:  
-I heard something about that.
+Yeah, I heard something about that.
 
 [00:58:11] Caller 4:  
-And the thing I want to comment and ask you, Mr. Bell, is every one of these children was taken in separately and told they told the same story that the alien beings. They described them. They all saw them. The alien beings told every child that unless we stopped what we were doing on this planet, we were going to destroy it, and they wanted the message to be given to the children. I don't know who the alien beings expected the children to do anything about it. But many, many researchers and scientists and and government people went down and interviewed these kids, and then that's the last you've heard of it.
+And the thing I want to comment and ask you, Mr. Bell, is every one of these children was taken in separately and told- They told the same story that the alien beings. They described them. They all saw them. The alien beings told every child that unless we stopped what we were doing on this planet, we were going to destroy it, and they wanted the message to be given to the children. I don't know who the alien beings expected the children to do anything about it. But many, many researchers and scientists and government people went down and interviewed these kids, and then that's the last you've heard of it.
 
 [00:58:45] Art Bell:  
 Right.
@@ -335,31 +326,31 @@ Well, give me an approximate time.
 Thirty years.
 
 [00:59:04] Caller 4:  
-That's what I was going to guess. Okay. And common sense just has made me wonder, like many people, it just totally stopped. They have regressed rather than progress.
+That's what I was going to guess. Okay. And common sense just has made me wonder, like many people, it just totally stopped. They have regressed rather than progressed.
 
 [00:59:14] Art Bell:  
-Well, I've always wondered about that myself. Thank you. It just stopped, and that is something to wonder about. And there are a lot of arguments that can be made that suggest that well, yes, we went and we went several times, and we didn't find anything more than rocks. Now that is certainly one scenario worthy of serious consideration. Well, we you know we didn't find anything, so naturally we stopped. We could no longer justify the use of that kind of money without getting significant return of some sort for going to the moon or on to Mars or whatever. Or you can imagine, you can imagine there were other reasons that we stopped. I think you can give equal weight to both scenarios. Steven Greer, Doctor Greer, a very, very articulate guest on this subject, and I think there's going to be some. This is going to be a very interesting spring, this coming spring, isn't it? West of the Rockies, you're on the air.
+Well, I've always wondered about that myself. Thank you. It just stopped, and that is something to wonder about. And there are a lot of arguments that can be made that suggest that well, yes, we went and we went several times, and we didn't find anything more than rocks. Now that is certainly one scenario worthy of serious consideration. Well, we, you know, we didn't find anything, so naturally we stopped. We could no longer justify the use of that kind of money without getting significant return of some sort for going to the moon or on to Mars or whatever. Or you can imagine there were other reasons that we stopped. I think you can give equal weight to both scenarios. Steven Greer, Doctor Greer, a very, very articulate guest on this subject, and I think there's going to be some- This is going to be a very interesting spring, this coming spring, isn't it? West of the Rockies, you're on the air. Hi.
 
 [01:00:27] Caller 5 (Martin):  
-Hi. Hi, Art. This Martin in Oceanside, and I was wondering if you've ever talked with Doctor Jack Kasher, who reviewed the STS-48 footage.
+Hi, Art. This is Martin in Oceanside, and I was wondering if you've ever talked with Doctor Jack Kasher, who reviewed the STS-48 footage.
 
 [01:00:38] Art Bell:  
 Well, I've talked to a lot of people about STS-48, but not that doctor. What does he say?
 
 [01:00:44] Caller 5 (Martin):  
-They've had him on sightings and a couple other programs, and apparently, from what I can get from the report, it was NASA itself who got him. He was a physics professor at Nevada University, I believe, or University of Nevada, and he tried to prove it to be ice crystals, but there was no way he could do it. And some NASA officials at press conference even said that we are confident that he would prove it to be ice crystals. But he's talked quite a bit about it, and I've
+They've had him on Sightings and a couple other programs, and apparently, from what I can get from the report, it was NASA itself who got him. He was a physics professor at Nevada University, I believe, or University of Nevada, and he tried to prove it to be ice crystals, but there was no way he could do it. And some NASA officials at press conference even said that we are confident that he would prove it to be ice crystals. But he's talked quite a bit about it, and-
 
 [01:01:18] Art Bell:  
-Got a report for you that you might find interesting.
+I've got a report for you that you might find interesting.
 
 [01:01:21] Caller 5 (Martin):  
 What is it?
 
 [01:01:21] Art Bell:  
-The following. Hey, Art. I don't know if you've already heard it, but one of the shuttle astronauts said they got a great view of Hale-Bopp this morning. This was prior to landing, and it looked like it had two tails. If you check out this page and then listen to the audio, you probably hear it for yourself. I caught a NASA news brief at nine thirty yesterday morning. Maybe they'll have it on every half hour. So apparently, without the atmosphere to look through, the astronauts got a good look at the comet, and it looked like it had two tails. And that was apparently radio traffic that passed between the shuttle and ground. Interesting, eh?
+The following. "Hey, Art. I don't know if you've already heard it, but one of the shuttle astronauts said they got a great view of Hale-Bopp this morning. This was prior to landing, and it looked like it had two tails. If you check out this page and then listen to the audio, you'll probably hear it for yourself. I caught a NASA news brief at 9:30 yesterday morning. Maybe they'll have it on every half hour." So apparently, without the atmosphere to look through, the astronauts got a good look at the comet, and it looked like it had two tails. And that was apparently radio traffic that passed between the shuttle and ground. Interesting, eh?
 
 [01:02:02] Caller 5 (Martin):  
-What time can we see it now? On the let's see, I'm at the West Coast, so if I took binoculars out,
+What time can we see it now? On the- Let's see, I'm at the West Coast, so if I took binoculars out-
 
 [01:02:08] Art Bell:  
 About an hour prior to sunrise in the eastern sky.
@@ -374,15 +365,13 @@ And I guess she's about 20 degrees above the horizon now, almost far enough for 
 And I'm glad you're alive.
 
 [01:02:37] Art Bell:  
-Oh, me too. Thank you. Yeah, a lot of rumors going around that I'm, I'm dead. Still getting calls from affiliates saying, "Is Art alive? We've heard he's dead. You should see the messages going around on the internet." Sorry to disappoint those who would be preparing to have a party. No, I'm not dead. Wildcard line, you're on the air. Hello. Hi,
+Oh, me too. Thank you. Yeah, a lot of rumors going around that I'm dead. Still getting calls from affiliates saying, "Is Art alive? We've heard he's dead. You should see the messages going around on the internet." Sorry to disappoint those who would be preparing to have a party. No, I'm not dead. Wildcard line, you're on the air. Hello.
 
 [01:03:01] Caller 6:  
-Art. I was calling about that hole that you mentioned.
-
-Yeah,
+Hi, Art. I was calling about that hole that you mentioned.
 
 [01:03:04] Art Bell:  
-Isn't that a big pardon?
+Yeah, isn't that- I beg pardon?
 
 [01:03:06] Caller 6:  
 The hole you talked about.
@@ -394,31 +383,31 @@ Yes.
 What city was that from?
 
 [01:03:09] Art Bell:  
-Well, let me see here. I live, he says, in rural eastern Washington near the Manastash Ridge. M a n a s t a s h.
+Well, let me see here. "I live," he says, "in rural eastern Washington near the Manastash Ridge." M-A-N-A-S-T-A-S-H.
 
 [01:03:20] Caller 6:  
 And about how deep is it?
 
 [01:03:22] Art Bell:  
-Well, so far he's got eighty thousand feet of monofilament hanging down without having hit bottom.
+Well, so far he's got 80,000 feet of monofilament hanging down without having hit bottom.
 
 [01:03:30] Caller 6:  
-Right. I don't know if you recall me during your predictions, but I did an off the cuff prediction. I said off the record, I mean, because I gave you one, and then I said there's going to be a hole discovered.
+Right. I don't know if you recall me during your predictions, but I did an off-the-cuff prediction. I said off the record, I mean, because I gave you one, and then I said there's going to be a hole discovered.
 
 [01:03:41] Art Bell:  
-You did.
+You did?
 
 [01:03:42] Caller 6:  
 I did. I have it on tape. That's why I wanted you to repeat all this information.
 
 [01:03:45] Art Bell:  
-You have it on tape.
+You have it on tape?
 
 [01:03:46] Caller 6:  
 I sure do.
 
 [01:03:47] Art Bell:  
-You have the tape there with you.
+You have the tape there with you?
 
 [01:03:48] Caller 6:  
 Yes, I do.
@@ -439,22 +428,22 @@ Thank you.
 All right. Sure. I this I've got to hear. I don't offhand remember it, but there's nothing like Memorex, huh? So we'll see if he really made that prediction coming up next. If so, right on target. We'll be right back.
 
 [01:05:56] Art Bell:  
-All right, well, I think I've ripped my lip apart. God, I've got to call her. I'm sitting on hold. Let's call her. Are you there?
+All right, well, I think I've ripped my lip apart. God, I've got a caller sitting on hold. Caller, are you there?
 
 [01:06:08] Caller 6:  
 I sure am.
 
 [01:06:10] Art Bell:  
-Go, go ahead. Now you've got a tape, right? Right. You predicted that a hole would be found in the earth.
+Go ahead. Now you've got a tape, right? Right. You predicted that a hole would be found in the earth.
 
 [01:06:16] Caller 6:  
-Yes. The year. So what you're going to hear on tape is dovetailing from my first prediction from the year before.
+Yes. The year prior. So what you're going to hear on tape is dovetailing from my first prediction from the year before.
 
 [01:06:23] Art Bell:  
 Yeah, that's fine.
 
 [01:06:24] Caller 6:  
-Then I made another prediction, but that's not on here. Then I said off the record, I wanted to give you that other one about the hole.
+Then I made another prediction, but that's not on here. Then I said, off the record, I wanted to give you that other one about the hole.
 
 [01:06:30] Art Bell:  
 All right, all right.
