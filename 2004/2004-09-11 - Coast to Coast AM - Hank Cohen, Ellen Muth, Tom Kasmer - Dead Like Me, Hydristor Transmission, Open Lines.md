@@ -427,7 +427,7 @@ Exactly.
 [00:30:11] Art Bell:  
 That's a good answer.
 
-[00:30:13] Unknown Speaker 4:  
+[00:30:13] Art Bell:  
 Yeah.
 
 [00:30:13] Ellen Muth:  
@@ -529,7 +529,7 @@ That's the power of the program.
 [00:32:40] Hank Cohen:  
 Yeah.
 
-[00:32:41] Unknown Speaker 5:  
+[00:32:41] Unknown Speaker 4:  
 Wow.
 
 [00:32:42] Ellen Muth:  
@@ -591,7 +591,7 @@ It's just that it's such a strong imprint in my mind now who she is. That happen
 [00:36:00] Hank Cohen:  
 Well, you know, it's kind of funny. We've sort of become the sci-fi studio. You know, we did the Outer Limits. We do Stargate SG-1 and Stargate Atlantis. We just did a My Valeria. Got to produce a direct-to-video Species III. You know, which is going to be coming out in I think it's coming out in November.
 
-[00:36:18] Unknown Speaker 6:  
+[00:36:18] Unknown Speaker 5:  
 Oh
 
 [00:36:18] Hank Cohen:  
@@ -630,7 +630,7 @@ Ellen. He didn't mean for real. He meant on the show.
 [00:36:57] Art Bell:  
 Yeah,
 
-[00:36:59] Unknown Speaker 7:  
+[00:36:59] Unknown Speaker 6:  
 Yeah. Oh, oh, oh.
 
 [00:36:59] Art Bell:  
@@ -908,7 +908,7 @@ And how do you get to the position where you're doing that kind of work? I mean,
 [00:57:13] Tom Kasmer:  
 The reason I got the summer job at Bendix is that at the time I was the proud owner of a brand new Corvette split-window coupe.
 
-[00:57:20] Unknown Speaker 8:  
+[00:57:20] Unknown Speaker 7:  
 Mm-hmm.
 
 [00:57:24] Tom Kasmer:  
@@ -941,13 +941,13 @@ I had an uncle who had all sorts of goodies in his basement, clocks and radios a
 [00:59:32] Art Bell:  
 On. I would work on. Your lab, huh? Really? No, no large explosions and craters. No,
 
-[00:59:38] Unknown Speaker 9:  
+[00:59:38] Unknown Speaker 8:  
 No,
 
 [00:59:38] Tom Kasmer:  
 No.
 
-[00:59:39] Unknown Speaker 10:  
+[00:59:39] Unknown Speaker 9:  
 Huh.
 
 [00:59:41] Art Bell:  
@@ -1052,7 +1052,7 @@ God, it's an incredible program. I love it. I absolutely love it. So you've been
 [01:12:20] Caller 1 (Bob):  
 Yes.
 
-[01:12:20] Unknown Speaker 11:  
+[01:12:20] Unknown Speaker 10:  
 Yeah.
 
 [01:12:21] Caller 1 (Bob):  
@@ -2623,7 +2623,7 @@ That would be the road to hell.
 [02:33:43] Caller 9:  
 Yeah. Well, yeah.
 
-[02:33:44] Unknown Speaker 12:  
+[02:33:44] Art Bell:  
 Yeah.
 
 [02:33:44] Art Bell:  
