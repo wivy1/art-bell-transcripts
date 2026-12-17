@@ -5,7 +5,7 @@
 **Topics:** Terrorism, Nuclear Attack Scenarios  
 
 [00:00:28] Art Bell:  
-From the high desert in the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be across the cosmos. The weekend has arrived, as am I. Howdy, I'm Art Bell. It is my honor and privilege to be with you, escorting you through the weekend of talk radio, and oh, it's going to be quite something tomorrow night. We are going to devote entirely to open lines. Now you know how that goes. Literally, anything can be and should be expected. I might add. So totally open lines tomorrow night. We may or may not decide to have a theme. I've been doing that for years. If I think of something, I really, really want to squeeze from all of you. I'll develop some kind of theme, and I'm open to any ideas as usual. There is a universe of them out there.
+From the High Desert in the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be across the cosmos. The weekend has arrived, as am I. Howdy, I'm Art Bell. It is my honor and privilege to be with you, escorting you through the weekend of talk radio, and oh, it's going to be quite something tomorrow night. We are going to devote entirely to open lines. Now you know how that goes. Literally, anything can be and should be expected. I might add. So totally open lines tomorrow night. We may or may not decide to have a theme. I've been doing that for years. If I think of something, I really, really want to squeeze from all of you. I'll develop some kind of theme, and I'm open to any ideas as usual. There is a universe of them out there.
 
 All right, let's look quickly at what's occurring in the world, shall we? Depressing as that usually is. Democratic presidential candidate John Kerry Saturday urged the president to stand up and stop what he's calling personal attacks over his combat record in Vietnam. I'm sure you've heard about this by now, right? At a fundraiser attended by about 750, Kerry said the attacks by a group of Vietnam vets and former Swift boat commanders have intensified because in the last months they've seen me climbing in America's understanding that well, I know how to fight smarter and more effective wars against terrorism. So he'd be more effective, he says, and that's why they're attacking his Vietnam record or Cambodia record or whatever it is. Yeah, well, the issue is war, isn't it? And militants loyal to radical Shiite cleric Muqtada al-Sadr kept their hold on a revered shrine, and clashes flared in Najaf. Najaf, rather, it's not a friendly place at all for us, raising fears that a resolution to the crisis in the holy city could collapse amid bickering between Shiite leaders. And I guess there's going to be a big fight there. Shape it up that way. The U.S. men's basketball team endured another brutal loss Saturday night, but because Angola is playing even worse, we are still in the quarterfinals. So, I overall though I think we're doing quite well. And they're calling these the Olympics that no one showed up at. And tonight on I think it was CNN, I saw a pathetic little picture of the stands occupied by one couple, one couple, Cuban, some other country. We're playing a game, and there was one couple in the stands. Oh man! So they've decided they're not going to give away tickets no matter what. And I've been watching the Olympics and enjoying them. So there you are. Governments throughout Mexico and Central America. This is interesting. Are on alert as evidence appears to be growing that Al Qaeda members are traveling in the region, and they're looking for recruits to carry out attacks in Latin America, the potential last frontier for international terrorism. It said, "Al Qaeda is going to recruit and then carry out attacks in South America." I wonder how our borders are doing. Well, pretty porous, huh? They are pretty porous. Pakistan has, get this, arrested at least five Al Qaeda-linked terrorists. You know, so many have been arrested now and or killed that you wonder how. Don't you ever wonder how big Al Qaeda is? I certainly do. Apparently, a lot bigger than we thought. So this terrorist group. I mean, when you consider we've been knocking them off right and left in Afghanistan and elsewhere in the world, and still we're facing them. So there must be a lot of them out there. Anyway, Pakistan claims to have arrested five of them that were plotting a suicide attack on probably the U.S. embassy and government leaders. They captured five or six suspects, one Egyptian, the other Pakistani, the others Pakistani. So there must be a lot of Al Qaeda out there, indeed, more than we thought. Certainly, right? America's top speed eater, wolfed down 38 lobsters in 12 short, death-defying moments Saturday to win the world lobster eating contest. Sonya Thomas, it's a girl. Sonya Thomas of Alexandria, Virginia, won 500 bucks and got a trophy belt for her effort. It's consuming. Get this: 9.76 pounds of lobster meat. Uh huh. She must be. Sonya must be a. She must be. That's a lot of lobster, baby. We'll be right back. My wife, Ramona, as you may or may not know, is well. I am too, but she is she's a huge reality TV fan. I mean, a huge fan. She watches Big Brother on the computer every day, as many hours as she can squeeze in. She loves Survivor. I love Survivor too, and actually, I like Big Brother. But I, you know, she's in there every minute. I mean, she is a huge reality TV fan, and it was inevitable that this would occur. And I thought I might sort of bring you into the loop on what it's like to be invited to one of these programs. And last night, Ramona grabbed this email off AOL that I'm about, I think to read. I think I'm going to read it to you. And she just went berserk. This was, you know, to her this was a giant. And there is, you know, she was saying, "Come on, come on, do it, do it, do it, do it." And she was laughing so hard. Anyway, so here's the deal. It says, "Dear Mr. Bell, allow me to introduce myself. My name is Christian Browdy. I'm casting director of The Surreal Life and a fan of your show. That's nice. The Surreal Life is about six celebrities, all from separate worlds, who spend 12 days together, living in a house and also venturing out to do various fun activities. Before you stop reading, hear me out on all the reasons why it'd be a positive thing for you, first and foremost. This would show the world a man who is not afraid to show his true self. Put yourself in a house with five diverse people and show America how you handle the circumstance. Any circumstance. Take away your radio show and let's discover who Mister Bell really is. Oh, so first we have the appeal to no a challenge, right? Can you show your real self? Then The Surreal Life is a hit, especially with the younger generation. It stands as the highest rated reality show on the WB for 2004. VH1 is about to launch season three, and the reruns used to promote it have also brought The Surreal Life in at number one for July and August. Well, I'm happy for them. The website has got millions of hits already, even though season three has yet to launch. Now, the greatest thing about you, Mr. Bell, is that you defy the norm. You travel the road less traveled, and that's why people respond to you and feel like you're a genuine man in search of truth. People want to hear what you have to say, so reach out to the younger demographic on the show. Just to give you a little background about the executive producers of The Surreal Life, they are four of the most powerful players in the reality TV industry. They've created and produced dozens of shows and have established at nearly every network. Some of their credits include NBC's Next Action Star, MTV's Surf Girls, Fear, and The Real World, and many more shows. Mindless Entertainment. How do you like that for a name? Mindless Entertainment currently has four number one shows running on four different networks. The Surreal Life co-executive producer has also recently won an Emmy for The Amazing Race. There's another one we watch. I really like The Amazing Race. I really do. That I might do. Anyway, the show shoots for 12 days. I'm saying 12 days of terror. That's how I added that. November 1st through November 12th will air in January, and we're paying blah amount of dollars, a lot of dollars. Let me know and I'll send you tapes and info on the show if needed. We'd love to make this happen, and I think it'd be a fantastic. It'd be fantastic for you to be seen in a real light. So that's what you get when you get an invitation to something like that. Well, no way, Jose. I wouldn't do that on a bet, not for three times what they're offering. And you know, it's just that while I like watching reality TV, I did go and we checked on you know the web to see what the show was all about. And seems the last show, some of the contestants, if that's what they are, or mice in a cage, got to go out and do all these wonderful field trips from their otherwise locked down condition in the house, like oh, for example, going to a nude beach. Oh yeah, that's really me. Well, so this isn't happening. I mean, I really I appreciate their offer, but I'll pass it on to George.
 
@@ -17,7 +17,7 @@ All right, coming up in a moment, we will do. We'll practice for tomorrow night.
 Sign up for Streamlink at `www.coasttocoastam.com`, and you can hear tonight's show over and over and over.
 
 [00:23:42] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [00:24:34] Art Bell:  
 Ah, my. Yes, yes, yes. This is indeed Coast to Coast AM. I'm Art Bell. Incidentally, for those who are not aware, I was not here, of course, last weekend. Reason for that is my back. Even though I have progressed in so many ways in losing weight and all the rest of it, I still face occasional. Well, I don't know. You know, I never know what brings it on, and in this case, there was nothing specific whatsoever. Nothing. It just by the day started to get worse and worse for several days, and then by the time I was going to have to go on the air, it was in spasm. And trust me, a lot of back people will know. Those who have never had this problem won't. But once a spasm begins, there's nothing you can do. You medicate, and that's it. That's all you can do. Otherwise, you just sort of I don't know. You just sort of you go into the land of non-function. When your back is out, baby, that's it. You are you're in one position trying to get comfortable, not finding ever any position to be in is just incredible. So anyway, that's what happened last weekend. So I became heavily medicated and not at all fit to be on the air either way you look at it. As promised, Wildcard line, you are on the air out there somewhere in a truck.
@@ -32,10 +32,10 @@ All right. There's a lot of XM radios in trucks out there, baby.
 Oh, it's the only way to go. Only way to go. Yep. Hey, I've been driving for about ten years, and I was told when I first got out here that the military ships secret loads by just you know regular trucks because if you have like a an army truck going down the road,
 
 [00:26:43] Art Bell:  
-Oh, that makes yeah,
+Oh, that makes- yeah.
 
 [00:26:44] Caller 1 (Jay):  
-Cause a lot of
+'Cause a lot of-
 
 [00:26:45] Art Bell:  
 Absolutely makes sense, sir. Although I must say, even having said that, I've seen some loads going down the road. I bet a lot of other Americans have too. That look really suspicious with tarps, you know, with tarps over them, that kind of deal.
@@ -47,10 +47,10 @@ Right. Well, anyway, I had this weird load, and I mean, I've done military loads
 Oh, come! Oh, come on!
 
 [00:27:50] Caller 1 (Jay):  
-I went diesel fuel.
+I went, "Diesel fuel?"
 
 [00:27:53] Art Bell:  
-This is why, like an extra gallon in case you run out.
+This is what, like an extra gallon in case you run out?
 
 [00:27:56] Caller 1 (Jay):  
 And I said, "Well, where's it going?" And they said, "Miami."
@@ -59,7 +59,7 @@ And I said, "Well, where's it going?" And they said, "Miami."
 Well, see, that's ludicrous. So I mean, the big question would have been, why do you need a big truck to take a little teeny canister or whatever? And the answer to that could only been in case it escapes.
 
 [00:28:11] Caller 1 (Jay):  
-I have no idea. I said, "What is this, Miami, short of diesel fuel or something?" You know, I mean, this happened, you know, about six months ago, and they were like, "Well, no, it's just diesel fuel, and used to go to this place."
+I have no idea. I said, "What is this, Miami, short of diesel fuel or something?" You know, I mean, this happened, you know, about six months ago, and they were like, "Well, no, it's just diesel fuel, and you just go to this place."
 
 [00:28:26] Art Bell:  
 Yeah, right.
@@ -119,19 +119,19 @@ Right. I was wondering.
 I'll tell you what, man. It's going nuts here. My little town, my sleepy little town that I moved to over a decade ago, is going berserk. That's right. It's they're building. You couldn't. I'm trying to get a garage built here. I can't. There's no contractors. They're all busy. All building materials are gone. Everybody's building here faster than they. It's just incredible.
 
 [00:30:52] Caller 2 (Ryan):  
-Oh man, you've answered half of my question. Big business. They take notice of these smaller towns that double in size even in a year's time.
+Oh, man, you've answered half of my question. Big business. They take notice of these smaller towns that double in size even in a year's time.
 
 [00:31:02] Art Bell:  
-Oh yeah,
+Oh, yeah.
 
 [00:31:03] Caller 2 (Ryan):  
-Happened recently.
+What's happened recently?
 
 [00:31:04] Art Bell:  
-Yep. I know.
+Yep. I know. I know.
 
 [00:31:06] Caller 2 (Ryan):  
-I know. Calling these towns now micropolises, not metropolises, but micropolises.
+They're calling these towns now micropolises, not metropolises, but micropolises.
 
 [00:31:14] Art Bell:  
 In other words, a little thing that's about to get big fast.
@@ -146,10 +146,10 @@ Yep. Oh yeah.
 So I'm wondering, do you have a Starbucks?
 
 [00:31:31] Art Bell:  
-No. You know, I think we may have just gotten a Starbucks, or the rumor is it's coming. I'm not sure which is true. I haven't actually seen it, but it might be inside one of the stores or something. So,
+No. You know, I think we may have just gotten a Starbucks, or the rumor is it's coming. I'm not sure which is true. I haven't actually seen it, but it might be inside one of the stores or something. So-
 
 [00:31:45] Caller 2 (Ryan):  
-Oh man,
+Oh man.
 
 [00:31:46] Art Bell:  
 You know things. I mean, we got a, we've got one of the super sized Walmart stores here now, and I mean, Walmart now. Oh god, when I got here, we had one stoplight, and that was the excitement in town. And now it's just it's beyond all reason. I don't know, oh what accounts for it? Well, I guess the conventional wisdom is it's you know people from Las Vegas getting tired of the big city life and just looking over here and saying woohoo what a nice place to live, which it is, and then Californians looking at this and saying, "Cool place to retire, low taxes, and just really nice." And so, whatever it is, it's gone berserk. It is strange to watch. I mean, I'm not kidding. When I moved here, it was one little stoplight, and that was about it. We had a store that didn't have everything, and when you wanted most things, you had to go over the hill to Las Vegas. And now, little Pahrump, yikes! That's all I can say is yikes. West of the Rockies, you're on the air. Hello.
@@ -179,7 +179,7 @@ My name is Mary, and I'm calling from Portland, Oregon.
 Yo, Mary.
 
 [00:32:58] Caller 3 (Mary):  
-And good evening, everybody, and very glad to get through. And here's a idea for a future show, please, because I just, oh man, I just went through this today. Angels on Earth, the you know, every day angels on Earth. Okay, that's it. Every day angels on Earth. Some friends of mine.
+And good evening, everybody, and very glad to get through. And here's an idea for a future show, please, because I just, oh man, I just went through this today. Angels on Earth, the- you know, everyday angels on Earth. Okay, that's it. Everyday angels on Earth. Some friends of mine.
 
 [00:33:24] Art Bell:  
 Well, what are they? If they're here, what are they doing?
@@ -242,7 +242,7 @@ Well, I think we need to find a way out of what we face, and that's terrorism. W
 Hello, hello, hi, Art.
 
 [00:39:44] Art Bell:  
-Hello,
+Hello.
 
 [00:39:45] Caller 5 (Steve):  
 Hi. Yes. My name is Steve from Erie.
@@ -263,34 +263,34 @@ How you doing?
 I'm doing.
 
 [00:39:50] Caller 5 (Steve):  
-Hey, I'd like to thank you very much for a lot of years. I've been listening to you for. God, I've been delivering papers for six years, and every morning you in storage have opened my eyes to a lot of things.
+Hey, I'd like to thank you very much for a lot of years. I've been listening to you for- God, I've been delivering papers for six years, and every morning you in storage have opened my eyes to a lot of things.
 
 [00:40:03] Art Bell:  
 Yeah. In all those years, how many papers do you think you have delivered?
 
 [00:40:06] Caller 5 (Steve):  
-Oh gosh. Oh, let's see. Six years, eighteen hundred, three hundred, two. Now about two fifty a day, so quite a few.
+Oh gosh. Oh, let's see. Six years, 1,800, 300, two. Now about 250 a day, so quite a few.
 
 [00:40:18] Art Bell:  
 Yeah, quite a few. Millions and millions of papers.
 
 [00:40:24] Caller 5 (Steve):  
-Oh gosh. Yeah, bringing all that vital information everybody on a daily basis.
+Oh gosh. Yeah, bringing all that vital information to everybody on a daily basis.
 
 [00:40:28] Art Bell:  
 Now that negative information.
 
 [00:40:30] Caller 5 (Steve):  
-Yeah, well, I also run a crematory, so it's kind of a twist of occupations. I always tell people I wish people could view life from, you know, somebody that works around the.
+Yeah, well, I also run a crematory, so it's kind of a twist of occupations. I always tell people I wish people could view life from, you know, somebody that works around the-
 
 [00:40:40] Art Bell:  
-You run a crematorium.
+You run a crematorium?
 
 [00:40:43] Caller 5 (Steve):  
 Yes, they do. Yes, they do.
 
 [00:40:45] Art Bell:  
-Man, I've never. Well, okay.
+Man, I've never- Well, okay.
 
 [00:40:48] Caller 5 (Steve):  
 That's definitely a twist of occupations from delivering papers to delivering bodies.
@@ -299,7 +299,7 @@ That's definitely a twist of occupations from delivering papers to delivering bo
 I guess.
 
 [00:40:55] Caller 5 (Steve):  
-I have to tell you this: I was on a run one day, and I was coming back, and
+I have to tell you this: I was on a run one day, and I was coming back, and-
 
 [00:41:00] Art Bell:  
 That be a paper run or a corpse run?
@@ -326,7 +326,7 @@ Really? Well, I suppose that could. It's like when it's 66.6 degrees inside or o
 Subscribe to After Dark. Call toll free 1-888-727-5505.
 
 [00:44:25] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:06] Art Bell:  
 It is. How y'all doing? Coming up is a very bright guy, very bright Howard Bloom. You may have heard him before on this program. He's almost single-handedly carved out a couple of new fields: paleopsychology and mass behavior. His book is Global Brain: The Evolution of Mass Mind from the Big Bang to the 21st Century. And as you know, I've got a very great deal of interest in the global brain, in the mass mind, and its powers. Anyway, his next goal is to establish a field he calls, I believe, omnology. That's what it looks like. Omnology or something. He'll correct me. Bloom's cross-disciplinary theories trace crowd patterns from the precipitation of the first protons in the Big Bang to future trends in the life of humankind. For Bloom, mass behavior, paleopsychology, and omnology-is it? I don't know-are fields that encompass nearly everything man can possibly know. Testing his theories of mass emotion in the brutal lab of reality, like reality TV show. Bloom helped shape the careers of many famous musicians. Did you know that he also wrote position papers for two winning political candidates helped Sony establish its software beachhead here in the U.S. and helped turn Disney from an antique to a major player in the film world in the late 20th century. Wow! He helped guide Warner Brothers, CBS, and Paramount into new territory. From each of these experiences, Bloom melted new scientific insights that have given his scientific theories a remarkable depth. And again, the title of his book is "Global Brain: The Evolution of Mass Mind from the Big Bang to the 21st Century." Coming right up. Hey. The producer of Coast to Coast AM, Lisa Lyon, talked to Howard, and then she talked to me, and she said, "Art, we'd like to have Howard on." And she began to sort of go off on a conversation regarding, in the same breath, Osama bin Laden and Michael Jackson. And I, from anybody else, I would have had to have talked to the guest first. Howard, no, he's a bright guy; he's going to know what he's talking about. But I couldn't, in a million years, imagine what the two would have in common in the context of any discussion I could even imagine, but we're going to find out right now. Howard, welcome.
@@ -362,7 +362,7 @@ Okay. Michael Jackson is the most astonishing person I have ever met in my life,
 Indeed.
 
 [00:49:31] Howard Bloom:  
-But Michael is so. These are all wonderful people, and yet Michael is so far ahead of them all. It is impossible for me to describe how.
+But Michael is so- These are all wonderful people, and yet Michael is so far ahead of them all. It is impossible for me to describe how.
 
 [00:49:40] Art Bell:  
 Give it, give it a shot.
@@ -401,7 +401,7 @@ Well, wonderful, but it's still, you know, the perception, whether it's accurate
 That is my sense of things back then. And remember, this is a limited time that I was close to Michael.
 
 [00:55:10] Art Bell:  
-Yes,
+Yes.
 
 [00:55:10] Howard Bloom:  
 My sense of things is that we had a person who was remarkably down to earth, remarkably caring about other people, and who felt that he owed his audience every single surprise in the world. And as a consequence, at that point, I think Michael was putting out the stories about. Remember the stories about the hyperbaric chamber he was sleeping in at night.
@@ -425,7 +425,7 @@ Well, all right, then. Then let me try and nail this down. Are you suggesting th
 Art. That is exactly what I'm saying. And but Michael slipped into the hands of some of the smartest people in the entertainment business. However, those people are smart at doing things to increase their own power and their own profits, and they do not care who they hurt or how. And I believe that they have been manipulating Michael. This is a belief. This is a suspicion based on six months of researching within the Michael Jackson camp to try to find out why things were going so terribly wrong. And I think Michael's been in the hands of those people ever since then. And I think that every tendency that he has that did begin as an attempt to keep his public astonished has been used against him. He's been isolated and manipulated in so many ways. Even let's get down to the charges against him. You know, I mentioned when I was talking to Lisa, and I think she probably mentioned to you a Billy Joel situation that relates to Michael Jackson. Why would Michael Jackson be heaped with so many lawsuits that have to do?
 
 [00:57:25] Art Bell:  
-You know, yeah. Listen, I first of all, we probably oughtn't talk about this. I mean, it's a court case ongoing, so that's something I'd probably rather avoid. But I am interested in his behavior. Really interested in his behavior, and you really think that's the answer? That that that he it was sort of an image, crazy image, kind of thing. I'm told that if people are telling a lie, it's not a direct analogy, but after a while, they finally believe that lie themselves. They believe it to be true. They've told it so many times, they believe it to be true. And you think this weird acting slipped from something for the audience to becoming the reality for Michael. That's an incredible story in itself.
+You know, yeah. Listen, I first of all, we probably oughtn't talk about this. I mean, it's a court case ongoing, so that's something I'd probably rather avoid. But I am interested in his behavior. Really interested in his behavior, and you really think that's the answer? That he- it was sort of an image, crazy image, kind of thing. I'm told that if people are telling a lie, it's not a direct analogy, but after a while, they finally believe that lie themselves. They believe it to be true. They've told it so many times, they believe it to be true. And you think this weird acting slipped from something for the audience to becoming the reality for Michael. That's an incredible story in itself.
 
 [00:58:09] Howard Bloom:  
 Well, in a strange way, yes. I think that in all probability, I don't know what's going on with Michael's face, and it horrifies me when I see what's happened to Michael's face since the days when I knew him. But I do know that there are people around him who are encouraging him. People who work the way that the people around him work, usually try to get their stars hooked on drugs, and very, very isolated from reality. And they isolate them from reality by surrounding them. They say, "Look, your accountant, the guy that you've trusted for the last twenty years, he was good enough for you when you were a star. That now you're a megastar. Now you need a megastar accountant." And they put an accountant in place.
@@ -452,16 +452,16 @@ Right.
 And so there must be some indeed weird dynamic going on behind the scenes with many of them.
 
 [00:59:38] Howard Bloom:  
-Right. They're kidnapped for all practical purposes. They're perceptually kidnapped. They're surrounded with so many people again who will tell them that the sky is orange.
+Right. They're kidnapped for all practical purposes. They're perceptually kidnapped. They're surrounded with so many people again who will tell them that the sky is orange-
 
 [00:59:46] Art Bell:  
 Yeah.
 
 [00:59:47] Howard Bloom:  
-That the person who's doing the manipulation will never have to say it himself, and they are told so many of those lies that it defies belief. They are kept basically locked up in a hotel room. They are told that if you go out in public, this is something Michael believes, and it's quite true. Michael told me, "Look, the crowds out there. We were about to go to NAACP event that I had set up. We were traveling in the van. There was a huge crowd waiting outside. Michael said, 'The crowd out there doesn't understand something. They don't understand that they love me, and because they love me, they would like to touch me, and I would like them to touch me and be able to touch every single one of them because I love them too.' But a human being is no stronger than a strand of spaghetti that's been vastly overcooked. And when a number and when a lot of people go snatching for you simultaneously, they can literally tear you apart. Absolutely, that's an accurate perception.
+That the person who's doing the manipulation will never have to say it himself, and they are told so many of those lies that it defies belief. They are kept basically locked up in a hotel room. They are told that if you go out in public, this is something Michael believes, and it's quite true. Michael told me, "Look, the crowds out there-" We were about to go to an NAACP event that I had set up. We were traveling in the van. There was a huge crowd waiting outside. Michael said, "The crowd out there doesn't understand something. They don't understand that they love me, and because they love me, they would like to touch me, and I would like them to touch me and be able to touch every single one of them because I love them too." But a human being is no stronger than a strand of spaghetti that's been vastly overcooked. And when a number- and when a lot of people go snatching for you simultaneously, they can literally tear you apart. Absolutely, that's an accurate perception.
 
 [01:00:39] Art Bell:  
-Oh, of course. Another, I tell you, I tell you, Howard, people who think that they want to be really famous ought to think twenty-five times and know the real truth of the life of people like Michael Jackson and anybody else in that class of fame. You're a prisoner of your own fame. It's something you really don't. I wouldn't wish it on anybody.
+Oh, of course. Another, I tell you, I tell you, Howard, people who think that they want to be really famous ought to think 25 times and know the real truth of the life of people like Michael Jackson and anybody else in that class of fame. You're a prisoner of your own fame. It's something you really don't- I wouldn't wish it on anybody.
 
 [01:01:04] Howard Bloom:  
 Well, Michael appreciates it because he feels he's been given a gift by God, and that he's been given that gift so that he can give that gift in turn to everybody else who ever sees him. Everybody else he can ever touch. But the difficulty, as you just said, is that a manipulator will take advantage of the fact that he's a prisoner and will use that fact to totally separate Michael from any sort of reality, to take any tendencies in other people's cases, the managers who do this would get you involved with heroin. They would get you involved with cocaine. They would make sure that the most attractive women you've ever seen come marching into your hotel room day after day, and that there are security guards outside your hotel room to make sure that you don't go out, and that you are told that those security guards are there to protect you.
@@ -473,7 +473,7 @@ Yeah, is this the life you folks would want?
 Well, it's the life Michael has grown up with. Remember, he was already seeing kings and queens certainly in Europe when he was five years old.
 
 [01:02:02] Art Bell:  
-Okay,
+Okay.
 
 [01:02:02] Howard Bloom:  
 He's never had the kind of life that you and I have had. Never had even a crack at it.
@@ -506,7 +506,7 @@ Stuff we can talk about. He doesn't want us to talk about that. He says, look, G
 All right, hold it right there, and then of course, dispersed, read, and studied in the Quran. Coming up, more Howard Bloom. He's quite a guy. I'm Art Bell.
 
 [01:05:14] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:23] Art Bell:  
 It is indeed. And earlier, I played kind of a oh, I don't know what you'd call it, a kind of a parody song called "The Kingdom of Nye," which a lot of you like. That was somebody called Smoky Franks who did that. Funny stuff, Smoky. Really funny stuff. Anyway, we've got on our hands right now Howard Bloom, and now he's talking about somebody I'm really, really interested in, Osama bin Laden. I there's a lot of things I want to know about Osama. Why he thinks what he thinks about us, so what he'll do about it, how big Al Qaeda is. Boy, I've just got all kinds of questions about that. So onward and upward. Would you? Well, I've got a lot of questions about this. I really do. You remember we had somebody on the show, or maybe it was a caller, who said, "Hey, aren't you remember how the CIA, for many years, underestimated the ability in many ways of the former Soviet Union?" I mean, it's pretty well generally admitted right now that occurred. And even though 9/11, of course, very much occurred, that was x number of men who gave their lives. And since then, what do we really know about Al Qaeda? What do we know about them? How big they are? Anything else? You know, we've gone to Afghanistan and blasted a lot of them into martyrdom, and we have arrested them all over the world. And about Osama bin Laden and about Al Qaeda, we really don't know one hell of a lot about them, and I mean, Howard, how many Al Qaeda do you think still exist out there? Has this organization actually grown since 9/11, or have we killed them off? Or where are we?
@@ -743,10 +743,10 @@ All right, look, Howard, we're here at the top of the hour. Hold on, just a mome
 Absolutely.
 
 [01:25:45] Art Bell:  
-Howard just told us something that's probably the scariest thing I've ever heard. Now we have not yet asked if they actually have one of these submarines, but if they do, then America's potentially in really serious trouble. From the high desert, I'm Art Bell.
+Howard just told us something that's probably the scariest thing I've ever heard. Now we have not yet asked if they actually have one of these submarines, but if they do, then America's potentially in really serious trouble. From the High Desert, I'm Art Bell.
 
 [01:27:18] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:59] Art Bell:  
 Well, there's really no question about it. Submarines that can't be detected with nuclear weapons that can be delivered are-it's the most frightening prospect that anybody could ever imagine. And Howard Bloom is saying it's real that they do exist. We have yet to ask if they're actually in the hands of Al Qaeda, but I think we'll do that next. Did you? All right. Once again, Howard Bloom. And just before we get back to the subs, Howard, there is something that I want to bring up with you. And I'm in a big tangle with these 9/11 conspiracy people. And they ask questions like this: Hey, Art, what's wrong with you? Do you really think that ten people with a knife could have done this? If so, I've got two bridges for you. Well, so you know there is this group out there right now, Howard, that thinks that people within the United States government did this to themselves? That this is all a great conspiracy orchestrated from within the dark center of the New World Order, or something like that? You got any thoughts on that?
@@ -1046,7 +1046,7 @@ No, that's not a group at all. That's what I'm saying to you.
 All right, listen, hold on, Howard. And we'll be right back.
 
 [01:49:00] Ross Mitchell:  
-With Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:41] Art Bell:  
 I think many times the words of Howard Bloom are intended or land as sort of a general bashing of all Islamics. Well, it ain't true. Not even by his own words. I mean, if you listen to the words he has said himself, even regarding Pakistan, it was about fifty-fifty, and that would be a pretty dire prediction which he made at that. But certainly not of all of Islam. However, I don't think any of you can deny that there are people out there so radicalized and so prepared to die for what they believe that they will kill us en masse. They have decided to commit genocide against us. And they, if they have the ability, if they have the weapon, they will use it. They will kill us. If they can take out one or several of our cities with nuclear weapons or biological weapons, they're going to do it. So that's the fight we're in. I don't really see how anybody cannot understand that fact after 9/11. That is, we're in the fight of our lives. We are indeed at war. And anybody who believes anything else is, oh, I don't know. They've got their head somewhere they ought not have it. No, Matt. All right. So the question is, Howard, what do we do about it? Do we blow up the facility where this sub is to be manufactured? Do we blow up the subs? Well, it seems an unlikely action for us to be able to take under present circumstances, doesn't it?
@@ -1262,7 +1262,7 @@ What weapon is your ideal weapon?
 I oh, hold it right there. We are going to start taking calls for Howard Bloom from the High Desert, I'm Art Bell.
 
 [02:10:37] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:18] Art Bell:  
 Certainly is. My guest is Howard Bloom, and by the way, once again, for those of you want to read and understand more, you need to get his book called Global Brain: The Evolution of Mass Mind from the Big Bang to the 21st Century. We're talking about, I guess, the 21st century part of that right now. Our enemy, and they are our enemy, Al Qaeda, Osama bin Laden. With an enemy with war, you want to understand two things right away: the enemy's capability and their intent. Probably in that order. The problem we have here is, of course, that we don't even Howard doesn't understand their capability. We don't know how big the enemy is. We don't really know what they're capable of. In the intent category, I think Howard has established beyond any question whatsoever that their intent is simple. Their intent is they want us dead, converted or dead. But certainly converted is not happening, nor is it going to be happening. So it's going to be dead. They want us dead, and so that's war. We understand their intent. We don't understand their capability, and that of course is very dangerous. Of course, there's always the possibility that we're actually underestimating the enemy's capability. It's just hard to know. But what makes me nervous is what you said, Howard, about the way Osama is regarded by so much of the Islamic world. That's really a foundation that bears paying attention to, right?
@@ -1475,10 +1475,10 @@ Apparently. First-time caller line, you're on the air with Howard Bloom.
 Hi, how you doing, Howard?
 
 [02:25:13] Howard Bloom:  
-Hi,
+Hi.
 
 [02:25:14] Caller 8:  
-I've I got a question. It's kind of deep. I hope you can bear with me, but I promise you, I will thoroughly explain it. For a long time, I have exactly what you're saying. I've correlated with Nostradamus and the Book of Revelation, from about chapter twelve to the end, and basically what people forget is they always think of the beast, okay, and you know the mark of the beast, but they forget about the false prophet, which is the last one. And I guess what I'm saying, Nostradamus also said the same thing. You know, they're expecting this beast to come along, you know, and take people over.
+I've- I got a question. It's kind of deep. I hope you can bear with me, but I promise you, I will thoroughly explain it. For a long time, I have exactly what you're saying. I've correlated with Nostradamus and the Book of Revelation, from about chapter 12 to the end, and basically what people forget is they always think of the beast, okay, and you know the mark of the beast, but they forget about the false prophet, which is the last one. And I guess what I'm saying, Nostradamus also said the same thing. You know, they're expecting this beast to come along, you know, and take people over.
 
 [02:25:55] Art Bell:  
 Caller, are you? Are you? Caller.
@@ -1529,10 +1529,10 @@ Do you think the American people realize that, Howard?
 No, but they have to, and that's why the caller who said that we need perceptual weaponry was absolutely right. We need a change in perception, and that's why, Art, that's why I'm working on these books instead of my scientific books.
 
 [02:29:54] Art Bell:  
-Yes, well, it's quite an understanding to have, and you know, when you draw the example of how well we understood Hitler and look back on our reactions to Hitler early on, it's got to be sobering for those who are thinking the way we're reacting to Osama bin Laden right now. Very, very, very sobering. Howard, hold on. We're at the bottom of the hour, and we'll continue to take questions for Howard Bloom. What he has unlayed before us this morning is truly, truly a frightening scenario. This is a group of people, unknown in size, but certainly with intent well known-the intent to kill us, to erase us from the face of the globe, because we certainly are not going to be converted. From the high desert in the middle of the night, discussing things that I guess you think about on nights like this. I'm Art Bell.
+Yes, well, it's quite an understanding to have, and you know, when you draw the example of how well we understood Hitler and look back on our reactions to Hitler early on, it's got to be sobering for those who are thinking the way we're reacting to Osama bin Laden right now. Very, very, very sobering. Howard, hold on. We're at the bottom of the hour, and we'll continue to take questions for Howard Bloom. What he has unlayed before us this morning is truly, truly a frightening scenario. This is a group of people, unknown in size, but certainly with intent well known-the intent to kill us, to erase us from the face of the globe, because we certainly are not going to be converted. From the High Desert in the middle of the night, discussing things that I guess you think about on nights like this. I'm Art Bell.
 
 [02:32:11] Ross Mitchell:  
-With Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:52] Art Bell:  
 Man, there's a lot of ways to have the hell scared out of you, and tonight's show is definitely one of them. Howard Bloom will be right back. This is an awfully good question, Stephen in, I think it's Wellfleet, Massachusetts, asks: Please ask Howard Bloom, where is Osama bin Laden? Oh well, what a good question. I think he was wasn't he thought to be hanging around the Pakistani border? I mean, isn't that conventional wisdom?
@@ -1625,10 +1625,10 @@ Yes, that'd be good.
 And that is that if we manage to do what we've been up against, possibly doing ever since the 1950s, which is destroying the human race, and if we go even further and nucleate this place so much that we destroy the entire multicellular experiment, there's a whole other life form just waiting to take over and feast on the remains. And it's unicellular life. It's the bacterial community which has already learned how. I mean, it's got a research and development capacity that goes beyond Osama and you and me, and it's already learned how to handle high degrees of nuclear radio- or radioactivity, and it does it. It is a bacterium called radiodurans, which manages to back up all of its information systems in tiny, compacted little pockets, so that no matter how badly its genome is damaged by radioactivity, it can reconstruct it.
 
 [02:40:02] Art Bell:  
-And so the real answer is life
+And so the real answer is-
 
 [02:40:04] Howard Bloom:  
-Will go on, with or without it.
+And so life will go on with us or without us.
 
 [02:40:06] Art Bell:  
 And it shall be the bugs inheriting,
