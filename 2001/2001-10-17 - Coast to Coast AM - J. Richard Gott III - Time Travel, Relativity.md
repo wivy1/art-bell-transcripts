@@ -854,13 +854,13 @@ That's a lot of aliens. That's a lot of them. But the chances of that must be lo
 Well, okay, then your trip thousand years into the future that'd be even a thousand years would be a real chancey trip.
 
 [01:04:05] J. Richard Gott III:  
-Yes, yes, but I'd be willing to take the trip. And you know what? When you if you came back,
+Yes, yes, but I'd be willing to take the trip. And you know what? When you- if you came back-
 
 [01:04:11] Art Bell:  
 Would you, would you really? I mean, you it's kind of cavalier as you say that. If there, you know, I saw the movie with Jodie Foster that I so dearly love, and it was fairly true in its possibilities, wasn't it?
 
 [01:04:26] J. Richard Gott III:  
-Well, that was very interesting because Carl Sagan, who's a friend of mine, he wrote this book, Contact, about a character who traveled through a wormhole to a distant location. That was his plot.
+Well, that was very interesting because Carl Sagan, who's a friend of mine, he wrote this book, *Contact*, about a character who traveled through a wormhole to a distant location. That was his plot.
 
 [01:04:43] Art Bell:  
 Right.
@@ -872,7 +872,7 @@ And so he wrote to Kip Thorne, who expert on general relativity, and Sagan wante
 Yeah.
 
 [01:04:59] J. Richard Gott III:  
-And so Thorne looked into the physics of that and with his two colleagues, and he found that if you manipulated the wormhole mouths correctly, you could make a time machine out of that. And so that's what got this great time travel to the past possible, which is possible under Einstein's theory of curved spacetime.
+And so Thorne looked into the physics of that and with his two colleagues, and he found that if you manipulated the wormhole mouths correctly, you could make a time machine out of that. And so that's what got this great interest in time travel to the past possible, which is possible under Einstein's theory of curved spacetime.
 
 [01:05:23] Art Bell:  
 So, so then it is. I mean, the whole thing is at least scientifically plausible.
@@ -887,16 +887,16 @@ So, so again, if you were sitting in Jodie Foster's seat in front of that panel,
 Yeah,
 
 [01:06:28] Art Bell:  
-And they laid it on you, look, Professor. Yes, we are prepared to spend the money to send you a thousand years into the future. Yes, but really, your family, everything you know, everything you're familiar with, it's all going to be gone, Professor. It's a one-way ticket to the future. As you really, really, really thought about that, you would jump out of it, huh?
+And they laid it on you, look, Professor. Yes, we are prepared to spend the money to send you a thousand years into the future. Yes, but really, your family, everything you know, everything you're familiar with, it's all going to be gone, Professor. It's a one-way ticket to the future. As you really, really, really thought about that, you would jump at it, huh?
 
 [01:06:53] J. Richard Gott III:  
-Yes, I would go. Let me tell you, I met one of my friends is Story Musgrave, who's an astronaut that helped to fix the Hubble Space Telescope.
+Yes, I would go. Let me tell you, I met- one of my friends is Story Musgrave, who's an astronaut that helped to fix the Hubble Space Telescope.
 
 [01:07:05] Art Bell:  
 Right.
 
 [01:07:05] J. Richard Gott III:  
-And I think at the present time, I mean, he told me he said I'd be willing to go to Mars to colonize Mars and not come back.
+And I think at the present time, I mean, he told me, he said, "I'd be willing to go to Mars to colonize Mars and not come back."
 
 [01:07:17] Art Bell:  
 Well, well, oh, and not come back?
