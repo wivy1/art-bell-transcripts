@@ -20,7 +20,7 @@ That Hale-Bopp comet. I did,
 I did not. Now wait just one second. He sounded like a slower you all the way.
 
 [00:00:17] J. C.:  
-It was something that it's the devil's doppelganger or something that he has set up to discredit me because what he was saying about the fact that he is predicting that the Hale-Bopp comet is going to be bringing forth some kind of destroyer is is wrong because the the wrath of the Lord is not coming down from a comet or a asteroid. It is coming down when the sky will open up and in part and that glorious hand of the Lord will come down and smite those who sin and offend against Him. And it's not going to be a comet.
+It was something that it's the devil's doppelganger or something that he has set up to discredit me because what he was saying about the fact that he is predicting that the Hale-Bopp comet is going to be bringing forth some kind of destroyer is wrong because the wrath of the Lord is not coming down from a comet or a asteroid. It is coming down when the sky will open up and in part and that glorious hand of the Lord will come down and smite those who sin and offend against Him. And it's not going to be a comet.
 
 [00:00:40] Art Bell:  
 Right? All right. No. That's cool. Look, are you sure this is not your calmer younger brother?
@@ -32,28 +32,25 @@ No, this is not this. You know,
 I wanted you
 
 [00:00:47] J. C.:  
-Set that up with the Canadians just so that you could just just spread at me and and and and spread a new revelation against me.
+Set that up with the Canadians just so that you could just spread at me and spread a new revelation against me.
 
 [00:00:53] Art Bell:  
 What? Why do you? What about the Canadians? What? What does it have to do with the Canadians?
 
 [00:00:57] J. C.:  
-You know exactly what it is, and and and it has to tie in with with the fact of what you're doing with with Alaska, who has been assimilated by the Canadians already, and that you're going to go up there and you're going to get your orders for for for what you can do and you can bring back and destroy America. I'm outraged that you that you set that up that that you you you you you purposely had someone come on and trying to take away. See, I switched phones. I switched. I have a whole new number that you cannot read when I was coming through, and so I called on the other line instead of the West of the Rockies, which is the one I usually call from.
+You know exactly what it is, and it has to tie in with the fact of what you're doing with Alaska, who has been assimilated by the Canadians already, and that you're going to go up there and you're going to get your orders for what you can do and you can bring back and destroy America. I'm outraged that you set that up that you purposely had someone come on and trying to take away. See, I switched phones. I switched. I have a whole new number that you cannot read when I was coming through, and so I called on the other line instead of the West of the Rockies, which is the one I usually call from.
 
 [00:01:23] Art Bell:  
-Well,
-
-[00:01:24] Art Bell:  
-You know what? You know what? I think that maybe you do have somebody out there who is your close close to your brother?
+Well, you know what? You know what? I think that maybe you do have somebody out there who is your close, close to your brother?
 
 [00:01:30] J. C.:  
-No, no, no! Because what he was saying was wrong. He was trying to mix truth with lies and saying that the Hale-Bopp comet, the wrath of the Lord is not going to come down in comet. It's going to be the hand of God. It's going to come down and smite them and smite you for what you have done. This fornication against my name will not stand. And it was an impugnation. An
+No, no, no! Because what he was saying was wrong. He was trying to mix truth with lies and saying that the Hale-Bopp comet, the wrath of the Lord is not going to come down in comet. It's going to be the hand of God. It's going to come down and smite them and smite you for what you have done. This fornication against my name will not stand. And it was an impugnation.
 
 [00:01:46] Art Bell:  
-Impugnation?
+An impugnation?
 
 [00:01:47] J. C.:  
-Yes, it was. It was. It was. It was wrong of you to do that. And the fact that that you're trying to discredit me and tie my name into that comet business-that you went out of your way to fake the photographs so you could just tie my name to it. This entire conspiracy that you've been-
+Yes, it was. It was. It was. It was wrong of you to do that. And the fact that you're trying to discredit me and tie my name into that comet business-that you went out of your way to fake the photographs so you could just tie my name to it. This entire conspiracy that you've been-
 
 [00:02:02] Art Bell:  
 You know what I'm going to do for you?
@@ -68,7 +65,7 @@ You know what I'm going to do for you?
 What?
 
 [00:02:04] Art Bell:  
-I am going to-I'm going to do something that I-I promised myself I would never do, but I'm going to do. How would you like to be for a period of at least thirty minutes?
+I am going to-I'm going to do something that I promised myself I would never do, but I'm going to do. How would you like to be for a period of at least thirty minutes?
 
 [00:02:14] J. C.:  
 Yes.
@@ -104,7 +101,7 @@ And I will come to you at the top of the hour and get your number and call you b
 Uh huh.
 
 [00:02:42] Art Bell:  
-And and we'll let you be a guest for at least half an hour. And let the audience call in and talk to you.
+And we'll let you be a guest for at least half an hour. And let the audience call in and talk to you.
 
 [00:02:48] J. C.:  
 It's fine by me.
@@ -122,7 +119,7 @@ Oh, you certainly are.
 All you've rarely been on this early in the program, and I am now going to give you that for which you have always wished, and that is more of a forum to say what you want to say. You always claim I never give you enough time.
 
 [00:03:12] J. C.:  
-That's correct. You always cut me off, and you subvert my my words and turn them against me by calling me the devil's mouthpiece, which I am not. All right,
+That's correct. You always cut me off, and you subvert my words and turn them against me by calling me the devil's mouthpiece, which I am not. All right,
 
 [00:03:19] Art Bell:  
 All right,
@@ -137,31 +134,28 @@ Wait a minute, wait a minute, wait a minute, no, no, no! I don't want your entir
 That is fine with me.
 
 [00:03:38] Art Bell:  
-J C, you all right? From now on, then you will be known as J. C., the man who's. And you know what I want to know?
+J. C., you all right? From now on, then you will be known as J. C., the man who's- And you know what I want to know?
 
 [00:03:45] J. C.:  
-What
+What?
 
 [00:03:45] Art Bell:  
 I want to know why you think that I'm the devil's toe jam, the devil's mouthpiece? Why you think that I would forward the ideas of the evil one below?
 
 [00:03:56] J. C.:  
-Well, first of all, you have desecrated the holy ground of talk radio, right wing talk radio. When I began to see that the movement of talk radio was here to cleanse and clarify America with the greats such as Rush Limbaugh and Pat Robertson, you came along
+Well, first of all, you have desecrated the holy ground of talk radio, right wing talk radio. When I began to see that the movement of talk radio was here to cleanse and clarify America with the greats such as Rush Limbaugh and Pat Robertson, you came along-
 
 [00:04:11] Art Bell:  
 And you talk radio.
 
 [00:04:11] J. C.:  
-No, let me talk. You bring forward all these new age ideas and and you subvert Christianity by when you say, "Well, I believe in the Lord and I think this and I think that." Then you bring out all these people who do remote traveling and remote doing and conjuring and and demon worship, and because you bring in the new age, which is which is like the Trojan horse of Satan that the New Age will come and he will bring you all these great things of crystals and beauty. And what he does is he's slipping it past you, and you're provoking people to go into trances and to astrally travel and to attempt psychic phenomena, which is expressly forbidden by the Lord. And by the Lord through me into the new revelation, as he spoke to me and told me that you you are bringing about the evil, foul desecration of America's nighttime people because there are people who what you do is you get them and they're late at night and they leave their radios on after listening to maybe G. Gordon Liddy or Rush Limbaugh, and then you come along and creep into their subconscious and plant all kinds of evil ideas about about fornication and fornication.
+No, let me talk. You bring forward all these new age ideas and you subvert Christianity by when you say, "Well, I believe in the Lord and I think this and I think that." Then you bring out all these people who do remote traveling and remote doing and conjuring and demon worship, and because you bring in the new age, which is like the Trojan horse of Satan that the New Age will come and he will bring you all these great things of crystals and beauty. And what he does is he's slipping it past you, and you're provoking people to go into trances and to astrally travel and to attempt psychic phenomena, which is expressly forbidden by the Lord. And by the Lord through me into the new revelation, as he spoke to me and told me that you are bringing about the evil, foul desecration of America's nighttime people because there are people who what you do is you get them and they're late at night and they leave their radios on after listening to maybe G. Gordon Liddy or Rush Limbaugh, and then you come along and creep into their subconscious and plant all kinds of evil ideas about fornication and fornication.
 
 [00:05:10] Art Bell:  
 But listen, all that aside, otherwise though I'm a cool guy.
 
 [00:05:15] J. C.:  
-Not going to be very
-
-[00:05:16] J. C.:  
-Cool when you're burning in hell. Burning, I tell you that much. Burning, burning, burning.
+Not going to be very cool when you're burning in hell. Burning, I tell you that much. Burning, burning, burning.
 
 [00:05:21] Art Bell:  
 All right, look. I promise the audience. I always get a chance to talk to you. They never get a chance to talk to you. So I'm going to let the audience talk to you. West of the Rockies, you're on the air with J. C.
@@ -224,10 +218,7 @@ He can't try to say I was ignorant of the law. Either you obey the law or not. I
 Let her speak. Give me that, J. C. Let her speak.
 
 [00:07:27] Caller 1 (Cynthia):  
-All right,
-
-[00:07:28] Caller 1 (Cynthia):  
-Sir. I consider you to be an embarrassment to Christianity, and the reason why I say that is because as Christians we are to follow Christ, and Christ never went around slamming people, tossing them into the ground, burning, telling them they were going to burn in hell. He never ever said that.
+All right, sir. I consider you to be an embarrassment to Christianity, and the reason why I say that is because as Christians we are to follow Christ, and Christ never went around slamming people, tossing them into the ground, burning, telling them they were going to burn in hell. He never ever said that.
 
 [00:07:46] Caller 1 (Cynthia):  
 Well, that should be enough.
@@ -248,10 +239,10 @@ Did Christ tell them they were going to burn in hell?
 What's that?
 
 [00:08:01] Caller 1 (Cynthia):  
-Christ never went around telling people that they were going to burn in hell. Now he did not people on one on one as he came across them, and you know, such as the woman at the well. I mean, there was ever a a woman who had done a lot of wrong things in her life, it was her.
+Christ never went around telling people that they were going to burn in hell. Now he did not people on one on one as he came across them, and you know, such as the woman at the well. I mean, there was ever a woman who had done a lot of wrong things in her life, it was her.
 
 [00:08:18] Art Bell:  
-All right, J. C., there you go. See, she she kind of made a good point there. She said, "Christ Himself never went around doing what you're doing, saying people are going to burn in hell."
+All right, J. C., there you go. See, she kind of made a good point there. She said, "Christ Himself never went around doing what you're doing, saying people are going to burn in hell."
 
 [00:08:26] J. C.:  
 Well, I am, Steve. I am charged with God's work. Someone's got to clean up this mess.
@@ -327,7 +318,7 @@ Let me see. Can I have a word?
 Why here? Elvis Presley, all the power to him in the world.
 
 [00:09:58] J. C.:  
-What you said? There's the the power of the world that you're saying is in rock and roll. In fact, in rock and roll music, it powers the will of the listener into submission, subverting them with with horrible lyrics such as.
+What you said? There's the power of the world that you're saying is in rock and roll. In fact, in rock and roll music, it powers the will of the listener into submission, subverting them with horrible lyrics such as-
 
 [00:10:10] Caller 2 (Charlie):  
 You are a sick puppy, J. C. You need to be taken out behind the barn like a sick animal and be put out of your misery, man.
@@ -378,15 +369,10 @@ Puppy.
 You need to be taken out behind the barn like a sick animal. I don't need to apologize. A lot of people should be very appreciative. Don't call Art again and give him any kind of hate and discontented.
 
 [00:11:07] J. C.:  
-I have
-
-[00:11:08] J. C.:  
-No hate. I have love. I am trying to save America from the clutches of the devil.
+I have no hate. I have love. I am trying to save America from the clutches of the devil.
 
 [00:11:12] Caller 2 (Charlie):  
-Oh,
-
-You're not. You're a one-man losing campaign. You are not personally in touch with God. You're not in personal touch with anybody. You're totally out of touch with the reality of the here and now. You're still living in the dinosaur age with a rock like a people, right? Or a piece of moss. You need to get with it, man, or get out of the program.
+Oh, you're not. You're a one-man losing campaign. You are not personally in touch with God. You're not in personal touch with anybody. You're totally out of touch with the reality of the here and now. You're still living in the dinosaur age with a rock like a people, right? Or a piece of moss. You need to get with it, man, or get out of the program.
 
 [00:11:29] Art Bell:  
 All right. Well, we'll hold it there. There, there, you have it, J. C. I just don't see how you can accuse over the phone. You have no way of knowing. You have no way of knowing what this man's sexual life is, and how can you accuse him of that? You, a man supposedly of God.
@@ -398,19 +384,16 @@ Well, there's lots of evil in the world, and the fact that he was coming off and
 What
 
 [00:11:53] J. C.:  
-Of evil and demons. Yeah. Is
-
-[00:11:59] Art Bell:  
-This
+Of evil and demons. Yeah.
 
 [00:11:59] Caller 3:  
-J. C.?
+Is this J. C.?
 
 [00:11:59] Art Bell:  
 Turn your radio off, sir.
 
 [00:12:00] Caller 3:  
-Okay,
+Okay.
 
 [00:12:01] Art Bell:  
 Just turn that radio off.
@@ -434,7 +417,7 @@ Yeah, I've got a question. You seem like a well-read man in the Bible. I go to c
 That makes me want to go home.
 
 [00:12:25] Art Bell:  
-What's that? Oh no, JC, pause. Be silent for a moment, so you might hear. This man goes to church a lot. He finds himself attracted to his preacher. Is that what you said? Call it
+What's that? Oh no, J. C., pause. Be silent for a moment, so you might hear. This man goes to church a lot. He finds himself attracted to his preacher. Is that what you said, caller?
 
 [00:12:34] Caller 3:  
 Yes.
@@ -452,21 +435,16 @@ Well, but the problem is, is your preacher a man or a woman?
 I'm a man.
 
 [00:12:43] Caller 3:  
-He's a man, and I'm a man, and I have these these horrible attractions, and and get sexually aroused. I'm not sure what I should do.
+He's a man, and I'm a man, and I have these horrible attractions, and get sexually aroused. I'm not sure what I should do.
 
 [00:12:48] J. C.:  
 What?
 
 [00:12:49] J. C.:  
-Well,
-
-What should we do? Should we have a party for you? Your big coming out party on the Art Bell show. I love my preacher. I can't help but look at my preacher and and lust for his body.
+Well, what should we do? Should we have a party for you? Your big coming out party on the Art Bell show. I love my preacher. I can't help but look at my preacher and lust for his body.
 
 [00:13:00] Art Bell:  
-Well, obviously, obviously, I
-
-[00:13:04] Art Bell:  
-Think he does. I think he understands.
+Well, obviously, obviously, I think he does. I think he understands.
 
 [00:13:06] Caller 3:  
 J. C., getting in touch with your feminine side, aren't you?
@@ -475,10 +453,10 @@ J. C., getting in touch with your feminine side, aren't you?
 He said you're getting in touch with your feminine side, J. C.
 
 [00:13:13] J. C.:  
-No, I'm a man. God created me entire hundred percent man.
+No, I'm a man. God created me entire 100% man.
 
-[00:13:18] Art Bell:  
-First time callers, area 702-727-1222.
+[00:13:18] Art Bell (recording):  
+First-time callers, area 702-727-1222.
 
 [00:13:24] J. C.:  
 Two.
@@ -490,10 +468,7 @@ J. C.
 Get yourself some help.
 
 [00:13:25] Art Bell:  
-J. C.
-
-[00:13:26] Art Bell:  
-Don't get carried away. I can't let you use phrases like that either first time caller line. You're on the air with J. C.
+J. C., don't get carried away. I can't let you use phrases like that either. First-time caller line, you're on the air with J. C.
 
 [00:13:33] Caller 4 (Bishop Adam):  
 Yeah.
@@ -514,7 +489,7 @@ There you go.
 What? What?
 
 [00:13:46] Caller 4 (Bishop Adam):  
-And I'm taking.
+And I'm taking-
 
 [00:13:47] Art Bell:  
 All right.
@@ -526,7 +501,7 @@ I am taking an immense amount of issue with this man who pretends to be a Christ
 All right, Bishop. Why?
 
 [00:13:54] Caller 4 (Bishop Adam):  
-I would like to have, if, if with our permission, just a little debate with this.
+I would like to have, if with our permission, just a little debate with this-
 
 [00:13:58] Art Bell:  
 All right, J. C. You better listen. This guy's a bishop. Go ahead.
@@ -552,7 +527,7 @@ And my name is Bishop Adam, and this is the Rainbow Church of Eden.
 What the hell?
 
 [00:14:18] J. C.:  
-Rainbow Church of Eden.
+Rainbow Church of Eden?
 
 [00:14:19] Caller 4 (Bishop Adam):  
 Yes, we are.
@@ -569,7 +544,7 @@ Rainbow Church of Eden. Well, hallelujah! You know what? I think I'm just gonna 
 [00:14:36] Caller 4 (Bishop Adam):  
 Please, please. We would enjoy your discussion.
 
-Don't get ugly. We are dedicated to. We are dedicated to the true Christian way, as spoken in the Essene Christian way, *The Essene Gospel of Peace*, translated as one of the Dead Sea Scrolls.
+Don't get ugly. We are dedicated to the true Christian way, as spoken in the Essene Christian way, *The Essene Gospel of Peace*, translated as one of the Dead Sea Scrolls.
 
 [00:14:52] J. C.:  
 Tell us about what the Dead Sea Scrolls are.
@@ -637,10 +612,10 @@ What is sexual? A repulsive thing that doesn't make sense.
 What? What do you mean the human body is a repulsive thing, Jesus?
 
 [00:16:13] J. C.:  
-What do you mean the naked human body is disgusting? You must keep it covered. Our our sexual parts show, and the lust that would be generated by a naked society would would drive this world into a hedonistic orgy of evil.
+What do you mean the naked human body is disgusting? You must keep it covered. Our sexual parts show, and the lust that would be generated by a naked society would drive this world into a hedonistic orgy of evil.
 
 [00:16:30] Art Bell:  
-Mystic orgy of evil. All right, J. C., we're out of time. I've given you your hour. Your your hour in the sun.
+Mystic orgy of evil. All right, J. C., we're out of time. I've given you your hour. Your hour in the sun.
 
 [00:16:37] J. C.:  
 One more thing.
@@ -649,4 +624,4 @@ One more thing.
 One last thing.
 
 [00:16:39] J. C.:  
-That that you are all deluded by the devil. He has covered your eyes and clouded them in in a mask of evil and distortion. And you better get God and Jesus in your life, or you're going to burn.
+That you are all deluded by the devil. He has covered your eyes and clouded them in a mask of evil and distortion. And you better get God and Jesus in your life, or you're going to burn.
