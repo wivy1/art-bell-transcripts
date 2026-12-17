@@ -1754,7 +1754,7 @@ Well, no, you again are only allowed one time. West of the Rockies, you're on th
 Hi, I need to find out. Is there is it possible to get a copy of the Halloween show?
 
 [01:42:54] Art Bell:  
-Of course, I gave out the number for any of those shows. Yeah, one eight hundred nine one seven four two seven eight is the number. East of the Rockies, you're on the air with Wayne Green.
+Of course, I gave out the number for any of those shows. Yeah, 1-800-917-4278 is the number. East of the Rockies, you're on the air with Wayne Green.
 
 [01:43:05] Caller 13:  
 Good evening.
