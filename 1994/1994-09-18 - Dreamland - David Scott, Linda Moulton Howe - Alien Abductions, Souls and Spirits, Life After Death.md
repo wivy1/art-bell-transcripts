@@ -469,7 +469,7 @@ That- that's even a remote possibility.
 [00:44:59] Art Bell:  
 All right.
 
-[00:45:00] Unknown Speaker 2:  
+[00:45:00] David Scott:  
 You have to recognize that when one gets started searching for something, you run into, for example, mountain ranges. I searched for 35 years, and I went to geologists. I went to all kinds of people to get some kind of an indication of what caused mountain ranges. God caused mountain ranges.
 
 [00:45:29] Art Bell:  
