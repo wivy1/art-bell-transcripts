@@ -56,7 +56,7 @@ Yes. And I'm in Hinesville, Georgia, right off Fort Stewart.
 Okay.
 
 [00:24:00] Caller 1 (Billy Jean):  
-And I was calling about fallen angels, and I don't really know what they are, but I had dreams, and they were recurring, and they were in 1999 for about a month and a half. And I'm married, and was at that time, and I had these dreams. And in the first one, I'll tell you about the first one. And I this man, and it's the same man each time.
+And I was calling about fallen angels, and I don't really know what they are, but I had dreams, and they were recurring, and they were in 1999 for about a month and a half. And I'm married, and I was at that time, and I had these dreams. And in the first one, I'll tell you about the first one. And I this man, and it's the same man each time.
 
 [00:24:29] Art Bell:  
 Is there a sexual content to it?
@@ -220,7 +220,7 @@ May 28th. Well, I'm looking forward to it.
 So am I.
 
 [00:34:40] Caller 4 (Jeff):  
-The program was called Living on Earth, and if I can say, was hosted by Steve Curwood.
+The program was called Living on Earth, and if I can say, it was hosted by Steve Curwood.
 
 [00:34:45] Art Bell:  
 Sure.
@@ -612,7 +612,7 @@ Well, this is we were discussing that. Interestingly enough, I have the TV on to
 I wonder if this comes from the same people who told us that there were weapons of mass destruction in Iran.
 
 [01:08:40] Peter Ward:  
-Well, that's out of my purview. I simply look at the Earth. I'm a specialist of past mass extinctions. I have studied and seen episodes in the past when over half the species on the planet die out, and we now have identified about ten episodes directly by global warming. Ten years ago, we thought every bit of mass extinction was caused by asteroids from space, and indeed the dinosaurs died out that way. But all the rest, the dinosaur extinction at the end of the Cretaceous, 65 million years ago, was a unique case. We have had, however, numerous times when much of the species of the planet die out through global warming. Global cooling is also a big one. It is sudden climate change that is the most dangerous aspect of living on planet Earth.
+Well, that's out of my purview. I simply look at the Earth. I'm a specialist of past mass extinctions. I have studied and seen episodes in the past when over half the species on the planet die out, and we now have identified about ten episodes caused directly by global warming. Ten years ago, we thought every bit of mass extinction was caused by asteroids from space, and indeed the dinosaurs died out that way. But all the rest, the dinosaur extinction at the end of the Cretaceous, 65 million years ago, was a unique case. We have had, however, numerous times when much of the species of the planet die out through global warming. Global cooling is also a big one. It is sudden climate change that is the most dangerous aspect of living on planet Earth.
 
 [01:09:33] Art Bell:  
 There has to be a reason why all of a sudden so much of science is beginning to embrace this as not only possible but probably inevitable, and possibly even occurring right now, that we're actually in it, the beginnings of it, right now.
@@ -1194,7 +1194,7 @@ Well, we certainly argue against complex life. Although we think there may be a 
 Or could it be reasonably argued that by NASA that there is even if there's not life out there, that doesn't mean that we shouldn't go.
 
 [02:03:43] Peter Ward:  
-Well, one of the NASA has a new mission, a mission statement, and one of the aspects of that mission statement is try to make our world better. Certainly, to understand the fates of worlds that didn't do well may at least give us the wisdom and understanding of how not to screw up this particular planet.
+Well, one of the NASA has a new mission and a mission statement, and one of the aspects of that mission statement is try to make our world better. Certainly, to understand the fates of worlds that didn't do well may at least give us the wisdom and understanding of how not to screw up this particular planet.
 
 [02:04:02] Art Bell:  
 There are many people who believe that NASA knows things that it has not told us. There's a great group of people out there who feel that things were seen on the moon, things have been seen on Mars and elsewhere that NASA is well aware of and hasn't said a word about. You aware of that group? I'm sure.
@@ -1293,7 +1293,7 @@ Okay.
 And in actuality, the amount of carbon dioxide coming out of it was quite minimal. It's nothing like what cars are doing in a single year.
 
 [02:13:20] Art Bell:  
-All right. Yeah, I've got it here. This one came from the Independent in the UK, where we get a lot of news we don't get here. But yes, that's exactly where they went to Hawaii, and they're saying this was actually the story that I read in the first hour, which suggests, in body of the story, that it may be now feeding upon itself, that we may have actually tipped past the point where it's simply increasing, but now it has begun the process that ends up with boiling, roiling planets of death, like Venus.
+All right. Yeah, I've got it here. This one came from the Independent in the UK, where we get a lot of news we don't get here. But yes, that's exactly where they went to Hawaii, and they're saying this was actually the story that I read in the first hour, which suggests, in the body of the story, that it may be now feeding upon itself, that we may have actually tipped past the point where it's simply increasing, but now it has begun the process that ends up with boiling, roiling planets of death, like Venus.
 
 [02:14:03] Peter Ward:  
 I don't think we're going to go that far. From all the hopefully not from everything I've seen,
@@ -1485,7 +1485,7 @@ It doesn't take an Earth to have life. It takes an Earth to have complex life th
 But then, when you start talking about the numbers, you start sounding more like Seth than yourself. In other words, yeah, yeah, okay, it's probably out there.
 
 [02:23:13] Peter Ward:  
-Well, I think that Rare Earth and this whole idea is certainly an end member that has not existed prior to this. I mean, you either have one group of people that says, "Aha, we're unique," or you have the cultural sort of trend towards aliens are everywhere. But there's never really been sort of very critical evaluation of that, and that's the point we're trying to make.
+Well, I think that Rare Earth and this whole idea is certainly an end member that has not existed prior to this. I mean, you either have one group of people that says, "Aha, we're unique," or you have the cultural sort of trend towards aliens are everywhere. But there's never really been sort of a very critical evaluation of that, and that's the point we're trying to make.
 
 [02:23:34] Art Bell:  
 Okay, but even critical evaluation might include the following: any life sufficiently advanced to get here might well only study us, accounting for the sightings, the mutilations, the abductions, the sorts of things that we do hear about. It might account for that. I mean, they wouldn't necessarily make contact with us. They might only sort of monitor us and consider that we're going to blow ourselves to pieces more than likely, or you know the climate will get us, or whatever. That we won't make it.
@@ -1800,7 +1800,7 @@ You know, the scarier aspect of the melting, very briefly, is that once that ice
 Yes.
 
 [02:44:30] Peter Ward:  
-So the albedo, the planet changes.
+So the albedo of the planet changes.
 
 [02:44:32] Art Bell:  
 Indeed.
