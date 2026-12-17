@@ -1169,22 +1169,22 @@ Right.
 I hired you to represent my interests and the interests of not just Californians but all Americans." If it gets uncomfortable, then that probably means you are performing your job with excellence, which I know, considering your record, you have no fear of doing.
 
 [01:52:40] Art Bell:  
-That's excellent. I mean, that's absolutely excellent, and that that could be a model, and only a model, for what everybody else should really do. That's fine. I mean, I've seen the formal letter too, and it's excellent. But I think your idea of putting comments in there will cinch it, and that's bound to get through.
+That's excellent. I mean, that's absolutely excellent, and that—that could be a model, and only a model, for what everybody else should really do. That's fine. I mean, I've seen the form letter, too, and it's excellent. But I think your idea of putting comments in there will cinch it, and that's bound to get through.
 
 [01:53:01] Caller 9 (Joy):  
 Well, if you like, I'll send you a copy of what I wrote.
 
 [01:53:03] Art Bell:  
-I'd love it,
+I'd love it.
 
 [01:53:04] Caller 9 (Joy):  
 And you can put it up on the website as an example if you like.
 
 [01:53:07] Art Bell:  
-Love to send it along.
+Love to. Send it along.
 
 [01:53:09] Caller 9 (Joy):  
-I'll do that. And Art, we missed you so much, and so good to have you back.
+I'll do that. And Art, we missed you so much. It's so good to have you back.
 
 [01:53:15] Art Bell:  
 Thank you very much. Take care. That's it. She's got it. Once again, if you want to know who your representative is, easy way to find out: telephone number, and you give them the zip code. They give you the name and address. And maybe this is one time you really should just say, "Oh, what the hell? I'm going to write a letter. I'm really going to do it. Let's see what happens." If everybody listening to me did that, it would happen. There are millions of you. I try not think about that. It makes me gives me the nervous factor, so I rarely think about it. But there are millions of you out there. And if you just said, "Ah, you know, what the hell? I'm really going to try this." That's what it takes. It takes a massive. Okay, all right. What the heck? Let's give it a try. All you've got to do is call this number: area code 202-224-3121. If you don't know who your representative is, they will tell you. 202-224-3121, and write that letter. And if enough of you did that, we'd be there. It would be over. I mean, that would be so much pressure. Millions of letters would be so much pressure. It would be over. There would be hearings, open hearings. East of the Rockies, you're on the air.
@@ -1214,10 +1214,10 @@ Not controlling the whole situation here.
 Agreed.
 
 [01:55:51] Caller 10:  
-All right. Also, this whole thing with the phenomena of the kidnappings and the abductions and the implants, you know, that shows that their control, the total control, is not us. Whether it's the United States or anybody, any governments in the world, the control is them. Oh, whatever this phenomena is. I think it's up to them to let us know that they want contact, which hasn't been done. Why? I have no idea. You know. So, what is the cover-up really? Is it the governments of the world?
+All right. Also, this whole thing with the phenomena of the kidnappings and the abductions and the implants, you know, that shows that their control, the total control, is not us. Whether it's the United States or anybody, any governments in the world, the control is them, or whatever this phenomena is. I think it's up to them to let us know that they want contact, which hasn't been done. Why? I have no idea. You know. So, what is the cover-up really? Is it the governments of the world?
 
 [01:56:30] Art Bell:  
-Well, you know, I ask. Maybe you can try and answer a question. As long as you've been doing this, then I asked Dr. Greer, and that was: Is there any reason that you can imagine would be so profound that a government agent or the president himself could lay out for you that would cause you to say, "Well, you know what? You're right. If this was revealed, the world would come to a screeching halt and end." Is there anything you can think of that would be so profound that it would have you agreeing? Yes, we've got to keep this secret. Oh God, we've got to keep it secret.
+Well, you know, I asked—maybe you can try and answer a question, as long as you've been doing this, that I asked Dr. Greer. And that was: Is there any reason that you can imagine would be so profound that a government agent or the president himself could lay out for you that would cause you to say, "Well, you know what? You're right. If this was revealed, the world would come to a screeching halt and end." Is there anything you can think of that would be so profound that it would have you agreeing? Yes, we've got to keep this secret. Oh God, we've got to keep it secret.
 
 [01:57:09] Caller 10:  
 No, I like to see it open more. You know, as much as that we know, I think everything should be revealed, so that you know we could take whatever kind of information that we could have and use it. You know, obviously, they've given us the craft. Supposedly, whatever we have down craft or whatever, you know, because I mean, they could have picked the stuff up, picked up the debris if they wanted. It's almost like they left it there on purpose. You know, I'm for disclosure. You know, I mean, don't get me wrong, but I still say that the phenomena is up to whatever's out there.
