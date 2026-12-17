@@ -2369,10 +2369,10 @@ Yeah, and Sandia and White White Sands, and I have had friends that are in the c
 Yeah, there was there was a lot of news about that, Kevin, and you know a lot of stories about leaks and that sort of thing down in that part of the country.
 
 [02:40:09] Kevin Mitnick:  
-Yeah, the Wen Ho Lee case. I remember all
+Yeah, the Wen Ho Lee case. I remember all that.
 
 [02:40:10] Art Bell:  
-That. Yes.
+Yes.
 
 [02:40:12] Kevin Mitnick:  
 Yeah, I remember a couple news stories where they actually lost the drives, and the FBI was searching for them. It was, it was. I don't know whatever happened in those cases, but it was quite interesting.
