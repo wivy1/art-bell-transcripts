@@ -26,7 +26,7 @@ That's absolutely true.
 It is true.
 
 [00:02:16] Noam Mohr:  
-Yes, and at the rate it's going, it's losing eight percent of its area each decade. At current trends, the Arctic ice cap will be gone entirely in 2060, and this is beyond anything that we've seen we've recorded.
+Yes, and at the rate it's going, it's losing eight percent of its area each decade. At current trends, the Arctic ice cap will be gone entirely in 2060, and this is beyond anything that we've seen or we've recorded.
 
 [00:02:32] Art Bell:  
 Now, it was Mr. Zimmerman's position, Noam, that well, you know, this comes and goes. If you look back, why there was more ice and then less, and more and less, and so this is not any unusual trend.
@@ -329,7 +329,7 @@ It wouldn't have to go all the way to Venus for it to be mostly unlivable for us
 Well, I mean, that's true. Hopefully, it will not ever become that bad. But I mean, that's just something we don't know.
 
 [00:31:35] Art Bell:  
-Well, what I was trying to say is, it doesn't have to become that bad. For I mean, man exists on the planet in kind of a narrow margin, more or less, doesn't he? When I say narrow margin, I mean of temperatures, for example. You think very few degrees will make very little change, where really just few degrees make a giant change.
+Well, what I was trying to say is, it doesn't have to become that bad. For I mean, man exists on the planet in kind of a narrow margin, more or less, doesn't he? When I say narrow margin, I mean of temperatures, for example. You think very few degrees will make very little change, where really just a few degrees make a giant change.
 
 [00:31:57] Noam Mohr:  
 That is true. That is true. And there's a you know, there's a danger that while some of us may be able to cope, the richer people can always, you know, turn up their air conditioning and you know live in there that use of the technology that they have to isolate themselves from these harms. Most of the world cannot, and the changes we're seeing are most dramatic in poor countries, where, you know, when sea levels rise, their land gets flooded and they have nothing to eat, or when disease spreads, you know, lots of people die. They certainly can't, don't have the ability to protect themselves against hurricanes like Katrina, or even in one of the richest countries in the world, we have difficulty.
@@ -479,7 +479,7 @@ Well, strictly speaking, there are other ways. It's just that if I told you all 
 Can you imagine, Professor, the nature of these other dimensions?
 
 [00:44:16] Lisa Randall:  
-Well, for us, what the nature of the other dimensions means has to do with a couple of different things. It has to do with what the geometry of those dimensions are. That is to say, are they flat? Are they curved? What do angles look like in that? Is it like a sphere? Is it like a flat piece of paper? Is it like a saddle or higher dimensional analog of those questions? So, one of the things just has to do with what the shape of those extra spacetime dimensions are. What are their geometry? The other question has to do with you know what's out there. What sits in those other dimensions, and that's the other question we're trying to get at.
+Well, for us, what the nature of the other dimensions means has to do with a couple of different things. It has to do with what the geometry of those dimensions are. That is to say, are they flat? Are they curved? What do angles look like in that? Is it like a sphere? Is it like a flat piece of paper? Is it like a saddle or higher dimensional analog of those questions? So, one of the things just has to do with what the shape of those extra spacetime dimensions are. What are their geometry? But the other question has to do with you know what's out there. What sits in those other dimensions, and that's the other question we're trying to get at.
 
 [00:44:51] Art Bell:  
 Do you think that some? Do you think it's possible that life? This is so hard, but life as we know it or imagine it, could exist in these other dimensions?
@@ -653,7 +653,7 @@ I did.
 And so, what do you mean?
 
 [00:56:38] Lisa Randall:  
-Well, I'm talking about the weakness of gravity relative to the other forces that we know about. A very physical manifestation of this. Well, just the fact that you can pick up your arm or jump up means that you can compete against the entire force of gravity of the entire Earth. Or the fact that a magnet can pick up a paperclip. A tiny magnet can compete against the entire Earth. If you just had fundamental particles and asked about the relative strength of their gravitational attraction versus the electromagnetic interaction, it's completely negligible. As particle physicists, we never worry about it. It's just orders of magnitude smaller. So, it's so many orders of magnitude smaller in fundamental strength. It's like the number of times you could put peanuts together in a galaxy. It's a huge number. And what is the origin of this enormous discrepancy between the strength of the forces is a question we would like to answer. We'd like to explain why gravity is so weak relative to the other forces. And it's an even worse problem than it sounds like. It's not just a question of why do these two extraordinarily different numbers enter, but the question is when we actually combine together these principles of quantum mechanics and special relativity, and work out the consequences. We find the theory wants to make them about the same. You have to put in an enormous fudge, what we call a fine tuning, into the Standard Model to get the results that we know have to be right. So we know that there has to be something underlying this. This can't be all there is. So, we want to know: what is the theory that underlies that and explains the weakness of gravity? Because of the extra dimensions.
+Well, I'm talking about the weakness of gravity relative to the other forces that we know about. A very physical manifestation of this. Well, just the fact that you can pick up your arm or jump up means that you can compete against the entire force of gravity of the entire Earth. Or the fact that a magnet can pick up a paperclip. A tiny magnet can compete against the entire Earth. And if you just had fundamental particles and asked about the relative strength of their gravitational attraction versus the electromagnetic interaction, it's completely negligible. As particle physicists, we never worry about it. It's just orders of magnitude smaller. So, it's so many orders of magnitude smaller in fundamental strength. It's like the number of times you could put peanuts together in a galaxy. It's a huge number. And what is the origin of this enormous discrepancy between the strength of the forces is a question we would like to answer. We'd like to explain why gravity is so weak relative to the other forces. And it's an even worse problem than it sounds like. It's not just a question of why do these two extraordinarily different numbers enter, but the question is when we actually combine together these principles of quantum mechanics and special relativity, and work out the consequences. We find the theory wants to make them about the same. You have to put in an enormous fudge, what we call a fine tuning, into the Standard Model to get the results that we know have to be right. So we know that there has to be something underlying this. This can't be all there is. So, we want to know: what is the theory that underlies that and explains the weakness of gravity? Because of the extra dimensions.
 
 [00:58:10] Art Bell:  
 You of course believe that gravity is a function of mass, right?
@@ -701,7 +701,7 @@ Some days more than others.
 Yes. So, do you get around? Do you get to sit around and theorize about all this kind of thing, or do you actually do lab experiments?
 
 [01:00:31] Lisa Randall:  
-I do only theory. I might suggest experiments for other people to test some of these ideas, or I might interpret the results of experiments to see whether some of these theories are correct. But I am just doing theory. There's enormous number of experimenters out there who work on these collider experiments, and they're doing the hard work to actually extrapolate the data.
+I do only theory. I might suggest experiments for other people to test some of these ideas, or I might interpret the results of experiments to see whether some of these theories are correct. But I am just doing theory. There's an enormous number of experimenters out there who work on these collider experiments, and they're doing the hard work to actually extrapolate the data.
 
 [01:00:52] Art Bell:  
 All right. What is an LHC particle collider?
@@ -1484,7 +1484,7 @@ Hello.
 I'd like to ask you a question. I'd love to ask two. If Art doesn't let me, but on the other side of our bubble, called the universe, what's your opinion? Let's. I'd like to establish an edge to it. Some people say, "Well, there's actually no edge." But on the other side of this, you know, 14 billion light year across bubble, what is that void that is capable of containing our universe? Do you have any ideas on that?
 
 [01:58:50] Lisa Randall:  
-Yeah, in fact, that's one of the fun things to think about in the context of extra dimensions, because what we discovered was something called localized gravity. That is to say, we could even gravity could be concentrated in a particular region of space, which is to say, there can be lots of regions of space beyond what we see. An even more dramatic possibility that we found was a pocket of three plus one dimensional universe in a higher dimensional space. That is to say, it could be the region we're in has three spatial dimensions and one of time, but the rest of the universe could actually experience gravity very differently. And so beyond our horizon, it could be there's an extra dimensional universe, and things really act extra dimensional. It could be we really don't know what goes on beyond the horizon. Let me just explain: the horizon is the region beyond which we could not have obtained light signals in the time of the observable universe. We know how long the universe has existed. We know the speed of light. That means that there are regions we just don't get signals from because we haven't lasted long enough. And so the question is, what's out there? And there's many possibilities. We don't know.
+Yeah, in fact, that's one of the fun things to think about in the context of extra dimensions, because what we discovered was something called localized gravity. That is to say, we could even gravity could be concentrated in a particular region of space, which is to say, there can be lots of regions of space beyond what we see. An even more dramatic possibility that we found was a pocket of a three plus one dimensional universe in a higher dimensional space. That is to say, it could be the region we're in has three spatial dimensions and one of time, but the rest of the universe could actually experience gravity very differently. And so beyond our horizon, it could be there's an extra dimensional universe, and things really act extra dimensional. It could be we really don't know what goes on beyond the horizon. Let me just explain: the horizon is the region beyond which we could not have obtained light signals in the time of the observable universe. We know how long the universe has existed. We know the speed of light. That means that there are regions we just don't get signals from because we haven't lasted long enough. And so the question is, what's out there? And there's many possibilities. We don't know.
 
 [01:59:58] Caller 4 (Eric):  
 That's interesting. I understand that. Art, could I ask her one more quick question?
@@ -1649,7 +1649,7 @@ I just don't know if people would say it's likely.
 Would you classify yourself on the very conservative side of theoretical physics?
 
 [02:09:03] Lisa Randall:  
-I'm not conservative in the sense that I have worked on really ideas that people thought were crazy, but then turned out to be right. It's just that I'm conservative when I'm presenting physics to the public because I think we have a responsibility to tell them only things that we really know are true. And when we tell them things that we can tell them speculation, but we have to be really clear that speculation because they're not going back and working out those equations. So I think it's our obligation to tell us to tell them what we do and don't know.
+I'm not conservative in the sense that I have worked on really ideas that people thought were crazy, but then turned out to be right. It's just that I'm conservative when I'm presenting physics to the public because I think we have a responsibility to tell them only things that we really know are true. And when we tell them things that we can tell them speculation, but we have to be really clear that it's speculation because they're not going back and working out those equations. So I think it's our obligation to tell us to tell them what we do and don't know.
 
 [02:09:33] Art Bell:  
 Yes, but isn't the job of a theoretical physicist to speculate to some degree? I mean,
@@ -1733,7 +1733,7 @@ What does she look at with the Jewish Kabbalah, talking about the ten Sephiroth 
 You know, I think basically that has to do with the fact that we have ten fingers, so ten comes up a lot. But I don't think it has anything to do with that. You know, one is based on string theory, which was really only thought about in the 20th century. It's just a different theory, as far as I know. But I'm not that familiar with the Kabbalah, so I could be wrong.
 
 [02:13:53] Caller 7 (James):  
-And the other question had for you was with the membranes in string theory. Is a better way to think about them as being interwoven or as being weaved in some manner that it's in making people aware that it's, you know, undulating, and that there's always a possibility of movement. And anyway, that's what I had a question for you on.
+And the other question I had for you was with the membranes in string theory. Is a better way to think about them as being interwoven or as being weaved in some manner that it's in making people aware that it's, you know, undulating, and that there's always a possibility of movement. And anyway, that's what I had a question for you on.
 
 [02:14:27] Lisa Randall:  
 Well, you know, the branes. There's many different types of branes that are possible. And again, I haven't really gone into that here, but I do do in the book. It's you know, there could be branes that wiggle. There could be branes that actually are fixed that aren't even allowed to do that. There could be branes that intersect. There could be branes that are parallel. There could be branes of different numbers of dimensions. So you can just think of them as sort of objects in the space. In fact, they're places where stuff can be, where electrons can travel, where photons can travel. So you can think of them as objects, but they are objects in the sense that they do move and carry energy, as you said. But in certain cases, their movement is more restrictive. But they can carry energy and interact with their environment, and that's one of the things that makes them interesting too.
@@ -1898,7 +1898,7 @@ The advantage in space is that these are interference experiments.
 Right.
 
 [02:22:12] Lisa Randall:  
-You have much bigger level of interference in space because they can be much further away. So. Different piece of the experiment - they're further away from each other. They can be more separated than they can be on Earth because you're limited by the size of the Earth when you're on Earth.
+You have much bigger level of interference in space because they can be much further away. So a different piece of the experiment - they're further away from each other. They can be more separated than they can be on Earth because you're limited by the size of the Earth when you're on Earth.
 
 [02:22:26] Art Bell:  
 In addition, you have the local interference, right?
@@ -1943,7 +1943,7 @@ No, I haven't considered things like that.
 Okay. And how do you calculate everything? Do you use like CGI models? Do you use stellar cartography? Like, how do you figure out your various gravitational theories? Like in that respect.
 
 [02:23:41] Lisa Randall:  
-I mean, to figure out what geometry of space-time looks like, you just need Einstein's theory of general relativity. That tells you, given some energy and matter, what is the geometry of space-time. That's all it goes into it.
+I mean, to figure out what the geometry of space-time looks like, you just need Einstein's theory of general relativity. That tells you, given some energy and matter, what is the geometry of space-time. That's all it goes into it.
 
 [02:23:51] Art Bell:  
 Okay. First-time caller line. You're on the air with Doctor Randall. Hi.
