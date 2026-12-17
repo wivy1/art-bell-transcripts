@@ -222,7 +222,7 @@ I do indeed, Art, and it is a most remarkable job, probably the most exciting I'
 [00:12:23] Art Bell:  
 All right. Well, we're going to talk about some of them in just a moment. That's our guest. His name is Peter Davenport. Somebody who wakes up in the middle of the night when somebody wants to report an unidentified flying object. That, ladies and gentlemen, is dedication. We'll find out all about it in just a moment.
 
-[00:12:59] Ross Mitchell:  
+[00:12:59] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:13:32] Art Bell:  
@@ -715,7 +715,7 @@ All right, thank you. Well, we'll leave those stressful comments to me then. We'
 
 Peter Davenport is my guest. He is head of the National UFO Reporting Center located in Seattle, Washington, and I imagine their phone is ringing off the hook right now. We'll be back with more your calls and more of Dreamland for a Sunday night. I'm Art Bell. Stay right where you are.
 
-[00:51:28] Ross Mitchell:  
+[00:51:28] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [00:52:07] Art Bell:  
@@ -1304,7 +1304,7 @@ The number for the National UFO Reporting Center in Seattle is area code 206-722
 [01:28:31] Art Bell:  
 Understand. Thank you. Stay right where you are, Peter. We'll be right back.
 
-[01:29:34] Ross Mitchell:  
+[01:29:34] Ross Mitchell (recording):  
 Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [01:30:01] Art Bell:  
