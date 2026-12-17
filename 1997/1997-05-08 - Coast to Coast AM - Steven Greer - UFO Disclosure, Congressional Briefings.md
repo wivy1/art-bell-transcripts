@@ -238,7 +238,7 @@ The nastiest part of it. The best we can tell is that these deceptive activities
 [00:40:44] Art Bell:  
 Right, doctor. Relax, we're at the top of the hour. Welcome back. This is incredible stuff, folks. You're listening to Doctor Steven Greer, who is head of CSETI. Absolutely incredible. I'm Art Bell, and this, of course, is CBC.
 
-[00:41:12] KSTP Station ID:  
+[00:41:12] KSTP Station ID (recording):  
 KSTP.
 
 [00:41:33] Ross Mitchell:  
@@ -348,7 +348,7 @@ Yes, I know. It's I know the answer to that, and and but if I stated the answer,
 [01:01:10] Art Bell:  
 All right, Doctor, hold it right there. We're at the bottom of the hour. We've got a break here. Doctor Steven Greer, head of CSETI, is my guest. You're listening to the Independent American CBC Radio Network.
 
-[01:01:20] KSTP Station ID:  
+[01:01:20] KSTP Station ID (recording):  
 AM 1500, KSTP.
 
 [01:01:35] Ross Mitchell:  
