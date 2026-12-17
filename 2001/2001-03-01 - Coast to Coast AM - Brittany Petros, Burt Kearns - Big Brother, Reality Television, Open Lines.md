@@ -138,13 +138,13 @@ No, I didn't, because there was really high security. With Survivor had just sta
 Really?
 
 [00:12:40] Brittany Petros:  
-Yeah. So I told my company that I had gotten a job at an internet company that hadn't gone public yet, and I was really sorry that I couldn't give proper notice. I mean, you know, I gave them a week, and I just apologized all over myself, and just told them that I couldn't give them any information because it hadn't gone public, and it was just too big of a risk. If I had to ask for a leave of absence, they would have wanted to know why, and too many people would have known. It would have jeopardized my chance of.
+Yeah. So I told my company that I had gotten a job at an internet company that hadn't gone public yet, and I was really sorry that I couldn't give proper notice. I mean, you know, I gave them a week, and I just apologized all over myself, and just told them that I couldn't give them any information because it hadn't gone public, and it was just too big of a risk. If I had to ask for a leave of absence, they would have wanted to know why, and too many people would have known. It would have jeopardized my chance of...
 
 [00:13:06] Art Bell:  
-All right. Well, you went into the house with Eddie, Curtis, Josh, George, Will, Jamie, Karen, Cassandra, and Jordan. And so my question would be: If you rush forward to when you first entered the house, what kind of impressions? What was going through your mind when you walked into the house and sat down with all of these people?
+All right. Well, you went into the house with Eddie, Curtis, Josh, George, Will, Jamie, Karen, Cassandra, and Jordan. And so my question would be, if you rush forward to when you first entered the house, what kind of impressions... what was going through your mind when you walked into the house and sat down with all of these people?
 
 [00:13:27] Brittany Petros:  
-Well, the first, the very first thing that entered my mind is it was a lot nicer that the structure and the people were a lot nicer than I thought they were going to be. I pictured like a dirty, scummy, you know, youth hostel type thing.
+Well, the first, the very first thing that entered my mind is it was a lot nicer. The structure and the people were a lot nicer than I thought they were going to be. I pictured like a dirty, scummy, you know, youth hostel type thing.
 
 [00:13:43] Art Bell:  
 Yeah, I see.
@@ -159,7 +159,7 @@ Jordan the stripper, right?
 Yeah, I mean, I thought that her and I were going to become friends in the house that that first initial night, and it's just my whole views on everybody. Just, I mean, views change daily in there.
 
 [00:14:28] Art Bell:  
-All right. Well, on Survivor, everybody had to have plan, kind of a strategy to win the game. Now, in Big Brother, I'm curious, why did you not form an alliance, or did you?
+All right. Well, on Survivor, everybody had to have a plan, kind of a strategy, to win the game. Now, in Big Brother, I'm curious, why did you not form an alliance, or did you?
 
 [00:14:43] Brittany Petros:  
 Well, I initially thought about it. I mean, obviously, I went in there for the money and to stay, and that's you know kind of a reaction that yeah, you know, you're going to try to make friends with certain people and form alliances and nominate to you know the best of your ability to stay in the house. But for me, it turned completely emotional, and I ended up nominating. I would go, and they didn't really show this on TV, but I would go into the red room,
@@ -573,7 +573,7 @@ Here's one for you. There is probably Big Brother 2, on the way.
 Yeah, I heard that there definitely is.
 
 [00:34:06] Art Bell:  
-Yeah, and I guess they're going to use a different company to produce it or produce it themselves. I have no idea, but for you, Brittany, the question is: if you were producing Big Brother 2, had an opportunity to have input, how would you change the whole lash up?
+Yeah, and I guess they're going to use a different company to produce it or produce it themselves. I have no idea, but for you, Brittany, the question is: if you were producing Big Brother 2, had an opportunity to have input, how would you change the whole lash-up?
 
 [00:34:24] Brittany Petros:  
 Well, one thing that I think would have solved a lot of problems was to let us see an episode once in a while, so we would get the gist that it was whole conversations that were being shown on TV. The big fear was editing, and I mean, we were so crazy in that house. We were thinking that they would, you know, chop up sentences and chop up days and like piece together things and make us say things that we never even remotely thought of saying. And so, and the more reserved we got, the more the Big Brother people tried to make us, you know, say things we didn't want to say. Like we'd have topics for discussion. You know, what do you dislike about your houseguest? Well, that just made us more withdrawn. I mean, it was a big fight. So I think the best way to get people to open up and be real is to get them to trust you, and the best way to get them to trust you is to let them see how they're being edited. And I think that would have made a world of difference. Like if I would have seen how I was edited, I think I probably would have voiced a few more opinions because I did bite my tongue a lot in that house. I mean, we all did. And at certain times, as you saw, I just couldn't, and I lost it.
@@ -861,7 +861,7 @@ And I suspect the Brit before the show too. She's just herself.
 Unfortunately, you're going to see fewer Brits as these shows become more successful, as they begin to you know sculpt reality more and more in trying to get ratings. You know.
 
 [00:52:53] Art Bell:  
-Well, that is the name of the game, isn't it? Ratings. Now, Big Brother. I don't know. It was kind of a mix. I mean, it was a big disappointment for CBS ratings wise as compared to Survivor, but on the other hand, I guess the ratings were not totally awful, were they?
+Well, that is the name of the game, isn't it? Ratings. Now, Big Brother. I don't know. It was kind of a mix. I mean, it was a big disappointment for CBS ratings-wise as compared to Survivor, but on the other hand, I guess the ratings were not totally awful, were they?
 
 [00:53:11] Burt Kearns:  
 Well, you have to remember, Big Brother was quite different. It really was like a laboratory experiment, and it was on the air as much as four times a week, as opposed to just once a week. With a show like Survivor, they've got a lot of time to sculpt the action, to direct the action, to create drama out of reality. With Big Brother, they were really having to slap things together on a daily basis and didn't have time to take the activities and turn them into, you know, as sculpted drama as they would on a show like Survivor.
@@ -1161,7 +1161,7 @@ That's incredible.
 It's a strange place that we've gotten to now.
 
 [01:17:52] Art Bell:  
-It is. Could the average person with average ethics and morality, average being the key word here. Walk into the kind of work environment you had in tabloid TV and survive a day.
+It is. Could the average person with average ethics and morality, average being the key word here, walk into the kind of work environment you had in tabloid TV and survive a day?
 
 [01:18:06] Burt Kearns:  
 If that person had a very strong liver. This is an Australian culture we were dealing with, and it was a there was a lot of drinking going on. It was like the old front page atmosphere. It was a chance for young people to go as far as they could on their own moxie and their own skills. The people got a lot of chances to do a lot of things. One thing that the early days of tabloid TV and reality TV did was change the face of the people who were allowed to bring you stories. The reporters on the tabloid TV shows were not your blow dried anchor people or you know reporters that were off that assembly line, there were real people telling stories, because yes, average people did have a chance to get in there and tell stories. Yeah.
