@@ -464,7 +464,7 @@ Hi.
 I'm Aliza, and I'm calling you from KFI 6.40 in Norwalk, out of LA County.
 
 [00:20:28] Art Bell:  
-That's well. The point is in the wrong place. It's just 640.
+That's, well, the point is in the wrong place. It's just 640.
 
 [00:20:32] Caller 2 (Aliza):  
 Well, just 640. Okay. You know the gentleman that called last night about the birds dying here in LA count in LA?
@@ -473,13 +473,13 @@ Well, just 640. Okay. You know the gentleman that called last night about the bi
 Oh yes, I do.
 
 [00:20:40] Caller 2 (Aliza):  
-Oh my gosh, we had pigeon in our backyard that was dying and had eventually died, and we've had other little birds that have died. We've had crows that's died here Norwalk, and this little Norwalk, and plus
+Oh my gosh, we had pigeon in our backyard that was dying and had eventually died, and we've had other little birds that have died. We've had crows that's died here in Norwalk, and this little Norwalk, and plus
 
 [00:20:54] Art Bell:  
 I'm getting a lot of emails about this. I wonder what the hell's going on down there.
 
 [00:20:58] Caller 2 (Aliza):  
-I don't know that, but you know what else besides the birds, my cat she caught a bird this morning, and so it's got to be slow of stealth, you know, for her to catch it. And my cat that's the first bird that she's caught in a long time. But I think because my cat's been throwing up, my dogs have been throwing up, and I think there's something going on here that they're not telling or doing that they should be doing because the animals are getting sick here.
+I don't know that, but you know what else? Besides the birds, my cat, she caught a bird this morning, and so it's got to be slow of stealth, you know, for her to catch it. And my cat, that's the first bird that she's caught in a long time. But I think because my cat's been throwing up, my dogs have been throwing up, and I think there's something going on here that they're not telling or doing that they should be doing because the animals are getting sick here.
 
 [00:21:29] Art Bell:  
 Well, you know, when miners used to take canaries down into the mine,
@@ -503,7 +503,7 @@ I don't know, but it's got to be something. But you know what? You turned me int
 Thank you for the call.
 
 [00:21:58] Caller 2 (Aliza):  
-Okay,
+Okay.
 
 [00:21:59] Art Bell:  
 Take care. That's very nice of you. A VersaCorder is neat. You can record a whole show on a VersaCorder. A lot of people are catching on to that one. First time caller line. You're on the air. Hello.
