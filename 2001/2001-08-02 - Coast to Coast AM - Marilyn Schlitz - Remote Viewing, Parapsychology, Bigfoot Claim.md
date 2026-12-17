@@ -1550,13 +1550,13 @@ I haven't. I'm sorry.
 Okay. Well, did you talk to him about what he felt and the emotions he felt and so forth when he was actually on the moon?
 
 [01:10:20] Marilyn Schlitz:  
-Yeah, I've heard many stories from Edgar, and it's just remarkable. And all of the things that you asked me at the beginning, how I got into all this. Well, the way I got into it was I was doing an internship with a psychophysiologist, and one day he handed me a book called Psychic Exploration by Edgar Mitchell, the astronaut. That was in 1977, and I now work at the Institute of Noetic Sciences that Edgar Mitchell founded, and I never applied for my job; it came to me. So it's kind of a wonderful circuitous thing about Edgar's journey and my journey being intertwined in this magical way, and I think he's done remarkable things for helping us to see ourselves differently, and certainly to see the Earth differently.
+Yeah, I've heard many stories from Edgar, and it's just remarkable. And all of the things that you asked me at the beginning, how I got into all this. Well, the way I got into it was I was doing an internship with a psychophysiologist, and one day he handed me a book called *Psychic Exploration* by Edgar Mitchell, the astronaut. That was in 1977, and I now work at the Institute of Noetic Sciences that Edgar Mitchell founded, and I never applied for my job. It came to me. So it's kind of a wonderful circuitous thing about Edgar's journey and my journey being intertwined in this magical way, and I think he's done remarkable things for helping us to see ourselves differently, and certainly to see the Earth differently.
 
 [01:11:03] Art Bell:  
-Yeah, you're quite correct. I mean, something absolutely happened to Dr. Mitchell in that travel to the moon. Something really
+Yeah, you're quite correct. I mean, something absolutely happened to Dr. Mitchell in that travel to the moon. Something really-
 
 [01:11:12] Marilyn Schlitz:  
-A lot of the astronauts really
+A lot of the astronauts really-
 
 [01:11:13] Art Bell:  
 Profound happened to him, and you're right about that also. In all cases, not positive things. A lot of the astronauts have had a lot of troubles.
@@ -1571,7 +1571,7 @@ Reintegrating, yes, indeed.
 And again, I think our culture doesn't provide a context for these kind of transformative experiences.
 
 [01:11:33] Art Bell:  
-There's somebody I talked to recently who called it the overview effect, but being that far away from the Earth and looking at the Earth in that way from that distance appears to have an effect on people that is hard to quantify. It's hard to even I guess for us to understand.
+There's somebody I talked to recently who called it the overview effect. But being that far away from the Earth and looking at the Earth in that way, from that distance, appears to have an effect on people that is hard to quantify. It's hard to even, I guess, for us to understand.
 
 [01:11:51] Marilyn Schlitz:  
 Well, also Edgar tells stories about landing on these aircraft carriers in the ocean.
@@ -1586,7 +1586,7 @@ And how stressful it is to land on one of those, as compared to how stressful it
 Uh-huh.
 
 [01:12:12] Marilyn Schlitz:  
-Yes. And then combine that that very pragmatic, rational scientist who was able and confident enough in Western scientific technology to take him to the moon and to come back, and to realize that's not the full story, and that really reality may be something much more complex than just the physical.
+Yes. And then combine that- that very pragmatic, rational scientist who was able and confident enough in Western scientific technology to take him to the moon and to come back, and to realize that's not the full story, and that really reality may be something much more complex than just the physical.
 
 [01:12:35] Art Bell:  
 Well, here's one thing for us all to consider: the kind of man that Edgar Mitchell is now would not have been allowed on an Apollo mission. I mean, if he had expressed his views, as we've heard them in the years since, I doubt he would have gone on that mission in the first place.
