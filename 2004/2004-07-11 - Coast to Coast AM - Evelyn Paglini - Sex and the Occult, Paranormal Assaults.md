@@ -212,53 +212,53 @@ And a few buildings.
 [00:32:03] Art Bell:  
 Yeah, and a few buildings. Well, there's a lot of secret stuff going on there and out just out over the hill from me, and it's a little difficult to discern the difference between where we might be technologically with aircraft and their ability to do all kinds of things like disappear and stuff like that, and reports of UFOs. It's a little difficult to distinguish between the two. East of the Rockies, you're on the air. Hello.
 
-[00:32:36] Caller 5 (Tab Webmaster):  
-Hi, Art. Hi. Hi, this is Tab, webmaster from the Fantastic Forum.
+[00:32:36] Caller 5 (TABwebmaster):  
+Hi, Art. Hi. Hi, this is TABwebmaster from the Fantastic Forum.
 
 [00:32:40] Art Bell:  
 How you doing, buddy?
 
-[00:32:42] Caller 5 (Tab Webmaster):  
+[00:32:42] Caller 5 (TABwebmaster):  
 All right. How you doing?
 
 [00:32:43] Art Bell:  
 Pirateville, yes.
 
-[00:32:44] Caller 5 (Tab Webmaster):  
+[00:32:44] Caller 5 (TABwebmaster):  
 Yes, indeed. Hey, I was just-I had a guest request for you.
 
 [00:32:47] Art Bell:  
 Oh.
 
-[00:32:48] Caller 5 (Tab Webmaster):  
+[00:32:48] Caller 5 (TABwebmaster):  
 George Noory did an interview with David Anderson, the director of SETI@home, and I was just wondering if you could have him back because they just released BOINC.
 
 [00:32:58] Art Bell:  
 BOINC.
 
-[00:32:58] Caller 5 (Tab Webmaster):  
+[00:32:58] Caller 5 (TABwebmaster):  
 That's like the second generation. It's going to be the backbone for SETI at home and other distributed computing projects.
 
 [00:33:03] Art Bell:  
 Another SETI project.
 
-[00:33:05] Caller 5 (Tab Webmaster):  
+[00:33:05] Caller 5 (TABwebmaster):  
 Right.
 
 [00:33:06] Art Bell:  
 Okay. Well, sounds like a good request.
 
-[00:33:10] Caller 5 (Tab Webmaster):  
+[00:33:10] Caller 5 (TABwebmaster):  
 I'd just like to hear you interview him.
 
 [00:33:11] Art Bell:  
 Okay.
 
-[00:33:12] Caller 5 (Tab Webmaster):  
+[00:33:12] Caller 5 (TABwebmaster):  
 Thanks a lot, Art.
 
 [00:33:13] Art Bell:  
-All right, you're very welcome. Take care. We'll see. The head of SETI@home. How many of you are still crunching numbers for SETI? It's really an interesting. Can you imagine if somebody out there with their PC, Pentium, whatever, were to be the one to actually get the signal, and they might well be. It could easily work out that way that somebody at home crunching numbers would hit the big one. And the question I always had for them was, would they notify the person they had been the one? They say absolutely. First time caller line, you're on the air. Hi.
+All right, you're very welcome. Take care. We'll see. The head of SETI@home. How many of you are still crunching numbers for SETI? It's really an interesting time. Can you imagine if somebody out there with their PC, Pentium, whatever, were to be the one to actually get the signal, and they might well be. It could easily work out that way that somebody at home crunching numbers would hit the big one. And the question I always had for them was, would they notify the person they had been the one? They say absolutely. First time caller line, you're on the air. Hi.
 
 [00:33:54] Caller 6:  
 Hello.
@@ -2088,7 +2088,7 @@ Hello.
 Hi.
 
 [02:24:46] Caller 14:  
-Hi. I'm just looking through a 1975 double dated publication of The People's Almanac.
+Hi. I'm just looking through a 1975 Doubleday publication of The People's Almanac.
 
 [02:24:51] Art Bell:  
 Yes.
@@ -2124,7 +2124,7 @@ And they came back from what they called was a women's camp, and ended up being 
 Well, then those things that she took from you the soap, the shampoo, those things, the familiar things. Does that make sense, Evelyn?
 
 [02:27:05] Evelyn Paglini:  
-Oh yes, very much so. Imitative, sympathetic, managed. They had it right there.
+Oh yes, very much so. Imitative, sympathetic magic. They had it right there.
 
 [02:27:13] Caller 14:  
 The big problem was is that I had a hard time trying to figure out what on earth happened until I decided just to lay quiet and act as if I wasn't in the room. And sure enough, in the morning, they had slept in the same bed in my roommate's bedroom, and I could hear this conversation whispering, trying to suppress it, and then laughing, cackling actually, cackling, and then my roommate saying, "I can't believe you did that! I can't believe you did it!" Right. And then sure enough, after that progressed, you know, for thirty minutes or whatever, they came out later thinking I was gone, and they talked about the whole situation. And I thought, wow, do I ever need a tape recorder? No one's going to believe this, and they're going to deny it. Wow. He said exactly verbatim what went on, and my roommate kept saying she couldn't believe it, you know, that she did that, and I kept bad vibing the woman to go. I couldn't believe it, and I acted as if I wasn't there, and sure enough, I came out finally when she had gone, talked to my roommate about the situation, and I said, I can't believe this has happened to me. I don't quite understand, but understand, but now that I've heard what's gone on, there's no denying. And I said I would never do anything like this to you or cause any harm to you. I can't believe you've done this to me, or allowed this to happen. And because I spoke from the heart, she broke down right then and there. And then, when she finally gathered her composure, she opened up some of the books that she was quite aware of for years, and showed me various ways of protecting myself, and certain things to wear according to my ethnic background and whatnot. And then later on, she tried to get me involved in her circle. And I remember she had me stay outside for about an hour. Like I went off and went to a cafe when she had some people over from another city, and were doing some sort of a ritual.
@@ -2202,7 +2202,7 @@ And he's been after you ever since.
 Yes.
 
 [02:35:34] Art Bell:  
-Evelyn. Does it move through life?
+Evelyn, does it move through lifetimes?
 
 [02:35:35] Caller 15:  
 Obsessed. He's obsessed with me.
