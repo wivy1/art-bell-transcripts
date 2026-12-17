@@ -164,10 +164,10 @@ No, I'm not that sophisticated. I'm not. I'm not wired for sound very extensivel
 I see. All right. Well, then you could conceivably miss the big one until you woke up.
 
 [00:28:15] Peter Davenport:  
-I could indeed. They just have to wait for me to get back to
+I could indeed. They just have to wait for me to get back to them.
 
 [00:28:20] Art Bell:  
-Them. On the other hand, you do answer the phone a lot when they come in at reasonable times, and I guess you have even been known to investigate a little bit, right?
+On the other hand, you do answer the phone a lot when they come in at reasonable times, and I guess you have even been known to investigate a little bit, right?
 
 [00:28:31] Peter Davenport:  
 I have indeed. In fact, you have posted on your website an article from the Derry News. Derry is in New Hampshire. That's where I lived 50 years ago. I graduated from high school in 1965, and part of the reason I included that I didn't share this with Heather when I sent her that file. But part of the reason I elected to share that is tonight's program marks the 50th anniversary of the Great Incident at Exeter case, very celebrated case. There have been books written about it, but it was 50 years ago, right about now, that some of the first reports of a very peculiar disc were flowing into the Exeter Police Department in Exeter, New Hampshire. So that's part of the reason I included that. I figured people would look at that and say, " Wait a minute, that's 50 years ago tonight," and that, in fact, is the case.
@@ -470,10 +470,10 @@ They've increased frequently. What better way could there be of influencing publ
 Theory, Peter. We already know that the American people, for the most part, are more than willing to trade their privacy for perceived safety.
 
 [01:07:05] Peter Davenport:  
-Yeah, I
+Yeah.
 
 [01:07:06] Art Bell:  
-Mean that's already a done deal.
+I mean that's already a done deal.
 
 [01:07:08] Peter Davenport:  
 Yeah, I'm afraid it is, and I've written my member of Congress on this point, a long epistle on urging her to initiate an effort to stop funding of the NSA facility in Utah that's sweeping up every electronic emission in the country. The government, if you read the Tenth Amendment to the Constitution of the United States, you quickly realize that the U.S. government does not have the authority to do that.
@@ -719,10 +719,10 @@ He did not say, and this is a fine point. This guy is a very, very capable guy. 
 Ooh.
 
 [01:35:31] Peter Davenport:  
-So he's a pretty trusted official in the CIA. Again, PhD in physics and astronomy, and he said your system will work. He did not say that you will detect UFOs because I suspect that that would have had him violating a secrecy agreement. No doubt. He said, " He said you will answer the question of whether UFOs are real or not." He didn't say they exist. He said the system would do the job for me, so that was my experience with the CIA. My meeting with the FBI took place on I think it was May ninth, nineteen ninety seven. They were very interested in the Phoenix Lights event, and you may remember about a week after the Phoenix Lights event, a U.S. Air Force pilot went missing. His name was Captain Craig Button. He flew A ten s out of Davis-Monthan Air Force Base near Tucson, and about the third or fourth of April, I've forgotten the exact date, he took off. He was an instructor pilot. He had two students flying with him in a formation of three. I believe it was three a ten warthogs. They took off and allegedly, Captain Button's airplane, as they were flying to the west to a bombing run at the Gila Bend firing range, the Barry M. Goldwater Gila Bend firing range. Captain Button's plane peeled off and disappeared, flying to the north. They believe, but I'm not sure we have any idea for sure what direction that plane was going. Did you realize, Art, that they have never found that plane? They've never found the bombs, full bomb load, live bombs on that plane, and they've never found the pilot. Just disappeared. This is about oh well, sounds like it's about two to three weeks after the Phoenix Lights event. Very close, in fact, in about the same airspace where those objects during the Phoenix Lights event were seen to
+So he's a pretty trusted official in the CIA. Again, PhD in physics and astronomy, and he said your system will work. He did not say that you will detect UFOs because I suspect that that would have had him violating a secrecy agreement. No doubt. He said, " He said you will answer the question of whether UFOs are real or not." He didn't say they exist. He said the system would do the job for me, so that was my experience with the CIA. My meeting with the FBI took place on I think it was May ninth, nineteen ninety seven. They were very interested in the Phoenix Lights event, and you may remember about a week after the Phoenix Lights event, a U.S. Air Force pilot went missing. His name was Captain Craig Button. He flew A ten s out of Davis-Monthan Air Force Base near Tucson, and about the third or fourth of April, I've forgotten the exact date, he took off. He was an instructor pilot. He had two students flying with him in a formation of three. I believe it was three a ten warthogs. They took off and allegedly, Captain Button's airplane, as they were flying to the west to a bombing run at the Gila Bend firing range, the Barry M. Goldwater Gila Bend firing range. Captain Button's plane peeled off and disappeared, flying to the north. They believe, but I'm not sure we have any idea for sure what direction that plane was going. Did you realize, Art, that they have never found that plane? They've never found the bombs, full bomb load, live bombs on that plane, and they've never found the pilot. Just disappeared. This is about oh well, sounds like it's about two to three weeks after the Phoenix Lights event. Very close, in fact, in about the same airspace where those objects during the Phoenix Lights event were seen to fly.
 
 [01:37:45] Art Bell:  
-Fly. I recall the incident. I recall the time. I recall everything about it, including the search that brought up nothing. And I think there was some loose talk about suicide, right?
+I recall the incident. I recall the time. I recall everything about it, including the search that brought up nothing. And I think there was some loose talk about suicide, right?
 
 [01:38:00] Peter Davenport:  
 Yeah, there were a lot of rumors, a lot of partial information circulating. I frankly have no idea what happened there.
@@ -815,10 +815,10 @@ And they would go to a government and say, " We would like such and such done, a
 Can I just stop you right there? I mean, they found the flaperon, right? It went to, I believe, France. Now it was not reported by CNN directly, but if you're one of those people who watch the crawl down below where some of the real news is reported while they talk about other stuff, it was reported, Peter, that they are unable to identify that flapperon as coming from MH370. Had you heard that?
 
 [01:50:37] Peter Davenport:  
-Yeah, I have, and I don't know what the correct answer to that is, Art. I just don't know. I don't have the information available to
+Yeah, I have, and I don't know what the correct answer to that is, Art. I just don't know. I don't have the information available to me.
 
 [01:50:44] Art Bell:  
-Me. It just can't be, Peter. How could they not identify it? For one thing, a triple seven has never crashed and you know into the ocean before. So it almost has to be that. Have they not opened it and looked at the numbers. I mean, even when it was still on land, they were looking. Were cameras zooming in on the numbers?
+It just can't be, Peter. How could they not identify it? For one thing, a triple seven has never crashed and you know into the ocean before. So it almost has to be that. Have they not opened it and looked at the numbers. I mean, even when it was still on land, they were looking. Were cameras zooming in on the numbers?
 
 [01:51:07] Peter Davenport:  
 Yeah. And then there's an alternative explanation, Art, and that is the possibility that that flaperon was planted by disinformation agents. And I have no evidence. It's just something I allow for. I think our governments are lying to us, lying through their teeth to us in many respects. In with respect to the economy, with respect to the Federal Reserve, with respect to the financial markets, they're just lying to us. They're trying to keep a very bad situation from worsening dramatically, and when it comes apart, it's going to be like it's spring-loaded. I suspect this is my bias. This is my interpretation of future events as they could happen. So they probably are willing to go to that extent to build or obtain a flapper on, even go so far as to put the proper numbers on it, so people will say, " Well, yes, it crashed in the ocean, and that's that," and have people forget about it.
