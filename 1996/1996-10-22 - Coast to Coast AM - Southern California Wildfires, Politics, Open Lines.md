@@ -487,7 +487,7 @@ And said that the quickening was the Earth's reaction to the blemishes of man.
 That's pretty much right on.
 
 [00:27:48] Caller 6 (Rusty):  
-I believe. Two things that I wanted to ask you, or one thing I wanted to ask you about, and the other one is I wanted to comment on. One was is Miss Linda Howell that you have on Sunday nights. I don't get to hear Dreamland each Sunday. I'm trying to get me a real talk,
+I believe. Two things that I wanted to ask you, or one thing I wanted to ask you about, and the other one is I wanted to comment on. One was is Miss Linda Howell that you have on Sunday nights. I don't get to hear Dreamland each Sunday. I'm trying to get me a Reel-Talk,
 
 [00:28:02] Art Bell:  
 Right?
@@ -3584,7 +3584,7 @@ I do you
 Very much. The U.S. Supreme Court says abortion is legal, and I believe, I believe, that any law against smoking outside would be just flat unconstitutional. But what do I know? First time caller line, you're on the air.
 
 [02:26:52] Caller 47 (recording):  
-Yes, Art. It's funny because I was just going to call and tell you about my real talk.
+Yes, Art. It's funny because I was just going to call and tell you about my Reel-Talk.
 
 [02:26:57] Art Bell (recording):  
 Oh yes, really.
@@ -3599,7 +3599,7 @@ I
 Have had it for about a year now, and I love it. And I've got the best library in the world of tape.
 
 [02:27:05] Art Bell (recording):  
-Well, anybody who's got real talk loves it. You know, I mean, it's just a hot item to have.
+Well, anybody who's got Reel-Talk loves it. You know, I mean, it's just a hot item to have.
 
 [02:27:10] Caller 47 (recording):  
 Well, I'll tell you one of my problems. I was, I taped Major Dames the other night.
