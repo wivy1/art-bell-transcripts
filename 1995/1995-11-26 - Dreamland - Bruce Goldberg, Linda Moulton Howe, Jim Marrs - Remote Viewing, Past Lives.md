@@ -82,7 +82,7 @@ I will. And happy Thanksgiving to you and to everyone, and to all of our new rad
 [00:07:52] Art Bell:  
 Indeed. And to you, Jim. Thank you very much. And both of you, take care. That's Linda Moulton Howe, and it's certainly good to have her on the program. Running very short on time. For about, oh, well, I don't know, several months now. Anyway, we've been telling you about the new currency that is on the way, North American.
 
-[00:08:14] Ross Mitchell:  
+[00:08:14] Ross Mitchell (recording):  
 Of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255 1-800-618-TALK. First time callers, area code 702-727-1222 702-727-1222 or the wildcard line at area code 702-727-1295 seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [00:08:55] Art Bell:  
@@ -409,7 +409,7 @@ Indeed. And to you, Jim. Thank you very much. And both of you, take care. That's
 [00:38:03] Art Bell:  
 The king.
 
-[00:38:15] Ross Mitchell:  
+[00:38:15] Ross Mitchell (recording):  
 Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. Seven two seven one two nine five in the seven zero two area code. Now again, here's Art Bell.
 
 [00:38:46] Art Bell:  
