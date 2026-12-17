@@ -2329,4 +2329,4 @@ Good night.
 All good things.
 
 [02:20:24] Art Bell:  
-Thank you. All right. Now listen. Tomorrow night, I'm going to have I'm going to have a lady on who has been with Bigfoot in East Texas for many, many years. It's going to be a show you're never going to forget. Again, that's tomorrow night. It's East Texas. That that location may resonate with you from the high desert. I'm Art Bell. Good night.
+Thank you. All right. Now listen. Tomorrow night, I'm going to have I'm going to have a lady on who has been with Bigfoot in East Texas for many, many years. It's going to be a show you're never going to forget. Again, that's tomorrow night. It's East Texas. That that location may resonate with you. From the high desert, I'm Art Bell. Good night.
