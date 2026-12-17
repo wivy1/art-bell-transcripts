@@ -381,7 +381,7 @@ No, no, he just made a statement.
 [00:43:10] Art Bell:  
 I've got to deal with it. All right, that's what I thought. Good. Stay right there. From the high desert near Dreamland, this is CBC.
 
-[00:43:23] KSTP Station ID:  
+[00:43:23] KSTP Station ID (recording):  
 At nine on AM 1500 KSTP.
 
 [00:43:45] Ross Mitchell:  
