@@ -938,7 +938,10 @@ It's really really non-existent.
 We did, I believe, one of the tracks we have tonight is a man in a prison screaming, "Oh God!"
 
 [00:58:17] Art Bell:  
-Oh, I'm going to talk about prisons and graveyards. Stand by a moment. We've got to do our break, or we're going to forget. So here we go. All right, so no references to God, no references to Jesus, no no very few references to heaven or hell, dark or cold. We got that quite a bit, but no particular religious slant to it all, which would be worrisome for many, and maybe even cause them to discount what they hear. And then here's where I want to go. I you know, you two are consistently going to graveyards, prisons, other cheery little cribs, all kinds of cheery little locations, and yet at the same time, you've tried to sell me on the point that you can get EVPs virtually anywhere, which is interesting, but you keep going back to these places. Why?
+Oh, I'm going to talk about prisons and graveyards. Stand by a moment. We've got to do our break, or we're going to forget. So here we go.
+
+[00:58:30] Art Bell:  
+All right, so no references to God, no references to Jesus, no no very few references to heaven or hell, dark or cold. We got that quite a bit, but no particular religious slant to it all, which would be worrisome for many, and maybe even cause them to discount what they hear. And then here's where I want to go. I you know, you two are consistently going to graveyards, prisons, other cheery little cribs, all kinds of cheery little locations, and yet at the same time, you've tried to sell me on the point that you can get EVPs virtually anywhere, which is interesting, but you keep going back to these places. Why?
 
 [00:59:20] Barbara McBeath:  
 We go to locations that are reportedly haunted.
