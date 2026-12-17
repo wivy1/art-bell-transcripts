@@ -758,13 +758,13 @@ That Tampa Triangle dead zone.
 Where do people get this book, Captain?
 
 [00:56:43] Bill Miller:  
-Well, you can order through our 800 number. It's one eight hundred nine two nine seven four four seven.
+Well, you can order through our 800 number. It's 1-800-929-7447.
 
 [00:56:52] Art Bell:  
 Seven four four seven.
 
 [00:56:54] Bill Miller:  
-One eight hundred nine two nine seven four four seven. We've got a website, but it's not as good as yours, Art. Well,
+1-800-929-7447. We've got a website, but it's not as good as yours, Art. Well,
 
 [00:57:02] Art Bell:  
 No, it's quite all right. What is your website?
@@ -1054,7 +1054,7 @@ Yeah, but the reason Herbie got caught was because he went to my husband's paren
 All right, thank you very much. God, I don't know where everybody's coming from tonight, but you touched something in them, Captain. Strange, strange stories indeed. Again, the Tampa Tampa Triangle Dead Zone is available by calling. Give the eight hundred number if you would.
 
 [01:11:06] Bill Miller:  
-Eight hundred nine two nine seven four four seven. Eight hundred nine two nine seven four four seven.
+800-929-7447. 800-929-7447.
 
 [01:11:15] Art Bell:  
 All right, stay right where you are. We'll be right back to you to get a cop.
