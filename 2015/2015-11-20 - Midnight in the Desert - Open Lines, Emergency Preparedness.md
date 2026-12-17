@@ -1738,10 +1738,10 @@ You never know, eh?
 You never know. If it's all the digital world, it could be just a glitch. Yeah. When I saw this picture on my own website of people who spontaneously ceased to exist, I looked at that picture and I went, " Did you see it?".
 
 [01:52:17] Caller 22:  
-Yeah. Oh, by the way, Art, I would like to ask if you were all right and everyone was worried from DM Talk whether if you're okay and
+Yeah. Oh, by the way, Art, I would like to ask if you were all right and everyone was worried from DM Talk whether if you're okay and whatnot.
 
 [01:52:25] Art Bell:  
-Whatnot. Yeah, you know, I'm sorry. I put a message on my Facebook. I just was not feeling. I was just not feeling well. It's as simple as that. So I took a day off.
+Yeah, you know, I'm sorry. I put a message on my Facebook. I just was not feeling. I was just not feeling well. It's as simple as that. So I took a day off.
 
 [01:52:34] Caller 22:  
 Enough said.
