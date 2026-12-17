@@ -409,7 +409,7 @@ And just shake it. It is the cutest thing you ever seen.
 [00:19:11] Art Bell:  
 All right. It's kind of. You know what we're going to do one night, sir? I've got a. We're going to have a night where animals talk on the program. That's right. Where your animal may talk. So I'll tell you why. You get your cat working on actually saying tuna, and we'll make your cat a star. Something like that, anyway. I'm Art Bell.
 
-[00:20:24] Ross Mitchell:  
+[00:20:24] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:21:27] Art Bell:  
@@ -2008,7 +2008,7 @@ The reason we have two tides is because the moon is the culprit here. The moon r
 [01:38:26] Art Bell:  
 Actually I would like to understand that. Hold on, Richard, he's right. We have a high tide on this side which is facing the moon. I understand, I think the physics behind that, but I don't understand the physics that would create a high tide on the other side of the Earth, which is not seeing the moon or the influence from the moon. We'll ask about that. I'm Art Bell. This is Coast to Coast AM. Good morning or afternoon or evening or whatever it is wherever you are.
 
-[01:39:42] Ross Mitchell:  
+[01:39:42] Ross Mitchell (recording):  
 Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:40:18] Art Bell:  
@@ -2650,7 +2650,7 @@ Well, certainly enough to fill maybe the Mediterranean Sea.
 [02:00:02] Art Bell:  
 Enough certainly to support a manned base on Mars. No question about that. All right, well that's pretty interesting stuff. Take a look at the stains yourself. See what you think. It really does look like water up there. I'm Art Bell. This is Coast to Coast AM.
 
-[02:00:44] Ross Mitchell:  
+[02:00:44] Ross Mitchell (recording):  
 Take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:01:45] Art Bell:  
@@ -3064,7 +3064,7 @@ What it was.
 [02:20:19] Art Bell:  
 All right, hold on, Richard. We're at the bottom of the hour. My guest is Richard C. Hoagland, and he's laid it out for you. What he thinks the mystery of Mars was and is, and what it would mean for us, and might mean for us relatively soon if we get up our butts and get on the way back to Mars. We'll be right back.
 
-[02:20:45] Ross Mitchell:  
+[02:20:45] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:21:25] Art Bell:  
