@@ -1157,7 +1157,7 @@ All right.
 I want abortions to disappear in America. I feel they're a tragedy. I think we can get a consensus today on banning them in late pregnancy.
 
 [01:15:25] David John Oates:  
-And this is a very congruent reversal. This is when he's saying the same thing backwards. There, he is forwards and backwards. It says her crime will her crime will rape the citizens. Showed them. It's a two word two two citizens. Her crime will rape the citizens. Showed.
+And this is a very congruent reversal. This is when he's saying the same thing backwards as he is forwards, and backwards it says, "Her crime will rape. The citizens showed them." It's got two words, two sentences. Her crime will rape the citizens. Showed.
 
 [01:15:54] Art Bell:  
 That's quite clear.
@@ -1169,12 +1169,12 @@ Yes, that one's quite clear. Now, okay. Now listen to what the reporter says. Th
 If a Republican Congress sent you legislation cracking down on abortion, would you sign it?
 
 [01:16:08] David John Oates:  
-And backwards he says, I now see you will show them. So what he so what happens is he he perceives that Steve Forbes is being very congruent in his statement, and his reversal confirms that using exactly the same words because he says show them in Steve Forbes, and then the reporter says, "I now see you will show them."
+And backwards he says, "I now see you will show them." So what he so what happens is he perceives that Steve Forbes is being very congruent in his statement, and his reversal confirms that using exactly the same words because he says "show them" in Steve Forbes, and then the reporter says, "I now see you will show them."
 
 [01:16:31] Art Bell:  
 I've got you.
 
-[01:16:33] Unknown Speaker 8 (recording):  
+[01:16:33] Unknown Speaker 8 (reversed recording):  
 And I'll see doing the showman. And I'll see doing the showman. And I'll see doing the showman.
 
 [01:16:41] Art Bell:  
@@ -1187,13 +1187,13 @@ Correct. Correct. It does hold together. One of the reasons why I do it in three
 I've got you.
 
 [01:17:08] David John Oates:  
-And the reason why it increases is because reverse speech uses all the subtle intonations of of might say a four-syllable phrase forwards. I might say I like this book, but yet I'll put an emphasis on book, and I might say I, and so that will actually reverse to be two or three syllables. So the syllable count nearly always increases as we continue.
+And the reason why it increases is because reverse speech uses all the subtle intonations of speech. So I might say a four-syllable phrase forwards. I might say, "I like this book," but yet I'll put an emphasis on book, and I might say I, and so that will actually reverse to be two or three syllables. So the syllable count nearly always increases as we continue.
 
 [01:17:35] Art Bell:  
-All right, David, we've got about 12 more minutes, so hit us with some of your best. Okay,
+All right, David, we've got about 12 more minutes, so hit us with some of your best.
 
 [01:17:41] David John Oates:  
-Let's. Ah, look, this is a classic one. This one got me into a lot of trouble in Australia. This is I'm just going down my computer screen now and just pulling out some simple sound.
+Okay, let's. Ah, look, this is a classic one. This one got me into a lot of trouble in Australia. This is I'm just going down my computer screen now and just pulling out some simple sound.
 
 [01:17:51] Art Bell:  
 Sure. Sure.
@@ -1223,19 +1223,19 @@ What's your celebration plan?
 Oh, several cups of tea.
 
 [01:18:35] David John Oates:  
-That was, he says, used to smoke the best marijuana.
+That was, he says, "Used to smoke the best marijuana."
 
-[01:18:41] Bob Hawke (recording):  
+[01:18:41] Bob Hawke (reversed recording):  
 Yes, the best one.
 
 [01:18:43] Art Bell:  
 Oh my God. Oh my! Yeah. Ah, no wonder you're here. Did they run you out of town on a rail?
 
 [01:19:00] David John Oates:  
-I I got in a little bit of trouble for that one. Ha! Yes, I I certainly did. They had lawyers scrambling on that one. Well,
+I got in a little bit of trouble for that one. Ha! Yes, I certainly did. They had lawyers scrambling on that one.
 
 [01:19:09] Art Bell:  
-Look, if it if it says what it says backwards, and anybody can do it, and you can do it with your own computer and come up with the same result, right? Then they can't sue you.
+Well, look, if it says what it says backwards, and anybody can do it, and you can do it with your own computer and come up with the same result, right? Then they can't sue you.
 
 [01:19:18] David John Oates:  
 That's exactly right. That's exactly.
@@ -1253,16 +1253,19 @@ Well, don't get me in trouble, but okay, we're on
 A seven. No, well, I'm just.
 
 [01:19:37] Art Bell:  
-But on the on the other hand, don't don't don't really hold back either. I mean, if you've
+But on the other hand, don't really hold back either. I mean, if you've
 
 [01:19:41] David John Oates:  
-Okay, listen, listen, look, here's a man. How many times have you has people out there gone into business with someone and they've been completely ripped off? Okay, wouldn't you love to know what your potential partner is thinking? Okay, now here's a man I was going to go into business with in Australia, and so here's here's here's a small section of our business discussion. Right.
+Okay, listen, listen, look, here's a man. How many times have you has people out there gone into business with someone and they've been completely ripped off? Okay, wouldn't you love to know what your potential partner is thinking? Okay, now here's a man I was going to go into business with in Australia, and so here's a small section of our business discussion. Right.
 
-[01:20:09] Unknown Speaker 1:  
-Yes, I agree with you. I agree. That way, if we can take sole rights you going to be publishing the book?
+[01:20:09] Unknown Speaker 1 (recording):  
+Yes, I agree with you. I agree. That way, if we contain sole rights to the books, they're channelled through us.
+
+[01:20:16] David John Oates (recording):  
+You going to be publishing the book?
 
 [01:20:19] Art Bell:  
-All right, that was that was not very clear forward.
+All right, that was not very clear forward.
 
 [01:20:22] David John Oates:  
 Oh, really?
@@ -1274,10 +1277,10 @@ Yeah, no, it was not clear.
 Huh?
 
 [01:20:24] Art Bell:  
-It was muffled, and I it may have been the accents. I'm not sure. It
+It was muffled, and I it may have been the accents. I'm not sure.
 
 [01:20:27] David John Oates:  
-Might have been the accents.
+It might have been the accents.
 
 [01:20:28] Art Bell:  
 Or the room.
@@ -1289,13 +1292,13 @@ Let me run it backwards. See what you can see if you can hear it.
 All right.
 
 [01:20:32] David John Oates:  
-Says I'm so full of, and you can guess the the last word.
+Says I'm so full of, and you can guess the last word.
 
 [01:20:36] Art Bell:  
 Oh, wait, wait a minute! I don't want to have to get. I I really can't hear the last word if it's what I think he's full of.
 
 [01:20:41] David John Oates:  
-Right, that's fine. Well, then I thought I.
+Right, that's fine. Well, then I thought I would.
 
 [01:20:43] Art Bell:  
 Yeah, we better not do that one.
@@ -1304,10 +1307,10 @@ Yeah, we better not do that one.
 Okay, we won't do that one.
 
 [01:20:46] Art Bell:  
-All right. That's quite all right. We'll pass on. Okay, that's
+All right. That's quite all right.
 
 [01:20:50] David John Oates:  
-That's that's what I said. How bold do you want me to get?
+We'll pass on. Okay, that's what I said. How bold do you want me to get?
 
 [01:20:53] Art Bell:  
 Well, see, that would have him full of one of the seven deadly sins on radio. So yeah,
