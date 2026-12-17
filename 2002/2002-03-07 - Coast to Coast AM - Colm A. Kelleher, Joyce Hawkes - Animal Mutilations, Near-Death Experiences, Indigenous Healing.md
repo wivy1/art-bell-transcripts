@@ -464,7 +464,13 @@ Okay. All right.
 Thank you very much, as always, Colm. And the hotline number, if you need something investigated out there, folks, is area code 702, 798-1700. Have it nearby on the fridge or whatever by your phone. 702 is the area code, 798-1700. It's open right now, right, Colm?
 
 [00:41:38] Colm A. Kelleher:  
-Yes, it is. Nice. Thanks very much, Art. It was as always a pleasure.
+Yes, it is.
+
+[00:41:40] Art Bell:  
+Nice.
+
+[00:41:41] Colm A. Kelleher:  
+Thanks very much, Art. It was as always a pleasure.
 
 [00:41:43] Art Bell:  
 A great pleasure. Good night. And just not done frequently enough, so we're going to start doing it more. Colm Kelleher. They've got the resources and they use them to investigate the kind of thing you're hearing about tonight. If you have the stomach for it, the photographic proof is on the link page from Colm Kelleher's name on my website `artbell.com`. We'll be right back.
