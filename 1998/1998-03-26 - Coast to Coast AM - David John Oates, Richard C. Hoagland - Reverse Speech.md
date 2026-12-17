@@ -83,7 +83,7 @@ All right, I'm going to assume because it is certainly true that there are a lot
 Okay.
 
 [00:08:22] Art Bell:  
-This is the kind of calibrate everybody's ear so you understand what reverse speech really is.
+This is to kind of calibrate everybody's ears so you understand what reverse speech really is.
 
 [00:08:28] David John Oates:  
 Okay, this is reverse speech 101. What I'm going to do tonight, I'll play some of the classic ones first. I'm going to be telling you initially what you're hearing, but as the night goes on, I want to run a few bio art and see if you can hear them without me telling you.
@@ -212,13 +212,13 @@ Okay, quick baby. Yeah, I love kids. Kids are marvelous. Let's begin with your f
 Baby gibberish. And again, hear that? Hit it again at regular speed. Okay.
 
 [00:17:58] David John Oates:  
-I mean, tell me how else you can hear this. I don't know how else you can hear this reversal. And again,
+I mean, you tell me how else you can hear this. I don't know how else you can hear this reversal. And again,
 
 [00:18:09] Art Bell:  
 No question about it. Absolutely no question about it.
 
 [00:18:11] David John Oates:  
-Extremely clear. And he is a very amusing one. This is this one here is a kid with a dirty diaper. One of my students found this in class.
+Extremely clear. And here's a very amusing one. This is this one here is a kid with a dirty diaper. One of my students found this in class.
 
 [00:18:22] Art Bell:  
 Yeah, real quick.
@@ -326,7 +326,7 @@ Would you cue that one up, please?
 Okay. I'll give the one about you what you said. Okay. Here we go. This is what you said, and then I want to play one at the end too. Okay. Well, here we go.
 
 [00:22:18] Art Bell:  
-Well, let's begin by finding out whether you're using this line properly or not. Barely hear it.
+Well, let's begin by finding out whether you're using this line properly or not. I can barely hear it.
 
 [00:22:23] Caller 1 (Ken):  
 Okay. Did you hear it?
@@ -965,7 +965,7 @@ And you know, I just think things didn't go the way they wanted it to go. She's 
 Oh, that's right. Now we should tell everybody you have a very extensive website. If you will go to my website, folks, right now and just scroll on down to David John Oates' name and click on that, you will go to his website, and there you can listen to audio clips that he has prepared. You probably by now have hundreds or thousands of them up there.
 
 [01:11:17] David John Oates:  
-Oh, there's probably a couple thousand clips up there at least. Just it's a very extensive website. Some of those reversals are exceptionally clear. A lot of my research information is covered there. Some of the tests that I've done. If you want to do it yourself, there's a product section there. With that, you've got a special on machines now, or you can call the office at 1-800-669-5789, 800-669-5789 for more information, and just have a tour through the website, and there you go.
+Oh, there's probably a couple thousand clips up there at least. Just it's a very extensive website. Some of those reversals are exceptionally clear. A lot of my research information is covered there. Some of the tests that I've done. If you want to do it yourself, there's a product section there. We've actually got a special on machines now, or you can call the office at 1-800-669-5789, 800-669-5789 for more information, and just have a tour through the website, and there you go.
 
 [01:11:56] Art Bell:  
 All right, David. Hold on. We're going to take a break here at the bottom of the hour, we are going to connect with Richard C. Hoagland. If everything goes as planned, and when we come back, the reversals on Dr. Malin, the man, the contractor who is in charge of the photography, and we've had an amazing statement from JPL today that they are going to go after the Mars face. It is a two-page document in which they say they're bowing in effect to public pressure and they're going after it soon. We'll be right back.
@@ -985,7 +985,7 @@ The actual file for this press release is Cydonia dot HTML.
 No kidding.
 
 [01:13:28] Richard C. Hoagland:  
-So although they kind of try to obscure it. In the first paragraph, they do say that they will attempt take several images of features of public interest ranging from the Mars Pathfinder and Viking mission landing sites to the Cydonia region. Now, what's really interesting at the bottom of this release, down at the bottom of the first page, it says the Mars Pathfinder and Viking landers are very small targets to image, even at the closest distance possible, because of the smallest object that the camera can see. The Cydonia features, on the other hand, are hundreds to thousands of times larger, and the camera should be able to capture some of the features in that area.
+So although they kind of try to obscure it. In the first paragraph, they do say that they will attempt to take several images of features of public interest ranging from the Mars Pathfinder and Viking mission landing sites to the Cydonia region. Now, what's really interesting at the bottom of this release, down at the bottom of the first page, it says the Mars Pathfinder and Viking landers are very small targets to image, even at the closest distance possible, because they are the smallest objects that the camera can see. The Cydonia features, on the other hand, are hundreds to thousands of times larger, and the camera should be able to capture some of the features in that area.
 
 [01:14:08] Art Bell:  
 Yes, I'm reading along with you.
@@ -1201,7 +1201,7 @@ All right. This is a reversal Richard's talking about. Let's just run a small se
 Did you accept the goddess? Did you accept the goddess?
 
 [01:24:53] David John Oates:  
-Now let me run you another reversal now on Malin. That's a very very similar theme, and I'm just talking a little bit while I pull this one up. And the overall thing with all these Mars missions that I have done is this undercurrent of a spiritual mission in this whole thing, and this reversal is remarkable. Well, the thing I normally tell them is I'll certainly give it a try, but I can't guarantee that I'm going to get a picture of it. Now this reversal says going to meet your new father in the light. Notice the whole religious spiritual context behind this. Going to meet your new father in the light.
+Now let me run you another reversal now on Malin. That's a very very similar theme, and I'm just talking a little bit while I pull this one up. And the overall theme with all these Mars missions that I have done is this undercurrent of a spiritual mission in this whole thing, and this reversal is remarkable. Well, the thing I normally tell them is I'll certainly give it a try, but I can't guarantee that I'm going to get a picture of it. Now this reversal says going to meet your new father in the light. Notice the whole religious spiritual context behind this. Going to meet your new father in the light.
 
 [01:25:33] Michael Malin (reversed recording):  
 Did ever heal his father in the light? Did ever heal his father in the light? Did ever heal his father in the light?
@@ -1489,7 +1489,7 @@ It's like Ray Villard and Savage talking about you know we're involved with Cydo
 And I stand by that statement. I stand by it. In other words, I'm asking you that was Richard. As a matter of fact, would you please cue that one up for me, David?
 
 [01:42:58] David John Oates:  
-Which one we talking about?
+Which one are we talking about?
 
 [01:42:59] Art Bell:  
 The Villard statement about Cydonia. Oh oh
