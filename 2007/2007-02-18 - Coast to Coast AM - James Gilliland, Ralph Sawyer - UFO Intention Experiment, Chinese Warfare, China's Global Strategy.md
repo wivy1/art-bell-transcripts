@@ -14,7 +14,7 @@ Hello.
 Good to have you back. Surprised to have you back, actually. But these experiments have always surprised me. We did it in what I think the last hour of the program, something like that. Now I'd like to know what your response was like.
 
 [00:02:20] James Gilliland:  
-Well, you know, we never actually gave my email or my website out on the air, and I got just slammed with emails anyway, regardless of that. And the what happened with me is, I mean, I got emails of seeing multiple ships to just amazing encounters everywhere. From there's two crafts in Berkeley, I Seattle. There was about three or four sightings in Seattle, Hawaii, Houston, Texas, Vancouver.
+Well, you know, we never actually gave my email or my website out on the air, and I got just slammed with emails anyway, regardless of that. And the what happened with me is, I mean, I got emails of seeing multiple ships to just amazing encounters everywhere. From there's two crafts in Berkeley, Seattle, there was about three or four sightings in Seattle, Hawaii, Houston, Texas, Vancouver.
 
 [00:02:52] Art Bell:  
 Yeah, I got Houston. Yeah.
@@ -147,7 +147,7 @@ That's what I meant.
 Yeah, yeah, we have them, and they were played over Milwaukee radio TV station last night, or a couple nights ago. And they come in six at a time. Sometimes they do aerobatic feats and everything.
 
 [00:23:59] Art Bell:  
-Yeah, it really does appear as though this whole thing works. This whole intent thing really does work. I don't know how, but it works. And I wouldn't be surprised if tonight. Well, we've already had it yesterday. We just had a landslide after we tried it. But tonight and over the next several days, I would expect major sightings. I would hope for them, and I would hope also that they would be peaceful. Guest, no, actually, it's a wild card line. You're on the air. Hello. Going once, going twice, gone. Wild card line for you. On the air. Would have been wild card line three, you're on the air. Hello. Hello.
+Yeah, it really does appear as though this whole thing works. This whole intent thing really does work. I don't know how, but it works. And I wouldn't be surprised if tonight. Well, we've already had it yesterday. We just had a landslide after we tried it. But tonight and over the next several days, I would expect major sightings. I would hope for them, and I would hope also that they would be peaceful. Guest, no, actually, it's a wild card line. You're on the air. Hello. Going once, going twice, gone. Wild card line four, you're on the air. Would have been. Wild card line three, you're on the air. Hello. Hello.
 
 [00:24:49] Caller 3:  
 Yes. This is Art Bell?
@@ -378,7 +378,7 @@ Nashville's the capital of Tennessee.
 Right.
 
 [00:32:47] Caller 8 (Jeff):  
-It was on one of the state buildings, and they have a camera. I think they pulled over the camera on it. They've gotten a lot of. She said that they had a lot of calls on it, and they she pretty she dismissed it pretty quickly a space station, but the last time I checked, the space station one doesn't spin as quickly as I did.
+It was on one of the state buildings, and they have a camera. I think they pulled over the camera on it. They've gotten a lot of. She said that they had a lot of calls on it, and they she pretty she dismissed it pretty quickly as a space station, but the last time I checked, the space station one doesn't spin as quickly as that did.
 
 [00:33:09] Art Bell:  
 Okay, so whatever this was spinning.
