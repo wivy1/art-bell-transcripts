@@ -657,7 +657,7 @@ Lori says that all of this can either be true or not be true, depending on. well
 
 We're going to go back to Lori Toye, and I'm going to have her briefly catch us up once again. And I'm going to open the telephone lines to you if you have any questions. I can imagine you would have.
 
-The first time caller line, if you'd like to call, is area code 702-727-1222. Let me repeat that: area code 702-727-1222. The wildcard direct dial lines or area code 702-727-1295. What I think we're exposing you to here is a little new age stuff. Seven zero two seven two seven twelve ninety five.
+The first time caller line, if you'd like to call, is area code 702-727-1222. Let me repeat that: area code 702-727-1222. The wildcard direct dial lines or area code 702-727-1295. What I think we're exposing you to here is a little new age stuff. 702-727-1295.
 
 Toll free from the rest of the country. You can call at 1-800-618-8255. 1-800-618-8255. In just one moment, Lori Toye. Hi Lori.
 
