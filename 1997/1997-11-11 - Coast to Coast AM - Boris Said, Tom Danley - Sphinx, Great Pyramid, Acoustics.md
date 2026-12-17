@@ -818,7 +818,7 @@ I see.
 So John was always angry because all he had was a BA from Lehigh, and he was forced to use guys like Robert Schoch, who's brilliant, and Boston College, and so forth, and so on. I think John there was always a resentment by on the part of John that he was being put down by people for his lack of academic tenure. So he was angry to begin with, and he's angry, in fact, most of the time. That's part of his charm, and he alienated everybody. I mean, you know, it's the same way as Robert Bauval is also over there, and I don't know how. I wasn't present. I don't know what was said.
 
 [01:35:20] Art Bell:  
-All right. As a matter of interest, you might tell me what I'm in for. This May 10th through the 17th, I received several calls over the last two weeks from Doctor Zahi Hawass, and he said, "You're the only one I trust, Art, to moderate this. We're going to have this trip to Alaska, and we're going to have on this trip myself, Doctor Hawass, and he's going to bring the number one Egyptian belly dancer. He says, and he said that, and Dannion Brinkley, who would be more or less neutral, I think, but also Graham and Robert Bival.
+All right. As a matter of interest, you might tell me what I'm in for. This May 10th through the 17th, I received several calls over the last two weeks from Doctor Zahi Hawass, and he said, "You're the only one I trust, Art, to moderate this. We're going to have this trip to Alaska, and we're going to have on this trip myself, Doctor Hawass, and he's going to bring the number one Egyptian belly dancer. He says, and he said that, and Dannion Brinkley, who would be more or less neutral, I think, but also Graham and Robert Bauval.
 
 [01:35:58] Boris Said:  
 I've been invited too.
