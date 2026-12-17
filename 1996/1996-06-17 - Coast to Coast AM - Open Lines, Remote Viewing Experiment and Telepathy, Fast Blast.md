@@ -934,7 +934,7 @@ Hey, we got some good stuff
 [00:53:02] Art Bell:  
 Too. I know it's a wonderful business. No,
 
-[00:53:05] Unknown Speaker 12:  
+[00:53:05] Caller 12:  
 I
 
 [00:53:05] Caller 12:  
@@ -1003,7 +1003,7 @@ Yeah, dreams with the meeting. I don't want to sit and decipher. You know that I
 [00:55:02] Art Bell:  
 I mean, what if what if that's all a person's got? Well then, if I red, oh God, red everywhere, red.
 
-[00:55:09] Unknown Speaker 13:  
+[00:55:09] Caller 13:  
 If
 
 [00:55:10] Caller 13:  
@@ -1044,8 +1044,11 @@ Ah, China.
 [00:55:52] Art Bell:  
 China. Yep.
 
-[00:55:54] Unknown Speaker 14:  
-Really? They're
+[00:55:54] Art Bell:  
+Really?
+
+[00:55:54] Caller 13:  
+They're
 
 [00:55:54] Caller 13:  
 Awful quiet right now. I don't know if
@@ -1997,7 +2000,7 @@ No
 [01:41:52] Caller 31:  
 Kidding.
 
-[01:41:54] Unknown Speaker 15:  
+[01:41:54] Unknown Speaker 12:  
 Okay.
 
 [01:41:54] Art Bell:  
@@ -2090,10 +2093,10 @@ Bye.
 [01:44:39] Art Bell:  
 See you later. East of the Rockies, you're on the air.
 
-[01:44:42] Unknown Speaker 16:  
+[01:44:42] Unknown Speaker 13:  
 Hi.
 
-[01:44:43] Unknown Speaker 17:  
+[01:44:43] Unknown Speaker 14:  
 Hi.
 
 [01:44:44] Art Bell:  
@@ -2522,7 +2525,7 @@ Oh. Was I was
 [01:59:36] Art Bell:  
 I was celebrating my birthday.
 
-[01:59:38] Unknown Speaker 18:  
+[01:59:38] Unknown Speaker 15:  
 Oh
 
 [01:59:39] Caller 39 (Dan):  
@@ -2686,7 +2689,7 @@ No, I do not.
 [02:05:32] Art Bell:  
 Well, maybe you should get some. Run those suckers right up to the limit, you know. If you really believe. If not, I would just conduct my life as I usually do.
 
-[02:05:41] Unknown Speaker 19:  
+[02:05:41] Unknown Speaker 16:  
 Yeah.
 
 [02:05:42] Caller 41 (Joe):  
@@ -3440,7 +3443,7 @@ Yeah, I got a Nader. I got a number here for you, Art.
 [02:30:56] Art Bell:  
 Well, you can't give it on the air, so you're. Well, I
 
-[02:30:58] Unknown Speaker 20:  
+[02:30:58] Unknown Speaker 17:  
 Give.
 
 [02:30:59] Caller 106:  
