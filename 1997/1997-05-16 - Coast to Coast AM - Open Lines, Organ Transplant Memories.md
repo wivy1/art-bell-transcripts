@@ -1599,9 +1599,7 @@ I wish I could have too, but I can do the next best thing. I can, I can see if a
 All right. I tried to get through to you back in April. I had a, you know, there's been stuff going on here. I know it. I don't know if you recall it was in relation to Easter Sunday night with some relatives that were down from Chicago, and I've seen this again tonight, and it's, it's unbelievable.
 
 [01:35:54] Art Bell:  
-All
-
-Right, my friend.
+All right, my friend.
 
 [01:35:55] Caller 20 (John):  
 So maybe someone else has seen it.
