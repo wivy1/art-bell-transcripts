@@ -1820,7 +1820,10 @@ So this is a natural phenomenon. Nature has created the ability for stem cells t
 It's true. Stand by, professor. It's true. My cat will eat a little tail. It wiggles away. My cat has a little lunch, and everybody's happy. But yeah, it wiggles away, and it grows a new tail. Maybe we'll be able to do that one day. I'm Art Bell.
 
 [02:29:46] Ross Mitchell:  
-Find out more about tonight's guest. Log on to `coasttocoastam.com`. 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call it on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Find out more about tonight's guest. Log on to `coasttocoastam.com`.
+
+[02:31:27] Ross Mitchell:  
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:32:03] Art Bell:  
 Funny thing is, we're on that ride right now. My guest is Dr. Michio Kaku and we're talking of all kinds of things. It's absolutely fascinating. Stay right where you are. Professor Kaku's next book will be out in April, next year April, and it's called Einstein's Cosmos. How do you feel about the book, Doctor?
