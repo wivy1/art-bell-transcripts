@@ -9,7 +9,7 @@ All right, down to the breaking news. First item, I'm just going to throw this o
 
 Let me read a little bit from this article. "It was kind of unbelievable that it was real data," said Yale University astronomer Tabetha Boyajian. "We were scratching our heads. For any idea that came up, there was always something that would argue against it." She was talking to the New Scientist about KIC 8462852, a distant star with a very unusual flickering habit. (Interesting way to put it.) Something was making the star dim drastically every few years, and she wasn't sure what. (I'd like to add that at times, as much as 22% dimming.) Boyajian wrote up a paper on possible explanation for the star's bizarre behavior, and it was published recently in Monthly Notices of the Royal Astronomical Society. But she also sent her data to fellow astronomer Jason Wright. He's at Penn State, a researcher who helped develop a protocol for seeking signs of unearthly civilization. Wondering what he'd make of it. Well, to Wright, when he got it, it looked like the kind of star that he and his colleagues had been waiting for. If none of the ordinary reasons for the star's flux quite seemed to fit, perhaps an extraordinary one was in order: aliens, or to be more specific, something built by aliens-a swarm of megastructures. That's in quotes, as he told the Atlantic, likely outfitted with solar panels to collect energy from the star. "When she showed me the data, I was fascinated about how crazy it looked," Wright said. " Aliens should always be the very last hypothesis you consider, but this looked like something you would expect from an alien civilization or an alien civilization to build." Skipping down, but finding from the program, the finding from the program was unlike anything else scientists had ever seen. Volunteers marked it out as unusual in 2011, right after the program began. Actually, a star whose light curve seemed to dip tremendously at irregular intervals. At one point, about 800 days into the survey, the star's brightness dropped by 15, an astounding 15%. Later that day, 1500. Later that day, at about 1500, it dropped by a shocking 22%. Whatever was causing the dips, it could not have been a planet. Even something the size of Jupiter, the biggest in our solar system, would only dim this star by one percent as it transited across, Slate reported. The Kepler telescope was badly damaged in 2013, so the researchers don't have data from recent dips, if there have been any.
 
-Skipping down again, scientists, at least the ones who like to theorize about these things, have long said that an advanced alien civilization would be marked by its ability to harness the energy from its sun, rather a scrabbling over its planet's resources like us puny earthlings. They envision something like a Dyson sphere. What is a Dyson sphere? A hypothetical megastructure first proposed by physicist Freeman Dyson that would orbit or even encompass a star, capturing its power and putting it to use. Reminding you, well, obviously a Dyson sphere has never been spotted in real life. They're all over science fiction, but if one were to exist, it wouldn't look like a metal ball around the sun. Probably be a compromised chain of smaller satellites or space habitats, something that would block its star's light as weirdly and irregularly as this star's light has been blocked. That's why researchers who are interested in finding alien life are very excited about the finding. So that gives you a little clue. That's from the Washington Post today, and now it's going viral.
+Skipping down again, scientists, at least the ones who like to theorize about these things, have long said that an advanced alien civilization would be marked by its ability to harness the energy from its sun, rather a scrabbling over its planet's resources like us puny earthlings. They envision something like a Dyson sphere. What is a Dyson sphere? A hypothetical megastructure first proposed by physicist Freeman Dyson that would orbit or even encompass a star, capturing its power and putting it to use. Reminding you, well, obviously a Dyson sphere has never been spotted in real life. They're all over science fiction, but if one were to exist, it wouldn't look like a metal ball around the sun. It would probably be a compromised chain of smaller satellites or space habitats, something that would block its star's light as weirdly and irregularly as this star's light has been blocked. That's why researchers who are interested in finding alien life are very excited about the finding. So that gives you a little clue. That's from the Washington Post today, and now it's going viral.
 
 Jim Elvidge holds a master's degree in electrical engineering from Cornell University. He's applied his training in the high tech world as a leader in technology. He also holds four patents in digital signal processing, has written articles for publication as diverse as Monitoring Times and the IEEE Transactions on Geoscience. For many years, Elvidge has kept pace with the latest research theories and discoveries in the varied fields of subatomic physics, cosmology, artificial intelligence, and nanotechnology. So, at another date, we will have much to talk about with Jim. This unique knowledge base has provided the foundation for his first book, *The Universe Solved*. But not tonight. Tonight we are going to concentrate on one thing and one thing only. But we're going to have you back, Jim, to discuss all the rest of these things. I really want to talk about AI and nanotechnology. Would you be up for that at a future date?
 
@@ -323,7 +323,7 @@ Not far enough, Jim. Not far enough. I'm with you again. We're going to have fun
 And I think we are starting to now. I have heard some discussions about rights for chimpanzees, treating them like people, and things like this. And I totally agree with that, Art. And I think my point is only that I believe we're making progress in that direction, not in the opposite direction.
 
 [00:35:15] Art Bell:  
-Well, there is that side of the story. The other side of the story is we've got guys dressed in black lopping off heads in the Middle East, fast as they can, spreading as fast as they can. We're not doing one hell of a lot about it, and it's really scary. And they're trying to get their hands on nuclear materials, and proliferation is sort of run away. I did a show a few weeks ago, now a couple weeks ago at least, on nuclear war from somebody who knows. And if you get a chance, if you're in our archives, you might want to go back and listen to that. A scientist talking about what would be left. So you know, on the one hand, I'm with you. I think we are becoming better, but on the other hand, we're becoming worse. So it's like everything else-the ying and the yang.
+Well, there is that side of the story. The other side of the story is we've got guys dressed in black lopping off heads in the Middle East, fast as they can, spreading as fast as they can. We're not doing one hell of a lot about it, and it's really scary. And they're trying to get their hands on nuclear materials, and proliferation is sort of run away. I did a show a few weeks ago, now a couple weeks ago at least, on nuclear war from somebody who knows. And if you get a chance, if you're in our archives, you might want to go back and listen to that. A scientist talking about what would be left. So you know, on the one hand, I'm with you. I think we are becoming better, but on the other hand, we're becoming worse. So it's like everything else-the yin and the yang.
 
 [00:36:15] Jim Elvidge:  
 Yes.
@@ -947,7 +947,7 @@ Can I stop you for a second?
 Sure. Yes.
 
 [01:39:28] Art Bell:  
-I had a caller this last week in my open lines session, and she was one of several people in a vehicle in the back seat, and she said they were at a very very high rate of speed, and they came to an intersection, and they were-they had a truck directly in their path. I mean, you know, one of the big eighteen-wheeler type trucks. And she said it was like something skipped, something changed, but Art, the car passed right through the truck. We survived. It was on my Scot-Free line, which I might do again tomorrow night because I like it so much. So anyway, so she went right through the truck. Something in time skipped. Have you heard stories like that?
+I had a caller this last week in my open lines session, and she was one of several people in a vehicle in the back seat, and she said they were at a very very high rate of speed, and they came to an intersection, and they were-they had a truck directly in their path. I mean, you know, one of the big 18-wheeler type trucks. And she said it was like something skipped, something changed, but Art, the car passed right through the truck. We survived. It was on my Scot-Free line, which I might do again tomorrow night because I like it so much. So anyway, so she went right through the truck. Something in time skipped. Have you heard stories like that?
 
 [01:40:20] Cynthia Sue Larson:  
 Absolutely, yes, and that's the kind of thing I've been tracking for 16 years through my website, Reality Shifters. That's exactly what I document in this book, Quantum Jumps.
@@ -956,7 +956,7 @@ Absolutely, yes, and that's the kind of thing I've been tracking for 16 years th
 Oh, really?
 
 [01:40:31] Cynthia Sue Larson:  
-And yes. So, and the explanation: what's going on? Once again, it's what the same thing that I was telling you, Dr. Yasunori Nomura at UC Berkeley, has explained to me that we basically can expect to see these occasional sorts of behaviors and phenomena, the quantum physics that we would witness. You know, things like tunneling that you expect to see, where, for example, an electron can go through a barrier. It's not that different. It's just a different size scale. When occasionally, now it's not happening all the time. You're not routinely seeing cars go through eighteen wheelers. You know, but that exact scenario you're describing is things that I've heard about.
+And yes. So, and the explanation: what's going on? Once again, it's what the same thing that I was telling you, Dr. Yasunori Nomura at UC Berkeley, has explained to me that we basically can expect to see these occasional sorts of behaviors and phenomena, the quantum physics that we would witness. You know, things like tunneling that you expect to see, where, for example, an electron can go through a barrier. It's not that different. It's just a different size scale. When occasionally, now it's not happening all the time. You're not routinely seeing cars go through 18-wheelers. You know, but that exact scenario you're describing is things that I've heard about.
 
 [01:41:13] Art Bell:  
 Right. Do not test this.
@@ -1094,7 +1094,7 @@ Can you hear me, Art?
 Oh, sir, I hear you. Yes.
 
 [01:51:37] Caller 3 (Jeff):  
-There, it's Jeff in Aberdeen, Maryland.
+Hey, it's Jeff in Aberdeen, Maryland.
 
 [01:51:40] Art Bell:  
 Okay, Jeff. Something weird happened with the phones. Anyway, go ahead.
@@ -1175,7 +1175,7 @@ Are you suggesting a quantum sharing with diamonds?
 Well, this would be in answer to the question: How do you entangle something? Yeah.
 
 [01:55:43] Art Bell:  
-But I wasn't aware that diamonds, but maybe they do.
+But I wasn't aware of the diamonds, but maybe they do.
 
 [01:55:48] Cynthia Sue Larson:  
 Yeah, diamonds have been entangled in laboratory conditions, and once again, it's the purpose of it was to see if they could be used for building future quantum computers.
@@ -1449,7 +1449,7 @@ All right, doctor.
 Well, it's an interesting model, and it's possible, but yeah, I don't know because I didn't hear that whole show, so it's hard to comment cogently. So,
 
 [02:16:20] Art Bell:  
-All right, going back to the break, talk about it. Time skip. There was a caller asking if this could be some sort of playful tampering going on by, I don't know, some great overseeing alien or something or somebody toying with the matrix. At times, it seems playful, almost like a poltergeist is just toying around with us. Remember that?
+All right, going back to the break, talk about a time skip. There was a caller asking if this could be some sort of playful tampering going on by, I don't know, some great overseeing alien or something or somebody toying with the matrix. At times, it seems playful, almost like a poltergeist is just toying around with us. Remember that?
 
 [02:16:45] Cynthia Sue Larson:  
 Yes, I do. That was that Jereen or?
