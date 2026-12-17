@@ -1317,7 +1317,7 @@ As a matter of fact, I get letters just with my picture on it and the and the zi
 All right. Is is there a telephone number people can call to order things or?
 
 [01:25:00] Wayne Green:  
-Yes, you can order through eight hundred two seven four seven three seven three.
+Yes, you can order through 800-274-7373.
 
 [01:25:11] Art Bell:  
 Okay, and what is it they can order? Okay,
@@ -1350,7 +1350,7 @@ Okay. And
 So forth. If anybody writes, I'll send them a list of all of the stuff that's available.
 
 [01:26:34] Art Bell:  
-All right, and the order number I'll give it again for you, Wayne. It's one eight hundred two seven four seven three seven three.
+All right, and the order number I'll give it again for you, Wayne. It's 1-800-274-7373.
 
 [01:26:41] Wayne Green:  
 Right.
