@@ -2087,7 +2087,7 @@ Ah, that's right. That's what's getting me to say, yeah.
 Not only that, but they're mostly plastic.
 
 [01:49:17] Caller 32:  
-That's right, and they also like I had a ' 77 Chevy van, got 15 to 18 miles a gallon. Yeah. It didn't have a computer in it. Right. But the new ones only get 15 to 18 miles a gallon.
+That's right, and they also like I had a '77 Chevy van, got 15 to 18 miles a gallon. Yeah. It didn't have a computer in it. Right. But the new ones only get 15 to 18 miles a gallon.
 
 [01:49:29] Art Bell:  
 And they've got computers.

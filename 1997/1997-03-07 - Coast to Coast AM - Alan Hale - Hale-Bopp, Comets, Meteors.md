@@ -197,7 +197,7 @@ The best guess we have right now. This was taken with Hubble Space Telescope ima
 Early on, early on when the comet was first discovered, they were coming up with some pretty big figures. I recall, over a hundred miles in diameter, and that still really could be.
 
 [00:16:44] Alan Hale:  
-Probably not. the I think the the Hubble data that we got from the fall of ' 95 that I was just referring to suggests an upper limit of about 70 kilometers.
+Probably not. the I think the the Hubble data that we got from the fall of '95 that I was just referring to suggests an upper limit of about 70 kilometers.
 
 [00:16:54] Art Bell:  
 70 kilometers, still a big piece of ice.
@@ -376,7 +376,7 @@ And there were some early pictures taken of the comet that could use some explai
 I took a brief look at that picture. My feeling is that that was just probably an artifact in the electronic CCD camera that was used. I happened to be looking at the comet that very same night that that photo was taken, and I didn't see anything unusual about it. So, more than likely, at least my my feeling is, is that it was just an artifact, a cosmic ray hits, an artifact in the processing of CCD images. I'm not an expert really in taking CCD images, but I've taken some, and a lot of cosmic ray hits, just glitches in the software can produce things like this. So, it's not not all that unusual.
 
 [00:29:59] Art Bell:  
-All right. I want to read you something and see if this makes any sense to you, and and have you explain what it means to me. Here we go. This is written by an astronomer named Mike. I can't identify better than that. We lost 3.5 days of our recent observing run due to a winter storm, but managed to obtain a total of six hours observing on the comet. The water production rate is running about 1e31 molecules per second, and the spectral lines are bright. However, the continuum longward of 3 µm, whatever that is, has brightened enormously, enormously since January 21st. So the line continuum brightness ratio is small. This is getting tough. Typically 0.1 for bright lines. This is similar to Comet Hyakutake during the IRTF TO team survey in mid-April of ' 96. In contrast sharply with our PI team, don't fall asleep, folks. Data of March 23rd and 24th. We believe this is the interesting line. We believe we are seeing the signature of organic grain emission in the continuum intensity versus wavelength. What does that mean?
+All right. I want to read you something and see if this makes any sense to you, and and have you explain what it means to me. Here we go. This is written by an astronomer named Mike. I can't identify better than that. We lost 3.5 days of our recent observing run due to a winter storm, but managed to obtain a total of six hours observing on the comet. The water production rate is running about 1e31 molecules per second, and the spectral lines are bright. However, the continuum longward of 3 µm, whatever that is, has brightened enormously, enormously since January 21st. So the line continuum brightness ratio is small. This is getting tough. Typically 0.1 for bright lines. This is similar to Comet Hyakutake during the IRTF TO team survey in mid-April of '96. In contrast sharply with our PI team, don't fall asleep, folks. Data of March 23rd and 24th. We believe this is the interesting line. We believe we are seeing the signature of organic grain emission in the continuum intensity versus wavelength. What does that mean?
 
 [00:31:15] Alan Hale:  
 Okay, organic molecules simply mean molecules which contain carbon. There are a lot of substances which contain carbon. Of course, a lot of the chemicals within our own bodies are carbon carbon compounds. So there's this impression, which is maybe half true, that we're talking organic chemistry, we're in organic compounds, we're talking life because life is carbon-based. But there are plenty of other compounds which contain carbon, which really have nothing to do with life. Hydrocarbons, you know, smog, formaldehyde, and various other substances of that nature. We know that comets contain a fair amount of organic materials. During the Halley return of Halley 11 years ago, specifically the spacecraft flybys, like the European Space Agency's Giotto mission, detected a large number of organic molecules in and around Halley.
@@ -775,7 +775,7 @@ It is.
 Are you are you saddened as I am by the the great pullback that we've made since the Apollo days,
 
 [00:57:05] Alan Hale:  
-I would certainly have to say that I am. Of course, I was-I'm giving away a secret here-but I was 11 years old when Armstrong and Apollo, or Armstrong and Apollo, Armstrong and Aldrin. It's early in the morning here. Walked on the moon, and of course I was raised during-I was in elementary school during the ' 60s, and of course this was after Sputnik, and which kind of scared the pants off for the Americans.
+I would certainly have to say that I am. Of course, I was-I'm giving away a secret here-but I was 11 years old when Armstrong and Apollo, or Armstrong and Apollo, Armstrong and Aldrin. It's early in the morning here. Walked on the moon, and of course I was raised during-I was in elementary school during the '60s, and of course this was after Sputnik, and which kind of scared the pants off for the Americans.
 
 [00:57:32] Art Bell:  
 Sure did.
@@ -1471,7 +1471,7 @@ Well, Immanuel Velikovsky, for one.
 Okay, I have a tendency to discount the works of Velikovsky. He had a lot of ideas, which have since been shown to have been unverified. The idea that, for example, I think he was that Jupiter emits comets.
 
 [01:43:55] Caller 3 (Mark):  
-Well, yes, I agree with that. But his accounts from the middle of the second millennium are not myth. They're actually oral traditions and rock art and whatnot of a worldwide catastrophe and descriptions of you know horse hair, the raging bull, which this comet has got the two horns, and there's descriptions of it rising from the east and growing bright and heading north. And but I would suggest everybody to look into it. And my other question is, could you explain why NASA has cut off pictures from Hubble since October of ' 95?
+Well, yes, I agree with that. But his accounts from the middle of the second millennium are not myth. They're actually oral traditions and rock art and whatnot of a worldwide catastrophe and descriptions of you know horse hair, the raging bull, which this comet has got the two horns, and there's descriptions of it rising from the east and growing bright and heading north. And but I would suggest everybody to look into it. And my other question is, could you explain why NASA has cut off pictures from Hubble since October of '95?
 
 [01:44:32] Art Bell:  
 Well, he just explained that. Did you not, Doctor?

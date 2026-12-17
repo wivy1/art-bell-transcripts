@@ -587,7 +587,7 @@ We're going to end run the James Randis and mainstream science, and the way we'r
 That's right. That's another okay. Here we go again. Let me stop you. You have a tape. You're doing something that I'm amazed at. I know that your training sessions have been full and are full through 1998 or something.
 
 [01:04:22] Edward A. Dames:  
-We're not training past September ' 97 in those logic builds. Yep. Mostly with doctors, physicians.
+We're not training past September '97 in those logic builds. Yep. Mostly with doctors, physicians.
 
 [01:04:29] Art Bell:  
 Yep. So you put together videotapes that are going to allow people to learn to remote view on their own for a far more reasonable price, far more reasonable. And now people are coming and saying, " Aha! You see, before they couldn't say anything. Now they're saying, ' Aha! Ed Dames is now on the money thing. He wants to make a lot of money. And so here come the videotapes. What was your motivation in releasing the videotapes?
@@ -704,7 +704,7 @@ The tuition is 4,500.
 4,500 bucks. All right, and that is not far off course from other remote viewing facilities around the country. They're all very expensive from the average person's point of view.
 
 [01:17:47] Edward A. Dames:  
-Well, they followed PSI TECH’s lead, and I founded the company in ' 89, and and they they kind of we we we set the standard for for us for tuitions, But you're not going to really learn how to be a technical remote viewer. What we teach is for someone to do it on their own.
+Well, they followed PSI TECH’s lead, and I founded the company in '89, and and they they kind of we we we set the standard for for us for tuitions, But you're not going to really learn how to be a technical remote viewer. What we teach is for someone to do it on their own.
 
 [01:18:06] Art Bell:  
 Right.
@@ -929,10 +929,10 @@ There are commercial companies that grow it now, and they do a good job of it. I
 Yes, and you. This brings up another topic. You're leaving. You're leaving. I mean, you've told people you're upfront about it. You're leaving now.
 
 [01:42:57] Edward A. Dames:  
-I'm leaving in ' 98.
+I'm leaving in '98.
 
 [01:42:58] Art Bell:  
-That's right. All right, in ' 98. In the videotape, in standing in front of the rabid MUFON folks, they pressed you for two safe locations, safe areas, and so I will press you for those. Actually, they pressed you for three. What are the two safe areas that you see, Ed?
+That's right. All right, in '98. In the videotape, in standing in front of the rabid MUFON folks, they pressed you for two safe locations, safe areas, and so I will press you for those. Actually, they pressed you for three. What are the two safe areas that you see, Ed?
 
 [01:43:26] Edward A. Dames:  
 Well, I don't know how many safe areas there are, but there's consistent data that, by that I mean that many many remote viewers data leads to certain specific places. One of them is in British Columbia, right across the U.S. What is presently the U.S. border, and to the western part of British Columbia,
@@ -1229,7 +1229,7 @@ I got a question for Ed, and then I got a statement. Maybe he can clarify his ti
 In what sense?
 
 [02:05:20] Caller 2:  
-Well, on another show, he said that about 80% of us were going to be wiped out because of weather changes and 300 mile an hour winds. Now it's something from Hale-Bopp. And also on another show, he said this global economic crash was going to be by the end of 1997. Now he says summer ' 98. And also, if 80% of us are going to be wiped out, what's the point of him being on internet to teach all these young people remote viewing?
+Well, on another show, he said that about 80% of us were going to be wiped out because of weather changes and 300 mile an hour winds. Now it's something from Hale-Bopp. And also on another show, he said this global economic crash was going to be by the end of 1997. Now he says summer '98. And also, if 80% of us are going to be wiped out, what's the point of him being on internet to teach all these young people remote viewing?
 
 [02:05:54] Art Bell:  
 All right, all right, all right. Pause, pause now for your answer, Ed. To the degree that she suggested, you first talked about the winds, the the jet stream coming down on deck, and a lot of people dead. You also talked about babies dying. These were in early shows some time ago, and the plant pathogen was as of your last appearance on this program. Is is there a problem there, or does it all?
@@ -1238,7 +1238,7 @@ All right, all right, all right. Pause, pause now for your answer, Ed. To the de
 No, just re-listen
 
 [02:06:25] Edward A. Dames:  
-To the tapes, and it's kind of mixing and matching. I guess I've been on a little bit too much, and there's too much. There's a lot of mixing and matching there, there also. But I would like to say one thing with regard to to this, and that is, yes, I am. I am. I'll be on the internet in ' 98 Because all bets are off in mid ' 98, and especially at the end of ' 98, we just don't know what's going to happen, and we don't have any real timelines after the end of ' 98.
+To the tapes, and it's kind of mixing and matching. I guess I've been on a little bit too much, and there's too much. There's a lot of mixing and matching there, there also. But I would like to say one thing with regard to to this, and that is, yes, I am. I am. I'll be on the internet in '98 Because all bets are off in mid '98, and especially at the end of '98, we just don't know what's going to happen, and we don't have any real timelines after the end of '98.
 
 [02:06:58] Art Bell:  
 PSI TECH has made a couple of mistakes. Again, referring back to the tape, and there was one specific that you admitted to, and then one you didn't admit to. The one you admitted to occurred during the Gulf War, and I believe that you suggested you you had remotely viewed what you thought was a nuclear detonation of some sort. A tactical nuclear. Tactical nuclear, which in fact turned out to be a fuel-air explosion.
@@ -1358,7 +1358,7 @@ Well, he gave you two of them, and if you're too lame to make it to one of them,
 Correct. And anybody that learns the techniques can remote you where I'll be.
 
 [02:13:58] Art Bell:  
-I just don't know what's the matter with people that they can't approach something controversial with a hard question without being rude. It's too bad. It's a sign of the ' 90s, and maybe it's a sign that we need some biological correction. First time caller line, you're on the air with Major Ed Dames. Hello. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
+I just don't know what's the matter with people that they can't approach something controversial with a hard question without being rude. It's too bad. It's a sign of the '90s, and maybe it's a sign that we need some biological correction. First time caller line, you're on the air with Major Ed Dames. Hello. Hello. Going once, going twice, gone. Wildcard line, you're on the air. Good morning.
 
 [02:14:23] Caller 5:  
 Yes, calling from Anchorage.
@@ -1508,7 +1508,7 @@ Okay, I didn't know that. Also, you were you were talking earlier about an event
 I think it's a midterm in terms of our in our vernacular.
 
 [02:19:55] Art Bell:  
-In other words, in summer of ' 98, the severe problems will begin somewhere around the turn of the century. Some sort of event occurs. So, middle out years is the way to put it, I guess, huh? Is that right, Ed?
+In other words, in summer of '98, the severe problems will begin somewhere around the turn of the century. Some sort of event occurs. So, middle out years is the way to put it, I guess, huh? Is that right, Ed?
 
 [02:20:10] Edward A. Dames:  
 Well, I guess you could call it that. I mean, I'm not going to quibble over over the terminology. I'll just say that we have not yet pinpointed, but we will. This this event that occurs between 99 and 2001, and it's the one-time global event that changes everything and everybody all at once.

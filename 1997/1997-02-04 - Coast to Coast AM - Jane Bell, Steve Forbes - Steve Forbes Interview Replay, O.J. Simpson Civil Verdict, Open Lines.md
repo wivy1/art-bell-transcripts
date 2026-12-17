@@ -227,7 +227,7 @@ Well, the market certainly has reached extraordinary heights in the last two yea
 Yeah.
 
 [00:23:29] Steve Forbes (recording):  
-So you might be cautious about going into it, keep some of your powder dry, but recognize that there are going to be roller coasters. I remember from the mid ' 60s through the late ' 70s, this market went nowhere.
+So you might be cautious about going into it, keep some of your powder dry, but recognize that there are going to be roller coasters. I remember from the mid '60s through the late '70s, this market went nowhere.
 
 [00:23:41] Art Bell (recording):  
 That's right. What I'm afraid of is though, I mean, if there's a better time to get in, it's after the correction, not just before it. That's the argument I keep making to her.
@@ -5091,7 +5091,7 @@ With a psych background, I'm sure you're going to stay on top of it.
 Well, I'll certainly see what I can do.
 
 [03:24:39] Caller 80 (Don):  
-And I've been through Pahrump on my way to Death Valley to run a hundred mile marathon back in ' 88. Back then it was like less than five thousand people. I know it's up to around twenty-eight thousand.
+And I've been through Pahrump on my way to Death Valley to run a hundred mile marathon back in '88. Back then it was like less than five thousand people. I know it's up to around twenty-eight thousand.
 
 [03:24:53] Art Bell:  
 23,000, according to the newspaper last week.

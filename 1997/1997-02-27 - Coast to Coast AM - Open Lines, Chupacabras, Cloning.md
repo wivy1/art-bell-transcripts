@@ -465,7 +465,7 @@ Oh.
 No, I mean we can sure.
 
 [00:40:47] Caller 7:  
-Yeah. It seemed to remind me of something that was, well, it's been pretty much made obsolete by integrated circuits. But back in the ' 70s, when we first started studying electronics, they had something called a magnetic amplifier. And what this does is, it's a broadband amplifier that passes sinusoidal waves, but it it blocks and attenuates sharp pulses, spikes. you know the things that make up noise.
+Yeah. It seemed to remind me of something that was, well, it's been pretty much made obsolete by integrated circuits. But back in the '70s, when we first started studying electronics, they had something called a magnetic amplifier. And what this does is, it's a broadband amplifier that passes sinusoidal waves, but it it blocks and attenuates sharp pulses, spikes. you know the things that make up noise.
 
 [00:41:17] Art Bell:  
 Yeah.
@@ -3162,7 +3162,7 @@ You don't know, but JC told you all about it, and that's one thing I you know, i
 Really, that is a insidious, insidious plan.
 
 [02:49:40] Caller 69:  
-And you know, you should have asked Mel if he ever shoved a ' 52 Chevy down a hole of his.
+And you know, you should have asked Mel if he ever shoved a '52 Chevy down a hole of his.
 
 [02:49:46] Art Bell:  
 I know. I've had a lot of faxes about that.
