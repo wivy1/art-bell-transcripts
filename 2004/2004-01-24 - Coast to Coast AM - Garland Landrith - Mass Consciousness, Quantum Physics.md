@@ -127,7 +127,7 @@ Right.
 We don't even have them up here.
 
 [00:14:06] Art Bell:  
-Yeah, it's interesting. I know, but no, I don't know. There are. I mean, there are people say there are no such thing as coincidences. Well, yes, there are. There are coincidences. I suppose you can use that phrase with a broad stroke to try and impart some sort of meaning. But there are, in fact, coincidences. Things do happen that are coincidences, and as our mind tries to make sense, for example, of misshapen objects on Mars that we see a little blurry, like the clouds, you know, oh, there's Uncle Fred. Look at that. You know, and it's the same sort of thing. We have Gettysburg on the mind, and we see Gettysburg, and we think, oh, paranormal occurrence. Well, maybe not. Maybe it is a coincidence. First-time caller line, you're on the air. Hello.
+Yeah, it's interesting. I know, but no, I don't know. There are. I mean, there are people who say there are no such thing as coincidences. Well, yes, there are. There are coincidences. I suppose you can use that phrase with a broad stroke to try and impart some sort of meaning. But there are, in fact, coincidences. Things do happen that are coincidences, and as our mind tries to make sense, for example, of misshapen objects on Mars that we see a little blurry, like the clouds, you know, oh, there's Uncle Fred. Look at that. You know, and it's the same sort of thing. We have Gettysburg on the mind, and we see Gettysburg, and we think, oh, paranormal occurrence. Well, maybe not. Maybe it is a coincidence. First-time caller line, you're on the air. Hello.
 
 [00:15:03] Caller 3 (Chris):  
 Hi, Art. This is Chris from Colorado.
@@ -214,7 +214,7 @@ And it's kind of worried me about the amount of people that call in from Souther
 Well, yes, actually, we have a combination spray, alien and UFO repellent. $19.95, and absolute results guaranteed, or your money back if you make it back. I mean,
 
 [00:18:09] Caller 4:  
-Right. Well, I've noticed a lot of people call in from that area, and it's kind of me freaked out because I'm going to be in some pretty secluded areas all summer,
+Right. Well, I've noticed a lot of people call in from that area, and it's kind of got me freaked out because I'm going to be in some pretty secluded areas all summer,
 
 [00:18:18] Art Bell:  
 Dark areas, garden, dark wooded areas where things could come out of the bushes and from behind the trees, and you could be part of the ground before you know it hits you.
@@ -709,7 +709,7 @@ Yeah, I've got the picture. Well, that goes along with like the Nelson Mandela s
 Talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:38] Art Bell:  
-It is indeed. By the way, the webcam shot up there of me-I forgot to mention that first hour. That's I'm smiling like a big Cheshire cat. I'm actually in the in our RV, and we're I don't know like 200 miles north of Las Vegas. And that picture was sent back to the page by a internet service that I have, so that you know I need internet in the coach, right? And we've got cameras in there, and so that was pretty cool. We were about 200 miles from north of Las Vegas when we took that photograph.
+It is indeed. By the way, the webcam shot up there of me-I forgot to mention that first hour. That's I'm smiling like a big Cheshire cat. I'm actually in the in our RV, and we're I don't know like 200 miles north of Las Vegas. And that picture was sent back to the page by internet, by an internet service that I have, so that you know I need internet in the coach, right? And we've got cameras in there, and so that was pretty cool. We were about 200 miles from north of Las Vegas when we took that photograph.
 
 Anyway, coming up in a moment, one of my favorite topics of all time, really, or current time, anyway, is mass consciousness and consciousness itself. And so, Dr. Garland Landrith, he was the first to publish in a conservative peer-reviewed scientific journal about how the thoughts of individuals can actually influence the outer world by reducing such variables as crime, automobile accidents, even suicides. His research found that within our minds, we have the ability to decrease these negative variables simply by our thoughts alone. His research has been published in numerous peer-reviewed scientific journals. He's also taught at numerous psychology classes at major universities and even at the federal penitentiary at Leavenworth. At his first opportunity, he traveled to the Far East and studied several years in China, in India, in an attempt to understand the meaning of this life. Oh, I've got a good question for him, man. During this time, he lived as a monk while studying with some great teachers. Dr. Landrith received his master's in social psychology at the University of Kansas, and later achieved his Ph.D. in psychology. He has had thousands of individual and group training sessions that have helped clients become more attuned with their intuition and achieve a greater ability to listen to their own inner wisdom. In a moment, Dr. Landrith. And now, Dr. Garland Landrith. Doctor, welcome to the program.
 
@@ -783,7 +783,7 @@ I think they do too.
 I mean, they're quite amazing creatures, actually.
 
 [00:49:42] Art Bell:  
-Well, indeed they are. You have to be very close to one or the other, some animal to know. I'm not limiting it to cats and dogs either. I think animals have a concept of self-awareness. So that's part of the human consciousness, the ability to reflect on our own existence, and I suppose even beyond. That's maybe part of it, but there's got to be more.
+Well, indeed they are. You have to be very close to one, one or the other, or some animal to know. I'm not limiting it to cats and dogs either. I think animals have a concept of self-awareness. So that's part of the human consciousness, the ability to reflect on our own existence, and I suppose even beyond. That's maybe part of it, but there's got to be more.
 
 [00:50:04] Garland Landrith:  
 Yeah, there's a lot more, and you know, because most Western scientists have considered consciousness simply to be a byproduct of brain material, and very and you know, hence has very little relevance. The research that you've been doing with mass consciousness things, and the things that I've been involved with, and others, many others, have demonstrated that consciousness is far more than just a byproduct of brain.
@@ -906,7 +906,7 @@ And this research is very consistent and very remarkable. I know for fact there'
 I absolutely believe it. Yes.
 
 [00:57:39] Garland Landrith:  
-One of the research studies, for instance, found that if you have a negative photograph, and they're going to be presented with that negative photograph, and you have also positive photograph. The study was actually looking at how we react before the photographs were presented to us. So what they did is they randomly presented us with these two photographs: a real negative, gruesome photograph, like a photograph of somebody in a morgue,
+One of the research studies, for instance, found that if you have a negative photograph, and they're going to be presented with that negative photograph, and you have also a positive photograph. The study was actually looking at how we react before the photographs were presented to us. So what they did is they randomly presented us with these two photographs: a real negative, gruesome photograph, like a photograph of somebody in a morgue,
 
 [00:58:04] Art Bell:  
 Yes.
@@ -1386,7 +1386,7 @@ That is great. That is a brilliant idea. Maybe you know, and it's not so far-fet
 Yeah.
 
 [01:31:08] Garland Landrith:  
-I think that the collective consciousness. Here's a here's another analogy we can use for this, and this is the because these concepts are hard to understand. Let's look at instead of looking at us as being separate from each other, let's look at us as being like let's look at this whole universe as being one huge ocean, and instead of us being separate, we are separate in a way, but we're joined like we're like little separate waves, but we're joined together by the ocean. And this ocean then is what they call pure consciousness. Now, if you look at physics, quantum physics, what we see around us is all separate, but when you look at quantum physics, it's not separate. We're all joined together. You see the analogy?
+I think that the collective consciousness. Here's a here's another analogy we can use for this, and this is the because these concepts are hard to understand. Let's look at instead of looking at us as being separate from each other, let's look at us as being like let's look at this whole universe as being one huge ocean, and instead of us being separate, we are separate in a way, but we're joined together like we're like little separate waves, but we're joined together by the ocean. And this ocean then is what they call pure consciousness. Now, if you look at physics, quantum physics, what we see around us is all separate, but when you look at quantum physics, it's not separate. We're all joined together. You see the analogy?
 
 [01:31:55] Art Bell:  
 Yes.
@@ -1494,7 +1494,7 @@ Have you heard about this one?
 Go.
 
 [01:38:37] Garland Landrith:  
-The this has been done in 37 different studies. Okay, this is not a small event. Of course, staring itself. People think most people, you know, think that they have the ability to know when somebody's staring at them. I think they did some studies on, you know, just on surveys on this. People know seem to think that they know when people are staring at, but no one's ever done any research on it. So they started doing a whole bunch of research on it.
+The this has been done in 37 different studies. Okay, this is not a small event. Of course, staring itself. People think most people, you know, think that they have the ability to know when somebody's staring at them. I think they did some studies on, you know, just on surveys on this. People know seem to think that they know when people are staring at them, but no one's ever done any research on it. So they started doing a whole bunch of research on it.
 
 [01:38:59] Art Bell:  
 Well, you feel it, of course, right?
@@ -1908,7 +1908,7 @@ I would disagree with that.
 Well, you might, but that's what they said.
 
 [02:03:58] Garland Landrith:  
-Yeah, no, and I mean, I love what they had to say, but I would disagree that it's inevitable, because I think that the if the mind is quantum, means it can do anything it wants to do at any time. Time and space have real no meaning, so we can kind of circumvent this whole problem if we can somehow get enough people doing the same thing at the same time, in support of the laws of nature. Now that's the caveat there. That's the tricky part.
+Yeah, no, and I mean, I love what they had to say, but I would disagree that it's inevitable, because I think that the if the mind is quantum, it means it can do anything it wants to do at any time. Time and space have real no meaning, so we can kind of circumvent this whole problem if we can somehow get enough people doing the same thing at the same time, in support of the laws of nature. Now that's the caveat there. That's the tricky part.
 
 [02:04:22] Art Bell:  
 Are we so sure we understand the laws of nature?
@@ -2100,7 +2100,7 @@ I go. I have two brief questions, and if we have time, a brief comment. What do 
 Well, hold on. That's a lot there. Okay, doctor.
 
 [02:21:17] Garland Landrith:  
-Well, that's a that's actually probably really close to what quantum physicists would say about normal situations in the real world. They would say that what we see outside doesn't really exist, but rather it's a fluctuation of the vacuum state. In other words, these are energy potentials constantly coming into existence and flickering back out and coming back into existence. So that's very similar to what quantum field theorists and you know, in quantum physics, would say. Of course, it gets really abstract. But what I'm talking about right now.
+Well, that's a that's actually probably really close to what quantum physicists would say about normal situations in the real world. They would say that what we see outside doesn't really exist, but rather it's a fluctuation of the vacuum state. In other words, these are energy potentials constantly coming into existence and flickering back out and then coming back into existence. So that's very similar to what quantum field theorists and you know, in quantum physics, would say. Of course, it gets really abstract. But what I'm talking about right now.
 
 [02:21:49] Caller 15:  
 Right. Should I ask the second one now?
@@ -2493,7 +2493,7 @@ Hi, Art. This is Steve calling from Avondale, Arizona.
 Yes, Steve.
 
 [02:46:05] Caller 23 (Steve):  
-I'm actually an SGI member out here, and thought it was kind of, honestly, you just brought that up because that was one of the things I've been trying to call in and ask about. That you know, one of the things we meditate is the oneness of self and the environment, and how that relates to what he was talking about-the consciousness-and you know, you have all these positive thinking people, you know, saying that you know, if you think negative, negative things are going to happen. If you think positive, positive things happen.
+I'm actually an SGI member out here, and I thought it was kind of odd that you just brought that up because that was one of the things I've been trying to call in and ask about. That you know, one of the things we meditate is the oneness of self and the environment, and how that relates to what he was talking about-the consciousness-and you know, you have all these positive thinking people, you know, saying that you know, if you think negative, negative things are going to happen. If you think positive, positive things happen.
 
 [02:46:36] Art Bell:  
 Yes.
