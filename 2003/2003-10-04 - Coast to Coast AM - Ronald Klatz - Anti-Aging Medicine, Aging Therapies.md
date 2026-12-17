@@ -627,7 +627,7 @@ Subscribe to After Dark. Call toll free 1-888-727-5505.
 Electricity so fine. Look and dry your eyes.
 
 [01:05:12] Ross Mitchell:  
-Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:05:46] Art Bell:  
 In the nighttime, we're talking about what we all do: getting old. It was pretty well described by Dr. Klatz, but there are things on the horizon that really will shock you, and that's what we're going to be talking about tonight: anti-aging medicine is the real thing, and what they're close to is really fascinating, and the implications of it, of course, are amazing. So stay right there, and we'll do more of it. Well, let me try once more because I'm always going to be pushing you to places you don't want to go, doctor. But I mean, if there really was this magic elixir ready for the first human test, and there's nobody else around, would you, assuming that you had some confidence in it, risk it? And you know, if say it add another fifty or a hundred years, would you?
