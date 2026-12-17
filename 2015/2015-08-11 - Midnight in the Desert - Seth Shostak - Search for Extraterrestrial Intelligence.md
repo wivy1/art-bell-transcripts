@@ -502,7 +502,7 @@ It was done with two carriers. It was done with two carriers, and you might be a
 Yes.
 
 [00:44:14] Seth Shostak:  
-You don't have to worry that that talk show host is going to jump into the car and start giving them a hard time just because they got tuned in. The talk show host doesn't know who's tuned in, right? So that would be the same with us. We pick up a signal. Of course, they don't know that. That I mean, the signal may even taken a thousand years to get to us. The guys who sent it might be long gone.
+You don't have to worry that that talk show host is going to jump into the car and start giving them a hard time just because they got tuned in. The talk show host doesn't know who's tuned in, right? So that would be the same with us. We pick up a signal. Of course, they don't know that. That I mean, the signal may even have taken a thousand years to get to us. The guys who sent it might be long gone.
 
 [00:44:32] Art Bell:  
 But I sometimes feel like strangling my callers occasionally.
@@ -1520,7 +1520,7 @@ Actually, I'm in Los Angeles.
 In Los Angeles. All right. Do you have a question for Seth?
 
 [01:45:06] Caller 12 (Masam):  
-Actually, I wanted to just say something. It was in last year. I experienced something very strange. I was listening to Seth Shostak's lectures. I don't remember where was that. Something strange happened. I have the video that was recorded from my office. Actually, it was talking. Actually, he was talking about lots of things related to astronomy. And then the voice changed to robotic, actual voice. And after just very short sentences, it just went like robotic noise, and then something happened. Very strange was that the I think the electromagnetic wave around my office just influenced the electricity and the power that in my office that changed the actually light in my office. I wanted to talk to this. I mean, talk about this to Seth.
+Actually, I wanted to just say something. It was last year. I experienced something very strange. I was listening to Seth Shostak's lectures. I don't remember where was that. Something strange happened. I have the video that was recorded from my office. Actually, it was talking. Actually, he was talking about lots of things related to astronomy. And then the voice changed to robotic, actual voice. And after just very short sentences, it just went like robotic noise, and then something happened. Very strange was that the I think the electromagnetic wave around my office just influenced the electricity and the power that in my office that changed the actually light in my office. I wanted to talk to this. I mean, talk about this to Seth.
 
 [01:46:13] Art Bell:  
 All right. Well, Seth is here. I don't know what he's going to make out of that, nor what I make out of it. But we will find out right now, Seth.
