@@ -433,7 +433,7 @@ And I went through my generator and refueled it and lubricated it, it was all re
 [00:27:56] Art Bell:  
 What is what do you what do you see coming? If would you care to make? Is there a prediction that you would make within the window that we're just about to move into? Oh
 
-[00:28:04] Unknown Speaker 1:  
+[00:28:04] Jim Berkland:  
 Sure,
 
 [00:28:05] Jim Berkland:  
@@ -490,7 +490,7 @@ Yeah.
 [00:31:20] Art Bell:  
 And he is the equivalent of what I used to be. I used to chase tornadoes. Ah. I was one of those crazy people.
 
-[00:31:28] Unknown Speaker 2:  
+[00:31:28] Unknown Speaker 1:  
 Huh.
 
 [00:31:29] Jim Berkland:  
@@ -840,7 +840,7 @@ And what people will do when we take calls is they will ask you about their area
 [00:58:24] Jim Berkland:  
 Why Yucca Mountain was selected as a site for the nuclear waste repository site.
 
-[00:58:29] Unknown Speaker 3:  
+[00:58:29] Unknown Speaker 2:  
 Site,
 
 [00:58:30] Art Bell:  
@@ -891,7 +891,7 @@ Well, I know, but wouldn't something like that potentially produce a tsunami?
 [00:59:45] Jim Berkland:  
 Oh, it could. A tsunami requires up and down motion on the seafloor, so the San Andreas fault isn't going to give you much of a tsunami.
 
-[00:59:53] Unknown Speaker 4:  
+[00:59:53] Unknown Speaker 3:  
 It's
 
 [00:59:54] Jim Berkland:  
@@ -1127,7 +1127,7 @@ That's right. And
 [01:17:38] Jim Berkland:  
 I said, "Oh boy, these high tide periods coming up towards summer look to be extremely important." And sure enough, the the biggest quake in 31 years did hit on the 2nd of May. Same way in Landers in 1992, there were tremendous floods in Southern California, and twice the Los Angeles River lived up to its name was a raging torrent. You may remember the poignant scene of this this young boy, Hispanic kid, was swept down in the current, and the fireman reached over from a overpass and tried to grab his hand, and he slipped free and drowned.
 
-[01:18:09] Unknown Speaker 5:  
+[01:18:09] Unknown Speaker 4:  
 Yep.
 
 [01:18:10] Jim Berkland:  
@@ -1199,7 +1199,7 @@ I got over 2,000 letters, and so I must beg people to send a self-addressed stam
 [01:24:28] Art Bell:  
 Now you be careful, and I'm going to tell you why to be careful. I just had Dannion Brinkley on. He offered to sign some books that he was selling.
 
-[01:24:37] Unknown Speaker 6:  
+[01:24:37] Unknown Speaker 5:  
 Huh.
 
 [01:24:37] Art Bell:  
@@ -1286,7 +1286,7 @@ Sure.
 [01:28:04] Caller 5:  
 My mother works at the mental health institute.
 
-[01:28:09] Unknown Speaker 5:  
+[01:28:09] Unknown Speaker 4:  
 Huh.
 
 [01:28:10] Caller 5:  
@@ -1343,7 +1343,7 @@ Northridge quake.
 [01:31:13] Caller 6 (Diana):  
 Yeah, exact. Yeah, ninety four. Friends who were subscribers to JPL got a printout, and the printout showed that actually we don't have to worry about the San Andreas fault. We've already been through the big one.
 
-[01:31:28] Unknown Speaker 7:  
+[01:31:28] Unknown Speaker 6:  
 Ha
 
 [01:31:28] Jim Berkland:  
@@ -1492,7 +1492,7 @@ Right. All right. East of the Rockies, real quickly. You're on the air. Where ar
 [01:39:28] Caller 8:  
 Yeah, Jim. Listen, I live live right on Lake Ontario, pretty much between Rochester and Buffalo. And a few years ago, I encountered some geologists going across our farm. They informed me that they were tracking the Clarendon Fault.
 
-[01:39:44] Unknown Speaker 8:  
+[01:39:44] Unknown Speaker 7:  
 Huh.
 
 [01:39:44] Caller 8:  
@@ -1567,7 +1567,7 @@ Little vacation.
 [01:47:39] Jim Berkland:  
 If I lived if I lived a hundred feet away, it wouldn't bother me except I wouldn't want to go up and work on the chimney or something, you know.
 
-[01:47:45] Unknown Speaker 9:  
+[01:47:45] Unknown Speaker 8:  
 Mmm.
 
 [01:47:45] Jim Berkland:  
@@ -1681,7 +1681,7 @@ My husband and I have lived here 20 years, and I can tell you, indeed, it is a m
 [01:52:03] Jim Berkland:  
 Was there two years ago, and our next stop was up in the Walnut Canyon, which I'd never heard about before.
 
-[01:52:08] Unknown Speaker 10:  
+[01:52:08] Caller 10:  
 Oh,
 
 [01:52:08] Caller 10:  
@@ -1701,7 +1701,7 @@ Great, thank you.
 [01:52:26] Caller 10:  
 I want to tell you that I've got a question ask, but first of all, I want to tell you about animals.
 
-[01:52:33] Unknown Speaker 11:  
+[01:52:33] Unknown Speaker 9:  
 Yes.
 
 [01:52:34] Caller 10:  
@@ -1713,13 +1713,13 @@ Tonight.
 [01:52:44] Caller 10:  
 Today, well, actually, the last few days.
 
-[01:52:47] Unknown Speaker 12:  
+[01:52:47] Unknown Speaker 10:  
 Huh.
 
 [01:52:48] Caller 10:  
 Follows me from room to room. She's never done that before. Creeping from the living room into the bedroom to sleep at night. She comes in in little stages, like little sneaking in, you know.
 
-[01:52:58] Unknown Speaker 13:  
+[01:52:58] Unknown Speaker 11:  
 Uh huh.
 
 [01:52:59] Caller 10:  
@@ -2038,7 +2038,7 @@ True.
 [02:07:12] Caller 14 (James):  
 Okay.
 
-[02:07:12] Unknown Speaker 14:  
+[02:07:12] Unknown Speaker 12:  
 What
 
 [02:07:13] Jim Berkland:  
@@ -2107,7 +2107,7 @@ A matter of fact, I've got a call into Richard. I think he's back from Europe, o
 [02:08:44] Jim Berkland:  
 Yeah, he talked me into going back to Wyoming to the Cody Conference a couple years ago, and I gave a paper on the face on Mars, wondering why my other geologic colleagues weren't saying, "Hey, this thing doesn't look natural."
 
-[02:08:53] Unknown Speaker 15:  
+[02:08:53] Unknown Speaker 13:  
 Huh.
 
 [02:08:54] Jim Berkland:  
@@ -2242,7 +2242,7 @@ Helmut Tributsch, and he actually he lectured here at Stanford for a semester, a
 [02:14:34] Caller 16:  
 Would
 
-[02:14:35] Unknown Speaker 16:  
+[02:14:35] Unknown Speaker 14:  
 Yeah.
 
 [02:14:36] Caller 16:  
@@ -2260,7 +2260,7 @@ S C H Tributsch.
 [02:14:48] Caller 16:  
 S
 
-[02:14:48] Unknown Speaker 17:  
+[02:14:48] Unknown Speaker 15:  
 C
 
 [02:14:48] Jim Berkland:  
@@ -2585,7 +2585,7 @@ Houston. Houston.
 [02:32:56] Caller 19 (Melissa):  
 Hi, Melissa. Another fascinating, a very interesting guest, Art. Thank you. As always, I wanted to ask both of you if you are aware that beginning this month, the entire West Coast from Mexico to Seattle will be having a multi-jurisdictional task force exercise. Exercise 140, I think they call it.
 
-[02:33:18] Unknown Speaker 18:  
+[02:33:18] Unknown Speaker 16:  
 Really?
 
 [02:33:19] Caller 19 (Melissa):  
@@ -2723,7 +2723,7 @@ Yes.
 [02:38:57] Caller 20 (Smokin’ Joe):  
 And they have a Fortean Times. I really love that website. It's my favorite.
 
-[02:39:02] Unknown Speaker 19:  
+[02:39:02] Unknown Speaker 17:  
 Huh.
 
 [02:39:05] Caller 20 (Smokin’ Joe):  
@@ -2833,7 +2833,7 @@ Well, keep them small.
 [02:42:14] Art Bell:  
 This program, the one we're doing right now, is going to repeat Sunday night, Monday morning.
 
-[02:42:21] Unknown Speaker 20:  
+[02:42:21] Unknown Speaker 18:  
 Oh. Oh,
 
 [02:42:22] Art Bell:  
