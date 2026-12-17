@@ -1150,22 +1150,22 @@ Last time we did this, Ed, your site went down.
 Now the site's not going to go down anymore. I know who took the site down, and it's not going to go down anymore. We've fixed that. Let me explain what the target is. The target is now. You know that all of much of our security now.
 
 [01:32:14] Art Bell:  
-Wait a hold on, Ed. I've got mindazzle and remote viewing two thousand dot com.
+Wait a minute, hold on, Ed. I've got Mindazzle and `remoteviewing2000.com`.
 
 [01:32:21] Edward A. Dames:  
 Yeah, if you if you hit the if you hit
 
 [01:32:23] Art Bell:  
-The two thousand,
+The 2000?
 
 [01:32:24] Edward A. Dames:  
-If you hit the two thousand dot com,
+If you hit the `2000.com`,
 
 [01:32:26] Art Bell:  
 Okay,
 
 [01:32:26] Edward A. Dames:  
-Okay, that'll take you to the the remote viewing campus.
+Okay, that'll take you to the remote viewing campus.
 
 [01:32:32] Art Bell:  
 Okay, I'm there.
@@ -1489,7 +1489,7 @@ So. Yeah. Lately, it seems like there's just an endless supply of ways. Ed, hold
 Okay. Once again, here's Major Ed Dames.
 
 [01:54:49] Edward A. Dames:  
-If I may, I'd like to announce a new video that is out on. You know that each month, I and my partners put on remote viewing workshops in Los Angeles. And for those of you who can't attend the workshops or want to sign up for one, that there's a video that's produced on day one. It's an eight hour, eight hours condensed into two hours by an Emmy award winning editor. And we just we just completed that, finished that. It comes with a 50 page booklet. It's deproducts this that Mindazzle the remote viewing training kit and our training video and our workshops that we use to generate income to to allow us to do the public service work that we do.
+If I may, I'd like to announce a new video that is out on. You know that each month, I and my partners put on remote viewing workshops in Los Angeles. And for those of you who can't attend the workshops or want to sign up for one, that there's a video that's produced on day one. It's an eight-hour, eight hours condensed into two hours by an Emmy Award-winning editor. And we just completed that, finished that. It comes with a 50-page booklet. It's the products, this, that Mindazzle, the remote viewing training kit, and our training video and our workshops that we use to generate income to allow us to do the public service work that we do.
 
 [01:55:35] Art Bell:  
 Yeah, that's how you make your money.
@@ -1498,37 +1498,37 @@ Yeah, that's how you make your money.
 How we make our money is we
 
 [01:55:39] Art Bell:  
-It's education. So yeah, Mindazzle is exceptionally cool. That I can say we have Mindazzle, and it is everything Ed has turned out is awesomely well done. And Mindazzle is awesomely well done. I mean, really downtown professional stuff. So that much I can assure everybody of. How much is Mindazzle?
+It's education. So yeah, Mindazzle is exceptionally cool. That I can say. We have Mindazzle, and it is everything Ed has turned out is awesomely well done. And Mindazzle is awesomely well done. I mean, really downtown professional stuff. So that much I can assure everybody of. How much is Mindazzle?
 
 [01:56:00] Edward A. Dames:  
-Mindazzle is eighty nine ninety five. The new video is forty nine ninety five, and it is a per pearl of project. It's not as classy as the training kit, but it's packed with a whole lot more information. And like I say, it comes with a fifty-page booklet, training booklet.
+Mindazzle is $89.95. The new video is $49.95, and it is a superlative project. It's not as classy as the training kit, but it's packed with a whole lot more information. And like I say, it comes with a 50-page booklet, training booklet.
 
 [01:56:17] Art Bell:  
 All right, that's a lot. And so, how do they get all or any of this?
 
 [01:56:22] Edward A. Dames:  
-They can order on the telephone, or they can go to the website via your website.
+They can order it on the telephone, or they can go to the website via your website.
 
 [01:56:28] Art Bell:  
-Right, we have your link. But I mean, on the phone. On the
+Right, we have your link. But I mean, on the phone.
 
 [01:56:30] Edward A. Dames:  
-Phone, anytime live operators are at 1-800-441-8547.
+On the phone, anytime live operators are at 1-800-441-8547.
 
 [01:56:40] Art Bell:  
-One eight hundred. Go ahead again.
+1-800. Go ahead again.
 
 [01:56:42] Edward A. Dames:  
-Four four one.
+441.
 
 [01:56:44] Art Bell:  
-Four four one.
+441.
 
 [01:56:45] Edward A. Dames:  
-Eight five four seven.
+8547.
 
 [01:56:47] Art Bell:  
-Eight five four seven. So that's how you make your money.
+8547. So that's how you make your money.
 
 [01:56:49] Edward A. Dames:  
 That is how we make our money. Yes. Additionally, I am a teacher at the Technical Remote Viewing Institute, but that's a professional level institute for people who want to pursue remote viewing as a vocation.
@@ -1537,10 +1537,10 @@ That is how we make our money. Yes. Additionally, I am a teacher at the Technica
 How much information is contained on the tape? I mean, what's in there?
 
 [01:57:06] Edward A. Dames:  
-There's eight hours of instruction. is It's a a very intensive workshop. It's all of the meat of the eight hour workshop on day one of our. It's a two day workshop, and day one is the basic remote viewing skills, and that will allow you to get your feet wet in remote viewing. It's very well well done.
+There's eight hours of instruction. It's a very intensive workshop. It's all of the meat of the eight-hour workshop on day one of our. It's a two-day workshop, and day one is the basic remote viewing skills, and that will allow you to get your feet wet in remote viewing. It's very well done.
 
 [01:57:27] Art Bell:  
-All right. So that's a good deal. All right. The eight hundred number again, folks, is 800-441-8547. That's 1-800-441-8547. Twenty four twenty four seven. I think right.
+All right. So that's a good deal. All right. The 800 number again, folks, is 800-441-8547. That's 1-800-441-8547. 24/7, I think, right?
 
 [01:57:40] Edward A. Dames:  
 Yep, that's correct.
@@ -2057,10 +2057,10 @@ We'll take a look. Again, these are advanced student sessions, and they're perfe
 All right, I want to give you a chance to plug one more time your tapes and whatever else you would like to plug, and give out the number here. We're at the end of the program.
 
 [02:30:26] Edward A. Dames:  
-Okay, great. We have we have monthly remote viewing workshops in Los Angeles, and we have two two fine products: the Mindazzle Remote Viewing Training Kit and any award-winning produced video from our workshop day one. It's eight hours of instruction. The material, and there's a question and answer session at the end with me on some of these topics that we discussed in the Art Bell show. That tape is 49.95 with a 50 page workbook, instruction book, and that's a fraction of the cost of the workshop. And you can get it at 1-800-441-8547.
+Okay, great. We have monthly remote viewing workshops in Los Angeles, and we have two fine products: the Mindazzle Remote Viewing Training Kit and Emmy Award-winning produced video from our workshop day one. It's eight hours of instruction packed with all the material. And there's a question-and-answer session at the end with me on some of these topics that we discussed in the Art Bell show. That tape is $49.95 with a 50-page workbook, instruction book, and that's a fraction of the cost of the workshop. And you can get it at 1-800-441-8547.
 
 [02:31:07] Art Bell:  
-That's a 24 seven number, so they could call it right now or tomorrow or whatever, right?
+That's a 24/7 number, so they could call it right now or tomorrow or whatever, right?
 
 [02:31:11] Edward A. Dames:  
 Correct, and there are live operators there.
