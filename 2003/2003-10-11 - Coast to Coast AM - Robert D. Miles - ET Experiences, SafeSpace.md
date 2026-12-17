@@ -711,10 +711,13 @@ Absolutely. And she even had me take you know take her hand and touch her and fe
 Got you covered. Stay right there. We'll be right back. Robert Miles, Robert D. Miles, is my guest. He was taken aboard a craft and to a briefing. You're about to get the details from the high desert in the middle of the night, moving through the night like a freight train. This is Coast to Coast AM.
 
 [01:03:52] Ross Mitchell:  
-To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`. reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at one seven seven five seven two two seven twelve ninety five. To recharge on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
+
+[01:04:55] Ross Mitchell:  
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies dial 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:05:31] Art Bell:  
-Robert D. Miles took a ride. A moment, you're going to hear all about it. I'm Art Bell in the nighttime. This is Coast to Coast AM. When you get people like Robert, you better listen to them because this is happening all over the world. The kind of thing that happened to Robert is happening all over the world. Robert, when you touched this woman, you said she said, " Go ahead and touch me," and and yourself to make sure you're awake and alert and alive, and you know you are. When you touched her, was she, well, did she appear to your eyes to be human?
+Robert D. Miles took a ride. In a moment, you're going to hear all about it. I'm Art Bell in the nighttime. This is Coast to Coast AM. When you get people like Robert, you better listen to them because this is happening all over the world. The kind of thing that happened to Robert is happening all over the world. Robert, when you touched this woman, you said she said, " Go ahead and touch me," and and yourself to make sure you're awake and alert and alive, and you know you are. When you touched her, was she, well, did she appear to your eyes to be human?
 
 [01:06:08] Robert D. Miles:  
 Yes, she did. Or, or the energy field was was not human, but the but her physical shape was very human and very very solid.
@@ -1523,17 +1526,17 @@ No question about that.
 [01:45:58] Art Bell:  
 All right, I do too. All right, this is a this is quite some story. I I don't know. It's like a cross between Star Trek and well, no, it is Star Trek, sort of. However, the concept of a federation isn't so far-fetched actually, since that's how everything politically develops everywhere. Then why not in the larger worlds that are out there? You'll have to decide for yourself as you listen to Robert, but this is quite some story. From the high desert in the middle of the night, you're listening to Coast to Coast AM.
 
-[01:47:14] Ross Mitchell:  
-Ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach our at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call it on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Costa Coaster M with Art Bell from the Kingdom of Nye.
-
-[01:47:15] Unknown Speaker 3:  
+[01:47:55] Unknown Speaker 3:  
 Want to take a ride?
+
+[01:47:57] Ross Mitchell:  
+Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:48:32] Art Bell:  
 Why it's back? Sometimes you get more of a ride than you expect. Robert D. Miles is my guest, and what began in a kind of an interesting gentle way just took off like a rocket ship, like one just went out of the park in New York, you know. So we'll get back to Robert in a moment.
 
 [01:48:52] Art Bell:  
-All right. In the beginning of the program, I took quite a special effort to, when I first introduced Robert and got him on the air, to sort of take him through what his life had been, what he had done, and the kind of work he had done, which was very normal, and the kind of thing he had done, building boats that was very adventurous and sailing to Hawaii and oh, on and on, all very normal stuff. And however, however, Robert, when you start talking about, you know, Star Trek, Star Wars kind of stuff, and federations and battles between these guys and these guys, and you start getting stuff like Jim here from Littleton, Colorado, who writes, " This guy inhaled a few too many epoxy fumes when he was building those boats. Next thing you know, he's going to tell us the Federation killed Kennedy." Geez, well, you know that's the kind of thing you're going to get. You've got to understand when you start talking about the kind of things you laid out in the last ten minutes or so. You know, people are going to say, " Hey, we're dealing with whack here."
+All right. In the beginning of the program, I took quite a special effort to, when I first introduced Robert and got him on the air, to sort of take him through what his life had been, what he had done, and the kind of work he had done, which was very normal, and the kind of thing he had done, building boats that was very adventurous and sailing to Hawaii and oh, on and on, all very normal stuff. And however, however, Robert, when you start talking about, you know, Star Trek, Star Wars kind of stuff, and federations and battles between these guys and these guys, and you start getting stuff like Jim here from Littleton, Colorado, who writes, " This guy inhaled a few too many epoxy fumes when he was building those boats. Next thing you know, he's going to tell us the Federation killed Kennedy." Geez, well, you know that's the kind of thing you're going to get. You've got to understand when you start talking about the kind of things you laid out in the last ten minutes or so. You know, people are going to say, "Hey, we're dealing with whack here."
 
 [01:50:03] Robert D. Miles:  
 Yeah, I can appreciate those kind of comments, and I'm quite prepared for it, Art.
