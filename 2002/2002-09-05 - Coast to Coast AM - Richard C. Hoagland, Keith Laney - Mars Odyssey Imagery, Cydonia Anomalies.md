@@ -382,7 +382,7 @@ I got it. I got it. Hold on, Richard.
 [00:19:43] Art Bell:  
 Be right back. A city, an entire city, in the Cydonia region of Mars. So not only are we going, I guess, saying the face is artificial, but we're saying it's part of something much, much bigger-an entire city beneath the surface of Mars.
 
-[00:20:33] Ross Mitchell:  
+[00:20:33] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, from west of the Rockies, at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:21:57] Art Bell:  
