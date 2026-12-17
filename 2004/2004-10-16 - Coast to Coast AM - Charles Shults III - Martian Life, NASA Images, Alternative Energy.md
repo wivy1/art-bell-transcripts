@@ -67,7 +67,7 @@ Well, I'll tell you, Texas. All right, thank you very much. Texas really is a pl
 Hey, Art. How you doing? That was good news about your friends
 
 [00:17:34] Art Bell:  
-There. It is.
+It is.
 
 [00:17:35] Caller 2 (Stephen):  
 Look here. There was a strange note in today's newspaper here in Columbus, Georgia. By the way, this is Stephen. About a guy that watched The Day After Tomorrow, after drinking nine or ten beers and seeing the movie, decided to set his own house on fire instead of the world was coming to an end.
@@ -100,7 +100,7 @@ This is Rick calling from Wichita, Kansas.
 Yes, Rick.
 
 [00:27:21] Caller 3 (Rick):  
-And I've been searching for an outlet to ask a question, and I figure you're the foremost authority of it. What I'm wondering about is, I think that there are there is proof of extraterrestrials, and I think it's just the opposite of what the government says. The government says that we as a nation couldn't handle it if they told us the truth. Indeed, if there was ET out there, and the proof is found in the Bible, and the proof is that First Corinthians fifteen forty says there are also celestial.
+And I've been searching for an outlet to ask a question, and I figure you're the foremost authority of it. What I'm wondering about is, I think that there are there is proof of extraterrestrials, and I think it's just the opposite of what the government says. The government says that we as a nation couldn't handle it if they told us the truth. Indeed, if there was ET out there, and the proof is found in the Bible, and the proof is that 1 Corinthians 15:40 says there are also celestial bodies.
 
 [00:27:54] Art Bell:  
 Please, I don't allow a quoting of the Bible here. So just give me the gist.
@@ -328,7 +328,7 @@ I know, and it's just an amazing thing to me. So many people have come to me and
 Why?
 
 [00:50:17] Charles Shults III:  
-And it's all in the nature of the agreement they have signed. They're not allowed to speak without the permission of NASA. And the point that I that comes to mind here is NASA is not a private space industry, as we've often been told. It is a division of the government. And if you just go to their website, everything ends in . Gov. Right. They're very clearly a part of the government. So their reasons are inscrutable at this point, and I have no idea what they're doing or why they're holding out on this. But it's very clear there is life on Mars. There was life on Mars. There's water and there's fossils.
+And it's all in the nature of the agreement they have signed. They're not allowed to speak without the permission of NASA. And the point that I that comes to mind here is NASA is not a private space industry, as we've often been told. It is a division of the government. And if you just go to their website, everything ends in .gov. Right. They're very clearly a part of the government. So their reasons are inscrutable at this point, and I have no idea what they're doing or why they're holding out on this. But it's very clear there is life on Mars. There was life on Mars. There's water and there's fossils.
 
 [00:50:46] Art Bell:  
 Well, wait a minute. Those are two separate things. I think it is clear that there was life on Mars. Now there is life on Mars. That's a whole horse of a different color.
@@ -337,7 +337,7 @@ Well, wait a minute. Those are two separate things. I think it is clear that the
 That's true. And you know, one of the most interesting pieces of evidence has also apparently been silenced. There's a fellow by the name of Formisano, and I know that Richard C. Hoagland has discussed him in the past, who found traces of ammonia and methane in the Martian
 
 [00:51:08] Art Bell:  
-Atmosphere. That's right.
+That's right.
 
 [00:51:10] Charles Shults III:  
 He was scheduled last July to make a release about the ammonia findings, and he was essentially silenced. And then he did emerge with a paper on the methane and how it could be produced underground through volcanic methods, or how it could be the product of biological processes. And to show some interest in the methods of methane being emitted from the ground is you know one of the things that you've got to pursue. Where does the methane come from? He's got evidence of geysers that completely backs up what I found. And so at this point, there are people who are making findings that corroborate this-that there must still be biological activity-and the evidence of water has been there all along.
@@ -388,7 +388,7 @@ Maybe anti-pareidolia. Anyway, that's something to think about.
 Yeah.
 
 [00:56:01] Charles Shults III:  
-Because obviously, when you look at a fossil, you know what it's made of, you know the environment it's in, and the conditions that were there in the past. And all the fossils fit together into the same sort of context. They lived in the same environment, and there's a very strong case for it being exactly what you see it
+Because obviously, when you look at a fossil, you know what it's made of, you know the environment it's in, and the conditions that were there in the past. And all the fossils fit together into the same sort of context. They lived in the same environment, and there's a very strong case for it being exactly what you see it is.
 
 [00:56:16] Art Bell:  
 What are the implications? Assuming that NASA suddenly announced that yes, irrefutably these are photographs of life, and frankly we have the signs that there's probably continued life on Mars even now. What would the implications be?
@@ -466,7 +466,7 @@ It looks exactly like one of those, and it's embedded in the white portion of th
 So the implication is they're tampering with photographs. They are
 
 [01:03:08] Charles Shults III:  
-Indeed tampering with images. Now I looked at other images taken by the navigation cameras on the same Sol, wondering what it might be if they were trying to hide something. What it might be.
+They are indeed tampering with images. Now I looked at other images taken by the navigation cameras on the same Sol, wondering what it might be if they were trying to hide something. What it might be.
 
 [01:03:20] Art Bell:  
 Yes.
@@ -970,7 +970,7 @@ Oh God.
 She has got bleeding on her brain, and I would like everyone to pray, if you wish, for Anne tonight because we are in desperate straits. The good news is she is still conscious. Her blood pressure is normal, so they think the bleeding is not continuing. If you are, however, connected in the official capacity with the Kaiser Permanente Hospital in Los Angeles at Sunset and Vermont, and there's anything you can do to help speed up the process of getting her into surgery, please call the hospital and do that.
 
 [01:50:43] Art Bell:  
-What is that you're facing? Is is it surgery?
+What is that you're facing? Is it surgery?
 
 [01:50:46] Whitley Strieber:  
 It has to be surgery to remove the blood and another CAT scan to find out whether or not the bleeding is continuing. And the thing is that this needs to be done quickly, but it's quite slow, and so if there's anyone out there who can speed it up, do not call them unless you are officially connected with the hospital and know the right numbers to call. There's no sense in calling the main number. Do not come to the hospital because we're really not able to do anything about that. But I love you and all of you, and the bond is very deep, you know, with us and you.
@@ -1042,7 +1042,7 @@ That's really fascinating. That's the most efficient way to convert the sunlight
 That's right. Boil water.
 
 [01:56:03] Art Bell:  
-Oh, be damned! I mean, that does go back a ways, you know, early steam boilers, and here it would be the most efficient way to do it in space. That's amazing. You would think there would be a tremendous, somehow, there'd be a tremendous, well, maybe not. I mean, you'd heat, you'd have boiling water, you'd drive a turbine, you'd create immense amounts of electricity, and then, and then, what?
+I'll be damned! I mean, that does go back a ways, you know, early steam boilers, and here it would be the most efficient way to do it in space. That's amazing. You would think there would be a tremendous, somehow, there'd be a tremendous, well, maybe not. I mean, you'd heat, you'd have boiling water, you'd drive a turbine, you'd create immense amounts of electricity, and then, and then, what?
 
 [01:56:29] Charles Shults III:  
 And then you run microwave generators or infrared lasers, and you beam it to the ground. Now, an interesting note here is that we can reduce the mass of the generators greatly by going to superconductors, and those are now commercially available for many applications, so we can reduce a lot of the weight we would have to put into space by using superconductor generators. And the beauty of this system is, since Mylar plastic weighs almost nothing, it's thinner than the wrapper of a candy bar, then the area of sunlight you collect can be absolutely huge, hundreds of square kilometers, and weigh very, very little. So the main area of collection is the tiniest part of your mass. The generator weighs the most, and its capacity can be increased by going to superconductors.
@@ -1174,10 +1174,10 @@ Well, let me ask you a question. Suppose somebody like Burt Rutan, or somebody w
 Well, that would depend completely on whether they felt that this new source of transportation and energy would be a positive or negative thing for their means of operating.
 
 [02:03:40] Art Bell:  
-I would. Their
+I would. Their means of operating?
 
 [02:03:42] Charles Shults III:  
-Means of operating. You see where I'm going?
+You see where I'm going?
 
 [02:03:44] Art Bell:  
 Yes. Yes.
@@ -1402,7 +1402,7 @@ How you doing this evening?
 Evening. Just fine, sir. What's up?
 
 [02:19:53] Caller 11:  
-I would really like him to give me an answer on the direction Tesla took, if he could. I love his space program, but the direction Tesla took with the tower, and you're intent in the backyard, it collects energy somehow, naturally in our atmosphere.
+I would really like him to give me an answer on the direction Tesla took, if he could. I love his space program, but the direction Tesla took with the tower, and your antenna in the backyard, it collects energy somehow, naturally in our atmosphere.
 
 [02:20:09] Art Bell:  
 All right, sure. We'll explore that. Why not? Let's start with Tesla, Sir Charles.
@@ -1540,7 +1540,7 @@ Well, actually, most of my research lately has been concentrating on Mars, and o
 So there's no way I can help you by trying to help you sell a book because you actually
 
 [02:33:21] Charles Shults III:  
-You could. I have thought about that. When you have a message, it's hard to get out. You write a book because then people pay you for the privilege of listening to what you have to say.
+Actually, you could. I have thought about that. When you have a message, it's hard to get out. You write a book because then people pay you for the privilege of listening to what you have to say.
 
 [02:33:29] Art Bell:  
 That's right.
@@ -1624,7 +1624,7 @@ Uh huh.
 If we go to superconductors, shield them and run them underground or something, we won't have those losses.
 
 [02:37:28] Art Bell:  
-Fascinating. Line, you're on the air with Sir Charles Shults. Hello.
+Fascinating. International line, you're on the air with Sir Charles Shults. Hello.
 
 [02:37:34] Caller 13:  
 Hi.
@@ -1705,7 +1705,7 @@ As a matter of fact, I think it was the serial number five that I had.
 Wow. Well, okay. So you think the rock guys have taken over, and the life people have been just the biology people have been shuffled aside.
 
 [02:41:36] Caller 14:  
-And you know those rock guys, they like to go out and tap, tap, tap, and sniff around, and all they think of are rocks, rocks, rocks.
+And you know those rock hounds, they like to go out and tap, tap, tap, and sniff around, and all they think of are rocks, rocks, rocks.
 
 [02:41:42] Art Bell:  
 They yeah, they name them after cartoon characters.
@@ -1783,7 +1783,7 @@ Over time, yes, you would replace those panels. But understand, you're manufactu
 It is. I just, I you know, I've tried to shoot, and other than Sunstroke and you know, imagination, imaginings like that, I see no downside to this,
 
 [02:44:32] Charles Shults III:  
-And nor do I. It's an amazing technology, and it should be enforced right now.
+And nor do I. It's an amazing technology, and it should be in force right now.
 
 [02:44:36] Art Bell:  
 Wildcard line, you're on the air with Sir Charles. Hello.
