@@ -5,7 +5,7 @@
 **Topics:** UFOs, Lunar Revelations  
 
 [00:00:26] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's prolific time zones. We cover them all with this program called Coast to Coast AM. I'm Art Bell, and it's an honor to be here with you tonight. As it is an honor to have the guest that I've got coming up right away. That way we'll have a little more time at the back end to get some phone calls in. This is an extraordinary man you're about to hear from. His name is John Lear. He's the son of Bill Lear, the daddy of the Learjet. You know the Learjet, right? In fact, we're going to hear about some of that tonight, and all kinds of topics that trust me you're not expecting. John Lear is quite a guy, and I'll tell you a little story. Actually, it's the truth. Back when I was doing a political talk show, 15 years ago, something like that. I ventured for it at KDWN in Las Vegas, and thought, you know, God, this is getting old. You know, everybody talks about this all the time, and I just I can't do it for another five hours tonight. I used to do a five, even a six-hour show, six nights a week, and I thought I've got to have a break. I've got to talk about something else. This is driving me crazy. And so that's when, that's how all of this got started. John is how it all got started. I interviewed John Lear, and the audience just totally went berserk. I mean, John's been investigating ufology probably longer than any ufologist I know. John's been there a long, long time, out and back again. I mean, he worked for. Well, he'll tell you all about this. But you know, he flew big jets and a big, big jets. And for a long time, he couldn't talk. He was fired once because of his discussion talk about UFOs. He lost some jobs because of that. And so, you know, even the hardiest learn after a while that you open your mouth and you jeopardize your living, and so you close your mouth for a while. And he did for years, many years. John has not said a word. And we did a show here with John a few months ago, which was a smash hit. Well, expect no less tonight. He's really something. In a moment, John Lear. Here from Las Vegas, Nevada, is John Lear. John, welcome to the program.
+From the high desert in the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in the world's prolific time zones. We cover them all with this program called Coast to Coast AM. I'm Art Bell, and it's an honor to be here with you tonight. As it is an honor to have the guest that I've got coming up right away. That way we'll have a little more time at the back end to get some phone calls in. This is an extraordinary man you're about to hear from. His name is John Lear. He's the son of Bill Lear, the daddy of the Learjet. You know the Learjet, right? In fact, we're going to hear about some of that tonight, and all kinds of topics that trust me you're not expecting. John Lear is quite a guy, and I'll tell you a little story. Actually, it's the truth. Back when I was doing a political talk show, 15 years ago, something like that. I ventured for it at KDWN in Las Vegas, and thought, you know, God, this is getting old. You know, everybody talks about this all the time, and I just I can't do it for another five hours tonight. I used to do a five, even a six-hour show, six nights a week, and I thought I've got to have a break. I've got to talk about something else. This is driving me crazy. And so that's when, that's how all of this got started. John is how it all got started. I interviewed John Lear, and the audience just totally went berserk. I mean, John's been investigating ufology probably longer than any ufologist I know. John's been there a long, long time, out and back again. I mean, he worked for. Well, he'll tell you all about this. But you know, he flew big jets and a big, big jets. And for a long time, he couldn't talk. He was fired once because of his discussion talk about UFOs. He lost some jobs because of that. And so, you know, even the hardiest learn after a while that you open your mouth and you jeopardize your living, and so you close your mouth for a while. And he did for years, many years. John has not said a word. And we did a show here with John a few months ago, which was a smash hit. Well, expect no less tonight. He's really something. In a moment, John Lear. Here from Las Vegas, Nevada, is John Lear. John, welcome to the program.
 
 [00:03:22] John Lear:  
 Hi, Art, and a special hello to my friends at the Fantastic Forum.
@@ -80,7 +80,7 @@ But I wanted to fly more, and I couldn't fly because I wasn't qualified as a tes
 So you flew the Learjet for how long?
 
 [00:11:20] John Lear:  
-Well, let's see. I got checked out in '64, so I haven't flown it recently. But that's 40 years. I had 1,800 hours in the airplane, which is not a lot. There are Learjet pilots around with 15 and 20,000 hours of Learjet.
+Well, let's see. I got checked out in '64, so I haven't flown it recently. But that's 40 years. I had 1,800 hours in the airplane, which is not a lot. There are Learjet pilots around with 15,000 and 20,000 hours of Learjet.
 
 [00:11:36] Art Bell:  
 Still, in all, I would imagine the executives that got to fly with you wouldn't have been exactly unhappy to hear that John Lear was flying their Lear.
@@ -101,7 +101,7 @@ Now that kind of thing, John, has just got to be flat out fun. I know it worked,
 You know, I had never been around the world. I knew a little bit about it, but it was exciting for me. And you know, there's only three pilots, so you know, you were either sleeping or flying, which was great. And we went to all these different places, and it was a really exciting flight.
 
 [00:12:39] Art Bell:  
-I know you've won up the Reno Air Show. Excuse me, You've been in the Reno Air Show a lot.
+I know you've won up the Reno Air Show. Excuse me, you've been participating in the Reno Air Show a lot.
 
 [00:12:48] John Lear:  
 Yeah, in 1967, I raced the sport biplane class. In 1968, I raced the Douglas B-26, which is was a medium bomber, and it was the largest airplane ever raced at Reno. And I came in fifth out of six airplanes, having passed a North American P-51. At which point, I understand that there is three fighter pilots that committed suicide off the back of the grandstands, having a bomber pass a fighter. Yeah, that is just a no-no.
@@ -134,13 +134,13 @@ No, no. I'm tired of worrying about the runway incursions. I'm tired about const
 So, huh? You know, it's a gigantic jump from where we are right now to what we're going to talk about, and we need some kind of bridge for those who are just tuning in tonight. And inevitably, there are many, since there are millions, John. They're not going to know your connection to ufology. In a nutshell, what is your connection to ufology? I mean, obviously you're, you know, a mainstream pilot, a test pilot. You're aviation all your life. Where does ufology jump into the middle of that?
 
 [00:14:30] John Lear:  
-I was always kind of interested in it, but I didn't think it was real. As a matter of fact, there's a letter that circulates on the internet that John Andrews, who was the vice president of Testor Corporation and who made the F-117 stealth fighter, he and I used to communicate a lot. As a matter of fact, I'm the one that gave him the original information on the F-117, and we were talking about UFOs one day, and I said, forget it, John, it's not real. And that letter is somewhere on the internet. But what happened? And I was interested in it, but just didn't seem to be any evidence. I walked into a friend's house in nineteen. I think it was eighty five, eighty four, eighty five. And there was a book called Missing Time by Budd Hopkins.
+I was always kind of interested in it, but I didn't think it was real. As a matter of fact, there's a letter that circulates on the internet that John Andrews, who was the vice president of Testor Corporation and who made the F-117 stealth fighter, he and I used to communicate a lot. As a matter of fact, I'm the one that gave him the original information on the F-117, and we were talking about UFOs one day, and I said, forget it, John, it's not real. And that letter is somewhere on the internet. But what happened? And I was interested in it, but just didn't seem to be any evidence. I walked into a friend's house in nineteen. I think it was '85, '84, '85. And there was a book called Missing Time by Budd Hopkins.
 
 [00:15:18] Art Bell:  
 Oh, of course.
 
 [00:15:19] John Lear:  
-And that was- I read that book, and I knew that that was real. I mean, it sent shivers up my spine, and that's what started everything. I was flying out of New York at the time, commuting to New York, and the first thing I did was call up Budd Hopkins and go over to his place. And it was kind of funny because I came off a transatlantic flight at JFK, and we had made I had made an appointment to go to his apartment. I showed up with my flight bag and a huge suitcase, and he said, "What's going on here? How long do you think you're going to be staying?" And I said, "You know, just a few minutes." I said, "I just came from the airport; I have no other place to put this." But I ended up staying a few hours and having dinner with him and his family, and actually going. He did an attempted regression. He said, "For this kind of interest that you have, there had to be something that you know you have to be involved somehow." We didn't find anything then, and never did. I had my suspicions, but that's what started it all. And then, boy, I just you know it was so interesting, one lead after the other, and once I, let's see, that was eighty five, eighty six, eighty seven. I had to have an operation on my foot, and while I was recovering and not flying, I got in my truck and drove around southwestern United States, interviewing and talking to people, you know, who wouldn't talk on the phone. I met the famous Ernie Edwards there at Kirtland Air Force Base.
+And that was- I read that book, and I knew that that was real. I mean, it sent shivers up my spine, and that's what started everything. I was flying out of New York at the time, commuting to New York, and the first thing I did was call up Budd Hopkins and go over to his place. And it was kind of funny because I came off a transatlantic flight at JFK, and we had made I had made an appointment to go to his apartment. I showed up with my flight bag and a huge suitcase, and he said, "What's going on here? How long do you think you're going to be staying?" And I said, "You know, just a few minutes." I said, "I just came from the airport; I have no other place to put this." But I ended up staying a few hours and having dinner with him and his family, and actually going. He did an attempted regression. He said, "For this kind of interest that you have, there had to be something that you know you have to be involved somehow." We didn't find anything then, and never did. I had my suspicions, but that's what started it all. And then, boy, I just you know it was so interesting, one lead after the other, and once I, let's see, that was '85, '86, '87. I had to have an operation on my foot, and while I was recovering and not flying, I got in my truck and drove around southwestern United States, interviewing and talking to people, you know, who wouldn't talk on the phone. I met the famous Ernie Edwards there at Kirtland Air Force Base.
 
 [00:16:50] Art Bell:  
 Okay, so then by then you're really beginning to get interested.
@@ -155,7 +155,7 @@ And how did Clifford impress you? By the way,
 Very, you know, very spooky. I mean, I walked into, you know, I had known him.
 
 [00:17:14] Art Bell:  
-I that this antenna is a transmitter of souls, both sending the new ones and receiving the ones that expire.
+And you believe that this antenna is a transmitter of souls, both sending the new ones and receiving the ones that expire.
 
 [00:17:24] John Lear:  
 Right, and you remember a year and a half ago at the Reno Air Races, an astronaut decked a Japanese reporter that came up and said, "Hey, you guys didn't go to the moon. That's all BS."
@@ -188,7 +188,7 @@ Maybe you're right. Maybe that's what they did. I talked with this.
 We're at a break point. Can you hold on? All right, good. We've got plenty of time. John Lear. Yes, but if you'd really done all that, if you'd really seen all that, touch the moon, wouldn't you remember?
 
 [00:20:54] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:21:36] Art Bell:  
 Mankind an experiment. That's interesting. Can you completely deny the possibility? The possibility, and there is one, you know. That think about it, we are an experiment. And I know I've got a soul because that sax sinks right into it. Be right back. Once again, here's John Lear. All right, John. A lot of questions from the audience, and here's kind of an interesting one from Morgan in Clearwater, Florida. Ask John if a lot of ghosts from Earth are here by their choice as souls because they know not to go to the light after they die, or should I go to the light? Please ask him. Same old question, John. If there is a receiver and transmitter, then perhaps the light that people see and that trip they begin to take is actually to the moon.
@@ -221,7 +221,7 @@ X-Conference?
 Yeah.
 
 [00:25:03] Art Bell:  
-What is
+What is it?
 
 [00:25:05] John Lear:  
 The X-Conference in Washington, D.C.?
@@ -236,7 +236,7 @@ Yeah.
 Oh, okay.
 
 [00:25:13] John Lear:  
-Big disclosure thing, and all the UFO guys are going to talk. There's 32, you know, and they're going to influence Congress and Senate. It's not going to happen for the simple fact that you know they're talking to people who have nothing to do with the cover-up. You take a senator or a congressman, and even if they got interested, let's say that they were high level and had a lot of seniority. Do you think they're going to risk any of their seniority to bring something like UFO to the forefront? Do you think that they're going to hold hearings? Of course not. And even if they did, somebody would approach them and say, "Let's say you were a senator, Art, and he comes and says, 'Art, look, you know this UFO thing. I think that you know it needs to be investigated.' But the guy I work for, and the guy who gives you your clearance as a senator, so that you can learn all you know this secret stuff that you know about, he thinks it's all wacko. So you know we have to appease him now. You know, personally, I think you know there should be an investigation. But at this point in your career, I don't think you can afford to, you know, to irritate my boss because you got your clearance coming. That's the kind of thing that would happen if anybody got any close to doing an investigation on the UFO cover up. And I know Steve Bassett has very good intentions, but there is no way that anything is going to happen.
+Big disclosure thing, and all the UFO guys are going to talk. There's 32, you know, and they're going to influence Congress and Senate. It's not going to happen for the simple fact that you know they're talking to people who have nothing to do with the cover-up. You take a senator or a congressman, and even if they got interested, let's say that they were high level and had a lot of seniority. Do you think they're going to risk any of their seniority to bring something like UFO to the forefront? Do you think that they're going to hold hearings? Of course not. And even if they did, somebody would approach them and say, "Let's say you were a senator, Art, and he comes and says, 'Art, look, you know this UFO thing. I think that you know it needs to be investigated.' But the guy I work for, and the guy who gives you your clearance as a senator, so that you can learn all you know this secret stuff that you know about, he thinks it's all wacko. So you know we have to appease him now. You know, personally, I think you know there should be an investigation. But at this point in your career, I don't think you can afford to, you know, to irritate my boss because you got your clearance coming." That's the kind of thing that would happen if anybody got any close to doing an investigation on the UFO cover up. And I know Steve Bassett has very good intentions, but there is no way that anything is going to happen.
 
 [00:26:40] Art Bell:  
 Well, John, I can tell you this: I know some pretty powerful people who I'm not going to name, but you would know them, and they have made some really big behind the scenes moves to get an investigation going on UFOs. I mean, right into the right places. I wish I could name the names, and someday maybe I will, but not tonight. And every time they get very close, some little hitch develops, and it doesn't get done. Simple as that. I mean, right up to the congressional Senate level. I'm talking about senators.
@@ -257,7 +257,7 @@ So they can have all the conferences they want. It's not going to change anythin
 Oh.
 
 [00:28:11] Art Bell:  
-And you know, he actually very quickly after it, if I recall correctly, said, "Well, when I said if you if all of that was true, Doctor, would you still be for disclosure? Of course not. But all of that's not true." You know, right? Roughly what he said. The light for a moment. We never answered poor Morgan's question here. This is a tough one, Morgan. Now we're asking John Lear's opinion about whether you know go to the light or not.
+And you know, he actually very quickly after it, if I recall correctly, said, "Well, when I said if you if all of that was true, Doctor, would you still be for disclosure? Of course not. But all of that's not true." You know, right? Roughly what he said. Back to the light for a moment. We never answered poor Morgan's question here. This is a tough one, Morgan. Now we're asking John Lear's opinion about whether you know go to the light or not.
 
 [00:28:45] John Lear:  
 Is that the question?
@@ -293,7 +293,7 @@ Huh? So you think that there'd be that all your friends are in the right place?
 Well,
 
 [00:29:25] Art Bell:  
-Or is it the or is it the only? Is the whole? Might as well slam it right here. Is the whole concept of heaven and hell, as we understand them biblically, nothing more than a myth?
+Or is it the only? Is the whole? Might as well slam it right here. Is the whole concept of heaven and hell, as we understand them biblically, nothing more than a myth?
 
 [00:29:39] John Lear:  
 You know, I don't know.
@@ -323,7 +323,7 @@ Yes. Yeah. Yeah, that would seem hell. So you wouldn't? I mean, even with all th
 Yeah, but I never go.
 
 [00:30:31] Art Bell:  
-You never go. You sort of there was a point where you threw your hands up with all of this, and you more or less said, "Well, I've learned all there is to learn about the whole ET question and UFOs, and I'm done.
+You never go. You sort of there was a point where you threw your hands up with all of this, and you more or less said, "Well, I've learned all there is to learn about the whole ET question and UFOs, and I'm done."
 
 [00:30:46] John Lear:  
 No, not that I didn't, not that I hadn't learned all there was to know,
@@ -446,7 +446,7 @@ Yeah, usually they don't know. And I told you the story when Bob and I went down
 I tell you what, we're at a break point, John. You may think of his name during the break. We'll get right back to that. We'll be right back. Middle of the night, past two a.m. Actually. Two a.m. High desert, in the middle of the night, this is Coast to Coast AM.
 
 [00:42:51] Ross Mitchell:  
-With Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:43:32] Art Bell:  
 You know, when considering the manner of our creation and maintenance, this isn't any crazier than listening to a lot of other renditions of the way it happened. Not really. Any of them you listen to are fantastic, beyond belief, hard to grasp, hard to consider, and rejected by many. I understand that. That we are, mankind is an experiment. That there's something on the moon that literally controls, transmits, transports our souls, and that we, our flesh, it's just the container. That's all. Once again, here's John Lear. He's read lots of secret documents. I don't know. He's got. He's certainly got information confirming what these documents say from very high places. For example, General Doolittle. But we're off in some wild country here. We were talking about NASA and how they and what they say, and certainly it is a good story. I mean, it does seem to me, John, as though, gosh, if they had something like that, it would. They'd have all the money they needed to go investigate and all the rest of it. But you're suggesting that at a higher level they already know and have known for a long time what's there and what it means to humanity, and we can't be told about it.
@@ -506,7 +506,7 @@ But here at Tithonia, in the Tithonium Chasma, on the west side of the Valles Ma
 Right.
 
 [00:50:35] John Lear:  
-And go to this one Mars picture, and I'll give you the I'll give you the address of it. You can pull it down yourself, and you can put it in Photoshop 7, and you can magnify it and see the city yourself.
+And go to this one Mars picture, and I'll give you the address of it. You can pull it down yourself, and you can put it in Photoshop 7, and you can magnify it and see the city yourself.
 
 [00:50:51] Art Bell:  
 I have seen a couple of photographs that Richard showed me that I that made me gasp. That showed without question in my mind underground cities. Now even Richard to some degree questions the authenticity of the photograph, or at least you know he's not certain. But when I saw that, I did gasp and I did say, "Oh my God, that is that was a city. That was a city. There's no question about it. If that photograph is authentic, it's a city. I saw that with my own eyes."
@@ -572,7 +572,7 @@ And it said open house, so I swerved in there. I said, "Hey, this is going to be
 Uh huh.
 
 [00:53:39] John Lear:  
-So I'm talking to this one scientist, and I said, "Well, listen, how fast? You know, what is there a speed to gravity?" And he says, "Well, we think it's you know about the speed of light." And I said, "Well, isn't it true that gravity is instantaneous between all planets? And actually, there's two gravities: gravity A and gravity B. And this guy had a Pepsi can in his hand, and he squeezed it so hard he drew blood. And I had my daughter and her husband watching this. So we walked around, looked at some of the exhibits, and then the head of the Naval Observatory was out there getting pictures taken with everybody. And you know, their family would take a you know a picture.
+So I'm talking to this one scientist, and I said, "Well, listen, how fast? You know, what is there a speed to gravity?" And he says, "Well, we think it's you know about the speed of light." And I said, "Well, isn't it true that gravity is instantaneous between all planets? And actually, there's two gravities: gravity A and gravity B?" And this guy had a Pepsi can in his hand, and he squeezed it so hard he drew blood. And I had my daughter and her husband watching this. So we walked around, looked at some of the exhibits, and then the head of the Naval Observatory was out there getting pictures taken with everybody. And you know, their family would take a you know a picture.
 
 [00:54:22] Art Bell:  
 Yes.
@@ -587,10 +587,10 @@ Oh, really?
 Then shortly after that,
 
 [00:54:32] Art Bell:  
-Maybe he had just treated the poor guy wounded himself with a Pepsi can. Shortly after that,
+Maybe he had just treated the poor guy wounded himself with a Pepsi can.
 
 [00:54:38] John Lear:  
-There's this photographer doing leaps and bounds to take pictures of me as we're walking towards the parking lot. I mean, my it was comical. My daughter says, "Dad, what's that guy doing?" You know, and he was hiding behind trees, taking the camera out.
+Shortly after that, there's this photographer doing leaps and bounds to take pictures of me as we're walking towards the parking lot. I mean, my it was comical. My daughter says, "Dad, what's that guy doing?" You know, and he was hiding behind trees, taking the camera out.
 
 [00:54:54] Art Bell:  
 Yes,
@@ -623,10 +623,10 @@ Doesn't seem like science understands gravity all that well at all.
 Yeah, they have a hard time with it, and they also have a hard time that it's instantaneous. But the story I told you that many years ago that once the time that Bob came back from S-4 and he told me about a gigantic weapon that we had, a weapon that was so powerful that it could destroy a continent half the size of South America, and he said that a message was sent to the owners of the Gray, and we'd established they lived more than a thousand light years away. The people who made the Grays, the message was sent to them: either you help us get rid of the Grays, or nobody's going to have her. Meaning, we'd blow ourselves up. And I said, "Well, now, what good is that going to do? Because you know, if they're over a thousand light years away, it's going to be 2,000 light years before we get an answer." And he said, "No, no, they use a gravity phone. Gravity is instantaneous, and if you hook up a phone to it, you know, you can call hundreds of light years away instantaneously."
 
 [00:56:50] Art Bell:  
-That's a fascinating concept. Gravity is instantaneous. Yes. We know the speed of light, but gravity is
+That's a fascinating concept. Gravity is instantaneous. Yes. We know the speed of light, but gravity is instantaneous.
 
 [00:56:59] John Lear:  
-Instantaneous. We'd no way to measure that. That's why we don't know how fast gravity goes propagates.
+We'd have no way to measure that. That's why we don't know how fast gravity goes propagates.
 
 [00:57:07] Art Bell:  
 There wouldn't be a way to measure that, would there? No. The more I think about it. That we have. Right. So the speed of gravity, that you can't even say it has a speed. It's instantaneous. That's fascinating. I've never. I don't think I've ever heard anybody say that before, nor even speak of the speed of gravity, since we don't understand it. But what a concept that it's instantaneous, as in it always is, always was, and always will be. So it's always there. But there is a speed to it. You're suggesting some sort of speed,
@@ -680,7 +680,7 @@ Yeah, I got it in my office. I'm looking at it right now. I mean, in my den, and
 Boy, what a concept! All right, hold on, John. Where the time they are? So gravity is instantaneous. I mean, just try during the break to grasp mentally the concept of instantaneous and what that means. Really, means it was always, it was always, is now, and always will be in a way that would have to be something of the nature of instantaneous, wouldn't it? And that you can use it to communicate, and then perhaps go from point A to point B real quick. This is Coast to Coast AM in the nighttime.
 
 [01:03:19] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:04:53] Art Bell:  
 There's any topic at all more interesting than who we are, how we got to be here, what we're all about. I don't know what it is, and this embraces all of that. My guest is John Lear, son of Bill Lear. Yep, Learjet-type fame, and he sure does have a lot to say about all of that. How we got here, who we are, how we're being manipulated, and a moment ago, I hope you took the opportunity during the break to think about the instantaneous nature of gravity. Well, anyway, if we get element 115 and stabilize it, John, then presumably we'd be on our way toward the kind of travel that you were talking about a little while ago, wouldn't we?
@@ -692,10 +692,10 @@ Well, that's pretty much impossible. But even if we had it and we could stabiliz
 Right. Okay.
 
 [01:06:12] John Lear:  
-And making the container would be some more problem. We're talking, you know, something that's a hundred thousand years ahead of us.
+And making the container would be some more problem. We're talking, you know, something that's 100,000 years ahead of us.
 
 [01:06:20] Art Bell:  
-All right. Something a hundred thousand years ahead of us.
+All right. Something 100,000 years ahead of us.
 
 [01:06:24] John Lear:  
 I may be dead by then.
@@ -710,13 +710,13 @@ Right.
 One of them crashed. And how much do you know about that? I know Doug Noland apparently just passed away, and he was the last living witness to the crash. There,
 
 [01:06:42] John Lear:  
-The only one that we know that was that had said anything, and now Bill Steinman wrote UFO Crash at Aztec, and that came out about maybe 15 years ago, and he did a thorough, extremely thorough investigation of the crash at Aztec, which occurred in 1948, and that was the one that Frank Scully talked about and got so ridiculed over. And I read Steinman's book, and very interesting. And I drove to Aztec myself and looked for Hart Canyon, and I didn't find it at that time. But then about seven or years ago, seven or eight years ago, when I got into mining, there was an old gold miner that did assays out the town, Doug Noland, and I went to his house to get some assays of some of the ore up at the mine, and he was. Let's see, at that time he had to be, you know, 72 or 73.
+The only one that we know that was that had said anything, and now Bill Steinman wrote UFO Crash at Aztec, and that came out about maybe 15 years ago, and he did a thorough, extremely thorough investigation of the crash at Aztec, which occurred in 1948, and that was the one that Frank Scully talked about and got so ridiculed over. And I read Steinman's book, and very interesting. And I drove to Aztec myself and looked for Hart Canyon, and I didn't find it at that time. But then about seven or years ago, seven or eight years ago, when I got into mining, there was an old gold miner that did assaying south of town, Doug Noland, and I went to his house to get some assays of some of the ore up at the mine, and he was. Let's see, at that time he had to be, you know, 72 or 73.
 
 [01:07:40] Art Bell:  
 Right.
 
 [01:07:41] John Lear:  
-And after visiting him for two or three times, he said we were sitting at the kitchen table. He said, "You know, John, I've never told anybody this." He said because we were sworn secrecy, but I know you do a little lecturing on UFOs, and I just wanted to tell you I was there at what they call the crash at Aztec, and I said, "Really?" And they said, "Tell me about it." He said, "I worked for El Paso Natural Gas." He said we were laying a trench in Largo Canyon, and he said there was five of us, and he said this flying saucer came in, zoomed across over our heads, and crashed maybe a couple hundred feet away from us. And he said we all walked over there. And he said it was five hours before the military got there, so we had enough time to look at everything and see the whole thing. He said there was a hole in the porthole. He said it was about the size of a half a dollar. He said we looked in there and there was kind of a little console, and two of the bodies were leaning over the console, charred, just laying there. I said what size were they? And he said oh about three feet. And I said what did they look like? He said exactly like us. And I said what color were they?" And he said, "Well, they were burned. They were a chocolate, chocolate brown, burned color." And he said, "We spent a lot of time. He said looking in there. He said we went and got an acetylene torch to see if we could make that hole bigger to get inside the thing. But he said the acetylene torch for you know ten minutes on that thing didn't even make it warm."
+And after visiting him for two or three times, he said we were sitting at the kitchen table. He said, "You know, John, I've never told anybody this." He said because we were sworn secrecy, but I know you do a little lecturing on UFOs, and I just wanted to tell you I was there at what they call the crash at Aztec, and I said, "Really?" And they said, "Tell me about it." He said, "I worked for El Paso Natural Gas." He said we were laying a trench in Largo Canyon, and he said there was five of us, and he said this flying saucer came in, zoomed across over our heads, and crashed maybe a couple hundred feet away from us. And he said we all walked over there. And he said it was five hours before the military got there, so we had enough time to look at everything and see the whole thing. He said there was a hole in the porthole. He said it was about the size of a half a dollar. He said we looked in there and there was kind of a little console, and two of the bodies were leaning over the console, charred, just laying there. I said what size were they? And he said oh about three feet. And I said what did they look like? He said exactly like us. And I said, "What color were they?" And he said, "Well, they were burned. They were a chocolate, chocolate brown, burned color." And he said, "We spent a lot of time. He said looking in there. He said we went and got an acetylene torch to see if we could make that hole bigger to get inside the thing. But he said the acetylene torch for you know ten minutes on that thing didn't even make it warm."
 
 [01:09:24] Art Bell:  
 Yeah, but going back exactly like us, but no more than three feet
@@ -734,7 +734,7 @@ That's all. Right. And that would match up with a story we heard that some witne
 Right.
 
 [01:10:14] John Lear:  
-So they watched him take this thing apart. He said, "I said, well, how do they do it?" He said, "They borrowed some of our. He had a name for it. It might have been welding rod or something to make a long, maybe twelve foot long, kind of a poker, and he said they put it into the hole in the window, and they knew exactly where to push. And when they did, he said, "John, the thing opened up just like the craft in The Day the Earth Stood Still." The bottom came out, and a pie section raised. He said they went in, they took the bodies out, and he said then we watched him disassemble this thing, and he said it disassembled in pie sections, and apparently they knew exactly how to do it.
+So they watched him take this thing apart. He said, "I said, well, how do they do it?" He said, "They borrowed some of our." He had a name for it. It might have been welding rod or something to make a long, maybe twelve foot long, kind of a poker, and he said they put it into the hole in the window, and they knew exactly where to push. And when they did, he said, "John, the thing opened up just like the craft in The Day the Earth Stood Still." The bottom came out, and a pie section raised. He said they went in, they took the bodies out, and he said then we watched him disassemble this thing, and he said it disassembled in pie sections, and apparently they knew exactly how to do it.
 
 [01:11:01] Art Bell:  
 So they had this was obviously not their first crash retrieval,
@@ -773,7 +773,7 @@ But you think he knew a whole lot more than?
 Oh yeah, yeah, he did.
 
 [01:14:13] Art Bell:  
-With regard to the MJ-12 were, in fact, there were all kinds of references, actually, from the government indicating that you know there really was something to those documents. I got a call from somebody recently who made a couple of notations to me that showed that there really had been a full investigative, you know, that it really had gone through our government. The whole mess had, and this is a very sensible person who believes they're absolutely real as well.
+With regard to the MJ-12 documents, they were, in fact, there were all kinds of references, actually, from the government indicating that you know there really was something to those documents. I got a call from somebody recently who made a couple of notations to me that showed that there really had been a full investigative, you know, that it really had gone through our government. The whole mess had, and this is a very sensible person who believes they're absolutely real as well.
 
 [01:14:52] John Lear:  
 Yeah, I think the Robert Cutler document was a good proof of that, and that was the only document that's ever surfaced that actually had Special Studies Group, and I think it mentioned MJ-12, whatever it was. That was a good one.
@@ -809,7 +809,7 @@ But not without a price.
 Oh yeah,
 
 [01:16:38] Art Bell:  
-Not without a big price. Somebody sent me an email that I want to read to you and see if you have a response to it. Abductions occur on a daily basis throughout the United States to at least 10% of the population. That was said to be a quote from you. This person says, "Do the math. 10% of the current U.S. population is about 28 million. If that many have been abducted over the past 50 years, that comes to 560,000 per year on average. That averages to 46,666 per month, which comes to about 1,555 a day. And none of them raise a red flag anywhere. Are there 1,555 craft taking one person each day for a period of 50 years? Nobody noticed.
+Not without a big price. Somebody sent me an email that I want to read to you and see if you have a response to it. Abductions occur on a daily basis throughout the United States to at least 10% of the population. That was said to be a quote from you. This person says, "Do the math. 10% of the current U.S. population is about 28 million. If that many have been abducted over the past 50 years, that comes to 560,000 per year on average. That averages to 46,666 per month, which comes to about 1,555 a day. And none of them raise a red flag anywhere. Are there 1,555 craft taking one person each day for a period of 50 years? Nobody noticed?"
 
 [01:17:23] John Lear:  
 Yes.
@@ -872,7 +872,7 @@ Yes, I'm looking around. We I saw one or two, and then she stood up on the hood 
 Brazel?
 
 [01:20:26] John Lear:  
-Brazel, Mac Brazel, and we go down maybe 10, 15 miles, and we went into a rancher, and we asked him if he knows anything about the dead cows. He said, "Yeah, they died of whatever it was. I forget." We went to Linda. So anyway, we go down and see Clifford Stone. She goes back home. I go back home, and she called later, and she said, "You know, I checked with a veterinarian, and he said there's no possible way it could have been that disease because he told me the vet told me that there would have been a cordon around that place a ten miles if that had been so. Now, let me make it clear that there were no typical animal mutilation type deals like eyeballs carved out or you know they were just dead.
+Brazel, Mac Brazel, and we go down maybe 10, 15 miles, and we went into a rancher, and we asked him if he knows anything about the dead cows. He said, "Yeah, they died of whatever it was. I forget." We went to Linda. So anyway, we go down and see Clifford Stone. She goes back home. I go back home, and she called later, and she said, "You know, I checked with a veterinarian, and he said there's no possible way it could have been that disease because he told me the vet told me that there would have been a cordon around that place of 10 miles if that had been so." Now, let me make it clear that there were no typical animal mutilation type deals like eyeballs carved out or you know they were just dead.
 
 [01:21:14] Art Bell:  
 They were just dead. Well, that's a continuing gigantic mystery, as would be the crop circles. Obviously, some are hoaxed, and absolutely obviously, many are not. Any thoughts on crop circles? I range from testing you know space-based lasers and that sort of thing to aliens. Myself, in my thinking, and I suppose most people who think about this do are just simply an anomaly of nature, or some kind of message from the Earth itself. I don't know.
@@ -908,13 +908,13 @@ Yeah, it was a three-dimensional moving display of you know a photograph.
 What it would have, what would it be like? I guess something like that. Anyway, they didn't really get cameras in there. All right, we'll take a break here at the bottom of the hour and start take calls for John Lear. I want a time at the end here, and we'll have plenty of it for your calls with John. I'm Art Bell.
 
 [01:25:57] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies. Call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies. Call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:26:38] Art Bell:  
 I kind of feel like this song. Who am I to disagree? And sweet dreams are made of this. Who am I to disagree? Really, who am I to disagree? That we're an experiment. That the moon was towed there for us. That on the moon there's a machine that trades or transmits and receives souls. Who am I to disagree? There's no absolute proof, but there, you know, there's some pretty strong indications that some things on the moon that somebody doesn't really want to talk about. For me, that's indisputable. Somebody says you ought to play that song. All right, everyone's going to the moon. John, welcome back.
 
 [01:27:35] John Lear:  
-Thanks. I just want to mention all the guys at the Steady Team Art Bell wanted to say hello.
+Thanks. I just want to mention all the guys at the SETI Team Art Bell wanted to say hello.
 
 [01:27:40] Art Bell:  
 Oh, that's nice. Boy, you're all over the internet, aren't you?
@@ -1250,7 +1250,7 @@ Yeah.
 Okay.
 
 [01:44:01] John Lear:  
-And when I first started to bring to his attention all this stuff on the moon, he wrote this statement that says, "I, Bob Lazar, promise to kill myself if any of John's moon stuff is true." Signed, Bob Lazar, August 23rd, 1986. Okay, now here's a statement on August 5th, 1998, after showing him the parking garage on the top of Copernicus. It's a three that you know. I'm just kidding. It's a three-story. It looks like a three-story building with a ramp on the side of it.
+And when I first started to bring to his attention all this stuff on the moon, he wrote this statement that says, "I, Bob Lazar, promise to kill myself if any of John's moon stuff is true." Signed, Bob Lazar, August 23rd, 1996. Okay, now here's a statement on August 5th, 1998, after showing him the parking garage on the top of Copernicus. It's a three that you know. I'm just kidding. It's a three-story. It looks like a three-story building with a ramp on the side of it.
 
 [01:44:34] Art Bell:  
 Okay,
@@ -1259,10 +1259,10 @@ Okay,
 But he says I Bob. And this is August 5th, 1998. About two hours, two years later. I Bob Lazar, in return for not having to honor my commitment to kill myself if any of John's moon stuff was true, do freely admit that the object in the crater Copernicus on the moon, saved as apple crate, is a box which I don't know what is doing there. Signed Bob Lazar.
 
 [01:45:01] Art Bell:  
-John, you really have those two but documents, Bob. You know, Bob. Of course, I have interviewed now many times. He is the
+John, you really have those two documents from Bob? You know, Bob. Of course, I have interviewed now many times.
 
 [01:45:15] John Lear:  
-Skeptic of all skeptics.
+He is the skeptic of all skeptics.
 
 [01:45:16] Art Bell:  
 Well, he absolutely is.
@@ -1280,7 +1280,7 @@ Sure.
 Hold on, we're at the top of the hour. My guest is John Lear. I had no idea those documents existed.
 
 [01:47:12] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies. Call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:48:27] Art Bell:  
 It is, and we are discussing the almost unimaginable, aren't we? That it might not be as we all thought. That it might be something else entirely. That we, our souls, might be something other than what we have thought them to be. At least you have to hold the doubt, certainly as a possibility. And when you look at the U.S. space program, you have to wonder about a lot of things. I'm putting you together with John Lear coming up next. I've got to admit the atmosphere on the moon thing got me, John. If there was atmosphere on the moon, then there would be transmission of sound, wouldn't there?
@@ -1448,7 +1448,7 @@ And the only thing I was wondering is is it'd sure be interesting if that was li
 Yes, but all you can do is speculate about so many craft in our atmosphere. I mean, obviously some percentage of them are probably, you know, government test programs, government planes, government whatever. But an awful lot of it, obviously, also is not. So we are being visited, and the great question is, why? You can't answer that one. Who? You can only partially answer that one because it would appear to be a whole different group of people visiting us, John.
 
 [01:58:11] John Lear:  
-Yeah, as I as I've said many times, I estimate there must be at least 80 different species, and I base that on the different types of aliens that the people have seen, the different types of craft.
+Yeah, as I've said many times, I estimate there must be at least 80 different species, and I base that on the different types of aliens that the people have seen, the different types of craft.
 
 [01:58:28] Art Bell:  
 All it does is beg questions. Are they fighting with each other? Are they simply all observing us?
@@ -1631,7 +1631,7 @@ I never thought about it that way, but yeah, now that you mention,
 What is it's like a religious belief system, John? There's no question about it. All right, hold tight. We're at the bottom of the hour. This is Coast to Coast AM.
 
 [02:09:28] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:10:08] Art Bell:  
 It's funny. Years ago, when I first interviewed John, we then tended to talk about an awful lot of hardware. You know, the hardware aspect of all of this, the gravity amplifiers, the manner of space travel, just UFO sightings, that sort of thing. And toward the end of that series of interviews that I did with John, he began to talk about human beings as containers, and that's kind of where we left it. He said, "You know, I do you know more? Yes. Well, I'm not going to tell you about that because you wouldn't believe it, or it's too crazy, or whatever." Well, tonight the rest of the story has sort of unwound, and to me it does add up to a belief system, a kind of a belief system. It replaces for John obviously what many Christians believe to be the reason that we're here, and all the rest of it. And I wonder if John finds it to be a satisfactory belief system. If he's satisfied, comforted by the knowledge that. Well, he obviously believes this. I wonder if it is satisfying. It is interesting. All those years ago, that's kind of where we left off, and I just sort of understood tonight that I'm hearing the rest of the story, the whole rest of the story, and it does amount to a belief system, as Christians believe what is said in the Bible. You, John, obviously, from all the reading and research you've done, you believe this. So, I guess the question is: Are you? Do you find what you believe to be true about our nature, and all you've said tonight. Do you find that a satisfying?
@@ -1640,7 +1640,7 @@ It's funny. Years ago, when I first interviewed John, we then tended to talk abo
 It works for me. I'm certainly not, you know, trying to sell it to anybody else. I don't have any videotapes to sell. I don't have a website. I know. Not selling a book. I don't intend to write a book. However, if I did write a book, the name of it would be "The First Hundred Dumbest Things I Ever Did in an Airplane." But I'm not going to be writing that for a while.
 
 [02:12:28] Art Bell:  
-Yeah, Jim Fastblast made the following from L.A. Art: If what John is saying is true, why love? Why live? Why should we strive for something that's merely a facade or distraction? So we wouldn't find out that we're merely containers for some alien race. Why not just die and end the experiment?
+Yeah, Jim Fast Blasted me the following from L.A.: "Art, if what John is saying is true, why love? Why live? Why should we strive for something that's merely a facade or distraction? So we wouldn't find out that we're merely containers for some alien race. Why not just die and end the experiment?"
 
 [02:12:53] John Lear:  
 Well, certainly that's been an old a question that's been asked for many hundreds and thousands of years. Why live? I can't answer that except you know I just enjoy life. I love going up to the mine. I love riding around in the countryside. In two weeks, the hills of Gold Butte are going to explode with color and flowers, and it's just going to be just a wonderful time of the year, which I look forward to. So you know I can't help anybody else.
@@ -1916,7 +1916,7 @@ Okay, thank you.
 Take care, John. That's John Lear, son of Bill Lear, and yes, a lot of what you heard tonight is very strange and amounts to a belief system of his own, doesn't it? But the purpose of this program is to get you thinking about things that you don't normally think about. That's what we're here for. It doesn't mean that you adopt, believe, or grasp anything necessarily, or that you must grasp anything that is said here. But no other forum gives people the opportunity to be exposed to this kind of information. Strange as much of it may seem to you, there just simply is not another forum that will allow this kind of exploration. So I'm happy to have brought you John. We'll do so again, and glad that he continued the rest of the story, as Paul would say tonight, because believe me, about a decade or better ago now, John left me at about that point that told that our bodies were nothing but containers. Tonight, we found out much more about for what, how it happens, where it comes from, at least in the most immediate. Our moon from the high desert. Y'all have a great week ahead with George. I'm Art Bell. Good night.
 
 [02:28:57] Art Bell:  
-For those of you don't know, that's Crystal Gayle, of course, singing this song, which she sang for me. She's a beautiful woman in all ways that one can name, inside and out. And it's quite a piece of music. I'm getting endless requests of, but where can I get it? Honestly, folks, I don't know. Maybe on an album coming out soon. Anyway, why don't you know? That's Crystal Gayle with a beautiful, beautiful voice from the High Desert. Good night.
+By the way, for those of you who don't know, that's Crystal Gayle, of course, singing this song, which she sang for me. She's a beautiful woman in all ways that one can name, inside and out. And it's quite a piece of music. I'm getting endless requests of, but where can I get it? Honestly, folks, I don't know. Maybe on an album coming out soon. Anyway, I wanted you to know that's Crystal Gayle with a beautiful, beautiful voice from the High Desert. Good night.
 
 [02:47:06] John Lear:  
 Walked into his house there, and at that time he looked out the back. He said, "See that black car?" And this black car sped away. He said, "They've always got me under surveillance, and just you know, little things like that happening all the time."
@@ -1961,7 +1961,7 @@ Well, first of all, on this, you have to cut to the chase right from the beginni
 Okay, well, see, that's a really good one right there, and an example of exactly what I'm talking about. That's sort of a creation-like statement, isn't it? How the moon got here didn't bounce out of the Pacific. They don't match up. It was towed here, towed here. That's a very creation-like statement, isn't it? So, in a moment, we'll ask where that knowledge comes from.
 
 [02:52:43] Ross Mitchell:  
-Area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:53:25] Art Bell:  
 The moon was towed here. God, that's a great statement. Great. We're going to explore it in a moment with John Lear, son Bill Lear, who of course brought us all the Learjet, or at least some of us. I'm Art Bell in the middle of the night. Coast to Coast AM underway once again. The moon was towed here, John. Okay, you're back on. That's a heck of a thing to say. The moon was towed here, and it implies. I guess what I'd like to know is how have you come to believe this to be so?
@@ -1979,7 +1979,7 @@ That was what started me on figuring out the experiment.
 Gotcha.
 
 [02:54:47] John Lear:  
-Then I read that both Democritus and Anaxagoras taught that there was a time when the Earth was without moon. Aristotle also taught that. He taught that Arcadian Greece, before being inhabited by the Hellenes, had a population of aborigines that occupied the land before there was a moon in the sky above the Earth, and for this reason they were called the Proselenes. And then there was a time when there was two moons, and of course now there's only one. So that started me. If there was in recorded here, in recorded history of man, there was a time when there was no moon there. So, then I read the book Ring of Saturn and Norman Bergrun started talking about the machines big enough to put the moon into orbit around the Earth.
+Then I read that both Democritus and Anaxagoras taught that there was a time when the Earth was without moon. Aristotle also taught that. He taught that Arcadian Greece, before being inhabited by the Hellenes, had a population of aborigines that occupied the land before there was a moon in the sky above the Earth, and for this reason they were called the Proselenes. And then there was a time when there was two moons, and of course now there's only one. So that started me. If there was in recorded here, in recorded history of man, there was a time when there was no moon there. So, then I read the book Ringmakers of Saturn and Norman Bergrun started talking about the machines big enough to put the moon into orbit around the Earth.
 
 [02:55:40] Art Bell:  
 But anyway, presumably, then our government is well aware through whatever means they had to get this information: extraterrestrial bodies, contact, all the rest of it. Somehow, our government is fully aware of what humans are. We're an experiment.
@@ -2117,13 +2117,13 @@ There'll be something to, you know. At this point, you know, I'd like to tell yo
 Yes, sir.
 
 [03:06:20] John Lear:  
-These guys went to the moon. They saw all that stuff, and then they were told by NASA, under threat of, you know, receipt of pension and everything else, that they better not talk about it. And they, for the most part, all kept their mouths shut for, you know, how long has it been? Thirty-five years. And if you can just imagine yourself seeing something so astounding as all these structures on the moon, and then being told you can't talk about it.
+These guys went to the moon. They saw all that stuff, and then they were told by NASA, under threat of, you know, receipt of pension and everything else, that they better not talk about it. And they, for the most part, all kept their mouths shut for, you know, how long has it been? 35 years. And if you can just imagine yourself seeing something so astounding as all these structures on the moon, and then being told you can't talk about it.
 
 [03:06:50] Art Bell:  
-Okay, you know yourself, John. That doing four hours on a radio program like this, you said so before the show. You're a little nervous. Everybody's nervous, but you know after a while that goes away. And I interviewed Dr. Mitchell, actually many times, Edgar Mitchell, and the damnedest thing, doggoneest thing, John, you know, a couple of hours we were talking. I think Hoagland was there, as a matter of fact, and Hoagland started talking about all the stuff that was on the moon, and Edgar Mitchell, and then Hoagland said something like, "Want you to tell me? I mean, being on the moon is an emotional, lifetime, incredible experience. Describe your emotions and your thoughts when you were walking on the moon. And there was a long pause, and Dr. Mitchell came back and he said, "You know, it's really strange." And now I'm paraphrasing, but I'm very close. It's really strange. I should remember everything in such stark detail, but my memory of what I felt and what I was seeing-it's all kind of foggy, and I don't remember how I felt. And I thought, "Whoa, was that a weird response?"
+Okay, you know yourself, John. That doing four hours on a radio program like this, you said so before the show. You're a little nervous. Everybody's nervous, but you know after a while that goes away. And I interviewed Dr. Mitchell, actually many times, Edgar Mitchell, and the damnedest thing, doggoneest thing, John, you know, a couple of hours we were talking. I think Hoagland was there, as a matter of fact, and Hoagland started talking about all the stuff that was on the moon, and Edgar Mitchell, and then Hoagland said something like, "I want you to tell me. I mean, being on the moon is an emotional, lifetime, incredible experience. Describe your emotions and your thoughts when you were walking on the moon." And there was a long pause, and Dr. Mitchell came back and he said, "You know, it's really strange." And now I'm paraphrasing, but I'm very close. It's really strange. I should remember everything in such stark detail, but my memory of what I felt and what I was seeing-it's all kind of foggy, and I don't remember how I felt. And I thought, "Whoa, was that a weird response?"
 
 [03:08:07] John Lear:  
-Yeah, that's what he said in his book. And then there was another astronaut when he was asked the same question. He said, "You know what? All I can think is a pair of black shiny shoes. That's what the psychological programming comes from, and I had the privilege once of talking with a lady who did helped with the psychological performance. She worked for NASA, and she told me how they did it and the problems they had with the astronauts.
+Yeah, that's what he said in his book. And then there was another astronaut when he was asked the same question. He said, "You know what? All I can think is a pair of black shiny shoes." That's what the psychological programming comes from, and I had the privilege once of talking with a lady who did helped with the psychological performance. She worked for NASA, and she told me how they did it and the problems they had with the astronauts.
 
 [03:08:33] Art Bell:  
 You know, and Neil Armstrong, every time he gets in front of the public, he makes some, he drops some.
