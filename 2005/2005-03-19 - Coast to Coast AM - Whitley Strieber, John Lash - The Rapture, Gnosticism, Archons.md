@@ -217,7 +217,7 @@ Of course, and it transforms what I believe to be the most ethical and the most 
 [00:25:47] Art Bell:  
 But there are those Whitley who would say, "In the
 
-[00:25:49] Unknown Speaker 3:  
+[00:25:49] Whitley Strieber:  
 Creed
 
 [00:25:49] Whitley Strieber:  
@@ -615,7 +615,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [01:07:24] Art Bell:  
 You know it really is, where it seems like it is very important to modern Ufology, to understand what the world thought at different times about it, perhaps very ancient times where knowledge that we have and perhaps are just regaining right now was almost common knowledge, and they understood apparently what we were dealing with. Here, telling us about that tonight is John Lash. Again, all the way from Belgium, he'll be right back.
 
-[01:07:54] Unknown Speaker 4:  
+[01:07:54] Unknown Speaker 3:  
 Good news about a.
 
 [01:08:11] Art Bell:  
@@ -846,7 +846,7 @@ Gosh, that's so interesting, John. Because the Greys have been described a milli
 [01:24:26] John Lash:  
 Well, absolutely, and I think that among the many things that this Gnostic interpretation of Archons has to offer us is a confirmation of where we stand with the Greys in that respect. And even in this text that I'm referring to, the Second Apocalypse of James, the teacher makes a very great point to his student. They will not rule over you. They do not have dominion over the earth.
 
-[01:24:50] Unknown Speaker 5:  
+[01:24:50] Unknown Speaker 4:  
 Right.
 
 [01:24:50] John Lash:  
@@ -879,7 +879,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 [01:29:11] Art Bell:  
 It is, and from all the way in Belgium, John Lash is here, and what he is saying this night seems to be resonating with many of you out there quite well. Mike in Kent, Washington says, "You know, I've long thought that Greys and other visitors envy us for our emotions and ability to experience feelings. Many abductions seem to be centered on forcing the abductee to relive emotions and emotional experiences." Or this from area in Fort Lauderdale, Florida, Mr. Bell. I'm rather new listener to C2C, and in addition to saying I love the program as usual, thank you. I wanted to thank you for tonight's guest as a Wiccan. I'm rather proud to have my religious ancestors given the credit they deserve. Today is our Ostara holiday. Blessed be. So, and and then from Christians, they see this course as proof of angelic presence. So it's resonating obviously with a lot of people, but for different reasons.
 
-[01:30:22] Unknown Speaker 6:  
+[01:30:22] Unknown Speaker 5:  
 Would you?
 
 [01:30:33] Art Bell:  
@@ -1056,7 +1056,7 @@ I believe that there are probably there's probably a technology that would allow
 [01:45:34] Art Bell:  
 It's crude, but it's
 
-[01:45:35] Unknown Speaker 7:  
+[01:45:35] Unknown Speaker 6:  
 Right.
 
 [01:45:37] Art Bell:  
@@ -1128,13 +1128,13 @@ That could never happen, huh? People giving up or gaining security for just givi
 [01:49:07] Unknown Speaker 1:  
 Oh
 
-[01:49:19] Unknown Speaker 8:  
+[01:49:19] Unknown Speaker 7:  
 Lord, and I've been waiting
 
 [01:49:21] Unknown Speaker 1:  
 For this
 
-[01:49:23] Unknown Speaker 9:  
+[01:49:23] Unknown Speaker 8:  
 Moment. And what
 
 [01:49:27] Unknown Speaker 1:  
@@ -1338,7 +1338,7 @@ Sure.
 [02:10:34] Art Bell:  
 And we'll be right back. And when we do come back, we'll go to the phones. Remember, we're talking all the way to Belgium. So.
 
-[02:10:41] Unknown Speaker 10:  
+[02:10:41] Unknown Speaker 9:  
 Yeah.
 
 [02:10:43] Art Bell:  
@@ -1347,25 +1347,25 @@ In a moment, it will begin.
 [02:10:45] Unknown Speaker 1:  
 Now that
 
-[02:10:51] Unknown Speaker 11:  
+[02:10:51] Unknown Speaker 10:  
 You're
 
 [02:10:53] Unknown Speaker 1:  
 Gone, needles
 
-[02:10:54] Unknown Speaker 12:  
+[02:10:54] Unknown Speaker 11:  
 And pins.
 
 [02:10:56] Unknown Speaker 1:  
 While I sit here, watching that
 
-[02:10:59] Unknown Speaker 13:  
+[02:10:59] Unknown Speaker 12:  
 Clock, till
 
 [02:11:04] Unknown Speaker 1:  
 You return, lighting
 
-[02:11:11] Unknown Speaker 14:  
+[02:11:11] Unknown Speaker 13:  
 That
 
 [02:12:38] Ross Mitchell:  
@@ -1539,7 +1539,7 @@ Yeah, that's right.
 [02:23:03] Caller 3 (Al):  
 Okay, this is Al from Old Brooklyn, Cleveland. I think I was on a couple weeks ago.
 
-[02:23:07] Unknown Speaker 15:  
+[02:23:07] Unknown Speaker 14:  
 Okay.
 
 [02:23:07] Caller 3 (Al):  
@@ -1713,7 +1713,7 @@ Well, I understand that people who believe the Bible and who accept the Christia
 [02:32:14] Art Bell:  
 All right, All right, hold it right there, and we'll come back and find out who did make the Archons. You know, it seems like he almost had to have, unless they were simply a byproduct of creation. If we buy into that creative instant, that tiny little thing smaller than a quark that became all that now is, all that we know of. I'm Art Bell.
 
-[02:33:11] Unknown Speaker 16:  
+[02:33:11] Unknown Speaker 15:  
 It is the night.
 
 [02:33:41] Unknown Speaker 1:  
