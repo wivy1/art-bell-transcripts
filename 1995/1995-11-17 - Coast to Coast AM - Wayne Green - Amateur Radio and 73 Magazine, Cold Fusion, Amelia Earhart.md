@@ -1697,7 +1697,7 @@ That's me.
 [01:41:02] Caller 10 (Dave):  
 Why do Why do you think some hams don't want to reveal their addresses for QSL reports? That's that's
 
-[01:41:09] Unknown Speaker 3:  
+[01:41:09] Caller 10 (Dave):  
 Arisphone address.
 
 [01:41:11] Wayne Green:  
