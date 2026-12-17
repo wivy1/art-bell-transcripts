@@ -328,7 +328,7 @@ Correct.
 [00:37:53] Art Bell:  
 Okay, I think I've got the picture. No pun intended. Jim, hold on. We're going to break here at the top of the hour, and we'll come back and do some interesting stuff. I'm Art Bell, and from the high desert, this is CBC.
 
-[00:38:06] KSTP Station ID:  
+[00:38:06] KSTP Station ID (recording):  
 The talk station, AM 1500 KSTP.
 
 [00:38:34] Ross Mitchell (recording):  
