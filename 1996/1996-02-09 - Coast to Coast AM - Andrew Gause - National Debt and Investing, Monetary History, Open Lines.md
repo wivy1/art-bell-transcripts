@@ -2686,7 +2686,7 @@ Well, sometimes power problems happen all on their own.
 [02:33:45] Caller 34 (Debbie):  
 Yeah, that's true. Okay. Also, since everybody's asking you questions here,
 
-[02:33:50] Unknown Speaker 10:  
+[02:33:50] Caller 34 (Debbie):  
 If
 
 [02:33:50] Art Bell:  
