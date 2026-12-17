@@ -58,7 +58,7 @@ I beg your pardon?
 We are out here in the rain in the middle of the night in the middle of the desert.
 
 [00:19:48] Art Bell:  
-Yeah, well, that's me out here in the middle of the night, the middle of the rain, the middle of the desert. And there is a very great deal of rain right now in the desert. As a matter of fact, there may be flooding in parts of the desert. So always be wary. The desert does not hold water well, and when we get a great deal of it, it floods. Wildcard line, you're on the air. Hello.
+Yeah, well, that's me out here in the middle of the night, the middle of the rain, in the middle of the desert. And there is a very great deal of rain right now in the desert. As a matter of fact, there may be flooding in parts of the desert. So always be wary. The desert does not hold water well, and when we get a great deal of it, it floods. Wildcard line, you're on the air. Hello.
 
 [00:20:09] Caller 2:  
 Hello, Art.
@@ -496,7 +496,7 @@ Mm-hmm.
 So they have changed the names a little bit. You have Ramaha, the one I found on the net is named Asteron, but-
 
 [00:39:20] Art Bell:  
-Well, no, it was the Astagalactic Command, but the name of the entity was Gramaha.
+Well, no, it was the Asta Galactic Command, but the name of the entity was Gramaha.
 
 [00:39:26] Caller 8 (Neil):  
 Ramaha, yes. Oh yeah, from what I read on the internet just this evening, it says this is the voice of Glon, G-L-O-N, but other than that, the document was almost verbatim.
@@ -526,7 +526,7 @@ Well, thanks. It's a pleasure to be back, Art.
 Nice to have you. You spent years and years doing work for police and military, and I guess learning how to turn what people say into pictures that people can understand, or something like that. Is that it, simply?
 
 [00:47:59] William Louis McDonald:  
-That's correct. Most investigators complete what's called a report of investigation whenever they look into anything, whether it's civil or criminal, and their conclusions are at the bottom of the report. I simply took it one step further because whenever you have a strong series of descriptions of an item or a thing or an individual person or even an animal, like that Elmendorf Beast down in Texas, an artist can sometimes convey the information in ways that just standard report writer cannot.
+That's correct. Most investigators complete what's called a report of investigation whenever they look into anything, whether it's civil or criminal, and their conclusions are at the bottom of the report. I simply took it one step further because whenever you have a strong series of descriptions of an item or a thing or an individual person or even an animal, like that Elmendorf Beast down in Texas, an artist can sometimes convey the information in ways that just a standard report writer cannot.
 
 [00:48:39] Art Bell:  
 You talk to eyewitnesses to these various things, and then I suppose put together a composite based on what they say that you, what, hear in common, or do you take specific parts from each one?
@@ -1195,7 +1195,7 @@ All right, Bill.
 You absolutely cannot expect people to keep a secret when they're civil servants, but when they are looking at multi-million dollar retirement packages, their mouths stay shut.
 
 [01:48:10] Art Bell:  
-Tend to, yes. All right, Bill, hold on. My guest is Bill McDonald. Boy, does he have a lot to say. We're going to very shortly turn to the phones and let you ask him questions. This is definitely a wild one tonight. But with the skies ablazing across America, it's a wild night. I'm Art Bell.
+Tend to, yes. All right, Bill, hold on. My guest is Bill McDonald, and boy, does he have a lot to say. We're going to very shortly turn to the phones and let you ask him questions. This is definitely a wild one tonight. But with the skies ablazing across America, it's a wild night. I'm Art Bell.
 
 [01:49:38] Ross Mitchell:  
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
@@ -1690,7 +1690,7 @@ For others, they felt like they were bettered in some way or uplifted in some wa
 30-second warning, gentlemen. Caller, any other comment?
 
 [02:30:48] Caller 14:  
-Yeah, I would like to say, you know, this runs through my mind a lot as well. And I, yeah, there's obviously a lot of pretty things I'd like to believe, and I'm not sure if I can really believe them. But the one thing that leads me to believe that maybe that's not all there is, for better or for worse, is that it seems like if they really wanted us completely only as cattle, why not do this by force? It seems that they have the overwhelming power to be able to do that if they just wanted to lock us up-
+Yeah, I would like to say that, you know, this runs through my mind a lot as well. And I, yeah, there's obviously a lot of pretty things I'd like to believe, and I'm not sure if I can really believe them. But the one thing that leads me to believe that maybe that's not all there is, for better or for worse, is that it seems like if they really wanted us completely only as cattle, why not do this by force? It seems that they have the overwhelming power to be able to do that if they just wanted to lock us up-
 
 [02:31:15] William Louis McDonald:  
 Okay, I absolutely have to answer that. That's a major component of the Oasis Earth-
