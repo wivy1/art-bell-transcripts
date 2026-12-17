@@ -3430,4 +3430,4 @@ Good night.
 Be well, my friend.
 
 [02:49:07] Art Bell:  
-All right, folks, that's it for this night. Tomorrow night, the GIS is here, the Ghost Investigators Society, and it's going to be pretty strange from the High Desert. I'm Art Bell. Good night.
+All right, folks, that's it for this night. Tomorrow night, the GIS is here, the Ghost Investigators Society, and it's going to be pretty strange. From the High Desert, I'm Art Bell. Good night.
