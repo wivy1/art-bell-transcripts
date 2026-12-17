@@ -189,10 +189,10 @@ You mean you're building a house?
 Well, we're remodeling.
 
 [00:24:04] Art Bell:  
-Remodeling. Okay.
+Remodeling.
 
 [00:24:05] Caller 4 (Fred):  
-Yeah. And he's making his presence more and more known.
+Okay. Yeah. And he's making his presence more and more known.
 
 [00:24:11] Art Bell:  
 Maybe he doesn't like your taste in remodeling.
