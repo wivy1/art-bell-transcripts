@@ -262,7 +262,7 @@ Yeah, hello, Art. I just wanted to say that you fell a bit, brood. you from Oreg
 They do, however, work together.
 
 [00:55:08] Caller 5:  
-Well, that's true, and and and hopefully when they work together, the result won't be something like Waco.
+Well, that's true, and hopefully when they work together, the result won't be something like Waco.
 
 [00:55:13] Art Bell:  
 Well, hopefully, but that is exactly what the result was. That that began with BATF, as I recall, involved local law enforcement, and then the FBI, I believe, and even certain aspects of the military.
@@ -325,7 +325,7 @@ You're just a strange human.
 But.
 
 [00:58:05] Art Bell:  
-No, that's what it is. I open a line, and only aliens are allowed to call it. And and and it never wants for callers. Let me tell you. So it's a lot of fun. Maybe I'll do it.
+No, that's what it is. I open a line, and only aliens are allowed to call it. And it never wants for callers. Let me tell you. So it's a lot of fun. Maybe I'll do it.
 
 [00:58:18] Caller 6 (Owen):  
 Okay, Art.
@@ -713,7 +713,7 @@ Ah, something like that. Yeah.
 Yeah, but I'm just curious. How could they ever find anyone to say no? They don't know anything about the trial. And by now, I would think that most people that watch that or follow it have come to some sort of conclusion in their own mind already, haven't they?
 
 [01:20:08] Art Bell:  
-Speaking of cute girls, did you? They they they did an interview with one of the jurors, a black black woman.
+Speaking of cute girls, did you? They did an interview with one of the jurors, a black black woman.
 
 [01:20:17] Caller 9:  
 I saw it.
@@ -887,7 +887,7 @@ Right.
 Can you not relate?
 
 [01:25:36] Art Bell:  
-Well, yeah, I know they they they referred to that last night on NBC.
+Well, yeah, I know they referred to that last night on NBC.
 
 [01:25:41] Caller 11 (Postman):  
 Oh, I didn't hear that.
@@ -1315,7 +1315,7 @@ Okay.
 I've come out. I've had a unique experience with gun control, and I've changed my mind about it and come up with a different idea.
 
 [01:47:20] Art Bell:  
-Well, I I I can't recall your original position. What was it originally?
+Well, I can't recall your original position. What was it originally?
 
 [01:47:26] Caller 18 (Agile Independent):  
 Basically yours, but I now believe.
@@ -2047,7 +2047,7 @@ Well, no, I'll bring you. I will bring you what there is to bring as it comes to
 Great.
 
 [02:21:24] Art Bell:  
-And and and they're doing the dig now.
+And they're doing the dig now.
 
 [02:21:28] Caller 29:  
 I love it, love it. But they've known about this for some time.
@@ -2235,7 +2235,7 @@ Morning, sir.
 Hey, Art. KHOW Radio over here in Denver is picking you up on the 28th.
 
 [02:29:58] Art Bell:  
-Yes, I I I know that.
+Yes, I know that.
 
 [02:30:00] Caller 33:  
 Okay, because I'm on K Talk right now.

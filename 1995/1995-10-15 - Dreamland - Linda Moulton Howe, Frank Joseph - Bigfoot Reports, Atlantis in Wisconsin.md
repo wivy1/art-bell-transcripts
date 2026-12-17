@@ -929,7 +929,7 @@ All right. Great pyramid in Egypt, you mean?
 Any any pyramid.
 
 [01:33:30] Frank Joseph:  
-No, not just any pyramid because they they they differ. I will tell you about this. I've never mentioned this on the air yet in public. It's a new book that I'm writing. Will be coming out. I will have it discussed there. But I believe that the creation of the great pyramid was not as a tomb. The creation of the Great Pyramid was, according to the Arabs, and I believe this, as a machine. It is a device that still operates, and I can demonstrate how. It is a device used to prevent seismic activity. It was built to prevent the destruction of Atlantis.
+No, not just any pyramid because they differ. I will tell you about this. I've never mentioned this on the air yet in public. It's a new book that I'm writing. Will be coming out. I will have it discussed there. But I believe that the creation of the great pyramid was not as a tomb. The creation of the Great Pyramid was, according to the Arabs, and I believe this, as a machine. It is a device that still operates, and I can demonstrate how. It is a device used to prevent seismic activity. It was built to prevent the destruction of Atlantis.
 
 [01:34:04] Art Bell:  
 Are you familiar with Richard C. Hoagland?

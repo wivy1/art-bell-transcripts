@@ -410,13 +410,13 @@ The next event predicted to occur would be a quake again greater than seven that
 Oh, it does. I had heard seven point eight. It's up over eight now.
 
 [00:54:04] Gordon-Michael Scallion (recording):  
-It changes and it may change again. It's the latest report that I had was it's been upgraded to a an eight point one. And so much of it depends upon what scales they're using to record these quakes. And at our at Matrix Institute and through the Earth Changes Report, we use the magnitude scale to keep everything consistent. Now the prediction goes on to say that within weeks, again rather than months, and what that means is that up to seven weeks is within weeks. Once we get eight weeks, we're really talking about two months. So I I have my understanding of my prediction is that it would be, again, within weeks, up to, up to eight. There would be a quake, again, greater than seven, and that would occur somewhere in the west coast of America. Now, it may be a single quake or it may be multiple quakes. The the epicenter of that quake under this particular scenario is unknown. I do have a a long term running prediction for the west coast, which has not occurred yet. The prediction was that there would be three quakes in the Los Angeles area. Now, we have had three quakes in the general vicinity, each fulfilling the magnitude and that I had predicted. However, the the large quake that I have seen is in Southern California, in Palm Springs, and that does this scenario does not necessarily mean it will be there. So that that that's one there. I have different predictions running around similar events. What I try to do is to provide early warning signs, and this four quake scenario is is just that. It's an early warning sign. So from now until the next seven or eight weeks, I would say we we are into a time period where quake activity in the West Coast, which means anywhere from from Vancouver, BC, all the way down into the Baja, the entire West Coast, I would say, in my scenario, is on alert, and especially with all this heat we've had, my my observations and my visions have indicated that when we have a lot of heat, we tend to have larger release of quakes.
+It changes and it may change again. It's the latest report that I had was it's been upgraded to a an eight point one. And so much of it depends upon what scales they're using to record these quakes. And at our at Matrix Institute and through the Earth Changes Report, we use the magnitude scale to keep everything consistent. Now the prediction goes on to say that within weeks, again rather than months, and what that means is that up to seven weeks is within weeks. Once we get eight weeks, we're really talking about two months. So I I have my understanding of my prediction is that it would be, again, within weeks, up to, up to eight. There would be a quake, again, greater than seven, and that would occur somewhere in the west coast of America. Now, it may be a single quake or it may be multiple quakes. The the epicenter of that quake under this particular scenario is unknown. I do have a a long term running prediction for the west coast, which has not occurred yet. The prediction was that there would be three quakes in the Los Angeles area. Now, we have had three quakes in the general vicinity, each fulfilling the magnitude and that I had predicted. However, the the large quake that I have seen is in Southern California, in Palm Springs, and that does this scenario does not necessarily mean it will be there. So that's one there. I have different predictions running around similar events. What I try to do is to provide early warning signs, and this four quake scenario is is just that. It's an early warning sign. So from now until the next seven or eight weeks, I would say we we are into a time period where quake activity in the West Coast, which means anywhere from from Vancouver, BC, all the way down into the Baja, the entire West Coast, I would say, in my scenario, is on alert, and especially with all this heat we've had, my my observations and my visions have indicated that when we have a lot of heat, we tend to have larger release of quakes.
 
 [00:56:30] Art Bell (recording):  
 Well, we have a lot of heat not just in the West Coast on the West Coast, but all over the country right now. If this cycle completes with a quake on the West Coast, what does that bode for the next year? Say,
 
 [00:56:44] Gordon-Michael Scallion (recording):  
-If if this if this next quake occurs and and it does fire off and hit, and again the the statistics of all four of these events happening on magnitude, time frame, and epicenter is is staggering. So I don't I don't claim to always get them. The first scenario, of course, as you know, we did predict all four of them. It doesn't mean this one will go all the way. So I want a caution on that. I, I have not seen a vision that says it's assured that this West Coast will occur. It's just a warning sign. If it does occur, what it, what it indicates, based on 14 years of predictions about the West Coast, is that we have entered that time frame of unprecedented release of quakes, and that in '96 and '97 we will literally fracture California. So we have to watch this carefully. Now, if, if, if we have a blessing and nothing happens in the West Coast, then the next cycle begins itself in December. So each time the cycle runs, the quakes get bigger, and and and the release of energy becomes stronger. So we have another another window, the third window, which would be December and then January.
+If if this if this next quake occurs and and it does fire off and hit, and again the the statistics of all four of these events happening on magnitude, time frame, and epicenter is is staggering. So I don't I don't claim to always get them. The first scenario, of course, as you know, we did predict all four of them. It doesn't mean this one will go all the way. So I want a caution on that. I, I have not seen a vision that says it's assured that this West Coast will occur. It's just a warning sign. If it does occur, what it, what it indicates, based on 14 years of predictions about the West Coast, is that we have entered that time frame of unprecedented release of quakes, and that in '96 and '97 we will literally fracture California. So we have to watch this carefully. Now, if, if, if we have a blessing and nothing happens in the West Coast, then the next cycle begins itself in December. So each time the cycle runs, the quakes get bigger, and the release of energy becomes stronger. So we have another another window, the third window, which would be December and then January.
 
 [00:57:57] Art Bell (recording):  
 All right, so there it is. I guess, how do you feel about this when you see what you have predicted begin to come true? It must stand the hair on the back of your neck up too.
@@ -428,7 +428,7 @@ Usually, what happens is that when when there's a large quake that I predicted, 
 I thought so.
 
 [00:58:43] Gordon-Michael Scallion (recording):  
-And I just turned to to my wife Cynthia and I said, "I said we've got to we've got to cut this short and get back." I said, "I've got to see what else you know what else we can do here. At least we can do is to clarify what was said." And so we immediately came back and and notified through various internet accessors and media services. At least clarifying, I don't have any further visions or information, and and and I've already been told through my visions that that I won't. That from this point forward, it's the unfoldment whereby in the in the in the late 70s and the 80s there was always the possibility that some of these things could change, based on on a lot of things, mostly how we lived our lives. And and as of March of this year, like the visions and the guidance has been that they now start to unfold. So 95, 96 are going to be significant years. I mean, we one of the things we were told to watch for is watch for temperatures to exceed 125 degrees. And in August we're going to have more more of that kind of temperature, really high stuff. And they said that that would those are all preludes to to a larger release of energy.
+And I just turned to to my wife Cynthia and I said, "I said we've got to we've got to cut this short and get back." I said, "I've got to see what else you know what else we can do here. At least we can do is to clarify what was said." And so we immediately came back and and notified through various internet accessors and media services. At least clarifying, I don't have any further visions or information, and I've already been told through my visions that that I won't. That from this point forward, it's the unfoldment whereby in the in the in the late 70s and the 80s there was always the possibility that some of these things could change, based on on a lot of things, mostly how we lived our lives. And and as of March of this year, like the visions and the guidance has been that they now start to unfold. So 95, 96 are going to be significant years. I mean, we one of the things we were told to watch for is watch for temperatures to exceed 125 degrees. And in August we're going to have more more of that kind of temperature, really high stuff. And they said that that would those are all preludes to to a larger release of energy.
 
 [01:00:01] Art Bell (recording):  
 All right, an addendum. What's going on near Martinique? Something, some sort of volcanic activity?
@@ -783,7 +783,7 @@ But sir, they have not. He has.
 Well,
 
 [01:22:26] Art Bell:  
-That part of it's indisputable. Now you can say he's full of bunk, and I have no problem with that. But but but on the other hand, you ought to look into his percentage of success.
+That part of it's indisputable. Now you can say he's full of bunk, and I have no problem with that. But on the other hand, you ought to look into his percentage of success.
 
 [01:22:39] Caller 14:  
 Well, once again, I I would like to have the scientific. Maybe you should challenge the scientific community to come up with explanations on what's going on. I do. I don't hear their voices.
@@ -828,7 +828,7 @@ Well, I've been I've been paying a lot of attention to it, and I just don't thin
 You know what? I really don't. I I lay the blame more on the LAPD than I do on the talent or the lack of it of the prosecution. Marcia Clark, much as I bitch about her, is actually a damn effective prosecutor. She's very very good at what she does. It's just that she's been ambushed in some cases by her own witnesses. Mark Fuhrman being the latest.
 
 [01:26:46] Caller 15:  
-I I I agree with you, but I I think that the research wasn't done. Naturally, that should have been done by the. Well,
+I agree with you, but I I think that the research wasn't done. Naturally, that should have been done by the. Well,
 
 [01:26:53] Art Bell:  
 I I don't think Mark Fuhrman told them about the tapes. Do you?
@@ -1658,7 +1658,7 @@ Right.
 Then, but but I do not have the date. Years later, when satellite imagery and it was satellite imagery, so obviously it was years later. First detected the apparent presence of what seems to be or may be the Ark.
 
 [02:22:28] Caller 29:  
-If if if you could maybe find out what you know is possibly as specific a date that that satellite photograph was taken. Well,
+If you could maybe find out what you know is possibly as specific a date that that satellite photograph was taken. Well,
 
 [02:22:38] Art Bell:  
 I think it was not long after that that we began hearing about it, and so I'm taking a wild stab now. I've been hearing about this. It seems like for about four or five years now, and so that I'll bet that's about when.
@@ -1904,7 +1904,7 @@ And then I was just kind of completely blown out of the water when he brought up
 And I absolutely, you know, I'm no 100% Caribbean expert either, but I don't. Well,
 
 [02:29:54] Art Bell:  
-He mentioned. He mentioned. Excuse me. He he mentioned the adjacency to to Martinique, and I I I know exactly where Martinique is. I was there three years ago, so I I promise you that's in the Caribbean.
+He mentioned. He mentioned. Excuse me. He he mentioned the adjacency to to Martinique, and I know exactly where Martinique is. I was there three years ago, so I I promise you that's in the Caribbean.
 
 [02:30:09] Caller 33 (Dan):  
 Well, I'll do a little more checking on it. Pull out my localized maps and see what I can find out.
@@ -1943,7 +1943,7 @@ For multitasking, it would make sense from a user's point. But you know, if you'
 Yeah,
 
 [02:32:07] Art Bell:  
-But but but you know, that's also a little like saying, it sure is fun driving my my 25 year old Lincoln. car, when you could be driving a brand new, you know, whiz bang something or another. And so, you know, you got yours
+But you know, that's also a little like saying, it sure is fun driving my my 25 year old Lincoln. car, when you could be driving a brand new, you know, whiz bang something or another. And so, you know, you got yours
 
 [02:32:24] Caller 34:  
 Backed up on tape. I got my Windows 3.1 and DOS 3.1 backed up on CD ROM.
@@ -2333,7 +2333,7 @@ That's something I think you should feel fairly confident about. About that way,
 Can you use the old DOS MSAV? Will it do you any good with Windows 95?
 
 [02:47:50] Caller 39 (Douglas):  
-It'll catch the viruses which it knows about today. The one thing with virus software in general is that virus software you always have to constantly upgrade it anyway because unfortunately there's jerks in the computer world who want to damage your machines for some kicks. I don't understand why, but that way. So that that that's with it there too. I mean, even under DOS, Windows 3.1.
+It'll catch the viruses which it knows about today. The one thing with virus software in general is that virus software you always have to constantly upgrade it anyway because unfortunately there's jerks in the computer world who want to damage your machines for some kicks. I don't understand why, but that way. So that's with it there too. I mean, even under DOS, Windows 3.1.
 
 [02:48:10] Art Bell:  
 All right, sir. Listen, I I really appreciate the call. Thank you. That's obviously somebody on the inside. I've got a couple things I've got to do here. This has been fun. It's really tempting. You never know what I'll do when I get off the air here. You never know. I'm kind of hyped up about it.

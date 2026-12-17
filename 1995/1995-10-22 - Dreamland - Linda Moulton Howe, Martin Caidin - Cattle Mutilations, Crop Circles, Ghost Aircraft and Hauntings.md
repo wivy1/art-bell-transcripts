@@ -294,7 +294,7 @@ And the, but this goes on. This is how Ghosts in the Air was written. I've been 
 I'm surprised they would even give you that permission now.
 
 [00:29:09] Martin Caidin:  
-They do for one. They only did for one reason because I went on the I went on the hook also by by explaining some of the things that had happened to me in the air, and with or without other people around, because I put my name on a line, I put my my my neck on a line, and they have been reading my stuff for years, and I've flown with many of them, so that that that decided them right there on spot. There was enough to let them go ahead.
+They do for one. They only did for one reason because I went on the I went on the hook also by by explaining some of the things that had happened to me in the air, and with or without other people around, because I put my name on a line, I put my neck on a line, and they have been reading my stuff for years, and I've flown with many of them, so that that that decided them right there on spot. There was enough to let them go ahead.
 
 [00:29:33] Art Bell:  
 Very good friend of mine, also here in Las Vegas, John Lear, son of you know Bill Lear, Learjet fame.
@@ -358,7 +358,7 @@ Absolutely, because we've also confirmed they slips in time and being able to me
 Right.
 
 [00:39:13] Martin Caidin:  
-And this was a B-24 Liberator, on the thirteenth Air Force. These people went out again and looked for the bomb, look for the bomber's wreckage, and look for the missing sergeant. Nobody could find anything. They went back to their base, and there was a letter for the commanding officer from the missing sergeant's mother. Of all things, how she knew her son was missing, nobody knows to this day. And she wrote him and said, " I know my son is missing and presumed dead, killed in action. But he's not. He's alive, and this is where you will find him. And she drew a map that she sent to the B-24 outfit. The map included an island, Green Island, that was not anywhere on the maps of the Air Force that used these for their for their navigation and bombing runs. And the major who was in charge said, " This is insane, but I can't I can't leave this alone. I've got to follow it." How she knew her her her son was dead before they even knew it.
+And this was a B-24 Liberator, on the thirteenth Air Force. These people went out again and looked for the bomb, look for the bomber's wreckage, and look for the missing sergeant. Nobody could find anything. They went back to their base, and there was a letter for the commanding officer from the missing sergeant's mother. Of all things, how she knew her son was missing, nobody knows to this day. And she wrote him and said, " I know my son is missing and presumed dead, killed in action. But he's not. He's alive, and this is where you will find him. And she drew a map that she sent to the B-24 outfit. The map included an island, Green Island, that was not anywhere on the maps of the Air Force that used these for their for their navigation and bombing runs. And the major who was in charge said, " This is insane, but I can't I can't leave this alone. I've got to follow it." How she knew her son was dead before they even knew it.
 
 [00:40:15] Art Bell:  
 Worse
@@ -579,7 +579,7 @@ And I wish we had more time tonight, and I'll come back with you on this because
 Really?
 
 [01:03:12] Martin Caidin:  
-Chased them in B-25s, and they're extraordinary. Now, some of the astronauts reported strange, like tube-shaped objects in in in space. Well, they turned out to be hoses that came off the ship. As other ones cannot be explained, and so we we have to walk a middle road. But the key I want to make so clear is that not being able to understand or explain does not give us the right to draw a conclusion that's final.
+Chased them in B-25s, and they're extraordinary. Now, some of the astronauts reported strange, like tube-shaped objects in space. Well, they turned out to be hoses that came off the ship. As other ones cannot be explained, and so we we have to walk a middle road. But the key I want to make so clear is that not being able to understand or explain does not give us the right to draw a conclusion that's final.
 
 [01:03:40] Art Bell:  
 Right.
@@ -702,7 +702,7 @@ Yeah. Hi. The thing is, is and this is probably for your guest. I had had a nice
 Yes, I know it.
 
 [01:09:17] Caller 2 (Jack):  
-Research, and he was kind enough to give me a tape and a lot of a lot of the literature. Anyway, he feels, and I kind of feel maybe that the the Air Force or somewhere in the military they have a fantastic ability to do holographic work and possibly because you can do a space image, you can do it against the clouds, and and and that may or may not be. It's a question for you. And then the next one is.
+Research, and he was kind enough to give me a tape and a lot of a lot of the literature. Anyway, he feels, and I kind of feel maybe that the the Air Force or somewhere in the military they have a fantastic ability to do holographic work and possibly because you can do a space image, you can do it against the clouds, and that may or may not be. It's a question for you. And then the next one is.
 
 [01:09:42] Art Bell:  
 Well, wait a minute before you move on to the next one. How would you work the holographic scheme into the World War Two things that Martin was talking about?
@@ -1557,7 +1557,7 @@ Yeah.
 Did this vehicle suddenly disappear without any further sighting?
 
 [02:16:44] Caller 13:  
-Well, what it actually did, it came down and hit the trunk line. It was that close to the ground. It hit the trunk line on the the the power lines, and it was huge. It seemed to be as big as a house. And it hit the trunk lines and very slowly moved over the traffic. About a car, maybe every two or three seconds, moved all the way to the end of the trunk line. The trunk line was burned out completely down through Austin. It was hanging off the telephone poles.
+Well, what it actually did, it came down and hit the trunk line. It was that close to the ground. It hit the trunk line on the power lines, and it was huge. It seemed to be as big as a house. And it hit the trunk lines and very slowly moved over the traffic. About a car, maybe every two or three seconds, moved all the way to the end of the trunk line. The trunk line was burned out completely down through Austin. It was hanging off the telephone poles.
 
 [02:17:11] Art Bell:  
 Wow!

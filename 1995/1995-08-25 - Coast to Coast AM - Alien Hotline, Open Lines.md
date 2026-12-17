@@ -521,7 +521,7 @@ It was exciting.
 It was a national goal. We had something to work for. What do we have these days? You know what the biggest goal for most people these days is?
 
 [00:37:40] Caller 7 (Tim):  
-It's the the new coin, the the the new dollar coin. That's our national-
+It's the the new coin, the new dollar coin. That's our national-
 
 [00:37:45] Art Bell:  
 Now the biggest the biggest goal for most people is making it to Friday. Thank you. You know, getting through the week. In other words, the high point of their life is getting to the point where they don't have to go to work for a couple days. Getting to Friday, and individually and as a nation, we lack goals, and that's one of the things that's wrong.

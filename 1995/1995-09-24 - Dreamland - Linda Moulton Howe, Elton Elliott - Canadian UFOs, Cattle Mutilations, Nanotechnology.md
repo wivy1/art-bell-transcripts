@@ -383,7 +383,7 @@ We we have we have something we're going to have to come up with a new term. It'
 You're stretching my mind. Another in other words, let's say with a brick. In other words, how does the brick? Okay. How is the brick programmed or different from a normal brick in its ability to let air through?
 
 [00:29:53] Elton Elliott:  
-The brick would the brick would be the brick would be designed with with with computers onboard computers inside very, very tiny, very small molecular computers, that and and it just basically does it to any preset preset temperature, and you can control you can control this by by by just essentially by voice augmentation. You can just call out, let's say, for instance, that it's a beautiful sunset and you want to see it from every area of your house. Suddenly, those smart bricks are now transparent.
+The brick would the brick would be the brick would be designed with computers onboard computers inside very, very tiny, very small molecular computers, that and and it just basically does it to any preset preset temperature, and you can control you can control this by just essentially by voice augmentation. You can just call out, let's say, for instance, that it's a beautiful sunset and you want to see it from every area of your house. Suddenly, those smart bricks are now transparent.
 
 [00:30:32] Art Bell:  
 Oh my, Elton, how far away from such technology do you think we might be?
@@ -647,7 +647,7 @@ Minneapolis, Minnesota, and I like not to use it because it could be a cure for 
 All right, thank you. AIDS, you mentioned AIDS. We talked about AIDS. Absolutely, there is a pretty direct, immediate application for nanotechnology with regard to AIDS.
 
 [00:49:46] Elton Elliott:  
-With with with regard to AIDS, absolutely, I would think that should be one of the one of the major areas of research once once we come up with an effective molecular assembly breakthrough. Would would would be simple. Would be simply to would be simply to go through and to determine where that virus is in the body, what what the damaging effects it's doing on the cells, and simply stop that process. Now this is this is one of the areas where the Human Genome Project is going to help because it's going to get us give us a genetic blueprint of the body.
+With regard to AIDS, absolutely, I would think that should be one of the one of the major areas of research once once we come up with an effective molecular assembly breakthrough. Would would would be simple. Would be simply to would be simply to go through and to determine where that virus is in the body, what what the damaging effects it's doing on the cells, and simply stop that process. Now this is this is one of the areas where the Human Genome Project is going to help because it's going to get us give us a genetic blueprint of the body.
 
 [00:50:15] Art Bell:  
 I understand the AIDS virus manages to attach itself almost in a incredibly perfect manner to the cells that it destroys. It's
@@ -734,7 +734,7 @@ Yes.
 I now a computer stores data in the binary code on a disk or on hard drive or whatever. And you're talking about downloading information from a human brain. And what I'm missing here is where has it ever been proven that that information is stored in the brain in hard form like that? Well, this is exactly what cells don't have. Yes or no binary code thing.
 
 [00:58:27] Elton Elliott:  
-This is exactly my concern. This is exactly my concern. When I said that a that a photograph of a sunset is not a sunset. It's an image of something. And and absolutely that absolutely our minds don't necessarily operate on on off switches. And of course on the other hand with with with the new work in in DNA computers, and if you really want to look at it, which which don't operate on on off but operate off of the the four amino acid bases that's in DNA. If you look at DNA, DNA is in a sense the computer that runs our bodies. So our bodies do operate on different processes.
+This is exactly my concern. This is exactly my concern. When I said that a that a photograph of a sunset is not a sunset. It's an image of something. And and absolutely that absolutely our minds don't necessarily operate on on off switches. And of course on the other hand with the new work in in DNA computers, and if you really want to look at it, which which don't operate on on off but operate off of the the four amino acid bases that's in DNA. If you look at DNA, DNA is in a sense the computer that runs our bodies. So our bodies do operate on different processes.
 
 [00:59:01] Caller 7:  
 It runs a frog's body.
@@ -749,7 +749,7 @@ Okay. In terms of action reaction, yes. I mean if you touch a frog in the right 
 All right. Well,
 
 [00:59:27] Elton Elliott:  
-Well, I, I'm, you know, I mean, I, I would say, I would say that, like I said, I, I don't, I'm never been sanguine about the notion of just downloading somebody's mind into a machine. So I'd agree with the caller that there are probably concerns that that that he holds that are valid.
+Well, I, I'm, you know, I mean, I, I would say, I would say that, like I said, I, I don't, I'm never been sanguine about the notion of just downloading somebody's mind into a machine. So I'd agree with the caller that there are probably concerns that he holds that are valid.
 
 [00:59:44] Art Bell:  
 Well, the only the only thing I would offer is that a lot of times the only thing that prevents up or downloading is the right interface.
@@ -767,7 +767,7 @@ It it it this entire thing, you know, it it you when you talk about creating whe
 Then you must be challenged by just all over the place.
 
 [01:00:20] Elton Elliott:  
-I am challenged all over the place by this. Yes, indeed, I am. Absolutely, and and and I would say for those out there who are Christians, you know, if if if considering what I've said about this is the last generation of humans that are going to be recognized, last generation is going to be recognizably human, then it kind of puts a timetable for the second advent if you believe that, or or some sort of some sort of divine intervention.
+I am challenged all over the place by this. Yes, indeed, I am. Absolutely, and I would say for those out there who are Christians, you know, if considering what I've said about this is the last generation of humans that are going to be recognized, last generation is going to be recognizably human, then it kind of puts a timetable for the second advent if you believe that, or or some sort of some sort of divine intervention.
 
 [01:00:48] Art Bell:  
 All right, east of the Rockies, you're on the air with Elton Elliott. Hello.
@@ -782,7 +782,7 @@ Hi, Owen.
 It seems to me that if this technology is really for real, then we'll have enormous population increase. Am I right? Am I thinking there? All right. Oh, and sorry. And if I am, then don't you think that throughout history good and evil has kind of evened out? And if we have sudden population increases, don't you think that we would have many cataclysmic events?
 
 [01:01:26] Elton Elliott:  
-No, no, absolutely not. Because that that that that's along the notions that life is limited to the Earth, and it's manifestly manifestly not. I mean, if if not life, certainly at least living space. I think you could I think you could very easily foresee human beings going. I mean, as soon as nanotechnology develops, various human beings that want to go elsewhere in the universe, whether you know for the same reason that the pilgrims and others went to to to America, you could have people. I mean, you could see an entire sphere globe of of humanity spreading outward into the galaxy.
+No, no, absolutely not. Because that's along the notions that life is limited to the Earth, and it's manifestly manifestly not. I mean, if if not life, certainly at least living space. I think you could I think you could very easily foresee human beings going. I mean, as soon as nanotechnology develops, various human beings that want to go elsewhere in the universe, whether you know for the same reason that the pilgrims and others went to America, you could have people. I mean, you could see an entire sphere globe of of humanity spreading outward into the galaxy.
 
 [01:02:01] Art Bell:  
 Could it be a great jump from the smart brick to the smart spaceship? The spaceship created from seawater?
@@ -836,7 +836,7 @@ I mean,
 I'm just I'm just saying.
 
 [01:05:39] Elton Elliott:  
-I understand that, but but but can't they do their own R&D? Why do they have to take it from the American taxpayers? I mean,
+I understand that, but can't they do their own R&D? Why do they have to take it from the American taxpayers? I mean,
 
 [01:05:46] Art Bell:  
 Well, because that's probably what the government's telling them to do. Or oh,
@@ -845,7 +845,7 @@ Well, because that's probably what the government's telling them to do. Or oh,
 Oh, yeah, I know, I know. That's exactly. I know that's exactly what they're doing. What they're what they're
 
 [01:05:53] Art Bell:  
-Basically. My comment. Look, it's more of a general comment on humanity and and and how ready we are for this technology that we would that we would use it to model nuclear detonations.
+Basically. My comment. Look, it's more of a general comment on humanity and how ready we are for this technology that we would that we would use it to model nuclear detonations.
 
 [01:06:04] Elton Elliott:  
 Yes.
@@ -904,7 +904,7 @@ A scanning tunneling microscope.
 Thank you.
 
 [01:08:13] Elton Elliott:  
-Okay, and miniaturizing STMs, putting a whole bunch of them on a chip. Now, if you've got a whole bunch of those things able to manipulate individual atoms, if on the other and if at the same time you have a computer, which which is capable of doing which is capable of doing a trillion operations per second, okay, then you you you immediately have some phenomenal capabilities right there by just meeting those two. Okay, I mean, and the other thing is, is that this this computer technology, in terms of a in terms of of it as a driving force for nanotech, I mean, they're getting a trillion operations by per second just by by by putting ten thousand of these computers in parallel. What happens if you put a million of them together?
+Okay, and miniaturizing STMs, putting a whole bunch of them on a chip. Now, if you've got a whole bunch of those things able to manipulate individual atoms, if on the other and if at the same time you have a computer, which which is capable of doing which is capable of doing a trillion operations per second, okay, then you immediately have some phenomenal capabilities right there by just meeting those two. Okay, I mean, and the other thing is, is that this this computer technology, in terms of a in terms of of it as a driving force for nanotech, I mean, they're getting a trillion operations by per second just by putting ten thousand of these computers in parallel. What happens if you put a million of them together?
 
 [01:08:55] Art Bell:  
 On the wildcard line, you're on the air with Elton Elliott. Hi.
@@ -922,7 +922,7 @@ Yeah, like the man was saying, we want to learn about the cell. We can build lit
 Absolutely, absolutely. It's one of the areas that's a perfect, it's a perfect application for that. That and and virtual reality to help model some of it.
 
 [01:09:30] Art Bell:  
-Yeah, you know, I I I really almost wish that I believed as that one somewhat nanocritical caller of a few moments ago believed. I think that those who presently are into computers and have even some basic understanding of what's being done right now with the current technology, the Pentium chip. Those people are able then to make the leap more easily and understand what it is you're talking about, and the unavoidable reality of it. I think east of the Rockies, you're on the air with Elton Elliott. Hi.
+Yeah, you know, I really almost wish that I believed as that one somewhat nanocritical caller of a few moments ago believed. I think that those who presently are into computers and have even some basic understanding of what's being done right now with the current technology, the Pentium chip. Those people are able then to make the leap more easily and understand what it is you're talking about, and the unavoidable reality of it. I think east of the Rockies, you're on the air with Elton Elliott. Hi.
 
 [01:10:06] Caller 11:  
 Hi, Art. Great program.
@@ -1045,7 +1045,7 @@ And active shields would be ways of small molecular machines that would simply k
 Isn't this off into God's country?
 
 [01:16:33] Elton Elliott:  
-Well, I I thought about that when when when Mr. Osborn you know when when he said he didn't want to touch theology.
+Well, I I thought about that when Mr. Osborn you know when when he said he didn't want to touch theology.
 
 [01:16:41] Art Bell:  
 Yeah, I mean it is after all creation.
@@ -1108,7 +1108,7 @@ I mean they've got to be able to manage us, right?
 That's right. That's right. And they may be they may be able to manage something like that, but they can't manage nanotechnology. It cannot. It it simply can't be stopped. Happening all around the world.
 
 [01:23:17] Art Bell:  
-I I I sorrowfully agree with you. In a way, it's the genie's out. It's not going to be put back in the bottle. The trouble is, I've got this awful feeling they're far ahead of the private sector. I mean, I'm sure they've got labs working. Anything this powerful, anything this powerful, Elton, they're working on it hard. You know it.
+I sorrowfully agree with you. In a way, it's the genie's out. It's not going to be put back in the bottle. The trouble is, I've got this awful feeling they're far ahead of the private sector. I mean, I'm sure they've got labs working. Anything this powerful, anything this powerful, Elton, they're working on it hard. You know it.
 
 [01:23:38] Elton Elliott:  
 If indeed they if indeed they are working on it hard, then it's going to be. If we indeed are going to be living in extremely interesting times,
@@ -1231,7 +1231,7 @@ You don't have the sunset. You have an image of the sunset. If they take your mi
 Yes,
 
 [01:33:43] Elton Elliott:  
-They may not have you. May not. They may not have you. There may be something about the human body that we don't know about. There may be something. In other words, you may need. This is why I keep talking about augmenting our own bodies because our minds may need our bodies in ways that we don't understand. And that's something this research is going is is going to tell. The question. The question is. I mean, if you can augment your body and and and essentially have virtual immortality, you don't have to worry about. I mean. I mean. Essentially, your body's kind of kind of kind of become a machine anyway.
+They may not have you. May not. They may not have you. There may be something about the human body that we don't know about. There may be something. In other words, you may need. This is why I keep talking about augmenting our own bodies because our minds may need our bodies in ways that we don't understand. And that's something this research is going is is going to tell. The question. The question is. I mean, if you can augment your body and essentially have virtual immortality, you don't have to worry about. I mean. I mean. Essentially, your body's kind of kind of kind of become a machine anyway.
 
 [01:34:20] Art Bell:  
 All right. I would like to begin to take. Would you be willing to take some fast phone calls?

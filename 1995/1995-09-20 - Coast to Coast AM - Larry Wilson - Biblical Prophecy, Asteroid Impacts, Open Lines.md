@@ -269,7 +269,7 @@ The tidal wave, according to some research, would reach as far inland as Kansas 
 Huh.
 
 [00:24:30] Larry Wilson:  
-Interestingly, the Bible says that a third of the ships of the sea were destroyed as a result of this impact. Then the the third event is a asteroid impact that strikes a landmass and shears the the tectonic structure, causing with the ground wave it shears the septic system, the buried waste and other leaching fields are are are broken up so that the great aquifers beneath the cities of the of that continent are contaminated and people drink the water and many perish as a result. This is not you know I I really don't like to believe what I understand if you know what I'm saying.
+Interestingly, the Bible says that a third of the ships of the sea were destroyed as a result of this impact. Then the the third event is a asteroid impact that strikes a landmass and shears the the tectonic structure, causing with the ground wave it shears the septic system, the buried waste and other leaching fields are broken up so that the great aquifers beneath the cities of the of that continent are contaminated and people drink the water and many perish as a result. This is not you know I I really don't like to believe what I understand if you know what I'm saying.
 
 [00:25:30] Art Bell:  
 And you believe this is in the near term, don't you?
@@ -407,7 +407,7 @@ It was six point seven. I think
 Six point seven. All right. Well, that just adds to the list. And is this is the weather change in your view, and the earth movement we're experiencing now, some sort of message as well?
 
 [00:33:01] Larry Wilson:  
-Absolutely, absolutely. The the Earth is waxing old, if you will. It it it bears a very incredible burden. The even the volcanic activity. I was surprised recently to learn that there is a volcano right out of Mexico City, and also Mount Vesuvius, I believe, in Italy, and a number of others that have seismologists extremely worried because of the building pressures. Seem to indicate that a major, like Mount Pinatubo in the Philippines, a major eruption is forthcoming.
+Absolutely, absolutely. The the Earth is waxing old, if you will. It bears a very incredible burden. The even the volcanic activity. I was surprised recently to learn that there is a volcano right out of Mexico City, and also Mount Vesuvius, I believe, in Italy, and a number of others that have seismologists extremely worried because of the building pressures. Seem to indicate that a major, like Mount Pinatubo in the Philippines, a major eruption is forthcoming.
 
 [00:33:56] Art Bell:  
 The eruption of Vesuvius would fulfill yet another Scallion prophecy. Are you aware of that?
@@ -745,7 +745,7 @@ That's correct. Now, the the discovery. In fact, do you know that the?
 So what I'm asking is, where is the science that would suggest that such an event is ahead in the short term?
 
 [00:53:55] Larry Wilson:  
-Well, the the basis for for for the scientific conclusion is that ever in in the order of the universe there are events of certain magnitude on a time scale that is repetitive. For example, every hundred million years, some cataclysmic event occurs that is civilization destroying.
+Well, the the basis for the scientific conclusion is that ever in in the order of the universe there are events of certain magnitude on a time scale that is repetitive. For example, every hundred million years, some cataclysmic event occurs that is civilization destroying.
 
 [00:54:25] Art Bell:  
 That's interesting because Giganotosaurus, the one they were talking about yesterday, was exactly they suggest a hundred million years ago walking around on the planet.
@@ -817,7 +817,7 @@ Yes,
 You must think they're absolutely wasting their time. Or do you not?
 
 [00:57:01] Larry Wilson:  
-I I I suspect that their efforts will concerning the two trumpets. Let me put it that way.
+I suspect that their efforts will concerning the two trumpets. Let me put it that way.
 
 [00:57:09] Art Bell:  
 Yes.
@@ -1486,7 +1486,7 @@ Well, someday I suppose it will end. I'll snap myself out of this. I suppose. Yo
 Well, I really just really needed this. This comes from Diane, listening to KMPC in Los Angeles, and it's a follow-up. Yesterday, yesterday, Diane sent us a story about two men who broke into a mortuary. This is really awful in Los Angeles, and stole a bunch of computers and this and that, but while they were in the mortuary, they had sex with two of the dead female bodies in the mortuary. And there is nothing to charge them with other than the break-in, I suppose, and stealing whatever they stole, because there is no law. See if you believe this: there is no law that says sex with the dead is illegal. Now, Diane is sending me a fax saying that on the half-hour news, this last half hour, KMPC reported that one of these individuals is the great nephew of a very important person here in America. And before I put this on the air, I want some verification of it elsewhere. I hope that you understand, Diane. So, you know, if somebody in L.A., please don't fax me. Call me. In fact, what I'll do is open a line for L.A. and see if I can get independent verification of this. And if I can, we'll get it on on the air right after the top of the hour news. This is the gosh darnest story I have ever seen, and here it is again, apparently still in the news in in Los Angeles. So. Diane, thank you for keeping me up to date, and you've been largely on target. I've got a name here of one of these people, and you're not going to believe who he is related to. My God, what a story! So, anybody with information on this before I get it on the air, call me now from Los Angeles, please at 1-800-618-8255. I want confirmation of this, please, during the the top of the hour news, the next five minutes. So I'm going to go go searching for L.A. only at 1-800-618-8255 L.A. only on that number for about five minutes. Here, we'll be right back. In most markets,
 
 [02:02:00] Art Bell:  
-Well, maybe it'll be fun just to stick around and see how low we can go. What do you think? I will snap myself out of this. It cannot be fun to listen to a talk show host who is depressed. And I actually admit this morning I am really kind of depressed about the state of mankind. And you know, somewhere here I've got the Unabomber's quote. You know, he wasn't altogether wrong necessarily. He wasn't altogether wrong. Says the great guru of of modern technology. I'm you know I'm dead set in the middle of it. I you know what though? I don't think modern technology is the cause. I think maybe he is really wrong about that. Modern technology is not the cause. I think I hope I think of the social degeneration that we are clearly seeing. What is? I'm not altogether sure, but I don't think it is computers, or microchips, or advances in technology. I don't think that's causing people to throw babies through windows and drown them, and have sex with the dead, and do all these kinds of depraved, horrendous, totally indigestible social acts. I I I don't think it is technology. I really don't. And I don't think it's TV either. But it is something. Wildcard line, you're on the air.
+Well, maybe it'll be fun just to stick around and see how low we can go. What do you think? I will snap myself out of this. It cannot be fun to listen to a talk show host who is depressed. And I actually admit this morning I am really kind of depressed about the state of mankind. And you know, somewhere here I've got the Unabomber's quote. You know, he wasn't altogether wrong necessarily. He wasn't altogether wrong. Says the great guru of of modern technology. I'm you know I'm dead set in the middle of it. I you know what though? I don't think modern technology is the cause. I think maybe he is really wrong about that. Modern technology is not the cause. I think I hope I think of the social degeneration that we are clearly seeing. What is? I'm not altogether sure, but I don't think it is computers, or microchips, or advances in technology. I don't think that's causing people to throw babies through windows and drown them, and have sex with the dead, and do all these kinds of depraved, horrendous, totally indigestible social acts. I don't think it is technology. I really don't. And I don't think it's TV either. But it is something. Wildcard line, you're on the air.
 
 [02:03:41] Caller 14:  
 Yeah, hi. I'm calling from Eugene, the land of political correctness.
@@ -1798,7 +1798,7 @@ Imagine this, sir. Imagine this, that there really is no God, and that we are ju
 If there is no God, then the Christians of the world are the most pitiful for putting a faith in in nothing. But the way my philosophy is is if religion helps you live a better, productive life, then then you know what the heck.
 
 [02:32:55] Art Bell:  
-I well, I absolutely agree with that, and I didn't mean it to sound like I believe there is no God because I actually do believe there is. Sometimes it's harder to believe than other times. When you are a student of the news, and of social occurrences, on some days it really is a lot more difficult to believe than other days. But imagine the the the horrible future for our children, and their children, if this a social deterioration simply continues without end. Well, I suppose there is an end, a horrid end of some sort, propagated by man himself, if something doesn't change. But but imagine if the process would simply continue to quicken. Imagine that. East of the Rockies, you're on the air. Hi.
+I well, I absolutely agree with that, and I didn't mean it to sound like I believe there is no God because I actually do believe there is. Sometimes it's harder to believe than other times. When you are a student of the news, and of social occurrences, on some days it really is a lot more difficult to believe than other days. But imagine the horrible future for our children, and their children, if this a social deterioration simply continues without end. Well, I suppose there is an end, a horrid end of some sort, propagated by man himself, if something doesn't change. But but imagine if the process would simply continue to quicken. Imagine that. East of the Rockies, you're on the air. Hi.
 
 [02:33:57] Caller 20:  
 Hi, Art. First of all, I'm calling KRAM St. Louis. KRAM's been. I've got something else to say after this. KRAM's got a new satellite switching equipment, so we've been having some problems like fade out and you know dead air and little commercials popping out and you know. So they're trying to fix. I want to tell the St. Louisans they're trying to fix the new switching equipment. You know.
@@ -1957,7 +1957,7 @@ Let's hear it.
 Well, first of all, I think that you know, I mean, there's been some bad news and stuff. But what got you down was this inevitable aspect to what your guest was saying. And first of all,
 
 [02:40:12] Art Bell:  
-Yeah, he was coming at it from that direction. It's true. Yeah, but but but you know, then it got backed up by all these signs.
+Yeah, he was coming at it from that direction. It's true. Yeah, but you know, then it got backed up by all these signs.
 
 [02:40:20] Caller 22:  
 Right. But once we get in a mindset of oh, this is inevitable, and then we start seeing these things, you know, and we can forget how about all the people who get up every day and do good things, you know, like look at the bombing in Oklahoma.

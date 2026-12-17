@@ -163,7 +163,7 @@ The ones that I that I actually designed and drew papers up for the aeronautical
 I I've talked with so many people about magnetic fields. It has been a lifelong fascination for me. I'm going to jump away ahead here because we're going to have to come back to the technical part. I'm going to jump ahead and ask you about one of the paragraphs you sent me in the email, and it is: I encourage you in your search for the truth in these matters, but I caution you to ask yourself: What do you do when you find out? Will you like the answer? Will you wish you had not found out? Why? Why? What did you mean by that? And please explain.
 
 [00:29:43] Stan Deyo:  
-Well, Art, there are some things that that that I do know about what is happening that are going. Once you find them out, and I I think you will, and a lot of other folks, you are going to find yourself very threatened in your lifestyle. Very threatened. So much so that you may wish you hadn't found out. I mean, you might just rather have lived in blissful ignorance rather than worry about what the implications of it are.
+Well, Art, there are some things that I do know about what is happening that are going. Once you find them out, and I I think you will, and a lot of other folks, you are going to find yourself very threatened in your lifestyle. Very threatened. So much so that you may wish you hadn't found out. I mean, you might just rather have lived in blissful ignorance rather than worry about what the implications of it are.
 
 [00:30:13] Art Bell:  
 You know, Stan, you sound very much like somebody else that I've interviewed many times and who is a good friend of mine named John Lear. Do you know where or?
@@ -241,7 +241,7 @@ All right. Again, so that we might understand, you're in essence laying out some
 Well, I've I've gone into the NASA for people that are on the internet. They can access this through NASA's web page for SeaWif S E A W I F. In fact, they can do a search and find SeaWif and get into the SeaWif color images for the planet. Those are done fairly regularly each week. And this is a color map of the temperature of the Earth's water surfaces, as as done by their satellite and other data gathering services. What you do is you take two of those photographs and you use something like Photoshop, a photo processing program, the two images to get the change in temperature, whether it be dropping or rising, and that is how you make a differential thermograph of that, which is what we've been doing in our newsletter and various other email feeds that we we supply, keeping an eye on it. And by golly, you can see it. There's there's just no question about it. Big white splashes appear where the temperature is rising in these areas off California coast, off the Aleutians, and Japan. I tell you what, I wouldn't live there in a fit at the moment. That the heat spot is very concentrated under Japan, all the way into the Chinese coast, and I would expect earthquakes and and small tidal waves between now and December. That's just an educated guess, not a prophecy, or just just a guess.
 
 [00:36:43] Art Bell:  
-We are having in America, in the Caribbean, one of the very worst hurricane seasons in in in all of recorded history. You'd have to go back 60 or 70 years to find something equivalent. And it looks like, and it's still very early in the season, so something is going on with the weather. Is it related?
+We are having in America, in the Caribbean, one of the very worst hurricane seasons in all of recorded history. You'd have to go back 60 or 70 years to find something equivalent. And it looks like, and it's still very early in the season, so something is going on with the weather. Is it related?
 
 [00:37:06] Stan Deyo:  
 I think so. I know Scientific American put out an article about the magma sheet rising in the Atlantic off the European coast, and so there is a large heat influx there or rise there, and certainly in the Caribbean area or Caribbean, there is a massive heat buildup underneath in the water. Again, I assume that it is plasma activities deep down, you know, five six hundred kilometers down. I don't have enough data to be exact, but it is enough to convince me that when people like Scallion and some of the others start to see this, that there's something happening.
@@ -328,7 +328,7 @@ Well, so then apparently they did find out that you were dabbling in technology 
 That's correct.
 
 [00:46:48] Art Bell:  
-And and tell the people one more time, if you would, as in the best layman's terms that you can muster up, what kind of craft we have now? What what what are called flying saucers? Ours, not theirs.
+And and tell the people one more time, if you would, as in the best layman's terms that you can muster up, what kind of craft we have now? What are called flying saucers? Ours, not theirs.
 
 [00:47:01] Stan Deyo:  
 Okay, the ones that we have made are in two categories: aircraft which move the air electrically around the aircraft to make it suck itself forward, or electromagnetically, which uses electricity and magnetism in certain flowing patterns in and around and through the craft to make it move relative to gravity or to inertial fields. Is that too technical?
@@ -391,7 +391,7 @@ Oh yeah, I've seen his tapes.
 All right. Good. Bob Lazar also describes technology somewhat similar to what you are describing. He claims to have worked on, or claims to have been back engineering what he thought. I say again, what he thought were alien spacecraft. Is it possible that what he was working on was an experiment of of a craft that is is indeed ours, not theirs?
 
 [00:53:11] Stan Deyo:  
-Possible, but look, I tend to believe that that we have other beings here. Understand, before 1952, the the we didn't have these things, but we had reports of them. Okay, I mean there have been reports and sightings and contacts for hundreds of years in our history. The crash in 1898, I think it was, in in in Texas, of the UFO that hit the the water tower in that small town and came down. These things would indicate that they they've been here before we built them. So he may have actually been back engineering some little critter's craft. I don't know. The the biblical accounts and and the the the Vedic accounts and the Sumerian accounts talk about humanoids with superpowers, so they look like us.
+Possible, but look, I tend to believe that that we have other beings here. Understand, before 1952, the the we didn't have these things, but we had reports of them. Okay, I mean there have been reports and sightings and contacts for hundreds of years in our history. The crash in 1898, I think it was, in Texas, of the UFO that hit the the water tower in that small town and came down. These things would indicate that they they've been here before we built them. So he may have actually been back engineering some little critter's craft. I don't know. The the biblical accounts and and the Vedic accounts and the Sumerian accounts talk about humanoids with superpowers, so they look like us.
 
 [00:53:59] Art Bell:  
 Yes. you are you there?
@@ -1054,7 +1054,7 @@ Good morning. I'm calling from Houston.
 Yes, sir.
 
 [01:38:06] Caller 12:  
-My question is this: Is there anything that will correct the the the fact that the the ozone is depleting? Is there anything we can do? Will it ever get done? Are we just going to head on on the same course that we're we're having, where we're just going to deplete it entirely?
+My question is this: Is there anything that will correct the fact that the the ozone is depleting? Is there anything we can do? Will it ever get done? Are we just going to head on on the same course that we're we're having, where we're just going to deplete it entirely?
 
 [01:38:24] Art Bell:  
 That's a tough question for a guy in the air conditioning business. You want go go ahead, Pat.
@@ -1716,7 +1716,7 @@ Oh yeah.
 And not only are we looking at American kids dying over there for for people who are bound and determined to decimate each other and have been for centuries.
 
 [02:35:51] Art Bell:  
-You know what, sir? I've got a I do have a heart, and I'm subject to seeing, know the the mortar round landing in the middle of the shopping area in Sarajevo and saying, God, this is awful. Of course. And and and so I feel it like everybody else does. But I guess a couple of weeks ago I began to think of this step back from it a little bit, and I began to consider what we're doing. We're we're taking these people who are bound and determined to kill each other, genocide, and we're bombing them to submission. We can do that. We have that power, and we may be on the verge of having done it. And then we're going to have to go in there, and enforce this ethnic geographic separation, for as long as we want the fighting to stop. And the minute we leave, it will begin again.
+You know what, sir? I've got a I do have a heart, and I'm subject to seeing, know the the mortar round landing in the middle of the shopping area in Sarajevo and saying, God, this is awful. Of course. And so I feel it like everybody else does. But I guess a couple of weeks ago I began to think of this step back from it a little bit, and I began to consider what we're doing. We're we're taking these people who are bound and determined to kill each other, genocide, and we're bombing them to submission. We can do that. We have that power, and we may be on the verge of having done it. And then we're going to have to go in there, and enforce this ethnic geographic separation, for as long as we want the fighting to stop. And the minute we leave, it will begin again.
 
 [02:36:42] Caller 23:  
 Absolutely, it's inevitable, Art, and you know not only are we facing that, but I think that you know we've made lifelong enemies out of the Serbs. Now they have very long memories about that sort of thing.
@@ -1848,7 +1848,7 @@ Well, you know, I wish you wouldn't ask that. I'm now torn. I have always favore
 Okay.
 
 [02:42:45] Art Bell:  
-However, since the Raiders went back to Oakland, they used to be my favorite, and and and so I'm torn. I like San Diego, and I like Oakland.
+However, since the Raiders went back to Oakland, they used to be my favorite, and so I'm torn. I like San Diego, and I like Oakland.
 
 [02:42:58] Caller 25:  
 Toughest quarterback you ever saw.

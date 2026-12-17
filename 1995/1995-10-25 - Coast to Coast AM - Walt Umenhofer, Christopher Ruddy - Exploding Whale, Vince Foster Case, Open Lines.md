@@ -74,7 +74,7 @@ And we were, by the way, we're also trying to, we were going to promote a port r
 Well, sure. Why not?
 
 [00:10:32] Walt Umenhofer:  
-So we drove on out there. It's quite a ways out there, and it was a large paved parking lot. And you can't see the ocean because there's a very a huge dune between the parking and and and the ocean itself. Ah. So we pulled into the parking lot, and there was just happened to be one spot left. So we pulled the car in there, and and we proceeded to to walk and go up over top of this dune. When we got to the top of the dune, you could you looked down at the at the water's edge, and sure enough, there he was. It was a 20-ton sperm whale. 20
+So we drove on out there. It's quite a ways out there, and it was a large paved parking lot. And you can't see the ocean because there's a very a huge dune between the parking and the ocean itself. Ah. So we pulled into the parking lot, and there was just happened to be one spot left. So we pulled the car in there, and and we proceeded to to walk and go up over top of this dune. When we got to the top of the dune, you could you looked down at the at the water's edge, and sure enough, there he was. It was a 20-ton sperm whale. 20
 
 [00:11:07] Art Bell:  
 Tons.
@@ -263,7 +263,7 @@ The guys.
 The guys with the dynamite. They start chewing it. They start chewing it over, trying to figure out how to get rid of this whale. And I just really would like to know how they came to the decision to blow it up.
 
 [00:19:07] Walt Umenhofer:  
-God, I don't have any idea how they came to that decision. But the the the tape that the San Francisco News Channel did, they interviewed quite a few people on on the tape, and and they said the written report that this fellow wrote that everything went according to plan.
+God, I don't have any idea how they came to that decision. But the tape that the San Francisco News Channel did, they interviewed quite a few people on on the tape, and and they said the written report that this fellow wrote that everything went according to plan.
 
 [00:19:27] Art Bell:  
 Huh?
@@ -2081,7 +2081,7 @@ I I really am concerned as with you and other people with what you call the quic
 Sure, it is.
 
 [02:36:40] Caller 23 (Elwood):  
-And you know, people, this thing has happened before one time before. know, if the Bible is correct in the flood, you can see the people laughing at old Noah preaching that there's going to be a flood for 120 years, and then if they can explain away animals walking in the boat, and by the way, people that think that every animal had to get on the boat, listen. We know that that animals descend down, and that they break off and so forth. You don't need you don't need every single animal on a boat to get what the animals we have today. But we're having the same thing over again as history repeats itself because usually the people aren't listening the first time it happens, and it frightens me and I'm concerned. And and and to answer one question head on had on tonight with several people: If I were to vote today, I would vote for Colin Powell.
+And you know, people, this thing has happened before one time before. know, if the Bible is correct in the flood, you can see the people laughing at old Noah preaching that there's going to be a flood for 120 years, and then if they can explain away animals walking in the boat, and by the way, people that think that every animal had to get on the boat, listen. We know that that animals descend down, and that they break off and so forth. You don't need you don't need every single animal on a boat to get what the animals we have today. But we're having the same thing over again as history repeats itself because usually the people aren't listening the first time it happens, and it frightens me and I'm concerned. And to answer one question head on had on tonight with several people: If I were to vote today, I would vote for Colin Powell.
 
 [02:37:35] Art Bell:  
 Yeah, I might too. And

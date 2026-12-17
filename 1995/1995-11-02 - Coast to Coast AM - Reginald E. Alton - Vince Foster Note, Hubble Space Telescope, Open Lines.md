@@ -1171,7 +1171,7 @@ By the way, there was not one word of news on NBC anyway last night about the ta
 You know, we got to see him shaking hands grudgingly, and I think that's the last thing we're going to see.
 
 [01:18:09] Caller 14 (Jeff):  
-Well, you know, and I agree with you one hundred percent. And and and I guess I have to agree with you on a lot of things that you were discussing. In particular, the veil of secrecy that our government is not informing us, or that they don't want us to know what's going on. And then, in particular, with what Stan Deyo had said regarding the, I may have gotten this just a little bit off, but he was talking about the anti-grav, or that was the thing that that technology was there. Yes,
+Well, you know, and I agree with you one hundred percent. And I guess I have to agree with you on a lot of things that you were discussing. In particular, the veil of secrecy that our government is not informing us, or that they don't want us to know what's going on. And then, in particular, with what Stan Deyo had said regarding the, I may have gotten this just a little bit off, but he was talking about the anti-grav, or that was the thing that that technology was there. Yes,
 
 [01:18:42] Art Bell:  
 Back in the fifties.
