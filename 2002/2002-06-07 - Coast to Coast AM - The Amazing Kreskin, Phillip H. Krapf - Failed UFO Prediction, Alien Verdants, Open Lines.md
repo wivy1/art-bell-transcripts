@@ -1866,7 +1866,7 @@ So when I would wake up in the morning, I would begin interviewing guests all da
 Didn't sleep much, did you?
 
 [02:03:25] Art Bell:  
-No, no, I didn't. And so now I've turned some of that pre-interview of guests over to my. I do have a staff in Medford, Oregon. Wonderful people. Alan Corbeth runs it, and I've turned some of those pre-interview duties over to them. And then, of course, I still have final approval. Yes, no. I want that guest or I don't want that guest. But they're doing some of the you know hard trench work now during the day. I still do all of this weird stuff myself.
+No, no, I didn't. And so now I've turned some of that pre-interview of guests over to my staff. I do have a staff in Medford, Oregon. Wonderful people. Alan Corbeth runs it, and I've turned some of those pre-interview duties over to them. And then, of course, I still have final approval. Yes, no. I want that guest or I don't want that guest. But they're doing some of the you know hard trench work now during the day. I still do all of this weird stuff myself.
 
 [02:03:54] Caller 17:  
 You do the fun stuff yourself.
@@ -1875,7 +1875,7 @@ You do the fun stuff yourself.
 Yeah. Does that answer your question?
 
 [02:03:57] Caller 17:  
-Sure does. I have one more.
+It sure does. I have one more question.
 
 [02:03:59] Art Bell:  
 All right.
@@ -2205,7 +2205,7 @@ You got it. That all of that is part of what's said about reincarnation. It's ab
 Good morning, everybody. Friday night, Saturday morning. We're getting ready for the big winds to blow around here, and kind of hoping they don't. But it could be an eventful day. In a moment, we'll be back and continue pushing into the night with who knows what. As promised, now back into the darkness. For first-time caller line, your turn. I think you're on the air. Hello.
 
 [02:20:36] Caller 22:  
-Yes. Good morning, Art. How you doing this morning?
+Yes. Good morning, Art. How are you doing this morning?
 
 [02:20:38] Art Bell:  
 I'm doing okay, sir.
@@ -2498,7 +2498,7 @@ Yeah, I know. This is Lou from Akron, Ohio.
 Yes, sir.
 
 [02:34:49] Caller 26 (Lou):  
-And just want you know, I sent something to our astronomy club to you before you banned mail. We have star parties, public events at the local state park. We have our own 12 inch observatory, and we follow the space station, all the satellites very actively. In the UFO club, pretty much tape tuned. We have you at our meetings and stuff.
+And just want you to know, I sent something to our astronomy club to you before you banned mail. We have star parties, public events at the local state park. We have our own 12 inch observatory, and we follow the space station and all the satellites very actively. In the UFO club, pretty much tape tuned. We have you at our meetings and stuff.
 
 [02:35:07] Art Bell:  
 Really?
@@ -2510,7 +2510,7 @@ Yeah.
 I am honored.
 
 [02:35:09] Caller 26 (Lou):  
-Okay, I let somebody else call it now.
+Okay, I'll let somebody else call it now.
 
 [02:35:11] Art Bell:  
 All right. Thank you very much. Very honored. Thank you. East of the Rockies, you're on the air. Hello.
