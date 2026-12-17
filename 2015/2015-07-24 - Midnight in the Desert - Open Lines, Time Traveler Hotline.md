@@ -4,13 +4,13 @@
 **Topics:** Open Lines, Time Traveler Hotline  
 
 [00:00:31] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in God's great universe. This is Midnight in the Desert. I'm Art Bell, and tonight you better pay particular attention here at the beginning of the program because I'm going to tell you how to call the show and sound good. How's that? There's lots of ways you can sound bad. You can be on-I don't know-on a cell phone in Death Valley. You really sound bad. Actually, you won't sound anything at all. I don't think. Well, maybe they do have cellular service there. I'm not really sure. At any rate, you get the idea. Lots of ways to sound bad, and a few really good ways to sound good. One is to use a connected, real telephone. The second is to use-well, you can use a cell phone. Now, if you've got five bars, you know, or you've got lots and lots of bars, well, cell phone probably is going to be okay. But there is a better way. It's to use Skype. If you've got an Apple product, you know, an iPhone, or you've got a Android lesser phone, trying to start a fight here, folks. You can add Skype, put Skype on your phone, and then there. I get that there are two ways to call me. One, you can try to make me a contact, and then that'll put it on your list, and all you got to do is click on it to call me. I'm about to tell you how to do that. And number two, you can actually just go to the dialing place and put in MITD51 or MITD55 and call me. So either way, put Skype on your phone for goodness sakes. Then, if you're in North America, U.S., Canada, whatever, call me at MITD51. That's Midnight in the Desert, right? MITD51. Or if you're anywhere outside of North America, call me at MITD55. Midnight in the Desert 55. One more time, MITD55. Very easy way to call, and when you do call that way, boy, really sound good. We have got the best in digital, and I have a lot of people to thank for that. I keep getting emails from people saying, "Art, the audio is so clear." Well, thank you, Telos. They provided a very great deal of the really, you know, clear equipment. My friend Joe Talbot here in town. I want to thank Keith Rowland, my webmaster. I do this all up front. You see, Doctor J, my producer. All of you, of course. The BellGab website might want to check them out. They're rough but vaguely lovable. I've said that before. StreamGuys and `LV.net`. They provide the internet that gets us from here to there.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be in God's great universe. This is Midnight in the Desert. I'm Art Bell, and tonight you better pay particular attention here at the beginning of the program because I'm going to tell you how to call the show and sound good. How's that? There's lots of ways you can sound bad. You can be on-I don't know-on a cell phone in Death Valley. You really sound bad. Actually, you won't sound anything at all. I don't think. Well, maybe they do have cellular service there. I'm not really sure. At any rate, you get the idea. Lots of ways to sound bad, and a few really good ways to sound good. One is to use a connected, real telephone. The second is to use-well, you can use a cell phone. Now, if you've got five bars, you know, or you've got lots and lots of bars, well, a cell phone probably is going to be okay. But there is a better way. It's to use Skype. If you've got an Apple product, you know, an iPhone, or you've got an Android lesser phone, trying to start a fight here, folks. You can add Skype, put Skype on your phone, and then there. I get that there are two ways to call me. One, you can try to make me a contact, and then that'll put it on your list, and all you've got to do is click on it to call me. And I'm about to tell you how to do that. And number two, you can actually just go to the dialing place and put in MITD51 or MITD55 and call me. So either way, put Skype on your phone for goodness sakes. Then, if you're in North America, U.S., Canada, whatever, call me at MITD51. That's Midnight in the Desert, right? MITD51. Or if you're anywhere outside of North America, call me at MITD55. Midnight in the Desert 55. One more time, MITD55. Very easy way to call, and when you do call that way, boy, you really sound good. We have got the best in digital, and I have a lot of people to thank for that. I keep getting emails from people saying, "Art, the audio is so clear." Well, thank you, Telos. They provided a very great deal of the really, you know, clear equipment. My friend Joe Talbot here in town. I want to thank Keith Rowland, my webmaster. I do this all up front. You see, Doctor J, my producer. All of you, of course. The BellGab website. You might want to check them out. They're rough but vaguely lovable. I've said that before. StreamGuys and `lv.net`. They provide the internet that gets us from here to there.
 
 All right, tonight is open lines, and that means anything goes. Anything you want to talk about is fair game. Anything at all. Now I don't care if you're a vampire. Talk to us. In fact, if you're a vampire, definitely talk to us. But what I'm going to really open is a time traveler line tonight. Now I don't mean members of our time traveler group that get to download the shows. I mean real time travelers. Those of you who are able to travel in time, either to the future or the past. Now I am going to give you all a special line. Nobody's ever heard of this line before? Because I've been saving it. This line, if you call it, by the way, you will note you are coming through Roswell, New Mexico, to call me. You dial 1-575. This is only now. Listen to me. Only time travelers. Only those who have actually traveled in time, not members of the group. 1-575-208-7787. That's area code 575-208-7787. Only if you're a time traveler. Otherwise, the public lines are fine. You're welcome to use those. That would be area code 952-225-5278. That's the public line 952-225-5278. And again, Roswell, only for time travelers, real time travelers. And I'm not easily fooled. I mean, I'll listen, but you know, if I catch something really askew, I'm going to say something. I see it's already ringing. Interesting.
 
 Okay, so a couple of items I want to run by you. We'll do a break and then come back and open the lines. And God save us all. All right. I've been talking to you about the digital revolution, right? Today, the news came out that AT&T is now the owner of DirecTV. Holy moly! DirecTV has purchased, or AT&T has purchased DirecTV. Now, close your eyes, use your imagination, and think. Now, what could AT&T do with DirecTV? DirecTV is a really big company to get swallowed. $48.5 billion, actually. Well, my guess is that a lot of you who are on phones soon are going to be watching DirecTV on your phone. Yeah, I know some of you can already do it, but imagine this merger. Oh man, the world is changing so fast, and we just barely got on this breaking wave, baby. Conditions on Pluto, somewhat hazy, with flowing ice. Sounds like a weather forecast. Incredibly hazy, with flowing ice. Pluto is hazier than scientists expected, and now appears to be covered with flowing ice. Oh man, that's incredible. And then this from `theanomalist.com`. I want to talk to this guy. It is reported that a Washington state officer, a trooper, says he leaves gifts of food for Bigfoot in a location up in the North Cascade Mountains. He's gotten, he says, within 20 feet of them, heard them speak to each other in what sounds like a mix of Native American and Asian language. The state trooper says he has no intention of obtaining evidence or revealing their locations. So it's unclear what his motives are in coming forth with this story. But, Mr. Trooper, I want to talk to you, and I'm sure everybody would like to hear a little bit about that. So, yeah, please call me, Mister Trooper, if you're out there. If you're really seeing, you know, this is pretty impressive-a state trooper, right, with Bigfoot. And there's more, but we're going to go to open lines. That's what tonight is-nothing but open lines. Now, there is the possibility that the gentleman that I judge to be very literate and probably, although I never asked, a member of Anonymous may call in. I gave him the appropriate information to do so, but if he does, you know, he may chicken out too. I don't know. We'll see. What I really wanted to ask was about the philosophy of Anonymous.
 
-Now, oh, oh, there is one more thing. My Twitter account. In the second hour of this program, I may open a Periscope. How many of you know what Periscope is? If you go to Periscope and you're connected to my Twitter account, you'll get a notification that I've come up on Periscope. Now, what you're going to be able to see is probably not worth looking at. The back of my head, my equipment, studio, as much as can be picked up by my iPhone 6 camera back there. So in the second hour of the show, I'm probably going to go up on Periscope for at least a little while now. So join me on Twitter. I am ArtBell51. That's Art Bell A-R-T-B-E-L-L 51. And if I come up then in the second hour or so of the show, you'll be able to see me doing the show. I have no idea of why it's any interest whatsoever, because you're not going to hear much. I guess you'll hear my voice. You'll see little meters moving and things ringing and dials going crazy and all of that. But that's about it. Nevertheless, gazillions of you have asked that they be able to see something, so it is Periscope I will use, and you that will view. Sorry, again, it's ArtBell51 A-R-T-B-E-L-L 5-1. Little significance there, huh? Okay, so what we're going to do is, I think I've got everything out that I wanted to. We're going to break now, and then when we come back, anything, anything goes. Isn't there a song by that band? And I mean anything. This is Midnight in the Desert. I'm Art Bell. Stay right where you are.
+Now, oh, oh, there is one more thing. My Twitter account. In the second hour of this program, I may open a Periscope. How many of you know what Periscope is? If you go to Periscope and you're connected to my Twitter account, you'll get a notification that I've come up on Periscope. Now, what you're going to be able to see is probably not worth looking at. The back of my head, my equipment, the studio, as much as can be picked up by my iPhone 6 camera back there. So in the second hour of the show, I'm probably going to go up on Periscope for at least a little while now. So join me on Twitter. I am ArtBell51. That's Art Bell A-R-T-B-E-L-L 51. And if I come up then in the second hour or so of the show, you'll be able to see me doing the show. I have no idea of why it's any interest whatsoever, because you're not going to hear much. I guess you'll hear my voice. You'll see little meters moving and things ringing and dials going crazy and all of that. But that's about it. Nevertheless, gazillions of you have asked that they be able to see something, so it is Periscope I will use, and you that will view. Sorry, again, it's ArtBell51 A-R-T-B-E-L-L 5-1. Little significance there, huh? Okay, so what we're going to do is, I think I've got everything out that I wanted to. We're going to break now, and then when we come back, anything, anything goes. Isn't there a song by that band? And I mean anything. This is Midnight in the Desert. I'm Art Bell. Stay right where you are.
 
 [00:12:58] Ross Mitchell:  
 You're raging into the night with Midnight in the Desert. To be part of the show, please call 1-952-CALL-ART. That's 1-952-225-5278.
@@ -157,7 +157,7 @@ I have yet to encounter any sites which are specifically booby trapped to try to
 You know, it's true. There's plenty of stuff like that on the regular net, but I would imagine once you get down there, I'm sure somebody like yourself knows how to navigate your way through that. Or do you even fear entering that area?
 
 [00:23:06] Caller 1:  
-There is always fear. The thing about fear is, fear reminds you to be cautious. It reminds you not to take things at face value, and it reminds you to trust your intuition. And if your intuition is screaming at you, saying, " For God's sake, don't go here!" There's something wrong.
+There is always fear. The thing about fear is, fear reminds you to be cautious. It reminds you not to take things at face value, and it reminds you to trust your intuition. And if your intuition is screaming at you, saying, "For God's sake, don't go here!" There's something wrong.
 
 [00:23:23] Art Bell:  
 Right?
@@ -208,7 +208,7 @@ I, for one, am so happy to hear that.
 The thing about the media is, if you want to get your message out, you have to at least let the media get close enough to you to take notes and come up with a story of some kind.
 
 [00:26:13] Art Bell:  
-Well, that's true. That's true. That's true. I, you know, I did make an appeal on Twitter, and boy, I did get a big response. Not at first, but pretty big response. So I'm impressed. You? Oh, you saw it? Did you?
+Well, that's true. That's true. That's true. I, you know, I did make an appeal on Twitter, and boy, I did get a big response. Not at first, but a pretty big response. So I'm impressed. You? Oh, you saw it? Did you?
 
 [00:26:28] Caller 1:  
 Yes. Yes, sir.
@@ -220,7 +220,7 @@ Do you think that we are being monitored right now? In other words, do you think
 I have no doubt at all. And by the way, hello everyone at Fort Meade.
 
 [00:26:50] Art Bell:  
-Yeah, I'm sure they're listening. So we're. I'm not going to hold this very long. I would like to make you my. I don't know. Official information source for Anonymous. I wonder if that's fair. You mind being an official information source?
+Yeah, I'm sure they're listening. So we're. I'm not going to hold this very long. I would like to make you my. I don't know. Official information source for Anonymous. I wonder if that's fair. Do you mind being an official information source?
 
 [00:27:09] Caller 1:  
 I wouldn't say I'm official, but if I can help somehow, I'd like to.
@@ -247,7 +247,7 @@ There are places in this world that seem unworldly in their ability to draw you 
 Wanna take a ride? From the high desert and the great American Southwest. This is Midnight in the Desert, exclusively on the Dark Matter Digital Network. To call the show, dial 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:33:13] Art Bell:  
-I still can't believe that conversation I just had. Man, that'll be with me for a while. That was a real thing. All right, so feel like I just had a visit with the Godfather. Actually, all right, so open lines. Anything you want to talk about? Again, if you are a time traveler, that means if you actually traveled in time to the past and or the future, especially if you did so mechanically. I'm giving you our special Roswell line for time travelers only. Area code 575-208-772-7787. Whew, got to get that right. 575-208-7787. Of course, you have to put one in front of that, right? All right, here we go. Open lines, anything goes. Let's try Skype and Larry.
+I still can't believe that conversation I just had. Oh man, that'll be with me for a while. That was a real thing. All right, so I feel like I just had a visit with the Godfather. Actually, all right, so open lines. Anything you want to talk about? Again, if you are a time traveler, that means if you actually traveled in time to the past and or the future, especially if you did so mechanically. I'm giving you our special Roswell line for time travelers only. Area code 575-208-772-7787. Whew, got to get that right. 575-208-7787. Of course, you have to put one in front of that, right? All right, here we go. Open lines, anything goes. Let's try Skype and Larry.
 
 [00:34:13] Caller 2 (Larry):  
 Hello, Art. Yeah, AL0AA from Prescott, Arizona.
@@ -262,7 +262,7 @@ I have a couple suggestions.
 That's a ham radio call, by the way, everybody.
 
 [00:34:27] Caller 2 (Larry):  
-Yeah, as a ham call, if you can have Chuck Missler or Hal Lindsey on again, I heard them in your other venue, and when you broadcasted from the Philippines, I was listening. And if you could talk more about your cats and your wife and child,
+Yeah, that's a ham call. If you can have Chuck Missler or Hal Lindsey on again, I heard them in your other venue, and when you broadcasted from the Philippines, I was listening. And if you could talk more about your cats and your wife and child,
 
 [00:34:43] Art Bell:  
 Sure.
@@ -286,7 +286,7 @@ This is great, and I think Skype is great.
 Thank you.
 
 [00:34:53] Caller 2 (Larry):  
-Thank you for the privilege.
+And thank you for the privilege.
 
 [00:34:55] Art Bell:  
 All right, my friend. Take care, and
@@ -304,13 +304,13 @@ Seventy-three.
 Seventy-three. So, the girls are great. My wife Airyn is extremely supportive, and we've been married a while now-quite a while-and we have an eight-year-old daughter who is named Asia, and she is a straight A student. Yeah, I can brag about her a little bit, right? She's a straight A student. The, you know, the sad news is we lost Yeti. Yeti was our alpha cat, and after 23 years, you know, he was getting so sick. I realized that I was keeping him alive more for me than you know for him. So at that point, I said, "That's enough." And anyway, I don't want to talk a lot about this because it'll put me in a bad mood. Now I want to be in a good mood tonight. Abby is now taking over the position of alpha cat. Now it is that is really interesting. Abby, who is you know like number two. It's unbelievable. Abby has completely changed. It's kind of like he went from kitty to tiger. In other words, he's taken the alpha position, and poor little Dolly. Well, she's the only slave around. So anyway, the Bell household is just spiffy. Let's go here. I think somewhere outside the country, and say hello. You're on midnight. Hello. Hello. Now you're shuffling all around. You just need to get close to whatever the microphone is and talk into that.
 
 [00:36:39] Caller 3:  
-Do you hear me?
+Do you hear me now?
 
 [00:36:40] Art Bell:  
 No, no, no, no, no. Talk. What are you trying to talk into?
 
 [00:36:45] Caller 3:  
-I have a headphones and a microphone.
+I have headphones and a microphone.
 
 [00:36:49] Art Bell:  
 No, your microphone is not active. So since that,
@@ -370,7 +370,7 @@ Yeah,
 We talk a lot about ours here. But I'm curious: do you have secret societies in Chile?
 
 [00:38:08] Caller 3:  
-Well, you know all the typical secret societies. Chile was founded by a Masonic lodge, our founding fathers were all Masons, as in almost every South American country back in the 19th century. So there has been a Masonic presence in Chile very strong. There's also, I know that the OTO even is here has a lodge in Santiago, in the capital city. I think Chile has a very long story for the secret societies also, but those would be my the most notorious. The Masonic lodges here
+Well, you know all the typical secret societies. Chile was founded by a Masonic lodge, our founding fathers were all Masons, as in almost every South American country back in the 19th century. So there has been a Masonic presence in Chile very strong. There's also, I know that the OTO even is here has a lodge in Santiago, in the capital city. I think Chile has a very long story for the secret societies also, but those would be my the most notorious. The Masonic lodges here are very strong.
 
 [00:38:56] Art Bell:  
 Is Chile pretty stable now?
@@ -478,7 +478,7 @@ How are you doing?
 I'm doing all right.
 
 [00:42:01] Caller 5 (John):  
-Been a while.
+It's been a while.
 
 [00:42:02] Art Bell:  
 Yes, indeed.
@@ -520,7 +520,7 @@ Well, you see, Mister Bell, I was not. I was born in the future. My year was 207
 Can you tell me if I ask you a question or two about 2078? Can is that all right?
 
 [00:43:07] Caller 5 (John):  
-No, perfectly fine. Well, you see, I can answer to best of my abilities because I did not. I was born in 2078.
+No, perfectly fine. Well, you see, I can answer the best of my abilities because I did not. I was born in 2078.
 
 [00:43:15] Art Bell:  
 Of course, yeah.
@@ -688,10 +688,10 @@ One more thing.
 Sure.
 
 [00:47:38] Caller 5 (John):  
-Art Bell, Mister Art Bell, is a legend in all of these years, and nobody in the future, everybody is forgotten about that other show, and they worship you as the king of late night radio. So, from the future, take care, my friend.
+Art Bell, Mister Art Bell, is a legend in all of these years, and nobody in the future, everybody has forgotten about that other show, and they worship you as the king of late night radio. So, from the future, take care, my friend.
 
 [00:47:58] Art Bell:  
-Thank you very much. You know, I do have one thing to say. Apparently, some of you have been going over to the other's website and writing things and getting banned. Don't do that. It's not necessary. I thank you for the feelings, but you know, I began to see on my Facebook today that people were saying they were getting banned from that other place. So, you know, it's not worth it. That's all right. Let's go somewhere. I think outside the country. Say hello. You are on midnight.
+Thank you very much. Yeah, well, you know, I do have one thing to say. Apparently, some of you have been going over to the other's website and writing things and getting banned. Don't do that. It's not necessary. I thank you for the feelings, but you know, I began to see on my Facebook today that people were saying they were getting banned from that other place. So, you know, it's not worth it. That's all right. Let's go somewhere. I think outside the country. Say hello. You are on midnight.
 
 [00:48:37] Caller 6 (Jazmunda):  
 Hi, Art. How are you?
@@ -802,7 +802,7 @@ Yes, sir.
 That's really something. Okay. So, what can you tell me about 2085? I mean, people want to know. I want to know.
 
 [00:55:19] Caller 7 (Mister Smith):  
-Well, it's not good. The UN has, because of a type population disappearance of three percent, the UN has started a census program. And all members of the UN have to be tagged.
+Well, it's not good. The UN has, because of a type population disappearance of 3%, the UN has started a census program. And all members of the UN have to be tagged.
 
 [00:55:35] Art Bell:  
 All members of the UN have to be tagged. You mean like birds get tagged?
@@ -811,13 +811,13 @@ All members of the UN have to be tagged. You mean like birds get tagged?
 Member states.
 
 [00:55:42] Art Bell:  
-Member states. Oof! And three percent of the population disappears.
+Member states. Oof! And 3% of the population disappears.
 
 [00:55:48] Caller 7 (Mister Smith):  
 Yes.
 
 [00:55:49] Art Bell:  
-Are you talking about, for example, three percent of the totality of the number in 2015 are gone by year?
+Are you talking about, for example, 3% of the totality of the number in 2015 are gone by year?
 
 [00:55:59] Caller 7 (Mister Smith):  
 Yes.
@@ -901,7 +901,7 @@ Oh. Oh, so you literally need an army to fight the UN?
 Yeah, their future descent. Their future, their past relative-you know-the set up supplies and stuff like that.
 
 [00:58:37] Art Bell:  
-Right. So, what happened to individual nation sovereignty? If I can ask.
+Right. So, what happened to individual nations' sovereignty? If I can ask.
 
 [00:58:46] Caller 7 (Mister Smith):  
 No, there was a world crisis,
@@ -961,7 +961,7 @@ Sure thing.
 And yeah, this is actually a very interesting program. I remember listening to you on the other network years and years ago. In fact, I might-keyword being "might"-if I can ever go through my MiniDisc collection, be able to find a snippet of a program I have on MiniDisc.
 
 [01:01:21] Art Bell:  
-You have to say it a certain way if you're going to say you say the other network.
+You have to say it a certain way if you're going to say it, you say the other network.
 
 [01:01:26] Caller 8 (Sean):  
 Yes, the other network, or to make it a little bit more effective, The other network.
@@ -1003,7 +1003,7 @@ Timey wimey stuff.
 Yeah.
 
 [01:02:53] Art Bell:  
-How long did that take you to cook up timey wimey stuff?
+And how long did that take you to cook up timey wimey stuff?
 
 [01:02:57] Caller 8 (Sean):  
 Yeah, that was whoever invented the quote. I will not take credit for that. That is whoever threw that quote out there in Doctor Who land.
@@ -1062,7 +1062,7 @@ Oh, how awesome is this! Hello, Art.
 Pretty awesome, actually. Hi there.
 
 [01:08:06] Caller 9 (Paul):  
-Hi, I go by Wise Frog online. My name is Paul, and presently I'm in Ohio.
+Hi, I go by Wise Frog online, but my name is Paul, and presently I'm in Ohio.
 
 [01:08:13] Art Bell:  
 Okay, Paul.
@@ -1149,7 +1149,7 @@ There is. Well, I'm telling you, there is a guy who claims he's a time traveler,
 Yeah
 
 [01:11:56] Art Bell:  
-Claims he's actually got a picture of himself in the Civil War. Course, you know at that time he's a kid. So
+Claims he's actually got a picture of himself in the Civil War. Of course, you know at that time he's a kid. So
 
 [01:12:03] Caller 9 (Paul):  
 Yeah, and I think well one of the things when you go back to the Civil War is that if you don't understand how people are talking back then,
@@ -1191,10 +1191,10 @@ You don't know anything about cell phones getting thicker in the future, do you?
 Cell phones don't get thicker in the future. Cell phones become well, well, basically they're more like implants.
 
 [01:13:00] Art Bell:  
-Oh well, we have quite a disparity here between yourself and the other claim time traveler.
+Oh well, we have quite a disparity here between yourself and the other claimed time traveler.
 
 [01:13:07] Caller 9 (Paul):  
-I heard, I heard, I heard. But Art, you know what? I can prove this, and I can prove it with anybody. If you wanted to get on the back of my bike, I know you wouldn't get a sidecar. We'll do it in a car. I do it with you in a car.
+I heard, I heard, I heard. But Art, you know what? I can prove this, and I can prove it with anybody. If you wanted to get on the back of my bike, I know you wouldn't. I'd get a sidecar. We'll do it in a car. I'd do it with you in a car.
 
 [01:13:20] Art Bell:  
 Well, a car is a little bit safer, but I mean, even then, somebody could have dug a giant hole, and
@@ -1236,7 +1236,7 @@ Oh, what a! It's great that you're back for number one, and thank you. I was goi
 Oh yes, of course.
 
 [01:17:00] Caller 10 (Mike):  
-Oh great! Is there any chance that we may get an interview in the future with Mister Wells?
+Oh great! Is there any chance that we may get an interview in the future with you and Mister Wells?
 
 [01:17:06] Art Bell:  
 I don't know. Anything could happen. I guess John's a good guy, and he too is an alumni, so to speak.
@@ -1245,10 +1245,10 @@ I don't know. Anything could happen. I guess John's a good guy, and he too is an
 Well, he speaks very highly of you. I'm a member of his program, and I will soon be a member of your program, also.
 
 [01:17:25] Art Bell:  
-Well, thank you. Yes, I think very highly of John as well. And as I mentioned, we're both alumni, so yeah, there you are. Question:
+Well, thank you. Yes, I think very highly of John as well. And as I mentioned, we're both alumni, so yeah, there you are.
 
 [01:17:35] Caller 10 (Mike):  
-You know, you've started so many of these radio programs that I listen to. It's amazing. What happened with the whole Sirius, the XM? And you were on, and then you were off, and then
+I have a question. You know, you've started so many of these radio programs that I listen to. It's amazing. What happened with the whole Sirius, the XM? And you were on, and then you were off, and then
 
 [01:17:50] Art Bell:  
 Yes,
@@ -1260,7 +1260,7 @@ The radio?
 Yes, all right.
 
 [01:17:52] Caller 10 (Mike):  
-Talk a little bit about that.
+Can you talk a little bit about that?
 
 [01:17:53] Art Bell:  
 Yeah, I will talk about that. Thank you, and thank you for calling. Okay, so yeah, I'll try to make it quick and simple. It's not quick and simple at all, but basically, when I went there, they said, "Well, we have international coverage," and of course they don't really. If you have a credit card and U.S. address, you can probably get in from some other country. Otherwise, no. So that that wasn't so. And then they what really did it was they had trouble with their streaming, and so many of my people were coming from the broadcast world that they subscribed to the streaming service, and the streaming service was even they acknowledged having some difficulty, and people were getting cut off, and all kinds of stuff was going on, and so. I said, "This isn't working for me because my people are coming from broadcast, and they went to the streaming. It's not working, so or it's not working well." So it came down to an ultimatum. That's when I said I'm all in, and I said, 'Look, allow us to stream for free only until you fix it. When you fix it, then we're right back where we started from,' as Miss Nightingale would say. But they said no. They said no, and that's how we broke up. So I hope that fills it in for some of you out there. We're very short on time, but in Phoenix, Arizona, you're on Midnight. Hi,
@@ -1590,7 +1590,7 @@ Okay, cool. Anyway, what is on your mind?
 Art, are you going to have a weekend host? We'd love to see you bring George Knapp aboard.
 
 [01:33:15] Art Bell:  
-Well, we're going to have weekend shows now. You know where George is, right? And George, you know, has a really big job with Channel Eight in Las Vegas, and he really can't do any more. So I think the odds are pretty much against it. Much as even I love George Knapp, so well, love is a strong word. I respect George Knapp, and I'd love to have him here. So George, if you're listening and you want to come, invite's open, buddy.
+Well, we're going to have weekend shows now. You know where George is, right? And George, you know, has a really big job with Channel 8 in Las Vegas, and he really can't do any more. So I think the odds are pretty much against it. Much as even I love George Knapp, so well, love is a strong word. I respect George Knapp, and I'd love to have him here. So George, if you're listening and you want to come, invite's open, buddy.
 
 [01:33:43] Caller 15 (David):  
 Awesome, awesome. Hey, I was on your last show. I was called for the Ghost to Ghost show, and I was called away. And I, my wife was trying to get a hold of me, and my cell phone was ringing. And I was in a place that I couldn't go. I sure hope that you're going to do Ghost to Ghost again this year.
@@ -1689,7 +1689,7 @@ I just came from this year, 3126. Thirty. I'm totally lost.
 3126\. Now, God, 3126-that's way out there. What can you tell me about 3126, please?
 
 [01:35:37] Caller 16 (Kedor):  
-Well, there's a lot of land. A lot of there's not many buildings anymore. We live underground.
+Well, there's a lot of land. A lot of land. There's not many buildings anymore. We live underground.
 
 [01:35:44] Art Bell:  
 Oh, that's not good at all. Why do you live underground? Pray tell.
@@ -1698,7 +1698,7 @@ Oh, that's not good at all. Why do you live underground? Pray tell.
 Radiation. The sun has moved too close to the planet.
 
 [01:35:56] Art Bell:  
-Well, I'm vaguely familiar with planetary mechanics, and I don't know how the sun could move. I know that NASA has been talking about moving the Earth further away from the sun for global cooling to take place. But
+Well, I'm vaguely familiar with the planetary mechanics, and I don't know how the sun could move. I know that NASA has been talking about moving the Earth further away from the sun for global cooling to take place. But
 
 [01:36:09] Caller 16 (Kedor):  
 No scientists were on that. But like, I guess the planets has moved closer to the sun, or the other way around. It's confusing.
@@ -1779,7 +1779,7 @@ I'm sure he is.
 So what's up?
 
 [01:39:04] Caller 17 (Ray):  
-I have a couple things for you. I have a story of precognition I'd like to share, and a wish list for the show, if you may.
+I have a couple things for you. I have a story of precognition that I'd like to share, and a wish list for the show, if you may.
 
 [01:39:13] Art Bell:  
 All right, fire away.
@@ -1803,7 +1803,7 @@ Hey, let's not.
 No, I'm serious. So obviously, you're going to try again, right?
 
 [01:40:23] Caller 17 (Ray):  
-Well, I'm not saying that nothing like that hasn't happened before and won't happen again, but that was one of the more spectacular ones.
+Well, I'm not saying that nothing like that hasn't happened before and it won't happen again, but that was one of the more spectacular ones.
 
 [01:40:31] Art Bell:  
 Okay, well, all I can say is keep trying. You know, it is spectacular. And if you can really predict events, and you see something awful coming, call us right away.
@@ -1851,7 +1851,7 @@ The guy I was working with, was kind of a loose cannon, and I decided to just ca
 Right,
 
 [01:43:02] Caller 18 (Rich):  
-It was getting pretty dangerous. So one night I was sleeping in my tent. There was a full moon, and I heard all of this singing, drum beats, and off about oh maybe a quarter mile or less, I could see a big campfire. And there was it was up against a cliff face, and I could see shadows of people dancing, and I could even see people up on the top of the ridge in the moonlight. This went on for two, three hours, and at that time of year, the Navajo people have a nighttime ceremony. It's called a squaw dance, and it's sort of Sadie Hawkins. The girls ask the boys to dance, and you're in trouble if you say no. Anyway, I guess two or three in the morning, maybe things quieted down. Well, the next morning, my partner hadn't shown up yet. He was frequently late, and so I decided to hike over and take a look at what was going on the night before.
+It was getting pretty dangerous. So one night I was sleeping in my tent. And there was a full moon, and I heard all of this singing, drum beats, and off about oh maybe a quarter mile or less, I could see a big campfire. And there was it was up against a cliff face, and I could see shadows of people dancing, and I could even see people up on the top of the ridge in the moonlight. This went on for two, three hours, and at that time of year, the Navajo people have a nighttime ceremony. It's called a squaw dance, and it's sort of Sadie Hawkins. The girls ask the boys to dance, and you're in trouble if you say no. Anyway, I guess two or three in the morning, maybe things quieted down. Well, the next morning, my partner hadn't shown up yet. He was frequently late, and so I decided to hike over and take a look at what was going on the night before.
 
 [01:44:10] Art Bell:  
 Okay, this story has to end pretty quick because the clock is
@@ -1926,7 +1926,7 @@ Well, hello there to your husband. Okay, you probably have a device on in the ba
 Let me try. I don't know what device I have on. It's the headphones, probably.
 
 [01:48:50] Art Bell:  
-Yeah, it'll really confuse you. It's like thirty seconds in the past. It's like time travel.
+Yeah, it'll really confuse you. It's like 30 seconds in the past. It's like time travel.
 
 [01:48:57] Caller 19 (Tysha):  
 Can you hear me okay now?
@@ -1956,7 +1956,7 @@ Yeah, it's going to very. It's going to confuse you. I'm. Yes, now it's even lou
 Okay, can you hear me? Okay.
 
 [01:49:33] Art Bell:  
-No, now I'm hearing myself. Okay, we're going to have to terminate this. Let that. I'm sorry we missed your creepy story, Trisha, but here's the deal. Because of well the delay between here and you, it amounts to about thirty seconds. So if you leave your device, whatever your device is, on in the background, you are going to sound so confused. You're never going to be able to tell a story. You're never going to be able to sound like you know what you're talking about because you can't help yourself. I'm no different. Trust me. If I began to hear myself thirty seconds ago, I would probably come to a dead stop. I couldn't handle it. So when you actually get on the air, you've got to turn that off immediately. You've got to be prepared to turn it off immediately. We have a time traveler. Hello there. You are on midnight.
+No, now I'm hearing myself. Okay, we're going to have to terminate this. Let that. I'm sorry we missed your creepy story, Trisha, but here's the deal. Because of well the delay between here and you, it amounts to about 30 seconds. So if you leave your device, whatever your device is, on in the background, you are going to sound so confused. You're never going to be able to tell a story. You're never going to be able to sound like you know what you're talking about because you can't help yourself. I'm no different. Trust me. If I began to hear myself 30 seconds ago, I would probably come to a dead stop. I couldn't handle it. So when you actually get on the air, you've got to turn that off immediately. You've got to be prepared to turn it off immediately. We have a time traveler. Hello there. You are on midnight.
 
 [01:50:34] Caller 20:  
 Hello there, Mister Bell. How are you tonight?
@@ -1965,10 +1965,10 @@ Hello there, Mister Bell. How are you tonight?
 I'm doing okay, sir.
 
 [01:50:38] Caller 20:  
-Well, I'm a time traveler, and I must say I've been listening for a while. And a lot of these guys, when you ask them about the science, is kind of interesting because none of them can really answer the science behind it.
+Well, I'm a time traveler, and I must say I've been listening for a while. And a lot of these guys, when you ask them about the science, it's kind of interesting because none of them can really answer the science behind it.
 
 [01:50:50] Art Bell:  
-But I understand why that could be. If they were to actually give away the kind of science that they would have to give away to satisfy me, they might cause some sort of terrible ripple effect in time because we could suddenly make a machine. So, but nevertheless, if you are going to give us the science, then go ahead.
+But I do understand why that could be. If they were to actually give away the kind of science that they would have to give away to satisfy me, they might cause some sort of terrible ripple effect in time because we could suddenly make a machine. So, but nevertheless, if you are going to give us the science, then go ahead.
 
 [01:51:13] Caller 20:  
 Well, here's the deal. Here's how this works. Okay, are you familiar with the spooky action at a distance?
@@ -2001,7 +2001,7 @@ Well. You see, history repeats itself just for different things.
 Yes, it does.
 
 [01:53:24] Caller 20:  
-So, like you had the big evil cigarette companies, now you got the big evil. You know, this time it's the people that are going to mess us up for at least a good sixty years. God, and that's getting rid of the crap that's in all the plants. And see, the plants when they grow, you know, you got these bees that pollinate, and when these bees are pollinating, these things are going and buzzing around and doing the things that they're supposed to be doing. But you know, all these chemicals are medically changing them. They're medically changing the plants, and then you wind up. You see, DNA is a four-bit code. Okay, it's not like a computer. Computers today, when you guys think you got it figured out, you're crazy. It's four bits. Okay, and with DNA being four bits, you start monkeying with that. Next thing you know, you got to come back. You got to get the original thing. And good luck. You know, good, good heavens, thank the Lord we got time.
+So, like you had the big evil cigarette companies, now you got the big evil. You know, this time it's the people that are going to mess us up for at least a good 60 years. God, and that's getting rid of the crap that's in all the plants. And see, the plants when they grow, you know, you got these bees that pollinate them, and when these bees are pollinating, these things are going and buzzing around and doing the things that they're supposed to be doing. But you know, all these chemicals are medically changing them. They're medically changing the plants, and then you wind up. You see, DNA is a four-bit code. Okay, it's not like a computer. Computers today, when you guys think you got it figured out, you're crazy. It's four bits. Okay, and with DNA being four bits, you start monkeying with that. Next thing you know, you got to come back. You got to get the original thing. And good luck. You know, good, good heavens, thank the Lord we got time.
 
 [01:54:23] Art Bell:  
 So, are you? Are you? Wait a minute. Are you telling me that you're here to get seeds or to carry seeds?
@@ -2019,7 +2019,7 @@ So, so I mean, you look at and it's and we don't want to mess with the bees anym
 How far in the future have you gone?
 
 [01:55:07] Caller 20:  
-Well, I don't go into the future. We more or less are concerned with current day survival of our families. I mean, if you've got kids and you've got families, you understand immediately you're interested in that. There's some people that have, but to do a future event versus a past event's much harder because, you know, wherever you're going to materialize, as they call it, is - you got to remember if you don't know where you're going, you can wind up in the middle of something. That'd be like in the middle of that ship. What was the name of that ship that was out there? There was that - not Manhattan, but it was some ship that they were playing with gravity and they got it all monkeyed up and men were in the
+Well, I don't go into the future. We more or less are concerned with current day survival of our families. I mean, if you've got kids and you've got families, you understand immediately you're interested in that. There's some people that have, but to do a future event versus a past event's much harder because, you know, wherever you're going to materialize, as they call it, is - you got to remember if you don't know where you're going, you can wind up in the middle of something. That'd be like in the middle of that ship. What was the name of that ship that was out there? There was that - not in Manhattan, but it was some ship that they were playing with gravity and they got it all monkeyed up and men were in the middle of the ship.
 
 [01:55:55] Art Bell:  
 I think you may be talking about the Philadelphia Experiment.
@@ -2103,7 +2103,7 @@ Yeah, but your identifier went off, and everybody thought it was you.
 Ah, well, that may well be, but it wasn't me. It was Ben. Trust me, it was Ben, buddy. And he snored for a long time. You know what? We had to end up calling his mother and having her wake him up. It was a little embarrassing.
 
 [01:58:28] Caller 21 (Ray):  
-Well, it was great fun for everybody to listen to the webcast on Friday evening, regardless of who did it.
+Well, it was great fun for everybody that listened to the webcast on Friday evening, regardless of who did it.
 
 [01:58:33] Art Bell:  
 Yeah. Okay. What? What else? Yes.
@@ -2157,7 +2157,7 @@ Well, I want to tell you a story, and I'm not sure if it's a time travel story o
 Okay.
 
 [02:01:01] Caller 22 (Richard):  
-But in the '80s, late '70s, I was earning probably more money than I should. I'm 57, than for a person of my age. So I was in the bar one night, being the center of attraction, and I was at the bar,
+Back in the '80s, late '70s, I was earning probably more money than I should. I'm 57, than for a person of my age. So I was in the bar one night, being the center of attraction, and I was at the bar,
 
 [02:01:21] Art Bell:  
 Probably buying everybody drinks, huh?
@@ -2187,7 +2187,7 @@ A lot of joy.
 I see.
 
 [02:02:33] Caller 22 (Richard):  
-But I'm now fifty-seven, Art, and I now have pure white hair and black rim glasses.
+But I'm now 57, Art, and I now have pure white hair and black rim glasses.
 
 [02:02:38] Art Bell:  
 Oh, good Lord! You chased yourself.
@@ -2211,7 +2211,7 @@ The exact image of the person that I chased that night.
 All right. Well, joy aside, that's quite a story, my friend. Thank you so very much.
 
 [02:03:42] Caller 22 (Richard):  
-Good to hear you.
+Good to hear you, Art. Thank you.
 
 [02:03:42] Art Bell:  
 Yeah, good one. Good one. All the way from Ireland. Wow! Can you imagine that? You're out there, you know, after a little altercation, so to speak, and you're chasing somebody, and you, of course, don't catch them, but you get a really good look, and you realize you're looking at yourself. Man, that is just plain freaky. I don't know what else to call it. Brandon on Skype, you're on the air. Hello.
@@ -2304,7 +2304,7 @@ You sound very distressed, actually.
 I need to warn your listeners: do not answer for these children with black eyes. They are real, Mister Bell. They are very real, and they will take you. They will not kill you. But they will make you disappear. Your soul, Mister Bell.
 
 [02:08:26] Art Bell:  
-My soul
+My soul?
 
 [02:08:26] Caller 24:  
 Is gone. They will take your soul. They force me to travel in time, back, forth, back and forth.
@@ -2352,7 +2352,7 @@ All right,
 I can feel your energy, Mister Bell. You're a good man.
 
 [02:10:06] Art Bell:  
-Energy of God, that's right. All right, well, listen, thank you very, very much. I appreciate it. That's kind of chilling. I don't know how to take that as a joker, as something dead serious. Let's go to Seattle, Washington. You're on the air. Hi.
+Energy of God, that's right. All right, well, listen, thank you very, very much. I appreciate it. That's kind of chilling. I don't know how to take that as a joke or as something dead serious. Let's go to Seattle, Washington. You're on the air. Hi.
 
 [02:10:22] Caller 25:  
 Oh, hi.
@@ -2391,7 +2391,7 @@ Well, like the most important one, I think, is the Phoenix Lights.
 I agree.
 
 [02:11:18] Caller 25:  
-Seen by so many people.
+It was seen by so many people.
 
 [02:11:19] Art Bell:  
 I agree.
@@ -2421,7 +2421,7 @@ Okay, and then there was a second one I thought was from the Phoenix Lights stor
 Really?
 
 [02:12:16] Caller 25:  
-And I'm wondering if any of your listeners remember that, or if you might recall that, or finding any of that.
+And I'm wondering if any of your listeners remember that, or if you might recall that, or if you might find any of that.
 
 [02:12:24] Art Bell:  
 Yeah. No, none of this is resonating. I was actually on the air the night of the Phoenix Lights. Listen, we've got a break. This is midnight. I'm Art Bell.
@@ -2535,10 +2535,10 @@ Actually, it was me, and I said it may require a quantum computer.
 Okay. Well, here's the deal. In 1986, I had a personal experience using no equipment at all that emulated that type of retrieval of information. And if you have a couple of minutes, I'll tell you about it.
 
 [02:22:27] Art Bell:  
-About a couple minutes is all I've got.
+About a couple of minutes is all I've got.
 
 [02:22:30] Caller 27 (Scott):  
-I got married in early '86. My wife's new wedding ring did not fit right, so while it was being resized, she wore a ring that was owned by her grandmother, her mother's mother, and it had little stones representing her mother's siblings. And I was telling her about some classes I took with a psychic, where you hold an object and go with whatever impressions you get. And she said, "Can you do that?" I said, "Sure." She will do it with this. I went on to describe events, places, people, none of which I'd ever heard of or places I'd ever been to, regarding buildings and a piano that was turned backwards.
+Okay. I got married in early '86. My wife's new wedding ring did not fit right, so while it was being resized, she wore a ring that was owned by her grandmother, her mother's mother, and it had little stones representing her mother's siblings. And I was telling her about some classes I took with a psychic, where you hold an object and go with whatever impressions you get. And she said, "Can you do that?" I said, "Sure." She said, "We'll do it with this." I went on to describe events, places, people, none of which I'd ever heard of or places I'd ever been to, regarding buildings and a piano that was turned backwards.
 
 [02:23:18] Art Bell:  
 No, wait. Is this just knowledge you had? Is it something you visualized? What?
@@ -2679,7 +2679,7 @@ Yes.
 What happened to him? Can you ever have him back? Are you guys still friends? What's going on with him?
 
 [02:28:18] Art Bell:  
-You remember the name?
+Do you remember the name?
 
 [02:28:21] Caller 29:  
 No, he was Timothy Leary's apprentice, and I was looking for it earlier. I can't find his name.
@@ -2688,7 +2688,7 @@ No, he was Timothy Leary's apprentice, and I was looking for it earlier. I can't
 Timothy Leary.
 
 [02:28:27] Caller 29:  
-You remember who I mean?
+Do you remember who I mean?
 
 [02:28:29] Art Bell:  
 I don't really. Timothy Leary's apprentice. So, this was reality versus something that Timothy gave his apprentice. That was a joke.
@@ -2730,7 +2730,7 @@ I am so sorry to hear that. I thought he was sick, but I wasn't sure. I know Fat
 Yes, he has.
 
 [02:29:33] Caller 29:  
-And I wasn't sure. I'm so sorry to hear that.
+And I wasn't sure. Oh, I'm so sorry to hear that.
 
 [02:29:36] Art Bell:  
 Oh, that's.
@@ -2742,10 +2742,10 @@ Oh, he was fascinating. Yeah.
 Terence was amazing, actually.
 
 [02:29:40] Caller 29:  
-Yeah. Oh, brilliant! Just blew my mind. Yeah, and he just seemed like the kind of guy you want to be friends with. Just down to earth, just nice, just such a nice perspective of life. I wish more people like him. Oh my goodness.
+Yeah. Oh, brilliant! Just blew my mind. Yeah, and he just seemed like the kind of guy you want to be friends with. Just down to earth, just nice, just such a nice perspective of life. I wish there were more people like him. Oh my goodness.
 
 [02:29:56] Art Bell:  
-You're absolutely right on every count. Thank you very much for the
+You're absolutely right on every count. Thank you very much for the call.
 
 [02:30:00] Caller 29:  
 Yeah. Oh, two quick questions. I like stuff on prophecies. Have you ever had stuff like that, like Nostradamus stuff like that?
@@ -2805,7 +2805,7 @@ Not quite good enough, buddy. But good try.
 Yeah. Hey, I love your clock, man.
 
 [02:31:10] Art Bell:  
-Oh, thank you. I love it too. You know this clock? I'll tell you about this clock. I went to Radio France Internationale in Paris as a visitor, special visitor, and I went into their studio and I saw this clock, and I damn near ripped it off the wall. I wanted it so badly. I had never seen a clock like it in my life. So I came back to the U.S. I searched like a madman for this clock until I finally found it. I now own three of them.
+Oh, thank you. I love it too. You know this clock? I'll tell you about this clock. I went to Radio France Internationale in Paris as a visitor, a special visitor, and I went into their studio and I saw this clock, and I damn near ripped it off the wall. I wanted it so badly. I had never seen a clock like it in my life. So I came back to the U.S. I searched like a madman for this clock until I finally found it. I now own three of them.
 
 [02:31:47] Caller 30 (Zenoff the Alien):  
 That's madness.
@@ -2856,7 +2856,7 @@ It's Saskatchewan. You're absolutely right on that.
 All right. Well, hello.
 
 [02:32:40] Caller 31:  
-I know you got short time before you're done.
+I know you got a short time before you're done.
 
 [02:32:42] Art Bell:  
 It's true.
@@ -2943,7 +2943,7 @@ Yeah.
 Pretty cool.
 
 [02:35:10] Art Bell:  
-Right. Well, if you got to drink vodka from a crystal skull, I guess way to do it. All right, I gotta go.
+Right. Well, if you've got to drink vodka from a crystal skull, I guess way to do it. All right, I gotta go.
 
 [02:35:15] Caller 31:  
 That's great.
