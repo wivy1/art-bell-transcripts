@@ -1948,7 +1948,7 @@ They use the red light, you know.
 Yes, yes, yes.
 
 [02:04:34] Caller 27:  
-See that that light is coming out, and I just stop, and I was like, for some reason, it intrigued me, and I told my friend again, and he saw the light this time. I go, do you see that light? And he's like, yeah, that's kind of unusual for someone developing film during the morning, huh? And he was like, yeah, I guess. And we look, and we're looking and staring, and then I see that woman's face in the window, staring back at me.
+See that that light is coming out, and I just stop, and I was like, for some reason, it intrigued me, and I told my friend again, and he saw the light this time. I go, do you see that light? And he's like, yeah, that's kind of unusual for someone developing film at 3 in the morning, huh? And he was like, yeah, I guess. And we look, and we're looking and staring, and then I see that woman's face in the window, staring back at me.
 
 [02:04:56] Art Bell:  
 Same, same woman.
