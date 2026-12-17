@@ -1388,7 +1388,7 @@ And live a different conscious type of way, living in an awareness.
 Yes, and I think as you get older, that's a natural process that begins to occur anyway, right?
 
 [01:33:07] James Van Praagh:  
-Totally agree. You betcha. You bet. And it's interesting because I think as a child, of course, you're very close to spirit, and as you go through this world, this school here, you go through these soul experiences, and as you get older, you're going closer back to spirit.
+I totally agree. You betcha. You bet. And it's interesting because I think as a child, of course, you're very close to spirit, and as you go through this world, this school here, you go through these soul experiences, and as you get older, you're going closer back to spirit.
 
 [01:33:20] Art Bell:  
 Yes.
@@ -1412,7 +1412,7 @@ It's all karma. It is all karma and soul growth. That's right. Yeah.
 Oh, that's interesting. So then, a life, a human life, could be. Are you still there?
 
 [01:34:40] James Van Praagh:  
-Oh, I'm still.
+Oh, I'm still there.
 
 [01:34:40] Art Bell:  
 Oh, good. All right, I heard something. A human life then could be. A child, human life, could be existing for no other reason than to provide a karmic lesson for the parents?
@@ -1733,7 +1733,7 @@ And one of the questions was a premonition. And the editor wrote in some answers
 Wow.
 
 [01:52:26] James Van Praagh:  
-That afternoon, that night, I was cleaning off my dining table. My wallet fell onto the floor. A $5 bill came out with Lincoln's head standing. Okay. Now the next week, I was doing a mini. They're doing this miniseries, the Ted Danson, and I went up to Vancouver to watch them film it. They hand us as we check into the hotel room a cast sheet, a call sheet, and the times and so forth. At the very bottom of that sheet, there is a quote, and it said, "Man makes what he creates." Abraham Lincoln.
+That afternoon, that night, I was cleaning off my dining room table. My wallet fell onto the floor. A $5 bill came out with Lincoln's head standing. Okay. Now the next week, I was doing a mini. They're doing this miniseries with Ted Danson, and I went up to Vancouver to watch them film it. They hand us as we check into the hotel room a cast sheet, a call sheet, and the times and so forth. At the very bottom of that sheet, there is a quote, and it said, "Man makes what he creates." Abraham Lincoln.
 
 [01:52:54] Art Bell:  
 Four times. That would be enough.
@@ -1757,7 +1757,7 @@ All the time, all the time, all the time. I walked into one scene where they had
 Really?
 
 [01:54:43] James Van Praagh:  
-I've seen. Oh yeah, I spoke to them today, and I've seen a piece of it. I've seen the whole four hours. It is one of the creepiest movies.
+I've seen. Oh yeah, I spoke to them today, and I've seen a piece of it. I've seen the whole four hours. It is one of the creepiest movies I've ever seen.
 
 [01:54:50] Art Bell:  
 Is it really? I you know I think that America really is ready for this kind of a story. I mean you know The Sixth Sense and all the rest of it. It's all proven. So I think that the country is ready for it.
