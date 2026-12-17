@@ -2033,10 +2033,10 @@ Well, I have two questions for you.
 We'll see how question one goes first. Go ahead.
 
 [03:22:20] Caller 16 (Andy):  
-Have you heard any stories about people using the Stephen Gibbs time machine?
+Have you heard any stories about people using the Steven Gibbs time machine?
 
 [03:22:25] Art Bell:  
-Well, I have a Stephen Gibbs time machine.
+Well, I have a Steven Gibbs time machine.
 
 [03:22:27] Caller 16 (Andy):  
 I mean, people that use.
