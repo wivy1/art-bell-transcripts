@@ -659,7 +659,7 @@ All right, we'll talk about that and more when we come back. My guest is Major E
 The Talk Station for KSTP.
 
 [01:17:17] Ross Mitchell:  
-In the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
+Call Art Bell in the Kingdom of Nye on the Wild Card Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:17:43] Art Bell:  
 Good morning, everybody. Major Ed Dames, PSI TECH's Ed Dames, is our guest. We've already covered a lot of ground, and we're just going to keep going because there really is a lot of ground to cover.   All right, back now to Major Ed Dames. Major, somebody just sent me a fax. We are talking about the American economy being in such rosy condition right now. John sends the following, dear Art. Is Major Dames aware that after his last appearance on your program, which was also on a Friday, the following Monday the price of gold began rising? Since his appearance, the price of gold has gone from $280 per ounce to $310 today. Now, that means somebody Ed knows something, because normally as the market rises, the price of gold will fall. But now, conversely, for some strange reason, even though the market seems to be, you know, doing relatively well, in fact, stellar, people are beginning to buy gold. That means somebody knows something.
@@ -1778,7 +1778,7 @@ And you'll need a place to be underground when the earth heats up. You'll need t
 Right. Good enough. Hold on, Major. We're at the bottom of the hour, and this seems appropriate right now. Talking about off the ground, right? I'm Art Bell. This is Coast to Coast AM.
 
 [02:59:59] Ross Mitchell:  
-Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
+To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [03:00:53] Art Bell:  
 It is, and I'm telling you, the Martian dust is going to hit the fan this weekend. If you can get to my website, you may not be able to get there now. It's swamped, but mark it down and get there before the weekend is over. Your comments are welcome by email or however you want to get them to me. But the way you reach the new photographs is to go to `www.artbell`, that's a-r-t-b-e-l-l, dot com. Scroll down to the name Richard C. Hoagland and simply click and take a look at the new photographs. They're actually marked as new, and send me a message. Let me know what you think. All right.  All right. Home stretch is what we're on right now. Major Ed Dames is my guest, and here he is once again. Ed, is there anything that you personally really, really want to get in before the program ends? I've got a lot of people want to talk to you, but I just kind of want to ask that question.
