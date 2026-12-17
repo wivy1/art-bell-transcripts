@@ -92,13 +92,13 @@ Cleveland. Now, where did you say you're calling from?
 I'm from East Tennessee, but I grew up in
 
 [00:27:00] Art Bell:  
-Yeah. Okay. I just wanted to see. I wanted to see. You know. Why I where you were coming from in the in this question. Well, now, I didn't see the game, and of course, I'm really sorry I didn't see the game. But here's what I understand, and you tell me if I've got this wrong.
+Yeah. Okay. I just wanted to see. I wanted to see, you know, why I- where you were coming from in the- in this question. Well, now, I didn't see the game, and of course, I'm really sorry I didn't see the game. But here's what I understand, and you tell me if I've got this wrong.
 
 [00:27:16] Caller 2 (Brandy):  
 Okay.
 
 [00:27:16] Art Bell:  
-There was a play, a critical play at the end of the game. It was like if it had been ruled one way, they'd have won. I don't know what the. You tell me what was the replay about?
+There was a play, a critical play at the end of the game. It was like if it had been ruled one way, they'd have won. I don't know what the- you tell me, what was the replay about?
 
 [00:27:31] Caller 2 (Brandy):  
 All right. Cleveland was down by five. They were in Jacksonville territory.
@@ -146,16 +146,16 @@ Yeah, but if he pumped before he spiked the ball, then it was it could not be.
 Yeah, they snapped another play. You can't review that. Let alone once it's over.
 
 [00:28:24] Art Bell:  
-It's you're saying it's unreviewable.
+It's- you're saying it's unreviewable?
 
 [00:28:26] Caller 2 (Brandy):  
 Yeah.
 
 [00:28:26] Art Bell:  
-My rule.
+By rule?
 
 [00:28:27] Caller 2 (Brandy):  
-Once it's once the ball is snapped on the next play, you cannot review that play. Period. That's the rule.
+Once it's- once the ball is snapped on the next play, you cannot review that play. Period. That's the rule.
 
 [00:28:32] Art Bell:  
 And everybody was properly lined back up again.
@@ -182,10 +182,10 @@ What is the point?
 The point is, they knew the rule and they broke it right there in front of God and everybody. So then they give the ball back to Jacksonville.
 
 [00:29:13] Art Bell:  
-You mean the rule saying that it's not reviewable? Reviewable.
+You mean the rule saying that it's not reviewable?
 
 [00:29:17] Caller 2 (Brandy):  
-They give the ball back to Jacksonville, and fans go crazy. So with 48 seconds left on the clock, referee goes out there and says, "Game over."
+Reviewable. They give the ball back to Jacksonville, and fans go crazy. So with 48 seconds left on the clock, the referee goes out there and says, "Game over."
 
 [00:29:23] Art Bell:  
 Yeah.
