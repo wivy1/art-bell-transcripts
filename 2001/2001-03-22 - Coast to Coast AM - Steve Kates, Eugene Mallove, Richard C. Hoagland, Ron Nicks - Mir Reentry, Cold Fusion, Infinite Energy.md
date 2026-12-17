@@ -1586,10 +1586,10 @@ Well, then we may be on the edge of disclosure about Mars, no question about it.
 Yeah, lander.
 
 [02:36:45] Art Bell:  
-Sojourner, I like that word. On its legs. Now, we all know, or at least we all have been told, that resolution-that's good-is not possible. How could they possibly be seeing this little thing sitting on its legs? Well, somebody's not being honest with us.
+Sojourner, I like that word. On its legs. Now, we all know, or at least we all have been told, that resolution that good is not possible. How could they possibly be seeing this little thing sitting on its legs? Well, somebody's not being honest with us.
 
 [02:37:06] Richard C. Hoagland:  
-There's something very interesting. It's interesting you should bring that up because Mark, Mike Bara, and I published tonight a new story on the Enterprise website. You know the weird background story of the Mars Polar Lander.
+There's something very interesting. It's interesting you should bring that up because Mark... Mike Bara and I published tonight a new story on the Enterprise website. You know the weird background story of the Mars Polar Lander.
 
 [02:37:20] Eugene Mallove:  
 Yes.
@@ -1601,10 +1601,10 @@ And if you go read that with a couple of graphics, you will see how impossible i
 Not yet. Not yet. It has not arrived.
 
 [02:37:46] Richard C. Hoagland:  
-All right. So who knows? Maybe it went somewhere. I will let you know when that arrives. We have got someone who is now having a meeting in Washington next week on background to discuss with some of the NIMA sources the actual content behind that story, what really has gone down. And already, from one conversation, and we put this in our story on the web tonight, it appears that NIMA had potentially another source of information over and above the Malin photographs, in order for that leak to have occurred and then to have come clean with the fact that they were looking for 14 months for this missing Martian spacecraft. There's more here politically than meets the eye, and what is critical in all of this is timing. I come back to this program. We believe that by April 27th, when this program airs network wide, and millions of people who have never heard or of you or me or Gene or Ron or maybe even Arthur C. Clarke, when they see the evidence in visual form put together by the kind of crew which is producing this program, they will be up in arms to demand from NASA what the hell is going on and why can't we get to the bottom of this?
+All right. So who knows? Maybe it went somewhere. I will let you know when that arrives. We have got someone who is now having a meeting in Washington next week on background to discuss with some of the NIMA sources the actual content behind that story, what really has gone down. And already, from one conversation, and we put this in our story on the web tonight, it appears that NIMA had potentially another source of information over and above the Malin photographs, in order for that leak to have occurred and then to have come clean with the fact that they were looking for 14 months for this missing Martian spacecraft. There's more here politically than meets the eye, and what is critical in all of this is timing. I come back to this program. We believe that by April 27th, when this program airs network wide, and millions of people who have never heard of you or me or Gene or Ron or maybe even Arthur C. Clarke, when they see the evidence in visual form put together by the kind of crew which is producing this program, they will be up in arms to demand from NASA what the hell is going on and why can't we get to the bottom of this?
 
 [02:39:06] Art Bell:  
-Well, that's what I said. I think it may be the edge of disclosure. Then, if it really is that hard hitting, and Arthur is lending his voice to it, yep. Maybe, maybe finally, maybe the establishment has-
+Well, that's what I said. I think it may be the edge of disclosure. Then, if it really is that hard-hitting, and Arthur is lending his voice to it, yep. Maybe, maybe finally, maybe the establishment has-
 
 [02:39:19] Eugene Mallove:  
 Just one cautionary note. I don't want to rain on anyone's parade, and I'm very very happy about this.
@@ -1625,7 +1625,7 @@ Yeah, they said.
 So what I'm hoping will happen is that enough people will see this program, will see the entire model of extraterrestrial presence on Mars in an ancient form having left a stunning array of artifacts. Well, then the next morning, with a little help from our friend here, with Art Bell, pick up the phone or send a fax or send an email to people like John McCain and say, "What the hell is going on at NASA?" Here, here, and it is that specific laser wedge of political pressure on the pressure point that matters, where change can in fact occur.
 
 [02:41:01] Art Bell:  
-All right, let's get it out again so everybody knows. What Is Really on Mars? That's the name of the program. It's going to be on April 27th, and then again on April 29th.
+All right, let's get it out again so everybody knows. “What Is Really on Mars?” That's the name of the program. It's going to be on April 27th, and then again on April 29th.
 
 [02:41:13] Richard C. Hoagland:  
 On Friday night and Sunday night. And normally they run these things a week apart. But for some reason, when they saw the script and they saw the people that we'd involved in this, they decided to put this program essentially back to back and run it twice.
@@ -1637,10 +1637,10 @@ Good.
 Maybe they'll even broadcast the cold fusion documentary eventually. Again? Maybe they'll even broadcast our cold fusion documentary.
 
 [02:41:36] Art Bell:  
-No, Gene. The thought had crossed my mind. All right, gentlemen, listen. I want to thank both of you for being here tonight. You're welcome. Listen, take a moment before you go to sleep. Go to CNN. Check out Mir reentering, coming over Fiji. They have some absolutely spectacular.
+No, Gene. The thought had crossed my mind. All right, gentlemen, listen. I want to thank both of you for being here tonight. You're welcome. Listen, take a moment before you go to sleep. Go to CNN. Check out Mir reentering, coming over Fiji. They have some absolutely spectacular...
 
 [02:41:51] Richard C. Hoagland:  
-I've been watching it with the TV on in the background. Pretty awesome stuff, huh? Awesome and very, very sad. This is not a good day. This is a bad day for space because that should not have come home that way.
+I've been watching it with the TV on in the background. Pretty awesome stuff, huh? Awesome. And very, very sad. This is not a good day. This is a bad day for space because that should not have come home that way.
 
 [02:42:03] Art Bell:  
 All right, Richard. As always, thank you, my friend. Doctor Mallove, thank you.
