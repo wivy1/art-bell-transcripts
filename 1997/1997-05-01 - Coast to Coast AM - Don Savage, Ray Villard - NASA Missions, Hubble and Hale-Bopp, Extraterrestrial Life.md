@@ -1189,7 +1189,7 @@ Yes. All right, stand by. We'll bring you back right after the break. This
 Bell is taking calls on the wild card line at 702-727-1295. That's seven one two nine five. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:31:01] Art Bell:  
-This is Coast to Coast AM, proving on a nightly basis there is more to life than politics. I'm Art Bell, and in a moment we'll continue with open lines. As a matter of fact, when you're talking about life, she's singing about probably the most important part of it right now. That's love. We'll be right back. In today's world of shaky currencies, that's one eight hundred five five seven four six two seven. You've got nothing to lose but the fat. Well, all right, back we go. Thank you for holding on. You're back on the air again.
+This is Coast to Coast AM, proving on a nightly basis there is more to life than politics. I'm Art Bell, and in a moment we'll continue with open lines. As a matter of fact, when you're talking about life, she's singing about probably the most important part of it right now. That's love. We'll be right back. In today's world of shaky currencies, that's 1-800-557-4627. You've got nothing to lose but the fat. Well, all right, back we go. Thank you for holding on. You're back on the air again.
 
 [02:31:34] Caller 10 (Jeff):  
 Okay, this is Jeff calling from Phoenix.
