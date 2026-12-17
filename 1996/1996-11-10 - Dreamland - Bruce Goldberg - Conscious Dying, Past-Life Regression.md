@@ -242,8 +242,8 @@ And and that is to be expected because let's call her on the astral plane, which
 [00:19:30] Art Bell:  
 Hold it right there, Doctor. We're at the top of the hour, and we'll be right back to you. Flatline, or the benefits of flatliners-that is, dying or the near-death experience without actually going through the physical event itself. Very interesting. Precognition, precognitive events as well. Also very interesting. We'll be right back.
 
-[00:20:15] Ross Mitchell:  
-The kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Now again, here's Art Bell.
+[00:20:15] Ross Mitchell (recording):  
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Now again, here's Art Bell.
 
 [00:20:21] Art Bell:  
 Once again, here I am, conscious dying. I'm not sure I have the proper body parts for that. We'll talk more about it in a moment. Dr. Bruce Goldberg is my guest, and he'll be right back. Imagine if you can, without the physical effects of dying. That's what we're talking about with Dr. Bruce Goldberg, and he's got a name for it. It's called conscious dying, implying, of course, that you consciously make a decision to do the same sort of thing you do if you actually physically die. Once again, Bruce Goldberg, doctor.
