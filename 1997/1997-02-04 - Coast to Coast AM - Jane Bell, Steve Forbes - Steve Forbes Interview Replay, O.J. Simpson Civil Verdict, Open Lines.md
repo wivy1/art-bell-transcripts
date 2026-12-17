@@ -5,10 +5,10 @@
 **Topics:** Steve Forbes Interview Replay, O.J. Simpson Civil Verdict, Open Lines  
 
 [00:00:16] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many time zones stretching from way out in the exotic Tahitian and Hawaiian island chains, eastward to the Caribbean, south toward South America, north to the pole. Worldwide on the internet, this is Coast to Coast AM, and I am Art Bell. Good morning, everybody. Great to be here. I would like to welcome to the network WFIW in Fairfield, Illinois. Great to have you along. 1390 on the dial there, and I believe it's KCRC in Enid, Enid, Oklahoma. KCRC in Enid, Oklahoma. Welcome. Also 1390 on the dial. Now there's a coincidence. Both of you, welcome to the network. Glad to have you along. You will find this program to be different, for the most part, and it's going to be rather unusual, different sort of show this morning too. I had the distinct pleasure last night at the end of the program, something most of you would have missed, to interview Steve Forbes, that was a thirty-minute interview, and I'm going to repeat that at the bottom of the hour. So, what's going on tonight? Well, let's see. Sixteen months after O.J. Simpson was cleared of murder charges, a civil trial jury unanimously blamed him Tuesday for the brutal killings of his ex-wife and friend. The panel ordered the former football star to pay eight million, eight point five million, that is, in compensatory damages. Simpson could be slapped with yet millions more in punitive damages in the next phase of the trial, set to begin on Thursday. Cheers erupted in the courtroom to the consternation of the judge. Simpson left the courthouse to a chorus of boos and cheers, kind of a combination. Daniel Petrocelli, the lead attorney for the victims' families, said he is grateful for the jury's verdict, called it vindication for Nicole Brown Simpson and Ron Goldman. Goldman's father, Fred Goldman, said the families finally have justice. Now, I don't know, do they? Do they have justice? Is there justice in a monetary award where there may not be assets to be forfeited? Nobody knows how much money O.J. has, and one would imagine a lot of it resides offshore, someplace or another. And if not, then you have to wonder how much money he's got to be tapped anyway. The punitive portion is probably going to be very heavy. From a money point of view, probably more than the 8.5 million. It was a unanimous verdict. Judges in California are loath to turn over a very popular verdict, so I don't. You know, there's going to be an appeal, of course, but I doubt that appeal is going to be successful. But the good question is whether this now represents justice done. I'm not sure. I'm really not sure. Money where there is none to be turned over for two lives that are lost. I'm not sure that's justice. You tell me. At any rate, I'm going to pack a lot here in the first half hour commercially because I want to. I've got to clear the second half for you. I'm going to have my mom on the air probably about an hour and a half from now, something along those lines. A little reaction on the Simpson matter. Art the criminal trial was a travesty. The judge weak, unable to keep the trial focused on relevant issues. The lead defense attorney took control of the courtroom and with sociopathic indifference, infected it and the country with a race issue that not only had nothing to do with any aspect of the case, but like a plague ravaged the nation. If you couple the above with a jury trial that, in the kindest terms, was horrible, you had the inevitable tragic result: not guilty by reason of jury nullification. Now at last, the case was tried fairly and appropriately. The jury actually deliberated, and in the face of overwhelming evidence, came to a unanimous decision: liable, guilty of a brutal double murder, but civilly, of course, not in a criminal sense. Or this, all right? Slow news day, huh? Compensatory damages to the Goldman family, 8.5 million. Punitive damages begin the war of the accountants. How much can O.J. afford? The jury determines the punitive damages to be awarded, notwithstanding the statute they can't bankrupt Mr. Simpson. An appeal of a prejudiced jury to the appellate court requires O.J. to file bankruptcy or to collateral collateralize 150 percent of the compensatory and punitive awards. Does O.J. have these kinds of assets? Bryn Marie in San Francisco. Well, Art, been following the Simpson mess for the whole two and a half years, and this is by far the most twisted confluence of events that I've seen thus far. I've stopped saying it can't get any weirder. So I think the chief question, and I've thought about this, is whether there really now is justice. And I, I guess there is a mitigation of the injustice, but I certainly would not say there is justice. President Clinton had his State of the Union address mainly concentrating in areas of education and called for a stable partnership with Russia, and I I don't know how you have a stable partnership with an unstable nation, but he's called for that. A jury in Kerrville, Texas, has recommended Darlie Routier die by lethal injection for the stabbing death of her five-year-old, pending charges, also for killing her six-year-old son. The boys, two, were stabbed to death with a butcher knife while they were asleep in their home near Dallas. A butcher knife. That that's definitely in the quickening category. I have no idea how to digest news of that sort. A mother comes in and stabs to death her two infants with a butcher knife. That just doesn't seem possible, but I'm afraid today we know it is. I art tonight around 1830 for the non-military that would be 6:30 Pacific. A large explosion, or some type of sonic boom, was heard up and down the Pacific coast. Literally shook our building. Talking to various hams up and down the Puget Sound area, within a radius of 150 miles, they all felt it. The scanner went crazy. I have no idea what it was. The news media do not have any answers. KOMO, KING, KIRO, the FAA has no idea, and I'd be curious to know who else heard it. Jack Coles, who predicts earthquakes, says there has been one large main signal, specific character, low frequency radio spikes received by instruments today, February fourth at 5:30 a.m. And based on that, Jack Coles says we feel there is a 75 percent chance of a six-plus magnitude earthquake anywhere along the west coast of California, down to South America. Specific dates for the watch: February 6 through the 13th. It figures. I'm going to be going on a sort of mini vacation after this night for a few days, and I'll be along the west coast and west coast of Mexico. So it figures. There is one absolutely irrefutable, unchallenged fact, and that is, when I have gone on vacations in the past, be they short or long, something incredible always occurs. and I could take you back to Waco, and I could document events since then that have occurred on a regular basis every time I take as much as two days off. Now I trust this morning that Los Angeles is quiet, and the reports I've got so far indicate it is so. There could be some concern, but I understand crowds that were there dispersed quietly, and it looks as though it may be okay. Hope so. Many of you have no idea that our Senate, yes, the U.S. Senate, has now, second time around, a bill to create a new money. Now, why do they want a new money? Well, they talk about counterfeiting and that sort of thing. But there are going to be two forms. Why do they need that to defeat counterfeiting? One inside the U.S. and one outside the U.S. That'll change them as you come and go. A lot of people, I'm one of them, think this will be an eventual devaluation of the U.S. dollar. That's what they could do. I mean, they're going to, but they could. Now, I can't fathom any other reason for two forms of currency. Can you? A lot of people think this is bull, a bull bill? The bill is bull. It is not.
+From the high desert and the great American Southwest, I bid you all good evening, good morning, as the case may be, across all these many time zones stretching from way out in the exotic Tahitian and Hawaiian island chains, eastward to the Caribbean, south toward South America, north to the pole. Worldwide on the internet, this is Coast to Coast AM, and I am Art Bell. Good morning, everybody. Great to be here. I would like to welcome to the network WFIW in Fairfield, Illinois. Great to have you along. 1390 on the dial there, and I believe it's KCRC in Enid, Enid, Oklahoma. KCRC in Enid, Oklahoma. Welcome. Also 1390 on the dial. Now there's a coincidence. Both of you, welcome to the network. Glad to have you along. You will find this program to be different, for the most part, and it's going to be rather unusual, different sort of show this morning too. I had the distinct pleasure last night at the end of the program, something most of you would have missed, to interview Steve Forbes, that was a 30-minute interview, and I'm going to repeat that at the bottom of the hour. So, what's going on tonight? Well, let's see. Sixteen months after O.J. Simpson was cleared of murder charges, a civil trial jury unanimously blamed him Tuesday for the brutal killings of his ex-wife and friend. The panel ordered the former football star to pay $8 million, $8.5 million, that is, in compensatory damages. Simpson could be slapped with yet millions more in punitive damages in the next phase of the trial, set to begin on Thursday. Cheers erupted in the courtroom to the consternation of the judge. Simpson left the courthouse to a chorus of boos and cheers, kind of a combination. Daniel Petrocelli, the lead attorney for the victims' families, said he is grateful for the jury's verdict, called it vindication for Nicole Brown Simpson and Ron Goldman. Goldman's father, Fred Goldman, said the families finally have justice. Now, I don't know, do they? Do they have justice? Is there justice in a monetary award where there may not be assets to be forfeited? Nobody knows how much money O.J. has, and one would imagine a lot of it resides offshore, someplace or another. And if not, then you have to wonder how much money he's got to be tapped anyway. The punitive portion is probably going to be very heavy. From a money point of view, probably more than the 8.5 million. It was a unanimous verdict. Judges in California are loath to turn over a very popular verdict, so I don't. You know, there's going to be an appeal, of course, but I doubt that appeal is going to be successful. But the good question is whether this now represents justice done. I'm not sure. I'm really not sure. Money where there is none to be turned over for two lives that are lost. I'm not sure that's justice. You tell me. At any rate, I'm going to pack a lot here in the first half hour commercially because I want to. I've got to clear the second half for you. I'm going to have my mom on the air probably about an hour and a half from now, something along those lines. A little reaction on the Simpson matter. Art the criminal trial was a travesty. The judge weak, unable to keep the trial focused on relevant issues. The lead defense attorney took control of the courtroom and with sociopathic indifference, infected it and the country with a race issue that not only had nothing to do with any aspect of the case, but like a plague ravaged the nation. If you couple the above with a jury trial that, in the kindest terms, was horrible, you had the inevitable tragic result: not guilty by reason of jury nullification. Now at last, the case was tried fairly and appropriately. The jury actually deliberated, and in the face of overwhelming evidence, came to a unanimous decision: liable, guilty of a brutal double murder, but civilly, of course, not in a criminal sense. Or this, all right? Slow news day, huh? Compensatory damages to the Goldman family, 8.5 million. Punitive damages begin the war of the accountants. How much can O.J. afford? The jury determines the punitive damages to be awarded, notwithstanding the statute they can't bankrupt Mr. Simpson. An appeal of a prejudiced jury to the appellate court requires O.J. to file bankruptcy or to collateral collateralize 150% of the compensatory and punitive awards. Does O.J. have these kinds of assets? Bryn Marie in San Francisco. Well, Art, been following the Simpson mess for the whole two and a half years, and this is by far the most twisted confluence of events that I've seen thus far. I've stopped saying it can't get any weirder. So I think the chief question, and I've thought about this, is whether there really now is justice. And I, I guess there is a mitigation of the injustice, but I certainly would not say there is justice. President Clinton had his State of the Union address mainly concentrating in areas of education and called for a stable partnership with Russia, and I I don't know how you have a stable partnership with an unstable nation, but he's called for that. A jury in Kerrville, Texas, has recommended Darlie Routier die by lethal injection for the stabbing death of her five-year-old, pending charges, also for killing her six-year-old son. The boys, two, were stabbed to death with a butcher knife while they were asleep in their home near Dallas. A butcher knife. That that's definitely in the quickening category. I have no idea how to digest news of that sort. A mother comes in and stabs to death her two infants with a butcher knife. That just doesn't seem possible, but I'm afraid today we know it is. I art tonight around 1830 for the non-military that would be 6:30 Pacific. A large explosion, or some type of sonic boom, was heard up and down the Pacific coast. Literally shook our building. Talking to various hams up and down the Puget Sound area, within a radius of 150 miles, they all felt it. The scanner went crazy. I have no idea what it was. The news media do not have any answers. KOMO, KING, KIRO, the FAA has no idea, and I'd be curious to know who else heard it. Jack Coles, who predicts earthquakes, says there has been one large main signal, specific character, low frequency radio spikes received by instruments today, February fourth at 5:30 a.m. And based on that, Jack Coles says we feel there is a 75% chance of a six-plus magnitude earthquake anywhere along the west coast of California, down to South America. Specific dates for the watch: February 6 through the 13th. It figures. I'm going to be going on a sort of mini vacation after this night for a few days, and I'll be along the west coast and west coast of Mexico. So it figures. There is one absolutely irrefutable, unchallenged fact, and that is, when I have gone on vacations in the past, be they short or long, something incredible always occurs. and I could take you back to Waco, and I could document events since then that have occurred on a regular basis every time I take as much as two days off. Now I trust this morning that Los Angeles is quiet, and the reports I've got so far indicate it is so. There could be some concern, but I understand crowds that were there dispersed quietly, and it looks as though it may be okay. Hope so. Many of you have no idea that our Senate, yes, the U.S. Senate, has now, second time around, a bill to create a new money. Now, why do they want a new money? Well, they talk about counterfeiting and that sort of thing. But there are going to be two forms. Why do they need that to defeat counterfeiting? One inside the U.S. and one outside the U.S. That'll change them as you come and go. A lot of people, I'm one of them, think this will be an eventual devaluation of the U.S. dollar. That's what they could do. I mean, they're going to, but they could. Now, I can't fathom any other reason for two forms of currency. Can you? A lot of people think this is bull, a bull bill? The bill is bull. It is not.
 
 [00:13:13] Art Bell:  
-All right, a few calls between now and the bottom of the hour. Anything you want to talk about? This will be my last night for I don't know three nights or so, and so anything you want to talk about? Comment on the O.J. Simpson case? oh yes, indeed you're welcome to make that comment on the case in Texas, a headshaker. You're welcome to make that. Any comments on the president's State of the Union address? You're welcome to make those. In other words, anything at all. Oh, I did run into one very weird thing that I'm going to follow up when I get back from this little mini vacation. And I talked to the man earlier tonight up in Oregon, who had contacted my publisher with a very weird story, and I can't tell you a whole lot of it right now, but apparently in Wilmington, California, the other day there were UFO sightings, followed by, get this, a 1950s vintage automobile that fell out of the sky. Now the story I got from the man I talked to earlier tonight was that they cordoned the whole area off, and nobody knows much about it. Now if you're in Wilmington, I would love to hear from you. But I am going to line up somebody who knows something about this. Can you imagine that? Poof, a 1950s, it was not specified what kind of vehicle it was, fell right out of the sky. Now, what are the odds of that? East of, east of the Rockies, you're on the air. Good morning.
+All right, a few calls between now and the bottom of the hour. Anything you want to talk about? This will be my last night for I don't know three nights or so, and so anything you want to talk about? Comment on the O.J. Simpson case? Oh yes, indeed you're welcome to make that comment on the case in Texas, a headshaker. You're welcome to make that. Any comments on the president's State of the Union address? You're welcome to make those. In other words, anything at all. Oh, I did run into one very weird thing that I'm going to follow up when I get back from this little mini vacation. And I talked to the man earlier tonight up in Oregon, who had contacted my publisher with a very weird story, and I can't tell you a whole lot of it right now, but apparently in Wilmington, California, the other day there were UFO sightings, followed by, get this, a 1950s vintage automobile that fell out of the sky. Now the story I got from the man I talked to earlier tonight was that they cordoned the whole area off, and nobody knows much about it. Now if you're in Wilmington, I would love to hear from you. But I am going to line up somebody who knows something about this. Can you imagine that? Poof, a 1950s, it was not specified what kind of vehicle it was, fell right out of the sky. Now, what are the odds of that? East of the Rockies, you're on the air. Good morning.
 
 [00:15:08] Caller 1 (Paul):  
 Hi, Mr. Bell. How are you? It's Paul from Philadelphia.
@@ -17,19 +17,25 @@ Hi, Mr. Bell. How are you? It's Paul from Philadelphia.
 Hi, Paul.
 
 [00:15:11] Caller 1 (Paul):  
-Yeah. Listen, I just wanted to make the comment. I'm a white person. I didn't think O.J. did it. I still don't think he did it. This doesn't change my opinion. Of course, I'll review the transcript of this trial. But everybody has to keep in mind that the evidence is different, and that's just my opinion. I just wanted to know people to know that. Well, the the burden
+Yeah. Listen, I just wanted to make the comment. I'm a white person. I didn't think O.J. did it. I still don't think he did it. This doesn't change my opinion. Of course, I'll review the transcript of this trial. But everybody has to keep in mind that the evidence is different, and that's just my opinion. I just wanted to know people to know that.
 
 [00:15:34] Art Bell:  
-The burden of evidence is different. Correct. Absolutely correct. Yes.
+Well, the burden of evidence is different.
+
+[00:15:37] Caller 1 (Paul):  
+Correct.
+
+[00:15:38] Art Bell:  
+Absolutely correct. Yes.
 
 [00:15:38] Caller 1 (Paul):  
-And so I just wanted to make that comment to the country, and and I heard the president's speech. I thought it was a pretty good speech for a president. And it's good to hear you. I hope you have a nice vacation.
+And so I just wanted to make that comment to the country, and I heard the president's speech. I thought it was a pretty good speech for a president. And it's good to hear you. I hope you have a nice vacation.
 
 [00:15:52] Art Bell:  
 All right, my friend. Thank you very much from Philly, west of the Rockies. You're on the air. Good morning.
 
 [00:15:58] Caller 2 (Ed):  
-Good morning. This is Ed Tenney of TFNB checking in.
+Good morning. This is Ed Tenney of KFMB checking in.
 
 [00:16:01] Art Bell:  
 Hello, Ed.
@@ -77,10 +83,10 @@ Everything's going fine down here. We haven't had any problems with the verdict.
 Well, I've been going on with mine anyway. How about you?
 
 [00:16:41] Caller 2 (Ed):  
-Yep, me too. Me too. But that's that's what our news reporters have gathered down here.
+Yep, me too. Me too. But that's what our news reporters have gathered down here.
 
 [00:16:45] Art Bell:  
-Right, that's what I'm gathering as well, and I'm glad to hear it. Thank you very much. So Los Angeles apparently quiet. We'll get a better reading at that on that at midnight as we talk to L.A. East of the Rockies, you're on the air. Hello.
+Right, that's what I'm gathering as well, and I'm glad to hear it. Thank you very much. So Los Angeles apparently quiet. We'll get a better reading on that at midnight as we talk to L.A. East of the Rockies, you're on the air. Hello.
 
 [00:16:59] Caller 3 (Carlson):  
 Hi, this is Carlson, Minneapolis.
@@ -131,19 +137,25 @@ Now, why would a man who was innocent even be contemplating pleading insanity? T
 Actually, it's not guilty by reason of insanity is what it really is.
 
 [00:18:38] Caller 3 (Carlson):  
-Right, but it's an admission of the fact that he he did it.
+Right, but it's an admission of the fact that he did it.
 
 [00:18:40] Art Bell:  
-Yes. huh.
+Yes. Huh.
 
 [00:18:42] Caller 3 (Carlson):  
-And I just thought that was strange, and I wanted to comment on that, and that maybe some of your other viewers comment or listeners comment on it too. Thank you.
+And I just thought that was strange, and I wanted to comment on that, and that maybe some of your other viewers comment or listeners comment on it too.
 
 [00:18:50] Art Bell:  
-Yes, that's right. I have listeners west of the Rockies. You're on the air. Whoops, would have been first time caller line. You're on the air. Good morning.
+Thank you. Yes, that's right. I have listeners. West of the Rockies, you're on the air. Whoops, would have been. First-time caller line, you're on the air. Good morning.
 
 [00:18:58] Caller 4 (Mike):  
-Good morning. Hi. Hi, my name is Mike from Tacoma.
+Good morning.
+
+[00:18:58] Art Bell:  
+Hi.
+
+[00:18:59] Caller 4 (Mike):  
+Hi, my name is Mike from Tacoma.
 
 [00:19:01] Art Bell:  
 Hello, Mike.
@@ -164,19 +176,25 @@ Oh yes.
 If this guy is going to have eight year olds on the internet, he better get his business together and get some of the stuff that's on there off.
 
 [00:19:23] Art Bell:  
-Well,
+Well...
 
 [00:19:23] Caller 4 (Mike):  
-Far too easy to
+It's far too easy to see.
 
 [00:19:24] Art Bell:  
-Yeah, but yeah, but one presumes that or would hope that parents or teachers would guide the children with regard to where they go on the internet. I mean, you know, parental control here, folks.
+Yeah, but one presumes that or would hope that parents or teachers would guide the children with regard to where they go on the internet. I mean, you know, parental control here, folks.
 
 [00:19:37] Caller 4 (Mike):  
 Right. Well, you know, we've been here at our school, and we've gone to them and talked to them, and they have said that there's no control over that stuff, and what they're going to do is they're going to trust the children, because the children have responsibility, embedded in them.
 
 [00:19:56] Art Bell:  
-Oh please, oh please. All right, my friends. Thank you very much. Thank you. When we come back, repeat of a late yesterday morning interview with Steve Forbes. We'll be right back.
+Oh please, oh please. All right, my friend. Thank you very much.
+
+[00:20:00] Caller 4 (Mike):  
+Thank you.
+
+[00:20:01] Art Bell:  
+When we come back, repeat of a late yesterday morning interview with Steve Forbes. We'll be right back.
 
 [00:20:17] Unknown Speaker 1:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
@@ -200,7 +218,7 @@ I am very well, sir. It's an honor to have you here.
 A great pleasure to be with you.
 
 [00:22:24] Art Bell (recording):  
-Thank you. I'm a moderately successful talk show host, and I have started to make a little bit of money. and this question will serve, I think, for many in the audience. I've watched the market over the last year, and it has been amazing, absolutely amazing. And I have a financial advisor. My financial advisor comes to my home and tries to convince me why I should put money into the market. Says, "Oh, look, no matter what happens, in the long run, the market is going to make you money, no matter what." And I say, "But I think there's this big correction coming. I think it's oversold." And and we argue back and forth. What do you think, Mr. Forbes?
+Thank you. I'm a moderately successful talk show host, and I have started to make a little bit of money. And this question will serve, I think, for many in the audience. I've watched the market over the last year, and it has been amazing, absolutely amazing. And I have a financial advisor. My financial advisor comes to my home and tries to convince me why I should put money into the market. Says, "Oh, look, no matter what happens, in the long run, the market is going to make you money, no matter what." And I say, "But I think there's this big correction coming. I think it's oversold." And we argue back and forth. What do you think, Mr. Forbes?
 
 [00:23:06] Steve Forbes (recording):  
 Well, the market certainly has reached extraordinary heights in the last two years. There's never been anything like it in the last 50 years, and so your caution is understandable. Your advisor is right that if you are around for enough years, even if you get a correction, you're going to do fine. The problem with market timing is not just getting out of the market. The problem is when you get back in.
@@ -212,10 +230,10 @@ Yeah.
 So you might be cautious about going into it, keep some of your powder dry, but recognize that there are going to be roller coasters. I remember from the mid ' 60s through the late ' 70s, this market went nowhere.
 
 [00:23:41] Art Bell (recording):  
-That that that's right. What I'm afraid of is though, I mean, if there's a better time to get in, it's after the correction, not just before it. That's the argument I keep making to her.
+That's right. What I'm afraid of is though, I mean, if there's a better time to get in, it's after the correction, not just before it. That's the argument I keep making to her.
 
 [00:23:53] Steve Forbes (recording):  
-That's right, and of course the art of the action is when is the correction and when is the correction over? One of one of the great traps is what they call a bear market trap. You know, the market takes a dip. You think, oh, that's it. You get in, and then it takes an even bigger dip. So, I think the key is just put a little bit in each month, keep some of the powder dry, and then if it goes up, terrific. You never lose money with a profit.
+That's right, and of course the art of the action is when is the correction and when is the correction over? One of the great traps is what they call a bear market trap. You know, the market takes a dip. You think, oh, that's it. You get in, and then it takes an even bigger dip. So, I think the key is just put a little bit in each month, keep some of the powder dry, and then if it goes up, terrific. You never lose money with a profit.
 
 [00:24:22] Art Bell (recording):  
 Well, you sound just like my advisor.
@@ -232,37 +250,37 @@ Where would the Social Security business come into play here? In other words, pr
 [00:25:40] Steve Forbes (recording):  
 You bet.
 
-Well, this this is where they have to be very careful on how they do what they call the enabling legislation. That is translating an amendment into real law, because as you know, Washington the way it keeps its books is way that is a way that no private corporation would be allowed to do. They take those Social Security monies, and if they have a surplus, which with the baby boomer generation you have it for a few years, and they immediately go out and spend it and give the trust fund these IOUs with interest rates that are below market, the subsidy of the debt. That's why the national debt always goes up more than the budget deficit by a factor of almost two to one. Because that that money is borrowed, that is not real revenues. So they counted as revenues and then they counted as borrowings. It's a wacky way to do it.
+Well, this is where they have to be very careful on how they do what they call the enabling legislation. That is translating an amendment into real law, because as you know, Washington the way it keeps its books is a way that no private corporation would be allowed to do. They take those Social Security monies, and if they have a surplus, which with the baby boomer generation you have it for a few years, and they immediately go out and spend it and give the trust fund these IOUs with interest rates that are below market, the subsidy of the debt. That's why the national debt always goes up more than the budget deficit by a factor of almost two to one. Because that money is borrowed, that is not real revenues. So they counted as revenues and then they counted as borrowings. It's a wacky way to do it.
 
 [00:26:34] Art Bell (recording):  
-Do you
+Do you give-
 
 [00:26:34] Steve Forbes (recording):  
-Give very misleading way.
+A very misleading way.
 
 [00:26:36] Art Bell (recording):  
 Do you give the president any credit for reducing the size of the yearly deficit?
 
 [00:26:42] Steve Forbes (recording):  
-No, I think a couple of things have happened. One is in the early years of his presidency, you had the wind down of the S&L bailout. The sale of assets started to come in, so that helped. And then the Republicans capturing Congress in ' 94 changed the whole game. He stopped talking about big spending programs and started to pretend that he was a balanced budget man himself. And if you notice, Art, since 1994, that's when the huge rise in the market began.
+No, I think a couple of things have happened. One is in the early years of his presidency, you had the wind down of the S&L bailout. The sale of assets started to come in, so that helped. And then the Republicans capturing Congress in '94 changed the whole game. He stopped talking about big spending programs and started to pretend that he was a balanced budget man himself. And if you notice, Art, since 1994, that's when the huge rise in the market began.
 
 [00:27:12] Art Bell (recording):  
-Well, that that is true. That's absolutely true.
+Well, that is true. That's absolutely true.
 
 [00:27:15] Steve Forbes (recording):  
-And and so you couple that, as a matter of fact, that Clinton had not increased taxes in ' 93, not to mention what the Republicans did in 1990. This economy would be much larger today, and the deficit would be much smaller.
+And so you couple that, as a matter of fact, that Clinton had not increased taxes in '93, not to mention what the Republicans did in 1990. This economy would be much larger today, and the deficit would be much smaller.
 
 [00:27:31] Art Bell (recording):  
-The president will give his State of the Union address tonight. I am told that one of the things he will propose is a 98 billion dollar tax cut for American families. And the Republicans initially seemed to say, hey, right on, but now they're sort of beginning to hedge a little bit on it. How do you react to such a proposal?
+The president will give his State of the Union address tonight. I am told that one of the things he will propose is a $98 billion tax cut for American families. And the Republicans initially seemed to say, hey, right on, but now they're sort of beginning to hedge a little bit on it. How do you react to such a proposal?
 
 [00:27:53] Steve Forbes (recording):  
 Well, you always have to read the fine print with this president, and there are a lot of small tax increases apparently that they're going to propose, tens of billions of dollars worth, and also too we do need a cut in the capital gains tax if we're to have this economy continue to grow and create new jobs.
 
 [00:28:13] Art Bell (recording):  
-All right. Well, in that category, he is apparently going to propose up to a five hundred thousand dollar one time capital gains tax cut for the sale of a house.
+All right. Well, in that category, he is apparently going to propose up to a $500,000 one-time capital gains tax cut for the sale of a house.
 
 [00:28:22] Steve Forbes (recording):  
-That's typical of Washington. They take your money and then they dole it out to you, some of it, in little dribs and drabs here and there, they play like giving you an allowance or Santa Claus. But remember, those so-called targeted tax cuts, so that is from your money. They take a dollar from you, give you back fifty cents in various credits, and you're supposed to be happy with that. So we do need a genuine tax cut, but they love telling you where you can spend your money, how much of it you can take out. Give it back to us. We'll handle it.
+That's typical of Washington. They take your money and then they dole it out to you, some of it, in little dribs and drabs here and there, they play like giving you an allowance or Santa Claus. But remember, those so-called targeted tax cuts, so that is from your money. They take a dollar from you, give you back 50 cents in various credits, and you're supposed to be happy with that. So we do need a genuine tax cut, but they love telling you where you can spend your money, how much of it you can take out. Give it back to us. We'll handle it.
 
 [00:28:58] Art Bell (recording):  
 This president is a true expert at that, isn't he?
@@ -271,7 +289,7 @@ This president is a true expert at that, isn't he?
 He really is. He is very good at small things. I wouldn't be surprised if tonight he proposed a law that bans doctor offices, doctors' offices from having old magazines. He's very good at that.
 
 [00:29:16] Art Bell (recording):  
-Yeah, everybody will stand up and clap. The Consumer Price Index. Now, there's talk of a bipartisan blue ribbon panel to get together and consider if the Consumer Price Index is wrong and if there needs to be an adjustment. Something that over what a decade could produce a trillion dollars for the for the government. Is this just some big ripoff, or is is it genuine? Should there really be an adjustment to the CPI?
+Yeah, everybody will stand up and clap. The Consumer Price Index. Now, there's talk of a bipartisan blue ribbon panel to get together and consider if the Consumer Price Index is wrong and if there needs to be an adjustment. Something that over what a decade could produce $1 trillion for the government. Is this just some big ripoff, or is it genuine? Should there really be an adjustment to the CPI?
 
 [00:29:46] Steve Forbes (recording):  
 Well, you have some many fine scholars and experts say that there are flaws in the way they calculate it now. But I think that on Social Security, we should keep our eye on the really big issue instead of going for a one-time fix, which we've done for the last 30 years, which always leads to higher taxes and fewer benefits, why not go for the real ultimate answer, and that is keep the current system for those who are on it. You don't want to scare people who are on the system, or you'll never get real reform for younger people. But while we still have time, start a new system, phase in a new system for younger people. Where part, the bulk of their payroll tax, instead of going to Washington, would go directly to their own special individual retirement account. They couldn't touch it till a certain age, but would belong to them. They'd get quarterly or monthly statements, and that way, even if they just put it in bank savings accounts, they will be infinitely better off when they retire than they're going to be under the current Social Security system.
@@ -280,7 +298,7 @@ Well, you have some many fine scholars and experts say that there are flaws in t
 Ah, but we've got a very big, expensive government to run, and without that money for them to steal, excuse me, borrow, they're going to have to make some mighty big adjustments back there.
 
 [00:31:00] Steve Forbes (recording):  
-No, as a matter of fact, if you look at the real financial situation in Washington, you look at the Social Security system, and they have a real unfunded liability of about eight to ten trillion dollars. The debt is there. The obligation is there. Washington, for years, has pretended that it wasn't there. So you can make a transition, combining the current surpluses we're going to get from the baby boom generation. surpluses they've run up in the last eight or ten years turn those IOUs, phase them in into real assets that you can sell, and then you, if you need to borrow money, it's going to be infinitely less during this transition than that eight or ten trillion dollars, and then you pay the bonds off when you have the new system. There are a number of proposals, that variations of that, it's eminently workable, but the real objection in Washington is they fear a loss of power. They want to control it,
+No, as a matter of fact, if you look at the real financial situation in Washington, you look at the Social Security system, and they have a real unfunded liability of about $8 to $10 trillion. The debt is there. The obligation is there. Washington, for years, has pretended that it wasn't there. So you can make a transition, combining the current surpluses we're going to get from the baby boom generation, surpluses they've run up in the last 8 or 10 years, turn those IOUs, phase them in into real assets that you can sell, and then you, if you need to borrow money, it's going to be infinitely less during this transition than that $8 or $10 trillion, and then you pay the bonds off when you have the new system. There are a number of proposals that have variations of that. It's eminently workable, but the real objection in Washington is they fear a loss of power. They want to control it.
 
 [00:32:04] Art Bell (recording):  
 Mr. Forbes. I've been watching the national debt and I watch that clock like a hawk, and I know that in some number of years ahead, the interest on the national debt is going to literally consume every dime we might have otherwise spent for somebody's social program. When will that crunch point probably be? I know they can play games with smoke and mirrors and all the rest of it and avoid it for a while, but at some point it's going to catch up with us. How far away is that point?
@@ -292,10 +310,10 @@ Well, it's probably several years away. Right now, if we stopped increasing the 
 Exactly.
 
 [00:32:44] Steve Forbes (recording):  
-And fortunately, I think we're now at last, despite this president, starting to do something about it. This Republican Congress that everyone criticized actually did some good on the spending side. New agricultural program, the welfare reform bill. it made some a little bit of progress. So the turnaround has started, but what we genuinely need is real reform. First on the tax side, we have a horror system today. As you know, last Friday the IRS announced that that four billion dollars they spent for modern computer system is now wasted, gone.
+And fortunately, I think we're now at last, despite this president, starting to do something about it. This Republican Congress that everyone criticized actually did some good on the spending side. New agricultural program, the welfare reform bill. It made some a little bit of progress. So the turnaround has started, but what we genuinely need is real reform. First on the tax side, we have a horror system today. As you know, last Friday the IRS announced that that $4 billion they spent for modern computer system is now wasted, gone.
 
 [00:33:19] Art Bell (recording):  
-Yes,
+Yes.
 
 [00:33:19] Steve Forbes (recording):  
 Yes, doesn't work. And they say, well, we'll have to start over again. Why not start over again with the tax code? Junk it, make it simple. Compliance alone with a simple tax, a flat tax, where you can fill it out on a postcard, would generate enormous new revenues.
@@ -322,16 +340,16 @@ As somebody said, tax credits and tax loopholes are to a politician what cocktai
 Is there any practical way to force them to do what they should do, but probably won't?
 
 [00:34:19] Steve Forbes (recording):  
-I think ultimately it's going to have to be public opinion. If you change that tax code, make it simple. We have now seven and a half million words in the tax code, ten times the size of the Bible. If you make those kind of changes and take their power away, you change the whole dynamic, and then we can start to make some real reforms.
+I think ultimately it's going to have to be public opinion. If you change that tax code, make it simple. We have now 7.5 million words in the tax code, ten times the size of the Bible. If you make those kind of changes and take their power away, you change the whole dynamic, and then we can start to make some real reforms.
 
 [00:34:42] Art Bell (recording):  
 All right, the 105th Congress is probably going to be fighting about the constitutional amendment and a lot of other things that, as you suggest, will probably end up being frustrating and going nowhere. What should the 105th Congress be doing now?
 
 [00:34:57] Steve Forbes (recording):  
-They should be doing several things. One is set the foundation for genuine tax reform. Try to get, as a beginning, a genuine cut in things like the capital gains tax, but make it clear that they're setting the foundation that if the voters want, the foundation will be there to junk this complex, corrupting tax code and replace it with something that people can actually understand, including the tax collectors, genuine social security reform, genuine Medicare reform, such as medical savings accounts, which, if done right, would give people more control, better coverage at less cost. We've tried a variation of that at *Forbes* magazine for five years, and our costs per person are less today than they were five years ago. Not one of our people is on managed care. Three thousand other employers have tried it. The United Mine Workers have tried it. It works. Consumerism works. Give people control, and they will do a better job than the bureaucracies.
+They should be doing several things. One is set the foundation for genuine tax reform. Try to get, as a beginning, a genuine cut in things like the capital gains tax, but make it clear that they're setting the foundation that if the voters want, the foundation will be there to junk this complex, corrupting tax code and replace it with something that people can actually understand, including the tax collectors, genuine social security reform, genuine Medicare reform, such as medical savings accounts, which, if done right, would give people more control, better coverage at less cost. We've tried a variation of that at *Forbes* magazine for five years, and our costs per person are less today than they were five years ago. Not one of our people is on managed care. 3,000 other employers have tried it. The United Mine Workers have tried it. It works. Consumerism works. Give people control, and they will do a better job than the bureaucracies.
 
 [00:35:57] Art Bell (recording):  
-You just went through a presidential campaign, in which because of your fortunate situation you were able to generally fund as you needed to, I guess. But the other two major parties, both are now under investigation. The Democrats, perhaps to a greater degree, and the Republicans to a lesser degree, I think. Fred Thompson's getting all set up to investigate everything. The question is, campaign finance, of course, and I'm sure you you must have some views on this. We're going to go through literal hell politically this year on this subject. What would you do?
+You just went through a presidential campaign, in which because of your fortunate situation you were able to generally fund as you needed to, I guess. But the other two major parties, both are now under investigation. The Democrats, perhaps to a greater degree, and the Republicans to a lesser degree, I think. Fred Thompson's getting all set up to investigate everything. The question is, campaign finance, of course, and I'm sure you must have some views on this. We're going to go through literal hell politically this year on this subject. What would you do?
 
 [00:36:36] Steve Forbes (recording):  
 I think the key is to recognize that the so-called reforms they put in 20 years ago, again trying to micromanage everything, is one reason why we have the mess today. I believe that they should raise significantly caps on individual contributions, as long as there's prompt and full disclosure. If you make a major contribution to a candidate, it's public knowledge within 48 hours. There's no reason why that can't be done, and let the voters decide if the candidate has sold his soul to an individual or to a special interest group.
@@ -346,25 +364,25 @@ It's getting giving people the means to get their message out. The key is though
 All right. Well, it's going to be an interesting year, and there are a lot of investigations, not just campaign finance, but of course all the Gates. And I'm not even going to bother going through them. I'm just going to ask you whether, in your view, any of these investigations ultimately will really go anywhere, or will the people with the power protect themselves?
 
 [00:38:24] Steve Forbes (recording):  
-Well, they're certainly going to try to protect themselves. You see it with this White House, where Clinton can show himself to be a great master, great wonk, and great detail. Suddenly, they have these huge memory lapses on certain things. You're going to see a lot of that. But I think there will be. I think some of this is going to hurt. It is going to stick, and that may, funny enough, if the opposition and pro-growth Democrats play their cards right, might force the president to do some reforms that he might not do otherwise, including the tax
+Well, they're certainly going to try to protect themselves. You see it with this White House, where Clinton can show himself to be a great master, great wonk, and great detail. Suddenly, they have these huge memory lapses on certain things. You're going to see a lot of that. But I think there will be. I think some of this is going to hurt. It is going to stick, and that may, funny enough, if the opposition and pro-growth Democrats play their cards right, might force the president to do some reforms that he might not do otherwise, including the tax area.
 
 [00:39:01] Art Bell (recording):  
-Words, somebody may actually have to pay for mistakes that were made.
+So in other words, somebody may actually have to pay for mistakes that were made.
 
 [00:39:06] Steve Forbes (recording):  
 Revolutionary, isn't it?
 
 [00:39:08] Art Bell (recording):  
-Yes, revolutionary. The president will also, I'm told, propose tonight college tuition tax credits of fifteen hundred dollars, ten thousand dollar tax deduction, that sort of thing. He's going to concentrate a lot on the area of education. Do you applaud that, or think that it's a a ruse?
+Yes, revolutionary. The president will also, I'm told, propose tonight college tuition tax credits of $1,500, $10,000 tax deduction, that sort of thing. He's going to concentrate a lot on the area of education. Do you applaud that, or think that it's a ruse?
 
 [00:39:28] Steve Forbes (recording):  
-Well, unfortunately, again, it gets back to this idea: they take your money and then they find a way to pretend to give it back to you, and you applaud that they're being so nice and considerate of some of the expenses you face in trying to raise a family, get your kids educated. I think the key thing is. on that kind of tax credit. Why not first let people keep more of what they earn, and then they do have programs now. We can get grants, you can get loans if those need beefing up to help some people. Fine, do that. But trying to use the tax code, they'll do it in ways where a lot of people won't get what they've been promised. It'll increase the power of the bureaucracy, and we're not going to end up getting as much as we think we're going to get. It's the typical Washington game: make it sound nice, make it sound like they're doing something in an area that people really feel there's a need in, but it's always less than meets the eye.
+Well, unfortunately, again, it gets back to this idea: they take your money and then they find a way to pretend to give it back to you, and you applaud that they're being so nice and considerate of some of the expenses you face in trying to raise a family, get your kids educated. I think the key thing is, on that kind of tax credit, why not first let people keep more of what they earn, and then they do have programs now where you can get grants, you can get loans. If those need beefing up to help some people. Fine, do that. But trying to use the tax code, they'll do it in ways where a lot of people won't get what they've been promised. It'll increase the power of the bureaucracy, and we're not going to end up getting as much as we think we're going to get. It's the typical Washington game: make it sound nice, make it sound like they're doing something in an area that people really feel there's a need in, but it's always less than meets the eye.
 
 [00:40:24] Art Bell (recording):  
 Well, Mr. Forbes, that was your message. How do we get that message? Empowerment by actually returning the money to the people or letting them keep it-better said. How do we get that message to resonate with the American people and then translate it into votes for somebody like yourself, who would actually get it done?
 
 [00:40:41] Steve Forbes (recording):  
-I think the key is persistence. Doing what you're doing, this new organization that you mentioned, that I'm starting to promote issues like the flat tax and a new system for younger people, final control of the schools. There are a number of organizations out there working on some of these issues, and we just have to keep hammering away. When people, one of the things I discovered in the campaign was that people were genuinely interested in major reforms, even if they didn't agree with what you proposed. They wanted a real discussion on it, a chance to ask real questions on People do go beyond sound bites if they think there's something worth talking about.
+I think the key is persistence. Doing what you're doing, this new organization that you mentioned, that I'm starting to promote issues like the flat tax and a new system for younger people, parental control of the schools. There are a number of organizations out there working on some of these issues, and we just have to keep hammering away. When people, one of the things I discovered in the campaign was that people were genuinely interested in major reforms, even if they didn't agree with what you proposed. They wanted a real discussion on it, a chance to ask real questions on it. People do go beyond sound bites if they think there's something worth talking about.
 
 [00:41:21] Art Bell (recording):  
 But those are the people that are engaged, and what I don't, what I haven't figured out is how to engage those who just frankly don't care or who have given up. And there's got to be some way to engage those people. If you could do that, then you'd really be on the way.
@@ -421,7 +439,7 @@ Yeah, in Hollywood, and they evacuated an area of Hollywood.
 When did that?
 
 [00:49:51] Caller 5:  
-That just happened tonight. I was listening to your show, and I heard it. ABC announced it like it was shortly after, like at the top of the hour. Yeah, I think it's after shortly after midnight.
+That just happened tonight. I was listening to your show, and I heard it. KABC announced it like it was shortly after, like at the top of the hour. Yeah, I think it's after shortly after midnight.
 
 [00:50:01] Art Bell:  
 So there's already an evacuation underway.
@@ -439,7 +457,13 @@ Right on. Well, try and say have a good time on your vacation.
 Ah, thank you. Very kind. Thank you very much for the call. And so, anybody else out there confirming that news of a bomb or an area evacuated in Hollywood, west of the Rockies? You're on the air. Hi.
 
 [00:50:48] Caller 6 (John):  
-Hello. Hello. Hi, my name is John.
+Hello.
+
+[00:50:49] Art Bell:  
+Hello.
+
+[00:50:50] Caller 6 (John):  
+Hi, my name is John.
 
 [00:50:51] Art Bell:  
 Hi, John.
@@ -454,19 +478,25 @@ Yes, sir.
 I also can confirm that report about the bomb threat that was well, allegedly some car windows blew out of a car, and there was some sort of evacuation of the area, which is kind of similar to what happened a couple of weeks ago. And that's all I really know about that.
 
 [00:51:09] Art Bell:  
-Okay, so far though, with regard to massive unrest or anything.
+Okay, so far though, with regard to massive unrest or anything?
 
 [00:51:13] Caller 6 (John):  
-Oh no, and I don't think that has anything to do with the OJ thing either. I think that's completely.
+Oh no, and I don't think that has anything to do with the OJ thing either. I think that's completely unrelated.
 
 [00:51:17] Art Bell:  
-Yeah, could be totally unrelated. Sure, it is unrelated.
+Yeah, it could be totally unrelated. I'm sure it is unrelated.
 
 [00:51:19] Art Bell:  
-Well, reaction generally to the OJ thing.
+Well, reaction generally to the OJ thing?
 
 [00:51:22] Caller 6 (John):  
-My personal reaction. Sure. I am so sick of hearing about that thing. I don't care about it.
+My personal reaction?
+
+[00:51:23] Art Bell:  
+Sure.
+
+[00:51:24] Caller 6 (John):  
+I am so sick of hearing about that thing. I don't care about it.
 
 [00:51:27] Art Bell:  
 Yeah, I know.
@@ -475,7 +505,7 @@ Yeah, I know.
 You know, I just could care less, to be honest with you. I'm really glad it's over, and I hope that all this peripheral stuff that's going to be related to all of the rest of it is just going to die and be done with as soon as possible.
 
 [00:51:39] Art Bell:  
-It won't happen in our lifetimes. We we will be burdened hearing about the OJ Simpson thing until we die, and then our children will read about it.
+It won't happen in our lifetimes. We will be burdened hearing about the OJ Simpson thing until we die, and then our children will read about it.
 
 [00:51:47] Caller 6 (John):  
 Oh God, you might be right about that.
@@ -505,7 +535,7 @@ Right.
 Good compromise.
 
 [00:52:18] Art Bell:  
-No, no, you can't do programming that way. You know, half the time, do you know do you know how I get guests? Sometimes I get them 10 minutes before airtime. Do you know that 10 minutes before airtime tonight, I talked to a guy. This is the truth. This one, you'll love this one.
+No, no, you can't do programming that way. You know, half the time, do you know how I get guests? Sometimes I get them 10 minutes before airtime. Do you know that 10 minutes before airtime tonight, I talked to a guy. This is the truth. This one, you'll love this one.
 
 [00:52:33] Caller 6 (John):  
 Okay.
@@ -517,7 +547,7 @@ Do you have any idea where Wilmington, California, is?
 No idea.
 
 [00:52:37] Art Bell:  
-I don't either. But I talked to a guy up in Oregon who said that there was a few days ago a big UFO bunch of sightings in that area. And get this, brace yourself. A 1950s vintage automobile fell out of the sky in Wilmington, California. And they they they roped off the whole area. And nobody knows much about it. But I I talked to a man who does know about it. Now my immediate question was Ford or Chevy. But there is no report on that yet. I'm serious. Some kind of automobile.
+I don't either. But I talked to a guy up in Oregon who said that there was a few days ago a big UFO bunch of sightings in that area. And get this, brace yourself. A 1950s vintage automobile fell out of the sky in Wilmington, California. And they roped off the whole area. And nobody knows much about it. But I talked to a man who does know about it. Now my immediate question was Ford or Chevy. But there is no report on that yet. I'm serious. Some kind of automobile.
 
 [00:53:17] Caller 6 (John):  
 I haven't seen that on any of the news stations.
@@ -529,10 +559,10 @@ Well, that figures. When do you ever hear on news stations about what I talk abo
 I appreciate your time.
 
 [00:53:26] Art Bell:  
-Thank you very much for the call. And on our first time calling a line, you're on the air. Hello. Hello there. Going once, going twice, gone. Wild card line, you're on the air. Good morning.
+Thank you very much for the call. And on our first-time caller line, you're on the air. Hello. Hello there. Going once, going twice, gone. Wild card line, you're on the air. Good morning.
 
 [00:53:38] Caller 7 (John):  
-Good morning, Art. This John up in Dublin.
+Good morning, Art. It's John up in Dublin.
 
 [00:53:40] Art Bell:  
 Hi, John.
@@ -550,13 +580,13 @@ Okay. Well, if you talk to him again, he mentioned about how the government figu
 Okay.
 
 [00:54:11] Caller 7 (John):  
-And on OJ, I I know you sort of are wondering about this too, and I'm wondering isn't it double jeopardy?
+And on OJ, I know you sort of are wondering about this too, and I'm wondering isn't it double jeopardy?
 
 [00:54:19] Art Bell:  
-Well, yeah, there is that aspect to it, but no, because one is criminal and one is one is civil. So it would only be double jeopardy if it were a double criminal trial. Now, when you talk about the trial of the officers, that that then you're talking in my opinion what amounts to double jeopardy. You remember, Justice Department came in and said, oh no no no, this verdict is no good, and they had another trial. That was double jeopardy.
+Well, yeah, there is that aspect to it, but no, because one is criminal and one is civil. So it would only be double jeopardy if it were a double criminal trial. Now, when you talk about the trial of the officers, that then you're talking in my opinion what amounts to double jeopardy. You remember, Justice Department came in and said, oh no no no, this verdict is no good, and they had another trial. That was double jeopardy.
 
 [00:54:50] Caller 7 (John):  
-Yeah, I I hear you and I agree with that, but it seems like his is too. The laws, I think, need to be reduced.
+Yeah, I hear you and I agree with that, but it seems like his is too. The laws, I think, need to be reduced.
 
 [00:54:59] Art Bell:  
 The laws reduced. All right. Well, thank you. I'm generally for that. International line. Whoops, you would have been on the air. West of the Rockies, you're on the air. Good morning.
@@ -568,7 +598,7 @@ Hi, Art. This is Jeff in Los Angeles.
 How you doing?
 
 [00:55:10] Caller 8 (Jeff):  
-Pretty good. everything's pretty peaceful here. I have to say. I was down on the front lines today at the courthouse.
+Pretty good. Everything's pretty peaceful here. I have to say. I was down on the front lines today at the courthouse.
 
 [00:55:20] Art Bell:  
 Mm-hmm.
@@ -592,7 +622,7 @@ A lot of booing. There was a lot of booing when he drove up in his suburban with
 Well, let me ask you this: Does it really represent justice if two lives were taken? The unanimous verdict of this civil jury. Then, does the money really represent justice, or does it just mitigate a little bit?
 
 [00:56:23] Caller 8 (Jeff):  
-I think you're probably correct that it's not really justice. But I think there's a a broader, a larger perspective or reality that O.J. is a part of that he hasn't had to deal with yet.
+I think you're probably correct that it's not really justice. But I think there's a broader, a larger perspective or reality that O.J. is a part of that he hasn't had to deal with yet.
 
 [00:56:39] Art Bell:  
 The cosmos.
@@ -634,13 +664,13 @@ Oh man, I hope so.
 I don't know.
 
 [00:57:25] Caller 9 (Jessie):  
-I'm getting pretty sick of hearing about it. anyways, the thing I phoned to ask you about, I was wondering if you'd heard about a man named Joseph McMoneagle who wrote a book called *Mind Trek*.
+I'm getting pretty sick of hearing about it. Anyways, the thing I phoned to ask you about, I was wondering if you'd heard about a man named Joseph McMoneagle who wrote a book called *Mind Trek*.
 
 [00:57:34] Art Bell:  
 Sure. He's a remote viewer.
 
 [00:57:36] Caller 9 (Jessie):  
-Yeah, I just saw him in the strangest place today on Canadian talk show.
+Yeah, I just saw him in the strangest place today on a Canadian talk show.
 
 [00:57:41] Art Bell:  
 Really?
@@ -658,7 +688,7 @@ Well, I don't know. I was trying to tape it for my dad. I'm trying to explain th
 Yes.
 
 [00:57:58] Caller 9 (Jessie):  
-And he's thinking about that seaweeding, bead rattling, psychic, right?
+And he's thinking about that seaweed-eating, bead-rattling psychics, right?
 
 [00:58:01] Art Bell:  
 You know what? I think you just hit on something. Wouldn't it be cool if we had remote beating? Who do you think would deserve to be remotely beaten?
@@ -667,7 +697,7 @@ You know what? I think you just hit on something. Wouldn't it be cool if we had 
 O.J.
 
 [00:58:15] Art Bell:  
-See here, you go, adding on, piling on. All right.
+See, here you go, adding on, piling on. All right.
 
 [00:58:19] Caller 9 (Jessie):  
 Oh well, it's just like a soap opera. I mean, my God, it's been on Canadian news for.
@@ -679,7 +709,7 @@ Oh,
 Okay.
 
 [00:58:24] Art Bell:  
-Oh, really? So the can how how much has there been in the news there in Canada about OJ.
+Oh, really? So the can- how much has there been in the news there in Canada about OJ?
 
 [00:58:30] Caller 9 (Jessie):  
 Well, an obscene quantity.
@@ -691,13 +721,13 @@ Really?
 I don't think anybody really gives a damn. Nobody's ever going to find out what really happened.
 
 [00:58:37] Art Bell:  
-Yeah, that's you're exactly right. It will it will be debated for years. Now we've got a legal situation where he's been exonerated, a civil situation where in fact he's been convicted, and and so now fuel to the fire and the controversy until believe me, we're dead and gone, buried. Our children will be arguing about it. Well,
+Yeah, that's- you're exactly right. It will be debated for years. Now we've got a legal situation where he's been exonerated, a civil situation where in fact he's been convicted, and so now fuel to the fire and the controversy until believe me, we're dead and gone, buried. Our children will be arguing about it.
 
 [00:58:59] Caller 9 (Jessie):  
-My son won't.
+Well, my son won't.
 
 [00:59:00] Art Bell:  
-No.
+No?
 
 [00:59:01] Caller 9 (Jessie):  
 No.
@@ -744,13 +774,13 @@ I work here for a local utility company. I've been out in the streets, and every
 What we want to hear.
 
 [00:59:51] Caller 10 (Jim):  
-The only thing that I'm really surprised is listening to all the local radio stations, and including your friend, Mr. KABC, is. separation in along racial lines again. It seems like it's really quite divided still.
+The only thing that I'm really surprised is listening to all the local radio stations, and including your friend, Mr. KABC, is the separation along racial lines again. It seems like it's really quite divided still.
 
 [01:00:07] Art Bell:  
 Of course, I mean really, what did you expect?
 
 [01:00:13] Caller 10 (Jim):  
-Well, I thought it, I thought it might ease up a little bit.
+Well, I thought it might ease up a little bit.
 
 [01:00:15] Art Bell:  
 In other words, you believe in miracles?
@@ -771,7 +801,7 @@ Yes, sir.
 Remote beating, I like that.
 
 [01:00:36] Art Bell:  
-Yeah. Who who would you like to have remotely beaten?
+Yeah. Who would you like to have remotely beaten?
 
 [01:00:39] Caller 11 (Darren):  
 Oh, I don't know. Maybe Clinton. No, I don't know.
@@ -789,7 +819,7 @@ Jerking and jumping around in the Lincoln Room as he's beaten by an unseen force
 You know the car falling from the sky.
 
 [01:00:55] Art Bell:  
-Ah, yeah,
+Ah, yeah.
 
 [01:00:55] Caller 11 (Darren):  
 Yeah, that's pretty interesting. I was wondering if you ever caught any of that *Arthur C. Clarke's Mysterious World*.
@@ -804,10 +834,34 @@ Yeah.
 That's why I thought this car thing was really cool.
 
 [01:01:22] Caller 11 (Darren):  
-Yes. Arthur C. Clarke had a couple of shows on. I don't know if you've ever heard of any of this stuff, but there's been a lot of. guess it's like a paranormal phenomenon where a lot of different cases where stuff just falls from the sky, like fish. Yeah, I've heard of all that. Frog. Frogs? Oh yeah,
+Yes. Arthur C. Clarke had a couple of shows on. I don't know if you've ever heard of any of this stuff, but there's been a lot of, I guess it's like a paranormal phenomenon where a lot of different cases where stuff just falls from the sky, like fish.
+
+[01:01:38] Art Bell:  
+Yeah, I've heard of all that.
+
+[01:01:39] Caller 11 (Darren):  
+Frogs.
+
+[01:01:40] Art Bell:  
+Frogs?
+
+[01:01:40] Caller 11 (Darren):  
+Oh yeah.
 
 [01:01:41] Art Bell:  
-It's rain frogs. Ice. Yeah, but rarely 1950s vintage automobiles. Yeah, that's pretty. That one's new, and if I can get to the people and I think I can interview about this, I'm going to.
+It's raining frogs.
+
+[01:01:42] Caller 11 (Darren):  
+Ice.
+
+[01:01:42] Art Bell:  
+Yeah, but rarely 1950s vintage automobiles.
+
+[01:01:46] Caller 11 (Darren):  
+Yeah, that's pretty.
+
+[01:01:47] Art Bell:  
+That one's new, and if I can get to the people, and I think I can, to interview about this, I'm going to.
 
 [01:01:53] Caller 11 (Darren):  
 Tonight or?
@@ -819,25 +873,37 @@ No, not tonight.
 Okay.
 
 [01:01:56] Art Bell:  
-Not not tonight, unless I get really lucky. And if you folks are out there who want to talk about this, fax me your number. But I did talk to somebody in Oregon, and he's digging up the people for me.
+Not tonight, unless I get really lucky. And if you folks are out there who want to talk about this, fax me your number. But I did talk to somebody in Oregon, and he's digging up the people for me.
 
 [01:02:06] Caller 11 (Darren):  
 Great.
 
 [01:02:06] Art Bell:  
-He knows them. All right. All right. Thank you very much. Can you imagine that a 1950s vintage automobile clunk out of the sky? first time caller line. You're on the air. Hi.
+He knows them. All right.
+
+[01:02:08] Caller 11 (Darren):  
+All right.
+
+[01:02:08] Art Bell:  
+Thank you very much. Can you imagine that? A 1950s vintage automobile, clunk, out of the sky. First-time caller line. You're on the air. Hi.
 
 [01:02:17] Caller 12:  
 Hi, Art. I'm on my way to Phoenix here in the car. Just wanted to talk a little bit about what's happening with the Randall Kramer case or the Kramer case.
 
 [01:02:29] Art Bell:  
-Well, it is as we left it. Turn your radio off. Okay. It it is as we left it when we last talked to them. Okay. Then of course I talked to Ed Dames and he's going to work. So when we find out about that, it'll be on the air.
+Well, it is as we left it. Turn your radio off.
+
+[01:02:33] Caller 12:  
+Okay.
+
+[01:02:33] Art Bell:  
+It is as we left it when we last talked to them. Okay. Then of course I talked to Ed Dames and he's going to work. So when we find out about that, it'll be on the air.
 
 [01:02:42] Caller 12:  
 Okay. I was wondering is that somehow some way the Hale Bob?
 
 [01:02:46] Art Bell:  
-Bop. Hale-Bopp. Bopp, not Bob. Bob. Bob is a friend of mine in San Jose. Okay. Hale is one half of a comet called Hale-Bopp. B O P P.
+Bopp. Hale-Bopp. Bopp, not Bob. Bob. Bob is a friend of mine in San Jose. Okay. Hale is one half of a comet called Hale-Bopp. B-O-P-P.
 
 [01:02:56] Caller 12:  
 Okay. I'm wondering there was so much with the with that and then the Kramer case comes along, it just seems so coincidental.
@@ -846,7 +912,7 @@ Okay. I'm wondering there was so much with the with that and then the Kramer cas
 How do you see them as related?
 
 [01:03:06] Caller 12:  
-I don't know. Are it is this with the timing of of having Kramer because I hadn't been listening for a couple weeks and then all of a sudden you came on with Kramer.
+I don't know. Art, is this with the timing of having Kramer because I hadn't been listening for a couple weeks and then all of a sudden you came on with Kramer.
 
 [01:03:15] Art Bell:  
 Now if you want a coincidence, talk about what Mr. Kramer is alleged by his sister to have said about a supernova.
@@ -854,13 +920,13 @@ Now if you want a coincidence, talk about what Mr. Kramer is alleged by his sist
 [01:03:23] Caller 12:  
 Right,
 
-That is that is incredible.
+That is incredible.
 
 [01:03:25] Art Bell:  
 And a gravity wave, then you're talking about some serious coincidence.
 
 [01:03:28] Caller 12:  
-I think I think your show is a gravity wave, Art.
+I think your show is a gravity wave, Art.
 
 [01:03:32] Art Bell:  
 Thank you, my friend.
@@ -869,7 +935,7 @@ Thank you, my friend.
 Okay.
 
 [01:03:33] Art Bell:  
-Take take care. West of the Rockies, you're on the air. Good morning.
+Take care. West of the Rockies, you're on the air. Good morning.
 
 [01:03:37] Caller 13 (Curtis):  
 Hey, this is Curtis from San Diego.
@@ -878,7 +944,7 @@ Hey, this is Curtis from San Diego.
 How you doing?
 
 [01:03:39] Caller 13 (Curtis):  
-Okay, well it's finally he's guilty. I'm glad, but it's a shame that he wasn't found guilty, like he should have been in the first trial
+Okay, well it's finally he's guilty. I'm glad, but it's a shame that he wasn't found guilty, like he should have been in the first trial.
 
 [01:03:49] Art Bell:  
 Legally. So, you know, if the question is, has justice been done? Then I don't see how you can say yes. Yeah, there's a mitigation here. It's a little bit better, but not justice. Not for two murders.
@@ -896,22 +962,28 @@ Well, I think they should have just let it. He's lucky really to be alive becaus
 Well, you know what? Most people with a gun in their hands and the will to kill themselves. do. You know what I'm saying?
 
 [01:04:34] Caller 13 (Curtis):  
-Yeah, and I'm wondering why that that was never led into evidence that phone call, because he sounded guilty.
+Yeah, and I'm wondering why that was never let into evidence, that phone call, because he sounded guilty.
 
 [01:04:42] Art Bell:  
-Yeah, I wondered about that myself, and I still don't understand why it was not admitted into evidence. The whole chase thing and the the phone call. I agree with you, sir, and I appreciate your call. All right, all right, take care. Coming up, Ma Bell. That's that's actually my mom. Coming up, man. She's here to visit, so I'm going to put her on the radio, ask her questions, and be nice.
+Yeah, I wondered about that myself, and I still don't understand why it was not admitted into evidence. The whole chase thing and the phone call. I agree with you, sir, and I appreciate your call.
+
+[01:04:52] Caller 13 (Curtis):  
+All right, see you.
+
+[01:04:52] Art Bell:  
+All right, take care. Coming up, Ma Bell. That's actually my mom. Coming up next. She's here to visit, so I'm going to put her on the radio, ask her questions, and be nice.
 
 [01:05:40] Unknown Speaker 3:  
 This is CBC. This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:05:50] Art Bell:  
-Hi, this is Art Bell. You know, if I knew what was coming next, I don't think it would be nearly so much fun. I do a program called Coast to Coast AM, and it's right here throughout the nighttime, late night hours. So if you can't sleep, or you don't want to sleep, or you just would like to join us for sort of an all night party, be here. BBC Chancellor Broadcasting Company for the strange and unusual. It's *Dreamland* with Art Bell. What do we discuss on *Dreamland*? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
+Hi, this is Art Bell. You know, if I knew what was coming next, I don't think it would be nearly so much fun. I do a program called Coast to Coast AM, and it's right here throughout the nighttime, late night hours. So if you can't sleep, or you don't want to sleep, or you just would like to join us for sort of an all night party, be here. CBC, Chancellor Broadcasting Company. For the strange and unusual, it's *Dreamland* with Art Bell. What do we discuss on *Dreamland*? Two fascinating areas. Is there life after death, and are we alone in the universe? Two ultimate questions mankind's been trying to answer for thousands of years. We'll be talking about it this week right here on Dreamland.
 
 [01:07:13] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Arthur.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222, 702-727-1222. Now here again, Art Bell.
 
 [01:07:37] Art Bell:  
-And oh, by the way, I would like to add, if you're out there in the international community, anywhere else in the world, would like to reach us, we have an international line available for you. And here's how you get to it: you call the AT&T operator and ask her to please connect you to the United States with a toll-free number, which is eight hundred eight nine three zero nine zero three. I'll give that again in a second here. The other way to do it is to get the AT&T USA direct country code for the country you're in, and then dial eight hundred eight nine three zero nine zero three. All right, coming now from Long Island, New York. My mom, and and here she is, little Ma.
+And oh, by the way, I would like to add, if you're out there in the international community, anywhere else in the world, would like to reach us, we have an international line available for you. And here's how you get to it: you call the AT&T operator and ask her to please connect you to the United States with a toll-free number, which is 800-893-0903. I'll give that again in a second here. The other way to do it is to get the AT&T USA direct country code for the country you're in, and then dial 800-893-0903. All right, coming now from Long Island, New York. My mom, and here she is, little Ma.
 
 [01:08:27] Jane Bell:  
 Hi, Trey.
@@ -920,7 +992,7 @@ Hi, Trey.
 Hi. And everybody should know Trey is the nickname that I was given. When?
 
 [01:08:36] Jane Bell:  
-Well, really, at birth. And I was very interested to read an article about Bill Gates the other day, and to discover that that his dad calls him Trey.
+Well, really, at birth. And I was very interested to read an article about Bill Gates the other day, and to discover that his dad calls him Trey.
 
 [01:08:47] Art Bell:  
 Yeah, that's what I've heard.
@@ -934,11 +1006,8 @@ It's a not bad connection to have, I suppose.
 [01:08:52] Jane Bell:  
 Not bad at all.
 
-[01:08:53] Unknown Speaker 4:  
-Hey,
-
 [01:08:53] Art Bell:  
-Bill. Trey. So my family has always called me Trey. My mom lives on Long Island in a little town called
+Hey, Bill, Trey. So my family has always called me Trey. My mom lives on Long Island in a little town called
 
 [01:09:02] Jane Bell:  
 Southold.
@@ -953,13 +1022,13 @@ Right.
 Southold, and you listen to what radio station back there when you can hear my program?
 
 [01:09:08] Jane Bell:  
-WELI, and it's not when I can listen to it. I can hear beautifully across the sounds from, I think it's Hamden.
+WELI, and it's not when I can listen to it. I can hear beautifully across the Sound from, I think it's Hamden.
 
 [01:09:17] Art Bell:  
 Hamden, Connecticut.
 
 [01:09:18] Jane Bell:  
-Yes,
+Yes.
 
 [01:09:19] Art Bell:  
 That's WELI. Thank you, WELI. And my mom was a Marine. That is until I guess I ended her career.
@@ -968,7 +1037,7 @@ That's WELI. Thank you, WELI. And my mom was a Marine. That is until I guess I e
 Absolutely.
 
 [01:09:31] Art Bell:  
-I I I was what ended your career, ma'am.
+I was what ended your career, ma'am.
 
 [01:09:33] Jane Bell:  
 Yes, you were.
@@ -980,7 +1049,7 @@ And there's been a recent big controversy at Camp Lejeune, which is where I was 
 Right.
 
 [01:09:39] Art Bell:  
-And so we were talking about that the other night, and we've got listeners there too. So I was in North Carolina for how long? How much of my life did I spend in?
+And so we were talking about that the other night, and we've got listeners there too. So I was in North Carolina for how long? How much of my life did I spend in North Carolina?
 
 [01:09:49] Jane Bell:  
 Oh, just a couple of months, actually, and then we went back to Connecticut.
@@ -1010,16 +1079,16 @@ Thank you.
 It's great.
 
 [01:10:22] Art Bell:  
-Thank you. All right, what I want to do is give the audience an opportunity to to ask of you whatever questions they they will, and I've begged of them to be reasonably polite.
+Thank you. All right, what I want to do is give the audience an opportunity to ask of you whatever questions they will, and I've begged of them to be reasonably polite.
 
 [01:10:32] Jane Bell:  
 Yes, be kind. I'm terrified.
 
 [01:10:37] Art Bell:  
-Let's see. Your visit here has-we have updated your computer.
+Let's see. Your visit here has- we have updated your computer.
 
 [01:10:41] Jane Bell:  
-Oh yes, went in for major surgery the morning after I arrived, and it now has all new organs.
+Oh yes, it went in for major surgery the morning after I arrived, and it now has all new organs.
 
 [01:10:50] Art Bell:  
 Organs.
@@ -1037,7 +1106,7 @@ It also now has Windows 95, folks.
 96\.
 
 [01:10:57] Art Bell:  
-90\. Well, with the updates, 96. That's right. The infamous Windows 95 and 96. All right. Let's go to the audience and allow them to ask you questions and see what it is they ask. With some trepidation, he pushes the first line and says, " East of the Rockies, you're on the air. Hello there, where are you?
+90\. Well, with the updates, 96. That's right. The infamous Windows 95 and 96. All right. Let's go to the audience and allow them to ask you questions and see what it is they ask. With some trepidation, he pushes the first line and says, "East of the Rockies, you're on the air." Hello there, where are you?
 
 [01:11:17] Caller 14:  
 Iowa.
@@ -1067,16 +1136,19 @@ All right.
 Say, what is Art's favorite meal?
 
 [01:11:29] Jane Bell:  
-Oh, that's easy. He likes the plainest sort of food. I, I would say probably steak or hamburger.
+Oh, that's easy. He likes the plainest sort of food. I would say probably steak or hamburger.
 
-[01:11:37] Caller 14:  
+[01:11:37] Art Bell:  
 You got it.
 
 [01:11:38] Jane Bell:  
 Yeah.
 
-[01:11:38] Caller 14:  
-Yeah. I also got a question. Well, I'm still interested in those time machines. I'd sure like to build one and then go back and see if OJ really did, you know, do what he did.
+[01:11:38] Art Bell:  
+Yeah.
+
+[01:11:39] Caller 14:  
+I also got a question. Well, I'm still interested in those time machines. I'd sure like to build one and then go back and see if OJ really did, you know, do what he did.
 
 [01:11:50] Art Bell:  
 Well, even if you went back and saw OJ committing the crimes, it wouldn't change a legal trial that is concluded.
@@ -1091,7 +1163,13 @@ Because there is no double jeopardy. So you'd come back screaming bloody murder,
 Well, I'd probably take some pictures of it, and then they'd say they were phony, huh?
 
 [01:12:10] Art Bell:  
-Ah, that's right. That's right. All doctored up, sir. All right. Thank you very much for the call. Take care. All right. First time caller line. You're on the air with Art Bell and Ma Bell. Hi.
+Ah, that's right. That's right. All doctored up, sir.
+
+[01:12:15] Caller 14:  
+All right.
+
+[01:12:15] Art Bell:  
+Thank you very much for the call. Take care. All right. First time caller line. You're on the air with Art Bell and Ma Bell. Hi.
 
 [01:12:21] Caller 15 (Todd):  
 Yes. Hello there, Art. Hi. How are you tonight?
@@ -1106,7 +1184,7 @@ And Ma Bell, I have a question for you.
 Okay.
 
 [01:12:27] Caller 15 (Todd):  
-What is your What is your view on the O.J. thing? And do you think he did it?
+What is your view on the O.J. thing? And do you think he did it?
 
 [01:12:33] Art Bell:  
 Ah, these are good questions. All right.
@@ -1130,7 +1208,7 @@ What about today's civilian?
 I was thrilled.
 
 [01:12:46] Caller 15 (Todd):  
-Oh, I was doing backflips out in the street. This is Todd from Milwaukee, Art, and I've been listening to you for a long time, and this this is great.
+Oh, I was doing backflips out in the street. This is Todd from Milwaukee, Art, and I've been listening to you for a long time, and this is great.
 
 [01:12:55] Art Bell:  
 Todd, I would ask you the same question I'm asking everybody else, and that is, today's verdict, pleasant as it is to contemplate, does not really mitigate the the legal verdict that much, does it? In other words, if you're asking the question, is justice served? I don't think this suddenly creates justice for two murders.
@@ -1184,7 +1262,7 @@ Anything, anything.
 A pyrotechnic maniac. Oh, yeah, that's right.
 
 [01:14:38] Jane Bell:  
-He also he also had another nasty habit. Well, I could describe his bedroom first. It was very small. About a quarter that was two bunk beds. Another quarter was a pinball machine, which he insisted on buying. And then there was just kind of room to walk through to get to the bed and the pinball machine, and he used to electrify his metal doorknob, and then he'd call me.
+He also had another nasty habit. Well, I could describe his bedroom first. It was very small. About a quarter that was two bunk beds. Another quarter was a pinball machine, which he insisted on buying. And then there was just kind of room to walk through to get to the bed and the pinball machine, and he used to electrify his metal doorknob, and then he'd call me.
 
 [01:15:08] Art Bell:  
 Yeah.
@@ -1193,7 +1271,7 @@ Yeah.
 And I'd come from the kitchen, and of course you know the rest.
 
 [01:15:12] Art Bell:  
-Yeah, see me out there twitching on the doorknob.
+Yeah, she'd be out there twitching on the doorknob.
 
 [01:15:15] Caller 16:  
 You're cruel, Art. You're cruel.
@@ -1220,10 +1298,10 @@ Good morning.
 Good morning, Ma Bell. Glad to talk to you again.
 
 [01:15:29] Jane Bell:  
-Thank you again.
+Thank you. Again?
 
 [01:15:31] Caller 17 (Tim):  
-Again, I I had the opportunity, the the good fortune to get to speak with you last.
+Again, I had the opportunity, the good fortune to get to speak with you last night.
 
 [01:15:36] Art Bell:  
 Oh no kidding. Where are you?
@@ -1241,10 +1319,10 @@ Hi. I just wanted to ask your mother if she enjoys traveling.
 Love it, absolutely love it, and it's great here in Nevada. It's so different than Long Island. Of course, getting away from the winter wasn't half bad either.
 
 [01:15:54] Art Bell:  
-Yeah,
+Yeah, we have mountains.
 
 [01:15:54] Caller 17 (Tim):  
-We had mountains, and I wanted to tell Art that we have great state houses in Denver, Art.
+And I wanted to tell Art that we have great state houses in Denver, Art.
 
 [01:16:00] Art Bell:  
 All right, my friend. All right.
@@ -1265,23 +1343,18 @@ Yeah, we have coyotes here, folks. No question about it. But they don't bother y
 No, I'm not about to bother.
 
 [01:16:26] Art Bell:  
-If you don't chase down a coyote and kick him or bite him, he'll be he'll be just happy to slink around and not bother you. First time caller line, you're on the air with Art Bell and Ma Bell. Hi, where are you?
+If you don't chase down a coyote and kick him or bite him, he'll be just happy to slink around and not bother you. First time caller line, you're on the air with Art Bell and Ma Bell. Hi, where are you?
 
 [01:16:37] Caller 18:  
 I'm calling from Mesa, Arizona.
 
 [01:16:39] Art Bell:  
-Yes, sir. On
+Yes, sir.
 
-[01:16:40] Unknown Speaker 5:  
-KFY.
-
-[01:16:41] Caller 18:  
-I'm calling. Ma Bell, I'm
+[01:16:40] Caller 18:  
+On KFYI. I'm calling. Ma Bell, I'm calling.
 
 [01:16:43] Art Bell:  
-Calling.
-
 Would you turn your radio on first, please?
 
 [01:16:45] Caller 18:  
@@ -1312,7 +1385,7 @@ Have I seen one?
 Yeah, have you?
 
 [01:16:56] Jane Bell:  
-No, never. I'd like to, and I I really think they're out there somewhere, but none of them have crossed my path.
+No, never. I'd like to, and I really think they're out there somewhere, but none of them have crossed my path.
 
 [01:17:03] Art Bell:  
 Well, I've seen one, only one, but it was a big big'un. Wildcard line, you're on the air with Art Bell and Ma Bell. Hi.
@@ -1330,7 +1403,7 @@ Ma Bell, how are you doing?
 Fine, thank you.
 
 [01:17:15] Caller 19 (Dave):  
-Nice to nice to listen to you and Art. I just had a question concerning. Oh, by the way, this is Dave over here in Beaverton, Oregon.
+Nice to listen to you and Art. I just had a question concerning. Oh, by the way, this is Dave over here in Beaverton, Oregon.
 
 [01:17:21] Art Bell:  
 Yes, Dave.
@@ -1345,27 +1418,25 @@ Well, he advocated murder.
 Oh, I see.
 
 [01:17:34] Art Bell:  
-Not not cool.
+Not cool.
 
 [01:17:35] Caller 19 (Dave):  
-Okay, but you know, I just wanted you know with free speech, and I'll be kind of nice to hear what.
+Okay, but you know, I was just wondering, you know, with free speech and all, it'd be kind of nice to hear what-
 
 [01:17:38] Art Bell:  
 Well, there's free speech, and then there's there's real trouble, and you can't. It's not like you can't advocate murder, sir, on the air.
 
 [01:17:46] Caller 19 (Dave):  
-Okay, well, good enough.
+Okay, well, good enough. I appreciate that.
 
 [01:17:47] Art Bell:  
-I appreciate that.
-
-Can't advocate the overthrow of the U.S. government. I mean, there are some some limits.
+You can't advocate the overthrow of the U.S. government. I mean, there are some limits.
 
 [01:17:54] Caller 19 (Dave):  
-Yeah, you're right. Okay, well, also I wanted to put my two cents worth on, and I agree with you on the the mitigation there. I mean, sure, we you know maybe OJ didn't win or the civil trial, but still, I think Ron and Nicole still got a bum deal. And and I'm well, I'm glad that they he is held accountable financially. I don't think you know I think the criminal case would have been a lot more satisfying.
+Yeah, you're right. Okay, well, also I wanted to put my two cents worth on, and I agree with you on the mitigation there. I mean, sure, we you know maybe OJ didn't win or the civil trial, but still, I think Ron and Nicole still got a bum deal. And and I'm well, I'm glad that they he is held accountable financially. I don't think you know I think the criminal case would have been a lot more satisfying.
 
 [01:18:16] Art Bell:  
-Well, if if you're talking about justice,
+Well, if you're talking about justice,
 
 [01:18:19] Caller 19 (Dave):  
 Exactly,
@@ -1377,7 +1448,7 @@ Exactly, yeah. But it mitigated a little bit. So yeah, you know, some people it 
 Yeah, maybe we'll go away for a while. We can go on move on to something else.
 
 [01:18:31] Art Bell:  
-Oh, please. Did you did you watch the OJ trial?
+Oh, please. Did you watch the OJ trial?
 
 [01:18:37] Jane Bell:  
 Yes, yes, well, not constantly the way a lot of people did.
@@ -1386,10 +1457,7 @@ Yes, yes, well, not constantly the way a lot of people did.
 I did constantly.
 
 [01:18:42] Jane Bell:  
-I know you did. I remember you talking talking about,
-
-[01:18:47] Jane Bell:  
-But I did. I looked in on it and I caught the news at night and I was pretty much up to date.
+I know you did. I remember you talking about that for a while. But I did. I looked in on it and I caught the news at night and I was pretty much up to date.
 
 [01:18:53] Art Bell:  
 Okay. All right. West of the Rockies, you're on the air with Art Bell and Ma Bell. Hi.
@@ -1407,7 +1475,7 @@ Okay. As far as Wilmington, it's on the west end of, L.A. Harbor.
 Oh, is it really? Yeah. Now this is where the 1950s vintage car supposedly fell from the sky. We have yet to find out about that, but it's near L.A. Anyway.
 
 [01:19:18] Caller 20:  
-Yes. I have no idea. I haven't heard anything about that. But something that your listeners may like. you can get *The Tenth Insight* in the libraries now.
+Yes. I have no idea. I haven't heard anything about that. But something that your listeners may like. You can get *The Tenth Insight* in the libraries now.
 
 [01:19:33] Art Bell:  
 What's that?
@@ -1425,13 +1493,25 @@ Oh yeah.
 Okay. Glad to hear it, sir. Thank you very much. East of the Rockies, you're on the air with Art Bell and Ma Bell. Hello there. Going once, going twice, gone. First time caller line, you're on the air. Hi.
 
 [01:19:53] Caller 21 (Dean):  
-Yes, it's my first time. This is Dean. They call me Doctor Dean. Okay.
+Yes, it's my first time. This is Dean. They call me Doctor Dean.
 
 [01:20:00] Art Bell:  
-Where are you, Doctor?
+Okay, where are you, Doctor Dean?
 
 [01:20:01] Caller 21 (Dean):  
-I'm in Redlands. Redlands, California. Right. All right. I I have a question for your mom, but I also have some information I'd like to pass on to you that might help Ramona.
+I'm in Redlands.
+
+[01:20:02] Art Bell:  
+Redlands, California.
+
+[01:20:04] Caller 21 (Dean):  
+Right.
+
+[01:20:04] Art Bell:  
+All right.
+
+[01:20:05] Caller 21 (Dean):  
+I have a question for your mom, but I also have some information I'd like to pass on to you that might help Ramona.
 
 [01:20:14] Art Bell:  
 All right.
@@ -1463,16 +1543,25 @@ That's for me.
 No.
 
 [01:20:59] Jane Bell:  
-Well, I listen every night, and I find the the mix fascinating. I mean, if you talked about politics all the time, I think I like politics, but I think I'd be bored. And it's the show is a constant surprise to me.
+Well, I listen every night, and I find the mix fascinating. I mean, if you talked about politics all the time, I think I like politics, but I think I'd be bored. And it's- the show is a constant surprise to me.
+
+[01:21:14] Art Bell:  
+Me too.
 
 [01:21:14] Caller 21 (Dean):  
-Me too, that's true.
+That's true.
 
 [01:21:15] Jane Bell:  
 My dog, my dog likes it too.
 
 [01:21:18] Caller 21 (Dean):  
-Art, I've been listening to you since you were in Kardon. That's a long time. Yeah.
+Art, I've been listening to you since you were on KDWN.
+
+[01:21:21] Art Bell:  
+That was a long time.
+
+[01:21:22] Caller 21 (Dean):  
+Yeah.
 
 [01:21:23] Art Bell:  
 You said you had some information.
@@ -1481,7 +1570,7 @@ You said you had some information.
 Yes. Are you familiar with Perceptions Magazine? I'm sure you. Yes. Been contacted. You have a copy?
 
 [01:21:31] Art Bell:  
-Not presently, but I I know the magazine. Why?
+Not presently, but I know the magazine. Why?
 
 [01:21:35] Caller 21 (Dean):  
 Okay. Well, they have an 800 number. You can just find them at Culver City. But a year ago, September issue was that Dr. Suzanne Hennig wrote an article about meeting Dr. Sam Tachua from Australia that became a medical doctor at 19 years old, but cures for everything.
@@ -1493,13 +1582,7 @@ Well, they probably kill him then, right?
 Ah, just about.
 
 [01:22:01] Art Bell:  
-All
-
-[01:22:02] Art Bell:  
-Right. Well, that's the story. He goes down with the carburetor that gets 100 miles to the gallon and all the rest of it. When people come up, cures and can't cure is why the AMA generally has them killed. When you come up with a carburetor that gets 100 miles per gallon, the Detroit people have those people killed and confiscate the carburetors. East of the Rockies, you're on the air with Art Bell and Ma Bell.
-
-[01:22:24] Unknown Speaker 6:  
-Hi.
+All right. Well, that's the story. He goes down with the carburetor that gets 100 miles to the gallon and all the rest of it. When people come up, cures and can't cure is why the AMA generally has them killed. When you come up with a carburetor that gets 100 miles per gallon, the Detroit people have those people killed and confiscate the carburetors. East of the Rockies, you're on the air with Art Bell and Ma Bell. Hi.
 
 [01:22:25] Caller 22 (Don):  
 Hi. This is Don from Tennessee.
@@ -1514,7 +1597,7 @@ Hi, Ma Bell. Welcome to the airwaves.
 Thank you, Don.
 
 [01:22:33] Caller 22 (Don):  
-My question to you is, do you have the same fascination with the the nether world that your son does?
+My question to you is, do you have the same fascination with the nether world that your son does?
 
 [01:22:38] Jane Bell:  
 Yes.
@@ -1523,10 +1606,10 @@ Yes.
 Yes.
 
 [01:22:40] Caller 22 (Don):  
-Do you? So it is somewhat hereditary there, or or have you discussed it with him? Maybe
+Do you? So it is somewhat hereditary there, or have you discussed it with him?
 
 [01:22:45] Art Bell:  
-It's genetic, huh?
+Maybe it's genetic, huh?
 
 [01:22:46] Caller 22 (Don):  
 Yeah.
@@ -1535,13 +1618,13 @@ Yeah.
 It could be. I'm just you know I'm fascinated with things that I don't understand and that a lot of people don't understand. I can't help it.
 
 [01:22:54] Caller 22 (Don):  
-Yeah. Now now I'm the same as you, and I I never even knew that my mother had the same fascination with this stuff until maybe five or six years ago.
+Yeah. Now I'm the same as you, and I never even knew that my mother had the same fascination with this stuff until maybe five or six years ago.
 
 [01:23:06] Art Bell:  
 Well, have you ever noticed, sir, that there's a lot of things that you don't learn about your parents, right? Until you begin to get a little bit older and realize that they're just sort of like you are.
 
 [01:23:16] Caller 22 (Don):  
-Yeah, and this is one this is one factor right there that I didn't discover until, like I said, just a few years ago, and I had no idea that that she was like that.
+Yeah, and this is one factor right there that I didn't discover until, like I said, just a few years ago, and I had no idea that she was like that.
 
 [01:23:27] Art Bell:  
 Well, there are a lot of things in this world, thank you, that we don't understand, and they're the ones that I'm interested in. The ones that are obvious. I mean, we could sit here and talk about O.J. Simpson until we got blue in the face, and that wouldn't be very long either. But there are lots of other things in this life that are fun to investigate that we don't understand. West of the Rockies, you're on the air with Art Bell and Ma Bell. Hi.
@@ -1579,11 +1662,8 @@ I'm a lousy witness because of my memory problems at that time, being depressed.
 [01:24:42] Art Bell:  
 Uh huh.
 
-[01:24:43] Caller 23 (David):  
-So they
-
-[01:24:44] Art Bell:  
-They they didn't want to use you.
+[01:24:43] Art Bell:  
+So they didn't want to use you.
 
 [01:24:45] Caller 23 (David):  
 That's right.
@@ -1592,7 +1672,7 @@ That's right.
 Anyway, you could have turned the case.
 
 [01:24:49] Caller 23 (David):  
-I I definitely could have, but I was just so depressed that I just. Anyway, I'm glad that your mom is around. I'm glad and I'm glad for that. And I did have one quick question for her. All right. I appreciate they get that off my chest too. What? Or what? What? When did he first show interest in radio? Oh.
+I definitely could have, but I was just so depressed that I just. Anyway, I'm glad that your mom is around. I'm glad and I'm glad for that. And I did have one quick question for her. All right. I appreciate they get that off my chest too. What? Or what? What? When did he first show interest in radio? Oh.
 
 [01:25:08] Art Bell:  
 All right.
@@ -1601,7 +1681,7 @@ All right.
 When did he first show interest? Oh, it goes way back. I could go back to three years old when he was fooling around with my electrical appliances, cutting the plugs off and so forth. But his first real interest was ham radio. Started at about twelve. In the twelve.
 
 [01:25:28] Art Bell:  
-About twelve. I think you drove me to Philadelphia, where I took my first ham test.
+About 12. I think you drove me to Philadelphia, where I took my first ham test.
 
 [01:25:32] Jane Bell:  
 That's right, and he went on from there until he finally got his general license. And I don't know what after that.
@@ -1634,15 +1714,13 @@ Would you stop loving your child if your child did something bad?
 Ah, I think love does have its limits.
 
 [01:26:30] Art Bell:  
-Well, I'm not so sure that it does. well, you know, everybody's different, and it may well be that that's how you would be. But no matter how awful a thing somebody who is your sister, brother, mother, father, son does, I don't I don't think that changes the blood connection in
+Well, I'm not so sure that it does. Well, you know, everybody's different, and it may well be that that's how you would be. But no matter how awful a thing somebody who is your sister, brother, mother, father, son does, I don't think that changes the blood connection in you.
 
 [01:26:50] Jane Bell:  
-You.
-
 Well, I think it goes back to blood. Blood being thicker than water, as they say. I think if you're related to somebody that closely, you can't just write them off.
 
 [01:27:00] Art Bell:  
-Yeah, I I absolutely agree. I mean, you certainly are disappointed with him, and
+Yeah, I absolutely agree. I mean, you certainly are disappointed with him, and
 
 [01:27:05] Jane Bell:  
 Of course,
@@ -1669,13 +1747,13 @@ Maybe it was 300.
 Yep.
 
 [01:27:28] Caller 25:  
-But there was, you were on the radio for a little bit, on the greeting that everybody gave to him, congratulating him, and I thought how wonderful of a person you are, and I just really want to thank you for giving birth to such a wonderful person as Art. question, I've got a couple of them. What do you really think of Ramona, your daughter-in-law?
+But there was, you were on the radio for a little bit, on the greeting that everybody gave to him, congratulating him, and I thought how wonderful of a person you are, and I just really want to thank you for giving birth to such a wonderful person as Art. Question, I've got a couple of them. What do you really think of Ramona, your daughter-in-law?
 
 [01:27:51] Jane Bell:  
 Well, I've talked about that before. Actually, I think very highly of her. We haven't, we're not terribly close because we're so far apart geographically. But she's a wonderful gal, and I think Trey is very fortunate to have her.
 
 [01:28:10] Caller 25:  
-Does Does she take as good care of your son as you'd like her to?
+Does she take as good care of your son as you'd like her to?
 
 [01:28:14] Jane Bell:  
 You bet she does. She's his secretary, his wife, his mistress, his what's that?
@@ -1683,17 +1761,17 @@ You bet she does. She's his secretary, his wife, his mistress, his what's that?
 [01:28:21] Art Bell:  
 All of that and more. All right, we're going to break here. We'll be right back from the High Desert. This is the American CBC Radio Network.
 
-[01:28:29] Unknown Speaker 7:  
+[01:28:29] Unknown Speaker 4:  
 You're
 
-[01:28:45] Unknown Speaker 8:  
+[01:28:45] Unknown Speaker 5:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll-free by dialing 1-800-618-8255. If you're east of the Rockies, the toll-free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:29:57] Ross Mitchell:  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [01:30:19] Art Bell:  
-Exactly what it is. Good morning, everybody. I'm Art Bell. The O.J. Simpson civil trial results are in, and the verdict is pay up. The rest of the verdict will be considered beginning Thursday. That's the big news. President's State of the Union address. I don't know how big the news is there. Not too much comment on it. My mom is here, and for next half hour, we are going to continue to take questions from the audience from my mom. That'd be Ma Bell, I guess. So we'll get back to that in a moment. All right. Well, my mom is here. Her real name is Jane, by the way, but everybody calls her Ma Bell, and so we'll call her Ma Bell. And here's a fax. Dear Art and Ma. Please, please, please, let's not talk about the O.J. civil trial any more than we have to. I have a question for your mom. Art idiots. What is the funniest thing your son ever did around the household? See, can they ask minor questions, non-embarrassing questions? No. So what is the funniest thing I ever did around the house?
+Exactly what it is. Good morning, everybody. I'm Art Bell. The O.J. Simpson civil trial results are in, and the verdict is pay up. The rest of the verdict will be considered beginning Thursday. That's the big news. President's State of the Union address. I don't know how big the news is there. Not too much comment on it. My mom is here, and for the next half hour, we are going to continue to take questions from the audience from my mom. That'd be Ma Bell, I guess. So we'll get back to that in a moment. All right. Well, my mom is here. Her real name is Jane, by the way, but everybody calls her Ma Bell, and so we'll call her Ma Bell. And here's a fax. Dear Art and Ma. Please, please, please, let's not talk about the O.J. civil trial any more than we have to. I have a question for your mom. Art idiots. What is the funniest thing your son ever did around the household? See, can they ask minor questions, non-embarrassing questions? No. So what is the funniest thing I ever did around the house?
 
 [01:31:28] Jane Bell:  
 Well, there were lots of them, but one thing I remember was when you were about two years old, and I put you down for your nap in the afternoon, and put the hook on the door because you had a tendency to climb out of your crib and take off.
@@ -1702,25 +1780,19 @@ Well, there were lots of them, but one thing I remember was when you were about 
 Freedom.
 
 [01:31:45] Jane Bell:  
-Freedom. But I forgot that particular afternoon to hook
-
-[01:31:49] Jane Bell:  
-The hook, and all of a sudden you were missing, and my heart stopped. But I looked outside and couldn't see you. Then I happened to look down the row of houses, and I saw a circle of people standing around looking down, and I figured that something horrible had happened to you. There
+Freedom. But I forgot that particular afternoon to hook the hook, and all of a sudden you were missing, and my heart stopped. But I looked outside and couldn't see you. Then I happened to look down the row of houses, and I saw a circle of people standing around looking down, and I figured that something horrible had happened to you.
 
 [01:32:09] Art Bell:  
-I was flattened like a flat cap on the road.
+There I was flattened like a flat cap on the road.
 
 [01:32:12] Jane Bell:  
-Right. So I ran as I could, and I arrived to find my neighbors standing around you, looking down at you, naked as a peeled banana. So I
-
-[01:32:25] Unknown Speaker 9:  
-So
+Right. So I ran as fast as I could, and I arrived to find my neighbors standing around you, looking down at you, naked as a peeled banana. So I
 
 [01:32:25] Art Bell:  
-I had traversed the block naked, huh?
+So I had traversed the block naked, huh?
 
 [01:32:27] Jane Bell:  
-Yes. You took your your night clothes off and left that way.
+Yes. You took your nightclothes off and left that way.
 
 [01:32:34] Jane Bell:  
 So I had to walk you back.
@@ -1753,7 +1825,7 @@ Idaho Falls.
 All right.
 
 [01:32:58] Caller 26:  
-Yes, we talked to you before a couple a couple years ago when I was in Salt Lake.
+Yes, we talked to you before a couple years ago when I was in Salt Lake.
 
 [01:33:02] Art Bell:  
 Oh yes.
@@ -1783,7 +1855,7 @@ Hi. Art and Ma Bell.
 Hi.
 
 [01:33:46] Caller 27:  
-Hi, what I was going to ask is something. This is like a family program because you have family on now, and I have a sibling who does witchcraft, and she makes me give her money, but but but, she's all right, really, but but I don't know how to break the spell. how would you do that? And also, do you believe in UFOs?
+Hi, what I was going to ask is something. This is like a family program because you have family on now, and I have a sibling who does witchcraft, and she makes me give her money, but she's all right, really, but I don't know how to break the spell. How would you do that? And also, do you believe in UFOs?
 
 [01:34:08] Art Bell:  
 Well, that's already been asked.
@@ -1798,9 +1870,9 @@ The answer is I do.
 Okay, and what would you do about a sibling who is a good sibling, but she's like what Newt Gingrich called Mrs. Clinton? Should I get her counseling session with Newt Gingrich?
 
 [01:34:27] Art Bell:  
-I I don't know. I she seems to be doing all right for herself if she has you coughing up money.
+I don't know. I- she seems to be doing all right for herself if she has you coughing up money.
 
-[01:34:32] Unknown Speaker 10:  
+[01:34:32] Unknown Speaker 6:  
 Right.
 
 [01:34:34] Art Bell:  
@@ -1813,7 +1885,7 @@ Hi there, Art. I'm from Stockton.
 Yes, sir.
 
 [01:34:40] Caller 28:  
-And about a week ago, you talked about hell, Bob and hell, Bob. Bob. I'm sorry. And you said that. Well, people said that they were able to see it now.
+And about a week ago, you talked about Hale-Bob and Hale-Bob. Bob. I'm sorry. And you said that. Well, people said that they were able to see it now.
 
 [01:34:52] Art Bell:  
 Yeah, sure. It's oh, I don't know, a little better than 10 degrees above the horizon, about an hour before sunrise in the morning, sir. So go out and take a look. Wild card line, you're on the air with Art Bell and Ma Bell. Hi.
@@ -1827,23 +1899,20 @@ San Francisco. Yes, sir.
 [01:35:07] Caller 29 (Dave):  
 You gotcha. Hey, listen, I knew, I knew you were a cut up when you were growing up.
 
-[01:35:11] Art Bell:  
-No
-
-[01:35:12] Caller 29 (Dave):  
-Question in my mind.
+[01:35:11] Caller 29 (Dave):  
+No question in my mind.
 
 [01:35:13] Art Bell:  
 Had to be, huh?
 
 [01:35:15] Caller 29 (Dave):  
-To be, huh? Had to be. Any case, I was going to ask Ma Bell there, who did you get that from, her or a pop?
+Had to be. Any case, I was going to ask Ma Bell there, who did you get that from, her or Pop?
 
 [01:35:21] Art Bell:  
 Okay, that's a fair question, I guess.
 
 [01:35:22] Jane Bell:  
-Well, I think a lot of it came from his dad, but yeah, I think I think most of it did actually.
+Well, I think a lot of it came from his dad, but yeah, I think most of it did actually.
 
 [01:35:32] Art Bell:  
 Yeah, I think my dad was a big practical joker.
@@ -1858,7 +1927,7 @@ So it's just you-you followed in his footsteps.
 Well, I guess so. I guess that's right.
 
 [01:35:43] Caller 29 (Dave):  
-And then Ma Bell, did you ever, did you ever think that he would attain the celebrity status that he did today?
+And then Ma Bell, did you ever think that he would attain the celebrity status that he did today?
 
 [01:35:48] Art Bell:  
 Oh, that's a good question.
@@ -1867,10 +1936,10 @@ Oh, that's a good question.
 Well, all mothers hope their sons will do well, but to be absolutely truthful, I did not expect this meteoric rise of his, and I think he's a little bit surprised himself.
 
 [01:36:02] Art Bell:  
-Very, very. That's the truth. I have no under, I really don't understand, and I I'm not even sure I want to, you know, why it's working so well. Who knows? I I don't know, and I try not to dissect it. So that's an honest answer to that. I no, I didn't expect it, and it just it just happened. It's really nice that it happened, and I try not to, you know, pull it apart and understand it. Maybe maybe if I did, it wouldn't work.
+Very, very. That's the truth. I have no under, I really don't understand, and I'm not even sure I want to, you know, why it's working so well. Who knows? I don't know, and I try not to dissect it. So that's an honest answer to that. I no, I didn't expect it, and it just happened. It's really nice that it happened, and I try not to, you know, pull it apart and understand it. Maybe if I did, it wouldn't work.
 
 [01:36:28] Jane Bell:  
-The formula seems to be successful, and it probably is. Better to do just what you're saying, to leave it alone, and just
+The formula seems to be successful, and it probably is better to do just what you're saying, to leave it alone, and just
 
 [01:36:35] Art Bell:  
 Just do it.
@@ -1879,13 +1948,13 @@ Just do it.
 Hope it keeps.
 
 [01:36:37] Art Bell:  
-That's just do it. Is my attitude. Wild card, don't think about it, just do it. Wild card line, you're on the air with Art and Ma Bell. Hi.
+That's "just do it" is my attitude. Wild card, don't think about it, just do it. Wild card line, you're on the air with Art and Ma Bell. Hi.
 
 [01:36:43] Caller 30:  
-Yes, Ma Bell. I want to thank you for your son. This is an old lady that stays up all night listening to him, and then I sleep in the daytime. I
+Yes, Ma Bell. I want to thank you for your son. This is an old lady that stays up all night listening to him, and then I sleep in the daytime.
 
 [01:36:51] Jane Bell:  
-Do the same thing.
+I do the same thing.
 
 [01:36:54] Caller 30:  
 Well, I wanted to ask. I've been just absolutely desperate to get a hold of you to tell you about a program I heard here in Wichita. The last hour of it-it's a three-hour program-last Sunday night. He had a doctor on by the name of Richard Boylan. Have you heard of him, Art?
@@ -1909,10 +1978,10 @@ You mean you're talking about Hale-Bopp and all that?
 No, UFOs.
 
 [01:37:43] Art Bell:  
-UFOs. Doctor Richard Boylan, yes, is very involved, and I've had him on several times. Have
+UFOs. Doctor Richard Boylan, yes, is very involved, and I've had him on several times.
 
 [01:37:48] Caller 30:  
-You heard of what he has to say lately?
+Have you heard of what he has to say lately?
 
 [01:37:50] Art Bell:  
 Well, I haven't had him on since his book has come out.
@@ -1924,19 +1993,19 @@ Look, I didn't hear the first of it.
 I see.
 
 [01:37:58] Caller 30:  
-But he was speaking of the government not going to announce the UFOs. He was leaving it up to a team of thirteen, that made up of all kinds of people-no corporations, business, the government people.
+But he was speaking of the government not going to announce the UFOs. He was leaving it up to a team of 13. They're made up of all kinds of people-no corporations, business, the government people.
 
 [01:38:09] Art Bell:  
 Yeah, BMJ12 probably.
 
 [01:38:11] Caller 30:  
-And that there will be a meeting with these with this with these people, but and in in April, before April, either this week or next.
+And that there will be a meeting with these with this with these people, but and in April, before April, either this week or next.
 
 [01:38:23] Art Bell:  
 Well, I'll tell you what I'll do, dear. I'll have Richard Boylan on. How's that?
 
 [01:38:26] Caller 30:  
-Okay, Gary, you need his number and.
+Okay, get him. You need his number or anything?
 
 [01:38:27] Art Bell:  
 No, no, no, no. I've got it.
@@ -1954,7 +2023,7 @@ Hi. Hi, Art.
 Hello.
 
 [01:38:45] Caller 31 (Gary):  
-Boy, I always pay about probably ten cents every time I try to call you.
+Boy, I always pay about probably 10 cents every time I try to call you.
 
 [01:38:50] Art Bell:  
 Well, here you are.
@@ -1966,13 +2035,13 @@ Thanks. I'm Gary from Traverse City, Michigan.
 Yes, Gary.
 
 [01:38:55] Caller 31 (Gary):  
-And I just like to know, you know, you keep. I heard in your ads that you're saying the weather is going to get worse and we can't get much more snow up here than what we've had her.
+And I just like to know, you know, you keep. I heard in your ads that you're saying the weather is going to get worse and we can't get much more snow up here than what we've had earlier.
 
 [01:39:06] Art Bell:  
 Yeah, it's been a rough winter for you, hasn't it?
 
 [01:39:08] Caller 31 (Gary):  
-Yeah, it has. You know, and you know, I've heard your advertisements, and you know, it's going to get worse. You know, you know, where do you get that from?
+Yeah, it has. You know, and you know, I've heard your advertisements, and you know, it's going to get worse. You know, where do you get that from?
 
 [01:39:19] Art Bell:  
 Where do I get it from?
@@ -1987,7 +2056,7 @@ Just a feeling and the facts. I mean, you know, it's being documented year by ye
 Right. Well, yeah, but I don't understand. You know, last winter we didn't have as much snow, and now it's you know that's a lot worse.
 
 [01:39:44] Art Bell:  
-Mhm. Well, it depends on what the jet stream is doing, and if you look carefully at the jet stream, you will see that it is begin beginning to twist and writhe, and as Ed Dames has suggested, in spots touching the deck. East of the Rockies, you're on the air with Art and Ma Bell. Hi.
+Mhm. Well, it depends on what the jet stream is doing, and if you look carefully at the jet stream, you will see that it is beginning to twist and writhe, and as Ed Dames has suggested, in spots touching the deck. East of the Rockies, you're on the air with Art and Ma Bell. Hi.
 
 [01:40:01] Caller 32:  
 How you doing, Art? How you doing, Ma?
@@ -2023,7 +2092,7 @@ Yeah, I listened to that, and I said, "Whoa, he's on shortwave."
 Well, they do strange things out there.
 
 [01:40:28] Caller 32:  
-Yes, sir, and I was listening to your your show with Major Dames other night, and I just couldn't believe some of the stuff he was saying.
+Yes, sir, and I was listening to your show with Major Dames other night, and I just couldn't believe some of the stuff he was saying.
 
 [01:40:38] Art Bell:  
 Yep.
@@ -2038,7 +2107,7 @@ Well, that's the way I go. Maybe, maybe not. But you can answer for yourself.
 Well, I do the same thing. I take some with a grain of salt. I try to keep an open mind. I find it all fascinating to listen to.
 
 [01:41:05] Art Bell:  
-Yeah, that's a that's a good answer. I mean, that's really me too. I don't take anything as gospel any more than I do from our politicians. Wildcard line, you're on the air with Art and Ma Bell.
+Yeah, that's a good answer. I mean, that's really me too. I don't take anything as gospel any more than I do from our politicians. Wildcard line, you're on the air with Art and Ma Bell.
 
 [01:41:17] Caller 33 (Dave):  
 Hi. Hi, hi, Art. Hi, Ma.
@@ -2074,7 +2143,7 @@ Isn't it though?
 Sure is.
 
 [01:41:34] Caller 33 (Dave):  
-Oh, I just love it. And I'm so glad I I live so close to Art. It makes things so much more convenient.
+Oh, I just love it. And I'm so glad I live so close to Art. It makes things so much more convenient.
 
 [01:41:41] Jane Bell:  
 Well, you probably get good reception.
@@ -2119,28 +2188,28 @@ Okay.
 Hey, Ma, is was Art a good kid when he was growing up, or was was he really that big of a troublemaker?
 
 [01:42:39] Jane Bell:  
-Well, I think he was a typical American boy. I mean, he he certainly wasn't good all the time, and I don't think I would have wanted him to be. I would have felt that he was a little.
+Well, I think he was a typical American boy. I mean, he certainly wasn't good all the time, and I don't think I would have wanted him to be. I would have felt that he was a little.
 
 [01:42:49] Art Bell:  
 I was a troublemaker.
 
 [01:42:52] Jane Bell:  
-You say you were.
+You say you were?
 
 [01:42:53] Art Bell:  
-Yeah,
+Yeah, I think so.
 
 [01:42:54] Jane Bell:  
-I think so. I had to go along with that.
+I have to go along with that.
 
 [01:42:57] Art Bell:  
-Being honest. Not
+Being honest.
 
 [01:42:58] Jane Bell:  
-All the time.
+Not all the time.
 
 [01:42:59] Art Bell:  
-Not all the time, but a lot of time. East of the Rockies, you're on the air with Art and Ma Bell. Hi.
+Yeah, not all the time, but a lot of the time. East of the Rockies, you're on the air with Art and Ma Bell. Hi.
 
 [01:43:03] Caller 34 (Fred):  
 Oh, Rochester, New York. Art, Fred calling.
@@ -2169,7 +2238,7 @@ I'm an abductee. Got a few stories to tell you. Seen a white buffalo when I was 
 All right.
 
 [01:43:22] Caller 34 (Fred):  
-I'm a I'm a great believer. I believe in everything.
+I'm a great believer. I believe in everything.
 
 [01:43:25] Art Bell:  
 You do.
@@ -2187,76 +2256,73 @@ Yes, sir. God bless you. Hang in there.
 Thank you.
 
 [01:43:33] Art Bell:  
-All right, take care. Wildcard line, you're on the air with Art Ma Bell. Hi.
+All right, take care. Wildcard line, you're on the air with Art and Ma Bell. Hi.
 
-[01:43:36] Caller 35 (Danelle):  
-Good to hear from us, right in California.
+[01:43:36] Caller 35 (Danielle):  
+KQMS, Redding, California.
 
 [01:43:38] Art Bell:  
 Oh, here she is.
 
-[01:43:39] Caller 35 (Danelle):  
-You know, I just totally racked my brain trying to think of the most embarrassing thing that I've ever.
+[01:43:39] Caller 35 (Danielle):  
+You know, I just totally racked my brain trying to think of the most embarrassing thing that I could ask.
 
 [01:43:45] Jane Bell:  
 Oh, thanks.
 
-[01:43:46] Caller 35 (Danelle):  
+[01:43:46] Caller 35 (Danielle):  
 Of course. I know, but hello, Mrs. Bell. You know, I talked to you the last time that you were here.
 
 [01:43:50] Jane Bell:  
 What is your name?
 
-[01:43:51] Caller 35 (Danelle):  
-Danelle.
+[01:43:51] Caller 35 (Danielle):  
+Danielle.
 
 [01:43:52] Jane Bell:  
 Oh, oh, I have a letter from you at home.
 
-[01:43:55] Caller 35 (Danelle):  
+[01:43:55] Caller 35 (Danielle):  
 You do?
 
 [01:43:57] Jane Bell:  
 I think so.
 
-[01:43:58] Caller 35 (Danelle):  
+[01:43:58] Caller 35 (Danielle):  
 I don't think it's from me.
 
 [01:43:59] Jane Bell:  
-No.
+No?
 
-[01:44:00] Caller 35 (Danelle):  
+[01:44:00] Caller 35 (Danielle):  
 I don't know your address.
 
 [01:44:02] Jane Bell:  
-Well, I have been receiving the last time I was here, I was I received letters from some people and I have still to answer them, but I have to apologize. I have just gotten on the net.
+Well, I have been receiving- the last time I was here, I was- I received letters from some people and I have still to answer them, but I have to apologize. I have just gotten on the net.
 
-[01:44:17] Caller 35 (Danelle):  
+[01:44:17] Caller 35 (Danielle):  
 Well, that's okay. We understand.
 
 [01:44:19] Jane Bell:  
 Thank you.
 
-[01:44:20] Caller 35 (Danelle):  
+[01:44:20] Caller 35 (Danielle):  
 Now, you know, I was thinking. You seem to have done such a fine job in raising your son. If you had one piece of advice for young mothers today, what would it be?
 
-[01:44:30] Caller 35 (Danelle):  
-And also, is there anything in your past indicate that you've been abducted by aliens and implanted with alien seeds?
+[01:44:30] Caller 35 (Danielle):  
+And also, is there anything in your past to indicate that you've been abducted by aliens and implanted with alien seeds?
 
 [01:44:37] Art Bell:  
-Well, and I might be the result of that,
+Well, and I might be the result of that, huh?
 
-[01:44:39] Unknown Speaker 11:  
-Huh?
-
-[01:44:40] Caller 35 (Danelle):  
+[01:44:40] Caller 35 (Danielle):  
 You know, you're my favorite alien.
 
 [01:44:42] Art Bell:  
-Yes. I I understand where that question is going. I.
+Yes. I understand where that question is going. I-
 
-[01:44:47] Caller 35 (Danelle):  
-What was the other thing?
+[01:44:47] Art Bell:  
+What was the other thing you-
 
 [01:44:50] Art Bell:  
 Let's see. What did she ask?
@@ -2271,7 +2337,7 @@ Yeah, she's gone.
 Oh, I'm sorry. There was something else. I interrupted her actually.
 
 [01:44:58] Art Bell:  
-Was there? Was there anything? She was trying to think of the most embarrassing question. Oh well, oh well. Too bad, Danelle. Wildcard line, you're on the air with Art and Ma Bell. Hi.
+Was there? Was there anything? She was trying to think of the most embarrassing question. Oh well, oh well. Too bad, Danielle. Wildcard line, you're on the air with Art and Ma Bell. Hi.
 
 [01:45:10] Caller 36 (John):  
 Good morning, Mrs. Bell.
@@ -2280,7 +2346,7 @@ Good morning, Mrs. Bell.
 Good morning.
 
 [01:45:12] Caller 36 (John):  
-I want to ask you about spankings, but I think Art is still sometimes a bad boy.
+I won't ask you about spankings, but I think Art is still sometimes a bad boy.
 
 [01:45:20] Jane Bell:  
 Well, to answer that thing about spanking, I answered that the last time I was on the air.
@@ -2289,7 +2355,7 @@ Well, to answer that thing about spanking, I answered that the last time I was o
 Did you?
 
 [01:45:26] Jane Bell:  
-Yes, I said you were hard to catch. In other words, he'd do something then run like a deer.
+Yes, I said you were hard to catch. In other words, he'd do something and then run like a deer.
 
 [01:45:37] Caller 36 (John):  
 Huh. That may be kind of what he does sometimes now.
@@ -2297,11 +2363,8 @@ Huh. That may be kind of what he does sometimes now.
 [01:45:43] Art Bell:  
 That's right.
 
-[01:45:44] Caller 36 (John):  
-Run
-
 [01:45:44] Art Bell:  
-Like a deer.
+Run like a deer.
 
 [01:45:45] Caller 36 (John):  
 And this is John in Las Vegas.
@@ -2355,13 +2418,13 @@ Right.
 You were a drill instructor.
 
 [01:47:03] Jane Bell:  
-Yes, but to answer your question, sexual harassment-it wasn't even called that, as far as I know-when when I was in the service. Well,
+Yes, but to answer your question, sexual harassment-it wasn't even called that, as far as I know-when I was in the service.
 
 [01:47:14] Art Bell:  
-Flirting then.
+It was flirting then.
 
 [01:47:15] Jane Bell:  
-Yeah, we kind of laughed it off, you know. If if someone made that kind of remark, we we treated it lightly and usually it went away.
+Yeah, we kind of laughed it off, you know. If someone made that kind of remark, we treated it lightly and usually it went away.
 
 [01:47:30] Art Bell:  
 So now people really know.
@@ -2385,7 +2448,7 @@ Hi. Hi. How you doing? This is Skip calling from Madison, Wisconsin.
 Hi, Skip. Yes, welcome.
 
 [01:47:54] Caller 38 (Skip):  
-Yeah. First of all, I'd like to say to Ma Bell, welcome, and also. I I love listening to your show, and the question she could not remember was that was wondering about young mothers and how what kind of advice.
+Yeah. First of all, I'd like to say to Ma Bell, welcome, and also, I love listening to your show, and the question she could not remember was that was wondering about young mothers and how what kind of advice.
 
 [01:48:10] Art Bell:  
 Oh, right, that's right, advice to young mothers.
@@ -2397,16 +2460,16 @@ Exactly.
 All right, we'll get that in a second. Do you have a question?
 
 [01:48:16] Caller 38 (Skip):  
-Sure. Yeah. My question is to you, Art. I'm curious. I I feel that I'm a well-educated man, etc. But I've had weird experiences in my life. I I feel that at nine years old I was visited by the men in black.
+Sure. Yeah. My question is to you, Art. I'm curious. I feel that I'm a well-educated man, etc. But I've had weird experiences in my life. I feel that at nine years old I was visited by the men in black.
 
 [01:48:34] Art Bell:  
 Why? They usually come to collect evidence of something.
 
 [01:48:38] Caller 38 (Skip):  
-Well, I saw I saw something that I couldn't explain.
+Well, I saw something that I couldn't explain.
 
 [01:48:42] Art Bell:  
-Well, maybe they collected the evidence from your brain, but you remember it. So they, they maybe they didn't get it.
+Well, maybe they collected the evidence from your brain, but you remember it. So they- maybe they didn't get it.
 
 [01:48:48] Caller 38 (Skip):  
 Well, perhaps. But all's I know is I saw a ball of light in the middle of outside of my street, and I was in awe of this, and so it was non-threatening to me at all.
@@ -2432,8 +2495,8 @@ Love to.
 [01:49:54] Art Bell:  
 All right. That's it. We're going to break here at the bottom of the hour, and we'll be right back. From the High Desert, you're listening to the American CBC Radio Network. For the remainder of the show, open lines. Anything you want to talk about? So buckle in and look out.
 
-[01:50:22] Unknown Speaker 12:  
-And CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
+[01:50:22] Unknown Speaker 7:  
+This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:50:46] Ross Mitchell:  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
@@ -2442,25 +2505,25 @@ Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1
 Once again, here I am. Good morning. Yes, I'm probably inclined, as an adult as I was as a child, toward trouble. It's my nature.
 
 [01:51:21] Art Bell:  
-Anyway, it was a pleasure having my mom on the air. It's been about a year, I think, or a little longer, somewhere in that area. Just about a year, and so it's a pleasure to have her here. All right, back to the phones, open lines. Anything you all want to talk about is fair game. Obviously, with the O.J. Simpson civil trial results, some people are going to want to talk about that. Unavoidable. There is a prediction by Jack Coles or a likelihood of an earthquake along the west coast. Well, let me read you what I've got. One large main signal, specific character, low frequency radio spikes was received by our by our instruments today, February 4th, yesterday now, at 5:30 a.m. We feel there is a 75 percent chance of a 6 plus magnitude earthquake anywhere along the west coast of California, down to South America. Specific dates for the watch: February 6th through the 13th. So he continues. We will continue to monitor magnetic anomalies and very low frequency radio wave signals. Main radio signals come in 1, 4, 9, 16, and 25 days prior to events. We live in earthquake country, so being prepared is always a good idea. Jack Coles. West of the Rockies? West of the Rockies. There we go. You're on the air. Hi.
+Anyway, it was a pleasure having my mom on the air. It's been about a year, I think, or a little longer, somewhere in that area. Just about a year, and so it's a pleasure to have her here. All right, back to the phones, open lines. Anything you all want to talk about is fair game. Obviously, with the O.J. Simpson civil trial results, some people are going to want to talk about that. Unavoidable. There is a prediction by Jack Coles or a likelihood of an earthquake along the west coast. Well, let me read you what I've got. One large main signal, specific character, low frequency radio spikes was received by our instruments today, February 4th, yesterday now, at 5:30 a.m. We feel there is a 75% chance of a 6-plus magnitude earthquake anywhere along the west coast of California, down to South America. Specific dates for the watch: February 6th through the 13th. So he continues. We will continue to monitor magnetic anomalies and very low frequency radio wave signals. Main radio signals come in 1, 4, 9, 16, and 25 days prior to events. We live in earthquake country, so being prepared is always a good idea. Jack Coles. West of the Rockies? West of the Rockies. There we go. You're on the air. Hi.
 
 [01:52:53] Caller 39 (Gina):  
 Good morning, Art.
 
 [01:52:53] Art Bell:  
-Good
+Good morning.
 
 [01:52:53] Caller 39 (Gina):  
-Morning. This is Gina in Pasadena. Hello, Gina.
+This is Gina in Pasadena, California.
 
 [01:52:56] Art Bell:  
-Yes.
+Hello, Gina.
 
 [01:52:57] Caller 39 (Gina):  
-And I was. I'm sorry I didn't get a chance to speak to your mom because I have something funny to tell her. Well,
+Yes. And I was- I'm sorry I didn't get a chance to speak to your mom because I have something funny to tell her.
 
 [01:53:04] Art Bell:  
-She's listening.
+Well, she's listening.
 
 [01:53:05] Caller 39 (Gina):  
 Okay. Well, I forget exactly how old you are, but.
@@ -2469,7 +2532,7 @@ Okay. Well, I forget exactly how old you are, but.
 Me too.
 
 [01:53:11] Caller 39 (Gina):  
-You're roughly the same age. You're within a year or so of my boyfriend. and he was born in Tulsa, Oklahoma. And you and him had almost the same childhood.
+You're roughly the same age. You're within a year or so of my boyfriend. And he was born in Tulsa, Oklahoma. And you and him had almost the same childhood.
 
 [01:53:25] Art Bell:  
 Really?
@@ -2507,14 +2570,11 @@ What what I called what I called fun as a young adult, and now as an adult even,
 [01:54:23] Caller 39 (Gina):  
 Had I had it wasn't actually a UFO experience, but I got the idea of what the mothership in my mind would look like, and that was New Year's Day, because I live a block north of the parade route on Colorado Boulevard,
 
-[01:54:38] Art Bell:  
-And
-
-[01:54:40] Caller 39 (Gina):  
-I watched that stealth bomber go over. Oh
+[01:54:38] Caller 39 (Gina):  
+And I watched that stealth bomber go over.
 
 [01:54:44] Art Bell:  
-Yes.
+Oh, yes.
 
 [01:54:44] Caller 39 (Gina):  
 And it just you know it literally went over, well its wingtip was probably half mile, half block from my house, you know.
@@ -2531,11 +2591,8 @@ Did you get any photographs?
 [01:54:57] Caller 39 (Gina):  
 So slow. Unfortunately, no. I wish I had.
 
-[01:54:59] Art Bell:  
-But
-
-[01:55:00] Caller 39 (Gina):  
-That thing was just absolutely awesome, and it was so silent going over, and then when it you know it went several miles out and of course you know turned around to come back, and when it came back it was just it was like thunder, and my mom up in Altadena could see it, going past the Rose Bowl, and she's by miles from the Rose Bowl, and she could hear it from where she was. The thing was absolutely awesome, and it gave me the idea of what the mothership would look like, you know.
+[01:54:59] Caller 39 (Gina):  
+But that thing was just absolutely awesome, and it was so silent going over, and then when it you know it went several miles out and of course you know turned around to come back, and when it came back it was just it was like thunder, and my mom up in Altadena could see it, going past the Rose Bowl, and she's by miles from the Rose Bowl, and she could hear it from where she was. The thing was absolutely awesome, and it gave me the idea of what the mothership would look like, you know.
 
 [01:55:29] Art Bell:  
 Like that, but mucho bigger. I've got you. All right, first time caller line, you're on the air. Hi.
@@ -2544,7 +2601,7 @@ Like that, but mucho bigger. I've got you. All right, first time caller line, yo
 Hey, I was kind of wondering what exactly is remote viewing?
 
 [01:55:40] Art Bell:  
-Huh. it's like remote beating. Totally different.
+Huh. It's like remote beating. Totally different.
 
 [01:55:48] Caller 40:  
 Okay.
@@ -2565,10 +2622,10 @@ Okay.
 All right, you listen for that. What is remote viewing? I like the idea of remote beating. That's cool. Wildcard line, you're on the air. Hi.
 
 [01:56:10] Caller 41 (Donna):  
-Hi, this is Don.
+Hi, this is Donna.
 
 [01:56:11] Art Bell:  
-Don, I can barely hear you. You'll have to talk right into your phone and yell at us.
+Donna, I can barely hear you. You'll have to talk right into your phone and yell at us.
 
 [01:56:16] Caller 41 (Donna):  
 This is Donna from Las Vegas.
@@ -2598,7 +2655,7 @@ Y'all?
 For years, and they've been forgetting this for eons.
 
 [01:56:53] Art Bell:  
-Well, I personally think that it's because of the NBC program coming up. I think it's in this month, February. called *Asteroid*.
+Well, I personally think that it's because of the NBC program coming up. I think it's in this month, February, called *Asteroid*.
 
 [01:57:06] Caller 41 (Donna):  
 Yeah.
@@ -2613,7 +2670,7 @@ Well, I guess for the NBC, Mary's workers have been saying this for years.
 I understand. Well, I can barely hear you. I appreciate your call. It is true. Asteroid's orbit around sun cuts close to Earth's path, according to JPL. This is JPL, and it is possible. I think this thing is about two or three football fields in size. Pretty big rock, and should it hit, it would destroy an area the size of L.A. Now I'm not saying it's going to hit L.A. I'm just saying that is what they're saying, that it would certainly destroy an area about the size of L.A. So I'm not surprised. Nothing surprises me. Asteroid? Sure. Why not? West of the Rockies, you're on the air.
 
 [01:58:01] Caller 42 (JP):  
-Hi. Hi, Art. This is JP from Sanella County.
+Hi. Hi, Art. This is JP from Sonoma County.
 
 [01:58:05] Art Bell:  
 Hi.
@@ -2622,25 +2679,25 @@ Hi.
 Have you heard about our earthquake today?
 
 [01:58:09] Art Bell:  
-I heard there were a couple. What were they in the three and four point range?
+I heard there were a couple. What were they, in the three- and four-point range?
 
 [01:58:12] Caller 42 (JP):  
-Yeah, but they're really it was really strange because, well, I'm only two miles from the epicenter, and it felt more like a five. Oh,
+Yeah, but they're really- it was really strange because, well, I'm only two miles from the epicenter, and it felt more like a five, or-
 
 [01:58:22] Art Bell:  
-Better, Dan. Well, anytime you're near an epicenter, I do think that we're in an earthquake window for the next week or so.
+I'll bet it did. Well, anytime you're near an epicenter, I do think that we're in an earthquake window for the next week or so.
 
 [01:58:29] Caller 42 (JP):  
-Well, I want to tell you something. It's like I've been in school since I I called you about a year and a half ago. I'm in. I'm 49. I told you I was going back to school to to study criminal justice and to be a cop. And I've been in school since eight o'clock this morning. And you know I'm exhausted. And I've been in huge earthquakes. But there's something about these two that has alarmed me, and I feel we're going to have more. I'm afraid to go to bed.
+Well, I want to tell you something. It's like I've been in school since I called you about a year and a half ago. I'm in. I'm 49. I told you I was going back to school to study criminal justice and to be a cop. And I've been in school since 8 o'clock this morning. And you know I'm exhausted. And I've been in huge earthquakes. But there's something about these two that has alarmed me, and I feel we're going to have more. I'm afraid to go to bed.
 
 [01:59:01] Art Bell:  
 In other words, you're thinking they're precursors.
 
 [01:59:04] Caller 42 (JP):  
-Yeah, I I was so it's like I want I know when these things are going to happen. Like I just on a radio station here, I won the Super Bowl. you know, I knew what the score was going to be without even thinking about it, and I didn't even know who was going to play. And I told everybody all morning, this morning, there were going to be earthquakes. And and I've been in earthquakes so big that I couldn't even crawl on my hands and knees, and those did not alarm me. But these today, I feel really, really weird.
+Yeah, I was so- it's like I want- I know when these things are going to happen. Like I just on a radio station here, I won the Super Bowl. You know, I knew what the score was going to be without even thinking about it, and I didn't even know who was going to play. And I told everybody all morning, this morning, there were going to be earthquakes. And I've been in earthquakes so big that I couldn't even crawl on my hands and knees, and those did not alarm me. But these today, I feel really, really weird.
 
 [01:59:35] Art Bell:  
-A lot of people on edge, dear. That's right. Thank you very much. I I really think right now there are a lot of people on edge, and we're in a window. There are windows for earthquakes, and we have just entered one. Today, tomorrow, and for about the next week, according to Jack Coles, through the 13th, I believe. May be sure of what I'm saying here. sixth through the thirteenth. So nothing would surprise me. First-time caller line, you're on the air. Hi.
+A lot of people on edge, dear. That's right. Thank you very much. I really think right now there are a lot of people on edge, and we're in a window. There are windows for earthquakes, and we have just entered one. Today, tomorrow, and for about the next week, according to Jack Coles, through the 13th, I believe. Let me be sure of what I'm saying here. The 6th through the 13th. So nothing would surprise me. First-time caller line, you're on the air. Hi.
 
 [02:00:08] Caller 43 (Larry):  
 Hi, Mr. Bell. How you doing?
@@ -2670,34 +2727,37 @@ Yeah, the weight of a soul.
 Right. What would happen if you know? I mean, I'm sure you've heard of astral projection and stuff and all that. Could that be scientifically measured?
 
 [02:00:29] Art Bell:  
-Well, I suggested exactly that on the program. I said like the
+Well, I suggested exactly that on the program. I said-
 
 [02:00:34] Caller 43 (Larry):  
-Mrs. Beth Parker ran to the bathroom.
+I happened to miss that part, ran to the bathroom.
 
 [02:00:36] Art Bell:  
 Yeah, sure. In other words, if the soul leaves the body in astral projection, then it should be possible to measure that. Be a very interesting experiment.
 
 [02:00:44] Caller 43 (Larry):  
-Oh yeah, I just thought you know that seems like you know instead of just trying to get people before they before they die. I mean, which is a very hard proposition. You know, to say okay, your person's passing, can we weigh them? You know, it seems like something you could actually scientifically do.
-
-[02:00:54] Unknown Speaker 13:  
-Well,
+Oh yeah, I just thought you know that seems like you know instead of just trying to get people before they die. I mean, which is a very hard proposition. You know, to say okay, your person's passing, can we weigh them? You know, it seems like something you could actually scientifically do.
 
 [02:00:54] Caller 43 (Larry):  
-The only kind of in the same realms as you know remote viewing.
+Well, the only- kind of in the same realm as, you know, remote viewing.
 
 [02:00:57] Art Bell:  
 Yeah, the disappointing thing for that, with that, for the volunteer would be they never get to understand or hear the results.
 
 [02:01:04] Caller 43 (Larry):  
-True. Well, yeah, this is a definite scientific exact science, I believe. Yeah. All right, enjoy your show, man.
+True. Well, yeah, this is a definite scientific exact science, I believe.
+
+[02:01:10] Art Bell:  
+Yeah.
+
+[02:01:10] Caller 43 (Larry):  
+All right, enjoy your show, man.
 
 [02:01:12] Art Bell:  
 All right. Well, thank you very much for the call and take care. Yeah, you'd never get to know the results, but I guess there is something about donating yourself to science. East of the Rockies, you're on the air.
 
 [02:01:24] Caller 44:  
-Hi. Art, sorry I missed you, Mom. Simpler. Bye.
+Hi. Art, sorry I missed your mom. Semper Fi.
 
 [02:01:28] Art Bell:  
 Oh, there you go.
@@ -2706,10 +2766,7 @@ Oh, there you go.
 Hey, I just wanted to let you know I've been trying to call you.
 
 [02:01:31] Art Bell:  
-Are
-
-[02:01:33] Art Bell:  
-You want to sell your little phone or something?
+Are you on a cellular phone or something?
 
 [02:01:35] Caller 44:  
 I'm trying to stop in a good cell spot here. North Dakota Highway Patrol. So I'm just out cruising North Dakota tonight. Beautiful twenty degree weather.
@@ -2730,19 +2787,31 @@ Okay, I just wanted to.
 No, no, no, no, no. Not gonna, not gonna watch, sir. Sorry, you'll have to find a better cell. That one wasn't cutting the mustard. West of the Rockies, you're on the air. Hello.
 
 [02:02:03] Caller 45 (Todd):  
-Hi there. this is Todd, Vancouver, Washington.
+Hi there. This is Todd, Vancouver, Washington.
 
 [02:02:06] Art Bell:  
 Hi, Todd.
 
 [02:02:07] Caller 45 (Todd):  
-Hi. I just wanted to say I love your show. it's great, but I'm a high school student. It keeps me up at night, so now I sleep days. I just thought I'd let you know that.
+Hi. I just wanted to say I love your show. It's great, but I'm a high school student. It keeps me up at night, so now I sleep days. I just thought I'd let you know that.
 
 [02:02:14] Art Bell:  
 How can you do that if you're a high school student? You can't sleep days.
 
 [02:02:17] Caller 45 (Todd):  
-Well, I actually, I when I get home from school at two o'clock, I sleep till about nine o'clock. Really? Watch about an hour of television. Really? And come upstairs and listen to your show all night.
+Well, I actually, I- when I get home from school at 2 o'clock, I sleep till about 9 o'clock.
+
+[02:02:22] Art Bell:  
+Really?
+
+[02:02:22] Caller 45 (Todd):  
+Watch about an hour of television.
+
+[02:02:24] Art Bell:  
+Really?
+
+[02:02:25] Caller 45 (Todd):  
+And come upstairs and listen to your show all night.
 
 [02:02:27] Art Bell:  
 Holy mackerel!
@@ -2757,7 +2826,7 @@ Thank you. Your parents let you do that?
 Oh well,
 
 [02:02:34] Art Bell:  
-Or they don't know.
+Or they don't know?
 
 [02:02:35] Caller 45 (Todd):  
 I guess they probably don't know. I mean, they probably wonder why I sleep when I get home, but.
@@ -2787,10 +2856,10 @@ That yes, she is. And if I have anything, that's where it came from.
 You obviously. Well, there's a subject I've been interested in for a very long time, and just before I started listening to your show, I heard a story about a man that had cloned. I think it was a herd of sheep or something in Scotland. Oh
 
 [02:03:32] Art Bell:  
-Yes, yes, yes. Uh huh. Yeah, and
+Yes, yes, yes.
 
 [02:03:33] Caller 46 (Katie):  
-I've been listening to your show, and I thought for sure you'd have something on it for about a year now.
+Uh-huh. Yeah, and I've been listening to your show, and I thought for sure you'd have something on it for about a year now.
 
 [02:03:39] Art Bell:  
 Oh, we talked about that.
@@ -2820,13 +2889,10 @@ Well, it depends on whether it was alive. But if you could just clone an organ, 
 Oh yes, but what if you had to clone what amounted to a being to remove that organ from?
 
 [02:04:23] Caller 46 (Katie):  
-Oh yeah, that that presents a lot of ethical problems. That's true,
+Oh yeah, that presents a lot of ethical problems.
 
 [02:04:28] Art Bell:  
-But let
-
-[02:04:30] Art Bell:  
-Pose one directly to you.
+That's true. But let me pose one directly to you.
 
 [02:04:32] Caller 46 (Katie):  
 Mhm.
@@ -2895,7 +2961,7 @@ Hi. Hi, Art. Didn't get a chance to talk to Ma Bell, but I wanted to. I was gonn
 No, I didn't. I had real playmates.
 
 [02:06:28] Caller 47:  
-Okay. you know it has red hair and a big red nose and red feet and lives in a test tube.
+Okay. You know what has red hair and a big red nose and red feet and lives in a test tube?
 
 [02:06:36] Art Bell:  
 No.
@@ -2913,10 +2979,10 @@ If he was going to give it to me.
 No, I didn't say anything about receiving and loving gifts. I said take.
 
 [02:07:04] Caller 47:  
-Take it, huh? Yeah.
+Take it, huh?
 
 [02:07:06] Art Bell:  
-Well, it's either that or you die.
+Yeah. Well, it's either that or you die.
 
 [02:07:10] Caller 47:  
 That's a hard question.
@@ -2961,7 +3027,7 @@ Yes, that big. And about 350 feet up in the air.
 So what did you do?
 
 [02:08:12] Caller 48 (Sam):  
-What did I do? Well, I didn't have a lot of time to do anything. This was about thirty seconds. It was in a flat second. You know, something that happens.
+What did I do? Well, I didn't have a lot of time to do anything. This was about 30 seconds. It was in a flat second. You know, something that happens.
 
 [02:08:26] Art Bell:  
 Did it beam you up and experiment on you medically?
@@ -2994,10 +3060,10 @@ What was it like?
 Well, it was like I said, it was three times as big as my home.
 
 [02:09:04] Art Bell:  
-You said that, but but if it wasn't a saucer, then what was it like?
+You said that, but if it wasn't a saucer, then what was it like?
 
 [02:09:09] Caller 48 (Sam):  
-It looked almost like a a ship, you know, a ship that you find in the ocean, and it had all types of antennas, you know, like like big big huge antennas coming out at the top of it.
+It looked almost like a ship, you know, a ship that you find in the ocean, and it had all types of antennas, you know, like big, big, huge antennas coming out at the top of it.
 
 [02:09:23] Art Bell:  
 Yeah.
@@ -3021,7 +3087,7 @@ No, I did not.
 That sounds like something from *Twenty Thousand Leagues Under the Sea*, above the water.
 
 [02:09:42] Caller 48 (Sam):  
-This was 350 feet up in the air. and it moved like nothing I've ever seen before. But you know, there is one other thing that I have to say about it. There was no sound to it.
+This was 350 feet up in the air. And it moved like nothing I've ever seen before. But you know, there is one other thing that I have to say about it. There was no sound to it.
 
 [02:09:54] Art Bell:  
 Right.
@@ -3036,28 +3102,28 @@ Zero.
 Zero.
 
 [02:10:01] Art Bell:  
-Well, I don't know what to say about that. What was
+Well, I don't know what to say about that.
 
 [02:10:03] Caller 48 (Sam):  
-Your experience?
+What was your experience?
 
 [02:10:04] Art Bell:  
 What did it do? Just fly away?
 
 [02:10:07] Caller 48 (Sam):  
-I would say, yeah. I I couldn't say it flew away. It just moved so quickly.
+I would say, yeah. I couldn't say it flew away. It just moved so quickly.
 
 [02:10:14] Art Bell:  
-Like that.
+Like that?
 
 [02:10:14] Caller 48 (Sam):  
 Exactly.
 
 [02:10:18] Art Bell:  
-Well, I don't know what to say to that. What did
+Well, I don't know what to say to that.
 
 [02:10:22] Caller 48 (Sam):  
-You see?
+What did you see?
 
 [02:10:22] Art Bell:  
 Well, I saw a triangular UFO that flew right over my head silently. It was.
@@ -3066,19 +3132,16 @@ Well, I saw a triangular UFO that flew right over my head silently. It was.
 What color was it?
 
 [02:10:29] Art Bell:  
-Black. black,
+Black. Black.
 
 [02:10:31] Caller 48 (Sam):  
-Black,
-
-[02:10:31] Unknown Speaker 14:  
-Black,
+Black-brown?
 
 [02:10:31] Art Bell:  
-Black, black.
+Black, black, black.
 
 [02:10:32] Caller 48 (Sam):  
-Okay, how how was it humongous?
+Okay, how- was it humongous?
 
 [02:10:36] Art Bell:  
 Humongous, yes.
@@ -3093,9 +3156,9 @@ About 150 feet above my head, and my wife was with me at the time. We both watch
 Exactly.
 
 [02:10:44] Art Bell:  
-Flew right over our heads, just like in Close Encounters. Blocked out the moon, the stars, and came directly over our heads. My one and only, and very close UFO experience. Just one. 51 years old, folks, and one experience. But it was close up and real. And so I guess I decided I would report one of those things. Coming up at the top of the hour, this is CBC.
+Flew right over our heads, just like in *Close Encounters*. Blocked out the moon, the stars, and came directly over our heads. My one and only, and very close UFO experience. Just one. 51 years old, folks, and one experience. But it was close up and real. And so I guess I decided I would report one of those things. Coming up at the top of the hour, this is CBC.
 
-[02:11:30] Unknown Speaker 15:  
+[02:11:30] Unknown Speaker 8:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:12:43] Ross Mitchell:  
@@ -3111,7 +3174,7 @@ Art.
 Yes.
 
 [02:13:27] Caller 49:  
-Yes, I've wondered when are you going to be on *Dark Skies*.
+Yes, I've wondered when are you going to be on *Dark Skies*?
 
 [02:13:30] Art Bell:  
 Oh, I'll tell you all about that.
@@ -3120,13 +3183,13 @@ Oh, I'll tell you all about that.
 I just love that show.
 
 [02:13:35] Art Bell:  
-I do too. But there's a bit of a glitch. I'm sorry to say, and let me explain on the air now. I talked earlier today with Bryce Zabel, of *Dark Skies*, and here's the deal, folks. They offered me a. What do you call it? A lead part, not a lead part, but just under the lead. It would be not like last time, not a cameo, appearance, but. A sub. What is it? A sub lead or something like that. There would have been very, very serious scenes involved, and there would have been two days of shooting involved.
+I do too. But there's a bit of a glitch. I'm sorry to say, and let me explain on the air now. I talked earlier today with Bryce Zabel, of *Dark Skies*, and here's the deal, folks. They offered me a. What do you call it? A lead part, not a lead part, but just under the lead. It would be not like last time, not a cameo appearance, but a sub- what is it? A sub-lead or something like that? There would have been very, very serious scenes involved, and there would have been two days of shooting involved.
 
 [02:14:15] Jane Bell:  
 Supporting role.
 
 [02:14:15] Art Bell:  
-My mom says, supporting role. There would have been two days of shooting involved. It would have been next Tuesday and Thursday. Now, it's bad timing because I'm going. You know, I've had a trip planned to Mexico now for I don't know quite a while, and I'm going to be gone for the balance of the week. Back on Monday night, Tuesday morning. So obviously, having just taken some time off, to then have to turn around and go to Los Angeles on Tuesday and Thursday for the entire days and missing more days on the air, I didn't feel was appropriate. So I'm not going to do it. but I want to thank Bryce for the offer, and we will do it in a future episode. So obviously I would have missed you know a lot of next week, and I could have done it, but I would have been gone too much, and I'm already going to be gone enough as it is. You may recall I had a trip planned similar to the one I'm about to go on, and that was when Mona got sick, my wife got sick with a very serious asthma attack, so that trip got canceled. This one we're intent on going on, and so that is the story with *Dark Skies*. So they are going to recast the part of William Paley for this episode. West of the Rockies, you're on the air. Hi.
+My mom says, supporting role. There would have been two days of shooting involved. It would have been next Tuesday and Thursday. Now, it's bad timing because I'm going. You know, I've had a trip planned to Mexico now for I don't know quite a while, and I'm going to be gone for the balance of the week. Back on Monday night, Tuesday morning. So obviously, having just taken some time off, to then have to turn around and go to Los Angeles on Tuesday and Thursday for the entire days and missing more days on the air, I didn't feel was appropriate. So I'm not going to do it. But I want to thank Bryce for the offer, and we will do it in a future episode. So obviously I would have missed you know a lot of next week, and I could have done it, but I would have been gone too much, and I'm already going to be gone enough as it is. You may recall I had a trip planned similar to the one I'm about to go on, and that was when Mona got sick, my wife got sick with a very serious asthma attack, so that trip got canceled. This one we're intent on going on, and so that is the story with *Dark Skies*. So they are going to recast the part of William Paley for this episode. West of the Rockies, you're on the air. Hi.
 
 [02:15:46] Caller 50:  
 Hi there. I just wanted to talk to Art Bell.
@@ -3180,16 +3243,16 @@ The trouble trouble with that is, thank you. That if you need a gun, you need it
 Yes. All right. Somebody called you earlier tonight. He said something about one of the first attorneys for O.J. Simpson, his name is Robert Kardashian.
 
 [02:18:49] Art Bell:  
-Well, that's no. I suggested Kardashian. He was the one who was handed the the bag or the the suitcase. Yeah. And he said, no, that was some other attorney.
+Well, that's- no. I suggested Kardashian. He was the one who was handed the bag or the suitcase. Yeah. And he said, no, that was some other attorney.
 
 [02:18:59] Caller 51:  
-Ah, well, that's odd. Anyway, I was curious. Know if you had a chance to use your telescope yet?
+Ah, well, that's odd. Anyway, I was curious to know if you had a chance to use your telescope yet?
 
 [02:19:06] Art Bell:  
-Yes, to look at the moon. Ah. and and some other things, but not to see Hale-Bopp. We've got a mountain range to the east that is between here in Las Vegas. And right now, Hale-Bopp is in early morning or late morning sky.
+Yes, to look at the moon. Ah, and some other things, but not to see Hale-Bopp. We've got a mountain range to the east that is between here and Las Vegas. And right now, Hale-Bopp is in the early morning or late morning sky.
 
 [02:19:23] Art Bell:  
-Huh. Toward the east, just a oh ten or twelve degrees above the horizon, and so I've got to wait until it gets high enough.
+Huh. Toward the east, just a, oh, 10 or 12 degrees above the horizon, and so I've got to wait until it gets high enough.
 
 [02:19:30] Caller 51:  
 Yeah. Did you see the full moon by chance?
@@ -3216,19 +3279,25 @@ Yeah. Hangars. What are those? Do you know or is?
 Yeah, they're UFO hangars.
 
 [02:19:53] Caller 51:  
-UFO hangars. Now I believe that because I could see a road and there's a plateau. It looks like there's a tunnel going into it, and those buildings they they look like they're about I'm just guessing I'd say about four or five miles apart in a perfect square, each building perfectly lined up.
+UFO hangars. Now I believe that because I could see a road and there's a plateau. It looks like there's a tunnel going into it, and those buildings they look like they're about I'm just guessing I'd say about four or five miles apart in a perfect square, each building perfectly lined up.
 
 [02:20:11] Art Bell:  
 Yeah.
 
 [02:20:11] Caller 51:  
-And yeah, and then further to the north. on the it'd be your left side looking at it from wherever you happen to be. You can see that road going up into there, and yeah, there's a big.
+And yeah, and then further to the north, on the it'd be your left side looking at it from wherever you happen to be. You can see that road going up into there, and yeah, there's a big.
 
 [02:20:25] Art Bell:  
 It's where the Greys have their barracks.
 
 [02:20:27] Caller 51:  
-Is that what's the okay? That I believe it. I really do. Sure. Yeah. Okay.
+Is that what's the- okay. That I believe it. I really do.
+
+[02:20:30] Art Bell:  
+Sure.
+
+[02:20:31] Caller 51:  
+Yeah. Okay.
 
 [02:20:32] Art Bell:  
 All right, sir. Thank you very much for the call. Now, a half moon or even a quarter moon is better to look at. Full moons are not good for telescopes. West of the Rockies, you're on the air.
@@ -3252,16 +3321,16 @@ The question I wanted to ask you since it is truly open lines tonight. I was won
 Always.
 
 [02:20:54] Caller 52 (Ken):  
-And I was wondering how about you? You do that? Do you have a regular studio in your house then? And is it beamed from? I mean, like from satellite to your house and have somebody pick it up. Then,
+And I was wondering how about you? You do that? Do you have a regular studio in your house then? And is it beamed from? I mean, like from satellite to your house and have somebody pick it up then?
 
 [02:21:04] Art Bell:  
-Yes, I have a studio here in my home, a room devoted for that. Actually, my room is three things: it is broadcast studio, it is a ham radio, and a computer station. So, I've got all three here. And yes, the signal is beamed by satellite on K, what's called Ku band, from here to Oregon, and then to New Jersey, and then back up again and all over the place.
+Yes, I have a studio here in my home, a room devoted for that. Actually, my room is three things: it is a broadcast studio, it is a ham radio, and a computer station. So, I've got all three here. And yes, the signal is beamed by satellite on K, what's called Ku band, from here to Oregon, and then to New Jersey, and then back up again and all over the place.
 
 [02:21:30] Caller 52 (Ken):  
-I see. I see. Well, could you give me some clues as to how how like get started or some books to read on it or anything like that?
+I see. I see. Well, could you give me some clues as to how, like, get started or some books to read on it or anything like that?
 
 [02:21:38] Art Bell:  
-You know what? I don't think there are any books on it. I, I'll tell you how I got started.
+You know what? I don't think there are any books on it. I'll tell you how I got started.
 
 [02:21:44] Caller 52 (Ken):  
 Okay.
@@ -3270,16 +3339,16 @@ Okay.
 I just began hanging around a radio station till they got sick of me.
 
 [02:21:48] Caller 52 (Ken):  
-Oh, I see.
+Oh, I see. I see.
 
 [02:21:51] Art Bell:  
-I see. Now there are broadcast schools you can go
+Now there are broadcast schools you can go to.
 
 [02:21:54] Caller 52 (Ken):  
-To.
+Mm-hmm.
 
 [02:21:54] Art Bell:  
-Mm-hmm. I don't put a lot of stock in them. I guess they're okay.
+I don't put a lot of stock in them. I guess they're okay.
 
 [02:21:57] Caller 52 (Ken):  
 Oh, I see.
@@ -3288,16 +3357,16 @@ Oh, I see.
 So I just, you know, I hung around till they got sick of me and they gave me a job.
 
 [02:22:02] Caller 52 (Ken):  
-Oh, hey, that works. Well,
+Oh, hey, that works.
 
 [02:22:05] Art Bell:  
-It worked for me.
+Well, it worked for me.
 
 [02:22:06] Caller 52 (Ken):  
-Yeah. Okay, thanks a lot. Appreciate appreciate your time and you have a great show and good luck on your vacation. And if I was you, I wouldn't go since you say that you have such a past with have such a an absolute history.
+Yeah. Okay, thanks a lot. Appreciate your time and you have a great show and good luck on your vacation. And if I was you, I wouldn't go since you say that you have such a past with- have such a past.
 
 [02:22:18] Art Bell:  
-I mean, you can almost depend on the fact that something of great magnitude is going to occur in the next few days while I'm on vacation. I mean, it's automatic.
+An absolute history. I mean, you can almost depend on the fact that something of great magnitude is going to occur in the next few days while I'm on vacation. I mean, it's automatic.
 
 [02:22:27] Caller 52 (Ken):  
 Yeah, I'd agree with you. And if I was you, I'd just stay home with your mother and visit.
@@ -3306,10 +3375,10 @@ Yeah, I'd agree with you. And if I was you, I'd just stay home with your mother 
 But well, we've been doing that for a week.
 
 [02:22:33] Caller 52 (Ken):  
-Well, any case, good luck and have fun. Thank you.
+Well, in any case, good luck and have fun.
 
 [02:22:36] Art Bell:  
-It always happens when I go on vacation. Now, I I don't really understand the mechanics of that. Quantum mechanics, probably. But something either tragic or big in some way always occurs. I'm just used to it. Now, maybe this will be the exception and it'll be nice and quiet. East of the Rockies, you're on the air. Hi.
+Thank you. It always happens when I go on vacation. Now, I don't really understand the mechanics of that. Quantum mechanics, probably. But something either tragic or big in some way always occurs. I'm just used to it. Now, maybe this will be the exception and it'll be nice and quiet. East of the Rockies, you're on the air. Hi.
 
 [02:23:01] Caller 53 (Kate):  
 Oh, hi. This is Kate from Dallas.
@@ -3342,7 +3411,7 @@ Exactly.
 Horrible. I agree.
 
 [02:23:41] Caller 53 (Kate):  
-Huh. But but I don't think that anyone could actually could could logically do something like that. I mean, that just wouldn't make a lot of sense. Maybe if you're a child, if you had a child that was born that needed an organ or something like that, someone might consider that. I wouldn't personally.
+Huh. But I don't think that anyone could actually- could logically do something like that. I mean, that just wouldn't make a lot of sense. Maybe if you're a child, if you had a child that was born that needed an organ or something like that, someone might consider that. I wouldn't personally.
 
 [02:23:58] Art Bell:  
 In other words, you would not take from your clone.
@@ -3360,19 +3429,19 @@ Hello, Art. This is Richard in Kelso, Washington.
 Yes, sir.
 
 [02:25:09] Caller 54 (Richard):  
-Art, I I have to apologize to you. I I can't rest until I set the record straight. I called last week and told you about a article about cattle mutilations in GQ magazine.
+Art, I have to apologize to you. I can't rest until I set the record straight. I called last week and told you about an article about cattle mutilations in *GQ* magazine.
 
 [02:25:21] Art Bell:  
 Yes.
 
 [02:25:22] Caller 54 (Richard):  
-And I gave you a bum steer, pun pun intended. The first half of the article seemed to promote Linda Moulton Howe's ideas, and I had just read the first half of the article, and I went back the next day, and it was a hatchet job. They they seem to they they centered around Linda Moulton Howe. They did an extensive interview with her. The author did.
+And I gave you a bum steer, pun intended. The first half of the article seemed to promote Linda Moulton Howe's ideas, and I had just read the first half of the article, and I went back the next day, and it was a hatchet job. They seem to- they centered around Linda Moulton Howe. They did an extensive interview with her. The author did.
 
 [02:25:45] Art Bell:  
 Right.
 
 [02:25:46] Caller 54 (Richard):  
-But he he just he completely turned around the second half of the article and insinuated that nothing Linda says can be believed because she gets she doesn't give her tapes and books away, which is like saying don't believe anything a doctor tells you unless it's free.
+But he just- he completely turned around the second half of the article and insinuated that nothing Linda says can be believed because she gets she doesn't give her tapes and books away, which is like saying don't believe anything a doctor tells you unless it's free.
 
 [02:26:06] Art Bell:  
 Just one question.
@@ -3384,10 +3453,10 @@ Yeah.
 Is GQ magazine free?
 
 [02:26:12] Caller 54 (Richard):  
-No. No, I I read it in the in the library.
+No. No, I read it in the library.
 
 [02:26:16] Art Bell:  
-I understand. One interesting thing. What I'm saying is, do they sell GQ magazine or do they give it away?
+I understand. One interesting thing. What I'm saying is, do they sell *GQ* magazine or do they give it away?
 
 [02:26:21] Caller 54 (Richard):  
 Oh, oh no, they sell it.
@@ -3411,10 +3480,16 @@ No.
 Yeah. Yeah.
 
 [02:26:36] Art Bell:  
-No, really. Yes. Yeah. I'm going. Well, of course she's a very beautiful woman. Yeah,
+No, really?
+
+[02:26:37] Caller 54 (Richard):  
+Yes.
+
+[02:26:38] Art Bell:  
+Yeah. I'm going- well, of course she's a very beautiful woman.
 
 [02:26:41] Caller 54 (Richard):  
-I I've met her. I. She's very very attractive.
+Yeah, I've met her. I- she's very, very attractive.
 
 [02:26:44] Art Bell:  
 Very attractive. Oh yes. No, I'm going to ask her about that.
@@ -3429,10 +3504,10 @@ I will ask her.
 I.
 
 [02:26:54] Art Bell:  
-You bet. You bet. I'll ask her next time I talk to her. Your audience
+You bet. You bet. I'll ask her next time I talk to her.
 
 [02:26:58] Caller 54 (Richard):  
-Would love to see it.
+Your audience would love to see it.
 
 [02:26:59] Art Bell:  
 Well, me too. All right, I'll ask. Thank you. You've got to be kidding. You've got to be kidding. Linda Howe was in the Miss America pageant. What, representing Pennsylvania? Cool. I will definitely ask her, and if she has a swimsuit photograph or some memorabilia from that time, sure we'll put it up there. East of the Rockies, you're on the air. Hello.
@@ -3444,7 +3519,7 @@ How you doing, Alex?
 I'm doing great. Yes.
 
 [02:27:30] Caller 55:  
-What UFO you saw? Was it silent?
+The UFO you saw, was it silent?
 
 [02:27:33] Art Bell:  
 Absolutely, yes.
@@ -3489,10 +3564,10 @@ Do you?
 Yeah. And now they had a report in Great Britain a couple years back.
 
 [02:28:08] Art Bell:  
-I was there
+I was there last year.
 
 [02:28:09] Caller 55:  
-Last year. Project Blue Book.
+Project Blue Book.
 
 [02:28:11] Art Bell:  
 Yeah.
@@ -3525,7 +3600,7 @@ You are.
 Yes, I am.
 
 [02:28:46] Art Bell:  
-Have you seen any ' 57 Chevys falling from the sky?
+Have you seen any '57 Chevys falling from the sky?
 
 [02:28:49] Caller 56:  
 No. The worst thing about that, though, is the story's making its rounds around the city.
@@ -3537,7 +3612,7 @@ Is it?
 It is. It's.
 
 [02:28:58] Art Bell:  
-All right. Now, what? You know, here's what I heard. That something that actually a 1950s vintage automobile fell from the sky somewhere there near Wilmington, and they they cordoned off the whole area with many times the size of a cordon of a typical crime scene, and wouldn't let anybody in. Now, what have you heard?
+All right. Now, what? You know, here's what I heard. That something that actually a 1950s vintage automobile fell from the sky somewhere there near Wilmington, and they cordoned off the whole area with many times the size of a cordon of a typical crime scene, and wouldn't let anybody in. Now, what have you heard?
 
 [02:29:23] Caller 56:  
 Apparently, it happened near the docks because we're primarily at the harbor area.
@@ -3552,7 +3627,7 @@ Near the docks where the ships come in.
 Really?
 
 [02:29:35] Caller 56:  
-Yes. And that area is kind of you know really people don't live down there, but a lot of Longshoremen apparently saw something because it was all around the Longshoremen Hall the other day, and I heard people talking about it in the market this morning. Well, actually yesterday morning, and I hear you talk about it, and I realize it's important because Art Bell mentioned it.
+Yes. And that area is kind of you know really people don't live down there, but a lot of longshoremen apparently saw something because it was all around the Longshoremen Hall the other day, and I heard people talking about it in the market this morning. Well, actually yesterday morning, and I hear you talk about it, and I realize it's important because Art Bell mentioned it.
 
 [02:29:55] Art Bell:  
 Well, I just I got a fax which came through my publisher from a fellow in Oregon who knows the people down there, I guess who saw it or somehow were involved with it. This is something I'm going to have to follow up on when I get back. But you're telling me the word is out there and circulating down in the Wilmington area.
@@ -3569,23 +3644,29 @@ Oh, no problem.
 [02:30:32] Art Bell:  
 All right, stay where you are and we'll come back to you after the break. 1950s vintage automobiles falling from the sky, not your everyday occurrence. We'll be right back.
 
-[02:30:52] Unknown Speaker 16:  
+[02:30:52] Unknown Speaker 9:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:31:24] Ross Mitchell:  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [02:31:48] Art Bell:  
-Well, once again, here I am, and we're going to scoot back to our caller with reference to this this car that appears to have fallen from the sky, or at least that is the story. Somebody just wrote me a fax and said the fifties vintage automobile that fell on Wilmington just has to be an Oldsmobile Rocket 88. I don't know about that, but it is. What are people saying? I mean, do they identify the kind of car at all, or
+Well, once again, here I am, and we're going to scoot back to our caller with reference to this car that appears to have fallen from the sky, or at least that is the story. Somebody just wrote me a fax and said the '50s vintage automobile that fell on Wilmington just has to be an Oldsmobile Rocket 88. I don't know about that, but it is. What are people saying? I mean, do they identify the kind of car at all, or-
 
 [02:32:17] Caller 56:  
-These things are just a 50s car? Everyone has a different different story. Obviously, you know, when people tell one person, it turns into another car. I've heard primarily a Chevy.
+These things are just a '50s car? Everyone has a different story. Obviously, you know, when people tell one person, it turns into another car. I've heard primarily a Chevy.
 
 [02:32:27] Art Bell:  
-Some figures, probably a 57 Chevy.
+Some figures, probably a '57 Chevy.
 
 [02:32:29] Caller 56:  
-More than likely, yeah. But as I had mentioned, where it happened at is down at the shipping docks. Right. And Wilmington is what they call the heart of the harbor.
+More than likely, yeah. But as I had mentioned, where it happened at is down at the shipping docks.
+
+[02:32:36] Art Bell:  
+Right.
+
+[02:32:36] Caller 56:  
+And Wilmington is what they call the heart of the harbor.
 
 [02:32:38] Art Bell:  
 Right.
@@ -3606,13 +3687,13 @@ You have?
 I've grown up here my whole life. I'm 33, and one time when I was 15, I did see one hovering over our backyard.
 
 [02:33:03] Art Bell:  
-You know, you you you almost gotta wonder if they didn't find like some couple in lip lock in the back seat,
+You know, you almost gotta wonder if they didn't find like some couple in lip lock in the back seat,
 
 [02:33:12] Caller 56:  
 Listening to Elvis.
 
 [02:33:14] Art Bell:  
-Yeah, what a story. I'm telling you, I it's getting to the point where nothing surprises. 57 Chevys out of the sky, nothing surprises me anymore.
+Yeah, what a story. I'm telling you, I- it's getting to the point where nothing surprises me. '57 Chevys out of the sky, nothing surprises me anymore.
 
 [02:33:25] Caller 56:  
 Well, this is the same city that has a restaurant called the Chupacabra restaurant.
@@ -3645,28 +3726,28 @@ You're welcome, Art.
 Take care. All right, there at the center of the present controversy, Wilmington. We'll be into that next week. Believe me. A 1950s vintage car falling from the sky. Anybody have any thoughts on that one? So there apparently is something to it. East of the Rockies, you're on the air. Hi.
 
 [02:34:20] Caller 57:  
-Hello, Art Bell. Hi. Okay, let me grab my notes here. All right. First of all, I would like to say tonight, with Ron Goldman's dad, I would like to say to him, congratulations. I enjoyed his views of the whole trial throughout, ever since it started, and wish him luck for the future. And definitely hope everything goes good with that. And second, on January 23rd, there was supposed to be a special event happen. I think you had a couple psychics on like six months ago that predicted a major event to happen then, and I know that there was an earthquake on Argentina like a 6.4.
+Hello, Art Bell. Hi. Okay, let me grab my notes here. All right. First of all, I would like to say tonight, with Ron Goldman's dad, I would like to say to him, congratulations. I enjoyed his views of the whole trial throughout, ever since it started, and wish him luck for the future. And definitely hope everything goes good with that. And second, on January 23rd, there was supposed to be a special event happen. I think you had a couple psychics on like six months ago that predicted a major event to happen then, and I know that there was an earthquake down in Argentina like a 6.4.
 
 [02:35:03] Art Bell:  
 That's true.
 
 [02:35:03] Caller 57:  
-And was wondering if that's part of the chain of fire that's supposed to start. Or
+And was wondering if that's part of the chain of fire that's supposed to start, or-
 
 [02:35:09] Art Bell:  
-Well, it's it yeah. There's a circle of fire, Circle of which goes up the west coast of the U.S. to the Orient, down near the Philippine Islands, and then back around to South America and on up again. And this is where earthquakes occur.
+Well, it's- it- yeah. There's a circle of fire, circle of- which goes up the west coast of the U.S. to the Orient, down near the Philippine Islands, and then back around to South America and on up again. And this is where earthquakes occur.
 
 [02:35:28] Caller 57:  
-Okay, there you go. And two more things. The MCI girl, which you love, I think she is the star in the movie Uncle Buck. And second, and finally, LeAnn Rimes is just one of the greatest country stars ever. If you get a chance, go see her and possibly meet her, because she's a very personal girl.
+Okay, there you go. And two more things. The MCI girl, which you love, I think she is the star in the movie *Uncle Buck*. And second, and finally, LeAnn Rimes is just one of the greatest country stars ever. If you get a chance, go see her and possibly meet her, because she's a very personal girl.
 
 [02:35:48] Art Bell:  
 All right, thank you.
 
 [02:35:49] Caller 57:  
-Yep. See you later.
+Yep.
 
 [02:35:50] Art Bell:  
-I met my country star. It was Crystal Gayle. Hello, sir. Wildcard line, you're on the air. Hello. Hello.
+See you later. I met my country star. It was Crystal Gayle. Hello, sir. Wildcard line, you're on the air. Hello. Hello.
 
 [02:36:01] Caller 58 (Dan):  
 Hello.
@@ -3702,7 +3783,7 @@ What confuses you?
 The I don't understand the difference between the criminal trial and the civil trial.
 
 [02:36:23] Art Bell:  
-Well, if you if you lose the criminal trial, you go to jail or the electric chair or you get a little shot that sends you away.
+Well, if you lose the criminal trial, you go to jail or the electric chair or you get a little shot that sends you away.
 
 [02:36:33] Caller 58 (Dan):  
 The defense for the civil trial should have been not guilty. Period. Thank you.
@@ -3720,13 +3801,13 @@ You don't? Well, that's the nature of civil litigation. In other words, you can 
 Ah, that makes sense.
 
 [02:37:00] Art Bell:  
-See? Well, it it may not make sense. It may not make sense, but it is the way things are.
+See? Well, it may not make sense. It may not make sense, but it is the way things are.
 
 [02:37:06] Caller 58 (Dan):  
 Ah, that makes sense because that's the way they are.
 
 [02:37:08] Art Bell:  
-And I I don't much like your voice, and I may sue you. Thank you.
+And I don't much like your voice, and I may sue you. Thank you.
 
 [02:37:13] Caller 58 (Dan):  
 Thank you, sir.
@@ -3747,13 +3828,13 @@ I am calling from Seattle. My name is Ed.
 Yes, Ed.
 
 [02:37:57] Caller 59 (Ed):  
-A question for you, and you'll know why. Now you heard where I'm from. You you, Ed, recently I happen to have missed the shows. Until let me have a guest on. I think a few days ago who was predicting something happening on the West Coast soon. Can you give me a little more details on it? Dale, someone named Dale or Davis or
+A question for you, and you'll know why, now that you've heard where I'm from. You said recently, I happened to have missed the shows until the time you had a guest on, I think a few days ago, who was predicting something happening on the West Coast soon. Can you give me a little more details on it? Dale, someone named Dale or Davis or-
 
 [02:38:13] Art Bell:  
 Major Ed Dames?
 
 [02:38:14] Caller 59 (Ed):  
-James, indeed. I'm sorry.
+Dames, indeed. I'm sorry.
 
 [02:38:16] Art Bell:  
 No, he wasn't predicting anything for the West Coast. He was predicting for the whole world.
@@ -3771,10 +3852,16 @@ Okay, but you. All right. I mean, with.
 He was. He was predicting a plant pathogen which will destroy all green things on Earth. Including, including whatever green is in Seattle.
 
 [02:38:42] Caller 59 (Ed):  
-Well, you know how how green this city is. I do. So that. What was the thing you were referring to that you thought might possibly happen while you're away? Because things always happen.
+Well, you know how green this city is.
+
+[02:38:44] Art Bell:  
+I do.
+
+[02:38:45] Caller 59 (Ed):  
+So that'd be like- What was the thing you were referring to that you thought might possibly happen while you're away? Because things always happen.
 
 [02:38:51] Art Bell:  
-Well, I I don't know. I mean, I'm not referring to anything specific. It's just that every time I go away, something always happens.
+Well, I don't know. I mean, I'm not referring to anything specific. It's just that every time I go away, something always happens.
 
 [02:38:57] Caller 59 (Ed):  
 What kind of things have happened in the past?
@@ -3792,16 +3879,16 @@ That occurred while I was away. This last time I went on vacation, you know how 
 Indeed.
 
 [02:39:14] Art Bell:  
-They announced they found life on Mars from a Mars rock. They announced that while I was on vacation, that was a big deal. Whatever it is, then then there were several other instances. I mean, every single over the years, whenever I've gone on vacation, something major occurs.
+They announced they found life on Mars from a Mars rock. They announced that while I was on vacation, that was a big deal. Whatever it is, then there were several other instances. I mean, every single over the years, whenever I've gone on vacation, something major occurs.
 
 [02:39:34] Caller 59 (Ed):  
-Well, good luck to us all, then. Have a wonderful trip,
+Well, good luck to us all, then. Have a wonderful trip, and we're going to have a wonderful week.
 
 [02:39:36] Art Bell:  
-And we'll have a wonderful week. Thank you. Take care. East of the Rockies, you're on the air. Hello.
+Thank you. Take care. East of the Rockies, you're on the air. Hello.
 
 [02:39:42] Caller 60 (Will):  
-Good morning, Will WLS, Madison, Wisconsin. Wisconsin.
+Good morning, Will, WLS, Madison, Wisconsin.
 
 [02:39:45] Art Bell:  
 Hello, Will.
@@ -3819,10 +3906,10 @@ It is kind of a little bit interesting that that nice man has predicted earthqua
 Well, that's exactly where they're predicted for, actually.
 
 [02:40:01] Caller 60 (Will):  
-Say, by the way, that fellow, somebody called me from California. I used to ship, I used to rebuild 59 Cadillacs. Did over 30 of them in my life. I wished I had some of them now. But anyway, claims that it's a 57 Cadillac Eldorado that has in the front seat an ET, and it's loaded with hemp marijuana and bamboo. I don't know if that's true or not, but it's rather interesting.
+Say, by the way, that fellow, somebody called me from California. I used to ship, I used to rebuild '59 Cadillacs. Did over 30 of them in my life. I wished I had some of them now. But anyway, claims that it's a '57 Cadillac Eldorado that has in the front seat an ET, and it's loaded with hemp marijuana and bamboo. I don't know if that's true or not, but it's rather interesting.
 
 [02:40:30] Art Bell:  
-That might be more believable if it had been a vehicle from the ' 60s rather than the ' 50s. Wildcard line, you're on the air.
+That might be more believable if it had been a vehicle from the '60s rather than the '50s. Wildcard line, you're on the air.
 
 [02:40:37] Caller 61 (Dave):  
 Ah, all right, bus driver Dave, retired bus driver Dave, up here in Seattle.
@@ -3831,10 +3918,10 @@ Ah, all right, bus driver Dave, retired bus driver Dave, up here in Seattle.
 What's up?
 
 [02:40:42] Caller 61 (Dave):  
-Ah, got a couple of questions for you.
+Ah, I've got a couple of questions for you.
 
 [02:40:44] Art Bell:  
-By the way,
+Fire away.
 
 [02:40:45] Caller 61 (Dave):  
 One: Are you going to have a rebroadcast of yesterday's show later on this week?
@@ -3843,19 +3930,19 @@ One: Are you going to have a rebroadcast of yesterday's show later on this week?
 Don't know.
 
 [02:40:53] Caller 61 (Dave):  
-Oh,
+Oh.
 
 [02:40:53] Art Bell:  
 Maybe.
 
 [02:40:54] Caller 61 (Dave):  
-Ah, the other question: Remember that Marine Corps joke I told you all about a year, year and a half ago to tell your mom and your dad? Did you ever get a chance to tell them?
+Ah, the other question: Remember that Marine Corps joke I told you, oh, about a year, year and a half ago to tell your mom and your dad? Did you ever get a chance to tell them?
 
 [02:41:04] Art Bell:  
 I don't remember.
 
 [02:41:05] Caller 61 (Dave):  
-Ah, can I tell to you real quick? It's a real clean to get the good housekeeping seal.
+Ah, can I tell it to you real quick? It's real clean. It'll get the Good Housekeeping seal.
 
 [02:41:12] Art Bell:  
 Ah, all right.
@@ -3897,37 +3984,34 @@ And let's see here. On the left of me is my Levitron. On the right is listening 
 You have. Do you? Is your Levitron doing its thing?
 
 [02:42:38] Caller 62 (Pat):  
-Yes, it is. I've been able to only get it to go for about two forty-five, two minutes forty-five seconds. I was wondering if if it actually does go further than that. That I
+Yes, it is. I've been able to only get it to go for about 2:45, 2 minutes, 45 seconds. I was wondering if it actually does go further than that. That I-
 
 [02:42:50] Art Bell:  
 Oh yes, it does.
 
 [02:42:52] Art Bell:  
-Yes, there have been people who have achieved flights of up to five minutes in states of vacuum even longer than that because it is the air friction that slows it. Now the perpetuator is coming.
+Yes, there have been people who have achieved flights of up to 5 minutes, in states of vacuum even longer than that because it is the air friction that slows it. Now the perpetuator is coming.
 
 [02:43:04] Caller 62 (Pat):  
-Right, I heard it's eighty dollars. It
+Right, I heard it's $80.
 
 [02:43:08] Art Bell:  
-Is. Don't don't call them because it is not yet available.
+It is. Don't call them because it is not yet available.
 
 [02:43:11] Caller 62 (Pat):  
-No, I know that. I checked out the the website thing you had on your website and I checked it out, and I I know that they said that you could start ordering it now, but they won't start shipping till after.
+No, I know that. I checked out the website thing you had on your website and I checked it out, and I know that they said that you could start ordering it now, but they won't start shipping till after.
 
-[02:43:27] Unknown Speaker 17:  
-No,
-
-[02:43:28] Art Bell:  
-See, they haven't even told me that.
+[02:43:27] Art Bell:  
+No, see, they haven't even told me that.
 
 [02:43:29] Caller 62 (Pat):  
-Oh,
+Oh.
 
 [02:43:30] Art Bell:  
 So maybe they're just taking names.
 
 [02:43:33] Caller 62 (Pat):  
-Yes, they are at this time. Yes. let's see here. I wrote down something. Oh, I got a picture if you want of the stealth in Pasadena. I can send it to `aol.com` for you.
+Yes, they are at this time. Yes. Let's see here. I wrote down something. Oh, I got a picture if you want of the stealth in Pasadena. I can send it to `aol.com` for you.
 
 [02:43:45] Art Bell:  
 I'd love that.
@@ -3947,11 +4031,8 @@ That is a familiar name.
 [02:44:06] Caller 62 (Pat):  
 Yeah, he's the one that started me on late night radio, and when I was young and impressionable.
 
-[02:44:12] Art Bell:  
-And
-
-[02:44:13] Caller 62 (Pat):  
-Now that I'm just turned forty. I
+[02:44:12] Caller 62 (Pat):  
+And now that I've just turned 40, I-
 
 [02:44:16] Art Bell:  
 Well, you're still young and impressionable.
@@ -3963,16 +4044,16 @@ Yes, because I believe everything I hear on your show.
 Well, in that case, you've got a problem.
 
 [02:44:24] Caller 62 (Pat):  
-I know, and it's causing me a lot of problems with with my friends because I'm not saying the sky's falling to them, but I'm saying hey, keep your eyes open. Something may be happening.
+I know, and it's causing me a lot of problems with my friends because I'm not saying the sky's falling to them, but I'm saying hey, keep your eyes open. Something may be happening.
 
 [02:44:33] Art Bell:  
-Well, you certainly want to keep your eye out for fifty-seven Chevys that ruin your day. All right, thank you very much for the call. First-time caller line, you're on the air. Hi. Hello. Hello. Hello.
+Well, you certainly want to keep your eye out for '57 Chevys. That'd ruin your day. All right, thank you very much for the call. First-time caller line, you're on the air. Hi. Hello. Hello. Hello.
 
 [02:44:49] Caller 63:  
 Yes, can you hear me now?
 
 [02:44:50] Art Bell:  
-I I could hear you before.
+I could hear you before.
 
 [02:44:52] Caller 63:  
 Okay. I wanted to find out about the Billy Meier, the book, *The Pleiadian Mission*,
@@ -3981,7 +4062,7 @@ Okay. I wanted to find out about the Billy Meier, the book, *The Pleiadian Missi
 And what do you want? What do you want to know?
 
 [02:44:59] Caller 63:  
-I want to to know. I want to know. I'm sure you spoke of it before on your program, and I've just missed it. If maybe any of your remote viewers down are believe that it's legit.
+I want to know. I'm sure you spoke of it before on your program, and I've just missed it. If maybe any of your remote viewers found or believe that it's legit.
 
 [02:45:10] Art Bell:  
 Never asked. Never asked. No.
@@ -3990,7 +4071,7 @@ Never asked. Never asked. No.
 It was a curious book, and I just I didn't know whether or not to take it serious.
 
 [02:45:17] Art Bell:  
-Well, I've got a really good Billy Meier photograph. as a matter of fact, right in front of me, from Randolph Winters, and it's one of the best Billy Meier photographs ever taken, and I have it right in front of me at all times. East of the Rockies, you're on the air. Hello.
+Well, I've got a really good Billy Meier photograph, as a matter of fact, right in front of me, from Randolph Winters, and it's one of the best Billy Meier photographs ever taken, and I have it right in front of me at all times. East of the Rockies, you're on the air. Hello.
 
 [02:45:35] Caller 64 (Frank):  
 How you doing there, Art?
@@ -4008,7 +4089,7 @@ Yes, sir.
 Ah, thinking about the what's going to be the next thing that's going to be driving us crazy.
 
 [02:45:45] Art Bell:  
-Who knows? I I think automobiles from the mid 50s dropping out of the sky.
+Who knows? I think automobiles from the mid-'50s dropping out of the sky.
 
 [02:45:50] Caller 64 (Frank):  
 Well, that's another thing. But all these people going around now going to be telling us how glad they are that the OJ trial's over. We're going to put up with that for a while.
@@ -4026,10 +4107,10 @@ Thank you. We have a different program. Generally, we don't talk about what ever
 What the hell are you going to say?
 
 [02:46:26] Art Bell:  
-This mitigates things a little bit, but it doesn't really, in my opinion, I I don't jump and jump up and down and say, see justice, this is not justice for the death of two people. If that's what it is, no matter how you feel, whether you think he's guilty or innocent or whatever, if this you know it's being touted by the other side as some sort of justice, and I wouldn't go that far. It mitigates a terrible injustice just a little bit, but it doesn't suddenly supply justice. East of the Rockies, you're on the air. I'm
+This mitigates things a little bit, but it doesn't really, in my opinion, I I don't jump and jump up and down and say, see justice, this is not justice for the death of two people. If that's what it is, no matter how you feel, whether you think he's guilty or innocent or whatever, if this you know it's being touted by the other side as some sort of justice, and I wouldn't go that far. It mitigates a terrible injustice just a little bit, but it doesn't suddenly supply justice. East of the Rockies, you're on the air.
 
 [02:47:02] Caller 65:  
-On the air. Okay, how you doing there?
+I'm on the air. Okay, how you doing there?
 
 [02:47:04] Art Bell:  
 I'm doing.
@@ -4047,7 +4128,7 @@ Well, my child is five, and since he was born, he's fascinated by light. So he h
 Well, flashlights were cool, but tame. I tended toward things that were sort of dangerous.
 
 [02:47:44] Caller 65:  
-Yeah. But earth, earthwise, I mean, you know, I mean, light or the skies or the, you know, something like, because your your wife is very nature-like, and yourself, you're out there in the desert, and you like the dark skies.
+Yeah. But earth, earthwise, I mean, you know, I mean, light or the skies or the, you know, something like, because your wife is very nature-like, and yourself, you're out there in the desert, and you like the dark skies.
 
 [02:47:59] Art Bell:  
 True. True.
@@ -4059,7 +4140,7 @@ So I was wondering, did that start at an early age? One of my questions.
 I think fascination with things of this kind began at an early age. Yes.
 
 [02:48:12] Caller 65:  
-Okay. I'll make sure I'll keep up the good work with my little boy then. I was wondering, is it all possible with the the shuttles, the Apollos, and the Marinas, everything that are in the sky? is there any way you can find out more about what each and every one represents or what effect they can have with our weather? Does undergoing these major weather changes if they have any effect? That this is sort of like the official. Well,
+Okay. I'll make sure I'll keep up the good work with my little boy then. I was wondering, is it all possible with the shuttles, the Apollos, and the Marinas, everything that are in the sky? Is there any way you can find out more about what each and every one represents or what effect they can have with our weather? Does undergoing these major weather changes if they have any effect? That this is sort of like the official. Well,
 
 [02:48:37] Art Bell:  
 What happens? What what what happens is you see every time they launch a shuttle.
@@ -4077,11 +4158,9 @@ Yes.
 It obviously punches a hole.
 
 [02:48:49] Caller 65:  
-That's
+That's right.
 
 [02:48:49] Art Bell:  
-Right.
-
 Right?
 
 [02:48:50] Caller 65:  
@@ -4115,13 +4194,13 @@ This is Jim from Lenoir City, Tennessee. This Art Bell?
 It is. Hi, Jim.
 
 [02:49:24] Caller 66 (Jim):  
-I wanted to make a comment about the UFO thing. What you about the show several years back?
+I wanted to make a comment about the UFO thing. What was that show several years back?
 
 [02:49:30] Art Bell:  
 Yes.
 
 [02:49:33] Caller 66 (Jim):  
-Oh, I can't take her name out.
+Oh, I can't think of her name.
 
 [02:49:36] Art Bell:  
 Well, you called me, Jim.
@@ -4130,13 +4209,10 @@ Well, you called me, Jim.
 I know. I. Oh, I can't forget.
 
 [02:49:39] Art Bell:  
-Now you're blanking out,
-
-[02:49:40] Unknown Speaker 18:  
-Huh?
+Now you're blanking out, huh?
 
 [02:49:41] Art Bell:  
-On the tonight on the tonight show, Jim.
+On *The Tonight Show*, Jim.
 
 [02:49:44] Caller 66 (Jim):  
 Yes, it was.
@@ -4151,7 +4227,7 @@ The actress, she got on there. She talked to Jimmy Carter and asked him point bl
 Well, Jimmy Carter saw a UFO, you know.
 
 [02:49:57] Caller 66 (Jim):  
-Yeah, yeah. He they said that too, and he also saw or she Shirley MacLaine, who it was on the on *The Tonight Show*, and she saw or she well yeah President Jimmy Carter Said everything that we suspect about Area 51 was true.
+Yeah, yeah. He- they said that too, and he also saw- or she- Shirley MacLaine's who it was on *The Tonight Show*, and she saw- or she- well, yeah, President Jimmy Carter said everything that we suspect about Area 51 was true.
 
 [02:50:21] Art Bell:  
 Well,
@@ -4169,13 +4245,13 @@ Well,
 So what do we conclude? We conclude that either A, he was silenced, or B, they never told him.
 
 [02:50:57] Caller 66 (Jim):  
-Well, supposedly when Shirley MacLaine was. He was telling Shirley all this that if you tell anybody I told you this, I'll deny it. But
+Well, supposedly when Shirley MacLaine was- he was telling Shirley all this, he said, "If you tell anybody I told you this, I'll deny I said it." But-
 
 [02:51:06] Art Bell:  
-Really,
+Really?
 
 [02:51:07] Caller 66 (Jim):  
-That was the end of it. I think.
+That was the end of it, I think.
 
 [02:51:11] Art Bell:  
 Well, I appreciate your call.
@@ -4184,9 +4260,9 @@ Well, I appreciate your call.
 Okay.
 
 [02:51:13] Art Bell:  
-Thank you very much. Personally, I think they would have not told Jimmy Carter a thing. Now, would you have told Jimmy Carter anything? You know, this is in celebration of the falling ' 57 Chevy or whatever it was. Here we go. Place where there's a restaurant called the Chupacabra.
+Thank you very much. Personally, I think they would have not told Jimmy Carter a thing. Now, would you have told Jimmy Carter anything? You know, this is in celebration of the falling '57 Chevy or whatever it was. Here we go. Place where there's a restaurant called the Chupacabra.
 
-[02:52:13] Unknown Speaker 19:  
+[02:52:13] Unknown Speaker 10:  
 You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first-time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:53:46] Ross Mitchell:  
@@ -4211,7 +4287,7 @@ A while again in Tennessee.
 All right.
 
 [02:54:35] Caller 67:  
-Ah, enjoyed your bomb this morning and everything. But I got a what else for you?
+Ah, enjoyed your mom this morning and everything. But I got a what-if for you.
 
 [02:54:40] Art Bell:  
 All right.
@@ -4223,7 +4299,7 @@ On this car that fell from the sky.
 Sure.
 
 [02:54:43] Caller 67:  
-Ford Expedition, 1947. model.
+What if it had been a 1947 model?
 
 [02:54:48] Art Bell:  
 Well,
@@ -4250,13 +4326,13 @@ What if it had been? Well, then everybody would suggest it would have something 
 You know, you wonder how you know if this really happened. You know, when I first heard it, I thought, yeah, probably somebody brought it back.
 
 [02:55:09] Art Bell:  
-Well, I mean, I mean, let's face facts here. It could be, it could be some sort of time travel, something or another.
+Well, I mean, let's face facts here. It could be, it could be some sort of time travel, something or another.
 
 [02:55:17] Caller 67:  
 Well, maybe so. I don't know. Anyway, have a good morning.
 
 [02:55:22] Art Bell:  
-Right, thank you. I mean, who knows what it is? But it's the kind of thing that you know I will look into. Could it be? Yeah, it could be. I mean, I had earlier information in the evening from somebody, and then I had a follow-up call here about an hour ago from somebody in Wilmington. And I guess the story is making the rounds in Wilmington. All confirmed, something's going on. Wildcard line, you're on the air. Hi. Hello. Going once. Going twice. Gone. First time caller line, you're on the air.
+Right, thank you. I mean, who knows what it is? But it's the kind of thing that you know I will look into. Could it be? Yeah, it could be. I mean, I had earlier information in the evening from somebody, and then I had a follow-up call here about an hour ago from somebody in Wilmington. And I guess the story is making the rounds in Wilmington. I'll confirm something's going on. Wildcard line, you're on the air. Hi. Hello. Going once. Going twice. Gone. First time caller line, you're on the air.
 
 [02:55:59] Caller 68 (Bill):  
 Hi. Hi, Art Bell.
@@ -4319,7 +4395,7 @@ Last week had several callers call in and ask Tom Martino, he's a troubleshooter
 Well, what are you hearing? I mean, what are people in Denver hearing?
 
 [02:56:44] Caller 68 (Bill):  
-It's like, like a generator constantly going.
+It's like a generator constantly going.
 
 [02:56:50] Art Bell:  
 Well, I don't know what to say about that. That is intriguing. I will try and follow up. Was there anything written in the local newspaper about it?
@@ -4352,10 +4428,10 @@ Possible. I don't know. We'll take. We'll see if we can get some more reports fr
 Thank you very much. I like your show.
 
 [02:57:50] Art Bell:  
-Right. Thank you. And as I said, maybe something is chewing its way to the surface in Denver. East of the Rockies, you're on the air.
+Right. Thank you. And as I said, maybe something is chewing its way to the surface in Denver. East of the Rockies, you're on the air. Hi.
 
 [02:58:05] Caller 69:  
-Hi. Hi. Yeah, I think you're right. Oh, this is WKXY, Sarasota. I think someplace there's a time traveler who thinks his car's been stolen. Don't you?
+Hi. Yeah, I think you're right. Oh, this is WKXY, Sarasota. I think someplace there's a time traveler who thinks his car's been stolen. Don't you?
 
 [02:58:16] Art Bell:  
 Oh well, who knows?
@@ -4370,22 +4446,22 @@ It would be helpful, but you know they're not going to tell us.
 Oh.
 
 [02:58:30] Art Bell:  
-They cordoned off the area. The story goes.
+They cordoned off the area, the story goes.
 
 [02:58:33] Caller 69:  
-Okay. Well, now the more important thing, your mom and Comet have an understanding.
+Okay. Well, now the more important things. Do Mom and Comet have an understanding?
 
 [02:58:39] Art Bell:  
-Yes. so far it's stay out of my way, and I'll stay out of yours.
+Yes. So far it's "Stay out of my way, and I'll stay out of yours."
 
 [02:58:44] Caller 69:  
-No, each other's space.
+Oh, each other's space.
 
 [02:58:46] Art Bell:  
 Well, yeah. Comet is not yet used to other people.
 
 [02:58:52] Caller 69:  
-I know. I know. I know. Cat.
+I know. I know. I know cats.
 
 [02:58:54] Art Bell:  
 And he's afraid, and so he runs under the bed and stays there.
@@ -4406,7 +4482,7 @@ All right. Thank you. Bye
 Bye.
 
 [02:59:04] Art Bell:  
-Take care. Yeah, Comet. So far is a kind of a one-person cat. Comet is my wildcat, and he's still. I wouldn't say wild because I can hold him. He'll let me hold him, or he'll sit on my lap. But whenever another person of any sort is around, he looks at them like, "Oh my God, you probably eat cats, don't you?" And then he takes off. First time caller line. You're on the air. Hi.
+Take care. Yeah, Comet so far is a kind of a one-person cat. Comet is my wildcat, and he's still. I wouldn't say wild because I can hold him. He'll let me hold him, or he'll sit on my lap. But whenever another person of any sort is around, he looks at them like, "Oh my God, you probably eat cats, don't you?" And then he takes off. First time caller line. You're on the air. Hi.
 
 [02:59:34] Caller 70 (Chris):  
 Hey Art, how you doing?
@@ -4436,31 +4512,31 @@ Well, no, they're right. I am strange.
 Yeah, I know they're right, but I was standing up for you until you mentioned that thing last hour about the UFO hangars on the moon. You're going to have to explain that to me if you could.
 
 [02:59:59] Art Bell:  
-Well, I just didn't disagree with the caller. That's all he was saying. That's why I said yeah. You know, turn turn your radio off, sir.
+Well, I just didn't disagree with the caller. That's all he was saying. That's why I said yeah. You know, turn your radio off, sir.
 
 [03:00:06] Caller 70 (Chris):  
 Okay.
 
 [03:00:07] Art Bell:  
-I'll apprec I'd appreciate that.
+I'd appreciate that.
 
 [03:00:08] Caller 70 (Chris):  
-And the other thing I want to
+And the other thing I want to be asking-
 
 [03:00:09] Art Bell:  
-You've got to learn. So you've got to learn. You've still got the radio on, sir.
+You've got to learn. See, you've got to learn. You've still got the radio on, sir.
 
 [03:00:15] Caller 70 (Chris):  
 I don't know how you can hear that.
 
 [03:00:16] Art Bell:  
-I I guess I have good hearing. Can you turn that off? Can Can you turn it off for me?
+I guess I have good hearing. Can you turn that off? Can you turn it off for me?
 
 [03:00:22] Caller 70 (Chris):  
-Yeah, they're turning it off right now. Is that Is that better?
+Yeah, they're turning it off right now. Is that better?
 
 [03:00:27] Art Bell:  
-No, I I can still hear it. So I'm going to have to leave the line. But I appreciate the call. Now, the deal is that you've got to learn about my sense of humor. I say things to people with a straight face, which I intend to be humor. And if you don't know me, you won't know that. But I mean, what else am I supposed to say? I mean, hangars on the moon. Give me a break. I don't think so. I've been looking at the moon. I haven't seen them. I've got a nice telescope. I can actually look down inside craters, and I haven't seen any. So I just agreed with them. That's all. And I was doing it in dry humor, but you may not have caught that. East of the Rockies, you're on the air. Hello.
+No, I can still hear it. So I'm going to have to leave the line. But I appreciate the call. Now, the deal is that you've got to learn about my sense of humor. I say things to people with a straight face, which I intend to be humor. And if you don't know me, you won't know that. But I mean, what else am I supposed to say? I mean, hangars on the moon. Give me a break. I don't think so. I've been looking at the moon. I haven't seen them. I've got a nice telescope. I can actually look down inside craters, and I haven't seen any. So I just agreed with them. That's all. And I was doing it in dry humor, but you may not have caught that. East of the Rockies, you're on the air. Hello.
 
 [03:01:07] Caller 71:  
 Hello, Art. How are you doing?
@@ -4499,7 +4575,7 @@ Yeah, I was just wondering because you know if they didn't bring the equipment b
 Well, I'll tell you what I do know. Thank you. I I know that they had a lot of lung problems, which would be expected from all the smoke that was in the air. I think there was not a bunch of chemical dispersal that I'm aware of in Kuwait, and that's where the oil fires were set. You'll recall as Saddam withdrew his forces in haste. So I don't know. I don't know how much chemical or biological exposure there was in Kuwait in the oil fields, but there certainly was a lot of lung disease. East of the Rockies, you're on the air. Hi.
 
 [03:02:35] Caller 72 (Chuck):  
-Hi, Arthur. This Chuck in Kansas City.
+Hi, Arthur. This is Chuck in Kansas City.
 
 [03:02:38] Art Bell:  
 Hello, Chuck.
@@ -4511,13 +4587,13 @@ I was listening to I guess one of your old pals, Mike Murphy, the other day.
 Oh, yes.
 
 [03:02:45] Caller 72 (Chuck):  
-And he read the new edict for the emergency broadcast service.
+And he read the new edict for the Emergency Broadcast Service on the air.
 
 [03:02:51] Art Bell:  
 Yes.
 
 [03:02:52] Caller 72 (Chuck):  
-On the air, have you heard or had a chance to see that? Yeah.
+Have you heard or had a chance to see that yet?
 
 [03:02:55] Art Bell:  
 No, I haven't because that applies to people that work at radio stations, and I don't work at one. So what was the substance?
@@ -4529,7 +4605,7 @@ Maybe one of your board ops or something will send you one. Be kind enough to se
 Well, all of that would make sense.
 
 [03:03:38] Caller 72 (Chuck):  
-That's true, but I don't think asteroid strike was in the last one. I always have to kind of wonder: is this more of that preparatory stuff.
+That's true, but I don't think asteroid strike was in the last one. I always have to kind of wonder: is this more of that preparatory stuff?
 
 [03:03:45] Art Bell:  
 I think that it is, and I, I, there's something obviously going on with asteroids, movies, fictional literature, real life reports of asteroids beginning to get closer and closer, more likely to strike. They're telling us you're more likely to be killed in your lifetime by an asteroid than you are a car. Did you know that? I
@@ -4543,14 +4619,11 @@ It's true.
 [03:04:07] Caller 72 (Chuck):  
 Ah, okay. Well, thank you very much.
 
-[03:04:09] Art Bell:  
-Right.
-
-[03:04:10] Caller 72 (Chuck):  
-Get a chance to see that sometimes.
+[03:04:09] Caller 72 (Chuck):  
+You might get a chance to see that sometime.
 
 [03:04:11] Art Bell:  
-All right, thank you. So the new EBS dictates, as of January one, include the possibility of an asteroid headed toward Earth. Isn't that something? You're going to be hearing a lot about asteroids in the coming month or two. Believe me, and I still can't help but wonder how the people at NBC-it is NBC-it's running that-feel about the headlines about the asteroid, the near-Earth asteroid. They're still not sure about. They must just be jumping up and down in not so silent joy over the news, because imagine what it's going to do for that movie. Or was it? Wildcard line, you're on the air. Hi.
+All right, thank you. So the new EBS dictates, as of January 1, include the possibility of an asteroid headed toward Earth. Isn't that something? You're going to be hearing a lot about asteroids in the coming month or two. Believe me, and I still can't help but wonder how the people at NBC-it is NBC-it's running that-feel about the headlines about the asteroid, the near-Earth asteroid. They're still not sure about. They must just be jumping up and down in not so silent joy over the news, because imagine what it's going to do for that movie. Or was it? Wildcard line, you're on the air. Hi.
 
 [03:05:01] Caller 73 (Andy):  
 Yeah, how you doing, Art?
@@ -4559,71 +4632,81 @@ Yeah, how you doing, Art?
 I'm doing fine.
 
 [03:05:03] Caller 73 (Andy):  
-Yeah, I figured. From the sounds of things, this is Andy in Fairview Heights, listening to you on 880 W I N U.
+Yeah, I figured. From the sounds of things, this is Andy in Fairview Heights, listening to you on 880 WINU.
 
 [03:05:11] Art Bell:  
 Where is that?
 
 [03:05:13] Caller 73 (Andy):  
-That's in Highland, Illinois, which is it's east of St. Louis.
+That's in Highland, Illinois, which is- it's east of St. Louis, I don't know, by about, oh, 15 miles.
 
-[03:05:16] Art Bell:  
-I don't know by about, oh, fifteen miles.
-
-[03:05:19] Caller 73 (Andy):  
+[03:05:19] Art Bell:  
 Very good.
 
-[03:05:20] Art Bell:  
-Something like that. I I'd have to look at a map, but it
-
-[03:05:24] Caller 73 (Andy):  
-Gives me good signal here, and at least they're doing the whole five hours, which is more than I can say for some stations, especially the big ones. Eight ninety, they took off your Dreamland. See, I have friends in Columbus, Ohio. You know, they're dying for.
+[03:05:20] Caller 73 (Andy):  
+Something like that. I'd have to look at a map, but it gives me good signal here, and at least they're doing the whole five hours, which is more than I can say for some stations, especially the big ones. 890, they took off your *Dreamland*. See, I have friends in Columbus, Ohio. You know, they're dying for-
 
 [03:05:39] Art Bell:  
-No, eight ninety never was carrying Dreamland.
+No, 890 never was carrying *Dreamland*.
 
 [03:05:42] Caller 73 (Andy):  
 Oh, really?
 
 [03:05:43] Art Bell:  
-Right. They have yet. They have. They have yet to add it.
+Right. They have yet to add it.
 
 [03:05:46] Caller 73 (Andy):  
-Say, you haven't heard anything on Michael Marcum? I take.
+Say, you haven't heard anything on Michael Marcum, I take it?
 
 [03:05:50] Art Bell:  
-That's Mike Marcum or Madman Marcum, right? I know, but I'll be checking on that one too when I get back.
+That's Mike Marcum or Madman Marcum.
+
+[03:05:52] Caller 73 (Andy):  
+Right.
+
+[03:05:54] Art Bell:  
+I know, but I'll be checking on that one too when I get back.
 
 [03:05:57] Caller 73 (Andy):  
-Is there a way that I could find out from you how to find him. He's in Kansas City, right?
+Is there a way that I could find out from you how to find him? He's in Kansas City, right?
 
 [03:06:09] Art Bell:  
 Outside Kansas City.
 
 [03:06:11] Caller 73 (Andy):  
-Okay, well it's about five hours from here, I think. Something like that. You know, I got a pretty good camera. I I'd really like to talk to this guy myself, get some schematics or something.
+Okay, well it's about five hours from here, I think. Something like that. You know, I got a pretty good camera. I'd really like to talk to this guy myself, get some schematics or something.
 
 [03:06:21] Art Bell:  
-You mean the time machine,
+You mean the time machine?
 
 [03:06:22] Caller 73 (Andy):  
 Whatever it takes.
 
 [03:06:23] Art Bell:  
-You mean while he's still around, give them.
+You mean while he's still around to give them.
 
 [03:06:25] Caller 73 (Andy):  
 Right.
 
 [03:06:27] Art Bell:  
-You know, I would also like to see a schematic of what he has built. That's a good question, and I'll see if I can get hold of him. That sounds like. And if I can get a good schematic, I'll post it up on the website.
+You know, I would also like to see a schematic of what he has built. That's a good question, and I'll see if I can get hold of him.
+
+[03:06:32] Caller 73 (Andy):  
+That sounds like a-
+
+[03:06:33] Art Bell:  
+And if I can get a good schematic, I'll post it up on the website.
 
 [03:06:36] Caller 73 (Andy):  
 Wow, that sounds even better.
 
 [03:06:37] Art Bell:  
-How's that? Yeah.
+How's that?
 
+[03:06:38] Caller 73 (Andy):  
+Yeah.
+
+[03:06:39] Art Bell:  
 All right.
 
 [03:06:39] Caller 73 (Andy):  
@@ -4632,41 +4715,32 @@ Don, nice talking to you.
 [03:06:40] Art Bell:  
 Good talking to you, sir. Take care.
 
-[03:06:42] Caller 73 (Andy):  
+[03:06:42] Art Bell:  
 Yeah, Mike Marcum.
 
 [03:06:44] Art Bell:  
-West of the Rockies, you're on the air.
+West of the Rockies, you're on the air. Hi.
 
-[03:06:45] Unknown Speaker 20:  
-Hi.
-
-[03:06:46] Art Bell:  
-Hi,
-
-[03:06:47] Caller 74 (John):  
-All right. This is John in Chico, California.
+[03:06:46] Caller 74 (John):  
+Hi, Art. This is John in Chico, California.
 
 [03:06:49] Art Bell:  
 Hi, John.
 
 [03:06:50] Caller 74 (John):  
-Hi. I have a kind of mundane question for you, but it's
+Hi. I have a kind of mundane question for you, but-
 
 [03:06:53] Art Bell:  
-All right.
+It's all right.
 
 [03:06:55] Caller 74 (John):  
-Yeah, I guess it just had to do with all the reminiscing that you were doing earlier in the show with your mother. I was wondering how you came to settle in a place called Pahrump, Nevada, and what it's like to live there. What what's the topography? What what? How big is it? It's
+Yeah, I guess it just had to do with all the reminiscing that you were doing earlier in the show with your mother. I was wondering how you came to settle in a place called Pahrump, Nevada, and what it's like to live there. What's the topography? What- how big is it?
 
 [03:07:13] Art Bell:  
-About
-
-[03:07:14] Art Bell:  
-23,000 population now, so it's grown tremendously. It is very serious desert. It's not far from Death Valley. I came to live here because I originally lived for almost a decade in Las Vegas, which is about 65 miles from here, and Las Vegas got to be too big for me. It was well over. It's now well over a million people, and that's a big city. Yeah, it is. Yeah. So this looked like the closest, and I commuted for a long time between here and Las Vegas.
+It's about 23,000 population now, so it's grown tremendously. It is very serious desert. It's not far from Death Valley. I came to live here because I originally lived for almost a decade in Las Vegas, which is about 65 miles from here, and Las Vegas got to be too big for me. It was well over. It's now well over a million people, and that's a big city. Yeah, it is. Yeah. So this looked like the closest, and I commuted for a long time between here and Las Vegas.
 
 [03:07:52] Caller 74 (John):  
-Do you have Do you have a high unemployment rate in Pahrump or?
+Do you have a high unemployment rate in Pahrump or?
 
 [03:07:57] Art Bell:  
 No, Nevada has a very generally low unemployment rate, and I believe that Nevada, as a general rule, has the best economy in the nation.
@@ -4720,7 +4794,7 @@ That's right.
 I've talked to the Florida Secretary of State myself, and I can tell you that there is no big crime problem over there. And you can read the studies, and you've made the point before. So anyway, thanks for your help on that.
 
 [03:10:22] Art Bell:  
-Well, thank you for your call, and you're absolutely right, and so is my guest. Take care, sir. That's right. You would have heard all kinds of things about it by now, but you haven't, and and that certainly has meaning, lots of meaning. First time caller line, you're on the air. Hi.
+Well, thank you for your call, and you're absolutely right, and so is my guest. Take care, sir. That's right. You would have heard all kinds of things about it by now, but you haven't, and that certainly has meaning, lots of meaning. First time caller line, you're on the air. Hi.
 
 [03:10:40] Caller 76:  
 Oh, how you doing?
@@ -4729,13 +4803,13 @@ Oh, how you doing?
 I'm doing.
 
 [03:10:42] Caller 76:  
-I want to make sort of a a statement and a comment about Ed Dames.
+I want to make sort of a statement and a comment about Ed Dames.
 
 [03:10:48] Art Bell:  
 Sure.
 
 [03:10:49] Caller 76:  
-I guess or the question I said a question and a comment. The question is, if the basically saying the world is going to end in one year, why does he need to make so much money, thousands of dollars on his classes?
+I guess or the question I said a question and a comment. The question is, if he's basically saying the world is going to end in one year, why does he need to make so much money, thousands of dollars on his classes?
 
 [03:11:01] Art Bell:  
 Well, actually, now he's selling the video tapes as far as I know, very reasonably. So, his classes have been booked through 1998. But I mean, when you think about that, most of the people booked won't make it.
@@ -4750,7 +4824,7 @@ Well, on the other hand, why not? What difference does it make, right?
 I'm just wondering.
 
 [03:11:30] Art Bell:  
-Well, if the world if the world doesn't end, the market's probably going to go up and I'll make money. That's the answer.
+Well, if the world doesn't end, the market's probably going to go up and I'll make money. That's the answer.
 
 [03:11:35] Caller 76:  
 Sure. Well, here's Mike.
@@ -4758,17 +4832,14 @@ Sure. Well, here's Mike.
 [03:11:37] Art Bell:  
 In other words, I'm hedging my bet. Hold on, we'll come back to you after the break.
 
-[03:11:58] Unknown Speaker 7:  
-This is CBC. This
+[03:11:58] Unknown Speaker 4:  
+This is CBC.
 
-[03:12:12] Unknown Speaker 21:  
-Is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
-
-[03:12:44] Unknown Speaker 22:  
-Art
+[03:12:12] Unknown Speaker 11:  
+This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:13:03] Ross Mitchell:  
-Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [03:13:27] Art Bell:  
 Getting myself in the mood for Mexico. Morning, everybody. I'm Art Bell, and you're listening to the CBC Radio Network. All right, back to it we go. Final segment, and thank you for waiting. You're back on the air.
@@ -4783,10 +4854,10 @@ Yes.
 Yes. I guess my comment is this. I believe that Ed Dames is absolutely correct when he states that we have a major environmental crisis today.
 
 [03:13:57] Art Bell:  
-So do
+So do I.
 
 [03:13:57] Caller 76:  
-I. My God, we have 12,000 cheetahs left in the wild. We have we have the rhino on the verge of extinction. They say that it used to be one species every 500 years going extinct. Now it's about 500 a year. Most of them in the rainforest. my fear is that this man is profiteering off of something that, when one year comes and goes, a lot of people are going to say, "Oh well, we're going to tie into the environmental movement. All hope, we're not going to believe any of it anymore."
+My God, we have 12,000 cheetahs left in the wild. We have the rhino on the verge of extinction. They say that it used to be one species every 500 years going extinct. Now it's about 500 a year. Most of them in the rainforest. My fear is that this man is profiteering off of something that, when one year comes and goes, a lot of people are going to say, "Oh well, we're going to tie into the environmental movement. It's all hope, I'm not going to believe any of it anymore."
 
 [03:14:29] Art Bell:  
 Yeah, I know.
@@ -4795,13 +4866,13 @@ Yeah, I know.
 And that's that's my major fear. The environmental movement has gotten has been so maligned by those who would profiteer off of exploitation.
 
 [03:14:43] Art Bell:  
-Well, some of it is the fault of the environmentalists themselves because they have many times gone off the deep end. I agree with you. We have a severe environmental problem, but some of the criticism is justified because they've gone too far and they've many times picked up causes that were frankly asinine, and that does their their cause harm because there is a real environmental problem.
+Well, some of it is the fault of the environmentalists themselves because they have many times gone off the deep end. I agree with you. We have a severe environmental problem, but some of the criticism is justified because they've gone too far and they've many times picked up causes that were frankly asinine, and that does their cause harm because there is a real environmental problem.
 
 [03:15:10] Caller 76:  
-There is a real environmental problem. Paul Ehrlich, who is the who is a professor at Stanford University, has recently written a book. I'm trying to remember what the name of it is. But anyway, it's about the rash of anti-environmental supposed science that doctors saying well, there's really nothing going on, there's nothing wrong. I know. These scientists are paid and bought for by big business to make everybody feel well, there's really no crisis at all. And just consider this, we have almost six billion people on the planet. They say in 30 years the population is going to double. Now right now we're cutting down forests for the six billion people. We're extincting species. What's it going to be like in 30 years when we double the population?
+There is a real environmental problem. Paul Ehrlich, who is the- who is a professor at Stanford University, has recently written a book. I'm trying to remember what the name of it is. But anyway, it's about the rash of anti-environmental supposed science that's out there saying well, there's really nothing going on, there's nothing wrong. I know. These scientists are paid and bought for by big business to make everybody feel well, there's really no crisis at all. And just consider this, we have almost 6 billion people on the planet. They say in 30 years the population is going to double. Now right now we're cutting down forests for the 6 billion people. We're extincting species. What's it going to be like in 30 years when we double the population?
 
 [03:16:02] Art Bell:  
-Well, we're like the frog. Thank you. In the slowly boiling pot of water, and because we have such a mortal life, we're it's so short. We don't think in great leaps ahead. But this caller is absolutely right. In another 30 years, if you could jump out suddenly, time travel, and look at 30 or 50 years from now, I think you'd be very disappointed indeed, but a lot of people don't care because they're not going to be around. It's the nature of of the human being to do that, to to not care. That's just the way it is. East of the Rockies, you're on the air. Hi.
+Well, we're like the frog. Thank you. In the slowly boiling pot of water, and because we have such a mortal life, we're it's so short. We don't think in great leaps ahead. But this caller is absolutely right. In another 30 years, if you could jump out suddenly, time travel, and look at 30 or 50 years from now, I think you'd be very disappointed indeed, but a lot of people don't care because they're not going to be around. It's the nature of the human being to do that, to not care. That's just the way it is. East of the Rockies, you're on the air. Hi.
 
 [03:16:47] Caller 77:  
 Good morning, sir.
@@ -4831,16 +4902,22 @@ I sure will.
 And hope it works out okay. I'm really worried about it.
 
 [03:17:24] Art Bell:  
-Well, I hope it works out okay too. Those are always terribly stressful times. I've gone through it myself. My mom has gone through it. Her sister has gone through it, and I don't know of any family that hasn't. So I I wish you luck and and your mom luck. But generally, usually, hopefully things will work out all right either way. And sometimes you know a biopsy can come back on with a negative result. You want the B word, and you can still live through it.
+Well, I hope it works out okay too. Those are always terribly stressful times. I've gone through it myself. My mom has gone through it. Her sister has gone through it, and I don't know of any family that hasn't. So I wish you luck and your mom luck. But generally, usually, hopefully things will work out all right either way. And sometimes you know a biopsy can come back with a negative result.
+
+[03:17:57] Caller 77:  
+You want the B-word.
+
+[03:17:58] Art Bell:  
+And you can still live through it.
 
 [03:18:00] Caller 77:  
 Hey, have a good time on your vacation. I vicariously live through you through your vacations because I never get it.
 
 [03:18:07] Art Bell:  
-Take care, my friend. Bye. It's a fairly infrequent thing for me too, although more frequent in the last year or two. You know, I work a fairly serious work week, six days, and there is a fair amount of stress involved in doing what I do. And so occasionally, you've got to kind of let go and unstress. I sort of live my work in the sense that, don't let anybody fool you. While working at home is a wonderful thing to do. There is a downside to it, and the downside is that you're never away from work. And my telephone rings. Well, you wouldn't want to know how frequently my phone rings. And between doing the show, preparing for the show, talking to all the various people that I talk to because of newspaper articles and interviews and you name it, the workload is pretty much all waking hours. And so to get away from that literally requires being out of touch. If I'm not out of you know, if I can get to a telephone, besides I'm weak. I always answer phones. I always read faxes. I always read emails. You get the picture. That goes on all waking hours. So occasionally, you've got to break away and just plain, absolutely get out of touch. Otherwise, it is not a vacation. East of the Rockies, you're on the air. Hi,
+Take care, my friend. Bye. It's a fairly infrequent thing for me too, although more frequent in the last year or two. You know, I work a fairly serious work week, six days, and there is a fair amount of stress involved in doing what I do. And so occasionally, you've got to kind of let go and unstress. I sort of live my work in the sense that, don't let anybody fool you. While working at home is a wonderful thing to do. There is a downside to it, and the downside is that you're never away from work. And my telephone rings. Well, you wouldn't want to know how frequently my phone rings. And between doing the show, preparing for the show, talking to all the various people that I talk to because of newspaper articles and interviews and you name it, the workload is pretty much all waking hours. And so to get away from that literally requires being out of touch. If I'm not out of you know, if I can get to a telephone, besides I'm weak. I always answer phones. I always read faxes. I always read emails. You get the picture. That goes on all waking hours. So occasionally, you've got to break away and just plain, absolutely get out of touch. Otherwise, it is not a vacation. East of the Rockies, you're on the air. Hi.
 
 [03:19:48] Caller 44:  
-Art. I'm back. I finally got a good cell.
+Art, I'm back. I finally got a good cell.
 
 [03:19:51] Art Bell:  
 Yes, go ahead.
@@ -4852,7 +4929,7 @@ Tried to call earlier. Semper Fi to your mom once again.
 Yes.
 
 [03:19:55] Caller 44:  
-I just wanted to call and let you know. I I went through or started to go through that one ritual that these other recruits had gone through.
+I just wanted to call and let you know. I went through or started to go through that one ritual that these other recruits had gone through.
 
 [03:20:04] Art Bell:  
 Yes.
@@ -4876,13 +4953,13 @@ Hey, howdy. How you doing?
 I'm doing.
 
 [03:20:58] Caller 78:  
-Hey, pleasure. Pleasure talk to you.
+Hey, pleasure. Pleasure to talk to you.
 
 [03:21:00] Art Bell:  
 Thank you.
 
 [03:21:01] Caller 78:  
-You ought to send a lollipop or something like that for anybody that reaches the line. It's really a short, but I I'm a good ear.
+You ought to send a lollipop or something like that for anybody that reaches your line. It's really a short, but I'm in Whittier.
 
 [03:21:14] Art Bell:  
 Yes, sir.
@@ -4894,13 +4971,13 @@ KABC.
 Of course.
 
 [03:21:16] Caller 78:  
-And I worked the San Pedro woman scenario for 13 years, building the spectrum out there in the city of Los Angeles.
+And I worked in the San Pedro, Wilmington area for 13 years, building inspector out there in the city of Los Angeles.
 
 [03:21:24] Art Bell:  
 Yes, sir.
 
 [03:21:24] Caller 78:  
-And we're on that more or less a flight pattern from the the the airplanes are coming from the east, and and I was just wondering if somebody doesn't have a rule, very embarrassed about losing a a car off of one of these airplanes in that area. That's more or less where airplanes go in and out of.
+And we're on that more or less a flight pattern from the airplanes are coming from the east, and I was just wondering if somebody doesn't have a rule, very embarrassed about losing a car off of one of these airplanes in that area. That's more or less where airplanes go in and out of.
 
 [03:21:52] Art Bell:  
 Yeah, but I can't imagine why a car would be a plane.
@@ -4909,7 +4986,7 @@ Yeah, but I can't imagine why a car would be a plane.
 Shipping it.
 
 [03:21:57] Art Bell:  
-Shipping it.
+Shipping it?
 
 [03:21:59] Caller 78:  
 Yeah.
@@ -4918,28 +4995,25 @@ Yeah.
 Well, they're not supposed to fall out of airplanes.
 
 [03:22:02] Caller 78:  
-No,
+No.
 
 [03:22:03] Art Bell:  
 Very bad. Very bad for them. Very bad.
 
 [03:22:07] Caller 78:  
-That's a real interesting area at Wilmington San Pedro Harbor. It's a it's a beautiful area. It's very interesting.
+That's a real interesting area at Wilmington San Pedro Harbor. It's a beautiful area. It's very interesting.
 
 [03:22:17] Art Bell:  
 Well, we're going to find out more about this.
 
 [03:22:19] Caller 78:  
-Hey, we're going to Mexico for two.
+Hey, where are you going in Mexico? For two?
 
 [03:22:22] Art Bell:  
 I'd rather not say.
 
-[03:22:23] Caller 78:  
-I'm
-
 [03:22:23] Art Bell:  
-Not. Undisclosed locations.
+I mean, undisclosed locations.
 
 [03:22:25] Caller 78:  
 Yeah, that's good. Enjoy it.
@@ -4948,7 +5022,7 @@ Yeah, that's good. Enjoy it.
 All right, thank you. Take care.
 
 [03:22:31] Art Bell:  
-Take care. I I don't know what you said. I don't speak Spanish, but I appreciate the sentiment. I think. West of the Rockies, you're on the air. Hello.
+Take care. I don't know what you said. I don't speak Spanish, but I appreciate the sentiment. I think. West of the Rockies, you're on the air. Hello.
 
 [03:22:40] Caller 79:  
 Hi, Art. Good morning.
@@ -4957,10 +5031,10 @@ Hi, Art. Good morning.
 Good morning.
 
 [03:22:42] Caller 79:  
-I wonder if someone around the Portland area would call in with an answer for me. I understand there they're paying bounty for squawfish, and here in Western Colorado, we just spent one million dollars last summer to build a fish ladder for squawfish. You making?
+I wonder if someone around the Portland area would call in with an answer for me. I understand there they're paying bounty for squawfish, and here in Western Colorado, we just spent $1 million last summer to build a fish ladder for squawfish. You making?
 
 [03:23:03] Art Bell:  
-You making? I understand what you're saying. A fish ladder to save them, and they're paying bounty for it in in Portland.
+You making? I understand what you're saying. A fish ladder to save them, and they're paying bounty for it in Portland?
 
 [03:23:09] Caller 79:  
 Yes.
@@ -4969,7 +5043,7 @@ Yes.
 Why would they pay bounty for a fish?
 
 [03:23:13] Caller 79:  
-That's what I'm anxious to know, and and I think you know we're shelling out money on both ends here, for the federal government, the environmentalists are. So I wonder if somebody in that area has an answer to that.
+That's what I'm anxious to know, and I think you know we're shelling out money on both ends here, for the federal government, the environmentalists are. So I wonder if somebody in that area has an answer to that.
 
 [03:23:28] Art Bell:  
 Well, we'll ask. We'll ask.
@@ -4978,10 +5052,10 @@ Well, we'll ask. We'll ask.
 Thank you so much. Have a nice vacation.
 
 [03:23:33] Art Bell:  
-Thank you. We will ask. I have no idea. Think of all the money you could make though. Trap them at the top of the ladder, send them to Portland, and sell them. Wildcard line, you're on the air.
+Thank you. We will ask. I have no idea. Think of all the money you could make though. Trap them at the top of the ladder, send them to Portland, and sell them. Wildcard line, you're on the air. Hi.
 
 [03:23:45] Caller 80 (Don):  
-Hi. Hi, Art. It's Don in Birmingham, Alabama. I want to wish you a good vacation.
+Hi, Art. It's Don in Birmingham, Alabama. I want to wish you a good vacation.
 
 [03:23:51] Art Bell:  
 Thank you.
@@ -4990,7 +5064,7 @@ Thank you.
 Hello to your mother. And did you ever find out the name of that song that you close out with?
 
 [03:23:59] Art Bell:  
-No. isn't that horrible? I did not. I'm sorry. I think it's from *Apurimac One*.
+No. Isn't that horrible? I did not. I'm sorry. I think it's from *Apurimac One*.
 
 [03:24:07] Caller 80 (Don):  
 Who?
@@ -5011,7 +5085,7 @@ Well, I'm a former Marine, and I know the bloodline you come from, and I think i
 Well, thank you.
 
 [03:24:33] Caller 80 (Don):  
-With the site background, I'm sure you're going to stay on top of it.
+With a psych background, I'm sure you're going to stay on top of it.
 
 [03:24:37] Art Bell:  
 Well, I'll certainly see what I can do.
@@ -5020,16 +5094,13 @@ Well, I'll certainly see what I can do.
 And I've been through Pahrump on my way to Death Valley to run a hundred mile marathon back in ' 88. Back then it was like less than five thousand people. I know it's up to around twenty-eight thousand.
 
 [03:24:53] Art Bell:  
-Twenty twenty-three thousand, according to the newspaper last week.
+23,000, according to the newspaper last week.
 
 [03:24:56] Caller 80 (Don):  
 Well, that's quite a bit of growth.
 
-[03:24:58] Caller 80 (Don):  
-Yeah,
-
-[03:24:59] Art Bell:  
-We have
+[03:24:58] Art Bell:  
+Yeah, we have.
 
 [03:25:00] Caller 80 (Don):  
 Still pretty rural, though, huh?
@@ -5038,64 +5109,64 @@ Still pretty rural, though, huh?
 Yes, and it will be for some time. I mean, this valley is about twice the size of the Las Vegas Valley, where there are a million people.
 
 [03:25:10] Caller 80 (Don):  
-Yeah, you said a well water, though, huh?
+Yeah, you said well water, though, huh?
 
 [03:25:13] Art Bell:  
 Yes.
 
 [03:25:15] Caller 80 (Don):  
-I thought they have don't they have a water supply in that town?
+I thought they have- don't they have a water supply in that town?
 
 [03:25:18] Art Bell:  
-Yes, under the ground, sir. We have one of the largest underground aquifers in the whole U.S. You dig down about thirty feet and hit water. Oh. Oh.
+Yes, under the ground, sir. We have one of the largest underground aquifers in the whole U.S. You dig down about 30 feet and hit water.
 
 [03:25:27] Caller 80 (Don):  
-Yeah.
+Oh. Oh. Yeah.
 
 [03:25:28] Art Bell:  
 Yeah.
 
 [03:25:29] Caller 80 (Don):  
-Sounds
+Sounds good.
 
 [03:25:30] Art Bell:  
-It is good. It's delicious. You could bottle it and sell it. West of the Rockies, you're on the air. Ma
+It is good. It's delicious. You could bottle it and sell it. West of the Rockies, you're on the air.
 
-[03:25:35] Caller 81:  
-Bell, the Italian stallion, with the answer that woman for the squawfish.
+[03:25:35] Caller 81 (Italian Stallion):  
+Art Bell, the Italian Stallion, with the answer for that woman for the squawfish.
 
 [03:25:40] Art Bell:  
 Oh yeah, what's going on?
 
-[03:25:42] Caller 81:  
+[03:25:42] Caller 81 (Italian Stallion):  
 Well, a few years ago, they what was going on was the squawfish was eating all the salmon and steelhead eggs.
 
 [03:25:49] Art Bell:  
 Oh.
 
-[03:25:50] Caller 81:  
+[03:25:50] Caller 81 (Italian Stallion):  
 And we have plenty of salmon up here and steelhead, which is plentiful, and they're eating and destroying all the habitats. So we that they're actually a predator fish, and that's why they were given at least I think a couple summers ago they were given about five bucks a for a fish for a squawfish.
 
 [03:26:10] Art Bell:  
 Boy, what a racket! You just go out there where they've got the fish ladder to save the squawfish.
 
-[03:26:14] Caller 81:  
-Yeah, a lot of fishermen were making three or four thousand dollars in two or three months.
+[03:26:14] Caller 81 (Italian Stallion):  
+Yeah, a lot of fishermen were making $3,000 or $4,000 in two or three months.
 
 [03:26:19] Art Bell:  
 No kidding.
 
-[03:26:20] Caller 81:  
-Yeah, so those were really good fishermen, but but that's all I wanted to say. And have a good vacation.
+[03:26:20] Caller 81 (Italian Stallion):  
+Yeah, so those were really good fishermen, but that's all I wanted to say. And have a good vacation.
 
 [03:26:27] Art Bell:  
 Thank you. Short though it's going to be, I'm hoping it will be a good one indeed. Yeah, you could. Seems like instead of killing them, since they're rare and apparently wanted in in Colorado, why not why not catch them in Portland and send them to Colorado? No, that wouldn't work because people catch them in Portland, turn them in for the money. I guess so. East of the Rockies, you're on the air. Hi.
 
 [03:26:58] Caller 82:  
-Good morning, Lord.
+Good morning, Art.
 
 [03:26:59] Art Bell:  
-Good morning, Art.
+Good morning.
 
 [03:27:00] Caller 82:  
 Good morning. I want to ask a question. In 1959 and 60, I was restricted to the island of Guam by the Navy. I drove a crash truck there. In mid-afternoon one day, I was sitting on the flight line, and I had a CB on the truck. And I caught a radio station, probably the strongest at that time, from Del Rio, Texas. I don't I don't recall the call letters. They always come on at nighttime when I was in the states. And it came over just as clear as an art bell, you know, at two o'clock in the afternoon.
@@ -5103,14 +5174,11 @@ Good morning. I want to ask a question. In 1959 and 60, I was restricted to the 
 [03:27:42] Art Bell:  
 Really?
 
-[03:27:43] Unknown Speaker 23:  
-Yeah.
-
 [03:27:43] Caller 82:  
-Yeah, on Guam, and that was that's a long way. That was my question was, what direction this radio signals travel with the air, or from east to west?
+Yeah. Yeah, on Guam, and that was- that's a long way. That was- my question was, what direction does radio signals travel with the air, or from east to west?
 
 [03:27:58] Art Bell:  
-Well, that's a very difficult question to answer. But listen on the air. Radio signals propagate at night by the ionosphere. In other words, they bounce off the ionosphere. But how you would possibly receive something at two o'clock in the afternoon down on the standard broadcast band is totally beyond me. Particularly out to Guam, that doesn't make sense. Now there are strange conditions, but that one it really is strange. So I I can't tell you how that propagation could have occurred. I have no idea. With regard to directionality, that varies. Some stations are directional, with varying schemes. Other stations are non-directional and broadcast equally in all directions. It just depends. But two o'clock in the afternoon from Del Rio to Guam, even with all that salt water for the assistance of propagation, I don't think so. But anything could be. West of the Rockies, you're on the air.
+Well, that's a very difficult question to answer. But listen on the air. Radio signals propagate at night by the ionosphere. In other words, they bounce off the ionosphere. But how you would possibly receive something at 2 o'clock in the afternoon down on the standard broadcast band is totally beyond me. Particularly out to Guam, that doesn't make sense. Now there are strange conditions, but that one it really is strange. So I can't tell you how that propagation could have occurred. I have no idea. With regard to directionality, that varies. Some stations are directional, with varying schemes. Other stations are non-directional and broadcast equally in all directions. It just depends. But 2 o'clock in the afternoon from Del Rio to Guam, even with all that salt water for the assistance of propagation, I don't think so. But anything could be. West of the Rockies, you're on the air.
 
 [03:29:04] Caller 83 (Robert):  
 Good morning, Mr. Bell.
@@ -5149,7 +5217,7 @@ And I wanted to suggest that when you go to Mexico, to take a pair of binoculars
 Oh, I'm way ahead of you.
 
 [03:29:37] Caller 83 (Robert):  
-Oh, okay. You're not taking your your telescope, are you?
+Oh, okay. You're not taking your telescope, are you?
 
 [03:29:42] Art Bell:  
 Ah, no.
@@ -5170,7 +5238,7 @@ Yes.
 You have a lot of interesting listeners, and I've been told from good authority that you have many listeners from the Federation of the Galactic Federation, and if you were to say something in recognition of them,
 
 [03:30:09] Art Bell:  
-Well, I do. I mean, I say goodnight cosmos.
+Well, I do. I mean, I say, "Goodnight, cosmos."
 
 [03:30:11] Caller 83 (Robert):  
 Oh, you do.
@@ -5182,16 +5250,16 @@ Got to cover the Galactic Federation.
 Oh well, you may have many interesting listeners that someday they may give you a gesture of appreciation of your show. And the last thing I want to touch on, truth or trash, you may find my story someday interesting if I get on the program to tell it because I'm the gold miner from Area 51.
 
 [03:30:35] Art Bell:  
-Oh, that's intriguing. All right, well
+Oh, that's intriguing. All right, well, I'll look forward to that.
 
 [03:30:37] Caller 83 (Robert):  
-I'll look forward to that. I hope some evening I can get through, and I wish you a very pleasant trip, sir. Look forward to your return and hearing about it.
+I hope some evening I can get through, and I wish you a very pleasant trip, sir. I look forward to your return and hearing about it.
 
 [03:30:45] Art Bell:  
 Thank you and take care. A wildcard line, you're on the air. Good morning.
 
 [03:30:49] Caller 84 (Kevin):  
-Hey Art, Kevin Smackula, how are you?
+Hey, Art. Kevin, Temecula. How are you?
 
 [03:30:51] Art Bell:  
 I'm fine.
@@ -5203,7 +5271,7 @@ Hey, with the major now, can I let us know if he finds Taylor?
 Obviously.
 
 [03:30:58] Caller 84 (Kevin):  
-Well, he said ten days. When was that program?
+Well, he said 10 days. When was that program?
 
 [03:31:01] Art Bell:  
 Mmm, about three or four days ago.
@@ -5218,10 +5286,10 @@ Well, of course.
 Okay, Art, I'm just checking. Don't get upset.
 
 [03:31:11] Art Bell:  
-I'm not upset. I'm in the best mood I could possibly be, Art.
+I'm not upset. I'm in the best mood I could possibly be.
 
 [03:31:14] Caller 84 (Kevin):  
-Hey, has he ever remotely seen Bigfoot?
+I bet you are. Hey, has he ever remote viewed Bigfoot?
 
 [03:31:19] Art Bell:  
 I've never asked.
@@ -5230,10 +5298,16 @@ I've never asked.
 Okay, you got to ask him that.
 
 [03:31:21] Art Bell:  
-I do.
+I do?
 
 [03:31:22] Caller 84 (Kevin):  
-Yeah. Okay. Please. All right. Okay, Art. Thanks. Have a good time.
+Yeah. Okay. Please.
+
+[03:31:24] Art Bell:  
+All right.
+
+[03:31:25] Caller 84 (Kevin):  
+Okay, Art. Thanks. Have a good time.
 
 [03:31:27] Art Bell:  
 Thank you. See you later. First time caller line, you're on the air. Hello.
@@ -5263,19 +5337,19 @@ This is JT from KABC.
 Yes, sir. JT, KABC.
 
 [03:31:41] Caller 85 (JT):  
-Yeah, I was appreciating your interview with Adrianne on Thursday.
+Yeah, I was appreciating your interview with Major Dames on Thursday.
 
 [03:31:46] Art Bell:  
 Ah, yes.
 
 [03:31:46] Caller 85 (JT):  
-Yeah, I had to. Only got a couple hours sleep. I had to stand in line for Star Wars the next day.
+Yeah, I had to. Only got a couple hours' sleep. I had to stand in line for *Star Wars* the next day.
 
 [03:31:52] Caller 85 (JT):  
 By the way, did you get a chance to see that?
 
 [03:31:54] Art Bell:  
-Well, of course I've seen Star Wars many times. If you're talking about the new, new improved version.
+Well, of course I've seen *Star Wars* many times. If you're talking about the new improved version-
 
 [03:32:00] Caller 85 (JT):  
 Yeah.
@@ -5320,7 +5394,7 @@ Who knows? I mean, it's a thought.
 Right.
 
 [03:32:42] Art Bell:  
-Maybe I will when I go to check out the pyramids. October one. I can't wait. West of the Rockies, you're on the air. Hello.
+Maybe I will when I go to check out the pyramids. October 1. I can't wait. West of the Rockies, you're on the air. Hello.
 
 [03:32:50] Caller 86 (Rick):  
 Yes. Good morning, Art.
@@ -5335,13 +5409,19 @@ Yes, Rick from Glendale, California.
 Glendale, and again, KABC Country. Yes, sir.
 
 [03:32:57] Caller 86 (Rick):  
-Yes. Just wanted to wish you a a wonderful trip there. I realize we're just about to end the program.
+Yes. Just wanted to wish you a wonderful trip there. I realize we're just about to end the program.
 
 [03:33:04] Art Bell:  
-Yes, as a matter of fact,
+Yes, as a matter of fact, you're going to end it.
 
-[03:33:05] Caller 86 (Rick):  
-You're going to end it.
+[03:33:06] Caller 86 (Rick):  
+Yes, just right now.
 
-[03:33:06] Art Bell:  
-Yes, just right now. So from the Southland and from Glendale, California to Canada and to the cosmos and all around the world. Good night. Well, good night and to the Galactic Federation specifically, all of you guys and gals. Not sure if that's proper. Good night. Anyway, to all of you everywhere, good night. See you in a few days. Off to Mexico. Back shortly. Won't be a long one. Take care. Good night.
+[03:33:09] Art Bell:  
+So, from the Southland-
+
+[03:33:11] Caller 86 (Rick):  
+And from Glendale, California to Canada and to the cosmos and all around the world. Good night.
+
+[03:33:19] Art Bell:  
+Well, good night and to the Galactic Federation specifically, all of you guys and gals. Not sure if that's proper. Good night. Anyway, to all of you everywhere, good night. See you in a few days. Off to Mexico. Back shortly. Won't be a long one. Take care. Good night.
