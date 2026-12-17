@@ -1043,7 +1043,10 @@ All right, Professor, hold it right there, Professor Emeritus Jim Deardorff. His
 The Kingdom of Nye. You're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [01:20:00] Art Bell:  
-It sure is, and this is Dreamland. Good evening. My guest is Professor Emeritus Jim Deardorff. He's here talking about his research in his book Celestial Teachings, and we'll get back to the professor in just a moment. All right, back now to Professor Deardorff. Professor, are you there?
+It sure is, and this is Dreamland. Good evening. My guest is Professor Emeritus Jim Deardorff. He's here talking about his research in his book Celestial Teachings, and we'll get back to the professor in just a moment.
+
+[01:20:17] Art Bell:  
+All right, back now to Professor Deardorff. Professor, are you there?
 
 [01:20:21] James W. Deardorff:  
 Yes. Hello.
