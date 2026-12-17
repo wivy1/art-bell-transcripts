@@ -164,7 +164,7 @@ The more one studies histories and see the connections of things, the changes in
 Sure,
 
 [00:16:55] Patch Adams:  
-It's just that the media and the attention that the '60s had is that it looked like it was a big movement, even though there were movements. There are always movements going on. A parallel course with the traditional history is a whole history of people trying something else and trying to make something.
+It's just that the media and the attention that the '60s had is that it looked like it was a big movement, even though there were movements. There are always movements going on. A parallel course with the traditional history is a whole history of people trying something else and trying to make something else.
 
 [00:17:14] Art Bell:  
 Are there really movements going on all the time? What's going on right now?
@@ -620,7 +620,7 @@ Involuntary psychiatric commitments, forced electric shock, forced medication. T
 How were you treated?
 
 [00:48:03] Patch Adams:  
-Well, I was medicated first of all, and not talked with. It was pretty infantile, and I was not a forced psychiatric forced admission. I admitted myself. I was suicidal. But there are tremendous numbers of people who are. I worked eight years at St. Elizabeths Hospital, which was the only federal mental hospital, and I definitely saw forced psychiatry there. And I want to read a statement of my friend Rodney Yoder, who's in Illinois? Who his story? I've not met him in person, but we've exchanged many, many, many letters, numbering in the hundreds of pages. I know certainly as he is very intelligently, desperately trying to find freedom from his forced incarceration by people who are abusing our profession to keep this man in prison. I'm going to read a statement. I talked with him last night, and I asked him to fax me a statement. I am Rodney Yoder. For ten years, I have been confined to an insane asylum in Illinois, as a retaliation for suing a lawsuit against a state official for making repeated complaints about my incarceration and for speaking and writing against forced psychiatry. At present, mine is the most controversial case of madhouse incarceration in the U.S., and experts from around the U.S. have volunteered to testify the upcoming trial on my captors' petition seeking my continued confinement. Among those who volunteered to testify is clown and physician Patch Adams. Patch has helped me to garner the medical, the media and press coverage needed to ensure that I receive a fair trial before an impartial judge and jury. Information about me and my plight, and regarding psychiatric oppression, generally may be viewed at `www.stopshrinks.org`. That's `www.stopshrinks.org`, or many other great websites linked to it. It goes on to say some other things. I'm not sure that's germane.
+Well, I was medicated first of all, and not talked with. It was pretty infantile, and I was not a forced psychiatric forced admission. I admitted myself. I was suicidal. But there are tremendous numbers of people who are. I worked eight years at St. Elizabeths Hospital, which was the only federal mental hospital, and I definitely saw forced psychiatry there. And I want to read a statement of my friend Rodney Yoder, who's in Illinois? Who his story? I've not met him in person, but we've exchanged many, many, many letters, numbering in the hundreds of pages. I know certainly as he is very intelligently, desperately trying to find freedom from his forced incarceration by people who are abusing our profession to keep this man in prison. I'm going to read a statement. I talked with him last night, and I asked him to fax me a statement. I am Rodney Yoder. For ten years, I have been confined to an insane asylum in Illinois, as a retaliation for suing a lawsuit against a state official for making repeated complaints about my incarceration and for speaking and writing against forced psychiatry. At present, mine is the most controversial case of madhouse incarceration in the U.S., and experts from around the U.S. have volunteered to testify the upcoming trial on my captors' petition seeking my continued confinement. Among those who volunteered to testify is clown and physician Patch Adams. Patch has helped me to garner the medical, the media and press coverage needed to ensure that I receive a fair trial before an impartial judge and jury. Information about me and my plight, and regarding psychiatric oppression, generally may be viewed at `www.stopshrinks.org`. That's `www.stopshrinks.org`. There are many other great websites linked to it. It goes on to say some other things. I'm not sure that's germane.
 
 [00:50:43] Art Bell:  
 Okay.
@@ -632,7 +632,7 @@ Right here, what I what I'd like the listener to do is to remember the name and 
 Do you have a link to him on your page also?
 
 [00:51:21] Patch Adams:  
-I all I see is it says here information about me and my plight can be at this `www.stopshrink.org` and so I'm hoping because I know Rodney's listening I'm hoping that he'll make sure there's a way for people who are willing to write him a letter or to be part of his team maybe the people in Illinois willing to go to bat for him. I like to also tell the listening audience that going to bat for people, just put yourself in their shoes. I don't know Rodney, but he wrote me and then he told me a story, and now I care about Rodney. This is not the first media experience I've had. This is, in a way, maybe a microcosm of the medicine that we offer. Here is a man in another state who, because of an unconnected and certainly not a mental problem, ended up in a incarceration, and then because of his behavior, wanted to put him away, and he's been put away for now up to a decade, and man, do we need? As he screams and tears for me, he says, " Patch, I could be here the rest of my life."
+I all I see is it says here information about me and my plight can be at this `www.stopshrink.org` and so I'm hoping because I know Rodney's listening I'm hoping that he'll make sure there's a way for people who are willing to write him a letter or to be part of his team maybe the people in Illinois willing to go to bat for him. I like to also tell the listening audience that going to bat for people, just put yourself in their shoes. I don't know Rodney, but he wrote me and then he told me a story, and now I care about Rodney. This is not the first media experience I've had. This is, in a way, maybe a microcosm of the medicine that we offer. Here is a man in another state who, because of an unconnected and certainly not a mental problem, ended up in a incarceration, and then because of his behavior, wanted to put him away, and he's been put away for now up to a decade, and man, do we need? As he screams in tears for me, he says, " Patch, I could be here the rest of my life."
 
 [00:52:44] Art Bell:  
 Right,
@@ -686,7 +686,7 @@ Maybe that we would surround them with people saying "I love you."
 Some of these criminals are going to be mentally unstable, and so how would you separate them from?
 
 [00:55:33] Patch Adams:  
-I'm not. You're trying to talk me into saying that that is a scenario, and I'm saying that you haven't convinced me. There's a scenario. You know, if we celebrated eccentrics, if we celebrated difference and diversity,
+I'm not. You're trying to talk me into saying that that is a scenario, and I'm saying that you haven't convinced me there's a scenario. You know, if we celebrated eccentrics, if we celebrated difference and diversity,
 
 [00:55:46] Art Bell:  
 Yes,
@@ -716,7 +716,7 @@ It's probably the worst label you can give a human being, and it actually doesn'
 Well, you were suicidal, right?
 
 [00:57:48] Patch Adams:  
-Hey, I was psychopath for a couple of years after my mental hospitalization. Now I wish people would call me.
+Hey, I was psychopath for a couple of years after my mental hospitalization. Now I wish people would call me psychopath.
 
 [00:57:53] Art Bell:  
 But you said you were suicidal.
@@ -908,7 +908,7 @@ No, no, of course not.
 You never got sued. Now, see that that really backs up what you're saying. You're saying malpractice is all baloney. The whole malpractice system.
 
 [01:11:02] Patch Adams:  
-I made millions of mistakes as a doctor. Was never sued.
+I made millions of mistakes as a doctor. I was never sued.
 
 [01:11:05] Art Bell:  
 Never sued.
