@@ -529,13 +529,13 @@ Is that the the one of the three vectors of overlapping magnetic fields is is op
 Well, I don't know that it said anything to me, but it sounds like if it's true that somebody's going to come and see you pretty soon with a suit on, Stan. I'm at the bottom of the hour, so hold on, down under there. All right. That's Stan Deyo in Perth, Australia. We'll come back and do another half hour with your questions.
 
 [01:03:25] Art Bell:  
-Good morning from the High Desert. I'm Art Bell. I have a very special guest on the line, all the way from Perth, Australia. His name is Stan Deyo. He's got a lot of very incredible things to say, and in just a moment, we're going to get back to him. I must tell you, I'm getting faxes at at a rate that I couldn't possibly handle. Just a couple of them for you, Stan. Are you there?
+Good morning from the High Desert. I'm Art Bell. I have a very special guest on the line, all the way from Perth, Australia. His name is Stan Deyo. He's got a lot of very incredible things to say, and in just a moment, we're going to get back to him. I must tell you, I'm getting faxes at a rate that I couldn't possibly handle. Just a couple of them for you, Stan. Are you there?
 
 [01:03:57] Stan Deyo:  
 Yes, I am.
 
 [01:03:57] Art Bell:  
-Back to Perth, Australia. All right. Here is one fax. Hello, Art. Like your guest, I know of him. I was in a group that designed the simulators, disk simulators. Signed anonymous with no fax header. Does that sound right to you?
+Back to Perth, Australia. All right. Here is one fax. "Hello, Art. Like your guest, I know of him. I was in a group that designed the simulators, disk simulators." Signed anonymous with no fax header. Does that sound right to you?
 
 [01:04:16] Stan Deyo:  
 Well, what can I say? I don't know who it could have been. Certainly, I have a couple people in mind, but I don't know that they would do a thing like that over the air. I mean, anyway.
@@ -547,10 +547,10 @@ I understand. Well, they signed it anonymous, and there's no way I could trace i
 Well, might be somebody just trying to have a bit of fun.
 
 [01:04:35] Art Bell:  
-Yeah, well, maybe. Then there's hi, Art. Please continue to prompt your guest on the things that we may not want to know. Thanks, Jeff in Las Vegas.
+Yeah, well, maybe. Then there's "Hi, Art. Please continue to prompt your guest on the things that we may not want to know. Thanks, Jeff in Las Vegas."
 
 [01:04:43] Stan Deyo:  
-Okay. All right. Well, look, can I can I go for it here?
+Okay. All right. Well, look, can I go for it here?
 
 [01:04:49] Art Bell:  
 Go for it.
@@ -559,7 +559,7 @@ Go for it.
 Okay, Art. Disregarding my history with the government and the flying disc research and all that kind of stuff, if you just start back probably 18 years ago when I started researching why things were being covered up and what was really happening behind the scenes in the world in various areas, I came across some Christian folk and some Jewish folks, some rabbis and things that I studied with, and what has amazed me over the last 18 years is that my my scientific research has shown that it is very probable, almost immediately, that things that these prophecies have been talking about will be happening to our planet. And to give you an example of this, I mean, what I'm going to tell you about, I can see happening from scientific evidence in our next decade sometime. Massive earthquake increases in diverse places all over the planet. A comet hitting the Earth in the oceans and polluting the water and a lot of the the rivers in around the area and killing a lot of sea life and marine travelers at the time. The Earth actually rocking on its axis, possibly shifting its magnetic polar orientation at the moment, the sun actually going dark either from a dark cloud or dust cloud coming in between it and us, or from the sun emitting particles in the solar wind, which is certainly okay at the moment, but could become unstable. All of these things are mentioned in Christian and Nostradamus and various other prophecies. Mother Shipton in England, as you would have seen possibly if you read Nexus magazine in the states.
 
 [01:06:26] Art Bell:  
-Yes, well, what bothers me, what unnerves me terribly, is that I hear it from Gordon Michael Scallion, I hear it from others who would call themselves prophets or visionaries or intuitives or whatever doesn't matter, it's just a name, and then I hear it from people like you, who are basing it not so much on a prophecy or of any sort, biblical or otherwise, but scientific scientific evidence.
+Yes, well, what bothers me, what unnerves me terribly, is that I hear it from Gordon Michael Scallion, I hear it from others who would call themselves prophets or visionaries or intuitives or whatever doesn't matter, it's just a name, and then I hear it from people like you, who are basing it not so much on a prophecy or of any sort, biblical or otherwise, but scientific evidence.
 
 [01:06:54] Stan Deyo:  
 I know, and believe me, our people can interpret scientifically data in about a zillion different ways. I have tried to be as objective about as I can. I hate being labeled a prophet or something like that, but I cannot ignore the increase and all the disasters. It has happened as we thought it would so far, and I am concerned that people will not understand what the whole thing is about on the planet before it gets them. That's why I wrote the books. You know, I've tried to explain a lot more. In fact, a lot of the questions that are being answered or asked over the air.
@@ -709,10 +709,10 @@ Okay, thank you. If I understand correctly what you said, the the government's p
 No, I'm sorry. I certainly can't.
 
 [01:16:32] Stan Deyo:  
-Sorry, it it slipped my.
+Sorry, it slipped my mind.
 
 [01:16:33] Art Bell:  
-That one floated away. That was a tough answer. Hi, Art, chilling, very chilling. Would you spell Stan's last name? It is D E Y O. And you mentioned that you've got a what a a website, Stan?
+That one floated away. That was a tough answer. "Hi, Art, chilling, very chilling. Would you spell Stan's last name?" It is D-E-Y-O. And you mentioned that you've got a what a website, Stan?
 
 [01:16:50] Stan Deyo:  
 Not yet. I have a an email. I do. Do we give him that or not?
@@ -721,10 +721,10 @@ Not yet. I have a an email. I do. Do we give him that or not?
 Yeah, if you want to give an email address there in Perth, Australia, go ahead.
 
 [01:17:00] Stan Deyo:  
-All right. It's one word. S T A N D E Y O at sign i i n e t period n e t period
+All right. It's one word. S-T-A-N-D-E-Y-O at sign I-I-N-E-T period N-E-T period A-U.
 
 [01:17:15] Art Bell:  
-The end?
+A-U at the end?
 
 [01:17:16] Stan Deyo:  
 Yeah, that's for Australia.
@@ -751,10 +751,10 @@ Well, all right. So, how come you're not worried about being aced?
 I was in the beginning. I certainly I ran in this country when I broke with my controllers, and you know, grew a beard and used a couple of you know somewhat clever techniques to hide for a few months until I figured out how I was going to fight them. And then I came out and I published names. I I named names without any question about it. I named names and places and people, and to this day, I've never heard from them. They've gone to ground and tucked their tail between their legs because they don't want any publicity.
 
 [01:18:33] Art Bell:  
-So, in other words, in other words, they they figured once it's out, the best road is to leave you alone.
+So, in other words, in other words, they figured once it's out, the best road is to leave you alone.
 
 [01:18:40] Stan Deyo:  
-Either that, or to help me and perhaps feed me data that would steer me the the way they wanted to go. I don't know. I've I've been very aware of that possibility as well.
+Either that, or to help me and perhaps feed me data that would steer me the way they wanted to go. I don't know. I've been very aware of that possibility as well.
 
 [01:18:48] Art Bell:  
 All right, east of the Rockies, you're on the air with Stan Deyo in Perth, Australia.
