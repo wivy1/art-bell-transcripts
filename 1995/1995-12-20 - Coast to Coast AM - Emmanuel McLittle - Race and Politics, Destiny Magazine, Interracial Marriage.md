@@ -1093,7 +1093,13 @@ All right, ma'am.
 Thank you. Let me let me just say one other thing. Had you married a man of your own race, you may have been forced to deal with unresolved conflicts with your dad.
 
 [01:25:22] Caller 4:  
-Oh well, okay. I I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in in some of your responses, and and I, you know, I was I was just questioning that. Thank you, Art. I appreciate you allowing me the time. The best of luck to you, lady. Thank you, sir. Thank you.
+Oh well, okay. I I disagree with you, sir. And and I just I find a tremendous amount of personal paranoia around some of the things. I mean, that's I hear a tremendous amount of paranoia in in some of your responses, and and I, you know, I was I was just questioning that. Thank you, Art. I appreciate you allowing me the time.
+
+[01:25:46] Emmanuel McLittle:  
+The best of luck to you, lady.
+
+[01:25:47] Caller 4:  
+Thank you, sir. Thank you.
 
 [01:25:49] Art Bell:  
 You're welcome. So there are differences, and to some degree, Emmanuel, I I find you also overreactive to some of this. You know, overreacting to somebody.
