@@ -1188,11 +1188,11 @@ We've talked to a number of people. One of them is Frankie Rowe, who is a 12-yea
 Oh my!
 
 [01:17:58] Kevin Randle:  
-Now you you you could assume that maybe the 12-year-old misunderstood what she was being told by the military. She she overreacted to it. We've had it corroborated by other family members, but there are other civilians.
+Now you could assume that maybe the 12-year-old misunderstood what she was being told by the military. She she overreacted to it. We've had it corroborated by other family members, but there are other civilians.
 
 Glenn Dennis, the Roswell mortician, was told he'd be picking his bones out of the sand. Sheriff Wilcox's family. Sheriff Wilcox was told that if he talked about it, his family would be killed. One of the deputies that we found still alive said he wouldn't talk to us because he didn't want to get shot.
 
-So we can document through the testimony of the people involved that they they clearly were threatened. And and and it's absolutely correct. Why, if it's just a weather balloon, or even if it's a secret project, why are they threatening people with those kinds of dire consequences when other secrets have not been guarded with that kind of savagery?
+So we can document through the testimony of the people involved that they they clearly were threatened. And it's absolutely correct. Why, if it's just a weather balloon, or even if it's a secret project, why are they threatening people with those kinds of dire consequences when other secrets have not been guarded with that kind of savagery?
 
 [01:18:40] Art Bell:  
 Well, if if all of that is true and they were threatening to shoot people for looking into it, what makes you think you're not going to attract some lead?
