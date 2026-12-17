@@ -284,16 +284,16 @@ Yeah, and I read the book Disclosure, and I just wanted to see if you'd be able 
 All right. All right. I'd be more than glad to do that for you, and I'm sure we'll touch on it. It is something that Dr. Greer pounds on whenever he gets airtime, and that is the whole weapons in space issue. The fact that a you know it seems in his view, and I share this view with him, not really bright. If we are being visited, if there are things that traverse our airspace, it could be, you could make a pretty good case that shooting at them, you know, with missiles and stuff like that, would be an extremely ill-advised idea. And he's saying that's what we're doing, we're shooting at them. I don't think that's a good idea, not at all. Coming up in a moment, beginning of one of the wildest UFO programs you've ever heard. There is the first hour from the High Desert. I'm Art Bell, and this is Coast to Coast AM, moving through the night like a freight train.
 
 [00:42:41] Ross Mitchell:  
-Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:16] Art Bell:  
 Coming up in a moment, my main guest Whitley Strieber, along with him tonight, Dr. Roger Leir, Bill Hamilton, Linda Moulton Howe, and this is going to be one of the wildest nights you've ever moved through. This can be quite wild tonight. Believe me, one of the most amazing UFO stories ever told is about to be told. So it's going to be a real crasher. It's going to be one of those nights. Stay right where you are. Whitley Strieber hosts Dreamland on Saturdays. He is the number one best-selling author of the landmark horror novel, The Wolfen, and the million-copy bestseller Communion, Transformation, Confirmation. He's co-author of the New York Times bestseller The Coming Global Superstorm with me. We wrote that one. The Last Vampire, his sequel to The Hunger, has been sold to Sony Pictures for a major motion picture. His latest book, *Lilith's Dream: A Tale of the Vampire Life*, is to be released this month, October, by Pocket Books. Whitley, one of America's leading investigators of the unexplained phenomena, will share with us tonight some truly wild news stuff. A couple of things to cover with Whitley, and then we'll-I'm telling you-it's going to be a wild one tonight. Whitley, welcome.
 
 [00:44:40] Whitley Strieber:  
-Well, it's great to be here, and it's been too long since I've been on coast, and I'm really glad.
+Well, it's great to be here, and it's been too long since I've been on Coast, and I'm really glad to be here.
 
 [00:44:44] Art Bell:  
-It has been too long. You're down-you're down in San Antone, right?
+It has been too long. You're down in San Antone, right?
 
 [00:44:48] Whitley Strieber:  
 That's right.
@@ -314,7 +314,7 @@ Walk.
 Holy mackerel! You're really close. All right.
 
 [00:45:03] Whitley Strieber:  
-Right. Yeah. They built in a residential neighborhood, and
+Right. Yeah. They built in a residential neighborhood, and-
 
 [00:45:06] Art Bell:  
 Well, you better do well then. Come get you. All right. Hey, Whitley. Our book, The Coming- two things about The Coming Global Superstorm. One, I read an article, and they're coming out one after another after another.
@@ -359,10 +359,10 @@ And it's split in two,
 And split in two, and it's and but that's not really our issue. Our problem is this: as you will recall, the thing that triggers ice ages is the stopping or collapsing down from the north and up from the extreme south of ocean currents, and this is caused by the flowing of a tremendous amount of fresh water into the ocean.
 
 [00:47:11] Art Bell:  
-And they're measuring 20 percent salinity changes right now.
+And they're measuring 20% salinity changes right now.
 
 [00:47:14] Whitley Strieber:  
-Right now, the very kind of salinity changes that caused this to happen. Fifteen.
+Right now, the very kind of salinity changes that caused this to happen. 15%.
 
 [00:47:19] Art Bell:  
 They're also measuring a slowing of the currents. I mean, I like they're collapsing. All of this is incredible. And that being said, we have a movie coming out.
@@ -371,7 +371,7 @@ They're also measuring a slowing of the currents. I mean, I like they're collaps
 We have a huge movie coming.
 
 [00:47:31] Art Bell:  
-Huge movie coming out based on our book.
+A huge movie coming out based on our book.
 
 [00:47:34] Whitley Strieber:  
 Right. It is inspired by The Coming Global Superstorm. It's called The Day After Tomorrow. It's being made by Roland Emmerich, who made Independence Day and The Patriots.
@@ -383,7 +383,13 @@ And so it tells you what kind of class film it's going to be, folks.
 Very very big film. It's the talk of Hollywood right now. Actually, it's a.
 
 [00:47:53] Art Bell:  
-And so that's actually like underway, or either underway or about to be underway. No, no, it is underway. It's underway. It's filming now.
+And so that's actually like underway, or either underway or about to be underway?
+
+[00:47:57] Whitley Strieber:  
+No, no, it is underway. It's underway.
+
+[00:47:58] Art Bell:  
+It's filming now.
 
 [00:47:59] Whitley Strieber:  
 Super fast track movie filming right now, scheduled for release next July, and it is. I understand my manager also manages the screenplay writer Jeffrey Nachmanoff and one or two of the actors in the film, so I have a kind of an inside track on what's going on. As you know, those of us who do the writing of the books, once the film starts,
@@ -428,13 +434,13 @@ But it's going to be.
 I wouldn't do it unless they invited me and said, "Hey, Art, we really need you and Whitley. We need your advice on this."
 
 [00:49:16] Whitley Strieber:  
-Well, exactly. Then we'd do it. But these people-they're very, very skilled professionals at what they're doing, and they're doing their piece of this. So it should be incredible.
+Well, exactly. Then we'd do it. But these people-they're very, very skilled professionals at what they're doing, and they're doing their piece of this.
 
-[00:49:26] Art Bell:  
-It's going to be next July.
+[00:49:24] Art Bell:  
+So it should be incredible.
 
-[00:49:27] Whitley Strieber:  
-It's going to be a. It's a big movie. It's a big big summer movie.
+[00:49:26] Whitley Strieber:  
+It's going to be. Next July, it's going to be a-it's a big movie. It's a big, big summer movie.
 
 [00:49:31] Art Bell:  
 Yeah. Okay. All right. So we plugged that. I'm glad we did. I'm proud of that. Now we've got a lot coming up tonight, Whitley. You want to set up? You want to set up a little bit of what we're about to do?
@@ -464,10 +470,10 @@ It. I don't think it's a fake. I don't know who's making the crop circles, so I 
 Well, they go into some detail about this one on the Connector website, and I put that link up. And you know, Whitley, they say in there that this one, with regard to complexity, makes last year's look like a piker. And I just and nobody really understands how individuals, zillions of them, could sneak up on a hill doing something this precisely in a very short time. It just does none of it makes any sense.
 
 [00:51:23] Whitley Strieber:  
-It wasn't done by normal means. If it was done by human beings, whoever did it had to do it from above. And I think it is in effect contact. And there's something about it that I must say is creepy. It isn't yeah
+It wasn't done by normal means. If it was done by human beings, whoever did it had to do it from above. And I think it is in effect contact. And there's something about it that I must say is creepy. It isn't-
 
 [00:51:39] Art Bell:  
-Creepy
+Yeah, creepy.
 
 [00:51:40] Whitley Strieber:  
 Creepy. It's not the most pleasant looking thing you ever saw in your life.
@@ -506,10 +512,10 @@ But whatever it is,
 Or it's contact.
 
 [00:53:42] Whitley Strieber:  
-It's unfolding now. Something is changing. For example, when we talk to Roger Leir, the first part of the show is going to be first Roger Leir and then Bill Hamilton, both telling not about abduction experiences and contact experiences like we're used to hearing, but about contact between professionals and aliens on different levels. Professionals,
+It's unfolding now. Something is changing. For example, when we talk to Roger Leir, the first part of the show is going to be first Roger Leir and then Bill Hamilton, both telling not about abduction experiences and contact experiences like we're used to hearing, but about contact between professionals and aliens on different levels.
 
 [00:54:08] Art Bell:  
-Let's narrow that down.
+Professionals. Let's narrow that down.
 
 [00:54:09] Whitley Strieber:  
 In the case of Leir, he's going to be talking about doctors in Brazil who treated an alien in a hospital. Now you would think, well, that is ridiculous.
@@ -554,7 +560,7 @@ Oh yes.
 Well, see, all of this is kind of edging in the. You know, I'm not so sure. I'm comfortable with this. No, not ET warm fuzzy little alien story anymore. It's not moving that way at all, in my opinion.
 
 [00:56:53] Whitley Strieber:  
-Well, you know, somebody who's out there like that. If there, if it is ETs, and they have come here over some vast distance. They're going to be tough, and they're going to be highly motivated for whatever it is they want to do. And
+Well, you know, somebody who's out there like that. If there, if it is ETs, and they have come here over some vast distance. They're going to be tough, and they're going to be highly motivated for whatever it is they want to do. And-
 
 [00:57:09] Art Bell:  
 And they're going to be have the technology to achieve whatever they want to achieve. But that's for sure.
@@ -584,10 +590,10 @@ And he said unequivocally, they are working on
 Yeah, well, they actually they did publicly admit it and then deny it. Always a bad move. I mean, to admit something and then later deny it. I mean, that's something worthy of the United States Air Force.
 
 [00:58:43] Whitley Strieber:  
-Right. Well, the fear here is that they will develop something or have already developed something, and it's not going to get into the public hands of the public. And the more we keep these crucial technologies secret, the more unpleasant our experience is going to be. Yeah, but
+Right. Well, the fear here is that they will develop something or have already developed something, and it's not going to get into the public hands of the public. And the more we keep these crucial technologies secret, the more unpleasant our experience is going to be.
 
 [00:59:02] Art Bell:  
-Whitley, we have to win wars, right? And if anti gravity would be something that, for example, you could hold for and then be sure of winning the next war, because there's always, always, always a next war, then it's not going to get public. I mean, if on the one hand you have the public over here and the next war over here, and you're weighing the two, I can assure you the next war wins.
+Yeah, but Whitley, we have to win wars, right? And if anti gravity would be something that, for example, you could hold for and then be sure of winning the next war, because there's always, always, always a next war, then it's not going to get public. I mean, if on the one hand you have the public over here and the next war over here, and you're weighing the two, I can assure you the next war wins.
 
 [00:59:29] Whitley Strieber:  
 You know, or you could make the same case for the internal combustion engine.
@@ -626,16 +632,22 @@ Right. I have on my website in the mind frame section under well, it's in the mi
 All right, Whitley, hold it. We'll come back and we'll talk with Dr. Roger Leir and do more of this in a moment. Yeah, I saw that STS video like a plasma bullet, and then things dart away like it was fired into space. Might have been a test, but the camera on the shuttle definitely stood by, zoomed in and waited for the test. It was just like plasma, right up out of the atmosphere and past the spacecraft. I'm Art Bell.
 
 [01:02:54] Ross Mitchell:  
-First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wild card line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:03:27] Art Bell:  
-My guests, Whitley Strieber, coming up. Doctor Roger Leir, buckle in. Doctor Roger Leir is the first person to ever remove an alien implant from human being. That's who Dr. Leir is. He's a podiatrist, and he's about to be on the air. In the meantime, we've got Whitley on a brand new telephone, sounding much better, right, Whitley?
+My guest, Whitley Strieber. Coming up, Doctor Roger Leir. Buckle in. Doctor Roger Leir is the first person to ever remove an alien implant from a human being. That's who Dr. Leir is. He's a podiatrist, and he's about to be on the air. In the meantime, we've got Whitley on a brand new telephone, sounding much better, right, Whitley?
 
 [01:03:54] Whitley Strieber:  
 Well, let's hope so.
 
 [01:03:55] Art Bell:  
-Yep, much better. Great. I can hear the timber of your full timber of your voice now. So, any more setting up, or do you want to bring Dr. Leir on?
+Yep, much better.
+
+[01:03:56] Whitley Strieber:  
+Great.
+
+[01:03:56] Art Bell:  
+I can hear the timbre of your-full timbre of your voice now. So, any more setting up, or do you want to bring Dr. Leir on?
 
 [01:04:04] Whitley Strieber:  
 No, let's go straight to Roger at this point.
@@ -662,10 +674,10 @@ Oh my gosh, probably a couple of years.
 Couple, yeah, not long at least.
 
 [01:04:23] Roger Leir:  
-I've been on Dreamland a few times, but
+I've been on Dreamland a few times, but-
 
 [01:04:26] Art Bell:  
-Not here,
+Not here.
 
 [01:04:27] Roger Leir:  
 Not there. You've had your problems, and we've all had ours.
@@ -689,7 +701,7 @@ Please.
 Number one, they said that when you stand in that formation, you have a feeling of becoming dizzy because there's so many elevations of height of the grain. It's like standing with your feet in the middle of a sea where the sea is waving back and forth in different you know heights. That that was one observation. The scientific data when I was there hadn't come in yet. Now whether Linda is privy to some of that or not, I don't know. But you'll probably find out.
 
 [01:05:33] Art Bell:  
-Get just a little away from your phone. You're hitting it a little hard. Okay. Okay. So better. Oh, much better. Thank you. So you've seen then the cropster. I mean, how do they hit you personally?
+Get just a little away from your phone. You're hitting it a little hard. Okay. Okay. So better. Oh, much better. Thank you. So you've seen, then, the crop circles. I mean, how do they hit you personally?
 
 [01:05:44] Roger Leir:  
 Well, there's some that are undoubtedly bogus. But looking at the scientific data that Dr. Levengood has done, there is no explanation for human science to be able to do that sort of thing, last I heard that they had pretty concrete evidence that the temperatures had reached 3,500 degrees centigrade. That's pretty hot.
@@ -713,7 +725,7 @@ Very strange.
 Actually impossible,
 
 [01:06:28] Whitley Strieber:  
-Except that it's the it's so fast that it actually it would incinerate it, but it just touches the surface.
+Except that it's so fast that it actually-it would incinerate it, but it just touches the surface.
 
 [01:06:36] Roger Leir:  
 Well, when you find the noses of bugs that are fried onto the crop, but themselves fried. Right. You know they find
@@ -728,7 +740,7 @@ You know, could that be weapons? If it's a weapons test, then somebody's screwin
 You can't find even using a military source. You can't find any logic in it. You know, why would they lay down a hundred meter configuration with such complexity?
 
 [01:07:18] Art Bell:  
-Why an obvious depiction of an alien creature? Why a message? You could imagine that to be yeses and noses, digital yeses and noses. You could imagine it be music or a voice track. You could imagine it to be anybody. Have any luck deciphering this?
+Why an obvious depiction of an alien creature? Why a message? You could imagine that to be yeses and noes, digital yeses and noes. You could imagine it to be music or a voice track. You could imagine it to be anybody. Have any luck deciphering this?
 
 [01:07:35] Roger Leir:  
 Well, yeah, you got being that you asked.
@@ -812,16 +824,16 @@ Six years.
 Six years after the event.
 
 [01:10:37] Roger Leir:  
-Now I try. I've been to Brazil numerous times, and I've tried to get there before, but for some reason I was never able to accomplish this. There was all sorts of rumors of persistent military presence keeping Americans out. People wouldn't talk. Building walls, shielding the areas so they weren't from public view anymore. But this time I did it, and so
+Now I try. I've been to Brazil numerous times, and I've tried to get there before, but for some reason I was never able to accomplish this. There was all sorts of rumors of persistent military presence keeping Americans out. People wouldn't talk. Building walls, shielding the areas so they weren't from public view anymore. But this time I did it, and-
 
 [01:11:02] Art Bell:  
-You went down there to investigate a specific case and talk to everybody involved. That kind of thing, right?
+So you went down there to investigate a specific case and talk to everybody involved. That kind of thing, right?
 
 [01:11:07] Roger Leir:  
 That's correct, and I was able on camera to interview a number of the witnesses in this case.
 
 [01:11:14] Art Bell:  
-Yeah, What happened?
+Yeah, what happened?
 
 [01:11:16] Roger Leir:  
 Well, amongst the people that I was able to interview, unfortunately not on camera, were some people who came forth, and I think it was because I was in the medical business that they decided they would talk. Now I had to swear to shield them from any possible repercussions because this is a '96 version of the 1947 Roswell case. These people were severely intimidated, so best to say, let's just call them medical personnel somewhere in Brazil that had something to do with the Varginha episode.
@@ -869,7 +881,7 @@ Yeah, I mean, like people die all the time.
 Yeah.
 
 [01:15:31] Roger Leir:  
-Yeah. Well, you know, if you if you'd been there, Art, and you'd seen these individuals and watched what was going on, this was like a comparison.
+Yeah. Well, you know, if you'd been there, Art, and you'd seen these individuals and watched what was going on, this was like a catharsis for them.
 
 [01:15:39] Art Bell:  
 Well, that's why I put it that way because, okay, so but yet they opened up anyway, and it was obvious they were opening up really in the first person, huh?
@@ -911,10 +923,10 @@ About three hours, three to four hours later, there were things that happened, a
 Again, remembering the fire department, so-called in Brazil, is the military, right?
 
 [01:21:14] Roger Leir:  
-Correct. Very important to understand that.
+Correct. It's part of the military.
 
 [01:21:17] Art Bell:  
-I think
+Very important to understand that, I think.
 
 [01:21:18] Roger Leir:  
 Right. Marines, Air Force, and so on. Their fire department is military. So they took this thing away, but it was not captured with a net because they said they never had a net, never will have a net. They use a thing on a pole, looks like a noose, and this is what they use to capture animals because that's one of the functions of the fire department,
@@ -974,13 +986,13 @@ As though you were touching scales.
 No, you weren't able to feel scales. Only you could see the outline of these reticulations.
 
 [01:27:31] Art Bell:  
-I got you. All right, I've got you. All right. Do you recall whether they said it felt? Describe the feeling as anything at all. I mean, was it? It felt
+I got you. All right, I've got you. All right. Do you recall whether they said it felt? Describe the feeling as anything at all. I mean, was it?
 
 [01:27:39] Roger Leir:  
-Smooth,
+It felt smooth.
 
 [01:27:40] Art Bell:  
-Like skin,
+Like skin?
 
 [01:27:41] Roger Leir:  
 Like skin.
@@ -1013,7 +1025,7 @@ So therefore, an opposing thumb wouldn't be necessary. The foot was kind of inte
 Wow!
 
 [01:30:28] Roger Leir:  
-And when the
+And when the-
 
 [01:30:29] Whitley Strieber:  
 This has a particular interest for Roger.
@@ -1205,7 +1217,7 @@ My pleasure, Art.
 Good night, and we'll be back with Whitley and Bill Hamilton coming up next from the High Desert. I'm Art Bell, and this is Coast. Good morning.
 
 [01:44:59] Ross Mitchell:  
-Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:45:33] Art Bell:  
 It is. My guest is Whitley Strieber, and if you found that last story was something, stick around because we've got another one just like it, in many ways, in terms of magnitude. Coming up with Bill Hamilton next. Once again, we plunge into the night. Here is Whitley Strieber coming up in a moment. Bill Hamilton. I'll let Whitley set it up a little bit. Whit.
@@ -1271,10 +1283,10 @@ A simulator. Now, the now the thing that was most amusing, at least initially, a
 God.
 
 [01:51:36] Bill Hamilton:  
-And the designation for this particular entity, he called J-Rod. That's a J hyphen- and he even presented a drawing of J-Rod, which was very peculiar, and it looked just like a typical gray with the dark eyes, but the gray was wearing a human man's collared shirt, and he stated that he had actually seen a J-Rod with this wearing this shirt, and
+And the designation for this particular entity, he called J-Rod. That's a J hyphen- and he even presented a drawing of J-Rod, which was very peculiar, and it looked just like a typical gray with the dark eyes, but the gray was wearing a human man's collared shirt, and he stated that he had actually seen a J-Rod with this wearing this shirt, and-
 
 [01:52:18] Art Bell:  
-Sounds like it sounds like a domesticated alien.
+Sounds like a domesticated alien.
 
 [01:52:20] Whitley Strieber:  
 Yeah, that's the most amazing image.
@@ -1391,10 +1403,10 @@ Well. I wasn't making an idle comment when I said there's a lot of that going ar
 Oh, I know it.
 
 [02:00:17] Art Bell:  
-I know you weren't. I wasn't being flippant.
+I wasn't being flippant.
 
 [02:00:19] Whitley Strieber:  
-I know you weren't. Absolutely not. But just know that that there is a tremendous amount of sacrifice going on behind the scenes, and this radio program is not to be taken lightly by anybody who hears it. This is a real communication that's going on. So you listen to Bill. Go on with his story.
+I know you weren't. Absolutely not. But just know that there is a tremendous amount of sacrifice going on behind the scenes, and this radio program is not to be taken lightly by anybody who hears it. This is a real communication that's going on. So you listen to Bill. Go on with his story.
 
 [02:00:40] Bill Hamilton:  
 Well, what I want to rapidly cover is the fact that what Dan did back in 1994-1995 was he worked in this Site 4 facility, level five, in which there was an environmental containment sphere, and J-Rod was inside the sphere, which had a slightly different atmospheric mix than our atmosphere, and he would have to don a an environmental suit. It had hose connections to it, and he would enter the sphere, and during the period of time that he worked on this entity known as J-Rod, he took up to about 275 tissue samples for examination, because as Dan put it, as a microbiologist, he had discovered that this being and his fellow beings were suffering from some kind of a backslide in their genetic makeup. That he was plagued with what they call a peripheral neuropathy, and the attempt of his team was to try to find a remedy for this neuropathy.
@@ -1438,7 +1450,7 @@ Yes, and I think what I would like to do now I usually don't do this, but I have
 [02:07:35] Whitley Strieber:  
 Bill, I just want to interrupt for a moment because I misstated Bill's website address.
 
-[02:07:42] Art Bell:  
+[02:07:42] Bill Hamilton:  
 Oh my!
 
 [02:07:44] Whitley Strieber:  
@@ -1544,13 +1556,13 @@ What a story!
 Yeah, what a story indeed.
 
 [02:19:44] Whitley Strieber:  
-You know, I want to, at this point, bring up the book, my new book, Lilith's Dream, because it's extremely relevant at this point. It is about a long journey through time, on behalf of the evolution of mankind. It is a dark and terrible journey taken by the Nordics that he alluded to, but as this begins to unfold more and more. We will learn more and more about its relationship to time, because the closer we come to an ability to move through time, the more this will focus, and the mysteries of close encounter will become clearer. So, people ask me, why do you write books, fiction like Lilith's Dream? Now, the reason is there is no other way to communicate the emotional impact that this has except through fiction.
+You know, I want to, at this point, bring up the book, my new book, Lilith's Dream, because it's extremely relevant at this point. It is about a long journey through time, on behalf of the evolution of mankind. It is a dark and terrible journey taken by the Nordics that he alluded to, but as this begins to unfold more and more. We will learn more and more about its relationship to time, because the closer we come to an ability to move through time, the more this will focus, and the mysteries of close encounter will become clearer. So, people ask me, why do you write books, fiction like Lilith's Dream? Now, the reason is there is no other way to communicate the emotional impact that this has except through fiction now.
 
 [02:20:55] Art Bell:  
-Now, so really, you're telling everybody as I read your new book, or for that matter, other books that you've written, you should read more into it.
+So really, you're telling everybody as they read your new book, or for that matter, other books that you've written, you should read more into it.
 
 [02:21:04] Whitley Strieber:  
-Yeah, you should see there is more there, and it's why I was why I wanted Bill to come to talk about time because the book is about this type of a journey, a journey through 5,000 years of time, and it ends at a point of tremendous promise, which is where we are now, with the emergence of a new ideation, a new evolution of mankind, and at the same time, we have two doors. We open one door, and there's a new mankind. We open another door, 2012. So.
+Yeah, you should see there is more there, and it's why I wanted Bill to come to talk about time because the book is about this type of a journey, a journey through 5,000 years of time, and it ends at a point of tremendous promise, which is where we are now, with the emergence of a new ideation, a new evolution of mankind, and at the same time, we have two doors. We open one door, and there's a new mankind. We open another door, 2012. So.
 
 [02:21:54] Bill Hamilton:  
 Yes, and one of the things that Dan seemed to stress when I asked him was the concept that these two natures that exist in us now that are joined separate into this these two different groups, and the J-Rod species takes with it the more material, more logical, more scientifically grounded nature, and the Nordic takes with him the more spiritual, the more high-minded nature.
@@ -1568,11 +1580,7 @@ Both occur.
 Ah,
 
 [02:22:47] Art Bell:  
-So that
-
-
-[02:22:51] Art Bell:  
-Okay, so that tells us something then about the nature of time itself.
+So that-okay, so that tells us something then about the nature of time itself.
 
 [02:22:56] Bill Hamilton:  
 Yes, apparently, and this is a very complex subject which I have discussed with others, both scientists and non scientists, and of course scientists. Some scientists or do not believe time travel is possible. Other scientists do believe it is possible.
@@ -1602,19 +1610,19 @@ And we'll have you back again. That's Bill Hamilton. We'll be back in a moment i
 Well, call Art Bell from West of the Rockies at 1-800-618-8255, East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [02:26:13] Art Bell:  
-Certainly is. My guest is Whitley Strieber. Coming up, our guests like Old Home Week, Linda Moulton Howe, who's reported for Dreamland, of course, and for Coast. So if you'll all stay right there, we'll put the capstone on this pyramid. I'm Art Bell. It is kind of like Old Home Week in a way. She's reported for years now for both Dreamland when I did it, and Whitley as he's taken it over. That continues every Saturday on Dreamland, and of course for this program as well. She's a science reporter and environmental reporter. She's done a number of great pieces on the environment, won any number of awards for them. She is of course our Linda Moulton Howe, and here she is with Whitley Strieber. Whitley, here comes Linda to put the capstone on for us.
+Certainly is. My guest is Whitley Strieber. Coming up, our guest, like Old Home Week, Linda Moulton Howe, who's reported for Dreamland, of course, and for Coast. So if you'll all stay right there, we'll put the capstone on this pyramid. I'm Art Bell. It is kind of like Old Home Week in a way. She's reported for years now for both Dreamland when I did it, and Whitley as he's taken it over. That continues every Saturday on Dreamland, and of course for this program as well. She's a science reporter and environmental reporter. She's done a number of great pieces on the environment, won any number of awards for them. She is of course our Linda Moulton Howe, and here she is with Whitley Strieber. Whitley, here comes Linda to put the capstone on for us.
 
 [02:27:07] Whitley Strieber:  
 Well, Linda, it's great to have you with us. Are you with us, Linda?
 
 [02:27:15] Art Bell:  
-She will be as soon as I press the right button, Linda.
+She will be as soon as I press the right button. Linda?
 
 [02:27:17] Linda Moulton Howe:  
 Okay, can you hear me?
 
 [02:27:18] Art Bell:  
-Hear you just fine.
+I can hear you just fine.
 
 [02:27:19] Linda Moulton Howe:  
 I wanted you both to know that I have listened from the beginning. It has been a fascinating program, and as I was listening to Doctor Roger Leir and Bill Hamilton, whom I have talked with in some detail about both of those stories, I was thinking how interviews that I've done in the past begin to fit in more and more and strengthen these new reports and the new reports strengthen those in the past, such as Bill Hamilton's research with Bill Uhouse and Dr. Dan Burisch, and there is an increasing number of military, intelligence, and civilian accounts of these face-to-face experiences with what are described as either nonhumans or extraterrestrial biological entities in government documents. And it is as if we are in the presence of a pressure that is building from increasing facts. Bill Uhouse told Bill Hamilton that, in fact, he was part of a program that was a scientific exchange program with what he called the "Ebens, extraterrestrial biological entities," he said. That this program has been going on since he thought at least the mid-1960s, if not before, and that it involved what he said were EBE-1, EBE-2, and EBE-3. And Bill Uhouse told Bill Hamilton that supposedly it was the coming of EBE-3, who had two assistants that have different specialties or special knowledge, as we might think of specialties in science. And these were what Bill Uhouse understood to be the J-Rods, and that the J-Rods were housed one in Los Alamos, one in S-4 in the Papoose Mountain Range at Area 51, Nellis Air Force Base. Now, those are at least two that Bill Uhouse described. And right now, what I'd like to do, since it just so resonates and complements what we've heard tonight, but this was an interview that I did back in May of 1998. The man requested that I not give out his real name or where he really lived. He asked to be called Kewper, spelled K-E-W-P-E-R. He served as a first lieutenant with the United States Army Signal Corps, and he was the Central Intelligence Agency administrator, getting paychecks from both sides, the military and the CIA. He worked for a man who had been in the OSS during World War II, which was the Office of Strategic Services that became the Central Intelligence Agency in 1947. Kewper and his CIA boss and three others from a very special unit that were formed to study and analyze 16-millimeter film, photographs, and drawings from around the world of unidentified craft and beings in a particular base in the southeastern part of the United States, which remains sensitive to this day. In August of 1958, this group of five men traveled to the Papoose Mountain Range, S-4 near Groom Lake, the famous now Area 51 at Nellis Air Force Base, for a very special meeting with a Air Force Colonel who was only identified as Jim. And as we pick up for a brief excerpt from this interview, you will see how it resonates with what Bill Hamilton, Bill Uhouse, and Dan Burisch said about J- Okay.
@@ -1641,13 +1649,13 @@ Could you see its feet? And was it wearing any clothes?
 Yes, it had some. I would say classified as like civilian clothes on. And I never saw his feet, so I don't know if he had little shoes on or if he had his own feet or just what he.
 
 [02:33:28] Linda Moulton Howe (recording):  
-And you couldn't see the feet because
+And you couldn't see the feet because-
 
 [02:33:29] Kewper (recording):  
 No, never saw the feet either.
 
 [02:33:31] Linda Moulton Howe (recording):  
-Because
+Because?
 
 [02:33:32] Kewper (recording):  
 Because he was behind this desk area, and all I could see was probably from just above his knees.
@@ -1707,13 +1715,13 @@ Yeah, no. I have talked with them both, but there is something that is different
 And I saw the three parts of the message, and I realized because of the fact that the three people had never gotten together to build the message, and yet it was coherent. That it had to be real. In my opinion, this is the first time, right now on this radio program, that anyone has consciously communicated a message from another world, and I think that's what we did tonight.
 
 [02:42:04] Linda Moulton Howe:  
-Well, you know, if I may add one footnote, kind of circling back right at the beginning of the program when you all were bringing up the Winchester Code, the
+Well, you know, if I may add one footnote, kind of circling back right at the beginning of the program when you all were bringing up the Winchester Code, the-
 
 [02:42:18] Art Bell:  
 Yes, Linda, your comments on that, please.
 
 [02:42:20] Linda Moulton Howe:  
-Yeah, Whitley knows because I did the first Dreamland report. I was in the air flying back from England on the day of the 15th and getting back late early in the morning of the 16th, and this was reported publicly for the very first time on the 16th. And I got calls from Lucy Pringle and Charles Mallett and people when I got home, and I immediately started interviewing people with Lucy's help, with Charles' help, and talk with the farmer and talk with his tractor driver to find out that in fact part of that formation was there in the field at 8:00 a.m. on Wednesday, August 14th. It was then apparently completed by the 15th when it was first reported, and then on the morning of the 16th, a woman on a horse was riding up in this very high hilltop field. There were many different reports about who had first called it into a radio station and which radio station, but it turns out that it was a woman on a horse, and that's how it started going public. And there had also been emails that had gone to the Crop Circle Connector and to Lucy Pringle, saying on Thursday afternoon that there was a formation which everybody agrees cannot be seen in terms of what it is from any place but the air. And because this is a formation in which the tractor driver confirms that part of it was there on Wednesday morning, it means it had to have been made somewhere between Tuesday night to Wednesday morning. Was not reported till Thursday afternoon, and this is not typical of what we call the classically mysterious formations. It suggests that somehow this was constructed over a timeline, but everybody, right from the beginning, from Charles Mallett and the people who have gone into so many formations, they said this is something about this is so unusual. It is not the fluidity of the truly mysterious ones. It doesn't have the cumbersome, very amateur look of so many of the so-called manmade. Is it possible that somebody, an agency on this planet, human perhaps working with nonhumans, decided to put this in this field eight miles from where Chilbolton, the face and the other binary code came down one year before on August 14th, 2001, and that is a question mark that I think you need to put out there because
+Yeah, Whitley knows because I did the first Dreamland report. I was in the air flying back from England on the day of the 15th and getting back late early in the morning of the 16th, and this was reported publicly for the very first time on the 16th. And I got calls from Lucy Pringle and Charles Mallett and people when I got home, and I immediately started interviewing people with Lucy's help, with Charles' help, and talk with the farmer and talk with his tractor driver to find out that in fact part of that formation was there in the field at 8:00 a.m. on Wednesday, August 14th. It was then apparently completed by the 15th when it was first reported, and then on the morning of the 16th, a woman on a horse was riding up in this very high hilltop field. There were many different reports about who had first called it into a radio station and which radio station, but it turns out that it was a woman on a horse, and that's how it started going public. And there had also been emails that had gone to the Crop Circle Connector and to Lucy Pringle, saying on Thursday afternoon that there was a formation which everybody agrees cannot be seen in terms of what it is from any place but the air. And because this is a formation in which the tractor driver confirms that part of it was there on Wednesday morning, it means it had to have been made somewhere between Tuesday night to Wednesday morning. Was not reported till Thursday afternoon, and this is not typical of what we call the classically mysterious formations. It suggests that somehow this was constructed over a timeline, but everybody, right from the beginning, from Charles Mallett and the people who have gone into so many formations, they said this is something about this is so unusual. It is not the fluidity of the truly mysterious ones. It doesn't have the cumbersome, very amateur look of so many of the so-called manmade. Is it possible that somebody, an agency on this planet, human perhaps working with nonhumans, decided to put this in this field eight miles from where Chilbolton, the face and the other binary code came down one year before on August 14th, 2001, and that is a question mark that I think you need to put out there because-
 
 [02:45:03] Art Bell:  
 Linda, I saw it earlier tonight and almost blew a gasket. I mean, it was the first time that I'd seen it. I just about blew a gasket. Everybody should take a look on the website.
