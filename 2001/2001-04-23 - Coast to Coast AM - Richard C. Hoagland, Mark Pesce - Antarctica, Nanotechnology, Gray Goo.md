@@ -2195,7 +2195,7 @@ Well, our trip into the world of nanotechnology is not a voluntary ride. So perh
 As promised, now back to Mark Pesce. And Mark, anytime I ever bring a guest on here, I just want to give them an opportunity to plug a book or plug whatever they've got going. In your case, I know you've got a website. Anything else?
 
 [02:41:46] Mark Pesce:  
-Well, the book, The Playful World, which has been out for six months, it's in cover.
+Well, the book, *The Playful World*, which has been out for six months, it's in cover.
 
 [02:41:50] Art Bell:  
 And is it generally available in bookstores?
@@ -2210,10 +2210,10 @@ Where you get deep discounts.
 You do.
 
 [02:42:01] Art Bell:  
-Computer- people with computers already have advantages, disproportionate advantages. People without them, don't they?
+Computer... people with computers already have advantages, disproportionate advantages... people without them, don't they?
 
 [02:42:09] Mark Pesce:  
-In general, we're starting to see, I guess, what people are calling a knowledge gap. People who have computers- if you think about a child,
+In general, we're starting to see, I guess, what people are calling a knowledge gap. People who have computers... if you think about a child...
 
 [02:42:16] Art Bell:  
 But it's a money gap too. I mean, I can go buy your book for cheap on Amazon, but if I don't have a computer, I've got to go to a bookstore.
@@ -2234,7 +2234,7 @@ Isn't it rather likely with broadband that when that arrives for most Americans,
 That's absolutely right. More and more, the phone network is looking like the internet.
 
 [02:43:02] Art Bell:  
-Yeah, it sure is. All right, here we go on the international line. You're on the air with Mark Pesce. Where are you, please?
+Yeah, it sure is. All right, here we go. On the international line, you're on the air with Mark Pesce. Where are you, please?
 
 [02:43:08] Caller 5 (Andy):  
 I'm from Australia. I'm in Melbourne. Andy here.
@@ -3059,7 +3059,7 @@ Thank you very much. I never even considered that aspect of it. In other words, 
 Absolutely. The smaller you get, the easier it is for them to break.
 
 [03:46:25] Art Bell:  
-All right. Once again, your book is called Playful World, and your book is available all around the playful world right now. Right?
+All right. Once again, your book is called *Playful World*, and your book is available all around the playful world right now, right?
 
 [03:46:34] Mark Pesce:  
 Absolutely.
@@ -3092,7 +3092,7 @@ I would say I'm guardedly optimistic. I believe the basic principle of chaos the
 Well, it sure has been a pleasure having you on the program, and if you're up to it, we will definitely do it again because we've hardly scratched the nanotechnological surface here. And so, will you come back?
 
 [03:47:52] Mark Pesce:  
-Absolutely, I've had a great time. Thank you very much.
+Absolutely. I've had a great time. Thank you very much.
 
 [03:47:55] Art Bell:  
 You're very welcome. Good night, Mark. All right, tomorrow night, Linda Moulton Howe will be here in the first hour. She was displaced and she volunteered to be displaced. She's got a lot of very important information. But as you know, Richard C. Hoagland had also some incredibly current, important information in tonight's first hour. So she will be here tomorrow night in the first hour. I'm Art Bell from the High Desert, where finally the devil winds have let up a little bit. High pressure is settling in. A great big- or is it a little tiny?- nanotechnological ta-ta.
