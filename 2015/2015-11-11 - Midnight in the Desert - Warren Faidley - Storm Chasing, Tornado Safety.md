@@ -1615,7 +1615,7 @@ We know we're coming back.
 Well, I'm coming back too, but right now I've got to go. So, reviving,
 
 [02:24:29] Caller 19 (Bernadette):  
-Always-
+Oh, wait.
 
 [02:24:29] Art Bell:  
 Wait, wait, Bernadette, reviving a very, very old tradition. Would you do me a favor?
