@@ -149,7 +149,7 @@ I've never, and I and by the way, before people start misinterpreting me, I, as 
 Really,
 
 [00:16:19] The Amazing Kreskin:  
-I spent an awful lot of time over those three million miles. Now, I don't want to get anybody.
+I've spent an awful lot of time over those three million miles. Now, I don't want to get anybody.
 
 [00:16:23] Art Bell:  
 Do you really like flying that much? Can I explain? I've I'm coming to hate it. I mean, 15 hours to the Orient, for example. 15 hour plane flights really suck.
@@ -212,10 +212,10 @@ Hold on, Kreskin. Sorry, and then we'll have to wait till after the break here a
 Friday night, Saturday morning, underway. These are some of the actual words Kreskin used. Quote: "I am absolutely convinced that in May or June of this year, the largest sighting to date will take place in the Nevada desert, probably the largest sighting in the past century." Continuing the quote: "I'm so convinced of the accuracy of my prediction that I'm putting up $50,000 to back my claim." We've got Kreskin here in a minute. We're going to push harder.
 
 [00:24:34] Art Bell:  
-All right, once again, the Amazing Kreskin. Now it's very important, Kreskin, that I really try hard to pin you down here. You said something about there was more to the sighting than you had told, and that you didn't want to create panic. If I don't push you on this, I got to push on this. So
+All right, once again, the Amazing Kreskin. Now it's very important, Kreskin, that I really try hard to pin you down here. You said something about there was more to the sighting than you had told, and that you didn't want to create panic. If I don't push you on this, I've got to push on this. So
 
 [00:24:55] The Amazing Kreskin:  
-Well, you can put and but you
+Well, you can put it.
 
 [00:24:56] Art Bell:  
 Give me something.
@@ -341,7 +341,7 @@ Yeah. Yes. Yes. You said something very. But by the way, I got a kick out of thi
 I have a little complaint, Kreskin. You know, all the movies that I've seen, or so many movies from Hollywood, in the movies and in stories, and now in your prediction, Nevada always gets screwed. I don't. I'm telling you, they blew up Pahrump where I live here in Mars Attacks. You remember Mars Attacks? Oh my God! Nevada is always either blown up with a nuclear weapon or the place where the aliens come. But you know something? We're tired of it to some degree, and now here comes your prediction. Maybe the largest sighting in all of history or the last hundred years. That's really really serious stuff.
 
 [00:36:40] The Amazing Kreskin:  
-But you know, Nevada and Las Vegas and the state has survived. I happen to have. I say to people, as and you know, three million miles is a fly to fly. By the way, and you will sympathize with this. My secretary, some months ago, the phone rang. I'm only home four days a month, and she's laughing. And I said, "What are you laughing at, Diane?" She says, "What's the airlines?" I say, "What's so funny?" She's and I won't mention which airline. They've all been good to me. She says they called and they said, "You got enough frequent flyers to go around the world, you know, twenty thirty times. It wouldn't cost you anything." I said, "Diane, for a vacation, I don't want to go on a plane around the world. I live in airplanes."
+But you know, Nevada and Las Vegas and the state has survived. I happen to have. I say to people, as and you know, three million miles is a fly to fly. By the way, and you will sympathize with this. My secretary, some months ago, the phone rang. I'm only home four days a month, and she's laughing. And I said, "What are you laughing at, Diane?" She says, "What's the airlines?" I say, "What's so funny?" She's and I won't mention which airline. They've all been good to me. She says they called and they said, "You've got enough frequent flyers to go around the world, you know, twenty thirty times. It wouldn't cost you anything." I said, "Diane, for a vacation, I don't want to go on a plane around the world. I live in airplanes."
 
 [00:37:20] Art Bell:  
 So what do you do for a vacation?
@@ -359,7 +359,7 @@ To reflect upon, and I'm not knocking the rest of the world, but for God's sakes
 Yes, but going out of the country gives one an immediate appreciation for it. I mean, immediate. I don't really care where you go. You will suddenly appreciate everything we have here. Well, the contrast is so stark; it's good for people to get out of the country and make a comparison. It helps.
 
 [00:38:24] The Amazing Kreskin:  
-Well, the most I would like to think that the most dramatic prediction I ever made. I've written a book, and I'm going to see to it that a copy gets to you. There's a story behind this book in Newsweek. A writer for Newsweek researched it and said that it is absolutely true that the galleys were printed before 2001. So anybody who doubts me, you can argue with the Newsweek writer, and he did extraordinary research. What I did, Art, is I thought to myself, the only body, the only one that has a right to foretell the future, the most right is a person in their own field. So I did something which became a literary nightmare. I went to ninety people and said, "I want you to write a chapter or some pages and reflect upon how your profession will change the next hundred years." The book is called "Kreskin's Future with the Stars." But Art, try to keep ninety people fulfilling an agenda of time. Oh my God! I mean-
+Well, the most I would like to think that the most dramatic prediction I ever made. I've written a book, and I'm going to see to it that a copy gets to you. There's a story behind this book. And Newsweek, a writer for Newsweek, researched it and said that it is absolutely true that the galleys were printed before 2001. So anybody who doubts me, you can argue with the Newsweek writer, and he did extraordinary research. What I did, Art, is I thought to myself, the only body, the only one that has a right to foretell the future, the most right is a person in their own field. So I did something which became a literary nightmare. I went to ninety people and said, "I want you to write a chapter or some pages and reflect upon how your profession will change the next hundred years." The book is called "Kreskin's Future with the Stars." But Art, try to keep ninety people fulfilling an agenda of time. Oh my God! I mean-
 
 [00:39:28] Art Bell:  
 It's now in our time zone, just a little before eleven o'clock. Now you're doing an hour with me. Did you just come off doing a stage show?
@@ -383,7 +383,7 @@ You know you have it too, aren't?
 Yeah, yeah. I know. That's why I'm asking the question. How long does it take you to get back down?
 
 [00:40:03] The Amazing Kreskin:  
-Well, I run an hour every night. I run about four in the morning. I've done all my life, and but I and I it takes me two or three hours, and you know it's like compared to an athlete. Does an athlete go to bed after the baseball game? Does he go to bed after football?
+Well, I run an hour every night. I run about four in the morning. I've done it all my life, and but I and I it takes me two or three hours, and you know it's like compared to an athlete. Does an athlete go to bed after the baseball game? Does he go to bed after football?
 
 [00:40:21] Art Bell:  
 Oh no, no, no, of course not. No, no, no. Anybody who does something like this, it's a psychological thing you do to yourself. Yeah. And I was wondering how long it took you to get out of it.
@@ -407,7 +407,7 @@ Well, not so much anymore because I, along, my hero, my start was a comic strip.
 What I was going to ask is, do you do magic?
 
 [00:41:12] The Amazing Kreskin:  
-Very little, very little, very little. I do about four minutes in my program, but
+No, very little, very little, very little. I do about four minutes in my program, but
 
 [00:41:16] Art Bell:  
 And the rest is all-
@@ -437,7 +437,7 @@ Can I? I will promise you one thing. If I come close to decide feeling a particu
 Here's the upside, Kreskin, of the whole thing. If what you say now that you've made this prediction so public, there's going to be a zillion people out there with video cameras. So you know we'll really get to see what happens. And-
 
 [00:43:00] The Amazing Kreskin:  
-Art, let's just. I'm not going to say goodbye to you. I'm going to say to be continued and probably in greater depth in the very near future.
+Art, let's just say... I'm not going to say goodbye to you. I'm going to say to be continued and probably in greater depth in the very near future.
 
 [00:43:08] Art Bell:  
 We'll do a whole show, Kreskin.
