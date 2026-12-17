@@ -995,10 +995,13 @@ They believe me. They do.
 Thank you.
 
 [00:58:45] Art Bell:  
-They absolutely do. All right. I've got a picture, kind of a poor one, I'll be, but the best I could do. Quickly of the fidgets. You do
+They absolutely do. All right. I've got a picture, kind of a poor one, albeit, but the best I could do quickly, of the fidgets.
+
+[00:58:57] Mr. Fidget:  
+Did you do all five of them?
 
 [00:58:58] Mr. Fidget:  
-All five of them. You put all five of them up there.
+You put all five of them up there.
 
 [00:58:59] Art Bell:  
 Yes, I did.
@@ -1136,7 +1139,7 @@ Yeah, they're tearing apart a bridge right now.
 And you swear on all that's holy that you don't know this guy. You just came down there.
 
 [01:06:48] Caller 8:  
-I'm listening to you on the radio. I'm wondering, are you going to have another repeat tonight? I think. Well, is this a repeat? I just kind of came into it. Now wait a minute. The day before yesterday, you were talking about these things. Now the guy, I walk up to the guy, says, "Yeah, I'm the guy," and he hands me one. He made it in front of my eyes. He hands me one. There's another guy who came about eight miles. He was handed another one. So this is for real.
+I'm listening to you on the radio. I'm wondering, are you going to have another repeat tonight? I think. Well, is this a repeat? I just kind of came into it. Now wait a minute. The day before yesterday, you were talking about these things. Now the guy, I walk up to the guy. He says, "Yeah, I'm the guy," and he hands me one. He made it in front of my eyes. He hands me one. There's another guy who came about eight miles. He was handed another one. So this is for real.
 
 [01:07:12] Art Bell:  
 All right. It's strange.
@@ -1268,7 +1271,7 @@ Oh yeah.
 And it is unique that you would talk about stress right now because I have more stress than you can possibly imagine. A lot of it, which I can't talk about, but I have a great deal of stress. And I had an interesting encounter which I was not prepared to talk about tonight with regard to your fidget. Fidgets. Plural. I would like to allow the audience to ask you some questions.
 
 [01:15:06] Mr. Fidget:  
-I'd be happy to answer, Art. It's all I've ever dreamed of was to be able to deal with people on a an open forum and answer. You know, that's all I do when I walk around down here on the Pacific Garden Mall or wherever. It's amazing, Art, because I will. You know, I'll talk to you about it sometime off the air. But you know, the way that the system has dealt with me, it's amazing. You would not believe how many people turn a blind eye to the fidget guy. Okay, it's ridiculous. We're talking all over the country. What are they going to do? You know, would they rather see me spare and change, or would they rather see me breaking into a car and taking somebody's stereo? No, they'd rather see me selling fidgets. But I'm like a Rain Man dude in some ways.
+I'd be happy to answer them, Art. It's all I've ever dreamed of was to be able to deal with people on a an open forum and answer. You know, that's all I do when I walk around down here on the Pacific Garden Mall or wherever. It's amazing, Art, because I will. You know, I'll talk to you about it sometime off the air. But you know, the way that the system has dealt with me, it's amazing. You would not believe how many people turn a blind eye to the fidget guy. Okay, it's ridiculous. We're talking all over the country. What are they going to do? You know, would they rather see me spare and change, or would they rather see me breaking into a car and taking somebody's stereo? No, they'd rather see me selling fidgets. But I'm like a Rain Man dude in some ways.
 
 [01:15:44] Art Bell:  
 Well, if you weren't selling fidgets or many times giving them away, is that what you would be doing? Breaking into cars?
@@ -2243,7 +2246,7 @@ Good morning. Yeah, yeah. I'm about maybe 20 miles from you over in San Jose.
 Uh-huh. Yeah, that's
 
 [01:52:54] Caller 15 (Rich):  
-A. If I wasn't working, I'm working one site. My buddy Dean's working the other site, and we're security guards out here. And if we weren't working, we come over and see you. But
+A. If I wasn't working, I'm working one site. My buddy Dean's working the other site, and we're security guards out here. And if we weren't working, we'd come over and see you. But
 
 [01:53:03] Mr. Fidget:  
 Thank you so much. We had a lady drive up all the way from Monterey that showed up here a minute ago.
@@ -2900,7 +2903,7 @@ Do you really want to make a lot of money, or do you just want to be happy and y
 I think, for my personal, I'm 19 years old. First of all, okay, I'm a student. I wait tables. That makes me that that that gives me a lot of money. You know, while I'm going to school.
 
 [02:19:52] Mr. Fidget:  
-Very social job. Looks like we got a break coming up. How, Art?
+Very social job. Looks like we've got a break coming up, huh, Art?
 
 [02:19:55] Art Bell:  
 Yeah, we do.
@@ -3335,7 +3338,7 @@ Wow, I can't believe it. You know what? I think I need a fidget. This is the sev
 But you don't have a fidget.
 
 [02:34:17] Caller 27 (Susan):  
-I know, and that's all I can think is I need a fidget to get in here. He
+I know, and that's all I kept thinking is I need a fidget to get in here. He
 
 [02:34:20] Mr. Fidget:  
 Sounds nice. Tell you what, Miss. If you'd like a fidget, here's the deal. I'm sending them out as quick as humanly possible, and actually, I may even do it as quick as superly humanly possible. If you send a five dollar check, I wrote it down.
@@ -3512,7 +3515,7 @@ Hello. Hello. Am I on?
 Yes, you are.
 
 [02:40:27] Caller 29:  
-Well, I went to order tonight's program, but of the first two hours is all they had on it. Now, damn it, Art, get this guy on tape, will you? Well,
+Well, I went to order tonight's program, but it was the first two hours. That's all they had on it. Now, damn it, Art, get this guy on tape, will you? Well,
 
 [02:40:36] Art Bell:  
 We've got him on tape.
