@@ -2318,10 +2318,16 @@ He called me. I gave him my phone number when I sent him for a couple of fidgets
 It's like hearing from a celebrity, huh?
 
 [03:53:47] Caller 17 (Rich):  
-Yeah, yeah, he's a pretty nice guy. Mr. Fidget on the phone.
+Yeah, yeah, he's a pretty nice guy.
 
 [03:53:50] Art Bell:  
-All right, listen, my program is over. So okay, you do it.
+Mr. Fidget on the phone. All right, listen, my program is over. So...
+
+[03:53:52] Caller 17 (Rich):  
+Oh, okay.
+
+[03:53:53] Art Bell:  
+You do it.
 
 [03:53:55] Caller 17 (Rich):  
 Well, good night throughout the world and all from coast to coast, and from Rich to San Jose, and Art Bell,
