@@ -37,49 +37,49 @@ Now, I sort of think there's some really good lessons down here because you know
 [00:24:01] Art Bell:  
 Boy, I hear that. All right, buddy. Thank you very, very much for the call and take care. Let's move to west of the Rockies and say hi. You're on the air. Hello there, west of the Rockies. Going once, going twice, gone. First time caller line. You're on the air. He says, "Well, this is interesting. Let's try yet another wild card line and say you're on the air."
 
-[00:24:31] Caller 2 (Steve):  
+[00:24:31] Caller 2 (Stephen):  
 Good evening, Art. It's been a long time since I spoke with you, sir. How you doing?
 
 [00:24:34] Art Bell:  
 I'm fine. Where are you?
 
-[00:24:36] Caller 2 (Steve):  
-I'm in Columbus, Georgia. So this is Steve and your fireworks, buddy. How you doing?
+[00:24:36] Caller 2 (Stephen):  
+I'm in Columbus, Georgia. So this is Stephen, your fireworks buddy. How you doing?
 
 [00:24:39] Art Bell:  
 I'm well.
 
-[00:24:41] Caller 2 (Steve):  
-Look here, someone nobody has brought this up. You know, you were mentioning the bees. Yeah, I've kept excellent records for the past 23 years on the hummingbird return every spring. And Art, the hummingbird should be here every new moon in March without fail, and they have let yet to show up yet. Nowhere here in Columbus, Georgia, or the Chattahoochee Valley.
+[00:24:41] Caller 2 (Stephen):  
+Look here, someone nobody has brought this up. You know, you were mentioning the bees. Yeah, I've kept excellent records for the past 23 years on the hummingbird return every spring. And Art, the hummingbird should be here every new moon in March without fail, and they have yet to show up yet. Nowhere here in Columbus, Georgia, or the Chattahoochee Valley.
 
 [00:25:06] Art Bell:  
 No kidding, you are kidding. All right, nobody has said a word about humming bees until you.
 
-[00:25:12] Caller 2 (Steve):  
+[00:25:12] Caller 2 (Stephen):  
 No, the hummingbirds,
 
 [00:25:13] Art Bell:  
 Just hummingbirds. I am sorry, until you just mentioned. I've got bees on the mind here. Yeah, we also have hummingbirds. We also have hummingbirds here in Nevada. I've seen them every year, but now that you mention it, I haven't seen one yet this year. That's interesting.
 
-[00:25:28] Caller 2 (Steve):  
+[00:25:28] Caller 2 (Stephen):  
 We were kind of worried with the cold fronts. Now we had a tornado here, an F3 tornado on March the first. Right. A lot of folks said they'd seen one or two prior to that, but I don't think they had much to do with it. But look here, I've got one of the sick cats, but my cat's going to make it.
 
 [00:25:46] Art Bell:  
 I'm so sorry.
 
-[00:25:47] Caller 2 (Steve):  
+[00:25:47] Caller 2 (Stephen):  
 But my cat got sick way before this recall, you know, was announced.
 
 [00:25:52] Art Bell:  
 I'm so sorry.
 
-[00:25:54] Caller 2 (Steve):  
+[00:25:54] Caller 2 (Stephen):  
 And she had complete kidney failure.
 
 [00:25:56] Art Bell:  
 Yeah.
 
-[00:25:57] Caller 2 (Steve):  
+[00:25:57] Caller 2 (Stephen):  
 And my best friend, one of my best friends, I got one friend as a lawyer and one friend as my vet, and we really took care of this cat. And this cat would eat nothing but Iams since she was a small kitten, and you know that stuff's pretty expensive. You know, Iams is not cheap food by no sense of the imagination.
 
 [00:26:18] Art Bell:  
@@ -103,25 +103,25 @@ And I want to tell you I had a cat. My cat died, and just a few months ago. And 
 [00:28:54] Art Bell:  
 Well, thank you. It's a very, very exciting time. We're looking forward to Asia's appearance, as you can only imagine. Very exciting. Yes. Well, I don't think that I'm all that different than other people, and that's why I spent so much time on this pet story tonight. I didn't really want to start to say a whole lot about this until we really knew what the story was, and not that we fully understand the totality of the story yet. But what we do understand is that there's no national reporting center for this, and so people cannot obviously understand the extent of the danger to their own pet if they keep reporting 15 or 16 animal deaths in a nation our size. People are going to do the obvious thing, and they're not going to panic because the math is well on their side. I'll tell you, cats are particularly sensitive, and generally, when they go into kidney failure, they don't revive. Abby one had kidney failure, completely shut down, and after spending about $7,000, Abby did live several more years, very good years. But they're particularly sensitive to liver failure, and anything that would cause many, many more sicknesses and deaths than obviously were reported. So, some kind of national reporting center and quick. West of the Rockies, you are on the air. Hi.
 
-[00:30:23] Caller 4 (Rockfan):  
-Hi, Art. It's great to hear you back home again. This is Rockfan. I'm in Montana.
+[00:30:23] Caller 4 (Roxanne):  
+Hi, Art. It's great to hear you back home again. This is Roxanne. I'm in Montana.
 
 [00:30:30] Art Bell:  
 Well, hi.
 
-[00:30:31] Caller 4 (Rockfan):  
+[00:30:31] Caller 4 (Roxanne):  
 How are you doing?
 
 [00:30:33] Art Bell:  
 Just spiffy.
 
-[00:30:34] Caller 4 (Rockfan):  
+[00:30:34] Caller 4 (Roxanne):  
 Good. I wanted to excuse me. I wanted to mention about the cat food. Yes. But what you came up with is we don't have anywhere to go, we need someone in agriculture to take notice because we don't even know if this has gone into the mainstream of human food.
 
 [00:30:56] Art Bell:  
 Oh well, they're beginning to suggest that might even be the case. What we need is a national reporting center like the CDC or the FDA for animals. It's as simple as that. We need the truth. We need it quickly. And if this doesn't do it, I can't imagine what would.
 
-[00:31:14] Caller 4 (Rockfan):  
+[00:31:14] Caller 4 (Roxanne):  
 And we really need some good news, you know. If you start mentioning the quickening, and you start looking around at what's going on with our government, our world, our people, our children, everything, we really got to get our nose to the grindstone and start giving out more of our time, and start protesting. Whatever we got to do to get ourselves involved, get off the couch. We need to do it because we're going to go down if we don't. All right.
 
 [00:31:43] Art Bell:  
@@ -899,4 +899,4 @@ All right, Michael. On that note, we're going to have to say good night. Time is
 Thank you, Art. I'm about to go and have an Easter egg. Been a pleasure to be on the show.
 
 [02:38:03] Art Bell:  
-Take care, my friend, and that's it for this program. I'll be back tomorrow night. Have a lot to say about the bees and a lot more. From the High Desert, I'm Art Bell. Good night.
+Take care, my friend, and that's it for this program. I'll be back tomorrow night. I have a lot to say about the bees and a lot more. From the High Desert, I'm Art Bell. Good night.
