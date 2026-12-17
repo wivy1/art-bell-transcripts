@@ -2051,7 +2051,10 @@ Where are you?
 I'm in British Columbia.
 
 [03:21:34] Art Bell:  
-Okay. I can barely hear you. Fine. Okay.
+Okay. I can barely hear you. Okay.
+
+[03:21:37] Caller 21:  
+Fine.
 
 [03:21:38] Caller 21:  
 Any better?
