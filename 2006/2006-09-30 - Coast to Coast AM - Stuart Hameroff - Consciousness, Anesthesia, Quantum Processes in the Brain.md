@@ -33,7 +33,7 @@ Researchers at NASA are saying Earth's temperature-get this now, folks-has reach
 
 And this from Great Britain. The Ministry of Defence went to extraordinary lengths, apparently, to cover up its true involvement in investigating UFOs, according to secret documents revealed under the Freedom of Information Act. The files show that officials attempted to expunge information from documents released to the Public Records Office under the " quote thirty-year rule," end quote that would have revealed the extent of the MOD's interest in UFO sightings. In particular, the ministry wanted to cover up the operation of a secret unit dedicated, dedicated, mind you, to UFO investigations within the Defence Intelligence Staff. UFO conspiracy theorists have linked the unit called DI55 to a sort of Men in Black agency for defending the Earth against invasion. But the released documents show this is far from the truth. One 1995 memo from DI55 to the MOD's public UFO desk said, " I have several books at home that describe our supposed role of defender of the Earth against alien menace. It is light years from the truth." The files were made public following FOI freedom of information request by David Clarke, a lecturer in journalism at Sheffield Hallam University, and his colleague Andy Roberts. Both these documents don't tell us anything about UFOs, but they do show how desperate the MOD has been to conceal the interest with which the intelligence services had in the subject. The trail begins with a request in '76 from a UFO enthusiast called Julian Hennessy for access to the MOD's records on UFO sightings. A note from the UFO desk to the MOD's head of security on March 23 shows that officials intended to refuse him access, all on the grounds that the files contain confidential information and it would be quote of very little value to a serious scientific investigator end quote. But the note continues, this is not to say that the investigation is not taken seriously. Branches have their own methods, and the public UFO desk has no need to know about them. But we are aware that DI55, for example, sometimes makes extensive inquiries. So there you have it. Again, more from Great Britain than we get from our own country.
 
-All right, listen. I would love to get emails from you. Obviously, I cannot answer every email I get, but I'm making the very best attempt I can to answer as many as I can. If you would like to email me, I'm Art Bell. That's A-R-T-B-E-double-L at `AOL.com`, or perhaps better yet, Art Bell at `mindspring.com`. That's A-R-T-B-E-double-L, all lowercase, just simple art A R T B E L L at `mindspring.com`. And I depend on many of you for relevant information, stories that would be of interest to the entire listening audience, stories that I think are appropriate for this program, which is not so much the regular news, but the abnormally normal news, if you will. So there you have it. I would love to hear from any of you who feel you have anything earth-shaking or even semi-earth-shaking that the audience would like to hear. In a moment, we're going to go to open lines. Anything you would like to talk about for the next half hour, and then we're going to delve into the world of consciousness. There is so very much to talk about in that world. From Manila, ravaged by a typhoon in the Philippines, I'm Art Bell.
+All right, listen. I would love to get emails from you. Obviously, I cannot answer every email I get, but I'm making the very best attempt I can to answer as many as I can. If you would like to email me, I'm Art Bell. That's A-R-T-B-E-double-L at `aol.com`, or perhaps better yet, Art Bell at `mindspring.com`. That's A-R-T-B-E-double-L, all lowercase, just simple art A R T B E L L at `mindspring.com`. And I depend on many of you for relevant information, stories that would be of interest to the entire listening audience, stories that I think are appropriate for this program, which is not so much the regular news, but the abnormally normal news, if you will. So there you have it. I would love to hear from any of you who feel you have anything earth-shaking or even semi-earth-shaking that the audience would like to hear. In a moment, we're going to go to open lines. Anything you would like to talk about for the next half hour, and then we're going to delve into the world of consciousness. There is so very much to talk about in that world. From Manila, ravaged by a typhoon in the Philippines, I'm Art Bell.
 
 Indeed, so from actually devastated Manila, Philippines, man, I am telling you, this typhoon just ripped through here. I bet that our windows, and we have very, very strong windows here, but I'll bet that those windows were bowing in about an inch. You can actually feel them. It was like a horror movie. They were moving in so far; it was just amazing. My God, that was a strong typhoon. In the last, I don't know, a few hours, it took a jog to the west, which put it basically right over Manila. And again, we're into our fourth day now without power. They tell us that just about any day now we may get power. And once more, I would like to make the simple request that as many of you as possible go to the Coast to Coast AM website. By the way, I'm told that about I don't know half of you are getting the picture of Abydos sitting in the sink, and the other half are not. I'm told by those in charge of the website back there. It depends on whether you're shuffled off to a proxy server or not, whatever that means. So some of you are getting the correct photograph, others not. I imagine that'll slowly straighten out as the servers straighten out, and then just one additional thing. Again, this is becoming a very very dangerous situation for us over here because of that damn Filipino bogus letter that was sent out years ago, and it's now been sent recirculating again, causing me to get and my wife to get a lot of death threats. So since we are here in the Philippines, it's particularly dangerous because obviously there's not as much exposure to the truth over here, even though believe it or not, the Philippine Inquirer, a newspaper, major the major newspaper here in Manila, actually went ahead and published that letter without ever checking out whether it was true or not. Then retracted it for about a week, but with it circulating once again, people don't realize it's old and wrong and bogus, and that's the way it is. And so, obviously, it makes it dangerous for us here. So, if you could send out to as many of your friends, particularly Filipino friends, as you know, the fact that it's not true hasn't been true for years, isn't true now, wasn't true then, we would certainly appreciate it. In a moment, we move to all of you.
 
@@ -55,7 +55,7 @@ Well, I'm all right. As I mentioned, we're into our fourth day with no power her
 Well, I just wanted to call and tell you that I'm so glad that you're all right. Well, George was worrying us last night, saying that they couldn't get a hold of you, and you know, was a little worried about you, but good to hear that you're all right.
 
 [00:25:24] Art Bell:  
-Well, thank you. Yeah, lines are down everywhere. Big steel structures. You know, not the little ones, but the big steel power structures that hold the lines-they're down and they look like you know just a mess. So that gives you some idea what it's like here. When we walk to a restaurant or something, we have to step over downed trees. So it's pretty serious.
+Well, thank you. Yeah, lines are down everywhere. Big steel structures. You know, not the little ones, but the big steel power structures that hold the lines - they're down and they look like you know just a mess. So that gives you some idea what it's like here. When we walk to a restaurant or something, we have to step over downed trees. So it's pretty serious.
 
 [00:25:47] Caller 1:  
 Wild, wild. Well, I'm calling from Oklahoma, and we have some bad storms, but usually nothing that bad. So.
@@ -88,7 +88,7 @@ Oh, this is Chuck in Port Moody, British Columbia.
 Hi, Chuck.
 
 [00:26:22] Caller 2 (Chuck):  
-Congratulations on surviving you and your wife that terrible storm.
+Congratulations on surviving, you and your wife, that terrible storm.
 
 [00:26:28] Art Bell:  
 Beats the alternative.
@@ -103,7 +103,7 @@ Boy, I would. That's last place I'd want to be is out on the ocean. I can't even
 Anyway, I want to wish you the best wishes to you and your wife, and tell her iniibig kita for me.
 
 [00:27:00] Art Bell:  
-Okay, buddy. Thanks very much, and take care. We'll go to I think the first time caller line and John in New York, someplace or another. Hi, John.
+Okay, buddy. Thanks very much, and take care. We'll go to I think the first-time caller line and John in New York, someplace or another. Hi, John.
 
 [00:27:11] Caller 3 (John):  
 Oh, how you doing? I'm glad your wife, you and your wife, are safe and secure. I just have a question for you. How far you inland, and you have to worry about storm surge, and even though you're 19 stories up, but storm surge and flooding?
@@ -118,7 +118,7 @@ Okay, okay. Thank you very much.
 Oh, you're very welcome. And anything, you know, I understand that a lot of Americans don't really understand exactly what our situation is here. And under normal circumstances, you know, I'm totally open with my audience, and so I would not hesitate to actually describe precisely where we are with reference to everything in Manila. Under the current threatening circumstances, I think I'll let that one go. First, make that the wild card line. You're on the air. Hello.
 
 [00:28:20] Caller 4:  
-Hi, Art, a longtime listener, first time caller. Glad to hear that you and your wife are safe.
+Hi, Art, a longtime listener, first-time caller. Glad to hear that you and your wife are safe.
 
 [00:28:28] Art Bell:  
 Thank you.
@@ -148,13 +148,13 @@ Hi, Art.
 Hello.
 
 [00:30:50] Caller 5 (Nena):  
-It's Nena. Us here, Talla Nena from British Columbia.
+It's Nena. Us here, Tom and Nena from British Columbia.
 
 [00:30:55] Art Bell:  
-How you doing now? This young lady came to visit us here in Manila. As a matter of fact, she just made it out of here before the typhoon. I think she flew on Sunday out of Manila. Right.
+How are you doing? Now, this young lady came to visit us here in Manila. As a matter of fact, she just made it out of here before the typhoon. I think she flew on Sunday out of Manila. Right.
 
 [00:31:05] Caller 5 (Nena):  
-Yes. You know, it was really lucky. My God. You know, I have been phoning my kids, and it seems I can't hold. I can't get hold of them. But we're glad you're okay. Tom was saying, say hi to Art. My God, we're so worried. You know.
+Yes. You know, it was really lucky. My God. You know, I have been phoning my kids, and it seems I can't hold. I can't get hold of them. But we're glad you're okay. Tom was saying, "Say hi to Art." My God, we're so worried. You know.
 
 [00:31:22] Art Bell:  
 Well, we're okay. You probably cannot get through because obviously most of the phone lines here are down on the ground.
@@ -193,7 +193,7 @@ Airyn made it through fine.
 So you went to Pancake House again.
 
 [00:32:06] Art Bell:  
-Well, we as a matter of fact, we just this morning, you know, because there is no power, you don't want to cook in here because you raise the temperature here in the condo when you cook. So we went to the pancake house and they had no power; their generator was not working. And I saw the cook come out a couple of times, and there was so much sweat coming off his brow. The manager finally said, "That's it. When you're gone, we're closing." And so I got the last meal, as it were.
+Well, we - as a matter of fact, we just got this morning, you know, because there is no power, you don't want to cook in here because you raise the temperature here in the condo when you cook. So we went to the pancake house and they had no power; their generator was not working. And I saw the cook come out a couple of times, and there was so much sweat coming off his brow. The manager finally said, "That's it. When you're gone, we're closing." And so I got the last meal, as it were.
 
 [00:32:35] Caller 5 (Nena):  
 You're lucky. You're lucky. You're lucky. But anyway, you're safe there because it's Little America. I know the place now. It's really fantastic.
@@ -202,13 +202,13 @@ You're lucky. You're lucky. You're lucky. But anyway, you're safe there because 
 Right. Well, I would rather not identify exactly where we are.
 
 [00:32:46] Caller 5 (Nena):  
-I know. I know. I know. I know. I know what you mean. But anyway, I'm glad. I'm glad that you're okay. Say hi to I know she's out there reading a paper.
+I know. I know. I know. I know. I know what you mean. But anyway, I'm glad. I'm glad that you're okay. Say hi to Airyn. I know she's out there reading a paper.
 
 [00:32:56] Art Bell:  
 I will do that, and you say hello to Tom for me. That was a young lady who did make a trip here recently to Manila and came to visit us here in the condo. So she knows exactly where we are. Wildcard line, you are on the air. Hello.
 
 [00:33:11] Caller 6:  
-Yes, hello, Art. Your screener tells me I only got a so very brief time to tell you what I'm thinking.
+Yes, hello, Art. Your screener tells me I only got a - so very brief time to tell you what I'm thinking.
 
 [00:33:17] Art Bell:  
 Sure.
@@ -316,7 +316,7 @@ Yeah, I would say rather than being aware of nothing, you have no awareness. As 
 Huh? When a person dreams, and if I get off into an area here that you know that's inappropriate for you, let me know. But when a person dreams, is that a form? Is it fair to say it's a form of consciousness?
 
 [00:45:15] Stuart Hameroff:  
-I would say so, and John Searle says that it is. At the last Tucson conference in April, Toward a Science of Consciousness, where we have many disciplines coming from all over the world to discuss these things, there was a debate between two dream experts, Allan Hobson from Harvard, and Mark Solms from South Africa, about the role of Freud in dreams. So I learned a lot from listening to those two talk about dreams. That the dreams are associated with a biochemistry, a different set of neurotransmitters, but have the same type of coherent activity that can be measured with the EEG as the awake state, and that's called gamma synchrony. It's a high frequency, highly coherent, synchronized EEG signal that occurs in areas of the brain that are associated with consciousness. And the mystery about that is how the perfect synchrony is accomplished over large parts of the brain, because it doesn't seem possible that the this coherence can be accounted for by normal nerve conduction velocities and so forth.
+I would say so, and John Searle says that it is. At the last Tucson conference in April, Toward a Science of Consciousness, where we have many disciplines coming from all over the world to discuss these things, there was a debate between two dream experts, Allan Hobson from Harvard, and Mark Solms from South Africa, about the role of Freud in dreams. So I learned a lot from listening to those two talk about dreams. That the dreams are associated with a different biochemistry, a different set of neurotransmitters, but have the same type of coherent activity that can be measured with the EEG as the awake state, and that's called gamma synchrony. It's a high frequency, highly coherent, synchronized EEG signal that occurs in areas of the brain that are associated with consciousness. And the mystery about that is how the perfect synchrony is accomplished over large parts of the brain, because it doesn't seem possible that the this coherence can be accounted for by normal nerve conduction velocities and so forth.
 
 [00:46:22] Art Bell:  
 Okay, you're a little over my head there.
@@ -373,19 +373,19 @@ No, it's all right.
 It's no, it's a very serious business. It's very critical. You know, we see patients. We don't have long-term rapport with our patients like family doctors, primary care physicians. But we see them on a very acute, critical phase in their life, and you know they deserve our complete attention. And it's a very very highly developed specialty. It's you know four years of college, four years of medical school, and then four more years of residency and internship, and then you're an anesthesiologist. So it's quite a serious deal because we have a lot of responsibility.
 
 [00:50:04] Art Bell:  
-Ah, indeed, you do. I've heard, and I don't want to get off on a tangent here, but I've heard some horror stories. For example, people suddenly waking up during open heart surgery-that kind of thing.
+Ah, indeed, you do. I've heard, and I don't want to get off on a tangent here, but I've heard some horror stories. For example, people suddenly waking up during open-heart surgery - that kind of thing.
 
 [00:50:17] Stuart Hameroff:  
-Yeah, and apparently there's a movie about that coming out. And as I said, that's a really terrible situation. It fortunately is very, very rare. The few cases that have occurred have gotten a lot of publicity and engendered this film. You know, it's something to be concerned about. Just like there are many, many possible complications of surgery and anesthesia, and that's one we take very seriously. But we're working hard to try to avoid it all the time. It's a critical critical issue.
+Yeah, and apparently there's a movie about that coming out. And as I said, that's a really terrible situation. It fortunately is very, very rare. The few cases that have occurred have gotten a lot of publicity and engendered this film. You know, it's something to be concerned about. Just like there are many, many possible complications of surgery and anesthesia, and that's one we take very seriously. But we're working hard to try to avoid it all the time. It's a critical, critical issue.
 
 [00:50:46] Art Bell:  
 Well, as a matter of interest, how would something like that occur? I mean, does it mean the anesthesiologist wasn't quite doing his job correctly? He went out to get a cup of coffee at the wrong time?
 
 [00:50:57] Stuart Hameroff:  
-We don't. Nobody does that anymore. Maybe you know that's, but you know it could be it's possible that it's pilot error that even the- you literally ran out of gas or that the- But many of those cases because the level of the surgery like in a heavy trauma or something where the you don't want to give too much anesthetic so you have to kind of walk that tightrope. So there's all different types of events. But it's certainly something that you just have to find the best person anesthesiologist to take care of you. That's all you can say.
+We don't. Nobody does that anymore. Maybe you know that's, but you know it could be it's possible that it's pilot error that even the - you literally ran out of gas or that the - But many of those cases are because the level of the surgery like in a heavy trauma or something where the you don't want to give too much anesthetic so you have to kind of walk that tightrope. So there's all different types of events. But it's certainly something that you just have to find the best person anesthesiologist to take care of you. That's all you can say.
 
 [00:51:32] Art Bell:  
-When I was in the Air Force, doctor, I had a big lump suddenly in the you know on my back and it was a tumor. Turned out to be a benign tumor in the end, but the Air Force doctor at the time at Amarillo Air Force Base, that's where I was, said, "Oh, listen, it's no big deal. We'll do this very quickly. We'll give you some shots to deaden the area, and we'll open it up, and we'll pop that little sucker out, and that'll be that." And so I said, "Okay." And I got on the table, and they went to work, and they gave me shots as they suggested they would. However, by the time it was over, there were four doctors in there. They were very deep into my chest from my back. Thank you very much. This thing went much deeper than they thought, and they once they got in, they told me they, you know, that I should be getting general anesthetic. But they had me already opened up, and they were already in there. And they said they couldn't give me general anesthetic at that point, so they kept giving me shots. But I can assure you, they got down into my chest, and I could feel every snip, every clip, every cut, and it went on for about three hours. I mean, it was really quite an ordeal, and I was never put under. Does that? I've always wondered whether they told me the truth about that. In other words, once I get-
+When I was in the Air Force, doctor, I had a big lump suddenly in the you know on my back and it was a tumor. Turned out to be a benign tumor in the end, but the Air Force doctor at the time at Amarillo Air Force Base, that's where I was, said, "Oh, listen, it's no big deal. We'll do this very quickly. We'll give you some shots to deaden the area, and we'll open it up, and we'll pop that little sucker out, and that'll be that." And so I said, "Okay." And I got on the table, and they went to work, and they gave me shots as they suggested they would. However, by the time it was over, there were four doctors in there. They were very deep into my chest from my back. Thank you very much. This thing went much deeper than they thought, and they once they got in, they told me they, you know, that I should be getting general anesthetic. But they had me already opened up, and they were already in there. And they said they couldn't give me general anesthetic at that point, so they kept giving me shots. But I can assure you, they got down into my chest, and I could feel every snip, every clip, every cut, and it went on for about three hours. I mean, it was really quite an ordeal, and I was never put under. Does that sound? I've always wondered whether they told me the truth about that. In other words, once I get in.
 
 [00:53:02] Stuart Hameroff:  
 What position were you in? Were you lying on your side or on your stomach?
@@ -478,7 +478,7 @@ I believe it is. I believe it's actually a coupling of quantum forces to physica
 Oh, that's fascinating! Absolutely fascinating. All right. Computers now. Computers are becoming faster. We're getting more storage. They're getting better and better and better. As of yet, I don't think that we have a conscious computer. Do you think? Because they're beginning to toy with the concept of quantum computers, Doctor. Is that, in your opinion, going to be the moment, or somewhere down the line, with quantum computers, when a computer does attain something like consciousness?
 
 [01:06:45] Stuart Hameroff:  
-Well, I think if a computer could possibly be conscious someday, it would have to be a specific type of quantum computer, not a classical computer. But let me just talk about classical computers for a moment, because many you know AI, artificial intelligence, computer scientists, technology people believe that computers will eventually, inevitably, attain the capacity and function of the human brain, and will therefore become conscious. And that you know Moore's law that the computer computing power doubles you know per area every year and a half or so has held true, and they project that out and then make a estimate of the brain computational power, based on neurons as the fundamental unit, and you extrapolate those two lines, they meet. I don't know, 2030 or something like that. So, that is the proposed point at which computers will become equivalent to the brain, therefore consciousness. And Ray Kurzweil calls this the singularity, and this made kind of a big deal about it. I personally think it's a bunch of-
+Well, I think if a computer could possibly be conscious someday, it would have to be a specific type of quantum computer, not a classical computer. But let me just talk about classical computers for a moment, because many you know AI, artificial intelligence, computer scientists, technology people believe that computers will eventually, inevitably, attain the capacity and function of the human brain, and will therefore become conscious. And that you know Moore's law that the computer computing power doubles you know per area every year and a half or so has held true, and they project that out and then make a estimate of the brain computational power, based on neurons as the fundamental unit, and if you extrapolate those two lines, they meet. I don't know, 2030 or something like that. So, that is the proposed point at which computers will become equivalent to the brain, therefore consciousness. And Ray Kurzweil calls this the singularity, and this made kind of a big deal about it. I personally think it's a bunch of -
 
 [01:07:52] Art Bell:  
 Baloney.
@@ -493,7 +493,7 @@ All right. So wait a minute. You're saying that based on Moore's law, if it does
 Well, equivalence between the human brain and the computing computers we will have in 2030.
 
 [01:08:17] Art Bell:  
-Wow, but you do not think that's going to mean-
+Wow, but you do not think that's going to mean -
 
 [01:08:21] Stuart Hameroff:  
 No, because it's based on the assumption that the fundamental bit or fundamental unit in the brain. Or we know what the fundamental bit or unit in a silicon computer is: little transistors, on or off, one or zero. And there's a gazillion of them, and that's you know, and they all interact. So what's the fundamental unit in the brain? Well, the assumption for that calculation is that it's a neuron firing or not firing, and that is generally considered to be the fundamental unit of the brain. But as far as consciousness goes, that is not the fundamental unit. The fundamental unit is more subtle. It's on the other side of the neuron. I believe, and many people believe, in the dendrites, quantum processes in the dendrites, in a kind of hidden layer in these the neural networks of the brain.
@@ -508,13 +508,13 @@ Well, a neuron is kind of a squid-shaped structure. You know, a squid has like o
 Okay. Okay. Can you, for the sake of my sake as well as that of the audience, define what you mean by a quantum process?
 
 [01:11:03] Stuart Hameroff:  
-Well, that is the big the quantum world. Let me back up. It seems as though the universe is described by two different sets of laws, two sets of two different realities. At our everyday world, you know, meters, centimeters, millimeters, even a lot smaller. It's the classical world. Things are predictable. Things are in one place at one time. Things act as they act like particles, objects.
+Well, that is the big question. The quantum world. Let me back up. It seems as though the universe is described by two different sets of laws, two sets of two different realities. At our everyday world, you know, meters, centimeters, millimeters, even a lot smaller. It's the classical world. Things are predictable. Things are in one place at one time. Things act as they act like particles, objects.
 
 [01:11:34] Art Bell:  
 I'm with you.
 
 [01:11:36] Stuart Hameroff:  
-In the quantum world, things act more like waves, and particles can be smeared out and be in multiple places or states at the same time, and they can be connected over great distances by instantaneous communication. And
+In the quantum world, things act more like waves, and particles can be smeared out and be in multiple places or states at the same time, and they can be connected over great distances by instantaneous communication. And -
 
 [01:11:54] Art Bell:  
 Oh wait, no, let me stop you there. I've tried that line on a number of scientists. I keep saying there has to be a communication in the world that we live in. There has to be a communication between these two. What's the right word? Atoms, for example. If an atom does one thing, and that atom's located here in Manila, the Philippines, and you have an atom that has been with this atom previously, and it's there. Where are you located, by the way?
@@ -532,19 +532,19 @@ Right? It's a bit of a finesse problem. It's not a classical signal, but there's
 That's right.
 
 [01:13:07] Stuart Hameroff:  
-And so Einstein didn't like that, which is why he developed that experiment you just described, the EPR experiment. Nobody can account for how these correlations occur, except that if you think of things in the quantum world, they're not really separated in the first place. They're really still separate because you take time out of the picture and you take things are in a completely different mode that nobody can very well even explain or understand. But quantum world, the rules are different. Things can be smeared out and be multiple places at the same time. So in the quantum world, the particle being measured in Manila and the particle being declaring itself in Tucson are really the same place. They're really the same particle still. As bizarre as that seems, that's what-
+And so Einstein didn't like that, which is why he developed that experiment you just described, the EPR experiment. Nobody can account for how these correlations occur, except that if you think of things in the quantum world, they're not really separated in the first place. They're really still separate because you take time out of the picture and you take things are in a completely different mode that nobody can very well even explain or understand. But quantum world, the rules are different. Things can be smeared out and be multiple places at the same time. So in the quantum world, the particle being measured in Manila and the particle being declaring itself in Tucson are really in the same place. They're really the same particle still. As bizarre as that seems, that's what I mean.
 
 [01:13:49] Art Bell:  
 It is bizarre. And what it must mean, what it must mean, Doctor, is that obviously it's not subject to the same laws of physics that we all live within in this physical world that we understand so far. Obviously, these particles are not subject to those same laws. Yes.
 
 [01:14:09] Stuart Hameroff:  
-Well, they're not. They're not subject to Newtonian- Newton's laws much as they are quantum laws, the quantum laws allow them to be in multiple places at the same time. So it's usually divided in the classical world, the classical laws, Newton's laws of motion, Maxwell's equations of electromagnetism, the gas laws, and at the quantum world, you have quantum mechanics, Schrödinger's equation, and the indeterminacy principle, which says it's something that you can't know both its location and its momentum at the same time. Which means it's kind of smeared out in space. Things become wave-like in the quantum world.
+Well, they're not. They're not subject to Newtonian - Newton's laws as much as they are quantum laws, the quantum laws allow them to be in multiple places at the same time. So it's usually divided in the classical world, the classical laws, Newton's laws of motion, Maxwell's equations of electromagnetism, the gas laws, and at the quantum world, you have quantum mechanics, Schrödinger's equation, and the indeterminacy principle, which says it's something that you can't know both its location and its momentum at the same time. Which means it's kind of smeared out in space. Things become wave-like in the quantum world.
 
 [01:14:48] Art Bell:  
 So if Einstein were still with us today, Doctor, would he say this is all hogwash? It seems to me he would almost have to say that, or dismiss it in some way, or else what he said about the speed of light all goes down the drain.
 
 [01:15:02] Stuart Hameroff:  
-Well, he was around to. Well, I think he was around to see EPR valid. Well, I'm not sure actually. That's a good question. But he would have liked the fact that the universe may not be random at its core. You know, he said God does not play dice with the universe because when you make a measurement on a quantum particle, whether it becomes spin up or spin down is generally considered to be like flipping a coin or rolling a dice, random. But Roger Penrose and others, for example, think that at the core of the quantum world is some kind of order, some kind of information, maybe even as Penrose says, some kind of Platonic world with mathematical truth, aesthetic values, ethical values imprinted and embedded at the very fine fine level of detail of the universe, at the most basic level, that the universe is not random but ordered and containing information which is Platonic information.
+Well, he was around to. Well, I think he was around to see EPR valid. Well, I'm not sure actually. That's a good question. But he would have liked the fact that the universe may not be random at its core. You know, he said God does not play dice with the universe because when you make a measurement on a quantum particle, whether it becomes spin up or spin down is generally considered to be like flipping a coin or rolling a dice, random. But Roger Penrose and others, for example, think that at the core of the quantum world is some kind of order, some kind of information, maybe even as Penrose says, some kind of Platonic world with mathematical truth, aesthetic values, ethical values imprinted and embedded at the very fine, fine level of detail of the universe, at the most basic level, that the universe is not random but ordered and containing information which is Platonic information.
 
 [01:16:03] Art Bell:  
 Do we really have free will, Doctor, or do we just think and feel like we have free will?
@@ -562,19 +562,13 @@ Well, I believe that the brain is a quantum mechanism, so I believe we do.
 So we're not all marionettes, just sort of acting out.
 
 [01:18:21] Stuart Hameroff:  
-No, that's well. See, that is the-
-
-[01:18:23] Art Bell:  
-Or-
-
-[01:18:24] Stuart Hameroff:  
-T. H. Huxley said we're merely helpless spectators along for the ride. That's the view that conventional neuroscience, mainstream neuroscience, is forced because of the measuring of this brain activity after we've already acted. But I don't think that. I think that quantum unconscious information coming from the very near future, which is allowable in quantum mechanics and is compatible with a lot of experiments, allows us to actually- We're getting clues from the future to allow us to act in the here and now, so that we actually with quantum mechanisms we can have real time conscious control or something like free will. But only I think only with quantum mechanisms. Otherwise, we are helpless spectators.
+No, that's - well, see, that is the - or, as T. H. Huxley said, we're merely helpless spectators along for the ride. That's the view that conventional neuroscience, mainstream neuroscience, is forced because of the measuring of this brain activity after we've already acted. But I don't think that. I think that quantum unconscious information coming from the very near future, which is allowable in quantum mechanics and is compatible with a lot of experiments, allows us to actually - We're getting clues from the future to allow us to act in the here and now, so that we actually with quantum mechanisms we can have real time conscious control or something like free will. But only I think only with quantum mechanisms. Otherwise, we are helpless spectators.
 
 [01:19:08] Art Bell:  
 Mm hmm. Critics say the brain is too warm to be a quantum computer. Now, why do they say that, first of all?
 
 [01:19:15] Stuart Hameroff:  
-Well, there's a thing called decoherence, and you know it all goes back to the problem of when you have a quantum state, like a you have a particle or a group particles in multiple states or locations at the same time, and which is what you need for a quantum computer. By the way, it needs to be isolated from the environment, including it seems heat, because heating it even slightly can disturb the quantum states and cause them to be lost. The process called decoherence. So, people who are making quantum computers build them at extremely low, almost absolute zero temperature to avoid the vibrations. And they've come up with these equations that show as you get warm, as the brain is too warm for this type of quantum process. But we think that the brain pumps the coherence like a laser, and that by actually uses heat to generate the quantum coherence. And some recent experiments have suggested that biology is quite different and actually uses the natural resonances so that heat energy can actually promote quantum states rather than destroy it.
+Well, there's a thing called decoherence, and you know it all goes back to the problem of when you have a quantum state, like a you have a particle or a group of particles in multiple states or locations at the same time, and which is what you need for a quantum computer. By the way, it needs to be isolated from the environment, including it seems heat, because heating it even slightly can disturb the quantum states and cause them to be lost. The process called decoherence. So, people who are making quantum computers build them at extremely low, almost absolute zero temperature to avoid the vibrations. And they've come up with these equations that show as you get warm, as the brain is too warm for this type of quantum process. But we think that the brain pumps the coherence like a laser, and that by actually uses heat to generate the quantum coherence. And some recent experiments have suggested that biology is quite different and actually uses the natural resonances so that heat energy can actually promote quantum states rather than destroy it.
 
 [01:20:24] Art Bell:  
 All right, well that's a hot thought. All right, doctor, hold tight. We're at the top of the hour. Doctor Stuart Hameroff is my guest. I'm Art Bell, and from a somewhat devastated Manila in the Philippines, this is Coast to Coast AM. Rocking on in our fourth day without power. Got a kind of a kludged-together system here from kind of a partial generator operating in the building, and that's how we're able to do what we're doing right now. Doctor Stuart Hameroff is my guest, and he's an anesthesiologist, and obviously a brilliant one. We're discussing consciousness, and we were talking about the brain being warm, and the doctor saying traditional scientists would say, "Well, the brain cannot operate in a quantum fashion because it's simply too warm to do so." But he believes that the human brain has some special function that even when warm is able to operate in a quantum state. All absolutely fascinating stuff, and you've got to wonder if we're operating in a quantum state. If our brain is operating in a quantum state, then perhaps it accounts for I don't know those strange things that we see that seem to, I don't know, eclipse time and space, and even the world between the living and dead at times. I wonder what the doctor would say about that. We'll be right back. Well, all right, doctor. Let us assume for a moment that you are correct, and even though our brains are too warm, according to the critics, to be functioning in a quantum manner, let's assume they are and doing very well at it indeed. And now I'm going to take you out on a limb here. Isn't it possible then that a lot of what scientists deny or simply don't understand about communications that people claim to get from the other side or from other what's the right word here? What am I struggling for? From other entities that some of these could be absolutely real from a quantum perspective?
@@ -592,7 +586,7 @@ But I'm not trying to evade the question. Yes, I think that quantum effects can 
 Haha! All right. Well, you jumped off that one very well indeed. Are you aware of the work? You have to be going on at Princeton.
 
 [01:24:29] Stuart Hameroff:  
-Yeah, the PEAR Labs, Roger Nelson, and-
+Yeah, the PEAR Labs, Roger Nelson, and -
 
 [01:24:33] Art Bell:  
 That's right.
@@ -616,7 +610,7 @@ Yeah, there are a couple ways to look at it, but if from the classical world, wh
 All right. Well, I forget who it was, but somebody described me time this way. They said, well, prior to Big Bang, for example, there was nothing, and therefore there could not be time. After the Big Bang, we then, as soon as we had two objects moving relative to each other, we could make an observation. We could say, well, all right, the moon or that planet over there or whatever is moving either toward us or away from us or in conjunction with us at the following speed, and so we now have a way to measure something. We now have time.
 
 [01:30:05] Stuart Hameroff:  
-Well, that you know that sounds good. I don't know if that solves the basic problem of whether it's a process or a dimension or whether it exists at all, because it still remains. Saint Augustine said, "I know what time is until someone asks me to explain it, and then I don't know what it is." And you can say the same thing about consciousness. But some people think that the flow of time is associated. Consciousness creates the flow of time. For example, if we have a certain number of, if consciousness is a sequence of frames, kind of like a movie is a sequence of frames, we the audience perceives it as a continuum. I mean, we have a sequence of frames occurring in our head, the frames are in our head, and we experience each one. But it seems continuous because there's nothing in between. We're unconscious in between, like maybe in the quantum world. And so, roughly 40 times a second, we have these frames. But that rate can change. For example, you know, people in car accidents say, "Oh, the car was spinning, the world, everything slowed down, everything was in slow motion."
+Well, that, you know, that sounds good. I don't know if that solves the basic problem of whether it's a process or a dimension or whether it exists at all, because it still remains. Saint Augustine said, "I know what time is until someone asks me to explain it, and then I don't know what it is." And you can say the same thing about consciousness. But some people think that the flow of time is associated - that consciousness creates the flow of time. For example, if we have a certain number of, if consciousness is a sequence of frames, kind of like a movie is a sequence of frames, we the audience perceives it as a continuum. I mean, we have a sequence of frames occurring in our head, the frames are in our head, and we experience each one. But it seems continuous because there's nothing in between. We're unconscious in between, like maybe in the quantum world. And so, roughly 40 times a second, we have these frames. But that rate can change. For example, you know, people in car accidents say, "Oh, the car was spinning, the world, everything slowed down, everything was in slow motion."
 
 [01:31:07] Art Bell:  
 That's right.
@@ -664,7 +658,7 @@ They interviewed me for six hours in the desert with beautiful cactus, and then 
 I see. I imagine you've had a lot of feedback just as a result of that appearance, right?
 
 [01:36:32] Stuart Hameroff:  
-Yes, it was fun being in a movie. I really had no idea what it was going to. I mean, they just asked me if I wanted to be in a film about quantum physics and consciousness, and I said, well, sure. And anyway, it all came together, and it wasn't quite what I expected, but
+Yes, it was fun being in a movie. I really had no idea what it was going to. I mean, they just asked me if I wanted to be in a film about quantum physics and consciousness, and I said, well, sure. And anyway, it all came together, and it wasn't quite what I expected, but -
 
 [01:36:51] Art Bell:  
 It never is.
@@ -703,7 +697,7 @@ Anyway, that's sort of my take on it. I watched this really, really happen, and 
 If possibly, if they were entangled together, then they would be more powerful. I have to say that it seems more likely to be able to have an influence on another quantum process, for example, consciousness. I'm impressed by you know what you say about the weather patterns. I as I said I just kind of look at all kinds of things as possibilities, without you know dwelling on any one in particular because I think overall it's pretty overwhelming for some type of non-local interaction. But if you could do well, as you said, you don't know what's going to happen. Whether it's going to go to the Gulf and get pick up more warm water and become even worse, unintended consequences as we're seeing in the world political, you know, so yeah, you have to be careful of that. But you know, I think affecting something like consciousness, just people meditating on for peace or whatever, is definitely a good thing. It certainly can't harm. I don't think you have unintended consequences there. I would hope not, anyway.
 
 [01:43:47] Art Bell:  
-I would hope not, too. And you know, praying for peace-that's kind of where I drew the line. I mean, prayer is fine. Normally, if people are praying for something, it's not a negative outcome of some sort. It's hopefully for you know health or whatever, some kind of good outcome. And I suppose that's generally okay. But getting millions and millions of people together and having them actually concentrate on a particular outcome-I-I don't know. I need to understand. We all need to understand more about what we're doing in this area. I think before playing too much with it, and you know the people I've interviewed on this subject who were involved in the Princeton project tend to agree with that. In fact, they were very concerned, Doctor, that even my being aware early on of what was going on at Princeton would affect their, you know, their monitoring various outcomes. Just the fact that a lot of people knew about it and were thinking about it might affect the outcome. So they sort of concurred with me.
+I would hope not, too. And you know, praying for peace - that's kind of where I drew the line. I mean, prayer is fine. Normally, if people are praying for something, it's not a negative outcome of some sort. It's hopefully for you know health or whatever, some kind of good outcome. And I suppose that's generally okay. But getting millions and millions of people together and having them actually concentrate on a particular outcome - I don't know. I need to understand. We all need to understand more about what we're doing in this area. I think before playing too much with it, and you know the people I've interviewed on this subject who were involved in the Princeton project tend to agree with that. In fact, they were very concerned, Doctor, that even my being aware early on of what was going on at Princeton would affect their, you know, their monitoring various outcomes. Just the fact that a lot of people knew about it and were thinking about it might affect the outcome. So they sort of concurred with me.
 
 [01:44:52] Stuart Hameroff:  
 Okay. Well, I think that's the safest bet.
@@ -724,7 +718,7 @@ Yes, or unconscious, unconscious meaning more in the subconscious realm, more in
 That's really interesting. It would be real, so that takes us to a definition of what is real. So a dream, even though it's a dream, is real.
 
 [01:46:57] Stuart Hameroff:  
-I well, we certainly have an awareness during our dreams, and you know, we can argue about you know Freud or whatever drives our dreams, or Jung or what whatever. But the point is that even as bizarre as they are, in fact, the bizarreness seems to suggest that dreams use quantum logic. There was a South American psychologist, Matte Blanco, who studied the dreams for 30 years and came up with this logic structure, which is different from our everyday logic. And he gave various examples that things can be all in multiple places or states at the same time. Time more or less disappears. So the point is that some people think that dreams, the bizarreness of dreams, are the bizarreness of the quantum world, and that dreams are quantum information. And if they collapsed and became classical, that would be consciousness. But they stay in the unconscious. So that kind of unconscious, dreaming type consciousness, I think, could exist in some sense even after life, in
+I well, we certainly have an awareness during our dreams, and you know, we can argue about you know Freud or whatever drives our dreams, or Jung or what whatever. But the point is that even as bizarre as they are, in fact, the bizarreness seems to suggest that dreams use quantum logic. There was a South American psychologist, Matte Blanco, who studied the dreams for 30 years and came up with this logic structure, which is different from our everyday logic. And he gave various examples that things can be all in multiple places or states at the same time. Time more or less disappears. So the point is that some people think that dreams, the bizarreness of dreams, are the bizarreness of the quantum world, and that dreams are quantum information. And if they collapsed and became classical, that would be consciousness. But they stay in the unconscious. So that kind of unconscious, dreaming type consciousness, I think, could exist in some sense even after life. In principle, it's possible.
 
 [01:48:01] Art Bell:  
 Yeah, and you even feel reincarnation is a possibility. I've always kind of complained about reincarnation in the sense that I guess the classical view of reincarnation is that you keep coming back until you get it right, sort of a move toward perfection, kind of a classroom type deal, and you keep coming back until you get it right. But I've always complained that, well, how do you get it right if you can't remember the past wrongs? But perhaps subconsciously, or through the process of a quantum connection, you at some level do remember these things you had wrong.
@@ -748,7 +742,7 @@ Yes, we started that in '97 or so with a grant from the Fetzer Institute to star
 Well, speaking of respectability, how has the rest of the scientific community? I mean, there is still an awful lot of resistance to all of this, isn't there?
 
 [01:50:57] Stuart Hameroff:  
-Yes, and I get flak. You know, Roger Penrose and I put out this theory of consciousness, the orchestrated objective reduction theory. It's called it. Basically, in a nutshell, we think there's a type of quantum computation going on inside these structures called microtubules in the dendrites, and people can look at my website if they want the details. But we began to attract flak immediately from conventional philosophers and computational neuroscientists and computer people who want the brain to be equivalent to a classical computer and didn't like the idea of that there was a necessity for quantum computation. Even though we point out that classical computing ideas cannot even begin account for the many of the issues about consciousness. So, it's been quite a contentious and interesting, I guess, twelve years or so of this consciousness studies business.
+Yes, and I get flak. You know, Roger Penrose and I put out this theory of consciousness, the orchestrated objective reduction theory. It's called it. Basically, in a nutshell, we think there's a type of quantum computation going on inside these structures called microtubules in the dendrites, and people can look at my website if they want the details. But we began to attract flak immediately from conventional philosophers and computational neuroscientists and computer people who want the brain to be equivalent to a classical computer and didn't like the idea of that there was a necessity for quantum computation. Even though we point out that classical computing ideas cannot even begin to account for the many of the issues about consciousness. So, it's been quite a contentious and interesting, I guess, twelve years or so of this consciousness studies business.
 
 [01:51:57] Art Bell:  
 Well, I can understand why they would be upset. For example, the computer people here in the world obviously think that they are approaching real artificial intelligence, and if what you believe is true, they're not, and they're not going to get there until they get a quantum computer.
@@ -763,7 +757,7 @@ I imagine they're still not.
 They're still pissed. Oh, can I say that?
 
 [01:52:53] Art Bell:  
-Oh, yeah, you can say that. I'm sure you can say that. I would imagine they are because they think they're making progress in that direction. And
+Oh, yeah, you can say that. I'm sure you can say that. I would imagine they are because they think they're making progress in that direction. And -
 
 [01:52:59] Stuart Hameroff:  
 Oh, they are. They're making a lot of progress. The problem is that calling it consciousness and brain equivalence, you know,
@@ -778,19 +772,19 @@ Well, it depends. If you mean consciousness, I mean AI is many things. The only 
 Well, that's what we're talking about.
 
 [01:53:31] Stuart Hameroff:  
-That's what we're talking about. But a lot of time, you see a lot of bait and switch. You know, they talk about you know consciousness, and then they wind up talking about memory or attention or behavior, and these are all important things. These are what philosopher David Chalmers calls the easy problems. The hard problem is conscious awareness itself. But it's also, as you pointed out a moment ago, difficult, if not impossible, to prove that a system is conscious because consciousness is unobservable. We just depend on first person report. I know I'm conscious. I assume you are, but you could be what philosophers call a zombie-a complex behaving entity that looks and acts like us, but isn't really has no inner life, has no nothing going on inside. It's all just reflexive behaviors.
+That's what we're talking about. But a lot of time, you see a lot of bait and switch things. You know, they talk about, you know, consciousness, and then they wind up talking about memory or attention or behavior, and these are all important things. These are what philosopher David Chalmers calls the easy problems. The hard problem is conscious awareness itself. But it's also, as you pointed out a moment ago, difficult, if not impossible, to prove that a system is conscious because consciousness is unobservable. We just depend on first person report. I know I'm conscious. I assume you are, but you could be what philosophers call a zombie - a complex behaving entity that looks and acts like us, but isn't really has no inner life, has no nothing going on inside. It's all just reflexive behaviors.
 
 [01:54:25] Art Bell:  
 There have been accusations like that. Listen, doctor, what kind of test would you apply if somebody represented to you that they had achieved artificial intelligence, and you could sit in front of that computer and either question it or in some way, yeah, question it? What kind of test would you apply to that machine to try and find out if they had actually achieved consciousness?
 
 [01:54:52] Stuart Hameroff:  
-Boy, that's a very difficult question, and you know that applies to the AI people. It also applies to you know my people on my side of the fence who think that you need a certain type of quantum computer. If we did that, how would we know it's conscious? And I don't know of an answer to that right now because consciousness is completely subjective. There might be ways to tell through their behaviors if they're non-computable, if they bring in not you know something outside of an algorithm, because that's Roger's contention that characterizes conscious thought. But I don't know. There's been a lot of movies about that of things becoming conscious and whatnot and taking- And it's just you can be- I don't have a good answer yet. Sorry about that. I define it as a particular type of quantum collapse, but how I would prove that that has consciousness, I don't know. I only know that quantum-
+Boy, that's a very difficult question, and you know that applies to the AI people. It also applies to you know my people on my side of the fence who think that you need a certain type of quantum computer. If we did that, how would we know it's conscious? And I don't know of an answer to that right now because consciousness is completely subjective. There might be ways to tell through their behaviors if they're non-computable, if they bring in not you know something outside of an algorithm, because that's Roger's contention that characterizes conscious thought. But I don't know. There's been a lot of movies about that of things becoming conscious and whatnot and taking - And it's just you can be - I don't have a good answer yet. Sorry about that. I define it as a particular type of quantum collapse, but how I would prove that that has consciousness, I don't know. I only know that quantum -
 
 [01:55:45] Art Bell:  
 Wait a minute, wait a minute. A quantum collapse?
 
 [01:55:48] Stuart Hameroff:  
-Right. You know, in the early days of quantum mechanics, they would have a system that would be in multiple places or states at the same time, right? And then- But it would stay that- And they knew this. It would stay that way until somebody looked at it. And as soon as somebody observed it or measured it, it would collapse the wave function, they call it, from being in say a spin up and a spin down in superposition. As soon as you opened it, opened the box and looked at it, it would instantaneously become either spin up or spin down, with a fifty-fifty probability. And so they believe that consciousness caused collapse of the wave function, but we think it's the other way around. We think that a particular type of self-collapse of the wave function occurring in the brain is a conscious moment, and whenever this occurs, there is a moment of conscious awareness. That's the theory I developed with Roger Penrose, because he came up with this idea of the self-collapse being something tied to this fundamental level of the universe at the Planck scale, where we think conscious experience and unconscious and conscious experience may emanate, may be embedded at that level. So we made this connection between the brain at that fundamental level.
+Right. You know, in the early days of quantum mechanics, they would have a system that would be in multiple places or states at the same time, right? And then - But it would stay that - And they knew this. It would stay that way until somebody looked at it. And as soon as somebody observed it or measured it, it would collapse the wave function, they call it, from being in say a spin up and a spin down in superposition. As soon as you opened it, opened the box and looked at it, it would instantaneously become either spin up or spin down, with a fifty-fifty probability. And so they believe that consciousness caused collapse of the wave function, but we think it's the other way around. We think that a particular type of self-collapse of the wave function occurring in the brain is a conscious moment, and whenever this occurs, there is a moment of conscious awareness. That's the theory I developed with Roger Penrose, because he came up with this idea of the self-collapse being something tied to this fundamental level of the universe at the Planck scale, where we think conscious experience and unconscious and conscious experience may emanate, may be embedded at that level. So we made this connection between the brain at that fundamental level.
 
 [01:57:03] Art Bell:  
 Is that theory gaining ground?
@@ -805,7 +799,7 @@ Okay, here's one that you can avoid if you want, but I'd love an answer to it. I
 Well, wow! I guess Buddhism because it's closest with quantum physics, and I've heard people use the term quantum Zen Buddhism. If you know, there've been a lot of books about it, and nobody's you know got it correct yet. I don't believe, but we're getting closer all the time. I mean, there are so many analogies and similarities between Buddhism and quantum physics. In fact, the yin yang symbol reminds me of the classical and the quantum worlds with some kind of surface or edge between the two. So, and then you have the universal mind, at least in some forms of Buddhism, you do, and also and people talked about this at the Tucson conference. John Dunne from Emory, a religion professor, talked about Tibetan monks who report on deep meditation of nothingness. Okay, they're just meditating on pure compassion. They report a frequency, a regularity, a periodicity occurring at this fundamental level, and they quantified it. At first, it was something like twenty nine one twenty ninth the snap of a finger or something like that. But they actually figured it out the math, and it matches closely to gamma frequency, gamma synchrony frequency found in EEG, correlating with consciousness. So,
 
 [02:00:04] Art Bell:  
-I can't break it down that far. But listen, we've got a break coming up, so hold tight, Doctor. Doctor Stuart Hameroff is my guest. I'm Art Bell. This is Coast to Coast AM. And listen, folks, when we come back, we're going to open the phone lines. I've had my shot with the doctor. Coming up, it's your turn. Indeed, here I am. My guest is Doctor Stuart Hameroff. Brilliant interview, indeed. He is a brilliant interview. How you all doing? In a moment, we're going to turn to the phones and let you ask what I hope are relevant questions of the good doctor. So stay planted right where you are. Once again, Dr. Stuart Hameroff. He's a anesthesiologist, and we've been talking about consciousness, and boy, we've been wide ranging. So why not go here very quickly, and then we'll go to the phones. Doctor, string theorists talk a lot about vibrating strings, right?
+I can't break it down that far. But listen, we've got a break coming up, so hold tight, Doctor. Doctor Stuart Hameroff is my guest. I'm Art Bell. This is Coast to Coast AM. And listen, folks, when we come back, we're going to open the phone lines. I've had my shot with the doctor. Coming up, it's your turn. Indeed, here I am. My guest is Doctor Stuart Hameroff. Brilliant interview, indeed. He is a brilliant interview. How are you all doing? In a moment, we're going to turn to the phones and let you ask what I hope are relevant questions of the good doctor. So stay planted right where you are. Once again, Dr. Stuart Hameroff. He's a anesthesiologist, and we've been talking about consciousness, and boy, we've been wide ranging. So why not go here very quickly, and then we'll go to the phones. Doctor, string theorists talk a lot about vibrating strings, right?
 
 [02:01:19] Stuart Hameroff:  
 Right.
@@ -820,10 +814,10 @@ Well, I'm not sure. It's the frequency. What is the refresh frequency of a monit
 No, I don't know. It could be 70 hertz, 60, 70, 80. It can go on up. It depends on how you have it set.
 
 [02:03:15] Stuart Hameroff:  
-Well, that is the high gamma frequency range, so it's possible. But I think if I did that, there'd be more wide ranging effects. I think we'd probably. But I have another idea of how of seeing things like that because you know most a lot of what of our conscious experience is actually constructed by our brains. We do a lot of filling in, so that you know change blindness studies where they show images of you see an image and then you see a blank or black and then you see the image again, and it alternates. And there's something missing, and you don't notice it. And then once you see it, it's so obvious, and you don't notice it because your brain fills in what's missing. In fact, it turns out that much of our conscious experience is actually constructed by the brain. And it's kind of a weird thing that really our consciousness is actually occurring within our heads. It's a construction, as most people would say, it's a construction within our heads, created by various inputs and so forth. But the fact is that it exists in our head. What we see as the outside world is really inside our skull, as Steve Lehar puts it.
+Well, that is the high gamma frequency range, so it's possible. But I think if I did that, there'd be more wide ranging effects. I think we'd probably. But I have another idea of how of seeing things like that because you know most a lot of what of our conscious experience is actually constructed by our brains. We do a lot of filling in, so that you know change blindness studies where they show images of you see an image and then you see a blank or black and then you see the image again, and then it alternates. And there's something missing, and you don't notice it. And then once you see it, it's so obvious, and you don't notice it because your brain fills in what's missing. In fact, it turns out that much of our conscious experience is actually constructed by the brain. And it's kind of a weird thing that really our consciousness is actually occurring within our heads. It's a construction, as most people would say, it's a construction within our heads, created by various inputs and so forth. But the fact is that it exists in our head. What we see as the outside world is really inside our skull, as Steve Lehar puts it.
 
 [02:04:24] Art Bell:  
-Well, they're even doing that with television, Doctor. In other words, scan lines and so forth on television-they found a way to fill in and make things have more. Let's see, have our brains interpret what we see as a higher resolution than it actually is by filling in.
+Well, they're even doing that with television, Doctor. In other words, scan lines and so forth on television - they found a way to fill in and make things have more. Let's see, have our brains interpret what we see as a higher resolution than it actually is by filling in.
 
 [02:04:48] Stuart Hameroff:  
 Huh? Well, it could be. I mean, as I said, generally we don't see as much as we think we see because we fill in what we don't see.
@@ -856,7 +850,7 @@ I'm 29.
 So 26 years ago, they were probably using halothane to breathe you down. You know, a lot of the sensations you have, like seeing things and kind of real vivid dreams, and maybe due to the induction drugs. Now we use a drug called propofol, which has some very interesting effects before you go to sleep entirely, and so it might be something like that. I mean, it could be something at the beginning and at the end of the anesthetic, while you were asleep in the middle. But you don't remember, you know, not being conscious. So all you remember is like maybe going down and then wake coming back up, which is where the vivid stuff happens.
 
 [02:07:00] Caller 10 (Jeff):  
-Well, I can remember like the when you when you're breathing in, the flavor starts out, and then the flavor goes away, and it's a really weird smell.
+Well, I can remember like the - when you're breathing in, the flavor starts out, and then the flavor goes away, and it's a really weird smell.
 
 [02:07:08] Stuart Hameroff:  
 Yeah.
@@ -868,7 +862,7 @@ What is the actual flavor that they put in the mask? What's that?
 Oh, that's just you know food extract, whatever you want, you know, just so it smells nice and it kind of covers the smell of the anesthetic, which isn't horrible, but it's you know it's a little freaky to kids. So and a lot of them, you know, are brave, and then a lot of them like kind of freak out at the end. But it's a tricky business because we don't have a. You don't want to stick the kid. You gotta do something, and it's either a shot or breathe the mask, and that's basically the way we do kids.
 
 [02:07:45] Art Bell:  
-That was very interesting. Remember, doctor, I told you that when I had my wisdom teeth out, it was Sodium Pentothal, and I recall the doctor putting the needle in and then just pressing it just a little bit, and I went, "Oh my god!" It was like I was in a whole different world, a whole different state, and I said, "Can you do that again?" He said, "Sure," and that's when he depressed the needle, and I went, "Bloom!" I was gone.
+That was very interesting. Remember, doctor, I told you that when I had my wisdom teeth out, it was Sodium Pentothal, and I recall the doctor putting the needle in and then just pressing it just a little bit, and I went, "Oh my god!" It was like I was in a whole different world, a whole different state, and I said, "Can you do that again?" He said, "Sure," and that's when he depressed the needle, and I went, "Boom!" I was gone.
 
 [02:08:09] Stuart Hameroff:  
 Yeah.
@@ -880,16 +874,16 @@ But boy, that first little clearing of the needle or whatever he did, holy macke
 Well, a lot of drugs have opposite effects at low doses. So if you get just a little bit of a drug like propofol or Pentothal, then you might have something like that, and then you get the full dose and you're gone.
 
 [02:08:32] Art Bell:  
-Yeah, I sure was. All right, first time caller line. You're on the air with Dr. Stuart Hameroff. Hi.
+Yeah, I sure was. All right, first-time caller line. You're on the air with Dr. Stuart Hameroff. Hi.
 
 [02:08:37] Caller 11 (Tony):  
-Yes, sir. I'm Tony, calling from San Diego, California. How you gentlemen doing tonight?
+Yes, sir. I'm Tony, calling from San Diego, California. How are you gentlemen doing tonight?
 
 [02:08:42] Art Bell:  
 Good.
 
 [02:08:42] Stuart Hameroff:  
-Hi, Tony. How you doing?
+Hi, Tony. How are you doing?
 
 [02:08:44] Caller 11 (Tony):  
 Good. Good. I was wondering, Doctor, do biological processes have an effect on the quantum level that creates consciousness, or is consciousness latent on the quantum level itself and simply expressed by the organism? In other words, could consciousness be the egg that somehow creates the chicken?
@@ -906,8 +900,11 @@ Well, I don't know if that's the reason or which causes which, but I think it is
 [02:11:18] Caller 11 (Tony):  
 Yeah, fantastic show tonight, guys.
 
+[02:11:20] Stuart Hameroff:  
+Thank you.
+
 [02:11:21] Art Bell:  
-All right, certainly is. Thank you. I'm sorry, I didn't mean to cut you off early. Thank you very much for the call. East of the Rockies, you're on the air with Dr. Hameroff. Hi.
+All right, it certainly is. Thank you. I'm sorry, I didn't mean to cut you off early. Thank you very much for the call. East of the Rockies, you're on the air with Dr. Hameroff. Hi.
 
 [02:11:29] Caller 12:  
 Yes. Hi. Love your work.
@@ -916,19 +913,19 @@ Yes. Hi. Love your work.
 Thank you.
 
 [02:11:32] Caller 12:  
-I was wondering if you were aware of `scienceofthesoul.org` or .com.
+I was wondering if you were aware of `scienceofthesoul.org` or `.com`.
 
 [02:11:38] Stuart Hameroff:  
 Say again, please.
 
 [02:11:39] Caller 12:  
-`Scienceofthesoul.org` or .com.
+`scienceofthesoul.org` or `.com`?
 
 [02:11:41] Stuart Hameroff:  
 No, I'm not.
 
 [02:11:42] Caller 12:  
-Okay. Well, the mystics there teach that consciousness is the soul, and that our awareness of that consciousness is being mistaken as consciousness when in reality consciousness is the soul. In fact, they claim that subhuman life is simply aware, and that we have that human beings have the distinct privilege of being aware that they're aware. And they claim that it also puts an end to the question of abortion on the left and right side where both sides think the soul enters the body when in reality a human form simply has the privilege of being aware of the spiritual energy that is in it. So do you- How do you feel about thinking of consciousness as spiritual energy itself?
+Okay. Well, the mystics there teach that consciousness is the soul, and that our awareness of that consciousness is being mistaken as consciousness when in reality consciousness is the soul. In fact, they claim that subhuman life is simply aware, and that we have that human beings have the distinct privilege of being aware that they're aware. And they claim that it also puts an end to the question of abortion on the left and right side where both sides think the soul enters the body when in reality a human form simply has the privilege of being aware of the spiritual energy that is in it. So do you - How do you feel about thinking of consciousness as spiritual energy itself?
 
 [02:12:29] Stuart Hameroff:  
 Well, I think the underlying quantum component of it is spiritual and or can be under proper circumstances. So yeah, I would more or less agree with that.
@@ -937,7 +934,7 @@ Well, I think the underlying quantum component of it is spiritual and or can be 
 Okay, let's go out of the country to Niagara Falls, Canada. And John, you're on the air with Dr. Hameroff. Hi.
 
 [02:12:52] Caller 13 (John):  
-How you guys doing? Amazing show tonight.
+How are you guys doing? Amazing show tonight.
 
 [02:12:54] Art Bell:  
 Thank you.
@@ -1000,7 +997,7 @@ Well, I think it's just kind of a different, you know, this non locality of time
 Right, right, doctor, you have to hold it right there. We'll be right back. This is Coast to Coast AM. Yes, indeed. Airyn just told me that she heard on TV that that other typhoon that's out there right now has taken a northerly turn. And what can I say except, go north, baby, go north. We don't want anything to do with you. Doctor Stuart Hameroff is my guest, and he'll be back in a moment, no doubt. An absolutely classic Coast to Coast AM show on this subject of consciousness, perhaps the best we've done. All right, once again, Dr. Hameroff, Doctor. Just a quick question. You can avoid this one if you want, but a number of people have Fast Blasted me. I've got a little computer in front of me, changing my refresh rate, I guess. And I, they're asking about hallucinogens. Whether hallucinogens are the path to anything at all.
 
 [02:21:03] Stuart Hameroff:  
-Interesting question. You know the gamma EEG synchrony I mentioned earlier that correlates with consciousness. The highest gamma synchrony has been reported in, on the one hand, Tibetan monks meditating, and two, people taking ayahuasca in the jungle in Brazil, where they mentioned they actually did these experiments. So it does correlate with the neural correlate of consciousness. But what that means, you know, the connection is well. Here's what I think. There were studies back in the '70s that they looked at a series of hallucinogens and it was different potencies, and they measured their how potent they were in a specific molecular assay that they could do, which involved transferring the electron energy from the hallucinogenic drug to the receptor, like a serotonin receptor, whatever it was. And this electron resonance energy donation was proportional to the potency of the hallucinogen, how psychedelic it was, suggesting that there's some kind of quantum electron energy transfer from the drug to the receptor and then to the whole quantum system in the brain. So I think what that does is push consciousness more into the quantum world. It's kind of like an iceberg, consciousness in the classical world just on top. There's this vast unconscious, and when you do things like that, you push the level down, so you become more of your what's normally unconscious comes into consciousness. So it's like a highly highly driven dream state with a high degree of quantum superposition. It's more quantum than normal consciousness.
+Interesting question. You know the gamma EEG synchrony I mentioned earlier that correlates with consciousness. The highest gamma synchrony has been reported in, on the one hand, Tibetan monks meditating, and two, people taking ayahuasca in the jungle in Brazil, where they mentioned they actually did these experiments. So it does correlate with the neural correlate of consciousness. But what that means, you know, the connection is well. Here's what I think. There were studies back in the '70s that they looked at a series of hallucinogens and it was different potencies, and they measured their how potent they were in a specific molecular assay that they could do, which involved transferring the electron energy from the hallucinogenic drug to the receptor, like a serotonin receptor, whatever it was. And this electron resonance energy donation was proportional to the potency of the hallucinogen, how psychedelic it was, suggesting that there's some kind of quantum electron energy transfer from the drug to the receptor and then to the whole quantum system in the brain. So I think what that does is push consciousness more into the quantum world. It's kind of like an iceberg, consciousness in the classical world just on top. There's this vast unconscious, and when you do things like that, you push the level down, so you become more of your what's normally unconscious comes into consciousness. So it's like a highly, highly driven dream state with a high degree of quantum superposition. It's more quantum than normal consciousness.
 
 [02:22:55] Art Bell:  
 In other words, yes.
@@ -1075,7 +1072,7 @@ Art Bell, you're now officially for me always in Tomorrowland.
 Okay.
 
 [02:27:24] Caller 16:  
-Anyway, you've used the word awareness. I think that awareness precedes consciousness and when and the reason I- Awareness is a thing that will bring cosmic dust together. Awareness is a thing that brings intelligence and once the molecule, the atom, whatever has awareness, it becomes aware of what I call CPR or chaos probability and randomness. And then beyond that, you get into FRT. I know what that sounds like, but that is fact, reality, and truth. And you've got, and I understand that reality is in between fact and truth. And it's fact and truth that create the reality. That's my understanding of the cosmos as I see it. And I just wondered, you know, I'm just trying to suggest that there's a possibility that consciousness is a derivative; it comes after awareness.
+Anyway, you've used the word awareness. I think that awareness precedes consciousness and when and the reason I - Awareness is a thing that will bring cosmic dust together. Awareness is a thing that brings intelligence and once the molecule, the atom, whatever has awareness, it becomes aware of what I call CPR or chaos probability and randomness. And then beyond that, you get into FRT. I know what that sounds like, but that is fact, reality, and truth. And you've got, and I understand that reality is in between fact and truth. And it's fact and truth that create the reality. That's my understanding of the cosmos as I see it. And I just wondered, you know, I'm just trying to suggest that there's a possibility that consciousness is a derivative; it comes after awareness.
 
 [02:28:34] Stuart Hameroff:  
 I think it's somewhat of a semantic term. What you're calling awareness, I would call unconscious quantum information that is in touch with a deeper level, and on the surface of that is consciousness, interfacing the quantum world with the classical world.
@@ -1156,7 +1153,7 @@ He might be a good one to interview if he's a friend of yours. Perhaps you can p
 Okay. Well, he lives in the Netherlands. That's actually it. Might work out. That might be his daytime. Come to think of it.
 
 [02:36:05] Art Bell:  
-As it is mine. Okay. First time caller line. You're on the air with Dr. Hameroff. Hi.
+As it is mine. Okay. First-time caller line. You're on the air with Dr. Hameroff. Hi.
 
 [02:36:11] Caller 20 (Greg):  
 Hi, Art and Dr. Stuart. How are you doing?
@@ -1171,10 +1168,10 @@ Good. This is Greg calling you from Cape Cod. And Art, you're right. This is the
 I think so.
 
 [02:36:23] Caller 20 (Greg):  
-I think so too. And I'm going to ask you the question where you did just before the last break, where you referred to consciousness continuing on in the form of shadow people, and I wanted to ask you both if-
+I think so too. And I'm going to ask you the question where you did just before the last break, where you referred to consciousness continuing on in the form of shadow people, and I wanted to ask you both if -
 
 [02:36:36] Art Bell:  
-Now that- No, wait, that is not exactly at all what I said. I'm separating what people see in different vibrational states, from necessarily a soul or what once was a human carrying on. I'm not saying that, but go ahead.
+Now that - No, wait, that is not exactly at all what I said. I'm separating what people see in different vibrational states, from necessarily a soul or what once was a human carrying on. I'm not saying that, but go ahead.
 
 [02:36:55] Caller 20 (Greg):  
 Okay, then I'll put it to in that hypothesis that if it continues on, and they indeed show up that way, I wanted to know if either one of you had happened to see the what I consider proof on that show, Ghost Hunters on the Sci Fi Channel, that has gotten two or three really good video clips of shadow people. So they must be something.
@@ -1204,7 +1201,7 @@ And he studied quantum mechanics with a physicist, and he talked about that. And
 Right.
 
 [02:38:15] Art Bell:  
-Tell you what-we're so short on time. Go ahead and comment on that because I think it's profound, Doctor.
+Tell you what - we're so short on time. Go ahead and comment on that because I think it's profound, Doctor.
 
 [02:38:23] Stuart Hameroff:  
 Yeah, he's had a lot of discussions with Anton Zeilinger, a great quantum physicist experimentalist in Vienna now, and they've done a lot of dialogues. And as I said before, quantum physics is very compatible with a lot of the tenets of Buddhism, and they have a lot of common ground.
@@ -1216,7 +1213,7 @@ Okay, Doctor, it has been such a pleasure to have you on the program. You do hav
 Yes, that's right, Art, and thank you very much. I enjoyed being on.
 
 [02:38:55] Art Bell:  
-It has been superior. We'll do it again, Doctor, if given the chance. `Quantumconsciousness.org`. Doctor, good night.
+It has been superior. We'll do it again, Doctor, if given the chance. `quantumconsciousness.org`. Doctor, good night.
 
 [02:39:03] Stuart Hameroff:  
 Good night, Art. Thanks.
