@@ -62,13 +62,13 @@ Well, it's about time. I'm me. I'm your old from KDWN. Met you in the hall outsi
 A long time ago. Yes, well, welcome back.
 
 [00:17:18] Caller 1:  
-Well, you probably won't remember. You've gone through too many people, but I was one of the three-minute alumni, and
+Well, you probably won't remember. You've gone through too many people, but I was one of the three-minute alumni, and-
 
 [00:17:27] Art Bell:  
 No, no, no, no. I do remember. I remember you. I remember you specifically, and you're right. I thought you were going to hit me.
 
 [00:17:34] Caller 1:  
-Let me tell you something else. You once said talking to me is like opening a book at random. Now it's impossible in ten, fifteen years that you can remember this stupid old man because I am so old, Mister Bell.
+Let me tell you something else. You once said talking to me is like opening a book at random. Now it's impossible in 10, 15 years that you can remember this stupid old man because I am so old, Mister Bell.
 
 [00:17:50] Art Bell:  
 No, I do remember. You're wrong. I remember you. I remember putting down my lunch, and I think I was carrying a thermos, and I put that down too.
@@ -228,7 +228,7 @@ We're in San Diego right now.
 Okay.
 
 [00:32:11] Caller 4:  
-I just got two quick questions for you, Louis Mathier. The first one: What, if anything do you believe is on the dark side of the moon? And the second, if you could please give us the longtime listeners maybe some hints to the secrets yourself and Father Malachi talked about.
+I just got two quick questions for you, Louis Mathier. The first one: What, if anything do you believe is on the dark side of the moon? And the second, if you could please give us, your longtime listeners, maybe some hints to the secrets yourself and Father Malachi talked about.
 
 [00:32:26] Art Bell:  
 All right, strike out on both. I don't have a clue about the other side of the moon-not a clue, any more than you do. Sorry.
@@ -244,13 +244,13 @@ Hi. My name is John. In South Carolina.
 Yes, John.
 
 [00:33:43] Caller 5 (John):  
-Ah, have a recent sighting last week. I picked my daughter and two of her friends up from school about four o'clock in the afternoon. We're not too far from shore, north facing, south South Carolina. And one of the girls was in the back seat. She kind of had her head leaning over against the window, and she said, "There's there's holes in the cloud."
+Ah, have a recent sighting last week. I picked my daughter and two of her friends up from school about four o'clock in the afternoon. We're not too far from shore, north facing, south South Carolina. And one of the girls was in the back seat. She kind of had her head leaning over against the window, and she said, "There's holes in the cloud."
 
 [00:34:10] Art Bell:  
 I'm sorry. There's holes in what?
 
 [00:34:12] Caller 5 (John):  
-There's holes in the cloud. And I looked up. I leaned up and looked out of the windshield, and there were three perfectly round holes in the cloud. They looked like to be about probably about twenty yards across. I mean, there were perfectly cylindrical cloud holes. I mean, this was real, real thick clouds, and they weren't jagged-edged holes or anything. It looked like something just flew right up through them, and there were three of them.
+There's holes in the cloud. And I looked up. I leaned up and looked out of the windshield, and there were three perfectly round holes in the cloud. They looked like to be about probably about 20 yards across. I mean, there were perfectly cylindrical cloud holes. I mean, this was real, real thick clouds, and they weren't jagged-edged holes or anything. It looked like something just flew right up through them, and there were three of them.
 
 [00:34:46] Art Bell:  
 Maybe that's exactly what occurred. Of course, in Chicago, above O'Hare, that essentially is what occurred. That craft, when it took off, punched a perfect hole through the clouds. So I'm not sure you could say. I mean, there are weird weather conditions that occur, and I'm not sure you can say that an unusual shape in a cloud is because a craft went through it. Had you seen something punch a hole through the clouds, we'd be at a different level of story, but nevertheless interesting, but not conclusive. First time caller line, you are on the air.
@@ -313,16 +313,16 @@ Amelia Kinkade, welcome to Coast to Coast AM.
 Thank you so much, Art Bell.
 
 [00:41:00] Art Bell:  
-It is honestly, it's a pleasure to have you here. I have just been dying to do this, and I'm-I don't know where to begin. Yes, I do. I'd kind of like to know if you wouldn't mind how the very beginning of this manifesto. In other words,
+It is honestly, it's a pleasure to have you here. I have just been dying to do this, and I'm-I don't know where to begin. Yes, I do. I'd kind of like to know if you wouldn't mind how the very beginning of this manifested. In other words-
 
 [00:41:18] Amelia Kinkade:  
-Funny feline, you were going to ask me that.
+It's a funny feline, you were going to ask me that.
 
 [00:41:22] Art Bell:  
-Funny feline,
+Funny feline.
 
 [00:41:23] Amelia Kinkade:  
-I just want to thank you on behalf of your cats for having me on the air tonight. I think that I think they were the ones that really instrumented this.
+I just want to thank you on behalf of your cats for having me on the air tonight. I think they were the ones that really instrumented this.
 
 [00:41:33] Art Bell:  
 Oh, I couldn't agree more. Mm-hmm. I think so too. I've got so much to say about them, but I'll hold that. I want to know how it began for you. The very first inkling that came to you that you had an ability that perhaps others have not yet developed.
@@ -344,10 +344,10 @@ Okay.
 [00:43:48] Amelia Kinkade:  
 And she so completely blew my mind. This was Beatrice Lydecker, by the way. I didn't call her by name in my book, and I will in case she's listening. Beatrice Lydecker was one of Johnny Carson's favorite guests, and she actually made Ed McMahon cry when she spoke to his cats. And that was a couple of decades ago, so that was even more controversial than this is now. And she was one of the first people out there, really in front of the firing squad, saying, "Of course, these animals can think and feel. Of course, we can learn how to listen to them."
 
-And what Beatrice did in that moment - the first thing she- I put the cat down on this metal table, you know, at a vet's office where a cat would only, you know, jump down and hide and be terrified. Rodney looks up at this woman with a look on his face that I'll never forget, like as if to say, "What? What? What? What are you doing?
+And what Beatrice did in that moment - the first thing she- I put the cat down on this metal table, you know, at a vet's office where a cat would only, you know, jump down and hide and be terrified. Rodney looks up at this woman with a look on his face that I'll never forget, like as if to say, "What? What? What? What are you doing?"
 
 [00:44:52] Art Bell:  
-What? Yeah."
+What? Yeah.
 
 [00:44:54] Amelia Kinkade:  
 And she's staring at the cat. You know, this doesn't make great television. It's not like your eyes roll back in your head, or your arms spin like windmills. It doesn't look like anything.
@@ -399,7 +399,7 @@ That's the problem to begin with." She said, "Oh no, no! If you get him a wife, 
 But I went out and found a beautiful little black and white coquette named Betty. Rodney fell madly in love with his cat, and never meowed again at the top of his lungs. All of his emotional problems were gone.
 
 [00:48:55] Art Bell:  
-Wow! All right, so at this point, you're a believer. I mean, at this,
+Wow! All right, so at this point, you're a believer. I mean, at this point-
 
 [00:49:00] Amelia Kinkade:  
 Yeah, she had sold me, but I didn't think I could do it.
@@ -491,7 +491,7 @@ You teach.
 So this year I'm teaching in 12 countries, and I lecture in about 32 cities in about 12 countries every year. So what I do is I bring together huge groups of people into a seminar, and I teach them how to do it.
 
 [00:56:24] Art Bell:  
-Mm-hmm. Well, all right. Let's let's circle back a little bit. You said that it's something everybody can learn. Now, I talk to psychics and remote viewers and people of all kinds of disciplines, and inevitably they all say kind of the same thing, but then they all also admit that there are people who are natural in these areas, and there are some others that are kind of thick as a brick. And while everybody might be able to learn it to some degree, there are naturals, Amelia. You're obviously one of those, and so you kind of say, well, everybody can do it. I'm not sure everybody can do it equally well.
+Mm-hmm. Well, all right. Let's circle back a little bit. You said that it's something everybody can learn. Now, I talk to psychics and remote viewers and people of all kinds of disciplines, and inevitably they all say kind of the same thing, but then they all also admit that there are people who are natural in these areas, and there are some others that are kind of thick as a brick. And while everybody might be able to learn it to some degree, there are naturals, Amelia. You're obviously one of those, and so you kind of say, well, everybody can do it. I'm not sure everybody can do it equally well.
 
 [00:57:11] Amelia Kinkade:  
 Okay, I will definitely agree with you.
@@ -520,7 +520,7 @@ Absolutely.
 Wow. All my life, I've wanted to know. Well, I've spent my time with cats, so you know, I guess I'll put my questions toward cats. I've really wanted to know what they think, what they think of us, what they think of humans, what they think of their surroundings, what they think of- my cats happen to be inside cats. I don't let them out, Amelia, because we have coyotes here and other things, cars that could do damage to them, and so I don't let them out of the house. They seem quite satisfied remaining in the house. They do love to look out the window at birds and whatever else they can see, and chatter their little teeth about. But they seem eminently satisfied with their life. But, gosh, Amelia, I've wanted to know what they think about.
 
 [00:58:59] Amelia Kinkade:  
-Well, that's the beginning. The beginning is the unconditional love. Here's here's a crash course. If you were to look at it this way, all living beings, all human beings, are thinking thoughts. We're sending out frequencies into the world around us. So we're all functioning as radio stations. And some scientists have said that human beings think up to 40,000 thoughts a day.
+Well, that's the beginning. The beginning is the unconditional love. Here's a crash course. If you were to look at it this way, all living beings, all human beings, are thinking thoughts. We're sending out frequencies into the world around us. So we're all functioning as radio stations. And some scientists have said that human beings think up to 40,000 thoughts a day.
 
 [00:59:26] Art Bell:  
 All right, I'll tell you what, Amelia. We're already at a break point. Hold tight. No, when we come back, crash course is where we're going, and that's exactly what I want is a crash course. So Amelia Kinkade is our guest. She is able to know what animals feel. She's able to be inside of them. She's able to talk to them. We'll be right back.
@@ -542,7 +542,7 @@ Okay, one. Here's one idea. What you're looking at when you look at your cat, or
 Oh, I certainly have. Yes.
 
 [01:01:39] Amelia Kinkade:  
-Yeah, yeah. Ed- it might very well be the most brilliant mind of the 20th century. And when I approached Ed, I said to him, "I can telepath with animals. Why is that?"
+Yeah, yeah. Ed might very well be the most brilliant mind of the 20th century. And when I approached Ed, I said to him, "I can telepath with animals. Why is that?"
 
 And I deliberately singled out a man that I thought might well be the most brilliant man on earth.
 
@@ -617,7 +617,7 @@ Is that we have to eliminate the idea that we're somehow more intelligent. I don
 Well, we can talk. We have the ability to vocalize, as you and I are right now. Other than that,
 
 [01:11:47] Amelia Kinkade:  
-Birds have the ability to talk, especially mocking birds. If we were going to single out an animal that can communicate better with- within its species, ants- ants can communicate better and have the most harmonious society of almost any other species on this planet. What about termites? I mean, how do they communicate with each other when they're creating some piece of architecture that is beyond our wildest dreams? They have to say, "Hey Bob, would you go pick up that block and bring it over here because I'm building a pyramid." I mean, of course they can communicate. Lions hunt in telepathic formation. All animals can speak to each other. The only one that's gotten bumped out of the chain is us because we're so obsessed with ourselves that we're just not open communing.
+Birds have the ability to talk, especially mockingbirds. If we were going to single out an animal that can communicate better with- within its species, ants- ants can communicate better and have the most harmonious society of almost any other species on this planet. What about termites? I mean, how do they communicate with each other when they're creating some piece of architecture that is beyond our wildest dreams? They have to say, "Hey Bob, would you go pick up that block and bring it over here because I'm building a pyramid." I mean, of course they can communicate. Lions hunt in telepathic formation. All animals can speak to each other. The only one that's gotten bumped out of the chain is us because we're so obsessed with ourselves that we're just not open to communing.
 
 [01:12:46] Art Bell:  
 Well, I believe that our minds are so busy with the needs of the world.
@@ -720,7 +720,7 @@ Okay. So this is how we teach the class. You send them fear. Fear is a frequency
 Okay, so the idea there is that you're. It's almost like being a dolphin. Another way to look at this is that we're developing our sixth sense. We are sending a laser beam, like a flashlight, into the animal's experience to ask a question. It's going to light up the holographic experience that matches the frequency of the feeling. We can say we can ask anything about their emotions or their history, or their relationships.
 
 [01:24:52] Art Bell:  
-Can I ask you this? I understand that many times you're looking for, I don't know, something that might be physically bothering an animal or something that emotionally is bothering an animal. But I've always sort of wanted to know. Take a generally healthy cat, for example. What are its? I mean, we all know what our daily thoughts are like. They're busied and full of taxes and all the rest of the things that this time of year brings. But what about a cat? What is a cat's daily?
+Can I ask you this? I understand that many times you're looking for, I don't know, something that might be physically bothering an animal or something that emotionally is bothering an animal. But I've always sort of wanted to know. Take a generally healthy cat, for example. What are its? I mean, we all know what our daily thoughts are like. They're busied and full of taxes and all the rest of the things that this time of year brings. But what about a cat? What is a cat's concern?
 
 [01:25:26] Amelia Kinkade:  
 Oh, I'm going to make you ask yours, Art, when you get home today, I'm going to make you ask yours.
@@ -910,7 +910,7 @@ No, we don't seem to be. That's for sure.
 Champion and cherish these beings that are dependent on us.
 
 [01:49:56] Art Bell:  
-All right, you have something called X-ray vision, or what you call X-ray vision. Is that is that fair to say?
+All right, you have something called X-ray vision, or what you call X-ray vision. Is that fair to say?
 
 [01:50:05] Amelia Kinkade:  
 It's fair to say, and that's what I'm talking about when I said the vet can see inside the body.
@@ -1002,7 +1002,7 @@ Okay, and only you talking to the cat or somebody capable of doing what you do c
 
 Ah, music, music, as almost all of you know, I think, can take you to a completely different place. It certainly is true for me. I can be in the very worst of moods and throw on a set of headphones, listen to some of my favorite music, like the stuff you hear on the show, and it'll just take me to a completely different place. And Ethan in Chico, California, asks, "I was just wondering what cats and dogs think of music. Do they enjoy it? Do they understand what it is? Do they? I would add, get taken to a different place in the way we do. We'll ask Amelia in a moment."
 
-Well, all right. Our guest is Amelia Kinkade. The Language of Miracles, and Straight from the Horse's Mouth, are her books. I'm assuming you can find them on Amazon.com and all the normal places. Amelia, correct?
+Well, all right. Our guest is Amelia Kinkade. The Language of Miracles, and Straight from the Horse's Mouth, are her books. I'm assuming you can find them on `amazon.com` and all the normal places. Amelia, correct?
 
 [02:00:14] Amelia Kinkade:  
 You bet. Thank you for that shameless plug.
@@ -1080,7 +1080,7 @@ Which means we better take a better, a closer look at how we're taking care of t
 I guess so. David in California, you're on with Amelia.
 
 [02:04:44] Caller 9 (David):  
-Amelia, first time caller. I love listening to what you're talking about. I had a finch come to me one day and come in my bedroom, fly in my house, needed healing, and I'm a healer, and I healed it. And when it left in the morning, I carried it out in my hand, and it was ready to go. It was it was healed, and it turned and looked at me, and I could almost hear its voice and said, "Thank you."
+Amelia, first time caller. I love listening to what you're talking about. I had a finch come to me one day and come in my bedroom, fly in my house, needed healing, and I'm a healer, and I healed it. And when it left in the morning, I carried it out in my hand, and it was ready to go. It was healed, and it turned and looked at me, and I could almost hear its voice and said, "Thank you."
 
 Now my question that I wanted from that time to get better at speaking to the animals. I feel very awkward at speaking with them. What, if you could give a little more detail of exactly how you accomplish that? What is exactly going on in your thinking and what you're feeling at those moments when you're speaking to these animals?
 
@@ -1097,13 +1097,13 @@ It's your intent. You're directing your consciousness, so you're directing that 
 Okay. All right, and you will hear that.
 
 [02:07:14] Amelia Kinkade:  
-And pretty soon you're going to have a party line with all three cats saying, "Oh my God, he's listening.
+And pretty soon you're going to have a party line with all three cats saying, "Oh my God, he's listening."
 
 [02:07:21] Art Bell:  
-Yeah,
+Yeah.
 
 [02:07:22] Amelia Kinkade:  
-For the first time, we're all going to talk at once."
+"For the first time, we're all going to talk at once."
 
 [02:07:26] Art Bell:  
 Right. That's kind of where I was going with that question about whether they are suddenly aware and even shocked by,
@@ -1130,10 +1130,10 @@ It's a very advanced question, and you're right on the money. One of the things 
 Oh.
 
 [02:08:49] Amelia Kinkade:  
-And sometimes you'll say, well, my cat all of a sudden started doing something that he's never done before, but my old cat used to do exactly.
+And sometimes you'll say, well, my cat all of a sudden started doing something that he's never done before, but my old cat used to do this.
 
 [02:08:55] Caller 10 (Margie):  
-He did that.
+Exactly, he did that.
 
 [02:08:56] Amelia Kinkade:  
 Okay, this is no different from a person who can channel angels or entities. The cat can channel the other cat. The other cat can visit you through the body of your new cat.
@@ -1153,7 +1153,7 @@ Huh.
 Mine do it all the time.
 
 [02:09:26] Art Bell:  
-That's that's something very different. So sharing space, meaning they just sort of allow the other spirit to inhabit that body.
+That's something very different. So sharing space, meaning they just sort of allow the other spirit to inhabit that body.
 
 [02:09:35] Amelia Kinkade:  
 My vet sees it so often; she calls it piggybacking. That the one that just died comes into the body of the one that you have, and these are the things that I hear all the time. That the new cat has never jumped into the bathtub and played with the water. The old cat used to do it every day. The old cat dies, and all of a sudden, the new cat jumps into the bathtub and plays with the water.
@@ -1362,7 +1362,7 @@ I a possible reason. I was, it was. She left Christmas Eve, and the night before
 Oh.
 
 [02:24:26] Caller 14 (Jenna):  
-So there's a couple possible reasons.
+So there's a couple of possible reasons.
 
 [02:24:28] Amelia Kinkade:  
 Yeah. Well, the dog is more likely.
@@ -1427,7 +1427,7 @@ Yeah,
 Interesting.
 
 [02:27:52] Amelia Kinkade:  
-Isn't that amazing? I'm so glad you called. I had a guy come to one of my seminars who was a Navy captain, and he trained seeing eye dogs for the blind. And he said it was a regular occurrence that the humans would say, "Oh, I see this, I see that, I see you know landmarks in the neighborhood that there was no way that they could know were there. And when he said, "How is it that you could see those?" the people say, "Well, I saw it through the eyes of the dog."
+Isn't that amazing? I'm so glad you called. I had a guy come to one of my seminars who was a Navy captain, and he trained seeing eye dogs for the blind. And he said it was a regular occurrence that the humans would say, "Oh, I see this, I see that, I see-" you know, landmarks in the neighborhood that there was no way that they could know were there. And when he said, "How is it that you could see those?" the people say, "Well, I saw it through the eyes of the dog."
 
 [02:28:22] Caller 15 (Jennifer):  
 Or you know, even the dog. I've had a service dog before, and I tell you this: he was the closest friend I have ever had, and I had to return him due to circumstances out of my control. But for the two years that I was with him, I never felt alone, and I never felt unsafe.
@@ -1454,7 +1454,7 @@ What else? All right, Kathleen in Applegate, Oregon. You're on with Amelia. Hi.
 Hi, Art and Amelia. What a great program! I'm just loving this. I have a spirit medicine and interspecies communication practice myself in Oregon, and I agree with Amelia that the animals are here to teach us. And my question, given the grim state of the world with what the humans are doing to themselves and to the planet, what are you hearing from the other species, Amelia, about how we can save ourselves and the planet? In my daily interspecies work, including with my neighbors, the Sasquatch family, I'm really getting that it's dropping into our hearts that there's no substitute for that. It really is a work of the heart. And I just wanted to hear what you were getting from the other species.
 
 [02:30:17] Amelia Kinkade:  
-Well, we're here at ten minutes to two. We're going to cut to the chase. I think what we're doing on this planet is we're educating people for the next planet. I think we're educating people to learn how to take care of a planet, live in harmony with the world, the water, take care of their atmosphere, take care of their trees, take care of their animals, because this is just one blink in time in eternity, and we can't we can't either colonize Mars or go anywhere else with the education level that we have, because what we've done is we have completely trashed and destroyed our planet. So what would make the next world any better than this if we don't learn something new? And what this is at this moment is a last ditch educational effort to try to raise consciousness as quickly as possible and get people to learn how to love and care for their other living beings. But it's not just for Earth; it's for eternity.
+Well, we're here at ten minutes to two. We're going to cut to the chase. I think what we're doing on this planet is we're educating people for the next planet. I think we're educating people to learn how to take care of a planet, live in harmony with the world, the water, take care of their atmosphere, take care of their trees, take care of their animals, because this is just one blink in time in eternity, and we can't either colonize Mars or go anywhere else with the education level that we have, because what we've done is we have completely trashed and destroyed our planet. So what would make the next world any better than this if we don't learn something new? And what this is at this moment is a last ditch educational effort to try to raise consciousness as quickly as possible and get people to learn how to love and care for their other living beings. But it's not just for Earth; it's for eternity.
 
 [02:31:25] Art Bell:  
 Yeah, and for our souls, Billy in Iowa, you're on with Amelia.
@@ -1508,7 +1508,7 @@ It varies. I've known cats that had feline leukemia that lived out their entire 
 Okay, all right, Ashley in Michigan, you're on with Amelia Kinkade. Hello.
 
 [02:34:31] Caller 18 (Ashley):  
-Hi. I always wanted a dog, and but unfortunately, we live close to a highway, so we always have chosen against that. Well, I ended up getting a kitten, and she's about a year old now, and she plays fetch, and she
+Hi. I always wanted a dog, and but unfortunately, we live close to a highway, so we always have chosen against that. Well, I ended up getting a kitten, and she's about a year old now, and she plays fetch, and she-
 
 [02:34:49] Amelia Kinkade:  
 Yeah, I love that.
