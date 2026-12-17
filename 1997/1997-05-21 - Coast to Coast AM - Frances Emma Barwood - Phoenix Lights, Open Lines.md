@@ -1671,28 +1671,28 @@ The only one we have.
 Yeah, but taxpayers supported public building.
 
 [01:58:55] Caller 15:  
-Okay, well then they should take the entire exhibit out, not just that one which seems to offend Frances, but maybe all of them because maybe all of them would offend some people. Let's not have any exhibits in there. Let's just have an empty room, and that'll be the exhibit: nihilism in the ' 90s, empty room.
+Okay, well then they should take the entire exhibit out, not just that one which seems to offend Frances, but maybe all of them because maybe all of them would offend some people. Let's not have any exhibits in there. Let's just have an empty room, and that'll be the exhibit: nihilism in the '90s, empty room.
 
 [01:59:14] Art Bell:  
-Well, okay, so then I I take you back then to Christmas, a cross on a mountain a nativity scene on public property
+Well, okay, so then I, I take you back then to Christmas, a cross on a mountain, a nativity scene on public property.
 
 [01:59:26] Caller 15:  
-Right
+Right.
 
 [01:59:27] Art Bell:  
-And I I know that to remain consistent you're probably going to tell me that it ought to be allowed on public property but I'll bet you you've been one of the ones arguing it ought to be removed if if you're absolutely honest
+And I, I know that to remain consistent, you're probably going to tell me that it ought to be allowed on public property, but I'll bet you you've been one of the ones arguing it ought to be removed if, if you're absolutely honest.
 
 [01:59:39] Caller 15:  
-No I'd be honest with the art you know sometimes I just look at things like that and I say you know it's kind of pretty I don't have to necessarily read into it as a religious symbol it's just a series of lights and speaking of a series of lights
+No, I'd be honest with you, Art. You know, sometimes I just look at things like that and I say, you know, it's kind of pretty. I don't have to necessarily read into it as a religious symbol. It's just a series of lights. And speaking of a series of lights,
 
 [01:59:54] Art Bell:  
-Good segue
+Good segue.
 
 [01:59:54] Caller 15:  
-I got to get in on that before I leave you buddy
+I got to get in on that before I leave you, buddy.
 
 [01:59:57] Art Bell:  
-Yeah sure
+Yeah, sure.
 
 [01:59:58] Caller 15:  
 Because I am from Mesa, and I didn't, I didn't see the actual happening, but I saw the video on my news station.
