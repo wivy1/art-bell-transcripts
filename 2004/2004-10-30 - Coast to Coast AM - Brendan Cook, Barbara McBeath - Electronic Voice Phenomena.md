@@ -1344,13 +1344,13 @@ On this one, you're going to hear Jenny say, " Why did they call it the Brewery 
 [01:30:06] Art Bell:  
 Really? All right. Let's see what we get from the tone of voice here.
 
-[01:30:10] Jenny:  
+[01:30:10] Jenny (recording):  
 Why do they call it the Brewery Lodge? Did they brew beer in here?
 
 [01:30:19] Art Bell:  
 Yeah. What kind of attitude is that? I mean, really, what kind of attitude is that? One more time.
 
-[01:30:29] Jenny:  
+[01:30:29] Jenny (recording):  
 Why do they call it the Brewery Lodge? Did they brew beer in here?
 
 [01:30:41] Art Bell:  
@@ -1455,7 +1455,7 @@ And then you're going to hear this man say they sat back to back.
 [01:36:18] Art Bell:  
 They sat back to back. All right, here we go.
 
-[01:36:22] Jenny:  
+[01:36:22] Jenny (recording):  
 He probably did what they deserved. I gave what they deserved.
 
 [01:36:35] Art Bell:  
@@ -1473,7 +1473,7 @@ You know, because obviously we can't come on the radio and say here's a voice th
 [01:37:24] Art Bell:  
 Yeah, I'm with you. All right. Now listen, everybody. Listen to this again. And as you listen to this, see if you pick up something different. I don't know if you can blank your mind of the suggestion already implanted in it by us, but they sat back to back, and it does indeed sound like that. Could it be anything else?
 
-[01:37:45] Jenny:  
+[01:37:45] Jenny (recording):  
 He probably did what they deserved. Probably gave what they deserved.
 
 [01:37:57] Art Bell:  
