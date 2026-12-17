@@ -2244,4 +2244,4 @@ Me too. Have a good night, Richard.
 You too, everyone.
 
 [03:09:41] Art Bell:  
-Till next time, my friend. Good night from the high desert, I'm Art Bell. Ta-ta. I'll be having lunch with Crystal here at the house.
+Till next time, my friend. Good night. From the high desert, I'm Art Bell. Ta-ta. I'll be having lunch with Crystal here at the house.
