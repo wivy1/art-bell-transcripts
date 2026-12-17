@@ -2972,7 +2972,7 @@ Hi, Art, this is Chip, Memphis. How you doing?
 Okay.
 
 [02:48:56] Caller 42 (Chip):  
-I just want to call. I don't know if you remember now, but you remember that guy named Stephen Gibbs that you interviewed?
+I just want to call. I don't know if you remember now, but you remember that guy named Steven Gibbs that you interviewed?
 
 [02:49:02] Art Bell:  
 Of course, of course, time machine Gibbs.
