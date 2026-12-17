@@ -5,7 +5,7 @@
 **Topics:** HAARP, Solar Flares  
 
 [00:00:08] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From the island of Guam, commercially, good morning on the Rock, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. I would like to welcome in the first hour of the show now, first time tonight, WABC Radio in New York. Thank you, Phil Boyce. I grew up with WABC. I nursed with WABC, and I rocked and I rolled with WABC. So it's great to be on there. Also, WBHP in Decatur, Alabama. WBHP, they're 1230 on the dial in Decatur, Alabama. Glad to have you on board. In addition, WHOS in Huntsville, Alabama, 800 on the dial, Huntsville, Alabama. All right, welcome. As the network continues to rocket toward five hundred affiliates nationwide. Now remember, everybody, we are sending prefeeds now. The show actually begins. We begin feeding on the network at seven o'clock in the evening Pacific time, 10 o'clock back east. So if your radio station should so desire, there are three hours prior to the beginning of the live show each night available, which happen to be the last hours of the previous night. Kind of a good service to listeners if you're able to do it out there. All right, I have so much, so much for you tonight. Right now, let us begin this way. As you know, I'm a ham operator, and so I watch the sun very carefully. And there has been a gigantic event on the sun. We have when things are lowly in the sun cycle B flares, sometimes C flares. We have M flares which cause disruption to radio, depending on the class of the M flare. Then we have X flares which are really big, and they produce disruption. They produce aurora, sometimes the way we had last week. Boy, that was incredible! Red skies. And then there is this scale that's above an X flare. See, each one of these scales is you know is is graduated. And then above the X flare, there is another scale on the X-ray flux scale, and they don't even give it a name. Earlier today, at about 4:30, a friend called and said, "Hey, guess what? We just had a mega flare." And I said, "What?" He said a mega flare, and I checked it out immediately, and oh my God, it was a mega flare. That's the scale above an X flare. It's called a mega flare. I've never seen one, but they have happened. So I immediately got on the phone and began calling about trying to figure out what the heck was going on and whether we were in the line. That is to say, whether it was pointed at us. Well, I found Bill Marquette talking Mount Wilson National Solar Observatory, and I found Bill Marquette, who is the guy at the telescope. He is site director and chief observer at Big Bear Solar Observatory, and here he is, and we'll talk to him about exactly what happened today. Bill, welcome to the program.
+From the High Desert and the Great American Southwest, I bid you all good evening and/or good morning wherever you may be across this great land of ours. From the island of Guam, commercially, good morning on the Rock, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north all the way to the pole and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. I would like to welcome in the first hour of the show now, first time tonight, WABC Radio in New York. Thank you, Phil Boyce. I grew up with WABC. I nursed with WABC, and I rocked and I rolled with WABC. So it's great to be on there. Also, WBHP in Decatur, Alabama. WBHP, they're 1230 on the dial in Decatur, Alabama. Glad to have you on board. In addition, WHOS in Huntsville, Alabama, 800 on the dial, Huntsville, Alabama. All right, welcome. As the network continues to rocket toward 500 affiliates nationwide. Now remember, everybody, we are sending prefeeds now. The show actually begins. We begin feeding on the network at 7 o'clock in the evening Pacific time, 10 o'clock back east. So if your radio station should so desire, there are three hours prior to the beginning of the live show each night available, which happen to be the last hours of the previous night. Kind of a good service to listeners if you're able to do it out there. All right, I have so much, so much for you tonight. Right now, let us begin this way. As you know, I'm a ham operator, and so I watch the sun very carefully. And there has been a gigantic event on the sun. We have when things are lowly in the sun cycle B flares, sometimes C flares. We have M flares which cause disruption to radio, depending on the class of the M flare. Then we have X flares which are really big, and they produce disruption. They produce aurora, sometimes the way we had last week. Boy, that was incredible! Red skies. And then there is this scale that's above an X flare. See, each one of these scales is, you know, is graduated. And then above the X flare, there is another scale on the X-ray flux scale, and they don't even give it a name. Earlier today, at about 4:30, a friend called and said, "Hey, guess what? We just had a mega flare." And I said, "What?" He said a mega flare, and I checked it out immediately, and oh my God, it was a mega flare. That's the scale above an X flare. It's called a mega flare. I've never seen one, but they have happened. So I immediately got on the phone and began calling about trying to figure out what the heck was going on and whether we were in the line. That is to say, whether it was pointed at us. Well, I found Bill Marquette. I talked to Mount Wilson National Solar Observatory, and I found Bill Marquette, who is the guy at the telescope. He is site director and chief observer at Big Bear Solar Observatory, and here he is, and we'll talk to him about exactly what happened today. Bill, welcome to the program.
 
 [00:03:50] Bill Marquette:  
 Oh, glad to be here. Thank you.
@@ -14,7 +14,7 @@ Oh, glad to be here. Thank you.
 So you are the guy at the telescope, huh?
 
 [00:03:54] Bill Marquette:  
-Well, that's I've been in the business for 33 years, and basically as a solar observer, and one of my duties is to look at the sun and keep track of things.
+Well, that's- I've been in the business for 33 years, and basically as a solar observer, and one of my duties is to look at the sun and keep track of things.
 
 [00:04:04] Art Bell:  
 Actually, that's not such a bad job, huh?
@@ -23,7 +23,7 @@ Actually, that's not such a bad job, huh?
 That is a wonderful job. I look forward to it. I've worked. It's been an exciting last eight days. I've worked every day in the last eight days looking at this giant sunspot group.
 
 [00:04:18] Art Bell:  
-All right, this would be what they call I think 9393, which is the one that everybody was talking that if you did it the right way and didn't go blind, you could look at it. You know, using a pin in a box or something or another, and you could actually, it's so big you could actually see it with a naked eye.
+All right, this would be what they call, I think, 9393, which is the one that everybody was talking that if you did it the right way and didn't go blind, you could look at it. You know, using a pin in a box or something or another, and you could actually, it's so big you could actually see it with a naked eye.
 
 [00:04:35] Bill Marquette:  
 Right. It was at its maximum development on March 29th, and at that time it was 14 times the area of the Earth. So that's pretty big. That's the fun thing about this job is it just about everything I look at is bigger than the Earth, and I keep, even though I've been here for a long time, I keep thinking about that.
@@ -41,7 +41,7 @@ Everything you look at is bigger than the Earth.
 Just about everything. That's right.
 
 [00:05:05] Art Bell:  
-All right. Well, we had, of course, on Friday, an incredible display of aurora that came from a lesser event than apparently has just occurred this afternoon, it was amazing. We had blood red skies here in the desert. In fact, do you know how far? I had emails from people who said they saw it in Puerto Rico, the U.S. Virgin Islands,
+All right. Well, we had, of course, on Friday, an incredible display of aurora that came from a lesser event than apparently has just occurred this afternoon, it was amazing. We had blood red skies here in the desert. In fact, do you know how far is it? I had emails from people who said they saw it in Puerto Rico, the U.S. Virgin Islands,
 
 [00:05:30] Bill Marquette:  
 Mexico.
@@ -62,22 +62,22 @@ Yeah, well, those particles come in, and they're slightly unpredictable as to wh
 So I guess this one must have come in at a latitude that was a little lower than usual.
 
 [00:06:05] Bill Marquette:  
-Right. They differ, but it's very very rare, and we'll probably never see it again
+Right. They differ, but it's very, very rare, and we'll probably never see it again.
 
 [00:06:10] Art Bell:  
-In our lifetimes.
+In our lifetimes?
 
 [00:06:11] Bill Marquette:  
 Right.
 
 [00:06:12] Art Bell:  
-Well, that was that that came.
+Well, that was- that came.
 
 [00:06:15] Bill Marquette:  
 Depending on how old you are.
 
 [00:06:16] Art Bell:  
-Yes. Yes. I expect it to be perhaps my last. Although you never know. After all, this spot, this 9393, is now going around, son. Right. So in thirty days, potentially, it'll come back around.
+Yes. Yes. I expect it to be perhaps my last. Although you never know. After all, this spot, this 9393, is now going around sun, right? So in 30 days, potentially, it'll come back around.
 
 [00:06:30] Bill Marquette:  
 Yeah. Most likely, it'll come back much decayed. That's usually the pattern. These things usually use up their energy, and the evolution is such that it'll be much weaker. Although sometimes we have things called favored longitudes, and that's where there'll be a brand new eruption of magnetic flux coming up very near to this one. So it may not be 9393, but it may be a related to 9393 in some way.
@@ -104,7 +104,7 @@ Well, probably not. It's common for the descending branch of a solar cycle to ha
 Well, how strong was the one today?
 
 [00:08:02] Bill Marquette:  
-Today, what you were talking about, mega flare and the GOES X-ray flux scale. Actually, what happened is that it the scale saturated at about X17 or so, and the people in space weather operations in Boulder, Colorado, are probably going to come out tomorrow and say that this could be an X22 or X21, and that would make it the largest flare since we've been ranking these things. There was an X20 on back in August '89,
+Today, what you were talking about, mega flare and the GOES X-ray flux scale. Actually, what happened is that it- the scale saturated at about X17 or so, and the people in space weather operations in Boulder, Colorado, are probably going to come out tomorrow and say that this could be an X22 or X21, and that would make it the largest flare since we've been ranking these things. There was an X20 on back in August '89.
 
 [00:08:39] Art Bell:  
 And this could go as high as an X20.
@@ -113,16 +113,16 @@ And this could go as high as an X20.
 Well, it's possible that when they figure out the beyond the saturation point, that it may be an X20 to 22. I'm not sure yet. We'll find out tomorrow morning on that.
 
 [00:08:55] Art Bell:  
-So that would be the biggest one in modern
+So that would be the biggest one in modern-
 
 [00:08:58] Bill Marquette:  
-I've ever seen in my career. In over thirty years.
+I've ever seen in my career. In over 30 years.
 
 [00:09:03] Art Bell:  
 Dude, were they even accurately observing and recording? They weren't. They couldn't have been a hundred years ago.
 
 [00:09:09] Bill Marquette:  
-No, this is this would be the biggest since they've been recording flares in this manner.
+No, this is- this would be the biggest since they've been recording flares in this manner.
 
 [00:09:14] Art Bell:  
 Biggest ever recorded, then?
@@ -131,13 +131,13 @@ Biggest ever recorded, then?
 Yeah, in the X-ray classification.
 
 [00:09:18] Art Bell:  
-Wow, wow. Now the good there's good news and bad news. The good news is that you were telling me that because it had rotated almost over the edge, it's not probably not headed toward Earth.
+Wow, wow. Now the good- there's good news and bad news. The good news is that you were telling me that because it had rotated almost over the edge, it's not- probably not headed toward Earth.
 
 [00:09:32] Bill Marquette:  
 That's correct. That's it. As far as we can tell right now, the terrestrial effects of this flare will be minor. And the one on the twenty ninth that was I believe an X1.7. Right, but it was in a very favored position.
 
 [00:09:49] Art Bell:  
-So if this one had occurred, you know, a week ago or a few days. Well, let's say
+So if this one had occurred, you know, a week ago or a few days. Well, let's say-
 
 [00:09:54] Bill Marquette:  
 A couple days ago.
@@ -146,7 +146,7 @@ A couple days ago.
 A couple days ago, what would have happened? Would we have lost satellites?
 
 [00:10:02] Bill Marquette:  
-Well, that's you know, you never can tell. It's speculation, but I would. That's a good possibility that satellites could be disrupted. They could be lost temporarily, and in some cases, damaged by a flare like this.
+Well, that's- you know, you never can tell. It's speculation, but I would. That's a good possibility that satellites could be disrupted. They could be lost temporarily, and in some cases, damaged by a flare like this.
 
 [00:10:24] Art Bell:  
 So we, by a few days of rotation, we missed it. But just a few days ago, it really would have been a whopper here on Earth.
@@ -164,7 +164,7 @@ Yeah, there's probably going to be minor effects from this flare because it was 
 Uh-huh.
 
 [00:11:00] Bill Marquette:  
-But looking at the images earlier today, you could beautiful coronal mass ejection, and it was directed off to the west, sort of like a sort of like a garden hose. I mean, it's a pretty narrow deal, and a garden hose spraying out, and if the earth is just in that path, and if everything is set up right, then you could have some major problems on Earth.
+But looking at the images earlier today, you could beautiful coronal mass ejection, and it was directed off to the west, sort of like a garden hose. I mean, it's a pretty narrow deal, and a garden hose spraying out, and if the earth is just in that path, and if everything is set up right, then you could have some major problems on Earth.
 
 [00:11:25] Art Bell:  
 It would have been, I suppose, in one way interesting, but I'm sitting here saying, "Thank God!" I depend heavily on satellites for everything I do, and I was imagining earlier today the worst, and you know, wondering if I'd be on the air.
@@ -173,16 +173,16 @@ It would have been, I suppose, in one way interesting, but I'm sitting here sayi
 Oh, yeah. Well, nowadays we're pretty much on top of these things, and satellites can be somewhat safeguarded from events like this.
 
 [00:11:50] Art Bell:  
-How does the one that produced the amazing auroral display Friday? How much is there a way to describe how much bigger the flare we had today is than that one. In other words, with the Richter scale in earthquakes, we know we go by a magnitude of ten. When you look at this GOES X-ray scale, is it a linear progression or does it increase exponentially?
+How does the one that produced the amazing auroral display Friday- How much- is there a way to describe how much bigger the flare we had today is than that one? In other words, with the Richter scale in earthquakes, we know we go by a magnitude of ten. When you look at this GOES X-ray scale, is it a linear progression or does it increase exponentially?
 
 [00:12:18] Bill Marquette:  
 Right.
 
 [00:12:19] Art Bell:  
-It yeah
+It does.
 
 [00:12:20] Bill Marquette:  
-Yeah. So it'd be many many many times greater.
+Yeah. So it'd be many, many, many times greater.
 
 [00:12:25] Art Bell:  
 Wow.
@@ -191,7 +191,7 @@ Wow.
 But you know it's so the interplanetary medium is so complicated that you don't know. We've had a lot of big flares and we haven't had that many problems on Earth. And these are quite rare problems on Earth from large flares are quite rare.
 
 [00:12:44] Art Bell:  
-Right. This would have been very.
+Right. This would have been very-
 
 [00:12:45] Bill Marquette:  
 The last time that we had big problems was in 1989, from solar flares.
@@ -200,7 +200,7 @@ The last time that we had big problems was in 1989, from solar flares.
 Yes, I remember that very well indeed. I worked for a 50,000 watt radio station, and I did the all night talk show. And we depended heavily, of course, on out of state callers. And it got so bad in '89, Bill, that I didn't have any out of state callers. Nobody could hear me out of state.
 
 [00:13:13] Bill Marquette:  
-Oh yeah, I mean that that was a that was a famous solar storm.
+Oh yeah, I mean that was a famous solar storm.
 
 [00:13:17] Art Bell:  
 Yes, yes, it was horrendous. All right, well, listen, I really want to thank you for appearing tonight and telling us about this, and particularly the part about it missing us. Thank you very much.
@@ -209,13 +209,13 @@ Yes, yes, it was horrendous. All right, well, listen, I really want to thank you
 Yeah, thank you, and it was a pleasure.
 
 [00:13:30] Art Bell:  
-Okay, good night. That's Bill Marquette. Thought you might just want to know, at the site director and chief observer at Big Bear Solar Observatory, it was a monster we had today. If you want to know more about it, go to my website under What's New, and then under Bill Marquette's name, you will see a picture of what a CME. It's from NASA of what a CME would look like if it were headed directly at the Earth. Of this magnitude, a mega flare CME. Take a look at that. You'll see the little Earth there. You'll see the big sun. You'll see the flare, and that is to scale. Just go to my website. Go to tonight's guest and look under the name Bill Marquette. I think you'll get an idea of the scale of the thing. So, the X-ray scale then is just like the Richter scale, and the increase is exponential. So imagine the amount of energy that just ripped out of the sun today. Amazed. At the top of the hour, Dr. Nick Begich is going to be here, and we're going to be talking about things electromagnetic. We're going to be talking about HAARP. Oh, and they've been up again, transmitting again. HAARP has, or what passes for HAARP, it operates on their frequency, and boy is it loud. Oh my God, is it loud? It's loudest in Hawaii and Alaska, and they've been coming up on 3.39 and other frequencies, and so if you've wanted to know what HAARP is, you're about to find out. We're going to talk about other electromagnetic weapons. As a recent electromagnetic victim, I'm very interested in all of this. So Nick Begich is the guy; he'll be here next hour. Meanwhile, the news, which is never good, is not good tonight. As you know, a spy plane, one of ours, is now in the possession of the Chinese. We say it was over international airspace. They say not. Of course, I figure personally, either one could be true. Don't you? The Chinese have gone aboard, taken the crew off. They don't know where the pilot is. I heard something about his being missing, but the 24 crew, they've got them. We haven't seen them yet. We've been making demands to see them. They had to. It was an emergency landing after a collision with a Chinese fighter. So, you know, it's pretty serious item. The president has been making some pretty loud noises, but with regard to China, that's I think about all we can do. There's not going to be any Entebbe-type rescue mission. You can be sure that. You know, unless the only way I could think we might do something like that would be if indeed we were truly righteous and our plane was not really over their airspace. Now, who do I believe? Do I believe the U.S. or do I believe the Chinese? Mostly, I don't believe either one of them. I think either one could be true, and I'm sure they will give our major asset back to us, the airplane, after the after they're sure that the roll of film and the schematics are all in place and they know all they want to know. We would do, I'm sure, exactly the same thing if we had a Chinese spy plane that we brought down or a Russian spy plane. You remember the U-2 that went down in Russia? Well, you know, you can always be sure they're going to find out everything they can before returning our asset to us. It's kind of a Red October in reverse. Last word they had from the crew was that Chinese soldiers were boarding the aircraft. It landed at Hainan Island in China. Every bit of state of the art electronic eavesdropping equipment and secret stuff aboard that plane and the Chinese, you just know they're poring over it right now. It supposedly is an EP-3E ARIES II, part of the World Watchers out of Whidbey Island Naval Air Station, Washington, and Kadena Air Base, Okinawa. Gosh, I spent a lot of time at Kadena. Anyway, I've got an awful lot more news for you. I don't think the U.S. is going to take any sort of precipitous military action. You never know. We might. It'll be interesting to watch President Bush and see what he does about this. If we were really righteous, he might be tempted to do something. If we really were over their airspace, then what we have to do is bluster real hard and get them to give back the airplane. But boy, you know they're poring over it, and you know if we had one of theirs, we'd be poring over it too. Probably putting it through some long quarantine, making sure that their soldiers were okay and that the airplane was safe. Whatever excuse you would have, while you send in the merry band of schematic copiers, I suppose the crew would have had some opportunity to destroy the most secret of things, hopefully, before they were forced down. You would imagine there would be that that scenario, right? And there would be a certain number of things that you would absolutely destroy before allowing it fall into anybody's hands. Certainly hope so. So that's the mainstream news that's going on right now. Pretty serious stuff. I've got more news for you. News you will not hear elsewhere. Coming up in a moment. News you may not want to hear. Nevertheless, real stuff. I'm Art Bell.
+Okay, good night. That's Bill Marquette. Thought you might just want to know, at the site director and chief observer at Big Bear Solar Observatory, it was a monster we had today. If you want to know more about it, go to my website under What's New, and then under Bill Marquette's name, you will see a picture of what a CME- it's from NASA- of what a CME would look like if it were headed directly at the Earth, of this magnitude, a mega flare CME. Take a look at that. You'll see the little Earth there. You'll see the big sun. You'll see the flare, and that is to scale. Just go to my website. Go to tonight's guest and look under the name Bill Marquette. I think you'll get an idea of the scale of the thing. So, the X-ray scale then is just like the Richter scale, and the increase is exponential. So imagine the amount of energy that just ripped out of the sun today. Amazed. At the top of the hour, Dr. Nick Begich is going to be here, and we're going to be talking about things electromagnetic. We're going to be talking about HAARP. Oh, and they've been up again, transmitting again. HAARP has, or what passes for HAARP, it operates on their frequency, and boy is it loud. Oh my God, is it loud? It's loudest in Hawaii and Alaska, and they've been coming up on 3.39 and other frequencies, and so if you've wanted to know what HAARP is, you're about to find out. We're going to talk about other electromagnetic weapons. As a recent electromagnetic victim, I'm very interested in all of this. So Nick Begich is the guy; he'll be here next hour. Meanwhile, the news, which is never good, is not good tonight. As you know, a spy plane, one of ours, is now in the possession of the Chinese. We say it was over international airspace. They say not. Of course, I figure personally, either one could be true. Don't you? The Chinese have gone aboard, taken the crew off. They don't know where the pilot is. I heard something about his being missing, but the 24 crew, they've got them. We haven't seen them yet. We've been making demands to see them. They had to. It was an emergency landing after a collision with a Chinese fighter. So, you know, it's pretty serious item. The president has been making some pretty loud noises, but with regard to China, that's I think about all we can do. There's not going to be any Entebbe-type rescue mission. You can be sure that. You know, unless the only way I could think we might do something like that would be if indeed we were truly righteous and our plane was not really over their airspace. Now, who do I believe? Do I believe the U.S. or do I believe the Chinese? Mostly, I don't believe either one of them. I think either one could be true, and I'm sure they will give our major asset back to us, the airplane, after the after they're sure that the roll of film and the schematics are all in place and they know all they want to know. We would do, I'm sure, exactly the same thing if we had a Chinese spy plane that we brought down or a Russian spy plane. You remember the U-2 that went down in Russia? Well, you know, you can always be sure they're going to find out everything they can before returning our asset to us. It's kind of a Red October in reverse. Last word they had from the crew was that Chinese soldiers were boarding the aircraft. It landed at Hainan Island in China. Every bit of state of the art electronic eavesdropping equipment and secret stuff aboard that plane and the Chinese, you just know they're poring over it right now. It supposedly is an EP-3E ARIES II, part of the World Watchers out of Whidbey Island Naval Air Station, Washington, and Kadena Air Base, Okinawa. Gosh, I spent a lot of time at Kadena. Anyway, I've got an awful lot more news for you. I don't think the U.S. is going to take any sort of precipitous military action. You never know. We might. It'll be interesting to watch President Bush and see what he does about this. If we were really righteous, he might be tempted to do something. If we really were over their airspace, then what we have to do is bluster real hard and get them to give back the airplane. But boy, you know they're poring over it, and you know if we had one of theirs, we'd be poring over it too. Probably putting it through some long quarantine, making sure that their soldiers were okay and that the airplane was safe. Whatever excuse you would have, while you send in the merry band of schematic copiers, I suppose the crew would have had some opportunity to destroy the most secret of things, hopefully, before they were forced down. You would imagine there would be that scenario, right? And there would be a certain number of things that you would absolutely destroy before allowing it fall into anybody's hands. Certainly hope so. So that's the mainstream news that's going on right now. Pretty serious stuff. I've got more news for you. News you will not hear elsewhere. Coming up in a moment. News you may not want to hear. Nevertheless, real stuff. I'm Art Bell.
 
 [00:22:33] Art Bell:  
-It certainly is. Good morning, everybody. So, in other words, summing up, we just had the biggest sun flare in recorded history. They still haven't figured out how big it is. It actually saturated their gear, so we missed it by a couple of days, a couple of days earlier. And you can equate this to a shotgun being pointed at your belly. Wasn't there somebody who said something about a shot across the bow? Shot across? Who was that? Who was that anyway? Who said that? Something about a shot across the bow. Remember that? Let me think. Something about a shot across the bow. Let me give you just a little bit of an idea of what's coming up in the first part of this month. All right, tomorrow night, Dr. Gilbert Lavoie, M.D. And I'm not, I'm sure I'm slaughtering his name. He's a medical doctor and internist, and he has been for years now researching the Shroud of Jesus Christ, the Shroud of Turin. I say Jesus Christ because he says he can prove that in fact that shroud was from Jesus Christ. That should be interesting tomorrow night. That'll be very interesting. The following night, heaven in a chip. Imagine achieving digital immortality in a computer chip. Well, we'll be talking about that with Bart Kosko on Wednesday night. So we've got oh gosh, we've got all kinds of things coming up. Let's see, after Bart Kosko, Albert Taylor. We're going to be talking to him a little bit about the shadow people because I don't know what else to do about that. We'll talk more about the shadow people here in a moment. Albert Taylor, followed by on Friday. Well, that's who said shot across bow, Ed Dames, wasn't it? Major Ed Dames will be here Friday. Yes, I knew of course. I just wanted to get you shouting at the radio. Monday next is Philip Hoag. No such thing as doomsday, but the issues he discusses are kind of doomsday-ish: mad cow disease, anthrax, earth changes, that sort of thing. Then on Tuesday of the following week, we're going to have a guest who wrote "Deathbed Visions," and Dr. Carla Wills-Brandon is going to be our guest talking about deathbed visions and people who have actually felt the spirit of a person leaving the body at the moment of death. Deathbed visions. We haven't talked a lot about that, but we're going to. So she'll be our guest. Then Friday the thirteenth, we're going to have Ghost to Ghost. It just seemed Friday the thirteenth seems like the day to do Ghost to Ghost. What do you think? Monday, the following, we're going to have Harold Ort from Popular Communications here, you know me, I love talking about radio. The next night, we're going to Tuesday. That would be what April the seventeenth. We're going to have Gordon Michael Scallion here. Talked to Gordon earlier today. He said, "Yep, guess it's about time I come back on." I said, "Yes, I guess it is." So Gordon will be here. The following night, Wednesday, Professor John Mack will be here, and he's got it. He might also have something to say about the shadow people. The following night, Thursday, April the nineteenth, we're going to have Dannion Brinkley. Dannion Brinkley will be back. As a matter of fact, Dannion Brinkley came to see me today. Just late after, just as I was hearing about this mega flare, knock knock knock on the door, and there is Dannion, so he'll be here. Anyway, that gives you a little bit of an idea of what. Now listen, I've got some stuff I've got to get to you. From Chico, California, Associated Press, dateline April 2nd. Two of three cloned heifers at the California State University Chico farm have died, and a third may be in trouble now. One of the three calves died at the farm last week. Another died over the weekend at the University of California Davis, which has also participated in the cloning experiment. The three heifers were born March ninth to two surrogate cows, a total of 28 cloned embryos were implanted into 14 surrogate Hereford cows. The three calves were the only ones to survive. So we're a clonin', but it's not a workin' out too well yet. Meanwhile, people are testifying in front of Congress about cloning human being, and I don't think so. I wonder if the government is going to step in. I wonder if they should. I'm not a big fan of government stepping in, but this cloning thing with regard to humans is about to happen, and obviously it's not working out too well yet with animals. So we might not be real happy that we did that. Pigs are dying. Pigs are dying. Headline says ABC News says, forget about the current media spotlight on Mad Cow and Foot and Mouth Disease for the moment. Our discovery today is about a disease in pigs that, in many ways, is like AIDS. This may be one you haven't heard about, huh? The reproductive and respiratory syndrome, which often kills baby pigs, is characterized by a variety of conditions and is causing economic hardship for pig farmers. Affected mothers lose up to 10 percent of their pregnancies. Their babies are spontaneously aborted or stillborn. As many as 20 percent to 30 of survivors may suffer and die from respiratory disease like pneumonia. This virus is said to primarily attack a pig's immune system. We're discovering, leaving the body open to a host of other infections. Oh, that does sound like AIDS, doesn't it? Particularly in the lungs, some pigs develop a chronic infection, become carriers, but show no symptoms. Boy, that sure sounds like AIDS, doesn't it? Research reveals that the virus is transmitted via semen, saliva, and blood. Those pigs herded closely together and transported as close in close quarters by trucks may be more susceptible to infection. To date, there is no evidence the virus can affect human beings. Yet, do you sense that we are really racing towards something fast? I mean, all of this information about our animals, which are going to be not edible if things continue as they are now, something is obviously going on. Somebody wrote me the following, and I thought it appropriate here. We live in a moment of history where change is so speeded up that we begin to see the present only when it is already disappearing. It's another way of saying we're quickening, huh? Think about that for a moment. We live in a moment of history where change is so speeded up that we begin to see the present only when it is already disappearing. And now the shadow people. On Friday night, Saturday morning's program, it was as wild in the studio as you can imagine it gets. The first part of the program was totally obliterated by the sun. The skies in Nevada, Southern Nevada, California, New Mexico, all the way down to Puerto Rico and the U.S. Virgin Islands turned red, blood red. Some green and other colors were noticed as well. Here in the desert, though, we don't see this happen, and yet it did occur. The sky, at what about 10:15 at night, which should have been pitch black, well, it looked like a forest fire, and we, of course, got whacked by the sun. So that was pretty wild. But then it got wilder. From one caller that I had had the previous night, who I put back on the air again, because he sent me a phone number, we began talking about a subject called the shadow people. Now, I have never seen in my life such a response. I tell you now, I have had. 2,000 emails from people who have seen the shadow people. What the hell have we stumbled into? What have we stumbled into? I could read you story after story after story. What happened is a fellow called up and said, you know, normally it's just like a moving shape I see in my peripheral vision, out of the corner of my eye. And I talked about my old Dreamland intro. Remember that? Things seen at the edge of vision. Remember that intro? Well, for the rest of the night I couldn't stop it. We had people calling about the shadow people who said peripheral vision at first, but after a while, Art, you can actually see these creatures straight on. And then I began to read my email after the program, and it went absolutely nuts. We're into something big here. I don't know what. I really don't know what. Somebody wrote to me, and Bruce wrote to me and said, Art, I'm interested in the shadow people topic. Haven't seen any, but I was wondering if you're considering having an expert speak on the subject on your show sometime in the near future. Where do you go to get an expert on something I never even heard of? The shadow people. They're not ghosts. They don't act that way. They don't want to see us. They move away when we do see them. They appear surprised when we see them. They're described as small, relatively for a human being. Oh, excuse me. Did I say human being? I have no idea whether they're human. Probably not. Possibly not. OBE people. Maybe. Maybe not. I. In other words, Bruce. I would be more than happy to get an expert on the shadow people. I mentioned it to Professor John Mack earlier today, and he said, "Yeah, well, we'll talk about that." So I don't know whether John really knows about it, or is simply prepared to talk about it, or what? But off the top of my head, there's no such thing as calling up a shadow people expert. So I don't know what to do with all this. I'm just telling you all that we have really stumbled into something very, very serious. I've had no less than 2,000 reports of people seeing shadow people, various levels of encounters with shadow people, and nobody talked about it until Friday, and now I can't stop people from talking about it. So I don't know, folks. I'm digesting this one. I'm trying to figure it out. If I can find somebody who really knows about this phenomena, obviously we'll have them on. I'm just trying to impart to you the magnitude of response when I get 2,000 emails from people saying they've had encounters with these whatever and the heck they are. We're into something big. I'll work on it. If you have ideas, be sure and send them to me. If you happen to know an expert on shadow people, for God's sakes email me. Amazing. Meat, you're going to want to brace yourself for this one. Speaking of meat. Meat in Moldova. In Europe, Moldova, was human flesh. Tests yesterday have revealed two women were selling the meat outside a butcher's shop in the capital of Moldova. They were arrested for selling outlawed meat, but officials were uncertain until the tests that it was in fact human. A customer reported the women on to police on Friday after she bought the meat, which they were selling by the bag. According to Interior Ministry officials, the bag a bag of meat, human meat. Yuck! Women told police that they acquired the meat from a state cancer clinic, and authorities immediately launched an investigation. Oh, great! A state cancer clinic. Police said they did not want to make an official statement on the arrest of the women because they didn't want to create public revulsion and panic. Well, what do they think this story does? All right, I can see that I'm not going to make it to the phone. So, sorry about that. Just too much. I wanted to get to you. Check this one out again. From as always Britain, where they get these stories, and we don't seem to. British scientists on the trail of Yeti, Bigfoot. Brace yourself, folks. Have found some of the best evidence yet for the existence of the mythical Himalayan creature. It's a sample of hair that has proved impossible to identify. In other words, not human hair, not ape hair. It is something new. Genetic tests on the hair, which was gathered from a tree in Bhutan, have failed to match its DNA to that of another animal or any animal. The findings, which have surprised skeptical researchers, raise the strong possibility that the sample belongs to an as of yet undiscovered species of animal. In Bhutan, an expedition team was led by an official Yeti hunter to a forest in the eastern part of the country where he was convinced that an animal was at large. He told us that he had found evidence of the Yeti in the hollow of a cedar tree. Rob McCall, a zoologist who was part of the expedition, said, "Dr. McCall's team removed strands of hair from the tree and returned to Britain to have them analyzed." Bryan Sykes, professor of human genetics at the Oxford Institute of Molecular Medicine, one of the world's leading experts on DNA analysis, who examined the hair said, "Quote: We found some DNA in it, but we don't know what it is. It's not a human, not a bear, nor anything else we have so far been able to identify. It's a mystery, and I never thought it would end this way." So then, let me tell you this: I have a friend in the TV production business who is on to perhaps the biggest Yeti story ever in the middle part of the country. I won't identify where yet. The people right now are very reluctant to talk, they're afraid for themselves, and I'm not going to give away any of the incredible story. But I'll just tell you that in the middle of the country there has been a really, really major Yeti incident. Let's see, how can I put this? With a very great deal of evidence, it's just that the people involved are worried for themselves and for very good reason. So whether we're going to get them on the air or not is problematic right now. It's being worked on. I guess that's all I better say. Anybody want to give Sean Morton credit for calling the Nasdaq. He called the Nasdaq down to 1782. Today, in fact, closed at 1782. Now, of course, after hours trading, no doubt changed that figure by 10 o'clock Eastern. But the market closed at 1782, and that that's a fact. Sean Morton called that one, folks, big time, big time. So I don't know what to tell you. I know a lot of you don't believe in prophets and prophecy and all the rest of it, but there really is, you know, there's something about Sean David Morton. I joked, you know, I always said he had the as many hits as the mafia. And since the mafia has calmed down a little bit since the old days, he may have more hits than the mafia. I mean, he hit it right on the mark. Now, you may recall he said if it goes below that figure, then look out, Katie, bar the door, anything could happen. If it goes above that figure, it's going to bounce back up, and things are going to be okay. But just in case you were curious about the prophecy of Sean David Morton, there you go. I thought I would call that one. This person who sent it to me did, and it deserves recognition. He hit it right on the mark, dead square on the mark. I've got a terrible story here, which I guess I'm glad I don't have time to read about a 12-year-old boy and what he did in Las Vegas, at a local pet store. It's probably just as well I don't have time to read that to you right now. Anyway, Nick Begich, right around the corner. Can all this happen? What an incredible week! What an incredible year!
+It certainly is. Good morning, everybody. So, in other words, summing up, we just had the biggest sun flare in recorded history. They still haven't figured out how big it is. It actually saturated their gear, so we missed it by a couple of days, a couple of days earlier. And you can equate this to a shotgun being pointed at your belly. Wasn't there somebody who said something about a shot across the bow? Shot across? Who was that? Who was that anyway? Who said that? Something about a shot across the bow. Remember that? Let me think. Something about a shot across the bow. Let me give you just a little bit of an idea of what's coming up in the first part of this month. All right, tomorrow night, Dr. Gilbert Lavoie, M.D. And I'm not, I'm sure I'm slaughtering his name. He's a medical doctor and internist, and he has been for years now researching the Shroud of Jesus Christ, the Shroud of Turin. I say Jesus Christ because he says he can prove that in fact that shroud was from Jesus Christ. That should be interesting tomorrow night. That'll be very interesting. The following night, Heaven in a Chip. Imagine achieving digital immortality in a computer chip. Well, we'll be talking about that with Bart Kosko on Wednesday night. So we've got oh gosh, we've got all kinds of things coming up. Let's see, after Bart Kosko, Albert Taylor. We're going to be talking to him a little bit about the shadow people because I don't know what else to do about that. We'll talk more about the shadow people here in a moment. Albert Taylor, followed by on Friday. Well, that's who said shot across bow, Ed Dames, wasn't it? Major Ed Dames will be here Friday. Yes, I knew of course. I just wanted to get you shouting at the radio. Monday next is Philip Hoag. No such thing as doomsday, but the issues he discusses are kind of doomsday-ish: mad cow disease, anthrax, earth changes, that sort of thing. Then on Tuesday of the following week, we're going to have a guest who wrote "Deathbed Visions," and Dr. Carla Wills-Brandon is going to be our guest talking about deathbed visions and people who have actually felt the spirit of a person leaving the body at the moment of death. Deathbed visions. We haven't talked a lot about that, but we're going to. So she'll be our guest. Then Friday the 13th, we're going to have Ghost to Ghost. It just seemed Friday the 13th seems like the day to do Ghost to Ghost. What do you think? Monday, the following, we're going to have Harold Ort from Popular Communications here, you know me, I love talking about radio. The next night, we're going to Tuesday. That would be what, April the 17th? We're going to have Gordon Michael Scallion here. Talked to Gordon earlier today. He said, "Yep, guess it's about time I come back on." I said, "Yes, I guess it is." So Gordon will be here. The following night, Wednesday, Professor John Mack will be here, and he's got it. He might also have something to say about the shadow people. The following night, Thursday, April the 19th, we're going to have Dannion Brinkley. Dannion Brinkley will be back. As a matter of fact, Dannion Brinkley came to see me today. Just late after, just as I was hearing about this mega flare, knock knock knock on the door, and there is Dannion, so he'll be here. Anyway, that gives you a little bit of an idea of what. Now listen, I've got some stuff I've got to get to you. From Chico, California, Associated Press, dateline April 2nd. Two of three cloned heifers at the California State University Chico farm have died, and a third may be in trouble now. One of the three calves died at the farm last week. Another died over the weekend at the University of California Davis, which has also participated in the cloning experiment. The three heifers were born March 9th to two surrogate cows. A total of 28 cloned embryos were implanted into 14 surrogate Hereford cows. The three calves were the only ones to survive. So we're a clonin', but it's not a workin' out too well yet. Meanwhile, people are testifying in front of Congress about cloning human being, and I don't think so. I wonder if the government is going to step in. I wonder if they should. I'm not a big fan of government stepping in, but this cloning thing with regard to humans is about to happen, and obviously it's not working out too well yet with animals. So we might not be real happy that we did that. Pigs are dying. Pigs are dying. Headline says ABC News says, forget about the current media spotlight on Mad Cow and Foot and Mouth Disease for the moment. Our discovery today is about a disease in pigs that, in many ways, is like AIDS. This may be one you haven't heard about, huh? The reproductive and respiratory syndrome, which often kills baby pigs, is characterized by a variety of conditions and is causing economic hardship for pig farmers. Affected mothers lose up to 10% of their pregnancies. Their babies are spontaneously aborted or stillborn. As many as 20% to 30% of survivors may suffer and die from respiratory disease like pneumonia. This virus is said to primarily attack a pig's immune system. We're discovering, leaving the body open to a host of other infections. Oh, that does sound like AIDS, doesn't it? Particularly in the lungs, some pigs develop a chronic infection, become carriers, but show no symptoms. Boy, that sure sounds like AIDS, doesn't it? Research reveals that the virus is transmitted via semen, saliva, and blood. Those pigs herded closely together and transported as close- in close quarters by trucks may be more susceptible to infection. To date, there is no evidence the virus can affect human beings. Yet, do you sense that we are really racing towards something fast? I mean, all of this information about our animals, which are going to be not edible if things continue as they are now, something is obviously going on. Somebody wrote me the following, and I thought it appropriate here. "We live in a moment of history where change is so speeded up that we begin to see the present only when it is already disappearing." It's another way of saying we're quickening, huh? Think about that for a moment. "We live in a moment of history where change is so speeded up that we begin to see the present only when it is already disappearing." And now the shadow people. On Friday night, Saturday morning's program, it was as wild in the studio as you can imagine it gets. The first part of the program was totally obliterated by the sun. The skies in Nevada, Southern Nevada, California, New Mexico, all the way down to Puerto Rico and the U.S. Virgin Islands turned red, blood red. Some green and other colors were noticed as well. Here in the desert, though, we don't see this happen, and yet it did occur. The sky, at what about 10:15 at night, which should have been pitch black, well, it looked like a forest fire, and we, of course, got whacked by the sun. So that was pretty wild. But then it got wilder. From one caller that I had had the previous night, who I put back on the air again, because he sent me a phone number, we began talking about a subject called the shadow people. Now, I have never seen in my life such a response. I tell you now, I have had 2,000 emails from people who have seen the shadow people. What the hell have we stumbled into? What have we stumbled into? I could read you story after story after story. What happened is a fellow called up and said, you know, normally it's just like a moving shape I see in my peripheral vision, out of the corner of my eye. And I talked about my old Dreamland intro. Remember that? Things seen at the edge of vision. Remember that intro? Well, for the rest of the night I couldn't stop it. We had people calling about the shadow people who said peripheral vision at first, but after a while, Art, you can actually see these creatures straight on. And then I began to read my email after the program, and it went absolutely nuts. We're into something big here. I don't know what. I really don't know what. Somebody wrote to me, and Bruce wrote to me and said, "Art, I'm interested in the shadow people topic. Haven't seen any, but I was wondering if you're considering having an expert speak on the subject on your show sometime in the near future?" Where do you go to get an expert on something I never even heard of? The shadow people. They're not ghosts. They don't act that way. They don't want to see us. They move away when we do see them. They appear surprised when we see them. They're described as small, relatively for a human being. Oh, excuse me. Did I say human being? I have no idea whether they're human. Probably not. Possibly not. OBE people. Maybe. Maybe not. I- In other words, Bruce, I would be more than happy to get an expert on the shadow people. I mentioned it to Professor John Mack earlier today, and he said, "Yeah, well, we'll talk about that." So I don't know whether John really knows about it, or is simply prepared to talk about it, or what? But off the top of my head, there's no such thing as calling up a shadow people expert. So I don't know what to do with all this. I'm just telling you all that we have really stumbled into something very, very serious. I've had no less than 2,000 reports of people seeing shadow people, various levels of encounters with shadow people, and nobody talked about it until Friday, and now I can't stop people from talking about it. So I don't know, folks. I'm digesting this one. I'm trying to figure it out. If I can find somebody who really knows about this phenomena, obviously we'll have them on. I'm just trying to impart to you the magnitude of response when I get 2,000 emails from people saying they've had encounters with these whatever in the heck they are. We're into something big. I'll work on it. If you have ideas, be sure and send them to me. If you happen to know an expert on shadow people, for God's sakes email me. Amazing. Meat, you're going to want to brace yourself for this one. Speaking of meat. Meat in Moldova. In Europe, Moldova, was human flesh. Tests yesterday have revealed two women were selling the meat outside a butcher's shop in the capital of Moldova. They were arrested for selling outlawed meat, but officials were uncertain until the tests that it was in fact human. A customer reported the women on to police on Friday after she bought the meat, which they were selling by the bag. According to Interior Ministry officials, the bag- a bag of meat, human meat. Yuck! Women told police that they acquired the meat from a state cancer clinic, and authorities immediately launched an investigation. Oh, great! A state cancer clinic. Police said they did not want to make an official statement on the arrest of the women because they didn't want to create public revulsion and panic. Well, what do they think this story does? All right, I can see that I'm not going to make it to the phone. So, sorry about that. Just too much I wanted to get to you. Check this one out again. From as always Britain, where they get these stories, and we don't seem to. British scientists on the trail of Yeti, Bigfoot. Brace yourself, folks. Have found some of the best evidence yet for the existence of the mythical Himalayan creature. It's a sample of hair that has proved impossible to identify. In other words, not human hair, not ape hair. It is something new. Genetic tests on the hair, which was gathered from a tree in Bhutan, have failed to match its DNA to that of another animal or any animal. The findings, which have surprised skeptical researchers, raise the strong possibility that the sample belongs to an as of yet undiscovered species of animal. In Bhutan, an expedition team was led by an official Yeti hunter to a forest in the eastern part of the country where he was convinced that an animal was at large. "He told us that he had found evidence of the Yeti in the hollow of a cedar tree," Rob McCall, a zoologist who was part of the expedition, said. Dr. McCall's team removed strands of hair from the tree and returned to Britain to have them analyzed. Bryan Sykes, professor of human genetics at the Oxford Institute of Molecular Medicine, one of the world's leading experts on DNA analysis, who examined the hair, said, quote, "We found some DNA in it, but we don't know what it is. It's not a human, not a bear, nor anything else we have so far been able to identify. It's a mystery, and I never thought it would end this way." So then, let me tell you this: I have a friend in the TV production business who is on to perhaps the biggest Yeti story ever in the middle part of the country. I won't identify where yet. The people right now are very reluctant to talk, they're afraid for themselves, and I'm not going to give away any of the incredible story. But I'll just tell you that in the middle of the country there has been a really, really major Yeti incident. Let's see, how can I put this? With a very great deal of evidence, it's just that the people involved are worried for themselves and for very good reason. So whether we're going to get them on the air or not is problematic right now. It's being worked on. I guess that's all I better say. Anybody want to give Sean Morton credit for calling the Nasdaq? He called the Nasdaq down to 1,782. Today, in fact, closed at 1,782. Now, of course, after-hours trading, no doubt changed that figure by 10 o'clock Eastern. But the market closed at 1,782, and that's a fact. Sean Morton called that one, folks, big time, big time. So I don't know what to tell you. I know a lot of you don't believe in prophets and prophecy and all the rest of it, but there really is, you know, there's something about Sean David Morton. I joked, you know, I always said he had the- as many hits as the mafia. And since the mafia has calmed down a little bit since the old days, he may have more hits than the mafia. I mean, he hit it right on the mark. Now, you may recall he said if it goes below that figure, then look out, Katie, bar the door, anything could happen. If it goes above that figure, it's going to bounce back up, and things are going to be okay. But just in case you were curious about the prophecy of Sean David Morton, there you go. I thought I would call that one. This person who sent it to me did, and it deserves recognition. He hit it right on the mark, dead square on the mark. I've got a terrible story here, which I guess I'm glad I don't have time to read about a 12-year-old boy and what he did in Las Vegas, at a local pet store. It's probably just as well I don't have time to read that to you right now. Anyway, Nick Begich, right around the corner. Can all this happen? What an incredible week! What an incredible year!
 
 [00:43:44] Art Bell:  
-Good morning, everybody. The sun just spit the biggest spit, the biggest hucker that the sun in our history of recording this kind of stuff has ever spit. It's called a mega flare, a mega flare. Now, had it occurred about two or three days ago, it would have been aimed at the very gut of Earth, and what we experienced last Friday would be like child's play compared to what would have happened. It is by magnitudes much larger. We interviewed Bill Marquette, who's site director and chief observer at Big Bear Solar Observatory, and he said it actually saturated the instruments, saturated them, so they haven't even really figured out how big it is. It went up into an unnamed area that some people call a mega flare. You can see the X-ray flux on my website right now under What's New. Would have been a big electromagnetic event. And speaking of electromagnetic events, my guest coming up in a moment, Dr. Nick Begich, who wrote Angels Don't Play This HAARP, will be here to talk about the angelic HAARP installation in Alaska and other ones like it around the world and other electromagnetic anomalies, and God knows we've been having a lot of those. One here in Pahrump, which like an electromagnetic blanket descended on us, and then one of course up in Washington. A lot of weird happenings lately. Could these be electromagnetic weapons being tested? Probably be one of my first questions. Anyway, he's the expert, Dr. Nick Begich, coming up shortly. Stay right where you are. Now, Dr. Nick Begich is the eldest son of the late United States Congressman from Alaska, Nick Begich Sr., political activist Pegge Begich, his wife. He's well known in Alaska for his own political activities. He was twice elected president of both the Alaska Federation of Teachers and the Anchorage Council of Education. He's been pursuing independent research in the sciences and politics for most of his adult life. He received his doctorate in traditional medicine from the Open International University for Complementary Medicines in November of 1994. So really, it's Dr. Begich, isn't it? He co-authored the book Angels Don't Play This HAARP: Advances in Tesla Technology, and wrote Toward a New Alchemy: The Millennium Science. His latest book, Earth Rising: The Revolution Toward a Thousand Years of Peace, was co-authored with James Roderick in December of '99. Also, is the editor of Earthpulse Flashpoints, a continuing new science book series. He published articles in science, politics, and education. Is a well-known lecturer, having presented throughout the U.S. and in 19 countries. He's been featured as a guest on thousands of radio broadcasts, reporting on his research activities, including new technologies, health, and earth science related issues. Has also appeared on dozens of television documentaries and other programs throughout the world, including the BBC TV, CBS TV, Telemundo, and many more. Begich has served as an expert witness and speaker before the European Parliament. He's spoken on various issues for groups representing citizen concerns, statesmen and elected officials, scientists and others, is the publisher and co-owner of Earthpulse Press, and is also under contract as tribal administrator of the Chickaloon Village Council. Wow, a federally recognized American Indian tribe, Indian nation. Dr. Begich is married to, I think it's Sheila Begich Slade, and has five children. How prolific of him! He resides just north of Anchorage in the community of Eagle River, Alaska, USA. Dr. Begich.
+Good morning, everybody. The sun just spit the biggest spit, the biggest hucker that the sun in our history of recording this kind of stuff has ever spit. It's called a mega flare, a mega flare. Now, had it occurred about two or three days ago, it would have been aimed at the very gut of Earth, and what we experienced last Friday would be like child's play compared to what would have happened. It is by magnitudes much larger. We interviewed Bill Marquette, who's site director and chief observer at Big Bear Solar Observatory, and he said it actually saturated the instruments, saturated them, so they haven't even really figured out how big it is. It went up into an unnamed area that some people call a mega flare. You can see the X-ray flux on my website right now under What's New. Would have been a big electromagnetic event. And speaking of electromagnetic events, my guest coming up in a moment, Dr. Nick Begich, who wrote Angels Don't Play This HAARP, will be here to talk about the angelic HAARP installation in Alaska and other ones like it around the world and other electromagnetic anomalies, and God knows we've been having a lot of those. One here in Pahrump, which like an electromagnetic blanket descended on us, and then one of course up in Washington. A lot of weird happenings lately. Could these be electromagnetic weapons being tested? Probably be one of my first questions. Anyway, he's the expert, Dr. Nick Begich, coming up shortly. Stay right where you are. Now, Dr. Nick Begich is the eldest son of the late United States Congressman from Alaska, Nick Begich Sr., political activist Pegge Begich, his wife. He's well known in Alaska for his own political activities. He was twice elected president of both the Alaska Federation of Teachers and the Anchorage Council of Education. He's been pursuing independent research in the sciences and politics for most of his adult life. He received his doctorate in traditional medicine from the Open International University for Complementary Medicines in November of 1994. So really, it's Dr. Begich, isn't it? He co-authored the book Angels Don't Play This HAARP: Advances in Tesla Technology, and wrote Toward a New Alchemy: The Millennium Science. His latest book, Earth Rising: The Revolution Toward a Thousand Years of Peace, was co-authored with James Roderick in December of '99. Also, is the editor of Earthpulse Flashpoints, a continuing new science book series. He published articles in science, politics, and education. He's a well-known lecturer, having presented throughout the U.S. and in 19 countries. He's been featured as a guest on thousands of radio broadcasts, reporting on his research activities, including new technologies, health, and earth science related issues. Has also appeared on dozens of television documentaries and other programs throughout the world, including the BBC TV, CBS TV, Telemundo, and many more. Begich has served as an expert witness and speaker before the European Parliament. He's spoken on various issues for groups representing citizen concerns, statesmen and elected officials, scientists and others. He is the publisher and co-owner of Earthpulse Press, and is also under contract as tribal administrator of the Chickaloon Village Council. Wow, a federally recognized American Indian tribe, Indian nation. Dr. Begich is married to, I think it's Shelah Begich-Slade, and has five children. How prolific of him! He resides just north of Anchorage in the community of Eagle River, Alaska, USA. Dr. Begich.
 
 [00:47:51] Nick Begich:  
 Good to be with you again.
@@ -239,10 +239,10 @@ Yeah, unfortunately, what happens is it gets amplified. I will try. We'll try re
 Okay.
 
 [00:48:25] Art Bell:  
-Anyway, doctor, thank you for coming on. There's been so much that has been happening, so much. I it's like I don't know where to start. I guess we should begin. There are a lot of new listeners out there, and so give them a quick one-on-one on HAARP. You wrote, of course, Angels Don't Play This HAARP, and people have been asking me because we heard HAARP on 3.39. What we thought was HAARP, they denied it. And by the way, it's been back, doctor, on several other frequencies, and even back on 3.39. When we talked about it last, it quickly disappeared. You checked with them; they said no, they weren't operating. But I don't know if I believe that. I'm not sure you do either.
+Anyway, doctor, thank you for coming on. There's been so much that has been happening, so much. I- it's like I don't know where to start. I guess we should begin. There are a lot of new listeners out there, and so give them a quick 101 on HAARP. You wrote, of course, Angels Don't Play This HAARP, and people have been asking me because we heard HAARP on 3.39. What we thought was HAARP, they denied it. And by the way, it's been back, doctor, on several other frequencies, and even back on 3.39. When we talked about it last, it quickly disappeared. You checked with them; they said no, they weren't operating. But I don't know if I believe that. I'm not sure you do either.
 
 [00:49:06] Nick Begich:  
-Right, that's right. And you know, the we've kind of followed some of this, and there's actually been a number of things happening, and it's really getting tougher to deduce, you know, where the signals are being generated because there's a couple of things happening, you know, here in Alaska that that may be responsible. There's also things happening and in Russia as well as in China right now that that may explain some of the signals that are being picked up, but if we look at you know sort of the mystery signals and we just sort of throw it in that category and say what are the possible sources? At least what are the possible sources here in Alaska? And there's essentially three that we can point to. One is of course the HAARP itself, and when we checked and rechecked and tried to get some definitive information on that, we really couldn't find anything to confirm that HAARP was responsible. But that's not to say that it isn't either, because there's not a good deal of information being released there these days.
+Right, that's right. And you know, the we've kind of followed some of this, and there's actually been a number of things happening, and it's really getting tougher to deduce, you know, where the signals are being generated because there's a couple of things happening, you know, here in Alaska that may be responsible. There's also things happening and in Russia as well as in China right now that may explain some of the signals that are being picked up, but if we look at you know sort of the mystery signals and we just sort of throw it in that category and say what are the possible sources? At least what are the possible sources here in Alaska? And there's essentially three that we can point to. One is of course the HAARP itself, and when we checked and rechecked and tried to get some definitive information on that, we really couldn't find anything to confirm that HAARP was responsible. But that's not to say that it isn't either, because there's not a good deal of information being released there these days.
 
 [00:50:01] Art Bell:  
 That's right.
@@ -287,16 +287,16 @@ Well, that's the real difference, isn't it? In other words, they have all these 
 Right.
 
 [00:55:02] Art Bell:  
-And that's what they're doing. Do they know what they're doing? Is is the question?
+And that's what they're doing. "Do they know what they're doing?" is the question.
 
 [00:55:06] Nick Begich:  
-Yeah. There's actually a number of things that that have come from this research over the last seven or eight years, and the things that that jump out that really stand out are the first desired outcomes by the military was to enhance communications with submarines. They were able to prove that they could do that using this system on the ground, stimulating the ionosphere, this layer that begins about thirty or forty miles above the earth's surface.
+Yeah. There's actually a number of things that have come from this research over the last seven or eight years, and the things that jump out that really stand out are the first desired outcomes by the military was to enhance communications with submarines. They were able to prove that they could do that using this system on the ground, stimulating the ionosphere, this layer that begins about thirty or forty miles above the earth's surface.
 
 [00:55:30] Art Bell:  
-That that would be doing the same thing as a sun flare, ultimately does, right?
+That would be doing the same thing as a sun flare, ultimately does, right?
 
 [00:55:35] Nick Begich:  
-Right. Except in this, in the from this instrument on the ground, you get coherent or very controlled energy, where you can be very precise in what energy frequency and waveform you're using, and what happens as a result of that. Just like dialing a radio between stations, you get static. But when you hit a resonant frequency, a frequency that corresponds to the transmitter and receiver, you get a nice clear signal. The same is true with many parts of our environment. We're finding, and as well as human health and even machinery, can be affected by surges of energy in a very precise way. But these window frequencies that affect living organisms, environmental systems, or equipment have been discovered and more or less charted, and by manipulating energy in very unique ways, what you get is electromagnetic warfare. One of the biggest issues in the revolution military affairs that's being discussed by think tanks around the world in both the United States and in our traditional adversaries' press reports, China and Russia recently having made some pretty strong proclamations in this area. But when we talk about mystery signals, there have been a number of reasons to suspect, at least in my mind, that either China or Russia may in fact be responsible for some of what we're hearing. At the same time, we know that there's been a number of tests at the Geophysical Institute dealing with the HIPAS system, which has now this very high effective radiated power of a billion watts at its peak power. HAARP eventually will be capable of that power density as well as they continue to develop it up to a billion watts.
+Right. Except in this, in the- from this instrument on the ground, you get coherent or very controlled energy, where you can be very precise in what energy frequency and waveform you're using, and what happens as a result of that. Just like dialing a radio between stations, you get static. But when you hit a resonant frequency, a frequency that corresponds to the transmitter and receiver, you get a nice clear signal. The same is true with many parts of our environment. We're finding, and as well as human health and even machinery, can be affected by surges of energy in a very precise way. But these window frequencies that affect living organisms, environmental systems, or equipment have been discovered and more or less charted, and by manipulating energy in very unique ways, what you get is electromagnetic warfare. One of the biggest issues in the revolution military affairs that's being discussed by think tanks around the world in both the United States and in our traditional adversaries' press reports, China and Russia recently having made some pretty strong proclamations in this area. But when we talk about mystery signals, there have been a number of reasons to suspect, at least in my mind, that either China or Russia may in fact be responsible for some of what we're hearing. At the same time, we know that there's been a number of tests at the Geophysical Institute dealing with the HIPAS system, which has now this very high effective radiated power of a billion watts at its peak power. HAARP eventually will be capable of that power density as well as they continue to develop it up to a billion watts.
 
 [00:57:14] Art Bell:  
 Remember to talk straight into that phone. That's really important for me.
@@ -311,7 +311,7 @@ No, in a way, your frequency. Wait, change the character of the environment. Wha
 Well, several things. First thing that comes out is the idea of modifying the ionosphere from its sort of random approach to how it handles its energy to something more coherent. In other words, switching it from DC to AC, where it has an alternating current or a very specific pulse rate. What it then does is acts like a giant broadcast antenna in the sky, sending a signal back to the Earth that can penetrate the Earth and see for things like Earth-penetrating tomography, which is like X-ray or looking into the Earth several miles deep for underground mineral deposits or nuclear facilities. The other thing you can do with that is communicate with submarines at pretty high data rates.
 
 [00:59:01] Art Bell:  
-But, Doctor, how can you look into the Earth? I mean, they have a that's hard to do. Even when you're down here on Earth and you're inserting instruments into the ground, it's hard to look into the Earth. How could you have enough power to look into the Earth, bouncing something off the ionosphere? That's astounding to even think about.
+But, Doctor, how can you look into the Earth? I mean, they have a- that's hard to do. Even when you're down here on Earth and you're inserting instruments into the ground, it's hard to look into the Earth. How could you have enough power to look into the Earth, bouncing something off the ionosphere? That's astounding to even think about.
 
 [00:59:21] Nick Begich:  
 They, it was the resonant frequency that allowed that signal to transfer through the Earth readily, and then bounce back a signal with instruments on the ground that you can actually measure that returning signal and make those deductions. And they actually demonstrated this and talked about it openly on BBC television on a show called Horizons in a segment called Masters of the Ionosphere. And in that, they said, you know, that they were able to locate things as precision as underground mine shafts, you know, several hundreds of feet below the surface using this technique. So, you know, that idea. In fact, in order to get funding past 1996, one of the mandates of Congress of the Senate, actually in the appropriation, was that they show that they could do this earth-penetrating tomography application in order to get more funding.
@@ -335,7 +335,7 @@ Before it passes through the earth, right?
 Yes.
 
 [01:00:32] Art Bell:  
-All right. So that that means that potentially means what to a human being?
+All right. So that means that potentially means what to a human being?
 
 [01:00:36] Nick Begich:  
 Well, in this case, it means quite a bit because the signal to pass through the earth, you have to have an extremely low frequency signal, a very long wavelength, in order to get through. Shorter wavelengths don't penetrate very deep. Well, these ELFs are extremely low frequency signals are the same signals that have been shown to be biologically active that affect human beings in the most profound ways. In fact, in our latest work, we talk quite a bit about this because the idea that the human system, the human body, can be really violated by this technology in a way that not only changes can change our health, but can also change the way our mental processes work, our behavior can alter our emotional state dramatically.
@@ -344,13 +344,13 @@ Well, in this case, it means quite a bit because the signal to pass through the 
 You mean it could make us happy? It could make us sad. Could make us angry,
 
 [01:01:25] Nick Begich:  
-Panic, hysteria is one of the things that's pointed out. Panic actually in a number of publications, both in the U.S. and China,
+Panic, hysteria is one of the things that's pointed out. Panic, actually, in a number of publications, both in the U.S. and China,
 
 [01:01:33] Art Bell:  
 Panic and hysteria.
 
 [01:01:35] Nick Begich:  
-Yeah, by being able to using infrasound as an example, in a recent Chinese report that was released under a Freedom Information Act request in January of this year. In fact, this researcher who pulled this, his attorney, the researcher Harlan Girard, who's been at this a long time, he FOIA'd the what is called the Foreign Broadcast Information Service, which many people don't even know exists. It's an operation of the Central Intelligence Agency.
+Yeah, by being able to using infrasound as an example, in a recent Chinese report that was released under a Freedom Information Act request in January of this year. In fact, this researcher who pulled this, his attorney, the researcher Harlan Girard, who's been at this a long time, he FOIA'd the- what is called the Foreign Broadcast Information Service, which many people don't even know exists. It's an operation of the Central Intelligence Agency.
 
 [01:02:03] Art Bell:  
 Oh, great!
@@ -377,16 +377,16 @@ Hey, it's good to be back with you.
 Oh, this is even a better phone. We've been experimenting. Now we've got a really good phone on here. I hope. All right, you heard what I said. I, you know, I really used to be rah-rah. We would never, ever experiment on our own people. Do you believe that?
 
 [01:05:54] Nick Begich:  
-Not at all. In fact, in Earth Rising, we covered this issue with a chapter on just some of the most gross violations of human rights taking place in the United States. In fact, Secretary of Energy O'Leary, when she was in that position, suggested at one juncture that over half a million Americans had been experimented on as non-consent consensual victims, essentially of human experimentation. This involved everyone from prisoners, orphans, minority populations, and other disenfranchised populations, military people as well, in tests on basically to see what would happen to a human being in the course of either weapons applications or other types of experimentation.
+Not at all. In fact, in Earth Rising, we covered this issue with a chapter on just some of the most gross violations of human rights taking place in the United States. In fact, Secretary of Energy O'Leary, when she was in that position, suggested at one juncture that over half a million Americans had been experimented on as non-consensual victims, essentially of human experimentation. This involved everyone from prisoners, orphans, minority populations, and other disenfranchised populations, military people as well, in tests on basically to see what would happen to a human being in the course of either weapons applications or other types of experimentation.
 
 [01:06:39] Art Bell:  
 Great, great. So there's a long, rich history of experimenting on us.
 
 [01:06:43] Nick Begich:  
-Absolutely. In fact, even this year in this current congressional budget, there's a settlement for Indigenous Alaskans that were used in experiments back during the Cold War, where they injected them with radioactive iodine to see what would happen in Arctic conditions over the long term. And finally, this year, they're financially settling with this group of folks. But they're not alone. The fact that a half a million people is admitted to, we question whether that's an accurate number. The fact that no one's ever been held accountable for that, I think, is is is really something that everyone should be pretty outraged about. The idea that that can happen in the United States, there's a pattern in the history of it happening. There's been some disclosures periodically, which have gotten the attention of the Congress, but those abuses continue. It's just a matter of you know whether or not they're disclosed, and they usually are in the course of time, and we hear about them from time to time. We've tried to collect some of that data again because the revolution in technology is taking place now with even more profound weapon systems that have the ability to affect our health and our environmental systems. It's a great deal to be concerned about, and something that we just can't dismiss.
+Absolutely. In fact, even this year in this current congressional budget, there's a settlement for Indigenous Alaskans that were used in experiments back during the Cold War, where they injected them with radioactive iodine to see what would happen in Arctic conditions over the long term. And finally, this year, they're financially settling with this group of folks. But they're not alone. The fact that a half a million people is admitted to, we question whether that's an accurate number. The fact that no one's ever been held accountable for that, I think, is really something that everyone should be pretty outraged about. The idea that that can happen in the United States, there's a pattern in the history of it happening. There's been some disclosures periodically, which have gotten the attention of the Congress, but those abuses continue. It's just a matter of you know whether or not they're disclosed, and they usually are in the course of time, and we hear about them from time to time. We've tried to collect some of that data again because the revolution in technology is taking place now with even more profound weapon systems that have the ability to affect our health and our environmental systems. It's a great deal to be concerned about, and something that we just can't dismiss.
 
 [01:07:55] Art Bell:  
-Well, you want to believe that your own country wouldn't do something like that. It's just like this American spy plane that's down on the Chinese island right now. Chinese are saying it was over their airspace. We're saying no way, Jose. It was over international airspace. I figure it's about fifty-fifty.
+Well, you want to believe that your own country wouldn't do something like that. It's just like this American spy plane that's down on the Chinese island right now. Chinese are saying it was over their airspace. We're saying no way, Jose. It was over international airspace. I figure it's about 50-50.
 
 [01:08:10] Nick Begich:  
 Yeah, okay.
@@ -404,7 +404,7 @@ Oh, that's right. That's right.
 So the money really goes a lot further. And when you're talking about scientists as a group of people, certainly China, out of their over a billion population, has produced some of the finest minds on the planet. Those are being applied to the Chinese version of the revolution in military affairs, which has been the subject as far back as November of '97. It was in the United States Senate Select Committee on Intelligence. There was some really interesting testimony by Michael Pillsbury, which really was sort of looking at what was China's approach to new technologies and the leapfrog in technologies that was taking place. And essentially, the Chinese, by their own admission, essentially have pointed to not just weapons against hardware, but weapons designed specifically to disrupt information systems, including human mental processes.
 
 [01:09:57] Art Bell:  
-And I really want to talk about that a little bit. Human mental processes. Would it, if it, would it be possible, Doctor, with HAARP or any of the other potential weapon systems? They hate it when we say that. To, let's say, a battlefield situation, could you aim a weapon to the ionosphere and then down to a battlefield where the enemy was in mass and cause them to either be so confused that they could not function, or even worse yet, cause them to essentially go mad and begin slaughtering each other. Would a weapon like that be conceivable?
+And I really want to talk about that a little bit. Human mental processes. Would it, if it, would it be possible, Doctor, with HAARP or any of the other potential weapon systems? They hate it when we say that. To, let's say, a battlefield situation, could you aim a weapon to the ionosphere and then down to a battlefield where the enemy was en masse and cause them to either be so confused that they could not function, or even worse yet, cause them to essentially go mad and begin slaughtering each other. Would a weapon like that be conceivable?
 
 [01:10:33] Nick Begich:  
 You could create mass hysteria and fear, certainly and panic. In fact, a test of this kind of idea was first discussed going back as far back as 1969 by science advisors to Lyndon Johnson. It then became sort of the discussion in the '70s. The CIA was reported to have tested this. In fact, we cite the source of where that came from in Eastern Europe before the end of the Cold War.
@@ -425,13 +425,13 @@ Absolutely. In fact,
 Absolutely.
 
 [01:11:41] Nick Begich:  
-In terms of, if again, the military when they were when we addressed this to them, and it was approached, the subject was approached also by the Canadian Broadcasting System on a program called Undercurrents. And the military's response was, look, it's a side effect for us. We're not particularly interested in what it might do in that regard,
+In terms of, if again, the military when they were when we addressed this to them, and it was approached, the subject was approached also by the Canadian Broadcasting System on a program called Undercurrents. And the military's response was, "Look, it's a side effect for us. We're not particularly interested in what it might do in that regard."
 
 [01:12:00] Art Bell:  
-Give me a break,
+Give me a break!
 
 [01:12:01] Nick Begich:  
-And that's what their response was on national Canadian television, and that was John Heckscher commenting on it. And you know, from our perspective, when we look at the just the body of data surrounding this subject, whether it's HAARP used in this way or some other instrument, we've seen last month the military, the Marines in particular, released a new microwave or millimeter wave weapon for creating heat sensations. What they didn't tell us that that really needs to be said is that by just changing the frequency or waveform on that transmitter, you might be able to create any number of other effects beyond just heating of the skin. In fact, that's probably one of the more milder effects, or one that they think at least the public would accept as a crowd control technology.
+And that's what their response was on national Canadian television, and that was John Heckscher commenting on it. And you know, from our perspective, when we look at the just the body of data surrounding this subject, whether it's HAARP used in this way or some other instrument, we've seen last month the military, the Marines in particular, released a new microwave or millimeter wave weapon for creating heat sensations. What they didn't tell us that really needs to be said is that by just changing the frequency or waveform on that transmitter, you might be able to create any number of other effects beyond just heating of the skin. In fact, that's probably one of the more milder effects, or one that they think at least the public would accept as a crowd control technology.
 
 [01:12:47] Art Bell:  
 Well, let me tell you what the people who run these kinds of things, because I am friends with some people who are experts in what they call non-lethal weaponry.
@@ -518,7 +518,7 @@ But how do you get power so narrow, so defined that you could actually destroy a
 Well, there's actually a United States patent that's owned by the Department of Energy. It was granted on September 25th, 1990, and it's patent number 4,959,559.
 
 [01:20:53] Art Bell:  
-Wait a minute, do that again. A lot of people want to look at
+Wait a minute, do that again. A lot of people want to look at it.
 
 [01:20:56] Nick Begich:  
 4,959,559, and this is a electromagnetic or other directed energy pulse launcher, and it was developed for the Department of Energy. As I said, it was granted in 1990, so it was developed in the late '80s. And essentially, what they have created is a weapon that, if you saw it discharged, it would look like a ball of lightning traveling at near the speed of light, which is 186,000 miles per second. And this ball of energy or this ball of lightning, within the patent, they describe it as like a photon torpedo right out of Star Trek.
@@ -548,7 +548,7 @@ Yeah. That actually is what I was talking about. Yes. Yeah.
 That whole idea.
 
 [01:22:19] Art Bell:  
-The space shuttle camera focused on a point on Earth, folks, and then waited, and what you saw erupt from the Earth into space was like a ball, a plasma ball of something. It just went. It was the most amazing, and obviously the shuttle cameras were waiting for it, so we knew there was some kind of experiment underway.
+The space shuttle camera focused on a point on Earth, folks, and then waited, and what you saw erupt from the Earth into space was like a ball, a plasma ball of something. It just went, boom! It was the most amazing, and obviously the shuttle cameras were waiting for it, so we knew there was some kind of experiment underway.
 
 [01:22:38] Nick Begich:  
 Right.
@@ -557,7 +557,7 @@ Right.
 And it looked like a plasma ball firing into space.
 
 [01:22:43] Nick Begich:  
-Right. And this, you know, when we started writing about this stuff in HAARP initially, and then what we found is a lot more, and people confuse them, and that's something we should point out is when we when we're on the air like tonight, we're talking about a lot of different weapon systems, and we don't want to confuse them because what we're talking about now is something quite different than HAARP. If you want to go back to HAARP for a minute, it can create what's called an electromagnetic pulse or a surge of energy capable of disrupting sensitive electronics. In fact, this idea is is really capitalized on by the Chinese. In fact, in this Senate Intelligence Committee, one of the things that the Chinese point out is a first strike option, which allows, as they say, and I quote, the inferior to become the superior. And this is the Chinese approach to defense is to create the best electromagnetic weapon systems. And here's the things that they would try and attack, according to the Senate testimony, is radar and radio stations using smart weapons, but then jamming technologies for communications, attacking communication centers and facilities and command ships.
+Right. And this, you know, when we started writing about this stuff in HAARP initially, and then what we found is a lot more, and people confuse them, and that's something we should point out is when we when we're on the air like tonight, we're talking about a lot of different weapon systems, and we don't want to confuse them because what we're talking about now is something quite different than HAARP. If you want to go back to HAARP for a minute, it can create what's called an electromagnetic pulse or a surge of energy capable of disrupting sensitive electronics. In fact, this idea is really capitalized on by the Chinese. In fact, in this Senate Intelligence Committee, one of the things that the Chinese point out is a first strike option, which allows, as they say, and I quote, the inferior to become the superior. And this is the Chinese approach to defense is to create the best electromagnetic weapon systems. And here's the things that they would try and attack, according to the Senate testimony, is radar and radio stations using smart weapons, but then jamming technologies for communications, attacking communication centers and facilities and command ships.
 
 [01:23:53] Art Bell:  
 Doctor, we're at the top of the hour. This is exactly where we're going to pick up when we get back. All right.
@@ -614,7 +614,7 @@ Well, if it was done well, it would show the symptoms of a heart attack that wou
 You mean we wouldn't know? We wouldn't say, "Wow, look at this! This guy really got hit by a microwave beam, huh?" You wouldn't say that.
 
 [01:33:05] Nick Begich:  
-Not necessarily. I mean, if it were a sloppy job, I suppose at high energy densities, you see things that were not normal with a normal heart attack. But the idea of these weapons are to be able to use them in a way where you have plausible deniability as well. I mean, the idea of covert war and the idea of not a big scene on the CNN news when there's body parts scattered across the battlefield. Instead, you have a much different visual image of these weapons. That's actually looked at by the military. We wrote about it and quoting their own publications as an advantage because even though it made more devastating or as devastating, it's not as visually offensive to the American public opinion.
+Not necessarily. I mean, if it were a sloppy job, I suppose at high energy densities, you see things that were not normal with a normal heart attack. But the idea of these weapons are to be able to use them in a way where you have plausible deniability as well. I mean, the idea of covert war and the idea of not a big scene on the CNN news when there's body parts scattered across the battlefield. Instead, you have a much different visual image of these weapons. That's actually looked at by the military. We wrote about it and quoting their own publications as an advantage because even though it may be more devastating or as devastating, it's not as visually offensive to the American public opinion.
 
 [01:33:45] Art Bell:  
 No, you just drop over, right?
@@ -638,13 +638,13 @@ Well, they have the capability of doing it remotely. In fact, that was what was 
 Why would they want to do that?
 
 [01:35:12] Nick Begich:  
-Well, I mean, there's several reasons you can think of one is, of course, to get away from the side lobes and radiation with your scientific team. The other reason would be it would be less obvious that the system we're operating if you didn't have a full contingent of scientists.
+Well, I mean, there's several reasons you can think of one is, of course, to get away from the side lobes and radiation with your scientific team. The other reason would be it would be less obvious that the system were operating if you didn't have a full contingent of scientists.
 
 [01:35:26] Art Bell:  
 Yeah, put it another way, don't cook the cooks.
 
 [01:35:28] Nick Begich:  
-Right, right, right, and you know, and it allows you a lot of the ability to have the facility in a remote location and yet not have a lot of traffic in and out of it. I mean, you can essentially operate it from.
+Right, right, right, and you know, and it allows you a lot of the ability to have the facility in a remote location and yet not have a lot of traffic in and out of it. I mean, you can essentially operate it from where you're-
 
 [01:35:39] Art Bell:  
 So in other words, you could say, my God, look, what are you talking about? HAARP operating? All we've got is a guard at the gate over there.
@@ -665,10 +665,10 @@ And you know,
 I mean, there's. I understand. I mean, certainly we understand that you know they're uncomfortable talking about some of these issues, and the fact is, you know, that's fine, and we understand the rationale behind it. Our concern has always been not necessarily to say, hey, let's just stop HAARP, let's not do HAARP, let's not look at any of the potentials there. It has always been, whatever we do there, let's make sure it makes sense and it lines up with American values.
 
 [01:36:43] Art Bell:  
-Well, I would ask if they even know what they're really doing, I'm not so sure about that, and that that applies to the Chinese and the Russians too. I'm sure that if we were to go to the HAARP facility and get to walk the halls in the HAARP facility, we probably would not find any pictures of Dr. Begich on the wall.
+Well, I would ask if they even know what they're really doing, I'm not so sure about that, and that applies to the Chinese and the Russians too. I'm sure that if we were to go to the HAARP facility and get to walk the halls in the HAARP facility, we probably would not find any pictures of Dr. Begich on the wall.
 
 [01:36:58] Nick Begich:  
-No, no, I'm afraid not. In fact, you know, I mean, the whole thing for us has been
+No, no, I'm afraid not. In fact, you know, I mean, the whole thing for us has been-
 
 [01:37:04] Art Bell:  
 Might find a Dr. Begich dartboard.
@@ -704,7 +704,7 @@ And it was very low energy densities. It wasn't so much the amount of energy,
 And it was an accident too.
 
 [01:40:28] Nick Begich:  
-Right. It was the frequency, the pulse rate that that created an interaction with the human brain that caused that epileptic seizure. And this same low-level energy, these windows of energy that can create changes in the human being at a cellular level, at a chemical level, the same type of concept can be applied to hardware and environmental systems.
+Right. It was the frequency, the pulse rate that created an interaction with the human brain that caused that epileptic seizure. And this same low-level energy, these windows of energy that can create changes in the human being at a cellular level, at a chemical level, the same type of concept can be applied to hardware and environmental systems.
 
 [01:40:51] Art Bell:  
 Well, here, let me ask you this question: Could one of these weapons or technologies conceivably cause apathy? We're talking about all kinds of emotions.
@@ -719,7 +719,7 @@ Apathy? Would that be one of them?
 Sure. Essentially.
 
 [01:41:07] Art Bell:  
-Well, you're lethargic and you're apathetic, and you just don't really give a damn about much. That that wouldn't be too hard.
+Well, you're lethargic and you're apathetic, and you just don't really give a damn about much. That wouldn't be too hard.
 
 [01:41:13] Nick Begich:  
 No. In fact, you know, when you look at if you look at the if you study the brain and the activity of the brain in its various emotional states, and then take a signal and drive it in from an external source to recreate or to cause what's called brain entrainment, the brain to lock on to that signal so that the predominant brain activity in the human beings exposed to that signal are the same as they would be if they were in that emotional state essentially places you there.
@@ -740,10 +740,10 @@ And you know, when I look back on sort of my own family's history and the people
 But you can't fight what you don't know about.
 
 [01:42:57] Nick Begich:  
-Exactly right. And when you think about all of these things that we're talking about, I mean, we've been able to deduce from the literature. We go through thousands of documents to put together our material. I mean, when we did Earth Rising: The Revolution, it was four thousand documents reduced to six hundred and fifty that we quoted, and getting that information and putting it together in a coherent way is a big part of what we do. But when you look at political leaders, for instance, in the Air Force budget, forty percent of their budget is black funded. This is of the equipment side of the Air Force budget. That's billions and billions and billions of dollars that the Congress doesn't know what they're handing the money out for. Only a very small number in the Congress gets to know that, and you have to hope to God that they have enough intelligence on the intelligence committees to ask the right questions. And I can guarantee you, they don't.
+Exactly right. And when you think about all of these things that we're talking about, I mean, we've been able to deduce from the literature. We go through thousands of documents to put together our material. I mean, when we did Earth Rising: The Revolution, it was 4,000 documents reduced to 650 that we quoted, and getting that information and putting it together in a coherent way is a big part of what we do. But when you look at political leaders, for instance, in the Air Force budget, 40% of their budget is black funded. This is of the equipment side of the Air Force budget. That's billions and billions and billions of dollars that the Congress doesn't know what they're handing the money out for. Only a very small number in the Congress gets to know that, and you have to hope to God that they have enough intelligence on the intelligence committees to ask the right questions. And I can guarantee you, they don't.
 
 [01:43:45] Art Bell:  
-Yeah. Jeff in Palmdale, California, asks, "How complex are these technologies to build? In other words, could the private or commercial sector ever develop them and utilize them to influence government bodies? In other words, go the other way around? If they're not that complex and they can be, if the Chinese can do it, why couldn't somebody in a private lab somewhere do it?
+Yeah. Jeff in Palmdale, California, asks, "How complex are these technologies to build? In other words, could the private or commercial sector ever develop them and utilize them to influence government bodies?" In other words, go the other way around? If they're not that complex and they can be, if the Chinese can do it, why couldn't somebody in a private lab somewhere do it?
 
 [01:44:09] Nick Begich:  
 They are doing it. In fact, we took into the European Parliament on February 5, 1998, a working model of an infrasound device, a device described very accurately in this Chinese press report that we've mentioned earlier. This infrasound device, when we demonstrated it to the European Parliament, was so compelling that when they passed the final resolution dealing with disarmament issues, they added a clause dealing with the initiation of treaty dialogue to ban any electromagnetic weapon or any weapon that could be developed that would influence human behavior and human thinking.
@@ -758,7 +758,7 @@ Well, the whole idea that to get a political body to get to the point of saying,
 It's a big step, but getting say the U.S. to sign that is near an impossibility. Hold on, doctor. We'll be right back from the high desert. This is Coast to Coast AM. That you didn't even know these kinds of things existed, did you? Would we use them? Would we have the cojones to use them? You know we would.
 
 [01:47:13] Art Bell:  
-Would governments control the mind of people. Well, let's just think about that a little bit. Wasn't there that little experiment with LSD? Didn't they give service people LSD to see what would happen? That's pretty brutal stuff. If you could sit back and just cleanly push a button and control people at a distance without physically ever getting anywhere near them, would the people who gave the LSD push the button? Ask yourself that question. Dr. Begich will be right back. Hey, Doctor, I've got an interesting message from Bill in Anchorage, Alaska, who writes: "Aren't when my cabin shakes like an earthquake, it usually means 100-mile-per-hour gusts getting hammered right here now. Already heard at least four trees snap. Are you having bad weather up there?
+Would governments try to control the mind of people? Well, let's just think about that a little bit. Wasn't there that little experiment with LSD? Didn't they give service people LSD to see what would happen? That's pretty brutal stuff. If you could sit back and just cleanly push a button and control people at a distance without physically ever getting anywhere near them, would the people who gave the LSD push the button? Ask yourself that question. Dr. Begich will be right back. Hey, Doctor, I've got an interesting message from Bill in Anchorage, Alaska, who writes: "Art, when my cabin shakes like an earthquake, it usually means 100-mile-per-hour gusts. Getting hammered right here now. Already heard at least four trees snap." Are you having bad weather up there?
 
 [01:48:07] Nick Begich:  
 Yeah, we're getting some pretty good wind whipping through here. Where I am, it's been kind of coming and going throughout the evening. Yeah.
@@ -773,7 +773,7 @@ Well, we have in South Central Alaska a huge spruce beetle kill, so we have a lo
 Holy mackerel!
 
 [01:48:34] Nick Begich:  
-So yeah, that's happening as we're talking about weather. We're having
+So yeah, that's happening as we're talking about weather. We're having a problem.
 
 [01:48:39] Art Bell:  
 You might have mentioned it. Oh my! All right, First-Time Caller line. You're on the air with Dr. Begich. Hello, hello, hi,
@@ -797,10 +797,10 @@ There's kind of two different questions. The first one, I don't really feel like
 Because then you've got a real clean killer.
 
 [01:50:35] Nick Begich:  
-Yeah, exactly. And that now they go, okay, now how do we take energy out of the environment and use it in a weapons application? And if you go back to HAARP again for a moment, when Senator Stevens, now chairman of Appropriations, first went to the floor of the Senate to get money for the HAARP project, his idea, and he said it was like something out of Jules Verne, the idea of being able to shunt energy down from the ionosphere and introduce that into the power grid as a source of electrical energy. That's where this project started in Senator Stevens' mind when the first $30 million appropriation was given back in 1993. And you know where we've come, you know, since then is is with a lot more understanding about ionospheric processes, and now those understandings are leading to exactly what was talked about in 1994 as the use of a new weapons missile defense system.
+Yeah, exactly. And that now they go, okay, now how do we take energy out of the environment and use it in a weapons application? And if you go back to HAARP again for a moment, when Senator Stevens, now chairman of Appropriations, first went to the floor of the Senate to get money for the HAARP project, his idea, and he said it was like something out of Jules Verne, the idea of being able to shunt energy down from the ionosphere and introduce that into the power grid as a source of electrical energy. That's where this project started in Senator Stevens' mind when the first $30 million appropriation was given back in 1993. And you know where we've come, you know, since then is with a lot more understanding about ionospheric processes, and now those understandings are leading to exactly what was talked about in 1994 as the use of a new weapons missile defense system.
 
 [01:51:27] Art Bell:  
-Listen, I want to take a second out, and I want to allow you to plug your books. You've got the original, of course. Harps don't play this. Or Angels Don't Play This HAARP, brother. And then Earth Rising: The Revolution is your new one, right?
+Listen, I want to take a second out, and I want to allow you to plug your books. You've got the original, of course. Harps Don't Play This- or Angels Don't Play This HAARP, brother. And then Earth Rising: The Revolution is your new one, right?
 
 [01:51:41] Nick Begich:  
 Right, right. And it's probably the most in depth in terms of all of these issues we've talked about today, and there's-
@@ -812,7 +812,7 @@ Is it all new or is it sort of an update as you have learned more?
 It is really a new book. We cover HAARP for maybe 30 or 40 pages, and the rest of this, it's almost a 300-page title. The rest of it is on other technologies that people will find quite interesting, many of which we've touched on tonight. But Earth Rising is probably the most complete work of new technologies and the most well footnoted.
 
 [01:52:13] Art Bell:  
-Talk right into that phone, okay? So, Earth Rising is the new one. Earth Rising: The Revolution. It's available on my website. We have a link to you right now. How else do they get the book? Bookstores or
+Talk right into that phone, okay? So, Earth Rising is the new one. Earth Rising: The Revolution. It's available on my website. We have a link to you right now. How else do they get the book? Bookstores or-
 
 [01:52:26] Nick Begich:  
 Bookstores? Certainly `amazon.com`, and I can give a toll-free number, which is 888-690-1277, and for out of the country callers, it's 907-249-9111.
@@ -824,10 +824,10 @@ All right. But again, in country, 888. If you haven't heard that in a while, in 
 With shipping in the United States, it's $21.
 
 [01:53:01] Art Bell:  
-Twenty-one bucks, and it covers these new technologies and sort of takes off where HAARP left off.
+$21, and it covers these new technologies and sort of takes off where HAARP left off.
 
 [01:53:07] Nick Begich:  
-Absolutely. In fact, it has a chapter dedicated to the issue of mind control technologies. There's over a hundred sources referenced there. It has a section on privacy, which is extensively referenced, including biometrics, the kinds of things that we saw being a little bit of experimentation in terms of the Super Bowl, using the of images of all these people matched against.
+Absolutely. In fact, it has a chapter dedicated to the issue of mind control technologies. There's over a hundred sources referenced there. It has a section on privacy, which is extensively referenced, including biometrics, the kinds of things that we saw being a little bit of experimentation in terms of the Super Bowl, using images of all these people matched against one another.
 
 [01:53:28] Art Bell:  
 Yeah, I was there.
@@ -845,16 +845,16 @@ Well, you know, this whole concept, you know, we disclosed that this would be co
 I heard that, and I almost needed a counselor.
 
 [01:53:53] Nick Begich:  
-You know, and it's and you've got now in the U.S. I mean, the idea that this is happening in the United States, the presumption of innocence is sort of out the window. With the presumption of isolate everyone as guilty. And the thing that's disturbing me more than anything is sort of the underlying, the undercurrent in much of the military writing that really speaks to the idea that an adversary of American policy somehow is is a villain in the United States. And to oppose American policy through the means that we have at our disposal within the United States is so fundamental to who we are. The idea that anyone would see that as threatening should be disturbing. I mean, we should have the right to say in an open debate our opinions on a number of these topics, and they would just assume that we didn't. And that level of arrogance, I think, speaks volumes to where the risk is also in these technologies.
+You know, and it's and you've got now in the U.S. I mean, the idea that this is happening in the United States, the presumption of innocence is sort of out the window. With the presumption of isolate everyone as guilty. And the thing that's disturbing me more than anything is sort of the underlying, the undercurrent in much of the military writing that really speaks to the idea that an adversary of American policy somehow is a villain in the United States. And to oppose American policy through the means that we have at our disposal within the United States is so fundamental to who we are. The idea that anyone would see that as threatening should be disturbing. I mean, we should have the right to say in an open debate our opinions on a number of these topics, and they would just assume that we didn't. And that level of arrogance, I think, speaks volumes to where the risk is also in these technologies.
 
 [01:54:45] Art Bell:  
 Well, I think there's a new signal out there that's saying use oil, don't think about other stuff. Use oil. Wildcard line. You're on the air with Dr. Begich. Hello. Hello. Yes, hello.
 
 [01:54:58] Caller 2 (Robert):  
-Oh, sorry about that. I think I was waiting
+Oh, sorry about that. I didn't think I was on. I was waiting there.
 
 [01:55:00] Art Bell:  
-There. Yes, you are on.
+Yes, you are on.
 
 [01:55:01] Caller 2 (Robert):  
 And it's Robert from Los Angeles. Hi, Nick. I really appreciate what you've done, and I've worked in defense, and you're pretty much right on target. You realize that.
@@ -881,13 +881,13 @@ Well, let's see if this is better.
 Oh Lord! Oh, that's so much better. Okay. Don't ever use that other thing. That's like Chinese torture. And anyway, you were saying?
 
 [01:55:33] Caller 2 (Robert):  
-Yes, I've worked in defense, and I'm not I wasn't sworn any secrecy, but being around defense, you know talk about a lot of interesting things. I've actually witnessed and watched one of those in Nevada, one of those plasma tests.
+Yes, I've worked in defense, and I'm not- I wasn't sworn any secrecy, but being around defense, you know talk about a lot of interesting things. I've actually witnessed and watched one of those in Nevada, one of those plasma tests.
 
 [01:55:47] Art Bell:  
 Oh.
 
 [01:55:49] Caller 2 (Robert):  
-And it was real early in the morning. I was with a friend, and we saw this white orb bobbing up and down, and we just it just didn't look it really looked ridiculous. It was about we're pretty close to it. It was about the size of a Volkswagen Beetle, and it was a circular, round white orb.
+And it was real early in the morning. I was with a friend, and we saw this white orb bobbing up and down, and we just it just didn't look it really looked ridiculous. It was about- we were pretty close to it. It was about the size of a Volkswagen Beetle, and it was a circular, round white orb.
 
 [01:56:05] Art Bell:  
 Where were you in Nevada?
@@ -905,7 +905,7 @@ Yeah, but an opposite side.
 Yeah, I know where you were.
 
 [01:56:18] Caller 2 (Robert):  
-We saw. Yeah, there's a bunch of semis out there. We could see in the distance. There's semis out there, and they're using that as I guess their science lab. But they're shooting this thing. Was just going up and down like an elevator.
+We saw. Yeah, there's a bunch of semis out there. We could see in the distance. There's semis out there, and they're using that as I guess their science lab. But they're shooting this thing- was just going up and down like an elevator.
 
 [01:56:30] Art Bell:  
 Well, if you were going to experiment in America, where would you do it? Obviously, you would do it out in the middle of nowhere. You do it out in the desert. Basically, you do it in my backyard. That's why we see so much stuff out here.
@@ -917,13 +917,13 @@ You know, actually, that is why a lot of these projects were located in remote a
 Of course,
 
 [01:56:49] Nick Begich:  
-In large part for why it's located where it is. It could have been more, you know, more central. It could have been in a much different. Could have been in Philadelphia, but no.
+In large part for why it's located where it is. It could have been more, you know, more central. It could have been in a much different place.
 
 [01:56:57] Art Bell:  
-Well, you need the northern
+It could have been in Philadelphia, but no.
 
 [01:56:58] Nick Begich:  
-Northern latitudes, but nonetheless, it's so far removed from the mainstream that it was thought to be.
+Well, you need the northern latitudes, but nonetheless, it's so far removed from the mainstream that it was thought to be.
 
 [01:57:05] Art Bell:  
 Why? Why do you need the northern latitudes, doctor?
@@ -935,19 +935,19 @@ Well, it's where the magnetic lines of force intersect the planet, and one of th
 Well, I saw the other day we had a successful missile test, and they blew something out of the air. Is that all kind of? If what you're saying is true about these weapons, ultimately, then what are we doing working on these kinetic things?
 
 [01:58:02] Nick Begich:  
-These are, you know, these the idea of them advancing this. I think that's really the cover story. Certainly, they're going to probably even build it and deploy it. But the real systems that are going to work are not going to be ground to air missiles. And the number of misses in the sequence of tests, and one of the leading scientists on that project abandoned it, and it was revealed in the U.S. media that this woman abandoned it because they were manipulating the test so that they couldn't miss. And you know, I got an interesting piece of material that was sent to me on missile defense because it is being considered here, and it's entitled "NN National Missile Defense Core Messages." And this is what all of the people working in procurement and various aspects of the program here in Alaska are being told to say. And it's essentially their talking points or their key messages that they want out there. And when you look at, you know, how this is being postured and what's being considered, this is an event that is violating a treaty that has stabilized world peace for the last over 20 years. And the ABM treaty, unilaterally being abandoned by this administration, is going to create all kinds of problems, which have already started to reveal themselves, and we were saying this long ago, but it's this whole perception management, the way they script the messages. No one's free to really say what's on their mind. They can only say what's handed them in script form. That's pretty sad state of
+These are, you know, these the idea of them advancing this. I think that's really the cover story. Certainly, they're going to probably even build it and deploy it. But the real systems that are going to work are not going to be ground to air missiles. And the number of misses in the sequence of tests, and one of the leading scientists on that project abandoned it, and it was revealed in the U.S. media that this woman abandoned it because they were manipulating the test so that they couldn't miss. And you know, I got an interesting piece of material that was sent to me on missile defense because it is being considered here, and it's entitled "NN National Missile Defense Core Messages." And this is what all of the people working in procurement and various aspects of the program here in Alaska are being told to say. And it's essentially their talking points or their key messages that they want out there. And when you look at, you know, how this is being postured and what's being considered, this is an event that is violating a treaty that has stabilized world peace for the last over 20 years. And the ABM treaty, unilaterally being abandoned by this administration, is going to create all kinds of problems, which have already started to reveal themselves, and we were saying this long ago, but it's this whole perception management, the way they script the messages. No one's free to really say what's on their mind. They can only say what's handed them in script form. That's a pretty sad state of mind.
 
 [01:59:32] Art Bell:  
-Pretty sad, as right. All right, east of the Rockies, you're on the air with Dr. Nick Begich. Hello,
+Pretty sad is right. All right, east of the Rockies, you're on the air with Dr. Nick Begich. Hello,
 
 [01:59:37] Caller 3 (Marie):  
-Hello. This is Marie from Hampton Roads, by way of WNIS. My question is, what percentage of the reported cases of panic disorders in America would you suspect could be attributed to electromagnetic pulsing, and could such pulsing permanently render people subject to having anxiety disorders that are irreversible.
+Hello. This is Marie from Hampton Roads, by way of WNIS. My question is, what percentage of the reported cases of panic disorders in America would you suspect could be attributed to electromagnetic pulsing, and could such pulsing permanently render people subject to having anxiety disorders that are irreversible?
 
 [02:00:02] Art Bell:  
 Oh my goodness!
 
 [02:00:03] Nick Begich:  
-That's an interesting question. Actually, there's a paper that was it's a paper that was contracted by a number of Ukrainian and Russian scientists, and it was published in 2001 by the Cellular Phone Task Force, and it's called "The Influence of High Frequency Electromagnetic Radiation at Non-Thermal Intensities on the Human Body." And that's a mouthful, but the nut of it is, they really looked at low levels of in terms of intensity of energy at the high frequency ranges and the effect on the human body. And what was what's revealed in this is the idea that the body remembers certain electromagnetic fields in a way that when they come back again, the second time or the third time, it reinforces and takes a weaker and weaker signal to create the same.
+That's an interesting question. Actually, there's a paper that was it's a paper that was contracted by a number of Ukrainian and Russian scientists, and it was published in 2001 by the Cellular Phone Task Force, and it's called "The Influence of High Frequency Electromagnetic Radiation at Non-Thermal Intensities on the Human Body." And that's a mouthful, but the nut of it is, they really looked at low levels of in terms of intensity of energy at the high frequency ranges and the effect on the human body. And what was what's revealed in this is the idea that the body remembers certain electromagnetic fields in a way that when they come back again, the second time or the third time, it reinforces and takes a weaker and weaker signal to create the same effect.
 
 [02:00:48] Art Bell:  
 So easier to do each time. So, so her question was, what percentage of current attacks might be? Of course, there's no way to really answer.
@@ -986,7 +986,7 @@ Yes.
 Okay, for Doctor Begich, something you. I live in Orange County, California, and something you said reminded me of an aberration I saw we a few weeks ago, in the sky almost directly above, just before dark. It looked like heat lightning. Only there wasn't a cloud in the sky. And that made it so eerie.
 
 [02:02:42] Nick Begich:  
-Interesting. Yeah, I don't. I don't know what that. What that might be. You know, one of the things that that needs to be kept in mind as well is there's a lot of things being observed and drawing conclusions or quick conclusions. A lot of people are doing that, and I think we can sort of back off a little bit, wait a little bit, and chances are, paper shows up eventually that proves what many of these things are. It's like the flashes, and what we were talking about earlier, the space shuttle visual image of that ball of energy, sort of leaving the planet, and then later finding a patent that says, "Hey, that's exactly what you'd expect to see." You know, that then you start to see how these things link together, and I think over time we'll see how many of these unusual observations link together. I mean, just a few years ago, there were some observations above storm clouds where energy discharged up into the ionosphere, sprites.
+Interesting. Yeah, I don't. I don't know what that. What that might be. You know, one of the things that needs to be kept in mind as well is there's a lot of things being observed and drawing conclusions or quick conclusions. A lot of people are doing that, and I think we can sort of back off a little bit, wait a little bit, and chances are, paper shows up eventually that proves what many of these things are. It's like the flashes, and what we were talking about earlier, the space shuttle visual image of that ball of energy, sort of leaving the planet, and then later finding a patent that says, "Hey, that's exactly what you'd expect to see." You know, that then you start to see how these things link together, and I think over time we'll see how many of these unusual observations link together. I mean, just a few years ago, there were some observations above storm clouds where energy discharged up into the ionosphere, sprites.
 
 [02:03:34] Art Bell:  
 Sprites, yes.
@@ -1004,13 +1004,13 @@ No, actually, you know that that whole idea of shooting energy up into the ionos
 Well, if there was, doctor, if there was experimentation going on, wouldn't we see it reflected in first in things like, I don't know, road rage, for example, people who just see. And I understand that it's frustrating driving out on the highways, but all of a sudden we have this epidemic of road rage where people are screaming, yelling, tossing unkind signals at each other, and sometimes bullets.
 
 [02:05:07] Nick Begich:  
-Well, you know, I think there's. I think if there were independent monitoring of some of these facilities and some of these events, you could start to draw some correlations, and this is where I think there's a big gap, and maybe what the earlier caller was really alluding to is what can we see happen that creates international monitoring that we can have some level of confidence
+Well, you know, I think there's. I think if there were independent monitoring of some of these facilities and some of these events, you could start to draw some correlations, and this is where I think there's a big gap, and maybe what the earlier caller was really alluding to is what can we see happen that creates international monitoring that we can have some level of confidence in what's going on.
 
 [02:05:27] Art Bell:  
-Exactly
+Exactly.
 
 [02:05:28] Nick Begich:  
-What's going on exactly, and that's where the answers are going to lie. But ultimately, behind all of this is a bigger question, and that question deals with the whole secrecy syndrome that corporations and government have colluded over the last 40 years to deny the public access to knowledge. In at a time when we really need this knowledge, because science and technology determines what countries are strong, thereby which governments are strong, and it's incumbent upon all of us to at least have a general understanding, like we're having tonight, about what these things can do, and then the opportunities to debate those and sort of determine.
+Exactly, and that's where the answers are going to lie. But ultimately, behind all of this is a bigger question, and that question deals with the whole secrecy syndrome that corporations and government have colluded over the last 40 years to deny the public access to knowledge. In at a time when we really need this knowledge, because science and technology determines what countries are strong, thereby which governments are strong, and it's incumbent upon all of us to at least have a general understanding, like we're having tonight, about what these things can do, and then the opportunities to debate those and sort of determine.
 
 [02:06:03] Art Bell:  
 You know, that's what I want to set up, Doctor, is a debate. And again, you're up for it, right?
@@ -1046,7 +1046,7 @@ Thank you, and God bless.
 Take care. That's Doctor Nick Begich. Big winds in Alaska, right now. I'm Art Bell. This is Coast to Coast AM.
 
 [02:09:10] Art Bell:  
-Open lines directly ahead. So who knows what we're going to run into? Maybe the shadow people. Listen, Carmine in Milwaukee, Wisconsin says, "Listen to this now. There's a lot of hot air in Nevada as well. There's no way our government has a massive antenna array in Alaska. You ever hear of airplanes? Everyone would see it and report it. Duh. That's what Carmine says. Carmine, if you have a computer, go to my website and go click on the HAARP website. Below the name of Dr. Nick Begich and Carmine, right there you'll see the gigantic antenna site that you said couldn't possibly exist. There it is, a beautiful photograph of it, Carmine. Duh. We were talking about behavior. I told you I was holding this story, and so you're a late audience. I guess maybe you can take it. Maybe you can't. A 12-year-old boy is in custody right now for what some are saying, calling the worst case of animal abuse they've ever seen. The PetSmart at Tropicana and Eastern, that's in Las Vegas, was the scene of a horrible crime. A young boy, apparently hid in the store until after hours, and then proceeded to kill and maim all kinds of the store's animals. He crushed rats to death. He killed and tortured birds. He even switched fighter fish to other tanks to watch those kill. The Metropolitan Police Department says it's one of the worst cases it's ever investigated. Police say the 12-year-old boy managed to hide from store employees by crawling between and behind some dog beds. Once the store was closed and the employees were gone, he crawled out and began the killing spree. What godforsaken kind of behavior is that? When children walk into schools and start shooting, what kind of behavior is that? You say it's not new. Yes, it is. It is. It's relatively new. So anyway, look this hour. Whatever you want to talk about is fair game. We've got a plane down in China. We're threatening. They're threatening. They're probably taking pictures and doing what they can do, which is what we would do if we had one of theirs. Cloning. I did mention that in the first hour. A bunch of cloned animals are beginning to die early. They're just up and dying. Their immune systems belly up, and then their belly up, and they're getting ready to clone a human being. What do you think? Anyway, it's up to you. Anything you want to talk about is now fair game. First-Time Caller line, you're on the air. Hello.
+Open lines directly ahead. So who knows what we're going to run into? Maybe the shadow people. Listen, Carmine in Milwaukee, Wisconsin says- listen to this now. "There's a lot of hot air in Nevada as well. There's no way our government has a massive antenna array in Alaska. You ever hear of airplanes? Everyone would see it and report it. Duh." That's what Carmine says. Carmine, if you have a computer, go to my website and go click on the HAARP website. Below the name of Dr. Nick Begich and Carmine, right there you'll see the gigantic antenna site that you said couldn't possibly exist. There it is, a beautiful photograph of it, Carmine. Duh. We were talking about behavior. I told you I was holding this story, and so you're a late audience. I guess maybe you can take it. Maybe you can't. A 12-year-old boy is in custody right now for what some are saying, calling the worst case of animal abuse they've ever seen. The PetSmart at Tropicana and Eastern, that's in Las Vegas, was the scene of a horrible crime. A young boy, apparently hid in the store until after hours, and then proceeded to kill and maim all kinds of the store's animals. He crushed rats to death. He killed and tortured birds. He even switched fighter fish to other tanks to watch those kill. The Metropolitan Police Department says it's one of the worst cases it's ever investigated. Police say the 12-year-old boy managed to hide from store employees by crawling between and behind some dog beds. Once the store was closed and the employees were gone, he crawled out and began the killing spree. What godforsaken kind of behavior is that? When children walk into schools and start shooting, what kind of behavior is that? You say it's not new. Yes, it is. It is. It's relatively new. So anyway, look this hour. Whatever you want to talk about is fair game. We've got a plane down in China. We're threatening. They're threatening. They're probably taking pictures and doing what they can do, which is what we would do if we had one of theirs. Cloning. I did mention that in the first hour. A bunch of cloned animals are beginning to die early. They're just up and dying. Their immune systems belly up, and then they're belly up, and they're getting ready to clone a human being. What do you think? Anyway, it's up to you. Anything you want to talk about is now fair game. First-Time Caller line, you're on the air. Hello.
 
 [02:12:09] Caller 5 (Kevin):  
 Yeah, hi Art. This is Kevin from Helena, Montana.
@@ -1121,10 +1121,10 @@ Oh no.
 All right. Have your wife turn the radio up.
 
 [02:13:42] Caller 5 (Kevin):  
-Turn the radio up.
+Turn the radio up?
 
 [02:13:43] Art Bell:  
-Yep. Turn it up now. Rarely do I ever tell a caller to do that.
+Yep, tell her, turn it up. Now, rarely do I ever tell a caller to do that.
 
 [02:13:47] Caller 5 (Kevin):  
 Okay.
@@ -1148,7 +1148,7 @@ Hello. Yeah. Now, if you were to hear that in the woods, and believe me, this is
 Well, I'd probably be pooping bricks.
 
 [02:14:41] Art Bell:  
-Pooping bricks. I appreciate that. Put your husband back on. Pooping bricks is what she said, sir.
+Pooping bricks? I appreciate that. Put your husband back on. Pooping bricks is what she said, sir.
 
 [02:14:49] Caller 5 (Kevin):  
 Yeah, right. And now I, we go camping a lot up here in Montana.
@@ -1157,7 +1157,7 @@ Yeah, right. And now I, we go camping a lot up here in Montana.
 Well, at least you used to, huh?
 
 [02:14:55] Caller 5 (Kevin):  
-Yeah. No, we still will. Now, just tell you hear that sound, you be sure to wake me up.
+Yeah. No, we still will. Now, just tell you, if you hear that sound, you be sure to wake me up.
 
 [02:14:59] Art Bell:  
 I appreciate the call. Thank you. All right, thank you. Right. Wildcard line, you're on the air. Hello.
@@ -1172,13 +1172,13 @@ Hi, Carol.
 I'm so sorry. Every time you say something about that kid, the 12-year-old that had to do about the animals, I have to turn you off. I can't even hear it.
 
 [02:15:17] Art Bell:  
-I know. That's why I held it too late in the show, so not too many people would turn it off. But it's such an example of behavior.
+I know. That's why I held it till late in the show, so not too many people would turn it off. But it's such an example of behavior.
 
 [02:15:23] Caller 7 (Carol):  
-But yes, I do believe they are in the mandate.
+But yes, I do believe they are in the Manchurian Candidate.
 
 [02:15:30] Art Bell:  
-Well, I just you hit a tone or something. What now?
+Well, I just- you hit a tone or something. What now?
 
 [02:15:33] Caller 7 (Carol):  
 The Manchurian Candidate.
@@ -1211,13 +1211,13 @@ And they do. I mean, the one on the Cape, it can observe aircraft in Europe.
 Uh-huh.
 
 [02:16:52] Caller 8 (Rick):  
-Okay. Now, what's weird? I've been on the Cape, you know, most of my life, and the weather patterns have really shifted. And there's a like a 30-degree spread where we don't get any weather here on the Cape. We get it, you know, on the islands south of us, Martha's Vineyard, Nantucket, and Boston gets hit, and we get nothing. The skies just
+Okay. Now, what's weird? I've been on the Cape, you know, most of my life, and the weather patterns have really shifted. And there's a like a 30-degree spread where we don't get any weather here on the Cape. We get it, you know, on the islands south of us, Martha's Vineyard, Nantucket, and Boston gets hit, and we get nothing. The skies just-
 
 [02:17:21] Art Bell:  
 Things, they're changing, sir. Yeah, I mean, there's no question about it. It's obvious our weather is changing. Everybody's noticed.
 
 [02:17:28] Caller 8 (Rick):  
-Yeah, and the skies just open up, and
+Yeah, and the skies just open up, and-
 
 [02:17:30] Art Bell:  
 Matt Lauer hasn't noticed, but everybody else.
@@ -1238,7 +1238,7 @@ Having fun. Yes. All right. Thank you very much.
 Take care.
 
 [02:18:04] Art Bell:  
-Yeah, you take care too. Having fun. You know, modern-day fun, it just may not be the way it used to be. You know. Don't forget our international line open. Give it a try out there, no matter where you are in the world, and whatever you want to say. 800-893-0903. We want you to test our. In fact, go to my website and look up the phone numbers for international access and try them, and then try the 800-893-0903 thing, and see if you can get through. We're really experimenting with this, and we're in a continuous dialogue with a phone company too. West of the Rockies, you're on the air. Hi.
+Yeah, you take care too. Having fun. You know, modern-day fun, it just may not be the way it used to be. You know. Don't forget our international line open. Give it a try out there, no matter where you are in the world, and whatever you want to say. 800-893-0903. We want you to test our- In fact, go to my website and look up the phone numbers for international access and try them, and then try the 800-893-0903 thing, and see if you can get through. We're really experimenting with this, and we're in a continuous dialogue with a phone company too. West of the Rockies, you're on the air. Hi.
 
 [02:18:44] Caller 9 (Dave):  
 Hi there. This is Dave over in Las Vegas.
@@ -1292,10 +1292,10 @@ Thank you.
 Okay, this is Chris over in Hawaii, calling from KVHK. I mean KHVH. I'm sorry,
 
 [02:21:22] Art Bell:  
-KHVH is the one
+KHVH is the one-
 
 [02:21:22] Caller 10 (Chris):  
-Eight thirty.
+830.
 
 [02:21:23] Art Bell:  
 That's right.
@@ -1313,13 +1313,13 @@ That's right. Wow!
 I know that I got email from the Virgin Islands. I got it from Puerto Rico, saying they saw it there, which was astounding. But Hawaii,
 
 [02:21:50] Caller 10 (Chris):  
-We weren't seeing. It was more of a. It was a glow in the northern part of the sky. It wasn't.
+We weren't seeing- It was more of a- It was a glow in the northern part of the sky. It wasn't.
 
 [02:21:55] Art Bell:  
 Yes,
 
 [02:21:56] Caller 10 (Chris):  
-We weren't seeing a you know northern lights or anything, but it was definitely a.
+We weren't seeing a, you know, northern lights or anything, but it was definitely a-
 
 [02:21:59] Art Bell:  
 No, no, no. Those are northern lights. What you weren't seeing were the shooters. You know the movers. But if you saw a glow, you were seeing northern lights. Believe me.
@@ -1349,7 +1349,7 @@ I heard you mention the other night that you're a libertarian.
 Yes.
 
 [02:22:27] Caller 10 (Chris):  
-Well, I am too, and I really feel strongly that it's probably a reasonable alternative to the parties at B. Now, Harry Browne, good fellow though he may be, may not have what it takes to be the president. I nominate you to be a candidate for president.
+Well, I am too, and I really feel strongly that it's probably a reasonable alternative to the parties that be. Now, Harry Browne, good fellow though he may be, may not have what it takes to be the president. I nominate you to be a candidate for president.
 
 [02:22:48] Art Bell:  
 No, no, no, sir.
@@ -1373,7 +1373,7 @@ Well, Ronald Reagan was a great communicator, and he started out in radio.
 Okay, I know.
 
 [02:23:07] Caller 10 (Chris):  
-And can you imagine a ticket that goes like this: Art Bell for president with Richard Hoagland as vice president, and if you won, you could put Richard Hoagland in charge of NASA. What irony that would be! I mean, that's a nice. It would almost,
+And can you imagine a ticket that goes like this: Art Bell for president with Richard Hoagland as vice president, and if you won, you could put Richard Hoagland in charge of NASA. What irony that would be! I mean, that's a nice position. It would almost-
 
 [02:23:22] Art Bell:  
 It would almost be worth it just for that.
@@ -1382,7 +1382,7 @@ It would almost be worth it just for that.
 Oh, absolutely!
 
 [02:23:25] Art Bell:  
-To see Richard march into to NASA, to head it up, to see people dropping dead in the halls. And anyway, sir, you called for an obvious other reason.
+To see Richard march into NASA, to head it up, to see people dropping dead in the halls. And anyway, sir, you called for an obvious other reason.
 
 [02:23:35] Caller 10 (Chris):  
 Well, that's the shadow person.
@@ -1433,7 +1433,7 @@ It's about 5:25 p.m. I'm just about winding up, and I was listening, and you sai
 How did you do it?
 
 [02:25:53] Caller 11 (Ben):  
-The access on AT&T is dial 800-96-1111, and then there's a computer message to dial in the number you want. And I dialed your number, and didn't even get an operator coming in. Usually, there's an operator coming in asking, "Is this a collect call or not?" And when with an eight hundred number, usually you can't even get through because you can't do that collect.
+The access on AT&T is dial 800-96-1111, and then there's a computer message to dial in the number you want. And I dialed your number, and didn't even get an operator coming in. Usually, there's an operator coming in asking, "Is this a collect call or not?" And when with an 800 number, usually you can't even get through because you can't do that collect.
 
 [02:26:17] Art Bell:  
 Well, that's because we have a special deal. We have the first international 800 toll-free line in the country right here. And did you get those instructions from my website?
@@ -1469,7 +1469,7 @@ Sure.
 Okay, then stay right where you are. Just kidding, boss. From the high desert, this is Coast to Coast AM. I'm Art Bell.
 
 [02:29:40] Art Bell:  
-This is my bumper music for my China caller, China Grove. Just for him.
+This is my bumper music for my China caller, "China Grove." Just for him.
 
 [02:29:45] Caller 11 (Ben):  
 Very much. I like the Doobie Brothers, and I like your choice in music in general.
@@ -1541,7 +1541,7 @@ Gotcha.
 They're not of Hong Kong origin. They're you know they are they're people who are born in the mainland.
 
 [02:33:52] Art Bell:  
-Well, I fully understand, but we have 24 airmen right now that are as you know. So, all right, listen. Thank you very very much, and call again.
+Well, I fully understand, but we have 24 airmen right now that are as you know. So, all right, listen. Thank you very, very much, and call again.
 
 [02:34:02] Caller 11 (Ben):  
 I will. All right.
@@ -1568,19 +1568,19 @@ Yeah. Well, I don't really call them shadow people. I call them the bad dream pe
 Well, yes, but in a lot of cases, these, in fact, most cases, these so-called shadow people are seen by people in a waking state, not dreaming.
 
 [02:35:04] Caller 12:  
-Right. Right. But what I've discovered is that they are the products of our bad dreams, or not bad dreams, but just the
+Right. Right. But what I've discovered is that they are the products of our bad dreams, or not bad dreams, but just the bad side of us.
 
 [02:35:13] Art Bell:  
-In other words, outside of a. Do you mean, for example, then, that if you were asleep dreaming, you might conjure up a shadow person that somebody else might see? Is that what you're saying?
+In other words- Do you mean, for example, then, that if you were asleep dreaming, you might conjure up a shadow person that somebody else might see? Is that what you're saying?
 
 [02:35:24] Caller 12:  
-Exactly. What they do is is they enact the more darker side of ourselves. Some people have called them golems.
+Exactly. What they do is they enact the more darker side of ourselves. Some people have called them golems.
 
 [02:35:34] Art Bell:  
 Well, then if you knew that somebody was conjuring up a shadow person, it wouldn't be hard at all. You just say, hey, stupid, wake up.
 
 [02:35:42] Caller 12:  
-Well, no, I don't know specifically what people are doing. I mean, this is like more on a collective subconscious level that that that these people these beings are being you know conjured up and running around and doing bad things.
+Well, no, I don't know specifically what people are doing. I mean, this is like more on a collective subconscious level that these people- these beings are being, you know, conjured up and running around and doing bad things.
 
 [02:35:57] Art Bell:  
 Well, how do you?
@@ -1592,7 +1592,7 @@ So I go and I just hunt them down and I slaughter them.
 You slaughter them?
 
 [02:36:02] Caller 12:  
-I slaughter them. Well, I'm up to 137. I'm hoping this year I'll get.
+I slaughter them. Well, I'm up to 137. I'm hoping this year I'll get a higher-
 
 [02:36:06] Art Bell:  
 You have killed 137 shadow persons?
@@ -1604,7 +1604,7 @@ Yes, I have.
 God, that's carnage.
 
 [02:36:14] Caller 12:  
-Well, you know they killed someone close to me, so it's like a
+Well, you know they killed someone close to me, so it's like a-
 
 [02:36:18] Art Bell:  
 Vendetta.
@@ -1619,19 +1619,19 @@ Vendetta.
 Well,
 
 [02:36:22] Art Bell:  
-I mean, if you're doing this because I killed somebody close to you, then it'd be a vendetta for sure.
+I mean, if you're doing this because they killed somebody close to you, then it'd be a vendetta for sure.
 
 [02:36:28] Caller 12:  
 Yeah, exactly.
 
 [02:36:29] Art Bell:  
-All right. Well, that's even shadow people. 137. My. These are the Rockies. You're on the air. Hello.
+All right. Well, that's even shadow people. 137. My. East of the Rockies. You're on the air. Hello.
 
 [02:36:42] Caller 13:  
 Hi, Art. Hello. I have a idea for a segment that could drive an open line section,
 
 [02:36:48] Art Bell:  
-And that would be
+And that would be?
 
 [02:36:49] Caller 13:  
 Okay. Given the events on the sun,
@@ -1664,7 +1664,7 @@ But then our friends the Grays pull up,
 Yeah,
 
 [02:37:39] Caller 13:  
-And they say, "Look, there's no time to explain. We've been watching you. We're not going to let humanity be lost to the sands of time. But the problem is, we only have one mothership in the area, so we can only save a hundred of the best examples of humanity. You know who should go,
+And they say, "Look, there's no time to explain. We've been watching you. We're not going to let humanity be lost to the sands of time. But the problem is, we only have one mothership in the area, so we can only save a hundred of the best examples of humanity. You know who should go?"
 
 [02:37:59] Art Bell:  
 And who would decide who went? Who should go?
@@ -1673,7 +1673,7 @@ And who would decide who went? Who should go?
 I think that pose that question. I think it would generate some interesting discussion.
 
 [02:38:09] Art Bell:  
-Ah, it would indeed a hundred members of humanity.
+Ah, it would indeed. A hundred members of humanity.
 
 [02:38:14] Caller 13:  
 And what you know? What kind of materials? What kind of technologies should they bring? I mean, what represents humanity?
@@ -1682,10 +1682,10 @@ And what you know? What kind of materials? What kind of technologies should they
 Well, I don't think any regular people would go. And as far as the House, the Senate, and the executive branch are concerned, it would be a matter of I guess longevity, and they'd all go, and we'd sit here and fry. You really doubt that?
 
 [02:38:41] Caller 13:  
-I think there would be a lot of furor over it, but perhaps
+I think there would be a lot of furor over it, but perhaps-
 
 [02:38:46] Art Bell:  
-Of course there would. But there was furor over their pay raise too, but they got that right.
+Of course there would. But there was furor over their pay raise too, but they got that, right?
 
 [02:38:51] Caller 13:  
 You're probably right.
@@ -1730,7 +1730,7 @@ Do you remember what came for the bad guy near the end of the movie after he had
 Yes, yes indeed.
 
 [02:39:41] Caller 14 (Anthony):  
-Well, yeah, that's what brought to my
+Well, yeah, that's what brought to my-
 
 [02:39:43] Art Bell:  
 There are some people who say that it's you know these are death's couriers?
@@ -1760,7 +1760,7 @@ I know you have Ed Dames coming up later this week.
 End of the week.
 
 [02:40:08] Caller 14 (Anthony):  
-Yes, is his mind fire course available anywhere? Because I'm not even sure where to look for it.
+Yes, is his Mindfire course available anywhere? Because I'm not even sure where to look for it.
 
 [02:40:13] Art Bell:  
 Absolutely, and you're going to find out all about it at the end of the week. Okay. You know something?
@@ -1790,7 +1790,7 @@ Bye.
 Thank you. First-Time Caller line, you're on the air. Hello.
 
 [02:40:30] Caller 15:  
-Hi. Hi. I had a couple things I wanted to bring up. One was I'm a Canadian. I'm a
+Hi. Hi. I had a couple things I wanted to bring up. One was I'm a Canadian. I'm a-
 
 [02:40:41] Art Bell:  
 A tasty Canadian.
@@ -1802,16 +1802,16 @@ Yeah. I'm a retired Aurora pilot. Which the Aurora is.
 Wait a minute. The Aurora is our airplane, not yours.
 
 [02:40:55] Caller 15:  
-No, no. It's the Aurora is a Canadian version of the P-3 Orion. And the
+No, no. It's the Aurora is a Canadian version of the P-3 Orion. And the-
 
 [02:41:05] Art Bell:  
-The Aurora is a it was developed. I understand at Area 51.
+The Aurora is a- it was developed, I understand, at Area 51.
 
 [02:41:11] Caller 15:  
 No, no, it's not the super advanced.
 
 [02:41:16] Art Bell:  
-This is some other aurora.
+This is some other Aurora?
 
 [02:41:17] Caller 15:  
 Yeah, it's a copy of the U.S. Orion and the Navy's EP-3 ARIES.
@@ -1829,7 +1829,7 @@ That makes a lot of sense to you.
 It's like saying the Zamboni cut off my Ferrari.
 
 [02:41:44] Art Bell:  
-It's a
+It's a-
 
 [02:41:46] Caller 15:  
 It's a big lumbering.
@@ -1886,16 +1886,16 @@ Exactly. Yeah. I told my parents, and based on their reaction, I didn't tell any
 And how did she react? Out of curiosity.
 
 [02:43:37] Caller 15:  
-She thought I was nuts. She had a real problem with it. She was fairly religious and just automatically assumed it to be
+She thought I was nuts. She had a real problem with it. She was fairly religious and just automatically assumed it to be-
 
 [02:43:51] Art Bell:  
-Evil
+Evil.
 
 [02:43:52] Caller 15:  
-Evil. And yeah, so that so for those two, I just learned to keep it quiet and doing what I do. Doubly so. I mean, I'm a normal guy and I can't have that kind of thing. I've got a wife and two kids that don't know. And I to hear people talking about it. I don't know if it's the same thing. I can't say for sure, but a lot of it sounds so so similar. I know it's spooky. I know
+Evil. And yeah, so that so for those two, I just learned to keep it quiet and doing what I do. Doubly so. I mean, I'm a normal guy and I can't have that kind of thing. I've got a wife and two kids that don't know. And I to hear people talking about it. I don't know if it's the same thing. I can't say for sure, but a lot of it sounds so, so similar. I know it's spooky. I know-
 
 [02:44:29] Art Bell:  
-I don't know what I'm going to do about this. I've got to find somebody who knows about it. I appreciate your call, sir. And to my audience, I would I guess I would ask if there is anybody out there who really knows about this phenomena and really has studied this phenomena. Anybody you could recommend to me as a guest on this phenomena? Email me at `artbell@mindspring.com`. `artbell@mindspring.com`, or if you are yourself, somebody who has investigated this phenomena, I want to talk to you. We've really opened a door here that is not going to close until we get some closure. East of the Rockies, you're on the air. Hi.
+I don't know what I'm going to do about this. I've got to find somebody who knows about it. I appreciate your call, sir. And to my audience, I would- I guess I would ask if there is anybody out there who really knows about this phenomena and really has studied this phenomena. Anybody you could recommend to me as a guest on this phenomena? Email me at `artbell@mindspring.com`. `artbell@mindspring.com`, or if you are yourself, somebody who has investigated this phenomena, I want to talk to you. We've really opened a door here that is not going to close until we get some closure. East of the Rockies, you're on the air. Hi.
 
 [02:45:18] Caller 16:  
 Hi. Did you turn the radio off?
@@ -1916,7 +1916,7 @@ Pretty good. I've been in Jackson, Mississippi.
 Okay.
 
 [02:45:26] Caller 16:  
-You were talking about that demented twelve-year-old in Las Vegas.
+You were talking about that demented 12-year-old in Las Vegas.
 
 [02:45:30] Art Bell:  
 Yes.
@@ -1934,16 +1934,16 @@ These things were not thought of when we were kids.
 Now wait a minute. Now there's millions of kids, millions and millions who have video games, television, satellite, cellular phones, like you're on now. Anything in the world that you can imagine, modern technology, they've got it all, and they don't go berserk.
 
 [02:46:13] Caller 16:  
-There's always the one percent, though. With this one percent,
+There's always the 1%, though. With this 1%,
 
 [02:46:19] Art Bell:  
-It's not even one percent. It's a zillionth of one percent. And but I just can't believe that these things you say.
+It's not even 1%. It's a zillionth of 1%. And but I just can't believe that these things you say.
 
 [02:46:27] Caller 16:  
-When did we start noticing these problems? One that. Thirty years ago? I think about
+When did we start noticing these problems? Wasn't it 30 years ago? I think about-
 
 [02:46:32] Art Bell:  
-Yeah, about thirty years would be my guess.
+Yeah, about 30 years would be my guess.
 
 [02:46:34] Caller 16:  
 When the nightly news put the Vietnam War in our laps.
@@ -1997,10 +1997,10 @@ Yes, something like that. Yes.
 Stuff like that, kid. They see this stuff every day. They are so desensitized.
 
 [02:48:03] Art Bell:  
-Do you think it's
+Do you think it's just a matter of time?
 
 [02:48:03] Caller 16:  
-Just like the we recently had a boy, fourteen years old but as big as a grown man, kill a little six-year-old girl, a niece or a cousin or something, doing a wrestling move he saw on TV. They have no children. Don't understand what they're doing. Have no conception. They see these things on TV and think, "Gee, I can try that."
+Like the- we recently had a boy, 14 years old but as big as a grown man, kill a little six-year-old girl, a niece or a cousin or something, doing a wrestling move he saw on TV. They have no children. Don't understand what they're doing. Have no conception. They see these things on TV and think, "Gee, I can try that."
 
 [02:48:28] Art Bell:  
 You know, they brought that up. I know of that case, and they brought that up in the court, and it was tossed right out on its ear as a motivation, as a defense. But are you aware of that?
