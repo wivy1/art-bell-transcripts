@@ -1706,10 +1706,16 @@ It's a good point. Although I'm not real crazy about this NORAD lockdown.
 Yeah, well, neither am I. And of course, we can we can guess all night long. We're really not going to know.
 
 [02:08:08] Art Bell:  
-And that's exactly what we're going to be doing: guessing all night long, missing a ten sightings everywhere, NORAD locking down. It's not good. No, I hope. All right, thank you very much for the call. I hope it's good, but I rather think that it is not. The sightings so far, no big deal. Of course, we're just people who see things in the sky. We are not NORAD. Now, NORAD may be reacting in a very different way with very much different information than we are privy to. But the caller is right, and I want to caution you all. What you're going to hear, other than what I've had in terms of hard information this morning, and I've reached out to get as much as I could. The rest of it is going to be speculation, and there's really nothing else one can do. East of the Rockies, you are on the air. Good morning. Hey, Art.
+And that's exactly what we're going to be doing: guessing all night long, missing a ten sightings everywhere, NORAD locking down. It's not good. No, I hope. All right, thank you very much for the call. I hope it's good, but I rather think that it is not. The sightings so far, no big deal. Of course, we're just people who see things in the sky. We are not NORAD. Now, NORAD may be reacting in a very different way with very much different information than we are privy to. But the caller is right, and I want to caution you all. What you're going to hear, other than what I've had in terms of hard information this morning, and I've reached out to get as much as I could. The rest of it is going to be speculation, and there's really nothing else one can do. East of the Rockies, you are on the air. Good morning.
 
 [02:09:09] Caller 18:  
-Can you hear me very well? Just fine. I'm calling from a phone booth. I've been in a phone booth most of the night. I didn't want to call from my house. I'm calling from Louisville, Kentucky.
+Hey, Art. Can you hear me very well?
+
+[02:09:11] Art Bell:  
+Just fine.
+
+[02:09:11] Caller 18:  
+I'm calling from a phone booth. I've been in a phone booth most of the night. I didn't want to call from my house. I'm calling from Louisville, Kentucky.
 
 [02:09:17] Art Bell:  
 Yes, sir.
