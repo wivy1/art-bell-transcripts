@@ -65,7 +65,7 @@ Yeah, that's really scary.
 Anyway, what's up?
 
 [00:08:47] Caller 1 (Maureen):  
-I have these two pictures I took in the well, these really good pictures I took of the Whaley House in Old Town, San Diego.
+I have these two pictures I took in the- well, these really good pictures I took of the Whaley House in Old Town, San Diego.
 
 [00:08:55] Art Bell:  
 Yes, the haunted house.
@@ -74,10 +74,10 @@ Yes, the haunted house.
 Yeah, and I'd like to know how do I send it to you? Because you won't accept mail.
 
 [00:09:03] Art Bell:  
-That is a really, really good question right now. About the only thing you can do is send them by computer, because you are right. We are not opening mail.
+That is a really, really good question right now. About the only thing you can do is send them by computer, because you are right: we are not opening mail.
 
 [00:09:14] Caller 1 (Maureen):  
-Yeah, I like to know if you can tell me how do I do that? I don't have a computer.
+Yeah, I'd like to know if you can tell me, how do I do that? I don't have a computer.
 
 [00:09:17] Art Bell:  
 Do you have a friend that has a computer?
@@ -89,7 +89,7 @@ No.
 Really?
 
 [00:09:25] Caller 1 (Maureen):  
-Should I go like in Kinko's?
+Should I go to, like, Kinko's?
 
 [00:09:28] Art Bell:  
 I think that you know what? I think they will do it for you.
@@ -104,7 +104,7 @@ I believe they will.
 Oh, okay.
 
 [00:09:34] Art Bell:  
-You just found your. You just answered your own question. Even better than I was thinking I could. That's that. That's fine. But you know what?
+You just found your- you just answered your own question. Even better than I was thinking I could. That's that. That's fine. But you know what?
 
 [00:09:42] Caller 1 (Maureen):  
 Huh?
@@ -119,19 +119,19 @@ Wish I can drive there over to your place.
 It may be- no, please don't do that. Kinko's may then scan it and send it by email. Maybe they'll do that. Give it a try.
 
 [00:10:00] Caller 1 (Maureen):  
-And also, I was waiting for you to talk to me, and you know when the music was starting in the beginning.
+And also, I was waiting for you to talk to me, and you know when the music was starting in the beginning-
 
 [00:10:05] Art Bell:  
 Yes.
 
 [00:10:05] Caller 1 (Maureen):  
-I went over to my shelf here, my closet, and I was getting this tape of. So I wanted to ask you, when are you going to be playing that GIS? When is it going to be on?
+I went over to my shelf here in my closet, and I was getting this tape of- so I wanted to ask you, when are you going to be playing that GIS? When is it going to be on?
 
 [00:10:16] Art Bell:  
 Tonight.
 
 [00:10:17] Caller 1 (Maureen):  
-And then yeah, and as I go, no, tired. Here you're talking to him. Go. You said, or it's going to be on tonight. Go. Oh my God, they're on tonight.
+And then, yeah, and then I go, no, I hear you talking to them and go- you said, "It's going to be on tonight." I go, "Oh my God, they're on tonight?"
 
 [00:10:23] Art Bell:  
 Yes, and coming up in about 41 minutes. So hang in there. It really is a little much. I don't know whether you've ever heard the GIS people, and I suppose you can, you know, you can rationalize away what you're going to hear tonight, and you know that's fine. I don't mind. I offer it up for your consideration. The only thing I am sure about is this is legitimately done. So you know, if you're going to bat it around and say it's baloney, then I think you at least have to contend intellectually with the manner in which the stuff is received. You've got to find some logical way, some good argument to argue it away, and I don't know of any. East of the Rockies, you are on the air. Hello. Hello.
