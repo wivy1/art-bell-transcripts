@@ -874,7 +874,7 @@ And you're rejecting it. Not because there's no, you have no proof. This is just
 [01:40:42] Art Bell:  
 No, it's not hearsay. It's not hearsay.
 
-[01:40:45] Unknown Speaker 5:  
+[01:40:45] Art Bell:  
 It's
 
 [01:40:45] Art Bell:  
@@ -1241,7 +1241,7 @@ All right. Okay. Thank you. I'm sure you feel fine tonight, Richard, but I'd lik
 [02:01:17] Art Bell:  
 Yes there is. Yes there is. And one generally generates the other. Thank you, my friend Richard. Hold tight. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell. And then we'll go into the stretch run here in just
 
-[02:01:47] Unknown Speaker 6:  
+[02:01:47] Unknown Speaker 5:  
 Is a friend
 
 [02:01:48] Richard C. Hoagland:  
@@ -1256,7 +1256,7 @@ In fact got a pretty good head on her shoulders, and she understands that there 
 [02:03:22] Art Bell:  
 Time. All right, caller.
 
-[02:03:25] Unknown Speaker 7:  
+[02:03:25] Unknown Speaker 6:  
 Well, okay, I understand. But NASA's agenda is to conceal this world leader that is about to come on the world.
 
 [02:03:33] Richard C. Hoagland:  
@@ -1340,7 +1340,7 @@ Well, that's what I'm saying. I'm saying that all you said tonight goes right al
 [02:09:01] Richard C. Hoagland:  
 See, in fact, I think the Bible is a lot more astonishing and amazing than most people believe because they've been listening to ministers as opposed to really, really getting into what the words are saying. And that's a very good point. Also, one of the other things I have for you on your video about the moon and the structure that was found on one of the moon photographs that led you to discover that there might have been hexagonal structures on the moon. Yes. Have you done any more research on that, and have you found out any more information? Bob Fiertek, one of the architects, has, and in this new video series, we're going to probably produce two or three videos from the filming we've been doing in the last couple of three months, starting with the press conference back in March. All that will be laid out with 3D computer graphics. There's some astonishing things to show you. because I was using the tetrahedral geometry, and I'm thinking about getting the Wallace patent for an anti-gravity device. And if I get it working, or I'll send you one. All right. And you can hook it up to your geo.
 
-[02:09:54] Unknown Speaker 8:  
+[02:09:54] Unknown Speaker 7:  
 I'll look forward to that. It'll be a beta test for
 
 [02:09:57] Art Bell:  
