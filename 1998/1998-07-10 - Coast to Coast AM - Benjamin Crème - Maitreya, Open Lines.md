@@ -824,7 +824,7 @@ I was touched by the creator of creators.
 Really? Well, I'm almost at a loss for words, and that's unusual for me. I'm
 
 [01:16:21] Caller 7:  
-I'm the same man that that called you the night that the Hopis were.
+I'm the same man that that called you the night that the Hopis were on.
 
 [01:16:25] Art Bell:  
 No, I remember. Yeah. Okay. I remember, and I think I told you should call back when we're in open lines, and we are now.
