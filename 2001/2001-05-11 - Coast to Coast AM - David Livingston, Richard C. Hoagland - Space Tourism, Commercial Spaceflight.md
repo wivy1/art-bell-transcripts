@@ -755,7 +755,7 @@ My guest is Dr. David M. Livingston. We're talking about space tourism. Shortly 
 Thank you.
 
 [01:20:17] Art Bell:  
-I've just got a question before we bring Richard on with us. Tex, I wonder how many guys are named Tex in Texas. He's in Austin. Ask how long will until space travel might be as safe as air travel. Now, I would be willing to engage a risk that would be greater than that of air travel to go to space. I can tell you right now, but it is nevertheless an interesting question. When could we get there?
+I've just got a question before we bring Richard on with us. Tex, I wonder how many guys are named Tex in Texas. He's in Austin. Asked, "How long will... until space travel might be as safe as air travel?" Now, I would be willing to engage a risk that would be greater than that of air travel to go to space. I can tell you right now, but it is nevertheless an interesting question. When could we get there?
 
 [01:20:50] David Livingston:  
 Most of the good studies that I have seen say that we could have a passenger-certified space plane.
@@ -794,7 +794,7 @@ Yeah, I guess the two of you go back a ways now.
 A little bit. You know, I had really forgotten, David, how that early conversation had had started, and I'm sitting here and I'm thinking, you know, you have to be careful what you do because it might have effects.
 
 [01:21:58] David Livingston:  
-It sure does. And when we actually met for lunch at that hotel at the UFO conference, and you talked to my kids about creative thinking, and how to analyze and look at things, they got a better education in one hour at lunch with you than they've ever had in school, and you opened their minds to a way of looking at what they're being taught in what they read and what they see. And my kids were pretty young at the time, and I remember telling you should be a teacher because you really can open people's minds. Forget what the topic is.
+It sure does. And when we actually met for lunch at that hotel at the UFO conference, and you talked to my kids about creative thinking, and how to analyze and look at things, they got a better education in one hour at lunch with you than they've ever had in school, and you opened their minds to a way of looking at what they're being taught and what they read and what they see. And my kids were pretty young at the time, and I remember telling you, "You should be a teacher because you really can open people's minds to whatever the topic is."
 
 [01:22:31] Richard C. Hoagland:  
 David, thank you.
@@ -803,7 +803,7 @@ David, thank you.
 So, we do go back, and it's been a fun relationship evolving.
 
 [01:22:38] Richard C. Hoagland:  
-Well, you know, sitting here listening to you, I have very mixed emotions because part of me, you know, has been getting madder and madder. I have looked at the space scene now, as you know, since I was with Cronkite, which was back in the you know mid late '60s, early '70s, and I remember conversations that colleagues and friends and I used to have. People in the science fiction field, like Jerry Pournelle, Robert Heinlein, my old friend G. Harry Stine, who's no longer with us. Many of these people are no longer with us, and we always used to talk about, you know, Heinlein's comment, which is once you're in low Earth orbit, you're halfway to anywhere. Absolutely. The hard part was getting that toehold in low Earth orbit, and from there, the solar system and beyond was your oyster. And we, you know, we used to talk about all these plans that we had and others had, you know, friends and colleagues and engineers that we knew, for really chopping the costs of that first step. It used to be that it cost, I think, correcting if I'm wrong on these numbers, but back in the days of expendable launch vehicles, you know, the Saturns and the Atlas's and you know the first generation launch systems that we had in the '60s, it was like $1,000 a pound to get off the Earth and into orbit, and the shuttle was supposed to drive that down by a factor of ten to $100 a pound, and be reusable, and that was how you're going to get your cost savings. Well, if I'm not mistaken, I heard Goldin the other day say that the launch costs for the shuttle are now $10,000 a pound.
+Well, you know, sitting here listening to you, I have very mixed emotions because part of me, you know, has been getting madder and madder. I have looked at the space scene now, as you know, since I was with Cronkite, which was back in the you know mid late '60s, early '70s, and I remember conversations that colleagues and friends and I used to have. People in the science fiction field, like Jerry Pournelle, Robert Heinlein, my old friend G. Harry Stine, who's no longer with us. Many of these people are no longer with us, and we always used to talk about, you know, Heinlein's comment, which is, "Once you're in low Earth orbit, you're halfway to anywhere." Absolutely. The hard part was getting that toehold in low Earth orbit, and from there, the solar system and beyond was your oyster. And we, you know, we used to talk about all these plans that we had and others had, you know, friends and colleagues and engineers that we knew, for really chopping the costs of that first step. It used to be that it cost, I think, correcting if I'm wrong on these numbers, but back in the days of expendable launch vehicles, you know, the Saturns and the Atlas's and you know the first generation launch systems that we had in the '60s, it was like $1,000 a pound to get off the Earth and into orbit, and the shuttle was supposed to drive that down by a factor of ten to $100 a pound, and be reusable, and that was how you're going to get your cost savings. Well, if I'm not mistaken, I heard Goldin the other day say that the launch costs for the shuttle are now $10,000 a pound.
 
 [01:24:21] Art Bell:  
 Wow,
@@ -827,7 +827,7 @@ Is this better?
 Much better, yes.
 
 [01:25:50] David Livingston:  
-Okay, and I think it's really important after I lay out this timeline, to show why even mainlined authorities on space tourism are accusing NASA of a cover up. But here's what happened in 1903, the Wright brothers had their famous flight, and then in 24 years we went to Charles Lindbergh in 1927, who crossed the ocean, and then in 1939 we experienced our first trans-Pacific and trans-Atlantic flight. This was 36 years since the Wright brothers' flight, so we went from that plane in Kitty Hawk to crossing both oceans in 36 years.
+Okay, and I think it's really important after I lay out this timeline, to show why even mainline authorities on space tourism are accusing NASA of a cover up. But here's what happened. In 1903, the Wright brothers had their famous flight. And then in 24 years, we went to Charles Lindbergh in 1927, who crossed the ocean. And then in 1939, we experienced our first trans-Pacific and trans-Atlantic flight. This was 36 years since the Wright brothers' flight, so we went from that plane in Kitty Hawk to crossing both oceans in 36 years.
 
 [01:26:31] Art Bell:  
 Huh.
