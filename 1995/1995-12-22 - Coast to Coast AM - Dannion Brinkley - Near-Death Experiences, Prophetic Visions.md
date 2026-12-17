@@ -728,7 +728,10 @@ I'm in La Crosse, Wisconsin.
 Oh, La Crosse. Okay. Hi, Paul.
 
 [01:28:30] Unknown Speaker 1:  
-Right line and all that there. Yes, you're on.
+Right line and all that there.
+
+[01:28:31] Art Bell:  
+Yes, you're on.
 
 [01:28:33] Caller 2 (Paul):  
 Well, I've been listening. The agent said that he's a practical guy in that. I don't know. He was in the E. If his mind or his consciousness or spirit had been related in any scientific or material insight into the physical universe, he mentions things about the universe, and I was wondering if that came up at all in his insights or anything. Apparently, with
