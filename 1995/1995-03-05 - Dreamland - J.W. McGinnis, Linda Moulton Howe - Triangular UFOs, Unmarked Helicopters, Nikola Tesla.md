@@ -724,7 +724,7 @@ Wow.
 And this thing was just totally overpowering. And keep in mind now that this thing was- the power basis for this was just a little nine-volt battery.
 
 [01:01:14] Art Bell:  
-I've got you. All right, look, we've got to get to the phones. Let me quickly give out the phone numbers, and away we go. If you have a question for Mr. McGinnis, J.W. McGinnis, president of the International Tesla Society, come now. First-time callers, area code 702, 727-1222. I wonder if we could go down there and find those people. The wildcard line is area code 702, 727-1295. Toll-free west of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Again, east of the Rockies, 1-800-825-5033. Once again, Mr. McGinnis, Mr. McGinnis, are you ready?
+I've got you. All right, look, we've got to get to the phones. Let me quickly give out the phone numbers, and away we go. If you have a question for Mr. McGinnis, J.W. McGinnis, president of the International Tesla Society, come now. First-time callers, area code 702-727-1222. I wonder if we could go down there and find those people. The wildcard line is area code 702-727-1295. Toll-free west of the Rockies, it's 1-800-618-8255. East of the Rockies, it's 1-800-825-5033. Again, east of the Rockies, 1-800-825-5033. Once again, Mr. McGinnis, Mr. McGinnis, are you ready?
 
 [01:02:12] J.W. McGinnis:  
 I am.
