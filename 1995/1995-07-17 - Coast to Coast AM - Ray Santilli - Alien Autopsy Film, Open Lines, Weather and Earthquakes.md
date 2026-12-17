@@ -2638,7 +2638,7 @@ Well, all right,
 [02:40:45] Caller 36:  
 But I'm saying, you know, I remember what you said also the other day about them being hardworking people, and that's one thing I always talk about. You know, that that is well, that sir, because
 
-[02:40:56] Unknown Speaker 9:  
+[02:40:56] Art Bell:  
 That's
 
 [02:40:56] Art Bell:  
