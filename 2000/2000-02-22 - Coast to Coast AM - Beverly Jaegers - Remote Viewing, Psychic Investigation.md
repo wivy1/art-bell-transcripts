@@ -1777,7 +1777,10 @@ All right, good. Hold the line. Stay right where you are. That actually is a rea
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:38:44] Art Bell:  
-And my guest is Beverly Jaegers of the United States PSI Squad in St. Louis. We'll ask her if we can give out an address here. There's certainly a website, and we are linked to it. It's on my website now. If you want to go up there and take a look, see, and read more about all of this, you can do that. Otherwise, we'll try and get you an email address or a snail mail address or something or another. Coming up in just a moment. Stay right there. All right, here we go again. I don't think you get this question all that frequently, Beverly. Most people I've talked to consider this to be a blessing. But here's a young lady asking, "How do you get rid of it?" And if I may, young lady, how did you acquire it?
+And my guest is Beverly Jaegers of the United States PSI Squad in St. Louis. We'll ask her if we can give out an address here. There's certainly a website, and we are linked to it. It's on my website now. If you want to go up there and take a look, see, and read more about all of this, you can do that. Otherwise, we'll try and get you an email address or a snail mail address or something or another. Coming up in just a moment. Stay right there.
+
+[01:39:26] Art Bell:  
+All right, here we go again. I don't think you get this question all that frequently, Beverly. Most people I've talked to consider this to be a blessing. But here's a young lady asking, "How do you get rid of it?" And if I may, young lady, how did you acquire it?
 
 [01:39:41] Caller 4 (Kathy):  
 Basically, I've had it most of my life. I'm sixty. Thank you for that, Art.
