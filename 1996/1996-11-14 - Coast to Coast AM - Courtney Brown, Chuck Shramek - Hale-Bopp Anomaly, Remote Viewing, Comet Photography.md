@@ -76,7 +76,7 @@ On.
 [00:19:32] Art Bell:  
 That's a good cliffhanger. For an example, is where we'll pick it up. It's the bottom of the hour already because of so many announcements that I had to get on. My web page is `www.artbell.com`. You're going to want to go up there and take a look based on what we're about to talk about. We'll be right back.
 
-[00:20:09] Ross Mitchell:  
+[00:20:09] Ross Mitchell (recording):  
 Art Bell is taking calls on the Wild Card Line at seven o two seven two seven one two nine five. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:20:33] Art Bell:  
@@ -259,7 +259,7 @@ And they did not disregard anything, and they and they put everything up to the 
 [00:40:29] Art Bell:  
 All right, doctor. Doctor, hold on. We're at the top of the hour. We'll be right back. Professor Courtney Brown is my guest. Stay right where you are. It's going to be a wild one.
 
-[00:41:05] Ross Mitchell:  
+[00:41:05] Ross Mitchell (recording):  
 From the Kingdom of Nye, Coast to Coast AM continues with Art Bell.
 
 [00:41:28] Art Bell:  
@@ -742,7 +742,7 @@ Imminent,
 [01:17:49] Art Bell:  
 Doctor. Hold tight. We're at the top of the hour and we've got a break. I'm sorry, but we've got a break. It's the nature of network radio. We've got to adhere to the clocks. Look, you get up there and take a look at this object. It's on my web page now. That's `www.artbell.com`. We'll be right back. This is CBC.
 
-[01:18:26] Ross Mitchell:  
+[01:18:26] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [01:18:48] Art Bell:  
@@ -1270,7 +1270,7 @@ Exactly,
 [02:15:04] Art Bell:  
 Doctor. We're at the bottom of the hour, so we will continue with this second report, cooperating the first one. We get back. Stay right where you are. Doctor Courtney Brown, professor, is my guest. I'm Art Bell, and this is CBC. We're going to break at the bottom of the hour and be right back. You might want to wake your friends up. Tell them what's going on. Stay right where you are.
 
-[02:15:27] Ross Mitchell:  
+[02:15:27] Ross Mitchell (recording):  
 And from the kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
 
 [02:15:56] Art Bell:  
@@ -1453,7 +1453,7 @@ Something was wrong, and that they needed to move up the transition time. And so
 [02:33:58] Art Bell:  
 Doctor, hold it right there. We'll be right back to you after the top of the hour in some markets. This is a five-hour program. If you would like a copy of it, I'm going to give you the number now. 24 hours a day, you can call this number. You're going to want the five-hour program with Dr. Courtney Brown. The number is 1-800-917-4278. Again, 1-800-917-4278. I'm Art Bell, and this is the American CBC Radio Network?
 
-[02:35:17] Ross Mitchell:  
+[02:35:17] Ross Mitchell (recording):  
 This is the CBC Radio Network.
 
 [02:35:20] Art Bell:  
@@ -1656,7 +1656,7 @@ Middle name.
 [02:52:40] Art Bell:  
 All right. It's time to get a little reaction. Again, order copies of this program when you're able to get through. It's 1-800-917-4278, and we will be right back.
 
-[02:53:34] Ross Mitchell:  
+[02:53:34] Ross Mitchell (recording):  
 From the kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
 
 [02:53:41] Art Bell:  
