@@ -8,7 +8,7 @@
 West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:01:28] Art Bell:  
-Last hour we had what I will call incident in Arkansas, and we had two eyewitnesses. Peter Davenport here from the National UFO Reporting Center in Seattle, Washington, along with Jane. We'll call her Jane, who saw this object, which turned, she said, day to night, night to day. Actually, excuse me, night to day, white light, and then a red spherical object, with sort of dancing, I don't know, licks of fire coming from it. She was followed by Mr. Al Collier of just outside Little Rock, Arkansas, who heard all the reports and took a digital camera and went out to the site of this. Going to call it? Crash of this presence of some sort of craft of a meteorite? We don't know. He took photographs of at least of one of them. A really bizarre stuff. He said the firemen were describing the trees as dripping fire from the top of the trees, but they weren't burned at the top. They were burned at the bottom, inches into the tree. Really, really a bizarre story. And before we begin with Richard C. Hoagland and company, and there's plenty of company, a young lady who's an airline hostess, I guess stewardess, on a major airline. Where are you, ma'am? Hello.
+Last hour we had what I will call incident in Arkansas, and we had two eyewitnesses. Peter Davenport here from the National UFO Reporting Center in Seattle, Washington, along with Jane. We'll call her Jane, who saw this object, which turned, she said, day to night, night to day. Actually, excuse me, night to day, white light, and then a red spherical object, with sort of dancing, I don't know, licks of fire coming from it. She was followed by Mr. Al Collier of just outside Little Rock, Arkansas, who heard all the reports and took a digital camera and went out to the site of this. Well, what are we going to call it? Crash of this presence of some sort of craft of a meteorite? We don't know. He took photographs of at least of one of them. A really bizarre stuff. He said the firemen were describing the trees as dripping fire from the top of the trees, but they weren't burned at the top. They were burned at the bottom, inches into the tree. Really, really a bizarre story. And before we begin with Richard C. Hoagland and company, and there's plenty of company, a young lady who's an airline hostess, I guess stewardess, on a major airline. Where are you, ma'am? Hello.
 
 [00:03:07] Carolyn:  
 In Texas.
@@ -200,7 +200,7 @@ I understand they made a very great deal of money.
 Twenty three point one million, which turns out to be the second highest gross for March of all time, and the highest film gross for this year. We're well, you know, we're three months into two thousand. So this film has opened wide. It's opened handsome, and what's really interesting is the best reviews come from young folks, from thirteen, twelve, ten year olds. I have a friend who's in the film business. She's an executive, and her daughter is thirteen. Has seen everything, been everywhere, done everything. And reported when they were coming out of the theater. She said, " Mommy, this is the best movie I've ever seen, and it's because it connected to that level. It is a children's movie, in part. I mean, he's aiming obviously for the next generation, to whom it will be normal. Think about going to Mars and what's waiting on Mars, and what it has done to those of us on Earth, and a revised view of who we are, and our history, and where we come from. It's obvious that's one of De Palma's objectives in the film, and apparently he really brings it off for that age group.
 
 [00:14:52] Art Bell:  
-Brian De Palma will still is still refusing to be interviewed on the he is missing. Although we lose from David shortly on that. All right. Speaking on CNN's Pinnacle program on
+Brian De Palma will still is still refusing to be interviewed on the film. He is missing. Although we lose from David shortly on that. All right. Speaking on CNN's Pinnacle program on
 
 [00:15:04] Richard C. Hoagland:  
 Ah, you've got that
@@ -224,7 +224,7 @@ Thirty years.
 What happened across this weekend to cut it down to ten? You don't suppose that the ending of the De Palma film is telling us what Goldin and company are going to drop on American people, as a way to spur the Congress to appropriate the money to do a John Kennedy within the ten-year time frame, which of course from this year would be 2010.
 
 [00:15:54] Art Bell:  
-Okay, Richard, I saw the movie Sunday, and we've had my take is that it was not a very good movie. I disagree with you. However, there were spectacular messages in the movie. Not only that, but most of all, Cydonia. We'll talk about that. But there were other things that need to be discussed about this. Things that were all wrong. And so we'll get to those. And Mr. Giammarco coming up. We're going to check all this out. I'm Art Bell.
+Okay, Richard, I saw the movie Sunday, and we've had my take is that it was not a very good movie. I disagree with you. However, there were spectacular messages in the movie. Not only that, but most of all, Cydonia. We'll talk about that. But there were other things that need to be discussed about this movie. Things that were all wrong. And so we'll get to those. And Mr. Giammarco coming up. We're going to check all this out. I'm Art Bell.
 
 [00:17:05] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -233,7 +233,7 @@ Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. Eas
 Richard C. Hoagland is here in a moment. Mister. David Giammarco will be here. He's been well, actually, he's in Hollywood right now trying to follow the De Palma trail, I guess. So we'll get a report from him and discuss this movie in a little more detail. But just flashing back now to the incident in Arkansas. I got this fax. Art, the crash and cover-up of the object in Arkansas sounds like a repeat of what happened in forty-seven. Al's description of the field being clouded up sounds like what happened after the object at Roswell was recovered. Like the rancher in Roswell, the farmer who owned the field intimidated into silence. The presence of magnesium at the large burn site sounds like a component of what was found in parts and parts that came from the Roswell craft. The breakup of an electrogravitic craft would be the only logical explanation for the magnesium-ringed craters the size of basketballs, the weird lightning seen by Jane, and the bizarre burn marks among the trees. I'll put a question mark there, is obviously another confirmation supporting the existence of electrogravitic craft based on hyperdimensional technology. The same technology that has been described all these years on your show by Richard C. Hoagland. Yours truly, Daniel Perez, Jackson, Michigan. And I thought that fit in quite well. Something for you all to think about. We'll be right back. By the way, folks, the current issue of Time Magazine hitting the newsstands right now. And in case you don't can't don't get Time, you can go to Richard C. Hoagland's website and it reviews the movie. And let me read you one key paragraph in Time Magazine. Quote: "This solemn, often silly, sometimes beautiful space drama, surely the least fictitious film of director Brian De Palma's career, echoes" (listen now) "Richard C. Hoagland's 1987 book, The Monuments of Mars. Hoagland postulates that the planet was once inhabited by superior beings who left their seed on Earth." So that's what Time Magazine
 
 [00:20:16] Richard C. Hoagland:  
-You know, when I was called and told this was in this week's Time, you could have knocked me over with a proverbial feather. Because my God, there is a God. Somebody remembered the guy's name is Richard Corliss, who was one of the senior writers at Time. David Giammarco actually tried to call him today to get you know back to when I originally published the Monuments of Mars, the City on the Edge of Forever,
+You know, when I was called and told this was in this week's Time, you could have knocked me over with a proverbial feather. Because my God, there is a God. Somebody remembered the guy's name is Richard Corliss, who was one of the senior writers at Time. David Giammarco actually tried to call him today to get you know back to when I originally published The Monuments of Mars: A City on the Edge of Forever,
 
 [00:20:40] Art Bell:  
 Sure,
@@ -362,7 +362,7 @@ If you go down on Art's site on `theartbell.com` and under David Giammarco's nam
 Yes,
 
 [00:29:52] Richard C. Hoagland:  
-There is a link there over to Enterprise to the interview that David did with me some weeks ago for the Canadian National Post, which is the real dirt on Mars, and we posted the whole article. It actually is quite beautiful. It's a four-color glossy magazine on Sunday called the Marquee, right, David?
+There is a link there over to Enterprise to the interview that David did with me some weeks ago for the Canadian National Post, which is called The Real Dirt on Mars, and we posted the whole article. It actually is quite beautiful. It's a four-color glossy magazine on Sunday called the Marquee, right, David?
 
 [00:30:10] David Giammarco:  
 Yes.
@@ -710,7 +710,7 @@ So obviously, she didn't want to press any more. He didn't want to talk about it
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295 to talk with Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
 
 [00:55:55] Art Bell:  
-Yes, it is, and Richard C. Hoagland is here, along with David Giammarco, and to be joined shortly by Stephen Bassett in Washington D.C. or actually just outside, but in the Beltway area. So if you'll stand by, we've got a lot planned for you tonight and a lot so we'll be right back.
+Yes, it is, and Richard C. Hoagland is here, along with David Giammarco, and to be joined shortly by Stephen Bassett in Washington D.C. or actually just outside, but in the Beltway area. So if you'll stand by, we've got a lot planned for you tonight and a lot to fit in, so we'll be right back.
 
 [00:56:19] Art Bell:  
 All right, back now to Richard C. Hoagland, and of course David Giammarco, who's in California trying to figure out what's going on. Richard, yeah, all right. I think we're almost finished with David, and it's been very enlightening indeed. And so nobody wants to talk about anything.
@@ -1007,7 +1007,7 @@ All right. Well, let's get them going. Stephen, as always, thank you for coming 
 You're very welcome.
 
 [01:29:06] Art Bell:  
-All right. Take care, my friend. Hi, Stephen. Stephen Bassett in Washington D.C. All right, Richard. In a moment, we're going to bring on a young lady named Kynthia. Who is Kynthia? Very, very quickly.
+All right. Take care, my friend. That's Stephen Bassett in Washington D.C. All right, Richard. In a moment, we're going to bring on a young lady named Kynthia. Who is Kynthia? Very, very quickly.
 
 [01:29:18] Richard C. Hoagland:  
 Kynthia and I have known each other fifteen, sixteen years now since the beginning of the inquiry into Cydonia on my part.
@@ -1067,7 +1067,7 @@ Yes, good morning, Art.
 If you have comments, as Kynthia unwraps this for us, feel free to make them, Kynthia.
 
 [01:32:56] Kynthia:  
-Well, yes. Well, I found the to be entertaining when it came to the face. I found it rather Mickey Mouse. It doesn't touch the grandeur, the majesty of the real face. And I was at first I was disturbed, and then I thought, Oh, I see. They're actually planting a seed for the next generation here. This is a way of sneaking in, and I do think they snuck in this name, Cydonia. I don't think that NASA was tipped to that because there was no attempt to show any of the rest of Cydonia.
+Well, yes. Well, I found the movie to be entertaining. When it came to the face, I found it rather Mickey Mouse. It doesn't touch the grandeur, the majesty of the real face. And I was at first I was disturbed, and then I thought, Oh, I see. They're actually planting a seed for the next generation here. This is a way of sneaking in, and I do think they snuck in this name, Cydonia. I don't think that NASA was tipped to that because there was no attempt to show any of the rest of Cydonia.
 
 [01:33:39] Art Bell:  
 I pointed that out right.
@@ -1328,10 +1328,10 @@ All right. When we come back, Richard C. Hoagland and Thomas Van Flandern will c
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:52:54] Art Bell:  
-With a man who wrote the book On the Face on Mars, Richard C. Hoagland. He's been at that and working on it for the better part of twenty years. That's a long time. With us also tonight, Thomas Van Flandern, an astronomer who has a unique view of what might occasionally occur to planets. How does all that fit in? Well, I'm sure we'll get to that shortly. I'm Art Bell. Once again, Richard C. Hoagland and Professor Van Flandern. Gentlemen, welcome back. Tom, have you seen Mission Mars yet?
+With a man who wrote the book On the Face on Mars, Richard C. Hoagland. He's been at that and working on it for the better part of twenty years. That's a long time. With us also tonight, Thomas Van Flandern, an astronomer who has a unique view of what might occasionally occur to planets. How does all that fit in? Well, I'm sure we'll get to that shortly. I'm Art Bell. Once again, Richard C. Hoagland and Professor Van Flandern. Gentlemen, welcome back. Tom, have you seen Mission to Mars yet?
 
 [01:53:36] Tom Van Flandern:  
-Yes, I saw it on opening night for last Friday. Haha! See that? Reaction? I liked the movie. Wasn't great. I'd give it a six on a scale of one to ten, but I did like the ending very much. I liked that because, of course, I knew a lot of things about it being even more fact the movie makers probably gave it credit for themselves.
+Yes, I saw it on opening night for last Friday. Haha! See that? Reaction? I liked the movie. Wasn't great. I'd give it a six on a scale of one to ten, but I did like the ending very much. I liked that because, of course, I knew a lot of things about it being even more fact-based than the movie makers probably gave it credit for themselves.
 
 [01:54:08] Art Bell:  
 Sure. Your criticisms of the movie, if any?
