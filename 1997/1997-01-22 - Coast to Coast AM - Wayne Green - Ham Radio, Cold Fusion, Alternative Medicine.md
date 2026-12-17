@@ -2077,7 +2077,7 @@ Yep,
 CB.
 
 [02:13:26] Caller 10:  
-And when the father says, " You talk to the father about the kids getting interested." sinnet at twelve, thirteen, he says, " I don't want my sons associating with that kind of people," and hangs up. And other people say that since you got people from nineteen in there, I don't want any part of it. We had a group of about forty club members, and now we got about ten or fifteen now. ex-CB has got it because they don't want the youngsters to talk to people nineteen years old. They don't want to talk to people from Channel 19.
+And when the father says, "You talk to the father about the kids getting interested." sinnet at twelve, thirteen, he says, "I don't want my sons associating with that kind of people," and hangs up. And other people say that since you got people from nineteen in there, I don't want any part of it. We had a group of about forty club members, and now we got about ten or fifteen now. ex-CB has got it because they don't want the youngsters to talk to people nineteen years old. They don't want to talk to people from Channel 19.
 
 [02:13:57] Art Bell:  
 Oh, channel. Oh, yes, right.

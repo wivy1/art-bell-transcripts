@@ -152,7 +152,7 @@ Well, first of all, you have desecrated the holy ground of talk radio, right win
 And you talk radio.
 
 [00:04:11] J. C.:  
-No, let me talk. You bring forward all these new age ideas and and you subvert Christianity by when you say, " Well, I believe in the Lord and I think this and I think that." Then you bring out all these people who do remote traveling and remote doing and conjuring and and demon worship, and because you bring in the new age, which is which is like the Trojan horse of Satan that the New Age will come and he will bring you all these great things of crystals and beauty. And what he does is he's slipping it past you, and you're provoking people to go into trances and to astrally travel and to attempt psychic phenomena, which is expressly forbidden by the Lord. And by the Lord through me into the new revelation, as he spoke to me and told me that you you are bringing about the evil, foul desecration of America's nighttime people because there are people who what you do is you get them and they're late at night and they leave their radios on after listening to maybe G. Gordon Liddy or Rush Limbaugh, and then you come along and creep into their subconscious and plant all kinds of evil ideas about about fornication and fornication.
+No, let me talk. You bring forward all these new age ideas and and you subvert Christianity by when you say, "Well, I believe in the Lord and I think this and I think that." Then you bring out all these people who do remote traveling and remote doing and conjuring and and demon worship, and because you bring in the new age, which is which is like the Trojan horse of Satan that the New Age will come and he will bring you all these great things of crystals and beauty. And what he does is he's slipping it past you, and you're provoking people to go into trances and to astrally travel and to attempt psychic phenomena, which is expressly forbidden by the Lord. And by the Lord through me into the new revelation, as he spoke to me and told me that you you are bringing about the evil, foul desecration of America's nighttime people because there are people who what you do is you get them and they're late at night and they leave their radios on after listening to maybe G. Gordon Liddy or Rush Limbaugh, and then you come along and creep into their subconscious and plant all kinds of evil ideas about about fornication and fornication.
 
 [00:05:10] Art Bell:  
 But listen, all that aside, otherwise though I'm a cool guy.
@@ -251,7 +251,7 @@ What's that?
 Christ never went around telling people that they were going to burn in hell. Now he did not people on one on one as he came across them, and you know, such as the woman at the well. I mean, there was ever a a woman who had done a lot of wrong things in her life, it was her.
 
 [00:08:18] Art Bell:  
-All right, J. C., there you go. See, she she kind of made a good point there. She said, " Christ Himself never went around doing what you're doing, saying people are going to burn in hell."
+All right, J. C., there you go. See, she she kind of made a good point there. She said, "Christ Himself never went around doing what you're doing, saying people are going to burn in hell."
 
 [00:08:26] J. C.:  
 Well, I am, Steve. I am charged with God's work. Someone's got to clean up this mess.

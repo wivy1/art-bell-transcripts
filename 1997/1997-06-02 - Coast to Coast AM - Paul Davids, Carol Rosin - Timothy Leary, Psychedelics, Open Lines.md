@@ -1244,7 +1244,7 @@ It's all true, Paul. But there's still a lot of people running around saying Hol
 Well, I don't. I don't break bread with those people too often.
 
 [01:57:31] Art Bell:  
-Nor do I, Paul Davids. It has been a pleasure having you on the premiere showing of your newest movie, " Timothy Leary's Dead."
+Nor do I, Paul Davids. It has been a pleasure having you on the premiere showing of your newest movie, "Timothy Leary's Dead."
 
 [01:57:40] Paul Davids:  
 Opens this Friday in Los Angeles and New York, and please have a look and have your mind opened to a lot of new questions you might not have thought of before.
@@ -2121,7 +2121,7 @@ Okay, great. In regards to the death penalty and such, and what you just said ab
 Well, the truth is, we can't know whether it's a deterrent. In other words, if somebody is sitting out there carefully plotting or planning a murder, it may be that knowing, for example, in Texas, they're dispatching murderers at an unheard of rate. Maybe it's a deterrent. But the fact of the matter is, I don't care. I want the death penalty, whether or not it is a deterrent.
 
 [02:49:09] Caller 21 (Bill):  
-Well, I can speak from practical experience. I've worked in the criminal justice system, and you know these people. Oh, well, we can rehab these people, or they're just you know that's a bunch of baloney. We don't have time for that. Our society doesn't dictate that. We're like you're saying, we're moving too fast, and when they start saying, " Well, we give them life in prison to let them think about it," do you realize it costs about $35,000 a year to house, feed, and clothe, and medicate a prisoner?
+Well, I can speak from practical experience. I've worked in the criminal justice system, and you know these people. Oh, well, we can rehab these people, or they're just you know that's a bunch of baloney. We don't have time for that. Our society doesn't dictate that. We're like you're saying, we're moving too fast, and when they start saying, "Well, we give them life in prison to let them think about it," do you realize it costs about $35,000 a year to house, feed, and clothe, and medicate a prisoner?
 
 [02:49:36] Art Bell:  
 There is actually a counter argument that is fairly compelling, and it's not an. I don't regard it as an economic issue. I mean, let me tell you this: it costs presently, though they may have that cost down in Texas a little bit now, but it costs about a million dollars or over to execute somebody. It's very expensive. It's actually more expensive than keeping them in jail for life. But that is a problem with the system, not the method. In other words, if we gave them appeals, and they were fairly short, long enough to determine if there was new evidence that might exonerate them, and then dispatched them quickly without a bunch of brouhaha. It'd be a lot cheaper than a million bucks, and could be a lot cheaper than a million bucks.

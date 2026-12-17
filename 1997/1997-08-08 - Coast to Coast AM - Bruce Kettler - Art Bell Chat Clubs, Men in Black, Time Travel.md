@@ -2570,7 +2570,7 @@ Okay. All right, I got you.
 Anyway, he sure sounded serious.
 
 [02:09:34] Caller 20:  
-He did. He even-I don't know-he's kind of convincing because he said himself. He said, " Maybe I'm crazy." You know, in most guys, you know, they'd be like, " Listen, I'm not crazy."
+He did. He even-I don't know-he's kind of convincing because he said himself. He said, "Maybe I'm crazy." You know, in most guys, you know, they'd be like, "Listen, I'm not crazy."
 
 [02:09:45] Art Bell:  
 I believe. I believe his word was Fruit Loop.

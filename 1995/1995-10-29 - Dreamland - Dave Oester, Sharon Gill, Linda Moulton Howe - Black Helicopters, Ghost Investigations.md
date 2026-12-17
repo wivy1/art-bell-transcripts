@@ -1084,7 +1084,7 @@ Well, Dave, I'm not even sure, and Sharon, that there is a difference between wh
 It may not be. They're unseen entities, or unseen the twilight visitors who come and go. Some are helpful, and some, depending upon how they're helping you, some will call our guardian angel, our guardian spirit.
 
 [01:21:12] Art Bell:  
-Well, might it not, though, depend on your perspective as an individual? Let us say you have an experience and you see an entity. Some people might come away from that and say, " I saw an alien. I saw something not of Earth." And another person might come back and say, " Well, I saw a ghost, or I saw Aunt Mary, or my grandmother, or whatever."
+Well, might it not, though, depend on your perspective as an individual? Let us say you have an experience and you see an entity. Some people might come away from that and say, "I saw an alien. I saw something not of Earth." And another person might come back and say, "Well, I saw a ghost, or I saw Aunt Mary, or my grandmother, or whatever."
 
 [01:21:37] Sharon Gill:  
 Absolutely, it is all a matter of a person's perspective, because we have stories of a very protective entities who's taking care of children, and yet some people would, would label them as guardian angels.

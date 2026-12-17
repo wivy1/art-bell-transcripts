@@ -141,7 +141,7 @@ Oh, it it's difficult, but I've learned to live with it.
 Now the the interesting thing is I'm giving him some hell because he has to answer all those UFO questions.
 
 [00:19:31] Art Bell:  
-Do you think occasionally they say, " What about Area 51?"
+Do you think occasionally they say, "What about Area 51?"
 
 [00:19:36] Glenn Campbell:  
 Yes, I know he's been asked that.
@@ -199,7 +199,7 @@ I agree.
 The the avenue that I approach is that if any of this is happening, the the government certainly knows more than we do. The Air Force, for example, must have the cameras and the and the tracking ability to to keep track of whatever is going through our atmosphere.
 
 [00:21:49] Art Bell:  
-But I take it no matter how hard you knock on their door up there, I mean nobody came out in uniform and said, " Well, we the government are now ready to meet with you, Glenn Campbell, and we'll tell you what we know." That never happened.
+But I take it no matter how hard you knock on their door up there, I mean nobody came out in uniform and said, "Well, we the government are now ready to meet with you, Glenn Campbell, and we'll tell you what we know." That never happened.
 
 [00:22:01] Glenn Campbell:  
 That never happened. They ignored me totally. But there's a lot of data. As a computer, as a former computer programmer, I'm concerned with data and what sort of data you can pull out of an area.

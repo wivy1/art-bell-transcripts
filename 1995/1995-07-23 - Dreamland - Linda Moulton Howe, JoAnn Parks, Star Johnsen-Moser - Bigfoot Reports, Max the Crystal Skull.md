@@ -123,7 +123,7 @@ Right, that George Wingfield and I talked with our Dreamland audience about from
 I've done a little enhancement work on those photographs, and I'll tell you, Linda, I'm not a ufologist. To me, it's un it's very strange and eerie that this creature is sort of human, but not quite human.
 
 [00:12:48] Linda Moulton Howe:  
-Right. I think everybody has had that reaction. I think one person said, " Well, this is sort of what I always thought an alien would look like."
+Right. I think everybody has had that reaction. I think one person said, "Well, this is sort of what I always thought an alien would look like."
 
 [00:12:56] Art Bell:  
 Yeah, that's what I said.
@@ -816,7 +816,7 @@ It has that energy.
 I must admit, I would like to get next to Max myself for a little while. What of the people that approach Max? Not the psychics, not the sensitives, but normal people. And you tell them this story, I'm sure, because it's sitting there in the Max box, and everybody can see it. So they come over to the house, and what do they get out of it? Are there people who come over and say?
 
 [00:56:01] JoAnn Parks:  
-Yes, they just sit there and they think nothing's going to happen, and then all of a sudden they approach it and they start touching it and they start feeling this energy field coming off of it. And then some people feel absolutely nothing, and they write me weeks. It's a delayed reaction. me weeks and months later, saying, " Well, I didn't think anything was going to happen, but all of a sudden it hit me like a bomb." He appeared to them and told them something. Sometimes they don't remember what it is, but we feel, I feel, that Max is like calling in his loose fragments, if that makes any sense. That he's calling to people, and all of these people who come into contact with him and come into his presence, they're all little loose fragments around here that he's calling back into presence to tell them something, whether they remember it consciously or unconsciously. It's like a shepherd calling in his sheep. He's for some reason calling in these loose fragments.
+Yes, they just sit there and they think nothing's going to happen, and then all of a sudden they approach it and they start touching it and they start feeling this energy field coming off of it. And then some people feel absolutely nothing, and they write me weeks. It's a delayed reaction. me weeks and months later, saying, "Well, I didn't think anything was going to happen, but all of a sudden it hit me like a bomb." He appeared to them and told them something. Sometimes they don't remember what it is, but we feel, I feel, that Max is like calling in his loose fragments, if that makes any sense. That he's calling to people, and all of these people who come into contact with him and come into his presence, they're all little loose fragments around here that he's calling back into presence to tell them something, whether they remember it consciously or unconsciously. It's like a shepherd calling in his sheep. He's for some reason calling in these loose fragments.
 
 [00:56:51] Art Bell:  
 I admit there is some sort of drawing, or you feel drawn. I've got an extremely good photograph, the one I'm going to put on the bulletin board or publish, and you feel it's the divaest thing. You feel drawn to it. First time-

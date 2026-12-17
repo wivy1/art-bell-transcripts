@@ -154,7 +154,7 @@ Yeah. Positive thinking comes through. You were talking about people and religio
 Well,
 
 [00:32:29] Caller 2:  
-Well, I worked with the postal service. I see a lot of the religious tracts come through, and one of the things I notice is whether they talk about themselves and their own beliefs, or whether they spend a lot of time putting down the other beliefs. It tends to be, you know, like Jimmy Swaggart pointing a finger at Jim and Tammy Bakker, and then a few months later saying, " I've been."
+Well, I worked with the postal service. I see a lot of the religious tracts come through, and one of the things I notice is whether they talk about themselves and their own beliefs, or whether they spend a lot of time putting down the other beliefs. It tends to be, you know, like Jimmy Swaggart pointing a finger at Jim and Tammy Bakker, and then a few months later saying, "I've been."
 
 [00:32:51] Art Bell:  
 Yeah, I know, I know. I look, sir. Thank you.
@@ -2287,7 +2287,7 @@ Well, I don't know if it. They asked who they were from, and I said.
 No, no, no, no! I just want to get straight. What happened? You wanted just guess who on the card without a name.
 
 [02:31:44] Caller 35 (Bill):  
-Well, they asked me who it was from, and I said, " Well."
+Well, they asked me who it was from, and I said, "Well."
 
 [02:31:46] Art Bell:  
 Well, no, sir. Please answer my question first. You sent it, and your instructions were to just put guess who on it.

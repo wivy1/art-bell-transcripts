@@ -1203,7 +1203,7 @@ Hey, I didn't do that.
 Pardon?
 
 [00:47:29] Art Bell:  
-He said, " Hey, I didn't do that. I remember that. There were three of us. I had two sisters. It was always, who did it?" Well, I didn't do it.
+He said, "Hey, I didn't do that. I remember that. There were three of us. I had two sisters. It was always, who did it?" Well, I didn't do it.
 
 [00:47:36] Caller 19:  
 Well,

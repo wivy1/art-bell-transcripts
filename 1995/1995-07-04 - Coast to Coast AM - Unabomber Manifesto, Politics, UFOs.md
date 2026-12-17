@@ -468,7 +468,7 @@ Yeah, I was just calling to point out that even though I'm certainly on the side
 Well, I heard Feinstein yesterday say, absolutely, absolutely, the president cannot win without California. Now he's between a rock and a very hard place, indeed. What does he do? Does he close McClellan, or does he, for the first time in all of history, tamper politically with the non-political base closing commission for his own hide. You know what I think? I think he loses either way. Yeah,
 
 [01:02:23] Caller 7:  
-I think he mismanaged it. I mean, it's really like so many people like we call her Schweinsteine up here. But you know, she she when she was mayor, you know, they didn't want this battleship based in San Francisco. All these people, they were saying, " Well, we hate you know the military." Blah blah blah. But now that these defense contractors and bases are closing, you know, and they're losing tax revenue, and
+I think he mismanaged it. I mean, it's really like so many people like we call her Schweinsteine up here. But you know, she she when she was mayor, you know, they didn't want this battleship based in San Francisco. All these people, they were saying, "Well, we hate you know the military." Blah blah blah. But now that these defense contractors and bases are closing, you know, and they're losing tax revenue, and
 
 [01:02:50] Art Bell:  
 That's why that's their that change
@@ -1765,7 +1765,7 @@ I mean, it's like he almost complained about the military-industrial complex, hu
 Well, that's a that was a problem too. That problem, by the way, was brought up by a Republican named Eisenhower.
 
 [02:47:22] Art Bell:  
-He said, " Beware of."
+He said, "Beware of."
 
 [02:47:24] Caller 25 (Charlie):  
 So I have I have no problem with that, but again, it shows you where conservatism is going. They basically want no controls on business whatsoever, as far as pollution, as far as I think if you look at-
