@@ -32,7 +32,7 @@ Ah, yeah. Thank you. Coming off the scale. Last night we had Willie on talking a
 I do, yes.
 
 [00:11:21] Caller 1 (Phil):  
-I mean, you can run it on straight vegetable oil, but
+I mean, you can run it on straight vegetable oil, but -
 
 [00:11:23] Art Bell:  
 Well, apparently so, or something grown by a farmer, or yeah, all kinds of things. So I'd like to give it a try. Actually, we're going to find a place and we're going to give it a shot.
@@ -137,7 +137,7 @@ What's special about four?
 Well, just before the 9/11 incident in 2001, over a six-month period, there were similar situations that occurred in the United States, where there were murder situations, situations of accidental death. But the number four kept coming up, and it's a demonic number, and it has to do with something that is about to happen, and I believe it's going to happen either with North Korea or China, where both countries have nuclear weapons, and if we go to war with them, I believe that the possibility of Los Angeles being at ground zero is a reality.
 
 [00:18:43] Art Bell:  
-Well, I hope not. A lot of my friends are in Los Angeles, and I would hate to see them be at Ground Zero. I do wonder about Taiwan and what would occur if. Well, you know what? It seems like it's about to occur. Are we going to go to the aid of Taiwan if Taiwan pushes on this independence? China has just had this really democratic vote. Let me read that again. That was great. I sort of just stumbled across that as I was reading, and here we go. You ready? They just had a vote in China. This is a vote to go to war. Should Taiwan continue to press for independence? The vote was 2,806 to zero, with two abstentions. You've got to wonder what's happened to the abstentions. They're probably not well right now. First time caller line, you're on the air. Hello.
+Well, I hope not. A lot of my friends are in Los Angeles, and I would hate to see them be at Ground Zero. I do wonder about Taiwan and what would occur if. Well, you know what? It seems like it's about to occur. Are we going to go to the aid of Taiwan if Taiwan pushes on this independence? China has just had this really democratic vote. Let me read that again. That was great. I sort of just stumbled across that as I was reading, and here we go. You ready? They just had a vote in China. This is a vote to go to war. Should Taiwan continue to press for independence? The vote was 2,806 to zero, with two abstentions. You've got to wonder what's happened to the abstentions. They're probably not well right now. First-time caller line, you're on the air. Hello.
 
 [00:19:46] Caller 5 (Dennis Wolf):  
 Hello, Art.
@@ -194,10 +194,10 @@ I have no idea. First, I thought it was thunder, but then I got thinking, no, th
 Yeah, well, actually, also across the Midwest, very close to you, so a lot of strange things going on lately. A very great deal of volcanic activity, earthquake activity, magma moving beneath the ground, and earthquakes sort of a threatening. And then we've got these EGGs apparently going berserk at Princeton. I wonder if that's real. I'd like a check on that. Any of you have access to the information? Fast blast me what you know. From the high desert in the middle of the night. You're listening to Coast to Coast AM.
 
 [00:22:45] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:23:28] Art Bell:  
-Good morning, everybody. Open lines right now. Anything you want to talk about? Absolutely, sir. Again, coming up at the top of the hour, we're going to find out about all this shaking and magma and tectonic activity. Jim Berkland's going to be here, so if you've been wondering what's going on, the wait will be but a small one. All right, let's rock and roll. First time caller line, you're on the air. Good morning.
+Good morning, everybody. Open lines right now. Anything you want to talk about? Absolutely fair game. Coming up at the top of the hour, we're going to find out about all this shaking and magma and tectonic activity. Jim Berkland's going to be here, so if you've been wondering what's going on, the wait will be but a small one. All right, let's rock and roll. First-time caller line, you're on the air. Good morning.
 
 [00:24:10] Caller 6:  
 Morning, sir.
@@ -224,7 +224,7 @@ Oh, I maybe.
 Yeah. How do you tell the difference between?
 
 [00:24:30] Caller 6:  
-And you know, there's- actually
+And you know, there's- actually -
 
 [00:24:32] Art Bell:  
 At a distance. At a distance, sir, wait till I ask the question. At a distance, how do you know it's a feral cat?
@@ -278,7 +278,7 @@ Yes, I would. And I can tell you why on the cats especially.
 Why? Why any more the cats than the dogs?
 
 [00:25:28] Caller 6:  
-Well, the more the cats is because we've done our own DNR has done studies about it, and
+Well, the more the cats is because we've done our own DNR has done studies about it, and -
 
 [00:25:34] Art Bell:  
 Your DNR, what's that?
@@ -403,7 +403,7 @@ Well, let's say you had a cell phone. Who would you have called, and what would 
 I was going to call my mom and just tell her if you're going to go out today, just watch out. I don't know why I'm telling you this. Just be careful. And she's like 2,000 miles up north, so I just had this feeling that I wanted to get out of my car or I wanted to drive back home and not go to the dentist. It was the worst feeling, and I was looking at other people in their cars, thinking, "Why doesn't anybody feel this?" And they're all just driving along, not realizing what's going on. But I had-I just wanted to like beam me up. That's the best way I could explain it.
 
 [00:34:06] Art Bell:  
-Got it, hun. Well, listen, but you're not the only one. And obviously, a lot of people had these feelings cross their consciousness, or perhaps their unconsciousness. I don't know. I mean, a lot of people had these feelings, and that's mirrored in the fact that the you know the charts just went off the scale. In the Princeton experiment prior to 9/11, as well as so many other large events, and once again, if any of you have access to the current Princeton information, I would be very interested. Are we in fact undergoing some big spike now? First time caller line, you're on the air. Hello.
+Got it, hun. Well, listen, but you're not the only one. And obviously, a lot of people had these feelings cross their consciousness, or perhaps their unconsciousness. I don't know. I mean, a lot of people had these feelings, and that's mirrored in the fact that the you know the charts just went off the scale. In the Princeton experiment prior to 9/11, as well as so many other large events, and once again, if any of you have access to the current Princeton information, I would be very interested. Are we in fact undergoing some big spike now? First-time caller line, you're on the air. Hello.
 
 [00:34:49] Caller 9:  
 Yes, Mr. Art Bell, how are you doing?
@@ -469,7 +469,7 @@ I think that there was a lot of political input, shall we say, to what was writt
 Absolutely. And it's been changed, it's been altered.
 
 [00:37:32] Art Bell:  
-But I'm far from confident that there's absolutely nothing beyond us, and I mean really far from. In fact, quite to the contrary, I think it's more likely there is some intelligent force beyond ourselves.
+But I'm far from confident that there's absolutely nothing beyond us, and I mean really far from confident. In fact, quite to the contrary, I think it's more likely there is some intelligent force beyond ourselves.
 
 [00:37:48] Caller 10:  
 I guess I don't see it, and all I see and you hear about people in churches shooting each other, and
@@ -535,7 +535,7 @@ Oh really?
 Yes. And a couple of my buddies are in Taiwan right now, but I don't believe - really don't believe anything's going to happen because that's just too much money and China wants some money too much right now.
 
 [00:39:47] Art Bell:  
-Well, I hope you're right, but the vote is a little unnerving. China seems entirely fixated on not allowing Taiwan any sort of independence, and of course, you would expect the kind of vote we got here. But they seem very determined. First time caller line, you are on the air. Good morning. Hello.
+Well, I hope you're right, but the vote is a little unnerving. China seems entirely fixated on not allowing Taiwan any sort of independence, and of course, you would expect the kind of vote we got here. But they seem very determined. First-time caller line, you are on the air. Good morning. Hello.
 
 [00:40:09] Caller 12:  
 Hello, Art.
@@ -634,7 +634,7 @@ All right, bud.
 All right, take care. Shooting cats and dogs, and oh yeah, we can tell the difference because the law would be that you'd have to have a collar. If it didn't have a collar, that would make it fair game to be shot. Really bad idea. From the high desert in the middle of the night. This is Coast to Coast AM. I'm Art Bell.
 
 [00:44:53] Ross Mitchell:  
-To talk with Art Bell. Call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222 To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:33] Art Bell:  
 It is, and I keep using this bumper music so that Phil Hendrie's parodies of me will continue to be contemporary in nature. Good morning, everybody. Jim Berkland, geologist Jim Berkland, as many of you know, or some don't, was suspended from a California government geology job when he made a prediction that he shouldn't have made. A major quake would occur during the '89 World Series. Well, it happened. Remember? And then they thanked him. They suspended him. It hit. Government told him, "Don't make any more predictions." Now he's retired. He publicly states, "Quake windows." Mr. Berkland uses tidal flooding tables based upon lunar perigee, the time when the moon is closest to the Earth, to affect more gravitational pull on the Earth. And I've got you know that caller and myself about weeks ago, both had the same idea. Jim Berkland would be exactly the guy to ask about it, and we shall in a moment. Couple of ways to open a bottle of champagne, right? One is, and then of course you get champagne everywhere. And another is to just open it a little bit, and you get right. Now, I know this is probably a crackpot idea, no doubt. But this call two weeks ago, I mentioned this myself, and this caller just mentioned it as well with respect to volcanoes and the dome of the volcano. We get stories constantly about the dome of a volcano growing x number of inches or feet or whatever it's done, you know, bulging. And both that caller and myself think that well, why not send some kind of a drilling team up to the dome of a volcano and drill a hole and let it go, you know, and prevent an explosion? Now that's probably a crackpot idea, but it seems like it ought to have some merit, maybe, except for the guys probably drilling the hole. Jim, what about that?
@@ -679,7 +679,7 @@ So you could do it for that reason, but again, not to relieve the pressure that 
 No, that's asking a little bit too much out of mankind.
 
 [00:49:11] Art Bell:  
-Too bad. Okay, so look, there's a lot going on. God, there's a lot going on geologically, seismically, in the world right now. I almost don't know where to begin, but I guess I'd like to begin, if you don't mind, with what's going on off the coast of Oregon
+Too bad. Okay, so look, there's a lot going on. God, there's a lot going on geologically, seismically, in the world right now. I almost don't know where to begin, but I guess I'd like to begin, if you don't mind, with what's going on off the coast of Oregon -
 
 [00:49:28] Jim Berkland:  
 And Washington.
@@ -706,7 +706,7 @@ Uh-huh. And often it forms pillows, and it'll chill down there. But when it hard
 Well, Jim, they were getting thousands of earthquakes. That seemed rather upsetting.
 
 [00:50:46] Jim Berkland:  
-Yes, except that's the nature of the beast. That's what's happening all along the Mid-Atlantic Ridge, the Pacific Rise. We're all remember all these strange critters are living down there.
+Yes, except that's the nature of the beast. That's what's happening all along the Mid-Atlantic Ridge, East Pacific Rise. We're all remember all these strange critters are living down there.
 
 [00:50:57] Art Bell:  
 Yes.
@@ -730,7 +730,7 @@ It doesn't look like we're going to have a big Atlantis type thing that they tal
 How big is it yet?
 
 [00:52:15] Jim Berkland:  
-Oh, it's up to within a few thousand feet of the surface. I think three or four thousand feet of the surface. But a couple of years ago, they had hundreds of quakes of three and four magnitude, and that was another rapidly building time. They think it'll be another 5,000 years or so until it reaches the surface.
+Oh, it's up to within a few thousand feet of the surface. I think 3,000 or 4,000 feet of the surface. But a couple of years ago, they had hundreds of quakes of three and four magnitude, and that was another rapidly building time. They think it'll be another 5,000 years or so until it reaches the surface.
 
 [00:52:32] Art Bell:  
 That's what I was going to ask. 5,000 years, huh?
@@ -757,7 +757,7 @@ What was that like? I mean, is it intensely hot as you're getting close enough t
 Oh no, usually not because it's already got a skin on it in most places. But where it suddenly breaks open and another little bulge comes out,
 
 [00:53:28] Art Bell:  
-Yes,
+Yes.
 
 [00:53:29] Jim Berkland:  
 You want to back up from that.
@@ -829,7 +829,7 @@ No, I'm sorry, I meant by the scientists that have the instruments around these 
 Oh boy, they usually postdict them. They tell you after the fact, "Yep, we knew what that was going." There have been a few cases where you get harmonic tremors, you get continuous earthquakes,
 
 [00:57:23] Art Bell:  
-Right,
+Right.
 
 [00:57:24] Jim Berkland:  
 Without a real clear P wave,
@@ -901,7 +901,7 @@ Yes. Have they? By the way, have they noticed that?
 Have they noticed it?
 
 [01:02:32] Art Bell:  
-Yes. Have they noticed that? You mentioned that
+Yes. Have they noticed that? You mentioned that -
 
 [01:02:34] Jim Berkland:  
 They're trying to keep it quiet, I think, but yes, they have noticed it. In fact, I was rather delighted to hear an expert from the U.S. Geological Survey say after the Landers quake. Well, we were a bit surprised that the action occurred at Mammoth Lakes in response to that big seven magnitude quake at Landers, because the amount of energy passing through the Mammoth Lakes was less than the energy of the full moon passing overhead. Well, I don't need less than the full moon. I'll just take the full moon.
@@ -916,10 +916,10 @@ So you know they're admitting that these minor forces can trigger activity, seis
 In other words, the Earth has a similar, perhaps even greater effect on the Moon than the Moon does on the Earth. Would that be fair? I mean, we have more.
 
 [01:03:38] Jim Berkland:  
-We're eighty-one times as massive as the Moon.
+We're 81 times as massive as the Moon.
 
 [01:03:41] Art Bell:  
-Exactly,
+Exactly.
 
 [01:03:41] Jim Berkland:  
 But the Moon is dead. It doesn't have really a liquid core, active volcanoes, or a moving plate. I made the anomaly or the analogy that if you have a 95-year-old man on a cot, bare feet hanging out, and a 12-month-old baby sitting on another cot, lying down there, and you tickle their feet with feathers, where are you going to see the action? And I think the youngster, the living body, like the Earth, is where you'll see the action from a minor stimulus.
@@ -928,25 +928,25 @@ But the Moon is dead. It doesn't have really a liquid core, active volcanoes, or
 Huh. No doubt. Well, all right. Listen, in a moment, I want to talk to you about animals. I know it's one of your favorite subjects, and I'm getting a lot of emails from people who are saying that their animals are behaving oddly. There's been quite a bit of that in the last few days, so if you will hang on, we'll get back to you and we'll find out where you are with watching animals and their reaction. I mean, after all, remember the big story about the big quake, the wave and the animals, not a one of which was found. Remember that? We'll talk about it.
 
 [01:07:03] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:07:44] Art Bell:  
 Really talking about one of the most scary things in the whole world. Have you ever been in a big earthquake? Really big earthquake? There's nothing quite like it. Nothing quite like it in terms of the absolute inability of your mind to deal with how helpless you really are. And then, of course, the quake at Sumatra and the killer tsunami. And you know, I was reading the stories in the aftermath, the immediate aftermath of that, in which people, along with the horrible tragedy, were commenting that not one single animal body was found. It was in all kinds of wire stories. And Jim, it seems to me that bolsters everything you've been saying about animals, doesn't it?
 
 [01:08:47] Jim Berkland:  
-It certainly caused a lot of communication my way, and a lot of people say, "Well, maybe there is something to it." Well, it's pretty hard to ignore when they have all these human bodies and no bodies of large mammals. There were reports of elephants heading up the hill, and
+It certainly caused a lot of communication my way, and a lot of people say, "Well, maybe there is something to it." Well, it's pretty hard to ignore when they have all these human bodies and no bodies of large mammals. There were reports of elephants heading up the hill, and -
 
 [01:09:02] Art Bell:  
-Yes,
+Yes.
 
 [01:09:03] Jim Berkland:  
 And all kinds of animals heading up the hill. Also, before quakes, there are often you know mass strandings of marine mammals.
 
 [01:09:13] Art Bell:  
-Yes,
+Yes.
 
 [01:09:14] Jim Berkland:  
-And I just uncovered that one I'd forgotten all about. Back in late January, 1971 was the worst marine mammal stranding in the history of Southern California, with more than two hundred dolphins stranded up on San Clemente Island. Less than about two weeks before the February ninth quake at San Fernando,
+And I just uncovered that one I'd forgotten all about. Back in late January, 1971 was the worst marine mammal stranding in the history of Southern California, with more than 200 dolphins stranded up on San Clemente Island. Less than about two weeks before the February ninth quake at San Fernando,
 
 [01:09:35] Art Bell:  
 Isn't that something?
@@ -973,7 +973,7 @@ Magnetite in our brains, right?
 Fe3O4. It's right over our pineal gland. Yeah, in the middle of our forehead, and that's where number 14 people, 13 women, one man, have reported to me they get these terrible earth, these headaches. They identify them as earthquake headaches.
 
 [01:11:13] Art Bell:  
-Yes,
+Yes.
 
 [01:11:13] Jim Berkland:  
 In the middle of their forehead, and they last for about three days before the quake, and then moments before the earthquake, maybe within thirty minutes, the pressure and pain disappear, and they know the quake is imminent.
@@ -988,13 +988,13 @@ That yes, and I've had oh heck six or eight of them communicated with me regular
 And your website is?
 
 [01:11:56] Jim Berkland:  
-It's SyzygyJOB, S-Y-Z-Y-G-Y, J-O-B, my initials, dot com, dot org, dot net. S-Y-Z-Y-G-Y, and if they go to my message board, they will see under Seismic Sentries about two hundred comments about animals just this month, and there's parakeets and dogs and cats and tortoises and ants and you know.
+It's SyzygyJOB, S-Y-Z-Y-G-Y, J-O-B, my initials, dot com, dot org, dot net. S-Y-Z-Y-G-Y, and if they go to my message board, they will see under Seismic Sentries about 200 comments about animals just this month, and there's parakeets and dogs and cats and tortoises and ants and you know.
 
 [01:12:26] Art Bell:  
 So then I'm right. There is a lot of activity going on.
 
 [01:12:28] Jim Berkland:  
-Oh yes,
+Oh yes.
 
 [01:12:29] Art Bell:  
 I'm getting the emails. So.
@@ -1018,7 +1018,7 @@ And then we had, of course, the 1906 quake, and then another six in 1911, and we
 Well, see now, I was about to ask you about this, Jim. In Las Vegas, we have a TV station. We watch the CBS affiliate in there, and they had some news the other day about the fact that this winter, Jim, we've had more rain than in all the record keeping ever done by mankind for this area of the United States. Now, that worries me because if there is a connection to earthquakes, then what does all this rain we've had mean?
 
 [01:14:16] Jim Berkland:  
-Well, there are several things that happen. One thing: a foot of water adds a load of about one million tons for every square mile. So you can look at how much of the rain has evaporated, how much of it has run off, and how much of it has accumulated in the water table and in the reservoirs and lakes, and that adds a load to the crust. When they first built Hoover Dam, Boulder Dam in those days, there was a series of earthquakes after a couple of years of filling the reservoir, and the engineer down there said he thought the earthquakes, which were most unusual, related to the filling of the reservoir, and he was pooh-poohed. He went to his deathbed, not knowing how right he was. Now, reservoir-induced seismicity is very common. It's accepted when you build a new reservoir, you have to design the dam to withstand the quake that the dam and reservoir might create.
+Well, there are several things that happen. One thing: a foot of water adds a load of about 1 million tons for every square mile. So you can look at how much of the rain has evaporated, how much of it has run off, and how much of it has accumulated in the water table and in the reservoirs and lakes, and that adds a load to the crust. When they first built Hoover Dam, Boulder Dam in those days, there was a series of earthquakes after a couple of years of filling the reservoir, and the engineer down there said he thought the earthquakes, which were most unusual, related to the filling of the reservoir, and he was pooh-poohed. He went to his deathbed, not knowing how right he was. Now, reservoir-induced seismicity is very common. It's accepted when you build a new reservoir, you have to design the dam to withstand the quake that the dam and reservoir might create.
 
 [01:15:14] Art Bell:  
 So, your what you believe is that it is the weight of the water.
@@ -1033,16 +1033,16 @@ Okay, the fact that we just had an all-time record rainfall here might mean what
 That you're going to have a pretty good jolt now. In 1978, I ran into an article about earthquake phenomenon, and four scientists from USC had done a study of rainfall in Southern California, and they found an interesting fact that from 1900 to 1972, there had been, I believe, 22 quakes of a six magnitude.
 
 [01:16:17] Art Bell:  
-Yes,
+Yes.
 
 [01:16:17] Jim Berkland:  
 All had been preceded by a year or two of drought, followed by one or two years of excessively heavy rainfall.
 
 [01:16:26] Art Bell:  
-Right,
+Right.
 
 [01:16:26] Jim Berkland:  
-And that happened again. I went back since '72. It will happen before the Landers quake. It happened before the Northridge quake, and several others.
+And that happened again. I went back since '72. Well, it happened before the Landers quake. It happened before the Northridge quake, and several others.
 
 [01:16:36] Art Bell:  
 Now, of course, it's not just my area. When you say my area, I assume you're referring to, for example, Southern California.
@@ -1063,13 +1063,13 @@ By summertime,
 June, July, and August are extremely high tide periods, and they're called Perigean spring tides. Now, in July 21st, there's a very close approach of the moon on the same day, only eight hours away from the full moon, and it's also the time of oh, as well just past the time of the equinox. So it's you know we're that's one the three months that I would say most likely for having a six plus in Southern California. Now, last year I was sort of neutral on Vladimir Keilis-Borok, the Russian seismologist who was calling for a 6.4 quake down there by September fifth.
 
 [01:18:25] Art Bell:  
-Yes,
+Yes.
 
 [01:18:25] Jim Berkland:  
 Of course it didn't happen.
 
 [01:18:27] Art Bell:  
-Right,
+Right.
 
 [01:18:27] Jim Berkland:  
 And I was most intrigued by what happened to me when I went to a meeting in Oakland discussing his prediction in July.
@@ -1084,7 +1084,7 @@ Well, I brought with me several of my predictions of the quake in Japan the prev
 Well, how predictable? I mean, to the point where.
 
 [01:19:30] Jim Berkland:  
-Well, that was.
+Well, that was a good idea.
 
 [01:19:31] Art Bell:  
 Look, whether you're working with animals, and that seems a valid way to work to me, Jim. Are you working with the tides and the moon, and all the rest of it? I mean, can you call? How closely can you call an earthquake? And when is it? How far are we from the point where a county or a state is going to issue some sort of a really official step out on a limb as a result of some of this research and make a prediction?
@@ -1117,7 +1117,7 @@ All of this seems very convincing, but if you compile it against earthquakes tha
 Well, I've been hitting about 75% now since for thirty years.
 
 [01:24:04] Art Bell:  
-75%,
+75%?
 
 [01:24:05] Jim Berkland:  
 Yeah, and chance would allow me 25%. It's just a matter of, let's see. I just now went back through the earthquakes of at least three magnitude in the Puget Sound area since the year 2000.
@@ -1126,10 +1126,10 @@ Yeah, and chance would allow me 25%. It's just a matter of, let's see. I just no
 Yes.
 
 [01:24:21] Jim Berkland:  
-As of January 16th of last year, there were twenty-two quakes in the Puget Sound area of at least three magnitude, and eighteen of the twenty-two fit. That is.
+As of January 16th of last year, there were 22 quakes in the Puget Sound area of at least three magnitude, and 18 of the 22 fit.
 
 [01:24:34] Art Bell:  
-That's pretty good.
+That is pretty good.
 
 [01:24:35] Jim Berkland:  
 That's more than the chance rate.
@@ -1147,7 +1147,7 @@ Way, way above.
 So, and I've been doing that. I've only missed two, three quakes in the Bay Area of more than five magnitude since I moved back to California in 1973, and just most recently, since I came up to live in the Valley of the Moon, we had the Bolinas quake on August 17th of 1999. It happened right after the eclipse of the sun passed across the Atlantic and over Turkey, and then Turkey had the great earthquake at Izmit.
 
 [01:25:10] Art Bell:  
-I recall, yes,
+I recall, yes.
 
 [01:25:11] Jim Berkland:  
 Forty thousand.
@@ -1174,7 +1174,7 @@ National Geographic flew me up to Seattle back a couple months ago. It's going t
 All right, hold it right there. We'll be right back. Top of the hour. I'm Art Bell with Jim Berkland.
 
 [01:28:51] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:32] Art Bell:  
 Seismically, things are very alive right now, and so our guest is Jim Berkland, and he is famous-or is it infamous-for predicting earthquakes that come true. We'll get back to him in a moment.
@@ -1198,7 +1198,7 @@ Well, you're doing that for that area, but I mean, if this is an effective metho
 Well, sure, but I'm just one person. But I did predict a quake up in Seattle, the 5.7 quake on the southwest edge of Puget Sound the day before it happened because there were an extraordinary number of missing animals in the Seattle Times. Back in 1990, I was invited to speak to the Foundation for the Study of Cycles in Irvine, California, on the 25th of it was February 1990, and that morning I pulled out the L.A. Times before my talk and saw 58 missing dogs, and the normal was about 20. So I, towards the end of my talk, I said I want to save time for questions, but I also want to alert you to my concerns here based on this, and I unfolded this long line of missing pets, and I said based on this and the fact that my window is still open for three days, I'm predicting a five magnitude quake or greater for the Los Angeles area within three days. A fellow in the back of the audience got up and went out the door, and I never saw him again. Ten days later, I got a letter from New York saying congratulations on another hit. I didn't want to share in it. I checked out hotel and took the first plane back to New York. Now he really took me seriously.
 
 [01:32:23] Art Bell:  
-Obviously,
+Obviously.
 
 [01:32:24] Jim Berkland:  
 But the Upland quake hit on the 28th, and that did quite a bit of damage about 30 miles north of where I was speaking. Interesting too. As I was making this talk, it was all videotaped, and during my talk, there was an electronic glitch right across the middle of the screen that they couldn't understand. It didn't happen with any other speaker over two days.
@@ -1234,7 +1234,7 @@ That's right.
 Down by Palomar.
 
 [01:33:58] Art Bell:  
-Yes,
+Yes.
 
 [01:33:59] Jim Berkland:  
 And that was a hundred percent hit. There was a 3.3 at Olympia, and I said a three to a five. So that was a hundred percent hit. And I said there would be a three and a half to six in the Greater Bay Area, and there was a 4.2 this afternoon over in, I guess it was yesterday, over in Mammoth Lakes. It was thirty miles beyond my 140-mile limit, so I give myself seventy or eighty percent for that.
@@ -1243,7 +1243,7 @@ And that was a hundred percent hit. There was a 3.3 at Olympia, and I said a thr
 Okay.
 
 [01:34:31] Jim Berkland:  
-So anything beyond thirty percent off in distance would not count, or three days off doesn't count, and three tenths magnitude off wouldn't count. I say I'm off the dartboard in that case.
+So anything beyond 30% off in distance would not count, or three days off doesn't count, and three tenths magnitude off wouldn't count. I say I'm off the dartboard in that case.
 
 [01:34:44] Art Bell:  
 That's pretty tight.
@@ -1261,7 +1261,7 @@ That was a total miss. It happened at 11:56, and my window didn't open until mid
 Yes, of course. But you know, critics are that way.
 
 [01:35:10] Jim Berkland:  
-I have noticed. When I went to that meeting, as I mentioned, Dr. Vladimir Keilis-Borok, and listened, and I got up and introduced myself, and said the title of this meeting is " Have we turned the corner on earthquake prediction?" Ladies and gentlemen, I didn't have to turn the corner because I've been on a straightaway for the last thirty years. Nobody reacted, and I said the three, two quakes that Dr. Borok says he predicted and helped to establish this new prediction. I predicted both of those in my newsletter, and I have copies with me of the last the eight magnitude over in Japan and the 6.5 in San Simeon. Not one person approached me, and as I tried to hand a few out to people, they avoided me like I had the plague.
+I have noticed. When I went to that meeting, as I mentioned, Dr. Vladimir Keilis-Borok, and listened, and I got up and introduced myself, and said the title of this meeting is "Have we turned the corner on earthquake prediction?" Ladies and gentlemen, I didn't have to turn the corner because I've been on a straightaway for the last thirty years. Nobody reacted, and I said the three, two quakes that Dr. Borok says he predicted and helped to establish this new prediction. I predicted both of those in my newsletter, and I have copies with me of the last the eight magnitude over in Japan and the 6.5 in San Simeon. Not one person approached me, and as I tried to hand a few out to people, they avoided me like I had the plague.
 
 [01:36:00] Art Bell:  
 Really?
@@ -1303,13 +1303,13 @@ Well, apparently the global warming is happening. It's just not necessarily man 
 Well, surely when you look at the North Pole and you look at the South Pole and what's going on at both those places, particularly up at the North Pole, and look at pictures separated by forty or fifty years, it's really freaky. I mean, you know, 40% of the ice or whatever gone on the way to becoming a new sea that will be navigated by our navy.
 
 [01:38:13] Jim Berkland:  
-Yes. Well, I guess the Hemingway would have to rewrite his " Snows of Kilimanjaro."
+Yes. Well, I guess the Hemingway would have to rewrite his "Snows of Kilimanjaro."
 
 [01:38:18] Art Bell:  
 Yes, apparently, I've. That's incredible.
 
 [01:38:20] Jim Berkland:  
-Yes,
+Yes.
 
 [01:38:22] Art Bell:  
 Absolutely incredible. All right, under the category, Jim, of how many died when we have these earthquakes around the world and these tsunamis, the number of victims, the number of people that die, seems really hard to track. I mean, they always start off with a very few, and it's always a minimized story. And then by the time it's done, you're up to 100,000 people or something. How frequently are we being lied to? Do you suppose about how many people are killed in these?
@@ -1330,10 +1330,10 @@ That's right.
 And they said, "Well, absolutely, the fire did most of the damage, and people just moved out ahead of the fire. You didn't expect them to wait around." Well, I did. If they were crushed under the buildings, the temperatures of that fire hit 2,500 degrees because cast iron melted, radiators and kegs and nails were retained the shape of the keg, and the wood was all gone. The nails fused together. Takes 2,500 degrees. I checked with a crematory, and they only use 1,800 degrees. So there wasn't there was very little to clean up. So the army, the early estimates by the telegraph company and General Funston were about 3,000 killed. And then General Greely came quickly to take over, and the Secretary of Commerce and Labor Metcalf was a direct emissary from Teddy Roosevelt, and they all had their act together. It's just like you recorded. There has been much exaggeration of the death. The true total is and pick a number from around 250 to 450. And people didn't want to deal with it because the army had everything in control, and they claimed there hadn't been anybody shot for looting, except one accidental one. Lies, lies, lies, and so I ran into an article in Great Disasters of the World by James Cornell, and it said that in 1968 this major quake hit Iran, and that at least 6,000 people died. There were reports that more than 18,000, but the truth will not be known because the reluctance of the Iranian government to admit to shoddy construction. I read that and said that sounds logical, and then I read a British almanac 1907, which said last April 18th, San Francisco was visited by a frightful earthquake, caused more than 60 million pounds damage. Not five bucks a pound in those days. 300 million, not too far off the real damage. But more lamentable was the loss of several thousand lives. Oh, my hackles rose on seeing that. What do these British mean, telling us lost several thousand when I know for a fact it was only a few hundred? Come on, where they think we are a third world country? And I was very provincial.
 
 [01:41:37] Art Bell:  
-I really have wondered about this accident or accident, a tragedy toll that we get. It seems so strangely released. And
+I really have wondered about this accident or accident, a tragedy toll that we get. It seems so strangely released. And -
 
 [01:41:46] Jim Berkland:  
-Yes,
+Yes.
 
 [01:41:47] Art Bell:  
 Sumatra, for example, I wonder if all. I wonder what is real there.
@@ -1369,13 +1369,13 @@ Yes, and he had a meeting set up with some of the governmental leaders a couple 
 Well, you must have known when you did that, Jim, that you were doing a potentially career ending thing.
 
 [01:43:41] Jim Berkland:  
-It didn't end my career, but
+It didn't end my career, but -
 
 [01:43:43] Art Bell:  
 I mean, you had to look at it that way before you did it.
 
 [01:43:46] Jim Berkland:  
-Yeah,
+Yeah.
 
 [01:43:47] Art Bell:  
 That had to be one of the things that you considered.
@@ -1390,13 +1390,13 @@ Yes. Well,
 And when you know if somebody had the cure for AIDS or something,
 
 [01:43:58] Art Bell:  
-Yes,
+Yes.
 
 [01:43:58] Jim Berkland:  
 You have to come out with it. And I just don't believe in censorship. I was very fortunate as county geologist. There was only one time before the World Series earthquake where I was censored and I was told to not talk about the threat of mudslides following the big forest fire we had in 1985, and I talked to the sheriffs and the forest service and the various homeowners. And finally, I got the word from the boss: Jim, some of the real estate people are concerned it might affect property values.
 
 [01:44:30] Art Bell:  
-Oh,
+Oh.
 
 [01:44:31] Jim Berkland:  
 So we don't want you to talk about the potential for mudflows. Well, we had extremely heavy rainfall, and everything that I said happened. And so I got.
@@ -1426,7 +1426,7 @@ And they don't.
 No. And I found a similar. Now, had I been the county or city geologist for San Francisco, and I hear Mayor Schmitz, Governor Pardee, or Teddy Roosevelt say, "Jim, terrible disaster. Do you think it could happen again in another ten years?" No. Fifty years? Not likely. Hundred years? Maybe. Well, it's a long time away, and we have to look to the present and to the living. We have to rebuild. We have to encourage reinvestment. The leading military, social, economic center of the West Coast. You got 450,000 people lived in San Francisco. Only 250,000 in Los Angeles at the time. So, I would have agreed to a time capsule. You know, in twenty years, thirty years, let the truth come out, so we can prepare for the next one. What's the greater good to keep it quiet for a while, so that we absolutely the investors back east said no more. They had the big quake in 1892, and 1865, and 1868,
 
 [01:47:54] Art Bell:  
-Right,
+Right.
 
 [01:47:54] Jim Berkland:  
 Right on down. So good money after bad, and people could accept fires because they had the big one in Chicago and Baltimore, and best-run city can have a fire, so they focused on the fire and absolutely minimized the deaths. And that happened many, many other times in many other places. And I've started. You normally see you can graph it. It starts low, as you were saying, and then it steadily increases day after day, and then finally it gets sort of asymptotic. It kind of flattens out. Well, in the case of San Francisco, it started very high, and then it ended up very low, made a big L, and totally unrealistic. It hasn't had you know you don't see patterns like that.
@@ -1435,7 +1435,7 @@ Right on down. So good money after bad, and people could accept fires because th
 There's something weird with these death tolls, Jim. Hold tight, we're at the bottom of the hour. Jim Berkland is my guest, and we're talking about the earth below us-the earth we all walk on. Have you ever been in a really big earthquake? As I said earlier, it is the most hard to deal with event you'll ever go through because you have totally, absolutely, no control over it whatsoever. None. It's going to happen to you.
 
 [01:50:13] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:35] Art Bell:  
 Good morning, Jim Berkland is here. He predicts earthquakes. That's something a geologist is not supposed to do. Actually, maybe it is something a geologist is supposed to do. Maybe we ought to have a different way of thinking about that whole thing. What do you suppose? Would you? I am kind of a quake watcher, and of course I get communications. Thank God from all of you out there, and as a result, I'm aware of most quakes that occur, and certainly the unusual ones that occur. And Jim, lately I've been getting emails from people and there are quakes going on at the North Pole.
@@ -1459,7 +1459,7 @@ Yeah.
 So if we do start having a lot of quakes at the pole, is there something about that that should concern us?
 
 [01:53:16] Jim Berkland:  
-Well, I haven't really seen you know just an occasional one. I haven't seen a concentration of them at the extreme latitudes. But if we did, then that would you know cause some additional concern about the magnetic fields and
+Well, I haven't really seen you know just an occasional one. I haven't seen a concentration of them at the extreme latitudes. But if we did, then that would you know cause some additional concern about the magnetic fields and -
 
 [01:53:31] Art Bell:  
 Yes.
@@ -1498,7 +1498,7 @@ All right. I so if you don't mind, I'd kind of like to start into the phones and
 Good.
 
 [01:55:54] Art Bell:  
-All right. First time caller line, you're on the air with Jim Berkland. Good morning.
+All right. First-time caller line, you're on the air with Jim Berkland. Good morning.
 
 [01:55:59] Caller 13:  
 Good morning.
@@ -1570,7 +1570,7 @@ Right, but why?
 And I really enjoyed it. A fantastic experience. And really had thought I would be able to work, you know, closely with them for my entire career, and that was true until I started predicting earthquakes. And even my best friend, I went through high school and Berkeley with back in the late seventies, said, "Jim, come on, what are you doing? Why don't you predict some big quakes?" And I said, "Well, we're not having big quakes, you know. Why don't I predict quakes for around the world?" Well, I actually tried that in my newsletter for fifty tries. I took what I called a monthly outright seismic speculation. I just looked at a map or just looked for a hunch.
 
 [02:02:10] Art Bell:  
-Yes,
+Yes.
 
 [02:02:10] Jim Berkland:  
 I hit four out of fifty, but the one that I hit was really almost spectacular. We took a trip to Egypt, toured up the Nile, and the day we arrived was in the shadow of the pyramids and saw a fellow reading Al Ahram. And I had predicted in my newsletter we would have a 4.5 quake or better in Egypt while I was there. The ten days I was there.
@@ -1594,13 +1594,13 @@ Yes.
 And you use the whole battery. You don't anything that works, use it. You don't have to understand it even now. I've done you know scuba diving in Hawaii and Virgin Islands, and when you see the fish down there, and they suddenly change direction,
 
 [02:03:12] Art Bell:  
-Yes,
+Yes.
 
 [02:03:12] Jim Berkland:  
-That a hundred, two hundred fish change instantly, and they don't bump into each other. Same thing with a flock of birds.
+That 100, 200 fish change instantly, and they don't bump into each other. Same thing with a flock of birds.
 
 [02:03:18] Art Bell:  
-Yes,
+Yes.
 
 [02:03:19] Jim Berkland:  
 How do they do that? It has to be electrical. Now, when I had a bobcat as a pet, I was with the U.S. Geological Survey. Used to go in traffic and drive down there with me, and when I'd leave him home, my mother would always say, "Jim's coming home. Put on the coffee or reheat the dinner." He's coming home at irregular hours, irregular days. She would know he's coming home because the bobcat would get up and wait by the front door, and I debunked it. I just didn't want to. My mom, what does she know? She's not a scientist. It can't be.
@@ -1609,13 +1609,13 @@ How do they do that? It has to be electrical. Now, when I had a bobcat as a pet,
 Oh, it's been well proven.
 
 [02:03:53] Jim Berkland:  
-Now it's well established. Yes. In fact, I met the author of " Dogs Know When Their Owners Are Coming Home."
+Now it's well established. Yes. In fact, I met the author of "Dogs Know When Their Owners Are Coming Home."
 
 [02:04:00] Art Bell:  
 That's right.
 
 [02:04:01] Jim Berkland:  
-And he was at a meeting here in the little town of Sonoma, a book signing about five years ago. And I was sitting back in the audience of about thirty, forty people, and a question rose after he finished talking. They said, "Well, what about this story about animals being able to predict earthquakes?" And he said, "Well, the one person that I know that's most advanced in that is Jim Berkland."
+And he was at a meeting here in the little town of Sonoma, a book signing about five years ago. And I was sitting back in the audience of about 30, 40 people, and a question arose after he finished talking. They said, "Well, what about this story about animals being able to predict earthquakes?" And he said, "Well, the one person that I know that's most advanced in that is Jim Berkland."
 
 [02:04:24] Art Bell:  
 Right.
@@ -1690,7 +1690,7 @@ Yes.
 And I was a member for three years, a four year program. And if your pet or wild animal, a farm animal, did something really weird, you'd assign it a three or a four, and you would call in immediately on the hotline given to you. If it was just a zero, one, or two, you'd just sort of fill it in and turn in the monthly report. Well, on September 7th, 1980, I saw three things that really made me react. One, we had the most missing cats of the entire year, only fourteen ads, but that was still most of the year. We had the new moon, and the previous new moon had resulted in 25,000 deaths in Algeria, and the previous full moon it resulted in three hundred deaths in southern Mexico. So we're up to the next syzygy, the new moon on the seventh, and then the third factor. I called Olga Kolbeck, over at the geyser, Calistoga Geyser, the only geyser in California.
 
 [02:08:42] Art Bell:  
-Yes,
+Yes.
 
 [02:08:44] Jim Berkland:  
 And I'd known that the geyser was slowing down its eruption cycle prior to Northern California quakes. So on that noon time, I called her from my office and said, "Olga, these things are happening with the cats and the tides. What's happening with your geyser?" "Jim, We're about to phone you. This morning it didn't erupt for three hours and twelve minutes instead of the normal forty minutes." That was the all-time record and still stands. And I said, "Oh, looks like a big one in Northern California. I'm going to call USGS and predict it." She says, "If you don't, I'm going to."
@@ -1717,7 +1717,7 @@ Tape recorded. Yeah.
 Uh huh. Okay.
 
 [02:09:36] Jim Berkland:  
-Okay, and so at the end of the year and the previous two years, I'd gotten a transcript of my hotline calls. In 1981, I didn't get my 1980 calls. Long about July, I said, "Did you send those out?" " Oh, you should have had them long ago." So I, I'll look into it. Nothing happened. So in August, I called again. "Oh, yeah, I meant to check on that." Then I got nine of my ten calls, and the nine calls were just saying the dogs howled all night, or some fellows told us their cat were doing strange things. I didn't make any predictions except that one time. Let them draw their own conclusions.
+Okay, and so at the end of the year and the previous two years, I'd gotten a transcript of my hotline calls. In 1981, I didn't get my 1980 calls. Long about July, I said, "Did you send those out?" "Oh, you should have had them long ago." So I, I'll look into it. Nothing happened. So in August, I called again. "Oh, yeah, I meant to check on that." Then I got nine of my ten calls, and the nine calls were just saying the dogs howled all night, or some fellows told us their cat were doing strange things. I didn't make any predictions except that one time. Let them draw their own conclusions.
 
 [02:10:08] Art Bell:  
 Do you still call USGS?
@@ -1747,7 +1747,7 @@ He says we have a tracer on it. Sure, a year later, they still had a tracer on i
 All right, Berkland and the USGS. Who is he? Nothing but a heartache. Good morning, everybody. I'm Art Bell.
 
 [02:12:45] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:26] Art Bell:  
 It is, and this night Jim Berkland. Lots of activity going on around the world right now-volcanic, tectonic, lots of shaking-and kind of a feeling of foreboding. Good time to have Berkland on. The following may be way outside Jim Berkland's field, or maybe there's a little bit of syzygy here. I refer, of course, to the Princeton experiments going on right now with regard to consciousness. Now, as we know, they have these EGGs planted around the world, I referred to them early on in the show. These EGGs are nothing more than computers that are spitting out random numbers, and that's what they are to be random. But all of a sudden, before large events on Earth like 9/11, like the Sumatra disaster, and we could go on and on and on back through history as long as this experiment has been going on at Princeton, these graphs have started to just climb right off the chart prior to these events happening. Now, Jim, I wonder if there's, if you've heard of this at all, number one, and number two, whether you think it might have some relationship to what you're talking about with animals and with all these other somewhat esoteric things that point toward a big event like an earthquake.
@@ -1807,7 +1807,7 @@ First, Art. Sorry to say, or I'd like to say that I'd like the old days, back in
 Well, I but I appreciate my weekend.
 
 [02:16:35] Caller 14:  
-Another comment, and regarding that is
+Another comment, and regarding that is -
 
 [02:16:38] Art Bell:  
 Yes.
@@ -1816,7 +1816,7 @@ Yes.
 I especially like how you maintain the professionalism, especially with guests that you're not quite sure about for whatever reason.
 
 [02:16:48] Art Bell:  
-Okay,
+Okay.
 
 [02:16:49] Caller 14:  
 I'm not going to say that about tonight's guest, Jim. At least not until I hear what you have to say about the two things I'd like you to comment on.
@@ -1843,7 +1843,7 @@ Well, they discovered in the 1930s through seismic waves that there is a solid i
 Iron, isn't it? Thought to be nickel iron. Yeah.
 
 [02:17:41] Jim Berkland:  
-Yes. And so it allows the P wave to speed up a little bit going through the middle of the liquid core because there's a solid core inside. Meanwhile, the S wave can't make it there at all because it can't go through a liquid. So, there, in that solid core, reacting to the liquid core and mantle, apparently they're spinning at different directions, and that's where we get our magnetic field. And if you didn't have a liquid core at all, I guess there wouldn't be a magnetic field. Let's see. Then
+Yes. And so it allows the P wave to speed up a little bit going through the middle of the liquid core because there's a solid core inside. Meanwhile, the S wave can't make it there at all because it can't go through a liquid. So, there, in that solid core, reacting to the liquid core and mantle, apparently they're spinning at different directions, and that's where we get our magnetic field. And if you didn't have a liquid core at all, I guess there wouldn't be a magnetic field. Let's see. Then -
 
 [02:18:15] Art Bell:  
 The sonic boom registering 2.7.
@@ -1852,7 +1852,7 @@ The sonic boom registering 2.7.
 Now, a P wave is really a sound wave traveling through the Earth, and it's a push-pull like a slinky. You have a in one hand and give it a jolt, and you can see the wave passing longitudinally through the slinky, and it's the compression rarefaction. So, when the sound wave hits the ground, it's like an explosion, really, and so P waves mostly form underground and come out to the Earth's surface, and then you can hear them in the deep, low-frequency rumble.
 
 [02:18:51] Art Bell:  
-Right,
+Right.
 
 [02:18:52] Jim Berkland:  
 But it works the other way too. And I understand that when they had these experimental planes, there'd be a lot of air quakes that the military wouldn't want to admit to.
@@ -1864,7 +1864,7 @@ Does that in fact register at about a 2.7 typically?
 Well, it would take a pretty big one. The 2.7 is fairly strong. But what was interesting is that once it hits the ground, it travels faster in the ground than it does in the air. So,
 
 [02:19:15] Art Bell:  
-Yes,
+Yes.
 
 [02:19:16] Jim Berkland:  
 If it happens off at Santa Monica, they can then.
@@ -1897,13 +1897,13 @@ Yes, I have four quick questions for you and your guest.
 Four might be too many.
 
 [02:20:00] Caller 15:  
-All right, I'll cut it down to three. The first question has to do with the Earth's magnetic field reversal. I saw a documentary that says every 300,000 years or more, it flips over from north to south and back to south, and the north pole goes down. The positive goes to the south, and the
+All right, I'll cut it down to three. The first question has to do with the Earth's magnetic field reversal. I saw a documentary that says every 300,000 years or more, it flips over from north to south and back to south, and the north pole goes down. The positive goes to the south, and the -
 
 [02:20:20] Art Bell:  
 And so your question is: Is that true or what?
 
 [02:20:23] Caller 15:  
-Yeah, my question is: Would this have an effect on the plates, the electromagnetic phenomena? And okay, and my
+Yeah, my question is: Would this have an effect on the plates, the electromagnetic phenomena? And okay, and my -
 
 [02:20:35] Art Bell:  
 All right, hold it, hold it right there. Would the tectonic plates go nuts if we had a reversal?
@@ -1918,7 +1918,7 @@ No?
 The electromagnetic field of the earth.
 
 [02:20:45] Jim Berkland:  
-Yes,
+Yes.
 
 [02:20:46] Caller 15:  
 It's, uh-
@@ -1957,10 +1957,10 @@ Second question?
 My second question has to do with I watched a documentary by the U.S. Geological Survey, and they said that the Mississippi River and the reason why Louisiana is below sea level was the fact that there was a magnitude point twelve or fifteen earthquake that shifted that part of the United States.
 
 [02:21:50] Jim Berkland:  
-Oh gosh, that wouldn't been from the USGS.
+Oh gosh, that wouldn't have been from the USGS.
 
 [02:21:52] Caller 15:  
-Okay, well
+Okay, well -
 
 [02:21:52] Jim Berkland:  
 There was a magnitude eight, three of them in 1811, 1812 that caused the Mississippi to reverse. But Louisiana is not below sea level.
@@ -1972,7 +1972,7 @@ Let's you know, let's get something straight right here. I you read in a lot of 
 There's no theoretical limit except the strength of the rocks. The rocks have to store up strain.
 
 [02:22:22] Art Bell:  
-Oh,
+Oh.
 
 [02:22:23] Jim Berkland:  
 And the rocks are going to yield before they reach eleven or twelve. But when the big meteor at Chicxulub hit down in Guatemala, Honduras. It was equivalent to about a 15, magnitude 15.
@@ -1981,7 +1981,7 @@ And the rocks are going to yield before they reach eleven or twelve. But when th
 Wow!
 
 [02:22:37] Jim Berkland:  
-But that was extraterrestrial, and the Earth can't store up that much strain to yield that kind of a.
+But that was extraterrestrial, and the Earth can't store up that much strain to yield that kind of a magnitude.
 
 [02:22:43] Art Bell:  
 All right, so then it's generally thought that anything that would be produced on the Earth or within the Earth would be within that ten limit.
@@ -2032,7 +2032,7 @@ Hi, hi, guys. Okay, I'm calling from Toronto, Canada.
 Yes, sir.
 
 [02:26:28] Caller 17:  
-And my question is, I believe it must have been your guest. I saw a television special. It was, I believe, studying a volcano, actually in the volcano in somewhere in Italy. Anyway, there were some seismologists and volcanologists who were commenting that studying a volcano using satellites and other remote electronics equipment is good enough, but to actually climb in a volcano and study it is really just foolish and just being a bare-chested, silly, silly macho type person. So I'm wondering specifically, how much importance do you suggest in studying volcanoes actually in the volcano rather than just using remote electronics? Actually, you know, smelling the smoke, hearing the faint rumblings, timing them apart in person. How important is
+And my question is, I believe it must have been your guest. I saw a television special. It was, I believe, studying a volcano, actually in the volcano in somewhere in Italy. Anyway, there were some seismologists and volcanologists who were commenting that studying a volcano using satellites and other remote electronics equipment is good enough, but to actually climb in a volcano and study it is really just foolish and just being a bare-chested, silly, silly macho type person. So I'm wondering specifically, how much importance do you suggest in studying volcanoes actually in the volcano rather than just using remote electronics? Actually, you know, smelling the smoke, hearing the faint rumblings, timing them apart in person. How important is -
 
 [02:27:34] Art Bell:  
 How important is it to go down into a volcano to study it, Jim?
@@ -2047,7 +2047,7 @@ So you don't want to find a tube to crawl into at St. Helens?
 No, thank you.
 
 [02:28:01] Art Bell:  
-Okay, so I guess the answer is instruments will do, sir. First time caller line, you're on the air with Jim Berkland. Hello.
+Okay, so I guess the answer is instruments will do, sir. First-time caller line, you're on the air with Jim Berkland. Hello.
 
 [02:28:10] Caller 18:  
 Hello.
@@ -2062,19 +2062,19 @@ Hi. I got two questions. I guess one might be a little outside of his realm, but
 All right. Exactly. What is your hit and miss rate, Jim?
 
 [02:28:36] Jim Berkland:  
-Well, I haven't even bothered. It's around 70 to 75 percent in the last 30 years. I haven't counted them all up lately. There are, you know, literally a couple of thousand predictions, and I've hit about 70 percent.
+Well, I haven't even bothered. It's around 70 to 75 percent in the last 30 years. I haven't counted them all up lately. There are, you know, literally a couple of thousand predictions, and I've hit about 70%.
 
 [02:28:52] Art Bell:  
-There you are, 70 percent, sir. How's that?
+There you are, 70%, sir. How's that?
 
 [02:28:54] Jim Berkland:  
 But look at come to my website. Visit my website and subscribe to my newsletter, and you will get the exact details. I gave some figures on the Puget Sound quakes. Oh, by the way, Art.
 
 [02:29:07] Art Bell:  
-No, wait. So anyway, that's an important question. This is an important question for your own credibility, and you're saying it's right around 70 percent, right?
+No, wait. So anyway, that's an important question. This is an important question for your own credibility, and you're saying it's right around 70%, right?
 
 [02:29:15] Jim Berkland:  
-Yeah,
+Yeah.
 
 [02:29:16] Art Bell:  
 That's a big item. Does that answer your question, caller?
@@ -2083,7 +2083,7 @@ That's a big item. Does that answer your question, caller?
 Yeah, it does. I have one other question too, and it might be a little. But when you were talking about could you drill into a volcano and let pressure out?
 
 [02:29:26] Art Bell:  
-Oh yeah,
+Oh yeah.
 
 [02:29:27] Caller 18:  
 I had the same sort of theory with hurricanes, and I don't know if he's if this is coming out of his realm. But the whole concept of a hurricane is that it's a condensed eye. And couldn't you just blow that eye up, suck the oxygen out of that eye, and collapse the hurricane on itself?
@@ -2107,7 +2107,7 @@ Well, high science isn't doing so very well themselves in the prediction categor
 Twelve predictions I knew about and none have hit, and so I think it was pretty frustrating for them. And obviously, I have hit so many to a television crew. I was on Frontline, made predictions for a local quake and a major quake around the world, and hit both of them on the camera. And those were carried. And we shall see now. Oh, by the way, I want to try again. If people want to send me a self-addressed stamped envelope, but I want them to put a couple of dollars in there to make it worth my while.
 
 [02:31:29] Art Bell:  
-I see,
+I see.
 
 [02:31:31] Jim Berkland:  
 And I will send them a sample copy of my newsletter.
@@ -2116,19 +2116,19 @@ And I will send them a sample copy of my newsletter.
 All right. Well, where do you send a couple bucks?
 
 [02:31:38] Jim Berkland:  
-Easy enough. Jim Berkland. Spell it any way you want. P. O. Box 1926 in the little town of Glen Ellen. Two words: G L E N E L L E N, California, and the zip code is 95442. A business sized, self addressed, stamped envelope with a couple dollars in it, and I'll be happy to send them a sample copy of my newsletter.
+Easy enough. Jim Berkland. Spell it any way you want. P. O. Box 1926 in the little town of Glen Ellen. Two words: G-L-E-N E-L-L-E-N, California, and the zip code is 95442. A business sized, self addressed, stamped envelope with a couple dollars in it, and I'll be happy to send them a sample copy of my newsletter.
 
 [02:32:07] Art Bell:  
 All right. Well, that's certainly fair enough. And also, there are going to be many people who just heard that and said, "Damn it! I didn't have a pencil or something." So I'll tell you what, folks. We'll take a break right here, and when we come back, we'll repeat that information for you. So that will give you an opportunity to go and get a pen, pencil, and paper because I know you didn't have it ready. Now you will have no excuse. Get that pencil. Get that paper right now.
 
 [02:34:34] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell,
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:15] Art Bell:  
 Rocking through the night this night with Jim Berkland. He predicts earthquakes, much to the dismay of the USGS and some others, but he does it rather successfully. At about what 70%-that's pretty good in my book. All right, as promised. Hopefully, you've gathered together writing implements and such, and to get a free copy-well, not free. It's a couple bucks, you know, for shipping and licking and whatever. Couple of bucks for Jim's newsletter, and you can decide for yourself. And we promised you that address, so you could now write it down. That you're armed and ready. Go ahead, Jim.
 
 [02:36:12] Jim Berkland:  
-It's PO Box 1926. That was four years before I was born. 1926. Glen Ellen, G L E N E L L E N, California, and the zip is 95442.
+It's PO Box 1926. That was four years before I was born. 1926. Glen Ellen, G-L-E-N E-L-L-E-N, California, and the zip is 95442.
 
 [02:36:31] Art Bell:  
 And you personally put them all in the envelope and lick those envelopes shut.
@@ -2182,7 +2182,7 @@ Website.
 Want to give out your personal phone number?
 
 [02:37:49] Jim Berkland:  
-Oh,
+Oh.
 
 [02:37:50] Art Bell:  
 I wouldn't do it.
@@ -2275,7 +2275,7 @@ Well, I'm really surprised you haven't felt one of the fours they've had there i
 Right, all right. Well, I think I once asked you, and it was kind of an interesting answer, as I recall. If you could be at the site of a very large earthquake, would you do it? Would you go there?
 
 [02:43:27] Jim Berkland:  
-Yes, but I wouldn't be in top of the county building, as it was for the Loma Prieta quake. That's the only quake of the eighty-plus that I have felt. The only one that ever frightened me. I didn't think the building was going to withstand it. It was moving back and forth about five feet. My office was a shambles. All my rocks and books that toppled over on the facing east and the open. I couldn't see the floor. Shelves dropping. It was quite an experience. And
+Yes, but I wouldn't be in top of the county building, as it was for the Loma Prieta quake. That's the only quake of the eighty-plus that I have felt. The only one that ever frightened me. I didn't think the building was going to withstand it. It was moving back and forth about five feet. My office was a shambles. All my rocks and books that toppled over on the facing east and the open. I couldn't see the floor. Shelves dropping. It was quite an experience. And -
 
 [02:43:56] Art Bell:  
 Well, I lived ten years of my life on the island of Okinawa, Jim, and I went through a lot of really big earthquakes. And I would have no desire whatsoever to experience another one. And I have experienced several. We had a pretty good one here in the desert, as you know, a number of years ago.
@@ -2329,10 +2329,10 @@ Yes, that would vibrate the ground for sure, and I can understand why they might
 All right, east of the Rockies, you're on the air with Jim Berkland. Hello,
 
 [02:46:25] Caller 22 (Rich):  
-Hello,
+Hello.
 
 [02:46:26] Art Bell:  
-Hi,
+Hi.
 
 [02:46:26] Caller 22 (Rich):  
 Hi, Jim. I wanted to salute your credibility, rather than take any away from it. Okay, and I'll give a cross-disciplinary example. You and I go back about the same time in birth, and this is Rich from Lawrence, Kansas. But back when the Earth was cooling, why I worked as a grad student and actually lived there as part of my pay at Northwestern University Dearborn Observatory.
@@ -2356,13 +2356,13 @@ I see.
 Yeah, but anyway, this was before J. Allen Hynek was even there, and Immanuel Velikovsky's book came out, "Worlds in Collision."
 
 [02:47:18] Jim Berkland:  
-Yep,
+Yep.
 
 [02:47:19] Caller 22 (Rich):  
 And the chairman at the time not only panned it, but that's all they could talk about. They, you know, we thought the gentleman spoke too much. And then they wrote letters to the publisher, and who I think was a one of Bennett Cerf's subsidiaries, and forced them to stop publishing it because by with the threat that they wouldn't adopt textbooks. And so you know, Velikovsky later turned out to be right, and of course another publisher did take it up. I think it was Holt or somebody like that. But also, I wanted to also your credibility again. My dad barely missed being killed in the Great Galveston tidal wave.
 
 [02:48:07] Jim Berkland:  
-Yeah,
+Yeah.
 
 [02:48:07] Caller 22 (Rich):  
 And I won't go into the story about why he wasn't, except I wouldn't be here otherwise. And the estimate then was 30,000 killed in one day. It's in the newspapers. We have photos of the newspapers and all. And yet now you go and read about it more and more by the more recent experts, and they've got it down to 6,000. And I just wondered if you ever studied that phenomenon or all, but
@@ -2458,7 +2458,7 @@ Oh yeah.
 What satellites or what?
 
 [02:51:11] Jim Berkland:  
-Gravimeters. The gravity of the Earth decreases when you get further away from the core, from the center of the Earth, and they can actually see the within two hours of the full moon, the Earth bulges up, and ocean.
+Gravimeters. The gravity of the Earth decreases when you get further away from the core, from the center of the Earth, and they can actually see within two hours of the full moon, the Earth bulges up, and ocean.
 
 [02:51:27] Art Bell:  
 That's eerie to even think about. That's really weird.
@@ -2470,7 +2470,7 @@ Yeah. Well, you know about Io, the closest satellite to Jupiter.
 Yes.
 
 [02:51:38] Jim Berkland:  
-It goes up and down about three hundred feet every Io day, and all that fluctuation is- it generates magma. They have you know sulfur volcanoes on them, on the satellite Io.
+It goes up and down about 300 feet every Io day, and all that fluctuation is- it generates magma. They have you know sulfur volcanoes on them, on the satellite Io.
 
 [02:51:51] Art Bell:  
 Friction is heat.
@@ -2503,7 +2503,7 @@ No doubt.
 Is there one single place where these people report their feelings, Jim?
 
 [02:53:19] Jim Berkland:  
-Well, right on my site, we have it for sensitives. We have for dreamers. We have it. Just go to my site, `SyzygyJOB.com`, and we
+Well, right on my site, we have it for sensitives. We have for dreamers. We have it. Just go to my site, `syzygyjob.com`, and we -
 
 [02:53:32] Art Bell:  
 Dot anything, really.
