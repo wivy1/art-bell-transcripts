@@ -442,7 +442,7 @@ But you see, I just I see so many possible pitfalls. The Twilight Zone, you know
 I'll tell you, I just almost don't know how to proceed. It's been such a day. Incredible day. I mean to have Crystal Gayle here, and by the way, we're going to speak with Crystal Gayle here in a few moments if I can get through. I think. So, let me see. How am I going to do it? I've got to figure out how I can do this. I know how I can do it. I can slip in one additional commercial, and that'll let me. I've got the information to dial for Crystal Gayle right now. And this graph, oh my God, the graph! I just, I don't know what we're going to. I have no idea what we're going to do with this. I really got to think it over. My original inclination on this grand experiment was, Arthur, you don't know what you're doing, and something is obviously happening, but you really don't know what you're doing, and if you don't stop, Rod Serling will be there with the big catch, and it's going to catch you. So, but what we have proven here, and to those who have you know participated before, no further proof needed. I'm sure to the scientists there will be, of course. But what do they know? Man, oh man. Anyway, here we go.
 
 [00:49:24] Art Bell:  
-Ah, success! I got it done, and so I think right now I'm going to be able to bring on the air from Las Vegas, and she just I think got off the stage, Crystal Gayle. Crystal, hi.
+Ah, success! I got it done, and so I think right now I'm going to be able to bring on the air from Las Vegas, and she just, I think, got off the stage, Crystal Gayle. Crystal, hi.
 
 [00:49:37] Crystal Gayle:  
 Hello.
@@ -469,7 +469,7 @@ We no, we found the turn, and it was beautiful.
 All right. I couldn't believe it. I didn't know this was coming, Crystal. I had no idea that you were going to bring a song, which so obviously is about this program, with you today. That really was a very well kept secret by somebody.
 
 [00:50:15] Crystal Gayle:  
-We wanted it kept secret, and you know, Mike Lattimore, who's my guitar player, you know, we got together and started this, and it was just something we wanted to do.
+We wanted it kept secret, and you know, Mike Loudermilk, who's my guitar player, you know, we got together and started this, and it was just something we wanted to do.
 
 [00:50:29] Art Bell:  
 Well, you know, I have listened to it about twenty times since you were here today, at least twenty times, and I have never heard anything that so well captures the exactly. It captures everything. It captures the place where I live, this strange desert, perfectly. It captures the mood of the show, perfectly. How did all that happen?
@@ -478,7 +478,7 @@ Well, you know, I have listened to it about twenty times since you were here tod
 Well, from listening, and you know, just being part of it. I mean, you bring in everybody. You bring everybody a part of your show. So I think just feeling the emotion of your show, it all came together.
 
 [00:51:13] Art Bell:  
-Well, I've been just absolutely blown away by it. When you did a show tonight, you just finished, right?
+Well, I've been just absolutely blown away by it. You did a show tonight. You just finished, right?
 
 [00:51:20] Crystal Gayle:  
 I finished. I had to. Yeah, I met some people, and we just came on up and got my shoes off. My feet are feeling better. That's good. Putting my feet up. We had a great time. Good people out here.
@@ -490,13 +490,13 @@ The guitar in this thing is absolutely awesome.
 Oh, he plays great. That's Mike.
 
 [00:51:42] Art Bell:  
-Lattimore, right?
+Loudermilk, right?
 
 [00:51:43] Crystal Gayle:  
 Yeah.
 
 [00:51:43] Art Bell:  
-Oh, you've got to tell him. I mean, it takes you know. With every song, this song, the first time I heard it, it grabbed me, and then second, third, and fourth, I just began to go absolutely berserk. I said, "How did they do this? How did they capture every, this program?"
+Oh, you've got to tell him. I mean, it takes you know. With every song, this song, the first time I heard it, it grabbed me, and then second, third, and fourth, I just began to go absolutely berserk. I said, "How did they do this? How did they capture every... this program?"
 
 [00:52:02] Crystal Gayle:  
 Well, you know, I think that when you believe in a lot of the same things, and just your minds are there together, just it works. Just.
@@ -568,7 +568,7 @@ Thank you.
 I didn't know Crystal was part Cherokee. Did you? Little newsflash for you.
 
 [00:58:58] Art Bell:  
-This show or what? Get on. So Crystal's maturity. That's called Midnight in the Desert. Crystal Gayle, incredible, incredible. What an incredible day all the way around today. Just one of those spike went off the chart days to have Crystal out here to hear this song, and then just before airtime to have this chart showing what we did. I'm. Listen to me. I'm telling you, I don't know that I'm going to keep doing this. I really don't know. I feel like I'm out in an arena that, you know, could come back to bite me. I could be all wet on that. I just have this feeling that a power this awesome, this significant, and now in my mind, this proven, is something that. Out of my depth here. But then again, I think everybody's out of their depth when they talk about what should be done with this because who could know? Who could know what should be done with this, or what it could do, or the good you could do with it, or the mistake you could make with it? Right? So much to think about. On the first time caller line, you're on the air.
+Oh, you tell me, does that, does that capture this show or what? Get on. So Crystal's maturity. That's called Midnight in the Desert. Crystal Gayle, incredible, incredible. What an incredible day all the way around today. Just one of those spike went off the chart days to have Crystal out here to hear this song, and then just before airtime to have this chart showing what we did. I'm. Listen to me. I'm telling you, I don't know that I'm going to keep doing this. I really don't know. I feel like I'm out in an arena that, you know, could come back to bite me. I could be all wet on that. I just have this feeling that a power this awesome, this significant, and now in my mind, this proven, is something that. Out of my depth here. But then again, I think everybody's out of their depth when they talk about what should be done with this because who could know? Who could know what should be done with this, or what it could do, or the good you could do with it, or the mistake you could make with it? Right? So much to think about. On the first time caller line, you're on the air.
 
 [01:00:30] Caller 6 (Cindy):  
 Hello. Hi, my name's Cindy. I'm calling from Glenwood Springs, Colorado.
