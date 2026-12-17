@@ -838,7 +838,7 @@ Okay.
 [01:31:51] Art Bell:  
 All right. Good. We'll be back.
 
-[01:32:20] Ross Mitchell:  
+[01:32:20] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:32:35] Art Bell:  
