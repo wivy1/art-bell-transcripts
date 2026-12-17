@@ -1408,7 +1408,7 @@ Or is it going to keep coming?
 [02:30:36] Courtney Brown:  
 You know, I, you know, one of the things I have to say is that in order, I really have to be very strict with telling you only what I, what only what our data show.
 
-[02:30:47] Unknown Speaker 6:  
+[02:30:47] Art Bell:  
 Fair enough.
 
 [02:30:48] Courtney Brown:  
@@ -1890,7 +1890,7 @@ Near St. Louis.
 [03:07:13] Art Bell:  
 Yes, ma'am.
 
-[03:07:15] Unknown Speaker 7:  
+[03:07:15] Unknown Speaker 6:  
 Huh.
 
 [03:07:15] Art Bell:  
@@ -1911,7 +1911,7 @@ Oh, El Nora. All right. I'm sorry. Go right ahead.
 [03:07:34] Caller 7 (El Nora):  
 Okay. I've been listening to you for quite a while. I I listen to Art Bell quite, you know, a lot at night. Uh huh. And I never know what station I'm on or that because I just switch around in the dark. Uh huh. And I had this on shortwave about oh it might be four months ago or even six.
 
-[03:07:52] Unknown Speaker 8:  
+[03:07:52] Unknown Speaker 7:  
 Huh.
 
 [03:07:53] Caller 7 (El Nora):  
