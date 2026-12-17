@@ -113,7 +113,7 @@ Interesting.
 Yeah, interesting, right? So the the question is, people who are disturbed about the manner of the procession of the opening of this, how do they? Who do they respond to? Who do they write to? How do they? How do they become active?
 
 [00:14:36] Graham Hancock:  
-Let me tell you that just there's been a further development on this because just today I gave a presentation on this matter after after coming in from Japan and before having my nap I gave a presentation on this matter to to the Egyptian ambassador in Washington, and and provided him with full documentation and asked him to look into this and which he promised to Because my impression is that that the majority of officials in the Egyptian government are not fully in the picture about what is happening. The control over the monuments of Giza has been delegated to a subcommittee within the Egyptian Antiquities Organization, and that subcommittee is deeply and powerfully influenced by a man called Zahi Hawass, who is the official responsible for the pyramids and the Sphinx. And Zahi Hawass is directly, personally involved in the project that is taking place at the Sphinx at the moment, and indeed plays a starring role in the ghastly commercial promotional videotape produced by the team who are working, who have got the license to do the work at the Sphinx, and I'm not sure how much further knowledge of this goes within the Egyptian government. But I think that that the more noise we all make about this, the more likely this this horrific project is to be stopped.
+Let me tell you that just there's been a further development on this because just today I gave a presentation on this matter after after coming in from Japan and before having my nap I gave a presentation on this matter to to the Egyptian ambassador in Washington, and and provided him with full documentation and asked him to look into this and which he promised to do. Because my impression is that that the majority of officials in the Egyptian government are not fully in the picture about what is happening. The control over the monuments of Giza has been delegated to a subcommittee within the Egyptian Antiquities Organization, and that subcommittee is deeply and powerfully influenced by a man called Zahi Hawass, who is the official responsible for the pyramids and the Sphinx. And Zahi Hawass is directly, personally involved in the project that is taking place at the Sphinx at the moment, and indeed plays a starring role in the ghastly commercial promotional videotape produced by the team who are working, who have got the license to do the work at the Sphinx, and I'm not sure how much further knowledge of this goes within the Egyptian government. But I think that that the more noise we all make about this, the more likely this this horrific project is to be stopped.
 
 [00:16:01] Art Bell:  
 All right, where do we direct the noise?
@@ -173,7 +173,7 @@ On on that note, we're at the bottom of the hour. We're going to come back and t
 My guest is Graham Hancock, author of *The Message of the Sphinx*, the latest, *Fingerprints of the Gods*, new information, leaked information, nine chambers below the Sphinx, metallic objects detected. Yikes! By the way, I just got a fax from Stephen in Lemon Grove, California. "Hey Art, about the GE super radio. I'm not one to idly support anything. Got one. You'll have to pry it out of my cold, dead hands." We'll get back to Graham Hancock in a moment.
 
 [00:22:07] Art Bell:  
-You know I'm a big fan of cats. Somebody sent this one line to me that has stuck with me all day today. That I absolutely love. It simply says, "Hi, Art. Thousands of years ago, Egyptians worshipped cats as gods. Cats have never forgotten this. That's it." that true? By the way, did they worship cats as gods, Graham?
+You know I'm a big fan of cats. Somebody sent this one line to me that has stuck with me all day today. That I absolutely love. It simply says, "Hi, Art. Thousands of years ago, Egyptians worshipped cats as gods. Cats have never forgotten this." That's it. Is that true? By the way, did they worship cats as gods, Graham?
 
 [00:22:36] Graham Hancock:  
 No. No. I think that there's a grave misunderstanding of the of the nature of Egyptian religion, and this has partly been spread by our Egyptologists who make it their business to try to trivialize as much as possible this extraordinary ancient civilization. Everything about ancient Egyptian religion is symbolic. It's symbolism, and they use symbolism at several different levels of meaning. And all the animal figures, the the animal masks, which we see in Egyptian reliefs, have symbolic functions, and often these symbolic functions at root are astronomical. The feline symbolism in Egypt is-we're quite sure-is associated with the constellation of Leo, the lion constellation, and represents that constellation and the way that that constellation marks a particular age or epoch. And we find that same symbolism expressed in the Great Sphinx, which is a lion-bodied monument.
@@ -449,13 +449,13 @@ John Anthony.
 Yeah, John Anthony West.
 
 [01:01:11] Graham Hancock:  
-That's about John Anthony West. What wonderful work on the Sphinx, and John West is is an individual to whom we should all pay credit because John was a lone voice crying in the wilderness for twenty years about the implications of the geological weathering patterns on the Sphinx, and John single handedly managed to mobilize the effort and the energy that got that geological study done, which proved that the Sphinx couldn't possibly have been built in 2,500 BC. That the erosion patterns alone demonstrate absolutely, objectively, that it's thousands of years older than that. And yes, so that that's *The Mystery of the Sphinx*, and and it was first shown in 1993.
+That's about John Anthony West's wonderful work on the Sphinx, and John West is is an individual to whom we should all pay credit because John was a lone voice crying in the wilderness for twenty years about the implications of the geological weathering patterns on the Sphinx, and John single handedly managed to mobilize the effort and the energy that got that geological study done, which proved that the Sphinx couldn't possibly have been built in 2,500 BC. That the erosion patterns alone demonstrate absolutely, objectively, that it's thousands of years older than that. And yes, so that that's *The Mystery of the Sphinx*, and and it was first shown in 1993.
 
 [01:01:51] Caller 3 (Steve):  
 It reinforced the idea that that behind the Egyptian sacred science was a complex understanding of you know you know number systems and and you know geometry. And I I've been musing over the past year or so about the possibilities of a proportional symbolic relationship between the face on Mars.
 
 [01:02:11] Art Bell:  
-All right, all right. I must ask you both to hold on. They'll be right back. Graham Hancock is my guest on his game for sure.
+All right, all right. I must ask you both to hold on. We'll be right back. Graham Hancock is my guest on his game for sure.
 
 [01:03:33] Art Bell:  
 My guest is Graham Hancock. If you want to get a piece of Mr. Hancock's intellect, those are the numbers, and we will be paying increasing attention. Phones here, I promise, promise.
@@ -701,7 +701,7 @@ All right, Graham, we've got to hold it there. Hold, hold, Graham. We're at the 
 Reincarnation? Well, if it is so, maybe there'll be more time in your next life, but there's sure ain't much in this one, is there?
 
 [01:25:55] Art Bell:  
-My guest is Graham Hancock, author of *The Sign and the Seal*, *Fingerprints of the Gods*, *The Message of the Sphinx*, and here he is once again, Graham. We have some stations adjourn at this hour, and and you you really laid one on us in the first half hour, and I want you to repeat that. You've got new information about the chambers below the Sphinx. If you wouldn't mind, one more time, it's a leak that somebody.
+My guest is Graham Hancock, author of *The Sign and the Seal*, *Fingerprints of the Gods*, *The Message of the Sphinx*, and here he is once again. Graham, we have some stations that join at this hour, and and you you really laid one on us in the first half hour, and I want you to repeat that. You've got new information about the chambers below the Sphinx. If you wouldn't mind, one more time, it's a leak that somebody.
 
 [01:26:24] Graham Hancock:  
 Yes, we've had we've had leaked information from a member of the team that have been granted a license by the Egyptian government to work at the Sphinx, and they're using a million dollars worth of ground-penetrating radar and seismic equipment, and they're looking for for chambers under the Sphinx. Now, this team, as as I've outlined earlier on, is operating under conditions of total secrecy, and I am deeply disturbed about the nature of this project. And my colleague Robert Bauval is as well, and so are many many others of us who are working in this field. And we think We ourselves are very anxious to have the research done and to and to find out in the proper manner what is in these chambers under the Sphinx and in the hidden chamber that we know now exists inside the Great Pyramid. But we also feel that this work is presently not being done properly in the right manner, and that it is obnoxious and wrong and extremely worrying that there is no public oversight of the research that is taking place. And we're therefore calling for these projects to be stopped, for the whole matter to be reviewed very, very, very carefully, and then for for projects to be started again, but under proper circumstances with proper public oversight, no secrecy, no hidden agenda, and no commercialisation. And and with that said, what I'll tell you is that not everybody working on the project at the Sphinx appear to be happy with the conditions of secrecy surrounding it either, and we have had a leak from one of those individuals leaked information, and what they tell us, what what we were informed of is that this remote sensing equipment, the ground penetrating radar equipment that they're using, and other remote sensors have detected nine separate chambers deep in the bedrock beneath the Sphinx, and that all of these chambers appear to contain metallic objects.
@@ -893,7 +893,7 @@ Yes.
 And there are many who would say that what his work is a is the modern equivalent of what was once lost and what you have talked of tonight. So I we're at the top bottom of the hour rather, and we've got thirty minutes to go with you. But I want you to answer that when you come back, if you would. Truly, a great man, Robert Monroe and the Monroe Institute. We've talked of lives that go on, people who come back again and again and again.
 
 [01:46:05] Art Bell:  
-And my guest is Graham Hancock, about to leave the U.S. Probably the last time you're going to hear from Graham in this country for a while. We'll find out about that moment. Also, I've got the address and fax number for CBS's *60 Minutes*. Stand by.
+And my guest is Graham Hancock, about to leave the U.S. Probably the last time you're going to hear from Graham in this country for a while. We'll find out about that in a moment. Also, I've got the address and fax number for CBS's *60 Minutes*. Stand by.
 
 [01:46:37] Art Bell:  
 Back now to Graham Hancock. Graham, there you go. That's a point of pressure.
@@ -952,7 +952,7 @@ Oh yes.
 [01:49:56] Caller 11:  
 And he used to sit for on the on the air for hours and read from this book called I think it was called *The Secrets of the Great Pyramid*.
 
-And a book was purported that the passages in the Great Pyramid were sort of like a calendar that sort of pre-recorded modern history. Could you expand on that?
+And a book which purported that the passages in the Great Pyramid were sort of like a calendar that sort of pre-recorded modern history. Could you expand on that?
 
 [01:50:16] Graham Hancock:  
 Well, I'm suspicious of of the of the notion which which has been expressed in some rather badly researched, in my view, that that specific modern events, such as, for example, the Great Depression and and other events in the 20th century, have in some way been prefigured by the angles of certain passages inside the Great Pyramid. I don't think the the geniuses who created the Great Pyramid, the spiritual geniuses who created that, were particularly were particularly interested in predicting the ups and downs of the modern economy. I think that I think that their focus was was spiritual. I think there is a sense in which Great Pyramid is a prophetic device, and which it is, and in which it is bringing to a focus today the energies of millions of people around the world. And I think that it was always designed to do that. But no, I don't think that it specifically predicts particular events. I think that, as a matter of fact, I don't I don't think that any destiny is carved in stone. I think we make our own destiny as we go along, and we always confront crossroads, and we always have to make choices. And the fundamental choice in the world today is the choice between good and evil. And all the ancient texts say that evil exists in the world, and that God could not prevent evil from existing in the world, but that mankind was created with the power of choice. That we have the power to choose between good and evil. We have the power to choose the destiny that will confront us. And for that, for that reason, I reject the notion that the Great Pyramid is specifically prophetic of particular events in our century.
@@ -1165,7 +1165,7 @@ Ah, art in the Bible it says, "In my father's house are many mansions. And if it
 Yeah, that's a good guess.
 
 [02:13:03] Caller 15:  
-We have flat underestimated God because we haven't. We've been glorifying ourselves so much that we haven't reached out the bigger things.
+We have flat underestimated God because we haven't. We've been glorifying ourselves so much that we haven't reached out to bigger things.
 
 [02:13:13] Art Bell:  
 That's true. We may have. You're exactly right, ma'am. Thank you. As I told Graham, I have this horrible feeling that we've been going when when we open all this. If we do, we're going to find out that we've been ninety degrees from whatever path was is described in those chambers. I guess we'll find out, won't we? God, what a fascinating three hours! It's going to be a while before I absorb all of that. I'm going to have to sit down and re-listen to all of that myself. First time caller line, you're on the air. Hi.
@@ -1387,7 +1387,7 @@ I don't recall that.
 Oh, I remember it. I got it on the tape.
 
 [02:20:57] Art Bell:  
-Okay. Well, you're. I think a lot of people would be interested in that.
+Okay. Well, you're interested in that. I think a lot of people would be interested in that.
 
 [02:21:01] Art Bell:  
 Growing hair?
@@ -1838,7 +1838,7 @@ I've been unable to listen to you for the past couple hours, but I've been tryin
 Well, I appreciate the fact you've made it.
 
 [02:39:44] Caller 28 (Joe):  
-Thank you. By the way, I'm talking on a V-Tac. It's amazing.
+Thank you. By the way, I'm talking on a VTech. It's amazing.
 
 [02:39:47] Art Bell:  
 It is. Well, I try. I keep trying to tell people.
