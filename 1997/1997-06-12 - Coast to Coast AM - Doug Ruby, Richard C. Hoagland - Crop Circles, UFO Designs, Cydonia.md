@@ -1502,10 +1502,16 @@ I hear that. All right. Very good. West of the Rockies. You're on the air with D
 Hello. How come your brother Dave's not on the line with you?
 
 [02:49:05] Art Bell:  
-Doug and Dave. That's a cute little joke, huh? Okay.
+Doug and Dave. That's a cute little joke, huh?
+
+[02:49:06] Doug Ruby:  
+Okay.
+
+[02:49:07] Art Bell:  
+Oh, okay.
 
 [02:49:07] Caller 10:  
-Oh, okay. I'm sorry. Actually, have you ever been abducted? Or
+I'm sorry. Actually, have you ever been abducted? Or
 
 [02:49:12] Doug Ruby:  
 No, never have. No.
