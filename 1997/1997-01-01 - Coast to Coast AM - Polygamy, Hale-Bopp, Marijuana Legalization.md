@@ -271,7 +271,7 @@ I know.
 It's a hundred-year flood and then some, huh?
 
 [00:28:02] Art Bell:  
-All right, sir. Thank you. A hundred, yeah, and then some. I think that's what it is. I too have heard this. The countdown going on on 940. Well, I think it's probably a publicity stunt and a good one, because it gets everybody saying, " What's that? 940? It's 940 on that. What is that?" all you hear is a countdown. Well, it's a good idea, but that's just my guess. They're counting down to a new format, or something considerably more spectacular. Consider if that is what they're doing-a publicity stunt. And then at the end of their countdown, something really horrible happens, like a gigantic California earthquake, right at the very end of their countdown. How would they ever, ever, ever explain that? Wonder if they thought of that possibility. First-time caller line, you're on the air.
+All right, sir. Thank you. A hundred, yeah, and then some. I think that's what it is. I too have heard this. The countdown going on on 940. Well, I think it's probably a publicity stunt and a good one, because it gets everybody saying, "What's that? 940? It's 940 on that. What is that?" all you hear is a countdown. Well, it's a good idea, but that's just my guess. They're counting down to a new format, or something considerably more spectacular. Consider if that is what they're doing-a publicity stunt. And then at the end of their countdown, something really horrible happens, like a gigantic California earthquake, right at the very end of their countdown. How would they ever, ever, ever explain that? Wonder if they thought of that possibility. First-time caller line, you're on the air.
 
 [00:29:14] Caller 6 (Les):  
 Yeah, hi, Art. Hello. Yeah, this is Les from St. Paul. How you doing?
@@ -607,7 +607,7 @@ I
 Said, I just heard it at the twelve o'clock hour, and I hadn't heard nothing of it since.
 
 [00:44:22] Art Bell:  
-All right, we'll see if we can get confirmation. Anybody else hear that? Asteroids, some sort of collision, new orbits, new trajectories. oh. Anybody else hear anything? A rock slash mudslide has closed totally westbound Interstate eighty near the California Nevada border. Westbound Sacramento bound I eighty is totally closed. One lane of the eastbound roadway is closed. One eastbound lane remains open. Caltrans officials at the site, one and a half miles east of the Nevada state line in Nevada, say mud rocks and trees are covering both westbound lanes. Boy, it's getting bad. For a distance of about a half mile, there's also two feet of water on the roadway. Caltrans workers are assisting the Nevada Department of Transportation. The cleanup estimated will take five to seven hours to complete. Estimated reopening for westbound I-80 is early tomorrow morning, sometime. And Joyce faxing from I don't know where. Somebody called earlier and said, " Why, Art, can we only have one wife? When even many of the religious icons of our past, closer to the time Christ walked on Earth, had more than one wife? So why is there a rule today saying we can only have one?" Joyce simply wrote, " Ask Ramona, why." That's all right. And this, Art, on plural marriage, about a third of Earth's believers accept it. Muslims, for example, as ordained of God, as did the patriarchs of the Old Testament, under the limitations of the First Amendment of the Bill of Rights, prohibiting Congress from interfering with the free exercise of religion, and the Fourteenth Amendment prohibiting states likewise, the recent Freedom of Religious Act bigamy laws are void. Well, you know, since this has been broached, I think that this person is probably right. It is probably not constitutional to limit a person to one wife, and I, or ladies, a two for that matter, one husband. I'm trying to think of why it is legal or constitutional to do that, and I don't have a ready answer. Didn't then for the caller, and don't now. First-time caller line, you're on the air.
+All right, we'll see if we can get confirmation. Anybody else hear that? Asteroids, some sort of collision, new orbits, new trajectories. oh. Anybody else hear anything? A rock slash mudslide has closed totally westbound Interstate eighty near the California Nevada border. Westbound Sacramento bound I eighty is totally closed. One lane of the eastbound roadway is closed. One eastbound lane remains open. Caltrans officials at the site, one and a half miles east of the Nevada state line in Nevada, say mud rocks and trees are covering both westbound lanes. Boy, it's getting bad. For a distance of about a half mile, there's also two feet of water on the roadway. Caltrans workers are assisting the Nevada Department of Transportation. The cleanup estimated will take five to seven hours to complete. Estimated reopening for westbound I-80 is early tomorrow morning, sometime. And Joyce faxing from I don't know where. Somebody called earlier and said, "Why, Art, can we only have one wife? When even many of the religious icons of our past, closer to the time Christ walked on Earth, had more than one wife? So why is there a rule today saying we can only have one?" Joyce simply wrote, "Ask Ramona, why." That's all right. And this, Art, on plural marriage, about a third of Earth's believers accept it. Muslims, for example, as ordained of God, as did the patriarchs of the Old Testament, under the limitations of the First Amendment of the Bill of Rights, prohibiting Congress from interfering with the free exercise of religion, and the Fourteenth Amendment prohibiting states likewise, the recent Freedom of Religious Act bigamy laws are void. Well, you know, since this has been broached, I think that this person is probably right. It is probably not constitutional to limit a person to one wife, and I, or ladies, a two for that matter, one husband. I'm trying to think of why it is legal or constitutional to do that, and I don't have a ready answer. Didn't then for the caller, and don't now. First-time caller line, you're on the air.
 
 [00:47:23] Caller 11 (Robert):  
 Hi, Art. I'm Robert. Listening to you on KOH in Fairfield, California.
@@ -871,7 +871,7 @@ I have an answer for you about how the polygamy law can be constitutional.
 How?
 
 [00:58:52] Caller 15 (Michael):  
-Well, the Supreme Court interprets these issues. And suppose that you and I belong to a religion, and this religion insisted that we consume pounds of cocaine. We'd say, " Oh, it's our religious right to consume all of this cocaine." The Supreme Court applies a rule called the specific intent rule. They look at a law and they say, " Is the specific intent of this law to abridge abridge your religious freedom?" In the case, there was a case in Florida called the Smith case. County specifically made a law that you could not murder chickens as part of these religious ceremonies. The Supreme Court said that law is unconstitutional because the specific intent of the law was to prohibit this religious behavior. But in other laws, say the law against drugs in general, that that law is not unconstitutional with
+Well, the Supreme Court interprets these issues. And suppose that you and I belong to a religion, and this religion insisted that we consume pounds of cocaine. We'd say, "Oh, it's our religious right to consume all of this cocaine." The Supreme Court applies a rule called the specific intent rule. They look at a law and they say, "Is the specific intent of this law to abridge abridge your religious freedom?" In the case, there was a case in Florida called the Smith case. County specifically made a law that you could not murder chickens as part of these religious ceremonies. The Supreme Court said that law is unconstitutional because the specific intent of the law was to prohibit this religious behavior. But in other laws, say the law against drugs in general, that that law is not unconstitutional with
 
 [01:00:00] Art Bell:  
 Wait a minute. Let's just remove the entire religious argument from this for a second, and say that a man wants to have two wives. For him, that's happiness. That's what he wants. Why, under the general tenets of freedom covered by many portions of the Bill of Rights, doesn't he have the right, or shouldn't he have the right to have several wives?
@@ -988,7 +988,7 @@ Know you're not goading him, but he sounded so pathetic last night when you told
 That was recorded. Yes.
 
 [01:05:26] Caller 16:  
-Okay. So when you said, " Well, this could be a real obituary for you," it
+Okay. So when you said, "Well, this could be a real obituary for you," it
 
 [01:05:31] Art Bell:  
 Could be. It could be. But but look here. Look here. Look. Here's how to think of this. All right. I've reasoned it through. And you think
@@ -1027,7 +1027,7 @@ Ma'am, maybe he will. I mean, what if? Look, I I tend not to look down my nose o
 Right.
 
 [01:06:50] Art Bell:  
-That's his thing, and I I think he should be commended for it. Same thing with Madman. You never know. What if Madman opens a portal to somewhere else? Huh? Then what will you be saying? Then you'll be saying, " What a genius!"
+That's his thing, and I I think he should be commended for it. Same thing with Madman. You never know. What if Madman opens a portal to somewhere else? Huh? Then what will you be saying? Then you'll be saying, "What a genius!"
 
 [01:07:07] Caller 16:  
 But you know, we'll never know if he vaporizes where he
@@ -1447,7 +1447,7 @@ Yeah, I think they've lost their minds back
 There. It's crazy.
 
 [01:19:04] Art Bell:  
-All right, thank you. Right, what happens is the government juggernaut gets going in a certain direction, and they don't know how to turn around. With regard to the drug war, they don't know how to change what they've already said. They can't say marijuana is a dangerous, terrible drug on the one hand, and show frying pan with drug your brain on drugs and all the rest of it, and claim for this amount of time how awful it is, and then go in any other direction without appearing to be hypocritical. So anything that would pop along like Arizona and California's voter initiatives, well, they would have to claim that people were just crazy, didn't know what they were doing, asleep at the switch. The caller said, " Arrogant, B.S. Maybe they were asleep at the switch when they elected the people that are back there issuing this crap." Think about that, guys. East of the Rockies, you're on the air.
+All right, thank you. Right, what happens is the government juggernaut gets going in a certain direction, and they don't know how to turn around. With regard to the drug war, they don't know how to change what they've already said. They can't say marijuana is a dangerous, terrible drug on the one hand, and show frying pan with drug your brain on drugs and all the rest of it, and claim for this amount of time how awful it is, and then go in any other direction without appearing to be hypocritical. So anything that would pop along like Arizona and California's voter initiatives, well, they would have to claim that people were just crazy, didn't know what they were doing, asleep at the switch. The caller said, "Arrogant, B.S. Maybe they were asleep at the switch when they elected the people that are back there issuing this crap." Think about that, guys. East of the Rockies, you're on the air.
 
 [01:20:06] Caller 23 (Dave):  
 Oh, hello, Art. Hello. Spooked me. I'm not used to people to like you actually answering.
@@ -2173,7 +2173,7 @@ Yes.
 And they had the reason that law came into effect in the United States was because of the Mormons. Back in the 1800s, when they first started up, they were taking multiple wives, and until that time, there was nobody
 
 [01:40:54] Art Bell:  
-Seems to really have it straight because some other guy called and said, " No, it's banks."
+Seems to really have it straight because some other guy called and said, "No, it's banks."
 
 [01:40:59] Caller 32 (Frank):  
 Nah. It was the reason it came into effect was because they wanted to have some kind of a legal hold over the Mormons, and that's when it first came into effect in the United States.
@@ -3132,13 +3132,13 @@ Yeah, we won't have to strain to hear you. Anyhow, I since I haven't been able t
 Oh yes.
 
 [02:08:50] Caller 42:  
-Well, I figured out that there's no way that it can be unconstitutional, because then they would have to say, " Well, this is a good religion or a bad religion."
+Well, I figured out that there's no way that it can be unconstitutional, because then they would have to say, "Well, this is a good religion or a bad religion."
 
 [02:09:00] Art Bell:  
 Ah,
 
 [02:09:00] Caller 42:  
-There's no way they can do that because there's 600 and some Protestant religions in the United States alone. So if they were to say, " Well, this is a good one," then that means the other 599 are bad, and they're not going to put up with that. So you know, they can't all be right. I'm certain of that. Don't know which one is right. Don't even know if the Mormons are right. But here's the bottom line: Look at how many mistresses it put out of work. Right there.
+There's no way they can do that because there's 600 and some Protestant religions in the United States alone. So if they were to say, "Well, this is a good one," then that means the other 599 are bad, and they're not going to put up with that. So you know, they can't all be right. I'm certain of that. Don't know which one is right. Don't even know if the Mormons are right. But here's the bottom line: Look at how many mistresses it put out of work. Right there.
 
 [02:09:30] Art Bell:  
 It would end the mistress thing,
@@ -3909,7 +3909,7 @@ It's mostly just common everyday occurrences.
 Nothing, nothing really spectacular.
 
 [02:32:29] Caller 49 (Chris):  
-Nothing spectacular, except that a couple times I had, like, I had a dream that a friend of mine and I were in a, we showed up at a place together, and when I woke up that morning, I told him about it, and I said, " Remember, I told you about this."
+Nothing spectacular, except that a couple times I had, like, I had a dream that a friend of mine and I were in a, we showed up at a place together, and when I woke up that morning, I told him about it, and I said, "Remember, I told you about this."
 
 [02:32:47] Art Bell:  
 Yeah.
@@ -3960,7 +3960,7 @@ And she was supposed to come in July fourth, and I was kind of paranoid about it
 Ah.
 
 [02:34:17] Caller 50 (John):  
-And I was teasing her. I says, " Well, yeah, I've been listening to this guy named Mark Bell, and he had this guy predict a big earthquake here." She got real scared. She didn't want to fly up, so I I kind of had to tone it down a little bit and tell her. Well, you know, if I recall correctly, though, that guy did predict that a ninety-five percent accuracy.
+And I was teasing her. I says, "Well, yeah, I've been listening to this guy named Mark Bell, and he had this guy predict a big earthquake here." She got real scared. She didn't want to fly up, so I I kind of had to tone it down a little bit and tell her. Well, you know, if I recall correctly, though, that guy did predict that a ninety-five percent accuracy.
 
 [02:34:41] Art Bell:  
 Huh.

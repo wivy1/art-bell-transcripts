@@ -449,7 +449,7 @@ Yeah, I got a comment and a question for you on the situation up in New Jersey. 
 Well, then maybe she could have saved her own life.
 
 [00:53:21] Caller 7 (Bob):  
-Yeah, I read. I don't know if you've seen it before. There's an essay that came out about two or three years ago called " A Nation of Cowards," and it's the most eloquent thing I've read since Thomas Paine or Jefferson. The guy postulates that the reason society is degenerated to the point it has now-how
+Yeah, I read. I don't know if you've seen it before. There's an essay that came out about two or three years ago called "A Nation of Cowards," and it's the most eloquent thing I've read since Thomas Paine or Jefferson. The guy postulates that the reason society is degenerated to the point it has now-how
 
 [00:53:37] Art Bell:  
 Can you possibly, though, possibly suggest that her not having a gun blowed the seventeen-year-old away would be an act of cowardice?
@@ -710,7 +710,7 @@ Well, let me tell you something. I think there is a Charlie Conservative. His na
 Do you consider yourself the anti-Rush?
 
 [01:04:05] Caller 11 (Charlie):  
-I think I think so. I think in a way, I think in a way that that's absolutely correct. And I think, unfortunately, and here's how I'm different from most liberals. I think liberals, unfortunately, are the Michael Dukakis, George McGovern type who'll lay back and get pounded in the face by Republicans, and then say, " Oh, isn't that sweet?" Now, I don't think Republicans only understand one thing. They only understand being nasty and mean, and that's where Bill Clinton differs. He's a he's a.
+I think I think so. I think in a way, I think in a way that that's absolutely correct. And I think, unfortunately, and here's how I'm different from most liberals. I think liberals, unfortunately, are the Michael Dukakis, George McGovern type who'll lay back and get pounded in the face by Republicans, and then say, "Oh, isn't that sweet?" Now, I don't think Republicans only understand one thing. They only understand being nasty and mean, and that's where Bill Clinton differs. He's a he's a.
 
 [01:04:31] Art Bell:  
 Gee, Charlie, I thought you were going to say political power only grows from the barrel of a gun.
@@ -725,7 +725,7 @@ How do you register a bomb?
 Well, the Clinton administration was thinking of putting a specific chemical, different chemicals in bombs that would indicate where they came from, where they exploded, which I happen to agree with.
 
 [01:05:33] Art Bell:  
-Well, fine, but I mean, how do you actually register a bomb? Beyond that, I mean, do you carry this big bomb down into the police station and say, " Hi there, I'm here to register my bomb"? I don't recommend it.
+Well, fine, but I mean, how do you actually register a bomb? Beyond that, I mean, do you carry this big bomb down into the police station and say, "Hi there, I'm here to register my bomb"? I don't recommend it.
 
 [01:05:43] Caller 11 (Charlie):  
 No, but where they they can find out where the bomb was was bought at and who bought them, and then all you have to do is find out who look at the records. Come on, Charlie. Here's the thing.
@@ -1144,7 +1144,7 @@ It's somewhere on my list, but I can't disclose where.
 All right. Have a nice night, sir.
 
 [01:38:27] Art Bell:  
-Yeah, you too. See you later. Pataki's in a big fight in New York. You know, he wants the death penalty for this alleged cop killer, and the DA there, an elected DA, is saying that he doesn't think it is a deterrent. He's anti-death penalty. Pataki saying, " Well, I'll remove you." Remember, this is an elected DA. DA saying, " Fine, go ahead, try it. I'll sue you." That's where that one sits. First-time caller line. You're on the air. Hello. Whoa.
+Yeah, you too. See you later. Pataki's in a big fight in New York. You know, he wants the death penalty for this alleged cop killer, and the DA there, an elected DA, is saying that he doesn't think it is a deterrent. He's anti-death penalty. Pataki saying, "Well, I'll remove you." Remember, this is an elected DA. DA saying, "Fine, go ahead, try it. I'll sue you." That's where that one sits. First-time caller line. You're on the air. Hello. Whoa.
 
 [01:39:00] Caller 19 (Mike):  
 Hello. Is this Art Bell?
@@ -1718,7 +1718,7 @@ I'm sure you're correct. Thank you very much, Amy.
 Sure.
 
 [02:01:57] Art Bell:  
-See you later. Little little little Comet is presently behind the washing machine. Art, what if David Koresh had simply surrendered and gone to jail? When you think about it, Waco coincides with the beginning of the quickening, yes, things have been quickening for years, but that day is when the madness really began. Think about it: would the Republican Revolution ever have happened? Would the Oklahoma bombing ever have happened? What if? Josh and Auburn. A lot of people are seeing the comet, and I'm not, and it's really bugging me. I'm going out after the show, and I'm going to try again. Here's another one. Aren't I finally found the comet? Here is my explanation. It's in nearly a straight line with the two bottom stars of the Big Dipper. Dipper's Dipper. About one quarter of the sky toward the horizon to the east is a very bright star. Hold your hand out at arm's length, make a fist. Just past the bottom of your fist is going to be the comet. I use binoculars, and I think I can make out the beginning of a tail. Has anyone else seen this, Mike in Olympia? What art? What if someone wrote a book about Charlie? Would it be called " Charlie is a Little Skinny Idiot"? Ha ha ha! That's Ed in Portland, east of the Rockies. You're on the air.
+See you later. Little little little Comet is presently behind the washing machine. Art, what if David Koresh had simply surrendered and gone to jail? When you think about it, Waco coincides with the beginning of the quickening, yes, things have been quickening for years, but that day is when the madness really began. Think about it: would the Republican Revolution ever have happened? Would the Oklahoma bombing ever have happened? What if? Josh and Auburn. A lot of people are seeing the comet, and I'm not, and it's really bugging me. I'm going out after the show, and I'm going to try again. Here's another one. Aren't I finally found the comet? Here is my explanation. It's in nearly a straight line with the two bottom stars of the Big Dipper. Dipper's Dipper. About one quarter of the sky toward the horizon to the east is a very bright star. Hold your hand out at arm's length, make a fist. Just past the bottom of your fist is going to be the comet. I use binoculars, and I think I can make out the beginning of a tail. Has anyone else seen this, Mike in Olympia? What art? What if someone wrote a book about Charlie? Would it be called "Charlie is a Little Skinny Idiot"? Ha ha ha! That's Ed in Portland, east of the Rockies. You're on the air.
 
 [02:03:28] Caller 28 (Keith):  
 Yeah, Art. This is Keith, and I drive between St. Louis, Kansas City.
@@ -2462,7 +2462,7 @@ Oh, by the way, I thought you should have named your cat Woman.
 No.
 
 [02:30:50] Caller 36 (Chris):  
-So you could run around the house saying " Come here, Woman," without getting in trouble.
+So you could run around the house saying "Come here, Woman," without getting in trouble.
 
 [02:30:54] Art Bell:  
 Goodbye, sir.
@@ -2618,7 +2618,7 @@ I mean, but you have to read them.
 Isn't that amazing?
 
 [02:33:36] Caller 38:  
-Well, yeah. I kept thinking about that. I said, " How do you do that?"
+Well, yeah. I kept thinking about that. I said, "How do you do that?"
 
 [02:33:39] Art Bell:  
 Well, he doesn't. The wizards of the wizards of Oregon do that.
@@ -2636,7 +2636,7 @@ Well, my understanding was the pilots get to choose their flight path.
 Yeah.
 
 [02:34:14] Caller 38:  
-Can you imagine that? I was imagining like pilots, you know, like cutting each other off and not using their blinkers and shaking their fists at each other and go, " I was here first," and just like traffic on the ground.
+Can you imagine that? I was imagining like pilots, you know, like cutting each other off and not using their blinkers and shaking their fists at each other and go, "I was here first," and just like traffic on the ground.
 
 [02:34:24] Art Bell:  
 Yeah.
@@ -2663,7 +2663,7 @@ Remember that?
 Yeah.
 
 [02:34:47] Art Bell:  
-Well, somebody has just sent me another fax from San Jose. Call calling says my my callers are scientific ding dongs. He said, " Look, the jerk who asked why airplanes weren't made out of the same material as black boxes, which always seem to survive an airplane crash, what this guy doesn't realize is there's a little guy inside the box writing everything down, and he never lives through the crash."
+Well, somebody has just sent me another fax from San Jose. Call calling says my my callers are scientific ding dongs. He said, "Look, the jerk who asked why airplanes weren't made out of the same material as black boxes, which always seem to survive an airplane crash, what this guy doesn't realize is there's a little guy inside the box writing everything down, and he never lives through the crash."
 
 [02:35:15] Caller 38:  
 Well, he's a scientific ding dong. That's about as good as my Select-A-Tenna idea.
@@ -2995,7 +2995,7 @@ Actually, we we were first able to spot it just by looking at it, and then I do 
 Could you see the tail?
 
 [02:46:06] Caller 42:  
-Yes. And though you'll have to, my seven-year-old goes, " Oh, come on, Dad, can we go back and play Nintendo?" And I go, " Well, you know." He goes, " We can. We can see this next year, yeah." He doesn't seem to understand that this is like a one in one thousand year event, right?
+Yes. And though you'll have to, my seven-year-old goes, "Oh, come on, Dad, can we go back and play Nintendo?" And I go, "Well, you know." He goes, "We can. We can see this next year, yeah." He doesn't seem to understand that this is like a one in one thousand year event, right?
 
 [02:46:22] Art Bell:  
 Well, they say there has been nothing brighter since the sixteen hundreds, I believe.

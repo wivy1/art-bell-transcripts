@@ -311,7 +311,7 @@ Oh yes, it's actually fairly well known. It made national news. This was back in
 I see.
 
 [00:42:01] Brian Shock:  
-And he and his deputies entered the facility and quite literally said, " Give us the head of Dora Kent." He went to autopsy her to determine. He said, " If she was frozen before she was actually legally dead, could that determination have been made?"
+And he and his deputies entered the facility and quite literally said, "Give us the head of Dora Kent." He went to autopsy her to determine. He said, "If she was frozen before she was actually legally dead, could that determination have been made?"
 
 [00:42:17] Art Bell:  
 That's a good question. With the head,
@@ -335,7 +335,7 @@ We've had a great time in Arizona. This is a wonderful place to live. The climat
 Helpful. All right, this is fascinating. All right, stand by, Brian. Brian Shock is my guest from the Alcor Life Extension Foundation. We're going to take a break for news, and we'll be right back.
 
 [00:45:32] Art Bell:  
-Good morning, my guest. My guest is Brian Shock. He's from the Alcor Life Extension Foundation in Arizona. You know what they do? They cryonically freeze people who have died in hopes of bringing them back later. They take them down to minus 320 degrees Fahrenheit. That's really, really cold. And there is more synchronicity on this night. I was just talking to Keith Roland, my webmaster, and we'll find out, by the way, if Brian has a, if Alcor has a website, and if so, we'll get a link up for you here in a moment. But it seems that ABC, as their nightly movie, ran something called " Late for Dinner" about a couple of people who were cryonically frozen, then, of course, accidentally somehow were reanimated 29 years later. That's fairly synchronous, I would say, wouldn't you? We'll get back to Brian Shock and more about the Alcor Life Extension Foundation and your questions coming up shortly.
+Good morning, my guest. My guest is Brian Shock. He's from the Alcor Life Extension Foundation in Arizona. You know what they do? They cryonically freeze people who have died in hopes of bringing them back later. They take them down to minus 320 degrees Fahrenheit. That's really, really cold. And there is more synchronicity on this night. I was just talking to Keith Roland, my webmaster, and we'll find out, by the way, if Brian has a, if Alcor has a website, and if so, we'll get a link up for you here in a moment. But it seems that ABC, as their nightly movie, ran something called "Late for Dinner" about a couple of people who were cryonically frozen, then, of course, accidentally somehow were reanimated 29 years later. That's fairly synchronous, I would say, wouldn't you? We'll get back to Brian Shock and more about the Alcor Life Extension Foundation and your questions coming up shortly.
 
 [00:48:22] Art Bell:  
 Back now to Brian Shock in Arizona, which is where Alcor Life Extension Foundation is located. Brian, do the people at your is it a company or is it a non profit kind of organization?
@@ -956,7 +956,7 @@ But then again, two years ago we couldn't clone people, ma'am.
 That's true. Thank you very much.
 
 [01:38:01] Art Bell:  
-You're welcome. That really has to be the answer. And five years ago, people would have been all over your case, Brian, saying it's ridiculous, it's not possible. But I think people have already had so much future shock that today you're finding people more and more hesitant to say it's not going to be possible. I think more today you would find people saying, " Well, yeah, maybe." Do you find that?
+You're welcome. That really has to be the answer. And five years ago, people would have been all over your case, Brian, saying it's ridiculous, it's not possible. But I think people have already had so much future shock that today you're finding people more and more hesitant to say it's not going to be possible. I think more today you would find people saying, "Well, yeah, maybe." Do you find that?
 
 [01:38:30] Brian Shock:  
 I really do. We really had sort of a jump in interest once the cloning of the sheep was announced.
@@ -1100,7 +1100,7 @@ Well, it's all pretty much there in the article. A-1110. I can mention the man's
 Right.
 
 [01:45:15] Brian Shock:  
-He was a longtime member, a longtime cryonist, as a matter of fact, back from the 1970s, I believe. And Mr. Kurt had cancer, and it actually came up on us quite rapidly. Most of the time, when a person is dying, we do have some sort of lead time on this. With Mr. Kurt, it was actually a matter of days. His cancer was working quite rapidly, and I got the call, and I reported it to our cryo transport manager, and she took it from there. Actually, went out to scout the area to see if we could get some cooperation from the hospital and other personnel. And everything went fairly well that way. And when she went back out for the actual suspension, it seemed to go fairly well. We were not too displeased with it. That actually was sort of a last minute thing as well. After she scouted the area, she came back, and then one morning, very early, we got a call saying that from the man's wife, saying, " Well, the doctor's only given him an hour to live," or something like that. And so we put our personnel on a plane and sent them right out there.
+He was a longtime member, a longtime cryonist, as a matter of fact, back from the 1970s, I believe. And Mr. Kurt had cancer, and it actually came up on us quite rapidly. Most of the time, when a person is dying, we do have some sort of lead time on this. With Mr. Kurt, it was actually a matter of days. His cancer was working quite rapidly, and I got the call, and I reported it to our cryo transport manager, and she took it from there. Actually, went out to scout the area to see if we could get some cooperation from the hospital and other personnel. And everything went fairly well that way. And when she went back out for the actual suspension, it seemed to go fairly well. We were not too displeased with it. That actually was sort of a last minute thing as well. After she scouted the area, she came back, and then one morning, very early, we got a call saying that from the man's wife, saying, "Well, the doctor's only given him an hour to live," or something like that. And so we put our personnel on a plane and sent them right out there.
 
 [01:46:27] Art Bell:  
 Sure. You began. When was your when was patient one for you?
@@ -1112,13 +1112,13 @@ For me, or for Alcor?
 I'm sorry, for Alcor.
 
 [01:46:38] Brian Shock:  
-For Alcor. Well, it's kind of an interesting story. Alcor was started really for one patient, for one person, and that person's name was Fred Chamberlain Jr. Colonel Fred Chamberlain Jr. In fact, he was the father of one of our founders, Fred Chamberlain III. Fred and his wife Linda started Alcor back in 1972, and the reason they did that was because Fred had promised his father a good cryonic suspension. Fred had been an enthusiast on this for many years, and his father was quite ill; had had a stroke, I believe, at the time. And he said, " Well, Dad, I'm going to get you frozen." And his father said, " Thank you so much. I really appreciate that." And they had an understanding. Well, Fred looked at the Fred the Third looked at the other organizations at the time, and what he found really disappointed him. These were the very early days, and people really didn't know how to go about this. And his concern was that they couldn't necessarily get to a patient quickly enough.
+For Alcor. Well, it's kind of an interesting story. Alcor was started really for one patient, for one person, and that person's name was Fred Chamberlain Jr. Colonel Fred Chamberlain Jr. In fact, he was the father of one of our founders, Fred Chamberlain III. Fred and his wife Linda started Alcor back in 1972, and the reason they did that was because Fred had promised his father a good cryonic suspension. Fred had been an enthusiast on this for many years, and his father was quite ill; had had a stroke, I believe, at the time. And he said, "Well, Dad, I'm going to get you frozen." And his father said, "Thank you so much. I really appreciate that." And they had an understanding. Well, Fred looked at the Fred the Third looked at the other organizations at the time, and what he found really disappointed him. These were the very early days, and people really didn't know how to go about this. And his concern was that they couldn't necessarily get to a patient quickly enough.
 
 [01:47:41] Art Bell:  
 Sure.
 
 [01:47:42] Brian Shock:  
-So he said, " What could we do? We couldn't just take this chance away from my father. We had to do something." So they started their own organization. It's really amazing that that they would do that, and it really speaks well for their dedication. However, Fred's father hung on until about 1976, and they suspended him then. And it was probably one of the better suspensions done up to that time.
+So he said, "What could we do? We couldn't just take this chance away from my father. We had to do something." So they started their own organization. It's really amazing that that they would do that, and it really speaks well for their dedication. However, Fred's father hung on until about 1976, and they suspended him then. And it was probably one of the better suspensions done up to that time.
 
 [01:48:11] Art Bell:  
 All right. Next question.
@@ -1142,7 +1142,7 @@ Most definitely. Not all those were early cases either. We allow our members to 
 Sure.
 
 [01:49:56] Brian Shock:  
-So they would not consider that. They would say, " Don't continue with my suspension."
+So they would not consider that. They would say, "Don't continue with my suspension."
 
 [01:50:01] Art Bell:  
 So, so you would. Well, we'll have to pick this up after the bottom of the hour. Stay right there. Brian Shock is my guest, and we are discussing something that has always fascinated me: cryogenics, suspension for the future, time travel.
@@ -1151,7 +1151,7 @@ So, so you would. Well, we'll have to pick this up after the bottom of the hour.
 My guest is Brian Shock. He's from the Alcor Life Extension Foundation. Really, it's time travel in a way. They freeze you. They freeze you after clinical death. Personally, my own feeling is that a person would have a much much better chance to be frozen just prior to clinical death, and I'm sure Brian shares that view with me. But the laws presently do not allow it. But you know something, the laws are in the process of being changed, and if physician-assisted suicide is finally ruled to be legal, and by the way, I'm a libertarian in that sense, and I firmly believe that you have a, you should have a choice, the right to make that choice for yourself. Well, then I think there would be a pretty good chance if you were still in some form of animation, even close to death, and frozen. That's my own personal view. I will get back to Brian and your questions in a moment.
 
 [01:53:40] Art Bell:  
-Back now to Brian Shock. Brian, a lot of people want to talk to you here and have questions. I've got a matter of fact, I've got a fact from a pastor here of all things, a pastor who says, " Art, great show tonight." I find the subject of great interest. It really makes one wonder at what stage death really occurs, and at what stage, if any, the spirit leaves the body of someone who has been frozen? Back in the early 1970s, there was a series named Night Gallery. They had one episode in which the spirit of someone who had been frozen wanted no longer to be frozen because it prevented him from passing over, and what he was now experiencing was more of a hell than anything else. Really makes one think. Then there was a study back in the early 1900s. Brian, I have talked about it on the air from time to time. A doctor did it, and what he did was at the exact moment of death, he measured the weight of the body, and he did this as an actual clinical study, and he discovered there was actually three quarters of an ounce of weight loss at the instant of death. Now this was a clinical study, not just of somebody messing around, and they did it again and again. They were unable to document any of it in animals, only in human beings. Three quarters of an ounce gone at the instant of death.
+Back now to Brian Shock. Brian, a lot of people want to talk to you here and have questions. I've got a matter of fact, I've got a fact from a pastor here of all things, a pastor who says, "Art, great show tonight." I find the subject of great interest. It really makes one wonder at what stage death really occurs, and at what stage, if any, the spirit leaves the body of someone who has been frozen? Back in the early 1970s, there was a series named Night Gallery. They had one episode in which the spirit of someone who had been frozen wanted no longer to be frozen because it prevented him from passing over, and what he was now experiencing was more of a hell than anything else. Really makes one think. Then there was a study back in the early 1900s. Brian, I have talked about it on the air from time to time. A doctor did it, and what he did was at the exact moment of death, he measured the weight of the body, and he did this as an actual clinical study, and he discovered there was actually three quarters of an ounce of weight loss at the instant of death. Now this was a clinical study, not just of somebody messing around, and they did it again and again. They were unable to document any of it in animals, only in human beings. Three quarters of an ounce gone at the instant of death.
 
 [01:55:20] Brian Shock:  
 Well, that's I've heard about that, and I've always thought it was interesting because my understanding was that that a soul, whatever it might be, was a non-physical thing, a non-physical entity.
@@ -1562,7 +1562,7 @@ Sir, we talk many nights about UFOs, but we are not talking about UFOs tonight.
 All right. Well, you talked about cryogenics. All right, but cryogenics. I don't. I in that field, I think that that it's. I think it's something that we shouldn't be messing with. Why? Because it's not. Yes. It's not something that that that we really understand enough about.
 
 [02:18:04] Art Bell:  
-Well, there's lots of things we mess with that we don't understand. That's how we make progress. I mean, would you have been sitting there when Alexander Graham Bell was about to try and do heresy of sending voice over wire? And would you have been saying, " Now, Alexander, you've got to stop that. We don't understand about these kinds of things, and you don't want to send a voice over a wire."
+Well, there's lots of things we mess with that we don't understand. That's how we make progress. I mean, would you have been sitting there when Alexander Graham Bell was about to try and do heresy of sending voice over wire? And would you have been saying, "Now, Alexander, you've got to stop that. We don't understand about these kinds of things, and you don't want to send a voice over a wire."
 
 [02:18:33] Caller 13 (Ernie):  
 We're not talking about an invention here, though.
@@ -1901,7 +1901,7 @@ All right.
 I just got a quick comment that lady that called just before the top of the hour and said, you know, what would be the purpose, or why would people even want to wake somebody up a hundred years from now, and it just made me think that, you know, if we had somebody from a hundred or two hundred years ago that we could wake up, geez, we'd be putting everything we could into doing that. I think it'd be real interesting to have somebody from a couple of hundred years ago that, you know, you'd be interviewing some night.
 
 [02:38:35] Art Bell:  
-Yeah, they'd probably wake up, take good look around, say, " What the hell's matter with you people?"
+Yeah, they'd probably wake up, take good look around, say, "What the hell's matter with you people?"
 
 [02:38:39] Caller 19 (Dave):  
 Yeah, that's probably true.
@@ -1958,7 +1958,7 @@ Well, I don't know how the future might tax them. Currently, these people are le
 Well, but what if in some future generation the tax rate rises up to 90 percent for people with that kind of money? Then truly, they'll be taxed to death.
 
 [02:42:46] Brian Shock:  
-That's possible. One never knows. I mean, someone once suggested, " Well, you know, a lot of people pay for this through life insurance, and if these people ever come back, maybe the life insurance company will come to them and say, ' Hey, wait a minute, we want our money back.'"
+That's possible. One never knows. I mean, someone once suggested, "Well, you know, a lot of people pay for this through life insurance, and if these people ever come back, maybe the life insurance company will come to them and say, ' Hey, wait a minute, we want our money back.'"
 
 [02:43:05] Art Bell:  
 Oh God, I hadn't thought of that. That's right. If they're back, they didn't die. Therefore, they're not really do the life insurance.

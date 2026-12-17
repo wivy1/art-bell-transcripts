@@ -23,7 +23,7 @@ Well, we've got a lot of ground to cover, don't we?
 We have some important items to cover yet.
 
 [00:08:20] Art Bell:  
-But before we get to them, painful as it might be for those who have heard you many times and know what remote viewing is, I've been doing a number of programs recently, open line segments. People will call up and say, " Art, please, what is remote viewing?" So, painful as it may be to hear it again for some, many new affiliates and people have no idea what remote viewing is. So, Ed, a brief history.
+But before we get to them, painful as it might be for those who have heard you many times and know what remote viewing is, I've been doing a number of programs recently, open line segments. People will call up and say, "Art, please, what is remote viewing?" So, painful as it may be to hear it again for some, many new affiliates and people have no idea what remote viewing is. So, Ed, a brief history.
 
 [00:08:50] Ed Dames:  
 Rather than a brief history, I think I'll start out with sort of a definition.
@@ -101,7 +101,7 @@ That that's correct, and we have to qualify, of course, what we mean by flight 8
 But that assignment of the target-that's the one part I've never quite understood. In other words, Ed Dames assigns a random number, which means a certain target.
 
 [00:17:31] Ed Dames:  
-Let me put it this way: let's let's not talk about the target reference number. One could as easily say, " Ready, set, go." Oh. If in your in your conscious mind, if your intent was turned toward a specific target-a person, a place, a thing, or an event, or a problem set-your unconscious is automatically grabbing that book in the Akashic Records library or the Matrix, as we say in my business, in the collective unconscious. think of it as a big database.
+Let me put it this way: let's let's not talk about the target reference number. One could as easily say, "Ready, set, go." Oh. If in your in your conscious mind, if your intent was turned toward a specific target-a person, a place, a thing, or an event, or a problem set-your unconscious is automatically grabbing that book in the Akashic Records library or the Matrix, as we say in my business, in the collective unconscious. think of it as a big database.
 
 [00:18:01] Art Bell:  
 All right, hold it right there, Ed. We'll be right back to you. Bottom of the hour already. Ed Dames is my guest. It's going to be an interesting night.
@@ -149,7 +149,7 @@ It goes up, but you know what happens? An interesting thing happens. There, ther
 You've got to know where. How do you do that? How do you find out where?
 
 [00:24:33] Ed Dames:  
-We we there again. There is actually a division of labor that's agreed upon at the unconscious level. Two remote viewers will produce information. Let's go back to the hostage example. on the outside of a building. Two remote viewers will describe the interior of the building. Two others might go, and this is done spontaneously. Will describe the geographical terrain, or I can simply retask, refocus the targeting, and use wherever the viewer's original technical remote viewing probe took off from. I can use that as a leverage point and say, " What's over here? What's over here?" Using very specific movement exercises. I know this is complicated, but it's a complex tool. It can be very simple, as simple as learning how to how to do a multiplication problem, or it can be advanced to solving a very advanced differential equation. It's all mathematics, but it starts simple and it can become very complex. But those the tools that we have at our disposal as technical remote viewers, as experienced remote viewers, can indeed solve very complex problems. Some are easy. For instance, this metal sphere that was found in Texas the other day.
+We we there again. There is actually a division of labor that's agreed upon at the unconscious level. Two remote viewers will produce information. Let's go back to the hostage example. on the outside of a building. Two remote viewers will describe the interior of the building. Two others might go, and this is done spontaneously. Will describe the geographical terrain, or I can simply retask, refocus the targeting, and use wherever the viewer's original technical remote viewing probe took off from. I can use that as a leverage point and say, "What's over here? What's over here?" Using very specific movement exercises. I know this is complicated, but it's a complex tool. It can be very simple, as simple as learning how to how to do a multiplication problem, or it can be advanced to solving a very advanced differential equation. It's all mathematics, but it starts simple and it can become very complex. But those the tools that we have at our disposal as technical remote viewers, as experienced remote viewers, can indeed solve very complex problems. Some are easy. For instance, this metal sphere that was found in Texas the other day.
 
 [00:25:51] Art Bell:  
 Yes.
@@ -389,7 +389,7 @@ Why are you doing this, Ed?
 We have two reasons. It's just not effective to train thirty people a year in this. It's just you know what in the wind. That's one reason.
 
 [00:44:29] Art Bell:  
-Yeah, I know. As a matter of fact, on the last several programs, people inevitably call and say, " How do I get into Ed's course?" And your answer has always been, " Sorry, we're booked through nineteen ninety eight or something."
+Yeah, I know. As a matter of fact, on the last several programs, people inevitably call and say, "How do I get into Ed's course?" And your answer has always been, "Sorry, we're booked through nineteen ninety eight or something."
 
 [00:44:38] Ed Dames:  
 Well, what they did not know is that we were we were experimenting and beta testing tapes for years, more than a decade, to make sure that we that to to come up with effective means of guaranteeing that this could be taught using videotape, and we finally did it. It was a lot of work.
@@ -428,7 +428,7 @@ It can be done, Art. It can be done. I I am not. Look at the position I'm in. Th
 I I don't know. I I don't have that answer. I I I I kind of think you're right. In a way, it's going to eventually put you out of business.
 
 [00:46:43] Ed Dames:  
-It's a world without secrets eventually, and not everyone's going to want to commit to to learning. Some people will just want want to take the introductory module and say, " Oh my God, it works," and leave it at that. Others will want to do the full blown home study course, the four tapes set, and and move on. And others will want to turn this into a vocation, as as my employees have.
+It's a world without secrets eventually, and not everyone's going to want to commit to to learning. Some people will just want want to take the introductory module and say, "Oh my God, it works," and leave it at that. Others will want to do the full blown home study course, the four tapes set, and and move on. And others will want to turn this into a vocation, as as my employees have.
 
 [00:47:04] Art Bell:  
 I'm sure all the other remote viewers out there are going. Oh my God, what's he doing?
@@ -461,7 +461,7 @@ All right, and the 800 number is 1-800-556-0391. By the way, are there any time 
 Well, I think by default, I'm back in the position of having to defend it. But what I'm defending is the idea of remote viewing. I'm not defending technical remote viewing, which is what we we developed as a military tool and what I employ in my company operations. Courtney Brown, as as many of your listeners know, was one of my students, and what he chose to do with the with his new his nascent skills was to put together an institute, which I thought was very very odd, being a new graduate, I think that would be tantamount to someone with a baccalaureate putting together a university. And nevertheless, he did that. But that's not the problem. The problem was that he abandoned all of the rigor, the essential rigor that we teach in our introductory training tape, and he threw it out the door. Not only did he do that, but two of my other students, one a physician, medical doctor, who was a teacher at that institute and should have known better, also threw threw out the protocols. And I, you know, there's there's an analogy here. I I asked myself the other day, why am I upset at Courtney? And I thought about it. There was I knew I was upset, but I couldn't put my finger on exactly why until I remembered something. About eight years ago, I was on an airliner, and I was talking to a young flight attendant, a young man about in his early 20s. And in response to his question about what I did for a living, I told him what I did, and
 
 [00:50:36] Ed Dames:  
-I enjoyed I enjoy as always talking about my work. It's very interesting. And instead of the barrage of questions that I normally get when I talk about Psi Tech and technical remote viewing, this young man looked at me and he said, " I knew people could do this," and he didn't ask me any questions. And I watched him for the remainder of the flight, walk up and down, and just in another world. And what I realized was that what what Courtney has done is he's taken away people's hope
+I enjoyed I enjoy as always talking about my work. It's very interesting. And instead of the barrage of questions that I normally get when I talk about Psi Tech and technical remote viewing, this young man looked at me and he said, "I knew people could do this," and he didn't ask me any questions. And I watched him for the remainder of the flight, walk up and down, and just in another world. And what I realized was that what what Courtney has done is he's taken away people's hope
 
 [00:51:12] Art Bell:  
 Because this
@@ -473,7 +473,7 @@ Gave
 People a great deal of hope. Just like that
 
 [00:51:15] Ed Dames:  
-Young man, someone told him that this could be done. They knew people could do it, and now somebody was telling him, " Yes, it's true." And what I think Courtney did was he threw away that hope in the minds of a lot of people. I think that these training tapes are very timely to say the least, very serendipitous. That
+Young man, someone told him that this could be done. They knew people could do it, and now somebody was telling him, "Yes, it's true." And what I think Courtney did was he threw away that hope in the minds of a lot of people. I think that these training tapes are very timely to say the least, very serendipitous. That
 
 [00:51:33] Art Bell:  
 The
@@ -596,7 +596,7 @@ All right, so we're going to come back and talk about Hale Bopp in a moment, and
 Art Bell is taking calls on the wild card line at seven o two seven two seven one two nine five. That's 702-727-1295. First-time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [01:01:15] Art Bell:  
-Folks, we're about to get to the rather grim segment here, and so I really am serious. If this kind of material bothers you, then please turn your radio off. If children are present, please get them out of the room. We are going to talk about some future events that are going to be very disturbing. And Ed, over the programs that we have done together, you have predicted that the environment, the environmental problems, are going to worsen and quickly. At one point, you said something I'll never forget: the jet stream is going to come down on deck. And I'll be damned if over the last six months I've not heard-I don't know how many weathermen say, " Look out for high winds, a hundred, a hundred and thirty miles an hour." And either prior to or after the event, they've said the jet stream literally has been coming down low, almost on the ground. That's what they've been saying. In front of me, from the Oregonian, on the 29th. Another story about frogs. Scientists still have no idea what's going on with the frogs. Here it says biologists are alarmed. They consider frogs a kind of early warning system for planet Earth. And in fact, all over the place now, deformed frogs are everywhere. Extra legs, eyes in the wrong places, gross deformities beginning to occur. This you also called. So, where are we? Somehow this all relates. You said to Hale-Bopp.
+Folks, we're about to get to the rather grim segment here, and so I really am serious. If this kind of material bothers you, then please turn your radio off. If children are present, please get them out of the room. We are going to talk about some future events that are going to be very disturbing. And Ed, over the programs that we have done together, you have predicted that the environment, the environmental problems, are going to worsen and quickly. At one point, you said something I'll never forget: the jet stream is going to come down on deck. And I'll be damned if over the last six months I've not heard-I don't know how many weathermen say, "Look out for high winds, a hundred, a hundred and thirty miles an hour." And either prior to or after the event, they've said the jet stream literally has been coming down low, almost on the ground. That's what they've been saying. In front of me, from the Oregonian, on the 29th. Another story about frogs. Scientists still have no idea what's going on with the frogs. Here it says biologists are alarmed. They consider frogs a kind of early warning system for planet Earth. And in fact, all over the place now, deformed frogs are everywhere. Extra legs, eyes in the wrong places, gross deformities beginning to occur. This you also called. So, where are we? Somehow this all relates. You said to Hale-Bopp.
 
 [01:02:57] Ed Dames:  
 Those things don't relate to Hale-Bopp. There, there are. But I want to to set the stage to talk about the effects of something that is associated with Hale-Bopp.
@@ -1265,13 +1265,13 @@ A
 Medium.
 
 [01:57:30] Caller 3:  
-All right. He said, " Okay, I'll go and listen." And he tried to trick him because he had a lot of secrets between his wife when he was alive.
+All right. He said, "Okay, I'll go and listen." And he tried to trick him because he had a lot of secrets between his wife when he was alive.
 
 [01:57:39] Art Bell:  
 Right.
 
 [01:57:40] Caller 3:  
-And this medium said that I'll talk to your wife, and she can talk through me to you, and he went ahead and did that, and he went back four times, and they and there was no way that he didn't get the right answers. So he began to believe it. So then he started talking to his wife, asking what it was like after death, and she said, " I live in an unrestricted, time is no problem. I can be in two places almost instantly." She, her image, and everything like that. She could walk through tables or walls or anything she wanted because I got to thinking about that, and I figured that if you believe in mental telepathy, the medium and the dead. There has to be some medium there. There has to be some transmission. And and my my concept was that when we die, our soul dies because that's part of our mind, but our spirit is transmitted.
+And this medium said that I'll talk to your wife, and she can talk through me to you, and he went ahead and did that, and he went back four times, and they and there was no way that he didn't get the right answers. So he began to believe it. So then he started talking to his wife, asking what it was like after death, and she said, "I live in an unrestricted, time is no problem. I can be in two places almost instantly." She, her image, and everything like that. She could walk through tables or walls or anything she wanted because I got to thinking about that, and I figured that if you believe in mental telepathy, the medium and the dead. There has to be some medium there. There has to be some transmission. And and my my concept was that when we die, our soul dies because that's part of our mind, but our spirit is transmitted.
 
 [01:58:49] Art Bell:  
 All right. Well, I'm not sure that I...
@@ -2177,7 +2177,7 @@ All right. What is it?
 It's 1-800-556-0391.
 
 [02:47:46] Art Bell:  
-Well, I've had you on the show. I don't know four, five, six times, whatever it is. People have always asked, " Can I take your course?" Your answer has always been, " No, we're full." And so this is the first time that I know of that you have ever offered anything, and it's the big one. It's a home study course,
+Well, I've had you on the show. I don't know four, five, six times, whatever it is. People have always asked, "Can I take your course?" Your answer has always been, "No, we're full." And so this is the first time that I know of that you have ever offered anything, and it's the big one. It's a home study course,
 
 [02:48:06] Ed Dames:  
 And we have two future modules in development, and those will be advanced skills and professional scientific technical series for geologists and archaeologists and things like that. But I don't know if we're going to have time to finish all of those. The rate things are going, we're quickly being overcome by events. I need to mention my new website one more time. We have graduates, including a a brain surgeon and Joni Duref, our vice president, in the chat rooms on that website, and that's `www.trv`. SciTech. Com, and Psi Tech is spelled P-S-I, T-E-C-H.

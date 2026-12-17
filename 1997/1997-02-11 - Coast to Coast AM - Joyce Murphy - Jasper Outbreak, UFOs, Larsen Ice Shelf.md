@@ -284,7 +284,7 @@ And it sounded like spring fever to me. Spring
 Fever.
 
 [00:16:51] Caller 1:  
-One kid comes down with a headache. He goes home. Everybody else says, " I have a headache too."
+One kid comes down with a headache. He goes home. Everybody else says, "I have a headache too."
 
 [00:16:57] Art Bell:  
 Okay, I hear that. I know what you're talking about.
@@ -930,7 +930,7 @@ No, but it can result in many rumors being spread.
 I got you. In other words, with regard to the military,
 
 [00:55:48] Caller 5 (Alan):  
-Right, that kind of thing. Right, people saying, " Well, it was the government that did this."
+Right, that kind of thing. Right, people saying, "Well, it was the government that did this."
 
 [00:55:52] Art Bell:  
 Uh huh.
@@ -1022,7 +1022,7 @@ So there you are, Joyce. You know, the more I hear about this, the more it's ten
 Exactly.
 
 [00:58:29] Art Bell:  
-And you know, this is the kind of story that you hear about almost as an urban legend. Unless you have the resources that I've got to pick off people in this little bitty town in Arkansas and get the truth, as we apparently now are getting, you're going to have other people who are going to call up from, like the guy from Little Rock, and they're going to say, " Ah, it was just a bunch of kids, screwing off."
+And you know, this is the kind of story that you hear about almost as an urban legend. Unless you have the resources that I've got to pick off people in this little bitty town in Arkansas and get the truth, as we apparently now are getting, you're going to have other people who are going to call up from, like the guy from Little Rock, and they're going to say, "Ah, it was just a bunch of kids, screwing off."
 
 [00:58:53] Joyce Murphy:  
 Yeah, spring fever. Yeah.
@@ -1207,7 +1207,7 @@ So I know a little about these things. UFO. are familiar to the Mexican populati
 Yes.
 
 [01:10:36] Caller 8 (José):  
-That it's so easy for somebody say, " So I saw a UFO." Okay, good. We saw it two days ago. Another one. And north of Mexico, there is a place called Terretero. And
+That it's so easy for somebody say, "So I saw a UFO." Okay, good. We saw it two days ago. Another one. And north of Mexico, there is a place called Terretero. And
 
 [01:10:48] Art Bell:  
 This is where north of Mexico City.
@@ -1806,7 +1806,7 @@ Right. Excuse me.
 Suddenly, the story disappeared.
 
 [01:41:34] Caller 16 (Jim):  
-Right, and I called the local news here in Tennessee, the newspapers, to see if the the research department had any information, but no one knew anything. They called me back, and she said, " Well, that sounds like a mystery. It could be something interesting." And she said, she said that she would personally look into it and call me back if she had any information. You know, but to me, it's just a big, a big story, and no one has covered it at all.
+Right, and I called the local news here in Tennessee, the newspapers, to see if the the research department had any information, but no one knew anything. They called me back, and she said, "Well, that sounds like a mystery. It could be something interesting." And she said, she said that she would personally look into it and call me back if she had any information. You know, but to me, it's just a big, a big story, and no one has covered it at all.
 
 [01:41:59] Art Bell:  
 You're right. It is, if it's true. And now, what I can do? We're heard all over Arizona, and I can ask the people in Arizona for some help and see if it is a true story.
@@ -2055,7 +2055,7 @@ And you were talking about why the other networks and things don't pick this up 
 Well, a lot of what we do here is scary, and it varies from the surreal to the real to science fiction. You know, I'll let the audience pick apart. Well,
 
 [01:54:19] Caller 20 (Blue Biker):  
-Sure, but when you think about that, if that has any grounds to it whatsoever, how come we haven't heard that from anywhere else? You know, we depend on you for that. But if there is any real meat to that, what Major Ed Dames comes up with, you would think that there would be someone else that would be latching on to it and going, " Hey, guess what?"
+Sure, but when you think about that, if that has any grounds to it whatsoever, how come we haven't heard that from anywhere else? You know, we depend on you for that. But if there is any real meat to that, what Major Ed Dames comes up with, you would think that there would be someone else that would be latching on to it and going, "Hey, guess what?"
 
 [01:54:41] Art Bell:  
 Well, the problem is, like most, thank you, like most Sears. predictors, remote viewers, whatever, the the media is going to treat that kind of like a prediction. You know, even Jeane Dixon made predictions, and when she would make some pretty strange predictions, you remember she predicted Kennedy was going to be shot, many other things. Late Jeane Dixon, but even her dire predictions would not be publicized necessarily nationally. It just is not something the American mainstream press does. That's all. But you know, this thing in Arkansas it's a whole different story. That's a big story. First time caller line, you're on the air. Hi,
@@ -2261,7 +2261,7 @@ Well, now just a moment. I would like to agree with you. And years ago, I certai
 No, I agree, but I think the attitude today is a whole lot different than it was, say, twenty, thirty, forty years ago.
 
 [02:02:22] Art Bell:  
-Absolutely. When you hear about something they did forty years ago, you go, " So in another forty years, maybe we'll hear about what occurred in Arkansas."
+Absolutely. When you hear about something they did forty years ago, you go, "So in another forty years, maybe we'll hear about what occurred in Arkansas."
 
 [02:02:31] Caller 24:  
 Probably true. Yeah, unfortunately, you might be right. So, yeah, I really enjoy your show.
@@ -2795,7 +2795,7 @@ That's right.
 Well, this is approximately, and I'm not saying this is an exact fact because I don't really know for sure. But there's a very good possibility that it could happen then.
 
 [02:27:38] Art Bell:  
-Well, I I I understand, my friend, and I appreciate it. There are people saying all kinds of things, and it is true that Father Martin said, " Keep your eye on the sky this spring." So sure, something could happen. I don't know. I'm not a prophet. I'm not a religious leader. I'm just a talk show host. But I do have my ear to the ground in more ways than one. And what I call the quickening is as real as can be to me. I've given this very, very deep thought. Believe me. I better not say any more right now. I'm going to have some news for you soon. Wildcard line. You're on the air. Hello.
+Well, I I I understand, my friend, and I appreciate it. There are people saying all kinds of things, and it is true that Father Martin said, "Keep your eye on the sky this spring." So sure, something could happen. I don't know. I'm not a prophet. I'm not a religious leader. I'm just a talk show host. But I do have my ear to the ground in more ways than one. And what I call the quickening is as real as can be to me. I've given this very, very deep thought. Believe me. I better not say any more right now. I'm going to have some news for you soon. Wildcard line. You're on the air. Hello.
 
 [02:28:31] Caller 33 (Cindy):  
 Hello, Mr. Bell. How are you?
@@ -2953,7 +2953,7 @@ I know.
 I didn't really want to infect your show with it. I just wanted to make it clear that that's all that's about.
 
 [02:32:48] Art Bell:  
-All right. Well, you did. Thank you. I I I don't even want I don't want to talk about it. I don't care. All right. I I will read you one thing that I think is relevant if I can find it about OJ here. one thing that I think is relevant. Yeah, here it is. See if you agree with this, because I do. All right. Concerning the recent civil lawsuits against O.J. Simpson, which the jury awarded a total of 33.5 million dollars for the plaintiffs, over the last several nights, I recalled a statement that you once made. Quote: " There are many different prisons in one's life." End quote. Yes, I said that. It may be true in Mr. Simpson's situation that civil prison, consisting of losing all of his assets, endorsement income, and future appearances in Naked Gun sequels, will prove worse than spending time in the pokey. Furthermore, even though he'll be free to walk the streets, He'll probably be shunted like a leper. I feel that two wrongs have been mitigated, but I believe also that the juice has placed himself in the worst prison of all. Mark. And you know what? I agree with it. First time caller line, you're on the air.
+All right. Well, you did. Thank you. I I I don't even want I don't want to talk about it. I don't care. All right. I I will read you one thing that I think is relevant if I can find it about OJ here. one thing that I think is relevant. Yeah, here it is. See if you agree with this, because I do. All right. Concerning the recent civil lawsuits against O.J. Simpson, which the jury awarded a total of 33.5 million dollars for the plaintiffs, over the last several nights, I recalled a statement that you once made. Quote: "There are many different prisons in one's life." End quote. Yes, I said that. It may be true in Mr. Simpson's situation that civil prison, consisting of losing all of his assets, endorsement income, and future appearances in Naked Gun sequels, will prove worse than spending time in the pokey. Furthermore, even though he'll be free to walk the streets, He'll probably be shunted like a leper. I feel that two wrongs have been mitigated, but I believe also that the juice has placed himself in the worst prison of all. Mark. And you know what? I agree with it. First time caller line, you're on the air.
 
 [02:34:09] Caller 35:  
 Well, how ya're?
@@ -3322,7 +3322,7 @@ Oh really?
 Yeah. So, they had torn down a mall and. Actually, they they scattered out that site to use as part of the, the shots for after the impact. So.
 
 [02:52:15] Art Bell:  
-I'm looking forward to the movie. I I just wonder. Thank you for the call. With all of the news. About asteroids, and I've got a lot of news sitting right here, and I've been kind of holding it because it is something we are going to discuss tomorrow night. I'm a little. Is it wrong to be suspicious? I mean, all of a sudden we're told that they have found a near-Earth asteroid that has the possibility, a very short return time, of hitting Earth. Now, we've got a movie, or we've had many movies actually about this kind of thing, and I am, frankly and honestly, a little suspicious. Should I be? Do I have reason to be? Are you? It's almost like fiction preceding reality, or a known reality being presented as fiction to accustom us to the idea. So when the sucker hits, we'll say, " Oh yeah, an asteroid." Now I know that sounds a little paranoid, and maybe it is, but I find it a little more than just simply coincidental. West of the Rockies, you're on the air.
+I'm looking forward to the movie. I I just wonder. Thank you for the call. With all of the news. About asteroids, and I've got a lot of news sitting right here, and I've been kind of holding it because it is something we are going to discuss tomorrow night. I'm a little. Is it wrong to be suspicious? I mean, all of a sudden we're told that they have found a near-Earth asteroid that has the possibility, a very short return time, of hitting Earth. Now, we've got a movie, or we've had many movies actually about this kind of thing, and I am, frankly and honestly, a little suspicious. Should I be? Do I have reason to be? Are you? It's almost like fiction preceding reality, or a known reality being presented as fiction to accustom us to the idea. So when the sucker hits, we'll say, "Oh yeah, an asteroid." Now I know that sounds a little paranoid, and maybe it is, but I find it a little more than just simply coincidental. West of the Rockies, you're on the air.
 
 [02:53:35] Unknown Speaker 10:  
 Hi.
@@ -3445,7 +3445,7 @@ Oh, off of television. It was on the Comedy Channel last night.
 That's what I wanted to know.
 
 [02:58:01] Caller 41:  
-But don't let anyone tell you the end because it's very surprising and it stars Loretta Swit as president. But every inch of it is totally funny. I tell you, and just get a check of it. And then something else. Let's see. I talked with someone who is over from China recently, last night, and I asked them about the pyramids that are supposed to be over there, and he did not know anything about it. But surprisingly, without him even knowing of my interest in your show or UFOs, he said, " But there are UFOs, and so I'm going to talk to him again, maybe later, and try to ask more questions very carefully."
+But don't let anyone tell you the end because it's very surprising and it stars Loretta Swit as president. But every inch of it is totally funny. I tell you, and just get a check of it. And then something else. Let's see. I talked with someone who is over from China recently, last night, and I asked them about the pyramids that are supposed to be over there, and he did not know anything about it. But surprisingly, without him even knowing of my interest in your show or UFOs, he said, "But there are UFOs, and so I'm going to talk to him again, maybe later, and try to ask more questions very carefully."
 
 [02:58:43] Art Bell:  
 All right, I would appreciate that. There's also a lot of news coming from China, and it's not good. The Communist Chinese have already squarely indicated that the people in Hong Kong can kiss off their civil rights, and there's going to be a big crackdown. Hong Kong is going to be taken over in July, and I'm going to have a guest on. As a matter of fact, I'm looking for a good guest on the takeover of Hong Kong. What a sad, sad thing this is going to be. Yes, the communists will maintain some sort of economic open door to the West through Hong Kong, I'm sure. But for the many residents of Hong Kong, life is about to change drastically and sadly. And I think that I would not go back to Hong Kong. It was a very, very happy place when I was there a couple of years ago, and Communist China was a very, very unhappy place. And the only real difference, other than a substantial economic difference, a Would be the government that was running these places, and when the government in Hong Kong is the same as that in Communist China, there are going to be a lot of very unhappy people. It's just not going to be the same place. So I'm going to have a guest about that. Wildcard line, you're on the air. Hi, missed you. West of the Rockies on the air. Good morning.
@@ -3520,7 +3520,7 @@ And CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to
 Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [03:04:15] Art Bell:  
-That's what it is. All right. Good morning, everybody. It's great to be here. I'm Art Bell. Now, listen. I'm just going to read this to you because this is the home of the strange, and I would like to run it by you. Comes from Mark, who faxes from La Selva Beach, La Selva Beach, California? Ah, dear Art. Recently, I went to the doctor complaining of muscle twitching in my eyelids. I experienced this briefly a few months ago and again over the last two weeks. I thought it was just stress the first time, but this time there wasn't anything causing stress in my life. So I thought I'd have a doctor check it out. The nurse took me into one of the examination rooms and asked what brought me in that morning. So I told her about the twitching. She just smiled and said, " We've been getting a lot of that lately." She assured me it was probably nothing. A good friend of hers, in fact, had been experiencing the same thing. What gives, Art? Could you please ask some of your listeners if any of them are experiencing similar symptoms? Thanks, Mark from La Selva Beach, California. What about it, folks? Anybody else out there having unaccounted for twitch? All right, back to the lines and east of the Rockies. You're on the air. Good morning.
+That's what it is. All right. Good morning, everybody. It's great to be here. I'm Art Bell. Now, listen. I'm just going to read this to you because this is the home of the strange, and I would like to run it by you. Comes from Mark, who faxes from La Selva Beach, La Selva Beach, California? Ah, dear Art. Recently, I went to the doctor complaining of muscle twitching in my eyelids. I experienced this briefly a few months ago and again over the last two weeks. I thought it was just stress the first time, but this time there wasn't anything causing stress in my life. So I thought I'd have a doctor check it out. The nurse took me into one of the examination rooms and asked what brought me in that morning. So I told her about the twitching. She just smiled and said, "We've been getting a lot of that lately." She assured me it was probably nothing. A good friend of hers, in fact, had been experiencing the same thing. What gives, Art? Could you please ask some of your listeners if any of them are experiencing similar symptoms? Thanks, Mark from La Selva Beach, California. What about it, folks? Anybody else out there having unaccounted for twitch? All right, back to the lines and east of the Rockies. You're on the air. Good morning.
 
 [03:05:36] Caller 43 (Doran):  
 Hi, Art. Doran from Washington.
@@ -3544,7 +3544,7 @@ Okay. I heard your phrasely OBE experiences.
 Mm-hmm.
 
 [03:05:53] Caller 43 (Doran):  
-So, one thing after listening to your show, I was greatly relieved because every once in a while a voice would say, " You know, Doran and Clarice Bell." First thing in the morning,
+So, one thing after listening to your show, I was greatly relieved because every once in a while a voice would say, "You know, Doran and Clarice Bell." First thing in the morning,
 
 [03:06:07] Art Bell:  
 Call your name.
