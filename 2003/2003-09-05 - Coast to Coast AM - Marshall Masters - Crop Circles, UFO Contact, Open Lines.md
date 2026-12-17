@@ -89,7 +89,7 @@ I think that the Crabwood formation had a spiritual message. It had a single wor
 So, like Paul Harvey, you were waiting for the rest of the story.
 
 [00:06:32] Marshall Masters:  
-That's right. I was waiting for the other shoe to drop. And what happened was that I published an article on the ninth of August, and this one was called "Recurring Crop Circle Pictograms." be a key to a dialogue, and there was a simple glyph that kept reappearing. It appeared four times, four complete circles connected with lines. Now, the first three times it appeared, it appeared on its own. However, the fourth time it appeared, it was the first element of an extremely complex message. And so, to me, it started clicking in my head. This is a key to something. If you're familiar with the internet, and that's the lingua digital of our species, and we use the Ethernet, and Ethernet has packets of information. Every packet has a header. Now, not to get into the gobbledygook, but every header says, "Here's the addressee, and here's the sender." All right, and this is the simple part of the packet. The other part of the packet, the much larger part, is the complex part that contains the message. So, what I'm seeing is like
+That's right. I was waiting for the other shoe to drop. And what happened was that I published an article on the ninth of August, and this one was called "Recurring Crop Circle Pictograms." Could be a key to a dialogue, and there was a simple glyph that kept reappearing. It appeared four times, four complete circles connected with lines. Now, the first three times it appeared, it appeared on its own. However, the fourth time it appeared, it was the first element of an extremely complex message. And so, to me, it started clicking in my head. This is a key to something. If you're familiar with the internet, and that's the lingua digital of our species, and we use the Ethernet, and Ethernet has packets of information. Every packet has a header. Now, not to get into the gobbledygook, but every header says, "Here's the addressee, and here's the sender." All right, and this is the simple part of the packet. The other part of the packet, the much larger part, is the complex part that contains the message. So, what I'm seeing is like
 
 [00:07:49] Art Bell:  
 You think we just we just got the header.
@@ -2383,7 +2383,7 @@ Yeah, the top of the building party.
 Yes,
 
 [02:24:07] Caller 28 (Paul):  
-Yeah, that's what the believers and the crop circles would be.
+Yeah, that's what the believers in the crop circles would be.
 
 [02:24:13] Art Bell:  
 Well, maybe, maybe. I I did make note at the time I saw that movie, and I'm sure many of you did too, that there would be people who would go out and welcome them exactly as was depicted in that motion picture. Now, would they be fried and toasted at the top of the building, or would they get the welcome they thought they were in for? I don't know. I think it's a flip of the coin right now. West of the Rockies, you're on the air. Hello.
@@ -2467,7 +2467,7 @@ Ah, the great sucking sound, the the lifting of what about half or better?
 Right.
 
 [02:27:07] Art Bell:  
-All who are here.
+Of all who are here?
 
 [02:27:08] Caller 29 (Tony):  
 I always remember that part. That always stuck in my head. Where one would be left behind in the field.
@@ -2487,7 +2487,7 @@ All right. Thank you for the call.
 From coast to coast and worldwide on the internet, this is Coast to Coast AM with George Noory. Filling in for George, tonight's special guest host is Art Bell. To talk with Art, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. East of the Rockies, call 800-825-5033. And west of the Rockies, call 800-618-8255. International callers may reach Art by calling the AT&T international operator and dialing toll-free 800-893-0903. Now for George Noory, special guest host Art Bell.
 
 [02:29:50] Art Bell:  
-We're rocking into the night at the unknown. Good morning, everybody from the high desert. We'll continue with all of this almost immediately. I've got to admit, it certainly is a trip getting to talk to all of you again, east of the Rockies. You're on the air. Good morning. Hello.
+We're rocking into the night of the unknown. Good morning, everybody from the high desert. We'll continue with all of this almost immediately. Well, I've got to admit, it certainly is a trip getting to talk to all of you again, east of the Rockies. You're on the air. Good morning. Hello.
 
 [02:30:12] Caller 30 (Ryan):  
 Hello. Hello. Oh gosh, Ryan here in Kansas City. I'd be embarrassed were you to have remembered some of the conversations we've had in the past.
@@ -2901,4 +2901,4 @@ Oh my God.
 Thank you, Art.
 
 [02:45:29] Art Bell:  
-All right, you're very welcome. Take care. So there you have it-a disembodied pajamaed arm. God. All right. Well, it has been a blast. I want to remind you all if you wish to contact me until the next time we meet, whenever that may be, I do have operative email addresses: Art Bell at mindspring. dot com and Art Bell at aol. dot com. That's A R T B E L L, lowercase, at mindspring. dot com or Art Bell at aol. dot com. It has been such pleasure being back with you, and I look forward to the next opportunity to do so. I wish you all have a very wonderful night, indeed, and a remainder of the weekend. And once again, thank you, George, and thank you, Premiere Radio Networks. And night, y'all. We'll let the princess take us out of here, and she is a princess. Night night.
+All right, you're very welcome. Take care. So there you have it-a disembodied pajamaed arm. God. All right. Well, it has been a blast. I want to remind you all if you wish to contact me until the next time we meet, whenever that may be, I do have operative email addresses: Art Bell at mindspring. dot com and Art Bell at aol. dot com. That's A R T B E L L, lowercase, at mindspring. dot com or Art Bell at aol. dot com. It has been such a pleasure being back with you, and I look forward to the next opportunity to do so. I wish you all have a very wonderful night, indeed, and a remainder of the weekend. And once again, thank you, George, and thank you, Premiere Radio Networks. And night, y'all. We'll let the princess take us out of here, and she is a princess. Night night.
