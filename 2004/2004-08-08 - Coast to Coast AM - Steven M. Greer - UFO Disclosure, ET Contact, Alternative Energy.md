@@ -1962,4 +1962,4 @@ Buddy. We're out of time. Thank you.
 Thank you.
 
 [02:51:41] Art Bell:  
-Thank you, and good night. See you on ABC. All right. Bye bye. Bye bye. That's it, folks. Sorry, we're out of time. And here's Crystal with always just the right words to get us out of here from the High Desert Night Hall.
+Thank you, and good night. See you on ABC. All right. Bye bye. Bye bye. That's it, folks. Sorry, we're out of time. And here's Crystal with always just the right words to get us out of here. From the High Desert, night, all.
