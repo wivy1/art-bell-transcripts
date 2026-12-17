@@ -1046,7 +1046,7 @@ I want to move on from there.
 [02:01:07] Art Bell:  
 Ah yes, you've been at it rather as long as I've been at doing this kind of program. Graham, hold on. We're going to open the lines when we get into the next hour, and a lot of people have been following your career, and your conclusions are extremely interesting. For somebody who's been looking into the possibility that man's been here again and again and again. Those conclusions are really interesting. I'm Art Bell. This is Coast to Coast AM.
 
-[02:03:17] Ross Mitchell:  
+[02:03:17] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye from West of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:03:52] Art Bell:  
