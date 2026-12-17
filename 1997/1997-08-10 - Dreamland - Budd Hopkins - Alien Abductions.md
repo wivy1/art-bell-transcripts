@@ -416,7 +416,7 @@ Yes, I have sketches from everybody, and I have reproduced those sketches in the
 I can understand that. All right, Budd, hold tight. We're at the bottom of the hour. My guest is Budd Hopkins. You're hearing the witnessed story. It is absolutely remarkable. Perhaps Nova should have done a bit on that. What do you think? I'm Art Bell from the High Desert near Dreamland. This is Dreamland.
 
 [01:02:15] Ross Mitchell:  
-The Talk Station, AM 1500 KSTP. From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. One eight hundred six one eight T A L K. First time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. Now again, here's Art Bell.
+The Talk Station, AM 1500 KSTP. From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255. 1-800-618-TALK. First time callers, area code 702-727-1222. 702-727-1222. Or the wildcard line at area code 702-727-1295. Now again, here's Art Bell.
 
 [01:03:08] Art Bell:  
 Once again, here I am, pretty weird, competing with yourself. I just went in and watched myself on Topics for a moment, running on TBS right now. If you have missed that, it's going to re air at 11:50 Pacific time, or 2:50 in the morning, I guess Eastern. It's a program called Topics on WTBS or TBS, the Super Station. All right. Before we move on, and I've got a very interesting fact here. My guest is Budd Hopkins, and we want to finish up with Witnessed, which is a remarkable story. Why didn't Nova do that one, Budd?
