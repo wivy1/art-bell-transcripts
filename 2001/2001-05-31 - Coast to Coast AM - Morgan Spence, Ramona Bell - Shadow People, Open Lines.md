@@ -26,10 +26,13 @@ I'm all right, sir. Where are you?
 I'm in St. Louis, Missouri.
 
 [00:26:46] Art Bell:  
-Ah, St. Louis. All right. Yes, sir. Well,
+Ah, St. Louis. All right.
+
+[00:26:47] Caller 1:  
+Yes, sir.
 
 [00:26:48] Caller 1:  
-I want to start off with the first two shadow people occurrences that I've had.
+Well, I want to start off with the first two shadow people occurrences that I've had.
 
 [00:26:53] Art Bell:  
 You've had them.
