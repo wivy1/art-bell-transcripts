@@ -2269,7 +2269,7 @@ I don't think we qualify for the cosmic kindergarten yet. Frankly, not even a co
 [02:41:01] H. Paul Shuch:  
 On the other hand, we have to consider the possibility: what if we do the research and do it well and come up empty, come up completely dry for generations? We do our best science, and what if we did come to the conclusion that we are alone? I don't believe so, but if that happened, that would profoundly influence us too. Because if we are the only game in town, we better take care of our local neighborhood. Well, okay,
 
-[02:41:22] Unknown Speaker 6:  
+[02:41:22] Art Bell:  
 All right.
 
 [02:41:23] Art Bell:  
