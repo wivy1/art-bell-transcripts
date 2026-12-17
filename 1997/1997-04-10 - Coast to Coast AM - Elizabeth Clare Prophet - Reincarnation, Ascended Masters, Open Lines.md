@@ -1669,14 +1669,11 @@ So you really got a pretty good look.
 [02:15:19] Caller 18 (Bob):  
 Oh yeah, we we spent a whole day at it. And children use the McGuffey readers. In the and we got to visit there. They are they don't eat much meat. All right. They but they make bread good heavy bread out of all.
 
-[02:15:39] Unknown Speaker 5:  
-Well,
-
 [02:15:39] Art Bell:  
-I'd be in trouble then. I like I like burgers. I like steak. You and
+Well, I'd be in trouble then. I like I like burgers. I like steak.
 
 [02:15:43] Caller 18 (Bob):  
-Me both. I like a good rib steak once
+You and me both. I like a good rib steak once
 
 [02:15:45] Art Bell:  
 Right. Well, listen. Thank you very much. Yeah, I don't have a problem with that. Matter of fact, I had two delicious hamburgers tonight before I got on the air. Absolutely delicious. But that's a small matter, and the point-the the point that man was trying to make is well taken. One that it's more than time that we stopped looking at people because they possess firearms to protect themselves. With so what? Now I know that doesn't go down so easily on the East Coast, but I live out here in the West. I live, and I I mentioned it during the interview in an area where, if somebody came after me, I am my own first line of protection. I have no illusions about that. And those who live out here and think that they will be protected if somebody comes after them are, in my opinion, delusional. Yes, the police, the sheriff, they'll do whatever they can. But when there is a large space between you and those who would endeavor and certainly try to protect you, then, well, then, in my opinion, you better be able to protect yourself. There's no guarantees in life, but you do what you can. And Second Amendment says you have that right. And I believe it is not only a Second Amendment right, but it's a God-given or Creator-given right for you to protect your own life. That, folks, is choosing life. And if there was a thread throughout the interview with Miss Prophet, it was the choice of life. Did you not get that? Did that not come through? Whether you agree or disagree with what she believes from a spiritual point of view, it was obvious that she believes in life. East of the Rockies, you're on the air. Hi.
@@ -1744,7 +1741,7 @@ And and they paint her the same way every time.
 [02:21:27] Caller 20 (William):  
 Well, I'll tell you, I have a a group of friends out here. We're all in the church, and we listen to your show every night. And I think the thing we like about you too, and I think most of your callers could probably agree with this, is the quality of the heart. People can lie, but you know, when you get to a point, you can you can see through it.
 
-[02:21:47] Unknown Speaker 6:  
+[02:21:47] Unknown Speaker 5:  
 Yeah.
 
 [02:21:48] Caller 20 (William):  
@@ -1867,13 +1864,13 @@ Why do you think the locals, just because you lived near there, would think you 
 [02:30:44] Caller 22 (Louise):  
 Because we were from California, also,
 
-[02:30:47] Unknown Speaker 7:  
+[02:30:47] Unknown Speaker 6:  
 And she moved from California.
 
 [02:30:48] Art Bell:  
 Well, there's a lot of people that moved from California out to my state and Montana and Idaho and all kinds of spacier places.
 
-[02:30:57] Unknown Speaker 7:  
+[02:30:57] Unknown Speaker 6:  
 This is what occurred, and we saw the locals bankrupt at least a dozen businesses of people that came and moved from California and set up businesses there who were not associated with her, but the locals got became so paranoid that they felt that anybody from California.
 
 [02:31:17] Art Bell:  
