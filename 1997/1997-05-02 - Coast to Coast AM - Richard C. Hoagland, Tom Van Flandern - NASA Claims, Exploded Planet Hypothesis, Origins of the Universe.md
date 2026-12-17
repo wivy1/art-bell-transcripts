@@ -2255,16 +2255,16 @@ We have the beginning of that kind of dialogue possible right now. We really, re
 These people seem to think that they were kind of crazy for even questioning what they do. In other words, we're the scientists. We know what we're doing. You know, you people aren't smart enough to figure out what this is all about. You're not even worth the time to justify what we're doing.
 
 [02:50:19] Art Bell:  
-Yeah, well, if they want to do it, they now have an opportunity. It's like a representative when they go to Washington. They have the best of intentions, but when they get there, they get self-absorbed. They worry about only being reelected and perpetuating their own existence and all the rest of that. So we really do have a golden nugget of an opportunity here. If if NASA is listening and decides they'll participate. All right, bottom of the hour. We'll be right back. My guest is Richard C. Hoagland. The subject or subjects very non-trivial indeed. Maybe we can return some confidence and eliminate some cynicism. What do you think? this is CBC? This is the
+Yeah, well, if they want to do it, they now have an opportunity. It's like a representative when they go to Washington. They have the best of intentions, but when they get there, they get self-absorbed. They worry about only being reelected and perpetuating their own existence and all the rest of that. So we really do have a golden nugget of an opportunity here. If if NASA is listening and decides they'll participate. All right, bottom of the hour. We'll be right back. My guest is Richard C. Hoagland. The subject or subjects very non-trivial indeed. Maybe we can return some confidence and eliminate some cynicism. What do you think? This is CBC.
 
 [02:51:11] Ross Mitchell:  
-CBC Radio Network.
+This is the CBC Radio Network.
 
 [02:51:45] Unknown Speaker 3:  
 The Talk Station, AM 1500 KSTP. 002233 We'll be right back.
 
-[02:52:30] Ross Mitchell:  
-Call art bell toll free west of the rockies at 1-800-618-8255 1-800-618-8255 five. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the NBC Radio Network.
+[02:52:43] Ross Mitchell:  
+Call Art Bell toll free west of the Rockies at 1-800-618-8255. 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [02:53:05] Art Bell:  
 Ah, it is. Good morning, everybody. From my desert to your location, wherever that is, brother. I'm here. I am advertising something that's going to on NBC while Dreamland is on Smart, huh? Well, I'll have my VCR running. You can be sure of that. All right, we're going back to Richard C. Hoagland and your questions. But I felt that you should hear this. Art Jack Horkheimer's PBS Star Hustler show of the Miami Space Museum informed viewers tonight that next Thursday night, May eighth, just after dark in the western sky, not only will Hale-Bopp and its million mile tail be visible as it travels away from the sun, but the sliver of the new moon will also appear right below. It should be quite a sight. Jack said this has not been seen by human eyes since over four thousand years ago. Think of it, the Pharaohs were likely the last to marvel at this phenomena, interesting piece of data, Richard. Yes, very, very. Well, see, for
