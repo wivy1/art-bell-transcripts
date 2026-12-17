@@ -824,19 +824,19 @@ Exactly.
 Oh no, I'm with you there. So let's circle back now to what they are not.
 
 [01:12:54] Morgan Spence:  
-Well, first of all, I want to look. I want to touch on demons.
+Well, first of all, I want to look- I want to touch on demons.
 
 [01:12:59] Art Bell:  
 Demons.
 
 [01:13:00] Morgan Spence:  
-Sure. I don't claim to know that demons do not exist for certain. But I am quite sure that.
+Sure. I don't claim to know that demons do not exist for certain, but I am quite sure that-
 
 [01:13:10] Art Bell:  
 Define demon.
 
 [01:13:11] Morgan Spence:  
-Well, demon meaning you know in the biblical sense of evil spirits or something.
+Well, demon meaning, you know, in the biblical sense of evil spirits or something like that.
 
 [01:13:15] Art Bell:  
 All right. Representative of the foraged one.
@@ -848,13 +848,13 @@ Exactly.
 Yes.
 
 [01:13:20] Morgan Spence:  
-I believe first of all that demons are a very primitive concept. You know, a man-made creation by many people's definition of what a demon is, and even though they may exist, this doesn't mean that that explains everything that frightens us. It seems that we have developed this automatic reaction that if it frightens me and I don't like it, it's a demon.
+I believe first of all that demons are a very primitive concept. You know, a man-made creation by many people's definition of what a demon is. And even though they may exist, this doesn't mean that that explains everything that frightens us. It seems that we have developed this automatic reaction that, "If it frightens me and I don't like it, it's a demon."
 
 [01:13:46] Art Bell:  
 Yes.
 
 [01:13:46] Morgan Spence:  
-And this is oversimplified thinking. You know, we, you know, I have a primitive reaction. I'm extremely nervous doing any sort of public speaking, as is my research partner.
+And this is oversimplified thinking. You know, we- you know, I have a primitive reaction. I'm extremely nervous doing any sort of public speaking, as is my research partner.
 
 [01:13:57] Art Bell:  
 You're doing quite well under the circumstances.
@@ -872,7 +872,7 @@ Right and run away, but I'm not going to do that.
 We talked about her earlier. She's not really wild at all about public speaking, folks. That's the deal.
 
 [01:14:28] Morgan Spence:  
-Right, exactly. And so I'm definitely convinced that just because something is a natural reaction doesn't mean that it's something that that serves us in today's society.
+Right, exactly. And so I'm definitely convinced that just because something is our natural reaction doesn't mean that it's something that- that serves us in today's society.
 
 [01:14:39] Art Bell:  
 So you don't think they're demons?
