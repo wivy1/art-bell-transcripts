@@ -131,7 +131,7 @@ Okay, we're having a telephone connection problem here. It seems like you're cut
 I'm here.
 
 [00:19:03] Art Bell:  
-Okay. I'm here. Okay. There was a problem. There kind of cut out on us.
+Okay. I'm here. Okay. There was a problem there. It kind of cut out on us.
 
 [00:19:07] Brian O'Leary:  
 I'm here.
@@ -146,7 +146,7 @@ Hi, Art.
 Hi, Doctor. I'm kind of curious. Your PhD is in astronomy, and my favorite question to ask somebody like yourself has always been, and maybe always will be, until I get an answer I understand. You believe? Do you believe? How do you believe everything got started? Was it a big bang? Was there one little tiny dot of energy that exploded into everything that now is?
 
 [00:20:24] Brian O'Leary:  
-That's an amazing question, and that's one that some astronomers like Stephen Hawking and Carl Sagan believe that it all happened with a big bang. Fifteen billion years ago, and I happen to think that's partially true, but not the whole story, because our consciousness, just our ability to create out of nothing. And that's really what my whole story has been about, Miracle in the Void. That's my book. In other words, there's more to the story than just that.
+That's an amazing question, and that's one that some astronomers like Stephen Hawking and Carl Sagan believe that it all happened with a big bang fifteen billion years ago, and I happen to think that that's partially true, but not the whole story, because our consciousness, just our ability to create out of nothing. And that's really what my whole story has been about, Miracle in the Void. That's my book. In other words, there's more to the story than just that.
 
 [00:21:07] Art Bell:  
 Well, okay. Are you suggesting then that a consciousness as in God consciousness, in effect created the Big Bang?
@@ -164,7 +164,7 @@ Right.
 Do you think we're going to go? Do you still want to go, or should we?
 
 [00:22:04] Brian O'Leary:  
-Well, I'd like to go. You know, I'm now 57 years old. I was appointed to go to Mars when I was 27 years old, and maybe that will happen. But whatever, Mars is obviously a very interesting destination, and there are these anomalies in Cydonia that have still not been photographed, even by the Mars Global Surveyor, which has been a highly elongated orbit around Mars. In other words, we would still like to find out what's going on in Mars, and obviously there are interesting features that need to be looked at.
+Well, I'd like to go. You know, I'm now 57 years old. I was appointed to go to Mars when I was 27 years old, and maybe that will happen. But whatever, Mars is obviously a very interesting destination, and there are these anomalies in Cydonia that have still not been photographed, even by the Mars Global Surveyor, which is in a highly elongated orbit around Mars. In other words, we would still like to find out what's going on in Mars, and obviously there are interesting features that need to be looked at.
 
 [00:22:46] Art Bell:  
 Do you think that the present missions to Mars are going to resolve those questions, or do you?
@@ -395,7 +395,7 @@ That's correct.
 All right, Doctor. We will do a longer show in the near future. Thank you. But I very very much appreciate your being a guest tonight and taking the time out. I guess at some earlier hour there in Hawaii. By the way, is it like paradise tonight?
 
 [00:37:33] Brian O'Leary:  
-Oh, it's very beautiful, very, very beautiful.
+Oh, it's very beautiful here, very, very beautiful.
 
 [00:37:36] Art Bell:  
 Indeed. All right, Dr. O'Leary, thank you, and good night. That's Dr. Brian O'Leary from Haiku, Hawaii, astronaut scientist. All right, when we come back, we are going to do open lines. Anything anybody out there wants to do, is going to be fair game. Open lines, traditional, old fashioned, you name it, we'll talk about it. Open lines coming up next. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
@@ -1514,7 +1514,7 @@ I've got two things I'd like to read to you.
 Oh, please don't read. If you would like to go ahead and paraphrase from them, but don't read.
 
 [02:16:56] Caller 25:  
-Okay. The first one speaks about the level of achievement in any civilization is usually judged by its spiritual evolution. Technological advancement has been important and attractive, but in my opinion, and many other people's as well, not overly a primary necessity, and if it detains us, attracts us, and deters from spiritual understanding.
+Okay. The first one speaks about the level of achievement in any civilization is usually judged by its spiritual evolution. Technological advancement has been important and attractive, but in my opinion, and many other people's as well, not overly a primary necessity, and if it detains us, distracts us, and deters from spiritual understanding.
 
 [02:17:24] Art Bell:  
 Well, that's exactly what I was just talking about. In other words, here we are, ready to produce these beings without heads, without brains, and I think we have not spiritually evolved to the point that we can understand what we're doing.
@@ -1523,7 +1523,7 @@ Well, that's exactly what I was just talking about. In other words, here we are,
 And we're right now. We that we have, you know, it bears the seeds of its own destruction, and we're witnessing this simple truth in our civilization today. And it seems our spiritual understanding is lagging at such great length behind our technological knowledge, and as a result, we're witnessing progressive depression, confusion of purpose, insanity, and total human inequality. And in respect to what is magic, my belief is those who attempt to use it for evil purposes have good reason to fear its powers.
 
 [02:18:19] Art Bell:  
-Well, they do because generally, magic. Thank you. If it's real, and I think there is probably something to it. When you, according to most people that I've talked to, when you use what we'll loosely call magic, and you cast a spell or you do evil to others, it will return you times three, times ten, whatever it is. I think the Wiccans, for example, believe that karma, vibes, whatever you want to call it, that it comes back to you times many. And I think that's probably true. And also, what she said with regard to our spiritual development versus our scientific development is particularly true. As I just finished saying, we have scientific advancements that we simply are not prepared to make because we don't understand what we're doing. We don't understand enough about the spirit and about the soul, for example, to produce beings that we would comfortably sit here and say, well, there's no problem with that. We're just making parts. These beings have no feelings, they have no soul, they have no spirit. Are we really sure about that? I'm not, but I am sure this is Coast to Coast AM.
+Well, they do because generally, magic. Thank you. If it's real, and I think there is probably something to it. When you, according to most people that I've talked to, when you use what we'll loosely call magic, and you cast a spell or you do evil to others, it will return to you times three, times ten, whatever it is. I think the Wiccans, for example, believe that karma, vibes, whatever you want to call it, that it comes back to you times many. And I think that's probably true. And also, what she said with regard to our spiritual development versus our scientific development is particularly true. As I just finished saying, we have scientific advancements that we simply are not prepared to make because we don't understand what we're doing. We don't understand enough about the spirit and about the soul, for example, to produce beings that we would comfortably sit here and say, well, there's no problem with that. We're just making parts. These beings have no feelings, they have no soul, they have no spirit. Are we really sure about that? I'm not, but I am sure this is Coast to Coast AM.
 
 [02:20:53] Ross Mitchell:  
 Talk with Art Bell on Coast to Coast AM from outside the U.S., first dial your access numbers USA, then dial 1-800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
@@ -1550,7 +1550,7 @@ My name is Carol, and I want to comment about all that satanic stuff that's been
 Okay.
 
 [02:22:44] Caller 26 (Carol):  
-I read a book once that the theory was God didn't really care about all of us, and that Satan was really pissed off that he didn't care because he didn't need our adoration, our love, our dedicate. He didn't need it. He was omnipotent. He was per. He was perfect. He didn't need it. So Satan was so upset that he didn't pay attention to us that he came down to live like one of us and tell God what it was really like. And God's like, you're crazy. So he challenged him to do it, and he came down as Jesus and did it, and he said, okay, you proved your point, but I don't get it. If they recognize that all there is is love and creation, then yeah, okay, they can come up here and live with me.
+I read a book once that the theory was God didn't really care about all of us, and that Satan was really pissed off that he didn't care because he didn't need our adoration, our love, our dedication. He didn't need it. He was omnipotent. He was per. He was perfect. He didn't need it. So Satan was so upset that he didn't pay attention to us that he came down to live like one of us and tell God what it was really like. And God's like, you're crazy. So he challenged him to do it, and he came down as Jesus and did it, and he said, okay, you proved your point, but I don't get it. If they recognize that all there is is love and creation, then yeah, okay, they can come up here and live with me.
 
 [02:23:32] Art Bell:  
 Wow, I've never heard this one before.
@@ -1610,7 +1610,7 @@ About two years ago, when you first came on WTDY in Madison, yes, Mike called yo
 I do recall a conversation of that sort. I can't put a name. I don't know if it was Mike or who it was, but I remember. Yes, I remember vaguely something like that.
 
 [02:28:34] Caller 27 (Ed):  
-So that was my appeal. Is I guess that you know, obviously it's kind of late to credit someone for that or anything like that. But might want to consider when you ask yourself what's the most perfect thing I can do in this situation, coming up with an answer for that.
+So that was my appeal. Is I guess that you know, obviously it's kind of late to credit someone for that or anything like that. But you might want to consider when you ask yourself what's the most perfect thing I can do in this situation, coming up with an answer for that.
 
 [02:28:53] Art Bell:  
 I could if I could remember.
@@ -1808,7 +1808,7 @@ Okay, I'm going to go ahead and talk for just a minute because I can barely unde
 Well, I'm on radio, so I don't have a lot of viewers. I have listeners.
 
 [02:39:30] Caller 30:  
-That's okay. Well, okay. I've experienced in my life a couple of things I've seen that I couldn't understand. One, when I was in my younger days, saw seven objects in the sky, and they were traveling from the north to the south. And I first noticed one of them, and you know, like an inquisitive young man, I thought it was a satellite. Told some of my friends about it, and some of their parents were out in the yard late in the evening, looked up in the sky, and they saw it. We got to looking, and right behind it was another one, and behind it was another one, and behind that was another, and they ended up being seven objects in a row, all spaced out the same, traveling at about the same speed, and they all looked just like, you know, satellites.
+That's okay. Well, okay. I've experienced in my life a couple of things I've seen that I couldn't understand. One, when I was in my younger days, I saw seven objects in the sky, and they were traveling from the north to the south. And I first noticed one of them, and you know, like an inquisitive young man, I thought it was a satellite. Told some of my friends about it, and some of their parents were out in the yard late in the evening, looked up in the sky, and they saw it. We got to looking, and right behind it was another one, and behind it was another one, and behind that was another, and they ended up being seven objects in a row, all spaced out the same, traveling at about the same speed, and they all looked just like, you know, satellites.
 
 [02:40:25] Art Bell:  
 So what did you conclude?
@@ -2240,7 +2240,7 @@ Thank you sir. All right take care.
 You'll never know how good it is to be back. I have done I meant to say something about that. I done entirely too much traveling. I am sick of traveling. I am staying home now for a long time. I'm going to enjoy staying home, looking at familiar surroundings, talking to people who speak my language, and eating food that I am familiar with. Things like hamburgers, American things. The one complaint that I have about going to foreign countries is food. I am hopelessly addicted to American food, and I am absolutely convinced that most people in Europe don't have a hint of how to cook meat, particularly in France, I might add, and I might add also the Italians. The Italians and the French don't have a clue how to serve and cook meat, and so in a lot of ways I'm very, very, very pleased to be home. And if I don't have to do any more travel for at least a number of months, I'm happy. West of the Rockies, your first-time callers, area 702-727-1222. So Julie, we've got to start all over again. I'm afraid.
 
 [03:05:50] Caller 35 (Julie):  
-That's right. I forgot. Can't say my last name.
+That's right. I forgot. I can't say my last name.
 
 [03:05:52] Art Bell:  
 No, you can't say your last name. So let's start again. Your name is Julie.
