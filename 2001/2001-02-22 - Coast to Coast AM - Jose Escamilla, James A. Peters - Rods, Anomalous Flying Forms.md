@@ -5,13 +5,13 @@
 **Topics:** Rods, Anomalous Flying Forms  
 
 [00:00:24] Art Bell:  
-From the high desert and the Great American Southwest, I bid you all good evening and or good morning wherever you may be across this great land of ours. From the Tahitian and Hawaiian Islands in the west, but now further west to Guam, east all the way to the U.S. Virgin Islands in the Caribbean, south into South America, north, definitely to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. And this is going to be a very special night. Call a friend. Do whatever you've got to do because tonight we are going to prove to you, and I don't frequently use that word. We are going to prove to you that we coexist on this planet with other living creatures that are all around us. And again, you don't frequently hear me use the word " prove" or " convince" or present overwhelming evidence of something this strange. But we're going to do it tonight. We're going to convince you. We're going to provide overwhelming evidence. We are going to blow your mind. Some guy didn't like the fact that I use that expression, so every time I do it, he sends me an email. Going to blow your mind. It's going to center. We're going to give the website a big stress test tonight. We're going to put it up on a running belt and see how far it'll go. Because the proof is on the website. Jose Escamilla is going to be here in the next hour, and Jose over the years has been a friend for a long time. Jose has done something that I think the scientists, and I mean the mainstream scientists that are listening tonight had better pay attention to. So, if you're in mainstream science and you have an open mind, even a little bitty open mind, stick around, because tonight we're going to pry it open and we're going to prove to you that we coexist on this planet with another life form that nobody knows anything about except all of you who are going to listen to this program. Jose Escamilla has been talking about rods for years now. Tonight on the website, we're presenting incontrovertible evidence that we're coexisting on the planet with another living form, another life form, another, perhaps even intelligent life form. We don't know. But the evidence is there in still photographs, new still photographs. I'm sure you've never seen the evidence is there in. Can I even count them? One, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen. In about fifteen, I count correctly, and I might not have. Moving videos in RealAudio and MPEG video. Proof, moving video, proof, of rods, and I tell you, ladies and gentlemen, incontrovertible proof. This is not a minor claim to make. So, here's the deal. I don't know how the website's going to handle it all. We've got a pretty big pipe, so it may do all right. But before Jose gets here next hour, I want to start you up there right now, and have you take a look. What you do is you go up to my website `www.artbell.com`, and when you get there, click on program and tonight's guest info. Click on program and then tonight's guest info. Then you go to under Jose Escamilla's name, you'll see photos and videos of rods, and that's what you want to do is jump right into that and start looking at the still photographs and then the moving video. I wouldn't normally do that, you know, ahead of a guest appearance. However, Jose, once he gets here, and I just don't know what's going to happen to the website, so give it a shot now and see it ahead of time. Number two, I have a really cool new T-shirt. You can see that on the webcam. Got to see my new T-shirt. It really is very, very cool. All right. Having said that, number two, you're all going to have to bear with me because I'm coming down with a cold. It has been trying to get me for the last four days. You know how it is when, usually, when I get a cold, I just you know I start sneezing and hacking and then I go through the cycle. This one, this cold or the flu, has been trying to get me for days now, kind of on the edge. You know, it doesn't quite have me yet, but it's like saying I'm gonna get you, and it keeps coming on a little more and more and more. So I'm fighting a cold tonight. Bear with me. I would like to welcome KRMR-FM in Hayden, Colorado, 103.7 on the dial and 29,000 watts. You know, I don't think when you consider the total power AM and FM that's being run to produce this show across such a wide area of the world. I'll bet if we put it all in one place, we could probably burn a hole. You know, we could put HAARP to shame. We could just we could scorch right through the ionosphere if all this power was pointed in the right place. Change the environment. Now, speaking of the environment, the environment close to me is of some interest tonight because I just got an email today from the radon earthquake predictor guy. This is a fellow that, through the years, has been flawless in his predictions. He does it by measuring the radon gas emissions from the wall of a well. And I don't know what else. See, my own computer is running. So anyway, he has predicted. Get this, folks: a 5.2 earthquake near Pahrump, Nevada. Oh, wonderful! Now, as you know, we've been having earthquakes, little ones circling my area, and now he's saying 5.2 near us. Isn't that wonderful? Within 72 hours, and he's predicting a 5.5 earthquake in the Bay Area, Northern California, within 72 hours. So, not saying it's going to happen. Just saying. I've been following this fellow for years and years, and now I have officially registered his latest prediction. All right, now NASA today had a news conference, and now I guess we know something we didn't know before. We all thought the dinosaurs were destroyed by an asteroid, and I guess we still think that. But we know something new tonight. Asteroids crashing into Earth have virtually wiped out life. Not once, but at least twice, scientists reported today. So, in other words, we used to think that it was just the dinos that went right. Now they're saying they have evidence that it's happened before, at least twice. Now they say an asteroid or comet. Reading the Reuters story here, roughly the same size as the one that wiped out the dinosaurs 65 million years ago, did even worse damage. Lo and behold, 250 million years ago. This was published in Friday's issue of the journal Science. The evidence comes from space gases trapped in little carbon spheres called buckyballs in ancient layers of sediment. They show the Permian extinction event, which most species on the planet disappeared with, began with a big cosmic collision. The impact releases an amount of energy. Get this. That is basically about if you can even calculate this in your mind, one million times the largest earthquake recorded during the last century, one million times that size. Robert Poreda, associate professor of Earth and Environmental Sciences at the University of Rochester, said all that, said the cometary asteroid would have to have been oh I don't know somewhere between four and eight miles across. The jolt roused volcanoes, which buried huge areas in lava, sent up ash to join the dust from the explosion to plunge the entire world into centuries of unnatural dark and cold. Trilobites, strange cockroach-like creatures that once ruled the planet, died out completely. It was all over for the trilobites, all fifteen thousand species of them. Ninety percent of all marine creatures and seventy percent of land vertebrates went extinct. So, is it really so hard, folks? To imagine that life may have come and gone on Earth many, many times. Many times. It's mind boggling to even consider. Because there could have been civilizations here on Earth before. On other planets that have come and gone and mostly gone. Remember what Dr. Kaku said. Even once this rare, wonderful thing occurs and there's intelligence. To make it from a Type Zero to a Type One civilization, chances are, well, let's put it this way: you'd be much better off to come visit me in Las Vegas. You know, and have fun. Much better odds. Okay, I'm going to read you an email, and I'm telling you right off the top, this email is creepy. Creepy, I say. I want to talk to this gentleman. I'd like to put him on the air. He may not come on. We'll see. Art, I've been wanting to share this information with you for a long time now, but never sat down to write about it. In the light in excuse me in the late 1980s and early 90s, I was stationed at Kirtland Air Force Base in Albuquerque, New Mexico. I was a nuclear weapons technician on what was known as Sandia Base, a weapons storage area. This was a mountain that was hollowed out for storage of thousands of nuclear weapons. On this mountain, there were four main plants: Plant Three and Four was where we worked on the weapons. Plant One was for Sandia Laboratory personnel, and Plant Two was something even more secret. Around and inside the mountain were an additional hundred and twenty-two bunkers that were used for storage. About eighty of them were used to store nuclear weapons, and the others were Sandia Labs. The whole mountain was surrounded with double electrified fences, underground sensors, plus a whole squadron of security police. I was stationed on this base for six years, and have seen and heard a lot. One particular bit of information that you will find interesting is that nuclear weapons were classified a priority A resource. Well, that means they were to be defended and protected at all costs. We were told by security police, though, that if terrorists were to attack the mountain, and had gained entry into a bunker and had possession of a nuclear weapon, and that at the same time a second group of terrorists were trying to gain entry into Plant One, then to let them have the nuclear weapons and protect Plant Two with your lives, Plant Two was off limits for us normal military. We were never allowed inside. The entrance was guarded by elite security of an unknown organization, and they made sure we never got close. Every week or two, every week rather, two of us enlisted personnel were assigned on-call alarm support. That means it was our job to promptly arrive at the base after any alarms in those bunkers went off, which was quite often, and open the bunker for an alarm technician to find out what went wrong. More times than any, it was just a mouse that had set the alarm off. But with nuclear weapons being stored in these bunkers, it required two of us to open them, called the two-man rule. One time during my turn at alarm support, I was called in at about 2 a.m. An alarm had gone off in one of the bunkers we never used for weapons storage. We had to get a special set of keys to open this bunker, and security police came with us and stood guard outside with armed M16s, or armed with M16s. I could tell by all the dirt buildup along the outer door, and just inside, that this bunker hadn't been opened in some time. We got both blast doors open and let the alarm technician in to see what was wrong. When we entered the main chamber, which was about 60 feet long, I noticed rows of what looked like lead coffins. They were about eight feet long and three feet wide and three feet tall. There must have been six rows of them and four deep. There was a fence separating us from these coffins, with warning signs not to enter. This gives you a little idea of what was going on at this base. Below, he says, are some links about the base and so forth and so on. But I thought that you all should hear that. What do you suppose would have been inside those lead coffins. I've been wondering about that all day long since I got the email. So if this man would like to call me, I and I doubt, I kind of doubt he will. By the way, I think Keith is posting this on the website for you. I'll put him on the air. There's just, you know, I get a lot of emails. I mean, I really, I get maybe two thousand a day. And it's hard to read them all, but I very, I do my very best. I spend a lot of hours reading email, believe me. So I read as much as I can. But every now and then, one comes along that strikes me as true. This one strikes me as true, and so I wonder what was in those coffins, and I wonder if this man will call me. You know, to get rid of this damn cold, I've got to admit it right now. Doctor Day, if you're listening, I would eat five lima beans right now to make this cold go away. So, Doctor Day, you're right. Once struck down in one's relative youth with a cold, why one would do nearly anything. I didn't say I'd chew the damn things; I'd swallow them whole, but I'd down five lima beans, which I have not done as an you know an adult with choice. I no longer eat lima beans. You didn't hear last night's show. That might not mean much, but one more thing. I got this email tonight, and it worries me. Hello, Art. My name is. I'm not going to give the fellow's name. He put it here, and I work with Environment Canada, Atmospheric Environment Service. And you know, Art, I've got to say that the weather out here in Western Canada has been very, very strange, with little snow but lots of sunshine, as it has been the second driest month or February on record. I don't know. Might have something to do with HAARP. Anyway, I'm wondering if you can send or tell me something, or give me some information. HAARP and the weather changes it can do. This is very interesting, and you know it bothers me a little that somebody with this position, working with Environment Canada, Atmospheric Environmental Service, would come to me to get information on why the weather is going wacky. If he's coming to me, we're really in trouble. By the way, I should have mentioned it a week ago. Our sun has flipped. It has flipped polarities. You know, we have a sun cycle, and the flipping of the polarities is the marker indicating that we've reached the peak of the solar cycle, and conversely, when we get into the valley, when we get into the lowest point of the solar cycle, there is another polarity flip, and we head in the other direction. So we just flipped the sun, just flipped. Oh, and one little, one more little thing, and then we'll start take some calls here for until we get to Jose Escamilla. God, I don't know how strongly I can tell you. Go to my website, `www.artbell.com`. Go to the guest info and start watching all of these. Look at the still photos, and then start watching the video presentations of rods. By the time it's over, and by the time you've heard Jose, you will be given proof that we coexist on this planet with others, with another life form, intelligent or not. I think Jose can make the case they are. But you didn't know they were there, did you? These things that fly in our air, that swim in our air as a fish would swim in the sea. They're here. They've been here, and we just now know about them. And you'll believe that when you go through the various stills and moving videos. Now listen. The headline is U.K. United Kingdom biologist says U.S. has bacteria which could kill all plant life. From Wellington, a royal commission investigating genetic modification was in uproar on Monday after a scientist claimed the United States had engineered a bacterium with the potential to kill all plant life on the planet. Yeah, you heard me right. But a group representing pro-genetic science groups has responded by claiming that American biologist Elaine Ingham had misrepresented her research. The Royal Commission on Genetic Modification has been hearing evidence in Wellington for about two months now. And earlier, the Green Party called the Oregon State University soil biologist, who told the commission that the engineered bacterium had the potential to kill all life if released into the environment. Dr. Ingham made outrageous and scientifically unsupported assertions. Ingham said the bacterium had gained American regulatory approval, then killed all the wheat plants it was added to, contributing to a conclusion that changing the beneficial life in soil put the continued survival of humans at risk by affecting vital nutrients, water quality, and the ability to suppress disease. Maybe we should talk with Dr. Ingham, huh? Sounds like somebody I would like to interview. Anyway, there's a big argument about it, but this fellow basically is saying that the U.S. has this bacteria that could kill all the plant life, all the plant life on planet Earth. Well, what if it's true? What if we do have something that will do that? Something that will kill all the plant life on Earth? I wonder where we got that, by the way. And incidentally, you might want to consider what Ed Dames had to say about cows and children and milk-you remember all that-that so many people thought was so outrageous-and then consider this mad cow thing. In light of what Ed Dames said way, way back when, just think about it a little bit-is all I'm saying. And then I run into this story about the U.S. having some sort of bacteria that could actually destroy all plant life on Earth. And think back, back to some of the things that Ed had to say. Pretty interesting stuff, isn't it? Tonight's going to be quite a night. You better get a jump on seeing what we've got on the website right now, because it's going to get real busy up there.
+From the high desert and the Great American Southwest, I bid you all good evening and or good morning wherever you may be across this great land of ours. From the Tahitian and Hawaiian Islands in the west, but now further west to Guam, east all the way to the U.S. Virgin Islands in the Caribbean, south into South America, north, definitely to the pole, and worldwide on the internet. This is Coast to Coast AM, and I'm Art Bell. And this is going to be a very special night. Call a friend. Do whatever you've got to do because tonight we are going to prove to you, and I don't frequently use that word. We are going to prove to you that we coexist on this planet with other living creatures that are all around us. And again, you don't frequently hear me use the word " prove" or " convince" or present overwhelming evidence of something this strange. But we're going to do it tonight. We're going to convince you. We're going to provide overwhelming evidence. We are going to blow your mind. Some guy didn't like the fact that I use that expression, so every time I do it, he sends me an email. Going to blow your mind. It's going to center. We're going to give the website a big stress test tonight. We're going to put it up on a running belt and see how far it'll go. Because the proof is on the website. Jose Escamilla is going to be here in the next hour, and Jose over the years has been a friend for a long time. Jose has done something that I think the scientists, and I mean the mainstream scientists that are listening tonight had better pay attention to. So, if you're in mainstream science and you have an open mind, even a little bitty open mind, stick around, because tonight we're going to pry it open and we're going to prove to you that we coexist on this planet with another life form that nobody knows anything about except all of you who are going to listen to this program. Jose Escamilla has been talking about rods for years now. Tonight on the website, we're presenting incontrovertible evidence that we're coexisting on the planet with another living form, another life form, another, perhaps even intelligent life form. We don't know. But the evidence is there in still photographs, new still photographs. I'm sure you've never seen the evidence is there in. Can I even count them? One, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen. In about fifteen, I count correctly, and I might not have. Moving videos in RealAudio and MPEG video. Proof, moving video, proof, of rods, and I tell you, ladies and gentlemen, incontrovertible proof. This is not a minor claim to make. So, here's the deal. I don't know how the website's going to handle it all. We've got a pretty big pipe, so it may do all right. But before Jose gets here next hour, I want to start you up there right now, and have you take a look. What you do is you go up to my website `www.artbell.com`, and when you get there, click on program and tonight's guest info. Click on program and then tonight's guest info. Then you go to under Jose Escamilla's name, you'll see photos and videos of rods, and that's what you want to do is jump right into that and start looking at the still photographs and then the moving video. I wouldn't normally do that, you know, ahead of a guest appearance. However, Jose, once he gets here, and I just don't know what's going to happen to the website, so give it a shot now and see it ahead of time. Number two, I have a really cool new T-shirt. You can see that on the webcam. Got to see my new T-shirt. It really is very, very cool. All right. Having said that, number two, you're all going to have to bear with me because I'm coming down with a cold. It has been trying to get me for the last four days. You know how it is when, usually, when I get a cold, I just you know I start sneezing and hacking and then I go through the cycle. This one, this cold or the flu, has been trying to get me for days now, kind of on the edge. You know, it doesn't quite have me yet, but it's like saying I'm gonna get you, and it keeps coming on a little more and more and more. So I'm fighting a cold tonight. Bear with me. I would like to welcome KRMR-FM in Hayden, Colorado, 103.7 on the dial and 29,000 watts. You know, I don't think when you consider the total power AM and FM that's being run to produce this show across such a wide area of the world. I'll bet if we put it all in one place, we could probably burn a hole. You know, we could put HAARP to shame. We could just we could scorch right through the ionosphere if all this power was pointed in the right place. Change the environment. Now, speaking of the environment, the environment close to me is of some interest tonight because I just got an email today from the radon earthquake predictor guy. This is a fellow that, through the years, has been flawless in his predictions. He does it by measuring the radon gas emissions from the wall of a well. And I don't know what else. See, my own computer is running. So anyway, he has predicted. Get this, folks: a 5.2 earthquake near Pahrump, Nevada. Oh, wonderful! Now, as you know, we've been having earthquakes, little ones circling my area, and now he's saying 5.2 near us. Isn't that wonderful? Within 72 hours, and he's predicting a 5.5 earthquake in the Bay Area, Northern California, within 72 hours. So, not saying it's going to happen. Just saying. I've been following this fellow for years and years, and now I have officially registered his latest prediction. All right, now NASA today had a news conference, and now I guess we know something we didn't know before. We all thought the dinosaurs were destroyed by an asteroid, and I guess we still think that. But we know something new tonight. Asteroids crashing into Earth have virtually wiped out life. Not once, but at least twice, scientists reported today. So, in other words, we used to think that it was just the dinos that went right. Now they're saying they have evidence that it's happened before, at least twice. Now they say an asteroid or comet. Reading the Reuters story here, roughly the same size as the one that wiped out the dinosaurs 65 million years ago, did even worse damage. Lo and behold, 250 million years ago. This was published in Friday's issue of the journal Science. The evidence comes from space gases trapped in little carbon spheres called buckyballs in ancient layers of sediment. They show the Permian extinction event, which most species on the planet disappeared with, began with a big cosmic collision. The impact releases an amount of energy. Get this. That is basically about if you can even calculate this in your mind, one million times the largest earthquake recorded during the last century, one million times that size. Robert Poreda, associate professor of Earth and Environmental Sciences at the University of Rochester, said all that, said the cometary asteroid would have to have been oh I don't know somewhere between four and eight miles across. The jolt roused volcanoes, which buried huge areas in lava, sent up ash to join the dust from the explosion to plunge the entire world into centuries of unnatural dark and cold. Trilobites, strange cockroach-like creatures that once ruled the planet, died out completely. It was all over for the trilobites, all 15,000 species of them. 90% of all marine creatures and 70% of land vertebrates went extinct. So, is it really so hard, folks? To imagine that life may have come and gone on Earth many, many times. Many times. It's mind boggling to even consider. Because there could have been civilizations here on Earth before. On other planets that have come and gone and mostly gone. Remember what Dr. Kaku said. Even once this rare, wonderful thing occurs and there's intelligence. To make it from a Type Zero to a Type One civilization, chances are, well, let's put it this way: you'd be much better off to come visit me in Las Vegas. You know, and have fun. Much better odds. Okay, I'm going to read you an email, and I'm telling you right off the top, this email is creepy. Creepy, I say. I want to talk to this gentleman. I'd like to put him on the air. He may not come on. We'll see. Art, I've been wanting to share this information with you for a long time now, but never sat down to write about it. In the light in excuse me in the late 1980s and early 90s, I was stationed at Kirtland Air Force Base in Albuquerque, New Mexico. I was a nuclear weapons technician on what was known as Sandia Base, a weapons storage area. This was a mountain that was hollowed out for storage of thousands of nuclear weapons. On this mountain, there were four main plants: Plant Three and Four was where we worked on the weapons. Plant One was for Sandia Laboratory personnel, and Plant Two was something even more secret. Around and inside the mountain were an additional 122 bunkers that were used for storage. About 80 of them were used to store nuclear weapons, and the others were Sandia Labs. The whole mountain was surrounded with double electrified fences, underground sensors, plus a whole squadron of security police. I was stationed on this base for six years, and have seen and heard a lot. One particular bit of information that you will find interesting is that nuclear weapons were classified a priority A resource. Well, that means they were to be defended and protected at all costs. We were told by security police, though, that if terrorists were to attack the mountain, and had gained entry into a bunker and had possession of a nuclear weapon, and that at the same time a second group of terrorists were trying to gain entry into Plant One, then to let them have the nuclear weapons and protect Plant Two with your lives, Plant Two was off limits for us normal military. We were never allowed inside. The entrance was guarded by elite security of an unknown organization, and they made sure we never got close. Every week or two, every week rather, two of us enlisted personnel were assigned on-call alarm support. That means it was our job to promptly arrive at the base after any alarms in those bunkers went off, which was quite often, and open the bunker for an alarm technician to find out what went wrong. More times than any, it was just a mouse that had set the alarm off. But with nuclear weapons being stored in these bunkers, it required two of us to open them, called the two-man rule. One time during my turn at alarm support, I was called in at about 2 a.m. An alarm had gone off in one of the bunkers we never used for weapons storage. We had to get a special set of keys to open this bunker, and security police came with us and stood guard outside with armed M16s, or armed with M16s. I could tell by all the dirt buildup along the outer door, and just inside, that this bunker hadn't been opened in some time. We got both blast doors open and let the alarm technician in to see what was wrong. When we entered the main chamber, which was about 60 feet long, I noticed rows of what looked like lead coffins. They were about eight feet long and three feet wide and three feet tall. There must have been six rows of them and four deep. There was a fence separating us from these coffins, with warning signs not to enter. This gives you a little idea of what was going on at this base. Below, he says, are some links about the base and so forth and so on. But I thought that you all should hear that. What do you suppose would have been inside those lead coffins. I've been wondering about that all day long since I got the email. So if this man would like to call me, I and I doubt, I kind of doubt he will. By the way, I think Keith is posting this on the website for you. I'll put him on the air. There's just, you know, I get a lot of emails. I mean, I really, I get maybe 2,000 a day. And it's hard to read them all, but I very, I do my very best. I spend a lot of hours reading email, believe me. So I read as much as I can. But every now and then, one comes along that strikes me as true. This one strikes me as true, and so I wonder what was in those coffins, and I wonder if this man will call me. You know, to get rid of this damn cold, I've got to admit it right now. Doctor Day, if you're listening, I would eat five lima beans right now to make this cold go away. So, Doctor Day, you're right. Once struck down in one's relative youth with a cold, why one would do nearly anything. I didn't say I'd chew the damn things; I'd swallow them whole, but I'd down five lima beans, which I have not done as an you know an adult with choice. I no longer eat lima beans. You didn't hear last night's show. That might not mean much, but one more thing. I got this email tonight, and it worries me. Hello, Art. My name is. I'm not going to give the fellow's name. He put it here, and I work with Environment Canada, Atmospheric Environment Service. And you know, Art, I've got to say that the weather out here in Western Canada has been very, very strange, with little snow but lots of sunshine, as it has been the second driest month or February on record. I don't know. Might have something to do with HAARP. Anyway, I'm wondering if you can send or tell me something, or give me some information. HAARP and the weather changes it can do. This is very interesting, and you know it bothers me a little that somebody with this position, working with Environment Canada, Atmospheric Environmental Service, would come to me to get information on why the weather is going wacky. If he's coming to me, we're really in trouble. By the way, I should have mentioned it a week ago. Our sun has flipped. It has flipped polarities. You know, we have a sun cycle, and the flipping of the polarities is the marker indicating that we've reached the peak of the solar cycle, and conversely, when we get into the valley, when we get into the lowest point of the solar cycle, there is another polarity flip, and we head in the other direction. So we just flipped the sun, just flipped. Oh, and one little, one more little thing, and then we'll start take some calls here for until we get to Jose Escamilla. God, I don't know how strongly I can tell you. Go to my website, `www.artbell.com`. Go to the guest info and start watching all of these. Look at the still photos, and then start watching the video presentations of rods. By the time it's over, and by the time you've heard Jose, you will be given proof that we coexist on this planet with others, with another life form, intelligent or not. I think Jose can make the case they are. But you didn't know they were there, did you? These things that fly in our air, that swim in our air as a fish would swim in the sea. They're here. They've been here, and we just now know about them. And you'll believe that when you go through the various stills and moving videos. Now listen. The headline is U.K. United Kingdom biologist says U.S. has bacteria which could kill all plant life. From Wellington, a royal commission investigating genetic modification was in uproar on Monday after a scientist claimed the United States had engineered a bacterium with the potential to kill all plant life on the planet. Yeah, you heard me right. But a group representing pro-genetic science groups has responded by claiming that American biologist Elaine Ingham had misrepresented her research. The Royal Commission on Genetic Modification has been hearing evidence in Wellington for about two months now. And earlier, the Green Party called the Oregon State University soil biologist, who told the commission that the engineered bacterium had the potential to kill all life if released into the environment. Dr. Ingham made outrageous and scientifically unsupported assertions. Ingham said the bacterium had gained American regulatory approval, then killed all the wheat plants it was added to, contributing to a conclusion that changing the beneficial life in soil put the continued survival of humans at risk by affecting vital nutrients, water quality, and the ability to suppress disease. Maybe we should talk with Dr. Ingham, huh? Sounds like somebody I would like to interview. Anyway, there's a big argument about it, but this fellow basically is saying that the U.S. has this bacteria that could kill all the plant life, all the plant life on planet Earth. Well, what if it's true? What if we do have something that will do that? Something that will kill all the plant life on Earth? I wonder where we got that, by the way. And incidentally, you might want to consider what Ed Dames had to say about cows and children and milk-you remember all that-that so many people thought was so outrageous-and then consider this mad cow thing. In light of what Ed Dames said way, way back when, just think about it a little bit-is all I'm saying. And then I run into this story about the U.S. having some sort of bacteria that could actually destroy all plant life on Earth. And think back, back to some of the things that Ed had to say. Pretty interesting stuff, isn't it? Tonight's going to be quite a night. You better get a jump on seeing what we've got on the website right now, because it's going to get real busy up there.
 
 [00:24:55] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:25:31] Art Bell:  
-Well, you know what? I just blew totally through a break. I mean, I talked thirty minutes straight in the last half hour and never had a break at all. So we'll have another garbage can rolling down the stairs this half hour. Sorry about that. I got going and there was so much interesting news that I just blew right by it. Now, let us see what awaits on the line, shall we? On the first time caller line, you are on the air. Cheerio.
+Well, you know what? I just blew totally through a break. I mean, I talked 30 minutes straight in the last half hour and never had a break at all. So we'll have another garbage can rolling down the stairs this half hour. Sorry about that. I got going and there was so much interesting news that I just blew right by it. Now, let us see what awaits on the line, shall we? On the first-time caller line, you are on the air. Cheerio.
 
 [00:26:02] Caller 1:  
 Hi, Art.
@@ -44,7 +44,7 @@ And I have this philosophy about what the rods might mean.
 And that would be?
 
 [00:26:26] Caller 1:  
-That would be possibly midwayers. There's a there are beings between angels and men, and the higher celestials that are midwayers, and they, oh, they tend to the planets. Put it that way. They're you know they do maintenance and
+That would be possibly midwayers. There's a there are beings between angels and men, and the higher celestials that are midwayers, and they, oh, they tend to the planets. Put it that way. They're you know they do maintenance and-
 
 [00:26:49] Art Bell:  
 Yeah, I you know what I don't know if I believe spiritual maintenance or not. Yeah. It's doing but they're doing something. They're a definite life form. They definitely exist, coexist with us on the planet. I think Jose Escamilla has proven this. This is a big thing.
@@ -56,7 +56,7 @@ I agree. I agree. Now, I also I chat with one of your chat room folks and chat c
 Oh yes.
 
 [00:27:16] Caller 1:  
-And one of the nicks, you know, mentioned something that the rods look like kids' straws. Now, you know how they're lumpy or something. I don't know kids' straws. I don't know what that.
+And one of the nicks, you know, mentioned something that the rods look like kids' straws. Now, you know how they're lumpy or something. I don't know kids' straws. I don't know what that means.
 
 [00:27:31] Art Bell:  
 No, I don't. I don't really buy in that. If you look at the rods, I suppose they might have a relationship to that shape. But clearly, they seem designed to do exactly what they're doing, and that is to move through our atmosphere like a fish would move in water. Exactly. It's not really flying that they're doing, but they're moving through this atmosphere.
@@ -83,7 +83,7 @@ Have you seen the stills? Have you seen the videos?
 I have seen them in the past.
 
 [00:28:14] Art Bell:  
-Yeah, but
+Yeah, but-
 
 [00:28:14] Caller 1:  
 This before your recent reincarnation. Yeah,
@@ -128,13 +128,13 @@ I'm calling from Garden Grove, California.
 Okay.
 
 [00:29:40] Caller 2 (Al):  
-My name's Al, and I had an experience with this plane, rods, about 25 years ago. Me and some friends were well, we were young back then. We're in
+My name's Al, and I had an experience with this flying rod about 25 years ago. Me and some friends were, well, we were young back then. We were in-
 
 [00:29:56] Art Bell:  
-25 years ago.
+25 years ago?
 
 [00:29:57] Caller 2 (Al):  
-About 25 years.
+About 25 years ago.
 
 [00:29:58] Art Bell:  
 Yeah, we were all young back then.
@@ -164,7 +164,7 @@ Yeah, stoned in Mexicali.
 So that's the setup for this. All right, already your credibility is running up there at a high ten. But go ahead.
 
 [00:30:19] Caller 2 (Al):  
-Okay, and we what we kind of stoned, and we saw everything like in slow motion, you know.
+Okay, and we were kind of stoned, and we saw everything like in slow motion, you know.
 
 [00:30:33] Art Bell:  
 Yeah.
@@ -188,13 +188,13 @@ Yeah.
 All right. And so what did he do?
 
 [00:30:56] Caller 2 (Al):  
-So he dropped his beer, and I saw the beads of the beer come out really slow. You know, I saw a can
+So he dropped his beer, and I saw the beads of the beer come out really slow. You know, I saw a can-
 
 [00:31:06] Art Bell:  
-In slow motion.
+In slow motion, yeah.
 
 [00:31:07] Caller 2 (Al):  
-Slow motion. Right.
+In slow motion. Right.
 
 [00:31:08] Art Bell:  
 Uh-huh.
@@ -206,16 +206,16 @@ After about 20 minutes, I saw this what I thought were worms that were flying ju
 Worms.
 
 [00:31:20] Caller 2 (Al):  
-Yeah, and
+Yeah, and-
 
 [00:31:22] Art Bell:  
 So you think that you were seeing rods?
 
 [00:31:25] Caller 2 (Al):  
-Yes, that's what I.
+Yes, that's what I think.
 
 [00:31:26] Art Bell:  
-All right. Well, maybe you were seeing rods, but you've got to know that your little preamble here to how you saw them is going to cause a lot of people to say
+All right. Well, maybe you were seeing rods, but you've got to know that your little preamble here to how you saw them is going to cause a lot of people to say-
 
 [00:31:36] Caller 2 (Al):  
 I was hallucinating, right? Yeah, I was stoned. Yeah, but here's the funny thing.
@@ -224,7 +224,7 @@ I was hallucinating, right? Yeah, I was stoned. Yeah, but here's the funny thing
 No flying elephants, just rods.
 
 [00:31:43] Caller 2 (Al):  
-No, just just worms. The funny thing is that I thought I was you know hallucinating, and then my friend, who was also smoking pot, got up and he said the worms, the worms. No, he said the snakes. There's snakes.
+No, just worms. The funny thing is that I thought I was you know hallucinating, and then my friend, who was also smoking pot, got up and he said the worms, the worms. No, he said the snakes. There's snakes.
 
 [00:32:05] Art Bell:  
 The snakes,
@@ -239,7 +239,7 @@ Now you have seen the photographs.
 Yes, sir.
 
 [00:32:22] Art Bell:  
-Good for you. Good for you. So, so at the moment you saw them, you thought, " My God, that's the those are the rods I saw. Those are the snakes he saw."
+Good for you. Good for you. So, so at the moment you saw them, you thought, "My God, that's the those are the rods I saw. Those are the snakes he saw."
 
 [00:32:31] Caller 2 (Al):  
 Yeah, you know, I know. You know, it's a lot of people would not believe it because you know we were stoned.
@@ -293,7 +293,7 @@ Twenty-two. Well, in the three years that you still smoked, you never saw him ag
 Nah.
 
 [00:33:17] Art Bell:  
-All right. Well, I certainly appreciate the testimonial, and I'm sure that Jose will add that right onto his list of high proof regarding rods. You never know. You wouldn't take that one into a congressional hearing, you know. But it was kind of interesting on balance. It really was kind of interesting. Even though I know a lot of you will say, " Yeah, right, sure." I'm surprised he didn't see elephants. I might even eat seven lima beans to get rid of this damn thing. On the international line, you would have been on the air, but you became a dial tone and disappeared. West of the Rockies, you're on the air. Good morning.
+All right. Well, I certainly appreciate the testimonial, and I'm sure that Jose will add that right onto his list of high proof regarding rods. You never know. You wouldn't take that one into a congressional hearing, you know. But it was kind of interesting on balance. It really was kind of interesting. Even though I know a lot of you will say, "Yeah, right, sure." I'm surprised he didn't see elephants. I might even eat seven lima beans to get rid of this damn thing. On the international line, you would have been on the air, but you became a dial tone and disappeared. West of the Rockies, you're on the air. Good morning.
 
 [00:34:03] Caller 3:  
 Thank you. Hi.
@@ -326,7 +326,7 @@ Thank you. I'm just listening. The girl that just called in about the rod guy.
 Yes. I think that was a guy.
 
 [00:34:21] Caller 3:  
-A guy. Are you talking about apologize?
+A guy? Okay. I have to apologize.
 
 [00:34:23] Art Bell:  
 Are you talking about the fellow who was talking about smoking a joint?
@@ -386,10 +386,10 @@ Yeah, but they used to be alive.
 Actually, I don't know about that. I don't know if these were alive. I don't think these were alive.
 
 [00:35:40] Caller 3:  
-But
+But-
 
 [00:35:41] Art Bell:  
-Alive stuff now dead costs more. This is some sort of
+Alive stuff, now dead, costs more. This is some sort of synthetic.
 
 [00:35:44] Caller 3:  
 Yeah, isn't that ridiculous?
@@ -449,7 +449,7 @@ Okay. Well, you could say that.
 Yeah. But this is my reality.
 
 [00:37:10] Art Bell:  
-All right. Well, and I honor your reality. What am I going to say? I don't know what the rods are. I can't go out on that kind of limb. I don't know that they're spiritual. I don't know that they're healing things. I don't know that they're some sort of. They're not some sort of other-dimensional insect. They're not a terrestrial insect. There's proof of that up there. See, that's another thing about rods. He's got a lot of people say, " Okay, fine. It was an insect. Your camera operating at the speed and aperture setting, and so on and so on. It was an insect." Well, they've got proof up there that it's not an insect. They show an insect, and then a rod, and then an insect, and a bird, and then a rod. In moving video, go take a look for yourself. I'm telling you, this is very, very convincing stuff. On the international line, you're on the air. Hello.
+All right. Well, and I honor your reality. What am I going to say? I don't know what the rods are. I can't go out on that kind of limb. I don't know that they're spiritual. I don't know that they're healing things. I don't know that they're some sort of. They're not some sort of other-dimensional insect. They're not a terrestrial insect. There's proof of that up there. See, that's another thing about rods. He's got a lot of people say, "Okay, fine. It was an insect. Your camera operating at the speed and aperture setting, and so on and so on. It was an insect." Well, they've got proof up there that it's not an insect. They show an insect, and then a rod, and then an insect, and a bird, and then a rod. In moving video, go take a look for yourself. I'm telling you, this is very, very convincing stuff. On the international line, you're on the air. Hello.
 
 [00:38:03] Caller 4:  
 Yes. Hello. How you doing?
@@ -506,7 +506,7 @@ What does it do?
 Yes. What does it do?
 
 [00:39:01] Caller 4:  
-What doesn't it do? It's in various functions of dabbling in everything. There's actually I wasn't actually I was surprised I got through because I've been trying for
+What doesn't it do? It's in various functions of dabbling in everything. There's actually I wasn't actually I was surprised I got through because I've been trying for-
 
 [00:39:13] Art Bell:  
 Various functions of dabbling in. Politicians give better answers than that.
@@ -539,10 +539,10 @@ Hi, turn your radio off, please.
 Yeah. I was wondering if you got an email from me earlier in the week. I live in Sarasota, and I listened to you on 790 WFLA, and I emailed you about the skunk ape.
 
 [00:40:14] Art Bell:  
-Okay, I got about two thousand emails, or three thousand, maybe, or four thousand on the skunk ape.
+Okay, I got about 2,000 emails, or 3,000, maybe, or 4,000 on the skunk ape.
 
 [00:40:20] Caller 5:  
-Yeah, well, what
+Yeah, well, what-
 
 [00:40:22] Art Bell:  
 What did you say about it?
@@ -614,7 +614,7 @@ You too.
 Take care. Close encounter of the skunk ape kind. All right, coming up. It'll blow your mind. There, another email comes my way.
 
 [00:43:30] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [00:44:15] Art Bell:  
 As sure as I know that I'm a creature of the night, I know that we share this world of ours with other creatures that you don't know anything about. Tonight is going to be a mind-expanding experience for you. If there are legitimate scientists out there of whatever discipline, then I suggest you open your minds a little crack further, and we will prove to you before the night is over that we share this planet with another life force. I don't know what they are. They're called rods. Jose Escamilla, who I believe is the discoverer of rods, calls them rods, and so probably he could have called them Escamillas, but he calls them rods. You can't see them, but occasionally, man, last hour who had smoked some pot said he saw them. But we have incontrovertible video and still photography tonight that will prove to you that in fact the rods are here. They are some kind of life form. They live in our atmosphere much as a fish lives in water, with some distinct differences. They may be intelligent or not. That's something we'll ask about. But one thing's for sure, they are here, and we've got the proof on the website right now. We're going to be discussing it, so I suggest you merge with us. The way you do that is go to `www.artbell.com`. If you have a computer, you go to click on program, and then tonight's guest info. You will see the name Jose Escamilla below it. You will see three links. The first of which says, "Photos and videos of rods." When you click on that, you will see a large number of very, very impressive still photographs of rods, and we're going to talk about those. And then you will see a whole bunch of RealVideo clips and MPEG video clips. And by the time you've made it through those, and we're going to talk about them singly here in a moment, if you don't believe as we believe, and I say we, as in Jose and myself, I don't often say that I think we've got incontrovertible evidence of something, but here I think we do. You don't hear me say that very frequently. This is an important program, and this is an important subject, and I would like some legitimate scientists to kind of move along with us through the night. You're welcome to do it as well. It will blow your mind. I have one listener who hates it when I say that, so I'm trying to use it as often as I can. Now, all of that is coming up, and information about Jose himself. But start up to the website right now and begin to get a look. We'll describe to you what you're seeing, although you probably don't need that. You'll be amazed at what you're seeing. To imagine that we coexist with another life form on the planet right now, and that they're all around you, possibly even going through you, right now. A whole other life form. That's kind of a revelation, isn't it? Now comes Jose Escamilla. By the way, folks, again, bear with me. I've got a. I'm getting a cold. It's been trying to get me now for four days. So just bear with me. Producer director Jose Escamilla has been editing film and video for over 17 years. Video productions in release nationwide include L.A. Gang Violence, a documentary about L.A. gangs, and Donny, the educational dinosaur, a cartoon series starring Ruth Buzzi. No kidding. Richard Moll, Swoosie Kurtz, Brenda Vaccaro, Kathy Ireland. No kidding. Ed Begley, Jr., Doctor Joyce Brothers, Tom Bosley, Carlos Palomino, and Nell Carter. Wow. There's too much to read here about Jose. He's 40 years old, born in Denver, Colorado, has a strong physical science background. He attended Texas A&M University as a geology major. After marrying and becoming a father, James joined the Medical Corps of the U.S. Army as a preventive medicine specialist, whose mission is the prevention of disease and non-battle-related injuries. Completed training at the top of his class as an honor graduate. Courses included entomology training for the capture, identification, and control of disease-carrying and venomous arthropods. Really, stationed at Fort Lewis, Washington, he completed the nuclear, biological, and chemical warfare course as the enlisted honor graduate and became the NBC noncommissioned officer NCO for his unit, which was the 105th Medical Detachment, 62nd Medical Group. Supported operations of the 1990 Team Spirit training maneuvers in Korea before he left active duty to be a single dad for his daughter after his split with his wife. Returned active duty for Operation Desert Shield. Eventually, was assigned to the Army Environmental Health Agency to support their engineering division as an engineering technician and industrial hygiene technician, and it just goes on and I've got pages and pages and pages of what this man has done. But I think perhaps his most significant work has been rods. That's what you're going to hear about tonight. Another life form that coexists with us on this planet, one that you cannot see. Well, tonight you're going to see it. It's on my website now, so you better get started up there right now. `www.artbell.com`. Click on guest information. Then let's see. Let me be sure I tell you correctly. Click on program first, and then click on tonight's guest info, and you will see Jose Escamilla's name. It says related info right below that. Click on photos and videos of rods, and then you'll be in the right place. Jose, welcome to the program.
@@ -635,7 +635,7 @@ Studio City, California. All right. Where in your career? And you sent me a tota
 Well,
 
 [00:51:37] Art Bell:  
-As a lot here.
+There's a lot here.
 
 [00:51:38] Jose Escamilla:  
 Well, you know, I must apologize, Art. I forgot to put, you know, the video production stuff and all the stuff that I've done as a producer-that's my stuff. The second part of the army and the marriage and all that-that's my partner, Jim Peters.
@@ -668,7 +668,7 @@ Jim's the guy the right you know the guy that's done all the studies, man, envir
 All right, James A. Peters. When did James get involved?
 
 [00:52:15] Jose Escamilla:  
-He got involved with me in 1995 when I moved to Denver, and he was the assistant state director at that time for Colorado MUFON. And when you heard that I had moved to town, he came in and his quest was to try to you know find out if I was full of crap or if I had something that was legitimate. And
+He got involved with me in 1995 when I moved to Denver, and he was the assistant state director at that time for Colorado MUFON. And when you heard that I had moved to town, he came in and his quest was to try to you know find out if I was full of crap or if I had something that was legitimate. And-
 
 [00:52:34] Art Bell:  
 Well, you know, Jose, when you first came out with the rods thing, you didn't have the kind of evidence to lay on the table that you have now.
@@ -698,7 +698,7 @@ All right. Well, he's here.
 I'm. I'm happy to have his input. How did you discover rods, Jose?
 
 [00:53:36] Jose Escamilla:  
-Well, right after the Northridge earthquake, I went back to Roswell, New Mexico. I grew up in New Mexico and grew up in Roswell, and I went back home to see my mom after the Northridge earthquake occurred here. And on March 5th, 1994, I had a UFO encounter. I videotaped 16 minutes of video that were shot about nine miles south of Roswell near the airbase, the former Walker Air Force Base. And after that, I went back on the 19th of March and was kind of just doing a little pseudo documentary of what I documented on the 5th of March. And on March 19th, I saw something that you know that flew right over me in the viewfinder. I saw it, and you can hear me say, " That's an insect. That's a bird. That's an insect." Well, when I looked at the stuff in slow motion, you know, as an editor, I look for things. Especially in those days, I was looking for UFOs. I saw this thing. It looked like a snake came from across the road and flew right over me, and it was what I thought was a misfilmed insect.
+Well, right after the Northridge earthquake, I went back to Roswell, New Mexico. I grew up in New Mexico and grew up in Roswell, and I went back home to see my mom after the Northridge earthquake occurred here. And on March 5th, 1994, I had a UFO encounter. I videotaped 16 minutes of video that were shot about nine miles south of Roswell near the airbase, the former Walker Air Force Base. And after that, I went back on the 19th of March and was kind of just doing a little pseudo documentary of what I documented on the 5th of March. And on March 19th, I saw something that you know that flew right over me in the viewfinder. I saw it, and you can hear me say, "That's an insect. That's a bird. That's an insect." Well, when I looked at the stuff in slow motion, you know, as an editor, I look for things. Especially in those days, I was looking for UFOs. I saw this thing. It looked like a snake came from across the road and flew right over me, and it was what I thought was a misfilmed insect.
 
 [00:54:29] Art Bell:  
 All right. Now you saw this in the viewfinder. Mm-hmm. That's kind of interesting. You saw it in and you were using what kind of camera?
@@ -716,7 +716,7 @@ Yeah, and it shot at a high shutter setting, which is unique in filming these th
 So you saw this in the yeah. You saw it in the viewfinder. Now, if you'd seen it in the finished video and had not noticed it in the viewfinder, you probably would have dismissed it, huh?
 
 [00:55:23] Jose Escamilla:  
-Yes. As a matter of fact, at first I said, " Well, yes, just insects." You know, until I slowed the action down and I saw an insect passed by, then I saw a bird pass by, and then saw one of these things pass by, and I go, wait a minute, that's not an insect; it's something else. And from there on, I started investigating, and I did camera tests to make sure I wasn't, you know, fooling myself before I released anything to the public. And sure enough, it's gotten us to where we are today. We've come up with some incredible footage that exists all over the world. These things are all over.
+Yes. As a matter of fact, at first I said, "Well, yes, just insects." You know, until I slowed the action down and I saw an insect pass by, then I saw a bird pass by, and then saw one of these things pass by, and I go, wait a minute, that's not an insect; it's something else. And from there on, I started investigating, and I did camera tests to make sure I wasn't, you know, fooling myself before I released anything to the public. And sure enough, it's gotten us to where we are today. We've come up with some incredible footage that exists all over the world. These things are all over.
 
 [00:55:52] Art Bell:  
 I think that you have incontrovertible proof that they are there,
@@ -740,10 +740,10 @@ I think there's been a little case of evolution here. As we'll discuss later on,
 Yes, healing energy.
 
 [00:57:16] Jose Escamilla:  
-That's a higher state of consciousness, you know. And I, you know, I can't say these things are spiritual because we don't have evidence of that. What these things display are that they are definitely a living creature of some kind of living life form.
+That's a higher state of consciousness, you know. And I, you know, I can't say these things are spiritual because we don't have evidence of that. What these things display are that they are definitely a living creature of some kind of living life form, I would like to say.
 
 [00:57:29] Art Bell:  
-I would like to say that's believe me more than enough of a burden to prove Jose without trying to jump further. And that's what I told the young lady.
+That's, believe me, more than enough of a burden to prove, Jose, without trying to jump further. And that's what I told the young lady.
 
 [00:57:38] Jose Escamilla:  
 Exactly. I mean, we could have taken that. As a matter of fact, early on in one of your first shows, I thought they were Interdimensional things, you know, coming in, and who's not to say they are not? It's just that in order for us to prove that, we have to come up with that kind of evidence. And you know, we've grown to where we present, we try to present the materials in a more of a logical sense and scientific manner. Where when we tell you this is a rod, that's a bird, that's an insect, we can definitely prove that.
@@ -758,7 +758,7 @@ Undoubtably. Yeah, we take time and make sure that people get to see the effect 
 Well, we've got a lot of bandwidth, and I think we can probably get serve everybody who comes up. I hope so. Anyway, I'm looking at the still photographs right now. The first four, and they're showing you with a group of people in the upper left-hand corner.
 
 [00:58:44] Jose Escamilla:  
-Okay, that was a shot that was taken by the Learning Channel. It was the Learning Channel did a nine-minute segment on the rods back in 1999, and they were filming a total different segment than what they were doing on us. They were at the Oregon Vortex, and what that is on the upper left-hand corner is some kids that are rolling a ball down this plank because this place is a vortex where it defies gravity, that kind of thing, and they accidentally captured a rod whiz by the camera, and they didn't notice that the editor picked it up when they were editing the segment for that particular show. He says, " Guess what, guys? We got a rod at the Oregon Vortex."
+Okay, that was a shot that was taken by the Learning Channel. It was the Learning Channel did a nine-minute segment on the rods back in 1999, and they were filming a total different segment than what they were doing on us. They were at the Oregon Vortex, and what that is on the upper left-hand corner is some kids that are rolling a ball down this plank because this place is a vortex where it defies gravity, that kind of thing, and they accidentally captured a rod whiz by the camera, and they didn't notice that the editor picked it up when they were editing the segment for that particular show. He says, "Guess what, guys? We got a rod at the Oregon Vortex."
 
 [00:59:21] Art Bell:  
 Are you telling me that the single photograph of a rod next to it is that? The Learning Channel got that.
@@ -770,7 +770,7 @@ Yeah, yeah.
 You're kidding.
 
 [00:59:30] Jose Escamilla:  
-Yeah, that was produced over at the Oregon Vortex. They caught it, and the editor picked it up, and the producers go, " Jose, we got a rod."
+Yeah, that was produced over at the Oregon Vortex. They caught it, and the editor picked it up, and the producers go, "Jose, we got a rod."
 
 [00:59:36] Art Bell:  
 Ah,
@@ -833,7 +833,7 @@ But are there as many different? How many different varieties of rods have you s
 So far, we've encountered three.
 
 [01:01:55] Art Bell:  
-Three different kind of
+Three different kind of-
 
 [01:01:59] Jose Escamilla:  
 Three different styles. The ones that you're seeing on that, you know, the four pictures. Yeah, those are the typical rods that have the undulatory wave membranes along both sides of the torso.
@@ -842,10 +842,10 @@ Three different styles. The ones that you're seeing on that, you know, the four 
 All right, hold it right there. He's right. Take a look at this. You'll see it on both sides of the torso, and you'll see how it moves, not why it moves, but definitely how it moves. These are creatures living among us right now. Go to my website, and you will believe. I'm Art Bell.
 
 [01:03:43] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:04:21] Art Bell:  
-Well, if we're just now finding out and can prove that another life form coexists with us on the planet. A life form we cannot quite see, or we see only sometimes. If we're going to prove that to you tonight, and we are, then what else might there be that we don't know about? The possibilities are endless. Now, you may have seen rods. You may even see rods. I don't know. I think that I've seen rods, and I'll tell you how. Aside from the incontrovertible video proof that we have on my website right now, have you ever seen in the corner of your eye in a quick move you detect a movement in the, you know, out of the corner of your eye, just a real flash of a movement out of the corner of your eye. Jose, could those be rods?
+Well, if we're just now finding out and can prove that another life form coexists with us on the planet. A life form we cannot quite see, or we see only sometimes. If we're going to prove that to you tonight, and we are, then what else might there be that we don't know about? The possibilities are endless. Now, you may have seen rods. You may even see rods. I don't know. I think that I've seen rods, and I'll tell you how. Aside from the incontrovertible video proof that we have on my website right now, have you ever seen in the corner of your eye, in a quick movement, do you detect a movement in the, you know, out of the corner of your eye, just a real flash of a movement out of the corner of your eye? Jose, could those be rods?
 
 [01:05:24] Jose Escamilla:  
 So that's the way you see them. That's the way they've always appeared to me too. When I see with the naked eye, it's like a flash or something that just zipped in front of me, man. And you look and there's nothing there.
@@ -860,10 +860,10 @@ Yeah, and when you know once you get used to the thought that, and I say this ca
 Yes, I know.
 
 [01:06:04] Jose Escamilla:  
-I mean, you know, one of the things about that is that Mexicali happens to be a hotbed for rod activity. I mean, we've got one of the shots that you have on your website is a little boy where a rod flies right around him. Well, let's take these one at a time.
+I mean, you know, one of the things about that is that Mexicali happens to be a hotbed for rod activity. I mean, we've got one of the shots that you have on your website is a little boy where a rod flies right around him.
 
 [01:06:15] Art Bell:  
-First of all, leaving this one, the Learning Channel got this.
+Well, let's take these one at a time. First of all, leaving this one, the Learning Channel got this.
 
 [01:06:19] Jose Escamilla:  
 Yeah.
@@ -983,7 +983,7 @@ Holy moly!
 If an insect passes by the camera lens, real fast, real close, I mean, it's not going to create a shadow like that. You're just going to see a dark blur. This, and clearly, you can see both things are in focus. Man, that rod is coming from sunlight, going into the shadows.
 
 [01:10:37] Art Bell:  
-Yes. Oh, it definitely is. I'm watching this one again, and there goes the guy falling. He's actually he's doing what he's jumping in a
+Yes. Oh, it definitely is. I'm watching this one again, and there goes the guy falling. He's actually he's doing what he's jumping in a-
 
 [01:10:44] Jose Escamilla:  
 Base jumping into this hole, which is 1,250 feet deep.
@@ -998,7 +998,7 @@ Now, figure this guy's jumping in. He's falling in at about 90 miles an hour. So
 Yeah. So you can make what assumption then about the rod's speed based on?
 
 [01:11:08] Jose Escamilla:  
-It's going a hell of a lot faster than the base jumper is going down. You know. So it's going. It's a pretty fast clip.
+It's going a hell of a lot faster than the base jumper is going down. You know. So it's at a pretty fast clip.
 
 [01:11:16] Art Bell:  
 Oh, brother!
@@ -1019,10 +1019,10 @@ If it's that big, if it's four feet long, let's say. Mm. This is so so convincin
 Well, our brain cancels out a lot of stuff. You know, we're not looking for this. You know, I've seen them. I've seen big ones, man. I mean, and they're big. You know, I've seen them with a naked eye. It's just that I'm used to seeing them.
 
 [01:12:27] Art Bell:  
-By now, you're probably dreaming about rods all the time, man.
+By now, you're probably dreaming about rods.
 
 [01:12:30] Jose Escamilla:  
-I do it. I do it. I do it. You can't work with this stuff day after day after day. Editing. You get to where you see them all the time, and you go, man. People are just walking and driving around the streets and not looking up. Man, there's something that just flew over the guy's head. You know, and it was pretty good size from my point of view, you know.
+All the time, man. I do it. I do it. I do it. You can't work with this stuff day after day after day. Editing. You get to where you see them all the time, and you go, man. People are just walking and driving around the streets and not looking up. Man, there's something that just flew over the guy's head. You know, and it was pretty good size from my point of view, you know.
 
 [01:12:46] Art Bell:  
 So, how do rods interact with human beings? Do they appear to interact and want to do that, or?
@@ -1031,7 +1031,7 @@ So, how do rods interact with human beings? Do they appear to interact and want 
 Yes, they do. We've got shots of these base jumpers jumping into the cave. We have one shot in a video that I produced, smoking gun evidence that the guy's jumping into this cave and a rod goes right to him and then avoids contact. And then we have one. You have a clip on your video page here at the bottom. It says rod circling man. Actually, that's a little boy. This rod goes around the kid's torso, you know, around his waist and comes back towards the camera. And you can see the thickness of this rod as it goes around his waist. I mean, it's as wide around as the little guy's pistol that he's wearing?
 
 [01:13:31] Art Bell:  
-So then, obviously, that indicates that
+So then, obviously, that indicates that-
 
 [01:13:33] Jose Escamilla:  
 They interact.
@@ -1091,13 +1091,13 @@ All right, I'm buffering. I think we're starting to get challenged for bandwidth
 That shot. I'm telling you that if.
 
 [01:15:21] Art Bell:  
-Oh, here it is. Here it is. Okay, so there's the guy falling. Yeah. I saw a rod go by him
+Oh, here it is. Here it is. Okay, so there's the guy falling. Yeah. I saw a rod go by him.
 
 [01:15:26] Jose Escamilla:  
 Underneath.
 
 [01:15:27] Art Bell:  
-Under let you let me see this one more time here. Underneath him, huh?
+Under- let me see this one more time here. Underneath him, huh?
 
 [01:15:31] Jose Escamilla:  
 Uh huh. And you see where the emblem is for the Channel Thirteen News? Right around there, it makes a U turn and goes back where it came from. But you have to see the picture. The guy and the camera is tilting straight down. Everything's a blur in the background. Both the rod and you know the jumper are in focus. But the thing is, the guy's going straight down. The rod is falling straight down with him, yet traveling in a path makes a U turn and goes back.
@@ -1118,7 +1118,7 @@ I think it's probably showing off for the cameras and saying, "Look what I can d
 Yeah, but now wait a minute, Jose. If you think it's showing off for the camera, that implies a pretty intelligent thing.
 
 [01:16:28] Jose Escamilla:  
-Well, in a playful way, you know, dolphins come up and bump swimmers, and they swim circles around people. You know, maybe it's maybe that's its way of you know, it's free flight, man. It's just reacting to this guy. And when the base jumpers go to this particular pit, which is in northern Mexico, there's tons of rods that fly around them, man. And you know, maybe it's just a
+Well, in a playful way, you know, dolphins come up and bump swimmers, and they swim circles around people. You know, maybe it's maybe that's its way of you know, it's free flight, man. It's just reacting to this guy. And when the base jumpers go to this particular pit, which is in northern Mexico, there's tons of rods that fly around them, man. And you know, maybe it's just a-
 
 [01:16:49] Art Bell:  
 Well. You know, I think the reason for this is because of the speed of the jumpers.
@@ -1166,7 +1166,7 @@ No, I haven't, but I did see a shot, and you know, the network in Northern Orego
 Well, I've seen a lot of really bad calls, Jose.
 
 [01:20:20] Jose Escamilla:  
-No, this
+No, this-
 
 [01:20:20] Art Bell:  
 That might could account for it. A referee is getting hit by rods.
@@ -1223,7 +1223,7 @@ Yes.
 When we pulled over, we had to blow our breath on the windshield before we could see there was any trace that anything had ever hit it, and you know, it was. We've seen this, man, and who knows what you hit with your windshield, man? You know.
 
 [01:23:12] Art Bell:  
-Well. Also, who knows? For example, I drive a big thirty-seven foot RV.
+Well. Also, who knows? For example, I drive a big 37-foot RV.
 
 [01:23:17] Jose Escamilla:  
 Yeah,
@@ -1244,13 +1244,13 @@ Exactly.
 Now,
 
 [01:23:34] Jose Escamilla:  
-I've gotten emails from people say, "Man, there's this one object, white object, that keeps crossing the road in front of us every time we're driving out of a farm, and it just boom zips by. We don't know what it is, but we keep seeing it. You know, so I sent the email. I said, 'Hey, man, videotape next time, man. Next time you're driving down, yeah, videotape. It could be a rod. You know.'
+I've gotten emails from people say, "Man, there's this one object, white object, that keeps crossing the road in front of us every time we're driving out of a farm, and it just boom zips by. We don't know what it is, but we keep seeing it." You know, so I sent the email. I said, "Hey, man, videotape next time, man. Next time you're driving down, yeah, videotape. It could be a rod. You know."
 
 [01:23:50] Art Bell:  
 All right, hold on, Jose. We'll be back after the top of the hour. For the rest of you, go to my site `www.artbell.com` and go to program tonight's guest info. The name Jose Escamilla. Photos and videos of Rods. It will blow your mind.
 
 [01:24:25] Ross Mitchell:  
-Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295, to talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:25:52] Art Bell:  
 It is, and we have visual evidence on my website, in the form of still photographs, some by the Learning Channel, others, most in fact by Jose Escamilla, of another life form that's all around us, coexisting on the planet, using the same air, the same water that we use. It's a life form, and you can see it. And we're about to go to a video of a rod circling a man. That's just astounding. It's absolute. It's down toward the bottom of the list of videos, and it's absolutely astounding. So one more time, the instructions: if you can get to a computer, go to my website, `www.artbell`, A-R-T-B-E-L-L dot com. Click on tonight's guest info, the name Jose Escamilla, and then of course the stills and the video of this life form that we're talking about and seeing tonight. We're going to go down to the one that says "Rod Circling Man." That's going to come next. Stay right there. All right, this may be one of the most convincing pieces, although we've seen several already. On the list of videos available that you can look at right now, you'll find down toward the bottom an MPEG video. It says Rod Circling Man. I suggest you take a look at that one right now. It's just a mind blower, Jose.
@@ -1268,13 +1268,13 @@ Right, well, it is. It's a little ten year old mariachi kid, man.
 Is that right?
 
 [01:27:31] Jose Escamilla:  
-Yeah, and this Rod man must be doing about thirty, forty miles an hour, man, because when you look at the video in real time, I've slowed it down to about three, four frames per second.
+Yeah, and this rod, man, must be doing about 30, 40 miles an hour, man, because when you look at the video in real time, I've slowed it down to about three, four frames per second.
 
 [01:27:41] Art Bell:  
 Right, right.
 
 [01:27:41] Jose Escamilla:  
-When you see it in regular motion, man, it just goes boom. I mean, you can't even see it do the turn that it does around this kid's waist. And what's amazing about it is you can actually see it turn. I don't know if some of your audience may be able to do frame by frame, but man, it's just an most amazing shot of a rod. And then
+When you see it in regular motion, man, it just goes boom. I mean, you can't even see it do the turn that it does around this kid's waist. And what's amazing about it is you can actually see it turn. I don't know if some of your audience may be able to do frame by frame, but man, it's just an most amazing shot of a rod. And then-
 
 [01:28:02] Art Bell:  
 I agree. And then at the end, you zoom in and actually show the rod. You freeze frame the rod and zoom in on it after it's done the circle around the guy.
@@ -1304,13 +1304,13 @@ Possibly so, man. I mean, they seem to be able to avoid collision. This one was,
 But when they do collide, do they inevitably seem to die?
 
 [01:29:29] Jose Escamilla:  
-Well, that one, that
+Well, that one, that-
 
 [01:29:30] Art Bell:  
 Die is the right word.
 
 [01:29:31] Jose Escamilla:  
-Going back to the referee, man, it looked like it hit his shoulder and it turned to water, man. You know, rod gear or something. But you know, I need to get that video back from the network and look at it closely. But we've had a couple of reports and two isolated cases where they said they caught rods. Did you know about that?
+Going back to the referee, man, it looked like it hit his shoulder and it turned to water, man. You know, rod goo or something. But you know, I need to get that video back from the network and look at it closely. But we've had a couple of reports and two isolated cases where they said they caught rods. Did you know about that?
 
 [01:29:49] Art Bell:  
 No, no, no, no. Who said they caught rods?
@@ -1322,7 +1322,7 @@ Oh man, there's two different locations where this happened. One was in Philadel
 Okay, you're kidding.
 
 [01:30:41] Jose Escamilla:  
-Yeah, the second account was that that rod
+Yeah, the second account was that that rod-
 
 [01:30:43] Art Bell:  
 Couldn't get out of his house. Is that the?
@@ -1379,7 +1379,7 @@ So you think they might see them? It sounded like a James said something.
 Yeah. What did you say, Jim? Sensitive to movement.
 
 [01:32:43] Art Bell:  
-Sensitive to movement. Yeah. Sensitive to move. That cat is.
+Sensitive to movement. Yeah. Sensitive to the movement that a cat is.
 
 [01:32:45] Jose Escamilla:  
 Yeah. Yeah. So I wouldn't doubt it, man. You see a cat playfully jumping at something, and it's just flapping its paws at something, and you go, "Oh, how cute!" You know, and it's probably chasing a rod, man. You know.
@@ -1400,10 +1400,10 @@ No telling what kind of protein these things have, man. You know, I mean, it's a
 They call them what?
 
 [01:33:45] Jose Escamilla:  
-They call them arrows. Native American Americans
+They call them arrows.
 
 [01:33:48] Art Bell:  
-Call them arrows.
+Native Americans call them arrows?
 
 [01:33:49] Jose Escamilla:  
 Yeah, yeah. Standing Elk, who's one of the religious leaders of the Native Americans, you know the Sioux Indian tribes, he had told me that the elders said that these things are called arrows as far as they're concerned, and they are definitely of a spiritual nature, you know, according to their insights. Yeah, they said that the white rods are like our thoughts, no, like our prayers. The dark rods are like our thoughts, and they don't know what the red and orange ones are, you know. But that's the spiritual aspect, and you know, I you know I went through all aspects trying to find out what the hell we're dealing with, you know. Just recently, finally, after all these years, we've been doing this for seven years now. Cryptozoologists have finally acknowledged that this could be a type of creature or life form that exists among us. So, cryptozoologists are finally getting, you know, catching on, and eventually, hopefully, we'll get more scientific individuals involved.
@@ -1430,16 +1430,16 @@ It's in focus, man, and I'm telling you can see detail.
 Exactly, you can see a great deal of detail.
 
 [01:35:49] Jose Escamilla:  
-Yeah, and I zoomed in on it with the magic of my computer editing. So
+Yeah, and I zoomed in on it with the magic of my computer editing. So-
 
 [01:35:52] Art Bell:  
-Now let me one more time look at this rod. Yeah, the rod is in good detail, and you can see there's some motion of what I don't know I guess you call would you call them are they air fins or membranes?
+Now let me one more time look at this rod. Yeah, the rod is in good detail, and you can see there's some motion of what, I don't know, I guess you call- would you call them, are they air fins or membranes?
 
 [01:36:08] Jose Escamilla:  
-It's a membrane most you know that you would find along the sides of the torso of a mollusk or a cuttlefish and it's a undulatory wave form type of flapping thing that they do but it's a membrane that's along both sides of the torso and you know look at the front end of the rod you can see it curves up
+It's a membrane most you know that you would find along the sides of the torso of a mollusk or a cuttlefish and it's a undulatory waveform type of flapping thing that they do, but it's a membrane that's along both sides of the torso. And, you know, look at the front end of the rod, you can see it curves up.
 
 [01:36:28] Art Bell:  
-You can also I'll tell you what else you can see Jose you can see different motion from different portions of the rod as though the membranes are moving in a waving form or whatever but you can see movement in the front and then the middle and then the back
+You can also- I'll tell you what else you can see, Jose. You can see different motion from different portions of the rod as though the membranes are moving in a waving form or whatever, but you can see movement in the front and then the middle and then the back.
 
 [01:36:45] Jose Escamilla:  
 Exactly. Even maybe a corkscrew type movement. Maybe,
@@ -1469,10 +1469,10 @@ So one thing you could do, obviously, would be to go back and research old stuff
 Yes, you do.
 
 [01:37:43] Art Bell:  
-So for as long as we've been doing video and television, there have been rods.
+So for as long as we've been doing video and television, there have been rods?
 
 [01:37:48] Jose Escamilla:  
-Seen, yeah. You know, recent you know films that have come out have rods in them. We've got one flying right over Mel Gibson, for example. And this was shot back in, guess what, was it '95, '96 when he was in Scotland doing Braveheart. There's a rod that flies right over him. So, you know, and there's other movies too that.
+I've seen, yeah. You know, recent you know films that have come out have rods in them. We've got one flying right over Mel Gibson, for example. And this was shot back in, guess what, was it '95, '96 when he was in Scotland doing Braveheart. There's a rod that flies right over him. So, you know, and there's other movies too that.
 
 [01:38:07] Art Bell:  
 But still, that's fairly recent, though contemporary. Yeah. I mean, could you go back to the thirties or the forties and look at some motion pictures or whatever, and find rods. Then I'm trying to determine are they relatively new or have they always been here?
@@ -1604,10 +1604,10 @@ Myself, yes.
 All right, hold on.
 
 [01:45:12] Ross Mitchell:  
-A ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:46:30] Art Bell:  
-You know, I play this for certain people who should be very careful of the games they play. There's something on the website down below the moving images of the rods and the still photographs of the rods that you've got to see. One thousand year old rock drawings of rod shapes from Argentina. After you've seen the rods and you look at these photographs, you're going to go, "My God, look at that! They were drawing photographs of rods way back then." There can be no mistaking it. It's on the same page. Just go down a little lower. It'll blow your mind. Jose Escamilla and his discovery of rods, in my opinion, should receive some sort of very serious scientific prize. And before it's over, he will receive that prize. Also with us, James A. Peters, gentlemen, welcome back.
+You know, I play this for certain people who should be very careful of the games they play. There's something on the website down below the moving images of the rods and the still photographs of the rods that you've got to see. 1,000-year-old rock drawings of rod shapes from Argentina. After you've seen the rods and you look at these photographs, you're going to go, "My God, look at that! They were drawing photographs of rods way back then." There can be no mistaking it. It's on the same page. Just go down a little lower. It'll blow your mind. Jose Escamilla and his discovery of rods, in my opinion, should receive some sort of very serious scientific prize. And before it's over, he will receive that prize. Also with us, James A. Peters, gentlemen, welcome back.
 
 [01:47:29] James A. Peters:  
 Thank you very much. Thank you.
@@ -1667,10 +1667,10 @@ Well, for all the chuckling that even I did for that call,
 I don't. Basically, a cultural thing because in our culture, if you tell somebody that you were intoxicated or on drugs, your credibility as a witness goes.
 
 [01:49:50] Art Bell:  
-I know, I know, but I don't quite look at it that way.
+I know, I know, but I don't quite look at it that way, despite my chuckling. I think that-
 
 [01:49:53] James A. Peters:  
-Despite my chuckling, I think that no, it is funny, but in this case too, though, you know, touched just before the break there about the visual acuity aspect of it. I mean, you can train yourself basically, or some people naturally, you know, are more adept to it than others. But I went through experience where I basically trained myself. I didn't realize it was going on when it happened, but I was training myself to pick these up because when I was first sitting down with Jose, he would play a tape back or you know at regular speed, and he'd go zip there. Did you see it? And I go what, you know? And he'd have to rewind it, go back frame by frame before.
+No, it is funny, but in this case too, though, you know, I touched just before the break there about the visual acuity aspect of it. I mean, you can train yourself basically, or some people naturally, you know, are more adept to it than others. But I went through experience where I basically trained myself. I didn't realize it was going on when it happened, but I was training myself to pick these up because when I was first sitting down with Jose, he would play a tape back or you know at regular speed, and he'd go zip there. Did you see it? And I go what, you know? And he'd have to rewind it, go back frame by frame before.
 
 [01:50:23] Art Bell:  
 Yeah, sure. It takes a while. Takes a while.
@@ -1706,7 +1706,7 @@ It's amazing. They'll sit there, nod their head yes, and they'll say, okay, that
 They're afraid of it,
 
 [01:52:23] James A. Peters:  
-And yeah, they they're it's too far out of the reach. You know, one thing that
+And yeah, they they're it's too far out of the reach. You know, one thing that-
 
 [01:52:29] Art Bell:  
 Yeah yeah except that the evidence is incontrovertible. Now these are scientists.
@@ -1730,7 +1730,7 @@ Well, they're recognizing it now as a life form, as an animal, you know, and you
 Yes,
 
 [01:53:46] James A. Peters:  
-Ken Swartz there in Denver, scientist who's got a strong biology background who really keyed us on some really unique aspects, possibly on the evolution of rods and where they came from. So it's not to say that you know we haven't gotten some good hits and great feedback from real professional scientists. But as far as it being a subject material that's acceptable, it's not anywhere close.
+Ken Swartz there in Denver is a scientist who's got a strong biology background who really keyed us on some really unique aspects, possibly on the evolution of rods and where they came from. So it's not to say that you know we haven't gotten some good hits and great feedback from real professional scientists. But as far as it being a subject material that's acceptable, it's not anywhere close.
 
 [01:54:10] Art Bell:  
 I don't. I don't see how that can be. I'm sitting here watching the video again of the man falling and the rod going by, and then the rod a close up of the rod going from the sunlight into a shadow. That's absolutely it's just incontrovertible.
@@ -1820,7 +1820,7 @@ It's on the Roswell rods website though. Someone wants to pursue it later. We we
 I know we got a lot of stuff up here.
 
 [02:00:01] James A. Peters:  
-A lot of information overload going on right now for most people, especially if they haven't been exposed to this before. But we have a swallow that it looks like it's defending its nest. It's a cave swallow. It's got a mud nest built on the side of the cave, and it flies out and actually attacks a rod.
+We've got a lot of information overload going on right now for most people, especially if they haven't been exposed to this before. But we have a swallow that it looks like it's defending its nest. It's a cave swallow. It's got a mud nest built on the side of the cave, and it flies out and actually attacks a rod.
 
 [02:00:18] Art Bell:  
 It attacks a rod.
@@ -1850,13 +1850,13 @@ Yes. Yes. So we have interacting with the environment. So I mean, for it to inte
 What? Now we have bats, and bats avoid things. They've got radar, and they, I suppose, if you were to consider what a bat does and you didn't know about its radar ability, its sonar, you would attribute some sort of intelligence to it by the way it avoids things. Are we doing that with rods? In other words, the way they would circle a man, or the way they would go under a shell casing, or any of the other you know other amazing things we've seen them do.
 
 [02:01:54] James A. Peters:  
-Well, I think they do have an affinity to low frequencies. There's some sounds that rods make that we've caught on video when they've sounds yeah, you know you can there's various little things that we understand that are unique about rods that when we hear it or see it, we know that's kind of a tag you know that for the phenomena, when a rod flies close by the camera, it makes a. To me, it sounds like if you took a wooden spoon and wrapped it on a counter, it's a kind of a wooden knock sound. It's very quick, very sharp. Insects, on the other hand, when they fly the camera, you're going to get a buzz or a whine or kind of a.
+Well, I think they do have an affinity to low frequencies. There's some sounds that rods make that we've caught on video when they've sounds yeah, you know you can there's various little things that we understand that are unique about rods that when we hear it or see it, we know that's kind of a tag you know that for the phenomena, when a rod flies close by the camera, it makes a. To me, it sounds like if you took a wooden spoon and rapped it on a counter, it's a kind of a wooden knock sound. It's very quick, very sharp. Insects, on the other hand, when they fly to the camera, you're going to get a buzz or a whine or a kind of a sound.
 
 [02:02:32] Art Bell:  
 You mean kind of like this?
 
 [02:02:35] James A. Peters:  
-Very close, a little bit more of a thud type sound. Actually, you know, big. Just think of a big wooden spoon just knocking it once on a counter, and yeah, and it's that fast. You know, but an insect fly flies by, you get the Doppler effect, and you get this.
+Very close, a little bit more of a thud type sound. Actually, you know, big. Just think of a big wooden spoon just knocking it once on a counter, and yeah, and it's that fast. You know, but an insect flies by, you get the Doppler effect, and you get this.
 
 [02:02:51] Art Bell:  
 That's right.
@@ -1868,7 +1868,7 @@ You know.
 That's right, but you don't get that with a rod.
 
 [02:02:54] James A. Peters:  
-No, you don't. And I dare to say anybody give me an insect that can make that kind.
+No, you don't. And I dare to say anybody give me an insect that can make that kind of thing.
 
 [02:02:59] Art Bell:  
 We have had, and here I go off on another track. But we've had tons of footage from NASA of spacewalks and you know building the space station and stuff from the various shuttle missions we've had up. Has anybody ever seen a rod in space?
@@ -1901,7 +1901,7 @@ I wonder how many truckers would report that. I mean, half of them probably thin
 And one of the comments he made is that he says, you know, when they wash their trucks down, you know, after a run, they're washing all kinds of stuff off of there, and they surprise themselves about what the hell could this stuff be. So I don't think rods have any magical or mystical ability not to screw up every once in a while.
 
 [02:05:51] Jose Escamilla:  
-Then there's this one shot of taken of a rod three thousand feet up in the air from a helicopter during the worst tornado that Oklahoma City ever had.
+Then there's this one shot of taken of a rod 3,000 feet up in the air from a helicopter during the worst tornado that Oklahoma City ever had.
 
 [02:06:00] Art Bell:  
 We don't have that one on here, do we?
@@ -1913,7 +1913,7 @@ No, I haven't. I haven't been able to get the license to that footage. But Gary 
 Oh my! We'll get into the wind. Hold on, both of you.
 
 [02:07:27] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:02] Art Bell:  
 Oh, and it is a living thing, a living thing. There's no question about it. Do you remember, just for fun? Do you remember when we had Ed Dames remote view rods, and Ed thought it was we set it up on one show, and Ed thought, "Oh yeah, sure, okay, I'll do it," because we had photographs. And Ed Dames remote viewed these and came back and said, "Oh my God, they are living things, sharing the same space with us." He did say that early on, too. Now I want you all to follow along with us one more time. I'm going to instruct you on how to see everything that we've been talking about. Go to my website at `www.artbell.com`. That's A-R-T-B-E-L-L dot com. When you get there, just go to program. Put your cursor over that tonight's guest info, and then you'll see Jose Escamilla's name there, and below that you'll see related info, photographs and videos of rods. Now, I'm going to go down to a pretty interesting shot that's entitled New Mexico Rod Shot with UFO, and I'm going to take a look at that one with my two guests in a moment. And we are going to get the phone lines open, and we're going to let you ask questions because I assume by now many of you have had a chance to go up and see all of this. And if you have, you know they're not insects, you know they're not birds, you know that we're dealing with a life form that's all around us all the time. That's big news. That's science award stuff. We'll get right back to it. Jose Escamilla probably should be called the father of rods. I guess that'd be fair. Are you, as far as you know, Jose, the first one to discover rods?
@@ -2003,7 +2003,7 @@ Yeah, actually, there's eyewitness sightings of them. Well, there's two ways it 
 So they do that. Is that a typical or atypical behavior for a rod?
 
 [02:15:03] James A. Peters:  
-It's
+It's-
 
 [02:15:04] Jose Escamilla:  
 The first time we've heard.
@@ -2048,7 +2048,7 @@ And in other words, taking it in and expelling it.
 Right, taking it in on the front end. If you can tell which end what end of a rod, and then expelling it under force and contraction on the other end, getting a jet propulsion out of it.
 
 [02:16:59] Art Bell:  
-By the way, is there any indication that there is a front and a rear to a rod? Is there any indication of in any of these photographs when you get really close up of anything that would appear to be
+By the way, is there any indication that there is a front and a rear to a rod? Is there any indication of in any of these photographs when you get really close up of anything that would appear to be-
 
 [02:17:13] James A. Peters:  
 On the on what's on the website with the closeup of the rod, the one that looks like has a corkscrew pattern to it.
@@ -2069,7 +2069,7 @@ Yeah, it's the closeup. Yeah.
 All right.
 
 [02:17:33] James A. Peters:  
-And
+And-
 
 [02:17:33] Art Bell:  
 I'm watching that again.
@@ -2093,7 +2093,7 @@ Yeah. Now that's something that we had kind of kept under our own belt for a lon
 It almost looked like something opening.
 
 [02:18:01] James A. Peters:  
-Yeah, and we've and the best confirmation we actually have of seeing this in another rod shot is actually from a still 35 millimeter film shot, and it's much more clear in that shot. It's that it's one of those helicopter shots that
+Yeah, and we've and the best confirmation we actually have of seeing this in another rod shot is actually from a still 35 millimeter film shot, and it's much more clear in that shot. It's that it's one of those helicopter shots that-
 
 [02:18:16] Jose Escamilla:  
 Shot from a helicopter over Hawaii.
@@ -2108,13 +2108,13 @@ And it has the same type of little hook at the nose there.
 Yeah,
 
 [02:18:24] Jose Escamilla:  
-And I had mentioned before the break about this one tornado that occurred in Oklahoma
+And I had mentioned before the break about this one tornado that occurred in Oklahoma.
 
 [02:18:29] Art Bell:  
-And a rod flying into a an what into the wind three hundred mile an hour
+And a rod flying into a, an, what, into the wind? 300-mile-an-hour winds.
 
 [02:18:34] Jose Escamilla:  
-Three hundred mile an hour winds and this is at three thousand feet above you know above the ground. The helicopter pilot saw it. They filmed it. Gary England, who is the meteorologist for the weather station there, Channel Nine News in Oklahoma City, he saw it with a naked eye, and he also saw it on video, and he calls it an unidentified flying thing.
+300-mile-an-hour winds, and this is at 3,000 feet above, you know, above the ground. The helicopter pilot saw it. They filmed it. Gary England, who is the meteorologist for the weather station there, Channel Nine News in Oklahoma City, he saw it with a naked eye, and he also saw it on video, and he calls it an unidentified flying thing.
 
 [02:18:53] Art Bell:  
 Well, okay, isn't this then evidence again of a rod being particularly interested in a really fast moving thing, a tornado's going really fast, right? It has some mass because it's picked up dust and whatever God knows what else.
@@ -2129,7 +2129,7 @@ And so to a rod, this would be a contemporary, almost moving that fast.
 And I think that rods, if they've shown us anything as far as sounds and things like that, they seem to be attracted to low frequencies, maybe even frequencies that we can't hear in the normal human range.
 
 [02:19:27] Art Bell:  
-You mean like the low frequency rumble of a tornado or a
+You mean like the low frequency rumble of a tornado or a-
 
 [02:19:30] James A. Peters:  
 Thumping sound. Think about the thumping, chopping sound of a helicopter rotor.
@@ -2144,10 +2144,10 @@ Tank firing, very you know, very low frequency, traveling long distance because 
 Here we go again.
 
 [02:20:00] James A. Peters:  
-And he's got this one particular field, and on occasion he'll go out and he'll throw the boomerang, and these things will kind of appear to rise out of the grass up to it as it reaches the end of its arc, and then when it slows down, start to come back. They seem to lose interest in it, and then they zip away again. So there's these kind of recurring themes that we it's you have to add up as anecdotally along the way. But they appear to be attracted to things that are moving fast.
+And he's got this one particular field, and on occasion he'll go out and he'll throw the boomerang, and these things will kind of appear to rise out of the grass up to it as it reaches the end of its arc, and then when it slows down, start to come back. They seem to lose interest in it, and then they zip away again. So there's these kind of recurring themes that we it's you have to add up as anecdotally along the way.
 
 [02:20:31] Art Bell:  
-In other words, their little systems are zipping along at ten zillion miles an hour.
+But they appear to be attracted to things that are moving fast. In other words, their little systems are zipping along at ten zillion miles an hour.
 
 [02:20:35] James A. Peters:  
 Yeah, I can agree with that.
@@ -2168,7 +2168,7 @@ People.
 Yes.
 
 [02:21:05] Jose Escamilla:  
-Visual acuity, man. I have a lot of karate people that say, "Hey, I've seen them. I've seen these things, man. Why? Because they study on the art of fast movement. So they condition themselves
+Visual acuity, man. I have a lot of karate people that say, "Hey, I've seen them. I've seen these things, man." Why? Because they study on the art of fast movement. So they condition themselves.
 
 [02:21:17] Art Bell:  
 And also using your peripheral vision.
@@ -2177,7 +2177,7 @@ And also using your peripheral vision.
 Yeah, peripheral. So.
 
 [02:21:20] Art Bell:  
-All right. Well, I'm going to hope that some of the people that we're going to bring on the phones here to ask questions have seen some of these stills and the video tonight on the website. I'm going to just hope that so that we can get comments from people who have just sort of run into this tonight, and I want to get their impression. So let's go to the phones. Okay. First time caller line. You're on the air with the Rod Guys.
+All right. Well, I'm going to hope that some of the people that we're going to bring on the phones here to ask questions have seen some of these stills and the video tonight on the website. I'm going to just hope that so that we can get comments from people who have just sort of run into this tonight, and I want to get their impression. So let's go to the phones. Okay. First-time caller line. You're on the air with the Rod Guys.
 
 [02:21:43] Caller 6:  
 Hi, Rod Guys. How are you? Great. Hi. Hey, I heard you mention these rods, and you said you had these ancient paintings and these caves in Argentina, I believe it was. The rock paintings, rock carvings,
@@ -2198,7 +2198,7 @@ And the author the authors have also written a companion book called the Encyclo
 Hey, that's as good a shot as any. Yeah.
 
 [02:23:38] James A. Peters:  
-Well, there's been a lot of people, like I said, that have described rod-like phenomena, okay, and attributed spiritual qualities to it. Now, you know, it would just be supposition to say were they seeing real rods. What we're talking about when we mention rods-a physical creature of some kind-and attributing it to being something special, miraculous, or supernatural because they're so unique and hard to see. But when Sir Arthur Conan Doyle, I know that on the website `Roswellrods.com`, he's got a story that's attributed being fiction, but he describes these serpents in the air. And when you read his account of what this is supposedly what a pilot was observing while he was flying in the atmosphere, it is so good, it is so close to being a description of what a rod looks like. You have to wonder how much of that was his imagination and how much it might have been personal experience.
+Well, there's been a lot of people, like I said, that have described rod-like phenomena, okay, and attributed spiritual qualities to it. Now, you know, it would just be supposition to say were they seeing real rods. What we're talking about when we mention rods-a physical creature of some kind-and attributing it to being something special, miraculous, or supernatural because they're so unique and hard to see. But when Sir Arthur Conan Doyle, I know that on the website `roswellrods.com`, he's got a story that's attributed being fiction, but he describes these serpents in the air. And when you read his account of what this is supposedly what a pilot was observing while he was flying in the atmosphere, it is so good, it is so close to being a description of what a rod looks like. You have to wonder how much of that was his imagination and how much it might have been personal experience.
 
 [02:24:35] Art Bell:  
 Well, here's one for you, guys. Most things in our environment, living things, have a reason for being in our environment. They're part of a chain somewhere. Part of the ecosystem, yeah. Yeah, they're part of the ecosystem, part of the food chain, whatever. Any idea where rods would might fit in there?
@@ -2240,7 +2240,7 @@ Oh no.
 Yeah.
 
 [02:25:30] Art Bell:  
-End.
+End-to-end.
 
 [02:25:31] James A. Peters:  
 Yeah.
@@ -2249,7 +2249,7 @@ Yeah.
 Well, now I know more about rods than I wanted to know.
 
 [02:25:33] James A. Peters:  
-Maybe almost like
+Maybe almost like-
 
 [02:25:34] Jose Escamilla:  
 Almost like a single-celled creature duplicating itself.
@@ -2279,7 +2279,7 @@ Well, they come in various sizes, so maybe we have. You know, there's a lot of t
 Do you ever see what appear to be baby rods flying in formation with, dare I say it, adult rods? Yeah, is like some kind of parenting going on or something.
 
 [02:26:31] James A. Peters:  
-Yeah, I haven't seen that I can think of off the top of my head. We have seen rods of similar size interacting with each other. I heard Jose mentioned earlier, like watching dolphins playfully swim, you know, and interacting with each other.
+Yeah, I haven't seen that I can think of off the top of my head. We have seen rods of similar size interacting with each other. I heard Jose mention earlier, like watching dolphins playfully swim, you know, and interacting with each other.
 
 [02:26:44] Art Bell:  
 Yes,
@@ -2303,7 +2303,7 @@ And the other thing we don't know is how much the water is.
 Hold on, gentlemen, we're at a break point. We'll be right back. We're talking about rods. We're going to concentrate more heavily on the telephones because I know you all have questions. And again, I'm going to hope that a lot of you that call tonight have seen what we have on the website at `www.artbell.com`. Please take a look. We'd love to have your reaction to a new living thing.
 
 [02:28:29] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:29:49] Art Bell:  
 This damn cold, you know. Here I sit doing abnormal things for me. I'm drinking tea instead of coffee. You know me and coffee, so I'm drinking tea, taking echinacea. I'm doing all kinds of things, and I'm getting angry at this cold. And I'm wondering why science can discover things like rods and all sorts of diseases they claim to have cured, and yet we still get this godforsaken common cold. Have we really come as far as we think we have? Well, my two guests are Jose Escamilla, the father of rods, and James A. Peters, the principal investigator of rods. But I, you know, I'll call them the Rod Guys to save time. Number two, I think that people, the media, which I know listens to this program, and I mean the mainstream media, the networks. Are the science reporters for newspapers? Anybody out there with whose mind has been opened enough by what they've heard and what they've seen on my website? And if you haven't, go to my website. God, go to it and take a look at the various moving clips and still photographs we've got. I really think there should be a tremendous amount of interest. And what I want to do, here's my Rod Guys. Again, you're back on. I want to provide the media with some way to contact you, scientists. The media, how would they get hold of you to do a story on rods?
@@ -2369,7 +2369,7 @@ Glad to talk to y'all. Had a question. I'd heard y'all say there might be some c
 Have you seen the rods on the site, sir?
 
 [02:34:13] Caller 7:  
-No. Oh, actually, on your website, yes. Never seen them in real life. Really interested now. Was wondering if y'all had ever considered maybe I don't know how you would set up a low frequency type of machinery, but
+No. Oh, actually, on your website, yes. Never seen them in real life. Really interested now. Was wondering if y'all had ever considered maybe I don't know how you would set up a low frequency type of machinery, but-
 
 [02:34:23] Jose Escamilla:  
 I tried it at the cave.
@@ -2402,10 +2402,10 @@ In other words, what's at the top of your?
 You're talking about a kid in a candy store.
 
 [02:35:50] Art Bell:  
-Yeah. What's at the top of your very
+Yeah. What's at the top of your list?
 
 [02:35:51] James A. Peters:  
-First thing on my list, and I think Jose would agree with me on this is a motion analysis camera, a camera that's capable of filming at very high frame rates and very high resolution at the same time, and also be able to do it more than you know eight seconds at a time or something like that. We've found a couple of cameras would fit the bill and would have to be portable and something we can use in the field. We know they're out there, but we're talking about 50 grand and up.
+The very first thing on my list, and I think Jose would agree with me on this is a motion analysis camera, a camera that's capable of filming at very high frame rates and very high resolution at the same time, and also be able to do it more than you know eight seconds at a time or something like that. We've found a couple of cameras would fit the bill and would have to be portable and something we can use in the field. We know they're out there, but we're talking about 50 grand and up.
 
 [02:36:22] Jose Escamilla:  
 And I'm just to show up. I'm already off of the visual stuff. I'm ready to go catch one. I know at this cave, if we had the right traps and the right system, we could definitely catch a rod.
@@ -2423,7 +2423,7 @@ You haven't actually shot any corn syrup out yet.
 Not yet. I'm willing to do it.
 
 [02:37:34] Art Bell:  
-So that
+So that-
 
 [02:37:35] James A. Peters:  
 That would be big enough budget. I'd give it a shot, though.
@@ -2438,7 +2438,7 @@ But I'm just showing you. Just let people know. I mean, we've really looked at i
 But all of this takes it takes money.
 
 [02:38:08] James A. Peters:  
-Yeah, yeah, and
+Yeah, yeah, and-
 
 [02:38:09] Jose Escamilla:  
 Time.
@@ -2492,7 +2492,7 @@ Top to bottom, absolutely.
 Is it? Is it now? Did I misrepresent it, or are we presenting incontrovertible evidence?
 
 [02:39:08] Caller 8:  
-Well, I mean, obviously to you and me and seventy five percent of your listeners out there, it's incontrovertible. But mainstream science is always going to say, you know what? We want to look the other way to keep our tenures. That's about all they can do.
+Well, I mean, obviously to you and me and 75% of your listeners out there, it's incontrovertible. But mainstream science is always going to say, you know what? We want to look the other way to keep our tenures. That's about all they can do.
 
 [02:39:22] James A. Peters:  
 Is you know, I think to a scientist when you say you're going to bring one in a jar full of formaldehyde as being incontrovertible evidence, I mean that ultimately is the description of it.
@@ -2567,7 +2567,7 @@ No, not yet.
 Okay.
 
 [02:42:15] James A. Peters:  
-Don't know what they eat, man. Now we've had reports of insects milling about in a cloud, and rods flying through the cloud. You know, similar to maybe how a predatory fish would swim through a school of
+Don't know what they eat, man. Now we've had reports of insects milling about in a cloud, and rods flying through the cloud. You know, similar to maybe how a predatory fish would swim through a school of-
 
 [02:42:27] Art Bell:  
 Sure, sure.
@@ -2660,10 +2660,10 @@ I mean, you saw them straight on when you were fishing,
 Or what? No, they would approach us. They wouldn't get too close. Of course, I had a cat. I don't know if had anything to do with he liked to go fishing with us, but the rods they would come in like packs of five, maybe five to eight.
 
 [02:44:19] Art Bell:  
-Were they in the water or no?
+Were they in the water or off the water?
 
 [02:44:20] Caller 9 (Jerry):  
-They were above the water, not the water. And every time they would approach,
+No, they were above the water, not the water. And every time they would approach,
 
 [02:44:24] James A. Peters:  
 Did they ever slow down?
@@ -2699,7 +2699,7 @@ Right, that was Skyfish, you said.
 Right, it's Skyfish at `pacbell.net`.
 
 [02:44:50] Caller 9 (Jerry):  
-`Pacbell.net`. Yes, sir. All right, I got you. And Art, appreciate your show, buddy.
+`pacbell.net`. Yes, sir. All right, I got you. And Art, appreciate your show, buddy.
 
 [02:44:56] Art Bell:  
 All right, thank you very much for calling. Take care.
@@ -2723,7 +2723,7 @@ One of my questions was: Was there any ever any documentation or any idea that t
 Can move anything physical? Yeah. In other words, if they smack into something, have you ever seen a rod move anything? Cause anything to move, you know, mass on mass colliding with mass.
 
 [02:45:31] James A. Peters:  
-Well, other than if
+Well, other than if-
 
 [02:45:32] Art Bell:  
 Referee,
@@ -2771,7 +2771,7 @@ Precisely.
 If it moves.
 
 [02:46:56] James A. Peters:  
-Yes, and plus, when entering the water, it definitely makes a splash and leaves a. A ripple.
+Yes, and plus, when entering the water, it definitely makes a splash and leaves a bubble. Or a ripple.
 
 [02:47:02] Art Bell:  
 A ripple. Yeah, and they can. They said they've got a video where you can actually see some bubbles. Is that right, guys?
@@ -2834,7 +2834,7 @@ Yeah, we trained for it.
 You trained for it. We're the Godfathers. Yeah, there you are. All right. Listen, if you want to reach the Rod guys, if you're a TV station and you want the ratings piece of the year, you can reach them at Skyfish, S-K-Y-F-I-S-H, at pacbell dot- Same goes for any scientist out there who would like to investigate something really new. Skyfish at pacbell dot net. I'm Art Bell from the High Desert. This is Coast to Coast AM roaring through the night like a rod.
 
 [02:49:56] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wild card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:50:31] Art Bell:  
 It is, and this night we're talking about rods. They're living things, folks. If you doubt that, go to my website and take a look. By all means, there's everything there you need to investigate it for yourself and to come to your own conclusions. It's `www.artbell.com`. Tonight's guest info: Jose Escamilla's name, and then all of those still photos and videos. You decide for yourself. I don't see how you can look at all that and not come away with really serious questions. Once again, you can get to the rod guys by email, and if you're in the media, I suggest you do that. You'll have an award-winning story and get lots of ratings and so forth and so on. If you're a scientist, please by all means, they will supply you with the evidence they have. Their email address is skyfish. That skyfish, S-K-Y-F-I-S-H, skyfish, just the way it sounds, at pacbell, P-A-C-B-E-L-L dot net. Skyfish at pacbell dot net. Rod guys, are you there?
@@ -2843,7 +2843,7 @@ It is, and this night we're talking about rods. They're living things, folks. If
 That's the one.
 
 [02:51:51] Art Bell:  
-Good. All right. That's what I like. Enthusiasm. Hey. First time caller line. You're on the air with Rod Guys. Hi.
+Good. All right. That's what I like. Enthusiasm. Hey. First-time caller line. You're on the air with Rod Guys. Hi.
 
 [02:51:58] Caller 11:  
 Hello. Yes. I had a question. Actually, it's more of a suggestion. That have you guys tried to capture them with maybe thermal imaging or infrared? Ah. Possibly even a black light because they are obviously visible to the eye. And I'm looking at the pictures right now, and there's really no denying that they're there.
@@ -2900,7 +2900,7 @@ Yeah, you're right, and that would be more suspect.
 You're doing it a cleaner way. Color.
 
 [02:53:42] Caller 11:  
-My question was more oriented not in the image capture, but more of just being able to observe them with the naked eye. Would they show up better to you if you were to do, you know, possibly like a black light or try a different lighting mechanism
+My question was more oriented not in the image capture, but more of just being able to observe them with the naked eye. Would they show up better to you if you were to do, you know, possibly like a black light or try a different lighting mechanism?
 
 [02:54:00] Jose Escamilla:  
 I'm sorry. One thing I did do in Mexicali is we had a strobe light where we put the strobe light, and this was at night. Unfortunately, because we were in an area where there was a lot of rod activity at night, and we had a strobe light going. We're trying to sync it to video, but when the bright light would flash, the video camera did not pick it up. But I could see rods with the naked eye when I had the flash, the strobe going at 30 pulses per second. I could see rods slow down with the naked eye at night.
@@ -3233,7 +3233,7 @@ Yeah,
 Great, thank you.
 
 [03:06:49] Art Bell:  
-All right, thank you very much for the call. All right, let's see. We can squeeze one more in. I think first time caller line. You're on the air with the Rod guys. Hi.
+All right, thank you very much for the call. All right, let's see. We can squeeze one more in. I think first-time caller line. You're on the air with the Rod guys. Hi.
 
 [03:06:57] Caller 15 (David):  
 Yes. Hi, Art. This is David. I'm in Santa Cruz. David Santa Cruz. KSCO.
@@ -3347,7 +3347,7 @@ There's no rent cap here.
 All right, gentlemen, I'm sorry. We'll have to hold it right there. We're at the bottom of the hour, so let's break here. I'm Art Bell. This is Coast to Coast AM. We're talking rods tonight. Have you seen them on the website yet?
 
 [03:11:01] Ross Mitchell:  
-Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [03:11:31] Art Bell:  
 Well, there you have it. We're doing rods tonight for one more segment. The rod guys are here. This is a very serious program, actually. So if you want to be part of it, pick up the telephone and join us. All right, back now to the rod guys. Is there anything you two that you want to get in tonight that we haven't covered yet? Any of the latest research that we haven't covered?
@@ -3377,7 +3377,7 @@ Well, I think that you know the origin of rods situation that we have you know t
 I mean, and you believe that to be?
 
 [03:13:27] Jose Escamilla:  
-I think it could be a possibility of what the answer is, but
+I think it could be a possibility of what the answer is, but-
 
 [03:13:31] James A. Peters:  
 Well, specifically with as far as like if you want to look at fossil evidence or something in nature, you know, I mean, if you look at what we're proposing with the rod model, you know, as I initially visualized it, you know, I've modified it a little bit, but even the initial visual visualization works so well. When you take the model and you put it side by side with the actual footage, it fits so well, and that's one of the things I put out to the skeptics is they say, well, these this is nothing but misfilmed insects, and I go well, you're not keeping an open mind then with this stuff, and you're not looking at the totality of the evidence.
@@ -3410,7 +3410,7 @@ Right. They thought there was only one, and that was the dinosaurs. And all of a
 Right. Now I'll throw this out there for conjecture. Just as reptiles have returned to the ocean and became very fish-like. Maybe we have an insect that went back to the ocean again. We don't know where it came out, where it went back in again, or what else is going on here. We don't know. We do know, and I think we can very clearly show that water, whether it be the ocean, possibly large bodies of fresh water, is a part of its life cycle. It's necessary for it to live. Maybe we're only seeing the tip of the iceberg. Maybe the thing lives most of its time in the ocean, and what we're seeing is just a fleeting little visit that it makes. If it can fly at 100 miles an hour, it can cover a lot of ground and be out for a few hours and then zip back home again.
 
 [03:15:40] Art Bell:  
-Yeah, you're sure right about that. So much to learn. First time caller line, you're on the air with the Rod Guys. Hi.
+Yeah, you're sure right about that. So much to learn. First-time caller line, you're on the air with the Rod Guys. Hi.
 
 [03:15:47] Caller 16 (Bob):  
 Hi, it must be me.
@@ -3512,10 +3512,10 @@ Yeah,
 Right.
 
 [03:20:18] James A. Peters:  
-Well, I guess what you're also saying, though, if it splatters against the windshield or splashes into the ocean, that the rod energy form continued through the physical barrier and
+Well, I guess what you're also saying, though, if it splatters against the windshield or splashes into the ocean, that the rod energy form continued through the physical barrier and-
 
 [03:20:27] Caller 17 (Kim):  
-Bingo. The energy. And another interesting thing, if it is indeed a structural shape and throwing the energy away, the one thing is if it's shaped properly. I think you had mentioned this too, water and air dynamics. They are very similar. It's just that water is more dense. Right. But when if something was shaped properly, I see it look kind of like one of the shapes looked like a tube and kind of like a DNA strand around its shaping. But if something like that were hollow and was and the membrane was thin enough, it would travel really slick through water. No doubt about it. But nonetheless, it just seems to me that maybe what we're seeing is a manifestation of energy, and it seems to tie into some other stuff you're mentioning about in the native Indian people going to places, and these places just happen to have a higher concentration. It may even tie into spirituality because it's actually not necessarily a
+Bingo. The energy. And another interesting thing, if it is indeed a structural shape and throwing the energy away, the one thing is if it's shaped properly. I think you had mentioned this too, water and air dynamics. They are very similar. It's just that water is more dense. Right. But when if something was shaped properly, I see it look kind of like one of the shapes looked like a tube and kind of like a DNA strand around its shaping. But if something like that were hollow and was and the membrane was thin enough, it would travel really slick through water. No doubt about it. But nonetheless, it just seems to me that maybe what we're seeing is a manifestation of energy, and it seems to tie into some other stuff you're mentioning about in the native Indian people going to places, and these places just happen to have a higher concentration. It may even tie into spirituality because it's actually not necessarily a-
 
 [03:21:09] James A. Peters:  
 Higher concentration, just being more attuned into being able to see it, possibly.
@@ -3575,7 +3575,7 @@ You bet. I mean, it's just absolutely amazing.
 And a lot of and a lot of fast moving air.
 
 [03:23:30] Caller 18 (Mike):  
-It's big and it's moving fast. Like I said, I was I I've been sitting here watching them for about the last forty five minutes. I was amazed that I got through to the show and like I said, this is it's the most amazing thing I've ever seen.
+It's big and it's moving fast. Like I said, I've been sitting here watching them for about the last 45 minutes. I was amazed that I got through to the show and like I said, this is it's the most amazing thing I've ever seen.
 
 [03:23:46] James A. Peters:  
 Can I ask you a question?
@@ -3590,7 +3590,7 @@ Are you an over the road truck driver?
 Yes.
 
 [03:23:52] James A. Peters:  
-So have you had any experience with something large splattering on your windshield or anything like that didn't was like anything to be an
+So have you had any experience with something large splattering on your windshield or anything like that didn't was like anything to be an-
 
 [03:23:59] Caller 18 (Mike):  
 Yes and no. I've had times you'll be driving along, won't be a cloud in the sky, and you'll get a drop, a couple drops of water on your windshield. But it's one of those things you just kind of figure, you know, maybe a plane flying overhead or something. You don't really think about it, you know.
@@ -3671,7 +3671,7 @@ I'd like to see the stuff, man.
 Well, yeah,
 
 [03:27:31] Caller 19 (Hollywood Bob):  
-Yeah, we should meet up, and I'll show you. I'm here in the Valley too, as well. So
+Yeah, we should meet up, and I'll show you. I'm here in the Valley too, as well. So-
 
 [03:27:34] Art Bell:  
 All right, well then there you are. So skyfish at `pacbell.net` will get you guys together.
@@ -3680,7 +3680,7 @@ All right, well then there you are. So skyfish at `pacbell.net` will get you guy
 Yeah, great to see that. Okay, I'm going to go through that link then.
 
 [03:27:42] Art Bell:  
-Ah, yeah, just email them at that address, Skyfish at pacbell dot net. Pass a phone number and they'll call you. Obviously, first time caller line. As time passes quickly, I'm afraid you're on the air with the Rod guys.
+Ah, yeah, just email them at that address, Skyfish at pacbell dot net. Pass a phone number and they'll call you. Obviously, first-time caller line. As time passes quickly, I'm afraid you're on the air with the Rod guys.
 
 [03:27:55] Caller 20 (Teresa):  
 Hi, Art. You sure do sound different on the phone.
@@ -3788,7 +3788,7 @@ Best Rod man. Oh my.
 Hey, when it comes down to it, man, we're just regular people.
 
 [03:31:00] Art Bell:  
-I hear you, with who have made an incredible discovery,
+I hear you. Who have made an incredible discovery.
 
 [03:31:04] Jose Escamilla:  
 And it's real.
@@ -3800,7 +3800,7 @@ Oh, it's real.
 I want to thank you for giving us this venue. It's an incredible thing, and I appreciate the respect that you treat the subject. It's rare.
 
 [03:31:15] Art Bell:  
-I it shouldn't be so rare. I mean, it's right in front of your eyes. Listen, gentlemen, thank you, and good night.
+It shouldn't be so rare. I mean, it's right in front of your eyes. Listen, gentlemen, thank you, and good night.
 
 [03:31:20] Jose Escamilla:  
 Thank you, Art.
