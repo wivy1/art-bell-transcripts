@@ -1623,9 +1623,7 @@ I would have to do that because I would need your address.
 Okay, I have a liberal arts degree and a theater degree from a community college, and I'm working on a psychology degree. And I wanted to ask him about the the biological process involved in in in reincarnation. Now I've experienced things where I've actually had a woman come up to me and tell me that she has been searching for me her whole life that I was her. That she came to America just to find me.
 
 [02:21:26] Art Bell:  
-Oh
-
-My.
+Oh, my.
 
 [02:21:27] Caller 8 (Robert):  
 Yeah,
