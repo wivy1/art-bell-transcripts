@@ -1901,7 +1901,7 @@ Water is a very good guess.
 If we think there was a lot of water on Mars, then it follows there could be still, obviously, could still be water below the surface on Mars.
 
 [01:34:32] Richard C. Hoagland:  
-As we said in our original note last year, those dark things could be oil.
+But as we said in our original note last year, those dark things could be oil.
 
 [01:34:39] Art Bell:  
 Well, it could be.
@@ -1913,13 +1913,13 @@ They're so damn dark.
 It could be.
 
 [01:34:43] Richard C. Hoagland:  
-Tommy Gold, you know Tommy Gold.
+Tommy Gold, you know, you know Tommy Gold?
 
 [01:34:45] Art Bell:  
 And the way it's going in about 35 years, it'll be worth financially worth bringing oil back from Mars.
 
 [01:34:50] Richard C. Hoagland:  
-George, hear that? You want to drill in ANWR?
+George, you hear that? You want to drill in ANWR?
 
 [01:34:54] Art Bell:  
 I've got a place for you. Yes, indeed.
@@ -1943,7 +1943,7 @@ Or dinosaurs. You know, we're digging up T. Rexes and putting them in our gas ta
 Right.
 
 [01:35:22] Richard C. Hoagland:  
-He is claiming, with some reasonable evidence, that the production of oil is not biological, but is chemical, and yet involves hydrocarbons, but those are made, you know, naturally as opposed to with life, and that any planet with enough chemistry should have deep layers of oil under its surface, even if it never had life.
+He is claiming, with some reasonable evidence, that the production of oil is not biological, but is chemical, and, yeah, it involves hydrocarbons, but those are made, you know, naturally as opposed to with life, and that any planet with enough chemistry should have deep layers of oil under its surface, even if it never had life.
 
 [01:35:42] Art Bell:  
 Well, then shouldn't there be here on Earth more oil forming underground?
