@@ -1364,7 +1364,7 @@ Well, Southern California really doesn't have much of a season change.
 We don't have any weather at all now.
 
 [02:04:21] Art Bell:  
-Here, here in Southern Nevada, we have gone. We have, in fact, gone from winter time when you had to wear a coat during the day. That kind of at least cold. To now we're in the 90s, Sean, and it did that. You know, boom, just like that. It did it that fast. Now, maybe it's not that unusual for this area. Be interesting to hear from other people in areas of the country where normally they do have long seasonal changes, right? Springs and fall, and whether that's not been true, whether it's not true now.
+Here, here in Southern Nevada, we have gone. We have, in fact, gone from winter time when you had to wear a coat during the day. That kind of at least cold. To now we're in the 90s, Sean, and it did that. You know, boom, just like that. It did it that fast. Now, maybe it's not that unusual for this area. It'd be interesting to hear from other people in areas of the country where normally they do have long seasonal changes, right? Springs and fall, and whether that's not been true, whether it's not true now.
 
 [02:04:55] Sean David Morton:  
 Okay,
@@ -1628,7 +1628,7 @@ So let me tonight. I want to let you plug your newsletter.
 Okay, thank you so much.
 
 [02:27:34] Art Bell:  
-We got so much stuff that we covered tonight. We almost haven't had time. So you do have a newsletter in which all of this and so much more is documented in the record you claim is just fine because it's documented in the newsletter. I mean, you can go back and actually underline the predictions, and the success rate, and all the rest of it, and that's done very carefully on your website for those who are skeptics. Anyway, tell them about your newsletter.
+We've got so much stuff that we have covered tonight. We almost haven't had time. So you do have a newsletter in which all of this and so much more is documented in the record you claim is just fine because it's documented in the newsletter. I mean, you can go back and actually underline the predictions, and the success rate, and all the rest of it, and that's done very carefully on your website for those who are skeptics. Anyway, tell them about your newsletter.
 
 [02:28:00] Sean David Morton:  
 If you check out the website at `delphiassociates.org`, `www.delphiassociates.org`.
