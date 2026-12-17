@@ -32,7 +32,7 @@ But I think it's a little bit of both.
 It may be a little bit of both. The fact of the matter is, if people are persistent, they will eventually get through.
 
 [00:03:00] Kathleen A. Keating:  
-Right, and we also have a link on the front page. As you just go into the site, it'll take you right to that article.
+Right, and we also have a link on the front page as you just go into the site. It'll take you right to that article.
 
 [00:03:05] Art Bell:  
 All right, that's very helpful. I want to read something that I've received. In view of right below where you identify the antichrist, you say there's also another guy in New Mexico who appears to be vying for the same infamous title. This may add to some confusion, but I think there is a reason we're seeing two world teachers. It is true there will be many smaller antichrists, some significant players, especially world leaders who will qualify as antichrists. However, in the end, only one man will be the ultimate antichrist. But there will be others, huh?
@@ -77,7 +77,7 @@ Barely. Okay. Well, listen. I hope it's going well with the book.
 Well, hopefully it is. We're still taking calls, and we'll continue to do so until the orders stop.
 
 [00:10:58] Art Bell:  
-And when the pictures begin talking, and the babies within days of birth begin talking to us, you'll have me, believe me, wrapped around your little finger, Kathleen. I just wanted to get some comments from you on that, and update everybody on the fact that we've got a cleaner way to get to your website. That doesn't mean they're going to get there, because either not too many people can get on at once. I made it myself tonight, so I know it's possible. I just want to let everybody know that you know, instead of people sitting out there cursing me, cursing you, because they can't get in, they're just going to have to keep trying. That information is available. We have a direct route now, folks. So Kathleen, we're going to have you on the program again, I'm sure soon.
+And when the pictures begin talking, and the babies within days of birth begin talking to us, you'll have me, believe me, wrapped around your little finger, Kathleen. I just wanted to get some comments from you on that, and update everybody on the fact that we've got a cleaner way to get to your website. That doesn't mean they're going to get there, because either not too many people can get on at once. I made it myself tonight, so I know it's possible. I just want to let everybody know that. You know, instead of people sitting out there cursing me, cursing you, because they can't get in, they're just going to have to keep trying. That information is available. We have a direct route now, folks. So Kathleen, we're going to have you on the program again, I'm sure soon.
 
 [00:11:42] Kathleen A. Keating:  
 Well, thanks, Art, and if you could send me that little letter, that would be wonderful.
@@ -2099,7 +2099,7 @@ So you can still see it all. All right.
 All right.
 
 [01:54:14] Art Bell:  
-And maybe that'll help out a lot of other people at the same time. Want to remind you, by the way, I'm not going to be here this Friday night, Saturday morning. I want to say this again. I'm going to be down in California at the Radio and Records Talk Radio Convention, where I understand that I will be mano a mano with a certain reporter back east named Matt Drudge. Should be interesting. Matt's had a lot to report about me and many others, and I'm kind of looking forward to it. Wildcard line, you're on the air. Hello.
+And maybe that'll help out a lot of other people at the same time. I want to remind you, by the way, I'm not going to be here this Friday night, Saturday morning. I want to say this again. I'm going to be down in California at the Radio and Records Talk Radio Convention, where I understand that I will be mano a mano with a certain reporter back east named Matt Drudge. Should be interesting. Matt's had a lot to report about me and many others, and I'm kind of looking forward to it. Wildcard line, you're on the air. Hello.
 
 [01:54:48] Caller 22 (Marilyn):  
 Hi, Art. Hi. This is Marilyn outside of Memphis in Byhalia, Mississippi.
@@ -2120,7 +2120,7 @@ First of all, I just want to thank you for the way you give each belief a forum.
 Yeah.
 
 [01:55:15] Caller 22 (Marilyn):  
-I don't even hear any kind of dislike in your voice when you interview someone. We cannot tell what you believe, and that's very good. It's very good, you know. You're so open. The others, they cannot hide this.
+I don't even hear any kind of dislike in your voice when you interview someone. We cannot tell what you believe in, and that's very good. It's very good, you know. You're so open. The others, they cannot hide this.
 
 [01:55:33] Art Bell:  
 Well, if I say no, there's times when I say what I believe, or what I think, or what I really feel. Otherwise, I do remain open. That's the whole idea of this program to remain open.
@@ -2129,7 +2129,7 @@ Well, if I say no, there's times when I say what I believe, or what I think, or 
 But the others, I can hear it in their voices, and I didn't mean that you did not have a belief, but I meant that it just it does not that it doesn't come out in your voice.
 
 [01:55:53] Art Bell:  
-Untolerant.
+Intolerant.
 
 [01:55:54] Caller 22 (Marilyn):  
 Okay. Yes, it is, and there's so few that are like you. Number two, I heard somebody mention Johanna Michaelsen last night. She is Hal Lindsey's sister-in-law.
@@ -2138,7 +2138,7 @@ Okay. Yes, it is, and there's so few that are like you. Number two, I heard some
 Huh.
 
 [01:56:04] Caller 22 (Marilyn):  
-The Beautiful Side of Evil book, and I wish you could get her on. It might be just www dot johanna.
+*The Beautiful Side of Evil* book, and I wish you could get her on. It might be just www dot johanna.
 
 [01:56:12] Art Bell:  
 No, no, no, no. Don't do that URL on the air. I'm sorry. I'll tell you what, though. I'd be glad to have her on if somebody will put me in contact. If you will send me contact information, if you can get a phone number or something like that. In fact, let me tell everybody about that. When you want me to have a guest on, it's so much easier for me if you will supply some contact information. Everybody wants John Edward right now from the Science Fiction Channel. Fine, I'll have him on, but I need a contact number. And when you try and call John Edward, you get lost in telephone hell. I mean, you just machines are full, and there's no way to get through. And so, you know, I proceeded based on a number of emails that I've had, but there appears to be no way to get through. So when we get hold of John Edward, we'll see about it. East of the Rockies, you're on the air. Hello.
