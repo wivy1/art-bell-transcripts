@@ -336,8 +336,11 @@ Let me start. Since we have some new listeners in Houston, I'd like to play abou
 [00:25:21] Art Bell:  
 All right. Go right ahead.
 
+[00:25:22] Art Bell:  
+You ready?
+
 [00:25:22] Peter Davenport:  
-You ready? Yes. Here we go.
+Yes. Here we go.
 
 [00:25:25] Art Bell:  
 Here we go.
