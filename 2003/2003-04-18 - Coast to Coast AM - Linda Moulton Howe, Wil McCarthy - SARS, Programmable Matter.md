@@ -465,7 +465,7 @@ Yeah, exactly. In other words, it could make sugar finally theoretically at the 
 Sure, or make more copies of itself at the expense of everything. And this was what Drexler called the gray goo problem. It's also sometimes referred to as the Sorcerer's Apprentice problem from Fantasia, where Mickey Mouse is producing these endless streams of buckets and brooms that are trying to do his work for him, but they obviously there are more and more and more of them, and it stops being about doing what he wants and starts being about the overwhelming reproduction of these unwanted objects.
 
 [00:58:36] Art Bell:  
-Well, you write about the scientists that are doing this stuff now. What's your view with regard to how they can be controlled, or should they be controlled? Should I don't know? Should the government or some oversight, something or another committee of whoever, somehow control you know what areas they move into and what instructions they give as we begin exploring this technology? Otherwise, there's no control at all. And one day, probably out of San Francisco, no doubt, will come marching these army of sugar gatherers, and everything's turning to gray goo, and somebody goes, " Oops."
+Well, you write about the scientists that are doing this stuff now. What's your view with regard to how they can be controlled, or should they be controlled? Should I don't know? Should the government or some oversight, something or another committee of whoever, somehow control you know what areas they move into and what instructions they give as we begin exploring this technology? Otherwise, there's no control at all. And one day, probably out of San Francisco, no doubt, will come marching these army of sugar gatherers, and everything's turning to gray goo, and somebody goes, "Oops."
 
 [00:59:11] Wil McCarthy:  
 Yeah. Well, I think we want to be careful in a lot of ways. You know, certainly the government has a role. Industry has a role. The researchers themselves, I think, should be and, in general, are concerned with safety and, you know, common sense things like that. The main thing though is just to design these things in an extremely failsafe way.
@@ -1607,10 +1607,10 @@ And we've been approached.
 Well, maybe you're the Bill Gates then.
 
 [02:24:51] Wil McCarthy:  
-Well, maybe. We've been approached twice by venture capitalists who said, " I have a million dollars. Can you produce a product in four years?" And the answer is no. You know, the technology is nowhere near that level.
+Well, maybe. We've been approached twice by venture capitalists who said, "I have a million dollars. Can you produce a product in four years?" And the answer is no. You know, the technology is nowhere near that level.
 
 [02:25:04] Art Bell:  
-Well, you're supposed to be like everybody else and say, " Sure."
+Well, you're supposed to be like everybody else and say, "Sure."
 
 [02:25:08] Wil McCarthy:  
 Well, I'm not going to take a million dollars.

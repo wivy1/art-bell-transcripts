@@ -162,7 +162,7 @@ When you were in England, I had a chance, as you'll recall, to chat with a fello
 Yes.
 
 [00:30:15] Art Bell:  
-So you've looked at this aspect of it. It makes the whole thing very controversial. Fellow people like him, I think, convince the public it doesn't take much. One man admitting that he's been faking it, and everybody goes, " Oh well, okay," and they dismiss it.
+So you've looked at this aspect of it. It makes the whole thing very controversial. Fellow people like him, I think, convince the public it doesn't take much. One man admitting that he's been faking it, and everybody goes, "Oh well, okay," and they dismiss it.
 
 [00:30:33] Chad Deetken:  
 That's right. That fellow was Robert Irving that we had in the phone booth with us.
@@ -467,7 +467,7 @@ First thing in the morning, the daybreak, the bank showed up. There was a brand 
 Oh boy, I'm sure you kicked yourself around for a while on that one.
 
 [01:01:27] Chad Deetken:  
-It's really typical, or when they're not being watched, things happen, even to your back sometimes. 20/20, which is ABC TV program, they did a night watch a few years back. Sitting on top of a hill with very sophisticated camera equipment, with about a dozen people, they were looking down in a field where they had a lot of formations, and had the cameras running all night. Next morning, when the sun came up, they looked down. There was nothing, and somebody said, " Oh my God, look to your back!" Right behind them, in a field behind, there was a huge formation.
+It's really typical, or when they're not being watched, things happen, even to your back sometimes. 20/20, which is ABC TV program, they did a night watch a few years back. Sitting on top of a hill with very sophisticated camera equipment, with about a dozen people, they were looking down in a field where they had a lot of formations, and had the cameras running all night. Next morning, when the sun came up, they looked down. There was nothing, and somebody said, "Oh my God, look to your back!" Right behind them, in a field behind, there was a huge formation.
 
 [01:02:02] Art Bell:  
 No,

@@ -248,13 +248,13 @@ Yeah, well maybe if they changed the procedure, far as no more drop boxes, every
 That's one of. I'll tell you something. That's one of the type things that we're going to be talking about tonight with Nick Begich. This whole privacy thing.
 
 [00:24:27] Caller 6 (Eric):  
-You know, with the 9/11, when they, when 9/11 happened, and everybody was blaming the government for not seeing this terrorist attack coming. I think that's why you have the every now and then this is the third disclosure, where they're saying, " America, be careful, because something is going to happen." Yes, like a disclaimer now.
+You know, with the 9/11, when they, when 9/11 happened, and everybody was blaming the government for not seeing this terrorist attack coming. I think that's why you have the every now and then this is the third disclosure, where they're saying, "America, be careful, because something is going to happen." Yes, like a disclaimer now.
 
 [00:24:51] Art Bell:  
 The third, yeah, it's like a disclaimer, actually. Yes, very much like that.
 
 [00:24:55] Caller 6 (Eric):  
-So they won't be able to say, " We didn't tell you."
+So they won't be able to say, "We didn't tell you."
 
 [00:24:57] Art Bell:  
 Mm-hmm.
@@ -1547,7 +1547,7 @@ All right, this is holographic projection is real possible now. I mean, we have 
 That that is what you're stating is a well-known fact. People are in denial about it because they just don't want to believe their own government would do this to them. They don't want to believe that, and I understand that.
 
 [02:25:25] Nicholas J. Begich:  
-Yeah, and I think that you know it's interesting. There was a government teacher here that I gave a copy of Revolution Military Affairs, which talked about a lot of this, and they took it to his class and they all read it and they commented on it. One of them went home and their dad was military guy because a lot of military here and said, " No, it's absolutely not true." Was just angry and it's you know it's U.S. Army War College document. The other parent was you know yeah it's true and unfortunately you know it's the way it is and but you know you have those kind of reactions because people commit themselves to the things they believe the country stands for and you know we find out that it doesn't always roll that way. We do go into denial. And the fact is, we need to hold our government and those within it accountable for the things they do that infract on the very things that represent the values. I think that that all of this is supposed to be about.
+Yeah, and I think that you know it's interesting. There was a government teacher here that I gave a copy of Revolution Military Affairs, which talked about a lot of this, and they took it to his class and they all read it and they commented on it. One of them went home and their dad was military guy because a lot of military here and said, "No, it's absolutely not true." Was just angry and it's you know it's U.S. Army War College document. The other parent was you know yeah it's true and unfortunately you know it's the way it is and but you know you have those kind of reactions because people commit themselves to the things they believe the country stands for and you know we find out that it doesn't always roll that way. We do go into denial. And the fact is, we need to hold our government and those within it accountable for the things they do that infract on the very things that represent the values. I think that that all of this is supposed to be about.
 
 [02:26:18] Art Bell:  
 Yeah, but that's all. That is all changing as we speak. West of the Rockies. Without a lot of time, you're on the air with Dr. Nick Begich. Hello,

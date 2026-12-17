@@ -143,7 +143,7 @@ No, then what about the old mutual assured destruction? And and indeed, a hundre
 Well, India doesn't believe it's mutual assured destruction. And for the record, Russia never operated under that principle. Although they never launched on us, there they felt that a nuclear war-I'm saying they felt that it was survivable. That's the Chinese's current statement too in their what are called their white papers. China makes no bones about it. They believe they will basically fight a nuclear war with the United States, and that they will survive.
 
 [00:16:35] Art Bell:  
-Do you think that if there was a war between India and Pakistan that didn't escalate beyond that point, and a hundred million died, would that be enough for the world to say, " Okay, we can see, we learned our lesson. This is something we've all got to get rid of." Bring on!
+Do you think that if there was a war between India and Pakistan that didn't escalate beyond that point, and a hundred million died, would that be enough for the world to say, "Okay, we can see, we learned our lesson. This is something we've all got to get rid of." Bring on!
 
 [00:16:52] Stephen Quayle:  
 I'll tell you why. Because you still have the guy with ten sheep, and the guy with five sheep, and the guy with ten sheep still going to want the other guy's five sheep. In other words, you're not going to get Russia and China lay down their arms. I doubt you're going to get the United States to lay down its arms. You know, it's kind of funny because it's like the old adage: once the genies out of the bottle, and boy, the genies plural are out of the bottle. You know, you can't put them back in. And I think that the point that people-that's
@@ -152,7 +152,7 @@ I'll tell you why. Because you still have the guy with ten sheep, and the guy wi
 Some-that's some serious sheep.
 
 [00:17:18] Stephen Quayle:  
-Yeah, and and you know the point is is that you're talking about reasonable people. I would assume that having read the Pakistani war doctrine in the last 48 hours and listening to their biggest generals, both retired and active, and they basically say, " Hey, it's a given. We'll have to go this way." And India saying, " It's a given. We're going to go in, boys, and we're going to basically ask you to make the supreme sacrifice in a decisive war."
+Yeah, and and you know the point is is that you're talking about reasonable people. I would assume that having read the Pakistani war doctrine in the last 48 hours and listening to their biggest generals, both retired and active, and they basically say, "Hey, it's a given. We'll have to go this way." And India saying, "It's a given. We're going to go in, boys, and we're going to basically ask you to make the supreme sacrifice in a decisive war."
 
 [00:17:43] Art Bell:  
 Who do you think is likely to start the conventional aspect of the war? In the conventional aspect,

@@ -50,7 +50,7 @@ Very perceptive of you.
 Yeah, I sort of understand it, but I don't totally. And I was hoping you could shed a little light on it.
 
 [00:26:46] Art Bell:  
-I know a little bit about yes. My company, which is owned, the parent company is Clear Channel, which is a gigantic, gigantic company with zillions of radio stations. Stop streaming, and the reason, as I understand it, it's not just us. I guess it's everybody, is that the BMI ASCAP types have said all of a sudden you will pay for streaming on the net, you know, royalty fees for streaming on the net, on top of broadcasting. So if you're a broadcaster, now you're going to get zonked twice: once for broadcasting a given song, let's say, and then you're going to get zapped again for streaming it on the net. And so they're at an impasse, I guess. And so a lot of broadcasters said, " Hell with this," and threw the switch and stopped streaming on the net. That's the way I understand it.
+I know a little bit about yes. My company, which is owned, the parent company is Clear Channel, which is a gigantic, gigantic company with zillions of radio stations. Stop streaming, and the reason, as I understand it, it's not just us. I guess it's everybody, is that the BMI ASCAP types have said all of a sudden you will pay for streaming on the net, you know, royalty fees for streaming on the net, on top of broadcasting. So if you're a broadcaster, now you're going to get zonked twice: once for broadcasting a given song, let's say, and then you're going to get zapped again for streaming it on the net. And so they're at an impasse, I guess. And so a lot of broadcasters said, "Hell with this," and threw the switch and stopped streaming on the net. That's the way I understand it.
 
 [00:27:47] Caller 1:  
 Do you know anything about AFTRA?
@@ -299,7 +299,7 @@ Yes, I have, Art. In fact, I took it to the. I went to the wife. Took the wife t
 What does she say?
 
 [00:37:39] Caller 4 (Don):  
-She never even noticed it until I mentioned it to her. But I went over. I live six six miles away. I went over to where I took it to have it tested today. And I was in there talking to the people, and they said, " Well, we'll send it to OSU and have it tested." And I walked out of the doors, walked out to the parking lot, looked at all the cars in the parking lot, and I walked back in there. I said, " Can one of you people come out here, please, and look at these cars?"
+She never even noticed it until I mentioned it to her. But I went over. I live six six miles away. I went over to where I took it to have it tested today. And I was in there talking to the people, and they said, "Well, we'll send it to OSU and have it tested." And I walked out of the doors, walked out to the parking lot, looked at all the cars in the parking lot, and I walked back in there. I said, "Can one of you people come out here, please, and look at these cars?"
 
 [00:38:06] Art Bell:  
 Yeah.

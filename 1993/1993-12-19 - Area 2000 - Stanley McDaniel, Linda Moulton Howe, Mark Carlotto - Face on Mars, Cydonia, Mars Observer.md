@@ -495,7 +495,7 @@ So I have to say that at this point only four or five people in the government h
 This, to me, professor, it's just a gigantic mystery. In other words, with all of this evidence, more evidence than they have pointing to anything else on Mars that might be of interest for them to so actively ignore setting this is. You'd think it would be their outstanding number one priority.
 
 [00:58:08] Stanley McDaniel:  
-Would think so. There have been theory after theory. One of the first ones I ran into was the theory that NASA didn't want to seem like they were doing something crazy because Congress would cut off their funding. In other words, they say, " Well, we're going to look now. We're going to look for things that were built by aliens," and Congress would say, " You are not."
+Would think so. There have been theory after theory. One of the first ones I ran into was the theory that NASA didn't want to seem like they were doing something crazy because Congress would cut off their funding. In other words, they say, "Well, we're going to look now. We're going to look for things that were built by aliens," and Congress would say, "You are not."
 
 [00:58:26] Art Bell:  
 I had not thought about that, but you're absolutely right.

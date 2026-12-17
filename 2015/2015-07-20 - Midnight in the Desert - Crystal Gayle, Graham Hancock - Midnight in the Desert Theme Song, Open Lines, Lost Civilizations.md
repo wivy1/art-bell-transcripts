@@ -273,7 +273,7 @@ The quickening on steroids.
 That's right. We do. All right. Now, briefly, you said you've seen a UFO. Welcome to the club. Tell me about it real quickly.
 
 [00:29:18] Caller 1 (Rose):  
-Okay. At the time, I was living in Kansas, and I went out to take my dog out. And I looked up at the sky and the moon and the stars went out. I ran back to the house, got my daughter, dragged her out on the porch, and I hollered, " Look, look!" And she looked up, and she goes, " What?" I says, " Where's the moon? Where's the stars?"
+Okay. At the time, I was living in Kansas, and I went out to take my dog out. And I looked up at the sky and the moon and the stars went out. I ran back to the house, got my daughter, dragged her out on the porch, and I hollered, "Look, look!" And she looked up, and she goes, "What?" I says, "Where's the moon? Where's the stars?"
 
 [00:29:42] Art Bell:  
 Right.
