@@ -806,7 +806,7 @@ Well, his head looked so small in proportion to his
 Body. Yeah, I know, I know.
 
 [01:10:12] Caller 12 (Claude):  
-Two things I wanted to tell you. First, I around three years ago I purchased the 900 radio. not radio. One of my telephone. I'm nervous.
+Two things I wanted to tell you. First, I around three years ago I purchased the 900 radio. Not radio, what am I saying? Telephone. I'm nervous.
 
 [01:10:22] Art Bell:  
 Oh, the Tropez. Right,
@@ -992,7 +992,7 @@ WHAM from Rochester, New York.
 Good old WHAM, boy. Big signal, no doubt about it.
 
 [01:17:51] Caller 14:  
-Yeah, and I hope your listeners try to dream, lose a dream, remembering past lives, and call and tell about it.
+Yeah, and I hope your listeners try to dream, lucid dream, remembering past lives, and call and tell about it.
 
 [01:17:57] Art Bell:  
 All right, listen, sir. We got a station coming soon that's going to cover Boston there like a blanket.
@@ -1369,7 +1369,7 @@ Okay, I'm listening from Dallas, Texas. Listening on Cliff. I love you. I love y
 All right.
 
 [01:38:01] Caller 20:  
-What if you taped your little cat comment meowing, played it backwards, and heard the following: Art, help! I'm in trouble. I'm in trouble. It's Madman. Help, Art! Help! What would you do?
+What if you taped your little cat Comet meowing, played it backwards, and heard the following: Art, help! I'm in trouble. I'm in trouble. It's Madman. Help, Art! Help! What would you do?
 
 [01:38:13] Art Bell:  
 Well,
@@ -1893,7 +1893,7 @@ Break. You want to hold on? Sure. All right, then holding you are, and we will t
 And you're back on the air again, sir.
 
 [02:00:44] Caller 25:  
-Yeah, a new way back to Madman. Yes. I thought it would be ironic if he was beatboxing around in the future, saving all our butts from some impending disaster.
+Yeah, anyway, back to Madman. Yes. I thought it would be ironic if he was beatboxing around in the future, saving all our butts from some impending disaster.
 
 [02:00:53] Art Bell:  
 You mean kind of like Twelve Monkeys?
@@ -2232,10 +2232,10 @@ Well, I bet it. I sure, of course, I do. And in fact, the difference from AM to 
 Matter of fact, I have a ham operator also, and I really enjoy the hobby. And
 
 [02:17:23] Art Bell:  
-I love it. Oh,
+I love it.
 
 [02:17:24] Caller 32 (Dwight):  
-I do too.
+Oh, I do too.
 
 [02:17:24] Art Bell:  
 I wish the bands would get better.
@@ -2244,7 +2244,7 @@ I wish the bands would get better.
 Yeah, I know. Anyway, what I called about?
 
 [02:17:30] Art Bell:  
-Do you know I've got a brand new transceiver here? I mean, we're talking serious transceiver-an FT, a one thousand MP.
+Do you know I've got a brand new transceiver here? I mean, we're talking serious transceiver, an FT-1000MP.
 
 [02:17:38] Caller 32 (Dwight):  
 Oh
@@ -2283,7 +2283,7 @@ Yeah, really. I mean, look, I really don't think it's going to result in that. I
 I
 
 [02:18:33] Art Bell:  
-Got my SP two twenty here, and that sucker's running fifty watt limit or not.
+Got my SB-220 here, and that sucker's running fifty watt limit or not.
 
 [02:18:37] Caller 32 (Dwight):  
 Oh yeah, me too. Anyway, what I called about a couple of days ago, there was a couple of things on Paul Harvey that called my attention. He mentioned Courtney Brown.
@@ -2469,7 +2469,7 @@ And he had was telling me that the fish they've been getting this year has a lum
 Yes, I've been hearing that.
 
 [02:27:05] Caller 34:  
-Yeah, so that made me say the frogs maybe think about the fish, so it's not just the frogs. And the only thing I don't know just what's causing it either. And he didn't has never ventured any guess on that either. But some years ago, they were all concerned back in that area about the acid rain.
+Yeah, so that made me say the frogs made me think about the fish, so it's not just the frogs. And the only thing I don't know just what's causing it either. And he didn't has never ventured any guess on that either. But some years ago, they were all concerned back in that area about the acid rain.
 
 [02:27:26] Art Bell:  
 Well,
