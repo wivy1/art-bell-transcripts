@@ -89,7 +89,7 @@ All right. So then a human can turn into an aswang at night. Is that right?
 Yes.
 
 [00:03:46] Art Bell:  
-And then it's half human and half as-
+And then it's half human and half as -
 
 [00:03:48] Airyn Bell:  
 Half human, half aswang, but they have a big wings, so we can really hear her wings.
@@ -113,7 +113,7 @@ A month. So that just scared the heck out of you.
 All of us.
 
 [00:04:14] Art Bell:  
-All of you, huh? All right. So that's aswang, and aswang is said to- Also, you mentioned something to me about aswang goes after-
+All of you, huh? All right. So that's aswang, and aswang is said to - Also, you mentioned something to me about aswang goes after -
 
 [00:04:23] Airyn Bell:  
 Babies.
@@ -187,7 +187,7 @@ Sure.
 So we're walking up the street, and we're headed towards a bus stop, and we see a guy sitting there. So we both thought, oh, cool. There's somebody there, so maybe they know what time the bus is coming, and it's usually a good sign when you see somebody because that means the bus didn't just leave. So then, and I'm also thinking, well, you know, there's a lot of, I mean, I don't mean to be insensitive, but there's a lot of people who are kind of problematic riding buses. So I'm thinking, I hope this guy's not nuts, and I don't want to sit next to him on this bench, so I'm going to go sit on that wall, and the next minute he's gone.
 
 [00:18:31] Art Bell:  
-All right, here's the first question for you: Were you able to see this person in your head-on vision or just in your-
+All right, here's the first question for you: Were you able to see this person in your head-on vision or just in your head?
 
 [00:18:39] Caller 1:  
 Directly head-on. Both of us, me and my brother, were directly head-on, and we approached him for a good ten, fifteen seconds, and then and I said, "Where'd that guy go?" And my brother said, "You saw it too, right?"
@@ -208,7 +208,7 @@ Really, and just so tonight, I went. We went to this car show downtown, and a fr
 Just gone.
 
 [00:20:14] Caller 1:  
-So I mean-
+So I mean -
 
 [00:20:14] Art Bell:  
 All right. Listen, dear, I've got to scoot because we're here at a break point. But thank you so very much. That is exactly what we've been talking about the last couple of weeks. Things that are there, and then things that just simply melt away, kind of like they went into some other dimension. From Manila in the Philippines, I'm Art Bell. Robert from Port Orchard, Washington, says, " Hey, Art, can you see these fast blasts, or am I wasting my time while you're on the air?" Well, Robert, I shouldn't have to answer that now, should I? Actually, I have an amazing setup here. Not only do I have the fast blast in front of me, but that's in front of me, and to my right, I have another computer screen which contains all of the telephone lines, and actually, I'm able to see, for example, that Deborah from Missouri is waiting, along with Michael in Maryland, Bob in California, Striker in Myrtle Beach, South Carolina, Doc in Indiana, Nina in British Columbia, Canada, John in Illinois, and Matt in Salt Lake City, Utah. So I'm able to see all that and more. It is an amazing. Then I can push a button and answer one of those phone lines, and or disconnect it from here. In other words, I have complete control, even though I'm on the other side of the world from the majority of you. I have complete control over what I'm doing. Now that kind of tells you the state of the world we're in right now, where you can go to Southeast Asia, literally as close as you can get to the virtual other side of the world, and still do a radio show of this kind and be in complete control. It's absolutely nothing short of amazing.
@@ -222,7 +222,7 @@ Hi, Art. Long time no hear.
 Well, good to hear you again.
 
 [00:23:11] Caller 2 (Matt):  
-I'm coming to see if you heard any more about Mel's Hole.
+I'm calling to see if you heard any more about Mel's Hole.
 
 [00:23:15] Art Bell:  
 I am contemplating the possibility of doing something additional with respect to Mel's Hole. So, you know the old expression on radio: "Stay tuned, bud." I may do something new on it soon.
@@ -246,10 +246,10 @@ Hey, Art. This is John from Springfield, Illinois.
 Hi, John.
 
 [00:23:53] Caller 3 (John):  
-I tried. I was wanting to get a hold of you last week. I saw a story run about an oil spill on one of the seven thousand islands of the Philippines.
+I tried. I was wanting to get a hold of you last week. I saw a story run about an oil spill on one of the 7,000 islands of the Philippines.
 
 [00:24:00] Art Bell:  
-You're exactly right. There's a very very serious oil spill here, and south of the capital city by a couple hundred miles, I think. And they're trying to get a handle on it now.
+You're exactly right. There's a very, very serious oil spill here, and south of the capital city by a couple hundred miles, I think. And they're trying to get a handle on it now.
 
 [00:24:11] Caller 3 (John):  
 Well, more than a handle, they're trying. I was going to ask you if you see a lot of bald people walking around because what they're doing is they're shaving their heads and trying to use hair. They're putting in. It might sound like a joke, but I read it in the paper. They're putting hair in like 50-pound sacks and putting it out there to absorb the oil.
@@ -258,7 +258,7 @@ Well, more than a handle, they're trying. I was going to ask you if you see a lo
 Well, they've got lots of raw material here in the Philippines. The gals here in the Philippines tend to grow their hair very long. So if that's really true,
 
 [00:24:35] Caller 3 (John):  
-It is really true. I have something about crop circles. I wanted to ask you what you thought too. Are-
+It is really true. I have something about crop circles. I wanted to ask you what you thought too. Are -
 
 [00:24:39] Art Bell:  
 Yeah, go ahead.
@@ -267,7 +267,7 @@ Yeah, go ahead.
 What do you think is the theory of crop circles, or maybe pattern bursts of plasma bounced off the ionosphere, maybe from like HAARP or something, and maybe some kind of a shielding?
 
 [00:24:53] Art Bell:  
-Well, look, I've had two thoughts on that, and one is that crop circles. I can't do the hair business. Crop circles might be a testing mechanism for U.S. or who knows whose satellites up there, or as we know, HAARP can bounce very strong RF off the ionosphere, and maybe they're doing it.
+Well, look, I've had two thoughts on that, and one is that crop circles. I can't do it with the hair business. Crop circles might be a testing mechanism for U.S. or who knows whose satellites up there, or as we know, HAARP can bounce very strong RF off the ionosphere, and maybe they're doing it.
 
 [00:25:20] Caller 3 (John):  
 Right here, with the hair though, they did say like 11,000 inmates at some prison, they all shave their heads. So I was going to ask you if you see any bald women walking around.
@@ -276,16 +276,16 @@ Right here, with the hair though, they did say like 11,000 inmates at some priso
 No.
 
 [00:25:30] Caller 3 (John):  
-Just kidding, Art. Thank you.
+I'm just kidding, Art. Thank you.
 
 [00:25:32] Art Bell:  
-All right, you're kidding, huh? Okay. Well, very good. I certainly appreciate the call. That's pretty strange, y'all. The gals here in the Philippines tend all have I shouldn't say all, but the majority of them have very long hair. It's the norm here, so there'd be a lot of raw material. But I just I can't see doing that unless it's some kind of protest or something. I don't know. Wild card line, you're on the air. Hello.
+All right, you're kidding, huh? Okay. Well, very good. I certainly appreciate the call. That's pretty strange, y'all. The gals here in the Philippines tend to all have - well, I shouldn't say all, but the majority of them have very long hair. It's the norm here, so there'd be a lot of raw material. But I just - I can't see doing that unless it's some kind of protest or something. I don't know. Wildcard line, you're on the air. Hello.
 
 [00:26:02] Caller 4:  
 Good evening, Art. It's nice to talk to somebody in the very near future.
 
 [00:26:07] Art Bell:  
-I am in the well, not so very near. Really, it is Sunday afternoon here, sir. So it's a pretty good trip.
+I am in the - well, not so very near. Really, it is Sunday afternoon here, sir. So it's a pretty good trip.
 
 [00:26:13] Caller 4:  
 Yeah, well, George had read a bit on the air last night about the BYU physics professor, and he was saying that they had found traces of thermite on the World Trade Center materials.
@@ -348,7 +348,7 @@ Hello. Ah, it's Naina. Here in British Columbia, Canada.
 Ah, good to hear from you again.
 
 [00:33:24] Caller 6 (Naina):  
-Oh, okay. Ah, thank you so much for your time for send for answering my email.
+Oh, okay. Ah, thank you so much for your time for send - for answering my email.
 
 [00:33:31] Art Bell:  
 Sure.
@@ -408,13 +408,13 @@ I have a question. Actually, I too, my son and my maybe future daughter-in-law a
 That's correct, and I did mention that it's an obviously daytime shot.
 
 [00:38:17] Caller 8 (Deborah):  
-Okay, I missed that. That was not their question. They asked if it's a night creature. Why is the shot during the day? And so it now it seemed a little strange. And we were trying to figure out. Look, kind we blew it up and everything else. It looks like it's kind of got bat wings or something on it. It's really fascinating. But
+Okay, I missed that. That was not their question. They asked if it's a night creature. Why is the shot during the day? And so it now it seemed a little strange. And we were trying to figure out. Look, kind we blew it up and everything else. It looks like it's kind of got bat wings or something on it. It's really fascinating. But -
 
 [00:38:33] Art Bell:  
-It's awfully awfully damn big, isn't it?
+It's awfully, awfully damn big, isn't it?
 
 [00:38:36] Caller 8 (Deborah):  
-Yes, yes. And we were and they were looking at it, and so they were kind enough to let me get it on the thing to see what it looked like. That's really interesting. And
+Yes, yes. And we were - and they were looking at it, and so they were kind enough to let me get it on the thing to see what it looked like. That's really interesting. And -
 
 [00:38:45] Art Bell:  
 Well, it's big, and if you can get that photograph off, and you can, the website put it in a you know a good viewer and blow it up.
@@ -464,7 +464,7 @@ Well, that's right, Art. We had Roger Nelson along with us on one of Ron Russell
 That's absolutely right, Dr. Hein. Were you able to discern whether these crop circles were man-made or natural events?
 
 [00:44:20] Simeon Hein:  
-Now these appear to have been man-made circles. So-
+Now these appear to have been man-made circles. So -
 
 [00:44:24] Art Bell:  
 Maybe that's why.
@@ -494,7 +494,7 @@ Yeah.
 All right, Scott. How did you even begin with this? You created this matrix. Maybe you can sort of lay it out in a way we can understand.
 
 [00:47:18] Scott Flansburg:  
-Okay, yeah, thank you. I had a discovery on 9/9/99 about the number nine, and it took me a little while to realize its potential. And I was trying to figure out a way to illustrate this to people so they could see how simple this idea was. And I was just jotting it down on a piece of paper, and I just kept going with zero through nine over and over again. And I did it ten times across, and then I did it ten times down, and it created what you're looking at - the matrix - and it creates a grid of numbers instead of one through a hundred. It creates a grid of zeros through ninety nine, and being a human calculator, all these years I've been doing these demonstrations and racing computers and the Guinness Book World Records and all that stuff. And every time it came down to, well, how are you doing this? I mean, it's great that you're doing it, but what's going on? And I didn't have an answer for years, Art. And this matrix, I believe, is the grid in my mind that allows me to do what I do.
+Okay, yeah, thank you. I had a discovery on 9/9/99 about the number 9, and it took me a little while to realize its potential. And I was trying to figure out a way to illustrate this to people so they could see how simple this idea was. And I was just jotting it down on a piece of paper, and I just kept going with 0 through 9 over and over again. And I did it 10 times across, and then I did it 10 times down, and it created what you're looking at - the matrix - and it creates a grid of numbers. Instead of 1 through 100, it creates a grid of zeros through 99, and being a human calculator, all these years I've been doing these demonstrations and racing computers and the Guinness Book World Records and all that stuff. And every time it came down to, well, how are you doing this? I mean, it's great that you're doing it, but what's going on? And I didn't have an answer for years, Art. And this matrix, I believe, is the grid in my mind that allows me to do what I do.
 
 [00:48:27] Art Bell:  
 All right, I'm looking at what we have, and it's on the. It's right, folks. If you go to `coasttocoastam.com`, it's right there. Click on the picture for an enlargement, and you'll see the numbers contained around these circles. Now, again, you think this is a man made crop circle, is that correct, Doctor?
@@ -503,16 +503,16 @@ All right, I'm looking at what we have, and it's on the. It's right, folks. If y
 Well, we actually made it for Scott, so we know it's man-made because he commissioned us at the Institute for Resonance, our nonprofit in Boulder, to make this formation for him. And because we're so interested in the science behind the crop formations, we kind of leapt at the chance because the more formations you can actually go out and make yourself and see the strange effects on your equipment later on, the more you're going to learn about exactly why crop circles create all of these weird electrical and electronic effects that we still don't exactly know why they're doing that.
 
 [00:49:16] Art Bell:  
-Okay, well, there's a giant square with I don't know how many numbers, Scott. You can.
+Okay, well, there's a giant square with I don't know how many numbers, Scott. You can -
 
 [00:49:21] Scott Flansburg:  
-One hundred. It's a ten by ten grid that goes from zero to ninety-nine, and it took me a while, a couple of years even, but there's actually nine hidden patterns about numbers in there that nobody's ever noticed or used before, and it has wired my brain in a way to create this number sense that allows me to move through numbers as quickly as I do to be the fastest human calculator in the world.
+100\. It's a 10 by 10 grid that goes from 0 to 99, and it took me a while, a couple of years even, but there's actually nine hidden patterns about numbers in there that nobody's ever noticed or used before, and it has wired my brain in a way to create this number sense that allows me to move through numbers as quickly as I do to be the fastest human calculator in the world.
 
 [00:49:52] Art Bell:  
 Yeah, we'll get to a demonstration of that. It's totally awesome here in a while, or maybe shortly. But all right, all of this, I mean, here we have a man-made crop circle. We have your interpretation of it. Is that a fair way to put it, Scott? Numerically, in the center.
 
 [00:50:11] Scott Flansburg:  
-Well, yes, and you know, I'd like to say that this was the only way that I could think of to introduce this concept to the world because numbers are our global language, and crop circles have this mystique to them that nothing else I could have done. I couldn't buy a page in a newspaper or magazine or TV spot to create the momentum that this crop circle has in countries around the world. The emails I'm already receiving are mind-boggling, and the response from the people in the in that arena has been fascinating. And so when he said that the about the experiences that they had when they were making this for me, it's sort of how I feel in my mind. I mean, it just makes perfect sense. It's so logical. It's burned into my brain. And when I walk into schools and show this to people, Art, the kids just react to it so positively because it never lets them down. It's perfect mathematically.
+Well, yes, sir, and you know, I'd like to say that this was the only way that I could think of to introduce this concept to the world because numbers are our global language, and crop circles have this mystique to them that nothing else I could have done. I couldn't buy a page in a newspaper or magazine or TV spot to create the momentum that this crop circle has in countries around the world. The emails I'm already receiving are mind-boggling, and the response from the people in the in that arena has been fascinating. And so when he said that the about the experiences that they had when they were making this for me, it's sort of how I feel in my mind. I mean, it just makes perfect sense. It's so logical. It's burned into my brain. And when I walk into schools and show this to people, Art, the kids just react to it so positively because it never lets them down. It's perfect mathematically.
 
 [00:51:07] Art Bell:  
 Perfect. All right. Again, it's a man-made crop circle. It's got your numerical interpretation in the center of it, and it produced all these anomalous results. When I say anomalous results, let's document them, Doctor. Exactly what happened to your equipment?
@@ -533,7 +533,7 @@ That would imply some sort of electromagnetic effect. You agree?
 Electromagnetic, or electrical, or quantum, something like that. Yeah.
 
 [00:53:28] Art Bell:  
-A digital camera certainly could be affected by an electromagnetic field. Now, maybe that's it, maybe not. But that was not it. Strange as that was, and two cameras-that's really weird. But apparently, you also took electrostatic readings in the circle. Is that correct?
+A digital camera certainly could be affected by an electromagnetic field. Now, maybe that's it, maybe not. But that was not it. As strange as that was, and two cameras - that's really weird. But apparently, you also took electrostatic readings in the circle. Is that correct?
 
 [00:53:45] Simeon Hein:  
 Yes, we did. We had our electrostatic meter, and I've talked about this on Coast in the past. You know, we like to measure the electrostatic fields in and around the crop circles. And often, you know, as our theory a long time ago was that the man-made ones wouldn't create any electrostatic charges, and the kind of original, authentic phenomena might. But then we found in the year 2000 that even the man-made ones were creating a lot of electrostatic differences between the inside of the circle and the outside. In this particular circle, you can see in the nine circles surrounding the math matrix.
@@ -560,31 +560,31 @@ It really did, and first for me on a personal level, it blew my mind that nobody
 When you say do the things we do, what do you mean?
 
 [00:57:59] Scott Flansburg:  
-Well, we're wired for numbers wrong. If you ask the average kid at a school to count their fingers, you know we have ten fingers, and they all go one, two, three, four, five, six, seven, eight, nine, ten, and that's cool if you're counting your fingers. But in reality, the ten digits that make up all the numbers in the universe are really zero through nine, and then and they fit on our hands like this. It sounds like this. It goes zero, one, two, three, four, five, six, seven, eight, nine, and just like a computer or a calculator is wired to begin with zero, the human mind needs to recognize zero as the first digit, and I believe that is the power button to this muscle, this muscle in our brain that is a calculator, and we just didn't know how to turn it on.
+Well, we're wired for numbers wrong. If you ask the average kid at a school to count their fingers, you know we have ten fingers, and they all go 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, and that's cool if you're counting your fingers. But in reality, the ten digits that make up all the numbers in the universe are really 0 through 9, and then and they fit on our hands like this. It sounds like this. It goes 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, and just like a computer or a calculator is wired to begin with zero, the human mind needs to recognize zero as the first digit, and I believe that is the power button to this muscle, this muscle in our brain that is a calculator, and we just didn't know how to turn it on.
 
 [00:58:47] Art Bell:  
 So we've been off by one.
 
 [00:58:50] Scott Flansburg:  
-Yeah, and it's really
+Yeah, and it's really -
 
 [00:58:51] Art Bell:  
 Is that what you're saying? We've been off by one, that actually zero is a digit?
 
 [00:58:57] Scott Flansburg:  
-It's the digit, and you know, look at Roman numerals, Art. The last number system that was popular on the Earth before this system that came out of India was the Roman numerals, and they used letters for numbers, and the first six letters of the Roman numeral system are IVXLCD, which is one, five, ten, fifty, one hundred, and five hundred. And if you met me a couple thousand years ago as a human calculator, you'd have thrown letters at me, not numbers. And it's not possible for the human mind to calculate with letters translating to numbers. And if you add up the first six letters of the Roman numeral system, it adds up exactly to six, six, six.
+It's the digit, and you know, look at Roman numerals, Art. The last number system that was popular on the Earth before this system that came out of India was the Roman numerals, and they used letters for numbers, and the first six letters of the Roman numeral system are I, V, X, L, C, D, which is 1, 5, 10, 50, 100, and 500. And if you met me a couple thousand years ago as a human calculator, you'd have thrown letters at me, not numbers. And it's not possible for the human mind to calculate with letters translating to numbers. And if you add up the first six letters of the Roman numeral system, it adds up exactly to 6, 6, 6.
 
 [00:59:42] Art Bell:  
 Oh God! All right, both of you, Scott Flansburg and Dr. Simeon Hein, hold tight. Those of you who have not yet done so, go to `coasttocoastam.com`. Not only take a look at the aswang, but definitely take a look at this crop circle. Take a look at the numbers, and we'll talk about it. A man-made crop circle dissected numerically by Scott Flansburg, and all those effects. I'm Art Bell. Here I am. Let's review a little bit what we're talking about here. We're talking about a man-made crop circle. We're talking about an interpretation, numerical interpretation of that crop circle performed by my other guest, Scott Flansburg, and of course Dr. Simeon Hein, who is a crop circle researcher. So far, what do we know? We know that if man makes a crop circle, the effects are very much like the real McCoy. In other words, cameras fail inexplicably even at altitude above the crop circle. We know that other anomalous effects occur. Electrostatic measurements can be made that also are very much like the real McCoy, if we know them to be the real McCoy. In other words, man can do something that creates effects that we absolutely do not understand. In a moment, we'll get a demonstration of what the human calculator can do. I'm Art Bell. Having been a guest on Coast to Coast AM previously, Scott Flansburg, otherwise known as the Human Calculator, probably most of you are familiar with what he does. But I know some of you obviously are not. This is an amazing man, Scott. If you would please give us a kind of a demonstration of exactly what you can do, what your brain can do with numbers.
 
 [01:01:53] Scott Flansburg:  
-Okay, thanks, Art. I appreciate the opportunity. And what I like to do is I get warmed up. I have to get my brain going. I'm like a athlete, except I'm a mathlete. And so you know, you stretch out before you do sports and stuff. And so I sort of do that with numbers. So just for fun, you don't even have to have a calculator, Art. I'll do the best I can. But just for fun, like just throw some three-digit numbers, and I'll say plus after each three-digit number, and I'll just try to add them all up in my head as you're saying them out loud.
+Okay, thanks, Art. I appreciate the opportunity. And what I like to do is I get warmed up. I have to get my brain going. I'm like a athlete, except I'm a mathlete. And so you know, you stretch out before you do sports and stuff. And so I sort of do that with numbers. So just for fun, you don't even have to have a calculator, Art. I'll do the best I can. But just for fun, like just throw out some three-digit numbers, and I'll say plus after each three-digit number, and I'll just try to add them all up in my head as you're saying them out loud.
 
 [01:02:23] Art Bell:  
 How many? Three? You want three?
 
 [01:02:24] Scott Flansburg:  
-Yeah, three-digit numbers. We'll do you know three, four, five, whatever you're into.
+Yeah, three-digit numbers. We'll do, you know, three, four, five, whatever you're into.
 
 [01:02:29] Art Bell:  
 278\.
@@ -602,70 +602,70 @@ Plus.
 194\.
 
 [01:02:35] Scott Flansburg:  
-64- 639, and I just keep a running total in my head while I'm doing that, and I do it because I teach kids and adults and teachers how to add numbers left to right. We are all taught how to add backwards in school. We learn how to add right to left, and we have to do this thing called the carry, and it doesn't allow the human brain to function at efficient factor. It's the worst way to approach math because when we teach people how to read, we go left to right.
+64- 639, and I just keep a running total in my head while I'm doing that, and I do it because I teach kids and adults and teachers how to add numbers left to right. We are all taught how to add backwards in school. We learn how to add right to left, and we have to do this thing called the carry, and it doesn't allow the human brain to function at its efficient factor. It's the worst way to approach math because when we teach people how to read, we go left to right.
 
 [01:03:09] Art Bell:  
 But no, no, wait a minute. Now I do the old right to left stuff, and I carry and I can't. My brain cannot conceive of a way that you could start on the left and go to the right.
 
 [01:03:22] Scott Flansburg:  
-I thank you so much for saying that, Art. Please allow me the opportunity to show you that that is not true. Just for fun, if you have a pencil and a piece of paper in front of you, I'm just going to give you four numbers to write down, okay, and do them like a column, okay. So-
+I thank you so much for saying that, Art. Please allow me the opportunity to show you that that is not true. Just for fun, if you have a pencil and a piece of paper in front of you, I'm just going to give you four numbers to write down, okay, and do them like a column, okay. So -
 
 [01:03:37] Art Bell:  
 All right.
 
 [01:03:38] Scott Flansburg:  
-27, 22, 11, 14, and then draw a line underneath it like you're going to add them up, and then drop your pen. And I'm going to have you use your brain doing addition in your head, and it's very simple. All you do is you start left and you go right. So, start in the top left corner there. There should be a two in the tens column, which stands for a twenty, correct?
+27, 22, 11, 14, and then draw a line underneath it like you're going to add them up, and then drop your pen. And I'm going to have you use your brain doing addition in your head, and it's very simple. All you do is you start left and you go right. So, start in the top left corner there. There should be a 2 in the tens column, which stands for a 20, correct?
 
 [01:04:01] Art Bell:  
 Huh.
 
 [01:04:02] Scott Flansburg:  
-And underneath that is another two, which is just twenty more. So all I want you to do is keep a running total, and we're going to go down the columns backwards. So what's twenty plus twenty?
+And underneath that is another 2, which is just 20 more. So all I want you to do is keep a running total, and we're going to go down the columns backwards. So what's 20 plus 20?
 
 [01:04:12] Art Bell:  
-Forty.
+40\.
 
 [01:04:13] Scott Flansburg:  
-Ten more.
+10 more.
 
 [01:04:15] Art Bell:  
-Fifty.
+50\.
 
 [01:04:15] Scott Flansburg:  
-Ten more.
+10 more.
 
 [01:04:16] Art Bell:  
-Sixty.
+60\.
 
 [01:04:17] Scott Flansburg:  
-Yeah. Sixty. Right. Now go to the top of the next column.
+Yeah. 60. Right. Now go to the top of the next column.
 
 [01:04:19] Art Bell:  
 Uh huh.
 
 [01:04:20] Scott Flansburg:  
-What's sixty plus seven?
+What's 60 plus 7?
 
 [01:04:21] Art Bell:  
-Sixty-seven.
+67\.
 
 [01:04:22] Scott Flansburg:  
-Plus two.
+Plus 2.
 
 [01:04:24] Art Bell:  
-Sixty-nine.
+69\.
 
 [01:04:25] Scott Flansburg:  
-Plus one.
+Plus 1.
 
 [01:04:26] Art Bell:  
-Seventy.
+70\.
 
 [01:04:27] Scott Flansburg:  
-Plus four.
+Plus 4.
 
 [01:04:28] Art Bell:  
-Seventy-four.
+74\.
 
 [01:04:29] Scott Flansburg:  
 And that's the answer to those four numbers added together, and you could do that any time. So now you've never tried that before, Art, and you admitted to that. And now I'm just going to give you four more numbers and just write them down, and I'd love to hear how you handle it, just to see how it goes. Okay, so let's do 35, 34, 11, and 12. Cool. So 35, 34, 11, and 12, and just do it out loud so we can all hear you and experience it.
@@ -677,16 +677,16 @@ Well, 30 and 30 is 60. Plus 10 is 70. Plus 10 is 80. Right?
 Yep.
 
 [01:05:05] Art Bell:  
-And then 80-
+And then 80 -
 
 [01:05:08] Scott Flansburg:  
-Plus five.
+Plus 5.
 
 [01:05:09] Art Bell:  
-Five. Eighty-five. Eighty-nine. Ninety-two.
+5\. 85. 89. 92.
 
 [01:05:13] Scott Flansburg:  
-There you go. That's it. Now it's very simple and it works. I do this in front of fourth and fifth graders almost every day, and they can do this the first time they see it. And you can do it with three digit numbers, four digit numbers. It'll never fail you.
+There you go. That's it. Now it's very simple and it works. I do this in front of fourth and fifth graders almost every day, and they can do this the first time they see it. And you can do it with three-digit numbers, four-digit numbers. It'll never fail you.
 
 [01:05:29] Art Bell:  
 All right. What about number progressions? You do number progressions at an amazing fast rate. Show me that one.
@@ -698,19 +698,19 @@ Okay. Cool. That's my world record in the Guinness Book. Is I had to actually ra
 That's right.
 
 [01:05:43] Scott Flansburg:  
-So on your on a calculator, all you got to do is punch in a number and don't tell me what it is yet. And let's just do a two digit number so everybody can almost keep up and sort of understand what I'm doing. And all you do is punch in that number and then hit the plus sign on your calculator and then hit the same two digit number again and hit equals. And what the calculator does is if you want to count by that number, all you have to do is keep hitting equals, and it will keep adding that number to itself over and over again. The accountant had to actually do it physically. Like the judge chose 38, so the accountant had to do 38 plus 38 plus 38 as fast as he could for fifteen seconds. And I just said it out loud, racing him. And after fifteen seconds, he got 28 answers, and I have 36.
+So on your - on a calculator, all you got to do is punch in a number and don't tell me what it is yet. And let's just do a two-digit number so everybody can almost keep up and sort of understand what I'm doing. And all you do is punch in that number and then hit the plus sign on your calculator and then hit the same two-digit number again and hit equals. And what the calculator does is if you want to count by that number, all you have to do is keep hitting equals, and it will keep adding that number to itself over and over again. The accountant had to actually do it physically. Like the judge chose 38, so the accountant had to do 38 plus 38 plus 38 as fast as he could for 15 seconds. And I just said it out loud, racing him. And after 15 seconds, he got 28 answers, and I have 36.
 
 [01:06:25] Art Bell:  
 Oh my God! All right.
 
 [01:06:26] Scott Flansburg:  
-Well-
+Well -
 
 [01:06:27] Art Bell:  
-Let's try one. I'll give you a two digit number.
+Let's try one. I'll give you a two-digit number.
 
 [01:06:29] Scott Flansburg:  
-All right. And you're going-
+All right. And you're going -
 
 [01:06:30] Art Bell:  
 44, 42.
@@ -722,73 +722,73 @@ And you got 84. The next one's 126, 168, 210, 252, 294, 336, 378, 420, 462, 504,
 Oh my God! I have no idea how a brain becomes wired to do what you're doing. I have not even a clue.
 
 [01:07:00] Scott Flansburg:  
-I felt the same way, Art, for all these years. Ever since I was a little kid, and all my friends helped me discover this skill, this gift that I have with numbers, and it just makes sense to my brain. And I didn't have a great explanation for how I could do it at that speed. And I really believe that what I'm sharing with you guys about the matrix is the ground zero of numbers. And I-
+I felt the same way, Art, for all these years. Ever since I was a little kid, and all my friends helped me discover this skill, this gift that I have with numbers, and it just makes sense to my brain. And I didn't have a great explanation for how I could do it at that speed. And I really believe that what I'm sharing with you guys about the matrix is the ground zero of numbers. And I -
 
 [01:07:23] Art Bell:  
 Okay, but wait, wait, wait, wait! How can your friends help you learn something that even they don't know?
 
 [01:07:30] Scott Flansburg:  
-Well, my buddy Andy McKay and we were just growing up, little kids. I wasn't even 11 years old yet, and I was already becoming known as a math person. You know, somebody that could do some pretty interesting things. And my teachers heard the rumors, and I had a great teacher in fifth grade. His name's Mister Potter, and he didn't shut me down because I wasn't following the curriculum. He would actually teach us how to do it, and then say, "Okay, Scott, have you come up with an easier way to do it?" And I would say, "Oh yeah, you know, if you go like this." So everything I learned, I would always figure out an easier way to get the answer. And so that's how that all started. And Andy had a calculator, and this was like, oh gosh, '70s. You know, I mean, calculators had really just become available. As his father was a pilot, and he said, Scott, you know, I just did twenty-eight plus twenty-eight, and I hit equals. What's that? And I said fifty-six, and he hit equals again. He said, Well, what's that again? I said eighty-four, and he just started hitting equals, and it like awoke something within my brain because my mind was going faster than my mouth.
+Well, my buddy Andy McKay and we were just growing up, little kids. I wasn't even 11 years old yet, and I was already becoming known as a math person. You know, somebody that could do some pretty interesting things. And my teachers heard the rumors, and I had a great teacher in fifth grade. His name's Mister Potter, and he didn't shut me down because I wasn't following the curriculum. He would actually teach us how to do it, and then say, "Okay, Scott, have you come up with an easier way to do it?" And I would say, "Oh yeah, you know, if you go like this." So everything I learned, I would always figure out an easier way to get the answer. And so that's how that all started. And Andy had a calculator, and this was like, oh gosh, '70s. You know, I mean, calculators had really just become available. As his father was a pilot, and he said, "Scott, you know, I just did 28 plus 28, and I hit equals. What's that?" And I said 56, and he hit equals again. He said, "Well, what's that again?" I said 84, and he just started hitting equals, and it like awoke something within my brain because my mind was going faster than my mouth.
 
 [01:08:32] Art Bell:  
 Oh well, they helped you with a calculator.
 
 [01:08:34] Scott Flansburg:  
-Yes,
+Yes.
 
 [01:08:34] Art Bell:  
 I see. All right, I was trying to figure out how they would help you rewire your brain to do something that the rest of us cannot do. Okay, I see what you're saying.
 
 [01:08:40] Scott Flansburg:  
-Yeah, and it was just a discovery moment, and it really didn't mean much. And then my mom started taking me to the grocery store, and I would add everything up as she put it in the cart. My you know dad would write out the check while I was before we got to the register, just for fun. So that's how that got started.
+Yeah, and it was just a discovery moment, and it really didn't mean much. And then my mom started taking me to the grocery store, and I would add everything up as she put it in the cart. My you know dad would write out the check while I was - before we got to the register, just for fun. So that's how that got started.
 
 [01:08:56] Art Bell:  
-All right, all right, stop for a second. Now let's come back to the crop circle for a second. A man-made crop circle that we're looking at, and this series of numbers. Now, how do these numbers relate to this circle? In what? In is there any way, in layman's terms, you can describe how the numbers relate to what we're seeing?
+All right, all right, stop for a second. Now let's come back to the crop circle for a second. A man-made crop circle that we're looking at, and this series of numbers. Now, how do these numbers relate to this circle? In what? In - is there any way, in layman's terms, you can describe how the numbers relate to what we're seeing?
 
 [01:09:14] Scott Flansburg:  
-Yes, absolutely. If you look at the number grid, and if people that are not looking at it, they're just going to have to listen. It'll be it's a very visual thing to experience, but just for fun, Art. Just one of the nine patterns. Just put your finger on a number on the matrix and just say it out loud.
+Yes, absolutely. If you look at the number grid, and if people that are not looking at it, they're just going to have to listen. It'll be - it's a very visual thing to experience, but just for fun, Art. Just one of the nine patterns. Just put your finger on a number on the matrix and just say it out loud.
 
 [01:09:34] Art Bell:  
-Ninety-eight.
+98\.
 
 [01:09:35] Scott Flansburg:  
 Okay. Start with a much smaller number.
 
 [01:09:37] Art Bell:  
-Okay. Twelve.
+Okay. 12.
 
 [01:09:39] Scott Flansburg:  
-Okay. So put your finger on twelve, and now you'll notice that the on the matrix, the ones go to the right, and the tens go down. It increases by one to the right and ten down. You see what I mean?
+Okay. So put your finger on 12, and now you'll notice that the - on the matrix, the ones go to the right, and the tens go down. It increases by 1 to the right and 10 down. You see what I mean?
 
 [01:09:51] Art Bell:  
-No,
+No.
 
 [01:09:52] Scott Flansburg:  
-I'm sorry. One, one.
+I'm sorry. 1, 1.
 
 [01:09:54] Art Bell:  
-What do you mean one to the right?
+What do you mean 1 to the right?
 
 [01:09:55] Scott Flansburg:  
-Yeah, it keeps incrementing one to the right. It goes zero, one.
+Yeah, it keeps incrementing 1 to the right. It goes 0, 1.
 
 [01:09:58] Art Bell:  
 Oh, I see. Yeah, of course.
 
 [01:09:59] Scott Flansburg:  
-And then if you go down, it goes zero, ten, twenty, thirty, forty. So you, if you want to move ten, you go down. If you want to move one, you go right.
+And then if you go down, it goes 0, 10, 20, 30, 40. So you, if you want to move 10, you go down. If you want to move 1, you go right.
 
 [01:10:07] Art Bell:  
 Got it.
 
 [01:10:07] Scott Flansburg:  
-You got your hand on your finger on twelve, and now let's say you want to add twenty-two to that number. So twenty-two is just twenty and two. So just move down two tens. Twenty-two, thirty-two, and then over two ones, thirty-three, thirty-four.
+You got your hand on - your finger on 12, and now let's say you want to add 22 to that number. So 22 is just 20 and 2. So just move down two tens. 22, 32, and then over two ones, 33, 34.
 
 [01:10:23] Art Bell:  
 Right.
 
 [01:10:24] Scott Flansburg:  
-And it adds itself up. It's like a magic adding matrix that adds any two numbers together, and it gives the brain an opportunity to experience the directional movement of our mind mathematically. That right now, if you walk into any school, not only in America but around the world, kids are learning all these basic arithmetics through memorization and flashcards. This grid allows them to picture something in their mind to help them understand what they're doing with basic arithmetic. So that's just one of the things. This is a magic adding grid. It'll go any way as far as you want. It wraps itself around perpetually, and if you want to do subtraction, you just go backwards. You go up and left. And so it. When I'm using it for the past five years now, I've been testing this with students all over the world, and when they get done doing this, they have an understanding of numbers that they've never been able to experience before, because we've always done it in this like air math mode.
+And it adds itself up. It's like a magic adding matrix that adds any two numbers together, and it gives the brain an opportunity to experience the directional movement of our mind mathematically. That right now, if you walk into any school, not only in America but around the world, kids are learning all these basic arithmetics through memorization and flashcards. This grid allows them to picture something in their mind to help them understand what they're doing with basic arithmetic. So that's just one of the things. This is a magic adding grid. It'll go any way as far as you want. It wraps itself around perpetually, and if you want to do subtraction, you just go backwards. You go up and left. And so it - when I'm using it for the past five years now, I've been testing this with students all over the world, and when they get done doing this, they have an understanding of numbers that they've never been able to experience before, because we've always done it in this like air math mode.
 
 [01:11:20] Art Bell:  
 Okay, well, all this is wonderful, but it still doesn't explain to me how it relates to these interconnected circles.
@@ -800,7 +800,7 @@ Oh, the nine circles around it.
 Yes.
 
 [01:11:30] Scott Flansburg:  
-Oh, I'm sorry. Well, because there's ten digits, zero through nine, and you'll notice there's not nine circles. There's actually ten.
+Oh, I'm sorry. Well, because there's ten digits, 0 through 9, and you'll notice there's not nine circles. There's actually ten.
 
 [01:11:37] Art Bell:  
 Right.
@@ -818,7 +818,7 @@ Yes, and I believe it's the first time we're going to have a chance to have a vi
 Okay, Scott. What do these numbers mean to you? I mean, taken in totality, or taken as you look across them, or however you read these numbers, what do they mean to you? And what do you feel when you look at this matrix?
 
 [01:12:31] Scott Flansburg:  
-Well, the first thing that hits me is that every number on this matrix is designed to go back to the number nine, and I discovered this pattern on 9/9/99, which inspired me to make this matrix, and it's a very simple pattern, Art. If you count zero and you stop at nine being the highest single digit, every number after that is going to add down to nine. So, for example, the next number is ten, and we write the number ten using two digits. We use a one and a zero, and just add the digits of the number together. So you say, okay, what's one plus zero, and you get a total of one, and just subtract that total from the number. So what's ten minus one? Nine. Every number in the universe goes back to nine, and I'm just showing you the first ninety nine, a hundred of them. So go to the number eleven, and we write eleven with a one and a one, and the number eleven is designed to teach all of us humans one plus one. That's why there's a one and a one. So you say, okay, well, I think one plus one is two, and subtract that total from the number eleven minus two gives you nine. And what it is is it's a checker for your brain for basic arithmetic to introduce your brain. And what I believe it does is, if you started at ten and worked your way down to ninety-nine, you would experience every basic addition fact from one plus zero up to nine plus nine. And because you're doing this nine thing, making the numbers go back to nine, it connects neurons in our brain that have never touched or talked to each other. And what it does is it wires your brain up.
+Well, the first thing that hits me is that every number on this matrix is designed to go back to the number 9, and I discovered this pattern on 9/9/99, which inspired me to make this matrix, and it's a very simple pattern, Art. If you count 0 and you stop at 9 being the highest single digit, every number after that is going to add down to 9. So, for example, the next number is 10, and we write the number 10 using two digits. We use a 1 and a 0, and just add the digits of the number together. So you say, okay, what's 1 plus 0, and you get a total of 1, and just subtract that total from the number. So what's 10 minus 1? 9. Every number in the universe goes back to 9, and I'm just showing you the first 99, a hundred of them. So go to the number 11, and we write 11 with a 1 and a 1, and the number 11 is designed to teach all of us humans 1 plus 1. That's why there's a 1 and a 1. So you say, okay, well, I think 1 plus 1 is 2, and subtract that total from the number 11 minus 2 gives you 9. And what it is is it's a checker for your brain for basic arithmetic to introduce your brain. And what I believe it does is, if you started at 10 and worked your way down to 99, you would experience every basic addition fact from 1 plus 0 up to 9 plus 9. And because you're doing this 9 thing, making the numbers go back to 9, it connects neurons in our brain that have never touched or talked to each other. And what it does is it wires your brain up.
 
 [01:14:11] Art Bell:  
 Okay, well, this is all great for a new way of looking at math, a new math, if you will, haha. But again, we're looking at this crop circle and we're trying to figure out what's anomalous about crop circles. Period. Whether they're made by man or they're made by somebody from somewhere else, and so there must have been some odd. You must have had some odd, maybe you didn't odd reactions when you looked at this numerical matrix you came up with from this circle.
@@ -827,7 +827,7 @@ Okay, well, this is all great for a new way of looking at math, a new math, if y
 I did. I went through a lot of. I didn't see all the patterns. I didn't understand them. I showed them to teachers, and they didn't even see the patterns. I introduced it at the National Math Convention in America almost five years ago now, and I showed them this pattern about how everything goes back to nine and the matrix and how it works. And I turned around and I said, "How many of you knew about this before today?" And there was zero hands that went up in the air. And I said, "How many of you understand this and could use it in your classroom tomorrow to help your kids understand numbers better?" And every person in the room raised their hand. Several hundred teachers that help teach teachers how to teach math. And that inspired me to figure out how to understand this so that I could communicate it clearly.
 
 [01:15:32] Art Bell:  
-All right. Well, everybody in the world, my friend, is trying to figure out what the hell these crop circles mean. Not just this man-made one, but we're all trying to figure out what these crop circles mean. Is there a mathematical to do exactly that to figure out what they mean?
+All right. Well, everybody in the world, my friend, is trying to figure out what the hell these crop circles mean. Not just this man-made one, but we're all trying to figure out what these crop circles mean. Is there a mathematical way to do exactly that to figure out what they mean?
 
 [01:15:48] Scott Flansburg:  
 I believe so, and Simeon actually, as he was calling me from the field while they were putting this together, his experience really helped me understand that better because I believe everything is a frequency. You know, every number has a frequency. Every all of our voices have a frequency, and it's just a matter of tuning in. You know, if you want everybody to hear your radio show tonight, Art, they have to tune into the exact right number frequency in their area to get it. If they're off by one, they're not going to hear it clearly. And I believe that's the same thing as the Roman numerals. They were designed to disguise the natural beauty and order of numbers to inhibit the mind, the human mind, from understanding numbers as they truly are.
@@ -836,13 +836,13 @@ I believe so, and Simeon actually, as he was calling me from the field while the
 Scott, we've got a long, long distinguished record now of crop circles, picture after picture after picture. Have you looked at any other crop circles?
 
 [01:16:41] Scott Flansburg:  
-Yeah, a lot of them, and it blows me away-the mathematical proportions, the geometrical aspect of it. It awakens something within my brain, and I don't know. I'm sure that happens to a lot of people, but it just keeps-it keeps taking me deeper and deeper. Art.
+Yeah, a lot of them, and it blows me away - the mathematical proportions, the geometrical aspect of it. It awakens something within my brain, and I don't know. I'm sure that happens to a lot of people, but it just keeps - it keeps taking me deeper and deeper. Art.
 
 [01:16:57] Art Bell:  
 Okay. Well, listen, buddy, I'm a neophyte. I'm a neophyte on all of this, but I know that there are some fascinating crop circles out there, and I'm just wondering if, for example, you could use what you have done here as sort of a key to look at some of the more complex circles that we've, particularly the ones that we believe are not man-made, and whether you could come up with any sort of meaning mathematically.
 
 [01:17:27] Scott Flansburg:  
-Yes, I believe this matrix is going to allow me and people like Simeon to do that because it creates a measuring stick, a ruler that you can transpose on top of these crop circles, and I believe that that is going to reveal patterns to help us better understand what those mean. They're like wake-up calls; they're alarm clocks for the human mind. And-
+Yes, I believe this matrix is going to allow me and people like Simeon to do that because it creates a measuring stick, a ruler that you can transpose on top of these crop circles, and I believe that that is going to reveal patterns to help us better understand what those mean. They're like wake-up calls; they're alarm clocks for the human mind. And -
 
 [01:17:49] Art Bell:  
 All right, let me switch back for a second to Dr. Hein, Doctor. Apparently, whether it's man-made or it's not man-made, some of the effects that you talked about, the electromagnetic effects and so forth, or whatever the effects are, don't begin to show up for some period of time until after the circle is created or made.
@@ -904,7 +904,7 @@ All right, doctor. A lot of times, as with, for example, space travel, we have n
 [01:26:53] Simeon Hein:  
 I'm absolutely convinced of that. Yes, it really seems that the more we experiment with this, what we realize is we're dealing with an advanced technology that we're just kind of treading around on, like kindergartners. We're just kind of tweaking the knobs, and then something happens, and then someone like Scott Flansburg comes along, gives another design, and we don't even expect it ahead of time. But something happens. You know, we're all interested right now in this idea. Can we kind of connect with this kind of universe of dark energy and dark matter? Is it just something out there? Can we actually kind of tap into it a little bit? Kind of the vacuum space where all that energy is that we know about, the zero point field, and so forth. And wouldn't it be exciting if these crop circles are kind of an avenue or a kind of a way that we can kind of start contacting that sort of energy through human made designs that aren't even that sophisticated the way we make them, but their net result is some sort of technological result. So, yeah, I actually think that crop circles are a form of advanced technology. The circle makers call it natural magic, and I think of it as a form of a natural technology that has these very advanced electromagnetic, or perhaps even quantum effects.
 
-And just, I want to introduce one more piece of evidence that supports that. In addition to this math matrix, I just want to point Coast listeners to the Milton Hill Farms crop circle where Colin Andrews did a magnetometer study in 2000 year 2000. It's actually on the left side of the Opening Minds website on the in the pictures link. If you click on the link for pictures, in the magnetometer study, Colin Andrews actually went out to a crop circle, Milton Hill Farms, a small town in Wiltshire, and there was a crop circle there, like a Celtic cross, that was surrounding the tumuli. He didn't know the origin of this circle, but with a French engineer Jean-Noel Aubrun, they were actually able during the day to take magnetometer readings. If you look at the picture of the magnetometer readings, where you get these magnetic deviations, fairly closely follows where you have the lay of the wheat in the crop circle. And so what we found from this study is that actually the crop circle changes the magnetic field alignment in the space where the crop circle is. Now, we later found out that this was a man-made circle. It was made by five people, and I was able to speak to three of them. Actually, stayed in that town, Milton Hill Farms, the next year and was able to do some investigation. I'm convinced it was a man-made circle. Having talked to individuals that claim to have made it, I talked to them separately. In this case, we had another example of a man-made circle, where the analysis was done without anybody knowing what created the circle. It could have been UFOs or ionic plasmas or whatever, but the magnetometer data shows us that the actual laying down the wheat in spiral shapes actually affects the magnetic fields of the space. And in this case, within the circle, according to Colin, that magnetic north was off by three degrees in the swirled circles versus where it was from magnetic north outside the circle.
+And just, I want to introduce one more piece of evidence that supports that. In addition to this math matrix, I just want to point Coast listeners to the Milton Hill Farms crop circle where Colin Andrews did a magnetometer study in 2000 year 2000. It's actually on the left side of the Opening Minds website on the in the pictures link. If you click on the link for pictures, in the magnetometer study, Colin Andrews actually went out to a crop circle, Milton Hill Farms, a small town in Wiltshire, and there was a crop circle there, like a Celtic cross, that was surrounding the tumuli. He didn't know the origin of this circle, but with a French engineer Jean-Noel Aubrun, they were actually able during the day to take magnetometer readings. If you look at the picture of the magnetometer readings, where you get these magnetic deviations, fairly closely follows where you have the lay of the wheat in the crop circle. And so what we found from this study is that actually the crop circle changes the magnetic field alignment in the space where the crop circle is. Now, we later found out that this was a man-made circle. It was made by five people, and I was able to speak to three of them. Actually, stayed in that town, Milton Hill Farms, the next year and was able to do some investigation. I'm convinced it was a man-made circle. Having talked to individuals that claim to have made it, I talked to them separately. In this case, we had another example of a man-made circle, where the analysis was done without anybody knowing what created the circle. It could have been UFOs or ionic plasmas or whatever, but the magnetometer data shows us that the actual laying down the wheat in spiral shapes actually affects the magnetic fields of the space. And in this case, within the circle, according to Colin, that magnetic north was off by 3 degrees in the swirled circles versus where it was from magnetic north outside the circle.
 
 [01:29:51] Art Bell:  
 Dr. Hein, does it seem to matter whether a design like this is created in wheat, ah, you know, on the face of the earth, or whether you could take, I don't know, God, a big giant piece of plastic or something, and lay it out on some concrete somewhere and create a design like this, and come up with the same anomalous effects, or is this only done in fields of wheat?
@@ -913,10 +913,10 @@ Dr. Hein, does it seem to matter whether a design like this is created in wheat,
 Well, most of my experience has been in wheat fields because most of the crop circles are done in wheat. But you know, they're also done in oats, in barley. I've been in some of those that have been made in barley. We've had the static effects in the barley too, and in this country we had some in soybeans a couple of years ago, over in I believe it was in Ohio or Indiana.
 
 [01:30:33] Art Bell:  
-You see the direction of my question, however, in other words, is it the actual shape only, or is it where that shape is created?
+Do you see the direction of my question, however? In other words, is it the actual shape only, or is it where that shape is created?
 
 [01:30:43] Simeon Hein:  
-Right, and what we found in all of these, all the different plant materials create these strange effects. So it leads me to believe that it's the natural material that actually. I think it's the crystalline structure, like the silica within the wheat, you know, and in the soil, that actually allows it to have these anomalous materials. There's a whole class of materials in material science called metamaterials. Metamaterials are natural materials that have exotic properties when you kind of arrange them in a certain shape. So I see these crop circles as metamaterials. Some of these metamaterials create invisibility. You know, they're actual objects you can't see because they just bend light. And if these crop circles are bending magnetic fields or bending other sorts of energy fields or affecting the flow of electricity in the area, then they're acting like a metamaterial. And to answer your question, it's because they're based on a natural material which has a natural crystalline component within it that creates those effects, rather than something like plastic. But you know, it's a great experiment to do, and we simply don't have the answer until we, you know, create plastic in the shape of a crop circle like this, and we could see what happens.
+Well, that's right, and what we found in all of these is that all the different plant materials create these strange effects. So it leads me to believe that it's the natural material that actually. I think it's the crystalline structure, like the silica within the wheat, you know, and in the soil, that actually allows it to have these anomalous materials. There's a whole class of materials in material science called metamaterials. Metamaterials are natural materials that have exotic properties when you kind of arrange them in a certain shape. So I see these crop circles as metamaterials. Some of these metamaterials create invisibility. You know, they're actual objects you can't see because they just bend light. And if these crop circles are bending magnetic fields or bending other sorts of energy fields or affecting the flow of electricity in the area, then they're acting like a metamaterial. And to answer your question, it's because they're based on a natural material which has a natural crystalline component within it that creates those effects, rather than something like plastic. But you know, it's a great experiment to do, and we simply don't have the answer until we, you know, create plastic in the shape of a crop circle like this, and we could see what happens.
 
 [01:31:47] Art Bell:  
 So many questions to be answered. I mean, just the fact that you got all of these anomalous effects from a circle that you made yourself with the help of Scott is just blows my mind, and it just begs for further experiments based on particularly what you found about those specific areas. So, are there plans to go to the next step?
@@ -928,7 +928,7 @@ Well, right, we've been talking with Scott to do one in this country even larger
 Right.
 
 [01:32:36] Simeon Hein:  
-With my colleagues, that this was going to blow out batteries and cameras and video camcorders. I mean, I just thought we're making it. It's just going to be a you know a man-made-
+With my colleagues, that this was going to blow out batteries and cameras and video camcorders. I mean, I just thought we're making it. It's just going to be a you know a man-made -
 
 [01:32:45] Art Bell:  
 No, this is a definite breakthrough. Scott, are you prepared to go to the next step if Dr. Hein wants you to go and look at what created the most anomalous effects, and then sort of jump to the next step from there? Are you ready to do that?
@@ -996,7 +996,7 @@ Give me an example, Art. What's an example of a coincidence? Just something, a r
 But can't you take a series of numbers, as you have done with the number of passengers on any given aircraft, and sort of make them work after the fact? You know.
 
 [01:45:10] Scott Flansburg:  
-Yeah. Yes, I believe you can interpret numbers. You can manage numbers to say what you want. People do it every day in business and statistics. And-
+Yeah. Yes, I believe you can interpret numbers. You can manage numbers to say what you want. People do it every day in business and statistics. And -
 
 [01:45:17] Art Bell:  
 Well, that what you just did. Isn't that what you just did?
@@ -1038,7 +1038,7 @@ Oh no, I mean, what's really interesting about today that you chose today to do 
 Yeah, who am I to say? I mean, you do see everything through numbers, as you point out. All right, let's jump ahead. Everybody, including myself, is very very curious about the Mayans and their calendar. Of course, they stopped at what 12/21/2012 something like that, right? Twelve twenty one twelve, and everybody wants to know why they stopped there. Does this mean the end of time? Is it just when they got sick of making calendars? Is it what?
 
 [01:47:58] Scott Flansburg:  
-Yes, it's unbelievable mathematics. Again, the Mayans were all about the number thirteen. They had a thirteen-month calendar. They celebrated thirteen in all ways, and they made a prediction that the end of time was going to be on December 21st, 2012, and we're rapidly approaching that date. And I think that might be a misinterpretation. I don't think it's the end of time. I believe they mean it's the end of time as we know it, and it's the end of this calendar that dominates our world, which is called the Gregorian calendar. It's the old modified Roman calendar, and like I explained to you early in the show, that all the Roman numerals add up to six six six, and it disguises us from understanding numbers. I believe the calendar had that same intent. It disguised us from understanding time because I'm also a human calendar. Art, you can pick any date, and I can calculate within a second or two what day of the week it was on.
+Yes, it's unbelievable mathematics. Again, the Mayans were all about the number thirteen. They had a thirteen-month calendar. They celebrated thirteen in all ways, and they made a prediction that the end of time was going to be on December 21st, 2012, and we're rapidly approaching that date. And I think that might be a misinterpretation. I don't think it's the end of time. I believe they mean it's the end of time as we know it, and it's the end of this calendar that dominates our world, which is called the Gregorian calendar. It's the old modified Roman calendar, and like I explained to you early in the show, that all the Roman numerals add up to 6, 6, 6, and it disguises us from understanding numbers. I believe the calendar had that same intent. It disguised us from understanding time because I'm also a human calendar. Art, you can pick any date, and I can calculate within a second or two what day of the week it was on.
 
 [01:48:56] Art Bell:  
 June 17th, June 17th, 1945.
@@ -1080,7 +1080,7 @@ Well, it's done. The calendar you can download that for free at `thehumancalenda
 You don't think that the people who organized, hijacked those aircraft, and attacked us knew the kind of numerical answers to the questions with regard to how many people were on a given aircraft, the flight numbers. You mentioned the 254th day of the year, they could not possibly, Scott, have known all of this prior to their actions.
 
 [01:54:06] Scott Flansburg:  
-All of them, except for the number of passengers on the plane, the flight numbers were easily could be chosen because-
+All of them, except for the number of passengers on the plane, the flight numbers were easily could be chosen because -
 
 [01:54:12] Art Bell:  
 That's true.
@@ -1092,7 +1092,7 @@ Everything you said is possible, except for the number of passengers. So if you 
 You talk about number patterns in the Bible, Scott. There are people doing, as you know, Bible code work. Now, if they're not using the number zero in their work, is it valid?
 
 [01:55:14] Scott Flansburg:  
-Well, zero, I believe, is the number that answers the question about a creator. You know, before there was one, there was none, and there were
+Well, zero, I believe, is the number that answers the question about a creator. You know, before there was one, there was none, and there were -
 
 [01:55:22] Art Bell:  
 No. My point. That's my point exactly.
@@ -1171,7 +1171,7 @@ All right, we'll leave it there. We'll leave it there.
 Yeah, statistically, just blew me away.
 
 [02:04:50] Art Bell:  
-First time caller line, you're on the air with Scott Flansburg.
+First-time caller line, you're on the air with Scott Flansburg.
 
 [02:04:53] Caller 11:  
 Hi.
@@ -1276,7 +1276,7 @@ Thank you.
 I have a question on the number sevens in the Bible. I noticed that there are forty-two generations in Matthew chapter one, verse seventeen, and that has a lot to do. It makes connections with the last generation, the 1967 war between the Israelis and the- I was wondering what Scott thought about that.
 
 [02:17:00] Scott Flansburg:  
-Well, I studied that for a little while because the number seven is obviously a very special number in the Bible. Seven days the earth was created. All these things, but then just to test myself, I chose any other random number and said, "Okay, now just dig in and go in and find every nuance about that number and search for it." And you know, like Art said earlier, I mean, it's just-it's a choice. I mean, I could get obsessed with one of those and find it in anything. And so, I found with my mathematical skills that that did happen. That you know, I said, "Okay, let's go to six." You know, what happens when you go to six? And all of a sudden, there's all these sixes and there are nines and fives. It's everywhere.
+Well, I studied that for a little while because the number seven is obviously a very special number in the Bible. Seven days the earth was created. All these things, but then just to test myself, I chose any other random number and said, "Okay, now just dig in and go in and find every nuance about that number and search for it." And you know, like Art said earlier, I mean, it's just - it's a choice. I mean, I could get obsessed with one of those and find it in anything. And so, I found with my mathematical skills that that did happen. That you know, I said, "Okay, let's go to six." You know, what happens when you go to six? And all of a sudden, there's all these sixes and there are nines and fives. It's everywhere.
 
 [02:17:41] Art Bell:  
 But see, what you're really just saying right now, Scott, is that there are coincidences, you know, and you have to pick between what you think is a coincidence and what really has some profound numerical meaning.
@@ -1285,19 +1285,19 @@ But see, what you're really just saying right now, Scott, is that there are coin
 Well, well, the human mind is a powerful tool, and you know, I just think that we can make it anything we want to. It seems like a coincidence, but it's really us just you know going off. So I'm not going to go there, Art. I'm not going to use.
 
 [02:18:07] Art Bell:  
-All right, Scott. I won't force you there. All right, stand by. We're-
+All right, Scott. I won't force you there. All right, stand by. We're -
 
 [02:18:10] Scott Flansburg:  
-Predestination or coincidence, but-
+Predestination or coincidence, but -
 
 [02:18:13] Art Bell:  
-All right. Bottom of the hour. Scott Flansburg is my guest. We have one more segment to go from Manila in the Philippines. I'm Art Bell. No question about it. The man has a gift. Scott Flansburg is my guest. He's the human calculator, and we're talking well about numbers. You're welcome to join us. I'm Art Bell, and this is Coast to Coast AM. Dave from Louisville, Kentucky, fast blasts me that hey, I just heard a police siren over Art's mic. No, actually, you didn't. You heard police siren over Scott's telephone, probably coming after him for some numbers violations. Scott,
+All right. Bottom of the hour. Scott Flansburg is my guest. We have one more segment to go from Manila in the Philippines. I'm Art Bell. No question about it. The man has a gift. Scott Flansburg is my guest. He's the human calculator, and we're talking, well, about numbers. You're welcome to join us. I'm Art Bell, and this is Coast to Coast AM. Dave from Louisville, Kentucky, Fast Blasts me that, "Hey, I just heard a police siren over Art's mic." No, actually, you didn't. You heard police siren over Scott's telephone, probably coming after him for some numbers violations. Scott,
 
 [02:19:09] Scott Flansburg:  
 I'm at a hotel in downtown Minneapolis, and I have all the windows open because it's like 60 degrees Art, and I live in Phoenix. We haven't seen 60 degrees in five months, so I'm just trying to take it in. And you know, sure enough, something happened down here.
 
 [02:19:25] Art Bell:  
-Okay, wild card line, wild card line. I think it's from West Virginia. You're on the air.
+Okay, Wildcard line, Wildcard line. I think it's from West Virginia. You're on the air.
 
 [02:19:33] Caller 15 (Bob):  
 Hi there. This is Bob. I'm from West Virginia, and I wanted to ask your guest if he understood that creating patterns of matter and energy here on the Earth can influence or create corresponding patterns of energy in the greater universe. I think it was Pythagoras who said that the whole of a thing is equal to the sum of its parts, and if you arrange certain elements, or you know, like bend over plants and point their plant type life energies in a circle. It will create a vortex within the inner, the subtle energies of both the earth and the universe as a whole, and create changes in the universe as a whole. The ancients understood this in terms of spiral temples, that kind of thing, like Stonehenge.
@@ -1318,10 +1318,10 @@ Well, I do, Art, and you know, energy is once again measured in numbers, everyth
 Okay, Joanne. I believe in Los Angeles. You're on the air with Scott Flansburg. Hi.
 
 [02:21:35] Caller 16 (Joanne):  
-Yeah. Hi. This is Joanne from Los Angeles. I'm going back to the crop circle with the numbers that you say. I didn't see the picture of it, but
+Yeah. Hi. This is Joanne from Los Angeles. I'm going back to the crop circle with the numbers that you say. I didn't see the picture of it, but -
 
 [02:21:44] Art Bell:  
-It's still up on the. It's still, Joanne, It's still on the website `coasttocoastam.com`. So if you get a chance to get up there, take a look.
+It's still up on the - it's still, Joanne, it's still on the website `coasttocoastam.com`. So if you get a chance to get up there, take a look.
 
 [02:21:50] Caller 16 (Joanne):  
 I will. I'm going to look at it. When you do constructions in geometry, like you get the three angle bisectors, you end up getting a point where that ends up being like an incenter point where the circle is inscribed in the triangle. If you get perpendicular bisectors, you get the circle circumscribed around the triangle. You call that like the circumcenter. But if you get the three medians and on this triangle, if you construct them, the point where they intersect, they call it the centroid, and that's like the center of gravity. Now, when we do the constructions, it's like on a flat surface, and I'm just thinking maybe in space, there's no such thing as a flat surface that maybe it's curved somehow, so maybe the crop circle like with all these different constructions somehow maybe where they're overlapping. What I was thinking is like the numbers could represent maybe degree measures or ratios of between the two, all the different points, and maybe somehow that, or maybe the ratio of the radius and all that kind of stuff. And I'm just thinking maybe that if we could build something like that, it might like somehow like recreate what's happening in the crop circle. So that was just like an idea that I had.
@@ -1336,10 +1336,10 @@ Yeah, that's clear. Wildcard line, you're on the air with Scott Flansburg. Hi.
 Hi, it's Larry Roberts calling from Central Florida. Hey, just had a question. I'm absolutely fascinated by what I've been listening to tonight. I've really tried to stay away from numerology because it seemed like people were making things fit with numbers. But after listening to your story, I know numbers are language, and I just got to thinking about some things. This may mean nothing, maybe something, but I'm just thinking as I was listening to you, Scott. My birthday's 1954, which is 19 14. I'm born 14th day of the month, which is nine. And I know numbers are connected in the Bible and in as a language. Does that mean anything? Is there any connection to that? And then I was going to ask also, what's your website address again, so I can pull down that information of the calendar or the crop circles?
 
 [02:25:31] Scott Flansburg:  
-Okay, well I have a couple websites: Human Calendar, the Human Calendar. I'm sorry, `thehumancalendar.com`, and my website is `HumanCalculator.com` or `ScottFlansburg.com`. They're all there, so you can find out more there. And as far as your first part with the 14th day in 1954, no, I don't see any connections or anything like that. And something I go by is our newspapers every day have a horoscope, and there's only 12 of them in there. There's 300 million Americans. There's 12 horoscopes. That means 25 million people are having the same day, and that just seems incredibly statistically impossible.
+Okay, well I have a couple websites: Human Calendar, the Human Calendar. I'm sorry, `thehumancalendar.com`, and my website is `humancalculator.com` or `scottflansburg.com`. They're all there, so you can find out more there. And as far as your first part with the 14th day in 1954, no, I don't see any connections or anything like that. And something I go by is our newspapers every day have a horoscope, and there's only 12 of them in there. There's 300 million Americans. There's 12 horoscopes. That means 25 million people are having the same day, and that just seems incredibly statistically impossible.
 
 [02:26:13] Art Bell:  
-First time caller line, your turn with Scott Flansburg. Hi.
+First-time caller line, your turn with Scott Flansburg. Hi.
 
 [02:26:17] Caller 18 (Matt):  
 Hi, Art.
@@ -1354,7 +1354,7 @@ Hey, this is Matt from Dayton, Tennessee.
 I appreciate your call.
 
 [02:26:25] Caller 18 (Matt):  
-I just wanted to, I wanted to ask Scott if he knew about the folding of the twenty dollar bill.
+I just wanted to, I wanted to ask Scott if he knew about the folding of the $20 bill.
 
 [02:26:34] Art Bell:  
 Oh yeah, you talked about it earlier.
@@ -1372,7 +1372,7 @@ Okay.
 Right. Yeah, and it's funny because the airplane that hit that one hit the ground supposedly, and it's just funny that you have to flip the airplane of the twenty dollar bill over to see that.
 
 [02:27:00] Art Bell:  
-Okay. Wildcard line, let's go here. You're on the air, Scott Flansburg. Hi.
+Okay. Wildcard line, let's go here. You're on the air with Scott Flansburg. Hi.
 
 [02:27:08] Caller 19:  
 How's it going, Art?
@@ -1399,7 +1399,7 @@ Huh.
 Did he show you that?
 
 [02:27:44] Caller 19:  
-No. What he would do was percentages. He would take like let's say thirty percent of a hundred, and that's just a real simple one. He just take ten percent of a hundred, that'd be ten percent plus a three. You get the one percent of a hundred, which would be one, and then times three, that'd be three. So he had that ten plus a three, that'd be the thirteen percent. And that was his formula. He taught me to always use ten as a base, and then if it was an odd one like a seventeen percent or eighteen percent, you can just multiply that times seven or times eight or whatever it may be, and you can get the answer that way. And this worked out really easy.
+No. What he would do was percentages. He would take, like, let's say 13% of 100, and that's just a real simple one. He'd just take 10% of 100, that'd be 10% plus a 3. You get the 1% of 100, which would be 1, and then times 3, that'd be 3. So he had that 10 plus a 3, that'd be the 13%. And that was his formula. He taught me to always use 10 as a base, and then if it was an odd one like a 17% or 18%, you can just multiply that times 7 or times 8 or whatever it may be, and you can get the answer that way. And this worked out really easy.
 
 [02:28:20] Scott Flansburg:  
 Yes, and I do division and fractions and percentages and all that, and it's just a reverse multiplication problem for me. I just flip the numbers around and do the math. So it's just in how you ask the question, really, that makes it easier to figure out the percentages. And I know the proper strategies and approaches to a percentage problem that maximize my efficiency.
@@ -1417,7 +1417,7 @@ Hello, Mr. Bell. This is Alan, Korea.
 Hi.
 
 [02:28:59] Caller 20 (Alan):  
-Got a little quick conversion thing I do that you might find handy if they use Celsius there in the Philippines. But when they have Celsius temperature, what I do is I just add a zero to it, then take the number and subtract it. In other words, let's say it's like twenty degrees Celsius. So I add a zero, that becomes two hundred, and then I subtract the twenty, which becomes one eighty. Divide that by five, and then take the sum and add thirty-two, and boom, you got sixty-eight.
+Got a little quick conversion thing I do that you might find handy if they use Celsius there in the Philippines. But when they have Celsius temperature, what I do is I just add a 0 to it, then take the number and subtract it. In other words, let's say it's like 20 degrees Celsius. So I add a 0, that becomes 200, and then I subtract the 20, which becomes 180. Divide that by 5, and then take the sum and add 32, and boom, you got 68.
 
 [02:29:25] Scott Flansburg:  
 Wow, that's a lot of work.
@@ -1432,31 +1432,31 @@ Well, you know, I do. I go to Google and I put in Celsius and Fahrenheit, and it
 Well, you know. Well, I got a Kia over here, and it's got the little button you push, and tells you the outside temperature, right? And sometimes I'll push the button, and it's like sixteen Celsius or twenty-one Celsius. You know, I'm American, I just can't convert. You know, that means absolutely nothing to me. So I got to convert it into Fahrenheit.
 
 [02:29:56] Scott Flansburg:  
-Well, you know, just a easy way to do that conversion is just double the number and add thirty. The exact formula is one point eight times and add 32. You know, multiply the Celsius times one point eight and then add 32. So you said twenty. So if you did twenty times one point eight, you'd get thirty six, and then you add.
+Well, you know, just a easy way to do that conversion is just double the number and add 30. The exact formula is 1.8 times and add 32. You know, multiply the Celsius times 1.8 and then add 32. So you said 20. So if you did 20 times 1.8, you'd get 36, and then you add -
 
 [02:30:18] Art Bell:  
 Wait a minute. Say it again for me because I'm converting Celsius all the time. Double the number and add 32. Is that correct?
 
 [02:30:23] Scott Flansburg:  
-Well, double it and add thirty. It's rounding it off. The exact formula, Art, is one point eight. So you multiply the like those two twenty Celsius. So you do twenty times one point eight, and that gives you thirty six, and then you add 32, which is sixty eight. So let's do the twenty with the way I said. Just double the first number. You know, double it and add thirty, and you end up at seventy degrees. So it's always within a couple of degrees of the temperatures that we experience usually.
+Well, double it and add 30. It's rounding it off. The exact formula, Art, is 1.8. So you multiply - let's do 20, 20 Celsius. So you do 20 times 1.8, and that gives you 36, and then you add 32, which is 68. So let's do the 20 with the way I said. Just double the first number. You know, double it and add 30, and you end up at 70 degrees. So it's always within a couple of degrees of the temperatures that we experience usually.
 
 [02:30:52] Caller 20 (Alan):  
 But that gets you in the ballpark. That's easier.
 
 [02:30:55] Scott Flansburg:  
-Yeah, double it and add thirty, and you know, when I'm traveling overseas, that's all I do. I don't need to know it's exactly seventy-one point five degrees or anything. But you know, I need to know what to wear.
+Yeah, double it and add 30, and you know, when I'm traveling overseas, that's all I do. I don't need to know it's exactly 71.5 degrees or anything. But you know, I need to know what to wear.
 
 [02:31:06] Caller 20 (Alan):  
 Yeah, what I do like when I drive up to Seoul is the Koreans. Their license plate has four digits, and just a lot of times because I'm bored, because I'll take the first two numbers and then last two numbers and see how fast I can convert them as I'm driving. Maybe that's a little dangerous.
 
 [02:31:19] Scott Flansburg:  
-Well, you know, I want to. That's a good example, but I'd like to give you another opportunity to exercise the muscle in your brain that you're trying to do there, and it's just a simple pattern. And you see any number, and just add up its digits, and subtract that total from the number you're looking at, and the answer you get will always be a number that adds up to nine. So all the listeners,
+Well, you know, I want to. That's a good example, but I'd like to give you another opportunity to exercise the muscle in your brain that you're trying to do there, and it's just a simple pattern. And you see any number, and just add up its digits, and subtract that total from the number you're looking at, and the answer you get will always be a number that adds up to 9. So all the listeners,
 
 [02:31:40] Caller 20 (Alan):  
 Yeah, I noticed that.
 
 [02:31:41] Scott Flansburg:  
-Right. So all the listeners, everywhere, all the listeners, just for fun, think of how old you are. Just think of your age, and add the digits of your age together, and subtract that total from your age, and you'll get a number that adds up to nine, and it will never let you down. So just for fun, I'm 42, and you just go four and two. That adds up to six, and you do 42 minus six, and that gives you a 36. Three plus six equals nine.
+Right. So all the listeners, everywhere, all the listeners, just for fun, think of how old you are. Just think of your age, and add the digits of your age together, and subtract that total from your age, and you'll get a number that adds up to 9, and it will never let you down. So just for fun, I'm 42, and you just go 4 and 2. That adds up to 6, and you do 42 minus 6, and that gives you a 36. 3 plus 6 equals 9.
 
 [02:32:09] Art Bell:  
 Yeah.
@@ -1465,13 +1465,13 @@ Yeah.
 Works for every number in the universe.
 
 [02:32:12] Art Bell:  
-First time caller line. Wow, you're on the air with Scott Flansburg. Hi.
+First-time caller line. Wow, you're on the air with Scott Flansburg. Hi.
 
 [02:32:16] Caller 21 (Paul):  
 Hi, this is Paul from Moreno Valley, California, and I had a comment and a question. My first comment was that numbers have always come naturally to me, and like adding and that, and in math classes, of course, I got a lot of flak for it and that kind of thing. And I think Scott's method really does work. I mean, I've just until he explained it right now, I never understood it. But my question is having to do with music. On a staff of music, like a treble clef, you have five lines and four spaces, which is nine. And when you have a full grand staff, you will have the middle C line, so that's eleven lines. So I was wondering about the relationship between music, like a seven notes and you know, with lines and all that kind of stuff, what that could mean, possibly.
 
 [02:33:04] Scott Flansburg:  
-Well, I'm very blessed that one of my best friends in the world is Alice Cooper, and he's all about music, and he calls himself the anti-math guy. He could care less about math, but he loves music, obviously, and he knows that. I mean, when we first met and started playing golf and became friends, that was one of the most common topics: is that music is all math, and why don't I sit down and learn how to do music? And I've learned a lot about music since then from him and his friends, but I always get confused. Why do they use the letters for music? A B C D E F G. Why not use numbers? Well, I would prefer zero, one, two, three, four, five, six, obviously, or one, two, three, four, five, six, seven, because if I say how many notes is it from B to G, our brain has to translate that and take an extra step to figure out how many that is. But if it was just numbers, you could instantly figure that out. The spatial dimension of music, so it would make it easier for most people to learn.
+Well, I'm very blessed that one of my best friends in the world is Alice Cooper, and he's all about music, and he calls himself the anti-math guy. He could care less about math, but he loves music, obviously, and he knows that. I mean, when we first met and started playing golf and became friends, that was one of the most common topics: is that music is all math, and why don't I sit down and learn how to do music? And I've learned a lot about music since then from him and his friends, but I always get confused. Why do they use the letters for music? A, B, C, D, E, F, G. Why not use numbers? Well, I would prefer 0, 1, 2, 3, 4, 5, 6, obviously, or 1, 2, 3, 4, 5, 6, 7, because if I say how many notes is it from B to G, our brain has to translate that and take an extra step to figure out how many that is. But if it was just numbers, you could instantly figure that out. The spatial dimension of music, so it would make it easier for most people to learn.
 
 [02:34:07] Caller 21 (Paul):  
 Ah, yeah.
@@ -1510,7 +1510,7 @@ Zero, not one thing.
 Oh, very interesting. Thank you.
 
 [02:35:48] Art Bell:  
-You got it. You're very welcome. Take care. We might have time for one more wildcard line. You're on the air. Hello.
+You got it. You're very welcome. Take care. We might have time for one more Wildcard line. You're on the air. Hello.
 
 [02:35:55] Caller 23:  
 Hi. On that centigrade to Fahrenheit, Fahrenheit to centigrade.
@@ -1519,7 +1519,7 @@ Hi. On that centigrade to Fahrenheit, Fahrenheit to centigrade.
 Yes.
 
 [02:35:59] Caller 23:  
-I believe the right form, if I remember junior high school or middle school correctly, is nine fifths or five ninth times the number you have, either plus or minus 32. But I don't remember which you know which set of factors goes with which conversion. So
+I believe the right form, if I remember junior high school or middle school correctly, is 9/5 or 5/9 times the number you have, either plus or minus 32. But I don't remember which you know which set of factors goes with which conversion. So -
 
 [02:36:17] Scott Flansburg:  
 You said it right.
@@ -1528,7 +1528,7 @@ You said it right.
 A mathematician can straighten you out on that.
 
 [02:36:21] Scott Flansburg:  
-Well, you just said it right. Nine fifths is one point eight. That's what we were talking about earlier, and you do add 32 to the Celsius.
+Well, you just said it right. 9/5 is 1.8. That's what we were talking about earlier, and you do add 32 to the Celsius.
 
 [02:36:29] Art Bell:  
 Yeah, you were just laying down an easier sort of general method for us. East of the Rockies, you're on the air. Last, I think, with Scott Flansburg. Hello.
@@ -1561,7 +1561,7 @@ Well, and I'd like to say that you know I didn't go into the Bible and get trans
 Okay, my friend, listen,
 
 [02:37:18] Scott Flansburg:  
-I read as well. It was very-
+I read as well. It was very -
 
 [02:37:19] Art Bell:  
 All right, Scott. We're out of time. You have a gift. You're a wonderful guy. I want to thank you for being here. Obviously, we will do it again.
