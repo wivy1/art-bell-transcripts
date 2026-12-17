@@ -266,7 +266,7 @@ And it was really good. I was a little, little disappointed that didn't go into 
 Well, of course you have two hours to document. Yeah. You know the end part of the world here, so you only can chalk so much detail into it. But what a roller coaster ride!
 
 [00:36:17] Caller 5 (Jim):  
-Oh yes. I'm getting. I'd like. I tell you what. After those prices you quoted a little bit ago up there in New York City, maybe they need that superstorm's eye to go over. Hey partner, you have a good night. We'll just keep listening.
+Oh yes. I'm getting ready. I'd like. I tell you what. After those prices you quoted a little bit ago up there in New York City, maybe they need that superstorm's eye to go over. Hey partner, you have a good night. We'll just keep listening.
 
 [00:36:33] Art Bell:  
 All right, take care. Yeah, wipe out those over zealous capitalists, New Yorker. Oh my! It's still the city is electrifying. You know, maybe I'll put up some shots after a while of the skyline that we took from our room. It is incredible. But imagine that eating you know just a couple of eggs, a couple pieces of toast, a couple sausages, and fifty bucks for breakfast. Whoa! On our international line, you're on the air. Hello.
@@ -1505,7 +1505,7 @@ Oh, I'm sorry. Thanks, Art, for taking my call.
 You're very welcome.
 
 [02:15:25] Caller 9:  
-Robert, I had a couple questions for you regarding the ice age. You had talked about how soon it would start, or kind of guessed around about on it. How long do ice ages last? And a second question is, what happens to the oceans? Are they going to rise or decrease? Just by that land property that's under the water right now.
+Robert, I had a couple questions for you regarding the ice age. You had talked about how soon it would start, or kind of guessed around about on it. How long do ice ages last? And a second question is, what happens to the oceans? Are they going to rise or decrease? Should you buy that land property that's under the water right now?
 
 [02:15:48] Robert Felix:  
 Those are both very good questions.
@@ -1571,10 +1571,10 @@ It's not one. You know, it's got to be one or the other.
 The stories that you see in the newspaper talk about what the computer models say would happen if the ocean levels rose?
 
 [02:18:47] Art Bell:  
-And you're saying in reality the opposite is occurring, though. In reality,
+And you're saying in reality the opposite is occurring, though.
 
 [02:18:50] Robert Felix:  
-The opposite has been occurring.
+In reality, the opposite has been occurring.
 
 [02:18:52] Art Bell:  
 But that should be gigantic, important news.
@@ -1817,7 +1817,7 @@ Yes,
 We had the Gothenburg magnetic reversal 11,500 years ago. We had the Mono Lake magnetic reversal 23,000 years ago. We had the Lake Mungo magnetic reversal 33,500 years ago. That's when the Neanderthals went extinct. All of these things are right on that same cycle. I haven't studied the Planet X thing. I don't know whether it's true or not. But if it is, then it.
 
 [02:28:42] Art Bell:  
-I'm with you. I don't know if it's true either. But you know, there's searching and there's a lot of things to think about. And when you start putting together all of these things that are on the same rough cycle, no matter which one it ends up being, you've got to get the shivers a little bit. I mean, they're world-ending events, and they're all on the same damn cycle. That's got to have some significant, very significant meaning. So that's why I thought maybe a good question be, how do you think the world's going to end? I mean, it could be any one of these events, right?
+I'm with you. I don't know if it's true either. But you know, there's searching and there's a lot of things to think about. And when you start putting together all of these things that are on the same rough cycle, no matter which one it ends up being, you've got to get the shivers a little bit. I mean, they're world-ending events, and they're all on the same damn cycle. That's got to have some significant, very significant meaning. So that's why I thought maybe a good question would be, how do you think the world's going to end? I mean, it could be any one of these events, right?
 
 [02:29:16] Robert Felix:  
 Sure.
@@ -2036,7 +2036,7 @@ It really is.
 Grow lights on the moon. I'll remember that one for a while. East of the Rockies, you're on the air with Robert Felix. Hi.
 
 [02:40:56] Caller 15:  
-Hello. It's good to hear to talk to you, Art, and thank you very much for the Coast to Coast.
+Hello. It's good to talk to you, Art, and thank you very much for the Coast to Coast.
 
 [02:41:01] Art Bell:  
 You're very welcome.
