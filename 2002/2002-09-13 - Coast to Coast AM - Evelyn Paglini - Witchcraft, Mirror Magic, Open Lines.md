@@ -26,7 +26,7 @@ This is Jason in Door County.
 Hi, Jason.
 
 [00:23:48] Caller 1 (Jason):  
-First of all, I appreciate the line. Second, I got to say I don't get to listen to you very often, so if my theory's been discussed, or any, feel free to cut me off. The topic of zero point energy,
+First of all, I appreciate the line. Second, I got to say I don't get to listen to you very often, so if my theory's been discussed already, feel free to cut me off. The topic of zero point energy,
 
 [00:24:02] Art Bell:  
 Yes,
@@ -200,7 +200,7 @@ Okay.
 All right. Art Bell, A-R-T-B-E-L, at `mindspring.com`. Send them to me, and I will put them on the website with your permission, and we shall judge what you have done.
 
 [00:31:52] Caller 4:  
-Yeah, most definitely. I've been trying to get a hold of you to get that, you know, to see if you'd like me to send them to you because I mean, you know, I like someone to analyze them and knows what they're doing.
+Yeah, most definitely. I've been trying to get a hold of you to get that, you know, to see if you'd like me to send them to you because I mean, you know, I'd like someone to analyze them and knows what they're doing.
 
 [00:32:00] Art Bell:  
 Good man. Well, I don't know that I know what I'm doing, but I absolutely will subject them to public scrutiny for you. All right.
@@ -1742,7 +1742,10 @@ I lived. I'll tell you, I lived about a block away.
 Oh,
 
 [02:20:08] Caller 10 (Sam):  
-And I didn't hear anything. She was a marvelous woman, and I really missed her when after she left. She didn't stick around too long, and but I was really impressed with you. And I know since you left Chicago, you've done a lot of wonderful things, and I wish you the best, Evelyn. And I'm so glad I got through. Thank you so much.
+And I didn't hear anything. She was a marvelous woman, and I really missed her when after she left. She didn't stick around too long, and but I was really impressed with you. And I know since you left Chicago, you've done a lot of wonderful things, and I wish you the best, Evelyn. And I'm so glad I got through.
+
+[02:20:30] Evelyn Paglini:  
+Thank you so much.
 
 [02:20:31] Art Bell:  
 I'm glad you made it through too. Thank you very much. Ah my, the things you.
