@@ -40,7 +40,7 @@ We're thinking about it.
 You're thinking about it. Did the first one? It made $185 million. That's a lot of money, but they don't say how much you spent on it.
 
 [00:07:26] Chris Carter:  
-The I think the total cost of and everything involved in that, was something like $63 million or $64 million or $65 million.
+The- I think the total cost of the movie, just production and everything involved in that, was something like $63 million or $64 million or $65 million.
 
 [00:07:39] Art Bell:  
 Oh, well, then there'll be another one.
@@ -112,7 +112,7 @@ It probably wasn't. It was probably a more of a science advisor pushing us in an
 Well, I was getting ready to be another question, but I'll phrase it a little differently. Have you had any direct or indirect contact with anybody at NASA, JPL or ESA,
 
 [00:13:31] Chris Carter:  
-You know I've been to various functions where I'll have people approach me and they'll tell me that they work in certain levels of government classified, in classified areas, and tell me, ask me where I get my information because I'll say you don't know how close you are. But the truth is, is that I'd say more often than not, although we're sort of voracious readers and scavengers of material, that we are really just creators of fiction and using all of the materials that come to us and creating fictions based on what are putative facts.
+You know I've been to various functions where I'll have people approach me and they'll tell me that they work in certain levels of government classified, in classified areas, and tell me, ask me where I get my information because they'll say, "You don't know how close you are." But the truth is, is that I'd say more often than not, although we're sort of voracious readers and scavengers of material, that we are really just creators of fiction and using all of the materials that come to us and creating fictions based on what are putative facts.
 
 [00:14:07] Art Bell:  
 I think it's too close, Chris. Even I can't believe that. Have you ever used information from any of those sources, in your stories.
@@ -289,7 +289,7 @@ I think that well, I was just saying to a guy I worked with today, Frank Spotnit
 Me too.
 
 [00:29:59] Chris Carter:  
-Wisely, I think, and I'm predicting that there will be some something unforeseen, and unexpected, and anticipated.
+Wisely, I think, and I'm predicting that there will be some something unforeseen, and unexpected, and unanticipated.
 
 [00:30:08] Art Bell:  
 And well, there are hundreds of thousands of embedded chips in power company switching equipment, right? And I recollect well, a little station, a little power station down in Idaho somewhere, up in Idaho, went offline and knocked the entire western third of the U.S., Mexico, and Canada down. So, if only a small percentage of what they're talking about with regard to Y2K occurs, boy, we
@@ -343,7 +343,7 @@ No, there aren't. Any other? They tend to be the typical franchises: the Law Sho
 I know.
 
 [00:34:17] Chris Carter:  
-And I try to do something different. As I have done over the past while with X-Files, Harsh Realm, and Millennium. And sometimes they work, obviously. And then this recent was made. Sometimes I don't, but I'll continue to try to do something different because it would interest me.
+And I try to do something different. As I have done over the past while with X-Files, Harsh Realm, and Millennium. And sometimes they work, obviously. And then this recent was made. Sometimes they don't, but I'll continue to try to do something different because it's what interests me.
 
 [00:34:36] Art Bell:  
 Well, I think the entertainment industry, taken as a whole, ran out of ideas years ago, and it just seems like we're seeing them regurgitated all over the place. And that's kind of why I stepped away from what I was doing about a decade ago and began doing something. I was sick of it all.
@@ -427,7 +427,7 @@ Yes, I'll tell you. I had a girlfriend who was a model. Her name was Iris Davide
 Ah.
 
 [00:43:22] Uri Geller:  
-And I decided to impress her, so I sent her to the bathroom. I think I was the only person to send the Prime Minister to the bathroom. She to draw a drawing, and she came back and she was holding it, and I looked into her eyes and I said, " Think of the drawing now," and I duplicated it, and I'll tell you the truth, I didn't have to be a psychic to know that she would draw a Star of David, because what else would the communist of Israel draw? But it was exactly the same size, and that impressed her, and that's why she said it. You know, she didn't even think when he asked her to predict the future of Israel. She just said, " Don't ask me, ask Uri Geller."
+And I decided to impress her, so I sent her to the bathroom. I think I was the only person to send the Prime Minister to the bathroom. She to draw a drawing, and she came back and she was holding it, and I looked into her eyes and I said, " Think of the drawing now," and I duplicated it, and I'll tell you the truth, I didn't have to be a psychic to know that she would draw a Star of David, because what else would the Prime Minister of Israel draw? But it was exactly the same size, and that impressed her, and that's why she said it. You know, she didn't even think when he asked her to predict the future of Israel. She just said, " Don't ask me, ask Uri Geller."
 
 [00:44:00] Art Bell:  
 Well, then let's. A lot of people think that the future of Israel is the future of the world, and so the future of Israel is very much on our minds. What do you know about the future of Israel, Uri?
@@ -460,7 +460,13 @@ Yes.
 So, you know, I pray to God that there will be peace because once there will be an everlasting peace in Israel with its Arab neighbors, I think that will catch around the world, and hopefully, maybe peace will come out from that area of our globe, and that's why it's so important. I'll tell you something, Art. I very rarely talk about this, but when I fought in the Six Day War, my unit was taken to Jerusalem, and unfortunately, a horrifying event happened to me. Besides being wounded, about 25 minutes before I was wounded, suddenly a Jordanian soldier jumped out from behind a rock, and he looked me in the eye, and I had my Uzi, and he had his gun, and it was a matter of survival. It was whoever pressed the trigger first, and I beat him to it, and I actually out killed a man. And today, you know, obviously I have horrifying, recurring dreams. He comes in my dream in a nightmare, and he shakes me and says, " Why did you do this?" And his face looks at me and his black mustache. So I've been there. I've seen my friends being killed. I've seen Arabs being killed. And you know, I want peace and I want it badly. And if everyone around the world, I don't know if you believe in the power of prayer. I do. But if everyone will pray for peace, gradually, hopefully, it will come.
 
 [00:47:44] Art Bell:  
-Maybe. Now the Bible has to come. The Bible suggests different events eventually. That that that will be the cradle. That which was the beginning will be the end as well. The beginning of the end. And
+Maybe.
+
+[00:47:46] Uri Geller:  
+It will come.
+
+[00:47:48] Art Bell:  
+The Bible suggests different events eventually. That that that will be the cradle. That which was the beginning will be the end as well. The beginning of the end. And
 
 [00:47:59] Uri Geller:  
 Well, you see, I don't believe that, Art. I, you know, people ask me. I appear around the world all the time. I get hundreds of thousands of letters and emails, and they ask me, " Do you really believe that Armageddon is around the corner? That the doomsday is coming?" I don't believe that. Although I respect Nostradamus' prophecies, but why should the world end? I mean, sure, there could be natural catastrophes. They happen all the time. You know, floodings and the rainforests are dying on us, and pollution is raging, and the earthquakes and so on.
@@ -1913,7 +1919,7 @@ And Art, since we're coming to the top of the hour,
 Yes.
 
 [02:27:57] Uri Geller:  
-My last words are these. First of all, I thank you for being so nice to me. I you're wonderful, and I thank you. You're very welcome. Secondly, I love all your listeners, and thank you all of you all across the United States and Hawaii, and I guess overseas too. And my last words are: all of you out there, always remember, try to be positive, always be optimistic, believe in yourself, lot, and very good things will come your way sooner or later.
+My last words are these. First of all, I thank you for being so nice to me. I you're wonderful, and I thank you. You're very welcome. Secondly, I love all your listeners, and thank you all of you all across the United States and Hawaii, and I guess overseas too. And my last words are: all of you out there, always remember, try to be positive, always be optimistic, believe in yourself, smile a lot, and very good things will come your way sooner or later.
 
 [02:28:35] Art Bell:  
 So you create your own reality.
