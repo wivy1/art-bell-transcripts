@@ -758,7 +758,7 @@ November of 87. Well, in November of 87, things were really different.
 Oh, they certainly were,
 
 [00:50:37] Art Bell:  
-And people were not as aware of the rising cost of electricity, the increasing scarcity and of fuel, and all the political controversy about it. But most of all, their electric bills in November of 87. Well, nothing like they are now.
+And people were not as aware of the rising cost of electricity, the increasing scarcity of fuel, and all the political controversy about it. But most of all, their electric bills in November of 87. Well, nothing like they are now.
 
 [00:50:59] Richard Perez:  
 No, in '87, the only folks who were seriously interested in making their own electricity or in energy efficiency were folks that were living off grid, people who had moved to a piece of property that was beyond the end of the power line, an unaffordable distance from the end of the power line. And these days, that distance is about a quarter of a mile. In those days, the distance was about four miles. The systems were more expensive. Electricity was cheaper, but there were folks who moved out into the back country, and the power company wanted too much money to run the lines in. Our particular place is six miles from the end of the power line.
@@ -2015,7 +2015,7 @@ Yes, you can. You can, but then you wouldn't have water at night,
 Right?
 
 [02:18:47] Art Bell:  
-The answer to that. So for that, you would begin to need batteries of some description,
+Is the answer to that. So for that, you would begin to need batteries of some description.
 
 [02:18:51] Caller 13 (Kelly):  
 Right? But I can handle that. This is more like for an emergency thing or something. I originally thought of it.
@@ -2630,7 +2630,7 @@ Yes.
 Wonderful. This is Roan from Ogden, Utah. I listened to you over the internet.
 
 [02:51:37] Art Bell:  
-Yes, I know you only as a very popular tower, the Roan 25, and the Roan. Anyway.
+Yes, I know you only as a very popular tower, the ROHN 25, and the ROHN. Anyway.
 
 [02:51:44] Caller 25 (Roan):  
 I wanted to tell you about probably the most incredible hidden discovery about 25 years ago in the Mother Earth News.
