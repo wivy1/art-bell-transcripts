@@ -420,7 +420,7 @@ Oh, absolutely. I think the Eden paradise is an expression of that same collecti
 [00:54:55] Art Bell:  
 All right, Dave, we've got to hold it right there. We're going to take a break here at the bottom of the hour. We'll be back and open the telephone lines for Dave Talbott, who's talking about Velikovsky and more.
 
-[00:55:18] Ross Mitchell:  
+[00:55:18] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255, 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:55:42] Art Bell:  
