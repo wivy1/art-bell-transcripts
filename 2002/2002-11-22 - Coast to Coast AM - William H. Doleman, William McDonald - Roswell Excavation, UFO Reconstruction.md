@@ -1838,7 +1838,7 @@ But that's not the only way to send a message.
 We can start them. We can stop them. We can control them.
 
 [02:23:55] William McDonald:  
-Look at John Mack's caseload and how a lot of his abductees, as well as Dave Jacobs and Bud Hopkins, and they all have an ecological message. Even though a lot of these people don't even know each other, they all are shown visions of you know a decimated earth, you know scorched earth, dead soil, dead cities, dead animals. They get shown all this stuff. I mean, they're operating on a lot of different levels.
+Look at John Mack's caseload and how a lot of his abductees, as well as Dave Jacobs and Budd Hopkins, and they all have an ecological message. Even though a lot of these people don't even know each other, they all are shown visions of you know a decimated earth, you know scorched earth, dead soil, dead cities, dead animals. They get shown all this stuff. I mean, they're operating on a lot of different levels.
 
 [02:24:23] Art Bell:  
 And you think those imparted visions are warnings not to screw with the crop?
