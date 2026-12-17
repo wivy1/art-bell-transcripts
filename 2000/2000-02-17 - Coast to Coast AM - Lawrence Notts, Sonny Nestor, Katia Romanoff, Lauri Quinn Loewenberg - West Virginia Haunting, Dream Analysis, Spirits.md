@@ -497,7 +497,7 @@ This thing had the the capabilities of inflicting pain on you, like feel like a 
 Yes.
 
 [00:24:23] Lawrence Notts:  
-And I found out was what it's been doing to me, and I told my mother how to break it if it got a hold of you to shine a bright flashlight over it. Couldn't take it, and it released its hold on you. So I told her, and she thought it was. She kept her bright flashlight in the bed with her, and one night it did, and she had to use the flylights. That felt like it was going to tear all the bones out of her leg, and and she shined the flylight on, and it backed off. Which that's a pattern I've been using on using bright light against it to try to fight the thing with, because ain't a whole lot you can do though, monkey from hell like that to discourage it.
+And I found out was what it's been doing to me, and I told my mother how to break it if it got a hold of you to shine a bright flashlight over it. Couldn't take it, and it released its hold on you. So I told her, and she thought it was. She kept her bright flashlight in the bed with her, and one night it did, and she had to use the flashlight. That felt like it was going to tear all the bones out of her leg, and and she shined the flashlight on it, and it backed off. Which that's a pattern I've been using on using bright light against it to try to fight the thing with, because ain't a whole lot you can do though, monkey from hell like that to discourage it.
 
 [00:25:05] Art Bell:  
 And that's when she left.
@@ -527,7 +527,7 @@ Well, it was.
 Or your bed collectively?
 
 [00:25:46] Lawrence Notts:  
-Well, main main thing it was doing her was causing her pain in different parts of her body. When even when I wasn't in the room or something, or even if I was in the room, she'd say, " Ouch! Quit pinching me!" I said, " I ain't pinching you." She said, " Surely something got a hold of me." And a few rounds of that, she she went to another territory. She said she might come back to see me someday during daylight hours, but she wasn't going up to sunset over here again.
+Well, main main thing it was doing her was causing her pain in different parts of her body. When even when I wasn't in the room or something, or even if I was in the room, she'd say, " Ouch! Quit pinching me!" I said, " I ain't pinching you." She said, " Surely something got a hold of me." And a few rounds of that, she she went to another territory. She said she might come back to see me someday during daylight hours, but she wasn't going to let the sun set on her here again.
 
 [00:26:22] Art Bell:  
 Not in the darkness.
@@ -851,7 +851,7 @@ No,
 That's my best advice to you.'"
 
 [00:48:19] Art Bell:  
-This is Clint Barker saying this.
+This is Clive Barker saying this?
 
 [00:48:20] Lawrence Notts:  
 Yeah,
@@ -2269,7 +2269,7 @@ Well, and he thinks of himself as a bit of an armchair, I guess, psychiatrist or
 Really? And so you riding along, thought, ah, what the heck, and tried it.
 
 [02:27:25] Caller 3 (Wolfe):  
-Exactly. I do the old Canadian thing. I put the old tube over my head. I concentrate better over my eyes. And I build, you know, the screen of the this old, you know, dash on the truck there.
+Exactly. I do the old Canadian thing. I put the old toque over my head. I concentrate better over my eyes. And I build, you know, the screen of the this old, you know, dash on the truck there.
 
 [02:27:37] Art Bell:  
 Yes.
@@ -2347,7 +2347,13 @@ Exactly. I, yeah, I've wanted to tell somebody for some time there. Anyways, so 
 Any any further than that, and the truck is going to go thumping over you.
 
 [02:29:41] Caller 3 (Wolfe):  
-Well, no, I'm under astral body that isn't. Yeah, but I'm up over the truck, eh? Well, okay. So I, I look down and there's the mist and there's the you know the lines on the road and everything. Okay. That's when I kind of freaked out a little bit, eh? So I go at the back of the in the bed of the truck again, eh? okay, so I get a little more nerve up, and I try it again. I get up, floating again. I go past the the lights. I just figure, well, I'll just follow the road, eh? So I take basically a mental note of all the traffic that I see as long as I'm going along the way. Way off in the distance, I see these transport, or it turns out to be a transport. These lights turn out to be a transport track, and then a motorcycle, and then this, and then that, and you know, taking mental note of the traffic,
+Well, no, I'm not sure.
+
+[02:29:41] Art Bell:  
+Your astral body, that is.
+
+[02:29:41] Caller 3 (Wolfe):  
+Yeah, but I'm up over the truck, eh? Well, okay. So I, I look down and there's the mist and there's the you know the lines on the road and everything. Okay. That's when I kind of freaked out a little bit, eh? So I go at the back of the in the bed of the truck again, eh? okay, so I get a little more nerve up, and I try it again. I get up, floating again. I go past the the lights. I just figure, well, I'll just follow the road, eh? So I take basically a mental note of all the traffic that I see as long as I'm going along the way. Way off in the distance, I see these transport, or it turns out to be a transport. These lights turn out to be a transport track, and then a motorcycle, and then this, and then that, and you know, taking mental note of the traffic,
 
 [02:30:29] Art Bell:  
 Right?
@@ -2545,7 +2551,7 @@ And I'll tell you too, and watch the events now the next couple days. Because re
 I sure do.
 
 [02:38:53] Caller 5:  
-Yeah, and then just just watch a couple.
+Yeah, and then just just watch a couple days.
 
 [02:38:54] Art Bell:  
 It actually went straight off scale. They couldn't even measure it.
