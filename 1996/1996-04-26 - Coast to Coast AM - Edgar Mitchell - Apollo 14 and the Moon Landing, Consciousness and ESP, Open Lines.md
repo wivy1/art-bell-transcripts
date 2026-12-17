@@ -177,7 +177,7 @@ I I was really into it as a child, and have all the tapes on that. And in fact, 
 Yes.
 
 [00:09:22] Caller 3 (Dale):  
-And I was just curious. You get asking that. I thought it'd be kind of interesting.
+And I was just curious if you could ask him that. I thought it'd be kind of interesting.
 
 [00:09:25] Art Bell:  
 Okay.
@@ -1283,7 +1283,7 @@ Yep.
 All the rest of it. As you reflect, Doctor, on on on what it all means or how we came to be, and that's what we're all asking. Do you consider that a possibility that that life here on Earth was, in effect, jump started, one way or the other, obelisk or otherwise, by folks from elsewhere.
 
 [01:29:18] Edgar Mitchell:  
-I doubt it. It really started that way, but there's some interesting speculation by. Oh, I think blocked his name. It just blocked his name. He wrote The Twelfth Planet.
+I doubt if it really started that way, but there's some interesting speculation by. Oh, I think blocked his name. It just blocked his name. He wrote The Twelfth Planet.
 
 [01:29:33] Art Bell:  
 Zecharia
@@ -1379,7 +1379,7 @@ I wanted to dispel another rumor, or it's actually more than that. Flying around
 Yeah.
 
 [01:40:18] Art Bell:  
-All baloney.
+All baloney?
 
 [01:40:20] Edgar Mitchell:  
 Well, I can't without analyzing them individually. I can't say they're all baloney, but by and large, I would say, in a general statement, yeah, they're all baloney.
