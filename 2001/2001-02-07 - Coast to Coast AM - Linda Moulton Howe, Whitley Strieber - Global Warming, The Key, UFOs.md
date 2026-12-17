@@ -589,13 +589,13 @@ I'm sure you have.
 I've spent six months to work on it because I was afraid that might be what it was.
 
 [01:18:51] Art Bell:  
-Did you before the book? Before you wrote the book, or when as you were considering writing the book, or even as you were writing it, did you think about what the public's reaction to it would be like?
+Did you, before the book, before you wrote the book, or when... as you were considering writing the book, or even as you were writing it, did you think about what the public's reaction to it would be like?
 
 [01:19:01] Whitley Strieber:  
-Not really. I was too concentrated on getting. But my main problem was this: every time I sat down to try to get the conversation down on paper, the notes weren't enough. After a little while, I would begin to feel like I was making it up, and I would stop. And it took. Sometimes I would take. Oh, I took months. Sometimes for just a couple of a few sentences of it for that reason, because I don't want to make it up. I don't want to do that. I want it to be real.
+Not really. I was too concentrated on getting... But my main problem was this: every time I sat down to try to get the conversation down on paper, the notes weren't enough. After a little while, I would begin to feel like I was making it up, and I would stop. And it took. Sometimes I would take. Oh, I took months. Sometimes for just a couple of a few sentences of it for that reason, because I don't want to make it up. I don't want to do that. I want it to be real.
 
 [01:19:32] Art Bell:  
-Right, of course. So you sound as though, at times, you're not sure. Really, you're not sure. Even though you called your wife and said, "Make me remember that I said this was real that this happened." Are there still times? It kind of sounds like it. In between some of your words,
+Right, of course. So you sound as though, at times, you're not sure. Really, you're not sure. Even though you called your wife and said, "Make me remember that I said this was real, that this happened." Are there still times? It kind of sounds like it in between some of your words.
 
 [01:19:51] Whitley Strieber:  
 Well, sure. You know, when you have ultra-high-level strangeness experiences, which I've had a lot of experiences before this guy ever showed up in my life, they don't seem real after a while. They just absolutely don't because there are no references in ordinary life for them. Now he was physical enough to where there is, and the notes exist, there is no doubt in my mind that he was actually there in that room. But what bothered me were things like, "What if he didn't really say much? What if it was just a short meeting, and I'm making all of this up?" In other words, I'm wasting everybody's time. I mean, that's the kind of question I ask myself.
@@ -622,13 +622,13 @@ I mean the truth, but it's the act. It is the truth. I couldn't have written a l
 Well, you know, there's one thing I know about prayer, and I really do know this, and that is that it works.
 
 [01:21:28] Whitley Strieber:  
-Yes, sure does.
+Yes, it sure does.
 
 [01:21:29] Art Bell:  
-But I don't know exactly what to ascribe it to, which will drive a lot of people up the tree because they'll say, "Well, I certainly know, Art. You better find God faster. You're dead meat." But I don't know all of that in my own mind and my heart. All I know for sure is that it really, really does work. I've seen it, and when I've seen it happen enough times, Whitley, I can't deny it. It works. Prayer has an effect. We've got a break here at the top of the hour. When we get back, Whitley, I'd like to open the phone lines. I know a lot of people, a lot of questions. They ought to anyway about all of this, and maybe even the quad. Who knows what all else? So I'd like to open lines and let the listeners ask you some questions.
+But I don't know exactly what to ascribe it to, which will drive a lot of people up the tree because they'll say, "Well, I certainly know, Art. You better find God faster. You're dead meat." But I don't know all of that in my own mind and my heart. All I know for sure is that it really, really does work. I've seen it, and when I've seen it happen enough times, Whitley, I can't deny it. It works. Prayer has an effect. We've got a break here at the top of the hour. When we get back, Whitley, I'd like to open the phone lines. I know a lot of people, a lot of questions. They ought to anyway about all of this, and maybe even the quad. Who knows what all else? So I'd like to open lines and let the listeners ask you some questions. How about that?
 
 [01:22:13] Whitley Strieber:  
-How about that? I love it.
+I'd love it.
 
 [01:22:15] Art Bell:  
 Coming up. Stay right there. Whitley Strieber is my guest. His latest book is The Key, and you've got to call to get it. It's not in bookstores, and it's a very special book. Believe me. That number is 1-800-898-0284. That's 1-800-898-0284. This is Coast to Coast AM.
