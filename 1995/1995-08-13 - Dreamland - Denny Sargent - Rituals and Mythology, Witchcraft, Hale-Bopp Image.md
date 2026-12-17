@@ -205,13 +205,13 @@ Turn your radio off. That's number one. Always turn your radio off. Tell us wher
 Well, just as a quick note, do you know what I think the greatest religious movement is right now? The World Wide Web. I do, because religion means the root of religion is the Greek word relagios, which means to relink.
 
 [00:09:55] Art Bell:  
-All right. Having said that, and not wanting to expand on it, caller, are you there? Hello, caller. Hello.
+All right. Having said that, and not wanting to expand on it, caller, are you there? Hello, caller.
 
 [00:10:02] Caller 3 (Mike):  
-Yes.
+Hello?
 
 [00:10:04] Art Bell:  
-Yes, you're on the air, sir.
+Yes. Yes, you're on the air, sir.
 
 [00:10:05] Caller 3 (Mike):  
 Okay. Hi, this is Mike, Detroit Lake, Minnesota.
