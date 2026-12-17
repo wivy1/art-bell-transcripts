@@ -1496,7 +1496,7 @@ Only this one emits infrared, and my cat absolutely would chase the infrared all
 Uh-huh. I'll try that. It should be interesting. All right. If I get anything, we'll let you know. Enjoy your show.
 
 [02:46:09] Art Bell:  
-All right. Thank you very much, and take care. Boy, oh boy, oh boy! Again, being a cat person, I lost one cat, and I've never had a cat jump on me or knead on me that was a ghost of a cat, and I don't know that I want that. But I've had very strong feelings that my cat, whose name was Jesu, has been present or around me or near me. Now that could be a manifestation of my own wishful thinking in my mind, because I love that cat so much. I don't know.
+All right. Thank you very much, and take care. Boy, oh boy, oh boy! Again, being a cat person, I lost one cat, and I've never had a cat jump on me or knead on me that was a ghost of a cat, and I don't know that I want that. But I've had very strong feelings that my cat, whose name was Yaesu, has been present or around me or near me. Now that could be a manifestation of my own wishful thinking in my mind, because I love that cat so much. I don't know.
 
 [02:46:48] Barry Taff:  
 Well, see, it's very common, Art, for people who lose someone close to them, whether that be a pet or be a loved one, you know, husband, wife, father, mother, sister, brother, to really feel they're around, whether they be or not, simply because it's normal to have those feelings. In fact, it's abnormal not to have those feelings. So the question is, are those feelings just because we're human and we want that bond to be maintained, or is because something is present, and that's you know that's the million dollar question, as we said.
