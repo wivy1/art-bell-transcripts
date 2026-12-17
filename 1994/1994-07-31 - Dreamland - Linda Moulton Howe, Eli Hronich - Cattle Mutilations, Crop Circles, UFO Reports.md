@@ -548,11 +548,8 @@ Now, that gets into the DA and sheriff's speculation about the helicopters also 
 [01:01:14] Art Bell:  
 All right, Linda Moulton Howe, hold it right there. We're at the bottom of the hour. We'll be right back with more calls. My guest, Linda Moulton Howe. You're listening to Dreamland.
 
-[01:01:32] Ross Mitchell:  
-Kingdom of Nye,
-
-[01:01:51] Ross Mitchell:  
-We continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702, 727-1222, 702-727-1222, or the wild card line at area code 702, 727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
+[01:01:49] Ross Mitchell:  
+From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll-free at 1-800-618-8255, 1-800-618-TALK. First-time callers, area code 702-727-1222, 702-727-1222, or the wild card line at area code 702-727-1295, 727-1295, in the 702 area code. Now again, here's Art Bell.
 
 [01:02:21] Art Bell:  
 Now again, here I am. My guest is Linda Moulton Howe. Back to her in just a moment.
