@@ -1736,4 +1736,5 @@ You're very welcome. Enjoyed it greatly, Art.
 [01:59:26] Art Bell:  
 Take care. Anybody who wants a copy of this program or any Dreamland program can get it by dialing, 24 hours a day, 503-664-7966, 503-664-7966. Good night, everybody.
 
+[01:59:50] Art Bell:  
 This has been Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped. Yet things every bit as real as the air we breathe, but don't see. Please join us again next week at this time for Dreamland.
