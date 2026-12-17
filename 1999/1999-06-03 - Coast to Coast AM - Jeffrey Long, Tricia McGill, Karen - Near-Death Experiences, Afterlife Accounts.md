@@ -983,7 +983,7 @@ Correct. And it was just, you know, just looking from above. I didn't actually s
 [00:49:18] Art Bell:  
 Gotcha. All right, Karen, hold on, and doctors, hold on. Oh, now that's interesting. Karen is with us, Doctor Jeff Long, Tricia, Doctor Tricia McGill, as well, and we're listening to what happened to Karen, and she was shown because she didn't think about it. She was actually shown sort of a vision from above of the accident, as in, "Here's what happened to you." We'll take it from there when we get back. I'm Art Bell. This is Coast to Coast AM.
 
-[00:50:22] Ross Mitchell:  
+[00:50:22] Ross Mitchell (recording):  
 Want to take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:51:00] Art Bell:  
