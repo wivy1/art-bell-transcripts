@@ -193,7 +193,7 @@ Indicating awareness.
 Yes.
 
 [00:19:16] Art Bell:  
-Huh. I've never even been close to that state that I know of, or the thing I described you a little while ago. My butt dream was as close as I've ever been, and that was actually sort of it. Just I don't know. Dream into reality continued.
+Huh. I've never even been close to that state that I know of, or the thing I described to you a little while ago. My butt dream was as close as I've ever been, and that was actually sort of it. Just I don't know. Dream into reality continued.
 
 [00:19:31] Gillian Holloway:  
 Well, that's you know as funny as that is, that's exactly how you train yourself to begin lucid dreaming. Not by sticking your hand under your rear end, but rather to blend the states of consciousness, that awareness and the dream state. So you can teach yourself to you know recognize a trigger. That's the way that's most often taught to look at your hands or to look in the mirror or to try to read and see if you can read something. There are all kinds of different triggers. You can set up sort of like hypnotic programming where you tell yourself you're going to become aware in a dream, or you can do what I call dream walking or dream sliding, where you relax, lie down, and go off in search of your dreams, maintaining your awareness while you go. And that's the approach that I like best because that gives you a greater blending of your consciousness.
@@ -1154,7 +1154,7 @@ No, I haven't. Well, I can take a few deep breaths and start hallucinating, or s
 So, vitamin B, as in boy? Jaz, you got that?
 
 [01:27:01] Caller 4 (Jazmunda):  
-I got that. I'll try tonight.
+I got that. I'll try it tonight.
 
 [01:27:03] Art Bell:  
 All right, buddy. Thank you for the call.
@@ -1178,7 +1178,7 @@ Yeah. Hello.
 Yes, hello.
 
 [01:27:23] Caller 5:  
-Yeah, I just yeah, I just wanted to ask your guest. I'm not exactly sure what I would classify this dream as. If it was lucid dream or what, but I had these weird ones. It's like going to a different kind of like a weird place,
+Yeah, I just yeah, I just wanted to ask your guest. I'm not exactly sure what I would classify this dream as. If it was a lucid dream or what, but I had these weird ones. It's like going to a different kind of like a weird place,
 
 [01:27:41] Art Bell:  
 Right?
@@ -1250,7 +1250,7 @@ Yeah.
 Wow.
 
 [01:31:24] Caller 6 (Raymond):  
-And there was a TV screen. They were watching all the publications and all the news for the earth, and it was like every. I was told that every eleven years, it was basically like the sun cycle. Every eleven years, people were chosen, and I knew this was a dream. I was told this was a dream too. People were chosen to actually fight demons in the sun.
+And there was a TV screen. They were watching all the publications and getting all the news for the earth, and it was like every. I was told that every eleven years, it was basically like the sun cycle. Every eleven years, people were chosen, and I knew this was a dream. I was told this was a dream too. People were chosen to actually fight demons in the sun.
 
 [01:31:55] Art Bell:  
 Wow!
@@ -1525,7 +1525,7 @@ Yes. Hello.
 Hi.
 
 [01:46:44] Caller 11 (Richard):  
-Hello. Okay. Art, I can totally relate to your frustration dreams. The one that you talk about earlier. You're not alone. I don't understand it either. If you know what I'm talking about.
+Hello. Okay. Art, I can totally relate to your frustration dreams. The one that you were talking about earlier. You're not alone. I don't understand it either. If you know what I'm talking about.
 
 [01:46:58] Art Bell:  
 Oh, oh, oh. The sexual aspect. Yes. Yes.
@@ -1543,7 +1543,7 @@ I wake up like what?
 There's got to be a medical. There's got to be a some kind of medical explanation for it.
 
 [01:47:18] Caller 11 (Richard):  
-I don't. I have no clue, but it's been that way for the longest time.
+I don't know. I have no clue, but it's been that way for the longest time.
 
 [01:47:22] Art Bell:  
 I know, but we've got a dream expert.
@@ -1765,7 +1765,7 @@ Yeah, it did. It does for all intents and purposes exactly a near-death experien
 Yes. Okay. Let's go to the lines, Dennis in Massachusetts. I think.
 
 [02:02:11] Caller 14 (Joe):  
-Yes, Dennis, Massachusetts. I'm Joe. I wanted to. Well, earlier caller touched upon levitating.
+Yes, Dennis, Massachusetts. I'm Joe. I wanted to. Well, an earlier caller touched upon levitating.
 
 [02:02:20] Art Bell:  
 Yes.
