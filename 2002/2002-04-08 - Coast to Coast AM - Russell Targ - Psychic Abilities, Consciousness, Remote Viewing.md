@@ -626,7 +626,7 @@ These things work across the room or across the country. That's what you mean by
 No.
 
 [01:05:36] Russell Targ:  
-In fact, if you talk to an experienced Reiki healer, they'll say, " Well, normally we stand next to the person, but of course the distance doesn't matter."
+In fact, if you talk to an experienced Reiki healer, they'll say, "Well, normally we stand next to the person, but of course the distance doesn't matter."
 
 [01:05:46] Art Bell:  
 Yeah.

@@ -2170,7 +2170,7 @@ Three days.
 I've got to break it off. We're at the bottom of the hour. That's some incredible story, though.
 
 [02:23:46] Caller 20:  
-Yeah, I finally located somebody that knew something about him-a witch. I told her I wanted to find him. She said, "Why?" I said, " He has something of mine." She says, "Why?" I. She said, "What?" I said, "My free will."
+Yeah, I finally located somebody that knew something about him-a witch. I told her I wanted to find him. She said, "Why?" I said, "He has something of mine." She says, "Why?" I. She said, "What?" I said, "My free will."
 
 [02:23:59] Art Bell:  
 I got you. I've gotta go. We've got a break right here. We'll be back.

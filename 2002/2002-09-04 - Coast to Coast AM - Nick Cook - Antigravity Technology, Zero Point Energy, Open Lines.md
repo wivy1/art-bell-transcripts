@@ -164,7 +164,7 @@ That or you know having planes shot down by the military.
 There is always that. Yeah.
 
 [00:36:42] Caller 2:  
-I mean, you know, I got to figure that the liberals around or the socialists around the world, are screaming at our liberals, saying, " Why can't you get your people subjugated properly? They got to disarm us."
+I mean, you know, I got to figure that the liberals around or the socialists around the world, are screaming at our liberals, saying, "Why can't you get your people subjugated properly? They got to disarm us."
 
 [00:36:52] Art Bell:  
 Well, the other thing about a lot of these liberals, you may remember that there was one very famous liberal in the Midwest who preached this anti-gun. All guns should be confiscated. That kind of crap, and he had a burglar come to his door, and first thing he did was use a gun. I mean, it's just you know they're on the liberal side of things. Thank you. They're you know they're as whacked out as anybody else. I mean, the liberals on that issue are totally whacked out. You have a right to protect yourself. In fact, in the case of a pilot or a copilot or whatever, they've got a duty to protect themselves so they can get you home alive. So what the hell with a bullet through the fuselage? A big deal. I mean, it is a big deal, of course, but I mean, big deal compared to crashing, and everybody dying. So it is, in my opinion, simply common sense prevailing, and I'm glad the administration's coming around. It's about time. In fact, because it is so really very good. Here we go again.
