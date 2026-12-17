@@ -1427,73 +1427,73 @@ You're doing a good job, Art.
 [01:55:51] Art Bell:  
 Thanks for the call. In other words, thank you. You've got forensic experts, world class, stating unequivocally that this is a forgery. The note was a forgery. Now your mind does not have to do a lot of work to see where where it would lead from there, and it's not a good place. I said it a minute ago. Nobody in their right mind wants to see another presidency fail, and I'm not even saying that would occur. But you could imagine it would be close or there. It's a horrible trauma. I lived through Watergate. I remember it. I was politically aware during Watergate. It was awful. Was actually, it was the breaking of the virginity of the American people. Our innocence was lost. A piece at a terrible, wrenching piece at a time, as that whole thing began to unravel. It was the beginning of the end of the way America was. Nobody wants to see that happen again. But the alternative is absolutely horrendous. The alternative is an America where it may be possible for the government to manipulate the media, where it may be possible for the government to commit crimes, or persons within the government to actually commit crimes, and with their power and influence, get away with it. Double oh seven time. So Americans really have to make a decision themselves. And this is this is one of those times, folks. East of the Rockies, you're on the air. Hello. Hello. Goodbye. Wildcard line, you are on the air. Good morning.
 
-[01:57:58] Caller 15 (Charlie):  
+[01:57:58] Caller 15 (Charlie Liberal):  
 Ah, Charlie, liberal in California.
 
 [01:58:01] Art Bell:  
 Did you listen to that, Charlie?
 
-[01:58:03] Caller 15 (Charlie):  
+[01:58:03] Caller 15 (Charlie Liberal):  
 Yeah. Well.
 
 [01:58:04] Art Bell:  
 Yes or no? Huh? Did you listen to the interview?
 
-[01:58:08] Caller 15 (Charlie):  
+[01:58:08] Caller 15 (Charlie Liberal):  
 Ah, parts of it. It's a bunch of crap.
 
 [01:58:10] Art Bell:  
 It is a a group of international forensic experts saying it's a forged letter is a bunch of crap.
 
-[01:58:17] Caller 15 (Charlie):  
+[01:58:17] Caller 15 (Charlie Liberal):  
 Wait, let me tell you something.
 
 [01:58:18] Art Bell:  
 Yeah, do tell me something.
 
-[01:58:19] Caller 15 (Charlie):  
+[01:58:19] Caller 15 (Charlie Liberal):  
 You guys have been trying to get Clinton for so long that you're in this daydream right now. I think I think all you extremists are basically suffering from mass mental illness. I mean, first of all, Bill Clinton had nothing to do with killing his childhood friend. Anybody who believes that is a incredibly stupid.
 
 [01:58:39] Art Bell:  
 That is not what that that is not what anybody has said.
 
-[01:58:43] Caller 15 (Charlie):  
+[01:58:43] Caller 15 (Charlie Liberal):  
 Well, I mean, I mean, I know you guys.
 
 [01:58:45] Art Bell:  
 Now look, Charlie. Damn it, Charlie! Stop for a minute. Just play and play like you're an intellectual for a second, and talk to me about ignoring for political purposes, which you are obviously prepared to do. The report of a group of international forensic experts in handwriting who declare this note a forgery. Are you telling me, Charlie? No. Let me tell you something, buddy. Are you saying this should not be followed up on? I'm telling.
 
-[01:59:13] Caller 15 (Charlie):  
+[01:59:13] Caller 15 (Charlie Liberal):  
 I'm telling, I'm telling you. You guys can follow up on it as much as you want, if that makes you happy. But, but you can find experts, as many experts as you want. Since I can find, I can go out right right now. If I had enough money on me, I could go out right now and find 20 experts that say these guys are out of their mind. This is definitely his handwriting. Obviously, you weren't listening to the O.J. trial.
 
 [01:59:37] Art Bell:  
 Don't forget the O.J. trial.
 
-[01:59:39] Caller 15 (Charlie):  
+[01:59:39] Caller 15 (Charlie Liberal):  
 If you were, you'd know that people can pay. You can either pay for experts, but expert experts are either bought or ex. Or people will come out and they'll say things just to get attention for themselves. Experts, especially psychological experts, boy,
 
 [01:59:52] Art Bell:  
 Are you reaching? Boy, are you reaching?
 
-[01:59:55] Caller 15 (Charlie):  
+[01:59:55] Caller 15 (Charlie Liberal):  
 Experts come basically a dime a dozen.
 
 [01:59:58] Art Bell:  
 Yeah, right.
 
-[01:59:58] Caller 15 (Charlie):  
+[01:59:58] Caller 15 (Charlie Liberal):  
 But again, you guys have this big type dream that you're going to get Bill Clinton, because actually, that's the only way you guys can beat him, because you guys can’t...
 
 [02:00:05] Art Bell:  
 You really do think that's what this is, don't you?
 
-[02:00:09] Caller 15 (Charlie):  
+[02:00:09] Caller 15 (Charlie Liberal):  
 Well, you guys can't out camp campaign him, and you know the only way that you can win the election. Well, now you got Colin Powell, who's basically a moderate Democrat, if you ask me. But but that's the you guys can't beat Bill Clinton. By
 
 [02:00:23] Art Bell:  
 By the way, by the way, since obviously you and I are going nowhere but against the wall on this one, let me ask you that question. Given the probability of a Dole Clinton Powell race, how would you vote?
 
-[02:00:38] Caller 15 (Charlie):  
+[02:00:38] Caller 15 (Charlie Liberal):  
 Well, I told you before, I'd have a very difficult. I couldn't vote against Bill Clinton, and I would have, but I would have a very very difficult time opposing Colin Powell, you know, simply because of his race. I'd have very difficult time opposing him.
 
 [02:00:54] Art Bell:  
