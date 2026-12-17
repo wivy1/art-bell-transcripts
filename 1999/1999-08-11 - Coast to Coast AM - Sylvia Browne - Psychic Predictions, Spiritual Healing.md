@@ -629,7 +629,7 @@ Yes. Yes.
 Tremendous amount of activity and you know and things going on and like I said, dome cities and all kinds of surgeries that are not done by scalpel but or scalpel I should say but more by a molecular device that seems to almost push away the molecular structure. I see so many things going on.
 
 [01:00:35] Art Bell:  
-What about the very near term? We have this strange thing coming up that people are talking about this Y2K business with the computers. Do you in the near term? Do you see a problem, a real problem surrounding this, or is it
+What about the very near term? We have this strange thing coming up that people are talking about this Y2K business with the computers. Do you in the near term? Do you see a problem, a real problem surrounding this, or is it going to be a problem?
 
 [01:00:52] Sylvia Browne:  
 Not at all. The problem that I'm starting to worry about, though, is people panicking.
@@ -638,7 +638,7 @@ Not at all. The problem that I'm starting to worry about, though, is people pani
 Yes. Oh, yes. Well, that's a problem.
 
 [01:01:00] Sylvia Browne:  
-Yeah, and the problem doesn't rest in the Y2K, but it's all the hype that's been around. That people beginning to let's say take money out of the bank all of a sudden, and then of course you know then you get the self-fulfilling prophecy. If we just look at it in a practical sense in this commercialized world, do you think by any means that banks and stock markets want to lose money? I mean, how stupid is to think the computer dials on one. We can't turn it to two. They've even done dry runs on travel and aviation, and they're not having any problem with it. But what really scares me is people panicking.
+Yeah, and the problem doesn't rest in the Y2K, but it's all the hype that's been around. That people beginning to let's say take money out of the bank all of a sudden, and then of course you know then you get the self-fulfilling prophecy. If we just look at it in a practical sense in this commercialized world, do you think by any means that banks and stock markets want to lose money? I mean, how stupid it is to think the computer dials on one. We can't turn it to two. They've even done dry runs on travel and aviation, and they're not having any problem with it. But what really scares me is people panicking.
 
 [01:01:43] Art Bell:  
 Well, it's kind of hard to tell people. Look, there may be a problem. It may not be a big problem, but you should take some steps to prepare. Now, when the Red Cross and FEMA and organizations say things like that, people really take it to heart because these are normally agencies that play everything really down.
@@ -770,7 +770,7 @@ Yeah, you're trying to wrap your mind around some concept.
 Yeah, you're trying to wrap your mind around a time when we're so time bound here. But it yes, let's say it's a continuum of foreverness. If you want to put it that way, it yeah. If you want to put it that way, yes, it is linear. It's you're there, you're living. I don't even want to say day by day, but and I think that's where we fall into the pattern of people that have passed over. Do they miss us? No, they don't because even though we're going to live maybe to 80, 100 years to them, it's like you'll be there in a few days. I think that's where we get so time bound. We're so earth bound here.
 
 [01:14:52] Art Bell:  
-Going back for a second to Egypt, which is where we were at the time of our, how did they build the pyramid, Sylvia?
+Going back for a second to Egypt, which is where we were at the top of the hour. How did they build the pyramid, Sylvia?
 
 [01:15:00] Sylvia Browne:  
 I really do believe. The more I've researched it, and I hate to keep talking about von Däniken, there's certainly much. Not that he wasn't great; he still continued, has continued to write. But I really have accepted the fact, or believe it with all my heart, that they were put there by UFOs or extraterrestrials, whichever way. And it was some type of anti-gravitational rods or molecular displacement of some law of physics that we have no knowledge of, because that to me makes more sense to be able to lift those stones and plant them on there. And it's very much like the Bible says someday the stones will speak. When I was in Egypt and went to Cheops. I said, " My God, it really is almost a symbol of man's ascent, not descent, but ascent." Because as I was walking up into this, you know, this horrible oven-like place, even though it was gigantic and marvelous, I began to see, like murals on the wall, which I later found out there weren't any, but I could see them. It was almost like watching man's passage through the different survival mechanisms of his life, and then getting to the top where the open sarcophagus was.
@@ -1097,7 +1097,7 @@ Like Art and I were talking about earlier, it's not the most pleasant thing to h
 Right, yeah.
 
 [01:34:23] Sylvia Browne:  
-What I found by sort of coming out of the closet and as you might see, because I've always been out of the closet with it, but I think it's given people. If I haven't done anything else in this world, it's given them hope that if, good Lord, if she can come out and proclaim that she's this, then maybe I can too. Because it takes, I think that takes one of the most bravest things to do is to proclaim to the world that you do feel and sense. And what I've found so gratifying is people say to me, Sylvia, I've always felt like you just said. I've always felt this way, but I was afraid to say it to anybody.
+What I found by sort of coming out of the closet and as you might say, because I've always been out of the closet with it, but I think it's given people. If I haven't done anything else in this world, it's given them hope that if, good Lord, if she can come out and proclaim that she's this, then maybe I can too. Because it takes, I think that takes one of the most bravest things to do is to proclaim to the world that you do feel and sense. And what I've found so gratifying is people say to me, "Sylvia, I've always felt like you just said. I've always felt this way, but I was afraid to say it to anybody."
 
 [01:34:54] Caller 5 (Jenny):  
 Well, yeah, around here I'm from a small town, so I get a lot of.
@@ -1808,7 +1808,7 @@ And if you really look at our government now, it's really the Senate and the Con
 What about in terms of just one world power, so to speak, or world government?
 
 [02:10:29] Sylvia Browne:  
-I wish I could say that we'd all have one world power, but I don't think we're ever going. As long as you have diversified people, and as long as you have, which seems to be somewhat indigenous to, not a great deal, but too much a majority of mankind is to fight over land and greed. I don't think we'll ever be able to have one world power. I wish we could, but no, we'd almost have to be robotic to do that.
+I wish I could say that we'd all have one world power, but I don't think we're ever going to- As long as you have diversified people, and as long as you have, which seems to be somewhat indigenous to, not a great deal, but too much a majority of mankind is to fight over land and greed. I don't think we'll ever be able to have one world power. I wish we could, but no, we'd almost have to be robotic to do that.
 
 [02:10:56] Caller 16:  
 Okay, well, thanks, thanks, Art.
