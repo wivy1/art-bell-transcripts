@@ -137,10 +137,10 @@ Okay.
 I have a question for you.
 
 [00:21:52] Art Bell:  
-All right,
+All right.
 
 [00:21:53] Caller 3:  
-I have an ATS 909.
+I have an ATS-909.
 
 [00:21:56] Art Bell:  
 Right. Right. Great radio.
@@ -155,16 +155,16 @@ No, I'm not.
 Sanyo. Not the Sanyo, but yeah, the Sony. Sony. Excuse me.
 
 [00:22:14] Art Bell:  
-Oh,
+Oh, Sony.
 
 [00:22:14] Caller 3:  
-Sony. 55, yeah.
+55, yeah.
 
 [00:22:18] Art Bell:  
-The 909 is in every way superior to any Sony that I have yet tested. So.
+The 909 is in every way superior to any Sony that I have yet tested.
 
 [00:22:28] Caller 3:  
-Have you tested the 55 model.
+So have you tested the 55 model?
 
 [00:22:31] Art Bell:  
 I'm not. I don't. I don't. I'm not familiar with the 55 model.
