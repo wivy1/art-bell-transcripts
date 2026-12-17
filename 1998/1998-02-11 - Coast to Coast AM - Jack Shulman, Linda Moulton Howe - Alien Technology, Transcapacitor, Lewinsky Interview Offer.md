@@ -206,7 +206,13 @@ Oh well, thank you.
 They had a article in a local St. Louis paper. They said that it's down from only 500 some odd cases to 300 some odd cases.
 
 [00:28:52] Art Bell:  
-Yep. It's marching across the country like a bad dream. This flu this year has been very bad. I tend to side with those people I've had on. Oh, and every one of them is saying, "Look out! Here comes disease, and shortly, disease that they're not going to be able to cure." I believe it. I absolutely believe it. West of the Rockies, you're on the air. Good morning. This is Art. It is, and I can barely hear you wherever you are.
+Yep. It's marching across the country like a bad dream. This flu this year has been very bad. I tend to side with those people I've had on. Oh, and every one of them is saying, "Look out! Here comes disease, and shortly, disease that they're not going to be able to cure." I believe it. I absolutely believe it. West of the Rockies, you're on the air. Good morning.
+
+[00:29:21] Caller 4:  
+Is this Art?
+
+[00:29:22] Art Bell:  
+It is, and I can barely hear you wherever you are.
 
 [00:29:25] Caller 4:  
 Okay, I'm in La Grande, Oregon.
