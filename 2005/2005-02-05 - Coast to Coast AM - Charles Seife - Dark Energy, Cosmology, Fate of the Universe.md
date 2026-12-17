@@ -1428,7 +1428,7 @@ Light flows free.
 Yeah. Pardon me. And so, the best you can do with standard telescopes is see back to about 370,000 years after the Big Bang.
 
 [01:56:07] Art Bell:  
-But we have we detected any actual physical anythings out there past that 13 billion?
+But we have we detected any actual physical anythings out there past that 13 billion miles?
 
 [01:56:14] Charles Seife:  
 No.
@@ -1461,7 +1461,7 @@ Well, there's radiation. There's hydrogen, helium, and electrons, and a couple o
 So that really is, if you were to be able to travel to that, you would. What would happen to you as you entered or left? I guess the universe of things into the universe of only gases and radiation.
 
 [01:57:35] Charles Seife:  
-Yeah, it would. It would be like all of a sudden you walk past a curtain of hot gas, and everything's glowing around you. It's I'm trying to remember about 3,000 kelvins, so it's very hot, and so you wouldn't survive. But it's the first stars were coming alive, and took several million years after that. You had these lumps of gas would collapse, and in the where there's the most density, you start having these this gas getting tight enough that it heats up and ignites, and the first stars are born.
+Yeah, it would. It would be like all of a sudden you walk past a curtain of hot gas, and everything's glowing around you. It's I'm trying to remember about 3,000 kelvins, so it's very hot, and so you wouldn't survive. But it's the first stars were coming alive, and it took several million years after that. You had these lumps of gas would collapse, and in the where there's the most density, you start having these this gas getting tight enough that it heats up and ignites, and the first stars are born.
 
 [01:58:15] Art Bell:  
 Okay, here's the part. Here's the part I don't understand. You're explaining to me about a place, an area where there is nothing but gases and radiation, past what we know to be of solids, 13 billion year - light years away, but we don't really know that because our information is 13 billion years old.
@@ -1491,7 +1491,7 @@ That is science. That's environmental science, but it's not the fundamental way 
 Why was Einstein so different than other scientists, and why are there no modern-day Einsteins, or are there? In other words, why did we have such a unique individual who came and went, and we've never seen anything like him?
 
 [02:01:23] Charles Seife:  
-Einstein was in the right place at the right time with the right mind. At the turn of the century, physics was really at a series of crisis points. The equations weren't working in several areas. The electromagnetic field equations-they worked beautifully. These were Maxwell's equations. They told you what magnetic field you get if you ran what electric current, and it worked right, except if you were walking or moving about, and they broke down. Similarly, the predictions of how light behaves worked pretty well, but if you under certain circumstances, they broke down. And it turns out that Einstein was able to help solve all of those problems. He is the father of relativity theories, you know, but he's also one of the fathers of quantum theory. In 1905, his miraculous year, a hundred years ago, he came up with a paper that explained a certain effect called the photoelectric effect that had baffled scientists, and it seemed to contradict all that they knew about light. And in so doing, he really gave the impetus to this burgeoning thing that became quantum theory. And also in 1905, he came up with a paper that explains the electromagnetic problem, and it became the theory of relativity. And so Einstein is special because he was at the heart of the two great intellectual developments in physics in the 20th century.
+Einstein was in the right place at the right time with the right mind. At the turn of the century, physics was really at a series of crisis points. The equations weren't working in several areas. The electromagnetic field equations-they worked beautifully. These were Maxwell's equations. They told you what magnetic field you get if you ran what electric current, and it worked right, except if you were walking or moving about, and they broke down. Similarly, the predictions of how light behaves worked pretty well, but if you under certain circumstances, they broke down. And it turns out that Einstein was able to help solve all of those problems. He is the father of relativity theory, as you know, but he's also one of the fathers of quantum theory. In 1905, his miraculous year, a hundred years ago, he came up with a paper that explained a certain effect called the photoelectric effect that had baffled scientists, and it seemed to contradict all that they knew about light. And in so doing, he really gave the impetus to this burgeoning thing that became quantum theory. And also in 1905, he came up with a paper that explains the electromagnetic problem, and it became the theory of relativity. And so Einstein is special because he was at the heart of the two great intellectual developments in physics in the 20th century.
 
 [02:02:54] Art Bell:  
 Was Einstein that much smarter than anybody living today?
@@ -1614,7 +1614,7 @@ The Search for the Beginning and End of the Universe. Right.
 Yes, and that's actually most of the discussion we've had tonight.
 
 [02:14:04] Art Bell:  
-And that's available. I would assume `amazon.com` and those kind of places.
+And that's available, I would assume, on `amazon.com` and those kind of places.
 
 [02:14:08] Charles Seife:  
 And better outlets everywhere.
@@ -1947,7 +1947,7 @@ Yes, but do you need to explain why that one of a hundred million reached that e
 No, it's not satisfying at all.
 
 [02:31:00] Charles Seife:  
-But it's a handle, and there are other ways of attacking it. The many-worlds universe does kind of explain that in some ways, because if all universes are there, kind of tied together, we have to live in one where we are. That sounds kind of silly on the phone, obviously, but it's there are mechanisms for explaining it, but none of them really work all that well, and it is one of the big unanswered questions.
+But it's a handle, and there are other ways of attacking it. The many-worlds universe does kind of explain that in some ways, because if all the universes are there, kind of tied together, we have to live in one where we are. That sounds kind of silly on the phone, obviously, but it's there are mechanisms for explaining it, but none of them really work all that well, and it is one of the big unanswered questions.
 
 [02:31:31] Art Bell:  
 Well, that's the other possibility, isn't it? That could end up being one of those unanswerable questions.
@@ -2073,7 +2073,7 @@ Charles. Well, not doctor, just Charles Seife. How about that?
 Okay, great. You mentioned something about the theory of incompleteness, and it sounded familiar to something I read about. Maybe I'm getting my theories mixed up. I thought it was called the theory of falsifiability.
 
 [02:41:18] Charles Seife:  
-Ah, yes, that's the two interact with each other in some ways. But the falsifiability is a concept which has to do with philosophy of science. Incompleteness has to do with mathematics. Falsifiability is the idea that if you're to do something in science, you have to be able if you make an have an idea that is testable in science, you have to be able to prove it wrong. Otherwise, it's not really science. You have to be able to try to disprove this theorem. If you can't disprove this theorem, or at least in theory, if you can't do an experiment that would test it and possibly prove it wrong, it's really not science.
+Ah, yes, that's the two interact with each other in some ways. But the falsifiability is a concept which has to do with the philosophy of science. Incompleteness has to do with mathematics. Falsifiability is the idea that if you're to do something in science, you have to be able if you make an have an idea that is testable in science, you have to be able to prove it wrong. Otherwise, it's not really science. You have to be able to try to disprove this theorem. If you can't disprove this theorem, or at least in theory, if you can't do an experiment that would test it and possibly prove it wrong, it's really not science.
 
 [02:42:03] Art Bell:  
 All right, there you have it. East of the Rockies, you are on the air with Charles Seife. Good morning.
