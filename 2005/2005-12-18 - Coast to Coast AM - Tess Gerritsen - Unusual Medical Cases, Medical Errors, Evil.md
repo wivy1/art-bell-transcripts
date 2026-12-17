@@ -5,7 +5,7 @@
 **Topics:** Unusual Medical Cases, Medical Errors, Evil  
 
 [00:00:01] Art Bell:  
-I've done about well. I've done all my life of broadcasting. Love broadcasting, baby. It's in my blood. Radio is simply in my blood. Be a lot of blood talked about next hour with Tess Gerritsen, incidentally. But it's in my blood, and if I'm not here, then I'm on ham radio, as most of you know by now. And I simply decided, you know, I did do weekends, as you know, for a year, and I decided, well, that's not really giving me the break because I, you know, I look. If you do a talk program, you have got to live that program. You virtually have to live the program, and that means day and night you're preparing for it. If you're not doing it, frankly, doing it is the easy part of it, and a good talk show host makes it sound very easy. Well, it's not. It takes a lot of preparation. It in the old days, I went out and got all the guests. I interviewed, pre-interviewed all the guests, and did everything else. So, twenty years of that is a lot, and I decided I wanted to spend a little time with my beautiful wife, who for twenty years, you know, supported me, and so that's what I'm doing. And I'm only doing two Sundays a month. To be specific, the third and fourth Sundays of the month. Now, one exception to that will occur this month. I will be doing the yearly prediction show, and on that score, I want to urge those of you who call me to make predictions during those couple of days. That I regard this very seriously. We number the predictions for the year coming. We review the predictions made for the year past, and we do this in a very serious manner. And I expect you to treat it seriously. I want you to think very hard about the prediction you're making, not just something you're pulling out of your navel in order to call a talk show and get on the air, but a really thought out a prediction, whatever it may be. Now, I'll be doing those prediction shows. It seems to me. Let me look. On the 30th and the 31st, and then they're numbered, sealed in the Bell family vault, until the following year. So please think hard about it. Now, the Bell family is all fine. All five kitty cats are great. Sadly, though, Tower is not. Tower, our bird, has expired. Tower, Tower expired because Tower lived in a house with five cats, and our cat Yeti made a jump that was unnatural. Now, our cats don't have front claws because you know they're all inside cats all the time, and if you let them out, coyotes get them. So, to save the furniture and all a million other reasons, we do. I get emails. I know they don't have claws in the front. Nevertheless, Tower had learned to fly from Tower's cage all the way around the room, navigating, circumnavigating the room perfectly at a high altitude, and then landing back on the cage as exercise. Well, incredibly, beyond all reason, Yeti, who had been lusting after Tower for oh well forever since Tower came in the house, actually made a jump from the floor to at least seven feet in the air, snatched Tower out of mid-flight, and then ran into the living room with Tower in the mouth. And we, of course, Ramona was chasing after Yeti, throwing things at him. Unclamped his little jaws and pulled Tower from what seemed like a sure death. Well, Tower lingered for about a day and then passed on from internal wounds. So rest in peace, Tower. He was good bird, and we did give him, or her-well, we didn't ever really know-six months of life that otherwise Tower would not have had. But it was very sad indeed. And Yeti, I mean, these are instinctual things in a cat. You know, a cat wants bird. That jump, nevertheless, was unbelievable. Mid flight, I mean, really fast too. So how he could have done that so accurately, we have no idea. Yeti, of course, is proud. He is so proud of himself. It was like the other cats made way when he walked. He didn't just walk; he strutted. It's like, did you see what I just did? Did you see it? It was the ultimate. I am the king, and that's the way he acted, and still is to some degree acting. It's like all other cats are now lesser. I did what all of you dreamed of doing and were unable to do, and I did it in mid-air. A football analogy would be the pass caught and the toes coming down just a quarter of an inch inside. You know that kind of jump. I mean, it was incredible. So yet he's still strutting around like he owns the place. The other cats are showing respect. They actually move away when he comes by. All right, the webcam photo tonight is of my mom, myself, and my mom. She was just here, is back in North Carolina now, but there she is. That's my ma, now in her eighties. Looks better than I do. And I of course want to plug Smeter dot- It's a secret way you can sort of listen in to the shenanigans that we indulge on amateur ham radio, and we're going to be talking a little bit about ham radio tonight because I've got a couple things I want to say. So, anyway, that's a webcam shot tonight. My mom and `Smeter.net`, the secret place to listen. `www.smeter.net`. .net, not .com. I got so many emails I couldn't find it .com. It's not .com. It's `www.smeter-` `smeter.net`, and then you'll find the Prome receiver and other receivers. Soon going to have one back in Tennessee. So you can listen to him's back east. Many emails about this, like this. Art, I heard the rebroadcast, the Madman Marcum rebroadcast, and as time machine, does anybody know what happened because of him? What became of him? I have no idea. I've not heard from Madman, and in addition, I have not heard from Doctor David Anderson. He was another time travel expert, a real expert in the field. And I'll tell you something. It's been years now, and he's just gone. For God's sakes, Doctor Anderson, if you're out there somewhere in our time, get hold of me, buddy, and we'll get you on the air. Same with Madman Marcum. Love to have a follow-up as would the rest of the audience. But both of the men who were really involved in time travel are, for all intents and purposes, gone. Draw your own conclusions. A quick look at the usually and not to be disappointing, depressing national news. Bush asserts U.S. is winning the Iraq war. That's the first story. President Bush asserted Sunday that the United States is winning the war in Iraq, and he issued a plea to Americans divided by doubt: Do not give in to despair, and do not give up on this fight for freedom. In a prime time address, he said all this and more. Second story in the national news is. Analysis. Bush drops rosy Iraq scenario. No more rosy scenarios. After watching his credibility and approval ratings crumble over the course of 2005, the president completed a rhetorical shift Sunday night by abandoning his "everything's okay" pitch to Americans and coming clean. He was wrong about the rationale for going to war in Iraq. He underestimated the dangers. The country has suffered terrible loss, and the bad news is not over. Even with his high-profile display of candor, a step anxious Republican leaders have been demanding for weeks, Bush remained unyielding. Mexico's President Vicente Fox stepped up his attacks on the United States plan to build a fence along the southern border on Sunday, saying, "It was quote shameful, shameful for us, a shameful initiative for democracy." He said barriers between nations belong to the last century, and had been torn down by popular uprisings, referring to the fall of the Berlin Wall in 1989. Build not a fence, keep our people, to keep our people out. The movie Kong made about 50 million dollars in its debut, doing very well. People like monsters. And of course, I watched with a big smile on my face while our San Diego Chargers ruined, ruined an undefeated season for the Colts. Score 26-17. It was a glorious game to observe, absolutely glorious. All right, we'll get to the rest of the news, as Paul would say, in a moment. I wonder how many of you remember the last show I did with Major Ed Dames. It was the last Sunday program that I did, and in that program, Ed came up with a brilliant idea to assassinate a top Al Qaeda leader by causing a bomb near him to go off. Well, it may not be the same exact target, or maybe it was. Who knows what Ed had us working on subconsciously? But I did flinch a little bit when I read the following story from at CNN dot com, titled "Al Qaeda Number Three Dead, But How? Witnesses Say Missile Strike. Pakistani Officials Dispute the claim. Pakistani officials have indeed confirmed the death of a top Al Qaeda official. Looks like Abu Hamza Rabia, but witnesses and officials give very conflicting stories of how he died. Without elaborating, Pakistani president, the Pakistani president said on Saturday, he was 200 percent certain that Rabia, the operations chief of Al Qaeda, the terrorist network, was indeed killed Wednesday. He was killed north of the border town of Miranshah. Now, other Pakistani officials also confirmed the death, but said he died during an explosion at a home in the northern tribal area, in a northern tribal area of Pakistan near the Afghan border, a Pakistani information minister, Sheikh Rashid Ahmed, told CNN that Rabia apparently died while working with explosives. Now, I'm not saying that's a hit in every form, but maybe. All right. The Earth's magnetic pole is drifting very quickly. Now, this is back in the news again heavily. The Earth's magnetic pole, in fact, is drifting away from North America so quickly now that it might end up in Siberia in 50 years, according to scientists. The shift could mean that Alaska will lose its Northern Lights, auroras, might even be more visible in areas of Siberia and Europe. The magnetic poles are different from geographic poles. The surface points marking the axis of the Earth's rotation, magnetic poles are known to migrate and occasionally even swap places. This may be part of a normal oscillation, and eventually it may migrate right on back toward Canada, but it may not. It may flip completely, and we may be in the middle of something right now. In fact, let me stick my neck out. We really are in the middle of something big right now. It's happening. If you care to step back and look at what's happening around the world and on our Earth right now, there is no question about it. One of the effects of the magnetic movement would be occurring on short wave radio. Here's an article, interesting article. What effect will all this have on radio propagation? Well, it's clear the regions for best VHF auroral propagation will move as the magnetic north pole drifts. I'm not clear on how this would affect the United Kingdom. Obviously, written in that area, but some people speculate the drift of the magnetic pole into Siberia would increase visible auroras in parts of Europe. If the Earth's magnetic field collapsed during a flip over, we might see increases in incoming cosmic rays and particles in the solar wind because, of course, the magnetic field protects us against all of that, which would normally be deflected by the Earth's magnetic field. This may well affect the ionosphere. Could we see increased ionospheric propagation at, say, 50, even 70 megahertz? Who knows? But one thing's for certain: we live in interesting times. That's from a ham M5AKA, and he's sure right about that. We live in very interesting times. I work a band called 75 and 80 meters, 3.5 to 4 megahertz. Now I must tell you that unprecedented things are occurring At this point, when the sun goes down at night, those people that we've been able to reliably hear at a hundred, two hundred, three hundred, four hundred miles away-they're gone, and propagation is gone. Now, is this the result of the shifting Earth magnetic field? Earth's magnet-I-I don't know. But I can tell you, we are in the middle of a big sea change in almost every aspect of what's going on in the world. I called it the quickening, and I maintain that what I wrote then is now manifestly becoming the truth. Since I only have a couple of Sundays a month, I've got a lot for you. Siberia is melting. It's part of it. A peat bog in western Siberia, about the size of France and Germany, began melting three or four years ago and will spark an irreversible ecological landslide and unleash billions of tons of methane gases. This is potentially awful. The New Scientist, very honorable, reliable, a New Scientist reported in August. A Russian researcher visited the region, which has warmed faster than anywhere else on our planet. Temperatures increased three degrees Celsius in the past 40 years. Now bear in mind. This ecological area is existing on a very, very tiny temperature gradient. In other words, a very few degrees rise, and you begin to get a very great deal of melting. And so already we've got a three degrees Celsius rise in the last forty years alone. The findings followed a June report that said thousands of lakes in Siberia's east have dried up over thirty years. And if that's not enough, it may be the latest evidence of global warming. Polar bears are now drowning. Drowning. Scientists for the first time have documented multiple deaths of polar bears off Alaska, where they likely drowned after swimming very long distances in the ocean amid the melting of the Arctic ice shelf. The bears you see spend most of their time hunting and raising their young on ice floes, but as it gets warmer, the ice floes are melting. In a quarter century of aerial surveys of the Alaskan coastline before 2004, researchers from the U.S. Mineral Management Service said they typically spot a lone polar bear, perhaps swimming in the ocean far from ice, once perhaps every two years. Polar bear drownings were so rare that they've never been documented in the surveys previously. But in September of 2004, when the polar ice cap had retreated a record 160 miles north of the northern coast of Alaska, researchers counted 10 polar bears swimming as far as 60 miles offshore. Polar bears can swim long distances, but have evolved to mainly swim between sheets of ice, if they're there. The researchers returned to the vicinity a few days after a fierce storm. They found four dead bears floating in the water. Extrapolation of survey data suggests that on the order of 40 bears may have been swimming, and that many of those, of course, drowned as a result of rough seas caused by high winds. So. There you have it. All the while, our ocean currents, the ones that give Western Europe the relatively balmy weather, are beginning to stutter. I'm sure you've saw, you've seen the headline, perhaps on Drudge last few days, and the fear is they may halt, as in the coming global superstorm, or the day after tomorrow, the movie that was based in part on that, and of course we wrote that as well some time ago, and it, sadly, would appear to be coming true. So what we have going on in front of us is a shift. The following is from Whitley Strieber's Unknown Country, but I assume it appeared elsewhere. Certainly, another asteroid headed our way. Yet another asteroid is heading our way, and it could hit us in 31 years. Will this one spell our doom, like an earlier one did for the dinosaurs? This one is called, I guess, it's Apophis. Apophis, that looks right, after the ancient Egyptian spirit of evil and destruction. The asteroid is now aiming for Earth. In fact, it's being watched by astronomers all over the world, and it looks like it will hit a body of land. If it does, they may try to figure out how to deflect it or break it up in space? Most asteroids that hit the Earth land, of course, in the ocean, since oceans cover most of Earth. NASA says that an impact from Apophis, which could come in 2036, would release ah, this isn't bad, 100,000 times the energy of the nuclear bomb that was detonated over Hiroshima in World War II. No matter where it does hit, we would all be affected by the nuclear winter that would affect millions. We'd get an effect certainly from dust particles being released into our atmosphere, and that probably would bring on nuclear winter. It's probably what killed off the dinosaurs, and would do a job on us. Astronomers have tracked this rock ever since it was discovered in June, but it has only started worrying them now because they say the odds of it hitting Earth in 2029 are becoming very alarming. We don't have much time to lose. It will take many years to design, test, and build the technology we need to deflect the asteroid. Meteor expert Monica Grady says an impact by this rock could cause mass extinction, and we're overdue for the big one. So that'll give the next generation something to worry about a little bit, huh? There is a legacy of the tsunami out there, and it's not a good one. There is a dead sea, a dead zone, devoid of all life, has been discovered at the exact epicenter of last year's tsunami, four kilometers beneath the surface of the Indian Ocean. Scientists taking part in a worldwide marine survey made an 11-hour dive at the site five months after the disaster. They were shocked to find nary a sign of life around the epicenter, which opened up an 11, make that 1,000-meter chasm on the ocean floor. A 1,000-meter chasm. Instead, there was nothing, nothing but eerie emptiness. The powerful lights of the scientists' submersible vehicle, piercing through the darkness, showed no trace of anything living. A scientist working at the on the Census of Marine Life project Ron O'Dor of Dalhousie University in Canada said, "You'd expect a site like this to be quickly recolonized, but it just hasn't happened. It's unprecedented." And speaking of unprecedented, that's the right word. I just got a quick, fast blast from another ham operator, John, out there, who says, "Art, I have to disagree with the comment on the propagation on a 80 meters band? Isn't dead? It's just fantastically long. Conditions to Europe, especially Scandinavia, have been fantastic. Well, yes, John, I understand that, but that's not been the nature of 75 and 80 meters since I've been licensed in '58 up and down through a few sun cycles. It is unprecedented that on a regular basis, as soon as the sun goes down, propagation for the short range completely disappears, and that's part of a pattern, John, of change that's occurring. Whether it's to do with the Earth's magnetic field or some other ecological change, the sun cycle notwithstanding, I have never ever seen anything like it in my life. And while it's great for talking to Europe, it's not so good for talking to your buds and beyond the that relatively minor difference and change. I mean, it's not a big deal that we can't talk to our friends, but it is a big deal that it's changing like this because I believe it has never done this before, and it's part of the larger change. It's just one small aspect that I'm able to observe as a radio person. That I think points to what's going on, the bigger picture. That is to say, with our environmental changes, they're predicting another bad hurricane season, maybe even tragic hurricane season ahead. That shouldn't be a surprise for anybody. Storms are going to become more and more violent as time goes on. To the phones, wildcard line, you're on the air. Hi.
+I've done about well. I've done all my life of broadcasting. Love broadcasting, baby. It's in my blood. Radio is simply in my blood. Be a lot of blood talked about next hour with Tess Gerritsen, incidentally. But it's in my blood, and if I'm not here, then I'm on ham radio, as most of you know by now. And I simply decided, you know, I did do weekends, as you know, for a year, and I decided, well, that's not really giving me the break because I, you know, I look. If you do a talk program, you have got to live that program. You virtually have to live the program, and that means day and night you're preparing for it. If you're not doing it, frankly, doing it is the easy part of it, and a good talk show host makes it sound very easy. Well, it's not. It takes a lot of preparation. It in the old days, I went out and got all the guests. I interviewed, pre-interviewed all the guests, and did everything else. So, 20 years of that is a lot, and I decided I wanted to spend a little time with my beautiful wife, who for 20 years, you know, supported me, and so that's what I'm doing. And I'm only doing two Sundays a month. To be specific, the third and fourth Sundays of the month. Now, one exception to that will occur this month. I will be doing the yearly prediction show, and on that score, I want to urge those of you who call me to make predictions during those couple of days. That I regard this very seriously. We number the predictions for the year coming. We review the predictions made for the year past, and we do this in a very serious manner. And I expect you to treat it seriously. I want you to think very hard about the prediction you're making, not just something you're pulling out of your navel in order to call a talk show and get on the air, but a really thought out a prediction, whatever it may be. Now, I'll be doing those prediction shows. It seems to me. Let me look. On the 30th and the 31st, and then they're numbered, sealed in the Bell family vault, until the following year. So please think hard about it. Now, the Bell family is all fine. All five kitty cats are great. Sadly, though, Tower is not. Tower, our bird, has expired. Tower, Tower expired because Tower lived in a house with five cats, and our cat Yeti made a jump that was unnatural. Now, our cats don't have front claws because you know they're all inside cats all the time, and if you let them out, coyotes get them. So, to save the furniture and all a million other reasons, we do. I get emails. I know they don't have claws in the front. Nevertheless, Tower had learned to fly from Tower's cage all the way around the room, navigating, circumnavigating the room perfectly at a high altitude, and then landing back on the cage as exercise. Well, incredibly, beyond all reason, Yeti, who had been lusting after Tower for oh well forever since Tower came in the house, actually made a jump from the floor to at least seven feet in the air, snatched Tower out of mid-flight, and then ran into the living room with Tower in the mouth. And we, of course, Ramona was chasing after Yeti, throwing things at him. Unclamped his little jaws and pulled Tower from what seemed like a sure death. Well, Tower lingered for about a day and then passed on from internal wounds. So rest in peace, Tower. He was a good bird, and we did give him, or her - well, we didn't ever really know - six months of life that otherwise Tower would not have had. But it was very sad indeed. And Yeti, I mean, these are instinctual things in a cat. You know, a cat wants a bird. That jump, nevertheless, was unbelievable. Mid flight, I mean, really fast too. So how he could have done that so accurately, we have no idea. Yeti, of course, is proud. He is so proud of himself. It was like the other cats made way when he walked. He didn't just walk; he strutted. It's like, did you see what I just did? Did you see it? It was the ultimate. I am the king, and that's the way he acted, and still is to some degree acting. It's like all other cats are now lesser. I did what all of you dreamed of doing and were unable to do, and I did it in mid-air. A football analogy would be the pass caught and the toes coming down just a quarter of an inch inside. You know that kind of jump. I mean, it was incredible. So yet he's still strutting around like he owns the place. The other cats are showing respect. They actually move away when he comes by. All right, the webcam photo tonight is of my mom, myself, and my mom. She was just here, is back in North Carolina now, but there she is. That's my ma, now in her eighties. Looks better than I do. And I of course want to plug `smeter.net`. It's a secret way you can sort of listen in to the shenanigans that we indulge on amateur ham radio, and we're going to be talking a little bit about ham radio tonight because I've got a couple things I want to say. So, anyway, that's a webcam shot tonight. My mom and `smeter.net`, the secret place to listen. `www.smeter.net`. .net, not .com. I got so many emails I couldn't find it .com. It's not .com. It's `www.smeter-` `smeter.net`, and then you'll find the Pahrump receiver and other receivers. Soon going to have one back in Tennessee. So you can listen to him's back east. Many emails about this, like this. Art, I heard the rebroadcast, the Madman Marcum rebroadcast, and as time machine, does anybody know what happened because of him? What became of him? I have no idea. I've not heard from Madman, and in addition, I have not heard from Doctor David Anderson. He was another time travel expert, a real expert in the field. And I'll tell you something. It's been years now, and he's just gone. For God's sakes, Doctor Anderson, if you're out there somewhere in our time, get hold of me, buddy, and we'll get you on the air. Same with Madman Marcum. Love to have a follow-up as would the rest of the audience. But both of the men who were really involved in time travel are, for all intents and purposes, gone. Draw your own conclusions. A quick look at the usually and not to be disappointing, depressing national news. Bush asserts U.S. is winning the Iraq war. That's the first story. President Bush asserted Sunday that the United States is winning the war in Iraq, and he issued a plea to Americans divided by doubt: Do not give in to despair, and do not give up on this fight for freedom. In a prime time address, he said all this and more. Second story in the national news is. Analysis. Bush drops rosy Iraq scenario. No more rosy scenarios. After watching his credibility and approval ratings crumble over the course of 2005, the president completed a rhetorical shift Sunday night by abandoning his "everything's okay" pitch to Americans and coming clean. He was wrong about the rationale for going to war in Iraq. He underestimated the dangers. The country has suffered terrible loss, and the bad news is not over. Even with his high-profile display of candor, a step anxious Republican leaders have been demanding for weeks, Bush remained unyielding. Mexico's President Vicente Fox stepped up his attacks on the United States plan to build a fence along the southern border on Sunday, saying, "It was quote shameful, shameful for us, a shameful initiative for democracy." He said barriers between nations belong to the last century, and had been torn down by popular uprisings, referring to the fall of the Berlin Wall in 1989. Build not a fence, keep our people, to keep our people out. The movie Kong made about 50 million dollars in its debut, doing very well. People like monsters. And of course, I watched with a big smile on my face while our San Diego Chargers ruined, ruined an undefeated season for the Colts. Score 26-17. It was a glorious game to observe, absolutely glorious. All right, we'll get to the rest of the news, as Paul would say, in a moment. I wonder how many of you remember the last show I did with Major Ed Dames. It was the last Sunday program that I did, and in that program, Ed came up with a brilliant idea to assassinate a top Al Qaeda leader by causing a bomb near him to go off. Well, it may not be the same exact target, or maybe it was. Who knows what Ed had us working on subconsciously? But I did flinch a little bit when I read the following story from at CNN dot com, titled "Al Qaeda Number Three Dead, But How? Witnesses Say Missile Strike. Pakistani Officials Dispute the claim. Pakistani officials have indeed confirmed the death of a top Al Qaeda official. Looks like Abu Hamza Rabia, but witnesses and officials give very conflicting stories of how he died. Without elaborating, Pakistani president, the Pakistani president said on Saturday, he was 200 percent certain that Rabia, the operations chief of Al Qaeda, the terrorist network, was indeed killed Wednesday. He was killed north of the border town of Miranshah. Now, other Pakistani officials also confirmed the death, but said he died during an explosion at a home in the northern tribal area, in a northern tribal area of Pakistan near the Afghan border, a Pakistani information minister, Sheikh Rashid Ahmed, told CNN that Rabia apparently died while working with explosives. Now, I'm not saying that's a hit in every form, but maybe. All right. The Earth's magnetic pole is drifting very quickly. Now, this is back in the news again heavily. The Earth's magnetic pole, in fact, is drifting away from North America so quickly now that it might end up in Siberia in 50 years, according to scientists. The shift could mean that Alaska will lose its Northern Lights, auroras, might even be more visible in areas of Siberia and Europe. The magnetic poles are different from geographic poles. The surface points marking the axis of the Earth's rotation, magnetic poles are known to migrate and occasionally even swap places. This may be part of a normal oscillation, and eventually it may migrate right on back toward Canada, but it may not. It may flip completely, and we may be in the middle of something right now. In fact, let me stick my neck out. We really are in the middle of something big right now. It's happening. If you care to step back and look at what's happening around the world and on our Earth right now, there is no question about it. One of the effects of the magnetic movement would be occurring on short wave radio. Here's an article, interesting article. What effect will all this have on radio propagation? Well, it's clear the regions for best VHF auroral propagation will move as the magnetic north pole drifts. I'm not clear on how this would affect the United Kingdom. Obviously, written in that area, but some people speculate the drift of the magnetic pole into Siberia would increase visible auroras in parts of Europe. If the Earth's magnetic field collapsed during a flip over, we might see increases in incoming cosmic rays and particles in the solar wind because, of course, the magnetic field protects us against all of that, which would normally be deflected by the Earth's magnetic field. This may well affect the ionosphere. Could we see increased ionospheric propagation at, say, 50, even 70 megahertz? Who knows? But one thing's for certain: we live in interesting times. That's from a ham M5AKA, and he's sure right about that. We live in very interesting times. I work a band called 75 and 80 meters, 3.5 to 4 megahertz. Now I must tell you that unprecedented things are occurring At this point, when the sun goes down at night, those people that we've been able to reliably hear at a hundred, two hundred, three hundred, four hundred miles away-they're gone, and propagation is gone. Now, is this the result of the shifting Earth magnetic field? Earth's magnet-I-I don't know. But I can tell you, we are in the middle of a big sea change in almost every aspect of what's going on in the world. I called it the quickening, and I maintain that what I wrote then is now manifestly becoming the truth. Since I only have a couple of Sundays a month, I've got a lot for you. Siberia is melting. It's part of it. A peat bog in western Siberia, about the size of France and Germany, began melting three or four years ago and will spark an irreversible ecological landslide and unleash billions of tons of methane gases. This is potentially awful. The New Scientist, very honorable, reliable, a New Scientist reported in August. A Russian researcher visited the region, which has warmed faster than anywhere else on our planet. Temperatures increased three degrees Celsius in the past 40 years. Now bear in mind. This ecological area is existing on a very, very tiny temperature gradient. In other words, a very few degrees rise, and you begin to get a very great deal of melting. And so already we've got a three degrees Celsius rise in the last forty years alone. The findings followed a June report that said thousands of lakes in Siberia's east have dried up over thirty years. And if that's not enough, it may be the latest evidence of global warming. Polar bears are now drowning. Drowning. Scientists for the first time have documented multiple deaths of polar bears off Alaska, where they likely drowned after swimming very long distances in the ocean amid the melting of the Arctic ice shelf. The bears you see spend most of their time hunting and raising their young on ice floes, but as it gets warmer, the ice floes are melting. In a quarter century of aerial surveys of the Alaskan coastline before 2004, researchers from the U.S. Mineral Management Service said they typically spot a lone polar bear, perhaps swimming in the ocean far from ice, once perhaps every two years. Polar bear drownings were so rare that they've never been documented in the surveys previously. But in September of 2004, when the polar ice cap had retreated a record 160 miles north of the northern coast of Alaska, researchers counted 10 polar bears swimming as far as 60 miles offshore. Polar bears can swim long distances, but have evolved to mainly swim between sheets of ice, if they're there. The researchers returned to the vicinity a few days after a fierce storm. They found four dead bears floating in the water. Extrapolation of survey data suggests that on the order of 40 bears may have been swimming, and that many of those, of course, drowned as a result of rough seas caused by high winds. So. There you have it. All the while, our ocean currents, the ones that give Western Europe the relatively balmy weather, are beginning to stutter. I'm sure you've saw, you've seen the headline, perhaps on Drudge last few days, and the fear is they may halt, as in the coming global superstorm, or the day after tomorrow, the movie that was based in part on that, and of course we wrote that as well some time ago, and it, sadly, would appear to be coming true. So what we have going on in front of us is a shift. The following is from Whitley Strieber's Unknown Country, but I assume it appeared elsewhere. Certainly, another asteroid headed our way. Yet another asteroid is heading our way, and it could hit us in 31 years. Will this one spell our doom, like an earlier one did for the dinosaurs? This one is called, I guess, it's Apophis. Apophis, that looks right, after the ancient Egyptian spirit of evil and destruction. The asteroid is now aiming for Earth. In fact, it's being watched by astronomers all over the world, and it looks like it will hit a body of land. If it does, they may try to figure out how to deflect it or break it up in space? Most asteroids that hit the Earth land, of course, in the ocean, since oceans cover most of Earth. NASA says that an impact from Apophis, which could come in 2036, would release ah, this isn't bad, 100,000 times the energy of the nuclear bomb that was detonated over Hiroshima in World War II. No matter where it does hit, we would all be affected by the nuclear winter that would affect millions. We'd get an effect certainly from dust particles being released into our atmosphere, and that probably would bring on nuclear winter. It's probably what killed off the dinosaurs, and would do a job on us. Astronomers have tracked this rock ever since it was discovered in June, but it has only started worrying them now because they say the odds of it hitting Earth in 2029 are becoming very alarming. We don't have much time to lose. It will take many years to design, test, and build the technology we need to deflect the asteroid. Meteor expert Monica Grady says an impact by this rock could cause mass extinction, and we're overdue for the big one. So that'll give the next generation something to worry about a little bit, huh? There is a legacy of the tsunami out there, and it's not a good one. There is a dead sea, a dead zone, devoid of all life, has been discovered at the exact epicenter of last year's tsunami, four kilometers beneath the surface of the Indian Ocean. Scientists taking part in a worldwide marine survey made an 11-hour dive at the site five months after the disaster. They were shocked to find nary a sign of life around the epicenter, which opened up an 11, make that 1,000-meter chasm on the ocean floor. A 1,000-meter chasm. Instead, there was nothing, nothing but eerie emptiness. The powerful lights of the scientists' submersible vehicle, piercing through the darkness, showed no trace of anything living. A scientist working at the on the Census of Marine Life project Ron O'Dor of Dalhousie University in Canada said, "You'd expect a site like this to be quickly recolonized, but it just hasn't happened. It's unprecedented." And speaking of unprecedented, that's the right word. I just got a quick, fast blast from another ham operator, John, out there, who says, "Art, I have to disagree with the comment on the propagation on a 80 meters band? Isn't dead? It's just fantastically long. Conditions to Europe, especially Scandinavia, have been fantastic. Well, yes, John, I understand that, but that's not been the nature of 75 and 80 meters since I've been licensed in '58 up and down through a few sun cycles. It is unprecedented that on a regular basis, as soon as the sun goes down, propagation for the short range completely disappears, and that's part of a pattern, John, of change that's occurring. Whether it's to do with the Earth's magnetic field or some other ecological change, the sun cycle notwithstanding, I have never ever seen anything like it in my life. And while it's great for talking to Europe, it's not so good for talking to your buds and beyond the that relatively minor difference and change. I mean, it's not a big deal that we can't talk to our friends, but it is a big deal that it's changing like this because I believe it has never done this before, and it's part of the larger change. It's just one small aspect that I'm able to observe as a radio person. That I think points to what's going on, the bigger picture. That is to say, with our environmental changes, they're predicting another bad hurricane season, maybe even tragic hurricane season ahead. That shouldn't be a surprise for anybody. Storms are going to become more and more violent as time goes on. To the phones, wildcard line, you're on the air. Hi.
 
 [00:24:36] Caller 1:  
 Hey, Art, how you doing?
@@ -26,7 +26,7 @@ Yeah, no doubt. I gotta tell you, Art, this is on the level. In around June or J
 Yes.
 
 [00:24:54] Caller 1:  
-I was taking out the trash one night on a Sunday night. They pick up on Monday morning. I spotted a UFO above my neighbor's house, and that's how it appeared to me. I was setting the trash out with two other people. When I pointed the object out to them above the neighbor's roof, they both ran into the house and locked the door behind them. I was left out on the curb alone. And Art, I gotta tell you, when I was looking at this thing, I was tracing it with my index finger, pointing at it. It was moving so slow and changing color. Gradually, I could I thought my eyes were playing games with me.
+I was taking out the trash one night on a Sunday night. They pick up on Monday morning. I spotted a UFO above my neighbor's house, and that's how it appeared to me. I was setting the trash out with two other people. When I pointed the object out to them above the neighbor's roof, they both ran into the house and locked the door behind them. I was left out on the curb alone. And Art, I gotta tell you, when I was looking at this thing, I was tracing it with my index finger, pointing at it. It was moving so slow and changing color. Gradually, I could - I thought my eyes were playing games with me.
 
 [00:25:29] Art Bell:  
 All right, are you able to give us a sense of the size of it? I compared to the house, for example.
@@ -71,7 +71,7 @@ That's not. That's not strange. Thank you very much. What it is is they've got a
 Yes, sir. If they are capable of attaining zero mass, just a light would be an accelerator, and they would be able to hover with just lights or accelerate to extreme speeds with lights and the zero mass.
 
 [00:27:40] Art Bell:  
-Well, that might be true in space. I'm not sure about within the you know the gravity of Earth.
+Well, that might be true in space. I'm not sure about within the, you know, the gravity of Earth.
 
 [00:27:45] Caller 2:  
 Well, and in the neighborhood where they have zero mass on a craft, it could affect the neighborhood, including the time that the man talked about distortion.
@@ -92,7 +92,7 @@ And one of our space platforms is going out of our solar system and increasing i
 That's true.
 
 [00:28:17] Caller 2:  
-I wonder if someone like Stephen Hawking's.
+I wonder if someone like Stephen Hawking -
 
 [00:28:20] Art Bell:  
 Not only is that true, sir, but scientists are unable to explain why.
@@ -101,7 +101,7 @@ Not only is that true, sir, but scientists are unable to explain why.
 Well, and my question is: Is it feasible that as these particles go through the imperfect vacuum of space. That would drag on them. But what if, as it proceeds around the back of the planet or the space platform, that there's enough turbulence to annihilate antimatter or some phenomena of dark matter? We need some lessons on dark matter.
 
 [00:28:51] Art Bell:  
-Yeah, I would probably adopt for dark matter. I think scientists now believe, theoretical physicists believe that dark matter is what is propelling objects away from each other. There's nothing else obvious. Otherwise, you know, physics laws say that no matter how small it might be, the drag or friction of anything in its path would tend to slowly to slow an object like that down, not cause it to go faster.
+Yeah, I would probably opt for dark matter. I think scientists now believe, theoretical physicists believe that dark matter is what is propelling objects away from each other. There's nothing else obvious. Otherwise, you know, physics laws say that no matter how small it might be, the drag or friction of anything in its path would tend to slowly - to slow an object like that down, not cause it to go faster.
 
 [00:29:16] Caller 2:  
 So you're right. And the next time we have a vehicle that we want to send out of the solar system, we ought to send it 180 degrees in the opposite direction and see if it does the same thing.
@@ -125,7 +125,7 @@ We were-
 Well not earlier today, but this was a couple days ago that somebody was talking about the VeriChip.
 
 [00:30:51] Art Bell:  
-Okay,
+Okay.
 
 [00:30:52] Caller 3:  
 And I found out that there was an emperor of Rome named Nero, and it's just and a lot of people think that that was like the beast back then when they were talking about Revelations, and it's just funny how it sounds exactly like the same thing of Vero meaning Nero for buying and selling stuff.
@@ -134,7 +134,7 @@ And I found out that there was an emperor of Rome named Nero, and it's just and 
 And so you're referring, of course, to the mark of the beast, right? Ah,
 
 [00:31:17] Caller 3:  
-And it's just funny how the VeriChip name is sounds a lot like the emperor that they were thinking about was the beast back then, and you know, like a hundred years.
+And it's just funny how the VeriChip name is sounds a lot like the emperor that they were thinking about was the beast back then, and you know, like 100 years.
 
 [00:31:29] Art Bell:  
 Well, let's try this out on you, sir. They say that eventually we shall all have to take the mark and perhaps have a chip in our implanted in ourselves to buy and sell things.
@@ -355,7 +355,7 @@ You don't have to.
 I have answered this question before on your show, and I always get into trouble. But I'll do it again.
 
 [00:43:33] Art Bell:  
-Sure,
+Sure.
 
 [00:43:34] Tess Gerritsen:  
 Which is I'm I consider myself an agnostic, simply because I feel that I like to see evidence of things, and faith is one of those things that requires no evidence. That's sort of like the definition of faith.
@@ -388,7 +388,7 @@ Well, the worst stories I've heard have to do with kind of crooked anesthesiolog
 Right?
 
 [00:45:41] Tess Gerritsen:  
-So that when the surgeon opens you up, you want your muscles. You can, you know, they don't want them too tight. And these patients would wake up and they'd be paralyzed, and there was no way they could say or do anything to tell anybody they were in pain. So they would lie on that table and endure surgical procedures, you know, cutting everything else you can imagine, and would feel the whole thing. That, to me, is is probably the most nightmarish thing I can imagine.
+So that when the surgeon opens you up, you want your muscles. You can, you know, they don't want them too tight. And these patients would wake up and they'd be paralyzed, and there was no way they could say or do anything to tell anybody they were in pain. So they would lie on that table and endure surgical procedures, you know, cutting everything else you can imagine, and would feel the whole thing. That, to me, is probably the most nightmarish thing I can imagine.
 
 [00:46:10] Art Bell:  
 I, you know, I would like to say that I cannot imagine it, except I went through it. I didn't.
@@ -397,7 +397,7 @@ I, you know, I would like to say that I cannot imagine it, except I went through
 I didn't know that.
 
 [00:46:17] Art Bell:  
-Yeah, I didn't wake up during a surgery, but all when I was in the air force, I had a little thing in my left shoulder that wasn't so little, kind of a big bump. You know, it was a possible tumor, and took me in and said, "You know, we'll just open this up and pop it right out. We'll do it with Xylocaine, and you won't feel a thing. It'd be easy." Well, I was four hours on the operating table. It went deep into my chest, and they started the Xylocaine. And they told me that they couldn't put me under general because they were already deep into my chest, and they were giving me all the Xylocaine they could. I bet I had thirty somethings or others. And they said they couldn't put me under general, much as they would have liked to. And believe me, doctor, I felt every snip, clip, and cut.
+Yeah, I didn't wake up during a surgery, but all when I was in the Air Force, I had a little thing in my left shoulder that wasn't so little, kind of a big bump. You know, it was a possible tumor, and took me in and said, "You know, we'll just open this up and pop it right out. We'll do it with Xylocaine, and you won't feel a thing. It'd be easy." Well, I was four hours on the operating table. It went deep into my chest, and they started the Xylocaine. And they told me that they couldn't put me under general because they were already deep into my chest, and they were giving me all the Xylocaine they could. I bet I had thirty somethings or others. And they said they couldn't put me under general, much as they would have liked to. And believe me, doctor, I felt every snip, clip, and cut.
 
 [00:47:00] Tess Gerritsen:  
 Oh, that is a nightmare.
@@ -421,7 +421,7 @@ Me too.
 I would think that when you start getting in deep in there, you're causing so much stress to a patient. You really want to put them out.
 
 [00:48:15] Art Bell:  
-I agree with you. Anyway, that's what they told me. I thought at the time, you know, that sounds well. It got to be true, you know, the doctor. You believe doctors, and
+I agree with you. Anyway, that's what they told me. I thought at the time, you know, that sounds well. It got to be true, you know, the doctor. You believe doctors, and -
 
 [00:48:24] Tess Gerritsen:  
 Well, you know, the other question you have to ask is: Did was there an anesthesiologist in the room, or did they not want to call one in?
@@ -454,7 +454,7 @@ You'd be paralyzed, and then there is even a case of a an anesthesiologist who t
 This is going to be like a special place in hell for people like that. I mean, if you believe in such thing.
 
 [00:49:44] Tess Gerritsen:  
-Yeah, and he-I think he was just a drug addict.
+Yeah, and he - I think he was just a drug addict.
 
 [00:49:46] Art Bell:  
 There's really no end of material for you for writing books, is there in this field?
@@ -481,16 +481,22 @@ You want more of that material? I've got the audience for it.
 Well, you know what? I would love to put out a you know just tell your audience if they have any personal weird crime stories. Let me know because I collect these things. And by the way, while I'm on the radio with you, I just want to say hi to the Coast Riders. Say hello, and especially particularly to Tim, who has been corresponding with me. You have a lot of fans out there.
 
 [00:51:14] Art Bell:  
-We do indeed. In with police, there is the great blue wall. You know, if something internally goes wrong, there's the great blue wall. With physicians, there's a similar wall. It's probably white, I suppose, huh?
+We do indeed. In - with police, there is the great blue wall. You know, if something internally goes wrong, there's the great blue wall. With physicians, there's a similar wall. It's probably white, I suppose, huh?
 
 [00:51:31] Tess Gerritsen:  
 You mean we protecting ourselves?
 
 [00:51:33] Art Bell:  
-Yes. In other words, I just have always wondered how many people die, you know, due to the stupid mistake of some doctor or some surgeon, and it, you know, it gets covered up. You bet.
+Yes. In other words, I just have always wondered how many people die, you know, due to the stupid mistake of some doctor or some surgeon, and it, you know -
+
+[00:51:46] Tess Gerritsen:  
+It gets covered up.
+
+[00:51:46] Art Bell:  
+It gets covered up. You bet.
 
 [00:51:49] Tess Gerritsen:  
-Well, I think it probably. I hesitate to give you details because this is somebody I know. He's an anesthesiologist who works in Texas.
+Well, I think it probably - I hesitate to give you details because this is somebody I know. He's an anesthesiologist who works in Texas.
 
 [00:51:59] Art Bell:  
 Yes.
@@ -511,25 +517,25 @@ Yes.
 But I think that they are all concerned about getting sued for a lot. You know, they're hurting his reputation if they were to say anything.
 
 [00:52:29] Art Bell:  
-And probably blackballed themselves, and blackballed
+And probably blackballed themselves.
 
 [00:52:32] Tess Gerritsen:  
-Themselves, and this man who told me this story, he's just you know he just does the anesthesia, he does not want to get in trouble with the hospital.
+And blackballed themselves, and this man who told me this story, he's just you know he just does the anesthesia, he does not want to get in trouble with the hospital.
 
 [00:52:39] Art Bell:  
 Well, Tess, in the when you go into the military, you go through basic training, which basically strips away your personality and makes you subservient and makes you obey orders. And I think that as a doctor, when you go through medical school and then you're an intern, it's kind of the same psychological thing, isn't it?
 
 [00:53:02] Tess Gerritsen:  
-It is, and well, there's another thing going on too. I think a lot of doctors feel that that that there but for the grace of God go I. Everybody makes mistakes. They all realize that, and maybe if they see a colleague make a mistake once, they're not going to say anything. But you know what? If I think that most doctors-I think that that-that was the exception that about I was talking about that hospital in Texas. Most doctors, if they see somebody who isn't competent, who is doing bad things, who's losing patients, they are going to say something quietly to the hospital, and the hospital is going to, you know,
+It is, and well, there's another thing going on too. I think a lot of doctors feel that there but for the grace of God go I. Everybody makes mistakes. They all realize that, and maybe if they see a colleague make a mistake once, they're not going to say anything. But you know what? If I think that most doctors - I think that that - that was the exception that about I was talking about that hospital in Texas. Most doctors, if they see somebody who isn't competent, who is doing bad things, who's losing patients, they are going to say something quietly to the hospital, and the hospital is going to, you know,
 
 [00:53:37] Art Bell:  
-Quietly
+Quietly -
 
 [00:53:38] Tess Gerritsen:  
 Quietly withdraw their privileges.
 
 [00:53:40] Art Bell:  
-Yeah, yeah, but that that that could take some time and some number of mistakes, right? And
+Yeah, yeah, but that could take some time and some number of mistakes, right? And -
 
 [00:53:48] Tess Gerritsen:  
 It could, it could. But that's you know, that's really where medical licensing boards come into play.
@@ -634,7 +640,7 @@ Oh, they all know about it. I mean, we always tell them. We yeah, we had a hard 
 Okay, I always wondered.
 
 [00:59:58] Tess Gerritsen:  
-And the other case in which you may not know it is is drowning in cold water. I don't know if you're aware of it.
+And the other case in which you may not know it is, is drowning in cold water. I don't know if you're aware of it.
 
 [01:00:05] Art Bell:  
 I am. The lowering of the body temperature, I guess.
@@ -682,7 +688,7 @@ Well, you know, let me. You bring that up, and this is one of this is a nightmar
 Yes.
 
 [01:03:37] Tess Gerritsen:  
-And I think that that of course is one of the scariest ideas is that maybe the brain there's still something left in the brain when they put you in the into the crematorium, but I personally don't think that once you have gone without oxygen for that long, that there's much left. I don't think you're going to think you're going to be aware of.
+And I think that that of course is one of the scariest ideas is that maybe the brain there's still something left in the brain when they put you in the into the crematorium, but I personally don't think that once you have gone without oxygen for that long, that there's much left. I don't think you're going to be aware of.
 
 [01:03:55] Art Bell:  
 Okay, but what about right after you've expired? I mean, let's say you have a heart attack and your heart stops, or whatever other manner of death, but your head is okay and your brain is still there. My question is, how quickly would all functions that are associated with any kind of consciousness? How quickly would they cease? Immediately? Two minutes? Thirty seconds?
@@ -700,7 +706,7 @@ So maybe there's some brain function, but you would not be conscious.
 Well, perhaps in that manner of death, but they're not all the same. I mean, there are many, many ways to die. Yes.
 
 [01:04:51] Tess Gerritsen:  
-There are. There are. I mean, I know what you're you are afraid of. Everything that we're all terrified of,
+There are. There are. I mean, I know what you're - you are afraid of everything that we're all terrified of.
 
 [01:04:59] Art Bell:  
 Of course.
@@ -718,7 +724,7 @@ There is a theory that it's all related to lack of oxygen-that it's a hypoxic br
 Don't those stories cause you to doubt a little? I mean, how could they not? They're so common. I also interview all these folks who study this at the top of their game, and they swear. How could any rational person listen to story after story after story and not at least have some doubt about what may be over there on the other side or not?
 
 [01:06:39] Tess Gerritsen:  
-Again, that's why I consider myself an agnostic. I do not say that it's not possible-you know-that it's impossible. I think that it's near-death experience research is fascinating, but nobody has. It's one of those things you can't. You don't really have any way of proving it, do you? Until you cross over.
+Again, that's why I consider myself an agnostic. I do not say that it's not possible - you know-that it's impossible. I think that it's near-death experience research is fascinating, but nobody has. It's one of those things you can't. You don't really have any way of proving it, do you? Until you cross over.
 
 [01:06:57] Art Bell:  
 No, you don't. But you know, a person of science does have to take into account all of these unaccountably similar stories and make something out of it.
@@ -754,7 +760,7 @@ There are, and I would love to see a ghost. I have been looking for a ghost all 
 All right. We have been fascinated with the possibility of death not being the final toll for a long time. Actually, in reviving the dead, that was Frankenstein, and
 
 [01:08:51] Tess Gerritsen:  
-Yes,
+Yes.
 
 [01:08:53] Art Bell:  
 The. Do you believe, Doctor, that it will ever be possible to revive the dead?
@@ -769,7 +775,7 @@ Again, I've interviewed people who are paying substantial amounts of money to ha
 I wouldn't say they're crazy. I would say that they have a great deal of faith in technology, but knowing the practical aspects of keeping a body frozen for that long, and in terms of how many companies go out of business? I think they're probably wasting their money. I mean, just think about how here you have a giant freezer with 500 heads waiting to be awakened at some later century.
 
 [01:09:58] Art Bell:  
-Yes,
+Yes.
 
 [01:09:59] Tess Gerritsen:  
 And you go out of business, you go bankrupt.
@@ -835,13 +841,13 @@ Well, I imagine that a lot of attempts to revive the dead through centuries and 
 I don't know that. I think you know what, Art? I think they would be publicized because there's a lot of money to be made.
 
 [01:12:42] Art Bell:  
-Well, only if it's successful. I said attempts. I didn't say anybody.
+Well, only if it's successful. I said attempts. I didn't say anybody -
 
 [01:12:46] Tess Gerritsen:  
 Oh, okay, all right, attempts. Yeah, if they're successful, they believe me. There would be a lot of publicity and a lot of people willing to pay millions of dollars.
 
 [01:12:55] Art Bell:  
-Yes, yes. But my question is this: Are there and have there been through the centuries? Do you believe quiet attempts to revive the? Let's call them the long dead.
+Yes, yes. But my question is this: Are there and have there been through the centuries? Do you believe quiet attempts to revive the - let's call them the long dead?
 
 [01:13:10] Tess Gerritsen:  
 No, I think once, unless you're going to count Jesus and Lazarus, but I just don't think that anybody really has felt that it was possible. I now, the recently dead, they have done. I mean that this is like really the whole basis for resuscitation, where we come up with the science of resuscitation. You know, way back in the 1500s, really midwives were already using mouth to mouth on newborns. Mouth to mouth resuscitation goes back quite a ways, probably you know even before the 1500s. And I think what everybody got interested in was in the 1700s when galvanism came into play. This was a something started off by Luigi Galvani, who found out that you could apply electrical currents to a frog's leg and make it twitch and look like it was alive. And so people thought, oh well, if you can make a frog's leg come back with electricity, maybe you can make the whole body come back. They didn't understand brain death at that.
@@ -862,22 +868,22 @@ They sure do, and that's what got everybody very excited because, and you know, 
 Chitchat, cheating death-that's what we're talking about, and when death really isn't death. And doctor, welcome back. As a doctor, you explained already earlier that younger you actually participated with your mom in some trances, yes. And so, as a doctor, then with that background, you must have had an eye out for the paranormal. Did you ever have an experience yourself that you would put in that category, or that you can't explain rationally?
 
 [01:15:37] Tess Gerritsen:  
-Oh, you know, in medicine, you see strange things, and you you're always dealing with people who are dying, have died, are about to die, and I worked in a hospital in Hawaii. You know, Hawaii is kind of it's a very spiritual place. People seem
+Oh, you know, in medicine, you see strange things, and you're always dealing with people who are dying, have died, are about to die, and I worked in a hospital in Hawaii. You know, Hawaii is kind of - it's a very spiritual place. People seem -
 
 [01:15:54] Art Bell:  
-Oh yes
+Oh yes.
 
 [01:15:55] Tess Gerritsen:  
 In tune with the afterlife,
 
 [01:15:57] Art Bell:  
-No doubt
+No doubt.
 
 [01:15:58] Tess Gerritsen:  
 Ghosts and things because just there are just a lot of people there who believe in this stuff. I worked in a hospital that had it was a Catholic hospital, and one of the nurses there was also a nun, and it was very creepy. Every so often, she would walk into somebody's room and bless them and walk out.
 
 [01:16:17] Art Bell:  
-Yes,
+Yes.
 
 [01:16:17] Tess Gerritsen:  
 And I asked somebody, "Well, how come she did it with that patient?" They said, "When she gives that blessing, she knows they're going to die." This woman, this nurse, knew, and she. I'm not talking she was an angel of death. It's just that she had this ability to know somebody was going to come in and was not going to make it, and she would make sure they got their blessing ahead of time. Now, part of it is that yeah, you see somebody and you think yeah, they're pretty sick. Of course, they're going to die. But she did it a couple times to people who were perfectly healthy. She just had this sense. I asked her once, and she said, "I can smell it. I can smell when somebody's going to die."
@@ -892,13 +898,13 @@ And she couldn't explain. She just says they smell like death. I there was a roo
 Yes.
 
 [01:17:10] Tess Gerritsen:  
-And the reason was the room was haunted, according to the nurses. Again and again, they would have patients who were in that room who would wake up, would call, you know, ring the call button, and say, "Who is that person standing over my bed?" And the person that they would see would be a man in a hospital gown. That was a ghost. And I never saw the ghost. I kept going in there looking for the ghost, never saw it. But it was still
+And the reason was the room was haunted, according to the nurses. Again and again, they would have patients who were in that room who would wake up, would call, you know, ring the call button, and say, "Who is that person standing over my bed?" And the person that they would see would be a man in a hospital gown. That was a ghost. And I never saw the ghost. I kept going in there looking for the ghost, never saw it. But it was still -
 
 [01:17:35] Art Bell:  
 When you have experiences like that, with the one you just described with the nurse, how can you not, how can you not, be spiritual to some degree? In other words, have enough doubts that you're not just an agnostic, but kind of a spiritual person. It almost sounds as though you are, in some ways. I mean, you tell these stories, and it has to have affected you.
 
 [01:17:58] Tess Gerritsen:  
-I'm curious. I and then I'm agnostic about spirit about ghost stories as well. Is you know I'm waiting to see one myself. I'm open minded enough to know that you know there are things out there we can't we cannot explain, and that that the idea of the haunted room in which patients again and again it seem to have experienced the same thing.
+I'm curious. I and then I'm agnostic about spirit - about ghost stories as well. Is you know I'm waiting to see one myself. I'm open-minded enough to know that you know there are things out there we can't - we cannot explain, and that the idea of the haunted room in which patients again and again seem to have experienced the same thing.
 
 [01:18:20] Art Bell:  
 Yeah.
@@ -910,13 +916,13 @@ Then the other you know on the other hand, what if they're getting checked in an
 Yeah, suggestion. I'm sure. But yeah, you wouldn't think that a nurse or anybody else in the hospital would admit to any patient they're going into a haunted room.
 
 [01:18:37] Tess Gerritsen:  
-You would think not, but you never know. I mean, there may be a volunteer comes in, and it's just hard to know why this particular thing happens. It may be that a lot of patients wake up with hallucinations of seeing something in the room because they're in an unfamiliar room, and it just the nurses just happen to remember that that it was this particular room that happened more than once, and it became legend, and it became you know embellished over the years.
+You would think not, but you never know. I mean, there may be a volunteer who comes in, and it's just hard to know why this particular thing happens. It may be that a lot of patients wake up with hallucinations of seeing something in the room because they're in an unfamiliar room, and it just the nurses just happen to remember that it was this particular room that happened more than once, and it became legend, and it became you know embellished over the years.
 
 [01:19:00] Art Bell:  
 All right, maybe, but going back again to your first story and that sister,
 
 [01:19:05] Tess Gerritsen:  
-Yes,
+Yes.
 
 [01:19:06] Art Bell:  
 That has to affect you.
@@ -979,7 +985,7 @@ That's right.
 Yeah, that that something. Well, whether it was he was having a stroke or there was a noise in the audience or something that made the tiger concerned about the trainer.
 
 [01:23:08] Art Bell:  
-Well, they did say that, and I would think that could be perhaps backed up medically, or maybe not. You know, with all that happened, perhaps not, but
+Well, they did say that, and I would think that could be perhaps backed up medically, or maybe not. You know, with all that happened, perhaps not, but -
 
 [01:23:16] Tess Gerritsen:  
 Well, the one thing is that that tiger could have killed him and didn't. I mean, it could have really ripped him apart. And what it did was it grabbed him and pulled him off the stage as if it was trying to take it to a safe place.
@@ -1009,16 +1015,16 @@ Puerperal? Is that what it is? Puerperal.
 Puer- puerperal fever. It's childbirth fever. But what is fascinating about the reason I bring this up is I wanted to write a book about this subject for a long time.
 
 [01:24:04] Art Bell:  
-Child childhood fever,
+Child - childhood fever?
 
 [01:24:05] Tess Gerritsen:  
-Childbirth fever,
+Childbirth fever.
 
 [01:24:07] Art Bell:  
-Birth fever,
+Birth fever.
 
 [01:24:07] Tess Gerritsen:  
-Childbirth fever. It's really what Mary Shelley's who wrote Frankenstein, what her own mother died of, and the reason I bring it up is it is such a horror story. It is, you know, we can't imagine what medicine was like in the 1800s.
+Childbed fever. It's really what Mary Shelley, who wrote Frankenstein, what her own mother died of, and the reason I bring it up is it is such a horror story. It is, you know, we can't imagine what medicine was like in the 1800s.
 
 [01:24:23] Art Bell:  
 All right, I'm not fully understanding what it is, so begin there.
@@ -1042,7 +1048,7 @@ But it brings up it brings to mind what the medical conditions were in those per
 I see.
 
 [01:25:41] Tess Gerritsen:  
-And go, and they would. They were. They were. You know, really sort of like death agents. And ten to twenty percent of women were dying after coming into hospitals. But it's the conditions of the hospitals that reawaken this sense of oh my god, we've gotten a long way. They would. They would put women in hospital beds with the sheets that had not been changed since the previous people had died. So you'd be lying in a bed that's soaked with blood, dried blood, or you know all the secretions of childbirth. They would put four patients to a bed. They would die so quickly. They didn't have enough coffins. They were throwing several people into coffins at a time. There was a description in Hungary of a hospital where the women the women's lying in area was in a ward, and on one end they could look out the window and see the cemetery, and on the other end of the ward they saw the dissecting room where all the autopsies were being done.
+And go, and they would. They were. They were. You know, really sort of like death agents. And ten to twenty percent of women were dying after coming into hospitals. But it's the conditions of the hospitals that reawaken this sense of oh my god, we've gotten a long way. They would. They would put women in hospital beds with the sheets that had not been changed since the previous people had died. So you'd be lying in a bed that's soaked with blood, dried blood, or you know all the secretions of childbirth. They would put four patients to a bed. They would die so quickly. They didn't have enough coffins. They were throwing several people into coffins at a time. There was a description in Hungary of a hospital where the women's lying-in area was in a ward, and on one end they could look out the window and see the cemetery, and on the other end of the ward they saw the dissecting room where all the autopsies were being done.
 
 [01:26:37] Art Bell:  
 Great atmosphere.
@@ -1153,7 +1159,7 @@ And they somehow merge.
 They exchange genetic material.
 
 [01:33:00] Art Bell:  
-Yes,
+Yes.
 
 [01:33:01] Tess Gerritsen:  
 And that what it does is it changes the bird flu into something that's more easily transmissible between people,
@@ -1177,16 +1183,16 @@ And come home.
 And come home, and we are expecting you know our nuclear family at least to be together. We are, we have a certain amount of food put aside. We have wood to burn in case it's cold, and you know you have to accept the possibility that there will be no public services like water, for instance. I mean, where's your water going to come from? Where's your power going to come from if those things shut down? If people don't show up for work,
 
 [01:35:09] Art Bell:  
-We think very much like.
+We think very much alike.
 
 [01:35:11] Tess Gerritsen:  
-Yeah, and luckily we have we do have a cottage that is on a lake, so that we can always get water. We can always keep ourselves warm. The question is: Are you going to have enough food to go for the three months it'll take to-
+Yeah, and luckily we have we do have a cottage that is on a lake, so that we can always get water. We can always keep ourselves warm. The question is: Are you going to have enough food to go for the three months it'll take to -
 
 [01:35:25] Art Bell:  
-All right, that was going to be my next question. You're estimating three months. That that could be a little optimistic. It could be
+All right, that was going to be my next question. You're estimating three months. That could be a little optimistic, couldn't it?
 
 [01:35:33] Tess Gerritsen:  
-A little optimistic. It could go. And you know the as you said in 1918, the bird flu had several surges. There was one surge where people died, and then it seemed to go away, and then it came back again and killed even more people. So you may think that it's over with, but it actually is just sort of like taking a little breath, and it comes right back.
+It could be a little optimistic. It could go. And you know the as you said in 1918, the bird flu had several surges. There was one surge where people died, and then it seemed to go away, and then it came back again and killed even more people. So you may think that it's over with, but it actually is just sort of like taking a little breath, and it comes right back.
 
 [01:35:52] Art Bell:  
 Right.
@@ -1249,7 +1255,7 @@ All right. Here's another one for you. This is so frightening. The prospect of t
 No, no, never.
 
 [01:40:32] Art Bell:  
-No, no, never.
+No, no, never, huh?
 
 [01:40:33] Tess Gerritsen:  
 I don't think they would do that.
@@ -1300,7 +1306,7 @@ I don't. I think that's a minimum. I think that's what you sort of should have e
 And if you have all of those things, doctor, you also probably should have a gun.
 
 [01:42:33] Tess Gerritsen:  
-Well, okay, that's a personal choice. That's a personal.
+Well, okay, that's a personal choice. That's a personal -
 
 [01:42:35] Art Bell:  
 It's a personal choice, but for the kind of woman who writes the kind of books you do, if that didn't occur to you, I would be very shocked indeed.
@@ -1312,7 +1318,7 @@ Well, I'm not going to talk about guns.
 All right, that's fine.
 
 [01:42:49] Tess Gerritsen:  
-I'm not going to even.
+I'm not going to even -
 
 [01:42:50] Art Bell:  
 That also answers it just fine. Thank you.
@@ -1336,7 +1342,7 @@ Yeah.
 Ah, yes. Huh. And he believed deeply, completely, absolutely in the presence of real evil, and I mean the real McCoy evil.
 
 [01:43:30] Tess Gerritsen:  
-Yes,
+Yes.
 
 [01:43:31] Art Bell:  
 And he suggests that it is far more widespread than you can possibly believe. That many people walking down the street that you meet every single day and go by you on the street have made silent deals with the devil. He called it perfect possession.
@@ -1360,7 +1366,7 @@ Satan.
 That one.
 
 [01:44:12] Tess Gerritsen:  
-Whether or not you know what- Who is Satan? What has been our impression of Satan over the centuries? Who is he, and whether or not this is what the explanation is for evil? I and I don't believe in. As I said, I'm an agnostic on all issues, particularly this,
+Whether or not you know what - Who is Satan? What has been our impression of Satan over the centuries? Who is he, and whether or not this is what the explanation is for evil? I and I don't believe in. As I said, I'm an agnostic on all issues, particularly this,
 
 [01:44:31] Art Bell:  
 Including Satan,
@@ -1405,7 +1411,7 @@ Yeah, but you had to imagine that as a possibility.
 Yes, who think about these things, who enjoy these things, who maybe love to fantasize about these, but never actually act on their impulses. So luckily, most human beings are able to you know put a clamp down on the inappropriate things they know they could do. What is scary though is when you get into a situation such as after the bird flu, or when civilization breaks down, or when there are no police forces, and then these crazy people these were not necessarily crazy people, but evil people. Feel free to do what they want to do.
 
 [01:48:03] Art Bell:  
-Yes,
+Yes.
 
 [01:48:04] Tess Gerritsen:  
 And that's why I, you know, you talk about guns. I can understand the logic of having one. Yes.
@@ -1459,7 +1465,7 @@ Oh my God!
 This was-it was just the most feral kind of creatures you could imagine. And what ended up happening was they set upon one couple, and there were other people who were traveling the road and were able to fight them off. And they, the authorities sent soldiers out. They realized we have a real problem here. You know, there were people disappearing constantly in this part of Scotland.
 
 [01:51:36] Art Bell:  
-Yes,
+Yes.
 
 [01:51:37] Tess Gerritsen:  
 And they located the cave. They went into the cave and they found thousands of human body parts.
@@ -1471,7 +1477,7 @@ Thousands.
 Yes, just I mean things that have been eaten, bones, leftover remains, and they found these people, and they dragged out the whole family, and they were all executed pretty quickly. I think it was clear to them that they were dealing with a family of monsters. But you know, that was the 1500s. But then you get America. That's America has them all right.
 
 [01:52:14] Art Bell:  
-So, Dr. Gerritsen's books are, you know, they're not just great; they're incredible. They're absolutely. I mean, Gravity for me was in the top five books, and near the top of that list, indeed, I mean, just a fantastic book, and I recommend everybody go get that. That's me. My wife has read your mysteries some of them twice, so we love your work. Are where are you going? Are you going to are you going to stick with mystery now? Are you going down that road for a little while? Will you eventually come back? Will you ever do anything on the paranormal?
+So, Dr. Gerritsen's books are, you know, they're not just great; they're incredible. They're absolutely. I mean, Gravity for me was in the top five books, and near the top of that list, indeed, I mean, just a fantastic book, and I recommend everybody go get that. That's me. My wife has read your mysteries some of them twice, so we love your work. Are where are you going? Are you going to stick with mystery now? Are you going down that road for a little while? Will you eventually come back? Will you ever do anything on the paranormal?
 
 [01:52:54] Tess Gerritsen:  
 I am fascinated by the paranormal. You probably know that since I grew up with it, and I'm continuing with my crime thriller series. It's you know, it stars two women who have whose lives have changed since I wrote the first book about them, The Surgeon. But this recent book that I'm writing, it is a crime thriller. It involves the same two characters: a forensic pathologist and a detective.
@@ -1486,7 +1492,7 @@ But they are tracking down whether or not, as I said, Satan really exists, and i
 It works on me too. So that's the road you're going down for a while.
 
 [01:53:47] Tess Gerritsen:  
-Yes, I'm going to continue. You know, I have to tell you, Art. Even though Gravity was probably my favorite book of all, it sold the fewest copies. I and I've learned that lesson, you know, in publishing. That if you write a book that is very technical, very scientific, it's kind of difficult for a lot of the general public to understand. And I have a lot of, especially female readers, who told me that there was too much there was too much technical stuff in there.
+Yes, I'm going to continue. You know, I have to tell you, Art. Even though Gravity was probably my favorite book of all, it sold the fewest copies. I and I've learned that lesson, you know, in publishing. That if you write a book that is very technical, very scientific, it's kind of difficult for a lot of the general public to understand. And I have a lot of, especially female readers, who told me that there was too much technical stuff in there.
 
 [01:54:19] Art Bell:  
 That depresses me.
@@ -1498,7 +1504,7 @@ Doesn't that depress you? Because I am such a fan of the space program, and ther
 That that depresses me too.
 
 [01:54:30] Tess Gerritsen:  
-Yeah,
+Yeah.
 
 [01:54:31] Art Bell:  
 Yeah, it really does. Because I want more of that, and you're telling me it doesn't sell. On if it doesn't sell, it's dead.
@@ -1522,7 +1528,7 @@ We, you know, America. Well, we're a big country, and we have a long we have a c
 No, I have not heard of them.
 
 [01:55:41] Tess Gerritsen:  
-Oh well, apparently, if you-I've never been to Kansas. I hope to go one of these days. But if you go down one of these highways, there is actually a Kansas historical marker on the highway showing where the Bloody Benders lived. It was on the prairie. They had a sort of a ramshackle inn.
+Oh well, apparently, if you - I've never been to Kansas. I hope to go one of these days. But if you go down one of these highways, there is actually a Kansas historical marker on the highway showing where the Bloody Benders lived. It was on the prairie. They had a sort of a ramshackle inn.
 
 [01:55:57] Art Bell:  
 Yes.
@@ -1573,7 +1579,7 @@ Which are you inclined to believe?
 I'm inclined to believe they got away. It sounds like you know they knew what they were doing, but they were never seen again.
 
 [01:57:58] Art Bell:  
-So you know all of this suggests, doctor, that this that that this evil is hereditary.
+So you know all of this suggests, doctor, that this evil is hereditary.
 
 [01:58:07] Tess Gerritsen:  
 Well, this was a family. You know, you don't know if you were to raise a child, if you were raise a child saying that this is a normal way to live your life to kill other people, maybe they would grow up feeling that.
@@ -1600,10 +1606,10 @@ What would you do?
 And there becomes a test for it, which inevitably there would, because once we've already unraveled the genome, and now we're looking at these smaller pieces, parts, right within the genome, and eventually, perhaps, we'll discover it is a genetic thing. And then what?
 
 [01:59:05] Tess Gerritsen:  
-That's a good question. What does society do with it? You know, do you punish somebody before they've done anything wrong? Do you change? You know, take away their civil liberties.
+That's a good question. What does society do with it? You know, do you punish somebody before they've done anything wrong? Do you change? You know, take away their civil liberties?
 
 [01:59:16] Art Bell:  
-Even if you're sure they're going to do evil, even if, but even if you, if what, if we become sure,
+Even if you're sure they're going to do evil, even if, but even if you, if - what if we become sure?
 
 [01:59:25] Tess Gerritsen:  
 You don't know until they actually do it. What you know, all you would know is that they have the genetic tendency towards violence. Now that can be controlled by other means. You can make sure that they are perfectly, they're completely supervised. That they are told what their the consequences are. These people that we're talking about are we're not talking about stupid people. We're not talking about mentally ill people. We're talking about people who have the capacity to control themselves when they need to. And that that was what I was talking about. That man who came in and enjoyed my serial killer book, he had the desire. He probably had the fantasies, but he was well behaved enough to know that if he did something like that, there would be a consequence. And that is where society comes in. That's why we need our police force. It's why we need, you know, to be orderly. We need to have social controls on people because there is a certain sub segment of human being who enjoys hunting other human beings.
@@ -1612,16 +1618,16 @@ You don't know until they actually do it. What you know, all you would know is t
 How concerned are you that you will encounter the wrong kind of fan, the really wrong kind of fan?
 
 [02:00:31] Tess Gerritsen:  
-I think about it. I mean, you know, Anne Rice used to be concerned about it enough so that well, she had a very very strange fan base. She had, you know, the people who were Satanists and
+I think about it. I mean, you know, Anne Rice used to be concerned about it enough so that well, she had a very very strange fan base. She had, you know, the people who were Satanists and -
 
 [02:00:40] Art Bell:  
-Oh yes, I can only imagine
+Oh yes, I can only imagine.
 
 [02:00:42] Tess Gerritsen:  
 That group. You know, I know, I think everybody who is a public figure has to be concerned about it. I know Patricia Cornwell travels with bodyguards, and she packs. So it's something, and particularly when you get the kind of stories that I sort of dig up out of forensics. I was told recently that there's a particular prison somewhere where they house people who are getting ready to go out under the witness protection program.
 
 [02:01:12] Art Bell:  
-Yes,
+Yes.
 
 [02:01:13] Tess Gerritsen:  
 They're just sitting there waiting for their identities to be remade, and so they just sit in this area of the prison. And I've been told that they're that I'm their favorite author.
@@ -1636,7 +1642,7 @@ So I'm just waiting to be contacted by one of them. So you know, you write about
 Well, I hate to say this, but I watch, for example, Law and Order on TV, and they've done a number of episodes about exactly the kind of author that you are, meeting her end in the most disagreeable way she ever wrote about. Somehow this interest, this association, even though you don't know what's happening, is made, and they feel they know you. And boy, what a scary life to lead! I mean, you've got to wonder every time you open up some email.
 
 [02:02:35] Tess Gerritsen:  
-Yes, you do, and I and Stephen King also has to struggle with the same thing. He has even weirder people because you know he deals with sort of supernatural and horror stuff, and that that kind of stuff actually seems to attract people who are mentally ill. I think people who read crime thrillers are not necessarily crazy, but they have strange interests, and I do welcome people letting me know about their own personal crime stories that they have to tell me and I and I've collected a number when I go on book tour, people who say, "Let me tell you about the serial killer in my family," for instance.
+Yes, you do, and I - and Stephen King also has to struggle with the same thing. He has even weirder people because you know he deals with sort of supernatural and horror stuff, and that that kind of stuff actually seems to attract people who are mentally ill. I think people who read crime thrillers are not necessarily crazy, but they have strange interests, and I do welcome people letting me know about their own personal crime stories that they have to tell me and I've collected a number when I go on book tour, people who say, "Let me tell you about the serial killer in my family," for instance.
 
 [02:03:15] Art Bell:  
 Let's take a few phone calls. A lot of people want to talk to you and I can see why you're a fascinating lady. First-time caller line, you're on the air with Tess Gerritsen. Hi.
@@ -1660,7 +1666,7 @@ And I'm a retired physics teacher and also a radio ham operator. I understand yo
 Yes.
 
 [02:03:47] Caller 7 (Chuck):  
-The thing I wanted to bring up was your doctor friend there wasn't quite sure about a creator, and some time ago I got thinking about Einstein's law, which says that a small amount of mass times the speed of light squared is a tremendous amount of energy, and of course sixty years ago, as you know, we took a small amount of energy or mass, whether converted it to energy and destroyed two cities in Japan. So when you realize that light is a big part of this equation, and your radio, which we're not talking on, in your ham radio and my ham radio is made up of three fields, which you probably know, they are the electric field, the magnetic field, and a gravitational field.
+The thing I wanted to bring up was your doctor friend there wasn't quite sure about a creator, and some time ago I got thinking about Einstein's law, which says that a small amount of mass times the speed of light squared is a tremendous amount of energy, and of course 60 years ago, as you know, we took a small amount of energy or mass, whether converted it to energy and destroyed two cities in Japan. So when you realize that light is a big part of this equation, and your radio, which we're not talking on, in your ham radio and my ham radio is made up of three fields, which you probably know, they are the electric field, the magnetic field, and a gravitational field.
 
 [02:04:29] Art Bell:  
 Yes, and now your point being because we don't have a lot of time.
@@ -1687,7 +1693,7 @@ Okay.
 Now there's six places in physics that shows that this is true. First of all, it says that light is energy over mass.
 
 [02:04:59] Art Bell:  
-We don't have time for all six, or you're going to have to crush the point in here.
+We don't have time for all six, sir. You're going to have to crush the point in here.
 
 [02:05:03] Caller 7 (Chuck):  
 Okay. Well, anyway, these six points prove that that light was used to make mass. That's a big factor in the mass, but we have to take light and add the strong and the weak nuclear forces to make it atomic mass. In other words, light is not atomic until we add these other two forces. So the issue is: could light, all by itself, pick up these other two forces to become the mass of the universe?
@@ -1714,7 +1720,7 @@ Well, it's possible. I don't. I don't foresee it happening in the near future. C
 Well, there was this unaccountable Big Bang, and truly unaccountable. Well, it seemed like creation.
 
 [02:06:29] Tess Gerritsen:  
-You know, as we wouldn't have thought of that. You know, Einstein wouldn't have thought of his theorem two hundred years before. Who would have thought of that? So every year we make new discoveries. We discovered smaller and smaller particles, and it still doesn't lead us back to the creator. And that's that is something that's just going to have to be taken as a matter of faith. It's that's the definition of faith.
+You know, as we wouldn't have thought of that. You know, Einstein wouldn't have thought of his theorem 200 years before. Who would have thought of that? So every year we make new discoveries. We discovered smaller and smaller particles, and it still doesn't lead us back to the creator. And that's that is something that's just going to have to be taken as a matter of faith. It's that's the definition of faith.
 
 [02:06:50] Art Bell:  
 Until the right discovery is made. I mean, one never knows. Wildcard, no, wildcard line. You're on the air with Doctor Gerritsen. Hi.
@@ -1756,10 +1762,10 @@ All right. Many people want to talk to you, but I do get these computer fast bla
 Oh, that's a tough question. I mean, if I felt that there a crime had been committed, I would certainly tell the authorities. It's one of these things where I'm not their therapist. If I'm a therapist and somebody tells me about a crime, I really can't. I'm not supposed to break confidence unless there's somebody who is in danger.
 
 [02:11:55] Art Bell:  
-You mean confidence, doctor patient? Doctor patient, confidence. It would not apply here.
+You mean confidence, doctor-patient? Doctor-patient confidence. It would not apply here.
 
 [02:12:01] Tess Gerritsen:  
-It would not apply because I'm not their doctor, so I am free to call the police and I and
+It would not apply because I'm not their doctor, so I am free to call the police and I - and -
 
 [02:12:07] Art Bell:  
 And you would?
@@ -1768,7 +1774,7 @@ And you would?
 Above all, I consider myself a good citizen, and I certainly would, you know that's in fact that was one of the first things that that I did when I got my first idea for a medical thriller, which was way back with Harvest. And I had been talking to a cop who had heard rumors in Russia that there were children being kidnapped from the streets and sent to the Middle East as organ donors.
 
 [02:12:30] Art Bell:  
-Yes,
+Yes.
 
 [02:12:31] Tess Gerritsen:  
 And you know that's a terrible thing. That the first thing I thought was not I was going to write a book about it. It was oh my gosh I've got to do something about this. This has got to be known, and so I called the press. I happened to have a friend who, a brother-in-law who was going to Russia to do a story for Newsweek, and immediately said, "This has got to be uncovered." And it turned out that the whole the press was already there, looking into the whole allegation. But that was my that's always my initial feeling is that if I hear something that outrages me, I'm not going to just write a book about it. I'm going to try and do something about it.
@@ -1789,19 +1795,22 @@ This is Steve in Detroit.
 All right.
 
 [02:13:18] Caller 9 (Steve):  
-Okay, here's my situation. Some time ago, I was about twenty years ago. You know, I was a kid back then. I was watching a show on serial killers. They profiled them and said these are the likelihoods of being a serial killer, and they had ten or twelve or fifteen. I fit most of them to a T.
+Okay, here's my situation. Some time ago, I was about 20 years ago. You know, I was a kid back then. I was watching a show on serial killers. They profiled them and said these are the likelihoods of being a serial killer, and they had ten or twelve or fifteen. I fit most of them to a T.
 
 [02:13:38] Art Bell:  
-Oh,
+Oh.
 
 [02:13:39] Caller 9 (Steve):  
 And you know, people even till this day tell me that I seem like a killer,
 
 [02:13:43] Art Bell:  
-A serial killer.
+A serial killer?
 
 [02:13:44] Caller 9 (Steve):  
-Yes, I mean I look like it. I act like it. Hey, what's wrong with this guy? So I guess I'm just wondering, you know. And my brother, he's you know been in and out of jail. My dad's a little crazy. You know, we were abused as children. So I'm just wondering, what is the triggering mechanism that would you know make me snap? Am I going to go crazy someday and just start serial killing? That's a hell of a question.
+Yes, I mean I look like it. I act like it. Hey, what's wrong with this guy? So I guess I'm just wondering, you know. And my brother, he's you know been in and out of jail. My dad's a little crazy. You know, we were abused as children. So I'm just wondering, what is the triggering mechanism that would you know make me snap? Am I going to go crazy someday and just start serial killing?
+
+[02:14:06] Art Bell:  
+That's a hell of a question.
 
 [02:14:07] Tess Gerritsen:  
 You have to remember that you are in control of your own life. That this is not something that's beyond your control, and that you don't have to do anything bad if you don't want to. So clearly, you're concerned about this. I mean, you've come from a family that has had problems, and I'm not sure what you're talking. I mean, which I do torture animals. You set fires. I mean, this is the kind of thing that people have always considered to be dangerous signals.
@@ -1921,22 +1930,22 @@ It's an honor to speak with you.
 Thank you.
 
 [02:24:04] Caller 11:  
-I'm listening to you in Northern California. I listen to you on KEX in Oregon. The
+I'm listening to you in Northern California. I listen to you on KEX in Oregon. The -
 
 [02:24:11] Art Bell:  
 Portland, Oregon. Yes, of course.
 
 [02:24:13] Caller 11:  
-Okay. I wish you get your show back.
+Okay. I wish you'd get your show back.
 
 [02:24:19] Art Bell:  
-Well, I listen, buddy. I had it twenty years. I made this decision because I wanted to spend more time with my family, and I'm extremely happy with the way it's going. Thank you. Go ahead if you have a question.
+Well, I - listen, buddy. I had it 20 years. I made this decision because I wanted to spend more time with my family, and I'm extremely happy with the way it's going. Thank you. Go ahead if you have a question.
 
 [02:24:31] Caller 11:  
 I do, Doctor Gerritsen. In your younger days, when you were studying snakes and lizards, did you kill these creatures?
 
 [02:24:40] Tess Gerritsen:  
-No, I never killed them. I don't. I don't kill.
+No, I never killed them. I don't. I don't kill them.
 
 [02:24:43] Caller 11:  
 I'm so proud of you.
@@ -1963,7 +1972,7 @@ Doesn't it imply that if we had the right genetic combination, or they flip the 
 It certainly does imply that, doesn't it? I mean, that's where genetic research would come in.
 
 [02:25:48] Art Bell:  
-Yes,
+Yes.
 
 [02:25:49] Tess Gerritsen:  
 Regrow limbs.
@@ -1993,10 +2002,10 @@ You don't really doubt it, though, do you? I mean, now.
 No, I don't doubt it.
 
 [02:26:45] Art Bell:  
-You could have your cat or your dog cloned for I don't know fifty grand, whatever the current going price is.
+You could have your cat or your dog cloned for, I don't know, $50,000, whatever the current going price is.
 
 [02:26:51] Tess Gerritsen:  
-And think about how many pets you could have saved with that fifty grand. How many cats you could-
+And think about how many pets you could have saved with that $50,000. How many cats you could -
 
 [02:26:55] Art Bell:  
 Oh, I'm not going to get into that argument. I'm with you. I'm just saying whether we like it or not,
@@ -2029,7 +2038,7 @@ How about China? Do they have laws like that in China?
 I'm not aware of that. Certainly, they're doing a lot of research in Korea. That's that seems to be where a lot of the you know the breakthroughs are happening.
 
 [02:28:53] Art Bell:  
-All right. Hey, you know what? We're out of time. God, it just flies by. Ah, look, your book, your current book, again is
+All right. Hey, you know what? We're out of time. God, it just flies by. Ah, look, your book, your current book, again is?
 
 [02:28:59] Tess Gerritsen:  
 Vanish. And yes, it's about corpses waking up in the morgue.
@@ -2038,7 +2047,7 @@ Vanish. And yes, it's about corpses waking up in the morgue.
 And you should be able to find it in Walmart and that sort of place, right?
 
 [02:29:09] Tess Gerritsen:  
-Any major bookstores and everything. All my titles are still on `Amazon.com`.
+Any major bookstores and everything. All my titles are still on `amazon.com`.
 
 [02:29:13] Art Bell:  
 You are a total pleasure to have on every time we do it. Thank you.
