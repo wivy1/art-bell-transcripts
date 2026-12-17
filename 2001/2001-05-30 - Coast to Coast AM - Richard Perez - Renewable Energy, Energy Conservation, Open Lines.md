@@ -764,7 +764,7 @@ And people were not as aware of the rising cost of electricity, the increasing s
 No, in '87, the only folks who were seriously interested in making their own electricity or in energy efficiency were folks that were living off grid, people who had moved to a piece of property that was beyond the end of the power line, an unaffordable distance from the end of the power line. And these days, that distance is about a quarter of a mile. In those days, the distance was about four miles. The systems were more expensive. Electricity was cheaper, but there were folks who moved out into the back country, and the power company wanted too much money to run the lines in. Our particular place is six miles from the end of the power line.
 
 [00:51:43] Art Bell:  
-So you don't have your so you're off grid.
+So you don't have your... so you're off-grid?
 
 [00:51:46] Richard Perez:  
 Oh yeah, I've been off grid since 1970.
@@ -773,7 +773,7 @@ Oh yeah, I've been off grid since 1970.
 Uh huh. And so, oh, since '70, so obviously, by '87, you were getting pretty good at it, I guess, huh?
 
 [00:51:56] Richard Perez:  
-Well, I'd, by that time, I'd spent ten years as an installing dealer of these systems. I went through and electrified all the off grid people in our neighborhood and beyond. Anywhere I could drive in two or three hours. And so we decided that the, you know, folks didn't know what could be done with this technology. They were still in the back country running what they called the light plant,
+Well, I'd... by that time, I'd spent 10 years as an installing dealer of these systems. I went through and electrified all the off-grid people in our neighborhood and beyond, anywhere I could drive in two or three hours. And so we decided that the, you know, folks didn't know what could be done with this technology. They were still in the back country running what they called the light plant,
 
 [00:52:22] Art Bell:  
 Sure.
@@ -785,7 +785,7 @@ Which was a generator, and you know, it would run for a TV, light bulb, 600-watt
 Sure.
 
 [00:52:39] Richard Perez:  
-And so we went through with these more modern technologies and reduced the cost of operating that generator to less than ten percent of what they were spending.
+And so we went through with these more modern technologies and reduced the cost of operating that generator to less than 10% of what they were spending.
 
 [00:52:49] Art Bell:  
 By doing what?
@@ -821,16 +821,16 @@ And under the scenario of batteries and inverters, you have power whenever you n
 You heard me give a little summary at the beginning of the hour about the weather. I no longer think there's an argument about whether it's changing. People pretty much agree that it is changing. We just argue about why now. So it's getting hotter, it seems, and as it gets hotter, the demands on power are going to be greater. What's going to happen this year, and then look past that to five years from now? I mean, California is having these rolling blackouts. It threatens to be a disastrously hot summer. What do you see happening?
 
 [00:54:30] Richard Perez:  
-I see the lights going out routinely and on in widespread areas. Depending on who you listen to, somewhere between 40 and 200 hours of blackouts in California.
+I see the lights going out routinely in widespread areas. Depending on who you listen to, somewhere between 40 and 200 hours of blackouts in California.
 
 [00:54:41] Art Bell:  
 Wow.
 
 [00:54:42] Richard Perez:  
-And these are going to be affecting anywhere from a quarter of a million people to four million people, depending on which expert you happen to listen to. And the interesting thing about this is that it's really kind of a death spiral, if you will. The increased temperatures cause us to use more electricity, and the number one producer of carbon dioxide, the major greenhouse gas, is guess what? Coal-fired and natural gas-fired power plants. So the more electricity we consume, because the hotter it gets, the worse the problem becomes. So the more electricity we consume, so it's an ugly situation.
+And these are going to be affecting anywhere from a quarter of a million people to four million people, depending on which expert you happen to listen to. And the interesting thing about this is that it's really kind of a death spiral, if you will. The increased temperatures cause us to use more electricity. And the number one producer of carbon dioxide, the major greenhouse gas, is, guess what, coal-fired and natural gas-fired power plants. So the more electricity we consume, because the hotter it gets, the worse the problem becomes. So the more electricity we consume, so it's an ugly situation.
 
 [00:55:25] Art Bell:  
-The problem is that appealing to people on that basis probably doesn't work. They, you know, it's the big picture, and they go, sort of. You know, I mean, my lights are on. I'm okay. But now that the power bills are going through the roof, it's like you've got their attention. So when you were publishing in November of '87, I'm sure it was to the fringe, and now that you're publishing in 2001, I think you probably have everybody's attention. They've looked at their power bill lately, and they've said, "Hey," and you know, there's some people down in Southern California that have businesses that are going to go out of business. I told the story of a guy who had a $20,000 power bill last year. Then it went to 40, 60, 80,000. He thinks it's going to top $100,000 shortly, and he'll be out of business.
+The problem is that appealing to people on that basis probably doesn't work. They, you know, it's the big picture, and they go, sort of. You know, I mean, "My lights are on. I'm okay." But now that the power bills are going through the roof, it's like you've got their attention. So when you were publishing in November of '87, I'm sure it was to the fringe, and now that you're publishing in 2001, I think you probably have everybody's attention. They've looked at their power bill lately, and they've said, "Hey," and you know, there's some people down in Southern California that have businesses that are going to go out of business. I told the story of a guy who had a $20,000 power bill last year. Then it went to $40,000, $60,000, $80,000. He thinks it's going to top $100,000 shortly, and he'll be out of business.
 
 [00:56:14] Richard Perez:  
 Oh yes, it's going to affect the economy. There's no doubt. It already has. I mean, even large companies like Intel was going to build a semiconductor manufacturing plant. You know, make chips in Silicon Valley.
