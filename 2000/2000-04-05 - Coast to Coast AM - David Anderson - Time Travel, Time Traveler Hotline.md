@@ -26,7 +26,7 @@ Yes, my name is Robert, and I am not quite a time traveler. I'm from a little bi
 Well, that's. Okay. Okay. I listen. I think that may be virtually the same thing. You claim to be from another dimension.
 
 [00:07:57] Caller 1 (Robert):  
-Yes, Senator. I.
+Yes, Senator.
 
 [00:07:58] Art Bell:  
 I'm not a senator.
@@ -53,16 +53,16 @@ Well, I'll be damned. Of Arizona.
 Yes, basically.
 
 [00:08:23] Art Bell:  
-Senator Art Bell, Arizona Senator Art. Oh boy, that has a ring to it.
+Senator Art Bell, Arizona Senator Art Bell. Oh boy, that has a ring to it.
 
 [00:08:28] Caller 1 (Robert):  
-Yes, it yes it does. Definitely does. Basically, what happened in my dimension, the South won the Civil War.
+Yes, it does. Definitely does. Basically, what happened in my dimension, the South won the Civil War.
 
 [00:08:37] Art Bell:  
 The South. The South won the Civil War.
 
 [00:08:40] Caller 1 (Robert):  
-Yes, at the first Battle of Bull Run. Basically, that's where the Civil War ended. And I am from in an other dimension, the Confederate States of America.
+Yes, at the first Battle of Bull Run. Basically, that's where the Civil War ended. And I am from in another dimension, the Confederate States of America.
 
 [00:08:49] Art Bell:  
 Wow. Now, were they? If the South won the Civil War, they all states would be Confederate, wouldn't they?
@@ -74,22 +74,22 @@ Well, no. Actually, the original Mason-Dixon line holds. There is the United Sta
 At the Pennsylvania-Maryland border, roughly.
 
 [00:09:08] Caller 1 (Robert):  
-Which well, Pennsylvania -Maryland border, and also up into Canada
+Which, well, Pennsylvania-Maryland border, and also up into Canada
 
 [00:09:13] Art Bell:  
 In the Confederate states.
 
 [00:09:15] Caller 1 (Robert):  
-Yes, shortly after that, basically Lincoln resigned. I was loved watching your Civil War a couple of years ago. You had the PBS special, and it was a big hit in our dimension because it was something that you know it didn't. We never thought that had been possible, but so
+Yes, shortly after that, basically Lincoln resigned. I loved watching your Civil War a couple of years ago. You had the PBS special, and it was a big hit in our dimension because it was something that you know it didn't. We never thought that had been possible, but so-
 
 [00:09:35] Art Bell:  
-So that special appeared in your dimension as well.
+So that special appeared in your dimension as well?
 
 [00:09:39] Caller 1 (Robert):  
 Well, it didn't appear in my dimension. We just basically brought it back. We've been able to.
 
 [00:09:44] Art Bell:  
-What about history between the ending of the Civil War, which you say was different, and now it must be indeed in your dimension entirely different.
+What about history between the ending of the Civil War, which you say was different, and now? It must be indeed in your dimension entirely different.
 
 [00:09:54] Caller 1 (Robert):  
 It's entirely different. Basically, what happened is, is the United States went ahead and invaded Canada. The Confederate States of America have basically went all the way to your Panama, which is basically Mexico all the way to Central America, are just Confederate states to us. They're just another flag on our stars and bars.
@@ -104,10 +104,10 @@ It's all of Canada.
 All right. I've really wanted Canada for a long time, and so and so.
 
 [00:10:28] Caller 1 (Robert):  
-Art, if you ever come over, meet you, I'll have to take you to where I live.
+Art, if you ever come over, if I ever meet you, I'll have to take you to where I live.
 
 [00:10:34] Art Bell:  
-Can you do? Is that possible?
+Can you do that? Is that possible?
 
 [00:10:36] Caller 1 (Robert):  
 Yes, that is possible. Basically,
@@ -161,10 +161,10 @@ World War Two. Boy, what a hellish place that must be.
 Yes, it is. It's extremely bad. We don't. We basically. Well, I talked to some of the people. They popped in and they saw swastikas in Richmond and they left. That's about all we know.
 
 [00:12:40] Art Bell:  
-Holy moly! Now our theoretical physicists are presently in this dimension, beginning to realize there are other dimensions. Some of our best are saying that, but they're speculating ten, some more, and you're saying as many as fifty.
+Holy moly! Now our theoretical physicists are presently in this dimension, beginning to realize there are other dimensions. Some of our best are saying that, but they're speculating 10, some more, and you're saying as many as 50.
 
 [00:12:58] Caller 1 (Robert):  
-Fifty that we've explored. There are a lot more, and we didn't find. Basically, we found part of the technology in Europa, which is has an intelligent race. I don't know if it has it here. We haven't really got to the point where we could.
+50 that we've explored. There are a lot more, and we didn't find. Basically, we found part of the technology in Europa, which is has an intelligent race. I don't know if it has it here. We haven't really got to the point where we could explain it.
 
 [00:13:16] Art Bell:  
 We're very curious about Europa in this dimension, thinking it might have some form of life, but probably fairly primitive.
@@ -173,7 +173,7 @@ We're very curious about Europa in this dimension, thinking it might have some f
 Well, this is. I don't know quite how to explain it. This dimension. This dimension is fairly dangerous to go to.
 
 [00:13:34] Art Bell:  
-The one we're in, you're talking about
+The one we're in, you're talking about?
 
 [00:13:36] Caller 1 (Robert):  
 The one. Yes. Yes, the one that we're in currently, Senator. Yes.
@@ -218,10 +218,16 @@ It's a very dangerous idea. Here we, to, basically say that I'm from the Confede
 That's going to get you in trouble right away.
 
 [00:15:12] Caller 1 (Robert):  
-It's going to get me in trouble. We did settle the, slavery issue when Robert E. Lee was president.
+It's going to get me in trouble. We did settle the slavery issue when Robert E. Lee was president.
 
 [00:15:17] Art Bell:  
-So you're saying then that the Confederate States did not maintain slavery? No, perhaps a longer period of time, but not.
+So you're saying then that the Confederate States did not maintain slavery?
+
+[00:15:21] Caller 1 (Robert):  
+No.
+
+[00:15:22] Art Bell:  
+Perhaps a longer period of time, but not.
 
 [00:15:24] Caller 1 (Robert):  
 It basically it went away. He had what was called the Lafosse Plan, which slaves were able to buy their freedom, and they had a choice of going back to, Liberia, or staying here. And if they stayed here, they had to, basically move out of the state that they were originally enslaved in. And at that time, we were basically we were annexing Mexico, and there was a lot of land down there.
@@ -236,7 +242,7 @@ Well, the Confederate States took Mexico. We took Mexico, and then what you call
 So you all were rebels with a real cause.
 
 [00:16:13] Caller 1 (Robert):  
-Yes, we were. I guess now
+Yes, we were. I guess now-
 
 [00:16:16] Art Bell:  
 A bunch of land grabbers is what you are.
@@ -248,10 +254,10 @@ Well, that was quite a while ago.
 I know that's what they say here too. So, what is the future for this dimension? Is it a rosy one or
 
 [00:16:31] Caller 1 (Robert):  
-I don't know. I'm kind of a booby one. I guess the thing that we're most surprised about, since we've went to a lot of dimensions with this level of technology, is the lack of space travel that that you have done. I've seen other, I guess, I've seen other areas with the same tech level or the same technology that you have, and they have already put. They already have a colony on the moon. They've already landed people at Mars. They're towing asteroids. Listen here,
+I don't know. I'm kind of a booby one. I guess the thing that we're most surprised about, since we've went to a lot of dimensions with this level of technology, is the lack of space travel that you have done. I've seen other, I guess, I've seen other areas with the same tech level or the same technology that you have, and they have already put. They already have a colony on the moon. They've already landed people at Mars. They're towing asteroids.
 
 [00:17:04] Art Bell:  
-I'm pressed by the clock. I've got to take a break. Do you want to hold on? You're really an interesting person.
+Listen here, I'm pressed by the clock. I've got to take a break. Do you want to hold on? You're really an interesting person.
 
 [00:17:11] Caller 1 (Robert):  
 Yes, I can hold on for just a little bit longer.
@@ -266,13 +272,13 @@ Probably maybe ten more minutes. I really don't. It's conspiracy, conspiratorial
 All right. All right, give me ten minutes. I'd be happy with that. Right, stand by. In this dimension, I'm Art Bell, and this is Coast to Coast AM. Don't touch that dial.
 
 [00:17:59] Art Bell:  
-That's kind of time travel, right? The year of the cat.
+That's kind of time travel, right? "The Year of the Cat."
 
 [00:18:18] Ross Mitchell:  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. But wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:18:56] Art Bell:  
-You know, at the top of the hour, we have a PhD type professor coming on to talk about time travel, real time travel. It's such a romantic notion for me. How about you? Can you imagine another time? Maybe another dimension, another world, another way things worked out in time. Really, really interesting stuff. Anyway, we're going to get back to our dimensional traveler in a moment. All right, I am only accepting calls from time or dimensional travelers, and I'm not sure there is a really big difference. And by the way, thank you for waiting, caller. Is there a big? I mean, isn't dimensional travel a type of time travel?
+You know, at the top of the hour, we have a PhD type professor coming on to talk about time travel, real time travel. It's such a romantic notion for me. How about you? Can you imagine another time? Maybe another dimension, another world, another way things worked out in time. Really, really interesting stuff. Anyway, we're going to get back to our dimensional traveler in a moment. All right, I am only accepting calls from time or dimensional travelers, and I'm not sure there is a really big difference. And by the way, thank you for waiting, caller. Is there a big difference? I mean, isn't dimensional travel a type of time travel?
 
 [00:19:50] Caller 1 (Robert):  
 Not as far as our scientists can tell, no, not really. What happens is, I guess there are time is same. When I go back to my dimension, it's the same time as it is here.
@@ -338,10 +344,10 @@ Okay, would be blacks.
 Okay,
 
 [00:21:59] Caller 1 (Robert):  
-Blacks moved up into, I guess, the Iowa area, and there's a town, very large town, there called New Jerusalem, which is
+Blacks moved up into, I guess, the Iowa area, and there's a town, very large town, there called New Jerusalem, which is-
 
 [00:22:06] Art Bell:  
-The New Jerusalem
+The New Jerusalem?
 
 [00:22:08] Caller 1 (Robert):  
 In Iowa, United States.
@@ -365,7 +371,19 @@ How can you have a muscle electric car? I guess you could if you had enough elec
 Do you have gasoline at all?
 
 [00:22:32] Art Bell:  
-Yeah. Do you? What? Hello. We lost him. We lost him. He's gone. He's gone. We lost him. He said. Well, he said he out of gas. Well, he said he only had ten minutes, and I guess his
+Yeah. Do you?
+
+[00:22:35] Caller 2 (Larry):  
+What? Hello?
+
+[00:22:36] Art Bell:  
+We lost him. We lost him.
+
+[00:22:39] Caller 2 (Larry):  
+He's gone.
+
+[00:22:40] Art Bell:  
+He's gone. We lost him. He said. Well, he said he out of gas. Well, he said he only had ten minutes, and I guess his-
 
 [00:22:47] Caller 2 (Larry):  
 That's true.
@@ -395,16 +413,16 @@ That's right.
 We're at the same time. Canada and the United States are both very different.
 
 [00:23:19] Art Bell:  
-So you wouldn't have that medical.
+So you wouldn't have that medical system.
 
 [00:23:20] Caller 2 (Larry):  
-Like very much the same.
+It's very much the same.
 
 [00:23:21] Art Bell:  
-You wouldn't have that medical system up there. You wouldn't have. But you would have. Well, that
+You wouldn't have that medical system up there. You wouldn't have. But you would have to.
 
 [00:23:25] Caller 2 (Larry):  
-That medical system is on shaky legs right now. There's a lot of controversy.
+Well, that medical system is on shaky legs right now. There's a lot of controversy up there.
 
 [00:23:29] Art Bell:  
 Yeah, I've heard that. Yeah. All right. Well, listen. Thank you very much.
@@ -476,10 +494,10 @@ Yeah, yeah, yeah. But you know.
 And so you had an epiphany on the road somewhere.
 
 [00:24:57] Caller 3:  
-No, man. No, something happened, and suddenly, I got touched. I felt like I got hit by like a little golden wand, or whatever that that that hit me on the top of my head.
+No, man. No, something happened, and suddenly, I got touched. I felt like I got hit by like a little golden wand, or whatever that hit me on the top of my head when I was-
 
 [00:25:08] Art Bell:  
-Sure, that you just like didn't bang your head on as you were getting out of the truck or something.
+You're sure that you just like didn't bang your head on as you were getting out of the truck or something?
 
 [00:25:12] Caller 3:  
 No, no. I mean, I made sure that's not what happened. If anything, it woke me up to a lot more than what I knew in the past, and I started to see into the future. And what I started to see into the future was this. I didn't see so much of the doom and gloom. What I started to see was the things that that the natural changes we're going through. It is tremendous rate of change right now, and it includes all of us. But most importantly, what I saw in a flash, in an instance, is one. What I saw was a better place to be. In other-
@@ -536,7 +554,7 @@ What?
 How do you know? Because that would be the criticism. I mean, especially with what you said.
 
 [00:27:14] Caller 3:  
-Well, I'll tell you exactly how I know. First of all, it was a warm feeling. It was a feeling of acceptance, and it kind of glowed the whole cab of inside my truck after so many years of not really believing, sort of speak, being a hard kind of tough guy, and all of a sudden realizing and seeing something that was so cool. I said, you know what? There is something else out there, and it's powerful. And you know what? I got an immediate calm about me, and for a moment, in a blink of an eye, in a blink of your eye, what I saw was the state of the future. And what I
+Well, I'll tell you exactly how I know. First of all, it was a warm feeling. It was a feeling of acceptance, and it kind of glowed the whole cab of inside my truck after so many years of not really believing, so to speak, being a hard kind of tough guy, and all of a sudden realizing and seeing something that was so cool. I said, you know what? There is something else out there, and it's powerful. And you know what? I got an immediate calm about me, and for a moment, in a blink of an eye, in a blink of your eye, what I saw was the state of the future. And what I-
 
 [00:27:52] Art Bell:  
 What you saw was a rosy future. All right, I've got it. So, trucking into the future. Guess we'll call that. I don't know. A trucker. I can't rule out the possibility that he whacked his head as he got out of the truck, or that his cab warmed up when he sort of fell off the cliff mentally after driving for so many hours. You've got to allow that at least as a possibility. East of the Rockies, you're on the air. Good morning.
@@ -551,7 +569,13 @@ Yourself, huh?
 Yeah.
 
 [00:28:28] Art Bell:  
-So again, well, okay, then let me ask you, like I did the first caller, who apparently had a prepaid phone card that ran out. Yes, sir. Is is it is time linear in every dimension, as he suggested?
+So again, well, okay, then let me ask you, like I did the first caller, who apparently had a prepaid phone card that ran out.
+
+[00:28:36] Caller 4:  
+Yes, sir.
+
+[00:28:38] Art Bell:  
+Is time linear in every dimension, as he suggested?
 
 [00:28:42] Caller 4:  
 Yes.
@@ -562,8 +586,14 @@ It is. And from what is the dimension like that you are from?
 [00:28:48] Caller 4:  
 It's very similar, and that's one problem that they had there was when I was sent, they gave me this special card that I was supposed to when I come back.
 
+[00:28:59] Art Bell:  
+You were sent?
+
+[00:29:01] Caller 4:  
+Huh?
+
 [00:29:01] Art Bell:  
-You were sent.
+You were sent?
 
 [00:29:02] Caller 4:  
 Yeah. That when I was supposed to come back, I was supposed to check it to make sure I was in the right dimension.
@@ -743,7 +773,7 @@ How did you recognize yourself? How did you know it was you?
 Good question. I think I recognized my teeth because I've got these very distinct bicuspid teeth that stick out, and I never had orthodontics, and I guess I had my permanent teeth by that age.
 
 [00:32:59] Art Bell:  
-A sort of a Bugs Bunnyism.
+A sort of a Bugs Bunnyism?
 
 [00:33:02] Caller 5 (Bob):  
 Yeah, well, it's pretty bad. It's pretty bad.
@@ -752,7 +782,7 @@ Yeah, well, it's pretty bad. It's pretty bad.
 But very identifying.
 
 [00:33:06] Caller 5 (Bob):  
-Yeah, it's like a fingerprint, and I recognized my teeth, and later I also recognized the mole that.
+Distinctive, yeah, it's like a fingerprint, and I recognized my teeth, and later I also recognized the mole that I didn't have.
 
 [00:33:12] Art Bell:  
 Other than your toothiness, how did you look? I mean, were you fairly? Were you aging reasonably?
@@ -788,7 +818,7 @@ And I've-
 Got it.
 
 [00:34:11] Caller 5 (Bob):  
-I wish I could tell you some information. I wish I had given a few hints of like things that happen in the future that I could tell your audience.
+I wish I could tell you some information. I wish I had given me a few hints of like things that happen in the future that I could tell your audience.
 
 [00:34:18] Art Bell:  
 But most of the questions that you had, I mean, obviously, I understand they'd be personal.
@@ -824,16 +854,16 @@ Well, it didn't really dawn on me until this mole sort of started growing on my 
 What an interesting question. I was an annoying little SOB. I'd probably recognize myself. So, I guess, but I'm not. Now that I think about it, I'm not really sure. So, but you obviously did, and what a weird thing it must have been.
 
 [00:35:48] Caller 5 (Bob):  
-I thought I just should share it with you, and maybe you can. And
+I thought I just should share it with you, and maybe you can ask me.
 
 [00:35:51] Art Bell:  
-How weird it must be to think that you are going to do it. I mean, this is something that lies in your fairly immediate future.
+And how weird it must be to think that you are going to do it. I mean, this is something that lies in your fairly immediate future.
 
 [00:35:57] Caller 5 (Bob):  
-No, no, no. I have white hair in the person I met, so I think it's probably thirty years. Yeah,
+No, no, no. I have white hair in the person I met, so I think it's probably 30 years. Yeah,
 
 [00:36:04] Art Bell:  
-Well, thirty years, but there's thirty years are cosmically is a, you know, it's a blink in time. There's nothing. It's nothing. All right. Well, listen. Thank you very, very much for calling.
+Well, 30 years, but there's 30 years are cosmically is a, you know, it's a blink in time. There's nothing. It's nothing. All right. Well, listen. Thank you very, very much for calling.
 
 [00:36:15] Caller 5 (Bob):  
 Okay.
@@ -845,7 +875,7 @@ I've got a scoop. We are going to talk about time tonight, as we already have be
 Romantic notion, a secret place in time.
 
 [00:37:35] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:38:21] Art Bell:  
 During the first hour, we spoke with travelers in time, actually in dimensions. This hour, we're going to talk seriously about time travel. Actually, we were last hour too, or maybe not. You decide. But coming up shortly is David Anderson, who is a former United States Air Force officer, flight test engineer, and scientist. He developed a passion for spacetime study while conducting research at the prestigious Air Force Flight Test Center. For the last twenty years, two decades, he's been formulating and developing his breakthrough concepts in spacetime physics and the study of time. His work led to the promise for the development of the application of practical time control technology. Oh, doesn't that sound interesting? In 1995, Dr. Anderson founded the Time Travel Research Center. Today, the most advanced research laboratory dedicated exclusively to the study and development of time control technology and its application. His company also sponsors an organization entitled the Time Travel Research Association, which networks time travel information interests from more than 80 countries all around the world. That's who's directly ahead, Dr. Anderson. All right, here comes Doctor David Anderson. Doctor, welcome to the program.
@@ -902,10 +932,10 @@ What is that?
 Well, frame dragging is a phenomenon predicted by general relativity that talks about how a spinning mass, like the Earth or the Moon, actually will drag space and time around it slightly to a very small degree.
 
 [00:42:31] Art Bell:  
-Ah. Ha ha. I understand exactly what you're saying. The rotation itself is actually causing time and space itself to be slightly perturbed. Is that that is correct?
+Ah. Ha ha. I understand exactly what you're saying. The rotation itself is actually causing time and space itself to be slightly perturbed. Is that-
 
 [00:42:50] David Anderson:  
-That's a good explanation. Yes.
+That is correct. That's a good explanation. Yes.
 
 [00:42:53] Art Bell:  
 Wow. The implications of that, then.
@@ -980,7 +1010,7 @@ So, but you're really people need to know you're deadly serious about this. You 
 That would be roughly about 10 to 12 inches today.
 
 [00:48:48] Art Bell:  
-10 to 12 inch area where time is either going faster or slowing down. Is it a cumulative process, Doctor? In other words, the longer something remains within this field, the longer the progression or regression in time.
+10- to 12-inch area where time is either going faster or slowing down. Is it a cumulative process, Doctor? In other words, the longer something remains within this field, the longer the progression or regression in time?
 
 [00:49:04] David Anderson:  
 Absolutely, absolutely. Once we typically, what we do is once we establish the field and we place an object or test instrumentation inside of the field, and we adjust the time rate. That time rate, they say it's 50 percent of the rate at which time passes outside of the field.
@@ -1007,7 +1037,7 @@ I realize what we're telling everybody. I will tell everybody though, also that 
 Let me begin, and I guess there will be some proprietary information you can't give me. But how would such a field be created? Can you give me any broad outline?
 
 [00:50:11] David Anderson:  
-Well, there is some proprietary information I cannot provide, but give you a rough outline, creating the field, I'd say, would pretty much happen in a, I guess, a three-step, a three-step process. First, we use an antenna configuration that introduces a high-speed rotational magnetic field in the core area of the field.
+Well, there is some proprietary information I cannot provide, but give you a rough outline, creating the field, I'd say, would pretty much happen in a, I guess, a three-step process. First, we use an antenna configuration that introduces a high-speed rotational magnetic field in the core area of the field.
 
 [00:50:34] Art Bell:  
 Bingo. Okay, I had a feeling it was going to be that.
@@ -1025,7 +1055,7 @@ Of course, I am. Absolutely. I share the same passion with you.
 Okay. Well, I've interviewed a number of people who claim involvement in that, and the technical description that they gave, Doctor, of the equipment that was used in that experiment, which really was a radar evasion experiment more than it was time travel or invisibility or anything like that. I but they used rotating fields, magnetic fields, and RF as well. Rotating RF fields. I'm trying to remember the exact configuration and power amounts. But are you familiar with the story vaguely?
 
 [00:52:03] David Anderson:  
-Yes, I am. As a matter of fact, I know what they did is that they were trying to degauss the ship so it couldn't be detected by mines. So they were using magnetic coils around the ship with high energy magnetic fields. What I would say there's there is a big difference between what we're doing and there. The
+Yes, I am. As a matter of fact, I know what they did is that they were trying to degauss the ship so it couldn't be detected by mines. So they were using magnetic coils around the ship with high energy magnetic fields. What I would say, there is a big difference between what we're doing and their magnetic field.
 
 [00:52:18] Art Bell:  
 But also as I heard you describe what created the field, the alarm bells were going off saying, "Ding ding ding ding." That sounds somewhat similar.
@@ -1043,7 +1073,7 @@ Again, I understand that, and I guess I would let people know as well. As much a
 Sure.
 
 [00:53:55] David Anderson:  
-The other area are where a lot of people are expressing interest in even funding our research to a certain degree is for industrial process acceleration, and when I say that is, there are many scientific and industrial processes that take a tremendous amount of time to complete, and the ability to accelerate certain test processes or industrial process or chemical reactions
+The other area are where a lot of people are expressing interest in even funding our research to a certain degree is for industrial process acceleration, and when I say that is, there are many scientific and industrial processes that take a tremendous amount of time to complete, and the ability to accelerate certain test processes or industrial processes or chemical reactions
 
 [00:54:19] Art Bell:  
 Would have obvious tremendous in a tremendous economic value.
@@ -1055,7 +1085,7 @@ Oh, absolutely, absolutely. For us, it's kind of interesting. Our biggest from o
 Well, of course it would be. It would be. You know, Mr. Anderson's one step for mankind. Neil Armstrong's one step, your Anderson for mankind. A giant leap for mankind is what it would be, to be able to preserve organs with actual time. Time travel might not be the right phrase for it, huh?
 
 [00:55:10] David Anderson:  
-That's why I carefully use the word time control technology. Like I said, we all here have a passion that someday we might be able to build that that great machine of fiction. But for now, we see the short term applications being very very different.
+That's why I carefully use the word time control technology. Like I said, we all here have a passion that someday we might be able to build that great machine of fiction. But for now, we see the short term applications being very very different.
 
 [00:55:27] Art Bell:  
 If you look fifty years, a hundred years ahead. If you project your research out a hundred years, would there be, could there be, a time machine?
@@ -1112,7 +1142,7 @@ Up until last year.
 That is correct.
 
 [00:59:47] Art Bell:  
-If you took a normal clock, a wound clock that was accurate, and you put it in the field, what could you prove, or what could you?
+If you took a normal clock, a wound clock that was accurate, and you put it in the field, what could you prove, or what could you do?
 
 [01:00:03] David Anderson:  
 What you would have would be a perfect demonstration, which we've done over and over again, of showing how the time rate acceleration happens. We place one clock within the field, and then one clock outside of the field as a reference clock, and then we can show the divergence as the field is adjusted.
@@ -1151,7 +1181,7 @@ Well, let's see. I'm trying to think of a real succinct way to put this. We have
 Right?
 
 [01:01:30] David Anderson:  
-That that shell area, the boundary layer, is where the time rate actually changes, and it has a peculiar effect of Dopplering frequencies and energy. So what happens is is that if we have certain types of energy inside or outside of the field, heat can be Dopplered up to light can be Dopplered up to other things, higher temperatures could be, and light could be Dopplered up to gamma radiation. And what happens is when I said the stability problem,
+That shell area, the boundary layer, is where the time rate actually changes, and it has a peculiar effect of Dopplering frequencies and energy. So what happens is is that if we have certain types of energy inside or outside of the field, heat can be Dopplered up to light. Light can be Dopplered up to other things. Higher temperatures could be, and light could be Dopplered up to gamma radiation. And what happens is when I said the stability problem,
 
 [01:02:02] Art Bell:  
 Yeah,
@@ -1196,7 +1226,7 @@ Oh, now you mentioned seeds, and I can understand that as a very early biologica
 Well, again, what happens is to early on. Well, to maintain the field, as I mentioned, there were three steps in implementing a field. The third one was inducing the field with the reagent with a high energy laser array. We have lasers in that after a field is induced, the lasers still fire at a certain pattern. When they do, they're inducing energy into the boundary layer of the field. That energy again, if we're retarding time, is Dopplered up, which takes it up to, you know, depending on the degree which we're trying to retard time, it'll actually Doppler that up to more harmful radiation. So when I say cook, I'm not necessarily saying heat.
 
 [01:05:09] Art Bell:  
-You know, I understand. Is is the is the laser the modulating agent?
+You know, I understand radiation. Is the laser the modulating agent?
 
 [01:05:15] David Anderson:  
 The laser is used. We need a certain amount of energy in the field to maintain it, and that's what the lasers are used to do. Our first model our first actually our first model of our time warp field generator was included three lasers and one we call it an injector sensor array. Our current model we're using right now has twelve lasers and six injector sensor arrays on it. So we actually have twelve lasers that are used to maintain and modulate the field.
@@ -1265,7 +1295,7 @@ That is correct, and I tell you, to sit here and observe this thing, it's absolu
 Mind-boggling, actually.
 
 [01:12:08] David Anderson:  
-It is, and I think what's interesting is I think we don't even get after the amount of time I've spent on this. I never get lose my fascination and wonder when I see us open up a field and start adjusting time rates. But the people who see this field in operation are the most interesting thing. Is they always call me back in a month, three to four weeks, and they say I can't look at the world the same way. I said they knew in their back of the mind that time and space were not an absolute and that time is mutable. And but when you walk down the street anymore, you know you don't.
+It is, and I think what's interesting is I think we don't even get after the amount of time I've spent on this. I never lose my fascination and wonder when I see us open up a field and start adjusting time rates. But the people who see this field in operation, Art, the most interesting thing is they always call me back in a month, three to four weeks, and they say, "I can't look at the world the same way." I said they knew in their back of the mind that time and space were not an absolute and that time is mutable. And but when you walk down the street anymore, you know you don't.
 
 [01:12:41] Art Bell:  
 I understand that. How could you look at the world, everything, in the same way at all ever again. Once you had observed that,
@@ -1307,7 +1337,7 @@ Is it a coincidence? Consciously, it is a total coincidence. Who knows? Subconsc
 That must have entered your mind.
 
 [01:16:11] David Anderson:  
-You know what? And yes, people ask me the question all the time. Actually, the Time Travel Research Center, when it was founded in Valley Forge, Pennsylvania, and we still run one small office there.
+You know what? And yes, people ask me the question all the time. Actually, the Time Travel Research Center, when it was founded, was founded in Valley Forge, Pennsylvania, and we still run one small office there.
 
 [01:16:22] Art Bell:  
 Maybe so, but you're in Long Island,
@@ -1337,7 +1367,13 @@ Thank you.
 All right, I think it's worth a minute to take some time to ask you about the nature of time or what you believe with your research, you understand, if anything at all, about the nature of time itself.
 
 [01:21:09] David Anderson:  
-Oh, Art, I love this question. Good. Well, you know, I think the best way to start with that question is to say that probably for about two thousand years, people have been asking it and have offered many answers, and I don't think I can improve on that. But I think one of the most important things that I always point out is that time is, to many of us, a very strange and curious thing. And one of the tests I'd encourage your listeners to do, if they haven't done it already, walk up to a friend or a family member or a stranger on the street and ask them, "Do you know what time is?" And they'll all nod their head like, "Absolutely, yes, they do," and they're almost sure to answer yes. But when they do, and you ask them to explain it, they'll never have an answer for you. They cannot find the words to explain what time is. And what's interesting is, even as far back as the fourth century, Saint Augustine even said it differently. He said, "What then is time? If no one asks me, I know. If I wish to explain it to one that asks, I know not." And it tells you it's a very deep insight into what the psychology of time really is. I think also sometimes I think maybe after two thousand years we don't seem to have a good definition for time. Maybe perhaps we don't want to understand it. A lot of times people talk about time with a negative connotation because maybe it's linked to our own mortality.
+Oh, Art, I love this question.
+
+[01:21:11] Art Bell:  
+Good.
+
+[01:21:12] David Anderson:  
+Well, you know, I think the best way to start with that question is to say that probably for about 2,000 years, people have been asking it and have offered many answers, and I don't think I can improve on that. But I think one of the most important things that I always point out is that time is, to many of us, a very strange and curious thing. And one of the tests I'd encourage your listeners to do, if they haven't done it already, walk up to a friend or a family member or a stranger on the street and ask them, "Do you know what time is?" And they'll all nod their head like, "Absolutely, yes, they do," and they're almost sure to answer yes. But when they do, and you ask them to explain it, they'll never have an answer for you. They cannot find the words to explain what time is. And what's interesting is, even as far back as the fourth century, Saint Augustine even said it differently. He said, "What then is time? If no one asks me, I know. If I wish to explain it to one that asks, I know not." And it tells you it's a very deep insight into what the psychology of time really is. I think also sometimes I think maybe after 2,000 years we don't seem to have a good definition for time. Maybe perhaps we don't want to understand it. A lot of times people talk about time with a negative connotation because maybe it's linked to our own mortality.
 
 [01:22:27] Art Bell:  
 Sure, it's our enemy ultimately, right?
@@ -1349,7 +1385,7 @@ Absolutely, absolutely. As a matter of fact, my favorite quote that captures tha
 But it may not necessarily always be so.
 
 [01:22:50] David Anderson:  
-I think that is correct. I think that is correct, or I wouldn't be doing what I'm doing. I think you know this is actually an interesting area for me, and I'll talk about it too much, or so you have to reel me in.
+I think that is correct. I think that is correct, or I wouldn't be doing what I'm doing. I think you know this is actually an interesting area for me, and I'll talk about it too much, Art, so you have to reel me in.
 
 [01:23:01] Art Bell:  
 No, no, go.
@@ -1364,7 +1400,7 @@ It is. It is. After all, it is our invention, in a sense, isn't it? It's just a 
 Yes.
 
 [01:23:50] Art Bell:  
-But really, that that really may be our invention.
+But really, that really may be our invention.
 
 [01:23:56] David Anderson:  
 That may be an invention. That's exactly right. If you look at physiological, biological time, you know, maybe it's the impression it leaves on the mind. I mean, our mind expects the future, which then becomes the present. When it becomes the present, our mind attends to us, and then it becomes the past, which we remember. And maybe that future and past doesn't really exist. I think what's even more interesting, Art, if you look at the world of quantum physics today, I have so many friends working in this field, and you look at what's coming out of the hard science, out of the particle accelerators and supercolliders.
@@ -1382,7 +1418,7 @@ Well, I was going to ask. In other words, you're working on the hardware aspect 
 That is correct.
 
 [01:24:45] Art Bell:  
-Which is really fascinating to me, but there may be another way to manipulate time in metaphysical arena. Or do you sort of
+Which is really fascinating to me, but there may be another way to manipulate time in the metaphysical arena. Or do you sort of-
 
 [01:24:55] David Anderson:  
 Ah, you know, the answer to that question? I have an answer that I can't really back up well. Again, my whole life has been living in the world of mathematics and physics, and living within the rigid walls inside the walls of analytical science. But I personally believe that as we keep developing our time control technologies and the applications emerge, and we look at true time travel or interdimensional travel, I think as much as we'll look at it with regards to technology and science in terms of hardware, I think at the same time we'll see great advances coming out of the study of the human mind and metaphysics and the power of the human mind.
@@ -1391,7 +1427,7 @@ Ah, you know, the answer to that question? I have an answer that I can't really 
 Maybe so, but coming back to your hardware, if you put a clock in a time warp field, aren't there, in other words, what about this old thing of you cannot go back and meet yourself, or you would destroy yourself, or something like that, or kill your grandfather? You know, all these problems with potential time travel on a smaller scale. Wouldn't those problems also exist? In other words, if you've had a clock in a field and it's coming out of either the past or the future, in essence, when you bring it out of the field, doesn't it in essence collide with itself? Isn't there a potential problem there, or is there not? And if not, why not?
 
 [01:26:21] David Anderson:  
-I don't believe in cause and effect or cause and consequence or whatever you want to say. I believe that cause and effect is dead. I think that that our world and the science of mathematics and physics now show that time travel to the future, time travel to the past, or time control technology is all real science. I think this notion of cause and effect is more more along the lines of a paradox. It's like, for instance, it's nonsense to suggest that a moving object shrinks and gets heavier, or it's nonsense to suggest that a astronaut who travels to a distant star and returns will be younger than her twin brother she left behind. But it's not science fiction; it's science facts. And I think what we see here, Art, is really these are sometimes what we call paradoxes. But I think these paradoxes are places where our rational minds really bump into their own limitations.
+I don't believe in cause and effect or cause and consequence or whatever you want to say. I believe that cause and effect is dead. I think that our world and the science of mathematics and physics now show that time travel to the future, time travel to the past, or time control technology is all real science. I think this notion of cause and effect is more along the lines of a paradox. It's like, for instance, it's nonsense to suggest that a moving object shrinks and gets heavier, or it's nonsense to suggest that a astronaut who travels to a distant star and returns will be younger than her twin brother she left behind. But it's not science fiction; it's science facts. And I think what we see here, Art, is really these are sometimes what we call paradoxes. But I think these paradoxes are places where our rational minds really bump into their own limitations.
 
 [01:27:15] Art Bell:  
 Well, I wouldn't see a paradox involved in, for example, an astronaut, as you point out, traveling, coming back, and relatively not having aged. Don't see a paradox there. Correct. But in creating a field, a time warp field, as you have done, I do see a potential paradox or effect of some kind. In other words, here we've got something rushing as you bring it back from the future or the past back into the present again.
@@ -1403,7 +1439,7 @@ Yes.
 How my mind can't wrap around that concept.
 
 [01:27:48] David Anderson:  
-I think there's when we talk about the twin paradox or the astronaut traveling at high speeds. Okay, that's you're absolutely right. That's a time dilation in a forward direction. It's very simple to understand, and they're right. There's no way to go back into the past and change a cause and effect. But if you look at what Kurt Gödel did and Frank Tipler with regards to closed time-like curves and rotating cylinders, they have shown that travel to the past does not violate the laws of math and physics. It's reverse time travel again. Time travel to the past.
+I think there's when we talk about the twin paradox or the astronaut traveling at high speeds. Okay, that's you're absolutely right. That's a time dilation in a forward direction. It's very simple to understand, and they're right. There's no way to go back into the past and change a cause and effect. But if you look at what Kurt Gödel did and Frank Tipler with regards to closed time-like curves and rotating cylinders, they have shown that travel to the past does not violate the laws of math and physics. It's reverse time travel again. Time travel to the past does not-
 
 [01:28:22] Art Bell:  
 I'm not familiar with them. Please, what have they done?
@@ -1424,10 +1460,16 @@ Okay.
 However, the orientation of the future and the past, or space-time at every point of space, we live in a world in a universe of curved space-time, can be different. So what Kurt Gödel showed, and he was the first person to present it, was that if you're in a curved space, when curved space could be created by heavy gravity, that light cone, if you followed a sequence of light cones that each pointed in a different direction, eventually they could loop back on yourself.
 
 [01:29:39] Art Bell:  
-Heavy gravity, as in really heavy gravity, very as in black hole edge, black hole type gravity, right?
+Heavy gravity, as in really heavy gravity?
+
+[01:29:42] David Anderson:  
+Very heavy gravity.
+
+[01:29:43] Art Bell:  
+As in heavy gravity. Black hole, edge of black hole type gravity, right?
 
 [01:29:47] David Anderson:  
-Not quite, not quite, not quite that magnitude. No, very close. Yes. And Frank Tipler took Kurt Gödel's work and he expanded greatly on it. Even he published a number of papers on what's called the Tipler cylinder or the rotating cylinder, and it talks about a hypothetical cylinder, you could large, infinitely long cylinder you could build in space, heavy enough mass. You rotate it, you could actually fly a ship along a specific path and go back into the past. And what's most exciting about this, I'd encourage your listeners to read about it, is it is the first proof that shows that travel to the past does not violate the laws of math and physics.
+Not quite, not quite, not quite that magnitude. No, very close. Yes. And Frank Tipler took Kurt Gödel's work and he expanded greatly on it. Even he published a number of papers on what's called the Tipler cylinder or the rotating cylinder, and it talks about a hypothetical cylinder, you could large, infinitely long cylinder you could build in space, heavy enough mass. You rotate it, you could actually fly a ship along a specific path and go back into the past. And Art, what's most exciting about this, I'd encourage your listeners to read about it, is it is the first proof that shows that travel to the past does not violate the laws of math and physics.
 
 [01:30:24] Art Bell:  
 Well, that would be like Star Trek. In other words, they travel in essence hyperdimensional space along a specific path and achieved time travel to the past.
@@ -1472,7 +1514,7 @@ Right,
 That's a minor thing. It's relatively insignificant. But when you talk about increasing that to the point where you know Frank Tipler's model took it, where you're close enough to heavy gravity for a long enough time, you literally can do it. And what's interesting, Art, nobody in the world, no physicist, no mathematician, since Frank Tipler published his paper in 1965, can disprove it. And you know, it's a great place if somebody wants to study some of the fundamentals of time travel to the past. Start with the work done by Frank Tipler.
 
 [01:32:53] Art Bell:  
-Rotating.
+Rotating Tipler.
 
 [01:32:55] David Anderson:  
 Yeah, actually, the name of his paper. You can find it. You can find some information on our website under Tipler cylinders or rotating cylinders.
@@ -1481,7 +1523,7 @@ Yeah, actually, the name of his paper. You can find it. You can find some inform
 Tipler cylinders. What specifically were they physically?
 
 [01:33:07] David Anderson:  
-It was his. Was a theoretical model of a large, massive spinning
+It was his. Was a theoretical model of a large, massive spinning cylinder.
 
 [01:33:12] Art Bell:  
 Cylinder.
@@ -1643,7 +1685,7 @@ It's done under. I think back in the late '80s, as early as the late '80s, some 
 No, sir.
 
 [01:45:07] David Anderson:  
-It's time travel to the past. It's retarding time. Time travel to the past. That's exactly what it is. There's no other interpretation.
+It's time travel to the past. It's retarding time. Time travel to the past. That's exactly what it is. There's no other interpretation of it.
 
 [01:45:14] Art Bell:  
 By what method?
@@ -1655,7 +1697,7 @@ Well, in this case, it was a theoretical funding that started back in the 80s by
 Yeah, they're pretty broke.
 
 [01:45:40] David Anderson:  
-Yeah, that's their biggest problem right now. Alexander Frolov is also trying to do some work. He's not making quite as much progress as.
+Yeah, that's their biggest problem right now. Alexander Frolov is also trying to do some work. He's not making quite as much progress as Dr. Novikov.
 
 [01:45:48] Art Bell:  
 Do you think we're doing the leading research right now?
@@ -1685,22 +1727,22 @@ Well, you know, to answer your first question, I think a lot of people are famil
 Oh, yeah.
 
 [01:48:52] David Anderson:  
-Years back, he published a paper called the Chronology Protection Conjecture, and it was exactly what it sounds like. He said that that even if you could be able to go, you know, it was physically impossible for time travel. And if you could go back in time, you could never change anything because somehow the universe will protect its timeline.
+A couple of years back, he published a paper called the Chronology Protection Conjecture, and it was exactly what it sounds like. He said that that even if you could be able to go, you know, it was physically impossible for time travel. And if you could go back in time, you could never change anything because somehow the universe will protect its timeline.
 
 [01:49:12] Art Bell:  
 Yes.
 
 [01:49:12] David Anderson:  
-Now he since that was early on in his career, he since repealed that, and he now stands with all the physicists of the world, saying that time travel to the past does not violate the laws of physics and mathematics. But it is a question: Is there something that would protect you or prevent you from going back and altering a timeline? I think one of the things that a lot of people see as a first application is is viewing through time versus travel through time.
+Now he since that was early on in his career, he since repealed that, and he now stands with all the physicists of the world, saying that time travel to the past does not violate the laws of physics and mathematics. But it is a question: Is there something that would protect you or prevent you from going back and altering a timeline? I think one of the things that a lot of people see as a first application is viewing through time versus travel through time.
 
 [01:49:38] Art Bell:  
 Right.
 
 [01:49:38] David Anderson:  
-The ability to go back and view events that happened in the past or events that might be in the future. And that's one way that.
+The ability to go back and view events that happened in the past or events that might be in the future. And that's one way that some of the things-
 
 [01:49:47] Art Bell:  
-Yeah, I can imagine that would be certainly would come before a physical transference.
+Yeah, I can imagine that certainly would come before a physical transference.
 
 [01:49:53] David Anderson:  
 And a lot of people bring that up, Art, because that's their way of addressing the issue that you know if it's the issue of the butterfly's wing. What happens if you went back to the days of the dinosaur and you stepped on a butterfly? Well, that butterfly didn't flap its wings the next minute and create a breeze that created a storm and the whole history of the earth was destroyed. And by remote, by only having viewing capability, you could never interact, and therefore
@@ -1769,10 +1811,10 @@ Oh, of course! I think everybody knows his books, Hyperspace.
 Yeah, sure.
 
 [01:55:23] David Anderson:  
-He's done some wonderful work on.
+He's done some wonderful work on it.
 
 [01:55:24] Art Bell:  
-Co-founder of the string theory.
+He's co-founder of the string theory.
 
 [01:55:26] David Anderson:  
 Absolutely.
@@ -1790,13 +1832,13 @@ Yes.
 In this case, that's the exciting thing. To a physicist, the exciting thing about our time warp field technology is that we've accomplished it with a significant lower level of power. That's.
 
 [01:56:14] Art Bell:  
-And so obviously, the goal of the continued research would be to get closer and closer to smaller amounts of power producing larger effects. Yes.
+And so obviously, the goal of the continued research would be to get closer and closer to smaller amounts of power producing larger effects, yes?
 
 [01:56:22] David Anderson:  
-Yeah, we're much closer there. And actually, I think that's where a big part of our discovery was. And I think everybody's familiar with electromagnetic waves. A matter of fact, everybody's sitting in front of a radio right now, listening. Receiving. Some of them are on the internet, listening to streaming audio, but. Most of them are probably listening to a radio.
+Yeah, we're much closer there. And actually, I think that's where a big part of our discovery was. And I think everybody's familiar with electromagnetic waves. A matter of fact, everybody's sitting in front of a radio right now, listening. Receiving. Some of them are on the internet, listening to streaming audio, but most of them are probably listening to a radio.
 
 [01:56:42] Art Bell:  
-Doctor, hold that. I'm sorry. Clock says my clock says what it says, and I can't change that. So I've got to take a break here. Hold on. Doctor David Anderson is my guest, and we are talking about time. Don't touch that dial.
+Doctor, hold that thought. I'm sorry. My clock says what it says, and I can't change that. So I've got to take a break here. Hold on. Doctor David Anderson is my guest, and we are talking about time. Don't touch that dial.
 
 [01:57:44] Ross Mitchell:  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -1898,10 +1940,10 @@ Right?
 And he has a theory that there is no such thing as matter and space and time. There is only information and energy, and universes are spun off of this. And he has done a tremendous amount of work, and he addresses within his theory not only issues that address with the hard, you know, the hard issues of analytical physics and science, but it also transcends into spirituality and teleportation and other things. And it's a single model that bridges all this together. It's fascinating work.
 
 [02:07:16] Art Bell:  
-You've heard Kaku talk, haven't you, about the bubble, the theory of a bubble, a universe, a sort of a bubble of? I don't have the right words for it, unfortunately, but an informational kind of thing that you just talked about, in essence, a universe created purely from information and energy.
+You've heard Kaku talk, haven't you, about the bubble, the theory of a bubble, a universe, a sort of a bubble of? I don't have the right words for it, unfortunately, but an informational kind of thing that you just talked about, in essence, a universe created purely from information.
 
 [02:07:38] David Anderson:  
-Yes, as I'm familiar with his work too. And who else is it? There's another gentleman who's done some work. He did a book called The Conscious Universe. Kafatos. I'm not spelling, pronouncing his name properly, but similar work as well. And this is a new Dr. Kafatos and Mihai Draganescu. The three of them are probably three of the people at the leading edge of this new model of the universe.
+And energy, yes. As I'm familiar with his work too. And who else is it? There's another gentleman who's done some work. He did a book called The Conscious Universe. Kafatos. I'm not spelling, pronouncing his name properly, but similar work as well. And this is a new Dr. Kaku, Kafatos, and Mihai Draganescu. The three of them are probably three of the people at the leading edge of this new model of the universe.
 
 [02:08:05] Art Bell:  
 All right, there are a lot of people waiting to talk to you, so let's try some questions and see how we do with that. First-time caller line, you're on the air with Dr. Anderson. Hi.
@@ -1994,7 +2036,7 @@ Mike, it's a wonderful question. The answer is no, we have not. But yeah, it wou
 Maybe a little LCD model.
 
 [02:11:00] David Anderson:  
-Actually, based on the model, based on the model, I don't think we would see anything. But you know what? It might be worth talking about with the team here just to try it, just to rule it out as a possibility. All right.
+Actually, based on the model, I don't think we would see anything. But you know what? It might be worth talking about with the team here just to try it, just to rule it out as a possibility. All right.
 
 [02:11:15] Caller 7 (Mike):  
 Thank you.
@@ -2006,7 +2048,7 @@ You're quite welcome, Mike.
 He's got an awfully good point. In a way, theoretically, if the object is moving into the future or moving into the past, its ability to be picking up what's broadcast live should be to some degree compromised, shouldn't it?
 
 [02:11:38] David Anderson:  
-Well, actually, this is a real this is a real common I'll call it a little bit of a common misconception. Is that I'm going to go back and use a simpler example. If we look at special relativity, let's talk about the twin, the astronaut who flies off to a distant star and returns. She did not travel into the future. She experienced a accelerated time rate or a decelerated time rate, I should say, with regards to the person left behind. With that said, is that you know those types of things? Like some people have said, when you slow down time, wouldn't that another common misconception is that astronaut who's traveling to the distant star, her time rate slows so much, wouldn't that mean that her temperature would slow down and her you know the temperature would go to absolute zero and she would die? Or the answer is no. I mean, the laws of special relativity and general relativity really wouldn't allow that. But like I said, Mike brings up such a wonderful point. It might be worth a try just to know it is or isn't.
+Well, actually, this is a real common, I'll call it a little bit of a common misconception. Is that I'm going to go back and use a simpler example. If we look at special relativity, let's talk about the twin, the astronaut who flies off to a distant star and returns. She did not travel into the future. She experienced a accelerated time rate or a decelerated time rate, I should say, with regards to the person left behind. With that said, is that you know those types of things? Like some people have said, when you slow down time, wouldn't that another common misconception is that astronaut who's traveling to the distant star, her time rate slows so much, wouldn't that mean that her temperature would slow down and her you know the temperature would go to absolute zero and she would die? Or the answer is no. I mean, the laws of special relativity and general relativity really wouldn't allow that. But like I said, Mike brings up such a wonderful point. It might be worth a try just to know it is or isn't.
 
 [02:12:38] Art Bell:  
 Well, you would be creating you would be obviously creating such a large field that electromagnetic reception would be compromised anyway, so I don't know if you'd get a good experiment.
@@ -2057,10 +2099,10 @@ All right, that's a really good question. Hold the answer, doctor. In fact, you 
 Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks,
 
 [02:16:27] Art Bell:  
-And Dr. David Anderson is my guest. He has created something that I had no idea existed. He's actually controlled time. He's doing it now. He's created a time warp field technology that you didn't know about. That did you? Because I sure didn't. I mean, this really is very serious news, and the direction it's headed, well, that may be even more serious. Tell you what, you stay right there, and we'll do more. All right, this is really something. Back now to Dr. David Anderson and our caller. And caller, if you would rephrase your question quickly.
+And Dr. David Anderson is my guest. He has created something that I had no idea existed. He's actually controlled time. He's doing it now. He's created a time warp field technology. Bet you didn't know about that, did you? Because I sure didn't. I mean, this really is very serious news, and the direction it's headed, well, that may be even more serious. Tell you what, you stay right there, and we'll do more. All right, this is really something. Back now to Dr. David Anderson and our caller. And caller, if you would rephrase your question quickly.
 
 [02:17:15] Caller 8 (Scott):  
-Yeah. I was just curious of what frequency range he was tested in.
+Yeah. I was just curious of what frequency range he was testing in.
 
 [02:17:21] David Anderson:  
 Well, it's a two-part answer, Scott. If, as I mentioned, that there are two things that happen with frequency in our experiments. The first one is we do induce a rotational magnetic field, and there's two components to that. The frequency that we use, one of them is just over the 10 meter band, just over the TV band. The other one falls right at about 405 megahertz, which is probably going to fall very close to probably I don't know where was the Philadelphia experiment at.
@@ -2204,16 +2246,22 @@ I don't give a lot of thought to it, but at times it does cross the mind. And th
 Is there any reason why that couldn't happen that you can imagine? And in other words, as we imagine the power that you can't account for, perhaps coming from other experiments you have performed in the same rough place a year or two years or ten years from now, then we might also imagine the possibility of. In other words, could it happen? Could you come back, providing yourself a quantum leap in technology, or would that be disallowed, with what we understand or think we might know about the nature of time?
 
 [02:29:47] David Anderson:  
-I do not think I hold firmly my ground, and I think if you put the top twenty physicists in the room, nineteen or twenty of them would agree, is that it is not precluded. I mean, not precluded that a person could travel back into time. It may be incredibly difficult. It may be incredibly difficult to achieve, either due to power or a lot more work to do on technology. But it is not impossible. It does not violate the law.
+I do not think. I hold firmly my ground, and I think if you put the top 20 physicists in the room, 19 or 20 of them would agree, is that it is not precluded.
+
+[02:29:59] Art Bell:  
+Not precluded.
+
+[02:30:00] David Anderson:  
+It is not precluded that a person could travel back into time. It may be incredibly difficult. It may be incredibly difficult to achieve, either due to power or a lot more work to do on technology. But it is not impossible. It does not violate the law.
 
 [02:30:13] Art Bell:  
 Well, then, how about this one? If time travel is to be possible, no matter when that might be, the big question is then where be all the time travelers?
 
 [02:30:26] David Anderson:  
-That's a good question. That's a good question. That's the one that's used to. That's the one Stephen Hawking uses in his chronology protection conjecture that we talked about earlier. He says his rationale for belief that there isn't time travel is impossible because we're not overwhelmed with time travel. One of the most common views is is that and Frank Tipler holds to this is that when a time when the first time machine that a human is built he won't be able to go back any further than the day in time that the time machine was first constructed and I don't believe that you know who knows perhaps it's explained through some of the theories of parallel universes and hyperspace another one is you know the parallel universe theory that says if you go back and alter the timeline the original timeline continues but a parallel timeline branches off you know perhaps that is an explanation I'm not sure I agree but perhaps it is
+That's a good question. That's a good question. That's the one that's used to. That's the one Stephen Hawking uses in his chronology protection conjecture that we talked about earlier. He says his rationale for belief that there isn't time travel is impossible because we're not overwhelmed with time travel. One of the most common views is that, and Frank Tipler holds to this, is that when the first time machine that a human is built he won't be able to go back any further than the day in time that the time machine was first constructed. And I don't believe that. You know, who knows? Perhaps it's explained through some of the theories of parallel universes and hyperspace. Another one is, you know, the parallel universe theory that says if you go back and alter the timeline, the original timeline continues, but a parallel timeline branches off. You know, perhaps that is an explanation. I'm not sure I agree, but perhaps it is.
 
 [02:31:19] Art Bell:  
-So that you would change an event and events would continue in that timeline based on that change on totally kind of like on a separate highway, but the original highway would continue on as unchanged. Unchanged is that correct?
+So that you would change an event and events would continue in that timeline based on that change on totally kind of like on a separate highway, but the original highway would continue on as unchanged. Unchanged, is that correct?
 
 [02:31:39] David Anderson:  
 Exactly. So at any point in time, there are literally an unlimited or an infinite number of parallel universes all progressing at the same time.
@@ -2228,13 +2276,13 @@ It's possible, and you brought up that issue before. Are there dangers to the te
 Do you, with your team, spend much time talking about these dangers?
 
 [02:32:08] David Anderson:  
-We talk about many things. The
+We talk about many things. The-
 
 [02:32:13] Art Bell:  
 What are your worries?
 
 [02:32:16] David Anderson:  
-Our biggest worries is not is to resist the temptation to try to test on a living person or animal too quickly, because we want to make this leap. We want to get.
+Our biggest worries is not is to resist the temptation to try to test on a living person or animal too quickly, because we want to make this leap. We want to get away.
 
 [02:32:27] Art Bell:  
 But what's a mouse? What's a mouse, more or less?
@@ -2270,16 +2318,13 @@ Yeah, very sensitive to the issue. The biggest reason why I'm sensitive to it, A
 Have you read Crichton's latest book?
 
 [02:33:34] David Anderson:  
-What's the name?
+What's the name of it?
 
 [02:33:35] Art Bell:  
 I'm trying to remember the name of it myself now. I just read it.
 
 [02:33:39] David Anderson:  
-Oh, you know what? I think I have it sitting here, and
-
-[02:33:45] David Anderson:  
-Oh, I should know that.
+Oh, you know what? I think I have it sitting here, and oh, I should know that.
 
 [02:33:48] Art Bell:  
 My wife is yelling it from the other room, and I can't hear it. She'll come in here and tell me in a second. It's important.
@@ -2297,10 +2342,10 @@ The answer is I have the audio tapes, and the plastic is still wrapped around th
 I see. In Timeline, they achieve time travel, but one of the very difficult side effects of it turn out to be something called transcription errors. In other words, some of the people who are incorrectly sent through time and return end up, for example, they do an MRI on the person, and a blood vessel that should be connected in an ongoing stream, as blood vessels are suddenly, is disjointed by a quarter of an inch or an eighth of an inch, and with obvious, horrible effects, transcription errors. They talk about.
 
 [02:34:44] David Anderson:  
-Yeah, I think I'm honestly, and I think the whole team here is really less sensitive to that. Again, in the case of relative relativity theory and its application, anything that's experiencing a relativistic effect, provided it's not caught and let's call it like a boundary layer, you're not going to have that type of problem. I think the I think teleportation that's always a big issue.
+Yeah, I think I'm honestly, and I think the whole team here is really less sensitive to that. Again, in the case of relative relativity theory and its application, anything that's experiencing a relativistic effect, provided it's not caught and let's call it like a boundary layer, you're not going to have that type of problem. I think teleportation, that's always a big issue.
 
 [02:35:11] Art Bell:  
-I know I know IBM is working on that.
+I know IBM is working on that.
 
 [02:35:14] David Anderson:  
 Yeah, and that's a huge issue. As a matter of fact, there's a really interesting article in Scientific American about quantum teleportation this month, and it talks about this as a possible risk. I think the biggest question we have that we can't seem to get our arms around is, and it's not critical to our research right now, but we want an answer: is if we send an object back into time, we slow time rates and we accelerate time rates, and we're moving these objects forward.
@@ -2315,10 +2360,10 @@ And this, when we expand this to include a living animal or person, we don't see
 Oh God.
 
 [02:35:56] David Anderson:  
-Yeah. And that's a question that one I'm not even ready to try to.
+Yeah. And that's a question that is one I'm not even ready to try to answer.
 
 [02:36:01] Art Bell:  
-I'm with you. Oh boy, am I with you? Listen, I have one more hour. Can you afford one more hour?
+I'm with you. Oh boy, am I with you! Listen, I have one more hour. Can you afford one more hour?
 
 [02:36:06] David Anderson:  
 I will make it. Make it happen.
@@ -2348,7 +2393,7 @@ When in the other room, when I asked my wife that, if she heard that, she said, 
 I don't know.
 
 [02:39:45] Art Bell:  
-Maybe souls are automatically installed in bodies wherever they may be, the same or another one. Who knows? Interesting. All right. Anyway, listen. Here's somebody wants to know how much power reduction to achieve the results you're getting. Are you achieving compared to the theory of what it should be? In other words, how much percentage-wise? How much power are we talking about here? Can you tell us?
+Maybe souls are automatically installed in bodies wherever they may be, the same or another one. Who knows? Interesting. All right. Anyway, listen. Here's somebody who wants to know, how much power reduction to achieve the results you're getting are you achieving compared to the theory of what it should be? In other words, how much percentage-wise? How much power are we talking about here? Can you tell us?
 
 [02:40:18] David Anderson:  
 Yeah, it's substantial. It's when we do our estimates, the amount of power we're injecting into the field is only. I'm going to say roughly, depending on the specific experiment, but it's roughly about 70%, so it's substantial.
@@ -2459,7 +2504,7 @@ Yes. Good morning. I had several quick questions here. You talk about your exper
 That is correct.
 
 [02:49:01] Caller 12:  
-Can you explain at a very simple model level, like take a single atom? What was what did those three things do to the protons, neutrons, and electrons to like a single atom? How does that? How does the or does the effect happen totally outside of the atom, like the space around the atom, like maybe the zero point field or some other field of energy, a sea of energy around us?
+Can you explain at a very simple model level, like take a single atom? What did those three things do to the protons, neutrons, and electrons to like a single atom? How does that? How does the or does the effect happen totally outside of the atom, like the space around the atom, like maybe the zero point field or some other field of energy, a sea of energy around us?
 
 [02:49:23] David Anderson:  
 I think it's the latter. I think it's the same example, and I always fall back to because it's an easier example. The twin paradox. That that twin traveling in a high-speed spaceship is is experiencing a relativistic effect within you know the object that is traveling at that high speed. And it's the same within our time warp field. Anything within that boundary layer is seeing a relativistic effect. And it's more of a relativistic effect than a quantum effect.
@@ -2480,7 +2525,7 @@ That is correct. Yes, sir.
 Can you tell me? Have you heard of Dr. Thomas Van Flandern's work? I've recently read an article in Infinite Energy Magazine where he talks about basically the speed of gravity seems to be infinite. And the article was very. I could almost really understand it without getting into the technical details of what he was talking about. But it really made a lot of sense, and how that might how gravity might be connected with this. And Townsend T. Brown and his work with capacitors. Is there anything to do with capacitance with your experiment?
 
 [02:51:37] David Anderson:  
-I don't honestly believe there's anything to do with capacitance. And I'm familiar with a lot of the models that you might be referring to, with regards to what Dr. Flanders is doing and saying in gravity, Tide. I believe that what we're seeing in our boundary layer is a more of a general relativistic effect than anything else, in which means it's dealing with gravity. But to me, it's dealing with quantum gravity or microgravity, but it's dealing with gravity.
+I don't honestly believe there's anything to do with capacitance. And I'm familiar with a lot of the models that you might be referring to, with regards to what Dr. Flanders is doing and saying in gravity, Tide. I believe that what we're seeing in our boundary layer is a more of a general relativistic effect than anything else, in which means it's dealing with gravity. But to me, it's dealing with either quantum gravity or microgravity, but it's dealing with gravity.
 
 [02:52:04] Caller 12:  
 To me, it's a fantastic idea that everything is connected on a non-local basis, and the whole point about Van Flandern's work that gravity seems to be instantaneous. Like if you shove a board in one end, it moves instantaneously on the other end. What do you think that says about the universe and reality itself?
@@ -2510,25 +2555,25 @@ Yes, the holographic universe. Yeah. What's interesting is when you look at it, 
 Yes.
 
 [02:53:55] David Anderson:  
-Are we just get stupid and all of a sudden we're finally starting to get a little more informed and knowledgeable? Or are we really seeing something different?
+Are we just a bit stupid and all of a sudden we're finally starting to get a little more informed and knowledgeable? Or are we really seeing something different?
 
 [02:54:01] Caller 12:  
 I just recently read an article that talked about how there's these microtubules in the brain in every cell in neurons, and the basic these are crystalline protein structures, and the basic theory is that these things more or less surf along or on top of the this field of energy that's all around us. This what maybe I think this God consciousness, and that they're almost I think they're almost discovering how maybe man and God can be connected in the physical realm via the mind via the and maybe perhaps these things are in the whole body, but it's really amazing some of the things I've been reading lately, absolutely amazing, and I love Art Bell's show. I hope it continues just like this.
 
 [02:54:41] David Anderson:  
-And if I could ask you a favor, the last thing you mentioned about the tubular structures. If there's any way you could email me some information, I know a few people here, including myself, who would really love to study that a little bit.
+And if I could ask you a favor, the last thing you mentioned about the tubular structures. If there's any way you could email me some information, I know a few people here, including myself, who would really love to study that a little bit more.
 
 [02:54:52] Art Bell:  
 Well, how about how would you feel about giving out an email address, Doctor?
 
 [02:54:57] David Anderson:  
-Myself, absolutely. My email address is very simple. It's D as in David D Anderson at time dash travel dot com.
+Myself? Absolutely. My email address is very simple. It's D as in David D Anderson at time dash travel dot com.
 
 [02:55:06] Art Bell:  
-Okay, I got that. D Anderson at time
+Okay, I got that. D Anderson at time-
 
 [02:55:11] David Anderson:  
-Dash travel
+Dash travel.
 
 [02:55:12] Art Bell:  
 Dash travel, and that's a middle dash travel dot com.
@@ -2543,7 +2588,7 @@ Okay, God bless you, Art. I hope you do well.
 Thank you, and take care. Here's a question that I'm not sure I should answer or ask you because I'm not sure if it's a proper question, but it's from JT in Dallas. Hey Art, I'm dying to know the answer to this question. If you were to put a transformer or varistat into this machine or field with a constant current going in, and then have the output coming outside of the field as you speed up or slow down time, would the voltage change? In other words, if you increase time, does the voltage or amperage increase accordingly? And imagine turning a milliwatt into a 110-volt house current instantly. Mind-boggling.
 
 [02:56:07] David Anderson:  
-Yes, but there's still the answer is is yes, you do. But when you make that circuit, you're making a loop, and the conservation of energy does apply in that specific model. I'm not saying it applies everywhere, but again, if he makes that circuit from a transformer inside the field, running out, looping out, it has to loop back in to close the circuit. And so you see the effect of the Doppler effect leaving the field and coming back in, or vice versa.
+Yes, but there's still the answer is yes, you do. But when you make that circuit, you're making a loop, and the conservation of energy does apply in that specific model. I'm not saying it applies everywhere, but again, if he makes that circuit from a transformer inside the field, running out, looping out, it has to loop back in to close the circuit. And so you see the effect of the Doppler effect leaving the field and coming back in, or vice versa.
 
 [02:56:34] Art Bell:  
 Okay, hold it right there, doctor. We are once again forced, as networks are, to conform to conductive time constraints. Now maybe we could change that in the future. And boy, that sure would rearrange my breaks, wouldn't it? I'm Art Bell. This is Coast to Coast AM.
@@ -2552,7 +2597,7 @@ Okay, hold it right there, doctor. We are once again forced, as networks are, to
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:58:39] Art Bell:  
-Well, I'm sure we should have got this on earlier, but if you would like to email Dr. Anderson, it is simple. It's D as in dog, but not dog like. D Anderson at time dash travel dot com. And I'd like to also remind you that if you would like to read more about all of this, and I'm sure you would, we've got a link on our website right now at www dot artbell dot com or- All right, once again, Doctor David Anderson. Doctor, wow, this non-local effect that you were discussing a few moments ago, which suggests, I guess, that if something happens to a molecule here, thirty light years away, a molecule would be affected in a similar way, instantly, virtually instantly. Is that correct?
+Well, I'm sure we should have got this on earlier, but if you would like to email Dr. Anderson, it is simple. It's D as in dog, but not dog like. D Anderson at time dash travel dot com. And I'd like to also remind you that if you would like to read more about all of this, and I'm sure you would, we've got a link on our website right now at www.artbell.com or www.coastocoastam.com. All right, once again, Doctor David Anderson. Doctor, wow, this non-local effect that you were discussing a few moments ago, which suggests, I guess, that if something happens to a molecule here, 30 light years away, a molecule would be affected in a similar way, instantly, virtually instantly. Is that correct?
 
 [02:59:49] David Anderson:  
 That's a good summary. It's relatively recently. It began with an experiment called the Aspect experiments in Paris, France. It's the first scientific experiment that suggests, through scientific evidence, hard scientific evidence, that the world truly, the universe truly, is a dynamic web of energy that's inseparable, all connected, and all that everything that communicates faster than the speed of light, which is very, a very interesting concept.
@@ -2612,13 +2657,13 @@ Thank you.
 A question for you, Doctor Anderson. I'm one of those poorly educated persons that does have a scientific curiosity, and I've been recently, the last three years or so, and indulging myself in scaring the hell out of my cat and neighbors with doing some capacitive discharge and microwave RF plasma generation experiments. And I'm familiar, pretty thoroughly familiar, with the anomalous energy effects that happen when you get down to using high energy fields or having high energy events. I was just wondering, one question, if you can answer it or not, is your field generator an extension of the work done by William Hooper? If you're familiar with him, he did work on what he called the rotational field generators. He did a mechanical one that had coils and magnets. He also did an all-electric one that was just like a specially wound coil.
 
 [03:04:43] David Anderson:  
-Yeah, I'm a little bit familiar with his work, not completely, but again, what I'd say is that no, the answer to your question is no. It's not based on his work, and maybe even more importantly, the rotational magnetic field we induce, we believe at least, and then again from the number of callers that are asking the question, I'm beginning to wonder. But we believe that it's important, but mostly for a stability issue, and it's not at the core of what we're using to create.
+Yeah, I'm a little bit familiar with his work, not completely, but again, what I'd say is that no, the answer to your question is no. It's not based on his work, and maybe even more importantly, the rotational magnetic field we induce, we believe at least, and then again from the number of callers that are asking the question, I'm beginning to wonder. But we believe that it's important, but mostly for a stability issue, and it's not at the core of what we're using to create the material.
 
 [03:05:10] Caller 13:  
-Ah, it's a container relic, pretty much so. Another question I had, and I know this is getting into the area of you know, epistemology actually, because I think a lot of the problems I have, and maybe other listeners as well have, with understanding a lot of the concepts being discussed, is that that we have Newtonian definitions for quantum answers that we're getting to the questions that we have, such as like time travel, and to me, to my understanding, I don't see how people can separate the space component of the continuum when they talk about time travel. I, for instance, Art asked, is there anything that you've speculated that may be an insurmountable obstacle as far as the future possibility of actual transporting something or an entity or a living person through time to the past or to the future, and the problem that I see with that is that what is going to be your reference point? I mean, for example, if you were to actually send something physically back in time just one hour ago, you'd also have to move it through the spatial component of the space-time continuum to have it reexist or instantaneously exist on the same place on the Earth. Like the Earth is rotating a thousand miles an hour on its axis; it's got its orbital velocity, and then the entire galaxy is rotating, and then the local super group, local clusters, moving towards Virgo supercluster at million.
+Ah, it's a container relic, pretty much so. Another question I had, and I know this is getting into the area of you know, epistemology actually, because I think a lot of the problems I have, and maybe other listeners as well have, with understanding a lot of the concepts being discussed, is that we have Newtonian definitions for quantum answers that we're getting to the questions that we have, such as like time travel, and to me, to my understanding, I don't see how people can separate the space component of the continuum when they talk about time travel. I, for instance, Art asked, is there anything that you've speculated that may be an insurmountable obstacle as far as the future possibility of actual transporting something or an entity or a living person through time to the past or to the future, and the problem that I see with that is that what is going to be your reference point? I mean, for example, if you were to actually send something physically back in time just one hour ago, you'd also have to move it through the spatial component of the space-time continuum to have it reexist or instantaneously exist on the same place on the Earth. Like the Earth is rotating 1,000 miles an hour on its axis; it's got its orbital velocity, and then the entire galaxy is rotating, and then the local super group, local clusters, moving towards Virgo supercluster at million.
 
 [03:06:48] Art Bell:  
-We've got the idea. So you'd end up in a hanging out somewhere.
+We've got the idea. So you'd end up hanging out somewhere.
 
 [03:06:51] Caller 13:  
 Right. One hour of time to go back and out one hour in time. You'd also have to travel many many miles on a very difficult to calculate path. I would think.
@@ -2627,7 +2672,7 @@ Right. One hour of time to go back and out one hour in time. You'd also have to 
 Doctor,
 
 [03:07:05] David Anderson:  
-There's ways to answer to respond to that question. I actually think there were a couple questions in there. The first one is if you were talking about a special relativistic effect, the answer is yes. When you traveled forward into time or you returned, you would obviously be at a reference point in the universe where the Earth no longer is because it's moving and spinning and so on.
+There's two different ways to respond to that question. I actually think there were a couple questions in there. The first one is if you were talking about a special relativistic effect, the answer is yes. When you traveled forward into time or you returned, you would obviously be at a reference point in the universe where the Earth no longer is because it's moving and spinning and so on.
 
 [03:07:26] Art Bell:  
 Right.
@@ -2636,10 +2681,10 @@ Right.
 When you look at general relativistic effects, we're not talking about speed and motion. We're talking about exposure to gravity, and we're talking about motion that doesn't have to be linear, long, straight line flights at extremely high speeds. So there is a subtle difference. One of the things is obviously that you bring up one point that we look at, and we haven't got there yet. But we see obviously once we build expand this time control capability, and let's call it someday we do have a time machine. It's not a time machine. It's also a space travel machine, and then those types of issues become you know a question. But right now our focus is, I think, as Art put it, we're walking before we run.
 
 [03:08:12] Art Bell:  
-Space travel, or more aptly perhaps transporter.
+Space travel, or more aptly perhaps transporter?
 
 [03:08:20] David Anderson:  
-I think I would I think I would probably use the you know both words could be applied but if I was going to be real picky I'd probably say space travel extremely high speed space travel.
+I think I would probably use the, you know, both words could be applied, but if I was going to be real picky, I'd probably say space travel, extremely high-speed space travel.
 
 [03:08:32] Art Bell:  
 All right, and here's one more for me to throw your way. You'll tangle with this when you get to that book Timeline, or the audio book. They suggest the informational avenue is really the answer, and the answer to time travel ultimately will be a quantum computer.
@@ -2669,7 +2714,7 @@ Hi. How you guys doing today?
 Okay, sir.
 
 [03:10:15] Caller 14:  
-I'm wondering if you can hear me. I'm on one of those crapety digital phones here, so I apologize for the audio quality.
+I'm wondering if you can hear me. I'm on one of those crappy digital phones here, so I apologize for the audio quality.
 
 [03:10:20] Art Bell:  
 Giant step backward for mankind.
@@ -2696,7 +2741,7 @@ Shoot me an email and I'll give you his name. His name again is Mihai Draganescu
 Yeah, Draganescu. I was just wondering maybe you know like where he worked or how I could get a hold or just you know just go and see what he's up to that kind of thing. Because if you're in Bucharest out of the blue, it just surprised me because I'm actually going to be there in just a couple of days, so I was just wondering what you were doing there.
 
 [03:11:18] David Anderson:  
-A little bit of research, a little bit of research. There's a gentleman that I'm working with who's an expert in chaos theory. There, I also met with Mr. Draganescu to talk with him about some of his work and some other projects.
+A little bit of research. There's a gentleman that I'm working with who's an expert in chaos theory. There, I also met with Mr. Draganescu to talk with him about some of his work and some other projects.
 
 [03:11:31] Caller 14:  
 Well, that sounds good. The other question I had, which you basically already answered, was about how everybody here is focusing on the time and the travel and all that kind of stuff. But when I was sitting there, and you mentioned that you were getting more energy than you expected, in other words, you're getting more energy than you're putting in, I had to say, you know, isn't that sort of like the foundation of a perpetual, you know, energy machine or something? Just because you're getting more out than you were putting in.
@@ -2711,19 +2756,19 @@ That's one of the questions that we've been unable to obtain funding on right no
 But it could be the latter, which will really cause a tangle. Yes. Yes. All right. Wildcard line, you're on the air with Dr. Anderson. Good morning.
 
 [03:12:50] Caller 15:  
-Yes. Do I understand correctly that when you have the field in the slow down mode, that light going in would be blue shifted, and I mean red shifted, and light coming out is blue shifted.
+Yes. Do I understand correctly that when you have the field in the slow down mode, that light going in would be blue shifted, and I mean red shifted, and light coming out is blue shifted?
 
 [03:13:03] Art Bell:  
 Good question.
 
 [03:13:04] David Anderson:  
-Yeah. The way it works is, is if we if the time rate is accelerated inside the time warp field, the light moving out is is is the frequency is lowered, whereas light coming in is increased. And if we if the field in if the time rate inside the field is decelerated, lower than the reference time rate outside of the field, it's obviously opposite.
+Yeah. The way it works is if the time rate is accelerated inside the time warp field, the light moving out is, the frequency is lowered, whereas light coming in is increased. And if the time rate inside the field is decelerated, lower than the reference time rate outside of the field, it's obviously opposite.
 
 [03:13:30] Caller 15:  
-Yeah. Well, always reminds me for some reason of descriptions of what's supposed to happen on a spaceship traveling close to the speed of light.
+Yeah. Well, all this reminds me for some reason of descriptions of what's supposed to happen on a spaceship traveling close to the speed of light.
 
 [03:13:39] Art Bell:  
-Yeah. Actually, he's right. That that is very similar to what has been theorized would occur, isn't it, Doctor?
+Yeah. Actually, he's right. That is very similar to what has been theorized would occur, isn't it, Doctor?
 
 [03:13:48] David Anderson:  
 Yeah, it is. There is a subtle difference in the case of an object traveling fast. You will see red and blue shift, and you see red and blue shift from light emanating from stars, and we use that to try to determine speed and relative position of distant stars, and that's a common thing done in astrophysics. The fact that an object, you know, traveling fast near the speed of light really doesn't have as much bearing on that redshift blueshift. The fact that it's moving, and if you were to bounce a signal off it, if it was to emanate a signal, then yes, that signal would be redshifted or blueshifted. But it's not necessarily that speed that's required to dilate the time. Again, our within the time warp field, we're seeing more of a general relativistic effect based on some characteristic of gravity.
@@ -2750,13 +2795,13 @@ I know what? No, not while I've been on the phone, but I imagine there have been
 I think it's probably going to be very, very busy. Are you a fan of time travel movies?
 
 [03:16:28] David Anderson:  
-Well, let me answer that question an interesting way. The answer is yes. We actually have a space-time. Well, I won't call it a library; it's our archive here. We now have more than ten thousand items we've collected that cover from science fiction movies, books, manuscripts, clocks, anything that has to do with the study of time and time travel. And even more so, our video collection. It's I won't say it's the largest in the world, but we probably got about five or six hundred time travel movies in our archive.
+Well, let me answer that question in an interesting way. The answer is yes. We actually have a space-time. Well, I won't call it a library; it's our archive here. We now have more than 10,000 items we've collected that cover from science fiction movies, books, manuscripts, clocks, anything that has to do with the study of time and time travel. And even more so, our video collection. It's I won't say it's the largest in the world, but we've probably got about 500 or 600 time travel movies in our archive.
 
 [03:16:59] Art Bell:  
 Wow!
 
 [03:17:00] David Anderson:  
-And from different countries as well as the U.S. And one of our big hopes is is that early next year we're going to open up a space-time museum out here on Long Island, dedicated to the sharing of that information.
+And from different countries as well as the U.S. And one of our big hopes is that early next year we're going to open up a space-time museum out here on Long Island, dedicated to the sharing of that information.
 
 [03:17:15] Art Bell:  
 Whew! You really are undertaking an awful lot of projects at once, aren't you? You're a very busy person.
