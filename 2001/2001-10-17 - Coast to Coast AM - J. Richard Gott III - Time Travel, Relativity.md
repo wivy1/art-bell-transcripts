@@ -1223,7 +1223,7 @@ Universe can't allow that to occur.
 Well, it occurred that one way. Like I say, no matter how many times you watch the movie Casablanca, why, Ingrid Bergman always gets on that plane.
 
 [01:27:49] Art Bell:  
-Well, but you know, what would if we were back trying to affect something? What would our would we be seen? Would we not be seen? What would be?
+Well, but you know, what would- if we were back trying to affect something? What would our- would we be seen? Would we not be seen? What would be?
 
 [01:28:01] J. Richard Gott III:  
 Oh no, you would be seen
@@ -1250,7 +1250,7 @@ This is Somewhere in Time.
 Yeah, that's right.
 
 [01:28:47] J. Richard Gott III:  
-And in that story, Christopher Reeve's character. There's a couple of interesting things about physics about that story. Christopher Reeve character meets an old Jane Seymour, and she gives him a watch.
+And in that story, Christopher Reeve's character- there's a couple of interesting things about physics about that story. Christopher Reeve's character meets an old Jane Seymour, and she gives him a watch.
 
 [01:29:02] Art Bell:  
 The watch, yes.
@@ -1262,16 +1262,16 @@ And she says, "Come back for me."
 Yes.
 
 [01:29:04] J. Richard Gott III:  
-He takes this watch and he by using hypnosis, you know, and so on, which we'll skip over that lapse. But anyway, he gets back in time and he takes the watch with him. He gives the watch to her, and she takes it with her. Keeps it the rest of his life. He's sucked back to the future because he's made a mistake and he's brought a coin from the present day with him. And he breaks the spell and he's back in the future. And he can't get back anymore. And so she takes that watch with her and gives it to him. So an interesting thing about that. There's several interesting things about that story. One is that when he goes to when he's researching the time travel, he's encouraged because he sees her picture in the hotel lobby and it's from 1912 and he wants to go back there. And he gets a check-in book, a ledger, from that epoch.
+He takes this watch and he- by using hypnosis, you know, and so on, which we'll skip over that lapse. But anyway, he gets back in time and he takes the watch with him. He gives the watch to her, and she takes it with her. Keeps it the rest of his life. He's sucked back to the future because he's made a mistake and he's brought a coin from the present day with him. And he breaks the spell and he's back in the future. And he can't get back anymore. And so she takes that watch with her and gives it to him. So an interesting thing about that. There's several interesting things about that story. One is that when he goes to- when he's researching the time travel, he's encouraged because he sees her picture in the hotel lobby and it's from 1912 and he wants to go back there. And he gets a check-in book, a ledger, from that epoch.
 
 [01:30:08] Art Bell:  
 Finds his name.
 
 [01:30:09] J. Richard Gott III:  
-He sees that he has signed in. His own signature is there in the 1912 book, and the room number and the time is 9:18 a.m. And so when he goes back in the past, he's endeavors to get there at exactly 9:18 a.m. So that he'll sign that book and it'll be self-consistent.
+He sees that he has signed in. His own signature is there in the 1912 book, and the room number and the time is 9:18 a.m. And so when he goes back in the past, he endeavors to get there at exactly 9:18 a.m. So that he'll sign that book and it'll be self-consistent.
 
 [01:30:30] Art Bell:  
-Yeah, he's up in front of the registry and looks at time. Says, "Oh my God, this is wrong." And there's a little delay, and then he gets to put 9:18 in.
+Yeah, he's up in front of the registry and looks at the time and says, "Oh my God, this is wrong." And there's a little delay, and then he gets to put 9:18 in it.
 
 [01:30:37] J. Richard Gott III:  
 And it's perfect.
