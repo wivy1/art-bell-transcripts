@@ -133,7 +133,7 @@ No, five seconds.
 Oh, all right. Okay. Sorry about that, Art. All right, let's get on with it then, because I know how bored I get listening to calls where people say, " Is it you, Art? Is it you?" Anyway, okay, Art. Colin Powell don't know not don't know enough about him, so I don't see how anyone can really say that he would win or should win or that they would vote for him because you don't know anything. I don't mean you, but well,
 
 [00:14:12] Art Bell:  
-Then your question is why are the polls saying that he would? Would you turn that radio off, please, sir?
+Then your question is why are the polls saying that he would win? Would you turn that radio off, please, sir?
 
 [00:14:17] Caller 2:  
 It's off.
@@ -595,10 +595,10 @@ Yeah.
 I'm enjoying this adventure. You know, the one I'm having now. I'm not ready to to start another until I finish this one. And the final chapter in my book may have been written, but not in my life.
 
 [00:37:53] Caller 6:  
-Yeah, yeah. I keep hearing about your book, and I've been wanting to. I'm waiting. I
+Yeah, yeah. I keep hearing about your book, and I've been wanting to. I'm waiting.
 
 [00:37:57] Art Bell:  
-Didn't mean that to be a book plug. I was just using that as an analogy. In other words, I've got more to do in life.
+I didn't mean that to be a book plug. I was just using that as an analogy. In other words, I've got more to do in life.
 
 [00:38:03] Caller 6:  
 Yeah.
