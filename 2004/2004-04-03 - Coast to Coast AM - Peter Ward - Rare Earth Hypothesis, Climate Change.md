@@ -190,7 +190,7 @@ Hi. Hi, Art. What do we do about the feral politicians? This is Jeff from San Be
 Any comment I would make would get me in trouble.
 
 [00:33:35] Caller 4 (Jeff):  
-Well, I don't know. So far, they haven't gone too far. After the people have been talking about stuff in Washington, but wanted to let you know, I'm calling from the land of KFI to the land of things that go Pahrump in the night. 95.1 KNYE FM, Pahrump, Nevada.
+Well, I don't know. So far, they haven't gone too far. After the people have been talking about stuff in Washington. But I wanted to let you know, I'm calling from the land of KFI to the land of things that go Pahrump in the night. 95.1 KNYE FM, Pahrump, Nevada.
 
 [00:33:53] Art Bell:  
 I did not make you do that, did I?
@@ -346,10 +346,10 @@ Well, I believe in you know strange happenings and stuff, but sounds, actual sou
 No, I haven't heard about that. But and in fact, there are some places in the United States, parts of LA and other cities across America, where gunshots are thought of as the norm, and they're just ignored. Call the police? No, most people would never call police. Just another gunshot. Consider the state of society when we think that.
 
 [00:43:29] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:47] Art Bell:  
-It is, and let me see here. What's his name? Carl from Topsham, Maine says I was a little confused with regard to your last caller and your connection with the new movie The Day After Tomorrow. Well, The Day After Tomorrow is based in part on our book, meaning Art Bell and Whitley Strieber, called The Coming Global Superstorm. So it's based in part on that, and we're all Whitley and I are waiting with bated breath to see how it comes out. But it sure looks good, doesn't it? Sort of nervously awaiting to see what was done.
+It is, and let me see here. What's his name? Carl from Topsham, Maine says, " I was a little confused with regard to your last caller and your connection with the new movie The Day After Tomorrow." Well, The Day After Tomorrow is based in part on our book, meaning Art Bell and Whitley Strieber, called The Coming Global Superstorm. So it's based in part on that, and we're all Whitley and I are waiting with bated breath to see how it comes out. But it sure looks good, doesn't it? Sort of nervously awaiting to see what was done.
 
 All right, coming up in a moment. This is going to be fascinating, absolutely fascinating. Peter Ward is here. He is a professor of biology, a professor of Earth and Space Sciences. He's an adjunct professor of astronomy at the University of Washington at Seattle. He's a principal investigator of the University of Washington node of the NASA Astrobiology Institute that involves the leadership of over 25 scientists studying the possibility of finding life beyond Earth. He has published more than 100 scientific papers dealing with paleontological, thank you, zoological, and astronomical topics. In addition, he's published 12 books and appeared in numerous television documentaries. Senior councilor of the Paleontological Society and was awarded an affiliate professorship at the California Institute of Technology. So, big time credentials. His book is Rare Earth: Why Complex Life Is Uncommon in the Universe. Then, in fact, the New York Times concluded of his book, "Maybe we are alone in the universe after all." That's quite something to think about. That we would be alone in the universe. That Jodie Foster, in Contact, when she looked into the heavens and said, "It would be such a great waste if there was nothing else out there." I mean, the entire concept is as is it as probable, or even more probable than there's life everywhere. That life is common. That given the right mud puddle and lightning strike, it's going to occur all over the place. All those billions of suns and billions more planets going around, and there's not life. It doesn't seem logical, does it? But in a moment, Peter Ward, I think, is going to perhaps make that exact argument. Well, I will note the title says why complex life is uncommon in the universe. Said uncommon, not impossible, not non-existent, but uncommon. Nevertheless, somebody at the New York Times apparently was motivated enough from reading this to at least imagine that we might be alone. Peter, welcome to the program.
 
@@ -777,7 +777,7 @@ Yes.
 Sooner or later, they have to come to the truthful point. Well, look, there's now a lesser chance of us finding anything than there was five years ago because we've looked here, here, here, and here.
 
 [01:21:21] Art Bell:  
-Yes. Yes. Do you think they're close to that, or do you think that the need for continued funding to keep the program going will prevent that? That or has that moment really already occurred? I mean, where are we with that?
+Yes. Yes. Do you think they're close to that, or do you think that the need for continued funding to keep the program going will prevent that? Or has that moment really already occurred? I mean, where are we with that?
 
 [01:21:37] Peter Ward:  
 Well, interestingly, Seth gave a public lecture that I was at, and he has now stated for the first time that if they don't find some contact, and I think he said by about 2050, then the odds of their finding a contact are going to lessen dramatically. So what they're saying is, give us another 50 years of your money, and we'll give you a better sense of whether or whether not. So that I thought was interesting. That was the first time that I've heard any of the SETI people publicly admit that yes, there is a limit to our searching.
@@ -1086,7 +1086,7 @@ Well, it's a big one for them, and there's a lot of really bright, good people w
 By the way, why do you get a grant from NASA? What do you do to engender a grant?
 
 [01:55:06] Peter Ward:  
-The NASA Astrobiology Institute is made up of 15 consortia. Generally, they're universities, but not always. For instance, there was one node at Jet Propulsion Laboratory. There's one node at Johnson Space Center. There's a node at Ames in San Jose. It's a competitive grant system where 10 or 15 professors at each of these places put forward a proposal that would further the field of astrobiology.
+The NASA Astrobiology Institute is made up of 15 consortia. Generally, they're at universities, but not always. For instance, there was one node at Jet Propulsion Laboratory. There's one node at Johnson Space Center. There's a node at Ames in San Jose. It's a competitive grant system where 10 or 15 professors at each of these places put forward a proposal that would further the field of astrobiology.
 
 [01:55:34] Art Bell:  
 And what was yours?
