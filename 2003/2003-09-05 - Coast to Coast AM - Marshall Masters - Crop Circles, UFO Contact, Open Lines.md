@@ -1489,10 +1489,10 @@ Okay.
 Now draw lines and circles, you know, little you know, lines and little circles around you. And I did about six of them. and and the impression was put the word money in one, no one car. No one your boss, no one your job, another one you know. You know the things that you know that are very much concerned in your life.
 
 [01:37:05] Art Bell:  
-Yeah. And
+Yeah.
 
 [01:37:06] Caller 16:  
-Then the impression said, "Doesn't that feel like all those problems are pulling you apart?" And I had to say yes. You know because I had to be.
+And then the impression said, "Doesn't that feel like all those problems are pulling you apart?" And I had to say yes. You know because I had to be.
 
 [01:37:24] Art Bell:  
 So this was like a disembodied motivational speech, huh?
