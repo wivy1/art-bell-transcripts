@@ -85,7 +85,7 @@ Great, thank you.
 [00:06:57] Art Bell:  
 Good night, James. James Gilliland, and we've got a couple of experiments coming up in a few moments. Stay right where you are. Well, all right. Skimming through the world news, militants struck back Sunday in their first major blow against U.S.-led security clampdown in Baghdad with car bombings. Listen to this: that killed at least sixty-three people, left scores injured, sent a grim message, indeed, to officials boasting that extremist factions were on the run. Not exactly. 64 die on India train; militants blamed. A fire that raked through a train traveling from India to Pakistan early Monday morning killed at least 64 people. And India's top railway officials say it was an attack by militants trying to harm India-Pakistan relations, or should I say, worsen them. Hoping to turn the page on six years of stalled Middle East negotiations, the U.S. instead found itself boxed in Sunday by a characteristically complex political impasse involving the Israelis and Palestinians. Secretary of State Condoleezza Rice came to the region intending to lead a symbolic peace summit. Her plans, however, have been eclipsed amid uncertainty and disagreement over how to handle last week's sudden announcement of a power-sharing deal to end internal Palestinian fighting. Democrats seek to impose limits on the Iraq War. Senate Democrats pledged renewed efforts Sunday to curtail the Iraq War, suggesting they'll seek to limit a 2002 measure authorizing President Bush's use of force against Saddam Hussein. The top Republican on the Senate Foreign Relations Committee said the proposal had little chance of succeeding.
 
-All right, looking at some other news. The this the following is from the BBC, of course, and it's about dead zones. The delicate interplay between the oceans and the atmosphere is changing with catastrophic consequences. Entire marine ecosystems have been wiped out, devastating populations of seabirds and larger marine mammals. These dead zones occur where there are disturbances to the nutrient-rich ocean currents, which are driven by coastal winds. Extreme marine suffocations have occurred off the west coast of the U.S. every year for the last five years. The most intense event, which left the ocean floor littered with the carcasses of crabs, occurred in 2006. It was unlike anything we've ever measured along the Oregon coast in the past five years, according to Dr. Francis Chan of the Oregon State University. Other coastal countries, including Chile, Namibia, and South Africa, also affected. The common factor between all the areas is the marine currents off the coast that rise from the deep ocean. These upswelling zones, being nutrient-rich water up from the deep, triggering plankton blooms that underpin the coastal food chain. Nearly fifty percent of the world's fisheries are in these areas. The currents are driven by winds that move surface water away from the coast, drawing more up from the deep. But now, observations along the west coast of the U.S. suggest the upswelling is being disrupted, changing its timing and intensity. For example, in 2005, the upswelling was delayed. Now that means the plankton blooms did not occur, leading to a collapse in fish population. This particularly hit migrating salmon, which pass along the coast in April and May of every year. In 2005, they found nothing to eat," said Dr. Bill Peterson of the National Oceanic and Atmospheric Administration (NOAA). By the time upswelling did begin, they were all dead. An even more catastrophic event. This is hard to read. Occurred in 2008 when the amount of upswelling doubled, leading to a huge influx of nutrients and a supercharged plankton bloom. Sounds good, right? Wrong. When these sank to the ocean floor, they stripped the water column of all oxygen, creating a 3,000 square kilometer dead zone where creatures unable to swim away suffocated en masse. Dr. Francis Chan used underwater cameras to survey the area two months after the event. We were shocked to see a graveyard, he said. Frame after frame of carcass, carcass, carcass. Crabs, worms, sea stars, all perished in the water, the event was so severe that the researchers fear marine life will not ever return to the area. In previous years, fish that have escaped the low oxygen area appeared to have returned once the oxygen was renewed. This year may be different, however, because unlike earlier years, the living habitat also was suffocated. The researchers believe the cause of these events was changes in the intensity of the coastal winds, perhaps brought about by global warming. What we know about the climate change models is that the land will warm more than the sea. It is this difference in temperature and pressure drives the winds. As you intensify that gradient, that will drive the stronger winds. To confirm this link to climate change, the researchers say they need another 10 to 15 years of data. In the meantime, they say we must change our approach to managing and using these ecosystems, particularly for fish stocks. The most prudent course of action is to begin to think differently about what's happening. Climate models predict uncertainty with wild fluctuations. We should expect more surprises.
+All right, looking at some other news. The this the following is from the BBC, of course, and it's about dead zones. The delicate interplay between the oceans and the atmosphere is changing with catastrophic consequences. Entire marine ecosystems have been wiped out, devastating populations of seabirds and larger marine mammals. These dead zones occur where there are disturbances to the nutrient-rich ocean currents, which are driven by coastal winds. Extreme marine suffocations have occurred off the west coast of the U.S. every year for the last five years. The most intense event, which left the ocean floor littered with the carcasses of crabs, occurred in 2006. It was unlike anything we've ever measured along the Oregon coast in the past five years, according to Dr. Francis Chan of the Oregon State University. Other coastal countries, including Chile, Namibia, and South Africa, also affected. The common factor between all the areas is the marine currents off the coast that rise from the deep ocean. These upswelling zones, being nutrient-rich water up from the deep, triggering plankton blooms that underpin the coastal food chain. Nearly 50% of the world's fisheries are in these areas. The currents are driven by winds that move surface water away from the coast, drawing more up from the deep. But now, observations along the west coast of the U.S. suggest the upswelling is being disrupted, changing its timing and intensity. For example, in 2005, the upswelling was delayed. Now that means the plankton blooms did not occur, leading to a collapse in fish population. This particularly hit migrating salmon, which pass along the coast in April and May of every year. "In 2005, they found nothing to eat," said Dr. Bill Peterson of the National Oceanic and Atmospheric Administration (NOAA). "By the time upswelling did begin, they were all dead." An even more catastrophic event. This is hard to read. Occurred in 2008 when the amount of upswelling doubled, leading to a huge influx of nutrients and a supercharged plankton bloom. Sounds good, right? Wrong. When these sank to the ocean floor, they stripped the water column of all oxygen, creating a 3,000 square kilometer dead zone where creatures unable to swim away suffocated en masse. Dr. Francis Chan used underwater cameras to survey the area two months after the event. "We were shocked to see a graveyard," he said. "Frame after frame of carcass, carcass, carcass." Crabs, worms, sea stars, all perished in the water, the event was so severe that the researchers fear marine life will not ever return to the area. Quote, "In previous years, fish that have escaped the low oxygen area appeared to have returned once the oxygen was renewed. This year may be different, however, because unlike earlier years, the living habitat also was suffocated." The researchers believe the cause of these events was changes in the intensity of the coastal winds, perhaps brought about by global warming. "What we know about the climate change models is that the land will warm more than the sea." It is this difference in temperature and pressure that drives the winds. "As you intensify that gradient, that will drive the stronger winds." To confirm this link to climate change, the researchers say they need another 10 to 15 years of data. In the meantime, they say we must change our approach to managing and using these ecosystems, particularly for fish stocks. "The most prudent course of action is to begin to think differently about what's happening. Climate models predict uncertainty with wild fluctuations. We should expect more surprises."
 
 All right. In a moment, we're going to go to open lines, unscreened open lines. Let me give you the appropriate numbers. If you're west of the Rockies, out here in the West, 1-800-618-8255. East of the Rockies, big chunk of land, 1-800-825-5033. First time callers, area code 818-501-4721. Wildcard line, folks, area code 818-501-4109. And finally, if you're outside the country, yes, we can help you. Get hold of the operator, and have her call 800-893-0903.
 
@@ -150,13 +150,13 @@ Yeah, yeah, we have them, and they were played over Milwaukee radio TV station l
 Yeah, it really does appear as though this whole thing works. This whole intent thing really does work. I don't know how, but it works. And I wouldn't be surprised if tonight. Well, we've already had it yesterday. We just had a landslide after we tried it. But tonight and over the next several days, I would expect major sightings. I would hope for them, and I would hope also that they would be peaceful. Guest, no, actually, it's a wild card line. You're on the air. Hello. Going once, going twice, gone. Wild card line for you. On the air. Would have been wild card line three, you're on the air. Hello. Hello.
 
 [00:24:49] Caller 3:  
-Yes. This is Art Bell.
+Yes. This is Art Bell?
 
 [00:24:54] Art Bell:  
 Turn, turn your radio off.
 
 [00:24:56] Caller 3:  
-Okay, radio's off.
+Okay, the radio's off.
 
 [00:24:58] Art Bell:  
 Okay, that's mandatory. First thing you do when you get on the air is turn it off.
@@ -204,7 +204,13 @@ Yeah, completely sober, and everything. And-
 Well, maybe you should have gone through with it. Maybe you should have married her. Now, maybe it's a stretch to call it a her. And maybe that's why you decided not to consummate. I have no idea. Wild card line. Let's see. Wild card line one. You're on the air.
 
 [00:26:59] Caller 4:  
-Hey Art, how you doing? I'm doing all right. I can't believe I got through. That was crazy. Hey, I was going to ask you about this Cassini project that's going on around Saturn right now. I believe it's Saturn, and the planet or the moon Enceladus. Are you familiar with that?
+Hey, Art, how are you doing?
+
+[00:27:00] Art Bell:  
+I'm doing all right.
+
+[00:27:01] Caller 4:  
+I can't believe I got through. That was crazy. Hey, I was going to ask you about this Cassini project that's going on around Saturn right now. I believe it's Saturn, and the planet or the moon Enceladus. Are you familiar with that?
 
 [00:27:19] Art Bell:  
 Not at all.
@@ -249,10 +255,22 @@ All right. Thank you very much. I'll certainly look into it. That's it is very i
 Hey, this is Mike on my way to Memphis. Hey, I was just wondering if you could recap a show for me real quick and tell us there's been any updates on the. Can't remember the guy's whole name, but it was Vincent, somebody in the Clinton administration that was killed.
 
 [00:28:37] Art Bell:  
-Oh my gosh, you really are going back. Yes. Yes. Well, that was a great controversy that remains one. Hello. Yeah. You go ahead. Yeah. That remains a controversy. I have nothing new to tell you about it.
+Oh my gosh, you really are going back.
+
+[00:28:40] Caller 5 (Mike):  
+Yes. Yes.
+
+[00:28:41] Art Bell:  
+Well, that was a great controversy that remains one.
+
+[00:28:48] Caller 5 (Mike):  
+Hello? Yeah. You go ahead.
+
+[00:28:51] Art Bell:  
+Yeah. That remains a controversy. I have nothing new to tell you about it.
 
 [00:28:54] Caller 5 (Mike):  
-Well, I just wonder if you could recap it. It was a show that really caught my interest and got me hooked on your show about six or seven years ago, and I just kind of forgot the details of.
+Well, I was just wondering if you could recap it. It was a show that really caught my interest and got me hooked on your show about six or seven years ago, and I just kind of forgot the details of.
 
 [00:29:03] Art Bell:  
 Well, it was there was a okay there was a question about whether it was a suicide or a murder, and that's about all I can recall right now. But there was no ultimate resolution to it. It remains controversial. So that's about as much of a recap as you're going to get from me. West of the Rockies, you're on the air.
@@ -458,7 +476,7 @@ Well, steadfast and resilient, all the good virtues that you would associate wit
 Uh-huh. Happy to hear that one, right?
 
 [00:42:03] Ralph Sawyer:  
-Of course, it's a kind of funny issue because there is a debate in Hong Kong and other places as to whether this is a fire pig or an earth pig, or in fact, it might be the golden pig. And people are inclined to want to believe it's the year of the golden pig, but there are several systems that are being consulted by the various astrologers and geomancers, and they're arguing among themselves pretty vehemently. Actually, a couple of them came to blows last week in Hong Kong at a
+Of course, it's a kind of funny issue because there is a debate in Hong Kong and other places as to whether this is a fire pig or an earth pig, or in fact, it might be the golden pig. And people are inclined to want to believe it's the year of the golden pig, but there are several systems that are being consulted by the various astrologers and geomancers, and they're arguing among themselves pretty vehemently. Actually, a couple of them came to blows last week in Hong Kong at a-
 
 [00:42:32] Art Bell:  
 Came to blows?
@@ -467,22 +485,22 @@ Came to blows?
 Yes, just like the Taiwan legislature seems to do these days as well. Yes, and when you look at this, it's probably a year of some turmoil because the Chinese characters for the year, there are always two characters that make up the year designation. They generally are understood as representing fire and water, and in this case, the fire is above the water, and that's considered not too good a situation. On the other hand, if you're an I Ching scholar and you look at that, you might say, "Well, lightning should be above the water, or the sun should be above the water." So it depends upon your kind of perspective and how you want to interpret this.
 
 [00:43:15] Art Bell:  
-I'm told that the golden pig year comes either only every sixty years or six hundred years. Is that correct?
+I'm told that the golden pig year comes either only every 60 years or 600 years. Is that correct?
 
 [00:43:25] Ralph Sawyer:  
-Well, it's actually sixty years because the Chinese calendar uses a system, a running system of ten, what they call heavenly stems, and twelve earthly branches. And the twelve branches are associated with the twelve animals of the Chinese zodiac, which for this year would be the pig. So, if you start by running A in the first one and A in the bottom, you go A A and then B B, etc. So, it takes sixty to run the cycle because of the difference between the ten and the twelve. So, the characters for the golden pig can only come up every sixty years.
+Well, it's actually 60 years because the Chinese calendar uses a system, a running system of ten, what they call heavenly stems, and twelve earthly branches. And the twelve branches are associated with the twelve animals of the Chinese zodiac, which for this year would be the pig. So, if you start by running A in the first one and A in the bottom, you go A A and then B B, etc. So, it takes 60 to run the cycle because of the difference between the ten and the twelve. So, the characters for the golden pig can only come up every 60 years.
 
 [00:43:59] Art Bell:  
 Can you tell me why they're confused about their own calendar?
 
 [00:44:03] Ralph Sawyer:  
-Well, because over the centuries, people have put forward different interpretations of how the five elements-earth, air, fire, you know, metal, water, and wood-actually relate to each other and how the cycles should run, so some of these sequences come from two thousand years ago and others come from a thousand years ago, and depending upon what system, just like our astrological systems in the West, depending upon which system you happen to believe in, you get a different interpretation.
+Well, because over the centuries, people have put forward different interpretations of how the five elements-earth, air, fire, you know, metal, water, and wood-actually relate to each other and how the cycles should run, so some of these sequences come from 2,000 years ago and others come from 1,000 years ago, and depending upon what system, just like our astrological systems in the West, depending upon which system you happen to believe in, you get a different interpretation.
 
 [00:44:32] Art Bell:  
 Is this belief supported by the Chinese government, or did they? It seems to me they ran through a big thing where they tried to eradicate all these beliefs, right?
 
 [00:44:42] Ralph Sawyer:  
-Oh, of course, this was one of the premises of the communist movement back in the '40s that anything that was feudalistic, and this, of course, was highly feudalistic, anything feudalistic had to be eliminated. And when they had the Cultural Revolution, if you were caught with, say, the almanacs which everybody now has in their hands to decide what you should do on what day. I mean, that would be certainly grounds for a beating or getting sent down to the farm for the rest of your life. But of course, among the common people, these sorts of beliefs tend to persist. They couldn't be eradicated that easily. And now, everything-all these excesses that are related to the popular practice of religion, having children, funerals, weddings, etc.-have all come back with a great fury. People finally beginning to have a little prosperity, and they're going out and spending money once again. For example, for tombs, they're spending ten, twenty, fifty thousand dollars U.S. for a favorable tomb site, so that when they die, their descendants and their ancestors can benefit by the proper what we call geomantic orientation. That's the feng shui, and these are astronomical prices. The government's opposed to this, but it's not an issue they want to crack down on right now because they have enough internal unrest problems.
+Oh, of course, this was one of the premises of the communist movement back in the '40s that anything that was feudalistic, and this, of course, was highly feudalistic, anything feudalistic had to be eliminated. And when they had the Cultural Revolution, if you were caught with, say, the almanacs which everybody now has in their hands to decide what you should do on what day. I mean, that would be certainly grounds for a beating or getting sent down to the farm for the rest of your life. But of course, among the common people, these sorts of beliefs tend to persist. They couldn't be eradicated that easily. And now, everything-all these excesses that are related to the popular practice of religion, having children, funerals, weddings, etc.-have all come back with a great fury. People finally beginning to have a little prosperity, and they're going out and spending money once again. For example, for tombs, they're spending $10,000, $20,000, $50,000 U.S. for a favorable tomb site, so that when they die, their descendants and their ancestors can benefit by the proper what we call geomantic orientation. That's the feng shui, and these are astronomical prices. The government's opposed to this, but it's not an issue they want to crack down on right now because they have enough internal unrest problems.
 
 [00:46:02] Art Bell:  
 That's an incredible amount of money, actually, for the Chinese. Just an amazing amount of money. So I take it the Chinese have more disposable income these days.
@@ -565,7 +583,7 @@ Well, at least my mailbox will hold.
 [00:58:42] Art Bell:  
 Ralph, hold it right there. Ralph Sawyer is my guest. He's talking about China. I was recently in China, so I've got a couple of comments and questions for Ralph from the High Desert. I'm Art Bell.
 
-Most people don't have a firm grasp on the power of China, how big China really is, and most of all, how big it's about to be, and how powerful it's about to be. I've spent a good portion of my adult life in the Far East and Southeast Asia. So, in a moment, I've got a couple of questions for Ralph about what China's doing. Ralph, I was in Hong Kong about a year before Hong Kong reverted to China, and it was a very interesting. I actually went on up into Canton and on up into China, and at that time, it was scary. Ralph, I saw miles and miles and miles of factories and eighteen wheelers just everywhere. The traffic was unbelievable. The air was horrible, and the amount of commerce was frightening. Now, I went back to Hong Kong. Oh, about six months ago, Ralph, less than that even, and this time, I was shocked. In Hong Kong, the factories were oh forty, fifty percent of them were empty. They had all moved up into China. So the Chinese economic machine is rolling right along.
+Most people don't have a firm grasp on the power of China, how big China really is, and most of all, how big it's about to be, and how powerful it's about to be. I've spent a good portion of my adult life in the Far East and Southeast Asia. So, in a moment, I've got a couple of questions for Ralph about what China's doing. Ralph, I was in Hong Kong about a year before Hong Kong reverted to China, and it was a very interesting. I actually went on up into Canton and on up into China, and at that time, it was scary. Ralph, I saw miles and miles and miles of factories and eighteen wheelers just everywhere. The traffic was unbelievable. The air was horrible, and the amount of commerce was frightening. Now, I went back to Hong Kong. Oh, about six months ago, Ralph, less than that even, and this time, I was shocked. In Hong Kong, the factories were oh, 40%, 50% of them were empty. They had all moved up into China. So the Chinese economic machine is rolling right along.
 
 [01:00:15] Ralph Sawyer:  
 Yes, absolutely, and the government is determined to keep that engine going because they have such a large number of people who are unemployed and underemployed, and this contributes to the potential unrest. No one can compete with those wages except maybe in Africa these days, and none of the African countries seem to be organized in offering the incentives that China is. Of course, the backside is that everyone's going to China, not just for manufacturing, but with an eye to that vast market of 1.3 billion people. So-
@@ -820,7 +838,7 @@ Well, I'm certain it would hurt our economy in the short run. In the long run, h
 Okay, Sean, it's a good question in both ways, Ralph.
 
 [01:48:10] Ralph Sawyer:  
-Well, I think this is where the question of a consensus or a debate on our national policy is required. The cost to the American economy, of course, would be all of a sudden shoes and everything else. If you could get them, would be extremely expensive. On the other hand, what's the imbalance of trade running right now? One hundred sixty billion or something a year in favor of China. Obviously, probably forty percent of the factories in China would come to a screeching halt. This would cause a great deal of unrest and dissatisfaction. The people suddenly wouldn't have any wages. They wouldn't have anything to eat, and it could have a catastrophic impact. Europe, of course, takes a significant amount of production, and the rest of the world takes, you know, the remaining twenty percent or so. So I think you make a good point here. I mean, if and there are a couple of people in Congress who have talked about putting punitive tariffs on twenty-seven half percent or something on Chinese goods, in order to get them to revaluate the yuan to make their currency somewhat more expensive. The flip side of that is that people want to keep inflation down in the United States. And a pair of pants for you know children coming out of China is whatever nine dollars or something. I don't have children at that age, so I don't buy pants. I'm not sure, but let's say it's nine dollars, and if suddenly you put on these punitive tariffs, it's going to be twelve or thirteen dollars. That will impact a significant segment of our society on a daily basis. So I think that's where the balance comes, and that's where you need the debate. To the extent that I saw the shoe factories, the textile factories, the plastic factories, etc., all close in the United States and go overseas, we say, well, this is a wonderful deal because you buy the products inexpensively. But what are the other costs? Unemployment, retraining of people, families shattered, etc., etc. And of course, I have no, absolutely no expertise in this area whatsoever, so I should just shut my mouth.
+Well, I think this is where the question of a consensus or a debate on our national policy is required. The cost to the American economy, of course, would be all of a sudden shoes and everything else. If you could get them, would be extremely expensive. On the other hand, what's the imbalance of trade running right now? $160 billion or something a year in favor of China. Obviously, probably 40% of the factories in China would come to a screeching halt. This would cause a great deal of unrest and dissatisfaction. The people suddenly wouldn't have any wages. They wouldn't have anything to eat, and it could have a catastrophic impact. Europe, of course, takes a significant amount of production, and the rest of the world takes, you know, the remaining 20% or so. So I think you make a good point here. I mean, if and there are a couple of people in Congress who have talked about putting punitive tariffs on 27.5% or something on Chinese goods, in order to get them to revaluate the yuan to make their currency somewhat more expensive. The flip side of that is that people want to keep inflation down in the United States. And a pair of pants for you know children coming out of China is whatever $9 or something. I don't have children at that age, so I don't buy pants. I'm not sure, but let's say it's $9, and if suddenly you put on these punitive tariffs, it's going to be $12 or $13. That will impact a significant segment of our society on a daily basis. So I think that's where the balance comes, and that's where you need the debate. To the extent that I saw the shoe factories, the textile factories, the plastic factories, etc., all close in the United States and go overseas, we say, well, this is a wonderful deal because you buy the products inexpensively. But what are the other costs? Unemployment, retraining of people, families shattered, etc., etc. And of course, I have no, absolutely no expertise in this area whatsoever, so I should just shut my mouth.
 
 [01:50:14] Art Bell:  
 Christopher in Colorado, you're on with Ralph.
@@ -838,7 +856,7 @@ I have a couple questions for you. One, I heard a figure thrown out that 70 of C
 All right, people tend to boil it down to Walmart, and Walmart is a big buyer of Japanese goods. There's no question about it. How big? How much of it's Walmart?
 
 [01:51:10] Ralph Sawyer:  
-Personally, I don't know. I read the same stories in you know Wall Street Journal that everybody else does. They are a significant factor, but I would think is more around you know ten or fifteen, twelve percent, something like that. Of course, a lot of people are buying products and then reselling them to Walmart and branded products, and you'd have to you know count that in indirectly. I mean, if they're, for example, carrying RCA TVs, they're not buying those directly from China. They're buying them through the RCA Chinese subsidiary, which is usually marketing through the U.S. subsidiary. Know, to some extent, some of China's productivity and gross national product is illusory because a lot of component parts are being imported, and then assembly processes are going on, and then the product is re-exported.
+Personally, I don't know. I read the same stories in you know Wall Street Journal that everybody else does. They are a significant factor, but I would think is more around you know 10 or 15, 12%, something like that. Of course, a lot of people are buying products and then reselling them to Walmart and branded products, and you'd have to you know count that in indirectly. I mean, if they're, for example, carrying RCA TVs, they're not buying those directly from China. They're buying them through the RCA Chinese subsidiary, which is usually marketing through the U.S. subsidiary. Know, to some extent, some of China's productivity and gross national product is illusory because a lot of component parts are being imported, and then assembly processes are going on, and then the product is re-exported.
 
 [01:52:02] Art Bell:  
 So it's not a very clear thing. If you buy a television set, for example, you don't really know where the different parts of that TV came from.
@@ -1110,10 +1128,10 @@ Well, I only know about the third secret, and he did impart to me some informati
 Oh hello.
 
 [02:08:52] Art Bell:  
-Is there?
+Yes, sir?
 
 [02:08:53] Caller 22:  
-Yes. Yeah, this is one of your ancient callers from 19 years back. I've been trying to get hold you for 19 years.
+Yes. Yeah, this is one of your ancient callers from 19 years back. I've been trying to get a hold of you for 19 years.
 
 [02:08:57] Art Bell:  
 My God.
@@ -1125,19 +1143,19 @@ And my God, I finally got through.
 Yes.
 
 [02:09:01] Caller 22:  
-Now I tell you, have you ever heard a call about somebody having an appliance that could be haunted?
+Now I want to tell you, have you ever heard a call about somebody having an appliance that could be haunted?
 
 [02:09:07] Art Bell:  
 A haunted appliance.
 
 [02:09:08] Caller 22:  
-I have a haunted toaster in my.
+I have a haunted toaster in my place.
 
 [02:09:10] Art Bell:  
-A toaster, yet.
+A toaster, yeah?
 
 [02:09:12] Caller 22:  
-Yes. It's a forty five year old toaster handed down to my mom from a relative. And it's a toaster that comes on with even when it's unplugged, it will heat up. The knobs will turn slowly. You know the heating knobs on the front.
+Yes. It's a 45-year-old toaster handed down to my mom from a relative. And it's a toaster that comes on with even when it's unplugged, it will heat up. The knobs will turn slowly. You know the heating knobs on the front.
 
 [02:09:27] Art Bell:  
 Oh, that's weird.
@@ -1227,7 +1245,7 @@ I was also wanting to ask. Bob Bigelow is his name, I think.
 Yes.
 
 [02:11:51] Caller 23:  
-Right.
+Is that right?
 
 [02:11:52] Art Bell:  
 Yes. Oh, you're talking. Wait a minute. Wait a minute. You're talking about the-
@@ -1269,10 +1287,16 @@ Want to do an experiment?
 Well, I'm pretty open.
 
 [02:14:00] Caller 24 (Tim):  
-Okay. I have a divining rod, and you give well. The ghost is named Mariko. Actually, her American name is Mary, and my we play games, as he tries to think what you're thinking, but do you give her, do you give Marty permission to allow you, her to read your mind?
+Okay. I have a divining rod, and you give well. The ghost is named Mariko. Actually, her American name is Mary, and my- we play a game, and she tries to think what you're thinking, but do you give her, do you give Marty permission to allow you, her to read your mind?
 
 [02:14:24] Art Bell:  
-To read my mind? Yeah. Sure. Sure.
+To read my mind?
+
+[02:14:25] Caller 24 (Tim):  
+Yeah.
+
+[02:14:25] Art Bell:  
+Sure. Sure.
 
 [02:14:26] Caller 24 (Tim):  
 Okay, Marty, you heard that, correct? Okay. Think of a yes or no question. Don't tell me the question, or don't tell me the answer, and I'll try to figure out if.
@@ -1311,19 +1335,19 @@ Hi.
 Hi.
 
 [02:15:36] Caller 25:  
-Art, I was listening to your program. Well, I guess it was last month, and you mentioned about you're watching Grey Anatomy, and
+Art, I was listening to your program. Well, I guess it was last month, and you mentioned about you're watching Grey Anatomy, and-
 
 [02:15:46] Art Bell:  
 Grey's Anatomy, yes.
 
 [02:15:47] Caller 25:  
-Right. And you saw that flash, you know, go across the sky. You saw it on the.
+Right. And you saw that flash, you know, go across the sky. You saw it on the-
 
 [02:15:52] Art Bell:  
 You betcha.
 
 [02:15:53] Caller 25:  
-Well, that was what I saw. Was Christmas Eve? Like I called this in and told you, but the way you described it was much, you know, was like more like what I saw.
+Well, that was what I saw was Christmas Eve. Like I called this in and told you, but the way you described it was much, you know, was like more like what I saw.
 
 [02:16:04] Art Bell:  
 Well, I had it on a DVR,
@@ -1357,7 +1381,7 @@ Here I am. Leslie in Seattle, Washington, says the Seattle dust is real, Art. I 
 Unscreened open lines. Here we go. First time caller line. You're on the air.
 
 [02:18:00] Caller 26:  
-Hi, Art. How you doing tonight?
+Hi, Art. How are you doing tonight?
 
 [02:18:02] Art Bell:  
 Very well, thank you.
@@ -1420,7 +1444,7 @@ So this Jesuit priest removed whatever it was.
 Absolutely, Father Chuck.
 
 [02:21:52] Art Bell:  
-No, no, no, no! Don't give me a name. That's you were just about to give me a name, so I stopped you. I appreciate the call, however, and exorcisms are very interesting, and they're still going on across America now. The fact that we don't have current Father Malachi Martin or anybody like him doesn't mean that it's not going on, and it is going on all across America. In fact, all across the world, it's not just America. I've seen it all over the world. It's just kind of kept quiet. Father Martin was such an exception. We need to find another Father Martin, we need to know what's going on in the world with evil, and there's a lot going on. Father Martin certainly laid it out for us. What was he talking about? An 800 percent increase in evil in just his jurisdiction, his area in New York? Wow! Hello there, you're on the air.
+No, no, no, no! Don't give me a name. That's you were just about to give me a name, so I stopped you. I appreciate the call, however, and exorcisms are very interesting, and they're still going on across America now. The fact that we don't have current Father Malachi Martin or anybody like him doesn't mean that it's not going on, and it is going on all across America. In fact, all across the world, it's not just America. I've seen it all over the world. It's just kind of kept quiet. Father Martin was such an exception. We need to find another Father Martin, we need to know what's going on in the world with evil, and there's a lot going on. Father Martin certainly laid it out for us. What was he talking about? An 800% increase in evil in just his jurisdiction, his area in New York? Wow! Hello there, you're on the air.
 
 [02:22:49] Caller 28 (Dan):  
 Hey, Art, this is Dan from Cincinnati.
@@ -1459,7 +1483,7 @@ Hi, Art Bell. How's it going?
 Just fine.
 
 [02:24:08] Caller 29:  
-Well, it's really honored to speak with you. I wanted to tell you a little bit about an experience I had with remote viewing. I was listening to your show, and it was the first time I ever heard anything about remote viewing in my life, and it seemed really interesting. So, I figured that I would give it a shot. And your guest host was saying that musicians are good with it, so I'd give it a shot. And I thought, well, what do I not know that I can verify using the internet? And I looked. I thought, well, I don't know what Art Bell looks like, and so this went off your voice, and I thought, well, let me you know open my subconscious mind to images of what Art Bell might look like, and then an image came to mind, and I was just it didn't really strike me as a face that matched your voice, and I thought, well, that couldn't be it, and I remember your guest was saying, you know, the conscious mind often rejects what the subconscious mind feeds it,
+Well, it's really an honor to speak with you. I wanted to tell you a little bit about an experience I had with remote viewing. I was listening to your show, and it was the first time I ever heard anything about remote viewing in my life, and it seemed really interesting. So, I figured that I would give it a shot. And your guest host was saying that musicians are usually good with it, so I'd give it a shot. And I thought, well, what do I not know that I can verify using the internet? And I looked. I thought, well, I don't know what Art Bell looks like, and so this went off your voice, and I thought, well, let me you know open my subconscious mind to images of what Art Bell might look like, and then an image came to mind, and I was just it didn't really strike me as a face that matched your voice, and I thought, well, that couldn't be it, and I remember your guest was saying, you know, the conscious mind often rejects what the subconscious mind feeds it,
 
 [02:25:11] Art Bell:  
 Right.
@@ -1540,7 +1564,7 @@ If you happen to catch me out somewhere, I'd be happy to do it. But in terms of 
 Yeah, I know.
 
 [02:31:27] Art Bell:  
-So, okay. You know, if you ever catch me out in public somewhere, I'm always happy to do that kind of thing for people. But I remember once I said yes to somebody on something like that, and my God, I think it was about a thousand dollars in postage that it cost me, and it came out of my own pocket, literally a thousand dollar in posted thousand dollars in postage to what the heck was it? There was something or another. I said I'd autograph if somebody sent it to me, and boy, what a mistake that was! Wildcard line, you're on the air.
+So, okay. You know, if you ever catch me out in public somewhere, I'm always happy to do that kind of thing for people. But I remember once I said yes to somebody on something like that, and my God, I think it was about $1,000 in postage that it cost me, and it came out of my own pocket, literally $1,000 in postage to what the heck was it? There was something or another. I said I'd autograph if somebody sent it to me, and boy, what a mistake that was! Wildcard line, you're on the air.
 
 [02:32:03] Caller 33:  
 Hello, Art.
