@@ -39,13 +39,13 @@ Art.
 Yes.
 
 [00:20:36] Caller 1:  
-Yeah. This is this is almost a godsend just to be able to speak to you. I mean, I'm not a real long time listener. It's been like maybe about seven months. I I had a friend you know he he sort of turned me on. He said you need to listen to this guy because you're crazy. And I said no, I'm not. But I've been listening to you, and you just
+Yeah. This is almost a godsend just to be able to speak to you. I mean, I'm not a real long time listener. It's been like maybe about seven months. I I had a friend you know he he sort of turned me on. He said you need to listen to this guy because you're crazy. And I said no, I'm not. But I've been listening to you, and you just
 
 [00:20:57] Art Bell:  
 Don't don't super. Don't rule that out. We have we have crazy people listening. There's no doubt about it, but you know they're welcome. They're absolutely welcome.
 
 [00:21:06] Caller 1:  
-I get you on I get you on 55KRC Cincinnati. It's like a sister station to 700 WLW.
+I get you on 55KRC Cincinnati. It's like a sister station to 700 WLW.
 
 [00:21:13] Art Bell:  
 Where are you actually?
@@ -87,13 +87,19 @@ I know it is not, and let me tell you why it's not a joke.
 Oh,
 
 [00:21:52] Caller 1:  
-I drive a semi truck. I have for thirty years. I'm like fifty six years old. I'm not insane. I blew the radiator out my out my Subaru car. I went over to a junkyard, which belongs to which belongs to a friend of mine. Well, he said, " Well, just go out there in the yard and and and see if you can find one." Of course. I went out there and I walked through the junk cars and I looked. You know, I finally found what I needed, but I didn't have you know I didn't have the tools to get it out. So I had to go back to the house get the tools. When I came back, it was like getting late in the afternoon. So I went out there. I started taking the radiator out, and about maybe seventy-five to eighty, maybe even a hundred feet away from me, it was just starting to get pitch dark. And then I seen like a glow out in the ah, you know, just out in the junkyard. Okay. What is that? Uh huh. You know, so I eased over there, got a little bit closer, and you could like see the is like the glow was like if you you take those little teeny things, you know, those little rods you break into and they put a light out.
+I drive a semi truck. I have for thirty years. I'm like fifty six years old. I'm not insane. I blew the radiator out of my Subaru car. I went over to a junkyard, which belongs to a friend of mine. Well, he said, "Well, just go out there in the yard and see if you can find one."
+
+[00:22:13] Art Bell:  
+Of course.
+
+[00:22:14] Caller 1:  
+I went out there and I walked through the junk cars and I looked. You know, I finally found what I needed, but I didn't have you know I didn't have the tools to get it out. So I had to go back to the house get the tools. When I came back, it was like getting late in the afternoon. So I went out there. I started taking the radiator out, and about maybe seventy-five to eighty, maybe even a hundred feet away from me, it was just starting to get pitch dark. And then I seen like a glow out in the ah, you know, just out in the junkyard. Okay. What is that? Uh huh. You know, so I eased over there, got a little bit closer, and you could like see the is like the glow was like if you you take those little teeny things, you know, those little rods you break into and they put a light out.
 
 [00:23:02] Art Bell:  
 Yes. Light light sticks.
 
 [00:23:05] Caller 1:  
-Yeah, that's about that's about what the light was. It wasn't real bright. It was like a light stick or something.
+Yeah, that's about what the light was. It wasn't real bright. It was like a light stick or something.
 
 [00:23:11] Art Bell:  
 How do you get from a light stick to a shadow person?
@@ -105,31 +111,31 @@ Well, I'll tell you how. When I got up there, there was like two figures. I mean
 Yes.
 
 [00:23:32] Caller 1:  
-And you know, and I, I looked at that, and it. I mean, other than you know, just blowing my mind. I said, " What is this?" You know.
+And you know, and I, I looked at that, and it. I mean, other than you know, just blowing my mind. I said, "What is this?" You know.
 
 [00:23:42] Art Bell:  
 What'd you do?
 
 [00:23:42] Caller 1:  
-And when I got up closer, it just it just faded away. I
+And when I got up closer, it just faded away. I mean-
 
 [00:23:47] Art Bell:  
-Mean, I mean. Well, congratulations, sir. You know, you have had an experience.
+Well, congratulations, sir. You know, you have had an experience.
 
 [00:23:53] Caller 1:  
-Okay then. Well, that that that that was enough to set me off. You know, so I go back. I try to get the radiator out. I keep looking over there. I don't get that light anymore. So then the next day I come back to finish getting the radiator out. And I said, " What was that? Why was it that late in the afternoon that I seen this?" You know.
+Okay then. Well, that was enough to set me off. You know, so I go back. I try to get the radiator out. I keep looking over there. I don't get that light anymore. So then the next day I come back to finish getting the radiator out. And I said, "What was that? Why was it that late in the afternoon that I seen this?" You know.
 
 [00:24:19] Art Bell:  
-Yes, and
+Yes.
 
 [00:24:19] Caller 1:  
-So I came back when it was getting darker, and there was that glow again at the same car. Okay, I walk over there, and you can see the same the same car. You can see like.
+And so I came back when it was getting darker, and there was that glow again at the same car. Okay, I walk over there, and you can see the same car. You can see like.
 
 [00:24:33] Art Bell:  
 And did you encounter? Okay, did you encounter these beings again?
 
 [00:24:37] Caller 1:  
-Yes, I mean it was like a girl was sitting in the passenger seat. She had like shoulder length hair, but you can like see through her art. Yeah, and the guy he was sitting there, and he was like sitting in the driver's seat.
+Yes, I mean it was like a girl was sitting in the passenger seat. She had like shoulder length hair, but you can like see through her, Art. Yeah, and the guy he was sitting there, and he was like sitting in the driver's seat.
 
 [00:24:52] Art Bell:  
 All right,
@@ -159,22 +165,22 @@ I'm a an actual prophet.
 You are you are a prophet.
 
 [00:25:49] Caller 2 (The Prophet):  
-Yes, sir. I can tell you the mechanics of how the paranormal actually works. And if I may be so bold, sir, to solve one problem. That is
+Yes, sir. I can tell you the mechanics of how the paranormal actually works. And if I may be so bold, sir, to solve one problem.
 
 [00:26:00] Art Bell:  
-Pretty bold, actually. You know, the claim is fairly bold that you can answer all the questions about the paranormal. Answer not
+That is pretty bold, actually. You know, the claim is fairly bold that you can answer all the questions about the paranormal. Answer-
 
 [00:26:06] Caller 2 (The Prophet):  
-All, because I'm still in consultation with the Almighty. But I can give you the mechanics. If, sir, may I solve one
+Not all, because I'm still in consultation with the Almighty. But I can give you the mechanics. If, sir, may I solve one problem?
 
 [00:26:13] Art Bell:  
-Problem? So wait a minute. Let me understand. I have listeners. Anyway, I want to understand. You're saying you're in contact with God.
+So wait a minute. Let me understand. I have listeners. Anyway, I want to understand. You're saying you're in contact with God.
 
 [00:26:19] Caller 2 (The Prophet):  
-Yes, sir, and you can
+Yes, sir, and you can be too.
 
 [00:26:20] Art Bell:  
-Be too. And God, God is well. Okay, I hear you. God is explaining all of this to you personally.
+And God, God is well. Okay, I hear you. God is explaining all of this to you personally.
 
 [00:26:26] Caller 2 (The Prophet):  
 Yes, sir.
@@ -189,7 +195,7 @@ Certainly.
 Okay. What are shadow people?
 
 [00:26:33] Caller 2 (The Prophet):  
-Well, shadow people are a condition of a lack of spiritual spirit, meaning what you actually do. What God prescribes that you do for Him, like feeding people, giving clothes to the to the nude, to
+Well, shadow people are a condition of a lack of spiritual spirit, meaning what you actually do. What God prescribes that you do for Him, like feeding people, giving clothes to the nude, to-
 
 [00:26:48] Art Bell:  
 Giving clothes to the nude,
@@ -280,7 +286,7 @@ That's exactly what she says. Yes.
 I heard her say the Zetans, Zetans.
 
 [00:28:23] Art Bell:  
-Zeta Reticuli, the the the the aliens from that planet system.
+Zeta Reticuli, the aliens from that planet system.
 
 [00:28:28] Caller 3 (Paul):  
 Like physically or or channeled.
@@ -298,7 +304,7 @@ Yeah,
 But she does. Is a little bit nutty in the sense that she was almost gleeful that all this destruction is coming.
 
 [00:28:43] Art Bell:  
-Well, I'm not sure that I'd use the word gleeful. I I would say zest-filled presentation.
+Well, I'm not sure that I'd use the word gleeful. I would say zest-filled presentation.
 
 [00:28:54] Caller 3 (Paul):  
 Art. Yes. Your book, The Source.
@@ -307,13 +313,10 @@ Art. Yes. Your book, The Source.
 Yes.
 
 [00:28:57] Caller 3 (Paul):  
-Could you? Could you? Sometime it would be great to have people talk about your book, your books, who have read your.
-
-[00:29:03] Unknown Speaker 1:  
-Well,
+Could you? Could you? Sometime it would be great to have people talk about your book, your books, who have read your books.
 
 [00:29:03] Art Bell:  
-The whole the whole concept. All right, sir. The whole concept of the source is that there is one, or the source's conclusion is is that there is one single a thing that would actually and will eventually account for all things that are paranormal. One source of all of this, and and we're just seeing many variations of the same thing. I think that may be absolutely true. West of the Rockies, you're on the air. Hello.
+Well, the whole concept. All right, sir. The whole concept of The Source is that there is one, or the source's conclusion is is that there is one single a thing that would actually and will eventually account for all things that are paranormal. One source of all of this, and and we're just seeing many variations of the same thing. I think that may be absolutely true. West of the Rockies, you're on the air. Hello.
 
 [00:29:39] Caller 4:  
 Hello.
@@ -391,7 +394,7 @@ Yes, where people go and gather and rip each other's skin off, right? That's
 Correct.
 
 [00:32:11] Art Bell:  
-These internet chat places-they are brutal. absolutely brutal. People are not good to each other, sir.
+These internet chat places-they are brutal. Absolutely brutal. People are not good to each other, sir.
 
 [00:32:20] Caller 5:  
 Well, actually, and I understand that. The main reason I called is I know earlier you were talking about you know other planets that were found. Yes. And CNN just said that there was one found that exactly resembles ours.
@@ -466,7 +469,7 @@ Okay, you know, I was going to ask, and I couldn't get through. And maybe if you
 Well, just go ahead and ask. I I kind of have an idea of the way he thinks. What would you ask?
 
 [00:34:41] Caller 6 (Jerry):  
-Okay, you know, in Genesis says, God said, " Let us make man in our own image."
+Okay, you know, in Genesis says, God said, "Let us make man in our own image."
 
 [00:34:47] Art Bell:  
 Yes.
@@ -642,10 +645,10 @@ Oh man! You oh oh my! Oh my God! You could convert a man in a flight like that.
 You just don't let him sleep. I mean, you keep hitting him with scientific facts. Well,
 
 [00:44:56] Hank Wesselman:  
-It was an interesting experience. You know, one of the first things I did is I got into my knapsack and I hauled out this big chunk of fossil wood and put it in his hands. And I said, " Now this is a piece of a tree that was around about five and a half million years ago. What do you think of this?" And it's very difficult, you know, when you put the evidence right in somebody's hand for them to say that it doesn't exist. Okay.
+It was an interesting experience. You know, one of the first things I did is I got into my knapsack and I hauled out this big chunk of fossil wood and put it in his hands. And I said, "Now this is a piece of a tree that was around about five and a half million years ago. What do you think of this?" And it's very difficult, you know, when you put the evidence right in somebody's hand for them to say that it doesn't exist. Okay.
 
 [00:45:15] Art Bell:  
-Well, let me let me be him for a second. All right.
+Well, let me be him for a second. All right.
 
 [00:45:17] Hank Wesselman:  
 Okay.
@@ -672,7 +675,7 @@ Into argon. Now argon's a gas, and so it gets trapped inside the crystals of the
 Well, what if I say to you, well, suppose the argon gas got there in some manner other than what you have described? Are you saying that's impossible?
 
 [00:46:58] Hank Wesselman:  
-Well, what you do is you put the rocks in a in a tube, and then you vacuumize it, so to speak. You suck all the atmosphere out of the tube,
+Well, what you do is you put the rocks in a tube, and then you vacuumize it, so to speak. You suck all the atmosphere out of the tube,
 
 [00:47:06] Art Bell:  
 Right?
@@ -693,7 +696,7 @@ I think I understand the process, but what I'm asking again directly is:
 How do you convince somebody who doesn't believe this?
 
 [00:47:20] Art Bell:  
-No, what I'm asking is: how do you know that the argon gas didn't get in that rock through some process other than other than that which you're describing?
+No, what I'm asking is: how do you know that the argon gas didn't get in that rock through some process other than that which you're describing?
 
 [00:47:30] Hank Wesselman:  
 Ah, because what you're doing is you're vaporizing the crystal and you're releasing the gas which is inside the crystal itself, not on the outside. It's a way of preventing contamination.
@@ -714,13 +717,13 @@ Well, what you do is you step heat the crystal so you burn off any contaminating
 I understand that, but I'm saying the original argon got in the rock in some through some other process.
 
 [00:48:07] Hank Wesselman:  
-Well, it wouldn't because it's a particular isotope of argon, argon forty, which stems from potassium forty, which is breaking down through time. And so this is the way in which a lot of rocks are dated. Of course, there are other methods as well. We have thermoluminescence now and fission-track dating. It's become a very exact science. And in fact, the potassium-argon dating method used to be useful only up to you know it really began about half a million years ago. So anything less than half a million years old was very difficult to date with it. Since that time, folks at the Berkeley Geochronology Center have developed a very very, I guess you could say it's almost like magic. It's almost like alchemy, in which they can actually date rocks that came out of Vesuvius, which are only about two thousand years old, using this method. So this is this is the way in which we actually find out how old fossils actually are.
+Well, it wouldn't because it's a particular isotope of argon, argon forty, which stems from potassium forty, which is breaking down through time. And so this is the way in which a lot of rocks are dated. Of course, there are other methods as well. We have thermoluminescence now and fission-track dating. It's become a very exact science. And in fact, the potassium-argon dating method used to be useful only up to you know it really began about half a million years ago. So anything less than half a million years old was very difficult to date with it. Since that time, folks at the Berkeley Geochronology Center have developed a very very, I guess you could say it's almost like magic. It's almost like alchemy, in which they can actually date rocks that came out of Vesuvius, which are only about two thousand years old, using this method. So this is the way in which we actually find out how old fossils actually are.
 
 [00:49:06] Art Bell:  
 All right. So what did the guy on the airplane say to you? I mean, he got he got. Hold on, sorry, holding that in his hand. What did he say?
 
 [00:49:13] Hank Wesselman:  
-Well, he got progressively agitated, and once I began to describe the kind of work I've been doing for the last thirty years or so, and the kind of fossils I've been working with, and the kinds of humans we're actually finding in this range of time between four and five million years ago, He actually became very disturbed. Well,
+Well, he got progressively agitated, and once I began to describe the kind of work I've been doing for the last thirty years or so, and the kind of fossils I've been working with, and the kinds of humans we're actually finding in this range of time between four and five million years ago, he actually became very disturbed. Well,
 
 [00:49:33] Art Bell:  
 Of course.
@@ -744,10 +747,10 @@ I felt badly afterwards because he was emotionally very upset. I mean, kind of t
 Well, you know, that's that's a very serious affair, ripping apart somebody's belief system.
 
 [00:50:02] Hank Wesselman:  
-Well, it just sort of happens. You know, if he hadn't sat down and laid his number on me before he even got off, then he wouldn't have
+Well, it just sort of happens. You know, if he hadn't sat down and laid his number on me before he even got off-
 
 [00:50:08] Art Bell:  
-Responded. I understand. It was it was only defense, self-defense.
+Then he wouldn't have responded. I understand. It was it was only defense, self-defense.
 
 [00:50:11] Hank Wesselman:  
 Yeah.
@@ -762,10 +765,10 @@ We're actually involved in some extraordinary stuff, Art. We have found a very e
 Wow.
 
 [00:50:43] Hank Wesselman:  
-And this was a very interesting site in the sense that it preserved the fossilized remains of creatures like baboons and and colobus monkeys and carnivores and
+And this was a very interesting site in the sense that it preserved the fossilized remains of creatures like baboons and colobus monkeys and carnivores and herbivores.
 
 [00:50:55] Art Bell:  
-Herbivores. You did just say back six million years.
+You did just say back six million years.
 
 [00:50:59] Hank Wesselman:  
 Yeah.
@@ -888,7 +891,7 @@ Yes,
 And this is one of the major major major discoveries of the century. This skeleton is about a million and a half years older than Lucy, and it really looks like something which is half ape, half human in many ways. Now I can't say too much more about it than that at this point because it hasn't been published yet.
 
 [00:55:55] Art Bell:  
-Are we ever going- Yeah, I understand. I appreciate the the the heads up. But are we? Do you think we'll ever be able to scientifically nail down the entire transition from ape to man? Do you? Will we ever get there? Is there enough evidence in the ground or enough anthropologists to go find it, or archaeologists to dig it out. You know, will we ever prove it?
+Are we ever going- Yeah, I understand. I appreciate the heads up. But are we? Do you think we'll ever be able to scientifically nail down the entire transition from ape to man? Do you? Will we ever get there? Is there enough evidence in the ground or enough anthropologists to go find it, or archaeologists to dig it out. You know, will we ever prove it?
 
 [00:56:22] Hank Wesselman:  
 I think we will. I think we will, and I think this this particular fossil creature, which is called Ardipithecus, it's not called Australopithecus. It's the ancestor of Australopithecus. This is Ardipithecus ramidus. This thing is pretty damn close to what we would think of as being the missing link.
@@ -1023,7 +1026,7 @@ It was the smell of the rainforest.
 Yep.
 
 [01:07:18] Hank Wesselman:  
-And it has a very peculiar odor because of the decomposition that occurs on the rainforest floor. I remember thinking as I smelled this completely alien smell, and I watched the windows fogging up with humidity. I remember thinking to myself, " Hank, what have you done?"
+And it has a very peculiar odor because of the decomposition that occurs on the rainforest floor. I remember thinking as I smelled this completely alien smell, and I watched the windows fogging up with humidity. I remember thinking to myself, "Hank, what have you done?"
 
 [01:07:33] Art Bell:  
 Well, you know, Hank. I, on the other hand, landed in Southeast Asia, and not not shooting. Thank you. I was a medic in the Air Force, but when you get off the airplane there, Hank, it's the same thing.
@@ -1118,7 +1121,7 @@ Isn't that interesting?
 Yeah,
 
 [01:11:55] Art Bell:  
-And and so in in in but but how did the mixture occur? I mean, you you gave me these equivalents. How did that come to pass?
+And so in- but how did the mixture occur? I mean, you gave me these equivalents. How did that come to pass?
 
 [01:12:04] Hank Wesselman:  
 Well, that came to pass in the New World with the slave trade. The slaves brought their religion from West Africa.
@@ -1154,7 +1157,7 @@ Yes. Oh, that's true. That's true.
 You know, it's like your creationist who you had on last night. You know, that's a worldview that he was talking about that came into being about 3,000 years ago in the Middle East, and it came into into being among people who had a very, very small sense of geographic identity. I mean, you know, when you think about the Judean people, they were very much like goat herders or Bedouins in the desert, and they probably didn't travel more than about a hundred miles in any one direction their entire lives. So for them, living in the desert, you know, the Garden of Eden with water and trees and plants, this was, you know, the ideal state, you know. And this this myth of Genesis was their way of trying to explain the great mystery of existence in ways which was meaningful to them culturally, but which they really couldn't nail down scientifically. See, that worldview really doesn't serve us so well anymore. It's coming to under fire.
 
 [01:14:02] Art Bell:  
-Well, that's why I made a little joke about one of God's days and six million of our years. You know, it still might all work together. I'm not sure. I don't deny a creative force there somewhere. I just, you know, I think it could be hand in hand with with the process of evolution. I mean, God's hand could have said, " All right, lightning bolt, right there."
+Well, that's why I made a little joke about one of God's days and six million of our years. You know, it still might all work together. I'm not sure. I don't deny a creative force there somewhere. I just, you know, I think it could be hand in hand with with the process of evolution. I mean, God's hand could have said, "All right, lightning bolt, right there."
 
 [01:14:24] Hank Wesselman:  
 Yeah.
@@ -1163,7 +1166,7 @@ Yeah.
 Right. And and and so I don't deny the absolute possibility of creation at all. I I rather lean toward it actually, but but in hand with evolution.
 
 [01:14:34] Hank Wesselman:  
-Well, you know, the Polynesians have a very interesting way of looking at this. You know, you're talking to the anthropologist now. The Polynesians have a have a word, a sacred word, which is spelled I A O, yao. Yes. Yao. This is the sacred name, and each one of those syllables has a meaning. The syllable E, the I at the beginning, that's really symbolic of the creation, there was a creative act, and it only happened once.
+Well, you know, the Polynesians have a very interesting way of looking at this. You know, you're talking to the anthropologist now. The Polynesians have a word, a sacred word, which is spelled I A O, yao. Yes. Yao. This is the sacred name, and each one of those syllables has a meaning. The syllable E, the I at the beginning, that's really symbolic of the creation, there was a creative act, and it only happened once.
 
 [01:15:04] Hank Wesselman:  
 And then, ah, the letter A, that symbolizes or stands for the subdivision of the primordial stuff, the primordial stuff out of which everything is made, into the manifested world of time and space, matter and energy, awareness, consciousness, each of the other. And the letter O, when the O function of the sacred name began to operate, it allowed humanity to create reality using divine power. It's a very interesting way of, of looking at this. Unfortunately, we live in a time in which human beings really seek power largely through the material world. they tended to neglect the spiritual dimension, which is all around us all the time.
@@ -1178,7 +1181,7 @@ And they've fallen away from what the Polynesians would call the balanced teachi
 Really,
 
 [01:16:06] Hank Wesselman:  
-And that we came as seeds of light, seeds of light as individuals, but we were accompanied by great spiritual guardians who knew the purpose of our of our destiny.
+And that we came as seeds of light, seeds of light as individuals, but we were accompanied by great spiritual guardians who knew the purpose of our destiny.
 
 [01:16:16] Art Bell:  
 Seeds of light
@@ -1190,7 +1193,7 @@ And our life path. It's a very interesting myth, and they believe that these see
 Can you personally rule that out as one possibility?
 
 [01:16:57] Hank Wesselman:  
-Well, now this is interesting to me because one of the things we talked about when I was on with you last January is, is I have developed a wonderful friendship in Hawaii with a Hawaiian elder, and his wife. And when my wife and I go out to Hawaii to do workshops and presentations, very often we'll spend a day or two with these folks talking about just the sorts of things that you and I are talking about. So I looked at the elder when we were discussing this one day, and I said to him, " When did we come here to this planet?" And he didn't hesitate. He said, " Eighteen and a half million years ago." Now immediately the anthropologist kicks on, the paleontologist, and I think eighteen and a half million. That's early Miocene. Who was around in the early Miocene? Well, in fact, a very primitive kind of ape called the Dryopithecines were on the scene in Africa at that time. They didn't look like apes look like today. They looked more like monkeys, but they didn't have tails, and they had a very distinctive dentition, which is distinctively ape rather than monkey. So I thought to myself, " Gee, that's kind of neat." You know, here you've got these primitive apes, and you've got the descent of these seeds of light taking up residence in these primitive apes, and eventually, of course, these apes evolved into the apes we have today, as well as all sorts of other Miocene apes. And one of those lineages became human, about six and a half million years ago, maybe seven million years ago.
+Well, now this is interesting to me because one of the things we talked about when I was on with you last January is, is I have developed a wonderful friendship in Hawaii with a Hawaiian elder, and his wife. And when my wife and I go out to Hawaii to do workshops and presentations, very often we'll spend a day or two with these folks talking about just the sorts of things that you and I are talking about. So I looked at the elder when we were discussing this one day, and I said to him, "When did we come here to this planet?" And he didn't hesitate. He said, "Eighteen and a half million years ago." Now immediately the anthropologist kicks on, the paleontologist, and I think eighteen and a half million. That's early Miocene. Who was around in the early Miocene? Well, in fact, a very primitive kind of ape called the Dryopithecines were on the scene in Africa at that time. They didn't look like apes look like today. They looked more like monkeys, but they didn't have tails, and they had a very distinctive dentition, which is distinctively ape rather than monkey. So I thought to myself, "Gee, that's kind of neat." You know, here you've got these primitive apes, and you've got the descent of these seeds of light taking up residence in these primitive apes, and eventually, of course, these apes evolved into the apes we have today, as well as all sorts of other Miocene apes. And one of those lineages became human, about six and a half million years ago, maybe seven million years ago.
 
 [01:18:25] Art Bell:  
 Well, the seeds of light, you know, it's metaphorically it's not a whole lot different than the obelisk, eh?
@@ -1226,10 +1229,10 @@ Well, you know, this all ties in with the strange books that I've written, Art. 
 Why were you having those? Were you spontaneously? Were you spontaneously having these, or were you ingesting local indigenous growing things recommended by the peoples you were staying with?
 
 [01:23:29] Hank Wesselman:  
-Now this may sound really square, but believe it or not, I have never taken the big hallucinogens or the plant teachers. Unlike my colleague Terence McKenna, who was an old friend of yours. The late
+Now this may sound really square, but believe it or not, I have never taken the big hallucinogens or the plant teachers. Unlike my colleague Terence McKenna, who was an old friend of yours.
 
 [01:23:40] Art Bell:  
-Terence,
+The late Terence.
 
 [01:23:41] Hank Wesselman:  
 Yes. This this deals with this this evolutionary sleeper stuff. If I've got this right, and I believe I do, there are large numbers of us in society at large who have some kind of program on our inner hard drive. Our inner hard drive being our DNA, our genetic code,
@@ -1283,10 +1286,10 @@ No.
 You know, like corned beef doesn't really yank my chain. In fact, I had curried corned beef, roast corned beef, corned beef hash, corned beef sandwiches, bladed corned beef.
 
 [01:25:50] Art Bell:  
-Once okay, once or twice, you know, every now and then. But so
+Once okay, once or twice, you know, every now and then. But-
 
 [01:25:54] Hank Wesselman:  
-What would happen is I'd get very tired of the food we were eating, and I'd begin to specialize in things like rice and beans, something that very very simple.
+So what would happen is I'd get very tired of the food we were eating, and I'd begin to specialize in things like rice and beans, something that very very simple.
 
 [01:26:01] Art Bell:  
 Yes.
@@ -1310,7 +1313,7 @@ Something was double clicking my program, and it wasn't hallucinogens.
 Okay.
 
 [01:26:40] Hank Wesselman:  
-I thought that these were dreams. I thought that they were dreams until one morning, one of the Africans who worked for us, a guy named Kamboolu, he came up to me as I was brushing my teeth at the water tank, and he said to me, " Hey, Doctor Hank, what were you doing flying over my tent last night?"
+I thought that these were dreams. I thought that they were dreams until one morning, one of the Africans who worked for us, a guy named Kamboolu, he came up to me as I was brushing my teeth at the water tank, and he said to me, "Hey, Doctor Hank, what were you doing flying over my tent last night?"
 
 [01:26:55] Art Bell:  
 Really?
@@ -1337,7 +1340,7 @@ No, it isn't. Not not if you want to remain in the field. That's right. So you d
 Well, ten years later, I was finishing up my PhD in Berkeley, and one night I was you know asleep next to my wife, who was about give birth to our first child.
 
 [01:27:46] Art Bell:  
-By the way, a lot of people in the audience, and I'm sorry to interrupt you, will say, " Oh yeah, Berkeley, huh?
+By the way, a lot of people in the audience, and I'm sorry to interrupt you, will say, "Oh yeah, Berkeley, huh?
 
 [01:27:52] Hank Wesselman:  
 Berkeley,
@@ -1390,10 +1393,10 @@ Maybe this is the male solution to everything? I don't know. But at the end of t
 Was it guilt?
 
 [01:29:35] Hank Wesselman:  
-Well, it's hard
+Well, it's hard to say.
 
 [01:29:36] Art Bell:  
-To say. I'm joking with you.
+I'm joking with you.
 
 [01:29:38] Hank Wesselman:  
 Yeah.
@@ -1486,7 +1489,7 @@ And in the third book, *Visionseeker*, which came out last year, there's a posts
 Maybe
 
 [01:34:24] Hank Wesselman:  
-The inner fieldwork of the of the Eastern mystics. You know, these guys knew about this. It suggests that there are timing mechanisms which may involve the ductless glands, the brain, and the heart.
+The inner fieldwork of the Eastern mystics. You know, these guys knew about this. It suggests that there are timing mechanisms which may involve the ductless glands, the brain, and the heart.
 
 [01:34:35] Art Bell:  
 Yes.
@@ -1513,10 +1516,10 @@ I know. I asked why I asked it. What do you think?
 Well, you know, recent surveys have shown that as ma- as many as one out of every two of us have had some kind of paranormal or anomalous experience at some time in our lives. I was at a conference last weekend, the Prophets Conference in Santa Fe, very very successful venue, and when the audience of four to five hundred people were asked how many people have had a paranormal anomalous experience, virtually everybody at that conference put up their hand.
 
 [01:36:45] Art Bell:  
-Well, sure, but I mean, look at the conference on that. I mean, unless what
+Well, sure, but I mean, look at the conference on that. I mean, unless-
 
 [01:36:50] Hank Wesselman:  
-We're talking about is if you'd ask that same question 40 years ago, how many people would have put up their hands? Perilously few.
+What we're talking about is if you'd ask that same question 40 years ago, how many people would have put up their hands? Perilously few.
 
 [01:36:57] Art Bell:  
 Well, okay, but if you went into the general population and selected that number of people and asked the same question, how many? What percent of hands do you think might go up today?
@@ -1555,7 +1558,7 @@ That would make sense if it's one of our abilities. Is just something dormant, a
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:41:09] Art Bell:  
-Professor Hank Wesselman is my guest. We're talking of many fascinating things, and you're certainly welcome to stay right where you are. I've got an interesting note from William in Portland, Oregon, and I've always believed in the altered states produced by music. I mean, there's absolutely no question about it. Music can produce an altered state, and William in Portland says, " I bet the Moody Blues hit that frequency in a lot of their songs. I could fly on that music just from the tones." so I agree with you. I absolutely agree with you. There are some songs that, at the right time, can take you to a completely different place. Stairway to Heaven, Zeppelin. Most things by the Moody Blues. Music in general, they can produce altered states, can't they, Professor?
+Professor Hank Wesselman is my guest. We're talking of many fascinating things, and you're certainly welcome to stay right where you are. I've got an interesting note from William in Portland, Oregon, and I've always believed in the altered states produced by music. I mean, there's absolutely no question about it. Music can produce an altered state, and William in Portland says, "I bet the Moody Blues hit that frequency in a lot of their songs. I could fly on that music just from the tones." so I agree with you. I absolutely agree with you. There are some songs that, at the right time, can take you to a completely different place. Stairway to Heaven, Zeppelin. Most things by the Moody Blues. Music in general, they can produce altered states, can't they, Professor?
 
 [01:42:06] Hank Wesselman:  
 They sure can. You know, they're they're part of a what could be really called a technology of transcendence or a technology of the sacred that was developed by the indigenous people probably tens of thousands of years ago.
@@ -1576,10 +1579,10 @@ We know that the earliest evidence for Homo sapiens, the species to which we bel
 And by the way, what happened to them?
 
 [01:43:04] Hank Wesselman:  
-Well, they disappear from the scene about 30,000 years ago. Right. And probably they were replaced by migrating anatomically modern Homo sapiens people coming into southwestern Asia and Europe. But
+Well, they disappear from the scene about 30,000 years ago. Right. And probably they were replaced by migrating anatomically modern Homo sapiens people coming into southwestern Asia and Europe.
 
 [01:43:18] Art Bell:  
-Why didn't they just keep on propagating?
+But why didn't they just keep on propagating?
 
 [01:43:22] Hank Wesselman:  
 Well, they probably did keep on propagating, and it took a very long time for the transition to occur.
@@ -1591,7 +1594,7 @@ I see.
 We have, for example, evidence in the period called Aurignacian, the Aurignacian period, roughly between 42,000 and 30,000 years ago. We do have evidence for the fact that Neanderthals were learning how to make stone tools differently from these incoming anatomical moderns, and so we we see a mixture in their stone toolkits of Mousterian artifacts, which is the word we give to the Neanderthal cultural tradition, with the incoming Aurignacians who had a blade tool technology which was completely different. I think part of the key to the disappearance of the Neanderthals is they were not very innovative. They were very skilled tool makers, but they didn't innovate. You know, they made their tools in exactly the same way for about 80,000 years from Uzbekistan in the east to Spain in the west, and you know they settled into making them in their way, and they just stuck with it. Whereas these incoming Homo sapiens people, they developed nine separate stone tool technologies in about a thirty thousand year period.
 
 [01:44:30] Art Bell:  
-But that still doesn't explain how they virtually disappeared. I mean, somehow you would even imagine, even with their old ways, the old ways would remain, the propagation would continue. I mean, something had to stop a whole a whole race just cold like that. No more, gone. It may have happened over a long, long, long period of time, but but how? We don't know.
+But that still doesn't explain how they virtually disappeared. I mean, somehow you would even imagine, even with their old ways, the old ways would remain, the propagation would continue. I mean, something had to stop a whole race just cold like that. No more, gone. It may have happened over a long, long, long period of time, but but how? We don't know.
 
 [01:44:58] Hank Wesselman:  
 Well, that's a good question. It's part of the great mystery. You know, there are two major schools of thought. One is that we just simply replaced them, and the other school of thought is that we are them-that that we interbred with them and just absorbed them into our population.
@@ -1660,7 +1663,7 @@ And you know we mentioned that just in passing, and it gave us both pause for th
 Sure.
 
 [01:49:08] Hank Wesselman:  
-People were in shock. And I talked a little bit about this phenomenon which had occurred. And one of the things that I said to my students is that I personally have been going into Africa now since 1964, which is you know 35 years or so, and I've watched the lives of the of the tribal people grow steadily worse over this thirty year period. For example, when I go to Addis, you know the human misery and suffering there is really quite extraordinary,
+People were in shock. And I talked a little bit about this phenomenon which had occurred. And one of the things that I said to my students is that I personally have been going into Africa now since 1964, which is you know 35 years or so, and I've watched the lives of the tribal people grow steadily worse over this thirty year period. For example, when I go to Addis, you know the human misery and suffering there is really quite extraordinary,
 
 [01:49:39] Art Bell:  
 And it's getting worse.
@@ -1735,7 +1738,7 @@ Well, professor,
 Yeah.
 
 [01:54:11] Art Bell:  
-If the survival of the fittest is is is is real, I mean, if that if if that is still operative, if survival of the fittest continues to drive the evolutionary engine, then of these two groups, which one do you think is going to get knocked out?
+If the survival of the fittest is real, I mean, if that if if that is still operative, if survival of the fittest continues to drive the evolutionary engine, then of these two groups, which one do you think is going to get knocked out?
 
 [01:54:31] Hank Wesselman:  
 Well, I think that all of us play all of them. I you know I don't think that we tend to specialize until we discover who and what we are.
@@ -1768,34 +1771,28 @@ Well, you know, when we look at these games, just to think about these games for
 Yes.
 
 [01:56:14] Hank Wesselman:  
-You know, they may emerge as rich as old Rockefeller, only to find themselves embittered and unhappy and empty, at a loss to know to know what to do with all their wealth.
+You know, they may emerge as rich as old Rockefeller, only to find themselves embittered and unhappy and empty, at a loss to know what to do with all their wealth.
 
 [01:56:24] Art Bell:  
 Yeah,
 
 [01:56:24] Hank Wesselman:  
-Those those people who play the fame game with the goal of becoming celebrities realize sooner or later that their fame is an illusion, a shadow. Well, they
+Those those people who play the fame game with the goal of becoming celebrities realize sooner or later that their fame is an illusion, a shadow.
 
 [01:56:31] Art Bell:  
-Actually realize more. They realize even more than that. They're idiots because it's not that much fun.
+Well, they actually realize more. They realize even more than that. They're idiots because it's not that much fun.
 
 [01:56:37] Hank Wesselman:  
-Well, the military game, unfortunately, when you look at the fact that you know our military budget is now close to four hundred billion dollars. It was one hundred and ninety billion in nineteen ninety six.
+Well, the military game, unfortunately, when you look at the fact that you know our military budget is now close to $400 billion. It was $190 billion in 1996.
 
 [01:56:48] Art Bell:  
-We spent.
-
-[01:56:49] Hank Wesselman:  
-We spend one billion dollars
-
-[01:56:52] Art Bell:  
-Every single day on defense.
+We spent. We spend $1 billion every single day on defense.
 
 [01:56:54] Hank Wesselman:  
-Yeah, yeah, a
+Yeah, yeah.
 
 [01:56:55] Art Bell:  
-Billion dollars a day on defense.
+$1 billion a day on defense.
 
 [01:56:57] Hank Wesselman:  
 Well, in terms of the object games, the military game is probably the deadliest of all the object games. Well, we're you know we're talking about it. It's really played by various grades of trained killers who are programmed to regard their craft as acceptable, even admirable. Yes. If those they kill believe in a different god or political,
@@ -1840,7 +1837,7 @@ It sure is. My guest is a very, very interesting man. The flip side of last nigh
 Thank you.
 
 [02:02:57] Art Bell:  
-This is kind of interesting, Fritz in Phoenix asks, " Hi, Art, great show tonight. Would the professor say that the grid that he sees, which connects all things, corresponds to perhaps the concept of the matrix?"
+This is kind of interesting, Fritz in Phoenix asks, "Hi, Art, great show tonight. Would the professor say that the grid that he sees, which connects all things, corresponds to perhaps the concept of the matrix?"
 
 [02:03:14] Hank Wesselman:  
 Absolutely.
@@ -1888,7 +1885,7 @@ Well, why do you think you're mentioning him so often?
 Well, you know, I thought of him
 
 [02:05:02] Art Bell:  
-Because he's he's probably with you.
+Because he's probably with you.
 
 [02:05:06] Hank Wesselman:  
 Yeah, you know, it it has been proposed that this this quantum hologram may tie the phenomenal universe of quantum, micro, macro, and cosmic-sized phenomena together, and that this hologram, this grid, may be the mechanism through which nature actually learns.
@@ -1954,7 +1951,7 @@ Well, when I was doing work with a Native American, I was doing some Reiki treat
 All right, let's talk some more about it.
 
 [02:06:48] Hank Wesselman:  
-This is a very worthy question, and in fact, my book *Visionseeker*. There's a chapter in *Visionseeker* called " The Nature of Reality," in which I really look at the nature of reality through the eyes of the Kahuna mystics of Polynesia. Now they had a very interesting way of seeing reality. There's the physical reality which we all take so much for granted as being the real reality.
+This is a very worthy question, and in fact, my book *Visionseeker*. There's a chapter in *Visionseeker* called "The Nature of Reality," in which I really look at the nature of reality through the eyes of the Kahuna mystics of Polynesia. Now they had a very interesting way of seeing reality. There's the physical reality which we all take so much for granted as being the real reality.
 
 [02:07:08] Art Bell:  
 Yes,
@@ -1990,13 +1987,13 @@ Let me give you an example of how I experienced it recently.
 Sure.
 
 [02:09:36] Hank Wesselman:  
-I was on a on a hike up in the high sierras, and to make a long story short, we walked about twenty miles, and at the end of that long day, sort of the annual death march. I was walking down this long glacial valley, and I picked up a beautiful arrowhead made out of obsidian. It was obviously made by the prehistoric people that used to go up there. This is about eight thousand feet to get stone out of the rocks, to get obsidian glass out of the rocks from which they could make stone tools.
+I was on a hike up in the High Sierras, and to make a long story short, we walked about twenty miles, and at the end of that long day, sort of the annual death march. I was walking down this long glacial valley, and I picked up a beautiful arrowhead made out of obsidian. It was obviously made by the prehistoric people that used to go up there. This is about eight thousand feet to get stone out of the rocks, to get obsidian glass out of the rocks from which they could make stone tools.
 
 [02:10:01] Art Bell:  
-We've got some obsidian deposits, big ones, very close to me here. That's wild stuff, isn't
+We've got some obsidian deposits, big ones, very close to me here. That's wild stuff, isn't it?
 
 [02:10:07] Hank Wesselman:  
-It? It's great.
+It's great.
 
 [02:10:08] Art Bell:  
 Well,
@@ -2035,7 +2032,7 @@ It sure is.
 What I was doing is I was tapping into the field of that place in second level, and I was perceiving something recorded in the field of that place, whether it happened a hundred years ago or a thousand years ago, no way of knowing, but I sensed that I was looking through across space and time, into something that happened there a long time ago. This, of course, hinges on what my strange books are about.
 
 [02:11:48] Art Bell:  
-Haven't you ever questioned, though, whether you're just not having, you know, like an archaeologist's field of dreams, whether what you're experiencing is not real, but concocted from all the information that you know so well, with all of your formal training, and that your brain is applying that at that moment. It's not necessarily real, but but but but a proper fantasy from your mind.
+Haven't you ever questioned, though, whether you're just not having, you know, like an archaeologist's field of dreams, whether what you're experiencing is not real, but concocted from all the information that you know so well, with all of your formal training, and that your brain is applying that at that moment. It's not necessarily real, but a proper fantasy from your mind.
 
 [02:12:19] Hank Wesselman:  
 Well, see what I'm using here is I'm using the quantum hologram. See, the quantum hologram may be the basis for all perception, including psychic awareness. Because what I was seeing was essentially a psychic experience. You know, it also suggests that that true psychic sight is not the sixth sense, but it may actually be the first sense, because it may very well have been around since the Big Bang.
@@ -2064,16 +2061,10 @@ It is absolutely inaccurate, doctor. And furthermore, Doctor Baugh last night po
 Well, do you think that all of the dinosaur fossils are fakes?
 
 [02:14:45] Art Bell:  
-Yeah, that's
+Yeah, that's right.
 
 [02:14:45] Caller 9:  
-Very
-
-[02:14:45] Hank Wesselman:  
-No,
-
-[02:14:46] Caller 9:  
-No, no. The fossils are real. Yeah, the only reason they could be fossilized in the first place is to be buried under a worldwide flood deep enough to where the bacteria could not get to it. We have millions and billions of bison, and not a single fossil. There was no flood when the bison were killed off.
+No, no, no. The fossils are real. Yeah, the only reason they could be fossilized in the first place is to be buried under a worldwide flood deep enough to where the bacteria could not get to it. We have millions and billions of bison, and not a single fossil. There was no flood when the bison were killed off.
 
 [02:15:03] Hank Wesselman:  
 Oh, we've got lots
@@ -2106,10 +2097,10 @@ Oh, you're in Cincinnati.
 I'm just calling on a cell phone.
 
 [02:15:33] Hank Wesselman:  
-You
+You are?
 
 [02:15:33] Caller 9:  
-Are. I'm a truck driver, but I'm a self-educated man.
+I'm a truck driver, but I'm a self-educated man.
 
 [02:15:37] Hank Wesselman:  
 Huh. I was I thought you were on the West Coast, and I was going to invite you to come down sometime to Berkeley and go to the Museum of Paleontology, where you can see some really fabulous stuff.
@@ -2133,10 +2124,10 @@ My imagination.
 Eve, no, no, evil manifestations. He wouldn't deny their reality, their existence, but to him, he would say they're evil manifestations.
 
 [02:17:56] Hank Wesselman:  
-Uh huh. I would probably disagree. That doesn't mean that there are not evil spirits. I believe that there are, and I've had to deal with them on on occasion. But that
+Uh huh. I would probably disagree. That doesn't mean that there are not evil spirits. I believe that there are, and I've had to deal with them on occasion. But-
 
 [02:18:07] Art Bell:  
-Might be an interesting question when we get back, Doctor. Hold on, Doctor Hank Wesselman is my guest from the High Desert. This, of course, is Coast to Coast AM.
+That might be an interesting question when we get back, Doctor. Hold on, Doctor Hank Wesselman is my guest from the High Desert. This, of course, is Coast to Coast AM.
 
 [02:19:37] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
@@ -2181,13 +2172,13 @@ Well, this man is a Hawaiian. That's not surprising, since I was living in Hawai
 Oh yes.
 
 [02:24:49] Hank Wesselman:  
-And California is covered with rainforest. This man is essentially living on the coast of the last excuse me, the last continent of America. Now, you know, when I think of my scientific reputation going down the drain, you know, you know, how would I make such wild claims? Well, in fact, my books are a very careful investigation of a very bizarre ongoing psychic phenomenon, which still goes on for me to this day. In my third book, *Visionseeker*, there's a chapter called " The Gateway to Transcendent Experience," in which the universe dropped something absolutely extraordinary into my lap-the scientific validation of these altered state experiences. In 1996, after my first book was published, I got a large envelope from the University of Illinois at Chicago School of Public Health.
+And California is covered with rainforest. This man is essentially living on the coast of the last excuse me, the last continent of America. Now, you know, when I think of my scientific reputation going down the drain, you know, you know, how would I make such wild claims? Well, in fact, my books are a very careful investigation of a very bizarre ongoing psychic phenomenon, which still goes on for me to this day. In my third book, *Visionseeker*, there's a chapter called "The Gateway to Transcendent Experience," in which the universe dropped something absolutely extraordinary into my lap-the scientific validation of these altered state experiences. In 1996, after my first book was published, I got a large envelope from the University of Illinois at Chicago School of Public Health.
 
 [02:25:45] Art Bell:  
 Yes,
 
 [02:25:45] Hank Wesselman:  
-It was a letter from a psychiatrist, a man who's in the Department of Psychiatry. He's also co-director of the Brain Function Lab. His name is Norman Don. Norman Don wrote to me, and he said, " You know, I just read your book, Spiritwalker, and you might be interested to know. I think I know what it is that you're doing." He went on to describe the research of a French investigator named Henri Gastaut back in the 50s. This man Gastaut was the world's foremost investigator of temporal lobe epilepsy at that time, so he had impeccable credentials.
+It was a letter from a psychiatrist, a man who's in the Department of Psychiatry. He's also co-director of the Brain Function Lab. His name is Norman Don. Norman Don wrote to me, and he said, "You know, I just read your book, Spiritwalker, and you might be interested to know. I think I know what it is that you're doing." He went on to describe the research of a French investigator named Henri Gastaut back in the 50s. This man Gastaut was the world's foremost investigator of temporal lobe epilepsy at that time, so he had impeccable credentials.
 
 [02:26:20] Art Bell:  
 Ah yes.
@@ -2226,7 +2217,7 @@ Well, why not? I mean, science is repetition. Why not try to repeat it at least?
 They couldn't find anybody who could do it. Now, this guy Norman Don had been working in Brazil for the past eight years on an NIH grant. He had topographic brainwaves on over a hundred subjects in altered states of consciousness, psychics, trans mediums, shamans, and so forth and so on. And in this group, he found thirteen individuals who could achieve these forty hertz brainwave states. And guess what?
 
 [02:28:22] Art Bell:  
-What
+What?
 
 [02:28:23] Hank Wesselman:  
 All of them have had the alien abduction experience.
@@ -2244,19 +2235,19 @@ And to make a long story short, with my teaching schedule and my workshop and se
 Oh, really?
 
 [02:29:49] Hank Wesselman:  
-He brought his portable field unit with him, set up a lab in his hotel room here in Sacramento, and over an hour and a half period, he wired my brain for sound with the electrode and the skull cap and the software and the Lexicor 24 system, in other words, this was hard science. He turned everything on, sat in front of the computer screen, and asked me to just go into resting states, thinking states, and so forth and so on. He gathered all this data on the way in which my brain was functioning from front to back, and then he said, " Okay, let's see you open this inner doorway of yours." So I did it, and I gave him a real beauty. I just opened that doorway, and my body was filled with these incredible feelings of force or power, and you know, I was just soaring, just soaring, and that this is without drugs. I might add, no drugs.
+He brought his portable field unit with him, set up a lab in his hotel room here in Sacramento, and over an hour and a half period, he wired my brain for sound with the electrode and the skull cap and the software and the Lexicor 24 system, in other words, this was hard science. He turned everything on, sat in front of the computer screen, and asked me to just go into resting states, thinking states, and so forth and so on. He gathered all this data on the way in which my brain was functioning from front to back, and then he said, "Okay, let's see you open this inner doorway of yours." So I did it, and I gave him a real beauty. I just opened that doorway, and my body was filled with these incredible feelings of force or power, and you know, I was just soaring, just soaring, and that this is without drugs. I might add, no drugs.
 
 [02:30:38] Art Bell:  
-I got you. And
+I got you.
 
 [02:30:40] Hank Wesselman:  
-He's watching the screen, and the first words out of his mouth were, " wow! You can really do it, can't you? And I thought to myself, why would I say I could do it if and waste his time and mine? You know what I mean. I was peaked. He
+And he's watching the screen, and the first words out of his mouth were, "Wow! You can really do it, can't you?" And I thought to myself, why would I say I could do it if and waste his time and mine? You know what I mean. I was peaked. He
 
 [02:30:53] Art Bell:  
 Couldn't, and and so what was he registering?
 
 [02:30:57] Hank Wesselman:  
-He said, " Can you do it again?" The guru could only do it twice. So over the next hour, I voluntarily induced this altered state of consciousness in which I vision, and in all dozen trials, my brainwaves were going out to forty hertz.
+He said, "Can you do it again?" The guru could only do it twice. So over the next hour, I voluntarily induced this altered state of consciousness in which I vision, and in all dozen trials, my brainwaves were going out to forty hertz.
 
 [02:31:12] Art Bell:  
 Wow!
@@ -2268,13 +2259,13 @@ Generating between fifty and sixty microvolts of amplitude. Wow! And interesting
 But the frontal lobes.
 
 [02:31:25] Hank Wesselman:  
-The frontal
+The frontal lobes.
 
 [02:31:26] Art Bell:  
-Lobes. I'm not surprised. That's incredible.
+I'm not surprised. That's incredible.
 
 [02:31:28] Hank Wesselman:  
-This is incredible because it validates scientifically the stuff we talked about last January. He came over to my house for lunch afterwards, and he looked at my wife and said, " You've got a very unusual husband." My wife, of course, looked at him and said, " What else is new? You've been through all this with me, you see."
+This is incredible because it validates scientifically the stuff we talked about last January. He came over to my house for lunch afterwards, and he looked at my wife and said, "You've got a very unusual husband." My wife, of course, looked at him and said, "What else is new? You've been through all this with me, you see."
 
 [02:31:45] Art Bell:  
 Yeah, she'd know.
@@ -2286,13 +2277,13 @@ My story is not unlike the story of a beautiful mind. When I was going through t
 I can imagine that. Yes,
 
 [02:32:00] Hank Wesselman:  
-It was. It was. It was classic shamanic initiation crisis. Well, he looked at me and he said, " You know, I've only been able to find thirteen other people who can do this, and I have a theory that those of you who can achieve these very high frequency brainwave states could very well be prototypes for a new species.
+It was. It was. It was classic shamanic initiation crisis. Well, he looked at me and he said, "You know, I've only been able to find thirteen other people who can do this, and I have a theory that those of you who can achieve these very high frequency brainwave states could very well be prototypes for a new species.
 
 [02:32:22] Art Bell:  
 I it's entirely within reason.
 
 [02:32:26] Hank Wesselman:  
-This is this is this sort of draws us back to the evolutionary sleepers. As I said, you know, for people who are interested in this story, I've just told you, there's a whole chapter in *Visionseeker* completely complete with footnotes and subtitles and references for this stuff. You know, it's real science. I suspect that this evolutionary program, this evolutionary program, is part of some kind of imperative or probability which is drawing us toward it like a magnet. Now, this statement does not throw me into the political sphere of the religious creationists and their rather limited concept of a fatherly mono god. Rather, it implies that evolution is a co-creative process in which everything, everywhere, is in relationship. See, there's the relationship united by this grid, united by this biological program on our hard drive, in which everything is being both driven by evolutionary impulses from the past and drawn towards evolutionary probabilities that exist in the future. And I suspect that this push-pull dynamic has been going on for truly immense amounts of time.
+This is- this sort of draws us back to the evolutionary sleepers. As I said, you know, for people who are interested in this story, I've just told you, there's a whole chapter in *Visionseeker* completely complete with footnotes and subtitles and references for this stuff. You know, it's real science. I suspect that this evolutionary program, this evolutionary program, is part of some kind of imperative or probability which is drawing us toward it like a magnet. Now, this statement does not throw me into the political sphere of the religious creationists and their rather limited concept of a fatherly mono god. Rather, it implies that evolution is a co-creative process in which everything, everywhere, is in relationship. See, there's the relationship united by this grid, united by this biological program on our hard drive, in which everything is being both driven by evolutionary impulses from the past and drawn towards evolutionary probabilities that exist in the future. And I suspect that this push-pull dynamic has been going on for truly immense amounts of time.
 
 [02:33:34] Art Bell:  
 Well, sure, is going to be fun to see where it goes, Professor. First-time caller line. We've got to get them on. They're waiting. Okay, you're on the air. Hello.
@@ -2316,10 +2307,10 @@ From that sector, from the psychic sector,
 Yeah,
 
 [02:34:51] Hank Wesselman:  
-Yeah. Well, I suspect that there is a. I suspect that there's a spiritual protocol, for lack of a better term. I don't think that you're really allowed to get into somebody's head and mess with them, unless, of course, you're one of the dark forces. You know, we have these spirits of the dead and so forth that seem to assault people with the disorder called schizophrenia, for example, these people seem to lack protection. But the rest of us have a kind of shield, and I suspect that the physical body is a kind of shield which protects us from people getting into our field, people of equal or lower vibration, and messing with us. Now
+Yeah. Well, I suspect that there is a. I suspect that there's a spiritual protocol, for lack of a better term. I don't think that you're really allowed to get into somebody's head and mess with them, unless, of course, you're one of the dark forces. You know, we have these spirits of the dead and so forth that seem to assault people with the disorder called schizophrenia, for example, these people seem to lack protection. But the rest of us have a kind of shield, and I suspect that the physical body is a kind of shield which protects us from people getting into our field, people of equal or lower vibration, and messing with us.
 
 [02:35:33] Art Bell:  
-I will tell you this: prior to nine eleven, and people are welcome to go back and check the programs, oh, say a month or two prior to nine eleven, I had call after call after call from people saying something really big is about to happen. So they had a general idea that an event, a major event, was very close, but nobody had specifics.
+Now, I will tell you this: prior to nine eleven, and people are welcome to go back and check the programs, oh, say a month or two prior to nine eleven, I had call after call after call from people saying something really big is about to happen. So they had a general idea that an event, a major event, was very close, but nobody had specifics.
 
 [02:36:02] Hank Wesselman:  
 You know what I suspect? They're operating through feeling mode rather than through thinking mode, and they can feel it, but consciously they're not aware of exactly what it is.
@@ -2340,7 +2331,7 @@ Yes. The question that I had was about your dating methods.
 Dating. You're interested in geochronology.
 
 [02:36:40] Caller 11:  
-Yes. Yes. I've had people tell me that that that to know if the methods are are accurate or not, we have to know how much of the C-14 there is at the beginning when when they first date the wood and everything. They have to know how much is in the wood, you know, when it's first I guess made, basically. And my question was, how do we know how to answer that question? Then,
+Yes. Yes. I've had people tell me that to know if the methods are are accurate or not, we have to know how much of the C-14 there is at the beginning when when they first date the wood and everything. They have to know how much is in the wood, you know, when it's first I guess made, basically. And my question was, how do we know how to answer that question? Then,
 
 [02:37:15] Hank Wesselman:  
 Well, geochronology. You know, we're getting into an area here which is extremely technical and very well known in the scientific world. There's an extensive literature. There's an extensive methodology now for doing geochronology, which is very sophisticated. lot of it, you know, if you're doing carbon-14 work, that was sort of the preliminary, the precursor to all of the very sophisticated dating techniques we have today, which are carried out in very powerful labs with grants and machinery and vacuum tubes and the whole thing. Part of the key is collecting the samples in the field and making sure that you get good samples from inside rocks from which have not been contaminated on the outside. And geologists are trained to do this. Geologists are very highly trained scientists.
