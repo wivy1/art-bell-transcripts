@@ -65,10 +65,10 @@ Yes,
 That other NASA centers were inviting us in the front door over and over and over again to lay out what we and our teams have been finding over the years.
 
 [00:05:47] Art Bell:  
-That is a mystery. NASA has invited you in, and I always thought that strange because I rather always thought they'd send a hit team out for you. And so then, what are they doing inviting you to speak? Well, you know, one
+That is a mystery. NASA has invited you in, and I always thought that strange because I rather always thought they'd send a hit team out for you. And so then, what are they doing inviting you to speak?
 
 [00:05:58] Richard C. Hoagland:  
-Or two times you can say that you know the kind of guys invited to the party to jump out of the cake, but after the fourth or fifth or sixth invitation, you begin to get the pattern that maybe some folks on the inside want to know what the folks on the outside know, and the best way to find out what they know is to invite them into the inside to lay out what they know.
+Well, you know, one or two times you can say that you know the kind of guys invited to the party to jump out of the cake, but after the fourth or fifth or sixth invitation, you begin to get the pattern that maybe some folks on the inside want to know what the folks on the outside know, and the best way to find out what they know is to invite them into the inside to lay out what they know.
 
 [00:06:17] Art Bell:  
 Maybe they think there's a reverse conspiracy theory, Richard, and that they know nothing on the inside and we know it all out here, and we're keeping it from them. Sorry, go ahead.
@@ -194,10 +194,10 @@ Well, we have reporters now asking them what what it means that they are not qui
 All right, listen, Richard. This is going to take a moment to develop, so stay right there. And we'll come back to you. By the way, it launches November six, isn't that what you said?
 
 [00:14:26] Richard C. Hoagland:  
-That's correct, Wednesday. Do
+That's correct, Wednesday.
 
 [00:14:28] Art Bell:  
-You think it has a better chance or a lesser chance than Bob Dole of being elected on November fifth? That is of getting to Mars. We'll let that one hang in the air, and come back in just a moment. Richard C. Hoagland is my guest. You're listening to the American CBC Radio Network. Hi.
+Do you think it has a better chance or a lesser chance than Bob Dole of being elected on November fifth? That is of getting to Mars. We'll let that one hang in the air, and come back in just a moment. Richard C. Hoagland is my guest. You're listening to the American CBC Radio Network. Hi.
 
 [00:14:50] Richard C. Hoagland:  
 Good morning.
