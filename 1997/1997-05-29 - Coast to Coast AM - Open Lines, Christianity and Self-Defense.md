@@ -1568,10 +1568,16 @@ Ah, this is Kim from Medford, Oregon.
 From where?
 
 [01:37:34] Caller 22 (Kim):  
-Medford.
+Medford, Oregon.
 
 [01:37:35] Art Bell:  
-Oh, Medford, Oregon. All right. Yes. Oh, Medford, of course.
+Oh, Medford, Oregon. All right.
+
+[01:37:36] Caller 22 (Kim):  
+Yes.
+
+[01:37:37] Art Bell:  
+Oh, Medford, of course.
 
 [01:37:38] Caller 22 (Kim):  
 I wanted to kind of voice my opinion about the gun control thing.
