@@ -725,7 +725,7 @@ And the kids' reversals are just great. I love kids' reversals because, yeah, as
 No, wait, no wait. We're here at the top of the hour, so we have to pause. Okay. So stay right where you are. I wonder what that would come out like in reverse. My guest is David John Oates, and we're talking about reverse speech. "What's that?" Man, that was really clear.
 
 [00:44:37] Art Bell:  
-My guest is David John Oates. He for 13 years has been studying reverse speech, and it is trippy. Let me tell you, reverse speech, in other words, simply playing somebody's speech, certain portions of it in reverse. The contention being the subconscious mind drives in reverse certain things to be said that are not said when you listen to it in a forward direction. Examples, stunning ones from Bob Dole, Neil Armstrong, Aliyah Harvey Oswald to a lesser degree, but still very stunning, O.J. Simpson, and most recently David's daughters. And I know he's on the line, so David, cue the one on your daughter up again. That one was really a trip. We'll replay that one. David has a speech impediment himself. He at times stutters. That obviously led to an interest in speech. We'll get back to David in a moment. You're going to find this really fascinating. Believe it or not, it sure is fascinating.
+My guest is David John Oates. He for 13 years has been studying reverse speech, and it is trippy. Let me tell you, reverse speech, in other words, simply playing somebody's speech, certain portions of it in reverse. The contention being the subconscious mind drives in reverse certain things to be said that are not said when you listen to it in a forward direction. Examples, stunning ones from Bob Dole, Neil Armstrong, Lee Harvey Oswald to a lesser degree, but still very stunning, O.J. Simpson, and most recently David's daughters. And I know he's on the line, so David, cue the one on your daughter up again. That one was really a trip. We'll replay that one. David has a speech impediment himself. He at times stutters. That obviously led to an interest in speech. We'll get back to David in a moment. You're going to find this really fascinating. Believe it or not, it sure is fascinating.
 
 [00:47:18] Art Bell:  
 Back now to David John Oates, and the last one really blew my mind, David. It was your daughter, and you say you have twins?
@@ -2186,22 +2186,22 @@ Wildcard line, you're on the air.
 No, I just want just sleep paralysis.
 
 [02:17:14] Art Bell:  
-Yes,
+Yes.
 
 [02:17:15] Caller 11:  
-I suffered with this too, and I I thought maybe I was the only one.
+I suffered with this too, and I thought maybe I was the only one.
 
 [02:17:20] Art Bell:  
 Obviously not.
 
 [02:17:21] Caller 11:  
-But boy, it it is really something, because you you're conscious, you know what's going on, or I do, but I cannot get up. I can't move.
+But boy, it is really something, because you're conscious, you know what's going on, or I do, but I cannot get up. I can't move.
 
 [02:17:32] Art Bell:  
-Can't even move a finger. And
+Can't even move a finger.
 
 [02:17:33] Caller 11:  
-It just it just drives you crazy because you can hear things going on, you know what's going on, but you cannot you cannot move, and it's the honest truth. I just can't believe that so many people have it.
+And it just drives you crazy because you can hear things going on, you know what's going on, but you cannot you cannot move, and it's the honest truth. I just can't believe that so many people have it.
 
 [02:17:46] Art Bell:  
 Obviously so.
@@ -2213,7 +2213,7 @@ But anyway, I just wanted to share that, and wanted to say one other thing.
 Well, before you do, have you ever let it go, or have you always fought it?
 
 [02:17:57] Caller 11:  
-I I I fight it and fight it and try to get up, and I, I, I think well, if I can just get up, it'll go away. So I fight it, but I cannot get up. So I just relax, and and and just try to stay relaxed for a while, and then it seems like after thirty seconds, forty-five seconds, then I can, if I try to move suddenly,
+I fight it and fight it and try to get up, and I think, "Well, if I can just get up, it'll go away." So I fight it, but I cannot get up. So I just relax, and just try to stay relaxed for a while, and then it seems like after 30 seconds, 45 seconds, then I can, if I try to move suddenly,
 
 [02:18:25] Art Bell:  
 I can
@@ -2228,7 +2228,7 @@ That's very interesting.
 It is so weird. It is so weird. It's such a weird thing. I feel for anybody that has it because it just drives you crazy.
 
 [02:18:37] Art Bell:  
-I understand. I I appreciate your call. I'll tell you something. I saw a movie, a number of years ago, a lot of years ago, called Johnny Got His Gun. If you ever get a chance to see that movie, if it can be rented, go rent it. It's probably the ultimate horror. It concerned-I'm trying to remember now. I think it was during the Civil War era. But it was a fellow who was wounded, shot almost critically, and went into a coma for all the world to see and know. He was in a coma. Only imagine the nightmare, the horror. He really wasn't in a coma. He could hear everything going on around him. He could hear the doctors and the nurses, and this went on for years. Could hear everybody around him, and it dealt with his inner feelings as he went through this and in the horror of that, to be there and to not be there. To the outside world, you're in an irreversible coma, alive and dead, but in fact, conscious enough so you're hearing everything, unable to move a muscle, unable to open your eyes, unable to communicate in any way with the outside world, and yet to be conscious and to hear what's going on. Imagine the horror of that. I think it was called Johnny Got His Gun. That just came to mind. A kind of a long-term sleep paralysis. Wildcard line, you're on the air. Going once, going twice, gone. First-time caller line, you're on the air. Good morning.
+I understand. I appreciate your call. I'll tell you something. I saw a movie, a number of years ago, a lot of years ago, called Johnny Got His Gun. If you ever get a chance to see that movie, if it can be rented, go rent it. It's probably the ultimate horror. It concerned... I'm trying to remember now. I think it was during the Civil War era. But it was a fellow who was wounded, shot almost critically, and went into a coma for all the world to see and know. He was in a coma. Only imagine the nightmare, the horror. He really wasn't in a coma. He could hear everything going on around him. He could hear the doctors and the nurses, and this went on for years. Could hear everybody around him, and it dealt with his inner feelings as he went through this and in the horror of that, to be there and to not be there. To the outside world, you're in an irreversible coma, alive and dead, but in fact, conscious enough so you're hearing everything, unable to move a muscle, unable to open your eyes, unable to communicate in any way with the outside world, and yet to be conscious and to hear what's going on. Imagine the horror of that. I think it was called Johnny Got His Gun. That just came to mind. A kind of a long-term sleep paralysis. Wildcard line, you're on the air. Going once, going twice, gone. First-time caller line, you're on the air. Good morning.
 
 [02:20:27] Caller 12:  
 Hi.
@@ -2252,10 +2252,10 @@ Well, now, dear, you know the instruction is to turn your radio off when you don
 Well, I just did, but you were speaking with someone else as I was turning it off.
 
 [02:20:45] Art Bell:  
-That's because we have a time delay, my dear, and that's why you're instructed to turn down the radio because
+That's because we have a time delay, my dear, and that's why you're instructed to turn down the radio because it will confuse you.
 
 [02:20:50] Caller 12:  
-It will confuse you. Okay, well, it's so great to speak with you. I've been trying so long to get a hold of you. And please wish Ramona my very best. I think she's a sweetheart.
+Okay, well, it's so great to speak with you. I've been trying so long to get a hold of you. And please wish Ramona my very best. I think she's a sweetheart.
 
 [02:21:03] Art Bell:  
 I will.
@@ -2279,25 +2279,13 @@ And as a child, from about one to three, I was extremely dyslexic, and everythin
 You know, I wonder if dyslexics can hear reverse speech.
 
 [02:21:40] Caller 12:  
-I don't know. I heard what they said; it made sense to me, but nothing that I said to them made any sense at all.
-
-[02:21:47] Art Bell:  
-But
-
-[02:21:48] Caller 12:  
-It made perfect sense to me.
+I don't know. I heard what they said; it made sense to me, but nothing that I said to them made any sense at all. But it made perfect sense to me.
 
 [02:21:51] Art Bell:  
 I wonder if a dyslexic speaking could be put into a computer and reversed, and it would make sense.
 
 [02:21:59] Caller 12:  
-Well, that would be interesting.
-
-[02:22:00] Art Bell:  
-I think
-
-[02:22:01] Caller 12:  
-Maybe it could.
+Well, that would be interesting. I think maybe it could.
 
 [02:22:03] Art Bell:  
 You never know.
@@ -2345,16 +2333,16 @@ And I looked off to my side and I saw two little shoes with little socks rolled 
 Was he seeing this too?
 
 [02:24:07] Caller 12:  
-Yes, but at the time I didn't know that. And then finally I shook him, and he came around. He jumped up and literally picked me up my feet and ran up this little sandy incline, and we jumped into the convertible with the top down, and started driving up out of the canyon. And I said, "Why did you carry me?" And he says, "Because there were snakes and lizards crawling all over your feet." And as we were going up out of the canyon, I heard the first sound. it was a clip clop, clip clop, clip clop, and here came a man on a black horse that looked like Abraham Lincoln, with the hat, cape, all black the whole bit.
+Yes, but at the time I didn't know that. And then finally I shook him, and he came around. He jumped up and literally picked me up my feet and ran up this little sandy incline, and we jumped into the convertible with the top down, and started driving up out of the canyon. And I said, "Why did you carry me?" And he says, "Because there were snakes and lizards crawling all over your feet." And as we were going up out of the canyon, I heard the first sound. It was a clip clop, clip clop, clip clop, and here came a man on a black horse that looked like Abraham Lincoln, with the hat, cape, all black the whole bit.
 
 [02:25:00] Art Bell:  
-Maybe it was
+Maybe it was Abraham.
 
 [02:25:02] Caller 12:  
-A. And that was the only sound we heard.
+And that was the only sound we heard.
 
 [02:25:05] Art Bell:  
-So what do you what do you make out of all that?
+So what do you make out of all that?
 
 [02:25:07] Caller 12:  
 I don't know. I've talked to a lot of different people, and they said that I'm a sensitive, that I that I may have seen something from the past.
@@ -2366,13 +2354,13 @@ You weren't pregnant, were you?
 No.
 
 [02:25:22] Art Bell:  
-So it wasn't something from the future.
+So it wasn't something from the future?
 
 [02:25:24] Caller 12:  
-No, I was only sixteen.
+No, I was only 16.
 
 [02:25:26] Art Bell:  
-All right, I I appreciate your call, and I don't know what to make out of that. I don't know what to make out of that, and apparently you don't either. Maybe it was just a result of the trauma that you described. I don't know. What do you say about those things? It's not yet October. West of the Rockies, you're on the air.
+All right, I appreciate your call, and I don't know what to make out of that. I don't know what to make out of that, and apparently you don't either. Maybe it was just a result of the trauma that you described. I don't know. What do you say about those things? It's not yet October. West of the Rockies, you're on the air.
 
 [02:25:48] Caller 13:  
 Good morning, Art.
