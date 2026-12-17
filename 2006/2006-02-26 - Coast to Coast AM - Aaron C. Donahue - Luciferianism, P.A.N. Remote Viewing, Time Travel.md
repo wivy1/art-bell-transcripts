@@ -1987,10 +1987,10 @@ Who is the Maitreya, and what's going to happen on 6606? Kathleen Keating says h
 [02:19:52] Art Bell:  
 Yeah, that's a good question. All right.
 
-[02:19:53] Unknown Speaker 5:  
+[02:19:53] Aaron C. Donahue:  
 It
 
-[02:19:53] Caller 17 (Kevin):  
+[02:19:53] Aaron C. Donahue:  
 Is.
 
 [02:19:54] Art Bell:  
@@ -2140,7 +2140,7 @@ So you you you reprogrammed your born-again Christian parents in five minutes.
 [02:24:29] Aaron C. Donahue:  
 I can do it to anyone in five minutes.
 
-[02:24:31] Unknown Speaker 6:  
+[02:24:31] Unknown Speaker 5:  
 Yes.
 
 [02:24:32] Art Bell:  
@@ -2185,7 +2185,7 @@ There is, and that has to do the fact that when you go back in time and you look
 [02:27:54] Art Bell:  
 All right. This
 
-[02:27:54] Unknown Speaker 7:  
+[02:27:54] Unknown Speaker 6:  
 Cycle. All
 
 [02:27:55] Art Bell:  
