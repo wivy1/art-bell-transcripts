@@ -1917,8 +1917,11 @@ From where?
 [02:05:43] Caller 8 (Wolfgang):  
 Mississauga, Ontario.
 
-[02:05:44] Hank Wesselman:  
-Okay. Hey Wolfgang, how you doing?
+[02:05:44] Art Bell:  
+Oh, okay.
+
+[02:05:45] Hank Wesselman:  
+Hey, Wolfgang, how you doing?
 
 [02:05:46] Caller 8 (Wolfgang):  
 Not too bad. I was I was at your workshop here in Toronto.
