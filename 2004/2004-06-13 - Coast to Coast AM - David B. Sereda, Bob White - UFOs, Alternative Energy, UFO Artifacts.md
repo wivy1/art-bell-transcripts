@@ -638,7 +638,7 @@ And they insisted that I tell the truth. They wanted to be certain that I was te
 Sure.
 
 [00:27:45] Bob White:  
-So they took me to their friend or acquaintance that they knew. I didn't know him, but he did polygraph tests for the Springfield Police Department for 28 years.
+So they took me to their friend or an acquaintance that they knew. I didn't know him, but he did polygraph tests for the Springfield Police Department for 28 years.
 
 [00:27:58] Art Bell:  
 Gotcha.
@@ -1016,7 +1016,7 @@ Mine?
 Yeah.
 
 [00:41:19] Bob White:  
-I wouldn't leave it in the same place.
+I wouldn't leave it right in the same place.
 
 [00:41:21] Art Bell:  
 So you literally move this thing around every single day to a new location?
@@ -1094,7 +1094,7 @@ Well, it's actually quite amazing because in 1967, '68, I was born in '61 in Ber
 Huh.
 
 [00:48:19] David B. Sereda:  
-And you know, when we got home, and I told my father and my mother what I had seen that day, was like, no, those things don't really exist. I mean, that's just a TV show. But I had a series of dreams, repeated dreams of one set of multicolored lights spinning one way, and one spinning the other way, the opposite direction on the same axis. And what's interesting about the dream is many years later, as actually in the 1970s, three physicists, Bardeen, Cooper, and Schrieffer, won the Nobel Prize for what is known as Cooper's pairs, and they spin electron pairs in opposite directions on the same axis, and they get superconductivity, the ultimate state of conquering, you know, inertia and resistance. So there had to be some meaning to the dream, and there was the answer, you know, many years later.
+And you know, when we got home, and I told my father and my mother what I had seen that day, it was like, no, those things don't really exist. I mean, that's just a TV show. But I had a series of dreams, repeated dreams of one set of multicolored lights spinning one way, and one spinning the other way, the opposite direction on the same axis. And what's interesting about the dream is many years later, it was actually in the 1970s, three physicists, Bardeen, Cooper, and Schrieffer, won the Nobel Prize for what is known as Cooper's pairs, and they spin electron pairs in opposite directions on the same axis, and they get superconductivity, the ultimate state of conquering, you know, inertia and resistance. So there had to be some meaning to the dream, and there was the answer, you know, many years later.
 
 [00:49:08] Art Bell:  
 But you had an unqualified experience, not a dream. You actually.
@@ -1520,7 +1520,7 @@ Well, that's exactly the point. I mean, they were-you can bombard lithium. There
 What do you think is going to happen, David? Do you think this holy grail is going to be unveiled as we get to the last of the oil? And by the way, was that a correct statement that Royal Dutch Shell?
 
 [01:22:54] David B. Sereda:  
-Yeah, I was there with CNN on a couple weeks ago, including the BBC followed up on this and confirmed the same report that the you know Royal Dutch Shell and all the other oil companies have underestimated the global oil reserves. And with China and all the new, the extra consumption of oil on a global level, we are basically finished cheap oil in 2026, and then we have to rely on extracting it from tar sands and all these other much more expensive ways to get oil. And
+Yeah, I was there with CNN on a couple of weeks ago, including the BBC followed up on this and confirmed the same report that the you know Royal Dutch Shell and all the other oil companies have underestimated the global oil reserves. And with China and all of the new, the extra consumption of oil on a global level, we are basically finished cheap oil in 2026, and then we have to rely on extracting it from tar sands and all these other much more expensive ways to get oil. And
 
 [01:23:24] Art Bell:  
 Well, it says here, Royal Dutch claims global oil reserves will be dry.
@@ -1568,7 +1568,7 @@ To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The fir
 And we're about to rock. We're about to get updates on the Mexican UFO case, the Venice UFO case, and then UFOs in general because I think David has a feeling that the big one's about to happen. What do I mean by that? Perhaps that UFOs are actually getting ready to reveal themselves. Coming right up. Well, all right, David. Let's rock a little bit. Let's get updates on a couple of UFO cases. One in Mexico, the other in Venice. What can you tell us?
 
 [01:29:09] David B. Sereda:  
-Okay, well, actually, for the one in Mexico, and this is a bit of a twist, but let's go back to night of March 12, 2001, when I was on your show with James Oberg, and the moment Oberg and I were arguing about whether the cameras on the shuttle, the black and white cameras, could see the invisible ultraviolet and infrared, Oberg said it couldn't, and I had absolutely confirmed this with the head of astrochemistry at NASA, Joseph Nuth, that the camera could see near ultraviolet and infrared.
+Okay, well, actually, for the one in Mexico, and this is a bit of a twist, but let's go back to the night of March 12, 2001, when I was on your show with James Oberg, and the moment Oberg and I were arguing about whether the cameras on the shuttle, the black and white cameras, could see the invisible ultraviolet and infrared, Oberg said it couldn't, and I had absolutely confirmed this with the head of astrochemistry at NASA, Joseph Nuth, that the camera could see near ultraviolet and infrared.
 
 [01:29:38] Art Bell:  
 Okay.
@@ -1616,7 +1616,7 @@ Dan and Peter Aykroyd are both disturbed to this day. I think I told Dan I think
 Well, describe for everybody what happened in Mexico.
 
 [01:32:51] David B. Sereda:  
-Okay, in Mexico, what happens? I got a call from a friend of mine named David Sadler, who ran for Congress in Illinois. He tipped me off to Jaime Maussan doing this huge press conference in the early part of the month of May, and I notified Bob Tarlau, who's senior producer at Fox News. Tarlau gets the tape and puts it on Fox National within six hours. I mean, it was on National Fox. That footage was everywhere, and then all of a sudden, all the other stations followed pursuit, and I went on with George Noory that night to talk about it. Now, what is peculiar about the Mexico case and why it's so relevant to my work with the NASA UFOs is once again we have 11 UFOs confirmed on forward-looking infrared cameras that were, and three were detected on radar. The remaining eight were not, and they surrounded their aircraft, intimidating the pilots. And so, with look at, I have a whole, a very deep investigation into the Mexico case.
+Okay, in Mexico, what happens? I got a call from a friend of mine named David Sadler, who ran for Congress in Illinois, and he tipped me off to Jaime Maussan doing this huge press conference in the early part of the month of May, and I notified Bob Tarlau, who's senior producer at Fox News. Tarlau gets the tape and puts it on Fox National within six hours. I mean, it was on National Fox. That footage was everywhere, and then all of a sudden, all the other stations followed pursuit, and I went on with George Noory that night to talk about it. Now, what is peculiar about the Mexico case and why it's so relevant to my work with the NASA UFOs is once again we have 11 UFOs confirmed on forward-looking infrared cameras that were, and three were detected on radar. The remaining eight were not, and they surrounded their aircraft, intimidating the pilots. And so, with look at, I have a whole, a very deep investigation into the Mexico case.
 
 [01:33:52] Art Bell:  
 This really seems like almost a smoking gun kind of case.
@@ -2396,7 +2396,7 @@ Well, that's you know again. Everything has a different spin speed. Everything i
 Okay.
 
 [02:37:53] Caller 3 (Tammy):  
-All right. Last Saturday, it was actually Saturday morning into Sunday. It was like 1:30 in the morning. I, oh God, this was this is amazing. I've been trying all week to get through on this. It was a meteorite. It was approximately 500 feet. I would say, actually, by size, by like two palm trees high, two palm trees distance from me. I just got a glance of it as it was just coming down to the earth. It was huge, and it was very, very hot. It got my right cheek was just really, really hot. And it land. It seemed to me like it landed maybe about two or three miles away. It made no. It had no sound effects whatsoever, and it had a tail on it, 12 to 14 feet. It was a ball of fire. Within three hours, there's a glade of fire going on, which actually burnt, and it shut down lanes of Highway 101. It burnt 6,000 acres. They really never mentioned anything about it other than it burnt 6,000 acres.
+All right. Last Saturday, it was actually Saturday morning into Sunday. It was like 1:30 in the morning. I, oh God, this was this is amazing. I've been trying all week to get through on this. It was a meteorite. It was approximately 500 feet. I would say, actually, by size, by like two palm trees high and two palm trees distance from me. I just got a glance of it as it was just coming down to the earth. It was huge, and it was very, very hot. It got my right cheek was just really, really hot. And it land. It seemed to me like it landed maybe about two or three miles away. It made no. It had no sound effects whatsoever, and it had a tail on it, 12 to 14 feet. It was a ball of fire. Within three hours, there's a glade of fire going on, which actually burnt, and it shut down lanes of Highway 101. It burnt 6,000 acres. They really never mentioned anything about it other than it burnt 6,000 acres.
 
 [02:39:12] Art Bell:  
 You're convinced that started the fire?
@@ -2618,7 +2618,7 @@ Oh, absolutely. I mean, I even got a call from an individual who works in Space 
 I think that was yes, caller. And I'm afraid we're out of time, David. I want to give you a chance to plug your book, The Case for NASA UFOs. And I know that you have tapes, I believe, as well, right?
 
 [02:50:07] David B. Sereda:  
-Well, people can you know tomorrow morning you can either order through `ufonasa.com` or go UFO-NASA, toll free from within the United States. But the other thing is, evidence too is coming out September, October, which is a packed film. It's got a bonus DVD with an hour and twenty minutes unplugged with Dan Aykroyd, which is an incredible, mind blowing interview. And also the Venice UFO film I'm going to put out in the next couple months with Patrick Euskirr and all of the California sightings up in Sonora will be in a full documentary as well. So I've got two new films coming out this year.
+Well, people can you know tomorrow morning you can either order through `ufonasa.com` or go UFO-NASA, toll free from within the United States. But the other thing is, evidence too is coming out September, October, which is a packed film. It's got a bonus DVD with an hour and twenty minutes unplugged with Dan Aykroyd, which is an incredible, mind blowing interview. And also the Venice UFO film I'm going to put out in the next couple of months with Patrick Uskert and all of the California sightings up in Sonora will be in a full documentary as well. So I've got two new films coming out this year.
 
 [02:50:46] Art Bell:  
 And when can people begin ordering those?
