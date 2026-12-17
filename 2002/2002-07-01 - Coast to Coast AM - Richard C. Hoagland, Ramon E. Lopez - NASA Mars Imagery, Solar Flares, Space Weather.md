@@ -19,11 +19,8 @@ Hey.
 [00:11:08] Richard C. Hoagland:  
 Well, you're going to have to take that tongue out of your cheek when you say that.
 
-[00:11:11] Art Bell:  
-I'm
-
-[00:11:13] Richard C. Hoagland:  
-One of NASA's favorite people.
+[00:11:11] Richard C. Hoagland:  
+Am I one of NASA's favorite people?
 
 [00:11:14] Art Bell:  
 Because now you are.
@@ -32,10 +29,7 @@ Because now you are.
 Well, you know, every time you go on vacation,
 
 [00:11:18] Art Bell:  
-A lot happens. A lot
-
-[00:11:19] Richard C. Hoagland:  
-Happens.
+A lot happens. A lot happens.
 
 [00:11:20] Art Bell:  
 I know.
