@@ -203,10 +203,10 @@ It's funny you should ask that because that's probably the one question that I g
 More than any other. Yeah,
 
 [00:12:28] Ellen Muth:  
-And you know it's one of those things that you know you can't really figure it out. So I can't really say yes I do or no I don't because you don't know unless it happens until you die. And I'd like to say yes. But
+And you know it's one of those things that you know you can't really figure it out. So I can't really say yes I do or no I don't because you don't know unless it happens until you die. And I'd like to say yes.
 
 [00:12:44] Art Bell:  
-You don't know.
+But you don't know.
 
 [00:12:45] Ellen Muth:  
 Right? Exactly, and it's one of the unmentionables because you really don't know.
@@ -464,10 +464,10 @@ So then you live back east, but then what? Fly? Do you have to fly west to do th
 In Vancouver, yeah.
 
 [00:31:08] Art Bell:  
-In all the way to Vancouver, huh? Right.
+In all the way to Vancouver, huh?
 
 [00:31:11] Ellen Muth:  
-Up and over.
+Right. Up and over.
 
 [00:31:12] Art Bell:  
 By the way, you two are the gravelings. These creatures that precipitate the deaths of these folks. These gravelings, they're put in by computer afterwards, aren't they?
@@ -506,10 +506,10 @@ Well, you know, that's of course where I picked up Metisse and Boom Boom Ba from
 I think it's actually been in three.
 
 [00:32:03] Art Bell:  
-Has it been in three? Yeah. Really, it's just the right mood for the program. This, yeah,
+Has it been in three? Yeah. Really, it's just the right mood for the program. This...
 
 [00:32:09] Hank Cohen:  
-You know, it was amazing when Boom Boom Ba when we first came on. I think it was like the fifth episode or something like that. The websites went crazy. People asking, "What is that song? What is that song?" So people started posting before they even it and said, "Okay, the song is Boom Boom Ba by Metisse." And then they'd get onto the rest of it because so many people asked about that song.
+Yeah, you know, it was amazing when Boom Boom Ba when we first came on. I think it was like the fifth episode or something like that. The websites went crazy. People asking, "What is that song? What is that song?" So people started posting before they even it and said, "Okay, the song is Boom Boom Ba by Metisse." And then they'd get onto the rest of it because so many people asked about that song.
 
 [00:32:26] Art Bell:  
 It's still.
