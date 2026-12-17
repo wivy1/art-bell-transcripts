@@ -601,11 +601,7 @@ I'd like to see your face.
 Okay, hold on.
 
 [02:09:21] Nicholas J. Begich:  
-Well,
-
-You know, I
-
-Think you you share a minority opinion. Quite frankly, the fact of the matter is, we we look at the issues from the standpoint of what this republic was based on, and it's not based on a controlled and directed society. It's based on free people. The idea of succumbing to the issue of fear and letting that drive this country's entire domestic and foreign policy is ridiculous on its face. The idea that we're sitting in Iraq for four years, shoving democracy down the throats of people who would prefer a theocracy, violates the very essence of self-determination as our founding fathers looked at it, which was to stay out of people's domestic affairs and mind our own business. The idea of international terrorism, I believe, we should deal with them swiftly and rapidly. And the fact of the matter is, we have not been doing that when we oppress American citizens as as sort of the excuse, and that is the excuse. And if you look at the literature, everything we've covered tonight is cited over 1,650 sources. These aren't my words; these are the military words, the mainstream media's words, and the major academics in the world's words as to what is happening with this technology.
+Well, you know, I think you share a minority opinion. Quite frankly, the fact of the matter is, we we look at the issues from the standpoint of what this republic was based on, and it's not based on a controlled and directed society. It's based on free people. The idea of succumbing to the issue of fear and letting that drive this country's entire domestic and foreign policy is ridiculous on its face. The idea that we're sitting in Iraq for four years, shoving democracy down the throats of people who would prefer a theocracy, violates the very essence of self-determination as our founding fathers looked at it, which was to stay out of people's domestic affairs and mind our own business. The idea of international terrorism, I believe, we should deal with them swiftly and rapidly. And the fact of the matter is, we have not been doing that when we oppress American citizens as as sort of the excuse, and that is the excuse. And if you look at the literature, everything we've covered tonight is cited over 1,650 sources. These aren't my words; these are the military words, the mainstream media's words, and the major academics in the world's words as to what is happening with this technology.
 
 [02:10:32] Art Bell:  
 All right. Third wild card line. It's Anita in New York City for Doctor Begich.
@@ -632,9 +628,7 @@ Doctor, you mentioned early in the interview that Doctor Eastlund has turned his
 He's made quite a bit, and you know, and Dr. Eastlund, in my last conversations with him, indicated that he was not going to turn that over to military planners. That he was going to reserve that out and hopefully see some open civilian review of that technology. There's also a couple of pieces of legislation that have been kind of hanging around the Congress to set up a committee to actually oversee weather modification, both government and private side, because private side interest in this is growing. The Russians, for instance, offer electrostatics as a method for weather modification for the people who are willing to pay the price.
 
 [02:14:58] Nicholas J. Begich:  
-And
-
-So, you know, what what what Dr. Eastlund has turned his attention to is dealing with other anti-terror technologies, things that he can't really get into, and I'm not going to talk about on the air. But things that I think are extremely important to the country, a sort of a redirection, and has opened his eyes to some of the biophysics that he was unfamiliar with in the past. And I think,
+And so, you know, what Dr. Eastlund has turned his attention to is dealing with other anti-terror technologies, things that he can't really get into, and I'm not going to talk about on the air. But things that I think are extremely important to the country, a sort of a redirection, and has opened his eyes to some of the biophysics that he was unfamiliar with in the past. And I think,
 
 [02:15:21] Art Bell:  
 Doctor, while I understand that you cannot speak for Dr. Eastlund,
