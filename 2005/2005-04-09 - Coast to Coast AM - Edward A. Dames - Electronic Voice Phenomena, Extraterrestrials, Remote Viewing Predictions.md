@@ -5,16 +5,16 @@
 **Topics:** Electronic Voice Phenomena, Extraterrestrials, Remote Viewing Predictions  
 
 [00:00:28] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good afternoon, good morning, whatever time of day it may be in your time zone. Prolific as they are, every single one of them covered by this program, Coast to Coast AM. I'm Art Bell. My honor and privilege be escorting you through yet another weekend. All right. First, I want to I want to do a total free book promo for Michael Crichton. Oh my God! You know I'm an avid reader, really avid. I devour, I devour books. I just I read and I read and I read. That you know I get off very late in the morning when I do work, and so I'm a night owl all the time. And then when I finally do settle into bed, I get involved in a book, and baby, that's it. If it's a good one, I can't stop. I'm sure many of the avid readers out there are familiar with that problem. Anyway, rarely, as many books as I read, rarely do I say, man, this is one you've got to read. but man, this is one you got to read. It's Michael Crichton's *Prey*. Now I don't know how I I've read *State of Fear*, so I'm late on *Prey*, and I don't know how I missed *Prey*. But let me read you from the back of the book. In the Nevada desert, it's always the Nevada desert. In the Nevada desert, an experiment has gone horribly wrong. A cloud of nanoparticles, micro robots, has escaped from the laboratory. This cloud is self-sustaining, self-reproducing, intelligent, and learns from experience. For all practical purposes, it is alive. It has been programmed as a predator. It is evolving swiftly, becoming more deadly with each passing hour. Every attempt to destroy it has failed, and now we are the prey. That should be enough to get you started. And it's one of those, I can't put it down, and I'm halfway through it, and I'm already angry because I'm halfway through it, which means I only have half to go. That happens to me with books. I wonder how many of you are that way. When you get one so good, so good that you're savoring every page, and it's getting shorter and shorter, and you're almost done, and you just know the next book you pick up is not got a chance of being that good. Well, that's prey. So look for it, grab it, whatever. All right, let us quickly look at the usual depressing world news. No exception tonight, I might add. It's the second anniversary of the fall of Saddam's regime, the toppling of the statue, and all of that symbolism and all the rest of it. And of course, there were thousands, if not millions, of happy, thankful, screaming Iraqis saying " Thank you, America!" in the streets. Right? Not tens of thousands of supporters of a militant Shiite cleric filled central Baghdad streets Saturday and demanded that American soldiers go home, marking the second anniversary of Baghdad's fall with shouts of " No, no!" to Satan. That would be us, right? Or Satan? We save them from a brutal dictator who tortures and kills, and we're Satan. Is there no end to the thanks you get? To the west of the capital, 5,000 protesters issue similar demands in the Sunni triangle city of Ramadi, making that Ramadi, reflecting a growing impatience with the U.S.-led occupation and the slow pace of returning control to an infant Iraqi government. So there's no end to the punishment one gets for trying to do something good for people. Prince Charles and Camilla Parker Bowles got married, and that just led the news and everything. And I don't know. To me, it's big. So what? The British royals are okay, but I don't know. I don't care what Prince Charles does, and I wonder how many Americans really do. Cardinals, this, of course, is going to be interesting. Cardinals began an intensive period of silence and prayer before their conclave to choose the next pope, saying Saturday they would now stop speaking publicly to protect the very strict secrecy surrounding the centuries-old tradition. This is going to be something for all of you to watch. It's really, really, really going to be interesting. In a moment, that that was as much of interest as I could drag out of the normal world news. In in a moment, the rest of the news, as Paul would say, and some of it is doggone interesting. Would you like? I am every bit as fascinated, maybe even more so, with holes in the ground as I am with space travel. We know less about what's beneath our feet than we do what's beyond our atmosphere. You know that's fact. Well, I've got two stories to stand your your hair right on end if you're one of those type people. story number one. We'll just get it boiling up a little. Hole drilled to bottom of Earth's crust. Breakthrough to mantle looms. That is a headline. Scientists said this week that they had drilled into the lower section of Earth's crust for the first time, and were poised to break through to the mantle in coming years. The Integrated Ocean Drilling Program. You see, they're doing that out at ocean seeks the elusive Moho, a boundary formally known as the Mohorovičić discontinuity. It marks the division between the Earth's brittle outer crust and the hotter, softer mantle. The depths of the Moho vary. This latest report, which drilled four thousand four hundred, make that four thousand six hundred and forty-four feet below the ocean seafloor, appears to have been about a thousand feet off to the side of where it should have been to pierce the Moho. So, in other words, they got down there quite a ways, and they they began going off to the side instead of drilling down to the soft, chewy center. The new hole, which took nearly eight weeks to drill, is the third deepest ever made. The rock collection brought back to the surface providing new info about the planet's composition. One of the scientists said it will provide important clues on how ocean crust forms. Already, the types of rocks recovered show that conventional interpretation of the Earth's evolution are oversimplifying many of the features of the ocean's crust. So, in other words, what they're finding does not exactly coincide with what they thought they would find way down there. The latest drilling was done at the Atlantis Massif, known at the intersection of Mid-Atlantic Ridge and the Atlantis Fracture Zone. Two plates of the planet's broken crust. The seafloor of this region is therefore easier to reach. You see, it's not clear whether drilling should continue at the new hole or if they should begin another hole in yet another effort to reach the mantle. Such work is not likely to begin again in the next year, said Barbara John, a University of Wyoming geologist, and one of the co-chief scientists on the expedition. We need to evaluate all the data we have from the cruise and re-analyze the seismic data to determine whether it's better to deepen the current hole, or drill elsewhere, or maybe even collect additional seismic data to better constrain where to drill. Now, this next story, I love. I abs. Well, I love it for its entertainment value, and I guess it's somewhat entertaining in a way to imagine this, but I'm not so sure it's a great idea. The headline is NASA meets Hollywood. real mission proposed to the Earth's core, and this is the senior science writer Robert Roy Britt. A Hollywood-like proposal to explore the center of the Earth. Listen carefully now, folks. Calls for exploding a crack in the planet's surface and then dropping a probe in, behind tons of molten iron, which would sink and then forge a path all the way to the core of the Earth. The plan is not ready for prime time. Its creator told `Space.com`, but neither is it pie in the sky. Exploring Earth's belly is ambitious in a scientific sense and could yield valuable data. the solid inner core actually rotates faster than the outer core, which is fluid and is responsible for our magnetic field. But scientists don't know exactly why all this is so, nor do they know the exact composition or temperature of the core. It, if further research showed the core mission could actually work, it would be comparable in dollar terms with many space projects, said David Stevenson, a Caltech planetary scientist who worked on several missions for NASA. Stevenson explains his idea in an article entitled " A Modest Proposal" for the May 15th issue of the journal Nature. So this is good stuff, folks. But let's continue. Stevenson figures. Now, see if you're ready for this. That all you do is take a nuclear device, big one. Now would likely be the best way, he says, to blast the necessary gap, as long and deep as several football fields and about a foot wide, 30 centimeters. The event would be commensurate with an earthquake measuring about seven on the Richter scale. At least 100,000 tons of hot iron would be poured instantly into the crack, along with a well-protected probe about the size of a grapefruit. Now, once you set that condition up, the crack, he says, is self-perpetuating. Think of that-a self-perpetuating crack. He explains the weight of the iron, which is much denser than the Earth's outer regions, would open a gap all the way to the outer portion of the planet's core, about 1,860 miles below. The probe would fall at about 10 miles per hour, 16 kilometers per hour, as the crack closes up behind it. The weeks-long mission would seek to measure the temperature, electrical conductivity, and chemical composition of the core. Stevenson said the amount of iron needed is equal to what's produced on Earth in about a week or less. we've spent more than ten billion dollars in unplanned missions to the planets," said Stevenson. " But we've only been down about ten kilometers, six point two miles, into our very own planet. Most of the universe is above us and empty." Stevenson notes. " Yet, quote, the part below is crammed with interesting stuff and is mostly unknown." End quote. A spacecraft sends its observations back, of course, as we know by radio. But radio signals don't propagate through the planet, so the Earth probe would relay data to the surface by deforming itself to create low-intensity waves. akin to sending sound from a loudspeaker. Think of the probe like a throbbing heart," said Stevenson. " It will set the neighboring material in motion, and that will cause a sound wave to travel away from the probe. In fact, all the way to the Earth's surface. The idea is a bit reminiscent of a recently released movie, The Core, in which terranauts travel into the planet to jumpstart the core, which has stopped rotating and begun to cause all manner of peril at the surface. In an email interview, Stevenson said he first conceived a core mission many years ago, and that the scientific connection between the fiction and his fact-based proposal is negligible. But once again, ladies and gentlemen, we would create a crack in the earth, and we would do this with a very large nuclear device, which would produce about a seven on the Richter scale. Kaboom! And then the idea is this crack would continue to open and close behind the probe, that would be rocketing toward its center. Now, I'd like to see a hand, a show of hands, on this one. How many of you would like to see a nuclear device exploded, causing a crack in the earth, and then a probe sent to its very heart-is this a good or bad idea? Anyway, NASA involved-they've had some pretty strange ideas over the years. One of my favorites was that in order to combat global warming, it was suggested that an object, perhaps a a large, you know, rock, space rock, perhaps two three miles in diameter, would be reoriented so it made a very cl a very close pass to Earth, knocking Earth from its present orbit and moving it a little further away from the sun, producing cooling, definite cooling. And then, say the scientists, when we get global warming under control, we simply arrange the passage of yet another close rock, returning us to our original orbit. At the time, I didn't think that was too good a great idea exactly, and I still am not necessarily in favor of it. But I would say this is right along those lines. Put a nuke down a crack, make a giant crevice, and then have this thing that virtually falls right to the very center of the earth. But God, I would follow it, wouldn't you? Wouldn't it be interesting? Aren't you dying to know what's really down in the middle of the earth? I know I am. I don't think they know. I think the middle of the earth is every bit as mysterious as, as what is beyond our atmosphere. I got a very, very interesting. I don't know why this touched me the way it did, but it, it, it did. It says howdy, Art. You might not know this, but ferrets, ferrets are very smart animals with very distinct personalities. I've never known two ferrets whose personalities were alike. They make great pets, but they are hard and expensive to take care of. Not exactly a pet for everyone. They are not at all like hamsters or gerbils. They love to interact with people to the extent of almost requiring it. my wife and I have nine of them, and they keep us busy. Anyway, I posted in the ferret mailing list, one of the biggest ferret forums, about my experience with a ferret of mine named Mocha. Mocha was a small, dark sable female ferret. She was one of my favorites. Well, two Christmases ago, she got caught. She actually caught the flu from me. Now I, I didn't know that was possible. I did not know that humans could pass flu to their animals. But he says Mocha caught flu from him. As a result, she caught a secondary bacterial infection and went into her nervous system. We lost her shortly afterward. It was horrible, as you can imagine. Yes, I can. Losing a pet is like losing a child. When Mocha was alive, she had the habit of crawling up my leg to say hi and see what was going on with my computer. About a week or so after she died, I was sitting at my computer, and I felt Mocha nudging my ankle, just as she's always done, as she had always done before she died. Just before she climbed up my leg, well, I looked down. Of course, nothing was there. At first, I was startled. That's how real it seemed to me. My emotions went rampant. I closed my eyes just so I could absorb it. Tears came. Over the course of the next two weeks or so, I'd feel her nudging my feet every once in a while. Almost always when I wouldn't have expected it, every time I'd close my eyes and try to absorb the feeling of her, I always talked to her. I told her how much I missed her. I was sorry I gave her the flu. Eventually, when I felt the nudge, it was like an old friend visiting. I would manage to sneak in and smile. I'd sneak in a smile with my tears. After a couple of weeks, it did stop. I had always thought that she had come back to say goodbyes. Since I was working, when she actually died, my wife was the one to have taken her to the vets, and we lost her shortly thereafter. My wife never experienced any of the visits I received. Maybe because she was there to say goodbye. Now, this is what I hadn't expected. Shortly after I posted this story, I got a couple of responses from ferret owners, who'd had the same kind of thing going on with them. One of them, with a cat. At any rate, thank you very, very much for the email. And you know, I had a cat once named Yaesu, and Yaesu got shot. Somebody shot Yaesu, and Yaesu. Anyway, there are many times I wasn't there. I also was not there when Yaesu died. But many times I have felt the presence of this cat that was so so very close to me, and I too talk to Yaesu. So I don't know. I don't know. Are these real manifestations, whether it's a human or an animal, sort of visiting after physical death, or more likely are they manifestations of our own brain? Well, of course, things like like we do on the show, like the voices that are picked up on electronic equipment that we play here on the air. Those kinds of things certainly have got to make you go,
+From the high desert and the great American Southwest, I bid you all good evening, good afternoon, good morning, whatever time of day it may be in your time zone. Prolific as they are, every single one of them covered by this program, Coast to Coast AM. I'm Art Bell. My honor and privilege be escorting you through yet another weekend. All right. First, I want to I want to do a total free book promo for Michael Crichton. Oh my God! You know I'm an avid reader, really avid. I devour, I devour books. I just I read and I read and I read. That you know I get off very late in the morning when I do work, and so I'm a night owl all the time. And then when I finally do settle into bed, I get involved in a book, and baby, that's it. If it's a good one, I can't stop. I'm sure many of the avid readers out there are familiar with that problem. Anyway, rarely, as many books as I read, rarely do I say, man, this is one you've got to read. But man, this is one you got to read. It's Michael Crichton's *Prey*. Now I don't know how I I've read *State of Fear*, so I'm late on *Prey*, and I don't know how I missed *Prey*. But let me read you from the back of the book. In the Nevada desert, it's always the Nevada desert. In the Nevada desert, an experiment has gone horribly wrong. A cloud of nanoparticles, micro robots, has escaped from the laboratory. This cloud is self-sustaining, self-reproducing, intelligent, and learns from experience. For all practical purposes, it is alive. It has been programmed as a predator. It is evolving swiftly, becoming more deadly with each passing hour. Every attempt to destroy it has failed, and now we are the prey. That should be enough to get you started. And it's one of those, I can't put it down, and I'm halfway through it, and I'm already angry because I'm halfway through it, which means I only have half to go. That happens to me with books. I wonder how many of you are that way. When you get one so good, so good that you're savoring every page, and it's getting shorter and shorter, and you're almost done, and you just know the next book you pick up is not got a chance of being that good. Well, that's prey. So look for it, grab it, whatever. All right, let us quickly look at the usual depressing world news. No exception tonight, I might add. It's the second anniversary of the fall of Saddam's regime, the toppling of the statue, and all of that symbolism and all the rest of it. And of course, there were thousands, if not millions, of happy, thankful, screaming Iraqis saying "Thank you, America!" in the streets. Right? Not tens of thousands of supporters of a militant Shiite cleric filled central Baghdad streets Saturday and demanded that American soldiers go home, marking the second anniversary of Baghdad's fall with shouts of "No, no!" to Satan. That would be us, right? Or Satan? We save them from a brutal dictator who tortures and kills, and we're Satan. Is there no end to the thanks you get? To the west of the capital, 5,000 protesters issue similar demands in the Sunni triangle city of Ramadi, making that Ramadi, reflecting a growing impatience with the U.S.-led occupation and the slow pace of returning control to an infant Iraqi government. So there's no end to the punishment one gets for trying to do something good for people. Prince Charles and Camilla Parker Bowles got married, and that just led the news and everything. And I don't know. To me, it's big. So what? The British royals are okay, but I don't know. I don't care what Prince Charles does, and I wonder how many Americans really do. Cardinals, this, of course, is going to be interesting. Cardinals began an intensive period of silence and prayer before their conclave to choose the next pope, saying Saturday they would now stop speaking publicly to protect the very strict secrecy surrounding the centuries-old tradition. This is going to be something for all of you to watch. It's really, really, really going to be interesting. In a moment, that that was as much of interest as I could drag out of the normal world news. In a moment, the rest of the news, as Paul would say, and some of it is doggone interesting. Would you like? I am every bit as fascinated, maybe even more so, with holes in the ground as I am with space travel. We know less about what's beneath our feet than we do what's beyond our atmosphere. You know that's fact. Well, I've got two stories to stand your hair right on end if you're one of those type people. Story number one. We'll just get it boiling up a little. Hole drilled to bottom of Earth's crust. Breakthrough to mantle looms. That is a headline. Scientists said this week that they had drilled into the lower section of Earth's crust for the first time, and were poised to break through to the mantle in coming years. The Integrated Ocean Drilling Program. You see, they're doing that out at ocean seeks the elusive Moho, a boundary formally known as the Mohorovičić discontinuity. It marks the division between the Earth's brittle outer crust and the hotter, softer mantle. The depths of the Moho vary. This latest report, which drilled four thousand four hundred, make that four thousand six hundred and forty-four feet below the ocean seafloor, appears to have been about a thousand feet off to the side of where it should have been to pierce the Moho. So, in other words, they got down there quite a ways, and they began going off to the side instead of drilling down to the soft, chewy center. The new hole, which took nearly eight weeks to drill, is the third deepest ever made. The rock collection brought back to the surface providing new info about the planet's composition. One of the scientists said it will provide important clues on how ocean crust forms. Already, the types of rocks recovered show that conventional interpretation of the Earth's evolution are oversimplifying many of the features of the ocean's crust. So, in other words, what they're finding does not exactly coincide with what they thought they would find way down there. The latest drilling was done at the Atlantis Massif, known at the intersection of Mid-Atlantic Ridge and the Atlantis Fracture Zone. Two plates of the planet's broken crust. The seafloor of this region is therefore easier to reach. You see, it's not clear whether drilling should continue at the new hole or if they should begin another hole in yet another effort to reach the mantle. Such work is not likely to begin again in the next year, said Barbara John, a University of Wyoming geologist, and one of the co-chief scientists on the expedition. We need to evaluate all the data we have from the cruise and re-analyze the seismic data to determine whether it's better to deepen the current hole, or drill elsewhere, or maybe even collect additional seismic data to better constrain where to drill. Now, this next story, I love. I abs. Well, I love it for its entertainment value, and I guess it's somewhat entertaining in a way to imagine this, but I'm not so sure it's a great idea. The headline is NASA meets Hollywood. Real mission proposed to the Earth's core, and this is the senior science writer Robert Roy Britt. A Hollywood-like proposal to explore the center of the Earth. Listen carefully now, folks. Calls for exploding a crack in the planet's surface and then dropping a probe in, behind tons of molten iron, which would sink and then forge a path all the way to the core of the Earth. The plan is not ready for prime time. Its creator told `space.com`, but neither is it pie in the sky. Exploring Earth's belly is ambitious in a scientific sense and could yield valuable data. The solid inner core actually rotates faster than the outer core, which is fluid and is responsible for our magnetic field. But scientists don't know exactly why all this is so, nor do they know the exact composition or temperature of the core. It, if further research showed the core mission could actually work, it would be comparable in dollar terms with many space projects, said David Stevenson, a Caltech planetary scientist who worked on several missions for NASA. Stevenson explains his idea in an article entitled "A Modest Proposal" for the May 15th issue of the journal Nature. So this is good stuff, folks. But let's continue. Stevenson figures. Now, see if you're ready for this. That all you do is take a nuclear device, big one. Now would likely be the best way, he says, to blast the necessary gap, as long and deep as several football fields and about a foot wide, 30 centimeters. The event would be commensurate with an earthquake measuring about seven on the Richter scale. At least 100,000 tons of hot iron would be poured instantly into the crack, along with a well-protected probe about the size of a grapefruit. Now, once you set that condition up, the crack, he says, is self-perpetuating. Think of that-a self-perpetuating crack. He explains the weight of the iron, which is much denser than the Earth's outer regions, would open a gap all the way to the outer portion of the planet's core, about 1,860 miles below. The probe would fall at about 10 miles per hour, 16 kilometers per hour, as the crack closes up behind it. The weeks-long mission would seek to measure the temperature, electrical conductivity, and chemical composition of the core. Stevenson said the amount of iron needed is equal to what's produced on Earth in about a week or less. "We've spent more than $10 billion in unplanned missions to the planets," said Stevenson. "But we've only been down about ten kilometers, six point two miles, into our very own planet." "Most of the universe is above us and empty," Stevenson notes. Yet, quote, "the part below is crammed with interesting stuff and is mostly unknown." End quote. A spacecraft sends its observations back, of course, as we know by radio. But radio signals don't propagate through the planet, so the Earth probe would relay data to the surface by deforming itself to create low-intensity waves. akin to sending sound from a loudspeaker. "Think of the probe like a throbbing heart," said Stevenson. "It will set the neighboring material in motion, and that will cause a sound wave to travel away from the probe. In fact, all the way to the Earth's surface." The idea is a bit reminiscent of a recently released movie, The Core, in which terranauts travel into the planet to jumpstart the core, which has stopped rotating and begun to cause all manner of peril at the surface. In an email interview, Stevenson said he first conceived a core mission many years ago, and that the scientific connection between the fiction and his fact-based proposal is negligible. But once again, ladies and gentlemen, we would create a crack in the earth, and we would do this with a very large nuclear device, which would produce about a seven on the Richter scale. Kaboom! And then the idea is this crack would continue to open and close behind the probe, that would be rocketing toward its center. Now, I'd like to see a hand, a show of hands, on this one. How many of you would like to see a nuclear device exploded, causing a crack in the earth, and then a probe sent to its very heart-is this a good or bad idea? Anyway, NASA involved-they've had some pretty strange ideas over the years. One of my favorites was that in order to combat global warming, it was suggested that an object, perhaps a large, you know, rock, space rock, perhaps two three miles in diameter, would be reoriented so it made a very cl a very close pass to Earth, knocking Earth from its present orbit and moving it a little further away from the sun, producing cooling, definite cooling. And then, say the scientists, when we get global warming under control, we simply arrange the passage of yet another close rock, returning us to our original orbit. At the time, I didn't think that was too good a great idea exactly, and I still am not necessarily in favor of it. But I would say this is right along those lines. Put a nuke down a crack, make a giant crevice, and then have this thing that virtually falls right to the very center of the earth. But God, I would follow it, wouldn't you? Wouldn't it be interesting? Aren't you dying to know what's really down in the middle of the earth? I know I am. I don't think they know. I think the middle of the earth is every bit as mysterious as, as what is beyond our atmosphere. I got a very, very interesting. I don't know why this touched me the way it did, but it, it, it did. It says howdy, Art. You might not know this, but ferrets, ferrets are very smart animals with very distinct personalities. I've never known two ferrets whose personalities were alike. They make great pets, but they are hard and expensive to take care of. Not exactly a pet for everyone. They are not at all like hamsters or gerbils. They love to interact with people to the extent of almost requiring it. My wife and I have nine of them, and they keep us busy. Anyway, I posted in the ferret mailing list, one of the biggest ferret forums, about my experience with a ferret of mine named Mocha. Mocha was a small, dark sable female ferret. She was one of my favorites. Well, two Christmases ago, she got caught. She actually caught the flu from me. Now I, I didn't know that was possible. I did not know that humans could pass flu to their animals. But he says Mocha caught flu from him. As a result, she caught a secondary bacterial infection and went into her nervous system. We lost her shortly afterward. It was horrible, as you can imagine. Yes, I can. Losing a pet is like losing a child. When Mocha was alive, she had the habit of crawling up my leg to say hi and see what was going on with my computer. About a week or so after she died, I was sitting at my computer, and I felt Mocha nudging my ankle, just as she's always done, as she had always done before she died. Just before she climbed up my leg, well, I looked down. Of course, nothing was there. At first, I was startled. That's how real it seemed to me. My emotions went rampant. I closed my eyes just so I could absorb it. Tears came. Over the course of the next two weeks or so, I'd feel her nudging my feet every once in a while. Almost always when I wouldn't have expected it, every time I'd close my eyes and try to absorb the feeling of her, I always talked to her. I told her how much I missed her. I was sorry I gave her the flu. Eventually, when I felt the nudge, it was like an old friend visiting. I would manage to sneak in and smile. I'd sneak in a smile with my tears. After a couple of weeks, it did stop. I had always thought that she had come back to say goodbyes. Since I was working, when she actually died, my wife was the one to have taken her to the vets, and we lost her shortly thereafter. My wife never experienced any of the visits I received. Maybe because she was there to say goodbye. Now, this is what I hadn't expected. Shortly after I posted this story, I got a couple of responses from ferret owners, who'd had the same kind of thing going on with them. One of them, with a cat. At any rate, thank you very, very much for the email. And you know, I had a cat once named Yaesu, and Yaesu got shot. Somebody shot Yaesu, and Yaesu. Anyway, there are many times I wasn't there. I also was not there when Yaesu died. But many times I have felt the presence of this cat that was so so very close to me, and I too talk to Yaesu. So I don't know. I don't know. Are these real manifestations, whether it's a human or an animal, sort of visiting after physical death, or more likely are they manifestations of our own brain? Well, of course, things like we do on the show, like the voices that are picked up on electronic equipment that we play here on the air. Those kinds of things certainly have got to make you go,
 
 [00:20:09] Art Bell:  
-I will continue to explain. In fact, tomorrow night, Dr. Raymond Moody is going to be on this program, and it'll be dead down that alley once again. No pun intended. I've got another very interesting story for you about a man who was driving his car and died. At least he believes that's what occurred. In fact, he sent me a picture of the the accident, and clearly nobody could have come out of this alive. And he did, and in a way, he didn't. Depending on whether you believe what he has to say, but we'll get to that story when we come back. Bottom of the hour, we're going to be doing open line, so listen very carefully. The phone numbers are a bit different on the weekend. We'll have them for you in a moment, along with the story of the man who died but didn't, exactly. From the high desert in the middle of the night on the weekend. This is Coast to Coast AM. I'm Art Bell.
+I will continue to explain. In fact, tomorrow night, Dr. Raymond Moody is going to be on this program, and it'll be dead down that alley once again. No pun intended. I've got another very interesting story for you about a man who was driving his car and died. At least he believes that's what occurred. In fact, he sent me a picture of the accident, and clearly nobody could have come out of this alive. And he did, and in a way, he didn't. Depending on whether you believe what he has to say, but we'll get to that story when we come back. Bottom of the hour, we're going to be doing open line, so listen very carefully. The phone numbers are a bit different on the weekend. We'll have them for you in a moment, along with the story of the man who died but didn't, exactly. From the high desert in the middle of the night on the weekend. This is Coast to Coast AM. I'm Art Bell.
 
 [00:23:07] Art Bell:  
 I'd sure like to meet the idiot who canceled Dead Like Me. That's all I've got to say. Good morning, everybody. How you doing? I want to listen very closely because the numbers are a bit different on the weekend, and here they are.
 
 [00:23:20] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:01] Art Bell:  
 It is, and Dead Like Me was on Showtime with Ellen Muth. I I interviewed her. I was so impressed with that program. Remember? Well, anyway, some idiot cancelled it. I must admit, the second season drifted away from the original concept. All they would have had to have done is to resurrect it properly, is to return what they had done to what they had done in the first season, which was absolutely brilliant. Brilliant. If you ever get a chance to see the first season of Dead Like Me, you don't want to miss it. And they should return to that and bring it out somewhere else because it just was brilliant stuff. In in a moment, the story of of the man who died, but well, didn't. I don't know. I just liked this story. It's just an email, and here it is. I had an experience in June of 2003 that changed the way I viewed death. You know, I used to believe when it was over, it was over. You know, worms crawl in, worms crawl out. Then I had a tragic wreck in our Explorer. I flipped it, and I've got a picture of it here. And you know, you wouldn't make it out of that. Anyway, he goes on. Here's where my beliefs changed. I think in the universe that I was in when this happened, I actually did die. But when I opened my eyes, I was looking at a lit dashboard. I crawled out of the truck, talked to the police, was taken to a nearby hospital for observations, released, no ticket, no injuries. Something seemed very odd about all of this. Then I realized, I did die in that accident. But for me, I continued in another universe, just as if time continued. I apologize if this seems confusing, but what I mean is that I absolutely left behind a family in mourning. But from my perspective, nothing changed. When I switched universes, I just picked up where I left off, and now I believe that this is what happens to everyone when they die. It is only from our perspective; from theirs, something else happens, and they have no idea. But they continue on as if nothing happened. This would also explain ghosts. We're catching simply catching a glimpse of that alternate universe where our dead loved ones and others have moved and are living normal everyday lives. Would this mean we live forever? I don't know. But who says that when we jump from one universe to another that we must continue from the point of origin? You may jump back to your infinite self and start from there with no memory beyond that age. At any rate, I have a very disturbing feeling that in another universe, my children, my wife, are still mourning my death. I wish I could console them. I thought that was pretty doggone interesting. Oh, there is one more thing I've got to get in, and it concerns and what idiot! You know, my state, Nevada, is a very, very popular destination for RVs. RVs bring lots and lots of money into the, you know, our state. Now we've got Senate Bill 412, which has been introduced into the Nevada Legislature, Senate actually, to get this, stop overnight RV parking on any public lot in the state, and it gives a place where you can view the bill. The bill was introduced in the committee on government affairs, and if passed, would prohibit RV parking on any kind of public parking lot anywhere in the state. Here's a little bit of the text of the bill. Quote: Each board of county commissioners shall, by ordinance, prohibit an attended, attended, not unattended, but attended vehicle, recreational vehicle, motorhome, or travel trailer from parking overnight in a parking facility which is dedicated or intended for commercial use or for use by patrons of a shop, store, or any other business parking facility means a parking deck, parking garage, parking structure, paved or unpaved parking lot that members of the public regularly enter, are reasonably likely to enter, or are invited or permitted to enter as invitees or licensees. The term does not include a recreational vehicle at a park, rather as defined in NRS so and so. Anyway, due to the way this is worded, it is likely these restrictions will apply to any publicly accessible parking lot. That would include, for example, casinos, truck stops, dirt or gravel boondock parking areas throughout the state. What what idiot thought this up? Do you have any idea how much money it would cost the state of Nevada. Now look, let's not here in Nevada begin to emulate California's idiocy, huh? You can pass laws until the cows come home. I guess is the the motto in Sacramento, but here in Nevada, I would not have thought such an idiotic, stupid idea would even be proposed, and I can't imagine it would be passed. Certainly would cost a lot of dollars, and frankly, I doubt it would be particularly well enforced because most towns, cities, counties realize that an awful lot of tourist revenue comes from people who park their RVs. So, I think it's a dumb idea. East of the Rockies, you are on the air. Hello, hello.
@@ -56,19 +56,22 @@ Thank you very much, Art.
 You're very welcome. That's it, huh? Well, you're very welcome. Cigarette smoke. Depleted uranium, I thought perhaps, or something of that nature, but cigarette smoke. West of the Rockies, you're on the air. Hello.
 
 [00:30:48] Caller 2 (Daniel):  
-Hi, Art. Hi.
+Hi, Art.
+
+[00:30:49] Art Bell:  
+Hi.
 
 [00:30:49] Caller 2 (Daniel):  
 This is Daniel calling from the Socialist Idiocy State, formerly known as California.
 
 [00:30:54] Art Bell:  
-Well, I I meant no real insult tonight. That's true. Simply, you guys, you know, got passing awful lot of laws. I mean, laws about this, laws about that, and here we're doing something stupid on our own over here. So.
+Well, I meant no real insult tonight. That's true. Simply, you guys, you know, got to pass an awful lot of laws. I mean, laws about this, laws about that, and here we're doing something stupid on our own over here. So.
 
 [00:31:06] Caller 2 (Daniel):  
 Okay. Scientifically burrowing into the Earth's core. Yes. Is undoubtedly a cover story for a doomsday device similar to a cobalt missile pointed at the ionosphere, but in the opposite direction. Because according to published reports, insiders like former President George Herbert Walker Bush and others are aware that the Earth's core is inhabited by intra-terrestrial beings who are regularly visited by extraterrestrial spacecraft through two portals of entry, a volcanic island on the North Pole, and first discovered by Admiral Byrd, and an underground cooperative base in Antarctica built by the Nazis. Therefore, boring into the territory, also known as Hell, would mean war on Hell and Hell for us.
 
 [00:31:49] Art Bell:  
-Could be bad. I I don't know about all you just said, but well, of course, nor can I deny it because we know so very little about what's really in the Earth. Right? I heard all the stories about the Nazis and you know the whole the North Pole and all the rest of it, and I I have no idea whether that's myth or reality. But truth is, we certainly don't know very much about what we walk on, what's inside, what really is way down there. is it what they think? Is it what they imagine? Or could there be a world? Could there literally be a world beneath our feet? First time caller line, you're on the air. Hello.
+Could be bad. I don't know about all you just said, but well, of course, nor can I deny it because we know so very little about what's really in the Earth. Right? I heard all the stories about the Nazis and you know the whole the North Pole and all the rest of it, and I have no idea whether that's myth or reality. But truth is, we certainly don't know very much about what we walk on, what's inside, what really is way down there. Is it what they think? Is it what they imagine? Or could there be a world? Could there literally be a world beneath our feet? First-time caller line, you're on the air. Hello.
 
 [00:32:27] Caller 3:  
 Hello, can you hear me at all?
@@ -89,7 +92,7 @@ How you doing?
 I'm doing all right.
 
 [00:32:50] Caller 4 (Pat):  
-Excellent. I don't know. I was. I was. I this first time I've ever tried calling really, and I got through. I'm kind of amazed. It's cool. It's cool to talk to you, Mister Bell. Thank you. I've listening here for quite a while. So, I don't know. I guess I got a a strong against drilling drilling into the earth like that because I mean, I don't know. Just thinking about like the like the plates and
+Excellent. I don't know. I was. I was. I this first time I've ever tried calling really, and I got through. I'm kind of amazed. It's cool. It's cool to talk to you, Mister Bell. Thank you. I've listened to you for quite a while. So, I don't know. I guess I got a strong feeling against drilling into the earth like that because I mean, I don't know. Just thinking about like the plates and
 
 [00:33:17] Art Bell:  
 You know. You think something could conceivably go wrong?
@@ -142,13 +145,13 @@ No, turn it off all the way. Tell them turn it off.
 Okay, it's all the way off.
 
 [00:35:36] Art Bell:  
-All right,
+All right.
 
 [00:35:36] Caller 5:  
 All right, and he said that his grandmother used to tell stories before this kid's house was there. That people used to see centaurs in the woods.
 
 [00:35:47] Art Bell:  
-Okay, I I see that, and I hear the radio, and they're not going to cooperate with you. I'm sorry. let that sort of serve as a lesson to all. I I know that your your buddies Or your friends would like to hear you on the radio, and that's a big deal. Well, if they want to do that, they need to go to a completely different part of the house and listen. It's got to be out of your earshot because, for obvious reasons, for broadcast we delay everything by about six or seven seconds-the time during which you have an opportunity to make a career decision if something is said-and so everything you say comes out of the radio actually six or seven seconds later. And if you have the radio turned up, you're going to hear that, and it is going to confuse you to the point that you're going to lose your train of thought completely, and you're not going to sound coherent. And certainly, you don't want that. West of the Rockies, you're on the air. Hello.
+Okay, I see that, and I hear the radio, and they're not going to cooperate with you. I'm sorry. Let that sort of serve as a lesson to all. I know that your buddies Or your friends would like to hear you on the radio, and that's a big deal. Well, if they want to do that, they need to go to a completely different part of the house and listen. It's got to be out of your earshot because, for obvious reasons, for broadcast we delay everything by about six or seven seconds-the time during which you have an opportunity to make a career decision if something is said-and so everything you say comes out of the radio actually six or seven seconds later. And if you have the radio turned up, you're going to hear that, and it is going to confuse you to the point that you're going to lose your train of thought completely, and you're not going to sound coherent. And certainly, you don't want that. West of the Rockies, you're on the air. Hello.
 
 [00:36:45] Caller 6:  
 Hey, how you doing?
@@ -196,7 +199,7 @@ Nevertheless, I'm fascinated by what might be down there.
 There could be some great things we find down there. Maybe certain elements or minerals or things that are cures for things. You never know.
 
 [00:37:53] Art Bell:  
-You never know. Maybe, maybe even well, hell, what if drilling down that deep actually opened a portal to hell? What if all those voices recorded in Siberia suddenly were freed, had an escape route? First time caller line, you're on the air. Hello,
+You never know. Maybe, maybe even well, hell, what if drilling down that deep actually opened a portal to hell? What if all those voices recorded in Siberia suddenly were freed, had an escape route? First-time caller line, you're on the air. Hello,
 
 [00:38:15] Caller 7:  
 Art.
@@ -211,7 +214,7 @@ This is... I'm calling from St. Louis.
 Yes, sir.
 
 [00:38:19] Caller 7:  
-A first time caller. I was introduced to your enlightening program by actually a television program. I'm sure you're aware of Peter Jennings.
+A first-time caller. I was introduced to your enlightening program by actually a television program. I'm sure you're aware of Peter Jennings.
 
 [00:38:28] Art Bell:  
 Oh yes.
@@ -292,16 +295,16 @@ Well, I'd be the last to deny the possibility. Thank you very much. There are ma
 Be it sight, sound, smell, or touch, the something inside that we need so much. The sight of a touch, or the scent of a sound, or the strength of an oak with roots deep in the ground. The wonder of flowers to be covered and then to burst up through tarmac to the sun again, or to fly to the sun without burning a wing, to lie in a meadow and hear the grass sing, to have all these things in our memories [unclear: hoard] and to use them to help us to fly. Fly, fly, my sweet soul. Take this place on this trip just for me. Fly.
 
 [00:45:07] Ross Mitchell:  
-Wanna take a ride? To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:48] Art Bell:  
-Absolutely, the most loved and hated guest on this program. I mean, people are absolutely passionate about Major Ed Dames, but even his most severe critics listen to every single word he says. He's a very controversial man. The world's foremost remote viewing teacher, Edward A. Dames, Major U.S. Army, retired, is a decorated military intelligence officer and an original member of the U.S. Army prototype remote viewing training program. And certainly, he was-he was that. I have read his entire military record. Other remote viewers have referred to Ed many times. He served as the training and operations officer for the Defense Intelligence Agency's Psychic Intelligence Collection Unit. Currently serves as executive director for the Matrix Intelligence Agency, which is a private consulting group. The technical consultant for the feature film Suspect Zero, a Tom Cruise, Paula Wagner production. Ed coached Sir Ben Kingsley, who played the role of an FBI remote viewing instructor in the movie, as well. Again, the most loved and hated guest we have on this program, Major Ed Dames. Well, you know what? Just before we break, let me serve up the usual warning. A lot of the material that you're about to hear is going to potentially be very disturbing, and so rather than have you become disturbed, unable to sleep or have bad dreams, you should turn off the radio now. Again, a warning: Children ought not be listening to this. I would think that their parents should exercise parental control and take that radio away from them. Even the parents, some of them, ought not hear some of the material we're going to discuss. He's controversial for a reason. His nickname is Doctor Doom, and that too is for a good reason. Extremely controversial, and right here, in a moment, radio. Something we're going to touch on with Ed shortly is very disturbing indeed. You may recall last week, and or perhaps even this week, if you heard the pre-play, that is to say, the show that ran before this one. I believe it was an EVP show, electronic voice phenomena. You know, voices from wherever. Well, Ed is going to comment on the little child's voice, the origin of the child's voice and on EVP itself. So, in other words, he's done some sort of remote viewing on the subject. I'm very much looking forward to that. But first, there was a second Indonesian area earthquake, a very, very large earthquake. Fortunately, no tsunami associated with it. But when it occurred, I noticed the website at `coastcoastam.com` put up a headline saying, talking about the quake and saying Ed Dames hit question mark. And indeed, Ed on the last program predicted another really major quake in that area, albeit perhaps a couple thousand miles from where it actually happened. But in magnitude and and so forth, very, very close, Ed. So you answer the question. I mean, the headline was " Ed Dames hit?" Question mark Was it an Ed Dames hit?
+Absolutely, the most loved and hated guest on this program. I mean, people are absolutely passionate about Major Ed Dames, but even his most severe critics listen to every single word he says. He's a very controversial man. The world's foremost remote viewing teacher, Edward A. Dames, Major U.S. Army, retired, is a decorated military intelligence officer and an original member of the U.S. Army prototype remote viewing training program. And certainly, he was-he was that. I have read his entire military record. Other remote viewers have referred to Ed many times. He served as the training and operations officer for the Defense Intelligence Agency's Psychic Intelligence Collection Unit. Currently serves as executive director for the Matrix Intelligence Agency, which is a private consulting group. The technical consultant for the feature film Suspect Zero, a Tom Cruise, Paula Wagner production. Ed coached Sir Ben Kingsley, who played the role of an FBI remote viewing instructor in the movie, as well. Again, the most loved and hated guest we have on this program, Major Ed Dames. Well, you know what? Just before we break, let me serve up the usual warning. A lot of the material that you're about to hear is going to potentially be very disturbing, and so rather than have you become disturbed, unable to sleep or have bad dreams, you should turn off the radio now. Again, a warning: Children ought not be listening to this. I would think that their parents should exercise parental control and take that radio away from them. Even the parents, some of them, ought not hear some of the material we're going to discuss. He's controversial for a reason. His nickname is Doctor Doom, and that too is for a good reason. Extremely controversial, and right here, in a moment, radio. Something we're going to touch on with Ed shortly is very disturbing indeed. You may recall last week, and or perhaps even this week, if you heard the pre-play, that is to say, the show that ran before this one. I believe it was an EVP show, electronic voice phenomena. You know, voices from wherever. Well, Ed is going to comment on the little child's voice, the origin of the child's voice and on EVP itself. So, in other words, he's done some sort of remote viewing on the subject. I'm very much looking forward to that. But first, there was a second Indonesian area earthquake, a very, very large earthquake. Fortunately, no tsunami associated with it. But when it occurred, I noticed the website at `coasttocoastam.com` put up a headline saying, talking about the quake and saying Ed Dames hit question mark. And indeed, Ed on the last program predicted another really major quake in that area, albeit perhaps a couple thousand miles from where it actually happened. But in magnitude and so forth, very, very close, Ed. So you answer the question. I mean, the headline was "Ed Dames hit?" Question mark. Was it an Ed Dames hit?
 
 [00:49:42] Edward A. Dames:  
-Good evening. It, I think that it was a hit, and we're getting better. It's been 21 years, and this skill and the science behind it is evolving. So you're going to see me stick my neck out more and more, but I'm not really sticking my neck out. We've actually discovered some ways of placing coordinates, Cartesian coordinates, and dates on events. In fact, I had another very, very serious event predicted, and I have a map on your coast to coast website showing Mount Tarawera in the North Island in New Zealand.
+Good evening. It, I think that it was a hit, and we're getting better. It's been 21 years, and this skill and the science behind it is evolving. So you're going to see me stick my neck out more and more, but I'm not really sticking my neck out. We've actually discovered some ways of placing coordinates, Cartesian coordinates, and dates on events. In fact, I had another very, very serious event predicted, and I have a map on your Coast to Coast website showing Mount Tarawera in the North Island in New Zealand.
 
 [00:50:22] Art Bell:  
-Okay, I'm going to navigate to the website like about a billion other people right now. I would say no matter what, certainly your last prediction was close enough in most respects that I I think I would certainly consider it a hit. We knew
+Okay, I'm going to navigate to the website like about a billion other people right now. I would say no matter what, certainly your last prediction was close enough in most respects that I think I would certainly consider it a hit. We knew
 
 [00:50:37] Edward A. Dames:  
 We knew it would be Indonesia, but getting the exact coordinates down, the latitude as you see, the latitude is very precise.
@@ -310,10 +313,10 @@ We knew it would be Indonesia, but getting the exact coordinates down, the latit
 Yes.
 
 [00:50:47] Edward A. Dames:  
-Okay, now that's not difficult for us to do, and it does not take long. Latitude lines don't move. I mean, as the Earth spins around, the latitude line stays the same. So for remote viewers, it's pretty easy to sense north or south of a of a given line when we use our our terrain index reference system, but longitude is is more difficult and takes at least twice as much work. It would take, for instance, about a day and a half, sometimes two days, to work out longitude.
+Okay, now that's not difficult for us to do, and it does not take long. Latitude lines don't move. I mean, as the Earth spins around, the latitude line stays the same. So for remote viewers, it's pretty easy to sense north or south of a given line when we use our terrain index reference system, but longitude is more difficult and takes at least twice as much work. It would take, for instance, about a day and a half, sometimes two days, to work out longitude.
 
 [00:51:15] Art Bell:  
-Well, I recall when you made that prediction, as well as a couple of others, you said that that you're going to start really sticking your neck out in order to prove prove to the world that remote viewing is real.
+Well, I recall when you made that prediction, as well as a couple of others, you said that you're going to start really sticking your neck out in order to prove to the world that remote viewing is real.
 
 [00:51:28] Edward A. Dames:  
 Art, that's not the reason I'm doing it.
@@ -322,7 +325,7 @@ Art, that's not the reason I'm doing it.
 Well, that's what you said.
 
 [00:51:31] Edward A. Dames:  
-Yeah, but what I'm saying is that the reason that we we pick that venue is to attempt to save lives, and we're getting better as we get better and more precise in these predictions. For instance.
+Yeah, but what I'm saying is that the reason that we pick that venue is to attempt to save lives, and we're getting better as we get better and more precise in these predictions. For instance.
 
 [00:51:43] Art Bell:  
 Well, and also prove remote viewing is real. I mean, that's got to be a major goal. Come on.
@@ -334,13 +337,13 @@ I suppose the dead is one.
 Well, sure it is. I mean, why else would you make a gigantic public prediction about an event as large as that earthquake or what you've got that we'll talk about here on the web page now? I mean, save lives, yes, I'm sure, but also from your point of view, to validate remote viewing in the eyes of the public.
 
 [00:52:10] Edward A. Dames:  
-Actually, the gold project that we have, Art, I mentioned that if you have a little bit more patience, we're bringing you some gold from a from a treasure trove. That I think is more telling about the the efficacy and the validity of remote viewing. People really perk up when they see gold, rather than than events.
+Actually, the gold project that we have, Art, I mentioned that if you have a little bit more patience, we're bringing you some gold from a treasure trove. That I think is more telling about the efficacy and the validity of remote viewing. People really perk up when they see gold, rather than events.
 
 [00:52:32] Art Bell:  
 I know, I perk up when I see gold. So, what do you mean you're bringing me gold? So you're going to bring gold to me, large amounts of it, and just leave it for me, right?
 
 [00:52:41] Edward A. Dames:  
-No, no, no, no. We're going to have a photo op with you, Art, and perhaps leave a little bit with you, but no, we're we're going to use it to to good stead.
+No, no, no, no. We're going to have a photo op with you, Art, and perhaps leave a little bit with you, but no, we're going to use it to good stead.
 
 [00:52:50] Art Bell:  
 But Ed, I really need it all to examine it slowly over the years and determine the validity of your claim.
@@ -361,13 +364,13 @@ When Ed, when will the gold show?
 It should be no later than June. We we we just came out of the field on a child search, and we're back in the field next week on a child search.
 
 [00:53:13] Art Bell:  
-We'll add that to my birthday, June. So it's a birthday present then. What day? What day? June seventeenth.
+We'll add that to my birthday, June. So it's a birthday present then. What day? What day? June 17th.
 
 [00:53:20] Edward A. Dames:  
-June seventeenth.
+June 17th.
 
 [00:53:22] Art Bell:  
-June seventeenth would be a wonderful day. All right, my friend.
+June 17th would be a wonderful day. All right, my friend.
 
 [00:53:25] Edward A. Dames:  
 We'll shoot for June seventeenth for our gold delivery.
@@ -415,10 +418,10 @@ Me either.
 They loathed my appearance at briefings.
 
 [00:54:38] Art Bell:  
-I I think that it it's well. I mean, this is like a briefing when you come on the program and you sort of lay out. Well, I mean, you have to admit you do somewhat. Well, you're like our national newscasts, really. You tend to dwell on the negative, but that's it's the nature, I guess, of remote viewing and event viewing, and it's the nature of humanity to be interested in the negative stuff. That's why the newscast put it on. That's why people watch it.
+I think that it's well. I mean, this is like a briefing when you come on the program and you sort of lay out. Well, I mean, you have to admit you do somewhat. Well, you're like our national newscasts, really. You tend to dwell on the negative, but that's it's the nature, I guess, of remote viewing and event viewing, and it's the nature of humanity to be interested in the negative stuff. That's why the newscast put it on. That's why people watch it.
 
 [00:55:06] Edward A. Dames:  
-Well, I'm very human as well. I'm a very warm human being too, and I'm going to tell you some things tonight that that are warm.
+Well, I'm very human as well. I'm a very warm human being too, and I'm going to tell you some things tonight that are warm.
 
 [00:55:13] Art Bell:  
 Warm, really. Warm for Ed means you know only five thousand die.
@@ -430,10 +433,10 @@ So, for instance, with the with the next use of a nuclear weapon that I've been 
 There's a nice warm area to begin. Yes,
 
 [00:55:27] Edward A. Dames:  
-Right now on that on something like where where human decision, the vicissitudes of human minds are involved and varying conditions.
+Right now on that on something like where human decision, the vicissitudes of human minds are involved and varying conditions.
 
 [00:55:37] Art Bell:  
-Yes,
+Yes.
 
 [00:55:37] Edward A. Dames:  
 It is easy to see the event for remote viewers. In fact, any any trained remote viewer can can see this next use of a nuclear weapon, and and won't take long for even an intermediate skilled viewer to determine where that is.
@@ -445,34 +448,34 @@ But you've been saying this so long, Ed. When do you suppose? I know that's the 
 Yeah, that's what I'm getting into now.
 
 [00:55:59] Art Bell:  
-Okay,
+Okay.
 
 [00:56:00] Edward A. Dames:  
 Okay. Now, geophysical events, earthquakes, and the volcano that I'm forecasting for New Zealand. Those kinds of things, humans aren't involved in that, and apparently we know this empirically as remote viewers. Now that we can place dates closer to events, if not right on them, soon, it's far easier to do that for a geophysical natural disaster or catastrophe than it is for a man-made catastrophe. So, in the case of this next use of a nuclear weapon on the Korean Peninsula,
 
 [00:56:33] Art Bell:  
-Yes,
+Yes.
 
 [00:56:34] Edward A. Dames:  
-We we may not be able to get that close because humans are involved in the decision-making process. But we're going to give it a shot anyway. In fact, we're working on that now, as well as the beginning of the kill shot. This very serious.
+We may not be able to get that close because humans are involved in the decision-making process. But we're going to give it a shot anyway. In fact, we're working on that now, as well as the beginning of the kill shot. This very serious.
 
 [00:56:48] Art Bell:  
 I want to cover all of these. Let's specifically cover the Mount Tarawera eruption. What is it you see is going to happen? Where and when?
 
 [00:56:58] Edward A. Dames:  
-Okay. Now the reason that this one is easier to do than in this case, we're looking at at a next major global catastrophe as remote viewers in terms of forecasting.
+Okay. Now the reason that this one is easier to do than in this case, we're looking at a next major global catastrophe as remote viewers in terms of forecasting.
 
 [00:57:09] Art Bell:  
 Okay.
 
 [00:57:10] Edward A. Dames:  
-In in the case of of the earthquake in March, which took over a thousand lives, thousand souls, and that and that, by the way, is is really our our our mo in this. That that event was very difficult to pin down because we're looking at an underwater, undersea event. We're actually sketching the the the shelves moving.
+In the case of the earthquake in March, which took over a thousand lives, thousand souls, and that, by the way, is really our M.O. in this. That event was very difficult to pin down because we're looking at an underwater, undersea event. We're actually sketching the shelves moving.
 
 [00:57:32] Art Bell:  
 Right.
 
 [00:57:32] Edward A. Dames:  
-Now we have no we have no way to to look to know where we are. We we know that the event is an earthquake and shelves are moving, but when we pop up above the surface of the water, figuratively speaking, and we attempt to look for the nearest significant feature that we always do as remote viewers to get a get a fix on where we are globally.
+Now we have no way to look to know where we are. We know that the event is an earthquake and shelves are moving, but when we pop up above the surface of the water, figuratively speaking, and we attempt to look for the nearest significant feature that we always do as remote viewers to get a fix on where we are globally.
 
 [00:57:55] Art Bell:  
 Right.
@@ -484,7 +487,7 @@ The area in Indonesia is so homogeneous, particularly where the earthquake occur
 All right, you're but
 
 [00:58:46] Edward A. Dames:  
-But the volcano itself is so unique in terms of its geomorphology and the way it appears to the eye that when I sketch it, it's very easy to go to all the volcanoes in in New Zealand because that's where our new techniques took us and match up the sketch with that particular mountain. Very easy indeed.
+But the volcano itself is so unique in terms of its geomorphology and the way it appears to the eye that when I sketch it, it's very easy to go to all the volcanoes in New Zealand because that's where our new techniques took us and match up the sketch with that particular mountain. Very easy indeed.
 
 [00:59:07] Art Bell:  
 All right, so let's nail it down. Not everybody has the web. You're predicting an eruption on... in the month of November.
@@ -526,7 +529,7 @@ It the potential is much larger. That's why I'm going on the air with this and s
 Is there a way that you can compare the size of this predicted eruption with, say, Pinatubo?
 
 [00:59:47] Edward A. Dames:  
-Oh, I would say it is as large or or more. It looks like it's more violent than Pinatubo.
+Oh, I would say it is as large or more. It looks like it's more violent than Pinatubo.
 
 [00:59:55] Art Bell:  
 Okay.
@@ -538,7 +541,7 @@ Very much more violent.
 All right, then that one is duly recorded, and you know. Do you think that word? I mean, it's a long time now, relatively anyway, between now and November. That word will make it to the area. That anybody will act on this prediction?
 
 [01:00:14] Edward A. Dames:  
-Yeah, I think a few people will take vacations that live on that plateau. I really do. I I have friends in that area, live in the area as well too. So I'll make sure they're out of there. But the word will the word will travel.
+Yeah, I think a few people will take vacations that live on that plateau. I really do. I have friends in that area, live in the area as well too. So I'll make sure they're out of there. But the word will travel.
 
 [01:00:28] Art Bell:  
 All right.
@@ -553,10 +556,10 @@ It certainly is. All right, so that's a big one, and it is recorded now. Regardi
 No, not at all. Because that again was not that difficult to establish at the time. Though next, when's next? We did not have the tools or the techniques or the evolved methods to really do anything in terms of next.
 
 [01:01:01] Art Bell:  
-Okay. Well, what do you what do you know now?
+Okay. Well, what do you know now?
 
 [01:01:03] Edward A. Dames:  
-Nothing yet. Nothing yet. But by by this time, I'd say a month from now, we'll know. We'll be we'll be close. But do you really want to know? Is the question? You really want, for instance?
+Nothing yet. Nothing yet. But by this time, I'd say a month from now, we'll know. We'll be close. But do you really want to know? Is the question? You really want, for instance?
 
 [01:01:17] Art Bell:  
 Well, I don't know.
@@ -568,10 +571,10 @@ Do you really want? They just dropped out of talks with the Chinese.
 Do you really want? Well, they did. I know. Do you really want to tell? It's not so much whether I want to know. You know, I don't. I'm not that curious. For example, about my own future, I wouldn't really want to know. However, for the sake of your credibility, I would think that if you know, you should tell. Yes.
 
 [01:01:42] Edward A. Dames:  
-Yeah, I'll give it some thought, but we are going to we are going to tag a date onto that, and I'll tell you what if it's if it's this year, if if it's before a geophysical, if this man-made catastrophe happens to pop up on our timeline before the next geophysical catastrophe, I will call you personally, and then we can talk about it.
+Yeah, I'll give it some thought, but we are going to tag a date onto that, and I'll tell you what if it's this year, if it's before a geophysical, if this man-made catastrophe happens to pop up on our timeline before the next geophysical catastrophe, I will call you personally, and then we can talk about it.
 
 [01:02:06] Art Bell:  
-All right. Ed does do that, by the way. From time to time, he calls me personally with information. Very interesting stuff, and I appreciate those calls, Ed. All right. Last week, and for a long time now, I've done something that some people scoff at, and others are kind of with me, and they think the this electronic voice phenomena business is really interesting. I mean, you look at it; you can't find holes in it. You can't find any reason for it to be faked. It doesn't sound fake, frankly. It sounds like the real McCoy. I've looked very hard at it, Ed, and and that's why I've had guests again and again and again with this electronic voice phenomena because, by God, I think there really is something to it. And I know, I guess, you've looked at EVP both in a specific and general way for us tonight is that correct?
+All right. Ed does do that, by the way. From time to time, he calls me personally with information. Very interesting stuff, and I appreciate those calls, Ed. All right. Last week, and for a long time now, I've done something that some people scoff at, and others are kind of with me, and they think the this electronic voice phenomena business is really interesting. I mean, you look at it; you can't find holes in it. You can't find any reason for it to be faked. It doesn't sound fake, frankly. It sounds like the real McCoy. I've looked very hard at it, Ed, and that's why I've had guests again and again and again with this electronic voice phenomena because, by God, I think there really is something to it. And I know, I guess, you've looked at EVP both in a specific and general way for us tonight is that correct?
 
 [01:03:03] Edward A. Dames:  
 I actually, I actually have some experience with it. We integrated it into. Actually, I integrated it tangentially into a very classified project during the Cold War in 1981. I can't talk about the project, but my experience with it, I can talk about.
@@ -601,7 +604,7 @@ Oh really?
 Yes.
 
 [01:03:52] Art Bell:  
-Well, now that's going to have me thinking for a while. What interest would the U.S. government have in EVP? That would be in in in getting the voices of those who have passed.
+Well, now that's going to have me thinking for a while. What interest would the U.S. government have in EVP? That would be in getting the voices of those who have passed.
 
 [01:04:02] Edward A. Dames:  
 That's correct.
@@ -616,13 +619,13 @@ Let me just drop a hint.
 Please,
 
 [01:04:08] Edward A. Dames:  
-If if if in a moment I'm going to dispel. We're going to talk about voices of those who passed, but
+If in a moment I'm going to dispel. We're going to talk about voices of those who passed, but
 
 [01:04:14] Art Bell:  
-Yes,
+Yes.
 
 [01:04:14] Edward A. Dames:  
-Let's say that were possible, and wouldn't you want to to have a dialogue with, let's say, the former head of the KGB, Andropov?
+Let's say that were possible, and wouldn't you want to have a dialogue with, let's say, the former head of the KGB, Andropov?
 
 [01:04:24] Art Bell:  
 Absolutely.
@@ -634,19 +637,19 @@ Yeah. Well, I would too.
 So that's sort of a hint. In other words, who would the government be interested in having a conversation with?
 
 [01:04:35] Edward A. Dames:  
-Well, I mean, he's he's not home anymore. So what the heck?
+Well, I mean, he's not home anymore. So what the heck?
 
 [01:04:38] Art Bell:  
-Yeah. All right, Ed, hold on. Major Dames, Doctor Doom, his affectionate title, is my guest. Let's see who who would the government most like to talk to? Somebody who has died. That's worth a little thought, isn't it? And were they officially interested? According to Ed, yes. Oh, this program is so interesting, isn't it? EVP is a subject we're about to be talking about: electronic voice phenomena, the subject of last week's show that stirred so much controversy in the nighttime. I'm Art Bell.
+Yeah. All right, Ed, hold on. Major Dames, Doctor Doom, his affectionate title, is my guest. Let's see who would the government most like to talk to? Somebody who has died. That's worth a little thought, isn't it? And were they officially interested? According to Ed, yes. Oh, this program is so interesting, isn't it? EVP is a subject we're about to be talking about: electronic voice phenomena, the subject of last week's show that stirred so much controversy in the nighttime. I'm Art Bell.
 
 [01:05:59] Unknown Speaker 2:  
 Feels
 
 [01:07:10] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:52] Art Bell:  
-It is, and you got to really wonder in the private world of Major Ed Dames when he predicts an earthquake is going to occur, a big one, and then when that earthquake does occur, as happened just what now just weeks ago, when when it really does occur, what do you think in private, Major Ed Dames does does he go? Oh my God! All those people did die, or does he go? Yes. We may never know the answer to that one.
+It is, and you got to really wonder in the private world of Major Ed Dames when he predicts an earthquake is going to occur, a big one, and then when that earthquake does occur, as happened just what now just weeks ago, when it really does occur, what do you think in private, Major Ed Dames does he go? Oh my God! All those people did die, or does he go? Yes. We may never know the answer to that one.
 
 [01:08:33] Unknown Speaker 3:  
 It's time.
@@ -667,10 +670,10 @@ Even even for someone like myself who's familiar with EVP and a lot of other phe
 This was while you were in the military.
 
 [01:11:05] Edward A. Dames:  
-Oh yeah, yeah. I this was I was Mr. Enigma. Don't forget in the army, and then later for Office of Secretary of Defense. So I I wore a very strange hat in the government.
+Oh yeah, yeah. I this was I was Mr. Enigma. Don't forget in the army, and then later for Office of Secretary of Defense. So I wore a very strange hat in the government.
 
 [01:11:16] Art Bell:  
-White noise, folks, is very interesting. White noise is is just here. I think that I can I can cause some. That's white noise, folks. That's white noise, and it's a sort of a combination of all noises, and it's so it would be a particularly interesting vehicle to produce. Frankly, to allow some entity or whatever it is, and I'm sure Ed's about to talk to that, to to to take portions of it and modulate it and create what sounds like a voice. Yes.
+White noise, folks, is very interesting. White noise is just here. I think that I can cause some. That's white noise, folks. That's white noise, and it's a sort of a combination of all noises, and it's so it would be a particularly interesting vehicle to produce. Frankly, to allow some entity or whatever it is, and I'm sure Ed's about to talk to that, to take portions of it and modulate it and create what sounds like a voice. Yes.
 
 [01:11:57] Edward A. Dames:  
 Pretty close. Yeah, pretty close. Actually, I was using a detuned radio. It's pretty basic,
@@ -679,10 +682,10 @@ Pretty close. Yeah, pretty close. Actually, I was using a detuned radio. It's pr
 Okay. Tuned to just nothing.
 
 [01:12:05] Edward A. Dames:  
-And I was I was right on the verge of a wakefulness and sleep because that white noise is pretty boring and jejune. But when I heard something that sounded like a voice, I mean, the hair on my back just stood right up. So I thought, okay, it's just because I was falling asleep and imagination. And then I heard it again, and then I turned hit the switch on that thing and turned that radio off.
+And I was right on the verge of a wakefulness and sleep because that white noise is pretty boring and jejune. But when I heard something that sounded like a voice, I mean, the hair on my back just stood right up. So I thought, okay, it's just because I was falling asleep and imagination. And then I heard it again, and then I turned hit the switch on that thing and turned that radio off.
 
 [01:12:31] Art Bell:  
-Can Can you recall? Were they distinct words? Did you hear it actually say anything?
+Can you recall? Were they distinct words? Did you hear it actually say anything?
 
 [01:12:39] Edward A. Dames:  
 I can't remember, to be honest with you, at that time. My subsequent work with it, yes, there were distinct voices. Three, three separate voices.
@@ -697,7 +700,7 @@ No, I don't. No, I don't. I was so nonplussed by the experience that I wanted to
 Huh.
 
 [01:13:03] Edward A. Dames:  
-It spooked me. It spooked me bad. Even though I was using it, employing it in this operation, it was I. I and I. My attempt there was to validate, establish the legitimacy of the phenomenon, so that we could use it to support this operation. Now, at that point, I was I was a little bit questioning whether or not I should should have done that. But anyway, that was my entree in into the field.
+It spooked me. It spooked me bad. Even though I was using it, employing it in this operation, it was I. I and I. My attempt there was to validate, establish the legitimacy of the phenomenon, so that we could use it to support this operation. Now, at that point, I was a little bit questioning whether or not I should have done that. But anyway, that was my entree in into the field.
 
 [01:13:29] Art Bell:  
 Huh.
@@ -712,19 +715,19 @@ I sure might buy that. Sure.
 Yeah. So, because the dead, if it's the dead, and usually it is, they don't have a mouth, right? So they can't use a mouth. The dead have, so it's not the dead's voice. It's not a sonic phenomenon. It's electromagnetic in nature, very similar to ghosts and apparitions. When an apparition passes through you through your body, when a ghost passes through you,
 
 [01:14:10] Art Bell:  
-Yes,
+Yes.
 
 [01:14:11] Edward A. Dames:  
-You feel you feel your body react because you have an electromagnetic field, charged field going through your body, in a very similar fashion, these EVPs are-they're sort of vestigial EM patterns that are left behind, but they're-they're not-they're not living, and that's-that's an important point.
+You feel your body react because you have an electromagnetic field, charged field going through your body, in a very similar fashion, these EVPs are-they're sort of vestigial EM patterns that are left behind, but they're not living, and that's an important point.
 
 [01:14:32] Art Bell:  
-Okay, but I'm-I'm not sure that it's an absolute point because how do you account for the many times where absolute, or or the Spiricom experiments, or the many times where the information is quite contemporary and reactive, or obviously reactive to what the experimenter is saying?
+Okay, but I'm-I'm not sure that it's an absolute point because how do you account for the many times where absolute, or the Spiricom experiments, or the many times where the information is quite contemporary and reactive, or obviously reactive to what the experimenter is saying?
 
 [01:14:51] Edward A. Dames:  
 I can't, so I want to throw the hypothesis because that's what it was-a postulate-actually out the window, and I'm going to do that forever because of what we found out using remote viewing, to to to research the origin of this child's voice, it changed everything I thought.
 
 [01:15:07] Art Bell:  
-Oh, oh, oh! So, in other words, after last week's program, I admit what was played was extremely, extremely disturbing. I I got more emails on it, Ed. You just wouldn't believe.
+Oh, oh, oh! So, in other words, after last week's program, I admit what was played was extremely, extremely disturbing. I got more emails on it, Ed. You just wouldn't believe.
 
 [01:15:20] Edward A. Dames:  
 Art, it's going to get more disturbing in a moment. It's going to get more disturbing in a moment because let me talk about the minor thing first.
@@ -736,7 +739,7 @@ All right.
 That's the, I mean, the sound of the water. Now, that's not a voice. Even if we're talking about a voice or disincarnate entity, that water is not a living person,
 
 [01:15:47] Art Bell:  
-Right,
+Right.
 
 [01:15:47] Edward A. Dames:  
 Or a dead person. So how does that get on electromagnetically reproduced? What modulates that?
@@ -751,7 +754,7 @@ Neither do I.
 A concept, an idea, a memory. I don't know, Ed.
 
 [01:16:01] Edward A. Dames:  
-I think a memory. I think a memory is the closest that we've come to in order to establish some some element in terms of modeling the mechanics and the dynamics of this. But what I'm about to say leads me to think that there's no way that the best of my professionals and I can model this because of what we found out in terms of the child's voice.
+I think a memory. I think a memory is the closest that we've come to in order to establish some element in terms of modeling the mechanics and the dynamics of this. But what I'm about to say leads me to think that there's no way that the best of my professionals and I can model this because of what we found out in terms of the child's voice.
 
 [01:16:27] Art Bell:  
 All right, might as well do it. What?
@@ -769,7 +772,7 @@ So, Brendan, Brendan Cook, and Barbara McBeath were in this mental hospital reco
 Yes.
 
 [01:16:38] Edward A. Dames:  
-Right. And and even even they even they admit it's the strangest thing they've ever recorded. Right.
+Right. And even they even they admit it's the strangest thing they've ever recorded. Right.
 
 [01:16:44] Art Bell:  
 Right.
@@ -793,7 +796,7 @@ Yeah, yeah. I'm not going to go into the details about the the abortion itself, 
 Oh God!
 
 [01:17:30] Edward A. Dames:  
-But how in the world? I mean, in terms of eschatology, eschatology deals with it's a it's a it's a branch of theology that deals with death and the afterlife and finality. How do you explain how a fetus through time can ideationally can come up and somehow impart the ideas and the English words? I can't breathe. Help me! I couldn't breathe. Ont electromagnetically onto something. I mean,
+But how in the world? I mean, in terms of eschatology, eschatology deals with it's a branch of theology that deals with death and the afterlife and finality. How do you explain how a fetus through time can ideationally can come up and somehow impart the ideas and the English words? I can't breathe. Help me! I couldn't breathe. Ont electromagnetically onto something. I mean,
 
 [01:18:03] Art Bell:  
 Do you have any thoughts? Do you have any ideas?
@@ -805,13 +808,13 @@ No, I don't.
 I sure don't either.
 
 [01:18:07] Edward A. Dames:  
-It just it. I'm pretty much familiar with lots of of aspects of the phenomenological world, and have researched a lot of it. But this one, Art, it it it throws a monkey wrench in everything. All the comfort level that I ever had about reality.
+It just it. I'm pretty much familiar with lots of aspects of the phenomenological world, and have researched a lot of it. But this one, Art, it throws a monkey wrench in everything. All the comfort level that I ever had about reality.
 
 [01:18:28] Art Bell:  
-Yeah, well, the whole thing has thrown a monkey wrench into a lot of things. I believe too, and you know, I I didn't really want to believe the whole EVP thing, but I'm afraid that I do. Ed, I I've looked for holes in it. I've looked for ulterior motives. I've looked carefully at the Spiricom stuff. I don't know if you've had an opportunity to do that, but my God, that's convincing.
+Yeah, well, the whole thing has thrown a monkey wrench into a lot of things. I believe too, and you know, I didn't really want to believe the whole EVP thing, but I'm afraid that I do. Ed, I've looked for holes in it. I've looked for ulterior motives. I've looked carefully at the Spiricom stuff. I don't know if you've had an opportunity to do that, but my God, that's convincing.
 
 [01:18:51] Edward A. Dames:  
-Way back when, when I was investigating this, but how are that's a different. This is a horse of a different color. How in the world, when remote viewing is one of the key key points here, one of the real powerful techniques and methods is to establish connectivity. How do you reconcile the idea of a fetus being able to talk?
+Way back when, when I was investigating this, but how are that's a different. This is a horse of a different color. How in the world, when remote viewing is one of the key points here, one of the real powerful techniques and methods is to establish connectivity. How do you reconcile the idea of a fetus being able to talk?
 
 [01:19:14] Art Bell:  
 I don't
@@ -823,13 +826,13 @@ Being able to even communicate electromagnetically using English words that only
 Could this have been somehow projected by any of the other participants in the incident?
 
 [01:19:36] Edward A. Dames:  
-The the other participants we sketched. We sketched a man evidently a doctor. We sketched a mother. We sketched an assistant, and the rest I'm not going to go into it because it was very gruesome and very gruesome, and it was it was very disturbing.
+The other participants we sketched. We sketched a man evidently a doctor. We sketched a mother. We sketched an assistant, and the rest I'm not going to go into it because it was very gruesome and very gruesome, and it was very disturbing.
 
 [01:19:51] Art Bell:  
-Well, now that just made that all the more disturbing. God, that's awful. All right, so you looked more generally at the whole phenomena of of these voices manifesting in audio, manifesting in white noise, manifesting in in in the carefully planned George Meek experiments, or just what my friends up in Utah get. What is it, Ed? That that we're hearing. I mean, are we?
+Well, now that just made that all the more disturbing. God, that's awful. All right, so you looked more generally at the whole phenomena of these voices manifesting in audio, manifesting in white noise, manifesting in the carefully planned George Meek experiments, or just what my friends up in Utah get. What is it, Ed? That that we're hearing. I mean, are we?
 
 [01:20:24] Edward A. Dames:  
-I think we're hearing. I think what is happening. You've got there's something behind. First of all, we've got an electromagnetic field. Second of all, we've got some aspect of mind behind the electromagnetic field in order to modulate it. Okay, where's the mind though? Where's the information stored? How is it transmitted? What's the connection between the recorder and the center of any? And these these these are really questions that we may or may not be able to answer using remote viewing to establish connectivity because we may be dealing with something like the afterlife or the global mind, and we can't get into the operating system because it's what we use to do our work.
+I think we're hearing. I think what is happening. You've got there's something behind. First of all, we've got an electromagnetic field. Second of all, we've got some aspect of mind behind the electromagnetic field in order to modulate it. Okay, where's the mind though? Where's the information stored? How is it transmitted? What's the connection between the recorder and the sender, if any? And these are really questions that we may or may not be able to answer using remote viewing to establish connectivity because we may be dealing with something like the afterlife or the global mind, and we can't get into the operating system because it's what we use to do our work.
 
 [01:21:04] Art Bell:  
 Hey Ed, here's something that you might want to look at. I've got an eight-page article here, and the title of the article is by Christian Gravel, and it's called "Do Man-Made Electromagnetic Fields Influence Human Consciousness?" And it's a totally fascinating article, and in some way, certainly EMF fields probably do or could conceivably influence consciousness, or the other way around.
@@ -862,25 +865,25 @@ You or you will undergo the effects themselves.
 So anyway, you think there could be a connection between consciousness, you know, the Princeton experiments, for example, and electromagnetic radiation, and that they could have an effect on each other?
 
 [01:23:45] Edward A. Dames:  
-I tell you what we found in our work, because my sister science and remote viewing sister science is psychokinesis or telekinesis. What we found is that that the way that, for instance, the way that the audience under my direction a year or so ago influenced one of the clocks in your office, right there. You remember that, I'm sure.
+I tell you what we found in our work, because my sister science and remote viewing sister science is psychokinesis or telekinesis. What we found is that the way that, for instance, the way that the audience under my direction a year or so ago influenced one of the clocks in your office, right there. You remember that, I'm sure.
 
 [01:24:07] Art Bell:  
 Yes.
 
 [01:24:08] Edward A. Dames:  
-What was it? It's more the magnetic field in sync with the mind than it is the electronic vector. It's more the the magnetic vector than the electrical vector in the electromagnetic wave that's being affected, and it's also gravity. So there, when I say gravity, in terms of its linkage with the magnetic field, it's the gravity part that actually causes things to move or lift or slow down, as in the case of your clock, so mine is definitely somehow. It isn't that there is definitely an electromagnetic factor component, or it's the field itself that's being influenced and/or influencing. But this doesn't explain the faster than light speed at which remote viewing works. So it's something behind the idea of the electromagnetic field, and we haven't gotten to the point where we understand what it is yet. We
+What was it? It's more the magnetic field in sync with the mind than it is the electronic vector. It's more the magnetic vector than the electrical vector in the electromagnetic wave that's being affected, and it's also gravity. So there, when I say gravity, in terms of its linkage with the magnetic field, it's the gravity part that actually causes things to move or lift or slow down, as in the case of your clock, so mine is definitely somehow. It isn't that there is definitely an electromagnetic factor component, or it's the field itself that's being influenced and/or influencing. But this doesn't explain the faster than light speed at which remote viewing works. So it's something behind the idea of the electromagnetic field, and we haven't gotten to the point where we understand what it is yet. We
 
 [01:25:18] Unknown Speaker 4:  
 Well, it has to be something.
 
 [01:25:19] Edward A. Dames:  
-One noteworthy thing I might point out, however, in the case of the Princeton experiment, what we did was using them as a jump-off point. There is a particular metal that very interestingly is far more susceptible to psychokinetic effects than other metals, and that was very strange. So maybe the electronic structure of that has something to do with with maybe by studying that we can gain some more insight.
+One noteworthy thing I might point out, however, in the case of the Princeton experiment, what we did was using them as a jump-off point. There is a particular metal that very interestingly is far more susceptible to psychokinetic effects than other metals, and that was very strange. So maybe the electronic structure of that has something to do with it. Maybe by studying that we can gain some more insight.
 
 [01:25:47] Art Bell:  
-Well, all of this probably is going to end up at the quantum level somehow or another. It's almost the only way you can explain the faster than light reaction. The quantum, you know, this thing of of two objects worlds apart feeling or doing the same thing at exactly the same time. That's sort of a quantum effect, isn't it, Ed?
+Well, all of this probably is going to end up at the quantum level somehow or another. It's almost the only way you can explain the faster than light reaction. The quantum, you know, this thing of two objects worlds apart feeling or doing the same thing at exactly the same time. That's sort of a quantum effect, isn't it, Ed?
 
 [01:26:11] Edward A. Dames:  
-The the effects are very similar, whether or not we're the quantum theory is explaining what's going on, I do not know. I mean, quantum theory is thrown around pretty loosely these days.
+The effects are very similar, whether or not we're the quantum theory is explaining what's going on, I do not know. I mean, quantum theory is thrown around pretty loosely these days.
 
 [01:26:23] Art Bell:  
 Well, it is, but I mean, two molecules doing the same thing at the same time, no matter how far separated they are.
@@ -889,10 +892,10 @@ Well, it is, but I mean, two molecules doing the same thing at the same time, no
 Well, what we found out is that in terms of using human DNA, remember, long years ago, I think it was like seven years ago on your show, I talked about CIA experiments trying to develop the psi switch, where an agent, an agent who would get caught with, let's say, a radio transmitter in the heel of their boot or something like that, or in their watch, yes, a pretty damning thing. So why not use your mind to flip a switch somewhere and communicate using your mind?
 
 [01:26:55] Art Bell:  
-Oh, absolutely, nothing to find in the boot. All right, hold hold on, Ed. We're at the top of yet another hour. It's amazing how time flies. Major Ed Dames, otherwise affectionately known as Doc Doom, is my guest. It's already quite a night. So that was an abortion. My God, that makes it all that much worse. From the hot desert, I'm Art Bell.
+Oh, absolutely, nothing to find in the boot. All right, hold on, Ed. We're at the top of yet another hour. It's amazing how time flies. Major Ed Dames, otherwise affectionately known as Doc Doom, is my guest. It's already quite a night. So that was an abortion. My God, that makes it all that much worse. From the high desert, I'm Art Bell.
 
 [01:28:54] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [01:29:34] Art Bell:  
 I wonder how many of you out there have wondered about what comes next. In other words, is it an eternal blankness? You would just never know you had been or have any awareness of anything ever again, dead and gone. Or is there something really on the other side? Is there some sort of ghostly existence? Is there an afterlife? Well, I suppose all of these really are quite good questions for Major Ed Dames. He's looked at EVP, and that sure is directly connected. I think it's directly connected to the answer to that question.
@@ -907,7 +910,7 @@ Well, that's actually it's superb question. This life after death, or absolute z
 I know there's some type of a relationship, but I don't know what type. I think the field of angelology is probably more apropos to the study of angels.
 
 [01:31:02] Art Bell:  
-Yes,
+Yes.
 
 [01:31:02] Edward A. Dames:  
 Because they're there at the moment of death, and then the soul or light is gone, as well as the angels. But what's left behind many times is this electromagnetic mind pattern. It flaps off, you know, like the shell of a caterpillar when it when it transitions. It leaves this cocoon behind. Well, the cocoon is like this electromagnetic entity that thinks it's alive. That's why many people who who think that they're channeling spirits who are dead, they're channeling these residual energies. And you know, I noticed that you have Dr. Raymond Moody on tomorrow night.
@@ -922,10 +925,10 @@ He is in a much better position, I think, Art, than I to address these questions
 Well, right, except that you looked at EVP. So I wondered if what you saw with EVP, you know, added up to evidence to you, or what does it add up to if not if?
 
 [01:32:08] Edward A. Dames:  
-It supports the idea that mind sloughs off, and that because you need it, mind is like an electromagnetic pattern that hangs around down here on Terra Firma while the light is gone. These entities they they have no light, they they have no soul. There and if you if you equate soul and light with life, they're not alive. They may be. They may have some type of of an electromagnetic form or pattern that in many times is visible.
+It supports the idea that mind sloughs off, and that because you need it, mind is like an electromagnetic pattern that hangs around down here on Terra Firma while the light is gone. These entities they have no light, they have no soul. There and if you equate soul and light with life, they're not alive. They may be. They may have some type of an electromagnetic form or pattern that in many times is visible.
 
 [01:32:42] Art Bell:  
-Okay, again, again, Ed. The the only thing that flies in the face of that for me is the Meek work, for example, where without question, if you buy what you were hearing, that was an ongoing, contemporary, current, responsive. In fact, in fact, the man speaking from the other side made corrections in electronic circuitry so his voice could be heard more clearly.
+Okay, again, again, Ed. The only thing that flies in the face of that for me is the Meek work, for example, where without question, if you buy what you were hearing, that was an ongoing, contemporary, current, responsive. In fact, in fact, the man speaking from the other side made corrections in electronic circuitry so his voice could be heard more clearly.
 
 [01:33:07] Edward A. Dames:  
 But so are the voices of things that are being channeled, Rampa or others like that.
@@ -934,16 +937,16 @@ But so are the voices of things that are being channeled, Rampa or others like t
 But okay, but that's a contemporary consciousness, Ed.
 
 [01:33:17] Edward A. Dames:  
-Let me give you an example. I I mentioned this once before, about four years ago, to you. Think about this: if if if while you were asleep, I sedated you, then I took, let's say, oh, a microwave generator or any other very very small frequency device, and I shined it through your head, and I copied every single synapse and and neuronal connection, and I made a copy of that, and I took it away.
+Let me give you an example. I mentioned this once before, about four years ago, to you. Think about this: if while you were asleep, I sedated you, then I took, let's say, oh, a microwave generator or any other very very small frequency device, and I shined it through your head, and I copied every single synapse and neuronal connection, and I made a copy of that, and I took it away.
 
 [01:33:52] Art Bell:  
-Right,
+Right.
 
 [01:33:52] Edward A. Dames:  
 You would never know.
 
 [01:33:53] Art Bell:  
-Right,
+Right.
 
 [01:33:54] Edward A. Dames:  
 Let's say I put that in another biological brain, and I give it some glucose, and I shoot it with a jolt of electricity, and this this bionic thing wakes up. It has no idea that it's not you, the original copy. It doesn't know it's a copy, and yet it is. Now, is that life? It can communicate with every, and you can even teach it, but it doesn't know anything past the point.
@@ -952,13 +955,13 @@ Let's say I put that in another biological brain, and I give it some glucose, an
 Is that life? If it's consciousness, then I'm not sure how else is it life.
 
 [01:34:28] Edward A. Dames:  
-But it, what it is, it's some type of of of a copy, and and it doesn't have a soul. So I agree with you. There's something there that you can interact with, just like you can interact with a machine, a computer, or a cyborg. But at what point do we stop calling something life, or do we call it life? You know, when is it not an apple and an orange?
+But it, what it is, it's some type of a copy, and it doesn't have a soul. So I agree with you. There's something there that you can interact with, just like you can interact with a machine, a computer, or a cyborg. But at what point do we stop calling something life, or do we call it life? You know, when is it not an apple and an orange?
 
 [01:34:55] Art Bell:  
 Well, I don't know. When it has the ability, though, to interact to the degree of actually correcting circuitry to help the communication itself. I don't know, Ed. That seems.
 
 [01:35:06] Edward A. Dames:  
-Well, we can we can we can write software to do that, or medical or otherwise. We can write medical software to correct a physician as he's as he's cutting on someone, do you call that alive? It's an electromagnetic pattern, and when you pull the plug from that, it's got to get energy somewhere. Where is it getting its energy from? Where's the sink? Is it just the electromagnetic field in general, or is there another field, a mind field, or something else? Is it is it as I think? Dean Radin made an understatement, Doctor Dean Radin, when he said when he wrote his book, The Conscious Universe. I think there's more to that than even he thought about when he wrote the book.
+Well, we can write software to do that, or medical or otherwise. We can write medical software to correct a physician as he's cutting on someone, do you call that alive? It's an electromagnetic pattern, and when you pull the plug from that, it's got to get energy somewhere. Where is it getting its energy from? Where's the sink? Is it just the electromagnetic field in general, or is there another field, a mind field, or something else? Is it as I think? Dean Radin made an understatement, Doctor Dean Radin, when he said when he wrote his book, The Conscious Universe. I think there's more to that than even he thought about when he wrote the book.
 
 [01:35:46] Art Bell:  
 That could be. So it. I mean, in a way.
@@ -967,7 +970,7 @@ That could be. So it. I mean, in a way.
 All right. If I sound confused, I am.
 
 [01:35:55] Art Bell:  
-Well, so am I. I mean, to me, that's a personality. What I heard coming across, if you listened very carefully, and so many did, I got God, I got so many emails about that broadcast. it was conscious. It was considering. It had personality. It had emotion. It had everything that we connect with being human and being alive in it. If you listened, I mean, it was all there, Ed.
+Well, so am I. I mean, to me, that's a personality. What I heard coming across, if you listened very carefully, and so many did, I got God, I got so many emails about that broadcast. It was conscious. It was considering. It had personality. It had emotion. It had everything that we connect with being human and being alive in it. If you listened, I mean, it was all there, Ed.
 
 [01:36:25] Edward A. Dames:  
 You're talking about the Spiricom,
@@ -991,28 +994,28 @@ If even though it wasn't the Spiricom, where you have interactive communication 
 It sure did.
 
 [01:36:56] Edward A. Dames:  
-So you know, what do we know? That there's a whole lot of things out there in the universe I have to allow for, and it's like the movie Solaris, where you know, you just you just accept.
+So you know, what do we know? That there's a whole lot of things out there in the universe I have to allow for, and it's like the movie Solaris, where you know, you just accept.
 
 [01:37:08] Art Bell:  
-All right. You you are saying tonight the sky is falling, or at least part of it, and the sky is falling around November or December two thousand five, the beginning of the end. You write, what in the world do you mean by that?
+All right. You are saying tonight the sky is falling, or at least part of it, and the sky is falling around November or December two thousand five, the beginning of the end. You write, what in the world do you mean by that?
 
 [01:37:24] Edward A. Dames:  
-What I mean is that one of the key reasons that I'm building up a track record on these catastrophes, these global catastrophes, because I want people to realize that the end really is near in terms of life on Earth as we know it, and it's right around the corner. So when I talk about the kill shot and when I talk about the solar flares and things like that, I'm not kidding. It really is close, and and that's ergo the the desire to build up a track record.
+What I mean is that one of the key reasons that I'm building up a track record on these catastrophes, these global catastrophes, because I want people to realize that the end really is near in terms of life on Earth as we know it, and it's right around the corner. So when I talk about the kill shot and when I talk about the solar flares and things like that, I'm not kidding. It really is close, and that's ergo the desire to build up a track record.
 
 [01:37:54] Art Bell:  
 All right, November, December of 2005.
 
 [01:37:57] Edward A. Dames:  
-What I'm saying is that when you start seeing these meteor showers, especially the one that brings the space shuttle down, that's that's what's next. Is a very a very serious sequence of events that will kill a lot of people.
+What I'm saying is that when you start seeing these meteor showers, especially the one that brings the space shuttle down, that's what's next. Is a very serious sequence of events that will kill a lot of people.
 
 [01:38:13] Art Bell:  
 Yeah. Why don't you go over that briefly again? You have said that when something, a meteor shower or something, forces the space shuttle down.
 
 [01:38:19] Edward A. Dames:  
-Down. Now the space shuttle has a life of about five years. After that, it's going to be replaced by new toys, new technologies, and the first one's up in a few months, maybe four or five months from now at the most, if there's no more delays. So we got this window with a maximum of five years, where where what professional remote viewers are saying is that just prior to this beginning sequence of these very serious solar flares, these killer flares, you're going to see the space shuttle forced down by a meteor shower.
+Down. Now the space shuttle has a life of about five years. After that, it's going to be replaced by new toys, new technologies, and the first one's up in a few months, maybe four or five months from now at the most, if there's no more delays. So we got this window with a maximum of five years, where what professional remote viewers are saying is that just prior to this beginning sequence of these very serious solar flares, these killer flares, you're going to see the space shuttle forced down by a meteor shower.
 
 [01:38:54] Art Bell:  
-All right. You know, after you said that, I thought, Ed. Well, okay, if the space shuttle was forced down because of the intensity of a meteor shower or something like it, then what would what would happen to the International Space Station?
+All right. You know, after you said that, I thought, Ed. Well, okay, if the space shuttle was forced down because of the intensity of a meteor shower or something like it, then what would happen to the International Space Station?
 
 [01:39:10] Edward A. Dames:  
 The same thing. It might come. It will come down not under control, as well as many many other satellites. What I'm saying is that we are looking at the beginning of the end of this particular cycle. This age is about to end, and we just happen to be alive during it. I've been saying this for years. Of course,
@@ -1021,13 +1024,13 @@ The same thing. It might come. It will come down not under control, as well as m
 I'm well aware of that. So there'll be some very large event of this sort with many many meteors entering the atmosphere.
 
 [01:39:41] Edward A. Dames:  
-Yeah, actually coming down to the deck, some of them. But more seriously, is that there's some type of an electromagnetic linkage between the sun and the earth that's created, and I don't understand it physically, and I'm not a geophysicist. And this may be something that's unprecedented as well. But that that particular that particular event, those those series of events, allows what would normally be an M-class flare or something like that, or a or a low intensity X-class flare, to penetrate Earth's atmosphere and heat it up greatly.
+Yeah, actually coming down to the deck, some of them. But more seriously, is that there's some type of an electromagnetic linkage between the sun and the earth that's created, and I don't understand it physically, and I'm not a geophysicist. And this may be something that's unprecedented as well. But that particular event, those series of events, allows what would normally be an M-class flare or something like that, or a low intensity X-class flare, to penetrate Earth's atmosphere and heat it up greatly.
 
 [01:40:18] Art Bell:  
 But the thing again to watch for is that's very specific. The space shuttle being forced down. When you see that happen, you know that then events are going to unfold very quickly.
 
 [01:40:28] Edward A. Dames:  
-Very quickly. Yes. very quickly indeed. What that will mean in terms of survival is make sure you're in an area where there's a lot of fresh water, or at least glaciers that will melt fast and and not too fast, but but there. And you're going to have to have protection that will be underground during these periods of these very serious flares, because the earth, some parts of the earth, will be like a rotisserie.
+Very quickly. Yes. Very quickly indeed. What that will mean in terms of survival is make sure you're in an area where there's a lot of fresh water, or at least glaciers that will melt fast and not too fast, but there. And you're going to have to have protection that will be underground during these periods of these very serious flares, because the earth, some parts of the earth, will be like a rotisserie.
 
 [01:40:51] Art Bell:  
 What about? I mean, you have chosen your little paradise there in Hawaii.
@@ -1036,7 +1039,7 @@ What about? I mean, you have chosen your little paradise there in Hawaii.
 I'm moving.
 
 [01:40:58] Art Bell:  
-Oh,
+Oh.
 
 [01:40:59] Edward A. Dames:  
 I'm moving.
@@ -1054,7 +1057,7 @@ So you're out of Polynesia for a very specific reason-business-wise,
 And operationally, and survival-wise. Yeah, in that order.
 
 [01:41:35] Art Bell:  
-What do you expect to befall the the area where you now live?
+What do you expect to befall the area where you now live?
 
 [01:41:39] Edward A. Dames:  
 I haven't checked it out. All I've done is use my own skills and techniques to look at where I should go.
@@ -1063,7 +1066,7 @@ I haven't checked it out. All I've done is use my own skills and techniques to l
 Okay, when you say again, let's define the sky is falling. Is the sky or November, December? Is that when you're suggesting the shuttle will be forced down, or likely may be forced down?
 
 [01:41:57] Edward A. Dames:  
-I'm not sure. Our we have an we have an initial reading of December, but I have to do more work on that. It's just it's getting close though, and and I'll have more information for you the next time I talk to you. All right. Again, it's better it's better to build up a track record. So and and my intent actually is to save some lives on this, and that's that's what the track record's for to to get people ready.
+I'm not sure. Our we have an initial reading of December, but I have to do more work on that. It's just it's getting close though, and I'll have more information for you the next time I talk to you. All right. Again, it's better to build up a track record. So and my intent actually is to save some lives on this, and that's what the track record's for to get people ready.
 
 [01:42:28] Art Bell:  
 Yes, I guess so. So then, once the events begin, I your reporting would be very rapid about what to expect next and how soon and all the rest of it. The timelines would tighten up.
@@ -1072,16 +1075,16 @@ Yes, I guess so. So then, once the events begin, I your reporting would be very 
 Yes, they would tighten up indeed. Yeah. We're talking about the loss of a lot of people, a lot of people on this planet, for reasons that I've outlined on your show and in the Kill Shot video, those kinds of things. By the way, speaking of videos, the Suspect Zero DVD, the movie that I was in,
 
 [01:42:56] Art Bell:  
-Yes,
+Yes.
 
 [01:42:56] Edward A. Dames:  
-That that is that is being released Tuesday. So I'm sending you a copy for my promise.
+That is being released Tuesday. So I'm sending you a copy for my promise.
 
 [01:43:01] Art Bell:  
 I very much appreciate that.
 
 [01:43:03] Edward A. Dames:  
-Ben Kingsley doing his thing, as I I have a cameo role in that movie.
+Ben Kingsley doing his thing, as I have a cameo role in that movie.
 
 [01:43:08] Art Bell:  
 Right. I haven't had an opportunity to see it yet, but I'm looking very much forward to it. So please do send that.
@@ -1096,7 +1099,7 @@ I believe I do.
 Okay, you might want to have Ramona or somebody just peruse those and maybe give it a shot.
 
 [01:43:26] Art Bell:  
-And how many people? You know me. I've said it to you a lot of times. I I kind of would not want to, for example, review my own future. I I don't want to know when I'm going to pop off planet Earth. I don't want to know that stuff. How many people do you meet don't want to know?
+And how many people? You know me. I've said it to you a lot of times. I kind of would not want to, for example, review my own future. I don't want to know when I'm going to pop off planet Earth. I don't want to know that stuff. How many people do you meet don't want to know?
 
 [01:43:46] Edward A. Dames:  
 I'd say most everybody.
@@ -1105,31 +1108,31 @@ I'd say most everybody.
 Really?
 
 [01:43:49] Edward A. Dames:  
-Yeah, most everybody, except very very confident people. For instance, I have a part a business partner and extremely good remote viewer Brent Miller. He has no problem remote viewing his death, and when I I have a problem remote viewing mine, but he's one individual has no problem whatsoever. He he's very confident about life and death, so he's an exception.
+Yeah, most everybody, except very very confident people. For instance, I have a part a business partner and extremely good remote viewer Brent Miller. He has no problem remote viewing his death, and when I have a problem remote viewing mine, but he's one individual has no problem whatsoever. He's very confident about life and death, so he's an exception.
 
 [01:44:17] Art Bell:  
 Could a person, this is a key question, of course, remote view the manner of their own death, and if it amounted to something other than, oh, for example, a fatal disease, if it amounted to walking in front of a truck or being in an airplane crash or something that could be prevented by taking an action, can you change?
 
 [01:44:44] Edward A. Dames:  
-Yes, you can, because as an individual, you can do that. Larger events, like, for instance, the Korean Peninsula event and the nuclear weapon used there, is a fait accompli. But individuals can choose not to participate in those events, just as they can choose to avoid kill shot scenarios, to not be in the wrong place at the wrong time, those kinds of things. As an individual. But the collective, as an event, the collective is is a done deal. That's why I think prophets of old were able are able to see so far over the horizon for these.
+Yes, you can, because as an individual, you can do that. Larger events, like, for instance, the Korean Peninsula event and the nuclear weapon used there, is a fait accompli. But individuals can choose not to participate in those events, just as they can choose to avoid kill shot scenarios, to not be in the wrong place at the wrong time, those kinds of things. As an individual. But the collective, as an event, the collective is a done deal. That's why I think prophets of old were able are able to see so far over the horizon for these.
 
 [01:45:21] Art Bell:  
 So the larger events really can't be stopped, but individual smaller events can be.
 
 [01:45:29] Edward A. Dames:  
-Yeah, individual. Yes, you you can avoid. You can zig when when you should not have zagged.
+Yeah, individual. Yes, you can avoid. You can zig when you should not have zagged.
 
 [01:45:35] Art Bell:  
 So the implication of that is that we're not all puppets on a string with a preordained life that we act out like little actors and actresses, right?
 
 [01:45:45] Edward A. Dames:  
-We have a pretty tight box, but we do have we do have a yes no control button, and at any given time we can we can go left or right within a certain narrow range, obviously of performance and behavior. But yes, we have choices, and the the problem is we don't have awareness. Our awareness isn't that great. That's why I love my job, remote viewing, because even though you may not act on the information, you have a whole lot more awareness of what's going down than you would without this. Because these tools get around the the the act of imagination, the egoic mind, the thinking process. It's very much cut and dry, and you may not like the answers and the information because that's what remote viewing is: information collection. Right. You may not like it, but it's there in your face, and you can choose on whether to act on it or not.
+We have a pretty tight box, but we do have a yes no control button, and at any given time we can go left or right within a certain narrow range, obviously of performance and behavior. But yes, we have choices, and the problem is we don't have awareness. Our awareness isn't that great. That's why I love my job, remote viewing, because even though you may not act on the information, you have a whole lot more awareness of what's going down than you would without this. Because these tools get around the act of imagination, the egoic mind, the thinking process. It's very much cut and dry, and you may not like the answers and the information because that's what remote viewing is: information collection. Right. You may not like it, but it's there in your face, and you can choose on whether to act on it or not.
 
 [01:46:38] Art Bell:  
 Have you ever acted on viewing that you have done of your own rather immediate future? I'm not talking now about your death, but just something in the next few years, for example.
 
 [01:46:53] Edward A. Dames:  
-I've acted on medical things. I've looked at my own. A very common thing in our work is to look at a a health trajectory, a person's health, and at any given time, what unconscious does by by when you work a remote viewing session, obviously your health trajectory, it shows you where a problem may be or if you need to do something to ameliorate a condition, points in priority order. If you work, say, five sessions, then it'll give you the most important thing first. And yes, I've acted on that.
+I've acted on medical things. I've looked at my own. A very common thing in our work is to look at a health trajectory, a person's health, and at any given time, what unconscious does by when you work a remote viewing session, obviously your health trajectory, it shows you where a problem may be or if you need to do something to ameliorate a condition, points in priority order. If you work, say, five sessions, then it'll give you the most important thing first. And yes, I've acted on that.
 
 [01:47:28] Art Bell:  
 These things that you bring to us, like the prediction for the volcano that's on the website right now, was that done by you alone, Ed, or is this sort of a sign-sealed, delivered effort of a team?
@@ -1138,10 +1141,10 @@ These things that you bring to us, like the prediction for the volcano that's on
 That was done by me alone. My team is too busy right now. They're working on another missing child case and on a gold case. And let me check my operation sheet right here and see if they're working on anything else. Let's see, we've got and we've got we've got a project in Japan. We have one more. We have a serial killer on the loose in Edmonton, Canada. They're they're tied up on that. My projects are like the catastrophe predictions and Contact, which is my capstone career project.
 
 [01:48:11] Art Bell:  
-I know. I know. E. T. Contact is what you're talking about, and we're going to touch on that. I think in a in a moment. Another thing that I want I'd like to ask you about, Ed, to either do if you have not yet done, or to discuss what you know about the inner Earth. We were talking about that in the first hour. Hold tight. We're here at the bottom of the hour. I really do want to know what's down there in the middle. Don't you?
+I know. I know. E. T. Contact is what you're talking about, and we're going to touch on that. I think in a moment. Another thing that I want I'd like to ask you about, Ed, to either do if you have not yet done, or to discuss what you know about the inner Earth. We were talking about that in the first hour. Hold tight. We're here at the bottom of the hour. I really do want to know what's down there in the middle. Don't you?
 
 [01:50:24] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903.
 
 [01:51:01] Art Bell:  
 Good morning, everybody. Major Ed Dames, affectionately known as Doctor Doom, is my guest, and the message this morning is kind of doomish. The sky is falling. Part of it around November or December of 2005. Watch those shuttles carefully. I know this is a shot in the dark, quite literally, pun intended, I suppose, about the inner Earth. But I recall Ed once saying that there were some, well, perhaps machines that were coming to life under the surface of Mars, and I've long, very long, been fascinated, as you know, with the inner Earth. And tonight we had a story. Incidentally, I depend on all of you for these weird and unusual stories, and that's where I get them. You send them to me. So if you run into a story, the magnitude of the one I had tonight, for example, of the drilling and then the plan to go to the the very center of the Earth, a real plan to do that, send them to me, Art Bell at `aol.com` or Art Bell at `mindspring.com`. But it occurred to me that either as a future project or one perhaps that Ed has already, I don't know, researched at some point in the past. We're all curious about what's inside the Earth. Ed, have you ever looked?
@@ -1159,13 +1162,13 @@ Both.
 Both. And what can you tell me about ET involvement with regard to Earth?
 
 [01:52:57] Edward A. Dames:  
-There is extraterrestrial intelligence. There are let's call them bases. I hate to use the mundane word, but there there are operation centers in sea mounts, deep in sea mounts, totally inaccessible to to any human, and things come and go from those sea mounts.
+There is extraterrestrial intelligence. There are let's call them bases. I hate to use the mundane word, but there are operation centers in sea mounts, deep in sea mounts, totally inaccessible to any human, and things come and go from those sea mounts.
 
 [01:53:20] Art Bell:  
 Things come and go.
 
 [01:53:22] Edward A. Dames:  
-Yeah, the things, actual actual machines.
+Yeah, the things, actual machines.
 
 [01:53:25] Art Bell:  
 There have been all kinds of reports of UFOs disappearing into the ocean or rising out of it. I've heard stories from people at sea, you know, seamen, navy guys. They will tell in hushed tones these stories of things they have seen either come or go from the sea.
@@ -1177,10 +1180,10 @@ Yeah, even the military team members. Way back when I was operations officer, I 
 Oh.
 
 [01:54:15] Edward A. Dames:  
-Yeah, because I mean, there's no access there. You can you can describe it, but I want the real thing.
+Yeah, because I mean, there's no access there. You can describe it, but I want the real thing.
 
 [01:54:20] Art Bell:  
-All right, it's something called Vanguard Vanguard ET contact attempt, and that's coming what in August in North America.
+All right, it's something called Vanguard ET contact attempt, and that's coming what in August in North America.
 
 [01:54:28] Edward A. Dames:  
 It is, in fact, if that's successful, and there's every every reason to believe that it should be, after doing this for 20 years, and if that's successful, I'm going to bring back a very prominent person to do the filming, and then I'm going to invite you to be there as a witness too.
@@ -1189,7 +1192,7 @@ It is, in fact, if that's successful, and there's every every reason to believe 
 What exactly is involved?
 
 [01:54:47] Edward A. Dames:  
-Watching, just watching. That's all. They they they put on the show and interact, and you watch.
+Watching, just watching. That's all. They put on the show and interact, and you watch.
 
 [01:54:56] Art Bell:  
 So,
@@ -1201,13 +1204,13 @@ It's a wild card. We're not sure what's going to go down, but we are sure that t
 Yes. Oh, oh, absolutely. Yes.
 
 [01:55:22] Edward A. Dames:  
-I in terms of chain of custody, to know what agency we were dealing with. I use the term agency loosely. A lot of your listeners are going to hear that term, and and and they're going to think what you and I both know. They're going to think by agency, I mean extraterrestrial or non-human agency, or interdimensional agency. Whoever orchestrated that, or staged that particular appearance at the Ariel School outside of Harare, Zimbabwe.
+I in terms of chain of custody, to know what agency we were dealing with. I use the term agency loosely. A lot of your listeners are going to hear that term, and they're going to think what you and I both know. They're going to think by agency, I mean extraterrestrial or non-human agency, or interdimensional agency. Whoever orchestrated that, or staged that particular appearance at the Ariel School outside of Harare, Zimbabwe.
 
 [01:55:54] Art Bell:  
 Yes.
 
 [01:55:54] Edward A. Dames:  
-Whoever did that, that's what we we locked on to find out where we could contact that agency. Where where using a higher intelligence, in this case, remote viewing, could link up with another higher intelligence, and we found two locations on the planet Earth, and one of them is in North America, not too far from where you live, but really far enough where you'd have to get a long drive or get on the plane. But I'll take care of that for you.
+Whoever did that, that's what we locked on to find out where we could contact that agency. Where where using a higher intelligence, in this case, remote viewing, could link up with another higher intelligence, and we found two locations on the planet Earth, and one of them is in North America, not too far from where you live, but really far enough where you'd have to get a long drive or get on the plane. But I'll take care of that for you.
 
 [01:56:20] Art Bell:  
 So you're saying there's going to be an incident or something that can be viewed that would be ground truth? How much of an incident are we talking about? Are we talking about sightings of a vehicle? Are we talking about a landing or an actual ET presence?
@@ -1219,7 +1222,7 @@ Well, the sightings idea that that I used to to lead scientific teams in the Sou
 Do you want to say where?
 
 [01:57:28] Edward A. Dames:  
-No, I cannot at this at this juncture. Perhaps on another show, I'll tell you privately, but but I don't, I don't want to broadcast that. The last time I talked about the hot zone in America, that zone which was on a national park, got overrun with with joy seekers.
+No, I cannot at this juncture. Perhaps on another show, I'll tell you privately, but I don't, I don't want to broadcast that. The last time I talked about the hot zone in America, that zone which was on a national park, got overrun with joy seekers.
 
 [01:57:48] Art Bell:  
 Oh, did it really?
@@ -1237,19 +1240,19 @@ The National Park Service was not really happy with me.
 No. I don't remember the what was a prediction or whatever associated with that. What did you say? Do you remember?
 
 [01:58:07] Edward A. Dames:  
-Well, I said that for at least four years, all of our recordings, and I led I led some pretty prominent scientists to this to this area.
+Well, I said that for at least four years, all of our recordings, and I led some pretty prominent scientists to this area.
 
 [01:58:16] Art Bell:  
 Yes.
 
 [01:58:17] Edward A. Dames:  
-Until the phenomenon petered out. For instance, there's a guest that's going to be on on on coast to coast next week, and he was one of the prominent scientists, but I won't mention his name. That four years in Chaco Canyon, New Mexico, which is center of activity for I mean, it's total hot zone. We had all these measurements and and great great shots and flybys and all kinds of experiences, but then the phenomenon petered out and it moved to another area. It being a lot of flybys.
+Until the phenomenon petered out. For instance, there's a guest that's going to be on Coast to Coast next week, and he was one of the prominent scientists, but I won't mention his name. That four years in Chaco Canyon, New Mexico, which is center of activity for I mean, it's total hot zone. We had all these measurements and great great shots and flybys and all kinds of experiences, but then the phenomenon petered out and it moved to another area. It being a lot of flybys.
 
 [01:58:52] Art Bell:  
-Yeah. Do Do you have any idea, Ed, why we have these so called hot zones? Why we have areas where things tend to occur for a while with great frequency, and then suddenly, as you point out, shift?
+Yeah. Do you have any idea, Ed, why we have these so called hot zones? Why we have areas where things tend to occur for a while with great frequency, and then suddenly, as you point out, shift?
 
 [01:59:04] Edward A. Dames:  
-Yes. Yes, we do. In fact, those studies go back to the military team when we were looking at this on behalf of NRO and the and NORAD NORAD was interested in these fast walkers. That was the term then, and so was the NRO, CIA's, you know, satellites in the sky.
+Yes. Yes, we do. In fact, those studies go back to the military team when we were looking at this on behalf of NRO and the and NORAD was interested in these fast walkers. That was the term then, and so was the NRO, CIA's, you know, satellites in the sky.
 
 [01:59:24] Art Bell:  
 Explaining to people who don't know fast walkers.
@@ -1261,7 +1264,7 @@ A fast walker was the term. For instance, if you were in the past to run a Freed
 Okay, again though, Ed, fast walkers were things that were traversing either the atmosphere or just outside it, at very fast speeds, like 25,000 miles an hour. Just throw out a figure. I've heard of these. 25 to 31,000 miles per hour.
 
 [02:00:12] Edward A. Dames:  
-Right, right. And you know enough, but anyway, so they were they they were called fast walkers and a few other names too. So because people didn't know that name, then the government was not deceiving anybody. It just said, "Oh, here's what we have on UFOs."
+Right, right. And you know enough, but anyway, so they were they were called fast walkers and a few other names too. So because people didn't know that name, then the government was not deceiving anybody. It just said, "Oh, here's what we have on UFOs."
 
 [02:00:29] Art Bell:  
 So there should be people out there, or have they already done it, submitting freedom of information requests for specific references to fast walkers?
@@ -1273,19 +1276,19 @@ Well, they did it because I mentioned it six years ago on your show.
 Huh. But there's other names too that are more contemporary that are still classified. But anyway,
 
 [02:00:49] Art Bell:  
-And the the these freedom of information requests came back with positive results for fast so-called fast walkers.
+And the these freedom of information requests came back with positive results for fast so-called fast walkers.
 
 [02:00:57] Edward A. Dames:  
 They came out with a lot of blacked out paragraphs.
 
 [02:01:00] Art Bell:  
-Okay,
+Okay.
 
 [02:01:02] Edward A. Dames:  
 Because they're getting close to the real thing.
 
 [02:01:04] Art Bell:  
-Yes,
+Yes.
 
 [02:01:05] Edward A. Dames:  
 But anyway, the government doesn't know what these are. But we we we had to try. The psi-spy unit had to had to try its best when we were approached by our oversight committee to gain some insight into these things, as we've talked about many times on your show. Where were we?
@@ -1294,7 +1297,7 @@ But anyway, the government doesn't know what these are. But we we we had to try.
 A mind is a terrible. Well, I I mean, basically, we were with fast walkers, we were with contact coming in August in North America, or you know, a CE3. Oh no,
 
 [02:01:38] Edward A. Dames:  
-No! I now I remember. You wanted to know why why some of these hot zones? That's right. Hot zones. Okay.
+No! I now I remember. You wanted to know why some of these hot zones? That's right. Hot zones. Okay.
 
 [02:01:43] Art Bell:  
 Sure.
@@ -1309,7 +1312,7 @@ Oh really?
 Particularly magnetically, where things enter at these these conjugate points or something like that. Magnetic. I don't understand the physics at all. We may be dealing with a race that's a hundred million years ahead of us nominally. So I don't have any problem saying I don't understand, but it deals with these points that are above the Earth that change from season to season, and the technology that some of these things use, whether they're robotic or or manned, I use the term loosely, avails themselves of these particular points that change from season to season. Now, it could be something that's different than that, but that's the best that we could do. Let's say 15 years ago, and try and understand why these points were important. Now, visually on the ground, it looks really neat because, for instance, I stood there with scientists from the Skunk Works and Stanford Linear Accelerator watching. Sure enough, 9:30, 10 o'clock at night, zip, zip, zip, zip, in through these points,
 
 [02:02:55] Art Bell:  
-Yes,
+Yes.
 
 [02:02:55] Edward A. Dames:  
 These glowing things that come right down at us, and it's great to hear the scientists say, "Oh my God, they're coming our way!" I turn around and say, "Excuse me, Ron. Did you expect anything else? Oh my God, here they come!" I said, "Yeah, that's why we're here. We expected this, but when this actually happens to some of these people, and when they actually see the very thing they're out in the field to photograph and to measure and record, they need a change of underwear."
@@ -1333,13 +1336,13 @@ Ed, there's no question in your mind. In other words, these hot points, these ar
 Yeah, it is indeed. But the point, the contact point that we're going to in August is not one of these hot zones. It is actually a point that appears to have been selected by an agency. Let's call it extraterrestrial for now, where we go to meet them, and it has nothing to do with technology or entry and exit points.
 
 [02:04:37] Art Bell:  
-And you're inviting me along
+And you're inviting me along?
 
 [02:04:39] Edward A. Dames:  
-The second go round because we're not sure what's going to happen on the first
+The second go round because we're not sure what's going to happen on the first one.
 
 [02:04:42] Art Bell:  
-One. I I appreciate that. So if you're vaporized in the first one, then then I'm safe, and we won't have a second one.
+I appreciate that. So if you're vaporized in the first one, then I'm safe, and we won't have a second one.
 
 [02:04:55] Edward A. Dames:  
 Well, actually, I'm sending in one of my minions, and I'm watching with binoculars from a distance. Huh? They don't come back. I'm going to run like hell.
@@ -1360,19 +1363,19 @@ Well, you know,
 Of these coops. There he
 
 [02:05:16] Art Bell:  
-Goes. Oh God. Okay. Well, that's interesting. But you don't want you don't want press for this. You don't want a lot of people there. You want this to be a private affair, huh?
+Goes. Oh God. Okay. Well, that's interesting. But you don't want press for this. You don't want a lot of people there. You want this to be a private affair, huh?
 
 [02:05:30] Edward A. Dames:  
-Right. The second time we have a we have a we have three candidates. Two two of whom I know that are very respectable, very believable. For instance, somebody like Burt Rutan, who who who is very credible.
+Right. The second time we have three candidates. Two of whom I know that are very respectable, very believable. For instance, somebody like Burt Rutan, who is very credible.
 
 [02:05:51] Art Bell:  
 Sure.
 
 [02:05:51] Edward A. Dames:  
-I'm not going to be the one to report this. Obviously, I'm too much of a wild card. But a very credible person needs to be there and and will be there to both film and report on this too, and then I can fade away into the background.
+I'm not going to be the one to report this. Obviously, I'm too much of a wild card. But a very credible person needs to be there and will be there to both film and report on this too, and then I can fade away into the background.
 
 [02:06:06] Art Bell:  
-What do you know of the the nature of this intelligence? I mean, have you had you've apparently had some sort of communication to get this far, so you must know something of the nature of this intelligence.
+What do you know of the nature of this intelligence? I mean, have you had you've apparently had some sort of communication to get this far, so you must know something of the nature of this intelligence.
 
 [02:06:20] Edward A. Dames:  
 They're not human, though at least the one that we're going to contact, they are not human. I'm not even sure if they're humanoid, but they act as a sort of control system for things that happen on this planet, and they've been around a long time. Other than that, I just don't know.
@@ -1387,37 +1390,37 @@ Yeah, I mean, angels and aliens-they get mixed. They've been mixed up together a
 And I can see why.
 
 [02:06:59] Edward A. Dames:  
-Yeah,
+Yeah.
 
 [02:07:00] Art Bell:  
-They're both just as mysterious in a lot of ways, right? And and and I'm not sure they're not one and the same. Are you?
+They're both just as mysterious in a lot of ways, right? And I'm not sure they're not one and the same. Are you?
 
 [02:07:07] Edward A. Dames:  
-No, I'd be a liar if I said I'm certain about anything involving this particular contact. But I am certain about how we targeted the contact area, how we found it, what we did in in order to do it, and and in terms of consciousness, the mechanics and the dynamics that led to finding the area. And I will say it is a brilliant choice on their part. is very brilliant, and I'll have more to say about that obviously in the future. Hopefully, one of the the three candidates that I've chosen will have a lot more to say about it.
+No, I'd be a liar if I said I'm certain about anything involving this particular contact. But I am certain about how we targeted the contact area, how we found it, what we did in order to do it, and in terms of consciousness, the mechanics and the dynamics that led to finding the area. And I will say it is a brilliant choice on their part. Is very brilliant, and I'll have more to say about that obviously in the future. Hopefully, one of the three candidates that I've chosen will have a lot more to say about it.
 
 [02:07:45] Art Bell:  
 Well, I'll tell you, I definitely wouldn't want to be the only one there. I mean, to have an experience like that actually happen to me, a CE3, to meet an alien intelligence, I'm not sure that I could do the job that I do now unless I had an awful lot of witness testimony to go along with what I was saying. Ed, if I was the only one saying that Ed led me to it and I saw it, I don't know if I could even come on and say that.
 
 [02:08:11] Edward A. Dames:  
-Well, we'll have a lot more. We're going to photograph this, and and so when you have, when you have prominent figures who photograph who are involved in the photography,
+Well, we'll have a lot more. We're going to photograph this, and so when you have, when you have prominent figures who photograph who are involved in the photography,
 
 [02:08:22] Art Bell:  
-Yes,
+Yes.
 
 [02:08:23] Edward A. Dames:  
 And the videography,
 
 [02:08:24] Art Bell:  
-Yes,
+Yes.
 
 [02:08:25] Edward A. Dames:  
-Conjunction with them reporting on their own experiences, not Ed Dames, but some very prominent people, that is that is a very different animal, very very different.
+Conjunction with them reporting on their own experiences, not Ed Dames, but some very prominent people, that is a very different animal, very very different.
 
 [02:08:36] Art Bell:  
-Well, you're right. Of course, it is. It would be at the at the least regarded as a very major incident. Photography, lots of important people to say, "Yeah, I was there. I saw it. It happened."
+Well, you're right. Of course, it is. It would be at the least regarded as a very major incident. Photography, lots of important people to say, "Yeah, I was there. I saw it. It happened."
 
 [02:08:48] Edward A. Dames:  
-And if if there are physical things involved here, if for instance, you obtain physical evidence, or you are transported somewhere where man cannot go, and you bring back, if you come back at all, something that cannot be found on this planet.
+And if there are physical things involved here, if for instance, you obtain physical evidence, or you are transported somewhere where man cannot go, and you bring back, if you come back at all, something that cannot be found on this planet.
 
 [02:09:12] Art Bell:  
 Yes.
@@ -1450,7 +1453,7 @@ In another word, well, in other words, those ominous events that lurk toward the
 Possibly, yes. And it's a funny set of coincidences, serendipitous.
 
 [02:10:14] Art Bell:  
-Perhaps is is it a coincidence, or
+Perhaps is it a coincidence, or
 
 [02:10:17] Edward A. Dames:  
 I don't think so. I think the timing is immaculate.
@@ -1462,10 +1465,10 @@ So, in other words, this contact, this CE3 contact, could have something to do w
 My gut feeling, and it's just a gut feeling, is not remote viewing, because remote viewing was concentrated on on actually determining the right. And my gut feeling is that it has something to do with avoiding a nuclear conflagration, a World War III, a nuclear exchange. It has something to do with turning mankind's attention to a higher intelligence and feeling a little bit more humbled and yet desirous of those toys.
 
 [02:11:01] Art Bell:  
-That'd be a that'd be a big job. Hold on, Ed. We're here at the top of the hour. I'm Art Bell, and from the High Desert, this is Coast to Coast AM. We're about to open the lines for Major Ed Dames, and that could really mean trouble. Stay right where you are.
+That'd be a big job. Hold on, Ed. We're here at the top of the hour. I'm Art Bell, and from the High Desert, this is Coast to Coast AM. We're about to open the lines for Major Ed Dames, and that could really mean trouble. Stay right where you are.
 
 [02:12:54] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:13:35] Art Bell:  
 You know, I I saw Mars Attacks. The opportunity to participate in a CE3 event might be all right, but I'm not sure it's a good idea for somebody from Pahrump. Is once again Major Ed Dames. Ed, welcome back. I want you to get a plug in for your website and anything else you want to plug. We do that for all our guests as a sort of a thank you for coming on, I know. I guess it's learn... `www.learnRV.com`, and the RV is in capitals. Is that right?
@@ -1477,13 +1480,13 @@ It doesn't matter.
 Doesn't it? Shouldn't matter.
 
 [02:14:26] Edward A. Dames:  
-I'm an educator. I'm a teacher. And remote viewing is really gaining a foothold in society now. The PlayStation games use remote viewing as one of the so called powers for the the players.
+I'm an educator. I'm a teacher. And remote viewing is really gaining a foothold in society now. The PlayStation games use remote viewing as one of the so called powers for the players.
 
 [02:14:37] Art Bell:  
 Right.
 
 [02:14:38] Edward A. Dames:  
-Suspect Zero, the the feature film, but that was the first time the the the term remote viewing was used in the feature film. So it's gaining a foothold, and I encourage people to learn this. I teach it along with my professionals. The advanced training is all free, online, and we're there every day. The DVDs are for sale, and it teaches you all the fundamentals of remote viewing. So they can go, they can order it through `LearnRV.com`, or they can call a toll-free number and and buy either the the beginning DVD or the entire set.
+Suspect Zero, the feature film, but that was the first time the term remote viewing was used in the feature film. So it's gaining a foothold, and I encourage people to learn this. I teach it along with my professionals. The advanced training is all free, online, and we're there every day. The DVDs are for sale, and it teaches you all the fundamentals of remote viewing. So they can go, they can order it through `learnrv.com`, or they can call a toll-free number and buy either the beginning DVD or the entire set.
 
 [02:15:15] Art Bell:  
 Okay, what is the people like toll-free numbers? What is it?
@@ -1495,22 +1498,22 @@ Okay, what is the people like toll-free numbers? What is it?
 Okay, I've got 866-607-8439, and there they can order what?
 
 [02:15:34] Edward A. Dames:  
-They can order the the Learn RV DVD set. It's the one of a kind, the best the best RV instruction in the industry. I started the industry twenty years ago. So these are a set of DVDs that teach you all the fundamentals from the ground up, and then all of your questions are answered in my classroom online. All that training is is free, and including the advanced training, it's one-on-one instruction, and it's near real time. I have seven professionals in there as well as myself.
+They can order the Learn RV DVD set. It's the one of a kind, the best the best RV instruction in the industry. I started the industry twenty years ago. So these are a set of DVDs that teach you all the fundamentals from the ground up, and then all of your questions are answered in my classroom online. All that training is free, and including the advanced training, it's one-on-one instruction, and it's near real time. I have seven professionals in there as well as myself.
 
 [02:16:05] Art Bell:  
 All right, let's go to the phones. Had a lot of people with questions. First-time caller line, you're on the air with Major Ed Dames. Morning.
 
 [02:16:13] Caller 9:  
-Hello. Hello. Thank you for taking my call. And Major Dames was very fascinating to me. I was I was curious. Could you elaborate on any more events that you have viewed with this year particularly?
+Hello. Hello. Thank you for taking my call. And Major Dames was very fascinating to me. I was curious. Could you elaborate on any more events that you have viewed with this year particularly?
 
 [02:16:28] Art Bell:  
 All right, it is a fair question. Of course, he just added the volcano, which is on the website, and you can look at it right now. And he just had what many call a hit with the earthquake. Any more events? Of course, we've got. Well, actually, you've already given us two, and they are the CE3 event coming in August, and then, of course, the more negative November, December, beginning of the end, the sky is falling event.
 
 [02:16:56] Edward A. Dames:  
-Yeah, as my moniker suggests, Doctor Doom, I'm mostly I'm mostly interested in events where there's a large loss of human life. My intent there is not to really scare; it's to attempt to save a few individuals who just might decide not to be in the office that day or take a vacation. But no. However, having said that, there are a couple of my team members and I are forecasting a major economic collapse for the for the United States, and and if that collapse is very abrupt, we may be able to put a date on it, and that date may be soon. So we're still working on that. However, that has nothing to do with loss of life, except people jumping out of windows.
+Yeah, as my moniker suggests, Doctor Doom, I'm mostly interested in events where there's a large loss of human life. My intent there is not to really scare; it's to attempt to save a few individuals who just might decide not to be in the office that day or take a vacation. But no. However, having said that, there are a couple of my team members and I are forecasting a major economic collapse for the United States, and if that collapse is very abrupt, we may be able to put a date on it, and that date may be soon. So we're still working on that. However, that has nothing to do with loss of life, except people jumping out of windows.
 
 [02:17:41] Art Bell:  
-All right, but those are the major events that you see. You don't you don't see. I mean, that's major enough, right?
+All right, but those are the major events that you see. You don't see. I mean, that's major enough, right?
 
 [02:17:46] Edward A. Dames:  
 Remember Y2K when everybody was jumping up and down about that, and I told you over and over again, Art, it's going to be a non event. Well, we use remote viewing to look at a non-event, Y2K.
@@ -1549,7 +1552,7 @@ Okay. Now, let's go back to the Christianity, the abortion picket lines type sce
 Well, of course it could. I I would certainly look at it that way, Ed. That is that is the essence of what you're saying, isn't it? In other words, if this was the aborted child crying out in some way that we certainly don't understand, that would be indicative of the fact that it was in fact life, intelligence, consciousness-all the things that we worry it might be when we do these things, right?
 
 [02:19:38] Edward A. Dames:  
-You're darn right. In that case, it would, which is very nonplussing to me. I mean, I was figuring, okay, we've got the we've got the beginnings of nascent life here, but but now this shed this for me, it sheds a whole new light on the phenomenon and the the act itself, a whole new light.
+You're darn right. In that case, it would, which is very nonplussing to me. I mean, I was figuring, okay, we've got the beginnings of nascent life here, but now this shed this for me, it sheds a whole new light on the phenomenon and the act itself, a whole new light.
 
 [02:19:58] Art Bell:  
 All right, east of the Rockies, you're on the air with Major Ed Dames. Morning.
@@ -1561,10 +1564,10 @@ Good evening, gentlemen. I consider myself generally a skeptic with a certain ca
 That's right.
 
 [02:20:14] Caller 11:  
-I'd like to take that same concept and apply it to remote viewing. In the Bible, you have great prophets like John, Daniel, and Elijah. None of these men considered themselves to have any gift. In other words, everything that they saw, everything that was it was revealed to them through God. And also, when Jesus was doing his ministry, when he was on Earth, there was these two gentlemen that had an employee, and she was a a psychic. And he touched her and healed her. And these two gentlemen went to like small claims court or whatever and wanted to get money from them because the the lady no longer had the you know the ability to do those things, and you know, so I'm saying, no one person I believe can learn, you know, or or develop the ability to do that. And also, if
+I'd like to take that same concept and apply it to remote viewing. In the Bible, you have great prophets like John, Daniel, and Elijah. None of these men considered themselves to have any gift. In other words, everything that they saw, everything that was it was revealed to them through God. And also, when Jesus was doing his ministry, when he was on Earth, there was these two gentlemen that had an employee, and she was a psychic. And he touched her and healed her. And these two gentlemen went to like small claims court or whatever and wanted to get money from them because the lady no longer had the you know the ability to do those things, and you know, so I'm saying, no one person I believe can learn, you know, or develop the ability to do that. And also, if
 
 [02:21:12] Art Bell:  
-All right, well, hold it too much at once. that's a direct challenge to the whole concept of learn RV. So, Ed, why don't you respond to that? No person can learn that.
+All right, well, hold it too much at once. That's a direct challenge to the whole concept of learn RV. So, Ed, why don't you respond to that? No person can learn that.
 
 [02:21:23] Edward A. Dames:  
 This is a skill, and it has nothing to do with the spirit. It's totally a mind skill, and what you do with it is up to you. Totally up to you. I do not teach ethics. I teach remote viewing, which is not revelation. It is an information collection skill via the unconscious. We are not prophets, and we're not even psychics. This is simply a cognitive skill.
@@ -1591,7 +1594,7 @@ Is that me?
 Yes.
 
 [02:22:16] Caller 12:  
-Yeah. Okay. Thanks, Art. And hi, Ed. The cognitive brain is awesome, isn't it? I was just wondering. Do you know that we pick our the the baby at time of conception or just before that picks their own mother, and I was just wondering if you knew that.
+Yeah. Okay. Thanks, Art. And hi, Ed. The cognitive brain is awesome, isn't it? I was just wondering. Do you know that we pick our the baby at time of conception or just before that picks their own mother, and I was just wondering if you knew that.
 
 [02:22:32] Art Bell:  
 Huh? Good question, Ed. There are many, many, many who believe that children actually pick their parents.
@@ -1612,16 +1615,16 @@ Hi.
 Hi. Yes, I was. I've done a lot-not a lot of reading about Tesla, but the electromagnetic theory and time travel, and also through space to other planets. And I just wondered if Ed had read, you know, like the Montauk Project, of course, which is similar to the Philadelphia Experiment, and a book that I think Ed would be very interested in reading called "Flying Saucers Have Landed" by Desmond Leslie and George Adamski, and they go into detail about how the pyramids were lifted, and of course ETs, and they have pictures, and they've actually talked to this guy's talked to a Venusian.
 
 [02:23:34] Art Bell:  
-Do you have a Do you have a specific question, sir?
+Do you have a specific question, sir?
 
 [02:23:39] Caller 13:  
-Well, yes, actually, he said that I just wondered if he had read these these articles.
+Well, yes, actually, he said that I just wondered if he had read these articles.
 
 [02:23:44] Art Bell:  
 Okay, that is the question, Ed.
 
 [02:23:47] Edward A. Dames:  
-Yeah, I'm familiar with all that work. My emphasis is on replicability and and and meeting the criteria of the Western scientific method, which unfortunately we have to meet. That's replicability. If if we have to be able to do the same thing every time, and be in control of it, and we have we and in the case of ETS, we're going to have to be able to photograph that and and interact with it on call in order for science and the public to really accept it. Otherwise, it's just our word against somebody else's.
+Yeah, I'm familiar with all that work. My emphasis is on replicability and meeting the criteria of the Western scientific method, which unfortunately we have to meet. That's replicability. If we have to be able to do the same thing every time, and be in control of it, and we have we and in the case of ETS, we're going to have to be able to photograph that and interact with it on call in order for science and the public to really accept it. Otherwise, it's just our word against somebody else's.
 
 [02:24:19] Art Bell:  
 I've been wondering a lot about that lately. In this day and age of being able to morph anything into photography, I'm not even sure the level of proof that it would take. I mean, if you had a number of credible witnesses and even pictures, Ed, I'm not sure in this modern day and age that people would believe that that would be sufficient for people to believe.
@@ -1630,16 +1633,16 @@ I've been wondering a lot about that lately. In this day and age of being able t
 You need material from somewhere else. It's going to have to be material. I agree with you.
 
 [02:24:48] Art Bell:  
-Yeah, and and I guess the what is it the the examination they do is going to have to show it's off-world material, and even then, it's going to be tough.
+Yeah, and I guess the what is it the examination they do is going to have to show it's off-world material, and even then, it's going to be tough.
 
 [02:24:57] Edward A. Dames:  
-Yeah, it is. It will be. I I guarantee it.
+Yeah, it is. It will be. I guarantee it.
 
 [02:25:01] Art Bell:  
 We really live in a very strange day and age, Ed, where people just are prepared to disbelieve everything. Put in front of them, proven, it doesn't matter.
 
 [02:25:12] Edward A. Dames:  
-Yeah, but there are ways. I mean, for instance, if if you can demonstrate real time that you've moved something from Earth to Mars, and it can be observed from this planet using scientific tools, yeah, that's the kind of thing that will probably have to happen.
+Yeah, but there are ways. I mean, for instance, if you can demonstrate real time that you've moved something from Earth to Mars, and it can be observed from this planet using scientific tools, yeah, that's the kind of thing that will probably have to happen.
 
 [02:25:28] Art Bell:  
 All right, first-time caller line. You're on the air with Major Dames. Hi,
@@ -1657,13 +1660,13 @@ Have you ever considered auras into that? Like if you take a leaf and you cut pa
 That's all true.
 
 [02:25:51] Edward A. Dames:  
-Yeah. Yeah. Kirlian photography, and so what that implies is that what I call a pre quantum field. That's my name for it, a pre quantum field, where you have a pattern that is just prior to light. It's in another, let's say, another dimension, for lack of a better word, and that pattern is there, and then the man it manifests as light. But the pattern is there. I think Rupert Sheldrake would would agree with me on this,
+Yeah. Yeah. Kirlian photography, and so what that implies is that what I call a pre quantum field. That's my name for it, a pre quantum field, where you have a pattern that is just prior to light. It's in another, let's say, another dimension, for lack of a better word, and that pattern is there, and then the man it manifests as light. But the pattern is there. I think Rupert Sheldrake would agree with me on this,
 
 [02:26:17] Caller 14 (Alan):  
-Right? So wouldn't that wouldn't that indicate life after death? Because if if you eliminate part or something, that part has died, right?
+Right? So wouldn't that indicate life after death? Because if you eliminate part or something, that part has died, right?
 
 [02:26:24] Edward A. Dames:  
-It doesn't. It doesn't support life after death. It just supports the the phenomenon as observed.
+It doesn't. It doesn't support life after death. It just supports the phenomenon as observed.
 
 [02:26:30] Art Bell:  
 Yeah.
@@ -1690,16 +1693,16 @@ Hi.
 Hi, Major Dames. It's such a thrill to talk to you. You might know that Father Andrew Wingate told told George Noory that Heaven had said that Pope John Paul II was not actually going to die, but was going to go into exile. Yes. So I wonder if you know is Pope John Paul really dead? And if you say he is, then would you do you know if in the next few years he is going to come back to life as himself.
 
 [02:27:47] Art Bell:  
-Okay, I I I don't know why Father Wingate made that statement, and I don't know how he has what statements he's made about that since. But my view is the Pope definitely died, and that that's about it for me. And you have any comment, Ed? I I don't know whether you caught that on the program?
+Okay, I don't know why Father Wingate made that statement, and I don't know how he has what statements he's made about that since. But my view is the Pope definitely died, and that that's about it for me. And you have any comment, Ed? I don't know whether you caught that on the program?
 
 [02:28:11] Edward A. Dames:  
-Remote viewing has limitations, Art, and one of the limitations is if when we deal with death and what is called in the vernacular continuity of consciousness, those those ideas, a remote viewer can't grasp ideas that that that are are beyond life because we're not programmed to apperceive the patterns that are associated, apparently, with those kinds of afterlife things. We we have some evidence, but I won't get into that. So there, there, we have no chain of custody on those kinds of ideas. The ideas are are are so totally beyond our ken.
+Remote viewing has limitations, Art, and one of the limitations is if when we deal with death and what is called in the vernacular continuity of consciousness, those ideas, a remote viewer can't grasp ideas that are beyond life because we're not programmed to apperceive the patterns that are associated, apparently, with those kinds of afterlife things. We have some evidence, but I won't get into that. So there, there, we have no chain of custody on those kinds of ideas. The ideas are so totally beyond our ken.
 
 [02:28:50] Art Bell:  
 Okay, east of the Rockies, you're on the air with Major Ed Dames. Hi.
 
 [02:28:53] Caller 16:  
-Hi. Yes. Can you tell me, in your opinion, what a meteor shower? If we had a meteor shower, do you do you feel it could make our atmosphere radioactive or poisoning to our existence? As far as a you know, with a meter meteor shower, you're talking about a wild a gale. In other words,
+Hi. Yes. Can you tell me, in your opinion, what a meteor shower? If we had a meteor shower, do you feel it could make our atmosphere radioactive or poisoning to our existence? As far as a you know, with a meter meteor shower, you're talking about a wild a gale. In other words,
 
 [02:29:14] Art Bell:  
 He's been talking talking about a meteor shower, sir. That would be so serious it would force the shuttle down, possibly even the International Space Station. Right. And it's a big marker to to look at. So I guess Ed, this caller is saying, well, could the meteors introduce some biological agent, or would there be further harm from them than just the meteors falling?
@@ -1708,7 +1711,7 @@ He's been talking talking about a meteor shower, sir. That would be so serious i
 Actually, it's an interesting question because we do have remote viewing sessions to indicate there is something that that that happens to our atmosphere that is totally unprecedented. And yes, it does deal with some type of, for lack of a better word, poison. But it is not biological.
 
 [02:29:53] Edward A. Dames:  
-And I don't I don't understand the data, so I don't I don't talk about things I don't understand.
+And I don't understand the data, so I don't talk about things I don't understand.
 
 [02:29:58] Art Bell:  
 Okay. West of the Rockies, you're on the air with Major Ed Dames. Hi,
@@ -1719,7 +1722,7 @@ Hi, Art. Hi, Ed.
 This is Tom in San Diego. I took your class two years ago. Think popsicles, but that class it's kind of a use it or lose it type of thing. And last time you're on the air, you mentioned that you have new ways of teaching using a method to reach coordinates and time. So I'm wondering how do how would I restart your lessons?
 
 [02:30:26] Edward A. Dames:  
-The the Learn RV DVDs. Go to `learnrv.com`. Look at the DVDs and all of that, and that is a heavy duty, very comprehensive review of everything from the fundamentals all the way up through the beginning of the advanced stages. Look at those and see and see what you need to do in terms of which which single DVD you need or whether you need to review the whole set.
+The Learn RV DVDs. Go to `learnrv.com`. Look at the DVDs and all of that, and that is a heavy duty, very comprehensive review of everything from the fundamentals all the way up through the beginning of the advanced stages. Look at those and see what you need to do in terms of which single DVD you need or whether you need to review the whole set.
 
 [02:30:50] Art Bell:  
 All right. Well, I picked up on what he said that I thought was interesting. Ed, he said he took one of your classes, and it's a use it or lose it kind of proposition. Okay. Well, from that, I conclude that he did learn how to do remote viewing.
@@ -1728,10 +1731,10 @@ All right. Well, I picked up on what he said that I thought was interesting. Ed,
 Yeah, but it's like playing the piano or martial arts. Exactly,
 
 [02:31:08] Art Bell:  
-And that and and so the question was, do you lose it if you don't use it?
+And that and so the question was, do you lose it if you don't use it?
 
 [02:31:12] Edward A. Dames:  
-You bet. You have to resurrect the skills. It's like it's like music. I'm not a musician, but I know enough about it to know that if you don't practice, you get really rusty. The people, the the best remote viewers, the ones that work the most, the correctly work correctly, and there's a lot of schools out there that teach the wrong way.
+You bet. You have to resurrect the skills. It's like music. I'm not a musician, but I know enough about it to know that if you don't practice, you get really rusty. The people, the best remote viewers, the ones that work the most, the correctly work correctly, and there's a lot of schools out there that teach the wrong way.
 
 [02:31:33] Art Bell:  
 So the skill sets can continue to improve with practice. Is that correct?
@@ -1740,7 +1743,7 @@ So the skill sets can continue to improve with practice. Is that correct?
 Oh yeah, our confidence level goes way up, way up. That's why people like me have no problem sitting down in front of a television camera doing this in Tokyo next month. They they can give us any target we want as long as it's correctly ginned up, as long as the search term is correct, whether it's a missing child or an event or something like that or what's broken on the subway. We have no we have no problem sitting down, you know, and and working the problem, knowing that we'll get the right answer, especially with more time we put on the target.
 
 [02:32:10] Art Bell:  
-I've heard that young physicists, for example, have a very short shelf life of brilliance that people in various fields, they use you know intellectual prowess, have a very short shelf life, and they have a very few years where they're really very very good. And I I wonder just a quick answer because we're coming up in the break if that's true of RVing as well. That there's a sort of a few years of extreme ability, and then does it trail off or does it keep getting better?
+I've heard that young physicists, for example, have a very short shelf life of brilliance that people in various fields, they use you know intellectual prowess, have a very short shelf life, and they have a very few years where they're really very very good. And I wonder just a quick answer because we're coming up in the break if that's true of RVing as well. That there's a sort of a few years of extreme ability, and then does it trail off or does it keep getting better?
 
 [02:32:42] Edward A. Dames:  
 It keeps getting better.
@@ -1755,7 +1758,7 @@ You go through the roof.
 Wow. All right. My guest is Major Ed Dames, affectionately known by colleagues as Doctor Doom. And if you've been listening this morning, I'm sure by now you understand why that affectionate reference is used. I'm Art Bell.
 
 [02:34:40] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:35:21] Art Bell:  
 It is what a pleasure to be with you. I am Art Bell, and Ed Dames is my guest, Major Ed Dames, the very controversial Ed Dames. And if you've been listening tonight, you know why. Once again, Major Ed Dames. Ed, is there anything in the program thus far that you wanted to cover that you haven't?
@@ -1764,13 +1767,13 @@ It is what a pleasure to be with you. I am Art Bell, and Ed Dames is my guest, M
 Not nothing I can think of.
 
 [02:36:00] Art Bell:  
-All right. Well, lots of people want to talk to you. So, first time caller line, your turn with Major Ed Dames,
+All right. Well, lots of people want to talk to you. So, first-time caller line, your turn with Major Ed Dames.
 
 [02:36:06] Caller 18:  
-Mister.
+Me, sir?
 
 [02:36:07] Art Bell:  
-Hello, yes, you sir.
+Hello? Yes, you, sir.
 
 [02:36:09] Caller 18:  
 Hi, Mr. Bell, Mr. Dames. I have a question for you. Mister. Dames, are you familiar with an author? I'm probably going to murder his name, Zecharia Sitchin. Is that it?
@@ -1779,7 +1782,7 @@ Hi, Mr. Bell, Mr. Dames. I have a question for you. Mister. Dames, are you famil
 Yeah, I am. I am.
 
 [02:36:19] Caller 18:  
-And the book, The 12th Planet.
+And the book, The 12th Planet?
 
 [02:36:20] Edward A. Dames:  
 I am.
@@ -1794,19 +1797,25 @@ Not to interrupt you too much, but I don't. I'm not wedded to the year of 2012, 
 But no connection to 2012. All right, caller.
 
 [02:37:11] Caller 18:  
-Another question about our moon. I'm not familiar with the exact writings, but it's said that Plato once wrote of a time before the moon. Is it possible, some crazy, some crazy way, that the moon is actually like the original Death Star? I've heard the moon landings were fake. That the moon was hollow, and a you know, some radio waves are bounced off of it. In your opinion, sir, do you see any connection with the the moon as a base for graves, whatever?
+Another question about our moon. I'm not familiar with the exact writings, but it's said that Plato once wrote of a time before the moon. Is it possible, some crazy, some crazy way, that the moon is actually like the original Death Star? I've heard the moon landings were fake. That the moon was hollow, and a you know, some radio waves are bounced off of it. In your opinion, sir, do you see any connection with the moon as a base for graves, whatever?
 
 [02:37:38] Edward A. Dames:  
-There's a lot of things on the moon, on the surface of the moon. And over the last seven years or so, on this show, I've I've broached some some of those things. In fact, there have there have there has been activity by at least sentient machines on the moon for very very very long periods of time. In fact, things that were there upwards of a million years ago and left have have have left their their their trash behind. I'm not talking about the U.S. space program either. I'm saying that there have been things on the moon for for a long long time.
+There's a lot of things on the moon, on the surface of the moon. And over the last seven years or so, on this show, I've broached some of those things. In fact, there have there has been activity by at least sentient machines on the moon for very very very long periods of time. In fact, things that were there upwards of a million years ago and left have left their trash behind. I'm not talking about the U.S. space program either. I'm saying that there have been things on the moon for a long long time.
 
 [02:38:16] Art Bell:  
-If if that's true, are we? Is our government very much aware of it? NASA aware of it? Has all this information been held from us, Ed?
+If that's true, are we? Is our government very much aware of it? NASA aware of it? Has all this information been held from us, Ed?
 
 [02:38:26] Edward A. Dames:  
-All right, I'm going to have to come to the conclusion that because I because I know the resolution of the Clementine missions, that there's no way they could not have seen what remote viewers have sketched in craters on the moon. There's just no way because Clementine has covered virtually 98 of the surface of the moon. So they've got to be withholding it. The Air Force has to be withholding it, or pretending that they don't see it. Either way, because some of this stuff is right on the surface.
+All right, I'm going to have to come to the conclusion that because I know the resolution of the Clementine missions, that there's no way they could not have seen what remote viewers have sketched in craters on the moon. There's just no way because Clementine has covered virtually 98% of the surface of the moon. So they've got to be withholding it. The Air Force has to be withholding it, or pretending that they don't see it.
+
+[02:38:49] Art Bell:  
+Either way.
+
+[02:38:50] Edward A. Dames:  
+Because some of this stuff is right on the surface.
 
 [02:38:51] Art Bell:  
-Got it. Oh, got it. A wild card line. You're on the air with Major Ed Dames. Good morning.
+Got it. Oh, got it. A wildcard line. You're on the air with Major Ed Dames. Good morning.
 
 [02:38:56] Caller 19:  
 Hi, hello, y'all. I just have a comment that might be insightful to what you said about the EVP thing.
@@ -1818,13 +1827,13 @@ Sure,
 There is a scientist and a teacher of other doctors who taught at Yale University. He's got lots of credentials and lots of books out there. This book called Fields of Life, where he had a meter device or a measuring device that could measure the force field around a person. So if you were going to break your leg, let's say, and it's no time on the other side, you could be breaking your leg two or three days in advance. It would show up as an anomaly on this measuring device. Also, if a mother, a mother-to-be, were pregnant, it would show up as a second little force field floating in and out of the womb area. So sometimes it was in the womb, and sometimes it was in the force field of the mother. So, whether we have life as the Catholics believe, or as some other people believe, I just thought it would give you some insight. This book called Fields of Life by Harold Saxton Burr should be replicated because science should be that way. The man who was on your show some weeks months ago, Cleve Backster.
 
 [02:40:10] Art Bell:  
-Yes,
+Yes.
 
 [02:40:11] Caller 19:  
 He is probably knew Harold Saxton Burr, and he is the one who taught the FBI about the lie detectors and how to do that. He has the same kinds of measuring devices. He'd be an excellent man to do that replicating.
 
 [02:40:27] Art Bell:  
-Okay,
+Okay.
 
 [02:40:28] Caller 19:  
 I thought you would be interested in that.
@@ -1845,7 +1854,7 @@ Yes. Hi. I have two things to ask you. But first of all, let me say this first. 
 Oh yes.
 
 [02:40:57] Caller 20:  
-Similar to a spacecraft. This is back before they even had much as a hammer. So they had the idea for somewhere. But anyway, two things I want to ask was one, in your opinion, because I do respect your opinion, you're very, very, well, pretty brave to come out in public with your things. anyway. Do you feel that we would recognize or extraterrestrial life if we saw it, or have we? As well as, does the government ever is the government ever harassed you in any way about your opinions?
+Similar to a spacecraft. This is back before they even had much as a hammer. So they had the idea for somewhere. But anyway, two things I want to ask was one, in your opinion, because I do respect your opinion, you're very, very, well, pretty brave to come out in public with your things. Anyway, do you feel that we would recognize or extraterrestrial life if we saw it, or have we? As well as, does the government ever is the government ever harassed you in any way about your opinions?
 
 [02:41:29] Art Bell:  
 All right. Would we recognize extraterrestrial life if it was very alien? Obviously, we would. Otherwise, it's a good question. Ed.
@@ -1854,7 +1863,7 @@ All right. Would we recognize extraterrestrial life if it was very alien? Obviou
 Well, if if they're non-humanoid, we're gonna and and they they have weapons, we'll certainly recognize them.
 
 [02:41:49] Art Bell:  
-Mm-hmm. Oh yes. All right. And on the second question, have you? It is a curious question since you've left the employ of of government, Ed, have you ever been harassed by the government?
+Mm-hmm. Oh yes. All right. And on the second question, have you? It is a curious question since you've left the employ of government, Ed, have you ever been harassed by the government?
 
 [02:42:06] Edward A. Dames:  
 Actually, no. It's the other way around. I'm the keeper of the keys.
@@ -1866,7 +1875,7 @@ You've harassed the government.
 No, I can harass them. Yes, I'll tell you why. Because I'm the keeper of the keys. I have, I own all the advanced technology that they gave up, and the last thing in the world they want to do is shut me down because they may need me really fast. Let's say the vice president gets kidnapped or something like that. They have nowhere else to turn, and I know whereof I speak because I've been at celestial levels of intelligence, and many of my friends are generals. So.
 
 [02:42:36] Art Bell:  
-And you believe if the situation were dire enough, they would call upon you
+And you believe if the situation were dire enough, they would call upon you?
 
 [02:42:40] Edward A. Dames:  
 In a heartbeat.
@@ -1887,7 +1896,7 @@ We would be called upon as a tactic of desperation, just like we were in the psi
 In fact, I sort of would like to wonder in public why we're we're not searching harder. Why there's not more pressure to find Osama bin Laden? It's kind of one of those things. It's been pushed to the very back burner. We haven't found them. Maybe that's the reason we can't find them. And if we can't find them, then there's no point in having pressure about it. It'll just disturb people at the top.
 
 [02:43:44] Edward A. Dames:  
-And it gives it gives us a reason to keep on keeping on the status quo pro anti.
+And it gives us a reason to keep on keeping on the status quo pro anti.
 
 [02:43:49] Art Bell:  
 West of the Rockies. You're on the air with Major Dames.
@@ -1917,10 +1926,16 @@ No.
 Okay. Because one of my students, a famous professor, had a son by your name.
 
 [02:44:34] Caller 21 (Sulaiman):  
-Okay. Continue. I'm sorry. Enter. I do have a title as world event psychic, and the reason why I'm calling you is that I had access to your tapes a couple of years ago. I applied it to my psychic abilities, and it enhanced those to the point that when Jessica Lunsford's case was initiated there in Florida, in the Citrus County, Florida, when she was kidnapped on February the 23rd, I'm the one that called on March the fifth in a conference call with someone who witnessed a call to Tara Smith, and I'm the one that gave the sheriff department the information where she was located, right across the street from where she was abducted. The man that did it and that she was buried, and WFLA was going to do a story on me. And the sheriff department told me that my information was inconsequential. Yet everything that they are now saying about the case, where she was buried, the man, and everything else, I gave them that particular information.
+Okay.
+
+[02:44:34] Edward A. Dames:  
+Continue. I'm sorry. Enter.
+
+[02:44:35] Caller 21 (Sulaiman):  
+I do have a title as world event psychic, and the reason why I'm calling you is that I had access to your tapes a couple of years ago. I applied it to my psychic abilities, and it enhanced those to the point that when Jessica Lunsford's case was initiated there in Florida, in the Citrus County, Florida, when she was kidnapped on February the 23rd, I'm the one that called on March the fifth in a conference call with someone who witnessed a call to Tara Smith, and I'm the one that gave the sheriff department the information where she was located, right across the street from where she was abducted. The man that did it and that she was buried, and WFLA was going to do a story on me. And the sheriff department told me that my information was inconsequential. Yet everything that they are now saying about the case, where she was buried, the man, and everything else, I gave them that particular information.
 
 [02:45:29] Edward A. Dames:  
-I actually remember that, and I know I know that that's the case. I've often said, especially in my classroom, my online classroom, you get somebody like yourself who's a natural psychic, naturally gifted. I can turn them into an all-star rather than just a professional if they toe the line.
+I actually remember that, and I know that that's the case. I've often said, especially in my classroom, my online classroom, you get somebody like yourself who's a natural psychic, naturally gifted. I can turn them into an all-star rather than just a professional if they toe the line.
 
 [02:45:45] Art Bell:  
 Speaking of gifted individuals, and it's just only a little off topic, not much. Ed, have you seen the program Medium yet?
@@ -1929,7 +1944,7 @@ Speaking of gifted individuals, and it's just only a little off topic, not much.
 I don't watch television.
 
 [02:45:55] Art Bell:  
-On it's program, you should at least look at. Trust me, this is done so well. It it it takes all the hocus pocus baloney out of it, and it's just done in such a human way that it's really worth your seeing. If you if you decide to poke your face in front of the big tube one day, first time caller line, you're on the air with Major Ed Dames.
+On it's program, you should at least look at. Trust me, this is done so well. It takes all the hocus pocus baloney out of it, and it's just done in such a human way that it's really worth your seeing. If you decide to poke your face in front of the big tube one day, first-time caller line, you're on the air with Major Ed Dames.
 
 [02:46:18] Caller 22:  
 Oh hi.
@@ -1938,7 +1953,7 @@ Oh hi.
 Hi.
 
 [02:46:20] Caller 22:  
-You know those sound machines that that you get the ocean and all that and stuff from that you put?
+You know those sound machines that you get the ocean and all that and stuff from that you put?
 
 [02:46:26] Art Bell:  
 Sure.
@@ -1962,19 +1977,19 @@ And I'm thinking, is that like a maybe a ham radio or somebody? So I turn it off
 No, ma'am. It would not have been a ham radio operator. That would have been a seer.
 
 [02:46:52] Caller 22:  
-Okay. Well, also, I have heard spirits talking to me through these these the sound, the ocean thing I hear.
+Okay. Well, also, I have heard spirits talking to me through these the sound, the ocean thing I hear.
 
 [02:47:02] Art Bell:  
 Well, actually, you're really onto something, Ed. It's just another delivery of a kind of a white noise in a way, isn't it?
 
 [02:47:12] Edward A. Dames:  
-It's an audio output, and it uses a and it's got an oscillator in it. In order for us to, as a remote viewer, in fact, anybody that's trained in this, even to an intermediate stage, my students could take a particular event. It would have to be a specific event, like for instance that one. Can anybody hear me? Event in connection with with you and that device, and track it back, establish connectivity quite quite easily, and determine whether it was something ambiguous or or enigmatic as opposed to a CB operator or somebody.
+It's an audio output, and it uses a and it's got an oscillator in it. In order for us to, as a remote viewer, in fact, anybody that's trained in this, even to an intermediate stage, my students could take a particular event. It would have to be a specific event, like for instance that one. Can anybody hear me? Event in connection with you and that device, and track it back, establish connectivity quite quite easily, and determine whether it was something ambiguous or enigmatic as opposed to a CB operator or somebody.
 
 [02:47:46] Art Bell:  
-Well, yes, but but still, it it's generating a sound and it could be it could be modulated in the same way a radio signal coming out of a speaker or anything else could be right.
+Well, yes, but still, it's generating a sound and it could be modulated in the same way a radio signal coming out of a speaker or anything else could be right.
 
 [02:48:00] Edward A. Dames:  
-Yes, but in my experience, RF is it pulls it in better. RF oscillator pulls it in better than than than something on a sonic generator like that. However, it doesn't rule rule out because they're both electromagnetic in nature. Absolutely, both have an EM field around them.
+Yes, but in my experience, RF is it pulls it in better. RF oscillator pulls it in better than something on a sonic generator like that. However, it doesn't rule out because they're both electromagnetic in nature. Absolutely, both have an EM field around them.
 
 [02:48:15] Art Bell:  
 All right, east of the Rockies, you're on the air with Major Ed Dames. Hi. Hello. Hello. Going once. Going twice. International line. You're on the air with Major Ed Dames. Where are you calling from, please?
@@ -1986,7 +2001,7 @@ Paris, France.
 Paris.
 
 [02:48:31] Caller 23:  
-Oh, hello. How are you? I spoke with you about two weeks about about the energy crisis.
+Oh, hello. How are you? I spoke with you about two weeks ago about the energy crisis.
 
 [02:48:35] Art Bell:  
 I recall. God, I love Paris.
@@ -2004,13 +2019,13 @@ Yes, of course.
 Projects for me.
 
 [02:48:53] Caller 23:  
-If you could indulge me, I'd like to share with you a letter that was written to Joseph McMoneagle and his subsequent response to my letter. And I'm certainly not here to question your veracity or the credibility of of your guest here, but I'd like to share. If you have a moment, I'd like to share a letter to him, which in which basically is only a synopsis of one of the remote viewing experiences I did have while I was.
+If you could indulge me, I'd like to share with you a letter that was written to Joseph McMoneagle and his subsequent response to my letter. And I'm certainly not here to question your veracity or the credibility of your guest here, but I'd like to share. If you have a moment, I'd like to share a letter to him, which in which basically is only a synopsis of one of the remote viewing experiences I did have while I was.
 
 [02:49:17] Art Bell:  
-Okay, but rather than reading two two letters, sir, just give us the gist of it.
+Okay, but rather than reading two letters, sir, just give us the gist of it.
 
 [02:49:21] Caller 23:  
-May May I just? It's a lot easier. It's very short. It'll take up the same time as any guest.
+May I just? It's a lot easier. It's very short. It'll take up the same time as any guest.
 
 [02:49:26] Art Bell:  
 All right, go go.
@@ -2028,7 +2043,7 @@ Okay. Basically, I received a letter from Joseph McMoneagle, and he said the fol
 All right, okay, right there.
 
 [02:51:26] Edward A. Dames:  
-Got it. Go into my classroom, my online classroom, and look at the new students' work, and then you'll question both Joe and yourself. Take a look at the trained. These are new students who have walked in the door a while ago, a few weeks ago, who are now outperforming Joe McMoneagle, and then and then then the letter.
+Got it. Go into my classroom, my online classroom, and look at the new students' work, and then you'll question both Joe and yourself. Take a look at the trained. These are new students who have walked in the door a while ago, a few weeks ago, who are now outperforming Joe McMoneagle, and then the letter.
 
 [02:51:46] Art Bell:  
 Why do you think that Joe has that?
@@ -2043,7 +2058,7 @@ Huh?
 And I fired Joe from projects that I worked because he insisted on things that were not in the satellite photography that he said they were there. I said, Joe, if they're there, they're invisible.
 
 [02:52:18] Art Bell:  
-So that's a pretty sharp disagreement that that I was not aware of.
+So that's a pretty sharp disagreement that I was not aware of.
 
 [02:52:24] Edward A. Dames:  
 And I'd like to point out his first book, Mind Trek, in the interview in the back of the first edition, he was specifically asked, were you a remote viewer for the U.S. Army? He said, "No, it's in the book." And he also said the U.S. Army did not have a program. On the second edition, when he saw that I did not go to prison, he changed. All of a sudden, he became a remote viewer, and the army did have a program. That is speaking with a forked tongue.
@@ -2058,10 +2073,10 @@ Yeah, the quick question. A few years ago, me and some friends were playing with
 Well, already you've given us too much. Let's take up Ouija boards for a second, Ed. Most people view them as a portal to open, you know, doors that you might not want open. Do you view them that way? Is there something special about a Ouija board?
 
 [02:53:30] Edward A. Dames:  
-Oh yes, oh yes, they're very special. They replicate a pattern, and they and they and they imply an intent. And mind is very powerful. And that particular pattern is something that is very interesting. Allegorically speaking, it's like shining a bright searchlight up into a very very dark world where entities reside, and those entities you do not want coming down into your house.
+Oh yes, oh yes, they're very special. They replicate a pattern, and they imply an intent. And mind is very powerful. And that particular pattern is something that is very interesting. Allegorically speaking, it's like shining a bright searchlight up into a very very dark world where entities reside, and those entities you do not want coming down into your house.
 
 [02:53:52] Art Bell:  
-All right, good enough. Totally negative. Listen, we're out of time. Show's over. I do want to give out your 800 number again for materials that you can buy at LearnRV. It's `LearnRV.com` or toll free number 866-607-8439. Correct?
+All right, good enough. Totally negative. Listen, we're out of time. Show's over. I do want to give out your 800 number again for materials that you can buy at LearnRV. It's `learnrv.com` or toll free number 866-607-8439. Correct?
 
 [02:54:09] Edward A. Dames:  
 Correct.
