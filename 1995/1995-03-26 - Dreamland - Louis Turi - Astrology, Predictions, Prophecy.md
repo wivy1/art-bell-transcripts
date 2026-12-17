@@ -100,7 +100,7 @@ That happened, the Kobe, Japan earthquake.
 [00:07:16] Art Bell:  
 The big earthquake. Yes. All right. If you would please hold on, Dr. Turi, we'll be right back to you. So get a pencil, get some paper, and we'll check out the dates and hold Dr. Turi to it. You're listening to Dreamland from the CBC Radio Network.
 
-[00:07:40] Ross Mitchell:  
+[00:07:40] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-71295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:08:23] Art Bell:  
@@ -425,7 +425,7 @@ In the United States. When you think of your country here being built by Puritan
 [00:29:01] Art Bell:  
 Well, many people do here as well. Gee, too bad, too bad you didn't do a chart on Orange County. Doctor, stand by. We're breaking here at the bottom of the hour. We'll be right back to you and shortly to phone calls. This is CBC.
 
-[00:29:36] Ross Mitchell:  
+[00:29:36] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Dreamland with Art Bell. To participate in the program, call toll free 1-800-618-8255. 1-800-618-8255. First time callers, area code 702-727-1222, or the wildcard line at 702-727-1295. This is the CBC Radio Network.
 
 [00:30:00] Art Bell:  
@@ -802,7 +802,7 @@ Yes, Doctor. All right, hold on. I do, yes. Hold on. We're at the top of the hou
 [00:48:58] Unknown Speaker 3:  
 Now, as a public service, Talk 102 presents this radio quiz. Many stations.
 
-[00:49:10] Ross Mitchell:  
+[00:49:10] Ross Mitchell (recording):  
 From the Kingdom of Nye, we continue with your calls on Dreamland with Art Bell. Call Art now, toll free at 1-800-618-8255, 1-800-618-TALK. First time callers, area code 702-727-1222, 702-727-1222, or the wildcard line at area code 702-727-1295, 727-1295 in the 702 area code. Now again, here's Art Bell.
 
 [00:49:52] Art Bell:  
