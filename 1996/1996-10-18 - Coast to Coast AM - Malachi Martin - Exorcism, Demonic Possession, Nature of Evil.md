@@ -1920,35 +1920,26 @@ So then, even in the case of a child like this lady's child, you would recommend
 [03:16:43] Malachi Martin:  
 Yes, somebody in authority to do something about it. But it's very hard to judge a case like this at this distance. But from what she says, it looks like that.
 
-[03:16:53] Caller 7 (Rita):  
-All
-
-[03:16:53] Malachi Martin:  
-Right, ma'am. It
+[03:16:53] Art Bell:  
+All right, ma'am.
 
 [03:16:53] Caller 7 (Rita):  
-Looks like she could be possessed. It could be
+It looks like she could be possessed?
 
 [03:16:57] Malachi Martin:  
-That she could be infested. Yeah.
+It could be that she could be infested. Yeah.
 
 [03:16:59] Caller 7 (Rita):  
-Yeah, because you know, I've talked to a priest. I'm Catholic,
-
-[03:17:02] Malachi Martin:  
-And
-
-[03:17:02] Caller 7 (Rita):  
-I've talked to a priest, and they think I'm crazy. What I see is I can't get her to open up or to be this way in front of anybody. But it's like the sheep that is the the wolf that's under the sheepskin.
+Yeah, because you know, I've talked to a priest. I'm Catholic, and I've talked to a priest, and they think I'm crazy. What I see is I can't get her to open up or to be this way in front of anybody. But it's like the sheep that is the the wolf that's under the sheepskin.
 
 [03:17:18] Malachi Martin:  
 Yeah, I know. And you're being very much more accurate than you know in describing it. You must find a good priest.
 
 [03:17:25] Caller 7 (Rita):  
-And and I've talked to priests that say that they wouldn't touch it with a ten foot pole. Of
+And and I've talked to priests that say that they wouldn't touch it with a ten foot pole.
 
 [03:17:30] Malachi Martin:  
-Course not. They're afraid of their pants.
+Of course not. They're afraid of their pants.
 
 [03:17:32] Caller 7 (Rita):  
 And
