@@ -80,7 +80,7 @@ That's kind of like time travel. Really?
 Wow!
 
 [00:06:48] Art Bell:  
-Makes me sick to listen myself back then.
+Makes me sick to listen to myself back then.
 
 [00:06:51] Caller 1 (Connor):  
 Okay. Well, I was just trying to pose a question. And can I say something to some people here in Strongsville?
@@ -95,7 +95,7 @@ Yeah, it's my where I live.
 Well, if if it's a general sort of thing.
 
 [00:07:03] Caller 1 (Connor):  
-Yeah, I just want to say, vote Connor for senior class president. Since I'm running, and so I just want to say that anyone who's listening.
+Yeah, I just want to say, vote Connor for senior class president. Since I'm running, and so I just want to say that to anyone who's listening.
 
 [00:07:10] Art Bell:  
 You called me up to give a plug. You're running for class president.
@@ -143,7 +143,7 @@ My platform? No. I'm trying to give back to the senior class of Strongsville.
 Less less homework.
 
 [00:08:02] Caller 1 (Connor):  
-You know, give back to students. You know, there's some things that maybe they're not happy with at the school.
+You know, give back to the students. You know, there's some things that maybe they're not happy with at the school.
 
 [00:08:08] Art Bell:  
 It was called Election, by the way. The movie was simply called Election, so you're going to want to see that as soon as you can.
@@ -167,7 +167,7 @@ Some power. I mean, that's another thing I want to work on. I want to make the s
 So,
 
 [00:08:37] Caller 1 (Connor):  
-Because it's rough tumble to deal with, but I'm running and staying strong in the election, so. It should be a pretty good race.
+Because it's a rough tumble to deal with, but I'm running and staying strong in the election, so. It should be a pretty good race.
 
 [00:08:49] Art Bell:  
 What makes you want to get involved in politics? That really is what it is. It's politics, you know.
@@ -733,7 +733,7 @@ And it didn't match.
 Oh, brother! So in other words, you're saying you were tossed here by mistake?
 
 [00:29:56] Caller 5:  
-Well, we found out that there are so many multiple dimensions. It's almost impossible to get back to your own. You can get back to a similar one.
+Well, we found out that there are so many multiple dimensions that it's almost impossible to get back to your own. You can get back to a similar one.
 
 [00:30:08] Art Bell:  
 But getting back to precisely where you were is almost not possible. So it's like you're stuck here then.
