@@ -1841,13 +1841,7 @@ Forty-one.
 Forty-one. So you're becoming progressively conservative.
 
 [02:15:22] Kevin Mitnick:  
-Yeah, I mean, when you get all, you know, I grew out of
-
-[02:15:24] Art Bell:  
-It. You know, when you
-
-[02:15:24] Kevin Mitnick:  
-Get older, you you have
+Yeah, I mean, when you get old, you know, I grew out of it. You know, when you get older, you you have
 
 [02:15:26] Art Bell:  
 Other higher priorities.
@@ -1856,19 +1850,16 @@ Other higher priorities.
 That's right in life, and you know, playing you know playing games is not one of them these days.
 
 [02:15:34] Art Bell:  
-All righty, then. Here comes the general public, first time caller line. You're on the air with Kevin Mitnick. Good morning,
+All righty, then. Here comes the general public, first time caller line. You're on the air with Kevin Mitnick.
 
 [02:15:41] Caller 7 (TJ):  
-Mr. Mitnick. It's a honor to speak with both of you.
-
-[02:15:44] Caller 7 (TJ):  
-This is TJ in City.
+Good morning, Art, Mr. Mitnick. It's a honor to speak with both of you. This is TJ in Kansas City.
 
 [02:15:45] Art Bell:  
 Hey,
 
 [02:15:45] Kevin Mitnick:  
-Hi TJ.
+Hi, TJ.
 
 [02:15:47] Caller 7 (TJ):  
 I had a question about Internet Explorer. I've been using I've been using Firefox for about six months now, and it's such a it's such a great browser. It just blows Explorer out of the water. I have two part question. My first part was: Is it possible that Microsoft might have made Explorer vulnerable deliberately? And secondly, well,
