@@ -739,7 +739,7 @@ We shall.
 [00:35:27] Art Bell:  
 All right. Thank you so much. That's the first one I've heard of an artist painting a ghost. I mean, you have to be real careful with every brush you take. You'd have to be very careful, wouldn't you? We'll be right back.
 
-[00:37:15] Ross Mitchell:  
+[00:37:15] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:37:50] Art Bell:  
