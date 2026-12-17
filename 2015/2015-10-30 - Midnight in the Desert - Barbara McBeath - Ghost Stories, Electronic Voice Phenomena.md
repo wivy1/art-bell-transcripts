@@ -2429,4 +2429,4 @@ Yeah, absolutely great stories. So I want to thank you and all of the GIS, but e
 Thank you very much, Art. Always a pleasure.
 
 [02:26:42] Art Bell:  
-Good night. That's Barbara. She's really something. Really, really something. Thank you all. I wish we, you know, the lines are stacked. I wish we could get you all in, but this is now only a three-hour show. So we have to stop when we have to stop. I hope all the little ones enjoy their candy gathering for tomorrow, and be safe, please, from the high desert to all twenty-five time zones out there. Dead Air says goodnight.
+Good night. That's Barbara. She's really something. Really, really something. Thank you all. I wish we, you know, the lines are stacked. I wish we could get you all in, but this is now only a three-hour show. So we have to stop when we have to stop. I hope all the little ones enjoy their candy gathering for tomorrow, and be safe, please. From the high desert to all twenty-five time zones out there, Dead Air says goodnight.
