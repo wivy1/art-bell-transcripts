@@ -86,7 +86,7 @@ I have seen them in the past.
 Yeah, but
 
 [00:28:14] Caller 1:  
-This before your recent reharmonization. Yeah,
+This before your recent reincarnation. Yeah,
 
 [00:28:18] Art Bell:  
 But this is new stuff, dear.
@@ -638,7 +638,7 @@ Well,
 As a lot here.
 
 [00:51:38] Jose Escamilla:  
-Well, you know, I must apologize, Art. If we got to put, you know, the video production stuff and all the stuff that I've done as a producer-that's my stuff. The second part of the army and the marriage and all that-that's my partner, Jim Peters.
+Well, you know, I must apologize, Art. I forgot to put, you know, the video production stuff and all the stuff that I've done as a producer-that's my stuff. The second part of the army and the marriage and all that-that's my partner, Jim Peters.
 
 [00:51:51] Art Bell:  
 Oh,
@@ -710,7 +710,7 @@ At that time, it was an RCA CCD camera, VHS, and it shot.
 I had one of those. Okay, I had one of those. Yeah, I know what you were using. All right.
 
 [00:54:48] Jose Escamilla:  
-Yeah, and it shot at a high shutter setting, which is unique in filming these things. At that time, it shot at one two-thousandth shutter setting, which allowed us to, you know, see whether we were filming insects, birds, or rods. And man, it just freaked me out. And it became a phenomenon that, you know, really struck me as being different. I mean, as an editor, I've seen all sorts of insects on film and video, but yeah.
+Yeah, and it shot at a high shutter setting, which is unique in filming these things. At that time, it shot at 1/2,000 shutter setting, which allowed us to, you know, see whether we were filming insects, birds, or rods. And man, it just freaked me out. And it became a phenomenon that, you know, really struck me as being different. I mean, as an editor, I've seen all sorts of insects on film and video, but yeah.
 
 [00:55:13] Art Bell:  
 So you saw this in the yeah. You saw it in the viewfinder. Now, if you'd seen it in the finished video and had not noticed it in the viewfinder, you probably would have dismissed it, huh?
@@ -962,7 +962,7 @@ Yeah. And part of the tail section is in sunlight.
 Oh my goodness! Oh my goodness!
 
 [01:09:47] Jose Escamilla:  
-Bruce McKeever looked at that footage and he felt that the rod was probably about what did he say? About four, five feet long. Yeah, it's about four or five feet long.
+Bruce Maccabee looked at that footage and he felt that the rod was probably about what did he say? About four, five feet long. Yeah, it's about four or five feet long.
 
 [01:09:56] Art Bell:  
 Now this is something new. The last time you and I talked, you had no idea rods were that big.
@@ -1253,7 +1253,7 @@ All right, hold on, Jose. We'll be back after the top of the hour. For the rest 
 Take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295, to talk with Art on the toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:25:52] Art Bell:  
-It is, and we have visual evidence on my website, in the form of still photographs, some by the Learning Channel, others most impacted by Jose Escamilla, of another life form that's all around us, coexisting on the planet, using the same air, the same water that we use. It's a life form, and you can see it. And we're about to go to a video of a rod circling a man. That's just astounding. It's absolute. It's down toward the bottom of the list of videos, and it's absolutely astounding. So one more time, the instructions: if you can get to a computer, go to my website, `www.artbell`, A-R-T-B-E-L-L dot com. Click on tonight's guest info, the name Jose Escamilla, and then of course the stills and the video of this life form that we're talking about and seeing tonight. We're going to go down to the one that says "Rod Circling Man." That's going to come next. Stay right there. All right, this may be one of the most convincing pieces, although we've seen several already. On the list of videos available that you can look at right now, you'll find down toward the bottom an MPEG video. It says Rod Circling Man. I suggest you take a look at that one right now. It's just a mind blower, Jose.
+It is, and we have visual evidence on my website, in the form of still photographs, some by the Learning Channel, others, most in fact by Jose Escamilla, of another life form that's all around us, coexisting on the planet, using the same air, the same water that we use. It's a life form, and you can see it. And we're about to go to a video of a rod circling a man. That's just astounding. It's absolute. It's down toward the bottom of the list of videos, and it's absolutely astounding. So one more time, the instructions: if you can get to a computer, go to my website, `www.artbell`, A-R-T-B-E-L-L dot com. Click on tonight's guest info, the name Jose Escamilla, and then of course the stills and the video of this life form that we're talking about and seeing tonight. We're going to go down to the one that says "Rod Circling Man." That's going to come next. Stay right there. All right, this may be one of the most convincing pieces, although we've seen several already. On the list of videos available that you can look at right now, you'll find down toward the bottom an MPEG video. It says Rod Circling Man. I suggest you take a look at that one right now. It's just a mind blower, Jose.
 
 [01:27:21] Jose Escamilla:  
 That's amazing.
@@ -1724,7 +1724,7 @@ And now it is rightfully in the place where I think in the cryptozoology area of
 Well, what do they say?
 
 [01:53:13] James A. Peters:  
-Well, they're recognizing it now as a life form, as an animal, you know, and you're getting more people who are at it. But just like you know, the people with Bigfoot sightings and other things like that, when you approach the scientists, I find it very similar. They'll sit there and they'll go, "Okay, well, you got something there," but they just don't want to get involved with it, you know. And we've got some people now. That's not to say that everybody's like that. I mean, obviously, we have Dr. Kasher who's been working with us. Oh, Bruce McPhee's, you know, helped us out with especially the shot where the rod goes into the shadow.
+Well, they're recognizing it now as a life form, as an animal, you know, and you're getting more people who are at it. But just like you know, the people with Bigfoot sightings and other things like that, when you approach the scientists, I find it very similar. They'll sit there and they'll go, "Okay, well, you got something there," but they just don't want to get involved with it, you know. And we've got some people now. That's not to say that everybody's like that. I mean, obviously, we have Dr. Kasher who's been working with us. Oh, Bruce Maccabee's, you know, helped us out with especially the shot where the rod goes into the shadow.
 
 [01:53:45] Art Bell:  
 Yes,
@@ -1949,10 +1949,10 @@ Yes, it is, and it's a type of rod that we call a spear-shaped rod. It's a spear
 Right?
 
 [02:11:15] Jose Escamilla:  
-Right. That was shot by Jeff Ferris, who is our third cohort that has been filming rods. And this was shot over Santa Fe, New Mexico, at one ten-thousandth shutter setting on his video camera, which is the best clarity. And that was a an event that happened over Santa Fe Plaza. It was amazing.
+Right. That was shot by Jeff Ferris, who is our third cohort that has been filming rods. And this was shot over Santa Fe, New Mexico, at 1/10,000 shutter setting on his video camera, which is the best clarity. And that was a an event that happened over Santa Fe Plaza. It was amazing.
 
 [02:11:34] Art Bell:  
-Anyway, there's no way to judge this. That looks like a big rod.
+Anyway, there's no way to judge the size. That looks like a big rod.
 
 [02:11:38] James A. Peters:  
 Yeah, that's one thing about this. Regretfully, it's hard to get a field of reference with it. This would be a good point to bring up what we call our the sky fishing protocol. Is that when somebody wants to go out there and sky fish, is to purposely put objects in your field of view that you wouldn't do for aesthetic reasons, so that when you come back and if you do catch a rod, you have a chance to use whether it be a telephone pole, a power line, a tree, any kind of object, the side of a building, whatever. So when you do finally get the rod, is that you can get an idea for you know narrow it down what the distance from the camera might actually be.
