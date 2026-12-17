@@ -59,7 +59,7 @@ All right. Well, then here they come. Yes, isn't that interesting? There have be
 [00:22:49] Art Bell:  
 That thing does rock, doesn't it? All right, listen. The phone numbers are a little bit different on the weekend, so please make note.
 
-[00:22:57] Ross Mitchell:  
+[00:22:57] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:38] Art Bell:  
@@ -458,10 +458,10 @@ That's fantastic, sir. And we'll continue the prayers and thank you for your tim
 [00:42:00] Art Bell:  
 Thank you very much for calling. He refers to Anne Strieber, who had a bleeding in the brain-a very serious condition, indeed. And they went in through a vein, and put a little device at the end of the area that was bleeding, and apparently got it to stop. And then the blood that was there, apparently, has been pretty well absorbed. There's no apparent paralysis; very little effect on memory and that sort of thing. So, I guess we can say your prayers worked. I mean, you can always imagine that it was not that; that it was just the random hand of God. But I choose to believe that indeed your prayers worked, and I will continue to pray as I hope you do for Anne Strieber. In the middle of the night, in the darkness, this is Coast to Coast AM. I'm Art Bell. Stay right where you are. By the way, would you like to live forever? That's what we're going to be talking about.
 
-[00:43:10] Ross Mitchell:  
+[00:43:10] Ross Mitchell (recording):  
 The After Dark newsletter. Subscribe now by calling toll free 1-888-727-5505.
 
-[00:44:43] Ross Mitchell:  
+[00:44:43] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:24] Art Bell:  
@@ -650,10 +650,10 @@ Stem cells today.
 [01:04:25] Art Bell:  
 All right, hold it right there, doctor. We're at the bottom of the hour. Doctor Terry Grossman is my guest. So, some organs, they can already grow. They just start the right stem cells growing in some version of a petri dish or deep black box, and pretty soon you've got an organ?
 
-[01:04:51] Ross Mitchell:  
+[01:04:51] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
-[01:06:43] Ross Mitchell:  
+[01:06:43] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:25] Art Bell:  
@@ -1010,10 +1010,10 @@ Yeah, you come away with a list of supplements that would be of value to you.
 [01:26:18] Art Bell:  
 All right, hold tight. We're at the top of the hour. From the high desert in the middle of the night, I'm Art Bell. This is Coast to Coast AM.
 
-[01:26:35] Ross Mitchell:  
+[01:26:35] Ross Mitchell (recording):  
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
-[01:28:29] Ross Mitchell:  
+[01:28:29] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:10] Art Bell:  
@@ -1273,7 +1273,7 @@ Well, caloric restriction is, in animal experiments, the only therapy that we ha
 [01:48:19] Art Bell:  
 Wow! All right, hold that thought. We'll come back to it. And to Dr. Terry Grossman, middle of the night, middle of the darkness. This is Coast to Coast AM. So you want to live forever? I'll take that as a yes. At about two in the morning.
 
-[01:50:01] Ross Mitchell:  
+[01:50:01] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:42] Art Bell:  
@@ -1492,7 +1492,7 @@ Yeah. What was hinted at in Being John Malkovich, for instance.
 [02:09:54] Art Bell:  
 That's right. Hold on, Doctor. We'll be right back to you, and we'll be taking calls, too. Doctor Terry Grossman is my guest. We'll tell you all about his books and how to get them as we come back in the night. I'm Art Bell, and this, of course, is Coast to Coast AM. Don't touch that dial.
 
-[02:11:42] Ross Mitchell:  
+[02:11:42] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033 . From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903 . From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:23] Art Bell:  
@@ -1756,7 +1756,7 @@ Absolutely.
 [02:31:41] Art Bell:  
 For a while, biggest business in the world, more billions than the car companies, and more billions than everything you can think of. Because what would somebody pay for a year, five years, ten years, 100 years? How much would you pay for 100 years? There's the answer you'd give right now, and then there's the honest answer when you get to be 99, right?
 
-[02:33:44] Ross Mitchell:  
+[02:33:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:25] Art Bell:  
