@@ -2559,7 +2559,7 @@ Right.
 So,
 
 [02:22:05] John A. Nolan:  
-Can they do it? Yeah, I think so. Is this part of a worldwide result of something that has gotten out of hand? Perhaps. Is it because somebody has mastered the technology? That is something well beyond my well beyond my pay grade. I have no idea. But imaginable.
+Can they do it? Yeah, I think so. Is this part of a worldwide result of something that has gotten out of hand? Perhaps. Is it because somebody has mastered the technology? That is something well beyond my pay grade. I have no idea. But imaginable.
 
 [02:22:26] John A. Nolan:  
 But imaginable. Yes,
@@ -2567,11 +2567,8 @@ But imaginable. Yes,
 [02:22:27] Art Bell:  
 Absolutely.
 
-[02:22:27] John A. Nolan:  
-All
-
-[02:22:29] Art Bell:  
-Right. east of the Rockies, you're on the air with John A. Nolan.
+[02:22:27] Art Bell:  
+All right. East of the Rockies, you're on the air with John A. Nolan.
 
 [02:22:32] Caller 15:  
 Hi. Ah, yeah, I'm calling from Indiana, and I just wondered whether John Nolan's heard of Richard Marcinko, and if he has.
@@ -2580,7 +2577,7 @@ Hi. Ah, yeah, I'm calling from Indiana, and I just wondered whether John Nolan's
 Yes, the answer is yes.
 
 [02:22:41] Caller 15:  
-Has Richard Marcinko used any of your data for for his counterterrorism missions?
+Has Richard Marcinko used any of your data for his counterterrorism missions?
 
 [02:22:48] John A. Nolan:  
 I don't think that Marcinko needs to take anything from me. He has a wellspring of certain experiences and a lot of imagination, and quite a few contacts throughout the community who will continue to feed him things. He doesn't need to rely on anything from me.
