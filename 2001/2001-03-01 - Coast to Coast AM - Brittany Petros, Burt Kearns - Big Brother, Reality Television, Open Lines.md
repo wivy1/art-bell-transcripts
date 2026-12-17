@@ -1191,13 +1191,13 @@ Oh boy, did it.
 Working on When Good Pets Go Bad 2, not even one. Producing the second episode was a real education for me as to where reality television was going. Tabloid television was gone by then. This was in 1999, and we had entered a new era of reality TV where reality was totally gone. Now these shows take videos that could be 20 years old. They add sound effects. They add a story. You may think that these tapes are new, but they've been around and circulating for years. And it's just you know reality used totally for entertainment.
 
 [01:20:07] Art Bell:  
-Well, you when you speak about reality TV, you keep referring to it almost as in the past tense. It's really still going on.
+Well, you- when you speak about reality TV, you keep referring to it almost as in the past tense. It's really still going on.
 
 [01:20:15] Burt Kearns:  
-Oh no! Reality TV has morphed into a quite a different beast than it was ten years ago. Reality TV, the premonitions and the forecasts that were contained in the movie Network back in the '70s, which seemed so far out and so much the product of the imagination of Paddy Chayefsky, have come true in so many different ways.
+Oh no! Reality TV has morphed into quite a different beast than it was ten years ago. Reality TV, the premonitions and the forecasts that were contained in the movie Network back in the '70s, which seemed so far out and so much the product of the imagination of Paddy Chayefsky, have come true in so many different ways.
 
 [01:20:40] Art Bell:  
-Where you think we're getting close to seeing the soothsayer on a network show somewhere? Network TV news show?
+You think we're getting close to seeing the soothsayer on a network show somewhere? Network TV news show?
 
 [01:20:46] Burt Kearns:  
 Oh, most definitely. I think we've had a few soothsayers in the last ten years.
@@ -1212,7 +1212,7 @@ It was funny for me in tabloid television. The natural transition led me to a sh
 Ah, Strange Universe. Yes, indeed.
 
 [01:21:02] Burt Kearns:  
-Which was another interesting show, and actually, as we I joined it in its second season and was its executive producer in its second and final season, we treated it the same way we treated A Current Affair back in the late 1980s. What we did at A Current Affair back then was thumb through newspapers in the days before the internet. We would have papers delivered to us, and we would read. I would read personally, you know, 200 small town newspapers a day, and that's where we would get our stories from. They weren't gotten from the National Enquirer or the Weekly World News.
+Which was another interesting show. And actually, as we- I joined it in its second season and was its executive producer in its second and final season. We treated it the same way we treated A Current Affair back in the late 1980s. What we did at A Current Affair back then was thumb through newspapers. In the days before the internet, we would have papers delivered to us, and we would read- I would read personally, you know, 200 small-town newspapers a day, and that's where we would get our stories from. They weren't gotten from the National Enquirer or the Weekly World News.
 
 [01:21:38] Art Bell:  
 I think you all listen to me too.
@@ -1230,7 +1230,7 @@ Mel's Hole.
 Actually, you all came in and did a profile of me that was very very well done. I still think it's one of the best profiles that was done, along with the one NBC did for the Today Show. But it was really really a nice profile, and I enjoyed your people. And yes, then when Mel's Hole came along, y'all actually went up to Washington and did an investigation.
 
 [01:22:12] Burt Kearns:  
-Yeah, wanted to find that hole.
+Yeah, I wanted to find that hole.
 
 [01:22:14] Art Bell:  
 I guess you found some military boot prints and some other things that you reported on. Actually, never quite located the hole itself, but some pretty suspicious activity up there.
@@ -1242,10 +1242,10 @@ Most definitely yes, and we would find that you know by following these stories 
 You've worked on so many shows. What would be your favorite?
 
 [01:22:58] Burt Kearns:  
-Well, I always consider A Current Affair to be the glory days, the early days of A Current Affair, where we're one day you know we're covering a story in Kansas, then we're back at the bar across the street from the office, watching the television set there, and noticing that there are people standing atop the Berlin Wall, and realizing that communism is ending, getting on a telephone, calling Rupert Murdoch, and saying, "Can we borrow your plane to go over to Germany?" And being the only independent syndicated television show at the Brandenburg Gate as communism is falling.
+Well, I always consider A Current Affair to be the glory days, the early days of A Current Affair, where we're one day you know we're covering a story in Kansas, then we're back at the bar across the street from the office, watching the television set there and noticing that there are people standing atop the Berlin Wall, and realizing that communism is ending, getting on a telephone, calling Rupert Murdoch, and saying, "Can we borrow your plane to go over to Germany?" And being the only independent syndicated television show at the Brandenburg Gate as communism is falling.
 
 [01:23:32] Art Bell:  
-Yeah, what does that say about? That's an incredible story. We'll pick it up right there. We're at the top of the hour. Stand by. Burt Kearns is my guest. We're talking about reality TV. I'm Art Bell, and this is Coast to Coast AM from the High Desert.
+Yeah, what does that say about- That's an incredible story. We'll pick it up right there. We're at the top of the hour. Stand by. Burt Kearns is my guest. We're talking about reality TV. I'm Art Bell, and this is Coast to Coast AM from the High Desert.
 
 [01:24:52] Ross Mitchell:  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
