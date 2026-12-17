@@ -5,7 +5,7 @@
 **Topics:** Anne Strieber Near-Death Experience, Nuclear Reactors  
 
 [00:00:30] Art Bell:  
-From the high desert and the great American Southwest, I bid you all good evening, good afternoon, good morning. I don't know whatever time it is and whatever time zone you reside in. Every single one of them covered in one way or the other by this incredible program called Coast to Coast AM. This is the weekend edition, and I'm Art Bell. Howdy. We've got so much going on tonight that's going to interest you. As you know, we almost lost Anne Strieber. She had one heck of a near death experience, and it involves her cat. And so it's a really interesting one-the only one like this that I have ever heard ever. And so we'll get to Anne. Anne's going to actually be on the air with us here in a moment.
+From the high desert and the great American Southwest, I bid you all good evening, good afternoon, good morning. I don't know whatever time it is and whatever time zone you reside in. Every single one of them covered in one way or the other by this incredible program called Coast to Coast AM. This is the weekend edition, and I'm Art Bell. Howdy. We've got so much going on tonight that's going to interest you. As you know, we almost lost Anne Strieber. She had one heck of a near-death experience, and it involves her cat. And so it's a really interesting one-the only one like this that I have ever heard ever. And so we'll get to Anne. Anne's going to actually be on the air with us here in a moment.
 
 A few station keeping items. One, the predictions this year for the year 2005 are going to begin tomorrow night. That's right. Tomorrow night, I have exactly. I'm going to be off Christmas weekend. I'm going to have that weekend off and enjoy Christmas with Ramona and family. And so the predictions, therefore, are going to be tomorrow night, and then on December 31st, I will indeed be here to escort you all into the new year. I think that's a Friday night, Saturday morning, if I'm not mistaken. I think it is. And so, as we have done traditionally, we'll do two days of predictions. Those days will be tomorrow night, Sunday, and then December 31st, we'll finish them off. Now, I'd like to take a moment to do what I think is worth doing, and that is tomorrow night when I begin the predictions. And I'll of course pull the predictions made last year for 2004 from the Bell family vault. In fact, actually, I have them right here. One of them on the first page is astounding. I mean, it's right on the mark, just absolutely astounding. You'll have to wait till tomorrow night to find out about that one. We'll read those and take them. Now, I want you to do your very darn level best, please, to not just call me for the sake of getting on the air and hearing your voice on the air. I really want those of you who have a given gift for making predictions to use the time between now and tomorrow night to concentrate on what you really feel will occur in the year 2005, and so give it a little thought. Don't just sort of make a snap and dial judgment. Really give it a little thought. Those of you who have talent for such, and let's bring our average up. So that'll begin tomorrow night. That's item one.
 
@@ -17,10 +17,10 @@ And then the only item, the news item worth mentioning, is this incredible story
 
 By the way, in the hour coming up, top the next hour, we're going to have Dr. Charles Till here, who designed the first Canadian reactor, nuclear reactor. I said. The first Canadian nuclear reactor then came down here and helped us set up. And he's got a lot of thoughts on what ought to be done about energy in America, nuclear power, and all the rest of it. That's going to be really good.
 
-But right now, you know, it doesn't seem like very long ago, or does it? That I called Whitley Strieber, who was about to come on the air with me on this program, and I called him about I don't know ten minutes before the show, and he said, "Oh my God, Art!" And then I heard this rustling on the line, and it hung up. And I called back immediately, and Whitley just said, "Anne's collapsed. I've got to go," and hung up. And what a story from there, ladies and gentlemen, one of my best friends and my co-author here is Whitley Strieber. Whitley.
+But right now, you know, it doesn't seem like very long ago, or does it? That I called Whitley Strieber, who was about to come on the air with me on this program, and I called him about, I don't know, 10 minutes before the show, and he said, "Oh my God, Art!" And then I heard this rustling on the line, and it hung up. And I called back immediately, and Whitley just said, "Anne's collapsed. I've got to go," and hung up. And what a story from there. Ladies and gentlemen, one of my best friends and my co-author, here is Whitley Strieber. Whitley?
 
 [00:08:22] Whitley Strieber:  
-Hi, Art. And it was a remarkable moment, and that you would call just at the second, literally, that it was happening, that we had just in that moment walked into the apartment, and suddenly Anne walking in front of me said, Whitley, I need your help, and her knees were buckling, and I took her down to the floor. You called. I said what I just said. You called back. I explained she'd collapsed, and the next moment I realized that astonishingly enough, she was having- First, I thought perhaps a hypog- She was in hypoglycemic shock because we hadn't eaten all day. But then I could see she was having a seizure, and it was obvious that it was a brain bleed. And I knew what I was up against. That I had perhaps half an hour to get her to the hospital, and that at this moment my wife's life was in jeopardy. It was a fifty-fifty chance of surviving that half hour. That those were the statistics. I knew all of this because it happened to my sister about thirty years ago.
+Hi, Art. And it was a remarkable moment, and that you would call just at the second, literally, that it was happening, that we had just in that moment walked into the apartment, and suddenly Anne walking in front of me said, Whitley, I need your help, and her knees were buckling, and I took her down to the floor. You called. I said what I just said. You called back. I explained she'd collapsed, and the next moment I realized that astonishingly enough, she was having- First, I thought perhaps a hypog- She was in hypoglycemic shock because we hadn't eaten all day. But then I could see she was having a seizure, and it was obvious that it was a brain bleed. And I knew what I was up against. That I had perhaps half an hour to get her to the hospital, and that at this moment my wife's life was in jeopardy. It was a fifty-fifty chance of surviving that half hour. That those were the statistics. I knew all of this because it happened to my sister about 30 years ago.
 
 [00:09:33] Art Bell:  
 So that's so frightening. God, I can't even imagine.
@@ -29,7 +29,7 @@ So that's so frightening. God, I can't even imagine.
 And you know, the astonishing and deeply sobering thing is, it came out of nowhere. She was perfectly fine five seconds before it happened.
 
 [00:09:51] Art Bell:  
-And that is the nature of something happening in your brain. Yeah, Whitley. The long story told short: what happened, and of course there were different reports at the beginning, as there always are in an incident like this, until the final word came in. But what had actually happened?
+And that is the nature of something happening in your brain. Yeah, Whitley. The long story told short: what happened to Anne, and of course there were different reports at the beginning, as there always are in an incident like this, until the final word came in. But what had actually happened?
 
 [00:10:08] Whitley Strieber:  
 Well, she had an undiagnosed aneurysm in her brain, which is a swelling in one of the blood vessels. It had probably been there all of her life.
@@ -44,7 +44,7 @@ Like a time bomb, and it just-
 It's like a balloon. And in other words, the vein becomes like a balloon, and then like a balloon overblown, it finally bursts.
 
 [00:10:28] Whitley Strieber:  
-Right, and it was simply an accident waiting to happen. And the irony of it was that it had happened to my sister. So I was very aware of this danger in people, but it never crossed either of our minds that Annie might be in jeopardy with this. Never. And she had no symptoms. Sometimes people do have symptoms of this; they have headaches or
+Right, and it was simply an accident waiting to happen. And the irony of it was that it had happened to my sister. So I was very aware of this danger in people, but it never crossed either of our minds that Annie might be in jeopardy with this. Never. And she had no symptoms. Sometimes people do have symptoms of this; they have headaches or-
 
 [00:10:53] Art Bell:  
 Something.
@@ -53,7 +53,7 @@ Something.
 Double vision, or other symptoms that suggest this. But we didn't. She didn't have any symptoms.
 
 [00:11:00] Art Bell:  
-Well, again, long story short, you got her to the hospital. We began to get reports, and of course, we had people do a mass prayer. And also, I guess there was some actual medical assistance as a result of your being on program, right?
+Well, again, long story short, you got her to the hospital. We began to get reports, and of course, we had people do a mass prayer. And also, I guess there was some actual medical assistance as a result of your being on the program, right?
 
 [00:11:17] Whitley Strieber:  
 Well, that's right, Art, and that's one of the reasons we're here tonight. Is both of us want to thank you and the listeners because, first of all, there were two nurses. We made a desperate appeal on that night. I did for help because here we were in the middle of Los Angeles, a city we don't really know very well, at a strange hospital with no knowledge of how it worked, and I knew only that my wife was in tremendous jeopardy. And I got on the air, and God love 'em, two crucially important nurses heard this, threw their clothes on, and came over to the hospital and acted as ombudsman for us all through that night and helped us in every way. And a wonderful doctor. The hospital was the Kaiser Permanente on Sunset, and I have to tell you that they performed superbly well in stabilizing Anne and getting her out of immediate danger. Throughout the whole thing, the medical care we've received in Los Angeles has been fantastic.
@@ -68,7 +68,7 @@ Yes.
 You know, I mean, once the blood vessels burst, then you're going to bleed and bleed and bleed unless they do something. So they put something in there, right?
 
 [00:12:48] Whitley Strieber:  
-Well, what happened was first at Kaiser Permanente, they increased the pressure of her spinal fluid in her the fluid in her around her brain, so that the bleeding would stop, leaving the aneurysm kind of hanging there. And if it could have burst and it could have gotten worse, and we spent about eighteen hours struggling to find a doctor who could put something called a coil in it because it was a very, very difficult one to reach. Finally, it turned out that the doctor who developed the process was at UCLA Medical Center, and so down there she went to ambulance, and the next night, Sunday night, she was coiled, and they put this thing in her leg, and went all the way up through her body's circulatory system into this tiny little blood vein in her brain, put this coil in. And the doctor, before he started, he said it's going to be very challenging and expect to be waiting about three hours. Forty minutes later, he called and said it's done, and it's stable, and you have nothing further to worry about. And I said, Doctor, are you running out of challenges? I hope not.
+Well, what happened was first at Kaiser Permanente, they increased the pressure of her spinal fluid in her the fluid in her around her brain, so that the bleeding would stop, leaving the aneurysm kind of hanging there. And if it could have burst and it could have gotten worse, and we spent about 18 hours struggling to find a doctor who could put something called a coil in it because it was a very, very difficult one to reach. Finally, it turned out that the doctor who developed the process was at UCLA Medical Center, and so down there she went to ambulance, and the next night, Sunday night, she was coiled, and they put this thing in her leg, and went all the way up through her body's circulatory system into this tiny little blood vein in her brain, put this coil in. And the doctor, before he started, he said, "It's going to be very challenging and expect to be waiting about three hours." 40 minutes later, he called and said, "It's done, and it's stable, and you have nothing further to worry about." And I said, "Doctor, are you running out of challenges? I hope not."
 
 [00:14:03] Art Bell:  
 Hey, I'm curious about something, Whitley. I remember that I was hypertensive about the whole thing, and I got an email from somebody, and for some reason, the email struck me as really important. I won't give the, but there was a doctor's name in the email, and they wanted this passed on to you, so I called you, and passed it on to you. Where did that fit into all this?
@@ -116,7 +116,7 @@ Absolutely astonishing.
 It is astonishing, and of course, then what happened to her that we only learned about fairly, or I only learned about fairly recently, is also absolutely astonishing. So, why don't you go ahead and put Anne on with us, and we'll start this story.
 
 [00:16:43] Whitley Strieber:  
-I just want to say one thing about her more. She's also a novelist. Her first novel, The Invisible Woman, is just out, An Invisible Woman is just out. And I'll let her talk about that and everything else. Here she is.
+I just want to say one thing about her more. She's also a novelist. Her first novel, The Invisible Woman, is just out- An Invisible Woman is just out. And I'll let her talk about that and everything else. Here she is.
 
 [00:16:55] Art Bell:  
 All right.
@@ -176,13 +176,13 @@ Yeah.
 Is proven statistically. That's all there is to it. Sure.
 
 [00:18:16] Anne Strieber:  
-Yeah, and I so I wanted to thank people who prayed for me because I mean I know there's a real power to it, and I appreciate those prayers so much. I appreciate what you did so much.
+Yeah, and I- so I wanted to thank people who prayed for me because I mean I know there's a real power to it, and I appreciate those prayers so much. I appreciate what you did so much.
 
 [00:18:29] Art Bell:  
-You're very welcome. I as I told Whit, I was kind of hypertensive over the whole thing. Ramona and I both were, and you know if you look at as we have so closely because I guess we're so close to it. I mean there were a remarkable number of almost miracles and coincidences that occurred in connection with this whole thing and the fact.
+You're very welcome. I- as I told Whit, I was kind of hypertensive over the whole thing. Ramona and I both were, and you know if you look at as we have so closely because I guess we're so close to it. I mean there were a remarkable number of almost miracles and coincidences that occurred in connection with this whole thing and the fact-
 
 [00:18:54] Anne Strieber:  
-The whole series of miracles, right? The whole series, starting off with the fact that my husband was so brave; he saved my life. I mean, that's just flat out the way it is. He just- he saved my life.
+There's a whole series of miracles, Art, a whole series, starting off with the fact that my husband was so brave; he saved my life. I mean, that's just flat out the way it is. He just- he saved my life.
 
 [00:19:05] Art Bell:  
 You know, he was not only brave, but he was directed, Anne. In other words, like a laser beam, he was on exactly what had to be done.
@@ -191,16 +191,16 @@ You know, he was not only brave, but he was directed, Anne. In other words, like
 Yes, he was, and it was just miraculous. I don't know. I mean, I don't know where he got the insight and strength, and I just but thank goodness he did. But now I wonder if you are interested in hearing about my trip to the land of the dead.
 
 [00:19:31] Art Bell:  
-Oh, absolutely! I am interested. That's sort of half the reason you're here. If not the biggest reason you're here tonight is you did apparently experience. I don't know. Was it a would you call it a near death experience or?
+Oh, absolutely! I am interested. That's sort of half the reason you're here. If not the biggest reason you're here tonight is you did apparently experience. I don't know. Was it a- would you call it a near-death experience or?
 
 [00:19:50] Anne Strieber:  
-Well, it wasn't your traditional near death experience with the white light and things like that. You know, I have I had been reading a book recently that was it was basically a book of interviews with different shamans, and it was saying that one thing every single shaman who has ever lived has in common is the choice they make a conscious choice to enter the land of the dead, or to have a near-death experience, and so not that I'm a shaman-I'm not. I don't have the wisdom for it, but it's just interesting to me that this happened to me too. I-it was funny. I when I, you know, we had this crazy cat, Coe, the Siamese cat, and Coe was a cat with no instincts.
+Well, it wasn't your traditional near-death experience with the white light and things like that. You know, I have- I had been reading a book recently that was- it was basically a book of interviews with different shamans, and it was saying that one thing every single shaman who has ever lived has in common is the choice they make a conscious choice to enter the land of the dead, or to have a near-death experience, and so not that I'm a shaman-I'm not. I don't have the wisdom for it, but it's just interesting to me that this happened to me too. I-it was funny. I when I, you know, we had this crazy cat, Coe, the Siamese cat, and Coe was a cat with no instincts.
 
 [00:20:39] Art Bell:  
 All right, this is a very important story, and we're at the bottom of the hour, so we'll just leave everybody hanging. That's what we do in talk radio, is we let people hang when the really important part's coming. So hang away. Clock says we have to do that. Anne Strieber is my guest right now. She is a miracle. You're listening to a miracle. The fact that she is here is absolutely a miracle, and the nature of the near-death experience she had. Well, you heard her mention her cat, Coe, and we have discussed cats and dogs and animals and souls and near-death a lot. Well, we're going to wrap it all into one here in a moment.
 
 [00:23:25] Ross Mitchell:  
-To talk with Art Bell. Call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:24:06] Art Bell:  
 The existence of God, life, death, our souls-whether there is a physical attachment of something that detaches when we die, and whether, in fact, there's an afterlife-all of this, these are the greatest, greatest mysteries of our life. If you want a little hint about what might be, it's coming up in just a moment with Anne Strieber. Anne Strieber is back, and I don't even begin to know how to ask Anne about her experience. So I really don't, Anne. I mean, there's no way to just jump into this. What happened?
@@ -215,7 +215,7 @@ Like, well, I have no idea what that was. I'm-
 Yeah, yeah, and I thought that cat lied to me. That cat lied.
 
 [00:25:44] Art Bell:  
-Yeah, well, that's what it was. It was a concocted, well thought out, presented lie.
+Yeah, well, that's what it was. It was a concocted, well-thought-out, presented lie.
 
 [00:25:51] Anne Strieber:  
 And another time he got out in the middle of the winter, escaped, you know, from our country house, and he was out all night. We worried to death, and our son was away at school, and we thought, oh God, he's going to come home, and there'll be no cat. You know, his pet is gone, and finally he came back, and of course, Art, you know, the first thing he did when he came home, don't you?
@@ -284,7 +284,7 @@ No, it was Coe.
 It was your-
 
 [00:28:57] Anne Strieber:  
-It was good old Coe. And you know,
+It was good old Coe. And you know-
 
 [00:29:01] Art Bell:  
 Do you specifically I guess understand that statement or that, yeah, statement you can stay or you can go on came from Coe? Was there any question?
@@ -341,16 +341,16 @@ Right, right, and you were conscious as you are now, in other words, recognizing
 Yeah, I saw people, and I think I had form and substance. Seemed like to me I did, and Coe certainly did.
 
 [00:31:07] Art Bell:  
-This is an incredible story. I have never talked to anybody who has had a near death experience and met. Were you really close? Did you have a really close love relationship with Coe?
+This is an incredible story. I have never talked to anybody who has had a near-death experience and met. Were you really close? Did you have a really close love relationship with Coe?
 
 [00:31:22] Anne Strieber:  
-Well, Coe was great. I remember when he finally died; he had cancer. You know, we took him to a surgeon, and the surgeon, you know, just couldn't fix him up, and I remember he kept Coe alive so I could say goodbye to him. And I went in, and he was you know lying on the operating table, and he'd got his lungs inflated so he could still breathe. And I remember putting my face in his fur and just weeping. And then I was weeping on that poor man's shoulder. And I remember thinking to myself, this poor vet, all he does all day is probably try to take cancer out of cats, and then people weep on his shoulder. But it was-
+Well, Coe was great. I remember when he finally died; he had cancer. You know, we took him to a surgeon, and the surgeon, you know, just couldn't fix him up, and I remember he kept Coe alive so I could say goodbye to him. And I went in, and he was you know lying on the operating table, and he'd got his lungs inflated so he could still breathe. And I remember putting my face in his fur and just weeping. And then I was weeping on that poor man's shoulder. And I remember thinking to myself, "This poor vet, all he does all day is probably try to take cancer out of cats, and then people weep on his shoulder." But it was-
 
 [00:31:59] Art Bell:  
 Then your love relationship with that cat was enormous, then.
 
 [00:32:02] Anne Strieber:  
-Oh, I was crazy about Coe, and I remember thinking to myself when I saw him again. I remember thinking to myself, well, you know, maybe all those years of changing the litter and feeding him does pay off.
+Oh, I was crazy about Coe, and I remember thinking to myself when I saw him again. I remember thinking to myself, "Well, you know, maybe all those years of changing the litter and feeding him does pay off."
 
 [00:32:18] Art Bell:  
 That's an interesting thought to have had. This is remarkable, and so.
@@ -371,7 +371,7 @@ I guess then the intensity of the love that you had for Coe was perhaps closer t
 I don't know at all. I mean, you know, I really when you're abandoned by your mother, which is what it seems like when that happens, it's very strange. It's very strange experience. It feels like abandonment. You know, if you're if you've ever been a motherless child and you're motherless child forever, and I can even spot them. I can spot adults who lost their mothers early. I've always said I can, and I think I can because we're all motherless. We're forever motherless. And I always promised myself I would never do that to my son, no matter how bad things got.
 
 [00:33:30] Art Bell:  
-Sure. And when you,
+Sure. And when you-
 
 [00:33:33] Anne Strieber:  
 My mother was what's called bipolar.
@@ -386,10 +386,10 @@ Yeah. Used to be called manic depressive.
 Yes. Very tough periods of very being almost hyper up and then hyper down, and not much in between.
 
 [00:33:47] Anne Strieber:  
-Yeah, yeah,
+Yeah, yeah.
 
 [00:33:48] Art Bell:  
-Pretty tough. Okay, when you made the decision to live, did you then? I mean, did anything then happen where you suddenly out of that area was Coe gone, and were you back among the living or what?
+Pretty tough. Okay, when you made the decision to live, did you then? I mean, did anything then happen? Were you suddenly out of that area? Was Coe gone? And were you back among the living or what?
 
 [00:34:04] Anne Strieber:  
 Trying to remember, it seems like I was, but it wasn't. Oh, it wasn't really zippy. It wasn't like zoom, zoom, zoom. I do think I saw God.
@@ -410,7 +410,7 @@ Yeah. Well. Yes. But I think that you know it's interesting. You were talking ab
 That's the next big question. Have you? Has this changed you in any way? Your, I mean, humans have a fear of their own mortality. There's no question about it. Has it changed the way you feel?
 
 [00:35:41] Anne Strieber:  
-I don't think so. I don't think so. I've met many people who say I'm not afraid of death anymore.
+I don't think so. I don't think so. I've met many people who say, "I'm not afraid of death anymore."
 
 [00:35:48] Art Bell:  
 That's right.
@@ -425,13 +425,13 @@ Do you think that means cats have souls? Animals have souls? Is that what that m
 Well, I really don't know. I would be kind of surprised if they didn't.
 
 [00:36:20] Art Bell:  
-So would I, and I think it does. But what an unusual near death experience to have. Do you?
+So would I, and I think it does. But what an unusual near-death experience to have. Do you?
 
 [00:36:28] Anne Strieber:  
 Yeah, it was, wasn't it?
 
 [00:36:29] Art Bell:  
-Do you recall then telling who did you tell about it, and how quickly were you able to?
+Do you recall then telling- who did you tell about it, and how quickly were you able to?
 
 [00:36:34] Anne Strieber:  
 I told Andrew almost immediately because he heard me say that about Coe. I mean, he was standing right there, and I said that. And later he told me I'd said that, and I did remember saying it.
@@ -440,7 +440,7 @@ I told Andrew almost immediately because he heard me say that about Coe. I mean,
 Oh, that's very important. I mean, that's a little bit of additional evidence. So this came out of your mouth.
 
 [00:36:51] Anne Strieber:  
-Oh yes, no, I said that. I said Andrew Coe is here. Guess what? Coe is here.
+Oh yes, no, I said that. I said, "Andrew, Coe is here. Guess what? Coe is here."
 
 [00:36:55] Art Bell:  
 Wow.
@@ -452,7 +452,7 @@ Yeah, and while he was standing right there, I thought I was talking to him on a
 Right, right.
 
 [00:37:06] Anne Strieber:  
-But he remembers me saying it, and he was standing by. He said, "No, Mom, no, I was standing right by your bed, and you said that, and I heard you say that. I thought that was so odd." And he said, "And you also said I thought it would be my dead mother." He remembers the whole thing.
+But he remembers me saying it, and he was standing by. He said, "No, Mom, no, I was standing right by your bed, and you said that, and I heard you say that. I thought that was so odd." And he said, "And you also said, 'I thought it would be my dead mother.'" He remembers the whole thing.
 
 [00:37:22] Art Bell:  
 Oh, you said that out loud as well.
@@ -515,7 +515,7 @@ Okay, a wonderful piece. I recommend it to everybody. And now you've written a b
 I've written a book called An Invisible Woman, and it's in bookstores right now. It's published by Tor, and it's a thriller about a woman whose husband is murdered, and she sets out to discover who kills him and who killed him. And what's interesting about this, at least to me, is I became invisible. This really happened to me.
 
 [00:39:47] Art Bell:  
-Oh, you know. I'm sorry. I don't mean to interrupt. And anything's likely to occur now when something as traumatic as what happened to you happens to somebody. They occasionally come back with insights and abilities that last for a period of time and then fade. But some very unusual abilities following these near-death things.
+Oh, you know. I'm sorry. I don't mean to interrupt. Anne, anything's likely to occur now. When something as traumatic as what happened to you happens to somebody. They occasionally come back with insights and abilities that last for a period of time and then fade. But some very unusual abilities following these near-death things.
 
 [00:40:09] Anne Strieber:  
 Well, I this all happened to me before I had this accident. But what happened to me is I was we were living in New York at the time, and I would go out to do chores because you know you do them on foot in New York City. You know, you walk from here to there. And I kept getting these horrible fights with strange men in stores because they would step in front of me, right in front of me, when I was standing in line at the deli, they would step right in front of me when I was trying to catch a cab. I mean, it was just, and I kept saying to myself, "What's going on?" And Whitley was actually scared because every time I'd go out again, I'd get a big fight with somebody, and then I kicked this one man in the deli who stepped in front of me, and he called the police.
@@ -572,7 +572,7 @@ Good night.
 That's Anne Strieber. That's got to be one of the more unusual near-death experiences you've ever heard. Certainly true for me. In a moment, we're going to talk about what's headed toward my backyard. I'm Art Bell.
 
 [00:43:57] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:39] Art Bell:  
 Raging across America and the world, and America and the world desperately need energy, and I mean desperately. A lot of controversy about peak oil. You know what peak oil means? It means we've got as much as we're going to get, baby, and from here on in, it's going to be less, and it's going to get expensive real fast. The world needs energy desperately. Coming up, Dr. Charles Till, who was an engineer. Listen carefully, an engineer and a physicist. When he left Canada to finish his technical education at the Imperial College University of London, when he returned to Canada, he was given the job of starting up the first Canadian power reactor. He was just 26 years of age at the time, fresh out of school. A couple years later, he accepted a position at Argonne National Laboratory out of Chicago, where civilian reactor development for the U.S. was then concentrated. He is now retired, but for almost 20 years, he led a large research and development program at one of our nation's great national laboratories. His goal, nothing less than to develop a wholly new kind of nuclear reactor technology. He wanted that technology to solve the problems facing nuclear power, to allow nuclear power to take its place in a long-term solution for our nation's energy needs, and they are desperate indeed. With our nation facing very serious problems because of our increasing dependence upon oil, and with sober predictions of a coming peak oil in production in the next decade or so, and then a slow and I might add painful and expensive decline. The story of Dr. Till's work is one well worth telling, and one well worth your rapt attention. In a moment. Well, all right then. Here we go. Welcome, Dr. Charles Till.
@@ -842,7 +842,7 @@ Yes.
 All right, Dr. Charles Till, hold tight. We're at the bottom of the hour. That, where he is rather, my guest, and he designed, helped design, or at least get working from a physics point of view, the first reactor in the world in Canada. I'm Art Bell.
 
 [01:05:42] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:25] Art Bell:  
 Good morning, everybody. Dr. Charles Till is my guest, and we're talking about nuclear power. He was the physicist responsible for, I guess, making sure that everything ran well in the first Canadian reactor ever to be built. So he's quite a man to talk to about where we are in the world with nuclear power. And by the way, I should tell you that I'm not anti-nuclear, exactly. Nor am I pro-nuclear. I'm thoughtful on the whole matter. I understand that our nation, the world, really desperately needs a clean source of power. We desperately need it. And what looms ahead if we don't get it is horrible. I mean, what's going to happen with the price of oil and the price of energy in general is going to promote nothing but discontent, war, and death if we don't find an answer. It's a big problem facing the whole world right now. And for that matter, I don't know which side Dr. Till is on now. But I guarantee you, we'll find out. By the way, with respect to the Kid of Speed thing, you know the motorcycle thing, whether or not was a hoax, there are some who say it was a hoax. Doesn't change the situation on the ground at Chernobyl. It's absolutely incredible. I mean, what has happened there is it's very sobering indeed. If you see a report on it, and I've seen various reports on the sarcophagus and the troubles they're having and what their expectations are and the heat building. Oh God! What a nightmare! A total nightmare. At any rate, when first creating this reactor in Canada, Doctor Till, there was apparently sort of three periods involved. One of creativity. I don't know. Was the U.S. sharing?
@@ -968,7 +968,7 @@ It is possible. There is no question about that. But in order to, in my mind, th
 Well, time marches on, Doctor. We're going to break here at the top of the hour, and we're getting more desperate all the time. So. We'll be right back.
 
 [01:27:24] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:06] Art Bell:  
 It is. My guest is Dr. Charles Till, the physicist responsible for the physics part of the first reactor built in Canada. So he's a man who knows an awful lot about atomic energy, and I have quite a number of questions for him. Stay right where you are. All right. I think it would be useful at this point to find out whether Dr. Till and I agree with regard to the world's current situation. In other words, Dr. Till, right now, we seem to be at a sort of a juncture. Perhaps already at that peak oil point, or if we're not at it, then we're close to it, and we can see down the tunnel a little ways where it is. Peak oil meaning, you know, we're pumping as much as we're ever going to be pumping, and we're going to pump at that level, or it's going to begin to decline. And it seems to me that as we decline, awful things are going to begin to happen. Like, oh gee, I don't know, the price of gasoline rising to the point that people can't go to work anymore. Wars will occur for access to what little is left. That sort of thing. That's the future that I see as a probable one. How do you read it?
@@ -1184,7 +1184,7 @@ Nothing. It just shut itself down. And in the afternoon, we started the reactor 
 All right, all right, doctor, hold it right there. We're here at the bottom of the hour. Doctor Charles Till is my guest, and I know to a lot of you, nuclear energy is sort of magic, and you don't understand it. This will be your night to be able to ask questions of somebody who does know the real story.
 
 [01:49:20] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222 To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:00] Art Bell:  
 It is. My guest is Dr. Charles Till, who did the physics part of the first Canadian reactor, nuclear reactor, and nuclear power is one of those things that I think the average person has a fear of, an instilled fear of, possibly for some good reason, I might add, but doesn't understand very well. So this is your opportunity to ask anything you've always wanted to know about nuclear power. And so we're going to open the phones in a moment. Stay right where you are. All right. Once again, Doctor Charles Till. Doctor Till, to as I mentioned there, most Americans have sort of a vague fear, or maybe not so vague, of nuclear power, with some good cause, bearing in mind what's happened in the world with it. Although I understand that on the safety side of it, people can cite statistics of the number of kilowatt hours produced and all the rest of it, and we've only had one major accident and a few minor ones. But nevertheless, they have a kind of a fear of nuclear energy and don't understand a lot about it. So I'd like to be able to let them ask some questions. Ross of Minneapolis, Minnesota, has a real good one that he blasted to me on the computer here. He says, "Ask the doctor, please, about fusion power and where we are with fusion now. I've sort of vaguely heard things about it and the experimentation going on. What would fusion be as compared to what we have now?"
@@ -1193,7 +1193,7 @@ It is. My guest is Dr. Charles Till, who did the physics part of the first Canad
 Well, first of all, they there is the principal difference in my mind between fusion and fission reactors is that we know how to build the fission reactors. The fusion work is still in the R&D stage. I'm not skeptical about eventually being able to make fusion work, although magnetic fusion does require a very large facility with the knowledge we have today, and I doubt very much if the power would be close to economic. Fusion is not as clean as people, the clean of radioactivity as people might think just offhand. The material that the fuel material is tritium, which is you know uninterestingly radioactive material itself, and the all of the materials of construction get pretty heavily irradiated, so there is some element of waste to consider there too. Not on the scale, of course, of fission. So I guess to summarize where I think it is is that it hasn't been proven. It isn't something that you could point to to rely on, but work most certainly should continue on it.
 
 [01:53:46] Art Bell:  
-All right, let's take some questions from the audience. First time caller line, you're on the air with Dr. Till. Hi.
+All right, let's take some questions from the audience. First-time caller line, you're on the air with Dr. Till. Hi.
 
 [01:53:52] Caller 1 (Chris):  
 Hi. How are you?
@@ -1307,13 +1307,13 @@ Well, I do recall the cigarette CEOs sitting in front of a congressional or Sena
 Right, but by the mid-'70s, it was clear it was not just a statistical; it was a direct link. In the case of carbon dioxide, I don't think you could make that case, yet myself. But and I'm saying that as one who, you know, supports the use of nuclear power as broadly as is possible, and clearly using the thought that carbon dioxide in the air is going to be harmful to the climate makes the case partially makes the case for nuclear.
 
 [02:02:12] Art Bell:  
-Mm-hmm. That's right. Wild card line. You're on the air with Dr. Charles Till. Good morning.
+Mm-hmm. That's right. Wildcard line. You're on the air with Dr. Charles Till. Good morning.
 
 [02:02:17] Caller 2 (Ahab):  
 Yes, good morning, Art. This is Ahab listening on the Big 89 out of Chicago,
 
 [02:02:21] Art Bell:  
-Yes..
+Yes.
 
 [02:02:21] Caller 2 (Ahab):  
 Calling from South Bend. Well, Dr. Till, and first off, I just want to say I still have a big smile on my face. Thanks for the feedback on Anne because you know you put those prayers out there, and you know sometimes you wonder what happens. You know.
@@ -1439,7 +1439,7 @@ Submarine fleet. The I suppose the question is directed that well all right, but
 I'll tell you what, Doctor. Hold that thought. But reactors going into battle is a very, very interesting question. My guest is Dr. Charles Till, and we'll jump right on that one when we get back. I'm Art Bell.
 
 [02:10:41] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:11:23] Art Bell:  
 It is, and my guest, Dr. Charles Till. He's got a website, by the way, and we've got a link up there. It's a long URL, so go to `coasttocoastam.com` and follow the link if you wish to know more. In a moment, we're going to ask. We're going to ask about reactors going to war, reactors and aircraft carriers, reactors and submarines, lots and lots of reactors going to war where they could get, well, blown up. Right. We'll be right back. By the way, a quick note for the audience: Tomorrow night begins a unique process that we do once a year, in which we allow the audience, particularly the talented members of the audience, to make a prediction for the year upcoming. In this case, 2005. Now, I have the list, the carefully protected list of numbered predictions. It's the only time of the year we allow this, and we actually number the predictions as you make them. And I'm asking that my audience, as I did last year, with good effect, I might add, actually, not just dial and call, but take a moment between now and tomorrow night, and then again on the 31st. I'm going to be off for the Christmas holiday, so we'll have two nights. That would be tomorrow night and the 31st for you to register your predictions. Don't do it lightly. Think very carefully about it, and if you have a talent for seeing the future, then use it between now and when you make your prediction. At any rate, we'll be up to that tomorrow night. Now, once again, Dr. Charles Till, and the question was with respect to reactors and going to war. Certainly, in a war situation, it would be possible that a reactor on a nuclear sub or an aircraft carrier, or wherever we use them in the military these days, could be itself blown up. And so, the obvious question, in behalf of those who live in the world, would be: What effect would there be, likely?
@@ -1697,7 +1697,7 @@ Well, I wouldn't agree with it today, but I do agree with it very much. Like in 
 Hold the thought on SL-1. We're at the bottom of the hour and we'll be right back.
 
 [02:32:35] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903 from coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [02:33:16] Art Bell:  
 Sure does seem like we are our own worst enemies sometimes, doesn't it? If IFR really would work, if this plan that he's talking about really would work, IFR, and it's safe and it doesn't produce byproduct and all the rest of that, and we're not doing it just because of politics and lawsuits and anti-nuclear people, then we're idiots. But then again, perhaps we are. I mean, we really are at times our own worst enemy, aren't we? More for Doctor Till in a moment. Stay right there.
@@ -1793,10 +1793,10 @@ All right, all right.
 Technical- that low technical judgment being exercised in our plants or Canadian plants or you know Western Europe.
 
 [02:38:43] Art Bell:  
-All right, first time caller line. You're on the air with Dr. Till. Hi.
+All right, first-time caller line. You're on the air with Dr. Till. Hi.
 
 [02:38:47] Caller 6:  
-Ah, good afternoon, Art, or good morning, or something like that. First time caller, long time listener.
+Ah, good afternoon, Art, or good morning, or something like that. First-time caller, longtime listener.
 
 [02:38:52] Art Bell:  
 Yes, sir.
@@ -1991,7 +1991,7 @@ No, I'd rather you don't actually. But let's ask Dr. Till if he's familiar with 
 I think so. It's not different in concept than the IFR. The idea of trying to get all the man-made materials out of the waste, so you're just left with fission products, is an excellent idea. I mean, it's more than just an idea. It should be done in my view. And it simply depends on whether one has in hand a chemical process that will do that in the first place, and secondly, a reactor that will then burn up the man-made elements as we were proposing for the IFR. But in principle, obviously, it's a very in my mind, a very sound idea.
 
 [02:45:44] Art Bell:  
-All right. First time caller line, you're on the air with Doctor Till. Hello.
+All right. First-time caller line, you're on the air with Doctor Till. Hello.
 
 [02:45:47] Caller 10:  
 Hello, hello, Art Bell. It's a pleasure to talk to you. I've been listening for many years driving truck.
