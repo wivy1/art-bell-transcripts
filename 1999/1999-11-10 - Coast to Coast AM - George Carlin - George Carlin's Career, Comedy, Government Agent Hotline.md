@@ -4,7 +4,7 @@
 **Guest:** George Carlin  
 **Topics:** George Carlin's Career, Comedy, Government Agent Hotline  
 
-[00:00:56] Ross Mitchell:  
+[00:00:56] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks. And
 
 [00:01:37] Art Bell:  
@@ -346,8 +346,8 @@ Hide them. All right. Well, I'll tell you, all my lines sound like they're secre
 [00:21:44] Art Bell:  
 By the way, does anybody out there know what this song means?
 
-[00:23:03] Ross Mitchell:  
-Six one eight eight two five five. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use wild card line at 1-775-727-1295 to reach Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+[00:23:03] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye. From west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use wild card line at 1-775-727-1295 to reach Art on the toll free international line. Call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [00:23:35] Art Bell:  
 It certainly is, and as I've told you before, and I'm going to tell you again, if you want to reach me email wise, it's ArtBell at mindspring dot com. Here's a Cal who writes from Rochester, Minnesota. That, hey, why hasn't the NTSB or FAA required the implementation of something better than black boxes? Well, I don't know what that would be. The black boxes are designed to do two things: record electronically the last seconds of recordable material, you know, like if an airplane blows up or whatever happens to it. And the cockpit voice recorder should tell us what the pilots or co-pilots were saying. And I don't know what would be better than that. It's hard to imagine what could be better than that because anything else in an emergency situation like a satellite link or something is going to be lost. I would think. Maybe not. Maybe they could have a series of satellites that would consistently monitor cockpit voice transmissions or some other something from an aircraft that would transmit final data or emergency data. I don't know. Maybe there is something better than a black box. We need to think about that. On my government agent line, you are on the air.
@@ -679,8 +679,8 @@ No, all right. Thank you. We're going to have to leave here. The big C is next.
 [00:42:47] Art Bell:  
 George Carlin's coming up. He's done with his duties at Bally's. We're going to talk with George for a little while. It should be stimulating. Stay right there.
 
-[00:44:34] Ross Mitchell:  
-Of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Wow,
+[00:44:34] Ross Mitchell (recording):  
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye. Wow,
 
 [00:45:08] Art Bell:  
 That was close. The people at Bally's are very protective, as they ought to be, by the way, of George Carlin. And so, getting through to him was, man, it was really close, like within seconds here. But I think that we have done it. So, coming up in a moment, the Big C, George Carlin. Well, normally I read some sort of bio on my guest, but if you don't know who George Carlin is, then what can I tell you? Everybody knows who George Carlin is, and he just finished a show at Bally's, so here he is, George Carlin. Hi, George.
@@ -1408,7 +1408,7 @@ Well, I could quit, but I wouldn't live the way I do now. It'll take me another 
 [01:27:39] Art Bell:  
 That's consumerism, George. George, hold on. We'll be right back. This should fit right in. You gotta listen to the words here, folks. Bigger and bigger ones.
 
-[01:29:14] Ross Mitchell:  
+[01:29:14] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:29:56] Art Bell:  
@@ -1675,7 +1675,7 @@ Okay.
 [01:50:04] Art Bell:  
 And that's for good reason, because well, I'll tell you why. Hold on. We'll do a plug for you when we get back and do a final segment here. You promised me two hours, and we're certainly well into that. George Carlin is my guest. We'll be right back. That's right. Tomorrow night, by the way, Ed Dames will be here, Doctor Doom, and they are always wild programs. So if you're into pending disaster, you're going to want to be here tomorrow night. Believe Short People Got No Reason You got to admit, this song perfectly describes that short guy George was talking about a little while ago.
 
-[01:51:46] Ross Mitchell:  
+[01:51:46] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:52:22] Art Bell:  
@@ -2152,8 +2152,8 @@ Bye bye.
 [02:12:01] Art Bell:  
 That's that's George Carlin, as promised. Great guy from Bally's. Now I guess he can kind of wind down a little bit. You do that after a performance, you know the the adrenaline is flowing, and there's no way that you're gonna go directly to sleep. So it's kind of like a racehorse. You've got to kind of walk it off, and that's what he just did. He kind of walked it off. Now maybe he'll get some sleep. Good night, George. From the high desert, I'm Art Bell, and this is Coast to Coast AM.
 
-[02:13:23] Ross Mitchell:  
-Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
+[02:13:23] Ross Mitchell (recording):  
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT and T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell.
 
 [02:13:55] Art Bell:  
 It is, and that was two hours with George Carlin. That was fun. I had absolutely no idea of what we were going to talk about, none whatsoever, and so it just sort of happened, which is fine by me. And I don't know what's going to happen this hour, except for one thing: I am going to retain my government agent line. So, if you're a government agent, Area 51 employee, or otherwise either have connections to or belong to a alphabet organization, you know them all. There's a special line for you, open, and I'm asking that everybody else stay away on that line. It is area code 775-727-1222. Once again, that's area code 775-727-1222. Government guys, and I guess gals. I don't, you know, I don't think I've ever had a government gal call me. Not once. Surely there must be some agents out there, right, Shirley? Sorry. Anyway, other than that, we've got open lines dead ahead. Stay right, right where you are. You know, next week I'm going to have some kind of interesting people on. For example, on Monday, oh, I'm going to be here Monday next week. Monday, live. Monday, Tuesday, and Wednesday of next week. And Monday, we're going to have Shehan Shemus. Shemus, I believe it's Shemus. Shehan Shemus, and he is an IRS employee. Cutting back to what George said about the IRS, he is an IRS employee who had an NDE, he's still an IRS employee, and you've got to wonder how an NDE would affect an IRS employee and how they conduct themselves following it. Can you imagine a life review of a IRS employee? Wonder if he had a full life review. We'll ask. And then let me see. What else do I have next week? Some pretty cool stuff, actually. If I can get to. Oh, oh, yes, oh, yes, yes, yes, yes. David Israel will be the next night, Tuesday night. David Israel, and he has produced Y2K, the movie, you know, the one that's going to air on NBC Sunday, November 21st. Y2K the movie, just in time, right? And so we're going to have David Israel. He's a guy who is responsible for this. And there are some people who are more afraid of Y2K the movie and its effect than they are of Y2K itself. So that should be a very interesting interview next week. I'm very much looking forward to that. And then toward the end of the week, or the end of my week, what am I going to have? There's so much material here. Again, Y2K, so timely, right? Y2K ready or not? Here it comes. Title of the book by my guest, who is Mark Stevens, and he'll talk about what you can do to get ready for what the president says will not happen. Y2K. In the meantime, on my government line, you're on the air. Hello.
