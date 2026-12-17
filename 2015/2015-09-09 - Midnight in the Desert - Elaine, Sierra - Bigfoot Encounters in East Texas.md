@@ -74,7 +74,7 @@ I like those. Just so we would have, you know, just so we'd have some light to s
 Oh, I know. I love those things. I've got some.
 
 [00:12:42] Elaine:  
-Yeah. So we were sitting in the living room one night, and something just hit the side of the house. And I looked at my son. I said, " Did you hear that?" And he said, " Yeah." We grabbed the million candlelight and we running out the back door. And I had a beautiful German Shepherd with us, and she didn't show any aggressive signs, and so I didn't think anything was up. My son went to the front of the house. He said, " I'm gonna go check on my truck." Him and the dog went to the front. I stayed at the back, and I was leaning up against the pickup, looking towards the north. And just slowly, slowly, this creature just rose straight up, slowly, slowly, bigger, taller, taller, taller. And I'm standing there, and all I, I was, I was just scared to do or say anything. And I was talking. I said, "Oh my God." That’s all I could get out.
+Yeah. So we were sitting in the living room one night, and something just hit the side of the house. And I looked at my son. I said, "Did you hear that?" And he said, "Yeah." We grabbed the million candlelight and we running out the back door. And I had a beautiful German Shepherd with us, and she didn't show any aggressive signs, and so I didn't think anything was up. My son went to the front of the house. He said, "I'm gonna go check on my truck." Him and the dog went to the front. I stayed at the back, and I was leaning up against the pickup, looking towards the north. And just slowly, slowly, this creature just rose straight up, slowly, slowly, bigger, taller, taller, taller. And I'm standing there, and all I, I was, I was just scared to do or say anything. And I was talking. I said, "Oh my God." That’s all I could get out.
 
 [00:13:36] Art Bell:  
 Elaine, how how tall are you?
@@ -149,7 +149,7 @@ Did he do any damage to your property?
 No, but he does a lot of pranks and stuff. He breaks light bulbs, and he puts handprints on the cars, and he leaves scats for me to see in my walkway. No matter, you know, it'll be two feet from tall grass, but he puts it right there where I'll see it.
 
 [00:17:31] Art Bell:  
-That's an incredible story. And so you've literally been living with this. I wonder if you have just sort of moved into, obviously, I guess, its home or its home area is a way to put it. Are you in a wooded area, Elaine, or what? Yeah. What's it like?
+That's an incredible story. And so you've literally been living with this creature. I wonder if you have just sort of moved into, obviously, I guess, its home or its home area is a way to put it. Are you in a wooded area, Elaine, or what? Yeah. What's it like?
 
 [00:17:51] Elaine:  
 I'm completely surrounded by forest. There's a small forest next to the road there where I saw him and his son-I guess you would call it his son.
@@ -254,7 +254,7 @@ Art, I have tried. Believe me, I have tried. My son set up, you know, video came
 Really?
 
 [00:24:08] Elaine:  
-Yeah. And my son saw me. He said, " Did you unplug the camera?" I said, " No." And he said, " Well, he keeps getting unplugged, and if there's and he doesn't come around either. You know, I've set up all night trying putting food out there, trying to see him. I never see him. I he was. I had a puppy that was an aggressive dog, and she would bark and when he would come around. And so one night, my son and I saw the dog run towards the road and turn around and come back and run under the house. I said he's out there. So I told my son, I said, " Don't shine the light out there until we open the door and we're on the front porch." And so we opened the door, went on the front porch, shined the light straight ahead with a million power light, and there he was. He was hiding behind a big round bale of hay, and you could see him from his middle of his face up, and his eyes were yellow; they were glowing in the the light. Right. And he and he just slowly, slowly sank down behind the hay bale.
+Yeah. And my son saw me. He said, "Did you unplug the camera?" I said, "No." And he said, "Well, it keeps getting unplugged." And if there's and he doesn't come around either. You know, I've set up all night trying putting food out there, trying to see him. I never see him. I he was. I had a puppy that was an aggressive dog, and she would bark and when he would come around. And so one night, my son and I saw the dog run towards the road and turn around and come back and run under the house. I said he's out there. So I told my son, I said, "Don't shine the light out there until we open the door and we're on the front porch." And so we opened the door, went on the front porch, shined the light straight ahead with a million power light, and there he was. He was hiding behind a big round bale of hay, and you could see him from his middle of his face up, and his eyes were yellow; they were glowing in the the light. Right. And he and he just slowly, slowly sank down behind the hay bale.
 
 [00:25:23] Art Bell:  
 Do Do you think of this creature as gentle in any way?
@@ -314,7 +314,7 @@ I better have stuff to write a book, but I'm just trying to compile it all becau
 Oh, I bet you do. We'll be right back.
 
 [00:29:10] Ross Mitchell:  
-That darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
+In that darkest time between dusk and dawn, from the high desert, it's Art Bell's Midnight in the Desert. Now, here's Art.
 
 [00:29:18] Art Bell:  
 My guest is Elaine. Elaine has never written a book. Elaine has never been on a radio show before. So this is all new. She has been living, not with, but in a sense with Bigfoot, in her area, around her house, one that one and its son. I guess I had to say I had no idea there were two of them for many years now. And so she's obviously learned a great deal about Bigfoot. I guess you've learned a great deal about Bigfoot, right?
@@ -377,7 +377,7 @@ I'm curious. Was it was it general knowledge in your little area that these crea
 Very few people talk about it, Art.
 
 [00:35:54] Art Bell:  
-Mm-hmm. Here's somebody who, John, who says, " I'm from East Texas." It also has been known as the Boggy Creek Monster too. I heard these noises growing up. So East Texas, Elaine, seems to be a real hotspot for Bigfoot reports and creature reports of the kind that you're talking about. Were you aware of that?
+Mm-hmm. Here's somebody who, John, who says, "I'm from East Texas." It also has been known as the Boggy Creek Monster too. I heard these noises growing up. So East Texas, Elaine, seems to be a real hotspot for Bigfoot reports and creature reports of the kind that you're talking about. Were you aware of that?
 
 [00:36:24] Elaine:  
 Well, I was after I saw the first one that big brown one.
@@ -398,7 +398,7 @@ No, I'm having trouble. If my computers are slow, we got that old satellite thin
 No, I get it. I know.
 
 [00:37:33] Elaine:  
-And I had a law enforcement officer live across the pasture. I tried to tell him, and he just laughed it off and said, " Well, you better be careful, because he'll wake up. You might wake up next to your bed one night, you know, and just kind of laughing it off." I I don't know if they've been told to do that, or they just feel that way.
+And I had a law enforcement officer live across the pasture. I tried to tell him, and he just laughed it off and said, "Well, you better be careful, because he'll wake up. You might wake up next to your bed one night, you know, and just kind of laughing it off." I I don't know if they've been told to do that, or they just feel that way.
 
 [00:37:53] Art Bell:  
 All right, I'm going to play a little bit of audio. But when the audio that I'm going to play, I'll let you date it after we hear it. Here, here it comes, and I had to cut it short because there was an expletive that her son said at some point.
@@ -458,7 +458,7 @@ Oh yeah, yeah. It's scary sometimes when you hear that big screaming, yelling, h
 Yes. Have you ever done that?
 
 [00:40:57] Elaine:  
-Well, yeah. I was leaving one night real late to go to another town about 80 miles away, and we left about three o'clock morning. Went out to the car, and that scream happened. Oh, it was so scary. Sometimes it's scarier than at other times. you know, sometimes it's really, really scary, and sometimes, you know, they're just trying to communicate.
+Well, yeah. I was leaving one night real late to go to another town about 80 miles away, and we left about three o'clock in the morning. Went out to the car, and that scream happened. Oh, it was so scary. Sometimes it's scarier than at other times. you know, sometimes it's really, really scary, and sometimes, you know, they're just trying to communicate.
 
 [00:41:22] Art Bell:  
 I can't imagine it being something that you get used to, Elaine. By any chance, was that recording was that done about when? Can you tell me?
@@ -536,7 +536,7 @@ Both, larger.
 Larger.
 
 [00:45:40] Sierra:  
-And the size of of human, and since there's like limited fruits and vegetables around here that you know around here locally. There's things like persimmon, and it's fully loaded with persimmons, and nothing's going to eat that much persimmon seed. Not even wild coyotes, because coyotes are scavengers. Everybody says, " Oh, it's a coyote!" No, they're not predators. They're scavengers, you know. And and then whatever it is, he's eating fruit from somewhere.
+And the size of of human, and since there's like limited fruits and vegetables around here that you know around here locally. There's things like persimmon, and it's fully loaded with persimmons, and nothing's going to eat that much persimmon seed. Not even wild coyotes, because coyotes are scavengers. Everybody says, "Oh, it's a coyote!" No, they're not predators. They're scavengers, you know. And and then whatever it is, he's eating fruit from somewhere.
 
 [00:46:08] Art Bell:  
 Eating fruit.
@@ -581,7 +581,7 @@ All right. Well, I'd like to get other recordings from you. We've got to take a 
 The night
 
 [00:50:07] Ross Mitchell:  
-Midnight in the desert is a wild trip across the day's divisor. Get your ticket to ride by calling one nine by two. call Art. That's 1-952-225-5278.
+Midnight in the Desert is a wild trip across the day's divisor. Get your ticket to ride by calling 1-952-CALL-ART. That's 1-952-225-5278.
 
 [00:50:20] Art Bell:  
 All right. Once again from East Texas, here is Elaine. Hi, Elaine.
@@ -623,7 +623,7 @@ Yeah. A friend of mine came here from Hawaii, and he and I went hiking into this
 Yes, ma'am.
 
 [00:53:36] Elaine:  
-Well, we went there, and because that's where I always hear him screaming. It's not far from my house, and there was this weird thing in the ground. It was like a V shape. It wasn't really a pyramid, but it was a V shape. It was perfectly straight. Now nobody goes on this property. This is private property, and nobody lives there. Nobody goes there. And I went there because I was looking for him, Bigfoot, and just seeing what I could see. And anyway, there was a place my friends said, " Look!" And there were about eight piles of scats in this one, probably twelve-foot square area next to one of these berms. And I thought, well, this is what he's doing. He's coming out using the bathroom, and he's going back inside. He's not going pooping his little den or whatever he's got there, you know. And I sent you pictures of some of that.
+Well, we went there, and because that's where I always hear him screaming. It's not far from my house, and there was this weird thing in the ground. It was like a V shape. It wasn't really a pyramid, but it was a V shape. It was perfectly straight. Now nobody goes on this property. This is private property, and nobody lives there. Nobody goes there. And I went there because I was looking for him, Bigfoot, and just seeing what I could see. And anyway, there was a place my friends said, "Look!" And there were about eight piles of scats in this one, probably twelve-foot square area next to one of these berms. And I thought, well, this is what he's doing. He's coming out using the bathroom, and he's going back inside. He's not going pooping his little den or whatever he's got there, you know. And I sent you pictures of some of that.
 
 [00:54:32] Art Bell:  
 Okay, I'm really sorry we didn't get those through, but we'll get them up. We'll get them up for people to see if we can. I think my producer probably has them and can get them to, to Keith, my webmaster, and we'll get them up. That helps. It it really helps. People are wondering why, though. You, I mean, look. If you were going to hoax this thing, you could take a picture just like the one I got tonight from East Texas, and say, okay, here's Bigfoot. So you haven't done that. And the only thing that people are hanging on now, Elaine, is that you have not captured a photograph of this creature.
@@ -680,13 +680,13 @@ You know, again, I honestly think that if you wanted to hoax this up, you could 
 Well, because to me it's an interesting story. You know, nobody else, nobody's going to tell it. Like my neighbor, she had an aggressive dog. He got pulled and to apart in shreds. His legs, his body was completely pulled apart. You know, and that's the second one that's like that. And my other neighbor, they have a little dog that barks like crazy. And I was out front one night and I heard him growling at the little punk dog that makes all the trouble. I'm surprised he didn't kill him, but you know, it's happening. It's here.
 
 [00:59:16] Art Bell:  
-Here's somebody, Terry, who says, " Look, when she said the Bigfoot was wearing a flannel shirt, that can't be. I can't see how it can wear a flannel shirt without ripping or tearing it because the arms are too big, the shoulders too wide for any normal shirt to fit on something that big."
+Here's somebody, Terry, who says, "Look, when she said the Bigfoot was wearing a flannel shirt, that can't be. I can't see how it can wear a flannel shirt without ripping or tearing it because the arms are too big, the shoulders too wide for any normal shirt to fit on something that big."
 
 [00:59:34] Elaine:  
 Well, there's a lot of big people down here in East Texas, and I have I've looked on the internet at some of the reports, and I have seen reports of a Bigfoot wearing shirt, but I'm just saying what I saw.
 
 [00:59:48] Art Bell:  
-I understand, and I respect that. You know, if you're going to make up a story, I don't think you would add a fact that you know, frankly, could be questioned, right? People would obviously say, " What do you mean a shirt? Come on!" But it's not. It's look. It's not out of reason to believe that an animal would be observing humans. And as it observes humans, it sees that humans wear some clothing. And if it found clothing out on a line somewhere, it might just try it. If it has some level of intelligence, I can see that happening. So the more I hear your story, and I'm hearing it for the first time right now, the more I think, if you were going to make it up, you sure wouldn't make up these facts.
+I understand, and I respect that. You know, if you're going to make up a story, I don't think you would add a fact that you know, frankly, could be questioned, right? People would obviously say, "What do you mean a shirt? Come on!" But it's not. It's look. It's not out of reason to believe that an animal would be observing humans. And as it observes humans, it sees that humans wear some clothing. And if it found clothing out on a line somewhere, it might just try it. If it has some level of intelligence, I can see that happening. So the more I hear your story, and I'm hearing it for the first time right now, the more I think, if you were going to make it up, you sure wouldn't make up these facts.
 
 [01:00:35] Elaine:  
 Well, who? I can't. I wouldn't lie because I couldn't keep up with my lies. I don't. I don't lie. My life is is more exciting than if it was fiction,
@@ -728,7 +728,7 @@ Once again to Elaine. But just before I do that, I want to again say, listen to 
 
 Now, with respect to calling us, here's the easy way to do it. The public number, as Asia said, area code nine five two two two five five two seven eight. The Skype way to do it is as follows. If you've got a smartphone, doesn't matter what kind, download Skype. It's free and easy. When you get it downloaded, don't go to where you dial. You know it's got a keypad on there. Don't go there. Go to where you add a contact. It's like a little plus sign that you you hit. Add contact and add us. If you're in North America, that's America and Canada, we would be MITD fifty one MITD five one. If you're outside North America, put in MITD five five. That's MITD five five, and then we'll appear in your contact list. And to call us, all you've got to do is go to your contact list and click on it, and it will call us, and it's free, no matter where in the world you are. 
 
-Okay, once again, Elaine's back, and that's that's what I think, Elaine. People, of course, you know, when they hear somebody like you and your son tell a story like this, Elaine, they want to rip it apart. You know, that's just the way it's the way people are. However, I personally believe your story, and the reason I believe it is because if you're going to cook it up, you'd have cooked it up in a more believable way, meaning Bigfoot wouldn't have a shirt, a human shirt, on. You'd you'd probably have photographs because there's a million of them on the internet. You could grab and say, " See here, you do have audio, you do have prints in the ground, and you've interacted with this creature now for years." So people can think what they want, I guess.
+Okay, once again, Elaine's back, and that's that's what I think, Elaine. People, of course, you know, when they hear somebody like you and your son tell a story like this, Elaine, they want to rip it apart. You know, that's just the way it's the way people are. However, I personally believe your story, and the reason I believe it is because if you're going to cook it up, you'd have cooked it up in a more believable way, meaning Bigfoot wouldn't have a shirt, a human shirt, on. You'd you'd probably have photographs because there's a million of them on the internet. You could grab and say, "See here, you do have audio, you do have prints in the ground, and you've interacted with this creature now for years." So people can think what they want, I guess.
 
 [01:07:11] Unknown Speaker 8:  
 Now
@@ -830,13 +830,13 @@ Hello, this is John. I called you on previous bigfoot show about the guy that wa
 Okay.
 
 [01:11:56] Caller 3 (John):  
-And I just want to say everything this lady says makes perfect sense. People ask us, " Why did you get a picture of the footprints?" Well, we were teenage boys. We never thought about getting pictures. Nobody believed us. Our parents laughed at us. But I stood, like I told you on a previous show, 15 feet from one of these things. It looked it right in the face, and there was no smell. I was terrified. We encountered it over a period of about two years. And as far as the speed of the thing running, a cousin of mine witnessed it chasing me on a dirt bike across a field. She thought it was a bear at first, and then she realized a bear can't run that fast
+And I just want to say everything this lady says makes perfect sense. People ask us, "Why did you get a picture of the footprints?" Well, we were teenage boys. We never thought about getting pictures. Nobody believed us. Our parents laughed at us. But I stood, like I told you on a previous show, 15 feet from one of these things. It looked it right in the face, and there was no smell. I was terrified. We encountered it over a period of about two years. And as far as the speed of the thing running, a cousin of mine witnessed it chasing me on a dirt bike across a field. She thought it was a bear at first, and then she realized a bear can't run that fast
 
 [01:12:39] Art Bell:  
 On two feet. Right.
 
 [01:12:41] Caller 3 (John):  
-And when I came across the field to the other end, she realized that it wasn't a bear and it wasn't a man, and she said, " Did you see that thing running behind you? It was chasing a dirt bike and keeping up with me." And as a fourteen-year-old boy, I was clipping at a pretty good little pace across the dirt, you know, having fun.
+And when I came across the field to the other end, she realized that it wasn't a bear and it wasn't a man, and she said, "Did you see that thing running behind you? It was chasing a dirt bike and keeping up with me." And as a fourteen-year-old boy, I was clipping at a pretty good little pace across the dirt, you know, having fun.
 
 [01:12:58] Art Bell:  
 Well, that's the same thing. Elaine said that this thing covered an acre in just a few seconds, right?
@@ -908,7 +908,7 @@ All right, Sierra. Thank you very much. We're going to take a break here. Elaine
 Once upon a time, once when you
 
 [01:18:20] Ross Mitchell:  
-Clock strikes twelve, and midnight in the desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
+The clock strikes twelve, and Midnight in the Desert is pounding packets your way on the Dark Matter Digital Network. To call the show, please direct your finger digits to dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:18:36] Art Bell:  
 Well, all right. So this is a new story. These are regular people. Elaine is a regular person. Sierra, her son, is a regular person. Everything you've heard that's gone on. If you know, I scratch my head, right? If you were going to hoax something like this, you sure wouldn't do it like this. You just wouldn't. You would make up what would seem to be a more credible story. She's just telling it like it is. Elaine, are you there?
@@ -1034,7 +1034,7 @@ All right, Washington, Georgia. You're on with Elaine.
 Hey, Elaine. I have a question. I think I saw something a lot like what you're describing. One of the things that struck me was the way it moved its head. Did it move its head oddly to you or very distinctive at all?
 
 [01:25:18] Elaine:  
-Well, it was at night, and I he just stood there and looked at me. You know, I really didn't get a chance to see him looking around or nothing. The other time I seen him, my bloodhound showed and looked over towards the drive going by the house. He was him and the other, the young one, were there, and they just stood there like, " Oh, I'm caught." And they were very still and didn't move. And then the one across the road, the same guy, he just went very slowly, slowly down behind the hay. So I really haven't seen them do much moving around, really, with their heads.
+Well, it was at night, and I he just stood there and looked at me. You know, I really didn't get a chance to see him looking around or nothing. The other time I seen him, my bloodhound showed and looked over towards the drive going by the house. He was him and the other, the young one, were there, and they just stood there like, "Oh, I'm caught." And they were very still and didn't move. And then the one across the road, the same guy, he just went very slowly, slowly down behind the hay. So I really haven't seen them do much moving around, really, with their heads.
 
 [01:25:57] Caller 7:  
 Okay, and then another question I have is, when you hear them running through the woods, they they sound like they're very like nimble, very careful where they step as they're running quite fast.
@@ -1085,7 +1085,7 @@ Great to be here.
 Elaine, I I actually have a background of about 20 plus years researching these animals and have had the the privilege, I would say, of interacting with them in the wild here in the Pacific Northwest. I used to work a lot with the BFRO. So a lot of the stuff you're saying sounds sounds pretty familiar. And I will say, this is not the first case I've ever heard of where Bigfoots are wearing clothes of of different sorts. I've heard of a case. the Pacific Northwest coast of Sasquatch or Bigfoot, there on the coastal region, wearing what looked kind of like a rain slicker over his shoulders-not necessarily putting it on over the head and arms as a human would, but certainly propping it over their back. I've heard of that before, so certainly not the first there.
 
 [01:29:36] Elaine:  
-Yeah. Well, it kind of surprised me because my little boy said, " Wow, what was that?" You know, and you could see the hair down below the shirt, and and he was tall. I mean, and then the blue shirt-I thought, " Wow, I just remember the blue flannel shirt." He must have took it off somebody's clothesline.
+Yeah. Well, it kind of surprised me because my little boy said, "Wow, what was that?" You know, and you could see the hair down below the shirt, and and he was tall. I mean, and then the blue shirt-I thought, "Wow, I just remember the blue flannel shirt." He must have took it off somebody's clothesline.
 
 [01:29:56] Caller 8 (Max):  
 Sure. Yeah. Yeah. You find that stuff in the ditches and out in the brush all the time. I did have a couple questions for you, if if you don't mind.
@@ -1127,7 +1127,7 @@ Do you really want to?
 I'm interested. I am. I, I, I don't. I, I don't want to say that you know those previous stories that I mentioned lend any credence. I think there's a huge gap there for misidentification. You know, whenever you hear about you know this wild animal wearing clothing. I see a lot of space for, you know, the feral human thing that you had mentioned earlier. And I'm interested here because, you know, she doesn't have a lot of reason to make these stories up. But if she's profiting off of them in some way, I'm curious as to what the going rate is and how she's marketing this.
 
 [01:32:32] Art Bell:  
-I see. I haven't seen any indication that she's tried to profit in any way. Certainly hasn't written a book. She hasn't been on any other radio shows. She did, I guess, contact this one TV crew, which came out, and then she kind of told them, " Look, you're never going to see this creature because you're setting up all kinds of lights. You know what TV crews do." And and I completely understand that. And she's never had anybody back since, nor wanted them back. So.
+I see. I haven't seen any indication that she's tried to profit in any way. Certainly hasn't written a book. She hasn't been on any other radio shows. She did, I guess, contact this one TV crew, which came out, and then she kind of told them, "Look, you're never going to see this creature because you're setting up all kinds of lights. You know what TV crews do." And and I completely understand that. And she's never had anybody back since, nor wanted them back. So.
 
 [01:33:04] Caller 8 (Max):  
 Sure. Well, it's a great story for sure. You know, these things are happening all over the world. I'm up here in the Pacific Northwest. Most of, sadly, the habitat up here has burned up in the last couple of weeks. But keep your ear to the ground, Art. I'll let you get back to your show. Thank you very much.
@@ -1529,7 +1529,7 @@ Gotcha. All right. Well, I wouldn't like that. My guest is Elaine. No further ID
 In
 
 [02:00:40] Ross Mitchell:  
-The desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
+Midnight in the Desert doesn't screen calls. We trust you, but remember the NSA. Well, you know. To call the show, please dial 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:00:55] Art Bell:  
 Love that one. All right, Elaine. Here's a question for you. This occurred when we lost connection. It's a very common question. Sometimes UFOs are seen by people who also have Bigfoot encounters. Now, you've had years of Bigfoot encounters. Have you ever seen a UFO?
@@ -1622,7 +1622,7 @@ All right. Good. And hold on. We'll be back.
 Dark Matter News. I'm Leo Ashcraft. Well, you can leave it to haunted skeptics to always come up with something odd. This one is about astronauts' coffee, and it's made from what? Well, the cost to transport drinking water to space used to cost around fifteen thousand dollars a pint. So engineers got to work in an effort to reduce excess waste and weight. NASA started a recycling program aboard the International Space Station. A purification system was implemented, and by 2009, astronauts were recycling their own waste, turning it into potable drinking water. Earlier this year, ESA astronaut Samantha Cristoforetti brought on board the ISSpresso machine, a promising new contraption that would bring real coffee to station crew members, but how's it made? According to NASA and Italian space agency operation protocols, well, we won't get into all that technical stuff. But long story short, the special brew is derived from none other than astronaut urine. The best part of waking up. Well, maybe someone has captured a UFO. Haunted skeptic sends us this follow-up report on the misidentification of the launch of NASA's Atlas V shuttle that was launched last week over Cape Canaveral in South Florida. Thanks to others recording the phenomenon, one user was able to capture what appears to be a chevron-shaped UFO traveling upward at enormous speeds during the same time frame that the NASA event took place. While the user seems to be unaware of the Atlas V launch taking place, he still manages to capture this spectacular video. You've got to take a look at it. Let us know what you think of this interesting aerial phenomenon. Do you have any viable explanations? Could it be a UAV, a hoax, or some other artificially occurring byproduct of last week's shuttle launch? Take a look at the video and let us know what you think. `DarkMatterNews.com`. Use the new real or hoax buttons to voice your opinion.
 
 [02:09:03] Ross Mitchell:  
-A dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
+To initiate a dialogue sequence with Art Bell, please coordinate your phalanges and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [02:09:13] Art Bell:  
 Well, again, Elaine is my guest. Her son Sierra is here as well, if needed, and he's talked to us. She's been living with a Bigfoot near her for years and knows how it behaves. And she's been talking to us about it. I guess it's one of those things you either believe or you don't. I've had Bigfoot researchers on the air, and they've been torn apart. And I think Elaine, frankly, has had a more responsive audience than most of the researchers that I've had on. Elaine, still there?
@@ -1754,7 +1754,7 @@ Well, no, I I never felt him following me. I just felt his presence, you know. A
 Have you ever seen him eat in front of you?
 
 [02:19:42] Elaine:  
-No, I just seen him stand up and look at me, and then I seen him across the road, and I saw him and the junior with him in the driveway, and they just stood there real still, looking at me like, " Oh, I'm caught." But it was just. Oh
+No, I just seen him stand up and look at me, and then I seen him across the road, and I saw him and the junior with him in the driveway, and they just stood there real still, looking at me like, "Oh, I'm caught." But it was just. Oh
 
 [02:20:02] Caller 21:  
 Well. Really, I'm very glad you're telling your story, Elaine, because I know it's true. I know it's true. You know, my nephew, like I said, for a long, long time, he kept talking about it, and I had a hard time believing it. I mean, he was my nephew, right? But when I was out there and I experienced the whole thing, there's no denying it. And I'm glad you're telling your story. I really appreciate it.
@@ -1805,7 +1805,7 @@ Hi. I'm sorry. I have not been on the radio before either. I actually was told t
 Really?
 
 [02:22:08] Caller 23:  
-Oh my gosh! I just just sent up her stuff. I was just, I'm getting shaking. I've never done this before, but
+Oh my gosh! I listened to some of her stuff. I was just, I'm getting shaking. I've never done this before, but
 
 [02:22:14] Art Bell:  
 Just take a good deep breath. You have the same thing happening where you are.
