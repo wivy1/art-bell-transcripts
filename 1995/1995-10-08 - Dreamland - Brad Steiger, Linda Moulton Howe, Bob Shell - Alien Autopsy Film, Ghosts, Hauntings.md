@@ -4,9 +4,10 @@
 **Guest:** Brad Steiger  
 **Topics:** Alien Autopsy Film, Ghosts, Hauntings  
 
-[00:00:10] Art Bell:  
+[00:00:10] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:31] Art Bell:  
 Another Sunday night, another Dreamland. Good evening, everybody. I'm Art Bell, and I'll give you a thumbnail sketch of what's coming up tonight. First, of course, the world's expert, well-acknowledged world's expert on crop circles, animal mutilations, and an extending field. That's Linda Moulton Howe. She'll be coming to us from Philadelphia.
 
 Then, a man who has written over a hundred books, the latest of which is called The Awful Thing in the Attic. I thought they were generally in the cellar, but this one definitely is in the attic. We'll find out. Brad Steiger, a well-known Brad Steiger, is going to be my guest. And so that's kind of a little bit of an idea of what's coming up. Let me take care of a couple of items right up front. We all know that information is what it's all about. And Linda, welcome to the show again.
