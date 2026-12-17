@@ -2341,7 +2341,7 @@ You did, huh? So you both swear it's true.
 I swear to God, it's true.
 
 [01:41:43] Art Bell:  
-All right. Thank you very much. You have trashed the panel, but good man, they didn't go for that at all. And yet, it was absolutely true. Sometimes you see, you really, you really can't tell, can you? Now, with a true story like that. It wasn't told too well. You know, he stumbled over a little bit of it, and some of it sounded like it might have been made up or something. But there we had Eric's wife, absolutely certifying that it was true. So I'm going to say, rough one for you, panel. The panel now falls down to about 40 percent. They were doing better, but of late the panel has been not not not making it at all. All right, we are playing something called Truth or Trash, just for fun, weird, bizarre stories. If you have one, the only number in which to tell that story, on which to tell it, is area code 702, 727, 1222. Everybody, run in and check your toothbrush. We'll be right back.
+All right. Thank you very much. You have trashed the panel, but good man, they didn't go for that at all. And yet, it was absolutely true. Sometimes you see, you really, you really can't tell, can you? Now, with a true story like that. It wasn't told too well. You know, he stumbled over a little bit of it, and some of it sounded like it might have been made up or something. But there we had Eric's wife, absolutely certifying that it was true. So I'm going to say, rough one for you, panel. The panel now falls down to about 40 percent. They were doing better, but of late the panel has been not not not making it at all. All right, we are playing something called Truth or Trash, just for fun, weird, bizarre stories. If you have one, the only number in which to tell that story, on which to tell it, is area code 702-727-1222. Everybody, run in and check your toothbrush. We'll be right back.
 
 [01:44:17] Art Bell:  
 Top of the morning to you. It's good to be here. We're doing something called Truth or Trash, just for fun. It's a holiday weekend, and I felt like doing it. We may even get to a little fast blast later on. You never know. They seem to go together. But for now, it's Truth or Trash. The object is fool the panel. So far, people are doing a pretty good job. Panel's average down around forty percent for the night so far. I would guess. If you have a Truth or Trash story, the only line you can tell it on is area code 702-727-1222. All other lines are for judgment only, and here comes the next one. You're on the air. What is your first name?
@@ -2745,7 +2745,7 @@ It's going all right. Do you have a story?
 No, I just called to say hi.
 
 [01:56:34] Art Bell:  
-Well, goodbye then. We're doing truth or trash on that line. That's area code seven zero two, seven two seven, one two two, two. And on the truth or trash line, you're on the air. Hello. Hello.
+Well, goodbye then. We're doing truth or trash on that line. That's area code 702-727-1222. And on the truth or trash line, you're on the air. Hello. Hello.
 
 [01:56:49] Caller 77 (Gary):  
 How are you doing?
