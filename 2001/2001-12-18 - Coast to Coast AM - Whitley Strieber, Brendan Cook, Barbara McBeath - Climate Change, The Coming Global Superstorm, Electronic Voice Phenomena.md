@@ -264,16 +264,16 @@ We're here, and we're closer to the sun than Mars.
 Yeah, that's right. That was my figuring too. Yeah, that was my figuring too. So I don't know what to say except again, I think there's this intentional I don't know head in the sand thing as far as a lot of people are concerned. They just cannot think about it, Whitley, and I don't know how we're going to get them to.
 
 [00:26:16] Whitley Strieber:  
-It's intentional on the part of people who have feel like they think they have something to lose by facing it. Big companies, primarily, and the politicians who go with them. But I don't. I think that the average person is perfectly willing to face it, and not only that. I don't. I don't. I think we have any number of ways of getting around this. I think that we can probably learn to live with the changed climate.
+It's intentional on the part of people who think they have something to lose by facing it. Big companies, primarily, and the politicians who go with them. But I don't. I think that the average person is perfectly willing to face it, and not only that. I don't. I don't. I think we have any number of ways of getting around this. I think that we can probably learn to live with the changed climate.
 
 [00:26:46] Art Bell:  
-Well, yeah, I imagine so. I've been getting some interesting calls because, of course, the weather has been so cattywampus right here right now at this very moment. It's below freezing near Death Valley at 30.9 degrees. It's 30.9, and I get these emails from people in the Northeast, and the Upper Midwest who are saying, " Oh man, we love this. What are you talking about? This is great that the weather is so warm. We're so happy.
+Well, yeah, I imagine so. I've been getting some interesting calls because, of course, the weather has been so cattywampus. But here right now, at this very moment, it's below freezing near Death Valley at 30.9 degrees. It's 30.9, and I get these emails from people in the Northeast, and the Upper Midwest who are saying, "Oh man, we love this. What are you talking about? This is great that the weather is so warm. We're so happy."
 
 [00:27:11] Whitley Strieber:  
 Yeah.
 
 [00:27:11] Art Bell:  
-Oh, see, everybody's pretty much a short term thinker. It's a great day out there, hot diggity, but they don't. They're not thinking to what this change might be a precursor to.
+Oh, see, everybody's pretty much a short-term thinker. It's a great day out there, hot diggity, but they don't. They're not thinking to what this change might be a precursor to.
 
 [00:27:21] Whitley Strieber:  
 Right. Well, give you an idea of how wacky things really are. Right now, if you were to go out into the depths of the North Atlantic, in the middle of December, you would think the water would be pretty cold.
@@ -288,13 +288,13 @@ It's sixty.
 Well, did you say sixty?
 
 [00:27:41] Whitley Strieber:  
-Sixty today. At eleven a.m. today, on the East Scotian Slope, the water temperature was 60.6 degrees.
+60 today. At 11 a.m. today, on the East Scotian Slope, the water temperature was 60.6 degrees.
 
 [00:27:51] Art Bell:  
 Oh my God,
 
 [00:27:52] Whitley Strieber:  
-It's quite far above normal. The thing that you have to watch for, and this is we monitor this regularly on our website, and believe me, anybody who watches it will find out very quickly if this changes is a sudden drop in this temperature, because it would mean that the Gulf Stream had collapsed. And that's we used to monitor an even better buoy, by the way. This buoy is been set up by the Canadians. It's a Canadian buoy, but the one that I mentioned specifically in the part of that section of Superstorm was taken down by the U.S. government.
+It's quite far above normal. The thing that you have to watch for, and this is- we monitor this regularly on our website, and believe me, anybody who watches it will find out very quickly if this changes is a sudden drop in this temperature, because it would mean that the Gulf Stream had collapsed. And that's- we used to monitor an even better buoy, by the way. This buoy has been set up by the Canadians. It's a Canadian buoy, but the one that I mentioned specifically in the part of that section of Superstorm was taken down by the U.S. government.
 
 [00:28:37] Art Bell:  
 It was taken down.
