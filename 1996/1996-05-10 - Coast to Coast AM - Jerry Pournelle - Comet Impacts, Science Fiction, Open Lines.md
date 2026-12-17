@@ -2501,7 +2501,7 @@ Hi. Hi, this is Dan from Garden Grove, California. How are you doing?
 Fine, Dan.
 
 [02:25:53] Caller 33 (Dan):  
-I got a couple of statements and a couple of questions. All right, that's all right. Statements first. Okay, yeah, that's what I was going to say. Number one, Charlie is a moron. Number two, if Robin Williams pops out of that five foot egg, I'm going to be very upset. Also, I am going on a trip to Houston, I was wondering if I could get the station out there.
+I got a couple of statements and a couple of questions. All right, that's all right. Statements first. Okay, yeah, that's what I was going to say. Number one, Charlie is a moron. Number two, if Robin Williams pops out of that five-foot egg, I'm going to be very upset. Also, I am going on a trip to Houston, I was wondering if I could get the station out there.
 
 [02:26:18] Art Bell:  
 Of course, you can. We're number one in Houston. Did you know? KTRH in Houston. Okay.
@@ -2510,7 +2510,7 @@ Of course, you can. We're number one in Houston. Did you know? KTRH in Houston. 
 What's the numbers for that?
 
 [02:26:27] Art Bell:  
-Oh, the numbers for that. Let's see. Houston, Houston. Seven forty on the dial.
+Oh, the numbers for that. Let's see. Houston, Houston. 740 on the dial.
 
 [02:26:33] Caller 33 (Dan):  
 Okay, great. Yeah, because I told my friend I'd turn them on to you.
@@ -2519,19 +2519,19 @@ Okay, great. Yeah, because I told my friend I'd turn them on to you.
 Huh. Also, I was wondering if you had any information on Hale-Bopp for me.
 
 [02:26:41] Art Bell:  
-Nothing
+Nothing you want to know.
 
 [02:26:42] Caller 33 (Dan):  
-You want to know. Oh, right. Because I was kind of wondering how big it was going to be in the sky and stuff like that.
+Oh, right. Because I was kind of wondering how big it was going to be in the sky and stuff like that.
 
 [02:26:48] Art Bell:  
-Well, actually, by about this time next year, it should be taking up about twenty percent of the sky.
+Well, actually, by about this time next year, it should be taking up about 20% of the sky.
 
 [02:26:56] Caller 33 (Dan):  
 Okay, yeah, because my dad's like a major astronomer, and Unfortunately, he's got the telescope. I wish I had. And since we got to the desert, we're going to check it out up there, anyways. All right, alrighty. We have a good evening or morning. I'm sorry.
 
 [02:27:10] Art Bell:  
-Morning it is, and listen to us while you're in Houston. No problem. All around Houston, I guarantee. Five foot egg. Supercambres. Alien artifacts. So much going on these days. There's no truth to this thing about Bob Dole. He hasn't chosen his vice president, has he? I don't believe that. See, anytime you get something unsigned, portending, pretending to be a news release, you've got to be careful. Another thing is, I want some calls from Cheyenne, Wyoming, to confirm something, good old Doc Barry in Phoenix has sent me a fax saying the bacteria that caused a hundred deaths in Milwaukee two years ago has been found in Cheyenne, Wyoming's water supply. Convenience stores, he says, there have been sold out of bottled water. Now I'm on the air in Cheyenne. K R A E in Cheyenne. So let's find out. Attention, Cheyenne, call now. Everybody else, hold off. Give him a minute, just a minute, folks, to get through on our West of the Rockies line. It's a beautiful thing about being nationwide this way. If something happens, we can find out about it. Verify the rumor or knock it down. So, if you're in Cheyenne, Wyoming, call me now at 1-800-618-8255. Everybody else, please put the phone down. Just let the people in Cheyenne get through for a few minutes here, so we can find out if this is true. By the by, the way, also says CBS News Radio News is reporting the poisonous heroin problem in Philadelphia is now overloading emergency rooms in Baltimore.
+Morning it is, and listen to us while you're in Houston. No problem. All around Houston, I guarantee. Five-foot egg. Chupacabras. Alien artifacts. So much going on these days. There's no truth to this thing about Bob Dole. He hasn't chosen his vice president, has he? I don't believe that. See, anytime you get something unsigned, portending, pretending to be a news release, you've got to be careful. Another thing is, I want some calls from Cheyenne, Wyoming, to confirm something, good old Doc Barry in Phoenix has sent me a fax saying the bacteria that caused a hundred deaths in Milwaukee two years ago has been found in Cheyenne, Wyoming's water supply. Convenience stores, he says, there have been sold out of bottled water. Now I'm on the air in Cheyenne. K-R-A-E in Cheyenne. So let's find out. Attention, Cheyenne, call now. Everybody else, hold off. Give him a minute, just a minute, folks, to get through on our West of the Rockies line. It's a beautiful thing about being nationwide this way. If something happens, we can find out about it. Verify the rumor or knock it down. So, if you're in Cheyenne, Wyoming, call me now at 1-800-618-8255. Everybody else, please put the phone down. Just let the people in Cheyenne get through for a few minutes here, so we can find out if this is true. By the by, the way, also says CBS News Radio News is reporting the poisonous heroin problem in Philadelphia is now overloading emergency rooms in Baltimore.
 
 [02:29:09] Art Bell:  
 Can't believe it.
@@ -2546,7 +2546,7 @@ Hello.
 Yes, sir.
 
 [02:29:32] Caller 34:  
-Yes. I was wondering if you could tell me what Gordon Cooper had to say on paranormal borderline.
+Yes. I was wondering if you could tell me what Gordon Cooper had to say on Paranormal Borderline.
 
 [02:29:39] Art Bell:  
 Sure. Yes, I will. He said that when he was at Edwards Air Force Base, there was a flying saucer that came down and landed. He, moreover, stated that a military film crew, who happened to be filming some training exercises, filmed this flying saucer. And when it landed, they rushed toward it, filming as they went. It lifted off, retracted its landing gear, and shot straight up like a bat out of hell. And that they got all of this on film. A report was filed. The film was sent to Washington. It's not been seen since. That came from Gordon Cooper. U.S. astronaut Gordon Cooper. Believe it if you wish. West of the Rockies, you're on the air. Hello.
@@ -2558,7 +2558,7 @@ Hi, Art. This is Robert in Everett.
 Robert in Everett, yes.
 
 [02:30:47] Caller 35 (Robert):  
-Listen, back about nineteen ninety four, when you used to have your show out of Vegas, right? Yes. Okay, you had Al Belicon. Yes. And he talked about an experiment and sex in space. Do you remember that?
+Listen, back about 1994, when you used to have your show out of Vegas, right? Yes. Okay, you had Al Bielek on. Yes. And he talked about an experiment and sex in space. Do you remember that?
 
 [02:31:01] Art Bell:  
 An experiment where?
@@ -2567,10 +2567,10 @@ An experiment where?
 In space.
 
 [02:31:03] Art Bell:  
-No, he talked about the Philadelphia experiment.
+No, he talked about the Philadelphia Experiment.
 
 [02:31:07] Caller 35 (Robert):  
-Oh, but somebody calling asking me, " Has there ever been sex in space? " You don't remember that? And he said it was like, like the dolphins do in water. It took three of them to do it. I remember that.
+Oh, but somebody calling asking me, "Has there ever been sex in space?" You don't remember that? And he said it was like the dolphins do in water. It took three of them to do it. I remember that.
 
 [02:31:18] Art Bell:  
 I, well, okay.
@@ -2588,16 +2588,16 @@ Yeah, this Louis from Louisiana.
 Yes, sir.
 
 [02:31:49] Caller 36 (Louis):  
-I was wondering, Gordon Michael Scallion had had some thermal image maps, and I was wondering what website that was. He got them.
+I was wondering, Gordon-Michael Scallion had had some thermal image maps, and I was wondering what website that was. He got them.
 
 [02:31:57] Art Bell:  
 They're on no website, sir. He has produced those commercially. They're gigantic maps. His most recent of the world, future map of the world. It's on no website. That's copyrighted material.
 
 [02:32:08] Caller 36 (Louis):  
-Oh, okay. But I did find a thermal map tonight. That I did find, and I think he's on to something that we didn't count on. And I saw something kind of. I had to walk away from the keyboard for a minute, come back and look again to make sure I was seeing it
+Oh, okay. But I did find a thermal map tonight. That I did find, and I think he's on to something that we didn't count on. And I saw something kind of. I had to walk away from the keyboard for a minute, come back and look again to make sure I was seeing it right.
 
 [02:32:25] Art Bell:  
-Right. I think you're actually talking about Standeau's thermal maps.
+I think you're actually talking about Stan Deyo's thermal maps.
 
 [02:32:28] Caller 36 (Louis):  
 Yeah, that's the one.
@@ -2609,7 +2609,7 @@ Yeah, that's right. They're up there now, and there are some very, very worrisom
 Hello. I'm in Wenatchee. I think Cheyenne is east of the.
 
 [02:32:54] Art Bell:  
-Well, I know it is, but that that was not the point. The point was, we've got a break in the lines. you know, east to west, and they included a lot of the west in the west of the Rockies line. So it may be I'm not sure which one Cheyenne would call. You see, I'm not so much where the Rockies are, but where the phone company decided to divide it. East of the Rockies, you're on the air. Hello.
+Well, I know it is, but that was not the point. The point was, we've got a break in the lines. You know, east to west, and they included a lot of the west in the west of the Rockies line. So it may be I'm not sure which one Cheyenne would call. You see, I'm not so much where the Rockies are, but where the phone company decided to divide it. East of the Rockies, you're on the air. Hello.
 
 [02:33:18] Caller 38:  
 Hello.
@@ -2627,16 +2627,16 @@ That's good. Where are you?
 I'm in Minneapolis, Minnesota.
 
 [02:33:24] Art Bell:  
-Minneapolis. All right. Okay. Are you
+Minneapolis. All right. Okay.
 
 [02:33:26] Caller 38:  
-Ready for this now?
+Are you ready for this now?
 
 [02:33:27] Art Bell:  
-I probably not. Is it involved a five foot egg?
+I probably not. Is it involved a five-foot egg?
 
 [02:33:30] Caller 38:  
-No, I. I don't know about this five foot egg thing, but I want to talk about three things. First, I want to talk about is this this flying bird you're talking about?
+No, I. I don't know about this five-foot egg thing, but I want to talk about three things. First, I want to talk about is this flying bird you're talking about?
 
 [02:33:39] Art Bell:  
 Chupacabra.
@@ -2660,10 +2660,10 @@ If you're a fisherman, Art, a fishhook does that. There's a barb on the fishhook
 Yeah.
 
 [02:33:57] Caller 38:  
-A single wound goes in, and then the damage is on the inside from the barb. That's your. That's what must be. Yeah,
+A single wound goes in, and then the damage is on the inside from the barb. That's your. That's what must be.
 
 [02:34:03] Art Bell:  
-But what about when the fishhook pulls out?
+Yeah, but what about when the fishhook pulls out?
 
 [02:34:07] Caller 38:  
 Well, I imagine if this bird is biting, it probably doesn't pull out until you're dead.
@@ -2684,13 +2684,13 @@ It's got the what? A dome or a glass dome or whatever.
 Oh, the Richard Hoagland stuff. Yes.
 
 [02:34:27] Caller 38:  
-Do you have the number of this crater? international astronomical union crater number.
+Do you have the number of this crater? International Astronomical Union crater number.
 
 [02:34:34] Art Bell:  
 No, Richard Hoagland does though.
 
 [02:34:37] Caller 38:  
-My uncle was a was probably was a big shot with NASA, and I was a kid in high school, and I was really into it. And he sent me just I got piles and piles of pictures, but I've only got one picture of the dark side of the dark side of the moon from an Apollo mission number ten. And you know, my brother doesn't. My brother doesn't believe any of this stuff. But I've been looking at this thing now since I've heard about this.
+My uncle was a was probably was a big shot with NASA, and I was a kid in high school, and I was really into it. And he sent me just I got piles and piles of pictures, but I've only got one picture of the dark side of the moon from an Apollo mission number 10. And you know, my brother doesn't. My brother doesn't believe any of this stuff. But I've been looking at this thing now since I've heard about this.
 
 [02:35:03] Art Bell:  
 And
@@ -2708,10 +2708,10 @@ No, I'm not crazy, but it's a
 Crater creature.
 
 [02:35:18] Caller 38:  
-It's kind of no, it's there's something there. It's some kind of a. It's not a big rock or anything, but anyway, I got the I got the picture, you know.
+It's kind of no, it's there's something there. It's some kind of a. It's not a big rock or anything, but anyway, I got the picture, you know.
 
 [02:35:25] Art Bell:  
-Well, hold on to it or send it to Richard Hoagland, and don't miss the Hoagland Mitchell debate coming up Wednesday. I wonder how that's going to turn out. I really, really, really wonder how that's going to turn out. That's going to be quite something. No doubt about it. Again, the magic of radio takes us to Cheyenne, Wyoming, and our affiliate there, KRAE. You're in Cheyenne, sir.
+Well, hold on to it or send it to Richard Hoagland, and don't miss the Hoagland-Mitchell debate coming up Wednesday. I wonder how that's going to turn out. I really, really, really wonder how that's going to turn out. That's going to be quite something. No doubt about it. Again, the magic of radio takes us to Cheyenne, Wyoming, and our affiliate there, KRAE. You're in Cheyenne, sir.
 
 [02:35:53] Caller 39 (Jimmy):  
 Yes, hi, Art.
@@ -2765,10 +2765,10 @@ Oh, okay. So it's late news then. Six o'clock. Yeah. Okay.
 Or.
 
 [02:37:35] Art Bell:  
-That's that's very unsettling. I
+That's very unsettling.
 
 [02:37:37] Caller 39 (Jimmy):  
-Guess everybody's in a panic out here.
+I guess everybody's in a panic out here.
 
 [02:37:39] Art Bell:  
 Yeah.
@@ -2777,16 +2777,10 @@ Yeah.
 My understanding is that if you're in good health, you may have no symptoms at all, even if there really is cryptosporidium in the water. But if if you're a weak or ill person, you know it could have serious effects. Over a hundred people died from this in Milwaukee three years ago.
 
 [02:38:01] Art Bell:  
-Well, I guess I guess I guess that I would not drink the water until I heard the final report.
+Well, I guess that I would not drink the water until I heard the final report.
 
 [02:38:09] Caller 39 (Jimmy):  
-Right. Well, we don't need an excuse to drink bottled goods here,
-
-[02:38:12] Art Bell:  
-But
-
-[02:38:13] Caller 39 (Jimmy):  
-We have one.
+Right. Well, we don't need an excuse to drink bottled goods here, but we have one.
 
 [02:38:14] Art Bell:  
 Well, I really appreciate your updating us. So it apparently is absolutely true.
@@ -2795,7 +2789,7 @@ Well, I really appreciate your updating us. So it apparently is absolutely true.
 It is true that the Environmental Protection Agency has notified the Wyoming Health Department of a possible high-level contamination in the water supply.
 
 [02:38:28] Art Bell:  
-All right, my friend. Thank you. There, you've got it, folks, and I I appreciate the input from Cheyenne. More and more that kind of thing these days. And there are a lot of people with suppressed immune systems who would be vulnerable. Maybe it's nature's way of sort of. Well, the old survival of the fittest, right? Boy. Cryptosporidium doesn't sound good at all, does it? West of the Rockies, you're on the air.
+All right, my friend. Thank you. There, you've got it, folks, and I appreciate the input from Cheyenne. More and more that kind of thing these days. And there are a lot of people with suppressed immune systems who would be vulnerable. Maybe it's nature's way of sort of. Well, the old survival of the fittest, right? Boy. Cryptosporidium doesn't sound good at all, does it? West of the Rockies, you're on the air.
 
 [02:39:09] Caller 40 (Jack):  
 Art.
@@ -2810,7 +2804,7 @@ Yes, I've been lis- Jack here in Vancouver, BC.
 Yes, sir.
 
 [02:39:14] Caller 40 (Jack):  
-I've been listening with interest all the Chupacabra discussion going down. I've just been thinking about different places it might have showed up in literature and history. And the first one I thought of was a book from somewhere in the middle eighteen hundreds. It's called The Son of Noah.
+I've been listening with interest all the Chupacabra discussion going down. I've just been thinking about different places it might have showed up in literature and history. And the first one I thought of was a book from somewhere in the middle 1800s. It's called The Son of Noah.
 
 [02:39:30] Art Bell:  
 Yes, sir.
@@ -2819,10 +2813,10 @@ Yes, sir.
 It would be an antediluvian fantasy involving the discovery of an advanced race who worship a pterodactyl-like creature.
 
 [02:39:39] Art Bell:  
-Maybe the Chupacabra, or something like it. Do you do if you were to have to hazard a guess about whether this is something old, something new, something that's come through? What do you think it is? Well,
+Maybe the Chupacabra, or something like it. Do you do if you were to have to hazard a guess about whether this is something old, something new, something that's come through? What do you think it is?
 
 [02:39:54] Caller 40 (Jack):  
-Most likely would be that it had been warped out of some strange laboratory. I would think if it was if it was new. If it's something old, then then we're probably in trouble. And maybe the five foot egg is a super chupa egg. And
+Well, most likely would be that it had been warped out of some strange laboratory. I would think if it was new. If it's something old, then we're probably in trouble. And maybe the five-foot egg is a super chupa egg. And
 
 [02:40:11] Art Bell:  
 A super chupa egg. Oh, sir.
@@ -2831,7 +2825,7 @@ A super chupa egg. Oh, sir.
 Best I can do.
 
 [02:40:15] Art Bell:  
-Sorry. Super chupa egg. That's pretty good, actually. Thank you very much for the call, Doctor Pournelle, who we had as a guest. I said you really ought to have an M one A one. If there really is this big five foot egg, a turret should be pointed straight at it. When it begins to crack, you have options. You know, this is CBC. We'll be right back.
+Sorry. Super chupa egg. That's pretty good, actually. Thank you very much for the call. Doctor Pournelle, who we had as a guest. I said you really ought to have an M one A one. If there really is this big five-foot egg, a turret should be pointed straight at it. When it begins to crack, you have options. You know, this is CBC. We'll be right back.
 
 [02:41:08] Ross Mitchell:  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255. East of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
