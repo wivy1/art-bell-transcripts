@@ -4,7 +4,7 @@
 **Guest:** Albert Taylor  
 **Topics:** Reincarnation, Astral Travel, Atheist Hotline  
 
-[00:00:23] Ross Mitchell:  
+[00:00:23] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499.
 
 [00:00:52] Art Bell:  
@@ -2766,7 +2766,7 @@ So the higher self's choices are going to be. It's kind of like a parent. It's g
 [02:26:08] Art Bell:  
 All right. Hold it right there. What we're going to do when we come back is talk about this. We've talked about this before. If you're outside your body, how do you know? You know, like a dark-haired beauty that comes into your life. How do you know what you get? Might be the other guy.
 
-[02:27:20] Ross Mitchell:  
+[02:27:20] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from East of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. 1-800-618-8255.
 
 [02:27:51] Art Bell:  
