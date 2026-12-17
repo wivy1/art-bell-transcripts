@@ -758,7 +758,7 @@ Yeah. Yeah, we turned the lights off. We turned the candle on.
 [00:59:13] Art Bell:  
 All right, I'll tell you... Lit. I'll tell you what. I'm coming up on a break. I want you to hold this story for the break. All right? Okay. All right. Stay right where you are. We will shortly be back. You're listening to an annual event called Ghost to Ghost AM. I'm Art Bell. Put your seatbelts on, everybody. It's going to be a rough ride.
 
-[01:00:14] Ross Mitchell:  
+[01:00:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [01:00:39] Art Bell:  
@@ -1029,7 +1029,7 @@ Let me tell you, when that does occur, folks, as this lady just said, in my opin
 
 You're listening to Ghost to Ghost AM from the Great American Southwest and the High Desert. I'm Art Bell. We'll be right back.
 
-[01:20:00] Ross Mitchell:  
+[01:20:00] Ross Mitchell (recording):  
 Call Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255 east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network
 
 [01:20:22] Art Bell:  
@@ -1675,7 +1675,7 @@ I can't blame you. Thank you. Will not go. Thank you very much for the story. Th
 
 This is Ghost to Ghost AM. I'm Art Bell. For some, we'll be right back.
 
-[02:00:14] Ross Mitchell:  
+[02:00:14] Ross Mitchell (recording):  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:00:38] Art Bell:  
@@ -2095,7 +2095,7 @@ Well, bottom line, there's a lot more. The line with them is that, is... I don't
 [02:17:07] Art Bell:  
 Oh my God. All right, well, look, we're going to have to leave it there because we're, we're out of time. But that was pretty gory. A lot of bad stories seem to involve elevators, don't they?
 
-[02:18:13] Ross Mitchell:  
+[02:18:13] Ross Mitchell (recording):  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255 east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [02:18:37] Art Bell:  
@@ -2934,7 +2934,7 @@ Okay.
 [02:52:36] Art Bell:  
 All right. Stay right there, in Cheyenne, where it's beginning to get cold. Would that be cold as in universal, or would that be cold as in cold spots? We'll be right back.
 
-[02:53:14] Ross Mitchell:  
+[02:53:14] Ross Mitchell (recording):  
 We continue with your calls to the Kingdom of Nye and coast to coast AM with Art Bell. Now here again is Art.
 
 [02:53:27] Art Bell:  
