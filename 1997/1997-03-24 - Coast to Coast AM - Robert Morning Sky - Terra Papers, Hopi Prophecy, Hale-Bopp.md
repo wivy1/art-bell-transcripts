@@ -1741,10 +1741,10 @@ This is Steve in Duluth.
 Hi, Steve.
 
 [02:49:13] Caller 24 (Steve):  
-I was wondering if you had gotten my fax. I did it about an
+I was wondering if you had gotten my fax. I did it about an hour ago.
 
 [02:49:16] Art Bell:  
-Hour ago. What was it about?
+What was it about?
 
 [02:49:20] Caller 24 (Steve):  
 It was. I was asking if if you're familiar with Stephen King's book The Stand.
