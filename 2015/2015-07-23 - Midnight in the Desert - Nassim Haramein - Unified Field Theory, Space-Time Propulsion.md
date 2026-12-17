@@ -11,7 +11,7 @@ All right, now the big one. Last night, at the beginning of the program, I said 
 
 So, after reading this, I said to myself, "Okay, this is the one." I mean, clearly, he knows what you know, what he's saying. So, I can't promise this, but it is possible that tomorrow night we may get a means of communication from the person who wrote what I just read to you. Nassim Haramein was born. So anyway, so I've connected with Anonymous, obviously, and we'll see where it goes from here. My wife, who is Filipina, as you know, is obviously connected enough to ask me, "You did what?" I told him I wanted to talk to somebody from Anonymous.
 
-Anyway, Nassim Haramein was born in Geneva, Switzerland, in 1962. As early as nine years old, he was already discovering the universal dynamics of matter and energy, which led him on a journey toward pioneering a new approach to quantum gravity and continual developments in unified field theory. He grew up in eastern Canada with an innate reverence for the design of nature and a determination to discover the basic building blocks of creation. Nassim dedicated most of his time to independent investigation into physics, geometry, chemistry, biology, consciousness-that's a big one, archaeology, various world religions. His dedication to scientific exploration, combined with his keen observation of behavior of nature, led him to a specific geometric pattern, which is at the core of his approach and the new perspective in unified field theory. He's got a couple of young sons that he raises in Hawaii. However, at the moment, believe it or not, what a world! He's in a hotel room in Paris, France, which is where we're going to be going shortly. He's quite an amazing individual, in my opinion, just an absolutely amazing individual. So, we're going to have fun. We're going to talk to him. We're going to ask him about, I think, you know, the things we all want to know about. So, that's coming up. This is Midnight in the Desert. Stay right where you are. Paris, France. Can you believe that? What a world! And wait till you hear how he sounds. It's all coming up next.
+Anyway, Nassim Haramein was born in Geneva, Switzerland, in 1962. As early as nine years old, he was already discovering the universal dynamics of matter and energy, which led him on a journey toward pioneering a new approach to quantum gravity and continual developments in unified field theory. He grew up in eastern Canada with an innate reverence for the design of nature and a determination to discover the basic building blocks of creation. Nassim dedicated most of his time to independent investigation into physics, geometry, chemistry, biology, consciousness-that's a big one, archaeology, various world religions. His dedication to scientific exploration, combined with his keen observation of the behavior of nature, led him to a specific geometric pattern, which is at the core of his approach and the new perspective in unified field theory. He's got a couple of young sons that he raises in Hawaii. However, at the moment, believe it or not, what a world! He's in a hotel room in Paris, France, which is where we're going to be going shortly. He's quite an amazing individual, in my opinion, just an absolutely amazing individual. So, we're going to have fun. We're going to talk to him. We're going to ask him about, I think, you know, the things we all want to know about. So, that's coming up. This is Midnight in the Desert. Stay right where you are. Paris, France. Can you believe that? What a world! And wait till you hear how he sounds. It's all coming up next.
 
 [00:13:07] Ross Mitchell:  
 No call screening, no waiting on hold, no requirement to kiss Art's ring. Just good talk. Join Art by calling 1-952-225-5278. That's 1-952-CALL-ART.
@@ -47,7 +47,7 @@ That's right.
 And it's an amazing setup. It's a little bit hard to navigate, but you get used to it.
 
 [00:15:04] Art Bell:  
-Yeah, that's okay. I just went down by the sea and sat down with some nice French bread and some wine, and ah, huh. Anyway,
+Yeah, that's okay. I just went down by the Seine and sat down with some nice French bread and some wine, and ah, huh. Anyway,
 
 [00:15:13] Nassim Haramein:  
 Food for sure.
@@ -89,7 +89,7 @@ I am very very very interested in consciousness, and I wonder. I guess you have 
 Absolutely. I you know it's not just a feeling. It's a function of how things are. You can't really isolate anything from anything else. Gravitational field, electromagnetic field, and so on cannot be completely shielded, and so everything is kind of interacting with everything. And we have lots of evidence in quantum field theory and quantum theory, quantum mechanics-that's the case. That things are interacting at a level that's not necessarily obvious.
 
 [00:18:09] Art Bell:  
-Oh, very much not obvious. Whenever I have a physicist on, I try to have him explain to me the concept or apparent reality of quantum entanglement. Now, I want to give you a shot at it. I, you know, it's where one particle. Let me try. It's when one particle's next to another particle, and they get into some kind of sync, or they recognize each other. It's like shaking hands. Then you can take particle B, well, to Paris, for example, from where I am here in the desert, and both of these particles are flipping and flopping in exactly the same way as if they are, I don't know, in communication.
+Oh, very much not obvious. Whenever I have a physicist on, I try to have him explain to me the concept or the apparent reality of quantum entanglement. Now, I want to give you a shot at it. I, you know, it's where one particle. Let me try. It's when one particle's next to another particle, and they get into some kind of sync, or they recognize each other. It's like shaking hands. Then you can take particle B, well, to Paris, for example, from where I am here in the desert, and both of these particles are flipping and flopping in exactly the same way as if they are, I don't know, in communication.
 
 [00:18:57] Nassim Haramein:  
 Yes, they seem they're instantaneously connected, no matter how far they are from each other. One could be on the other side of the universe, and if you polarize this one in a certain polarity angle over here, the other one will change its polarity angle instantaneously. It's remarkable.
@@ -152,7 +152,7 @@ Yeah, it's kind of like as above, so below.
 So below, yes.
 
 [00:25:45] Nassim Haramein:  
-Yeah, kind of thing. And because everything is inside everything, meaning that all matter is inside our universe, and you know if everything is entangled, mass, the mass of the universe would be shared across all atoms. And actually, that interaction, the in, you could say that information moving from one point to another in the universe is actually what we experience as our reality or the material world we see. You know, it's a little bit hard concept to visualize, but you have to realize that when we're talking about the nucleus of an atom, like a proton, or even an atom itself, all we're talking about is that in that region of space we can see there's a dense electromagnetic field, an electrostatic field that seems to have a boundary, but we're not seeing like billiard balls. You know, that's a thing we gotta get out of our head.
+Yeah, kind of thing. And because everything is inside everything, meaning that all matter is inside our universe, and you know if everything is entangled, mass, the mass of the universe would be shared across all atoms. And actually, that interaction, the in, you could say that the information moving from one point to another in the universe is actually what we experience as our reality or the material world we see. You know, it's a little bit hard concept to visualize, but you have to realize that when we're talking about the nucleus of an atom, like a proton, or even an atom itself, all we're talking about is that in that region of space we can see there's a dense electromagnetic field, an electrostatic field that seems to have a boundary, but we're not seeing like billiard balls. You know, that's a thing we gotta get out of our head.
 
 [00:26:58] Art Bell:  
 Right. I want to sort of apply this or walk back to consciousness and how that might or might not fit in a little bit with what we're talking about. They're doing this fascinating experiment. I'm sure you've heard of it at Princeton University, the egg thing, where they're watching mass consciousness and all the rest of that, and the idea that we are all connected. So we'll touch on that when we get back. Stay right where you are. Nassim Haramein is my guest from Paris, France. I'm Art Bell, and this is Midnight in the Desert.
@@ -273,7 +273,7 @@ Yes, absolutely.
 And I frequently interview him. And so let's talk string theory a little bit. You say it's not. It predicts things that don't make sense, or.
 
 [00:43:28] Nassim Haramein:  
-Well, you know the result of string theory is unclear. Meaning, there's you know 10 to the 400 and some or 86 different ways of compactifying the strings. There's not like it doesn't give you clear answer. It's extremely complex. It's written in like 10 or 11 dimensions, and it doesn't really gives us a clear picture of how this universe is producing all this material world that we live in, and certainly it says nothing about how consciousness emerges from it. And so you know, and so a lot of theorists in the last few years, have been turning away from string theory because it seems like it's lacking elegance.
+Well, you know the result of string theory is unclear. Meaning, there's you know 10 to the 400 and some or 86 different ways of compactifying the strings. There's not like it doesn't give you clear answer. It's extremely complex. It's written in like 10 or 11 dimensions, and it doesn't really give us a clear picture of how this universe is producing all this material world that we live in, and certainly it says nothing about how consciousness emerges from it. And so you know, and so a lot of theorists in the last few years, have been turning away from string theory because it seems like it's lacking elegance.
 
 [00:44:22] Art Bell:  
 I have. Well, I have heard that some are turning away from it. What about the multiverse theory that seems to go with the string theory? Do you think the whole concept of multiverse existence collapses without string theory being so, or can is there some way in which you can see multiple dimensions?
@@ -399,7 +399,7 @@ And we don't experience huge impact from that. Other than the sun becomes very a
 Well, here's the thing. Let me just interject. We do have the magnetic field, which is exactly what protects us from those sun flares, right? So if it gets really really weak before it decides to do its flip thing, and there's a big sun flare, it'll cook. It'll cook us alive, literally.
 
 [00:57:53] Nassim Haramein:  
-Yeah, it could be a big problem. For instance, if it got really weak, even without a big sun flare, just from galactic cosmic rays and radiation from the sun and all this, could be a big problem.
+Yeah, it could be a big problem. For instance, if it got really weak, even without a big sun flare, just from galactic cosmic rays and radiation from the sun and all this, it could be a big problem.
 
 [00:58:05] Art Bell:  
 Yes, exactly. Yeah. Fortunately, perhaps fortunately, as I mentioned last night, because we talked about this last night, we're having a minimum. We're according to the scientists, we may enter a period where there'll be absolutely no sunspots at all-the Maunder Minimum-and that could go on for a number of years. And one has to wonder if whoever is watching out for us, and I hope there's somebody, has decided if we've got to have a flip, let's have low sun activity, right?
@@ -441,13 +441,13 @@ Yeah, actually, it's. I think we're living in grace. I'm just amazed we're still
 Well, Nassim, I've noticed something, and that is the scientists sort of try to reassure us by saying, "Well, they're looking for these things." Yes. However, you may have noticed that many, many times you see a newspaper article that says something or a broadcast that says something like, "Yesterday, the Earth had a really close call." Well, so that means nobody noticed this thing was coming. Had this thing hit us, you know, we'd be in big trouble. So, too many times they find out about it after the fact.
 
 [01:02:09] Nassim Haramein:  
-Yeah, that's why they are recruiting groups of amateur astronomers everywhere on the planet to keep looking for these things. It's not obvious to be able to track that these objects in you know in the space of our solar system is very large, and by the time we see it might be too late. So it's remarkable, you know, like I was saying, that we're still here. But I think more prominently is that we have to be able to understand gravity, and this why I've been pushing so hard in these last 30 years to try to find solutions that would give us a better understanding of gravity, how it works, and to apply those in laboratory to see if we can modulate gravity, and I've worked in laboratory for the last 15 years on this, and the equations I wrote tells us that gravity is is a little bit different than what Einstein described.
+Yeah, that's why they are recruiting groups of amateur astronomers everywhere on the planet to keep looking for these things. It's not obvious to be able to track that these objects in you know in the space of our solar system is very large, and by the time we see it, it might be too late. So it's remarkable, you know, like I was saying, that we're still here. But I think more prominently is that we have to be able to understand gravity, and this is why I've been pushing so hard in these last 30 years to try to find solutions that would give us a better understanding of gravity, how it works, and to apply those in laboratory to see if we can modulate gravity, and I've worked in laboratory for the last 15 years on this, and the equations I wrote tells us that gravity is is a little bit different than what Einstein described.
 
 [01:03:16] Art Bell:  
-Can I stop you there? You use the term modulate gravity. Oh my, that is very very interesting. Modulate, for example, folks, modulation. Think of it like this: a radio wave is silent; it is there, and then once modulated, it has intelligence on it, and that's how you hear it come out of your radio. It's a modulated wave. So you're talking about modulating gravity, and then as you pointed out earlier, we could fly. Is it? Is it in your view? Is it? You've thought a lot about this, obviously. Can we really modulate gravity?
+Can I stop you there? You used the term modulate gravity. Oh my, that is very very interesting. Modulate, for example, folks, modulation. Think of it like this: a radio wave is silent; it is there, and then once modulated, it has intelligence on it, and that's how you hear it come out of your radio. It's a modulated wave. So you're talking about modulating gravity, and then as you pointed out earlier, we could fly. Is it? Is it in your view? Is it? You've thought a lot about this, obviously. Can we really modulate gravity?
 
 [01:03:58] Nassim Haramein:  
-Absolutely, I'm convinced we can. Just as we learned to modulate, as you were mentioning, the electromagnetic field, and pretty well, all of our civilization came out of it. We learned that you know we can use magnetic fields produce electricity. We learned how to use the electromagnetic field as we got a better understanding of it. I think that the next step for civilization will be to learn how to interact and use the gravitational field and power our civilization out of it, and actually become a civilization that live in space, and that comes to the surface just to enjoy the garden that the Earth is.
+Absolutely, I'm convinced we can. Just as we learned to modulate, as you were mentioning, the electromagnetic field, and pretty well, all of our civilization came out of it. We learned that you know we can use magnetic fields to produce electricity. We learned how to use the electromagnetic field as we got a better understanding of it. I think that the next step for civilization will be to learn how to interact and use the gravitational field and power our civilization out of it, and actually become a civilization that live in space, and that comes to the surface just to enjoy the garden that the Earth is.
 
 [01:04:43] Art Bell:  
 Well, if what you say is possible, that would really mean that you could be in a small craft, begin modulating in some way that would, in essence, repel you from the Earth, and you could, if you wished, at the speed of your choice, rise until you left the atmosphere and were in space. You wouldn't have to be launching rockets and spewing chemicals everywhere, and really,
@@ -465,7 +465,7 @@ Yeah, absolutely. You can think of it this way: It's like if you were to create 
 Yes,
 
 [01:05:27] Nassim Haramein:  
-Strong and strong enough above your head, eventually would start getting sucked towards it. And if you were holding a device in your hand that's creating that really high energy gravitational field above your head, and you got sucked towards it, that point would move with you because you're holding the device, so you kept on getting sucked towards it. You would accelerate in that direction.
+Strong and strong enough above your head, eventually it would start getting sucked towards it. And if you were holding a device in your hand that's creating that really high energy gravitational field above your head, and you got sucked towards it, that point would move with you because you're holding the device, so you kept on getting sucked towards it. You would accelerate in that direction.
 
 [01:05:55] Art Bell:  
 I would have thought it would be the other way around. In other words, gravity is what holds our feet to the ground? So, if you were modulating gravity, would you not modulate it so that it pushed you away from the source of gravity that holds our feet to the ground? You said toward it.
@@ -507,19 +507,19 @@ That's right. And this is why NASA has been testing this drive and got positive 
 NASA has been testing this drive.
 
 [01:08:35] Nassim Haramein:  
-Absolutely, NASA has been testing this drive. Gentlemen, called Sonny White at NASA, that's running a specific program in which NASA is trying to produce a warp drive. Came across the EM drive, which this physicist, which was an excellent, is an excellent physicist, couldn't get anybody to test because many scientists said this violates the laws of motion. It's impossible, so it's got to be a hoax. So nobody would test it. Finally,
+Absolutely, NASA has been testing this drive. A gentleman called Sonny White at NASA, that's running a specific program in which NASA is trying to produce a warp drive. Came across the EM drive, which this physicist, which was an excellent, is an excellent physicist, couldn't get anybody to test because many scientists said this violates the laws of motion. It's impossible, so it's got to be a hoax. So nobody would test it. Finally,
 
 [01:09:09] Art Bell:  
 I would test.
 
 [01:09:11] Nassim Haramein:  
-Yeah, it was. It took him years, like some ten years. Finally, the Chinese tested with positive result, and now finally NASA tested it with positive result, and it does what it says. It does. It does produce thrust without expelling anything off the back end. This is why physicists said violates the laws of motion. That for any action, you have to have a reaction or equal or the other way around, and so you know, but when the NASA and this is really important when NASA publish the result of their test,
+Yeah, it was. It took him years, like some ten years. Finally, the Chinese tested it with positive results, and now finally NASA tested it with positive result, and it does what it says. It does. It does produce thrust without expelling anything off the back end. This is why physicists said violates the laws of motion. That for any action, you have to have a reaction or equal or the other way around, and so you know, but when the NASA and this is really important when NASA published the result of their test,
 
 [01:09:53] Art Bell:  
 Yes,
 
 [01:09:54] Nassim Haramein:  
-They mentioned very clearly in the abstract of the paper that most likely what this drive does is that it's pushing against the vacuum fluctuations at the quantum level and we are right back to some of the equations I wrote that describes matter in that way.
+They mentioned very clearly in the abstract of the paper that most likely what this drive does is that it's pushing against the vacuum fluctuations at the quantum level and here we are right back to some of the equations I wrote that describes matter in that way.
 
 [01:10:17] Art Bell:  
 Okay, please repeat. NASA said
@@ -576,7 +576,7 @@ Yeah, you know this brings us back to the beginning of our conversation about wo
 Yes,
 
 [01:17:16] Nassim Haramein:  
-And you could be there, you know, in a few seconds with no data lag. So yeah, I mean, all these technologies are being developed now, and some of these effects that we're now starting to realize are occurring. And I want to mention, Art, that all these effects have to do with spin, and that's why I use the analogy of a propeller. And this is what was really missed earlier on, and that I believe is the key: is that that spinning electromagnetic field at high velocity can produce these warps in spacetime and open these wormholes. This is really becoming reality now. It's not just in the theoretical realm. Some of these devices are starting to show these effects.
+And you could be there, you know, in a few seconds with no jet lag. So yeah, I mean, all these technologies are being developed now, and some of these effects that we're now starting to realize are occurring. And I want to mention, Art, that all these effects have to do with spin, and that's why I use the analogy of a propeller. And this is what was really missed earlier on, and that I believe is the key: is that that spinning electromagnetic field at high velocity can produce these warps in spacetime and open these wormholes. This is really becoming reality now. It's not just in the theoretical realm. Some of these devices are starting to show these effects.
 
 [01:18:10] Art Bell:  
 Do you know some of the wildest stories that anybody's ever told? Things like the Philadelphia Experiment involved spinning things.
@@ -588,7 +588,7 @@ That's right.
 Are you aware-
 
 [01:18:22] Nassim Haramein:  
-Of magnetic fields?
+Spinning electromagnetic fields.
 
 [01:18:23] Art Bell:  
 That's right. You're aware of those stories, right?
@@ -711,10 +711,10 @@ Okay,
 And so these eggs are actually which are random generators that are all around the world network that are supposed to be you know spitting out random numbers. All of a sudden, when we have very significant global events that range from global meditations, by the way, to very dramatic events like 9/11. These generators start acting weird. They start to output coherent data, coherent spikes, and like you were mentioning, the spike starts to move towards higher levels of coherency prior even to the event occurring. And so,
 
 [01:30:29] Art Bell:  
-Some kind of rift in spacetime. It's really weird. Yeah. All right, here comes a big one. I lay this
+Some kind of rift in spacetime. It's really weird. Yeah. All right, here comes a big one. I lay this-
 
 [01:30:36] Nassim Haramein:  
-On that subject, or just one more.
+Just on that subject, or just one more.
 
 [01:30:38] Art Bell:  
 Yes.
@@ -744,7 +744,7 @@ Well, that's a really good question, and it could take a long time to answer bec
 At the same time, yes,
 
 [01:32:54] Nassim Haramein:  
-Yeah, because you know it's space time that we're affecting, and so the thing is, is that the way I see it from the perspective of the work I've done, is that when you change time, you change space as well, and so that you are actually in a different place, not necessarily, you know, at a different time. So you might not be on Earth anymore. That you know, might be on a, you know, parallel or, you know, a reflection Earth in space. But that, you know, going down the rabbit hole.
+Yeah, because you know it's space time that we're affecting, and so the thing is, is that the way I see it from the perspective of the work I've done, is that when you change time, you change space as well, and so that you are actually in a different place, not necessarily, you know, at a different time. So you might not be on Earth anymore. That you know, you might be on a, you know, parallel or, you know, a reflection Earth in space. But that, you know, going down the rabbit hole.
 
 [01:33:42] Art Bell:  
 It is. How about questions about life and death? In other words, is it your view that when we human beings die, that's it, game over, nothing left? Or in physics, is there some way to how can I put this? Imagine that something continues when we die.
@@ -785,13 +785,13 @@ Mind-boggling.
 [01:36:26] Art Bell:  
 It absolutely does. You know, you're in the mind-boggling business. No question about it. Nassim, give me a moment. We're going to take a break, but before we do, I wanted to, I'm because we're a new show. I want to describe to people how to call. So hold tight. We'll be back with you after the break, and we will be taking calls. So, here's the deal, folks. You know the phone number, the public phone number, right? It's area code 952-225-5278. That's 952-225-5278. That's an easy one to call. But then we've got ways you can call from all over the world, North America and Canada, folks. You have got your own window to get in and ask a question. How can you not have a question after all of this? It's Skype, and what I'm suggesting to you is that you put Skype on your phone. If you've got whatever phone you've got, a smartphone, put it on your phone, and the way you set it up is, if you're in North America, Canada, whatever, go like you're going to make a new contact, and put in simply, and it's not case sensitive. Just put in MITD51, MITD51, and then you'll find that in your list, and you can you'll see the little phone symbol, and you can press on it with Apple anyway. I've got Apple. Sorry if I offend the Android people.
 
-And then the same deal goes for international calls. If you're somewhere outside the North American universe, put in MITD55. That's MITD55. Now, again, it will appear in your contact list, right? And after it's in the list, you can go there and even though we haven't connected as buds, you can call it anytime you want. And by the way, it's free, absolutely free. And the reason I'm suggesting all this to all of you is because when you do call by Skype, oh my, you get really, really good connections, as you can tell. Tonight, I've been talking to somebody in Paris, France. Well, guess what? Though we've had maybe a hiccup or two, what a connection from Paris, huh? Way better than the average phone company could do. So it's kind of necessary for me to take a moment out and explain to people how they can call. Now you can also do that from the computer of your choice, Apple or everybody's favorite Windows. Same deal, and of course that's the way you receive the show. We come to you on the internet or on your local station, whatever the case may be, and through TuneIn. God bless TuneIn, getting us from here to there. So I hope I've explained it reasonably because the phone lines are about to open, and we'd love to have your questions because boy, this is really, really good stuff. I'm Art Bell, Midnight in the Desert, Rory.
+And then the same deal goes for international calls. If you're somewhere outside the North American universe, put in MITD55. That's MITD55. Now, again, it will appear in your contact list, right? And after it's in the list, you can go there and even though we haven't connected as buds, you can call it anytime you want. And by the way, it's free, absolutely free. And the reason I'm suggesting all this to all of you is because when you do call by Skype, oh my, you get really, really good connections, as you can tell. Tonight, I've been talking to somebody in Paris, France. Well, guess what? Though we've had maybe a hiccup or two, what a connection from Paris, huh? Way better than the average phone company could do. So it's kind of necessary for me to take a moment out and explain to people how they can call. Now you can also do that from the computer of your choice, Apple or everybody's favorite Windows. Same deal, and of course that's the way you receive the show. We come to you on the internet or on your local station, whatever the case may be, and through TuneIn. God bless TuneIn, getting us from here to there. So I hope I've explained it reasonably because the phone lines are about to open, and we'd love to have your questions because boy, this is really, really good stuff. I'm Art Bell, Midnight in the Desert, roaring.
 
 [01:41:15] Ross Mitchell:  
 To initiate a dialogue sequence with Art Bell, please direct your finger digits and call 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:41:28] Art Bell:  
-Listen, everybody. One more thing. Let me add one more thing, and that is, if you have not experienced listening to this program with headphones, oh baby, you're missing a lot. We're coming to you in full stereo, and the audio should be actually fairly impressive. It's quite an audio chain we've got. So next chance you get, if you haven't done it, grab some earbuds. I'm going to tell you how to get really good ones from Bob Crane, and listen to us in full living stereo. It is actually pretty impressive, and I'm not impressed easily by audio. But I'm telling you, it sounds really good. All right, Nassim, you're back on the air, and hopefully prepared to answer a few questions.
+Listen, everybody. One more thing. Let me add one more thing, and that is, if you have not experienced listening to this program with headphones, oh baby, you're missing a lot. We're coming to you in full stereo, and the audio should be actually fairly impressive. It's quite an audio chain we've got. So next chance you get, if you haven't done it, grab some earbuds. I'm going to tell you how to get some really good ones from Bob Crane, and listen to us in full living stereo. It is actually pretty impressive, and I'm not impressed easily by audio. But I'm telling you, it sounds really good. All right, Nassim, you're back on the air, and hopefully prepared to answer a few questions.
 
 [01:42:14] Nassim Haramein:  
 Yes, wonderful.
@@ -836,7 +836,7 @@ Food?
 Well, take seeds. Okay, I don't know. All right, thank you, thank you very much for the call. Yes, of course we would have to sustain ourselves, but if we could travel at the kind of speeds that Nassim is talking about, then it wouldn't be a problem. We could run back and get seeds or whatever.
 
 [01:43:47] Nassim Haramein:  
-That's right, and we may not have to go that far. Meaning, we could, for instance, terraform Mars very rapidly. I mean, there's many efforts right now, millions and millions of dollars being poured into trying to set up a little colony on Mars, and by very large organizations, private organizations, and you. And they're planning on doing this with rockets, which is not really feasible. It would take thousands of rocket trips to put on Mars even a small community. But if you are able to control gravity or you have gravity control, I mean, you could do trips within a few minutes to Mars, and you could easily. When you have this type of technology, when you have this type of power of control, you can do all sorts of things that makes absolutely no sense with anything less. For instance, you can transport large amount of water. You can transport all kinds of materials. You can even capture materials that are floating around, like for instance in the asteroid belt, and bring them to where you need them, and so on.
+That's right, and we may not have to go that far. Meaning, we could, for instance, terraform Mars very rapidly. I mean, there's many efforts right now, millions and millions of dollars being poured into trying to set up a little colony on Mars, and by very large organizations, private organizations, and you know. And they're planning on doing this with rockets, which is not really feasible. It would take thousands of rocket trips to put on Mars even a small community. But if you are able to control gravity or you have gravity control, I mean, you could do trips within a few minutes to Mars, and you could easily. When you have this type of technology, when you have this type of power of control, you can do all sorts of things that makes absolutely no sense with anything less. For instance, you can transport large amount of water. You can transport all kinds of materials. You can even capture materials that are floating around, like for instance in the asteroid belt, and bring them to where you need them, and so on.
 
 [01:45:09] Art Bell:  
 Yeah, and you can go back and get your rocket keys you left on Earth if you. Let's go to the phone lines. There's so many people. You're on the air with Nassim. Hi.
@@ -896,7 +896,7 @@ Happy to have you back on the air.
 Thank you so much.
 
 [01:48:04] Caller 3 (Matthew):  
-I was wondering about the potential for using this technology, this wormhole technology. Theoretically, would it be feasible, say, to activate a wormhole in the Yellowstone Caldera and have the other end, say, on the Moon, and we could terraform the Moon by moving the Caldera?
+I was wondering about the potential for using this technology, this wormhole technology. Theoretically, would it be feasible, say, to activate a wormhole in the Yellowstone Caldera and have the other end, say, on the Moon, and we could terraform the Moon by moving the Caldera to the Moon?
 
 [01:48:23] Art Bell:  
 Shifting real estate, huh? I don't know. That's pretty wild. Nassim, you want to answer it?
@@ -1022,7 +1022,7 @@ Internet and GPS, you know, satellites and stuff like that.
 Really good question.
 
 [01:58:19] Caller 6 (John):  
-Most of our defense and everything is reliant on that, and I don't understand what would happen with a pole shift. Is it like positive to negative as far as electronics concerned, you know what I'm saying,
+Most of our defense and everything is reliant on that, and I don't understand what would happen with a pole shift. Is it like positive to negative as far as electronics are concerned, you know what I'm saying,
 
 [01:58:32] Nassim Haramein:  
 Right? It would have a very devastating effect on many of our devices. Already, the fact that the poles are drifting is, you know, running havoc with some of the navigation systems for airplanes. They have to readjust the coordinates for landing strips and so on because of the change.
@@ -1031,7 +1031,7 @@ Right? It would have a very devastating effect on many of our devices. Already, 
 Actually, that happened down in Florida. They had to actually reorient runways or something. It was a big mess down there because of
 
 [01:59:08] Nassim Haramein:  
-That's right because of the pole drifting. Yeah, so it really produce some very big challenges on our planet if the pole shift happened in a very sudden way. Especially if it's more gradual, we may be able to adjust some of our technologies. But as we were discussing earlier, if it dropped dramatically in strength, it would be a big problem in terms of the radiation we receive both from the galactic cosmic rays and from our sun. So it
+That's right because of the pole drifting. Yeah, so it really could produce some very big challenges on our planet if the pole shift happened in a very sudden way. Especially if it's more gradual, we may be able to adjust some of our technologies. But as we were discussing earlier, if it dropped dramatically in strength, it would be a big problem in terms of the radiation we receive both from the galactic cosmic rays and from our sun. So it
 
 [01:59:51] Art Bell:  
 Well, no, it-go ahead, go ahead caller.
@@ -1055,7 +1055,7 @@ Seems to me it's the devil in the details of the flip that we need to know about
 Yeah, exactly. It's not so well known because, of course, we don't have any records of any technological civilizations undergoing a pole shift. So we don't know exactly what it will do and how exactly it's going to do it.
 
 [02:01:04] Art Bell:  
-I mean, here's a question for you-one that you haven't addressed yet, Nassim. It's how quickly or how long might it take for the flip to actually occur? Maybe this question you can't answer. I mean, is it overnight? Is it like, oh my God, it just slipped? Or is it over a hundred years or a thousand?
+I mean, here's a question for you-one that you haven't addressed yet, Nassim. It's how quickly or how long might it take for the flip to actually occur? Maybe there's a question you can't answer. I mean, is it overnight? Is it like, oh my God, it just slipped? Or is it over 100 years or 1,000?
 
 [02:01:27] Nassim Haramein:  
 Well, that's the thing. It was first believed that it would take hundreds of years.
@@ -1172,7 +1172,7 @@ Okay, caller, does that answer it?
 Beautiful. Thank you. Exactly what I was looking for.
 
 [02:06:43] Art Bell:  
-All right, I'm glad we were able to deliver. Take care. We were short on time. Very quickly, Tampa, Florida, Midnight. You are on. Hi.
+All right, I'm glad we were able to deliver. Take care. We were short on time. Very quickly, Tampa, Florida, it's Midnight. You are on. Hi.
 
 [02:06:55] Caller 8 (Jimmy):  
 Hi, Art. Jim. I am Jimmy. How are you doing, Art?
@@ -1193,7 +1193,7 @@ You are not doing radio gold tonight, Art. You are doing radio platinum. You are
 Yes.
 
 [02:07:16] Caller 8 (Jimmy):  
-And ask you, well, I got a question and I got a statement, basically.
+And ask him, well, I've got a question and I've got a statement, basically.
 
 [02:07:20] Art Bell:  
 Okay.
@@ -1409,7 +1409,7 @@ Thank you.
 All right. Thank you very much. Good on you. Nassim, let me ask you: Do you have a website? Do you have? I understand you teach some kind of online course. Tell us what you can about this while we have time.
 
 [02:24:49] Nassim Haramein:  
-Yes, you know we have a website called resonance.is, resonance.is, and people can go there and download my papers. There's all sorts of information. Actually, you know what's really cool to read is the articles that we publish there. So if you go to the news and frequently asked questions, you can get on our articles list. And actually, we just published an article on the EM drive and all this stuff. And as well, we have an online academy with a very extensive course that gives all of the details of the theory, what it means, how it applies to our lives, and you know, and every month I go online, and I answer all the questions that people have that are taking the course, and so there's all sorts of ways people can participate. They can become member of our foundation, nonprofit foundation, research foundation, and get updates on what we're doing and all this. So, resonance.is is our website.
+Yes, well, you know we have a website called resonance.is, resonance.is, and people can go there and download my papers. There's all sorts of information. Actually, you know what's really cool to read is the articles that we publish there. So if you go to the news and frequently asked questions, you can get on our articles list. And actually, we just published an article on the EM drive and all this stuff. And as well, we have an online academy with a very extensive course that gives all of the details of the theory, what it means, how it applies to our lives, and you know, and every month I go online, and I answer all the questions that people have that are taking the course, and so there's all sorts of ways people can participate. They can become a member of our foundation, nonprofit foundation, research foundation, and get updates on what we're doing and all this. So, resonance.is is our website.
 
 [02:25:55] Art Bell:  
 What a neat URL, resonance.is. On the phone, hello there. You're on Midnight.
@@ -1442,7 +1442,7 @@ I don't think that we missed it at all. I think that he laid it out very well ea
 I'm just saying. I'm saying that he was talking about the idea that he's trying to figure out an equation for the theory of everything.
 
 [02:26:52] Art Bell:  
-Yes, yes.
+Oh, I see. Yes, yes.
 
 [02:26:53] Caller 13:  
 And I think that spin, this concept of spin, that the equation that he's looking for may be in this idea, and just real quick, I even think that the Big Bang has this expansion, but I also think that it also spins. But I think that the Big Bang also has a spin to it, and not just an expansion, and that the universe itself is actually spinning.
