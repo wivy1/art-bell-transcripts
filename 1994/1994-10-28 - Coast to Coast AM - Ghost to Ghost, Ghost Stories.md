@@ -2824,7 +2824,7 @@ And-
 [03:04:06] Art Bell:  
 Well, that's either ESP or it's a good ghost story. Thanks for the call.
 
-[03:04:37] Ross Mitchell:  
+[03:04:37] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network.
 
 [03:04:45] Art Bell:  
