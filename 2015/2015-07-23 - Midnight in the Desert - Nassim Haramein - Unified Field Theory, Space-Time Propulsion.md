@@ -116,7 +116,7 @@ Well, it's impossible if we think of things being separate from each other, but 
 But it, in the way you just described it, for example, you said if you were to get one of the particles at one particular angle, the other would. It's impossible, Nassim. It's impossible, and if it is possible, how? And if you don't know, which I don't think you do, don't be afraid to say you don't know. I just I can't fathom it. I've thought about this again and again and again, and it just won't come to me.
 
 [00:20:56] Nassim Haramein:  
-Right. Actually, you know, it's a really really good question that hasn't been answered very clearly at all from the mainstream, except for the last few years, where finally something that I, you know, I mentioned many, many moons ago. There is very famous physicists are writing papers showing that most likely even subatomic particles are connected through what is called wormholes, which were never usually applied to entanglement because wormholes are a consequence of Einstein's equations, which usually deals with the big stuff, with the cosmological stuff, not the small stuff of quantum theory. So, but now it's becoming more and more obvious, and it's becoming realized that particles may be connected by teeny weeny wormholes, and that these wormholes is what is transferring the information, you know, instantaneously across scales.
+Right. Actually, you know, it's a really really good question that hasn't been answered very clearly at all from the mainstream, except for the last few years, where finally something that I, you know, I mentioned many, many moons ago. There is very famous physicists that are writing papers showing that most likely even subatomic particles are connected through what is called wormholes, which were never usually applied to entanglement because wormholes are a consequence of Einstein's equations, which usually deals with the big stuff, with the cosmological stuff, not the small stuff of quantum theory. So, but now it's becoming more and more obvious, and it's becoming realized that particles may be connected by teeny weeny wormholes, and that these wormholes is what is transferring the information, you know, instantaneously across scales.
 
 [00:22:10] Art Bell:  
 That's fascinating. All right. Well, normally my idea of a wormhole was a sun that collapses, right, and creates this monster of a wormhole.
@@ -423,7 +423,7 @@ Yeah, we have to learn exactly what is a gravitational field and how to modulate
 Fly, little bird, now or you die.
 
 [00:59:48] Nassim Haramein:  
-Yeah, and you know, I'm not the only one saying that. For instance, Stephen Hawking, for years, have been saying we have to learn, we have to figure out a way to colonize other planet or live in space, and all that cannot be done using fossil fuels and rockets. And so we have to learn how to use gravity,
+Yeah, and you know, I'm not the only one saying that. For instance, Stephen Hawking, for years, have been saying we have to learn, we have to figure out a way to colonize other planets or live in space, and all that cannot be done using fossil fuels and rockets. And so we have to learn how to use gravity,
 
 [01:00:12] Art Bell:  
 How to really fly.
@@ -821,7 +821,7 @@ Maybe you are.
 Organic people here. We need food and water.
 
 [01:43:13] Art Bell:  
-Well, yeah, but Earth 2.0, sir, is implies exactly that there would be things to sustain us there.
+Well, yeah, but Earth 2.0, sir, implies exactly that there would be things to sustain us there.
 
 [01:43:21] Caller 1 (Michael):  
 But wouldn't we have to plant
@@ -1445,7 +1445,7 @@ I'm just saying. I'm saying that he was talking about the idea that he's trying 
 Yes, yes.
 
 [02:26:53] Caller 13:  
-And the fact, and I think that that spin, this concept of spin may that the equation that he's looking for may be in this idea, and just real quick, I even think that the Big Bang has this expansion, but I also think that it's also spin. But I think that the Big Bang also has a spin to it, and not just an expansion, and that the universe itself is actually spinning.
+And I think that spin, this concept of spin, that the equation that he's looking for may be in this idea, and just real quick, I even think that the Big Bang has this expansion, but I also think that it also spins. But I think that the Big Bang also has a spin to it, and not just an expansion, and that the universe itself is actually spinning.
 
 [02:27:26] Art Bell:  
 I think you're absolutely right. We are so so out of time. One last call, maybe Cedar Rapids. Very quickly, you're on Midnight. Hi.
