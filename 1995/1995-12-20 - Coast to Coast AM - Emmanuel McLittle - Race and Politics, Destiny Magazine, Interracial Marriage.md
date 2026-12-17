@@ -134,16 +134,13 @@ Yes, there was. There was prior to my having got to Mercy College. Mercy College
 And I remember them on cars and women. Hold on, just one moment, Emmanuel. We'll be right back to you.
 
 [00:16:33] Unknown Speaker 1:  
-I get asked at so many places, " Do you really believe that we're being visited?" It's amazing how many people wonder about that.
-
-[00:16:42] Art Bell:  
-The visitations have been happening since the beginning of time, haven't they?
+I get asked at so many places, "Do you really believe that we're being visited?" It's amazing how many people wonder about that. The visitations have been happening since the beginning of time, haven't they?
 
 [00:16:46] Unknown Speaker 2:  
 It is a very bizarre thing that is taking place. Well, if we're having alien creatures visit this planet, our government knows about it. They're telling us nothing about it. That is a very serious situation.
 
 [00:17:20] Art Bell:  
-Welcome back. Anyway, there you are in in Detroit, angry, but somehow what I'm what I need to find out is if you know what happened to you that could happen to the people listening to you in Detroit and the other big big cities, LA, elsewhere. What is that thing?
+Welcome back. Anyway, there you are in Detroit, angry, but somehow what I'm what I need to find out is if you know what happened to you that could happen to the people listening to you in Detroit and the other big big cities, LA, elsewhere. What is that thing?
 
 [00:17:39] Emmanuel McLittle:  
 Well, well, I think that what it is was to realize that there was no real bars that locked me into 12th and Clairmount in Detroit.
@@ -667,16 +664,16 @@ All right, listen, you two, hold it, hold it, hold it, hold it. We're out of tim
 It's going to be an interesting ride this morning. Emmanuel McLittle is my guest, founder, publisher, editor in chief of Destiny Magazine, and that kind of says it. He came from Center Detroit, lives in Oregon now, and has many views that are very controversial, and so it's going to be very interesting. I am holding open my East of the Rockies line, for people in inner city Detroit, it should provide, I think, an interesting contrast. I am not looking for enemies at all, despite what Emmanuel may think of his. I am simply looking for people who would comment from that area which he came.
 
 [01:07:12] Unknown Speaker 5:  
-Take Coast to Coast AM with you anywhere on your mobile phone. Coast to Coast AM dot com can be conveniently accessed on your iPhone and most Android platforms, which means that you are never without your Coast to Coast AM fix. If you're a Coast to Coast Insider subscriber, you can listen to the show live in the middle of the night or previous shows, twenty four seven. Plus, you can browse all the great photos, videos, and news stories. Keeping up with Coast to Coast AM has never been easier with our Coast Insider service. Looking for the truth, you'll find it on Coast to Coast AM.
+Take Coast to Coast AM with you anywhere on your mobile phone. coasttocoastam.com can be conveniently accessed on your iPhone and most Android platforms, which means that you are never without your Coast to Coast AM fix. If you're a Coast to Coast Insider subscriber, you can listen to the show live in the middle of the night or previous shows, 24/7. Plus, you can browse all the great photos, videos, and news stories. Keeping up with Coast to Coast AM has never been easier with our Coast Insider service. Looking for the truth? You'll find it on Coast to Coast AM.
 
 [01:07:47] Unknown Speaker 1:  
-I get asked at so many places, " Do you really believe that we're being visited?" It's amazing how many people wonder about that. The visitations have been happening since the beginning of time.
+I get asked at so many places, "Do you really believe that we're being visited?" It's amazing how many people wonder about that. The visitations have been happening since the beginning of time, haven't they?
 
 [01:08:00] Unknown Speaker 2:  
 It is a very bizarre thing that is taking place. But we're having alien creatures visit this planet. Our government knows about it. They're telling us nothing about it. That is a very serious situation.
 
 [01:08:13] Unknown Speaker 5:  
-Now we take you back past on Art Bell, Somewhere in Time.
+Now we take you back to the past on Art Bell, Somewhere in Time.
 
 [01:08:31] Art Bell:  
 Back now to Emmanuel McLittle. Emmanuel, I've got two faxes here. I want to read you. One is sympathetic to you, and one is not. Which one do you want first?
@@ -1794,7 +1791,7 @@ And this is not the home of your normal talk radio.
 [02:12:57] Unknown Speaker 1:  
 Let's talk a little bit about the shadow government. Do you believe it's there?
 
-[02:13:00] Unknown Speaker 13:  
+[02:13:00] Unknown Speaker 4:  
 Yeah, we've heard that term, you know, for so many years, and I thought it was this group in the Netherlands that sit behind smoked windows and make decisions like you know, giant players of chess. But it isn't. We don't have the government anymore. What we have is a loose coalition of bureaucracies, but we have no representation in that government. So when I look at the Constitution, I see it as a really inspired and eternal document that has been sidestepped in almost every legal way possible, so the process itself has been intentionally manipulated to facilitate a certain style of government, and it's taken a while to set up, but I think it's set up now, and it's working just the way they like it. We need a systemic change in order to let the republic be representative of the people again.
 
 [02:14:13] Art Bell:  
@@ -1887,7 +1884,7 @@ All right, we'll hold it there. He called you. Are you an extremist, Emmanuel?
 [02:19:35] Emmanuel McLittle:  
 I don't think so. Common sense owns what I think.
 
-[02:19:40] Unknown Speaker 14:  
+[02:19:40] Unknown Speaker 13:  
 Truth.
 
 [02:19:42] Art Bell:  
