@@ -274,7 +274,7 @@ All right. All right, give me ten minutes. I'd be happy with that. Right, stand 
 [00:17:59] Art Bell:  
 That's kind of time travel, right? "The Year of the Cat."
 
-[00:18:18] Ross Mitchell:  
+[00:18:18] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. But wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:18:56] Art Bell:  
@@ -1840,7 +1840,7 @@ Yeah, we're much closer there. And actually, I think that's where a big part of 
 [01:56:42] Art Bell:  
 Doctor, hold that thought. I'm sorry. My clock says what it says, and I can't change that. So I've got to take a break here. Hold on. Doctor David Anderson is my guest, and we are talking about time. Don't touch that dial.
 
-[01:57:44] Ross Mitchell:  
+[01:57:44] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:58:27] Art Bell:  
@@ -2095,7 +2095,7 @@ And I got everything broken down real simple. Can be either expressed in space, 
 [02:14:01] Art Bell:  
 All right, that's a really good question. Hold the answer, doctor. In fact, you stay on the line, caller. We've got a break here, but that's a really really good question. In what frequency range? Now that may be proprietary. I don't know. We'll find out. But it's a really good question. I know in the case of the Philadelphia experiment, I know what the range was there. So we'll find out here in a moment. I'm Art Bell.
 
-[02:15:51] Ross Mitchell:  
+[02:15:51] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks,
 
 [02:16:27] Art Bell:  
