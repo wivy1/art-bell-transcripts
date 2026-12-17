@@ -14,7 +14,7 @@ From the high desert and the great American Southwest, I bid you all good evenin
 1-800-618-8255. East of the Rockies at 1-800-825-5033. 1-800-825-5033. This is the CBC Radio Network.
 
 [00:02:00] Art Bell:  
-We are the ones. Good morning, everybody. I'm Art Bell, and I have received I don't know how many faxes and emails and communications about Dark Skies, the TV program. Everybody says Art Bell. What has happened to Dark Skies? Please, please, please tell me. And I've tried to answer as many as I could, but one can only respond to so much mail. And I suppose if I've had a lot, the producer of Dark Skies, Bryce Zabel, who's coming up in a moment, probably has bucketfuls. In a moment, we're going to find out what actually did occur to Dark Skies, because Bryce Zabel, its producer, is here. So that's coming up. Do you drink bottled water? Six nine. Tell them Art Bell told you to call. That's one eight hundred four zero six zero four six nine. Well, all right. If you're one of the people who wanted to know what has happened to Dark Skies here from California is Bryce Zabel. Bryce, welcome.
+We are the ones. Good morning, everybody. I'm Art Bell, and I have received I don't know how many faxes and emails and communications about Dark Skies, the TV program. Everybody says Art Bell. What has happened to Dark Skies? Please, please, please tell me. And I've tried to answer as many as I could, but one can only respond to so much mail. And I suppose if I've had a lot, the producer of Dark Skies, Bryce Zabel, who's coming up in a moment, probably has bucketfuls. In a moment, we're going to find out what actually did occur to Dark Skies, because Bryce Zabel, its producer, is here. So that's coming up. Do you drink bottled water? Six nine. Tell them Art Bell told you to call. That's 1-800-406-0469. Well, all right. If you're one of the people who wanted to know what has happened to Dark Skies here from California is Bryce Zabel. Bryce, welcome.
 
 [00:03:08] Bryce Zabel:  
 Thanks, Art. Nice to be with you.
@@ -223,7 +223,7 @@ All right, my guest is Bryce Zabel, the producer of the freshly canceled Dark Sk
 …wildcard line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now, here again, Art Bell.
 
 [00:22:18] Art Bell:  
-Once again, here I am. Good morning. A little late, but better late than never. We were trying desperately in those last seconds to get this letter up there, and we may have succeeded. We'll know shortly. on the website. So when Bryce is talking about by the year two thousand two seven, that's one eight hundred five five seven four six two seven. You've got nothing to lose but the fact. Well, all right. I think that we may have Bryce. Are you there?
+Once again, here I am. Good morning. A little late, but better late than never. We were trying desperately in those last seconds to get this letter up there, and we may have succeeded. We'll know shortly. on the website. So when Bryce is talking about by the year two thousand two seven, that's 1-800-557-4627. You've got nothing to lose but the fact. Well, all right. I think that we may have Bryce. Are you there?
 
 [00:22:45] Bryce Zabel:  
 I'm here.
