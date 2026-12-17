@@ -145,7 +145,7 @@ I just wanted to make a comment about what you were saying about three different
 True, but Denmark thinks they've got the lock.
 
 [00:28:16] Caller 2:  
-Right. You know, from an idealistic point of view, Art, and we talk a lot, or rather, you talk a lot on the show. You know about things that take sort of a more holistic view of life and of the universe.
+Right. You know, from an idealistic point of view, Art, and we talk a lot, or rather, you talk a lot on the show, you know, about things that take sort of a more holistic view of life and of the universe.
 
 [00:28:30] Art Bell:  
 Absolutely.
@@ -291,7 +291,7 @@ Just a real quick question for you.
 Sure.
 
 [00:36:06] Caller 5:  
-The weather there in Florida-they had, I believe, Hurricane Ivan that went up the coast and then came back around against the coast again.
+The weather there in Florida-they had, I believe, Hurricane Ivan that went up the coast and then it came back around and hit the coast again.
 
 [00:36:13] Art Bell:  
 Yes, sir.
@@ -417,7 +417,7 @@ And so it's not something you bring up, okay?
 Well, it's also probably not something that truckers discuss on the CB radio while they're plying the highways and byways of America, so I can understand you might get that reaction on CB.
 
 [00:42:49] Caller 7:  
-Yeah, well, well, you'd be surprised. But anyway, I kept feeling this prodding to say something about it, and I'm not person to be preachy, okay? I'm really not.
+Yeah, well, well, you'd be surprised. But anyway, I kept feeling this prodding to say something about it, and I'm not the person to be preachy, okay? I'm really not.
 
 [00:42:59] Art Bell:  
 All right, in fact, you can't be right now because this hour has ended, my dear. So thank you very, very much for the call. And who knows? It could be the beginning of tribulation. It could perhaps be just a little hiccup. But whatever it is, it's real. And like the first flutterings of a new life within, also a definition offered for the quickening. It's definitely going on. We'll be right back.
@@ -429,7 +429,7 @@ I've
 To talk with Art Bell, call the Wild Card Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:03] Art Bell:  
-It just doesn't happen in all the years I've been broadcasting. I've made perhaps two or three personal from Art Bell to you guys. Don't even think twice about this. Just go out and find Gravity, the book Gravity by Tess Gerritsen, and buy it. That's all there is to it. Or go on, you know, Amazon and just buy it. Just take my word for it. Buy it. This book was given to me by my wife, who thought I would enjoy it, and boy, was she right. One more time, I'm going to read a little bit from the back of Gravity because that's all I dare do without giving away more. Gravity is summed up on the back of the book by this. Doctor Emma Watson has been training for the adventure of a lifetime to study living beings in space, but her mission aboard the International Space Station turns into a nightmare beyond imagining when a culture of single-celled organisms begins to regenerate out of control and infects the space station crew with agonizing and deadly results. Emma struggles to control the virus outbreak while back on Earth, her estranged husband Jack McCallum works frantically with NASA to bring her home, but there will be no escape, no rescue. The contagion now threatens Earth's population, and the astronauts are stranded in orbit, quarantined aboard the station where they are dying one by one. That’s Gravity. And it... I just consumed it. I ate this book. I couldn't put it down. Tess Gerritsen is the author, and I think I did finally finish with the book, put it down on Wednesday, and said, " Boy, would I like to interview her." And Lisa called, and she's a producer for Coast to Coast AM. I said, " Hey, Lisa, see if you can get hold of somebody named Tess Gerritsen, would you?" Here she is. Tess Gerritsen is a person who took a very unusual route to being a writer. Her lifelong interest has always been science, especially the creepy and weird aspects. That would be just down our alley. As a child, she would dissect snakes and collect buckets full of lizards to study. It is no wonder then that her college studies focused on biology and physical anthropology, which in turn led her to study medicine. A Phi Beta Kappa graduate of Stanford University, she earned her BA in anthropology and went on to receive her MD from the University of California, San Francisco. She completed her internal medicine residency in Honolulu, Hawaii. That's nice, where she worked as a physician. Tess is the author of eight bestsellers, and in her free time, she continues to compile a weird biological facts file, which is viewable on her webpage entitled appropriately, `tessgerritsen.com`. That's `T-E-S-S-G-E-R-R-I-T-S-E-N.com`. In a moment, Doctor Tess Gerritsen. Would you like? All right. Here is Doctor Tess Gerritsen. And by the way, it says gravity. New York Post: Gravity combines the tension of E.R. and Apollo 13. Boy, does it ever! Doctor Gerritsen, welcome to the program.
+It just doesn't happen in all the years I've been broadcasting. I've made perhaps two or three personal from Art Bell to you guys. Don't even think twice about this. Just go out and find Gravity, the book Gravity by Tess Gerritsen, and buy it. That's all there is to it. Or go on, you know, Amazon and just buy it. Just take my word for it. Buy it. This book was given to me by my wife, who thought I would enjoy it, and boy, was she right. One more time, I'm going to read a little bit from the back of Gravity because that's all I dare do without giving away more. Gravity is summed up on the back of the book by this. Doctor Emma Watson has been training for the adventure of a lifetime to study living beings in space, but her mission aboard the International Space Station turns into a nightmare beyond imagining when a culture of single-celled organisms begins to regenerate out of control and infects the space station crew with agonizing and deadly results. Emma struggles to control the virus outbreak while back on Earth, her estranged husband Jack McCallum works frantically with NASA to bring her home, but there will be no escape, no rescue. The contagion now threatens Earth's population, and the astronauts are stranded in orbit, quarantined aboard the station where they are dying one by one. That’s Gravity. And it... I just consumed it. I ate this book. I couldn't put it down. Tess Gerritsen is the author, and I think I did finally finish with the book, put it down on Wednesday, and said, " Boy, would I like to interview her." And Lisa called, and she's a producer for Coast to Coast AM. I said, " Hey, Lisa, see if you can get a hold of somebody named Tess Gerritsen, would you?" Here she is. Tess Gerritsen is a person who took a very unusual route to being a writer. Her lifelong interest has always been science, especially the creepy and weird aspects. That would be just down our alley. As a child, she would dissect snakes and collect buckets full of lizards to study. It is no wonder then that her college studies focused on biology and physical anthropology, which in turn led her to study medicine. A Phi Beta Kappa graduate of Stanford University, she earned her BA in anthropology and went on to receive her MD from the University of California, San Francisco. She completed her internal medicine residency in Honolulu, Hawaii. That's nice, where she worked as a physician. Tess is the author of eight bestsellers, and in her free time, she continues to compile a weird biological facts file, which is viewable on her webpage entitled appropriately, `tessgerritsen.com`. That's `T-E-S-S-G-E-R-R-I-T-S-E-N.com`. In a moment, Doctor Tess Gerritsen. Would you like? All right. Here is Doctor Tess Gerritsen. And by the way, it says gravity. New York Post: Gravity combines the tension of E.R. and Apollo 13. Boy, does it ever! Doctor Gerritsen, welcome to the program.
 
 [00:48:43] Tess Gerritsen:  
 Oh, thank you for having me, Art.
@@ -453,7 +453,7 @@ Kind of a little fishing village, I would imagine, or something.
 Well, think of Cabot Cove, for example.
 
 [00:49:04] Art Bell:  
-Oh, okay. All right. So this book, I just I've never with all the books I've ever read in my life have I ever been affected as strongly as I have been by this book, Gravity. God, how did you do this?
+Oh, okay. All right. So this book, this book, I just, I've never, with all the books I've ever read in my life have I ever been affected as strongly as I have been by this book, Gravity. God, how did you do this?
 
 [00:49:22] Tess Gerritsen:  
 First of all, I have always been fascinated by space. I've always wanted to write a book about the space program. You know, when I was a kid, I grew up watching Star Trek. I wanted to be an astronaut, so I was just sort of waiting for the right story to hit me, and it really hit me hard. It happened at the time when there was an accident between Progress resupply module and the Mir space station. I don't know if you remember this.
@@ -699,10 +699,10 @@ Yes. Well, you know, you've probably watched ER, and you watched people getting 
 As you tried to do the compression, you'd be pushed backwards.
 
 [01:01:16] Tess Gerritsen:  
-You'd be pushed backwards. So there's this first of all, just trying to get yourself stationary. The other thing is, say you want to take blood, you know, put the tourniquet on and you take the tourniquet off. If you don't fix that tourniquet to something, it will float off and you will never find it again. It's interesting how, because things are in 3D up there, people don't normally, when they're searching for something, they don't normally look up. But in space, of course, things will float all over, and you will lose things. That astronauts lose tools all the time, and don't find them until they come back down for a landing. Sally Ride, when she went up once in the shuttle, she lost her boots, and when they were coming back for landing, she had to come back in her stocking feet. And only as they were starting, you know, coming back, and then they were feeling gravity again, she heard the boots fall and realized they were just there all the time, just above her head.
+You'd be pushed backwards. So there's this first of all, just trying to get yourself stationary. The other thing is, say you want to take blood, you know, put the tourniquet on and you take the tourniquet off. If you don't fix that tourniquet to something, it will float off and you will never find it again. It's interesting how, because things are in 3D up there, people don't normally, when they're searching for something, they don't normally look up. But in space, of course, things will float all over, and you will lose things. That astronauts lose tools all the time, and don't find them until they come back down for a landing. Sally Ride, when she went up once in the shuttle, she lost her boots, and when they were coming back for a landing, she had to come back in her stocking feet. And only as they were starting, you know, coming back, and then they were feeling gravity again, she heard the boots fall and realized they were just there all the time, just above her head.
 
 [01:02:09] Art Bell:  
-I was going to say, but boots are so big; you would think the space station is full of electronic panels everywhere, and you know they just sort of float up against something, but they actually got lost.
+I was going to say, but boots are so big; you would think that the space station is full of electronic panels everywhere, and you know they just sort of float up against something, but they actually got lost.
 
 [01:02:20] Tess Gerritsen:  
 They got lost, and that's what happens to tools. So those things, and you lose vials. You have to be very careful of where you put things. And then what I found, and as a novelist, I'm trying to find things that have a visual impact because I'm always, you know, I'm a very visual writer. And I thought about blood. What happens to blood? What happens when you bleed in space? Well, on Earth, of course, it drips, but in space, it forms these giant floating globules. And I was using as my model what had happened aboard the Mir space station. They had an antifreeze leak once, and there were these giant floating green basketball-sized balls of antifreeze just floating around, you know, the interior of Mir, and I thought, oh, what if that was blood? Wouldn't that be quite a dramatic scene?
@@ -1834,7 +1834,7 @@ And my goal when I wrote Gravity was to write a book in which, you know, where a
 Right.
 
 [02:14:11] Tess Gerritsen:  
-That was a pretty hard thing to do, and I tried my very best. You know, part of it is the language, of course. The acronyms. NASA is also known as the National Acronym Slinging Agency because of all the. And the funny thing is, they don't all use the same acronyms. I remember asking one engineer, "What does this mean?" And he said, "Gee, I don't know. Let me ask Lou at the next, you know, down the next hall." So that they don't-they don't even always communicate with each other using the same acronyms.
+That was a pretty, pretty hard thing to do, and I tried my very best. You know, part of it is the language, of course. The acronyms. NASA is also known as the National Acronym Slinging Agency because of all the. And the funny thing is, they don't all use the same acronyms. I remember asking one engineer, "What does this mean?" And he said, "Gee, I don't know. Let me ask Lou at the next, you know, down the next hall." So that they don't-they don't even always communicate with each other using the same acronyms.
 
 [02:14:38] Art Bell:  
 So wait a minute. You got a pretty high level of cooperation then, in the end, huh?
@@ -2071,7 +2071,7 @@ Next time, thank you for the thoughts, Stephen.
 East of the Rockies, you're on the air with Doctor Gerritsen. Hi.
 
 [02:24:12] Caller 10:  
-Thank you very much, Art. I very much enjoy what your guest is saying, and I just wanted to bring up a point. When I first heard about the plot that she used many, many years ago, when I was much, much, much younger, there was a writer I very much enjoyed, also science fiction writer by the name of Martin Caidin, and he wrote a book called Four Came Back that had a very similar plot, but there was one major difference.
+Thank you very much, Art. I very much enjoy what your guest is saying, and I just wanted to bring up a point. When I first heard about the plot that she used many, many years ago, when I was much, much, much younger, there was a writer I very much enjoyed, also a science fiction writer by the name of Martin Caidin, and he wrote a book called Four Came Back that had a very similar plot, but there was one major difference.
 
 [02:24:37] Art Bell:  
 What was that?
@@ -2209,7 +2209,7 @@ All right.
 And definitely not the brains.
 
 [02:31:06] Art Bell:  
-Oh right. Okay, doctor, hold tight. Definitely not the brains. No problem here. Never ever, I guarantee, will you hear me say, "Hey, pass the brains, please." Not a chance. From the high desert, the middle of the night, we're with Dr. Tess Gerritsen. My favorite book that she's written is Gravity, but it's not the only one. We'll tell you about the others.
+Oh right. Okay, doctor, hold tight. Definitely not the brains. No problem here. Never ever, I guarantee, will you hear me say, "Hey, pass the brains, please." Not a chance. From the high desert, in the middle of the night, we're with Dr. Tess Gerritsen. My favorite book that she's written is Gravity, but it's not the only one. We'll tell you about the others.
 
 [02:32:52] Ross Mitchell:  
 To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll-free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the Internet, this is Coast to Coast AM with Art Bell.
@@ -2296,7 +2296,7 @@ And you, I mean, those are - it puts a new spin on family values, doesn't it?
 Yeah, it sure does. First time caller line, you're on the air with Dr. Tess Gerritsen. Hello.
 
 [02:40:57] Caller 12:  
-Yes, hello, Dr. Garrett and Art. I was just wanting to hopefully leave you quickly with this thought because working and enjoying your show here late night and up here in Canada, I actually got introduced to Dr. Garrett when
+Yes, hello, Dr. Garrett and Art. I was just wanting to hopefully leave you quickly with this thought because I'm working and enjoying your show here late night and up here in Canada, I actually got introduced to Dr. Garrett when
 
 [02:41:12] Art Bell:  
 Dr. Gerritsen, actually.
