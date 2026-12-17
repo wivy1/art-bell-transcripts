@@ -1146,7 +1146,7 @@ Then the rest is obvious, Doctor. Hold on. Professor Michio Kaku is my guest. I 
 [01:59:59] Ross Mitchell:  
 Wanna take a ride?
 
-Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295 to talk with Art on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:01:58] Art Bell:  
 When you think really hard about it, you gotta wonder how a theory.
