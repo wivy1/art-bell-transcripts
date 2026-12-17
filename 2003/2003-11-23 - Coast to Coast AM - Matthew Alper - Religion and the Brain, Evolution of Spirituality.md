@@ -451,7 +451,7 @@ You with me?
 [00:41:44] Art Bell:  
 It was a ghost tape. I don't know. Either that or one of those magicians who can fix things. Remember that watches suddenly start working. Tapes too in cars. It was car. I couldn't get that. All right, we're going to take a break, and as I said, one of the most unshakable interviews I've ever done was with Matthew Alper, a guy who wrote something called The God Part of the Brain, and that's where we're going after the top of the hour in the night time, running through the darkness like a freight train. This is Coast to Coast AM, and I'm Art Bell.
 
-[00:43:51] Ross Mitchell:  
+[00:43:51] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:28] Art Bell:  
@@ -834,7 +834,7 @@ No, not at all. It fits in perfectly well because it's part of why I'm suggestin
 [01:24:35] Art Bell:  
 All right, hold that thought. It does make a difference. Indeed, I believe it does. I don't know if all this adds up to God, but it adds up to mass consciousness and prayer, absolutely making a difference. I just I don't think that ruins Matthew's theories at all. We'll be right back.
 
-[01:26:21] Ross Mitchell:  
+[01:26:21] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:56] Art Bell:  
@@ -1572,7 +1572,7 @@ No, course not. But if yeah, sure, there are good acts and there are bad acts. T
 [02:28:56] Art Bell:  
 All right, hold it right there. We're coming up on the bottom of the hour. Matthew Alper shall continue to be yours through the close of tonight's program. You've got to admit, agree or disagree, and I sense a great deal of both out there. It certainly is interesting, and it's supposed to cause you to sit down and think really, really hard. That's what we do in the nighttime. It's called Coast to Coast AM. From the High Desert, I'm Art Bell.
 
-[02:30:42] Ross Mitchell:  
+[02:30:42] Ross Mitchell (recording):  
 Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255, east of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [02:31:17] Art Bell:  
