@@ -539,7 +539,13 @@ Oh, any time you want.
 Nostradamus called the returning peacemaker the King of Terror, and said he would resurrect a figure called the King of Angolmois. Numerous Nostradamus interpreters have put forth the proposition that this King of Terror is an alien invasion force that will come out of the sky, wipe out New York, cause cataclysmic, instantaneous cataclysmic earth changes, and then will destroy Jerusalem. The King of Angolmois they have presented is the returning King of the Mongols, a returning Genghis Khan who will slaughter millions of people.
 
 [00:46:31] Caller 2 (Dale):  
-Hello, Art. Yes. I just wanted to bring up a few biblical texts. If people want to look up Second Corinthians 11:14, it says there that Satan will be transformed into an angel of light. Revelation 16:14 says that the evil angels, along with Satan, will work miracles to try and deceive the very elect. Second Thessalonians 2:9, and as well as
+Hello, Art.
+
+[00:46:32] Art Bell:  
+Yes.
+
+[00:46:33] Caller 2 (Dale):  
+I just wanted to bring up a few biblical texts. If people want to look up Second Corinthians 11:14, it says there that Satan will be transformed into an angel of light. Revelation 16:14 says that the evil angels, along with Satan, will work miracles to try and deceive the very elect. Second Thessalonians 2:9, and as well as
 
 [00:46:55] Art Bell:  
 All right. I really don't want to turn this into a battle of scripture. Right. I really don't.
