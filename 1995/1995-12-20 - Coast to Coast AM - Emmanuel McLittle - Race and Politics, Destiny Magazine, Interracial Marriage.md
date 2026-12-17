@@ -122,7 +122,7 @@ So, what would you say to them? There, many of them traveling down a very differ
 [00:11:59] Emmanuel McLittle:  
 Well, I want to mention that I talk to them by way of a sixty-page glossy magazine every other month. But the the route that I took was one that I believe is offered to all of them. And and when I say them, I mean there are brothers and sisters sitting in Detroit that I haven't seen or spoken to in twenty years. And this distance that exists between them and I is the result of my having moved in an entirely different and foreign direction as they.
 
-And it began with reading and finding out that I wasn't so stupid and and and throwing off this sense of inferiority that comes with anger, hostility that young men develop. And when I sat in a classroom with rather well-to-do white students at Mercy College, and I made the first discovery that I was not stupid, that I had some kind of understanding about life and other things that some of these students did not, and that I needed to do nothing but get the mechanics, the reading, the study habits, the discipline to make it through the course material, to carry a decent-sized load. And that happened to me in the very, very first year.
+And it began with reading and finding out that I wasn't so stupid and throwing off this sense of inferiority that comes with anger, hostility that young men develop. And when I sat in a classroom with rather well-to-do white students at Mercy College, and I made the first discovery that I was not stupid, that I had some kind of understanding about life and other things that some of these students did not, and that I needed to do nothing but get the mechanics, the reading, the study habits, the discipline to make it through the course material, to carry a decent-sized load. And that happened to me in the very, very first year.
 
 [00:13:26] Art Bell:  
 Well, what? Yeah, but what made that happen? What was the genesis of it? Was there some light bulb that came down and went on over your head all by itself?
@@ -167,7 +167,7 @@ Yes, they are.
 Why?
 
 [00:19:14] Emmanuel McLittle:  
-I think they're getting worse because we we worked too hard to heal the wound, and the the effort that we took to heal the wound actually tore it open again. And there is a a little bit of a little concept that says that there is a point in which one individual or a group of people, a race of people, has to overlook those injuries and harms that took place to them collectively at some time in the past. And for blacks, that did not happen. There is a sense in America that blacks have to get back, that we have to have some kind of reparations, that we have to be arrogant and angry and hostile towards the descendants of white people who mistreated us. And so, instead of taking the route that says, in reality, that there is history in the human race where everybody has been somebody else's slave, and that at some point the getting back has to stop, and there has to be a leveling out of those feelings that demand revenge. You see, and so now we are in a place and a political position where we can demand reparations. We can demand a right to to be racist ourselves. We can demand that you accept our harshness and our anger and our hostility, and and in in in in in that state of mind.
+I think they're getting worse because we we worked too hard to heal the wound, and the the effort that we took to heal the wound actually tore it open again. And there is a a little bit of a little concept that says that there is a point in which one individual or a group of people, a race of people, has to overlook those injuries and harms that took place to them collectively at some time in the past. And for blacks, that did not happen. There is a sense in America that blacks have to get back, that we have to have some kind of reparations, that we have to be arrogant and angry and hostile towards the descendants of white people who mistreated us. And so, instead of taking the route that says, in reality, that there is history in the human race where everybody has been somebody else's slave, and that at some point the getting back has to stop, and there has to be a leveling out of those feelings that demand revenge. You see, and so now we are in a place and a political position where we can demand reparations. We can demand a right to to be racist ourselves. We can demand that you accept our harshness and our anger and our hostility, and and in that state of mind.
 
 [00:20:59] Art Bell:  
 All right, this
@@ -272,7 +272,7 @@ And I also consider it quite arrogant for individual for human beings who did no
 Actually, I do too,
 
 [00:34:05] Emmanuel McLittle:  
-And and and and we would be quite arrogant to attempt to get rid of them.
+And we would be quite arrogant to attempt to get rid of them.
 
 [00:34:13] Art Bell:  
 Yeah, but wouldn't we also be arrogant to prevent that change? In other words, as it occurs naturally, whether it's black and brown, or Asian, or white, or whatever intermarrying.
@@ -389,7 +389,7 @@ Can only tell you what my experience is, having counseled many such couples. The
 When you counsel them, do you counsel them that they should not be together because they are of different race?
 
 [00:42:03] Emmanuel McLittle:  
-Well, in in in the twelve years that I did practice, I didn't get into a habit of saying you should do or you should not do. I got a good therapist, and I since then don't believe in the the the powers of psychology anymore. But a good therapist would simply show them the reality that they are trying to avoid in their own minds, and they will eventually tell you themselves that they shouldn't have done it. I've heard it a thousand times that the reason that we all get married in the same race is too often trivial and fickle, and do not enough of the deeper things that life is made out of. Emmanuel, of 15
+Well, in the twelve years that I did practice, I didn't get into a habit of saying you should do or you should not do. I got a good therapist, and I since then don't believe in the powers of psychology anymore. But a good therapist would simply show them the reality that they are trying to avoid in their own minds, and they will eventually tell you themselves that they shouldn't have done it. I've heard it a thousand times that the reason that we all get married in the same race is too often trivial and fickle, and do not enough of the deeper things that life is made out of. Emmanuel, of 15
 
 [00:42:52] Art Bell:  
 Years. Emmanuel, Emmanuel, I've got to interrupt. We're at the top of the hour. Stand by. We'll be right back to you.
@@ -622,13 +622,13 @@ You, and I tell you that there is a greater and a stronger influence in me that 
 [01:00:36] Caller 1:  
 Okay.
 
-But even though you're individual, you cannot function properly as an individual because human beings are community oriented. That's right. We need each other. If a flood were to inflict you, you would eventually have to have another human being, whether they're white, black, brown, purple. It doesn't matter. So what I'm saying is, if you believe in one Creator who created us all, you have to believe that human beings are also one. Even though the differences there, you you you say that you enjoy these differences and they're needed, but they're also one. They all have a heart. They all have a soul. They all need bread, water. They all use the bathroom. This is what joins human beings, the universality that I found in Islam. You go, you look at the Hajj in Mecca each year. You'll find every human being represented there with the same aspirations, the worship of one God, and they're all brothers. Yeah. This is why Islam breaks down this barrier. I know Muslims who are married to Caucasian Muslim women, I know Muslims who are across the spectrum. No matter where you go in the world, you'll find Islam there.
+But even though you're individual, you cannot function properly as an individual because human beings are community oriented. That's right. We need each other. If a flood were to inflict you, you would eventually have to have another human being, whether they're white, black, brown, purple. It doesn't matter. So what I'm saying is, if you believe in one Creator who created us all, you have to believe that human beings are also one. Even though the differences there, you say that you enjoy these differences and they're needed, but they're also one. They all have a heart. They all have a soul. They all need bread, water. They all use the bathroom. This is what joins human beings, the universality that I found in Islam. You go, you look at the Hajj in Mecca each year. You'll find every human being represented there with the same aspirations, the worship of one God, and they're all brothers. Yeah. This is why Islam breaks down this barrier. I know Muslims who are married to Caucasian Muslim women, I know Muslims who are across the spectrum. No matter where you go in the world, you'll find Islam there.
 
 [01:01:36] Art Bell:  
 Yeah, let me let me hold on. Let me jump in just one second. Doesn't spirituality, as both of you have discussed it, if it is pure, why does it not simply transcend any skin color differences?
 
 [01:01:49] Caller 1:  
-Because of what what what God instructs us. He says when He created man, He said He created man in the best of molds, and that when He created this man, that the devil was present, and the devil said that I see in this human being there is very little self control. So the devil inspires us to create differences among ourselves. I am from better lineage than you. I am better than you because of my race, and this is what we, human beings don't have the ability to govern themselves. We don't. This is why God sent prophets to teach them our universal message because ultimately the final goal is to die and meet God. A wise,
+Because of what God instructs us. He says when He created man, He said He created man in the best of molds, and that when He created this man, that the devil was present, and the devil said that I see in this human being there is very little self control. So the devil inspires us to create differences among ourselves. I am from better lineage than you. I am better than you because of my race, and this is what we, human beings don't have the ability to govern themselves. We don't. This is why God sent prophets to teach them our universal message because ultimately the final goal is to die and meet God. A wise,
 
 [01:02:27] Emmanuel McLittle:  
 I don't know anything. I don't know anything about Levette. A wise man, a wise man. But I think that it is quite natural for me to identify love and want to procreate.
@@ -649,7 +649,7 @@ No, no, you're wrong. I'm not. I'm not. We disagree. Yeah, we're not enemies.
 That's right.
 
 [01:03:30] Caller 1:  
-But I don't see I don't see you as one. You did contradict yourself. You did contradict yourself, Mister McLittle. You said you said human beings because you yourself said that you don't look to yourself as race, and you you you use your intellect and the ability that you have as an individual. But at the same time, you say that in mixed marriages it won't work. How can we say that? How can we make a blanket statement like that if two individuals really care about each other and they're not they love each other because you have to you have to look at behavior also.
+But I don't see I don't see you as one. You did contradict yourself. You did contradict yourself, Mister McLittle. You said you said human beings because you yourself said that you don't look to yourself as race, and you use your intellect and the ability that you have as an individual. But at the same time, you say that in mixed marriages it won't work. How can we say that? How can we make a blanket statement like that if two individuals really care about each other and they're not they love each other because you have to you have to look at behavior also.
 
 [01:04:06] Art Bell:  
 All right,
@@ -745,7 +745,7 @@ It was almost, you know, one thought a town. And in my estimation, it became alm
 Self-destructed.
 
 [01:12:06] Caller 2:  
-Yes, and you know, had you any idea that that you were going to somehow break out of the the the mold or get away from Detroit in a way which which allowed yourself to be free thinking? You know, it it was almost impossible to do it there. So I can understand where you come from by going to Oregon. You know.
+Yes, and you know, had you any idea that that you were going to somehow break out of the mold or get away from Detroit in a way which which allowed yourself to be free thinking? You know, it it was almost impossible to do it there. So I can understand where you come from by going to Oregon. You know.
 
 [01:12:37] Emmanuel McLittle:  
 Well, I didn't come to Oregon right away. I have gradually moved, and I I wasn't leaving blacks. I was leaving pathology that I observed from my front porch. The crime, the hell, the the stealing, the the kinds of things that no individual, regardless of color, wants to live around. And let me tell you, one of the most threatening things, it seems to me, one of the most threatening things, especially to white liberals, is a black who's free thinking.
@@ -1153,7 +1153,7 @@ This is happening to a lot of students.
 Yep.
 
 [01:31:32] Emmanuel McLittle:  
-Both colors. And so the solution to educating and developing, which is the purpose of education, to develop young people and to strong, whole, happy, and balanced adults, is not working. So integrating schools isn't the thing. And and and another shocker. Neither is education. We needed to learn how to make contact with the technology that is prevalent in our world. We needed to read. We needed to write. We needed to add, subtract, and multiply. But what makes human beings human beings begins long before a child gets to school. And when a child doesn't get this ingredient that comes from a whole family, or a particularly loving mother, or a particularly loving father. Then it's possible to go all the way to dissertation time at doctoral school and be a fool. If education was the solution to all of our problems in society, then we would be hard pressed to explain how the nation is in the mess that it's in. In view of the fact that very educated, the best educated lawyers and lawmakers run our country, Washington is full of them. There is a Rhodes Scholar in the White House, but education didn't do it for him. You see, something's wrong with our president. He cannot see. He cannot even see that he's moving in the wrong direction. He thinks he's moving in the right direction, and his degrees didn't fix that. So, while I, while I am a recipient myself of a lot of education, most of what I've learned in life had nothing to do with degrees and credentials and schoolbooks. That only helped me to write it and explain it, but it didn't help me to be it.
+Both colors. And so the solution to educating and developing, which is the purpose of education, to develop young people and to strong, whole, happy, and balanced adults, is not working. So integrating schools isn't the thing. And another shocker. Neither is education. We needed to learn how to make contact with the technology that is prevalent in our world. We needed to read. We needed to write. We needed to add, subtract, and multiply. But what makes human beings human beings begins long before a child gets to school. And when a child doesn't get this ingredient that comes from a whole family, or a particularly loving mother, or a particularly loving father. Then it's possible to go all the way to dissertation time at doctoral school and be a fool. If education was the solution to all of our problems in society, then we would be hard pressed to explain how the nation is in the mess that it's in. In view of the fact that very educated, the best educated lawyers and lawmakers run our country, Washington is full of them. There is a Rhodes Scholar in the White House, but education didn't do it for him. You see, something's wrong with our president. He cannot see. He cannot even see that he's moving in the wrong direction. He thinks he's moving in the right direction, and his degrees didn't fix that. So, while I, while I am a recipient myself of a lot of education, most of what I've learned in life had nothing to do with degrees and credentials and schoolbooks. That only helped me to write it and explain it, but it didn't help me to be it.
 
 [01:33:34] Art Bell:  
 Okay, that was a cool speech, but it kind of
@@ -1639,7 +1639,7 @@ No.
 No, you don't.
 
 [01:58:59] Emmanuel McLittle:  
-I think there is a bigger difference between us. And I don't. I'm not a religious person at all. I attend no church. I worship no way except in a small room in my home, sitting still. But underneath all of the issues that we fight about is is those of us who accept a false, bogus notion that we climbed out of some pool of smut, rather than the fact that there is an intelligence in the universe that created us. I think that that difference is the greatest difference between us. That we love or hate each other on this earth. That underneath all of the wars, where we we we seem to be fighting about things like economy and borders and territories, the truth, and I believe I've seen this in history, The truth is that there's always a side that has a view of our origin different than than the other. That, to me, is a greater difference underneath our consciousness. Because we talk enough about what we all know in our conscious mind, but there's so much stuff underneath there that we frequently don't say anything about. And I think that is there something bigger than us in the universe, and are we different than animals? And each of us have decided that on our own individually, and we cling to or divide from each other, in many instances, based on that unconscious question.
+I think there is a bigger difference between us. And I don't. I'm not a religious person at all. I attend no church. I worship no way except in a small room in my home, sitting still. But underneath all of the issues that we fight about is is those of us who accept a false, bogus notion that we climbed out of some pool of smut, rather than the fact that there is an intelligence in the universe that created us. I think that that difference is the greatest difference between us. That we love or hate each other on this earth. That underneath all of the wars, where we seem to be fighting about things like economy and borders and territories, the truth, and I believe I've seen this in history, The truth is that there's always a side that has a view of our origin different than than the other. That, to me, is a greater difference underneath our consciousness. Because we talk enough about what we all know in our conscious mind, but there's so much stuff underneath there that we frequently don't say anything about. And I think that is there something bigger than us in the universe, and are we different than animals? And each of us have decided that on our own individually, and we cling to or divide from each other, in many instances, based on that unconscious question.
 
 [02:00:49] Art Bell:  
 All right, Emmanuel. Back to the phones. You're on the air with Emmanuel McLittle. Hello. Where are you calling from, please?
@@ -1726,7 +1726,7 @@ Let me ask you this, Mr. McLittle. Do you think that over the course of time tha
 Yes, you you make a good point, and I can't tell you what my view would be in a world where we have transcended. God hope that we do transcend because we are much more than our skin colors, but we are not in that world now.
 
 [02:07:24] Art Bell:  
-You see, but but but if we remain separate, Emmanuel, we'll never be in any other world.
+You see, but if we remain separate, Emmanuel, we'll never be in any other world.
 
 [02:07:31] Emmanuel McLittle:  
 It is it is it is futile and immature to want to meld the differences by way of skin color when the real differences are at a deeper level. The real differences between blacks and whites is not racial.
@@ -1825,7 +1825,7 @@ It is it is it is it is you liberals that mellowed all of the life and ingenuity
 Is that right?
 
 [02:16:18] Emmanuel McLittle:  
-Yes, it is. And and and and I tell you that yes, I've heard a couple of people say that I was angry. If there's anything but capable of setting me liberalism.
+Yes, it is. And I tell you that yes, I've heard a couple of people say that I was angry. If there's anything but capable of setting me liberalism.
 
 [02:16:30] Caller 12 (Charlie):  
 Let me ask you. Let me ask you a question. Some of the some of the best doctors that we have right in this country are black doctors. Isn't that correct? When you talk about genius, do you know that a lot of those black doctors took advantage of quote unquote liberal programs to get into school? You almost imply because they. You
@@ -2127,7 +2127,7 @@ Well, that's no different than many other people, and and what my argument with 
 I say with an added complication.
 
 [02:29:35] Art Bell:  
-And well, oh yeah, I I I don't deny that that there may be an added complication, but the same process over years occurs, and either it matures into a real love or it does not.
+And well, oh yeah, I don't deny that that there may be an added complication, but the same process over years occurs, and either it matures into a real love or it does not.
 
 [02:29:48] Emmanuel McLittle:  
 You agree that there was an added complication in interracial marriages?
@@ -2247,7 +2247,7 @@ Well, that's really refreshing. You know, you listen to all the talk shows, you 
 Yeah.
 
 [02:38:01] Caller 17 (Ed):  
-If you don't feel like the relationship is working, then ditch them, and you and that seems to be the attitude, you know. And you know, I've been married for 29 years. My wife's got a lot of money, and now she's decided to get a divorce, and I talk to psychologists, whoever I can talk to, and they all just say, "Well, you know, if she wants the divorce, there's nothing you can do about it." You know, it's like, and it it it really I understand the reason for the court systems and whatever from the no-fault divorce, but you talk about the, you know, the basics of the family, the the ability to, you know, greet those issues and to learn who you are, and I think that you know even more than any racial kinds of difficulties, I think the no-fault divorce has really really hurt that that problem. I I I call it no blame or irresponsible divorce is is the way I call it because you don't even get a chance to say you know what's going on.
+If you don't feel like the relationship is working, then ditch them, and you and that seems to be the attitude, you know. And you know, I've been married for 29 years. My wife's got a lot of money, and now she's decided to get a divorce, and I talk to psychologists, whoever I can talk to, and they all just say, "Well, you know, if she wants the divorce, there's nothing you can do about it." You know, it's like, and it it it really I understand the reason for the court systems and whatever from the no-fault divorce, but you talk about the, you know, the basics of the family, the the ability to, you know, greet those issues and to learn who you are, and I think that you know even more than any racial kinds of difficulties, I think the no-fault divorce has really really hurt that that problem. I call it no blame or irresponsible divorce is is the way I call it because you don't even get a chance to say you know what's going on.
 
 [02:38:54] Emmanuel McLittle:  
 Do what you can to be patient with your wife and park your car outside our new house and and if you love her, make sure that if she separates from you, she doesn't do it with a firm knowledge that you loved in a way that she cannot duplicate. She won't die a happy death, my friend. I'm not saying to wish that on her, but don't yourself give up on it. Something may have happened to her. We're not inside each other's minds. We can't make judgments about. You can't even make a judgment about your wife. I don't know your particular situation, but follow her to work, get on the freeway, and get behind her. Twenty nine years. Don't let it go so easy. Make your wife know that there's a love, deep love for her in your own self.
@@ -2574,7 +2574,7 @@ Absolutely.
 Good.
 
 [02:53:39] Caller 22:  
-We're struggling in terms of of of creating our own reality.
+We're struggling in terms of creating our own reality.
 
 [02:53:43] Emmanuel McLittle:  
 Are you honest with her?

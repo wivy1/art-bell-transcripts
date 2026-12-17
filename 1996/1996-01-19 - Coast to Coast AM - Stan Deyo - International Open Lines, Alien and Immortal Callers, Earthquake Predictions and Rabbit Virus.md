@@ -1064,7 +1064,7 @@ Eleven. Oh, that could be. if it's a one thousand, yes, it could be KOMO in Seat
 Well, that very well could be with the something to do with the atmosphere and bouncing it off.
 
 [01:16:55] Art Bell:  
-Oh no, it it it definitely occurs, and from Seattle, you've got a good shot up across pole, so that could easily be. And are you an American?
+Oh no, it definitely occurs, and from Seattle, you've got a good shot up across pole, so that could easily be. And are you an American?
 
 [01:17:05] Caller 9:  
 Yes, I am.
@@ -1454,7 +1454,7 @@ Really?
 Oh, that's correct. Yes. You're wasting your time with the animals. I mean, the animals are virtually not really like the humans. In some ways, there are similarities, but in other ways, there it's a waste of time. And you've actually gone backwards, what you call, in years, several hundred years. You know, I mean, you could have had a lot of things cured by now if you would have been experimenting on.
 
 [01:37:08] Art Bell:  
-In in in in Earth years, how old are you?
+In Earth years, how old are you?
 
 [01:37:12] Caller 12:  
 I would say that I'm about your age, about fifty.
@@ -1472,7 +1472,7 @@ Are you as we are, mortal? Will you die?
 Oh yes.
 
 [01:37:24] Art Bell:  
-And and and with about the same lifespan.
+And with about the same lifespan.
 
 [01:37:28] Caller 12:  
 A little bit longer, not much, but a little bit longer.
@@ -2145,7 +2145,7 @@ Yeah.
 Back then. Mm-hmm. Well, that's suppose a reasonable answer. Is is it is it a burden or to be immortal or is it a blessing?
 
 [01:56:33] Caller 18 (John):  
-It's a long time. Yeah, I know that. It it it it is a blessing because I can I can do God's work. I can I can spread the word. But.
+It's a long time. Yeah, I know that. It is a blessing because I can I can do God's work. I can I can spread the word. But.
 
 [01:56:49] Art Bell:  
 Well, what about this last guy with the voice? It sounded like was about to seize up. Who said that he was a devil?
@@ -2658,7 +2658,7 @@ Huh. and I I can't tell you yet the time, but Portland Convention Center is goin
 Okay, it just happens to be my birthday, and I was wondering: are you going to be selling books at the book signing?
 
 [02:13:41] Art Bell:  
-Well, we're we're yet deciding on that, and I I I I I don't know.
+Well, we're we're yet deciding on that, and I don't know.
 
 [02:13:50] Caller 26 (Scott):  
 Okay. I don't know. My wife was going to get me a book for my birthday, and I wanted

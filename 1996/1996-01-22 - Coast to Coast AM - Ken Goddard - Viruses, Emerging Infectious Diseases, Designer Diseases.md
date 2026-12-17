@@ -34,7 +34,7 @@ Especially early in the morning.
 Oh yes, sir. Listen, I want to start taking calls in just a second here. That's exactly what we're going to do. Attention, audience. But first, this may seem silly, and we've had a lot of fun with it, but there's a little possibility. You know, I've had these people calling my show and sending me faxes, Ken, who claims to be immortal. Yeah, immortal. in our human future, or presently, is there even a remote possibility, Ken, of in essence immortality? Could, in other words, there seem to be exceptions to almost everything. There are even prostitutes in Africa that don't get AIDS. Yeah. So, could there be an exception?
 
 [00:02:55] Ken Goddard:  
-Well, there seems to be triggering mechanisms, genetics, that that essentially affect the aging process, that that that stop our our cells from repairing.
+Well, there seems to be triggering mechanisms, genetics, that that essentially affect the aging process, that stop our our cells from repairing.
 
 [00:03:06] Art Bell:  
 Exactly.
@@ -64,7 +64,7 @@ Indeed, wouldn't we all?
 Yeah. And and now how it's used is something else again. That that's why the other fiction writers love to dwell on those
 
 [00:04:17] Art Bell:  
-Things. And and and as long as we're there for a second, if somebody was wandering around like that, there's one thing they'd know for sure, and that is that if they were discovered, people like Ken Goddard and his influence in every capital in the world would take them and do what we did to frogs in ninth grade.
+Things. And as long as we're there for a second, if somebody was wandering around like that, there's one thing they'd know for sure, and that is that if they were discovered, people like Ken Goddard and his influence in every capital in the world would take them and do what we did to frogs in ninth grade.
 
 [00:04:40] Ken Goddard:  
 There, there'd be that concern. There would be people that would be afraid. It would want that person destroyed. I mean, you'd have all these human emotions that would would be unleashed. There'd be absolutely no reason for a person like that to wash their head up.
@@ -334,7 +334,7 @@ Talking about before. We've got to work these things out at a social level. How 
 Yeah, science is getting ahead of our social and political ability to deal with this stuff. In
 
 [00:17:01] Ken Goddard:  
-It, we scientists have always done that, and we caused a lot of grief in in our exploration. I think we we we we accomplished a lot of good too, but it's a mixed
+It, we scientists have always done that, and we caused a lot of grief in in our exploration. I think we accomplished a lot of good too, but it's a mixed
 
 [00:17:13] Art Bell:  
 Bag.
@@ -710,7 +710,7 @@ Switch. Should
 We do it?
 
 [00:34:24] Caller 9:  
-Oh no no no. That that that that goes right into the new age thing.
+Oh no no no. That goes right into the new age thing.
 
 [00:34:30] Ken Goddard:  
 Uh huh.
@@ -1247,7 +1247,7 @@ Yeah, I'm not a fisheries biologist. I don't know the the nature of the the vect
 Do you know what it is? I've never even heard of whirling disease. It's
 
 [01:11:49] Ken Goddard:  
-If my memory serves me, I I hate to do this on the air because I'm not sure I'm right. I believe it's with the the the balance of the fish that it'll maintain itself, so
+If my memory serves me, I I hate to do this on the air because I'm not sure I'm right. I believe it's with the balance of the fish that it'll maintain itself, so
 
 [01:12:01] Art Bell:  
 They start whirling around

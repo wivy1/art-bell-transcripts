@@ -1676,7 +1676,7 @@ Not going to give up.
 Does seem like that they do have some control over whether or not you can see them and find them. So that's part of the problem.
 
 [01:21:06] Art Bell:  
-I know, and and and unfortunately, it it gives some credence to what part of what at least Stan was trying to say-that they can come and go at will.
+I know, and unfortunately, it it gives some credence to what part of what at least Stan was trying to say-that they can come and go at will.
 
 [01:21:15] Caller 16:  
 Yeah, yeah, I I could sort of buy that. It just wasn't clearly, you know,
@@ -1805,7 +1805,7 @@ Right.
 And yet he began his lecture by saying that only those that believe in the Lord Jesus Christ are worthy of this knowledge, and and staffs can only trust those who accept, who are Christian, in other words, and a few of us there are not. We're not Christian.
 
 [01:28:44] Art Bell:  
-Well, he didn't deny religion. He said, to be fair to him, he said he had his own personal contact with God, and I I I would give much the same answer. I I feel the same way. I'm not. I do too,
+Well, he didn't deny religion. He said, to be fair to him, he said he had his own personal contact with God, and I would give much the same answer. I I feel the same way. I'm not. I do too,
 
 [01:28:56] Caller 18:  
 But it. But at the time, that is what he said at the lecture. I mean, who knows? You know, I'm not. And I agree with a lot of the other callers. I he has his own experiences, and I want to respect that. But as you've said, he's just tying all of these things together, and it's troublesome. And-

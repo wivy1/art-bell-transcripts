@@ -36,7 +36,7 @@ Krsanna Duran.
 Ah, Krsanna Duran. Okay. Krsanna, let's. It's hard to know where to begin. First of all, I have never fully understood what the Mayan calendar is and how it differs from our calendar. So let us begin with the basics, because if I don't know, a lot of other people don't know either.
 
 [00:14:13] Krsanna Duran:  
-Okay. Well, going to start off. I've been. I I I started working with the Mayan concept in '92, after I got involved with José Argüelles's Dreamspell. The Dreamspell is not the Mayan calendar.
+Okay. Well, going to start off. I've been. I started working with the Mayan concept in '92, after I got involved with José Argüelles's Dreamspell. The Dreamspell is not the Mayan calendar.
 
 [00:14:30] Art Bell:  
 What is it?
@@ -231,7 +231,7 @@ Okay, so I did some numbers, and I I noticed that the day that those comets bega
 All of this is numerology, isn't it, really?
 
 [00:24:16] Krsanna Duran:  
-No, it's not. We're talking. What we're talking about is a synergic factor of whole systems. That's what 52 really is. But to get you to the point where you see why it is, I have to take you through the sequences and and and the law of synergy of whole systems is a a principle that Buckminster Fuller used, and the principle is simply that synergy is a factor in whole systems that behaves differently than any of the single parts. So, like using a car as an example of a whole system, you you have it takes a carburetor, it takes batteries, it takes a lot of different individual parts to run that car. Correct. But when it's running, the whole system
+No, it's not. We're talking. What we're talking about is a synergic factor of whole systems. That's what 52 really is. But to get you to the point where you see why it is, I have to take you through the sequences and the law of synergy of whole systems is a a principle that Buckminster Fuller used, and the principle is simply that synergy is a factor in whole systems that behaves differently than any of the single parts. So, like using a car as an example of a whole system, you you have it takes a carburetor, it takes batteries, it takes a lot of different individual parts to run that car. Correct. But when it's running, the whole system
 
 [00:25:04] Art Bell:  
 Assumes
@@ -420,7 +420,7 @@ It just stops. And, and Argüelles said, "Well, why? Why is it stopping?" And he
 All right, Krsanna, you said it yourself. Zecharia Sitchin has written a book called *When Time Began*. Is that when time ends?
 
 [00:34:02] Krsanna Duran:  
-No, it is. It is when we in a cycle of time. Because see, the whole thing is that the Mayan calendar is a cyclic calendar. It it it correlates huge astronomical cycles, and and in in when the calendar started in in three one one three, all the and you get like seven major numbers. It's really a very complex calendar, but they all read zero zero, zero, zero, zero, zero.
+No, it is. It is when we in a cycle of time. Because see, the whole thing is that the Mayan calendar is a cyclic calendar. It correlates huge astronomical cycles, and and in in when the calendar started in in three one one three, all the and you get like seven major numbers. It's really a very complex calendar, but they all read zero zero, zero, zero, zero, zero.
 
 [00:34:31] Art Bell:  
 The beginning.
@@ -585,7 +585,7 @@ Well, okay, we we don't really know that though. See, we don't really know what 
 Well, some of this is geologic data, very old geologic data, and they can look at strata and look at this kind of thing. If the poles were to shift, it would have a dramatic effect.
 
 [00:45:18] Krsanna Duran:  
-It could, it it it could. During recorded history, though, recorded history during periods of civilization.
+It could, it could. During recorded history, though, recorded history during periods of civilization.
 
 [00:45:26] Art Bell:  
 Yes,
@@ -645,7 +645,7 @@ Yes.
 Socially, economically, politically, the weather-I don't care. You pick the area. Things are changing. I feel it.
 
 [00:47:36] Krsanna Duran:  
-You're right. They are. They are, and and and there are reasons for it, and it has to do with the basic environment of the planet. You know, humans are electric. A human body is an electrical system.
+You're right. They are. They are, and there are reasons for it, and it has to do with the basic environment of the planet. You know, humans are electric. A human body is an electrical system.
 
 [00:47:49] Art Bell:  
 Absolutely.
@@ -681,7 +681,7 @@ Pardon me.
 I said I'll buy that.
 
 [00:48:27] Krsanna Duran:  
-And we're and and it's subtle, and we know that somehow this planet is being electrically charged every day because it's the the the planet herself is does have an electrical charge. She has a negative electrical charge, and the atmosphere has a positive electrical charge.
+And we're and and it's subtle, and we know that somehow this planet is being electrically charged every day because it's the planet herself is does have an electrical charge. She has a negative electrical charge, and the atmosphere has a positive electrical charge.
 
 [00:48:43] Art Bell:  
 Absolutely.
@@ -1044,13 +1044,13 @@ Absolutely, exactly. And we and and we were just talking about the magnetic micr
 Mhm.
 
 [01:07:58] Krsanna Duran:  
-And and and I don't want to go into a lot of esoteric information on the phone. Mhm. But basically, you know, the subtle the body is surrounded by a subtle energy. Mhm. Well, it's affected by magnetics also.
+And I don't want to go into a lot of esoteric information on the phone. Mhm. But basically, you know, the subtle the body is surrounded by a subtle energy. Mhm. Well, it's affected by magnetics also.
 
 [01:08:14] Caller 1 (Nancy):  
 Okay. So that that this is picking up on the shift that is occurring at this point.
 
 [01:08:21] Krsanna Duran:  
-I think it is. I really do. And I and I as I said, I think that that our actual frequency, the actual frequency of the physical energy, is shifting, so that that our our our mental processes are occurring in a different frequency. And and I don't mean that in an esoteric manner. I mean that in an absolute literal sense of the of the word. And and people who don't understand that the process of thought and how their minds work and how thought is generated can panic. They can get very confused, and I think confusion is a big part of the phenomena when people don't understand what's going on.
+I think it is. I really do. And I and I as I said, I think that that our actual frequency, the actual frequency of the physical energy, is shifting, so that that our mental processes are occurring in a different frequency. And and I don't mean that in an esoteric manner. I mean that in an absolute literal sense of the of the word. And and people who don't understand that the process of thought and how their minds work and how thought is generated can panic. They can get very confused, and I think confusion is a big part of the phenomena when people don't understand what's going on.
 
 [01:09:10] Art Bell:  
 I think the phenomenon itself actually causes a great deal of confusion.
@@ -3291,7 +3291,7 @@ Hi, Balman delivering papers in King County, Washington. Hi, Ma Bell.
 Hi.
 
 [02:18:44] Caller 42:  
-I won't be able to hold over. I have a couple of questions. Number one, Art, we had another shooting in Eastern Washington, reported at Central College, and just a wound in the leg, but somebody discharged another another weapon. We're not proud of that. Ma Bell, two points: the book and your reaction to it, and his frankness therein, as well as did your military career end with Trey? Well, my daughter was asked to leave the the the Air Force when she became pregnant.
+I won't be able to hold over. I have a couple of questions. Number one, Art, we had another shooting in Eastern Washington, reported at Central College, and just a wound in the leg, but somebody discharged another another weapon. We're not proud of that. Ma Bell, two points: the book and your reaction to it, and his frankness therein, as well as did your military career end with Trey? Well, my daughter was asked to leave the Air Force when she became pregnant.
 
 [02:19:22] Art Bell:  
 All right, let's start with the book when you when you read it, and it is a very frank book. It's true.
@@ -3654,7 +3654,7 @@ Yes, sir.
 You may want to let the company know that you need the file msvideo.dll to run that in your Windows slash system directory, and so maybe they want to redo that or include it.
 
 [02:32:59] Art Bell:  
-Well, it depends on how you bring it in. If you bring in just the the the file itself, I think you'll be all right. If you run it instead, bring it in, you know, a file and then new and bring it in that way. I think you'll be okay because it'll that is in the directory that it refers back to. Do you follow me? Okay,
+Well, it depends on how you bring it in. If you bring in just the file itself, I think you'll be all right. If you run it instead, bring it in, you know, a file and then new and bring it in that way. I think you'll be okay because it'll that is in the directory that it refers back to. Do you follow me? Okay,
 
 [02:33:23] Caller 48 (Tim):  
 I do follow you, and it didn't come. It was not included in well the file I downloaded the vid.exe.
@@ -3984,7 +3984,7 @@ Yes, I just wanted to say it was a great pleasure of listening to to Ma Bell and
 Thank you.
 
 [02:41:49] Caller 54 (Gloria):  
-I I I love to hear the closeness that you two have towards one another.
+I love to hear the closeness that you two have towards one another.
 
 [02:41:55] Art Bell:  
 Well, it is good to have that after all this time, and it's been a long time. Believe me, I'm sorry. You said where? Where are you?

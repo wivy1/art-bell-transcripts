@@ -299,7 +299,7 @@ Yeah. Well, I just I had a a funny story. I wanted to let you know about it. I'm
 What was it?
 
 [00:30:56] Caller 3 (Joe):  
-Well, the the local sports team was down in Dallas, and they were doing coverage of the Green Bay Packers from Texas Stadium, and they had kind of a dual split screen broadcast of the people down in Texas Stadium and and the anchors back in in in Milwaukee,
+Well, the the local sports team was down in Dallas, and they were doing coverage of the Green Bay Packers from Texas Stadium, and they had kind of a dual split screen broadcast of the people down in Texas Stadium and and the anchors back in Milwaukee,
 
 [00:31:14] Art Bell:  
 Right?
@@ -850,7 +850,7 @@ Yeah, it looks pretty damn good to you. Unfortunately, there aren't a lot of peo
 No, that's not true, Charlie. The average family making around forty grand would pay less, not more.
 
 [00:54:15] Caller 7 (Charlie):  
-Well, I think what I think what you have to do is you'll you'll look at the guy, Steve Forbes, and and and start to use common sense and realize that Bob Dole is is the better candidate.
+Well, I think what I think what you have to do is you'll you'll look at the guy, Steve Forbes, and start to use common sense and realize that Bob Dole is is the better candidate.
 
 [00:54:27] Art Bell:  
 He's not, Charlie.
@@ -937,7 +937,7 @@ Great to talk to you.
 And to you, sir. Where are you?
 
 [00:59:11] Caller 9:  
-I'm in Wickenburg, Arizona, listening to you on on on the skip,
+I'm in Wickenburg, Arizona, listening to you on the skip,
 
 [00:59:16] Art Bell:  
 KOB
@@ -1162,7 +1162,7 @@ Oh, yeah. Well, that's a good deal. That's
 Not the way we were raised.
 
 [01:07:56] Art Bell:  
-That's a good deal for you. That isn't. Yeah, it it it voids the whole concept of insurance. It's not insurance. It's a national, socialized healthcare plan.
+That's a good deal for you. That isn't. Yeah, it voids the whole concept of insurance. It's not insurance. It's a national, socialized healthcare plan.
 
 [01:08:07] Caller 11 (Forrest):  
 Yeah.
@@ -2483,7 +2483,7 @@ Don't need it,
 [01:58:52] Art Bell:  
 Do you? No, we don't need it here. But as for your area, well, well, he's gone. As for other areas, I'm against it. You know, it's not moral. I I think you people really ought to think about this before you indulge it, before you allow it to occur in your area. Who knows what kind of stuff it might bring with it. Think of how it might erode your morals to have gambling in your area. There's only one place where gambling ought to be, and that's in Nevada. They ought to even outlaw New Jersey, as far as I'm concerned. You see, here in Nevada, we have no income tax, state income tax. You know why? Because of gambling. Because of all the Californians and all the rest of you that come into Nevada. And leave with us sufficient revenue, so the state does not have to reach into our pockets.
 
-And and and so, as far as I'm concerned, in every other place but here, it's immoral, and wrong, and should be outlawed. Shouldn't be on the rivers. Shouldn't have it on the Native American reservations. I am against gambling anywhere in America, but right here, where it works very well. Thank you. You asked. We'll be back.
+And so, as far as I'm concerned, in every other place but here, it's immoral, and wrong, and should be outlawed. Shouldn't be on the rivers. Shouldn't have it on the Native American reservations. I am against gambling anywhere in America, but right here, where it works very well. Thank you. You asked. We'll be back.
 
 [02:00:41] Art Bell:  
 Ah, it's good to be here. It's a fine morning in the desert. The rain has kind of cleared out. We're hoping to have a nice sunny day today. I was hoping for a little desert sun for my mom, who's here from the northeast, which is preparing to get hit again. Thought before she goes, hopefully today and the weekend will be that west of the Rockies. You're on the air. Hi.
@@ -2656,7 +2656,7 @@ Well, that that would be fine, but but it has a lot of long-term benefits. I mea
 Percent. No, it doesn't.
 
 [02:08:22] Caller 28:  
-Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U. S. You know what's what's been published, in the in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is is is such that there is a fair amount of people out there would be willing to pay the 30%. So you wouldn't really lose all that. I mean, you would only lose probably about 25% of it.
+Well, since we're running a deficit already, even if we lost the foreign trade, you're looking at seven hundred billion right there, according to the U. S. You know what's what's been published, in the in the seven hundred billion range. Okay, even if you lost that, since we're running a deficit, you would, you know, you're still gonna. I mean, the U.S. consumer is such that there is a fair amount of people out there would be willing to pay the 30%. So you wouldn't really lose all that. I mean, you would only lose probably about 25% of it.
 
 [02:08:57] Unknown Speaker 6:  
 No,
@@ -2684,13 +2684,13 @@ Doing this show.
 What about your show is it that you enjoy the most?
 
 [02:11:55] Art Bell:  
-The unexpectedness of it. You know, you know. If you've been listening for a long time, you know that that we we we rarely do the same thing night after night. It's a good question. Thank you. I'm glad you asked, and that is the answer. Really, that is the answer. What do I enjoy most about being in radio is doing this show, this particular program. I love it because it is never the same.
+The unexpectedness of it. You know, you know. If you've been listening for a long time, you know that that we rarely do the same thing night after night. It's a good question. Thank you. I'm glad you asked, and that is the answer. Really, that is the answer. What do I enjoy most about being in radio is doing this show, this particular program. I love it because it is never the same.
 
 Now, this morning, we're in a broad discussion about the flat tax and Forbes and politics, but we as easily could be off onto something totally different, and it varies day to day to day. And I am absolutely more than ever convinced, particularly after this last round of surveys that have come in, that a broader scope in talk radio is being well received by the American public.
 
 Now there are many times that it is appropriate to talk about the government, or to talk about tax, or to talk about the presidential race. But to do so day after day after day relentlessly, or to even be bashing the Clintons relentlessly day after day after day, is not only well to me it's boring. All right. If Bill Clinton does something that drives me up a tree, I'll come after him that day. If he does something I agree with, fairly rare, I'll say so. Otherwise, I'll leave it alone.
 
-And there are other things in life. Some of them more important, frankly, than the machinations of the day's politics, and and and so I talk about them on this program, and that's what I love about it-the fact that I've been able to do it, and that it is being accepted, and that hopefully it will drive other talk show hosts around the country to realize they don't have to be Rush Limbaugh bots and follow in his little footsteps, or excuse me, big footsteps, and talk about nothing but politics day after day after day. If there is any right now, talk radio is the number one format in the nation, and if it doesn't change, it will not hold on to that mantle. It will lose it, and the change is. And you know, people became enlightened and said, "My gosh, we can talk about these things on the air." And now they've discovered programs like this, where even even other aspects of life can be discussed on the air, and it's working.
+And there are other things in life. Some of them more important, frankly, than the machinations of the day's politics, and so I talk about them on this program, and that's what I love about it-the fact that I've been able to do it, and that it is being accepted, and that hopefully it will drive other talk show hosts around the country to realize they don't have to be Rush Limbaugh bots and follow in his little footsteps, or excuse me, big footsteps, and talk about nothing but politics day after day after day. If there is any right now, talk radio is the number one format in the nation, and if it doesn't change, it will not hold on to that mantle. It will lose it, and the change is. And you know, people became enlightened and said, "My gosh, we can talk about these things on the air." And now they've discovered programs like this, where even even other aspects of life can be discussed on the air, and it's working.
 
 So, what do I like about it? I like doing it. I like this free form of talk radio. I like unscreened calls. I like the unexpected. So that's the answer. First-time caller line, you're on the air.
 
@@ -2737,7 +2737,7 @@ Oh, real nice, you know. He's he has people who disagree with him quite often on
 I know. Oh, I like Mohan. Yeah, he's a nice guy.
 
 [02:16:04] Caller 30 (Ernie):  
-It's a good show, and and he had this guy on there, and and and he was doing the same thing, and they they're taught to raise their voices, you know, and keep talking faster, and
+It's a good show, and and he had this guy on there, and he was doing the same thing, and they they're taught to raise their voices, you know, and keep talking faster, and
 
 [02:16:15] Art Bell:  
 Right,
@@ -2824,7 +2824,7 @@ Yes, sir. But as you pointed out, it's technologically impossible. Exactly.
 So
 
 [02:19:31] Art Bell:  
-They cannot. They cannot. No, no. You're not at risk. If they technologically cannot prove that you knowingly-that's an important word-and that's in the bill-that you knowingly allowed the passage of this or or or encouraged it even, then they would prosecute you. They can't do that.
+They cannot. They cannot. No, no. You're not at risk. If they technologically cannot prove that you knowingly-that's an important word-and that's in the bill-that you knowingly allowed the passage of this or encouraged it even, then they would prosecute you. They can't do that.
 
 [02:19:52] Caller 31:  
 But here's here's the problem. There's something like IRC. Now, by having IRC on the system,
@@ -2973,7 +2973,7 @@ These repeaters are licensed to individuals. Okay.
 Okay.
 
 [02:25:04] Art Bell:  
-The individuals who run these repeaters and have the license are ultimately responsible for that which goes over the air. And if somebody gets on there, abusing, swearing, cussing, doing whatever, the licensee is potentially in trouble, and the licensee is required to monitor as best they're able. And and and the Federal Communications Commission is not arbitrary. They don't come charging after people if the S-word or the F-word gets said occasionally, but if it is a an ongoing real problem, the Federal Communications Commission moves in, and the guy might lose or lose the license or get fined.
+The individuals who run these repeaters and have the license are ultimately responsible for that which goes over the air. And if somebody gets on there, abusing, swearing, cussing, doing whatever, the licensee is potentially in trouble, and the licensee is required to monitor as best they're able. And the Federal Communications Commission is not arbitrary. They don't come charging after people if the S-word or the F-word gets said occasionally, but if it is a an ongoing real problem, the Federal Communications Commission moves in, and the guy might lose or lose the license or get fined.
 
 [02:25:49] Caller 31:  
 Okay, here's the problem, though. That's different in the internet. Okay, the internet has become the people's voice, the ability for people to talk to the masses, and it's become a method for people to fine form grassroots associations and political. And there's a lot of politics that happen on the net

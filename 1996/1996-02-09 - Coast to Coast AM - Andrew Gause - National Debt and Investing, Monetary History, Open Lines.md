@@ -218,7 +218,7 @@ All right, so we are like out here. We are like the lobsters in the slowly heati
 That's right,
 
 [00:16:44] Art Bell:  
-And we we we really don't know what's happening to us.
+And we really don't know what's happening to us.
 
 [00:16:47] Andrew Gause:  
 That's a good
@@ -472,7 +472,7 @@ This month and next month.
 Really?
 
 [00:37:20] Andrew Gause:  
-Yeah. Well, that's according to the Federal Reserve and the Treasury. Now they've made great pains. They actually hired Young and Rubicam, that Wall Street firm. But interestingly enough, are you know the the the push to make people aware of it is not being done in this country, but it's rather being done overseas. You know, there's a there's a tremendous amount of paper money circulating overseas,
+Yeah. Well, that's according to the Federal Reserve and the Treasury. Now they've made great pains. They actually hired Young and Rubicam, that Wall Street firm. But interestingly enough, are you know the push to make people aware of it is not being done in this country, but it's rather being done overseas. You know, there's a there's a tremendous amount of paper money circulating overseas,
 
 [00:37:44] Art Bell:  
 And that Andrew, do you have a place you can escape to from all those phones because they're gonna it's going to start going nuts in there?
@@ -841,7 +841,7 @@ Well, there's no. You can't. Yeah, I know. I understand why a physical hedger us
 All right, caller. My understanding of the the runway aspect of the derivatives is kind of like a football game where you bet, for example, that Joe Montana, where he's still there, would throw a ninety-yard pass in the second half. You make that bet, and derivatives, when they're based on solid things, as Mr. Gause said, are one thing. But have would you agree that they've moved off into the almost gambling area?
 
 [00:58:58] Caller 5:  
-Well, the innovation of financial financial instruments instruments is not. I mean, you could make arguments that they've been created and and and especially in the last four or five years. So, so major investment banks can can rack up huge huge brokerage credits and whatnot. But there is control mechanism. I would say not. I wouldn't be that cynical to say that the only reason they even developed these instruments was to rack up profits.
+Well, the innovation of financial financial instruments instruments is not. I mean, you could make arguments that they've been created and especially in the last four or five years. So, so major investment banks can can rack up huge huge brokerage credits and whatnot. But there is control mechanism. I would say not. I wouldn't be that cynical to say that the only reason they even developed these instruments was to rack up profits.
 
 [00:59:30] Art Bell:  
 Churning, I believe they call it. Well, as
@@ -2255,7 +2255,7 @@ You know, some of those people actually do their cause, whatever their cause is,
 Yeah.
 
 [02:21:21] Art Bell:  
-They they they just make asses of themselves, and they probably have a devoted cause that they really want, and they're trying to drive home a point. It's just that they're being so ridiculous about it that they instead they harm their point.
+They just make asses of themselves, and they probably have a devoted cause that they really want, and they're trying to drive home a point. It's just that they're being so ridiculous about it that they instead they harm their point.
 
 [02:21:36] Caller 27 (Bob):  
 Oh yeah. He Mamasan was on the line last week.
@@ -2426,7 +2426,7 @@ Approved a proposed stock sale designed to keep Madison Guaranty Savings & Loan 
 Well, that could be. There's an awful lot of rickety walls getting ready to fall in on the White House. I'll tell you what, though. I'll bet you. I'll bet you they managed to hold most of this off until after the election. Want a bet?
 
 [02:26:12] Caller 30:  
-I don't think so. I tell you what, they've got Garen now. I mean, this this this popped out of nowhere after it's been subpoenaed for two years and icky's.
+I don't think so. I tell you what, they've got Garen now. I mean, this popped out of nowhere after it's been subpoenaed for two years and icky's.
 
 [02:26:22] Art Bell:  
 I know, I know.

@@ -490,7 +490,7 @@ Well, I think that that's a piece of it. I think that there are so many pieces t
 That's a good point.
 
 [00:36:01] Michelle LaVigne:  
-And so a lot of us are getting different pieces of this puzzle, and some people are so covenant of their own piece that they don't want to look at anyone else's piece. So they're not. They're so. So they're ignoring the other information that they're getting. It was, as a matter of fact, this was an issue for me recently when I took over as editor of Contact Forum magazine. The the the the contact in Contact Forum was an issue for me. What is contact? What denotes contact? Being a physical abductee, being a person who has had physical interactions with non-human intelligence, not just Greys, but with other other or seemingly other races. I can qualify that one too. Having these contacts, it's easy for me to say contact is walking on a spaceship, touching an alien, talking to an alien. This is contact.
+And so a lot of us are getting different pieces of this puzzle, and some people are so covenant of their own piece that they don't want to look at anyone else's piece. So they're not. They're so. So they're ignoring the other information that they're getting. It was, as a matter of fact, this was an issue for me recently when I took over as editor of Contact Forum magazine. The contact in Contact Forum was an issue for me. What is contact? What denotes contact? Being a physical abductee, being a person who has had physical interactions with non-human intelligence, not just Greys, but with other other or seemingly other races. I can qualify that one too. Having these contacts, it's easy for me to say contact is walking on a spaceship, touching an alien, talking to an alien. This is contact.
 
 [00:36:50] Art Bell:  
 Okay. Oh yes.
@@ -589,7 +589,7 @@ So in his subconscious reality, maybe humming worked.
 All right. I'm going to ask you now a serious question. I've been joking around a lot, but yeah, for somebody who is being abducted, if it can't be prevented, and it sounds like your answer said there's really no way that you found, then what advice do you give to an abductee? How do they survive the experience?
 
 [00:41:07] Michelle LaVigne:  
-Well, the first thing they have to realize is that they don't have to be a victim. Okay. Many times when you when you find out this is happening to you, especially if you get involved with the media blitz and and a lot of the scary stuff that they put on on on TV and things, right away you say to myself yourself, oh my God, I'm a victim. I'm you know I'm being used, I'm being abused. How can I stop this? And that's very natural, okay. But the next step of feeling victimized is saying, oh, I can't do anything to stop this, and you start to have a low self-esteem. First thing you have to do is say, I don't have to be a victim anymore. The next thing that you have to do is you have to start taking control of your situation. It is very important, and I know that some people are going to say this sounds silly.
+Well, the first thing they have to realize is that they don't have to be a victim. Okay. Many times when you when you find out this is happening to you, especially if you get involved with the media blitz and and a lot of the scary stuff that they put on TV and things, right away you say to myself yourself, oh my God, I'm a victim. I'm you know I'm being used, I'm being abused. How can I stop this? And that's very natural, okay. But the next step of feeling victimized is saying, oh, I can't do anything to stop this, and you start to have a low self-esteem. First thing you have to do is say, I don't have to be a victim anymore. The next thing that you have to do is you have to start taking control of your situation. It is very important, and I know that some people are going to say this sounds silly.
 
 [00:41:49] Art Bell:  
 I know, but I've got to stop you already. I, you know, that sounds so touchy feely to say, I don't have to be a victim. But if you cannot stop the abductions, then you are going to be a continuing victim of abduction.
@@ -823,7 +823,7 @@ No, no. You know, unless you were doing your income taxes.
 Ha ha ha! Yeah, good luck on that claim. Listen, what did Professor John Mack? Because he is so well respected, and people are probably sitting out there right now saying, "Ooh, what a crackpot!" But Professor Mack is anything but at Harvard, and he extensively regressed you and interviewed you. What did he conclude?
 
 [00:58:21] Michelle LaVigne:  
-I I honestly don't know if John has made any definite conclusions. I know that that that he is still looking into the you know into the subject. He's doing some very fascinating work in South Africa right
+I I honestly don't know if John has made any definite conclusions. I know that he is still looking into the you know into the subject. He's doing some very fascinating work in South Africa right
 
 [00:58:34] Art Bell:  
 Now. No, I mean about your regressions, your stories. Did you get the impression he believed you or thought you a crackpot? I mean you got through all his screeners.
@@ -1378,7 +1378,7 @@ For
 It. What the hell? Really, go for it. What the hell? Is sex with an alien good?
 
 [01:28:22] Michelle LaVigne:  
-Well, it depends on what type. What's going on now? If you are in a position where there is a female alien who straddles your body. stares at you intensely in the eyes, and is basically telling you you have to, you you you are in a situation where you're being dominated, and you have to submit to this. That doesn't sound very pleasant to me. If you are in a situation where you're where you believe you're having sex with an alien, you wake up to find a tube on your genitals collecting your genetic material. That's not going to be all that much fun either. I'm sure. If you are in a situation where you're having some sort of bonding experience with a with a particular alien who you have a an attachment to, you may find that this is something that is very pleasurable,
+Well, it depends on what type. What's going on now? If you are in a position where there is a female alien who straddles your body. stares at you intensely in the eyes, and is basically telling you you have to, you are in a situation where you're being dominated, and you have to submit to this. That doesn't sound very pleasant to me. If you are in a situation where you're where you believe you're having sex with an alien, you wake up to find a tube on your genitals collecting your genetic material. That's not going to be all that much fun either. I'm sure. If you are in a situation where you're having some sort of bonding experience with a with a particular alien who you have a an attachment to, you may find that this is something that is very pleasurable,
 
 [01:29:11] Art Bell:  
 Like sex between two humans.
@@ -1588,7 +1588,7 @@ Excuse me. I didn't hear the question.
 Okay. He said you asked some big questions about our past, our future, or religion. Some big questions. He asked, would you elaborate?
 
 [01:35:54] Michelle LaVigne:  
-Well, I I'm not exactly sure that I said I asked, but I get I do get volunteered an awful lot of information about things like the nature of the universe, the nature of God, and and it's really hard to elaborate in in a you know even in a half hour segment, never mind a ten minute segment or something about what this all means. And to be honest with you, a lot of it, a lot of people would say, well, I'm not sure if I'm going to believe that. It's one of those things that's very hard to to to to explain in short term. And
+Well, I I'm not exactly sure that I said I asked, but I get I do get volunteered an awful lot of information about things like the nature of the universe, the nature of God, and and it's really hard to elaborate in in a you know even in a half hour segment, never mind a ten minute segment or something about what this all means. And to be honest with you, a lot of it, a lot of people would say, well, I'm not sure if I'm going to believe that. It's one of those things that's very hard to explain in short term. And
 
 [01:36:26] Art Bell:  
 I would say I'm not even sure you should believe it based on some of the rest of what you've told us. Not not because you're fibbing to us, but because they seem to fib. Caller, you had a second question.
