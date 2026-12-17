@@ -551,8 +551,11 @@ This is not an aberration. We've already seen it with corporations across Americ
 [01:51:06] Jason Walker:  
 Search teams have now recovered the flight data recorder from that Air Philippines jet that crashed Wednesday. All 131 people on board were killed. Gunfire at a community retirement community meeting in the Phoenix suburb leaving one person dead and three wounded. A suspect has been arrested. And authorities in Alexandria, Virginia, searching for a man who stabbed an eight-year-old to death and wounded his great grandmother and another woman. Police now say it appears to be nothing more than a random attack. Jason Walker with News on the USA Radio Network.
 
-[01:53:12] Ross Mitchell:  
-I'm fresh and cold and young, and I've nailed this part of life. And I cannot drown myself alone in the warm blue of your world. Wanna take a ride? Well, call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell radio network.
+[01:53:12] Music:  
+I'm fresh and cold and young, and I've nailed this part of life. And I cannot drown myself alone in the warm blue of your world.
+
+[01:53:25] Ross Mitchell:  
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:54:03] Art Bell:  
 Silver threads and gold needles. Good morning, everybody. Linda Moulton Howe is here answering your questions in a final hour, probably the final hour that Linda and I will spend together. Kind of sad in a way, but glad to have her here tonight. That's for sure. So more of your questions and Linda Moulton Howe in a moment.
