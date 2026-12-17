@@ -2699,7 +2699,7 @@ All we have to do is just look in the mirror at ourselves.
 All right. Well, okay. Thanks. That's an answer, but it's not one that I'm looking for. I'm not saying the crop circles do not have some meaning that we have not yet managed to grasp. They are interesting. They are intriguing. They're not. I've seen no ready explanation for them, but I've also seen no interpretation or scientific analysis of what they do mean by anybody. So, if they wanted the message to be clear, it should be written in English. And they have, believe me, if that began appearing in fields around the country, get it together, or the petri dish is about to be cleaned out, something along those lines, then we'd have something to go on. East of the Rockies, you're on the air.
 
 [02:38:55] Caller 30 (John):  
-Hey, Art, calling from KAU, Denver.
+Hey, Art, calling from KHOW, Denver.
 
 [02:38:58] Art Bell:  
 Yes, sir.
