@@ -1340,11 +1340,8 @@ And when I remember when I was even a little kid, I told you before in the past 
 [01:58:58] Art Bell:  
 All right, good answer. He goes on. Is there a way to improve your desires so that you begin to truly desire enlightenment, or must this simply occur naturally?
 
-[01:59:11] Unknown Speaker 6:  
-Well,
-
-[01:59:12] Walter Semkiw:  
-I there's in the in the book I have kind of an analogy which I think is really helpful in helping people grow, and I started to talk about it a little bit before, but it's the concept of the web, and you can think of all of all the people in the world as making up a big net or a web, and and in this net, like a fishing net, each core, each knot in the fishing net is like an individual person and an ego, but we're all interconnected by cords of the web.
+[01:59:11] Walter Semkiw:  
+Well, I- there's in the in the book I have kind of an analogy which I think is really helpful in helping people grow, and I started to talk about it a little bit before, but it's the concept of the web, and you can think of all of all the people in the world as making up a big net or a web, and and in this net, like a fishing net, each core, each knot in the fishing net is like an individual person and an ego, but we're all interconnected by cords of the web.
 
 [01:59:50] Art Bell:  
 What some call the collective consciousness.
@@ -1963,7 +1960,7 @@ You mean you were thinking this could have been your neighbor, and you didn't ev
 [02:39:29] Caller 13 (Robert):  
 I don't know. I was scared, basically. It was terrifying. The thing followed me everywhere, and it was eerie.
 
-[02:39:38] Unknown Speaker 7:  
+[02:39:38] Unknown Speaker 6:  
 I know.
 
 [02:39:38] Caller 13 (Robert):  
@@ -1990,7 +1987,7 @@ Okay, Art.
 [02:39:57] Art Bell:  
 Take care. Yeah,
 
-[02:39:59] Unknown Speaker 8:  
+[02:39:59] Unknown Speaker 7:  
 Yeah.
 
 [02:39:59] Art Bell:  
@@ -2011,7 +2008,7 @@ No. And I and I have tried. If you have a way, I can do it. I'm listening.
 [02:41:04] Caller 14:  
 I read all his books, and I'm just kind of curious. There's any way,
 
-[02:41:09] Unknown Speaker 9:  
+[02:41:09] Unknown Speaker 8:  
 Yeah.
 
 [02:41:10] Art Bell:  
