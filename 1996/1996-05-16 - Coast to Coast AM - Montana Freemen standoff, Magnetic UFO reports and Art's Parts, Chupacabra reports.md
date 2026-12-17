@@ -52,7 +52,7 @@ Okay.
 Yeah. No, it's true.
 
 [00:22:20] Caller 1 (Harold):  
-And we, the people of the United States, all we want is a fair shake. I mean, a lot of people really don't agree with what these people are doing up there, but the bottom line is they're doing something very smart right now, and they're giving the government an opportunity to take this and and and turn it into a good thing. But you know that's not going to happen. I doubt it very much. But on the other hand, going back to the Unabomber, the Unabomber admitted to being the Unabomber, and he admitted to basically saying, "Hey, I'm the man you're looking for. This is these are my demands." But he actually incriminated himself by saying, "These are my demands. I'm the man you're looking for. I'm the guy who's been blowing people up and murdering people." Yes, yes. The people in Montana right now are standing on for what they believe in, and what they believe in is I'm sure they're
+And we, the people of the United States, all we want is a fair shake. I mean, a lot of people really don't agree with what these people are doing up there, but the bottom line is they're doing something very smart right now, and they're giving the government an opportunity to take this and turn it into a good thing. But you know that's not going to happen. I doubt it very much. But on the other hand, going back to the Unabomber, the Unabomber admitted to being the Unabomber, and he admitted to basically saying, "Hey, I'm the man you're looking for. This is these are my demands." But he actually incriminated himself by saying, "These are my demands. I'm the man you're looking for. I'm the guy who's been blowing people up and murdering people." Yes, yes. The people in Montana right now are standing on for what they believe in, and what they believe in is I'm sure they're
 
 [00:23:12] Art Bell:  
 Not okay. That that certainly is true, sir. But again, they're demanding this be done on threat of gunfire.
@@ -610,7 +610,7 @@ Yes,
 I heard you fine. So the wind was not blowing. And when you're talking about the Cholabro, whatever Cholabro, the wind is not blowing. But when the when you're talking about the surplus stuff, yes, yes, you know in the news, the wind blew so much that it moved that you know that's what the guy at the radio station told me. It was the wind blowing the antenna that I couldn't even hardly hear you. So the wind blow. It's interesting, don't you think?
 
 [00:56:56] Art Bell:  
-Vaguely, but I I I would not necessarily attribute what I'm saying to the wind.
+Vaguely, but I would not necessarily attribute what I'm saying to the wind.
 
 [00:57:01] Caller 13:  
 And when you're talking about the Freemen, when you're talking about the Freemen?
@@ -925,7 +925,7 @@ So you two think they should just move in?
 That's it. I don't think you know these points of order or whatever they have. They can bring it out in court. Everybody's, you know, they can have their their time on the witness stand, just like anybody else who's accused of a crime.
 
 [01:11:57] Art Bell:  
-That's it. All right. Thank you. And if it was you, if it was me. we would be hauled off, and you know it. And the only reason they're not being hauled hauled off right now is because they have lots of guns, and they are threatening to use them. Not be taken alive, right? No, sir. Not going to submit to your corrupt judicial system. Will not be taken alive. That is more or less what they're saying, right? And I just don't think it's proper that we we we cave to those demands any more than the police or marshals would cave to such demands that I would make on a personal basis. That's the thread of my thinking on this. West of the Rockies, you're on the air. Hello.
+That's it. All right. Thank you. And if it was you, if it was me. we would be hauled off, and you know it. And the only reason they're not being hauled hauled off right now is because they have lots of guns, and they are threatening to use them. Not be taken alive, right? No, sir. Not going to submit to your corrupt judicial system. Will not be taken alive. That is more or less what they're saying, right? And I just don't think it's proper that we cave to those demands any more than the police or marshals would cave to such demands that I would make on a personal basis. That's the thread of my thinking on this. West of the Rockies, you're on the air. Hello.
 
 [01:12:54] Caller 17 (Tim):  
 Hi, Art. Nonpartisan Tim in San Diego here.
@@ -949,7 +949,7 @@ You don't.
 But I do believe that the freemen have, you know, they nobody can sit here and tell them that that point hasn't been reached. If they feel that it has, then they're going to take the appropriate action.
 
 [01:13:53] Art Bell:  
-Well, if a lot of people felt that point had been reached, then I would think the militias, which consider themselves, I'm sure, the the the point guys in in the watchfulness over the government, would have been rushing in, and they're not.
+Well, if a lot of people felt that point had been reached, then I would think the militias, which consider themselves, I'm sure, the point guys in in the watchfulness over the government, would have been rushing in, and they're not.
 
 [01:14:07] Caller 17 (Tim):  
 Well, it's not it's not for them to decide when the point has been reached. It's for each. I I believe it's for each individual person has to decide for himself.
@@ -1522,7 +1522,7 @@ You know, I have to say, particularly with regard to your last caller, this woma
 Well, sir, I believe she said it would not be legal for that to be done. She simply wished it could be. She didn't say she didn't say it could be, sir. Were you listening?
 
 [01:50:48] Caller 27 (Mark):  
-Well, yes, I was, and I didn't hear that. She must have said it as you were speaking, also. But anyway, you know, as far as dealing with these people, you know, fraud. There's no statute limitations on fraud. These people can be taken into custody at any time, and with regard to their request for, you know, having their their their points of law being reviewed by the Justice Department, you know, I think that in a court of law, there are provisions for administrative remedies like they're talking about, and you know, although I'm not familiar with the finer points of, you know, what they're trying to say, it is legal, and in fact, it's being done in a number of places around the country to establish what are called congressional survey common law townships. Now, I don't know if that's what they're trying to do there, but there are areas where people are basically self-administering their own small government. I mean, and after all, that's how this country was founded. It started from the bottom up, you know, of by and for the people, you know. And I just I think that maybe the best way to save lives and resolve the matter is to let these people come into a courtroom peacefully and you know present their case. And also, as far as the warrants that are being served on them, for example, many warrants will describe the place where the warrant is to be served as the premises. But under law and legal terms, the premises is a place where merchandise is bought or sold. It would have to say that the warrant was being served on a house or a home or a farm or whatever it is for it to be valid. Plus, under the Fourth and the Fifth Amendment, when a warrant is served, it also has to be accompanied by an oath and an affidavit swearing out the probable cause and the people to be taken and the places to be searched. You know, if these if these criteria are met, then the warrant is invalid.
+Well, yes, I was, and I didn't hear that. She must have said it as you were speaking, also. But anyway, you know, as far as dealing with these people, you know, fraud. There's no statute limitations on fraud. These people can be taken into custody at any time, and with regard to their request for, you know, having their points of law being reviewed by the Justice Department, you know, I think that in a court of law, there are provisions for administrative remedies like they're talking about, and you know, although I'm not familiar with the finer points of, you know, what they're trying to say, it is legal, and in fact, it's being done in a number of places around the country to establish what are called congressional survey common law townships. Now, I don't know if that's what they're trying to do there, but there are areas where people are basically self-administering their own small government. I mean, and after all, that's how this country was founded. It started from the bottom up, you know, of by and for the people, you know. And I just I think that maybe the best way to save lives and resolve the matter is to let these people come into a courtroom peacefully and you know present their case. And also, as far as the warrants that are being served on them, for example, many warrants will describe the place where the warrant is to be served as the premises. But under law and legal terms, the premises is a place where merchandise is bought or sold. It would have to say that the warrant was being served on a house or a home or a farm or whatever it is for it to be valid. Plus, under the Fourth and the Fifth Amendment, when a warrant is served, it also has to be accompanied by an oath and an affidavit swearing out the probable cause and the people to be taken and the places to be searched. You know, if these if these criteria are met, then the warrant is invalid.
 
 [01:52:58] Art Bell:  
 Well, what makes you think the criterion has not been met?
@@ -1792,7 +1792,7 @@ Big deal. If they're in the right, if they are truly Abiding by the law, if they
 Mm-hmm.
 
 [02:10:44] Caller 32 (Matt):  
-Give themselves up to the law of the land. Go to court and prove themselves right. Prove that they're doing nothing wrong. Do you think it's possible? Just by the fact that they are refusing to to come to to to talk to the FBI, to talk to ATF, to talk to every government agency that is there, it's admitting guilt. It's the same thing as OJ Simpson saying, "Oh, I'm innocent," but yet going down I five at forty five miles an hour, with a fake beard and mustache, with a forty-five pointed to his head, going, "Please don't, please don't arrest me." He was guilty. These people are guilty. If they're truly innocent, then let them come out and prove that they're innocent.
+Give themselves up to the law of the land. Go to court and prove themselves right. Prove that they're doing nothing wrong. Do you think it's possible? Just by the fact that they are refusing to to come to talk to the FBI, to talk to ATF, to talk to every government agency that is there, it's admitting guilt. It's the same thing as OJ Simpson saying, "Oh, I'm innocent," but yet going down I five at forty five miles an hour, with a fake beard and mustache, with a forty-five pointed to his head, going, "Please don't, please don't arrest me." He was guilty. These people are guilty. If they're truly innocent, then let them come out and prove that they're innocent.
 
 [02:11:27] Caller 31 (Kevin):  
 Okay, so I'm really glad you brought up OJ. Do you think that the other probably hundreds of poor black and white people that do what OJ do every year would be acquitted, or would have been found guilty?
@@ -1849,7 +1849,7 @@ Well, I don't buy that.
 I know I've been in court time and again.
 
 [02:14:25] Caller 32 (Matt):  
-Maybe I'm old-fashioned. Maybe I'm even naive, but I happen to believe that innocence that justice will prevail. Whether you're innocent or you are guilty, justice will prevail. Maybe not a hundred percent of the time, but in in in a large number of cases, the guilty really do go to jail, and the innocent really do get off.
+Maybe I'm old-fashioned. Maybe I'm even naive, but I happen to believe that innocence that justice will prevail. Whether you're innocent or you are guilty, justice will prevail. Maybe not a hundred percent of the time, but in a large number of cases, the guilty really do go to jail, and the innocent really do get off.
 
 [02:14:56] Caller 31 (Kevin):  
 Well, that's a myth.
@@ -1864,7 +1864,7 @@ I'm sorry, but...
 No, it's not.
 
 [02:14:59] Caller 31 (Kevin):  
-You know how Abe Lincoln felt that it was better to to to release five hundred guilty men than to send one innocent man to prison. Now, is that the standard that we have operating in this country today?
+You know how Abe Lincoln felt that it was better to release five hundred guilty men than to send one innocent man to prison. Now, is that the standard that we have operating in this country today?
 
 [02:15:12] Caller 32 (Matt):  
 No, I don't believe so.
@@ -2155,7 +2155,7 @@ I don't know how in the world I'd get that, but it's a it's a pretty interesting
 It is indeed.
 
 [02:37:38] Caller 37 (Joe):  
-And I wanted to say one other thing. I was listening to to Charlie tonight, and on the one hand, I was gratified by some of the things he said because it it it kind of brought back the old Charlie. He's he's been way too nice the last few times I've heard him, and I thought something really bad might be wrong with him.
+And I wanted to say one other thing. I was listening to to Charlie tonight, and on the one hand, I was gratified by some of the things he said because it kind of brought back the old Charlie. He's he's been way too nice the last few times I've heard him, and I thought something really bad might be wrong with him.
 
 [02:37:57] Art Bell:  
 Really?

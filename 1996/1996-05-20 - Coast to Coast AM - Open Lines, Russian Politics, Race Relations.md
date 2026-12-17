@@ -864,7 +864,7 @@ Well,
 How long has how long has it been since you've been home?
 
 [01:08:04] Caller 16 (Dmitri):  
-I've been living in the United States for a year and a half, but my relatives they all live in Russia, and I talk to them every week, and they they they actually are very optimistic. My father is a lawyer, and he says the situation is getting better every day. The business life is reviving, and many people are actually better off now than they were during the communism. Especially those people who can work, who are willing to work. Unfortunately, that welfare system that existed during the communism era in in the former Soviet Union, it actually destroyed in people the desire to work hard, to earn hard, like the people in the United States. They
+I've been living in the United States for a year and a half, but my relatives they all live in Russia, and I talk to them every week, and they actually are very optimistic. My father is a lawyer, and he says the situation is getting better every day. The business life is reviving, and many people are actually better off now than they were during the communism. Especially those people who can work, who are willing to work. Unfortunately, that welfare system that existed during the communism era in in the former Soviet Union, it actually destroyed in people the desire to work hard, to earn hard, like the people in the United States. They
 
 [01:08:52] Art Bell:  
 Well, yes, we know that. Believe me, we know what communism did. But it looks now like the election next month will bring a communist back.
@@ -1308,7 +1308,7 @@ I understand. I understand. I watched sixty minutes.
 Moreover, America is disintegrating because of race mixing.
 
 [01:29:30] Caller 24 (Curtis):  
-I I I don't think that we should we should point the finger at ethnicity. I think everybody in this country is responsible for what happens in this country. We can't just point the finger at ethnicity. I don't understand why this race. I mean, why the human race here can't work together homogeneously.
+I don't think that we should we should point the finger at ethnicity. I think everybody in this country is responsible for what happens in this country. We can't just point the finger at ethnicity. I don't understand why this race. I mean, why the human race here can't work together homogeneously.
 
 [01:29:45] Art Bell:  
 Well, let him answer that. Why can't they?
@@ -1521,7 +1521,7 @@ Yeah, I'm curious too.
 I came to the Los Angeles area and saw how basically governments are disproportionately staffed. If you go into the United States District Court, for example, in Los Angeles for the Central District, it's almost all black women. If you go into other courts in Los Angeles, you'll find they're disproportionately staffed by black women, sometimes other minority groups, who seem to be in clusters. This is part of the group think. This is part of the herd instinct, and it's not healthy. You also find out that when you have bad policies in government, they're widely followed by these people who don't stand up and think for themselves. And I can give you one good example: car insurance. That a lot of less intelligent people tend to be more inclined to buy the insurance if they can afford it, if they can barely afford it, and they're they are insurance poor for that reason. What actually poor people do not need car insurance because if poor people get in a car wreck, all they have to do is do a bankruptcy, and they don't have to pay the the judgment anyway. This simple truth is not understood. They think that they're smart to buy insurance. is only smartly purchased by people who have assets they can lose by bankruptcy.
 
 [01:38:21] Caller 24 (Curtis):  
-Yeah, but this this this poor poor person's theory that you're applying applies to all the races. There are whites that are poor that live in a culturally dense area of Los Angeles. They can they can buy this insurance or whatever you're talking about and file Chapter Seven or bankruptcy. How do you explain that?
+Yeah, but this poor poor person's theory that you're applying applies to all the races. There are whites that are poor that live in a culturally dense area of Los Angeles. They can they can buy this insurance or whatever you're talking about and file Chapter Seven or bankruptcy. How do you explain that?
 
 [01:38:38] Caller 23 (Douglas):  
 Well, you missed my point. My I don't think
@@ -1965,7 +1965,7 @@ It it to me to me it it it makes me sick. You know.
 Well.
 
 [01:58:20] Caller 28 (Dale):  
-I I I can't see the comprehension of it. You
+I can't see the comprehension of it. You
 
 [01:58:23] Caller 29 (Shirley):  
 Have a virus. I feel sorry for you. You said that I do. I truly do. No, I think you're missing the big picture.
@@ -2372,7 +2372,7 @@ You know, what makes America great is we've got the best of all of this, all of 
 Yeah, but the last good example of that was World War II, and arguably, it's been getting worse, not better. And I, I puzzle at that.
 
 [02:21:08] Caller 35 (Leonard):  
-Well, Art, you know, there are people out there that make big bucks when they find people that just choose to follow for no good reason, you know, and and spend their money and and and and devote their time for for no good reason. I mean, you know, it's money. It's money.
+Well, Art, you know, there are people out there that make big bucks when they find people that just choose to follow for no good reason, you know, and and spend their money and devote their time for for no good reason. I mean, you know, it's money. It's money.
 
 [02:21:36] Art Bell:  
 Maybe it's money. I don't know. It's hatred, and it's building. And I just maybe it is money. Maybe it seems like money is at the bottom of most stuff, but

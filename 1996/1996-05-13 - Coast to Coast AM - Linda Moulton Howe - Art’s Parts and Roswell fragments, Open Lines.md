@@ -410,7 +410,7 @@ No, but I'm not really sure that who to vote for. I probably vote Libertarian ju
 I wish I had a good argument against that. I mean, Bob Dole is arguably different than Bill Clinton, but in the final, the true, really at the end of the the road, I'm not sure there is a gigantic difference or that there would be. So I have the same feelings, and the American people just sort of seem disenchanted, as if, oh well, what can I do?
 
 [00:39:44] Caller 9 (David):  
-Yeah, you know, and and when Bill Clinton he he he first took office, he was promising to to to give us a bunch of jobs, you know, sort of like a a new new deal, rebuilding our infrastructure, and and I never heard anything about that after he got elected, and and there were all kinds of promises made during his campaign, you know, and I was kind of excited about that whole thing, and it just it just fizzled out, you know.
+Yeah, you know, and and when Bill Clinton he first took office, he was promising to give us a bunch of jobs, you know, sort of like a a new new deal, rebuilding our infrastructure, and and I never heard anything about that after he got elected, and and there were all kinds of promises made during his campaign, you know, and I was kind of excited about that whole thing, and it just it just fizzled out, you know.
 
 [00:40:07] Art Bell:  
 Right, I know, sir.
@@ -629,7 +629,7 @@ That sounds like an advertisement for the new Jack Kevorkian Jado assist suicide
 All right, thanks. By the way, that that story about the Chevy with the Jado attached to it is now up on the internet on my web page. And by the way, the Report on the materials from Roswell. I intend replay. We had it on Dreamland Sunday, and Linda Moulton Howe gave us a detailed preliminary report on the materials, and I'm going to replay that at the top of this next hour. That I've got a second letter from the man who sent the materials. That letter is also now on my web page. There's a lot of stuff up there on my web page. If you want to go take a look, it is `www.artbell.com`. The cat scream is up there now as a wave file, and so you can do as I do and have that cat scream when you come and go from Windows if you use a computer. And I'm telling you, drive the cats in your house absolutely crackers. First time caller line, you're on the air. Hello.
 
 [00:56:28] Caller 16 (Chris):  
-Hello. Yes. Yes, I'd like to talk about the the issue of the the presidential race. To borrow an analogy from a book called by called Ishmael, I believe it's kind of like a the first air air machine. My name is Chris from Portland, by the way. The first air machine going down. The the the way the government is being run right now, just we need to bail. Not it's not a matter of who's in who's who's president. It's matter of a totally new system. Suppose sort of a revolutionary approach, but I think that the system kind of sucks in a way, and we just sort of have to.
+Hello. Yes. Yes, I'd like to talk about the the issue of the the presidential race. To borrow an analogy from a book called by called Ishmael, I believe it's kind of like a the first air air machine. My name is Chris from Portland, by the way. The first air machine going down. The way the government is being run right now, just we need to bail. Not it's not a matter of who's in who's who's president. It's matter of a totally new system. Suppose sort of a revolutionary approach, but I think that the system kind of sucks in a way, and we just sort of have to.
 
 [00:57:07] Art Bell:  
 Well, slow down. Slow down. Yeah, yeah, yeah. Slow down. The system kind of sucks, and we need to create a whole new system. What do you have in mind?
@@ -1421,7 +1421,7 @@ Okay. I called the other night, and I want to apologize for not saying who I was
 Well, just give it your best shot, sir. Go ahead and say what you want to say.
 
 [01:48:52] Caller 31 (Loren):  
-Okay, as far as the UFOs and and the Roswell incident and stuff, I've I've watched stuff on the radio or on the on the TV and and I I believe that there are UFOs that that have come to visit us and that I I I don't want them to land.
+Okay, as far as the UFOs and and the Roswell incident and stuff, I've I've watched stuff on the radio or on the on the TV and and I I believe that there are UFOs that that have come to visit us and that I don't want them to land.
 
 [01:49:16] Art Bell:  
 Why Why do you believe that?
@@ -2490,7 +2490,7 @@ And I wanted to say something about Mr. Clinton.
 Yes, sir.
 
 [02:37:43] Caller 52 (Reuben):  
-I there's this scene about that Mr. Clinton was well about how he he didn't want to go to to to Vietnam, correct? But what what I say is that there's there's many many Americans who who legally avoided Vietnam. Also, he was not the only one. Now the the argument is, well, then then the other Americans should not shouldn't be running for any political office. But but how many members of our Congress avoided legally avoided serving in in any war for that matter?
+I there's this scene about that Mr. Clinton was well about how he he didn't want to go to Vietnam, correct? But what what I say is that there's there's many many Americans who who legally avoided Vietnam. Also, he was not the only one. Now the the argument is, well, then then the other Americans should not shouldn't be running for any political office. But but how many members of our Congress avoided legally avoided serving in in any war for that matter?
 
 [02:38:22] Art Bell:  
 Probably many.

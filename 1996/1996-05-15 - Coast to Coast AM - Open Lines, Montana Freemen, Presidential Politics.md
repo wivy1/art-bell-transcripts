@@ -996,7 +996,7 @@ But I can't remember the title.
 Hey, do you know what album?
 
 [01:15:53] Art Bell:  
-It it it might be a Permac One.
+It might be a Permac One.
 
 [01:15:56] Caller 18:  
 Permac One.
@@ -2532,7 +2532,7 @@ Really.
 And it has embedded in it some of the pieces. in essence is sand, glass, sand, and there are striations as though it did impact something, and so it's going to. We'll have a written report sometime late this week, and it's going to metallurgy, so they're going to do that. So it's a very interesting report, actually. It doesn't rule in or out anything yet.
 
 [02:23:42] Caller 42 (Sally):  
-Okay, well, that that that's the only one that really had me interested. By the way, I did catch your program last night. It it did keep me awake. It was excellent. I mean, I really cannot believe how good the level of discourse between those two men.
+Okay, well, that's the only one that really had me interested. By the way, I did catch your program last night. It it did keep me awake. It was excellent. I mean, I really cannot believe how good the level of discourse between those two men.
 
 [02:23:59] Art Bell:  
 It was it was it was remarkable. Yes. Yes. Thank you very much for the call, and and I recommend anybody get a copy of that. The thing that's got me, I think, more upset and angry this morning than anything else, is this total twit of a representative of the HARP project, who said that ham radio operators are violating the ionosphere with their transmissions worldwide, and to even begin to suggest that the the radiation in the manner radiated from amateur radio operators to the ionosphere is the same thing as a focused narrow beam intended to actually heat the ionosphere in a single point at a single point, with a billion watts ultimately, to to compare that to ham radio operators is one of the most ludicrous, stupid arguments I've ever heard in my whole life, and frankly, it really makes me suspicious of what they're going to do with HARP. If I wasn't before, I damn sure am now. Amateur radio operators, what's the matter with those people? Looks to me like angels indeed do not play that harp.
@@ -2883,7 +2883,7 @@ Hey, Lou.
 Yeah, I heard on a newscast today that that the Hayward Fault is showing a lot of shadowing, which is a
 
 [02:42:11] Art Bell:  
-They they they say that the they say the Hayward Fault, sir, has gone from slipping very slowly to literally, their words, lunging. So the Hayward Fault may be about to let go.
+They say that the they say the Hayward Fault, sir, has gone from slipping very slowly to literally, their words, lunging. So the Hayward Fault may be about to let go.
 
 [02:42:26] Caller 49 (Lou):  
 Well, that sounds crazy. Yeah, we're sitting to wait for the earthquake now. I one thing to say about Bob Dole.

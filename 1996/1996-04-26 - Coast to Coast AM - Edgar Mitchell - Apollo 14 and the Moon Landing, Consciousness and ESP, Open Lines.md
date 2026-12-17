@@ -426,7 +426,7 @@ Which guy are you talking?
 The one that was calling you a demon.
 
 [00:24:58] Art Bell:  
-Oh yeah, that that that was such a good call that we've taken it and put it up on the internet on my web page. You can actually download that call and listen to it.
+Oh yeah, that was such a good call that we've taken it and put it up on the internet on my web page. You can actually download that call and listen to it.
 
 [00:25:09] Caller 9:  
 Oh, you're kidding me!
@@ -825,7 +825,7 @@ Yes. There's a lot of people who feel that way, but the question is not about th
 I think that's definitely possible, but I, I think. Well, there'd be a lot of ways.
 
 [00:46:22] Art Bell:  
-Okay, sir. That that that is definitely the worry. Now we've got to break it off there. Heading toward the top of the hour, Dr. Edgar Mitchell next, maybe.
+Okay, sir. That is definitely the worry. Now we've got to break it off there. Heading toward the top of the hour, Dr. Edgar Mitchell next, maybe.
 
 [00:46:56] Ross Mitchell:  
 Call Art Bell toll free west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
@@ -1280,7 +1280,7 @@ The obelisk.
 Yep.
 
 [01:28:55] Art Bell:  
-All the rest of it. As you reflect, Doctor, on on on what it all means or how we came to be, and that's what we're all asking. Do you consider that a possibility that that life here on Earth was, in effect, jump started, one way or the other, obelisk or otherwise, by folks from elsewhere.
+All the rest of it. As you reflect, Doctor, on what it all means or how we came to be, and that's what we're all asking. Do you consider that a possibility that that life here on Earth was, in effect, jump started, one way or the other, obelisk or otherwise, by folks from elsewhere.
 
 [01:29:18] Edgar Mitchell:  
 I doubt if it really started that way, but there's some interesting speculation by. Oh, I think blocked his name. It just blocked his name. He wrote The Twelfth Planet.

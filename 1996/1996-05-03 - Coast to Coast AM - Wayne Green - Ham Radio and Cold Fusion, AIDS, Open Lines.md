@@ -86,7 +86,7 @@ Cuss, that's true. That really is true. I listen to a lot of people, older peopl
 Well, loneliness. Sure, I don't know if you've ever felt it, but sometimes in the past, before we had little handy talkies that we could take along, I go to some city that I hadn't visited before, and I'd sit there in the hotel room and I'd say, "Boy, I wish I had somebody to talk to." Well, so I know what the feeling is, and it's a terrible feeling of loneliness. With amateur radio, if I have my little handy talkie along with me and it fits in my shirt pocket, no matter what city I'm in in the world, I have people to talk to right there.
 
 [00:17:02] Art Bell:  
-Another thing people say is, "I can't afford it; it's too expensive." And and and sure enough, Wayne, if you go look through your magazine or QST at the ads, and you were to go out and buy brand new equipment, it's not. It's not cheap.
+Another thing people say is, "I can't afford it; it's too expensive." And sure enough, Wayne, if you go look through your magazine or QST at the ads, and you were to go out and buy brand new equipment, it's not. It's not cheap.
 
 [00:17:17] Wayne Green:  
 Well, by golly, you can get yourself a little, you know, a little handy talkie for two meters for around $200, brand new.
@@ -347,7 +347,7 @@ So people can still do that. I thought that day was almost over. I mean, you ope
 Well, we don't build major transceivers much anymore. No, not at all anymore. But we do build an awful lot of small gadgets that take maybe a night or a weekend to build, and it's an awful lot of fun to have a little, let's say, a little low-powered transceiver that you built yourself over the weekend, and you get on the air and you make contacts all around the world with it, with ten watts or five watts, And this little tiny box that you can put in your backpack and take with you on a trip and throw a wire up into a tree and be in contact, and that's a lot of fun. And there's a number of those little kits on the market, and they're very reasonably priced.
 
 [00:33:58] Art Bell:  
-All right, let's talk a little bit about propagation, Wayne. My AM radio stations depend on propagation, and people living away from a big fifty thousand watt er know that it it it goes in and out, and in and out, and fades, and so forth. And these are conditions similar to those conditions on short wave. And all of this is affected by an eleven year sunspot cycle activity on the sun, is it not?
+All right, let's talk a little bit about propagation, Wayne. My AM radio stations depend on propagation, and people living away from a big fifty thousand watt er know that it goes in and out, and in and out, and fades, and so forth. And these are conditions similar to those conditions on short wave. And all of this is affected by an eleven year sunspot cycle activity on the sun, is it not?
 
 [00:34:24] Wayne Green:  
 Oh yeah,
@@ -1868,7 +1868,7 @@ Or in an airless environment and you got a you know that does a lot for separati
 Right?
 
 [01:47:19] Caller 2:  
-And also, the the the moon dust is like very granulated, very round. It packs together very well. If it's round, it's not going to pack.
+And also, the moon dust is like very granulated, very round. It packs together very well. If it's round, it's not going to pack.
 
 [01:47:32] Art Bell:  
 Yeah, I agree. If it's round, it's going to fill in.
@@ -2964,7 +2964,7 @@ Oh, I'm. I'm sorry. What I had a. I had the answer for you, Art. for that questi
 I don't.
 
 [02:22:50] Caller 15:  
-Yeah, and so it it it kind of acts as if you remember, like if you have a glass table and you put metal on it, you put a magnet underneath it. Now, I hate to tell you this, but I happen to be a specialist on the moon. And why
+Yeah, and so it kind of acts as if you remember, like if you have a glass table and you put metal on it, you put a magnet underneath it. Now, I hate to tell you this, but I happen to be a specialist on the moon. And why
 
 [02:23:08] Art Bell:  
 Would you hate to tell me that?
@@ -3138,7 +3138,7 @@ Boy, it's been a long time. Wayne Green. Yeah. I'm a sightless ham operator, and
 It's a good point, Wayne. It's not that hard to do.
 
 [02:28:55] Caller 18:  
-Right. We used to have that, and I think the service finally it didn't have enough customers, so they gave up on it. Have you ever considered going through something like the Library of Congress or the American Printing House for the Blind or something like that? Well, I don't know much about it. Okay. I would like to do that, and and and can I just get somebody send you a letter for me and get a list of all this stuff you have available. And you
+Right. We used to have that, and I think the service finally it didn't have enough customers, so they gave up on it. Have you ever considered going through something like the Library of Congress or the American Printing House for the Blind or something like that? Well, I don't know much about it. Okay. I would like to do that, and can I just get somebody send you a letter for me and get a list of all this stuff you have available. And you
 
 [02:29:17] Wayne Green:  
 Bet, I've got a list available.
@@ -4314,7 +4314,7 @@ You did.
 Yes, I saw it. I saw it on tape. I appreciate that.
 
 [03:20:00] Caller 39 (Don):  
-Yeah, I I I thought with you know not having heard from you. Well, I'm going to take a trip over to the University of Missouri where they have a working model and try and take a look at this thing.
+Yeah, I thought with you know not having heard from you. Well, I'm going to take a trip over to the University of Missouri where they have a working model and try and take a look at this thing.
 
 [03:20:13] Art Bell:  
 I know it's wild, isn't

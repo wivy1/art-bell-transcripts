@@ -180,7 +180,7 @@ That's a perspective on how Carl views planet Earth, you know, right now. listen
 Specifically of Cydonia, of
 
 [00:17:57] Richard C. Hoagland:  
-Cydonia and Jackson, who was stunned because he was giving this kind of supercilious, humph, humph. Yeah, we got a face in the parking lot, and that's our our station manager. He said, "Dr. Sagan, you're not serious." And Sagan said, in that kind of wry way he has, "I could be wrong." Now, what I am asking everyone tonight to think about is what has changed in the last 13 years. Carl Sagan has been maintaining that this is nonsense, this is idiocy, this is lunacy, this is you know seeing faces in potato chips, you know Richard Nixon on eggplant, all the demeaning spurs against both science and character and and and the usual. Suddenly, within days of our press conference in Washington, Carl Sagan is now saying publicly that he could be wrong on this issue, and Dick Hoagland might be right.
+Cydonia and Jackson, who was stunned because he was giving this kind of supercilious, humph, humph. Yeah, we got a face in the parking lot, and that's our our station manager. He said, "Dr. Sagan, you're not serious." And Sagan said, in that kind of wry way he has, "I could be wrong." Now, what I am asking everyone tonight to think about is what has changed in the last 13 years. Carl Sagan has been maintaining that this is nonsense, this is idiocy, this is lunacy, this is you know seeing faces in potato chips, you know Richard Nixon on eggplant, all the demeaning spurs against both science and character and the usual. Suddenly, within days of our press conference in Washington, Carl Sagan is now saying publicly that he could be wrong on this issue, and Dick Hoagland might be right.
 
 [00:18:50] Art Bell:  
 All right, Dick Hoagland, hold it right there for just a moment. We'll be right back to you. So that's what happened on KABC some days ago. I would ask what has changed in the last half year or so. The dominoes are beginning to clearly fall. I wonder what direction they're headed in. We'll be back.
@@ -380,7 +380,7 @@ Well, but he is. You know, he's not. He's not saying anything. He's saying, in f
 Yes,
 
 [00:43:22] Richard C. Hoagland:  
-The McDaniel report, he spends an entire chapter as an independent referee, simply looking at Carl's. behavior vis-a-vis Cydonia. He and and and Sagan are peers. You know they are in the academic club. Remember, I am not in the academic club. It may be, and again, this is speculation, that some of the severe criticism of Carl from Dr. McDaniel in the McDaniel report, which was hand delivered to NASA headquarters hours before Mars Observer disappeared a couple years ago, some of that criticism has found its way home, and that what Carl is attempting to do is to maintain a really objective perspective for historians, such that no matter how this comes out, Carl will be on the side of the angels. Carl will come out looking like he wants to look, which is he wants to look scientific and objective. And so, in future years, regardless of whether I'm right or wrong, Carl can always be viewed historically as someone who tried to maintain objectivity and who, although he held one point of view, said objectively in the latter decade of the 20th century that, in fact, he might be wrong.
+The McDaniel report, he spends an entire chapter as an independent referee, simply looking at Carl's. behavior vis-a-vis Cydonia. He and Sagan are peers. You know they are in the academic club. Remember, I am not in the academic club. It may be, and again, this is speculation, that some of the severe criticism of Carl from Dr. McDaniel in the McDaniel report, which was hand delivered to NASA headquarters hours before Mars Observer disappeared a couple years ago, some of that criticism has found its way home, and that what Carl is attempting to do is to maintain a really objective perspective for historians, such that no matter how this comes out, Carl will be on the side of the angels. Carl will come out looking like he wants to look, which is he wants to look scientific and objective. And so, in future years, regardless of whether I'm right or wrong, Carl can always be viewed historically as someone who tried to maintain objectivity and who, although he held one point of view, said objectively in the latter decade of the 20th century that, in fact, he might be wrong.
 
 [00:44:42] Art Bell:  
 Let's try the same thing out on you, same test, Richard. We've seen the photographs. We've heard you, many of us, many times. Could you be wrong about
@@ -469,7 +469,7 @@ The American people.
 Well, then why can't we see them?
 
 [00:47:17] Richard C. Hoagland:  
-Because they weren't done under the Space Act under NASA. They were done under the military, and they really are beyond anybody's right to to to see, unless there is some kind of executive order from the president declassifying them.
+Because they weren't done under the Space Act under NASA. They were done under the military, and they really are beyond anybody's right to see, unless there is some kind of executive order from the president declassifying them.
 
 [00:47:30] Art Bell:  
 Wait a minute. Why wait a minute? Why are they classified?
@@ -564,7 +564,7 @@ Undeniable. You agree with that, Richard?
 Well, I'm slightly prejudiced, but yes, of course, I agree. This this film is from Apollo 10.
 
 [00:50:40] Richard C. Hoagland:  
-Apollo 10. This is from the from the lunar module. It was taken by the 60 millimeter data acquisition Maurer camera, handheld in front of these large triangular windows, and the gentleman is is is absolutely right. As the Earth rises over what should be a sharp, knife edged, airless horizon, about 200 miles out in front of the camera, in front of the LM, it is the most distorted, elongated blob you can imagine. As though you're looking through miles of some refractive substance, which is distorting it vertically, but not horizontally. We have a comparison photograph which we're going to put up on our web page in the next few days, or a day or two, showing Skylab photographs taken of the Moon at the horizon of the Earth during the 1970s as it was rising over the Pacific Ocean.
+Apollo 10. This is from the from the lunar module. It was taken by the 60 millimeter data acquisition Maurer camera, handheld in front of these large triangular windows, and the gentleman is absolutely right. As the Earth rises over what should be a sharp, knife edged, airless horizon, about 200 miles out in front of the camera, in front of the LM, it is the most distorted, elongated blob you can imagine. As though you're looking through miles of some refractive substance, which is distorting it vertically, but not horizontally. We have a comparison photograph which we're going to put up on our web page in the next few days, or a day or two, showing Skylab photographs taken of the Moon at the horizon of the Earth during the 1970s as it was rising over the Pacific Ocean.
 
 [00:51:38] Art Bell:  
 When will all of this? By the way, young fellow in Memphis, thank you. Thank you. I appreciate that. I wanted, and anybody else in Memphis who would like to comment one way or the other, it's 1-800-825-5033. Richard, you do have a new website. Apparently, you went to Keith Rowland, who does my website.
@@ -624,7 +624,7 @@ On my birthday, it is up. I got a call before we went on the air from Keith Rowl
 Yes,
 
 [00:53:39] Richard C. Hoagland:  
-And in the next you know a few days, we're going to add a lot more interesting things, a lot more images, and part of what I want to do is to provide a lot of ancillary explanation. We've got geologists; they're going to be having comments. We're going to have analyses by geologists of what you're seeing. We're going to have photographic, interpretive, almost many courses of how to look at pictures. We're gonna we're gonna expand this thing to where the gentleman that called in from Memphis, you know, who said that after six hours he he he got it, he saw it.
+And in the next you know a few days, we're going to add a lot more interesting things, a lot more images, and part of what I want to do is to provide a lot of ancillary explanation. We've got geologists; they're going to be having comments. We're going to have analyses by geologists of what you're seeing. We're going to have photographic, interpretive, almost many courses of how to look at pictures. We're gonna we're gonna expand this thing to where the gentleman that called in from Memphis, you know, who said that after six hours he got it, he saw it.
 
 [00:54:13] Art Bell:  
 Yes.
@@ -697,7 +697,7 @@ Oh, they're stunning. Oh, they are. They're absolutely stunning, and we have the
 Sure.
 
 [00:56:52] Richard C. Hoagland:  
-Sure. So you can really see that this is distorted, and what what what's remarkable, and what I was able to show, is that Bob Fiertek, one of our architects? Who is with us in Washington? Was able to do a mathematical model. In other words, what he did was assume there is a dome over the edge of the moon where the moon is coming, where the Earth is coming up. Yes. Assume the dome is made of x number of layers of glass of a certain refractive index. Then, what would a a a round Earth look like distorted through this dome if the dome was shattered and smashed and degraded by meteor erosion and bombardment from the top down? And with some very basic assumptions, very simple assumptions in the mathematics, he was able to create a slide that I was able to show in Memphis that we will put on the web, showing a synthetic Earth side by side with the real Earth, and showing how he mathematically can model the distortion.
+Sure. So you can really see that this is distorted, and what's remarkable, and what I was able to show, is that Bob Fiertek, one of our architects? Who is with us in Washington? Was able to do a mathematical model. In other words, what he did was assume there is a dome over the edge of the moon where the moon is coming, where the Earth is coming up. Yes. Assume the dome is made of x number of layers of glass of a certain refractive index. Then, what would a a a round Earth look like distorted through this dome if the dome was shattered and smashed and degraded by meteor erosion and bombardment from the top down? And with some very basic assumptions, very simple assumptions in the mathematics, he was able to create a slide that I was able to show in Memphis that we will put on the web, showing a synthetic Earth side by side with the real Earth, and showing how he mathematically can model the distortion.
 
 [00:57:52] Art Bell:  
 All right, hold it right there, Richard. We'll be right back to you, my guest, of course, Richard C. Hoagland, and he'll be right back, and so will I.
@@ -837,7 +837,7 @@ Well, I didn't put it on our web page, but we will. We will make all the correct
 That's right. He had that wrong.
 
 [01:05:55] Richard C. Hoagland:  
-Yeah, and and and it's not. It's Gordon Cooper.
+Yeah, and it's not. It's Gordon Cooper.
 
 [01:05:58] Art Bell:  
 Gordon Cooper. Yes.
@@ -849,7 +849,7 @@ Armstrong has said other things that can be interpreted as, you know, giving ass
 Yeah, I said that in the White House.
 
 [01:06:40] Richard C. Hoagland:  
-And the reason they're beyond belief is because they totally threw into a cocktail everything we ever thought we knew, and they make people who are into power feel about three microns high. I mean, can you imagine orbiting a world where, when you look down, an awful lot of what you see is manufactured stuff, and it is so ancient that the very solar system itself has changed since somebody put it there. That must have been such an ego problem for these supermen and the people who sent them there that, for their own sanity, they could not very easily tell us. Which, of course, now when you look at the history of some of the astronauts, particularly people like Aldrin, Buzz Aldrin, who got into a knockdown, dragout fight with one of my friends the other night over our press conference? And when my friend, in the middle of this pre-Apollo thirteen, you know, Academy Awards party, spent about an hour defending the science and the integrity of this investigation, Aldrin got increasingly obstreperous, and then basically told my friend to turn to people like Gordon Cooper and Ed Mitchell to set him him him right. At which point he was able, my friend, to to bring out Gordon Cooper's testimony at that luncheon I referenced a while ago, which is now going to be seen by everybody on UPN. In what? It's one week from tonight. No, it's two weeks. No, it's a weekend. One day on on May seventh.
+And the reason they're beyond belief is because they totally threw into a cocktail everything we ever thought we knew, and they make people who are into power feel about three microns high. I mean, can you imagine orbiting a world where, when you look down, an awful lot of what you see is manufactured stuff, and it is so ancient that the very solar system itself has changed since somebody put it there. That must have been such an ego problem for these supermen and the people who sent them there that, for their own sanity, they could not very easily tell us. Which, of course, now when you look at the history of some of the astronauts, particularly people like Aldrin, Buzz Aldrin, who got into a knockdown, dragout fight with one of my friends the other night over our press conference? And when my friend, in the middle of this pre-Apollo thirteen, you know, Academy Awards party, spent about an hour defending the science and the integrity of this investigation, Aldrin got increasingly obstreperous, and then basically told my friend to turn to people like Gordon Cooper and Ed Mitchell to set him right. At which point he was able, my friend, to to bring out Gordon Cooper's testimony at that luncheon I referenced a while ago, which is now going to be seen by everybody on UPN. In what? It's one week from tonight. No, it's two weeks. No, it's a weekend. One day on on May seventh.
 
 [01:08:19] Art Bell:  
 Right.
@@ -1034,7 +1034,7 @@ All right.
 That's what I thought.
 
 [01:14:05] Richard C. Hoagland:  
-All it is is the mediating transfer medium. The ZPF, the zero-point function, the zero point energy, is the boundary, the the the interface, the layer, between the invisible hyperdimensions that I'm talking about and the visible reality of physics and the universe that we all can see? Why do all these energy events occur at 19.5 all over the solar system?
+All it is is the mediating transfer medium. The ZPF, the zero-point function, the zero point energy, is the boundary, the interface, the layer, between the invisible hyperdimensions that I'm talking about and the visible reality of physics and the universe that we all can see? Why do all these energy events occur at 19.5 all over the solar system?
 
 [01:14:33] Art Bell:  
 Yes, why do they?
@@ -1373,7 +1373,7 @@ Yes,
 And people like Maggie Thatcher, all right, who is the last person I would have expected to lead off her speech by saying the most surprising and interesting to her discovery is going to be extraterrestrial intelligence. I mean that that's really one for the books. All in the same tight time frame. Oh, and by the way, the same time frame where you are getting metal samples ostensibly from the crash site at Roswell.
 
 [01:34:08] Art Bell:  
-So then, how would you respond when I say, " But Richard, then who's to say that Richard C. Hoagland and Art Bell, with his samples, Art's Parts, I call them now, are not essentially just useful idiots for promoting the the the curve accelerating?
+So then, how would you respond when I say, " But Richard, then who's to say that Richard C. Hoagland and Art Bell, with his samples, Art's Parts, I call them now, are not essentially just useful idiots for promoting the curve accelerating?
 
 [01:34:24] Richard C. Hoagland:  
 Well, the difference between you getting samples and us looking at pictures is that somebody gave you something, and no one's giving us anything. We have to fight for every image, every frame, every data bit, every every.
@@ -1382,7 +1382,7 @@ Well, the difference between you getting samples and us looking at pictures is t
 I know, but the sum, the sum and total, though the sum and total of your information or mine or however it generates, is to promote the acceleration of this curve.
 
 [01:34:46] Richard C. Hoagland:  
-Well, not true, not true, because we're on two different paths. I am firmly convinced that the the worst thing on earth or offers would be if the government were to come out tomorrow and admit that there are aliens running around in our neighborhood. And the reason is not because I'm afraid of aliens. You know, I I I don't really have much you know for or again aliens. All right, never met an alien yet. My problem is distraction. The human race is so easily distracted. I hold up for Exhibit A the O.J. Simpson trial. Can you imagine how people like the the mongoose mesmerized by the dancing weaving cobra? How people will be mesmerized and distracted to the nth degree by even the plausibility of real bona fide aliens running around in spaceships?
+Well, not true, not true, because we're on two different paths. I am firmly convinced that the the worst thing on earth or offers would be if the government were to come out tomorrow and admit that there are aliens running around in our neighborhood. And the reason is not because I'm afraid of aliens. You know, I don't really have much you know for or again aliens. All right, never met an alien yet. My problem is distraction. The human race is so easily distracted. I hold up for Exhibit A the O.J. Simpson trial. Can you imagine how people like the the mongoose mesmerized by the dancing weaving cobra? How people will be mesmerized and distracted to the nth degree by even the plausibility of real bona fide aliens running around in spaceships?
 
 [01:35:38] Art Bell:  
 Sure.
@@ -1914,7 +1914,7 @@ Did you ever wonder why they were clumsy? Why under one sixth gravity, where you
 I bet you're going to suggest they were slipping on glass.
 
 [02:06:21] Richard C. Hoagland:  
-They were. They were slipping on these little tiny beads of glass. It's like they were walking on on on pulverized beaded screens. Have you ever tried to walk on glass beads?
+They were. They were slipping on these little tiny beads of glass. It's like they were walking on pulverized beaded screens. Have you ever tried to walk on glass beads?
 
 [02:06:32] Art Bell:  
 Not recently.
@@ -2158,7 +2158,7 @@ Is one other quick quote is that a fool blurts out all he knows all at once, but
 All right, sir. I appreciate the call. There is another kind of tyranny, though, Richard, and another kind of censorship. even in our supposed free society today, there is a censorship of omission, and there is a tyranny of inaccurate information. So while we have personal freedoms as the world may never have known before, I don't know what good they do you without without information, without real good information. You you have no direction to go, but in a circle.
 
 [02:25:57] Richard C. Hoagland:  
-Art, it's even more basic. When when Ben Franklin was asked by that nameless woman after the Continental Congress, you know, in in in Philadelphia, what kind of a government we had, and he said to her, " Madam, a republic." If we can. He also then added, " If you can keep it,
+Art, it's even more basic. When when Ben Franklin was asked by that nameless woman after the Continental Congress, you know, in Philadelphia, what kind of a government we had, and he said to her, " Madam, a republic." If we can. He also then added, " If you can keep it,
 
 [02:26:14] Richard C. Hoagland:  
 The keep it part is you got to do your homework. You can't turn this over to experts. And what we've done is turned over our our lives, our reality, to a bunch of experts. What I'm trying to do in this in this investigation, with the help of some very dear friends and colleagues, and more growing every day, and now democratized through this marvelous new tool called the internet, where we launch the enterprise mission this evening to boldly go where someone has gone before. We are trying to democratize a process. It's not so much that we have wisdom, sir. It's that we have a process for ultimately, if we you know live long enough, acquiring a modicum of wisdom. Everybody can do this. This is not, pardon the pun, rocket science. All you got to do is go back to basics and start asking questions of how does the world really work, and don't listen to Ted Koppel, a lot, some, but not a lot.
@@ -2765,7 +2765,7 @@ What happened is that when the when the various objects were hitting the moon an
 So how did they explain the the returns?
 
 [02:53:09] Richard C. Hoagland:  
-Oh, they have been talking about you know regolith and and deep soil and and and dislocated rocks and fractures and all that, and it makes absolutely no sense at all. Because if I have a a a rock pile, any geologist knows that a rock pile, when I when I hit it with something, all those little bits and pieces like rubble collapse together.
+Oh, they have been talking about you know regolith and and deep soil and dislocated rocks and fractures and all that, and it makes absolutely no sense at all. Because if I have a a a rock pile, any geologist knows that a rock pile, when I when I hit it with something, all those little bits and pieces like rubble collapse together.
 
 [02:53:30] Art Bell:  
 Sure.

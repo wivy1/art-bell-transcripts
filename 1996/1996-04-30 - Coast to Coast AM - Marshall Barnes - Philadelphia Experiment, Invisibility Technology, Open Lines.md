@@ -118,7 +118,7 @@ Yeah, exactly.
 So, what do you know about the technical aspects of it? was there. Al Bielek, when I had him on, talked about a revolving magnetic field, electromagnetic field that was produced on the Eldridge. Does that seem correct to you?
 
 [00:10:43] Marshall Barnes:  
-Yeah. The key, the key thing to this whole idea. Okay, first of all, is what you got. What your audience has to realize is that, like I mentioned before, about the history of invisibility and camouflage and that kind of stuff. At the time that World War II was going on, everyone, the Allies and the Nazis, were using all kinds of crazy camouflage things on their boats. For example, I have seen photographs, and and and when I'm talking about this kind of stuff, I'm talking about things I have seen. I can back up every statement I'm going to make here. That's That's fine. Not anecdotal, kind of you know, like hearsay stuff.
+Yeah. The key, the key thing to this whole idea. Okay, first of all, is what you got. What your audience has to realize is that, like I mentioned before, about the history of invisibility and camouflage and that kind of stuff. At the time that World War II was going on, everyone, the Allies and the Nazis, were using all kinds of crazy camouflage things on their boats. For example, I have seen photographs, and when I'm talking about this kind of stuff, I'm talking about things I have seen. I can back up every statement I'm going to make here. That's That's fine. Not anecdotal, kind of you know, like hearsay stuff.
 
 [00:11:19] Art Bell:  
 I understand.
@@ -1465,7 +1465,7 @@ Sleep on anything that's been on the six million listeners. Sure. Anyway, the ot
 Now, that's the way. Look, I watched CNN at nine o'clock, and the understanding was clearly, publicly, that the all state charges from Montana would be dropped. Now that doesn't mean they wouldn't face federal charges on the check-kiting business.
 
 [01:45:51] Caller 18 (Anson):  
-Oh, maybe that's where I'm misunderstanding because they had the, I know they they they asked if they could see the state legislature.
+Oh, maybe that's where I'm misunderstanding because they had the, I know they asked if they could see the state legislature.
 
 [01:45:58] Art Bell:  
 That's right. Yes.
