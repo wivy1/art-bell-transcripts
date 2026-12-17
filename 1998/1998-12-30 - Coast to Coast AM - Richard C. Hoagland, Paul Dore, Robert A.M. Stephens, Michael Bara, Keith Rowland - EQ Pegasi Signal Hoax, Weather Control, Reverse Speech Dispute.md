@@ -319,7 +319,7 @@ There is.
 [00:16:26] Art Bell:  
 There is - all right. That's where we'll pick it up when we come back. Now at the bottom of the hour. Paul Dore in Great Britain and Richard C. Hoagland in Albuquerque, New Mexico, are my guests. You, most of you anyway, know what this is all about-the Pegasus hoax. Question mark. Exclamation point. Underlined. I don't know. I'm Art Bell. This is Coast to Coast
 
-[00:17:15] Ross Mitchell:  
+[00:17:15] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye, from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. If you're a first time caller, call Art at 702-727-1222. From east of the Rockies. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [00:18:00] Art Bell:  
@@ -904,7 +904,7 @@ Okay, thank you.
 [00:37:19] Art Bell:  
 You bet. We're at the top of the hour, and we will be back and continue with this. Paul Dore in Great Britain is my guest, as well as Richard C. Hoagland in New Mexico. So we'll all take a good deep breath and come back after the news and see if we can make sense out of this. I'm Art Bell, and this is Coast to Coast AM.
 
-[00:37:53] Ross Mitchell:  
+[00:37:53] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. From east of the Rockies, call Art at 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, at 1-800-618-8255. First time callers may reach Art at area code 702-727-1222, and you may fax Art at area code 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now again, here is Art.
 
 [00:38:50] Art Bell:  
