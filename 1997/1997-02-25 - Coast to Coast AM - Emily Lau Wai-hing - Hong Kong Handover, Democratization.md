@@ -433,10 +433,10 @@ Emily, it's very hard to know which is the best course for you, to organize larg
 I'm not going to wait. There's no way. I mean, I was in New Zealand yesterday, and then someone asked me and said, "What do you want us to do when you are arrested?" I said, "For heaven's sake, don't wait until I'm arrested before you do something, so don't wait." And I mean, we can organize demonstrations, but people will have to come out spontaneously. And I certainly think they should come out now. I wouldn't tell people, "Do not come out. We don't want to provoke China." Of course, we don't want to provoke China, but we want to show China we care. And if I can organize a demonstration of a million people tomorrow, I'll do it.
 
 [00:54:26] Art Bell:  
-How about the the Hong Kong press now? Very free when I was there. It is it is no doubt now beginning to chill a little bit. How much change have you noticed in the press there?
+How about the Hong Kong press now? Very free when I was there. It is no doubt now beginning to chill a little bit. How much change have you noticed in the press there?
 
 [00:54:41] Emily Lau Wai-hing:  
-Oh, quite a bit, quite a bit, and we call it self censorship, but of course this phenomenon is not just restricted to the press. It's you see there throughout the community, the business people, the professionals, the academics, the religious. I mean, people just don't say anything critical of China in public because they know of you know horrible consequences. So the press, which is very important to us in a free society, is sadly becoming more and more tame. I mean, I can read ten newspapers in less than half an hour because there is not very much to to be read.
+Oh, quite a bit, quite a bit, and we call it self-censorship, but of course this phenomenon is not just restricted to the press. It's you see there throughout the community, the business people, the professionals, the academics, the religious. I mean, people just don't say anything critical of China in public because they know of you know horrible consequences. So the press, which is very important to us in a free society, is sadly becoming more and more tame. I mean, I can read ten newspapers in less than half an hour because there is not very much to be read.
 
 [00:55:22] Art Bell:  
 Oh boy, do you maintain contacts with any remaining dissidents in China?
@@ -475,10 +475,10 @@ Yes, Robert. I think for a start, if you can write to your president or write to
 The only leverage, Emily, that we have is trade. Trade. We could cut off trade or limit trade with China and link it to human rights, but I think the sense of the American government is that no matter what we would do with trade, China would not move, would not budge, and many people feel that is why we do not press the human rights issues. Other Americans believe that it is because there has been money flowing to our current administration to encourage trade and discourage words about human rights. What do you believe?
 
 [00:57:35] Emily Lau Wai-hing:  
-Well, obviously, the business people, whether they are in America or outside America, have lots of money to spend in on lobbying, and this this this business of lobbying in Washington is quite extraordinary. I think you people ought to look at that and do something about it. But I think there is a lot of pressure brought on the government. That's no doubt about it. But I still think that it is it is important that we get the message home to the politicians that they should also respect human rights and urge the Chinese to respect human rights. And I do not necessarily think that human rights and trade are mutually exclusive, because if you tell the American businessman that they have to pay a very high price for human rights elsewhere, that means they cannot trade. They they're not going to like it, and do we really have to say it to them? Say you must give up, you must make sacrifices so that we can get human rights respected in a foreign land. Do we have to do that?
+Well, obviously, the business people, whether they are in America or outside America, have lots of money to spend in- on lobbying, and this business of lobbying in Washington is quite extraordinary. I think you people ought to look at that and do something about it. But I think there is a lot of pressure brought on the government. There's no doubt about it. But I still think that it is important that we get the message home to the politicians that they should also respect human rights and urge the Chinese to respect human rights. And I do not necessarily think that human rights and trade are mutually exclusive, because if you tell the American businessman that they have to pay a very high price for human rights elsewhere, that means they cannot trade. They're not going to like it, and do we really have to say it to them? Say, "You must give up, you must make sacrifices so that we can get human rights respected in a foreign land." Do we have to do that?
 
 [00:58:43] Art Bell:  
-Well, all right, Emily. If if the situation becomes bad, should we treat Hong Kong and China together as we treated Africa until there is a change?
+Well, all right, Emily. If the situation becomes bad, should we treat Hong Kong and China together as we treated Africa until there is a change?
 
 [00:58:55] Emily Lau Wai-hing:  
 I think if the situation is bad, and by bad I mean, and I think you mean very very gross violations, then I think all bets are off. Of course, we have to use whatever weapons at our disposal. To to I mean, I'm not saying that don't touch it ever. No, I think if the situation is bad, then we must do everything we can. But I think in the meantime, what the politicians have not done, and which they can do while still maintaining trade, is to give equal priority to human rights. The reason China doesn't take America or others seriously is that you know, if they go into a meeting with China behind closed doors, they spend the vast majority of the time talking about trade and other things, and maybe spend one minute on human rights. Come out of the door, face the camera, TV and radio, and so on. They say, oh, we talked, we raised the issue of human rights with China, and China, knowing full well that they only spend one minute on it, and they laugh.
@@ -493,7 +493,7 @@ Well, I mean, we always know that Hong Kong is very small, and of course, we don
 Yes.
 
 [01:00:33] Emily Lau Wai-hing:  
-And now we are reaching out to these friends, saying that hey, we may be in trouble in future, and if that should happen, please do something to help us.
+And now we are reaching out to these friends, saying that, "Hey, we may be in trouble in future, and if that should happen, please do something to help us."
 
 [01:00:42] Art Bell:  
 All right, east of the Rockies, you're on the air with Emily Lau. Where are you, please?
@@ -508,7 +508,7 @@ Yes.
 Okay, I'm Little Rock, Arkansas.
 
 [01:00:50] Art Bell:  
-Little Rock, Arkansas. The president's near the president's home.
+Little Rock, Arkansas. The president's- near the president's home.
 
 [01:00:54] Caller 3:  
 Don't get me started on that. Miss Lau, it's a pleasure to talk to you. And as a longtime resident of Little Rock, Arkansas, I'd like to-I have no questions, but I have some observations. That the word of Bill Clinton is totally unreliable. His administration word is totally unreliable. The people of Hong Kong, I'm sorry to say, will only get lip service. In my in my opinion, when when push comes to shove, you're not going to have anything from Bill Clinton in the recent military exercises with with the mainland China on
@@ -517,28 +517,28 @@ Don't get me started on that. Miss Lau, it's a pleasure to talk to you. And as a
 Taiwan?
 
 [01:01:42] Caller 3:  
-Yes, sir, on Taiwan. You know, we had a couple cruisers that maybe went through the straits, but the carriers were on the other side, and it was it was only a show, you know, tit for tat or something. We're going to show it, but when when Communist China, mainland China, I don't know the right terms, when they come in, they you're going to get some words, and as I don't know anything about Miss Albright, but she is a a administrative appointment, probably a fine woman, probably has deep convictions, but she will do what the administration wants. And right now, alls are going to do is to say, "Well, we abhor this and we abhor that." And if you would go back to 1992, when President Clinton said we are going to reduce the deficits or the trade deficits between Japan and the United States, it never happened. A year ago, two years ago, I believe in our local newspaper, just today or yesterday, our trade deficit with China was the thirty thirty or thirty six billion dollars. A year later, it was like three billion dollars more.
+Yes, sir, on Taiwan. You know, we had a couple cruisers that maybe went through the straits, but the carriers were on the other side, and it was it was only a show, you know, tit for tat or something. We're going to show it, but when when Communist China, mainland China, I don't know the right terms, when they come in, they you're going to get some words, and as I don't know anything about Miss Albright, but she is a a administrative appointment, probably a fine woman, probably has deep convictions, but she will do what the administration wants. And right now, all they're going to do is to say, "Well, we abhor this and we abhor that." And if you would go back to 1992, when President Clinton said we are going to reduce the deficits or the trade deficits between Japan and the United States, it never happened. A year ago, two years ago, I believe in our local newspaper, just today or yesterday, our trade deficit with China was the thirty thirty or thirty six billion dollars. A year later, it was like $3 billion more.
 
 [01:02:58] Art Bell:  
-Well, all right. The man makes an interesting point, and let me ask you this, Emily. Traditionally, in United States politics, conservative administrations have pushed human rights as an issue and linked it to to trade with countries. Now, surprisingly, this administration, a Democrat administration, you would expect very strong words, even very strong actions, and this administration is weaker than any in my memory. Do you agree with that?
+Well, all right. The man makes an interesting point, and let me ask you this, Emily. Traditionally, in United States politics, conservative administrations have pushed human rights as an issue and linked it to trade with countries. Now, surprisingly, this administration, a Democrat administration, you would expect very strong words, even very strong actions, and this administration is weaker than any in my memory. Do you agree with that?
 
 [01:03:34] Emily Lau Wai-hing:  
-Well, I don't know about weaker than many, but it's definitely quite weak. But obviously, we know the reasons because of the you know the powerful business lobby, or maybe because of all the the donations.
+Well, I don't know about weaker than many, but it's definitely quite weak. But obviously, we know the reasons because of the you know the powerful business lobby, or maybe because of all the donations.
 
 [01:03:45] Art Bell:  
 Do you know of any donations that have gone from a communist sources and been laundered, perhaps through other nations, and gone to Washington?
 
 [01:04:02] Emily Lau Wai-hing:  
-No, no, I don't have any direct information. Whatever I do know is what I read in the papers, and and I think they are investigating it. And I hope to get the results of those investigations soon. I mean, I think the American people are also quite eager to find out what the hell is going on.
+No, no, I don't have any direct information. Whatever I do know is what I read in the papers, and I think they are investigating it. And I hope to get the results of those investigations soon. I mean, I think the American people are also quite eager to find out what the hell is going on.
 
 [01:04:18] Art Bell:  
 What the hell is going on? Yes, you're right, Emily. But I mean, do you have quiet suspicions that some money of that sort may have gone to Washington?
 
 [01:04:29] Emily Lau Wai-hing:  
-Well, because there are all these reports, so every obviously people are suspicious. But I think donations aside, there's also the question of all these lobbyists, all these people who go in and out the revolving door.
+Well, because there are all these reports, so every- obviously people are suspicious. But I think donations aside, there's also the question of all these lobbyists, all these people who go in and out the revolving door.
 
 [01:04:46] Art Bell:  
-Well, they're the they're the ones that carry the the donations. Emily, hold on, we'll be right back to you.
+Well, they're the ones that carry the donations. Emily, hold on, we'll be right back to you.
 
 [01:06:26] Art Bell:  
 My guest from Hong Kong is Emily Lau. She's a member of the Hong Kong Legislative Council, a spokesperson for the pro-democracy movement, such as it is in Hong Kong right now. And she'll be right back.
@@ -550,7 +550,7 @@ Back now to Hong Kong and Emily Lau. Emily, do you feel somewhat betrayed by the
 Well, of course, I would like to see more people getting, you know, being ready to stand up to defend their own rights. That's true. But if you talk about betrayal, then I think I feel far more betrayed by the British government. After all, they've run Hong Kong for more than one and a half centuries, and they have not seen fit to give us self-determination or democracy. And now they are just delivering us to communist rule. I think that's disgraceful.
 
 [01:07:59] Art Bell:  
-Yes, and so that is a betrayal. I'm sure. I'm sure that. What about the the rest of the Legislative Council? Do they generally share your feelings, or is there a whole spectrum of differing political views?
+Yes, and so that is a betrayal. I'm sure. I'm sure that- what about the rest of the Legislative Council? Do they generally share your feelings, or is there a whole spectrum of differing political views?
 
 [01:08:16] Emily Lau Wai-hing:  
 Well, of course, there are those who agree with China, and they are going to sit on the illegal provisional legislature. And but those of us in the pro-democracy camp will have nothing to do with it. So yes, we have people with different views in Hong Kong. But on the two, only two occasions in which the Hong Kong people had the right to elect their representatives, they have chosen with very wide margins people from the pro-democracy lobby, and that is very clear.
@@ -577,25 +577,25 @@ And I never have taken the opportunity to commend you for what you're doing.
 Thank you.
 
 [01:09:19] Caller 4:  
-It's real news, and I and everybody else appreciates it. For Emily, I'm real interested to know what you feel. I know that Hong Kong is a very vibrant artistic type of town, and and like the movie business is really starting to boom. The the art of making movies, of filmmaking, and I wonder how you feel that'll be affected?
+It's real news, and I and everybody else appreciates it. For Emily, I'm real interested to know what you feel. I know that Hong Kong is a very vibrant artistic type of town, and like the movie business is really starting to boom. The art of making movies, of filmmaking, and I wonder how you feel that'll be affected?
 
 [01:09:45] Art Bell:  
 No, that's a good question. In fact, when I was in Hong Kong, I watched them making a movie, and in the movie there was a demonstration going on, a very political movie. And so it is a good question. What do you think will happen to the arts in Hong Kong?
 
 [01:10:02] Emily Lau Wai-hing:  
-Well, I think anything to do with free thinking, the Chinese will want to control. And I mean, for many years we do not see many political movies in Hong Kong. The artists have always, I mean, according to me, I mean, I think they always have been quite self-censoring. And not too long ago, they even took their films to the local New China News Agency, which is the de facto Chinese embassy, and ask them to edit. So I I don't really see much hope of the artists being able being given all the freedom for them to be creative after 1997.
+Well, I think anything to do with free thinking, the Chinese will want to control. And I mean, for many years we do not see many political movies in Hong Kong. The artists have always, I mean, according to me, I mean, I think they always have been quite self-censoring. And not too long ago, they even took their films to the local New China News Agency, which is the de facto Chinese embassy, and ask them to edit. So I don't really see much hope of the artists being able- being given all the freedom for them to be creative after 1997.
 
 [01:10:46] Art Bell:  
-What do you think will happen to tourism? Tourism is very important to Hong Kong, Emily. I was one of those tourists, and there are have been so many millions coming to Hong Kong, not so many into China. After the takeover, what do you think will happen to the tourist dollars?
+What do you think will happen to tourism? Tourism is very important to Hong Kong, Emily. I was one of those tourists, and there are- have been so many millions coming to Hong Kong, not so many into China. After the takeover, what do you think will happen to the tourist dollars?
 
 [01:11:05] Emily Lau Wai-hing:  
 Well, I certainly hope that the tourists will continue to come to Hong Kong, and in fact, many of them now come to Hong Kong as well as to China. And from that point of view, I don't think the Chinese communists would want to scare away the tourists or to discourage them from coming. And if they still find Hong Kong an attractive place, I guess they will keep coming.
 
 [01:11:28] Art Bell:  
-Yes, but Emily, when one moves from Hong Kong into communist China, at the border checkpoints and elsewhere, the people are not really so friendly. Is what I saw. No smiles. A very sour, very unhappy-looking people, and it would. I would cry for Hong Kong if it became like that.
+Yes, but Emily, when one moves from Hong Kong into communist China, at the border checkpoints and elsewhere, the people are not really so friendly, is what I saw. No smiles. A very sour, very unhappy-looking people, and it would- I would cry for Hong Kong if it became like that.
 
 [01:11:52] Emily Lau Wai-hing:  
-Well, I would cry too. I can tell you. And we are, of course, very different from mainland China. And I hope that when the tourists continue to come after the takeover, they will find that we are still different, and and that that is exactly what I'm trying to do. What we are trying to do is to preserve all these good things about Hong Kong, to get rid of colonial rule, to try to have autonomy, to preserve our freedoms. We hope still to be very different from the rest of China.
+Well, I would cry too. I can tell you. And we are, of course, very different from mainland China. And I hope that when the tourists continue to come after the takeover, they will find that we are still different, and that is exactly what I'm trying to do. What we are trying to do is to preserve all these good things about Hong Kong, to get rid of colonial rule, to try to have autonomy, to preserve our freedoms. We hope still to be very different from the rest of China.
 
 [01:12:24] Art Bell:  
 I hope that is so. Wildcard line, you're on the air with Emily Lau in Hong Kong. Hello.
@@ -616,25 +616,25 @@ Oh, hello. Good afternoon.
 I was wondering about the income tax situation. Now, because it will probably be Beijing or Peking that will be in control, and because mainland China is such a huge country and the infrastructure and everything else, has there been any comments about how the income tax will be affected in respect to Hong Kong?
 
 [01:13:03] Caller 5:  
-It will lower their level or whatever.
+It will lower their level or whatever?
 
 [01:13:06] Art Bell:  
-Yes, it's a good question. What will happen to taxation? Do you feel Emily in Hong Kong?
+Yes, it's a good question. What will happen to taxation, do you feel, Emily, in Hong Kong?
 
 [01:13:12] Emily Lau Wai-hing:  
-Well, I mean, if the Chinese are true to their words, they say they will allow us to have autonomy, and our current system under British colonial rule would more or less remain intact because I think the taxation, the very low tax that we have, and all that seem to have quite a wide popular support, and I and I hope that the Chinese will not come in and dismantle it. But having said that, of course, I am a bit concerned that China may have her eyes on Hong Kong's money, and and somehow our officials in future may even volunteer to donate Hong Kong's money to China. I mean, under this joint declaration and the Basic Law, we don't have to pay taxes to the central government. But if you have people who are in charge here who want to ingratiate themselves with Peking, and whenever there are floods or natural disaster, or they may even want to use Hong Kong people's money to buy Chinese bonds. So this this is what I'm concerned about. And but what the Chinese have told us is we can keep our current economic system, and we don't have to follow that of China's.
+Well, I mean, if the Chinese are true to their words, they say they will allow us to have autonomy, and our current system under British colonial rule would more or less remain intact because I think the taxation, the very low tax that we have, and all that seem to have quite a wide popular support, and I hope that the Chinese will not come in and dismantle it. But having said that, of course, I am a bit concerned that China may have her eyes on Hong Kong's money, and somehow our officials in future may even volunteer to donate Hong Kong's money to China. I mean, under this joint declaration and the Basic Law, we don't have to pay taxes to the central government. But if you have people who are in charge here who want to ingratiate themselves with Peking, and whenever there are floods or natural disaster, or they may even want to use Hong Kong people's money to buy Chinese bonds. So this is what I'm concerned about. And but what the Chinese have told us is we can keep our current economic system, and we don't have to follow that of China's.
 
 [01:14:30] Art Bell:  
-Shenzhen province, the economic province near Hong Kong. When you enter Shenzhen, it is a little bit different than the rest of China. How will they will they treat Hong Kong like Shenzhen? Do you think?
+Shenzhen province, the economic province near Hong Kong. When you enter Shenzhen, it is a little bit different than the rest of China. How will they- will they treat Hong Kong like Shenzhen, do you think?
 
 [01:14:47] Emily Lau Wai-hing:  
-I hope not. I mean, I mean, Hong Kong is very different from Shenzhen. Although we are right next to each other, Shenzhen is a special economic zone, which may be a bit freer than the rest of China, but it is still a million years away from Hong Kong. We don't want to be like Shenzhen, and I certainly hope the Chinese leaders will not lump the two of us together.
+I hope not. I mean, Hong Kong is very different from Shenzhen. Although we are right next to each other, Shenzhen is a special economic zone, which may be a bit freer than the rest of China, but it is still a million years away from Hong Kong. We don't want to be like Shenzhen, and I certainly hope the Chinese leaders will not lump the two of us together.
 
 [01:15:11] Art Bell:  
 Well, what about freedom of travel between Hong Kong, Shenzhen, and the rest of China?
 
 [01:15:17] Emily Lau Wai-hing:  
-I think, especially freedom of the Chinese people to come to Hong Kong. Hong Kong is a very small place. As I said, there are now over six million of us in an area of about 400 square miles. And if they want to kill Hong Kong, the easiest thing is to open the border, and we will have two 20 million people in a few days, and we're finished.
+I think, especially freedom of the Chinese people to come to Hong Kong. Hong Kong is a very small place. As I said, there are now over 6 million of us in an area of about 400 square miles. And if they want to kill Hong Kong, the easiest thing is to open the border, and we will have 20 million people in a few days, and we're finished.
 
 [01:15:41] Art Bell:  
 That's right.
@@ -661,7 +661,7 @@ Open the borders.
 I think they will not, because then if they do it, I mean they are not that crazy. I mean, if they really want to kill Hong Kong, of course they open the borders. But what I'm afraid of is they will open the borders to their friends and relatives. You know, that's the trouble with China. Yes. Always people who know the right people will get things done.
 
 [01:16:14] Art Bell:  
-Yes, exactly right. And and Hong Kong will be overrun and diluted. It may be a strategy. It could be a very sad strategy. East of the Rockies, you're on the air with Emily Lau in Hong Kong. Where are you, please?
+Yes, exactly right. And Hong Kong will be overrun and diluted. It may be a strategy. It could be a very sad strategy. East of the Rockies, you're on the air with Emily Lau in Hong Kong. Where are you, please?
 
 [01:16:29] Caller 6:  
 I'm in Erie, Pennsylvania, Art.
@@ -676,7 +676,7 @@ And it's very nice to talk to you, Emily.
 Hello.
 
 [01:16:35] Caller 6:  
-I I always wanted to visit Hong Kong. I think it's the most beautiful harbor in the world, and I feel so bad for you and your and your country because I I see nothing but gloom in your future. There is a man in this country. His name is Doctor Fred Schwartz. He headed up a organization called the Anti-Communist League, and he had a quote that always seems to ring true about communists. He said that you can always trust a communist to be a communist and nothing else. Communism is to them the only goal. They don't depart from it. They might look like they depart from it. They have a construct, and the construct is two steps forward, one step back. If they get caught being too aggressive in one step, then they'll move back, and then they'll be praised by the Western press. And then, when everything has died down, they'll do the same thing all over again. And pretty soon, you're like what I talked about earlier. You're the frog, and the slowly, but inexorable heating up of the water, and I'm afraid that what will happen to you is that all the wealth that you have generated through free enterprise will be sucked up, and it will not be sucked up immediately. And of course, you're right. They're not stupid. They're not going to open up the borders because that would kill their golden goose that they are inheriting. And all I can say is, Emily, I wish you the best of luck. Unfortunately, in our country, we have a population that is not astute when it comes to even our own politics.
+I always wanted to visit Hong Kong. I think it's the most beautiful harbor in the world, and I feel so bad for you and your country because I see nothing but gloom in your future. There is a man in this country. His name is Doctor Fred Schwarz. He headed up an organization called the Anti-Communist League, and he had a quote that always seems to ring true about communists. He said that you can always trust a communist to be a communist and nothing else. Communism is to them the only goal. They don't depart from it. They might look like they depart from it. They have a construct, and the construct is two steps forward, one step back. If they get caught being too aggressive in one step, then they'll move back, and then they'll be praised by the Western press. And then, when everything has died down, they'll do the same thing all over again. And pretty soon, you're like what I talked about earlier. You're the frog in the slowly but inexorable heating up of the water, and I'm afraid that what will happen to you is that all the wealth that you have generated through free enterprise will be sucked up, and it will not be sucked up immediately. And of course, you're right. They're not stupid. They're not going to open up the borders because that would kill their golden goose that they are inheriting. And all I can say is, Emily, I wish you the best of luck. Unfortunately, in our country, we have a population that is not astute when it comes to even our own politics.
 
 [01:18:43] Art Bell:  
 That's true, and I worry that what I hear from you, Emily, about the people in Hong Kong now is true. Perhaps even more so of the people in my country, and that is that they do not appreciate the freedoms that they have and would not appreciate them until they were gone, and would not do anything until they were gone. And by then, of course, it would be too late. So I'm very worried about that. West of the Rockies, you're on the air with Emily Lau in Hong Kong. Hello.
@@ -688,13 +688,13 @@ Hello, Art. This is Dave from the San Francisco area.
 San Francisco, yes, sir.
 
 [01:19:21] Caller 7 (Dave):  
-Home to the largest New Year Chinese New Year's parade west of China. There.
+Home to the largest New Year- Chinese New Year's parade west of China. There.
 
 [01:19:26] Art Bell:  
 Yes.
 
 [01:19:27] Caller 7 (Dave):  
-Any case, in listening to your conversation here. First of all, I I say another fantastic interview, Art.
+Any case, in listening to your conversation here, first of all, I say another fantastic interview, Art.
 
 [01:19:33] Art Bell:  
 Oh, thank you.
@@ -706,13 +706,19 @@ And Emily.
 Yeah. Hello.
 
 [01:19:37] Caller 7 (Dave):  
-Hello. We want to say first of all, I want to extend a warm American greeting to to you and all the Chinese people, and for the Chinese leaders that may be listening to this broadcast, we hope they make the right decisions with respect to opening, keeping Hong Kong open to the rest of the world. Additionally, I was kind of surprised to hear you say that we should write our congressman or take action of that nature. The reason why I say that is because it hasn't hasn't outside interference in the past, outside criticism of China, not worked. That's just the nature of China itself. That really the most successful policy in dealing with China is one of working behind the scenes and reinforcing those attitudes that we feel are appropriate, but not being open to the rest of the world. And finally, the last comment is with respect. Don't don't you feel that the Chinese leaders have looked to Taiwan? I hate to bring up Taiwan because I know there's a very adversarial relationship there, but Taiwan and Hong Kong and seeing how prosperous these two communities are, and don't you think that in the long term, and based on what we're seeing in terms of products delivered to the U.S., there's a whole lot of stuff that toys, etc., that are being delivered from China. Don't you think that this is going to moderate the Chinese politics and toughness towards the rest of the world?
+Hello. We want to say first of all, I want to extend a warm American greeting to you and all the Chinese people, and for the Chinese leaders that may be listening to this broadcast, we hope they make the right decisions with respect to opening, keeping Hong Kong open to the rest of the world. Additionally, I was kind of surprised to hear you say that we should write our congressman or take action of that nature. The reason why I say that is because it- hasn't outside interference in the past, outside criticism of China, not worked? That's just the nature of China itself. That really the most successful policy in dealing with China is one of working behind the scenes and reinforcing those attitudes that we feel are appropriate, but not being open to the rest of the world. And finally, the last comment is with respect. Don't you feel that the Chinese leaders have looked to Taiwan? I hate to bring up Taiwan because I know there's a very adversarial relationship there, but Taiwan and Hong Kong and seeing how prosperous these two communities are, and don't you think that in the long term, and based on what we're seeing in terms of products delivered to the U.S., there's a whole lot of stuff that toys, etc., that are being delivered from China. Don't you think that this is going to moderate the Chinese politics and toughness towards the rest of the world?
 
 [01:21:10] Emily Lau Wai-hing:  
-No, I think you you can only moderate or try to moderate China by persuasion, by pressure, and not just by trading and not mentioning human rights. I think you should you you can do both, as I said earlier. Trade, I'm not against that, but always bring up human rights, give it equal priority. I think that's important. And your other point about talking behind closed doors, not you know using high profile tactics, I don't necessarily agree with that either. And how can you and I talk behind closed doors to the Chinese anyway. So because the the your another caller asked me how you know the Americans can do to what they can do to help, and you can't go and talk to the Peking government behind closed doors.
+No, I think you can only moderate or try to moderate China by persuasion, by pressure, and not just by trading and not mentioning human rights. I think you should- you can do both, as I said earlier. Trade, I'm not against that, but always bring up human rights, give it equal priority. I think that's important. And your other point about talking behind closed doors, not you know using high-profile tactics, I don't necessarily agree with that either. And how can you and I talk behind closed doors to the Chinese anyway? So because the- your- another caller asked me how you know the Americans can do to- what they can do to help, and you can't go and talk to the Peking government behind closed doors.
 
 [01:21:56] Art Bell:  
-Well, Emily, you can write to your congressman, write to your president, Emily. But what he was saying was that traditionally with China, forward public pressure has never worked. They do exactly what they want to do. That that was the point that he was making, and he was saying then he was surprised you were asking us to write to our Congress people because that would create very public pressure. But that is what you want, isn't it?
+Well, Emily-
+
+[01:21:57] Emily Lau Wai-hing:  
+You can write to your congressman, write to your president.
+
+[01:21:59] Art Bell:  
+Emily, but what he was saying was that traditionally with China, forward public pressure has never worked. They do exactly what they want to do. That was the point that he was making, and he was saying then he was surprised you were asking us to write to our congresspeople because that would create very public pressure. But that is what you want, isn't it?
 
 [01:22:22] Emily Lau Wai-hing:  
 Exactly, and I think the Chinese have responded to such pressures. They have released political dissidents, and we have a journalist in Hong Kong who has been locked up and has been given 12 years for stealing state financial secrets when he just wrote an economic story. And what happened to him recently? He was released after being kept in jail for three years. Why did they release him? Of course, it's a sop to public opinion.
@@ -721,7 +727,7 @@ Exactly, and I think the Chinese have responded to such pressures. They have rel
 Public opinion. All right. Well, then I guess I should ask you. The interview is almost over, so I should ask you the same question they ask you in New Zealand, Emily. If you are arrested, what would you like those who support you to do?
 
 [01:23:07] Emily Lau Wai-hing:  
-Well, I hope they will find someone influential and get the person to help. And I hope they would. And it's not just for me, really. If any of us in the pro-democracy movement in Hong Kong should get into trouble, I hope people in America, people in the international community, will, you know, write to their governments, and also, if they can, start some kind of international campaign to to help to get these people released.
+Well, I hope they will find someone influential and get the person to help. And I hope they would. And it's not just for me, really. If any of us in the pro-democracy movement in Hong Kong should get into trouble, I hope people in America, people in the international community, will, you know, write to their governments, and also, if they can, start some kind of international campaign to help to get these people released.
 
 [01:23:36] Art Bell:  
 In July, when you lose your job, what will you do?
@@ -730,25 +736,25 @@ In July, when you lose your job, what will you do?
 Well, for a start, I have to find another job because this current job is my only job, which is quite exceptional because many of my colleagues have other jobs and other incomes. Politics is a part-time affair, but I have chosen to work full-time with one income. But I need to earn a living, so the first thing I will have to do is to find a job in July, and that may be a problem.
 
 [01:24:07] Art Bell:  
-It may be. Nobody may want to touch you,
+It may be. Nobody may want to touch you.
 
 [01:24:11] Emily Lau Wai-hing:  
-Or or any other member of the pro-democracy lobby. So that is going to be our first problem. Art, we have a problem earning a living.
+Or any other member of the pro-democracy lobby. So that is going to be our first problem, Art. We have a problem earning a living.
 
 [01:24:20] Art Bell:  
 How many other pro-democracy people are in the Hong Kong Legislative Council now?
 
 [01:24:29] Emily Lau Wai-hing:  
-We're talking about twenty six, twenty seven,
+We're talking about 26, 27.
 
 [01:24:31] Art Bell:  
-Twenty six or twenty seven,
+26 or 27.
 
 [01:24:33] Emily Lau Wai-hing:  
 And then our staff, all those people who have worked for us, worked with us, the volunteers, all these people could be tainted in the eyes of Beijing.
 
 [01:24:45] Art Bell:  
-I'm sure that's true, and in the eyes of any potential employer in the in the private sector, if that's what it's going to be. All right, maybe time for one last question. Our wild card line: you're on the air with Emily Lau in Hong Kong. Hello.
+I'm sure that's true, and in the eyes of any potential employer in the private sector, if that's what it's going to be. All right, maybe time for one last question. Our wild card line: you're on the air with Emily Lau in Hong Kong. Hello.
 
 [01:25:01] Caller 8 (Dennis):  
 Yes, my name is Dennis. Can you hear me?
@@ -763,13 +769,13 @@ I'm in Bradenton, Florida.
 All right, we don't have a lot of time, so go ahead and fire a question.
 
 [01:25:09] Caller 8 (Dennis):  
-I'll be quick. Glad to talk to you, Mrs. Lau, and we'll be looking at your situation with interest. I would like to know why is it that the Chinese people and the mainland don't throw off communism? If they see what what you have and what main what Taiwan has.
+I'll be quick. Glad to talk to you, Mrs. Lau, and we'll be looking at your situation with interest. I would like to know why is it that the Chinese people on the mainland don't throw off communism if they see what you have and what main- what Taiwan has?
 
 [01:25:27] Art Bell:  
 All right, Emily, why don't they throw off communism?
 
 [01:25:32] Emily Lau Wai-hing:  
-Well, I think they tried. Look at what happened to them in 1989, or you know, it's. I think I think the Chinese people have paid quite a hefty price. But but I think it is ultimately really up to them to you know do what they like in Hong Kong. We are not trying to overthrow the Chinese government, but I certainly hope the Chinese people will have the right to choose their government.
+Well, I think they tried. Look at what happened to them in 1989, or you know, it's- I think the Chinese people have paid quite a hefty price. But I think it is ultimately really up to them to, you know, do what they like. In Hong Kong, we are not trying to overthrow the Chinese government, but I certainly hope the Chinese people will have the right to choose their government.
 
 [01:26:02] Art Bell:  
 Emily, we're at the end of the interview, and I would like to do another one with you when we get very close to the takeover, or when you feel it is necessary. So would you stay in touch with me?
@@ -787,7 +793,7 @@ Thank you.
 Thank you, and good afternoon to you. That's Emily Lau, a member of the Hong Kong Legislative Council, and of course that will cease to exist in July. I'm Art Bell, and that's sort of a momentous interview, I suspect. I hope you were listening.
 
 [01:28:12] Art Bell:  
-Good morning, everybody. We just spent two hours with Emily Lau, a member of the Hong Kong Legislative Council from Hong Kong. She's a pro-democracy person, and I would like to say that I have great hopes and admiration for her, and I do. But there is a sense within me that tells me that Hong Kong is in big trouble. And believe me when I tell you, that's very sad. Those of you who have been to Hong Kong know what I'm talking about. For those of you who have never been there, I I wouldn't know how to describe it to you. It's vibrant, it's alive, it's a happy place, and I fear that's about to end. At any rate, we'll get underway with open lines and anything you want to talk about for the remainder of the show this morning. In a moment.
+Good morning, everybody. We just spent two hours with Emily Lau, a member of the Hong Kong Legislative Council from Hong Kong. She's a pro-democracy person, and I would like to say that I have great hopes and admiration for her, and I do. But there is a sense within me that tells me that Hong Kong is in big trouble. And believe me when I tell you, that's very sad. Those of you who have been to Hong Kong know what I'm talking about. For those of you who have never been there, I wouldn't know how to describe it to you. It's vibrant, it's alive, it's a happy place, and I fear that's about to end. At any rate, we'll get underway with open lines and anything you want to talk about for the remainder of the show this morning. In a moment.
 
 [01:32:31] Art Bell:  
 Let me catch you up now on a few things out there, folks. Number one is Philip Taylor Kramer, known as Taylor Kramer, and Kathy Kramer, who is his sister. You may recall she was on the show. You may recall during the course of the program, I asked Kathy if she wanted to have Ed Dames go to work on her situation, and he said yes, he would, and he has. I am going to read you what I've received thus far from Ed Dames, and I only do this after having spoken with Kathy Kramer. The following came from Ed Dames and SciTech. Dear Art, Philip Taylor Kramer is dead. Foul play was involved. SciTech has a site description for the location of Kramer's badly decomposed body in the state of Montana. We are continuing our work as promised, and will keep you and key federal, state, and local officials informed. Edward A. Dames, president, signed. Now, with trepidation, I spoke to Kathy Kramer, and relayed this much information to her. On March sixth, Ed Dames will again be my guest, along with Kathy Kramer. I told this when I read this to Kathy Kramer on the phone. She said, " Oh my God, he's got relatives in Montana." When we have Ed Dames back, he will have more of a description of the site where his body, badly decomposed, it says here, is located. So we will have them both on the program, March 6th. Right now, you know as much as I know. On March 6th, there will be additional information. So the two of them together on that program. That's one. Two. Tomorrow night we are going to have a very remarkable person here. He is John Shepherd, and he comes will be coming to us from Central Lake, Michigan. And for all his adult life, John Shepherd has been trying to contact UFOs, and toward that end, Mr. Shepherd has built the most remarkable, remarkable assemblage of electronic gear that has literally taken over his entire home. I've never seen anything like it in my life. I suggest between now and tomorrow night that you get up to my website and take a look at at at what he has assembled, what John Shepherd has assembled. It is incredible, Absolutely mind-boggling. We've got an entire page, a series of photographs, devoted to Project STRAT and what John Shepherd is doing. So there's obviously, you know, there's going to be gridlock tomorrow night when he's on. So get up there beginning now and take a look at some of, in fact, archive some of these remarkable photographs. This man is amazing. So that's on my website now. It's John Shepherd and Project STRAT. Take a look; you won't believe it. It's at my website `www.artbell.com`. another subject, Mel's hole-a subject of the final hour Saturday morning and two hours of airtime last night-a remarkable story of a hole in Manastash, Washington, or in that area, that seemingly has no bottom. And I'm sure a lot of you heard Mel last night. Some believed him, some didn't. I received a number of media inquiries today, newspapers and media in Washington, wishing to contact Mel. And I'm not going to give his number out without Mel's permission. So I have put a message on his answering machine, indicating there is a lot of media that would like to take a little trip out to Mel's property and confirm what we've been hearing. So I will not give that number out until I get that confirmation. He seemed to indicate last night that that he would not mind doing something of that sort. So I would expect it would be in the affirmative, but I don't know that for certain. So I will await hearing from Mel. And at the moment, I do. Why I will turn his number over to the various media groups that want to go investigate this bottomless hole. Sort of in a " please believe it or not" category. I can't guarantee you that what Mel said was true. true? I have no way of knowing. You literally heard just about everything, short of about five minutes of private conversation that I've heard on the subject. So you either believe it or you don't. Now to another topic: cloning. I am working on Friday night, Saturday morning, having a university professor here who is at the same time, check this out, folks: a geneticist, a Jesuit priest, and a bioethicist, all at the same time. Can you imagine? From a major U.S. university, somebody with all three disciplines combined. I've been trying to figure out exactly who would be right to approach this very incredible subject of cloning. Both what has been done and what you and I both damn damn well know has been done. I'm convinced that we are already cloning human beings, not publicly, but if it can be done, it is being done or will be done. One of the two, and I can think of nobody more qualified to comment than somebody with all of those disciplines as part of their formal education: the religious aspects, the scientific aspects, and the ethical aspects. So I'll be confirming that for you tomorrow. And if it comes, it will be Friday night, Saturday morning. In the meantime, in the news, Clinton acknowledging that he backed donor visits to the White House, letting the wheels come for the meals and the lodging, bed and board, I guess, huh, for donations. Dupont mentally, mentally incapacitated, but guilty third-degree murder. And of course, in Atlanta, it would appear as though we have some sort of right-wing group, Christian group, calling itself the Army of God, bombing things: a gay lesbian nightclub, a lesbian nightclub, abortion clinic, the Centennial Park bombing-all possibly the work of the Army of God. Is that really our God? TNT for our Lord, megatons for our Savior. Not my kind of God, and I suspect not your kind of God, but somebody's kind of God-the God of bombs, bombs for our Lord. Not very funny, really, huh? So, anything at this point that you would like to talk about? If you would like to talk about, and I know that a lot of you do, this entire cloning affair-this is not a trivial matter. In the last several years, I have done a number of programs on clones, on the cloning of human beings. I've known damn well that it was coming, and it's here-surprise! Yesterday's science fiction, today's science fact. I am not surprised. I'm really not. I am surprised that they have acknowledged it publicly. Have the ability to duplicate a human being. Do you understand what really can be done now? One of your cells, one of your cells, a little scraping of your skin, or perhaps more efficiently, a drop of your blood. Anything with your DNA sequence could create a new you, a new, an exact you, a precise a precise John F. Kennedy, a precise Adolf Hitler. It's a new day. I think that it's slowly sinking in. This story is going to get bigger and bigger and bigger as the American people, the world, in fact, begins to realize the implications. What is now possible boggles the mind. The creation of a super race, the possibility that we could create a being. and everybody will say, " Well, we shouldn't do it." I hear them on the news all the time. We can do it, but why would we want to? Don't be silly. With genetic manipulation, it's going to be possible to create a human being an identical you with with organs, pristine organs, lungs, hearts, livers, kidneys that are identical to the ones you have, and we can even create a being who has all of these pristine organs minus a brain. Minus a brain means you've got a living organ bank. You've got enough money. You've got a living organ bank. without a brain, so ethically there shouldn't be so much problem with a growing this clone of you, and we could potentially keep you alive, short of trouble with your brain forever. And it really gets even deeper than that. Wonder how many of you remember the soul catcher business? Soon it may be possible to, in effect, take what is in your brain, store it in a computer, and transfer it to a new receptive brain. In other words, another you. Truly, all mind-boggling, isn't it? But right now, that that little bit of future science fiction, totally aside for a second. Right now, we have the ability to create a new you, to birth an identical you, or presumably to take DNA from somebody who has passed on that we all have admired and want more of. Well, by golly, we're going to be able to have more of them, more John Kennedys, more Ronald Regans. I would imagine an immediate effort to begin to preserve the DNA. of people to reproduce them in the future. Ominous times ahead, folks. Perhaps the men and the women of the planet no longer need the traditional relationships to produce people that we've had. Had you considered that that in fact women no longer will even need men, or at least the traditional use of men in the in the process of reproduction. There are those who will seek immediate laws and regulations to prevent this sort of thing. But since when have laws prevented what men and their egos and women and their egos have wanted to do? The answer is never. Make the laws, make the regulations, and there there will be those with money and power and influence who will not follow the laws and the regulations. And you and I both know it. If governments have the the power to clone warriors, people with a propensity to to fight, to do battle, then you know they will do it. And if we don't, they will. So the genie is out of the bottle. It's out. That's it. The question, the questions are not whether we should do it, because we can ask those, I suppose, till we get blue in the face. The fact of the matter is, we're going to do it. What are we going to do with it? What do you want to see done with it? I think it's going to happen. Not a matter of if, but a matter of when, and on what scale.
@@ -796,7 +802,7 @@ Let me catch you up now on a few things out there, folks. Number one is Philip T
 We are the ones. We own the night. Good morning, everybody. I'm Art Bell, and it's great to be here.
 
 [01:49:40] Art Bell:  
-All right, forty reasons why dogs are better than women. Actually, thirty-nine. There's one that I can't read to you, so stand by for that. I've got it right here. Terribly politically incorrect, but funny as hell. So I'll get to that this morning. East of the Rockies, you're on the air. Hello. Hello there.
+All right, 40 reasons why dogs are better than women. Actually, 39. There's one that I can't read to you, so stand by for that. I've got it right here. Terribly politically incorrect, but funny as hell. So I'll get to that this morning. East of the Rockies, you're on the air. Hello. Hello there.
 
 [01:50:00] Caller 9 (Steve):  
 Hello, can you hear me?
