@@ -268,7 +268,7 @@ If there's something extraordinary in neutrons or in the crystalline structure, 
 Just an idle question, Linda. What the hell do I do with this stuff now?
 
 [00:32:36] Linda Moulton Howe:  
-Well, don't don't give it away. Keep it preserved. I think that this is definitely worth the the the more testing that we're going to try to do. I think over the next few weeks, the story isn't over yet because we've got to find out more things if we can.
+Well, don't don't give it away. Keep it preserved. I think that this is definitely worth the more testing that we're going to try to do. I think over the next few weeks, the story isn't over yet because we've got to find out more things if we can.
 
 [00:32:55] Art Bell:  
 But there is no readily explainable, Easily explained. This is not dismissible at this point.
@@ -1573,7 +1573,7 @@ And of course, what Wolf Blitzer is is kind of coming out of the fog and realizi
 Yes.
 
 [02:27:41] Caller 22 (Bill):  
-But the reason this is is that the liberals on the media are zealots, and zealots believe things that that only sophists put out, and they they they believe fervently in their cause, and I I don't know how people can accept what's coming across CNN, particularly as objective journalism, but all they have to do is look at the body language of these people, and they will know that these are zealots that are that are being crushed.
+But the reason this is is that the liberals on the media are zealots, and zealots believe things that that only sophists put out, and they believe fervently in their cause, and I I don't know how people can accept what's coming across CNN, particularly as objective journalism, but all they have to do is look at the body language of these people, and they will know that these are zealots that are that are being crushed.
 
 [02:28:10] Art Bell:  
 Well, in viewing, you can be objective and observing as you have observed, you're able to draw some objectivity from it yourself. So so yes, what you have suggested is absolutely correct. The the liberal media has been in a severe depression, and it's been very obvious. Very obvious. Wildcard line, you're on the air. Good morning.

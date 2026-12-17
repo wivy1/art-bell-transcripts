@@ -139,7 +139,7 @@ Okay, wait a minute. Now, what we want to do is only give a first name on the ai
 I'm sorry.
 
 [00:27:52] Art Bell:  
-That's all right. You you you didn't really say it. I bleeped it out. So you are Steve in Salt Lake.
+That's all right. You didn't really say it. I bleeped it out. So you are Steve in Salt Lake.
 
 [00:27:57] Caller 3 (Steve):  
 Uh huh.
@@ -340,7 +340,7 @@ North Salt Lake City, Mobile.
 All right.
 
 [00:36:48] Caller 5:  
-In regards to this election in Israel, aren't the Golan Heights the big issue over there? And and if they give that up to the Palestine, the the the Palestine people there, that
+In regards to this election in Israel, aren't the Golan Heights the big issue over there? And and if they give that up to the Palestine, the Palestine people there, that
 
 [00:37:04] Art Bell:  
 Well, they wouldn't, sir. They would no doubt bargain it away to the Syrians,
@@ -1116,7 +1116,7 @@ Thank you.
 And keep up the good work.
 
 [01:14:56] Art Bell:  
-All right, take care. This program you will determine as time goes on, is kind of a mishmash of many, many things. Does not, except when there's good reason to do it, concentrate on politics. Actually, there's pretty good reason to concentrate on it this morning, because whether or not you believe that this is going to lead to the president, this whole Whitewater thing, the perception of wrongdoing or connection to wrongdoing is absolutely, totally inescapable. The perception is there; the seed is planted. Kenneth Starr will continue to to to water the seed and try and make it grow into a full-blown scandal, and so with the convictions in Little Rock, as a matter of fact, a lot of people were surprised. Senator D'Amato, one of them, he he went on CNN last night. He he expressed shock. He thought there was going to be vindication for McDougal and company, and there was not. There was instead conviction, even of the governor of Arkansas. Now, does this connect directly, like the knee bone to the thigh bone? In other words, to the president? No, it doesn't. But there is a loose connection. There is a perception. Birds of a feather fly. You know, you know how that goes. East of the Rockies, you're on the air.
+All right, take care. This program you will determine as time goes on, is kind of a mishmash of many, many things. Does not, except when there's good reason to do it, concentrate on politics. Actually, there's pretty good reason to concentrate on it this morning, because whether or not you believe that this is going to lead to the president, this whole Whitewater thing, the perception of wrongdoing or connection to wrongdoing is absolutely, totally inescapable. The perception is there; the seed is planted. Kenneth Starr will continue to water the seed and try and make it grow into a full-blown scandal, and so with the convictions in Little Rock, as a matter of fact, a lot of people were surprised. Senator D'Amato, one of them, he he went on CNN last night. He he expressed shock. He thought there was going to be vindication for McDougal and company, and there was not. There was instead conviction, even of the governor of Arkansas. Now, does this connect directly, like the knee bone to the thigh bone? In other words, to the president? No, it doesn't. But there is a loose connection. There is a perception. Birds of a feather fly. You know, you know how that goes. East of the Rockies, you're on the air.
 
 [01:16:33] Caller 20 (Bob):  
 Yes, Bob from Houston.
@@ -1670,7 +1670,7 @@ Well, I guess that makes you liberal too.
 No, it doesn't.
 
 [01:37:09] Caller 28 (David):  
-I mean, what what what you have with with liberalism here? You have these people who call themselves liberal.
+I mean, what you have with with liberalism here? You have these people who call themselves liberal.
 
 [01:37:14] Art Bell:  
 Give me an example. Give me all right. Oh, wait. Give me an example of a liberal you admire.
@@ -3384,13 +3384,13 @@ Yes, mostly at night.
 Yes.
 
 [02:54:20] Caller 52 (Al):  
-And and and the third question is, I I live in Montana. You said that they had reports of it in Oregon. I was wondering if you know anything about anything in Montana.
+And the third question is, I I live in Montana. You said that they had reports of it in Oregon. I was wondering if you know anything about anything in Montana.
 
 [02:54:31] Art Bell:  
 Not yet, but if you're desperate for something, I know a lot of truckers, and if we can catch one, I'm sure we could get one up there for you.
 
 [02:54:39] Caller 52 (Al):  
-And and and one other thing, how big are those? I couldn't tell by the picture the the size of how big this thing would be.
+And one other thing, how big are those? I couldn't tell by the picture the the size of how big this thing would be.
 
 [02:54:48] Art Bell:  
 Well, they are reputed to be about four feet tall.
@@ -3452,7 +3452,7 @@ Huh? Negative?
 Huh? Yeah, negative. I mean, we haven't heard from him yet, so
 
 [02:57:29] Caller 53:  
-Yeah. Well, I mean, if he does, she's in Billings. It's kind of a horrible story. It's in the it's in the May twenty seven spotlight. I know it's not your favorite, but it it it was a sworn affidavit. Affidavit.
+Yeah. Well, I mean, if he does, she's in Billings. It's kind of a horrible story. It's in the it's in the May twenty seven spotlight. I know it's not your favorite, but it was a sworn affidavit. Affidavit.
 
 [02:57:41] Art Bell:  
 All right. Well, thank you. Yeah, she's talking about the supposed torture. of her father, and while he was in custody, the supposed torture of her father. So, y'all, you know me. I'll interview anybody. So, if I, if there's one thing that I really do try to be, whether I agree with something or not, I try to be fair with regard to the interviews I do, and I will interview people that I radically disagree with. Believe me, West of the Rockies, you're on the air. Go. You're on the air.

@@ -276,13 +276,13 @@ I I didn't know that they occurred in Colorado.
 Well, they normally don't. That's part of what I'm saying. Listen, this guy wrote the letter about the seed. Uh huh. Do you believe that?
 
 [00:34:06] Caller 4 (Corey):  
-I I I don't know.
+I don't know.
 
 [00:34:07] Art Bell:  
 I have never heard a story like this in my life.
 
 [00:34:10] Caller 4 (Corey):  
-I I I I find it hard to.
+I find it hard to.
 
 [00:34:14] Art Bell:  
 I you know we'll try
@@ -441,7 +441,7 @@ I I know not too good.
 Yeah, there you are.
 
 [00:57:55] Caller 6 (Charles):  
-Yeah, you know those Roswell parts. The only thing that I can come up with, well, just thinking, I'm not an expert. But do you think it was forged or or or it's melted in a different gravitational environment than Earth or greater?
+Yeah, you know those Roswell parts. The only thing that I can come up with, well, just thinking, I'm not an expert. But do you think it was forged or it's melted in a different gravitational environment than Earth or greater?
 
 [00:58:11] Art Bell:  
 Charles, I don't know.
@@ -477,7 +477,7 @@ I'm, I'm sure that's what a lot of the Palestinians are probably thinking this m
 Yeah. Okay. One, one more thing about that Freemen thing. I don't, I don't see how they can call themselves Freeman now that they're, that they're both.
 
 [00:59:09] Art Bell:  
-And and and this Christian identity thing, white supremacy, and Christian values.
+And this Christian identity thing, white supremacy, and Christian values.
 
 [00:59:15] Caller 6 (Charles):  
 I mean to call themselves freemen, and they can't even leave their own compound.
@@ -997,7 +997,7 @@ I I really appreciate the info. Thank you.
 Sure. Maybe this might give them a an avenue for testing to subject it to nuclear bombardment, see if it acts. You know, well
 
 [01:58:37] Art Bell:  
-They're looking. They're looking for isotopes now. That's they've come to that. Thank you again. I got a very sort of strained. I should have saved it, although I didn't have her permission to play it. So I got a very strained, urgent call from Linda Howe, Moulton Howe, asking me for permission to do a second destructive test. This comes on the heels because of all I just explained to you. This comes on the heels of receipt of the final materials from the gentleman who sent them, and these final materials were even more bizarre to my way of thinking. I will, I'll listen. I'll try to get some photographs of this newest stuff. I'll try. It is the most bizarre stuff you've ever seen. This newest material, and and and they scientists have just received that. You know, I got it out of my hands fast, but it was fully charred on the outside. It was metallic in nature. It had, you could look through a magnifying glass. Take a magnifying glass to it and see thirty or forty incredibly tightly packed, without a magnifying glass, looks like a single piece of metal. With a magnifying glass, it's obviously not. It's sandwiched metal of some kind, compressed to about a quarter of an inch in thickness. But obviously, thirty or forty separate pieces of metal somehow bonded together. The outside is very charred, as though it it was burned, or it could have been in a crash, somehow scorched, maybe in reentry. Who knows? But it is claimed in the letter, and you can read the letter on my website, that this was from the exterior skin of the spacecraft. So that is the newest stuff, same source. Now on its way, actually already received, thank goodness, confirmation of that for testing. So that's where we are, folks, and it's a weird place to be. Now I'm afraid I've got. You know I don't dwell on this, but this is very serious. Are you a ham radio operator? I am, W6obb. I got a message last night that I hope is wrong, but I'm afraid it is not. The American Radio Relay League has issued a warning that the 1997 ITU conference, World Radio Communications Conference, is coming up, and I don't mean to glaze over any eyes out there that don't care about this kind of thing. But what they will be considering is taking the 144 megahertz to 148 megahertz and the 420 to 450 megahertz bands away from radio amateurs and realocating them for low Earth satellite service, mobile satellite service. And if they take away the two meter band and the 70 centimeter band from the hams, I am going to scream bloody damn murder. I'm telling you right now, I'm going to be very unhappy and I know a lot of you will be too. I say don't let them have it, guys. That's a two meter band and the seventy centimeter band. They better not. I hope that report is wrong and I'm going to check into it more. But that is fairly reliable information. How dare they? I mean it. How dare they?
+They're looking. They're looking for isotopes now. That's they've come to that. Thank you again. I got a very sort of strained. I should have saved it, although I didn't have her permission to play it. So I got a very strained, urgent call from Linda Howe, Moulton Howe, asking me for permission to do a second destructive test. This comes on the heels because of all I just explained to you. This comes on the heels of receipt of the final materials from the gentleman who sent them, and these final materials were even more bizarre to my way of thinking. I will, I'll listen. I'll try to get some photographs of this newest stuff. I'll try. It is the most bizarre stuff you've ever seen. This newest material, and they scientists have just received that. You know, I got it out of my hands fast, but it was fully charred on the outside. It was metallic in nature. It had, you could look through a magnifying glass. Take a magnifying glass to it and see thirty or forty incredibly tightly packed, without a magnifying glass, looks like a single piece of metal. With a magnifying glass, it's obviously not. It's sandwiched metal of some kind, compressed to about a quarter of an inch in thickness. But obviously, thirty or forty separate pieces of metal somehow bonded together. The outside is very charred, as though it it was burned, or it could have been in a crash, somehow scorched, maybe in reentry. Who knows? But it is claimed in the letter, and you can read the letter on my website, that this was from the exterior skin of the spacecraft. So that is the newest stuff, same source. Now on its way, actually already received, thank goodness, confirmation of that for testing. So that's where we are, folks, and it's a weird place to be. Now I'm afraid I've got. You know I don't dwell on this, but this is very serious. Are you a ham radio operator? I am, W6obb. I got a message last night that I hope is wrong, but I'm afraid it is not. The American Radio Relay League has issued a warning that the 1997 ITU conference, World Radio Communications Conference, is coming up, and I don't mean to glaze over any eyes out there that don't care about this kind of thing. But what they will be considering is taking the 144 megahertz to 148 megahertz and the 420 to 450 megahertz bands away from radio amateurs and realocating them for low Earth satellite service, mobile satellite service. And if they take away the two meter band and the 70 centimeter band from the hams, I am going to scream bloody damn murder. I'm telling you right now, I'm going to be very unhappy and I know a lot of you will be too. I say don't let them have it, guys. That's a two meter band and the seventy centimeter band. They better not. I hope that report is wrong and I'm going to check into it more. But that is fairly reliable information. How dare they? I mean it. How dare they?
 
 [02:02:43] Art Bell:  
 We'll be right back.
@@ -1110,7 +1110,7 @@ Well, you've got look. You know, in a lot of ways, I I admire. I have always bee
 Yes.
 
 [02:11:04] Art Bell:  
-So I I kind of admire what they did. Know in a lot of ways, especially in in in getting the zoologists to agree to say yeah yeah yeah five foot egg.
+So I I kind of admire what they did. Know in a lot of ways, especially in getting the zoologists to agree to say yeah yeah yeah five foot egg.
 
 [02:11:13] Caller 15:  
 Yeah, and you know I you know like I said, I called you last. I worked night, so I just got off the swing shift. And yeah, that program with lightning, lightning Lin, what what a program that was! I did miss the the guy tonight, the major.
@@ -1131,7 +1131,7 @@ Remember, remember, Art. Life is many things, and and one of the things it is is
 You bet.
 
 [02:11:44] Caller 15:  
-And and and I've always bet on success. And I'll tell you what, as in you know, the environment around me, I it's survival out there. But hey, I see good things.
+And I've always bet on success. And I'll tell you what, as in you know, the environment around me, I it's survival out there. But hey, I see good things.
 
 [02:12:00] Art Bell:  
 Good sir, and under the circumstances, frankly, I'm glad you you didn't hear the half hour. That was one of the most frightening half hours I've ever done. Thank you very much. Unplanned, spontaneous, and very, very, very, very frightening. But you know, my my, I keep, I have this ability to reset myself. I mean, look, even if everything that he said comes true and soon and in the time frame he talked about, take it one day at a time. I'm a fighter. I'm a survivor, and for as long as I'm able, I'll hang in there. You know, it's like I want to see the rest of the story. Don't you? There are, I fear, a lot of people who would really freak out at that kind of information. And I'm, even though I, I am, believe me, I am. I'm also assimilating it and dealing with it, and I will, and I will, and I'll maintain a sort of a balance, even if it all begins to manifest. Just because that's what I've always done, and I guess that's my lot in life. East of the Rockies, you're on the air. Good morning.
@@ -1293,7 +1293,7 @@ Yeah, I did.
 How did that settle in on you?
 
 [02:19:15] Caller 17 (Jerry):  
-It's still settling. Yeah, it's very difficult because I feel that some of these unpredictable weather patterns, although I know some of them have to do with warming and things that we're putting into the atmosphere and and and such. I also wonder what kind of ionosphere testing.
+It's still settling. Yeah, it's very difficult because I feel that some of these unpredictable weather patterns, although I know some of them have to do with warming and things that we're putting into the atmosphere and such. I also wonder what kind of ionosphere testing.
 
 [02:19:40] Art Bell:  
 Yeah, me too.

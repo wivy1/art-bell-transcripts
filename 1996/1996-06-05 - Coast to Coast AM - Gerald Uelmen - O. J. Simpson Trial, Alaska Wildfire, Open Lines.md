@@ -65,7 +65,7 @@ Was actually dismissed for lying to the judge in in an investigation he conducte
 I think we tend to grasp at straws that support what we want to believe.
 
 [00:08:51] Gerald Uelmen:  
-You know, there's a lot of truth to that. That that that people have come to a conclusion and they they tend to emphasize the portions of the case that support their conclusion, I saw that a lot with the with the commentators. It got so you could almost predict what spin they would put on the on the day's events once you knew how they wanted the case to come out.
+You know, there's a lot of truth to that. That people have come to a conclusion and they they tend to emphasize the portions of the case that support their conclusion, I saw that a lot with the with the commentators. It got so you could almost predict what spin they would put on the on the day's events once you knew how they wanted the case to come out.
 
 [00:09:15] Art Bell:  
 I'll tell you frankly, in the beginning, I very much thought O.J. Simpson was guilty. But when I watched the trial, and you got to the point where you had the motion to dismiss because of an alleged Fourth Amendment violation when investigators jumped the fence and all the rest of it, I thought that was a very very strong case. And I said, you know, guilty or not, as as I look at this, I think they've made their case. There was a Fourth Amendment violation, and to this day, I believe that.
@@ -77,13 +77,13 @@ Well, you know, from a tactical standpoint, what that motion really revealed was
 So, that planted the seed that resulted in the you think in the dismissal in their minds of the DNA evidence, which did really seem quite compelling.
 
 [00:10:43] Gerald Uelmen:  
-Well, it it it was compelling only if you you actually believed that each exhibit came from the source that they said it came from, that there had been no contamination, no mixing up of swatches, you know, that every everything had been done by the book, and and it was pretty clear, I think, especially with the suspicions raised about the the blood that that was found on the sock and on the back gate.
+Well, it was compelling only if you you actually believed that each exhibit came from the source that they said it came from, that there had been no contamination, no mixing up of swatches, you know, that every everything had been done by the book, and and it was pretty clear, I think, especially with the suspicions raised about the the blood that that was found on the sock and on the back gate.
 
 [00:11:17] Art Bell:  
 Professor, you-if you had to do all over again from the day you got the call from Robert Shapiro, would you do it all over again?
 
 [00:11:26] Gerald Uelmen:  
-You bet. I wouldn't hesitate for a moment. As a defense lawyer, you know going in that people will will regard you as as some sort of sleaze, and and and you'll have to put up with a lot of the the dislike of your client. It always rubs off on on the lawyer. But as a law professor, I I realized going in that this is a case we're going to talk about for the next twenty years,
+You bet. I wouldn't hesitate for a moment. As a defense lawyer, you know going in that people will will regard you as as some sort of sleaze, and you'll have to put up with a lot of the the dislike of your client. It always rubs off on on the lawyer. But as a law professor, I I realized going in that this is a case we're going to talk about for the next twenty years,
 
 [00:12:00] Unknown Speaker 1:  
 True.
@@ -122,7 +122,7 @@ Well, we've got court TV, but I've noticed in a lot of high-profile cases since 
 It's certainly a trend up until now. Although I think the reluctance may may wear off, and in most cases there's no reason to be concerned. I think it's only a case that attracts this degree of attention that the cameras become like gasoline on a fire and really just exacerbate the problem.
 
 [00:17:10] Art Bell:  
-All right. Here's a question I've always wanted to ask somebody of your caliber, and that is, if I were accused of a murder, and I retained you as an attorney to represent me, and at some point, perhaps midway through, you either discovered or I told you that I was guilty, what what what kind of pressure and ethical dilemma does that bring to bear on you? Have you ever had faced that without discussing any specific case?
+All right. Here's a question I've always wanted to ask somebody of your caliber, and that is, if I were accused of a murder, and I retained you as an attorney to represent me, and at some point, perhaps midway through, you either discovered or I told you that I was guilty, what kind of pressure and ethical dilemma does that bring to bear on you? Have you ever had faced that without discussing any specific case?
 
 [00:17:37] Gerald Uelmen:  
 Well, I think most criminal lawyers have faced similar kinds of problems. The the limitation that knowing your client is guilty puts on you is is you cannot participate in the knowing presentation of perjured evidence. So, at that point, you couldn't put your client on the stand to to lie about it and say I didn't do it when when he had told you that that he did do it, and it may put some limits on what kind of other evidence you can present. That never became a problem in the in the Simpson case. OJ insisted on his innocence with all of his lawyers at all times throughout the proceedings, and we never really had any reason to doubt his denials.
@@ -217,7 +217,7 @@ No, I I was disappointed, but I wasn't surprised because I realized how difficul
 What about Judge Ito? How would you assess his performance throughout?
 
 [00:30:42] Gerald Uelmen:  
-You know, I in the book give Judge Ito an A plus for the jury selection. I thought he handled jury selection in a way that, where all of the jurors virtually had been exposed to pretrial publicity, the lawyers were given enough opportunity on voir dire and through the the questionnaire that was administered to to really probe the the jurors and and and be satisfied that they would be able to put aside what they had been exposed to prior to trial. But it's interesting that that's the one aspect of the trial that was not televised, and it's almost as though Judge Ito performed best when the camera was not on.
+You know, I in the book give Judge Ito an A plus for the jury selection. I thought he handled jury selection in a way that, where all of the jurors virtually had been exposed to pretrial publicity, the lawyers were given enough opportunity on voir dire and through the the questionnaire that was administered to to really probe the the jurors and be satisfied that they would be able to put aside what they had been exposed to prior to trial. But it's interesting that that's the one aspect of the trial that was not televised, and it's almost as though Judge Ito performed best when the camera was not on.
 
 [00:31:29] Art Bell:  
 In Mm. In fact, for me as a viewer, my heart skipped a beat when the day he was prepared to throw television cameras out, and in fact, really had done so, and then reversed himself. Why do you think he did that?
@@ -560,7 +560,7 @@ Well, I look at things in in a little different light than you do. I I think the
 No way. And Pat, you know, was a much better debater, and he could have given at least Clinton, you know, a good debate. But the bottom
 
 [01:21:23] Art Bell:  
-Line is, yeah, but but but Chucky wasn't going to win. Well, and the Dole camp knew that. The Dole camp was praying for Buchanan as a as a competitor.
+Line is, yeah, but Chucky wasn't going to win. Well, and the Dole camp knew that. The Dole camp was praying for Buchanan as a as a competitor.
 
 [01:21:34] Caller 4:  
 Yeah, I don't. You know, I don't want to get sidestepped here, but I do want to say this. Now, the Journal ran a piece today about what's going down there in Arkansas, Art, and that's what's going to get Clinton with the meanest stuff. If you know, if Starr's got the courage to pursue it, and the Journal keeps keeps doing what they're doing, you know, Clinton Clinton's going to be, you know, he's going to be in serious trouble. But like you said, Whitewater's, you know, going to be headed Hillary's direction.
@@ -903,7 +903,7 @@ Instead of
 One that was
 
 [01:37:17] Art Bell:  
-As a matter of fact, that particular program that was put on, sir, was one that did not air the previous Friday. That was from about the middle of the week or something the previous week. Wow. And and and actually, I joined the show live at 2 a.m., so it was only three hours. Yeah, I
+As a matter of fact, that particular program that was put on, sir, was one that did not air the previous Friday. That was from about the middle of the week or something the previous week. Wow. And actually, I joined the show live at 2 a.m., so it was only three hours. Yeah, I
 
 [01:37:32] Caller 12:  
 Missed that part.
@@ -1301,7 +1301,7 @@ Oh yes.
 Okay. Well, the this over the winter, I had a dream of a tornado in my area of Michigan, the Grand Blanc area actually, which would be a little south of me. I live in Flint, Michigan, but I'm. predict it'll happen before the end of the month because the dream I had, I was standing out on a out on my balcony looking toward the south, you know, toward the Grand Blanc area, and I see a giant funnel cloud. I never had a dream like this before. It was pretty clear, you know. I've never don't claim to be psychic or anything, but I will give a time limit toward the end of this month because I'm not going to be living where I'm living. I'm moving to Detroit the end of this month. Well,
 
 [01:56:42] Art Bell:  
-You'll hear us on on on the big monster in Detroit, then.
+You'll hear us on the big monster in Detroit, then.
 
 [01:56:46] Caller 19 (Mike):  
 Oh yeah, WJR. Until yeah, right now I'm listening to you on the one out of Flint. You're on until six out here, so
@@ -1779,7 +1779,7 @@ Who's that?
 He runs. I don't want to give his name over the air, but he runs a video store up there. He moved to Juneau about twenty years ago and started a video store. I don't want to. I don't want to give his name on.
 
 [02:18:14] Caller 26:  
-Right. You you you've got your ham radio license, correct?
+Right. You've got your ham radio license, correct?
 
 [02:18:20] Art Bell:  
 Ah, correct.

@@ -1283,7 +1283,7 @@ Well, there is yeah, but there's a big difference, sir. Mm-hmm. And that is that
 Now, do you go back to Waco? Those things weren't being said. Oh, a few people were, but basically, the people in and around Waco said they don't bother anybody.
 
 [01:32:31] Caller 15 (John):  
-Well, well, the the the point I'm trying to make is I I can understand why some of the people are having a hard time believing yes what's being said about what's being said about the Freeman because the same kind of propaganda was used against the Branch Davidians and the and the Weaver family.
+Well, well, the point I'm trying to make is I I can understand why some of the people are having a hard time believing yes what's being said about what's being said about the Freeman because the same kind of propaganda was used against the Branch Davidians and the and the Weaver family.
 
 [01:32:46] Art Bell:  
 That is a valid point.
@@ -1621,7 +1621,7 @@ You mean Elizabeth?
 Yeah, Elizabeth. There you go. I got that mixed up. Elizabeth is. She was discussing. She was also out of it too. She she thought that the Freeman actually thought they were. I think they know that what they're doing is wrong.
 
 [01:52:21] Art Bell:  
-All right. Thank you. I'm not exactly sure. I followed the line of your criticism. A couple of those debates were superb yesterday, actually. Absolutely superb. It it it got off into some Yahweh discussion of Yahweh and all the rest of it. Wildcard line, you're on the air. Hello.
+All right. Thank you. I'm not exactly sure. I followed the line of your criticism. A couple of those debates were superb yesterday, actually. Absolutely superb. It got off into some Yahweh discussion of Yahweh and all the rest of it. Wildcard line, you're on the air. Hello.
 
 [01:52:41] Caller 22:  
 Yeah. Good morning, Art.
@@ -1829,7 +1829,7 @@ Now you know, I my own feelings about the FBI aside. In fact, I mean, I I wouldn
 Well, I think the local. It is my understanding the local authorities requested it because they were not prepared.
 
 [02:04:33] Caller 26 (Andrew):  
-Oh, I'm sure of that. I'm just saying I I I would think that it may have been maybe would have diffused the situation had the Montana State Police been involved rather than the FBI. But that you know that aside, I think that the local neighbors they are the peers that would appropriately judge them. That's right.
+Oh, I'm sure of that. I'm just saying I would think that it may have been maybe would have diffused the situation had the Montana State Police been involved rather than the FBI. But that you know that aside, I think that the local neighbors they are the peers that would appropriately judge them. That's right.
 
 [02:04:57] Art Bell:  
 That's right.
@@ -1955,7 +1955,7 @@ Yes.
 And you essentially stated that you thought it was due to more or less of a blame-centered orientation and that kind of collective paranoia in society, which I thought was a very good point. I'm wondering, as to regress back even further, what you have in mind with regards to how you perceive this, as having gotten to the serious proportions that it has, what's engendered this?
 
 [02:09:52] Art Bell:  
-All right, I'll try and address that. Thank you. In a in a in a simple sentence, I think we've had it too easy too long. Okay. Now, what do I mean by that? Well, there was a day in America when everything was harder, when everything required more initiative, more work, more personal responsibility, more attentiveness to being responsible for your own situation. What has brought us to where we are? The ideology of liberalism, to a great degree. Its effect on the educational system, our technological revolution, our dependence on government, the gimme generation, the end of the war, and the forgetfulness of what it was like when times were hard. The expectation that you are owed things. These things have contributed to a sense that that that we're owed, you know, by virtue of the fact that we are born here, we are owed, and therefore we don't put forth the kind of effort we once did, and so fewer of us succeed. And when we fail, we blame it on the first available or most easily available group, whether it be the government, somebody who's got black skin or brown skin, or has a particular religion or worship. In other words, we begin infighting and like the rats chewing each other alive. That's what I think is feeding it. So that's the best answer to the question I can give you. Beyond that, I'm not sure. But I think that accounts for the the increasing time spent hating, the increasing energy devoted to hating. I think I think all of that contributes to it. I'm not sure it's the totality of it, but that's the best I can do. First time caller line, you're on the air.
+All right, I'll try and address that. Thank you. In a in a in a simple sentence, I think we've had it too easy too long. Okay. Now, what do I mean by that? Well, there was a day in America when everything was harder, when everything required more initiative, more work, more personal responsibility, more attentiveness to being responsible for your own situation. What has brought us to where we are? The ideology of liberalism, to a great degree. Its effect on the educational system, our technological revolution, our dependence on government, the gimme generation, the end of the war, and the forgetfulness of what it was like when times were hard. The expectation that you are owed things. These things have contributed to a sense that we're owed, you know, by virtue of the fact that we are born here, we are owed, and therefore we don't put forth the kind of effort we once did, and so fewer of us succeed. And when we fail, we blame it on the first available or most easily available group, whether it be the government, somebody who's got black skin or brown skin, or has a particular religion or worship. In other words, we begin infighting and like the rats chewing each other alive. That's what I think is feeding it. So that's the best answer to the question I can give you. Beyond that, I'm not sure. But I think that accounts for the the increasing time spent hating, the increasing energy devoted to hating. I think I think all of that contributes to it. I'm not sure it's the totality of it, but that's the best I can do. First time caller line, you're on the air.
 
 [02:12:31] Caller 28:  
 Hi, Art. Thank you very much for your show.
@@ -1988,7 +1988,7 @@ Right, and failure seems to be rewarded.
 Or if not, then commiserated with or excused by blaming. You know, it's the same conversation.
 
 [02:13:04] Caller 28:  
-Because because because the liberal democrat programs like this tell these people it's not your fault that you're a failure.
+Because the liberal democrat programs like this tell these people it's not your fault that you're a failure.
 
 [02:13:10] Art Bell:  
 Yes.

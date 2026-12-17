@@ -244,7 +244,7 @@ Yes. Now, I think that is is a misreading of history and the law. But at the sam
 Is there any way that you can see a justification for their in effect constructing their own monetary system, issuing loans upon which they wrote checks which were no good, and blah blah blah? Is there any way you can see that truly justified by their complaint regarding the Fed?
 
 [00:25:58] William Pierce:  
-Yeah, you know, as long as they do this among themselves, of course, more power to them. I think that the unfortunate thing is that they were able to get some other folks involved in this thing by sending their their their checks out to buy things that they wanted, like new tractors and so on, and they really shouldn't have done that. They should have thought this thing through a little more carefully because that brought the federal government into it.
+Yeah, you know, as long as they do this among themselves, of course, more power to them. I think that the unfortunate thing is that they were able to get some other folks involved in this thing by sending their checks out to buy things that they wanted, like new tractors and so on, and they really shouldn't have done that. They should have thought this thing through a little more carefully because that brought the federal government into it.
 
 [00:26:26] Art Bell:  
 Yes,
@@ -389,7 +389,7 @@ Oh, I don't know. Any large event like that gets conspiracy theories wound into 
 Theories. I'm talking about the news reports.
 
 [00:43:35] Art Bell:  
-Yes, I recall the news reports, and I think there was an explanation that they were there for training, or they were there. I can't exactly recall, but it did sort of drop off. Then there were people who said that well, there were two explosions, not one, and they attempted to produce seismic records that indicated that was so, and you know, and on and on. And then, of course, John Doe number two. We could go on and on about the the the sort of urban myths, maybe some of them not myths that have grown out of this.
+Yes, I recall the news reports, and I think there was an explanation that they were there for training, or they were there. I can't exactly recall, but it did sort of drop off. Then there were people who said that well, there were two explosions, not one, and they attempted to produce seismic records that indicated that was so, and you know, and on and on. And then, of course, John Doe number two. We could go on and on about the sort of urban myths, maybe some of them not myths that have grown out of this.
 
 [00:44:05] William Pierce:  
 Right. Well, I, you know, as I said, I was following all this, and it was a while before the conclusion was reached by the based on their investigation, that in fact this had been a truck bomb using ammonium nitrate fertilizer.
@@ -472,7 +472,7 @@ Excuse me.
 That's a message.
 
 [00:50:59] William Pierce:  
-Well, the the the the folks who were fighting against the government in the Turner diaries were concerned about a specific threat, and that was this this computerized identity card system that the government was developing.
+Well, the folks who were fighting against the government in the Turner diaries were concerned about a specific threat, and that was this this computerized identity card system that the government was developing.
 
 [00:51:17] Art Bell:  
 Yes, and the
@@ -490,7 +490,7 @@ Well, I guess it depends upon how you look at it. I I think that the Unabomber w
 All right, Timothy McVeigh. For a second aside, how do you feel about the fact that your book has been embraced as sort of a a bible of the extreme right? Is that upsetting to you? Pleasing to you? How do you feel about that?
 
 [00:52:17] William Pierce:  
-Well, I I don't know that I have. I don't know that I am upset by this claim or or that I am pleased by this claim. I am not sure that the claim is true. You know what you call the the the extreme right is a pretty heterogeneous bunch of people. There are a lot of different types of folks. There there are these Identity Christians. I I understand that. That's what these people up in Montana are-the Montana Freemen. There are people with other ideas, and I doubt that the the all of the people who are opposed to the government for one reason or another could agree that the Turner Diaries is is a Bible for them. I think maybe a lot of people who are opposed to the government find certain ideas of interest in the Turner Diaries, but I don't think that, as a whole, they would they would accept it as a Bible.
+Well, I I don't know that I have. I don't know that I am upset by this claim or or that I am pleased by this claim. I am not sure that the claim is true. You know what you call the extreme right is a pretty heterogeneous bunch of people. There are a lot of different types of folks. There there are these Identity Christians. I I understand that. That's what these people up in Montana are-the Montana Freemen. There are people with other ideas, and I doubt that the the all of the people who are opposed to the government for one reason or another could agree that the Turner Diaries is is a Bible for them. I think maybe a lot of people who are opposed to the government find certain ideas of interest in the Turner Diaries, but I don't think that, as a whole, they would they would accept it as a Bible.
 
 [00:53:19] Art Bell:  
 Are you a religious
