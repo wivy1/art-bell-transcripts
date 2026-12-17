@@ -1,179 +1,179 @@
 **Program:** Coast to Coast AM  
 **Date:** 2001-11-27  
 **Host:** Art Bell  
-**Guests:** Gene Devito, Dean Radin  
+**Guests:** Gene DeVito, Dean Radin  
 **Topics:** UFO Sightings, Global Consciousness, Random Number Generators  
 
 [00:00:18] Art Bell:  
-From the High Desert and the Great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be across the 24 time zoned globe. I'm Art Bell, and this is Coast to Coast AM. Great to be here. It's going to be a great night tonight. In the next hour, Dean Radin, Dr. Dean Radin of the Global Consciousness Project. You know about the experiments we've been doing, so does he. We're going to discuss what they're doing, what we're doing, and perhaps what we ought not be doing. That's one of the most sensitive subjects that I've ever talked about on the air. No question about it. Let me begin the program tonight by bringing you a report, and kind of breaking news actually. Gene Devito writes the following to me. I get it about 30 minutes ahead of airtime as usual. Art, at about 10 p.m. last night, I noticed two super bright objects over the ocean, about 35 degrees in a southwestern direction. I'd guess about five plus miles off the coastline. Light was so bright you couldn't make out the strange colored lights visible. After analyzing digital photos that were taken, the images were analyzed by HyperDisk Media of Irvine, and the computer and computer enhanced to view the strange lights and object. The objects were hovering stationary for long periods of time, then faded, then reappeared several miles to the west, then repeated the action to the east. A friend of mine was also flying his Cessna 172 earlier and told me he saw an object extremely bright in the western sky, at the horizon. Now, Gene has sent us a series of digital photographs of what he saw. Bless his heart, he just happened to have a camera with him, and he also included his phone number. So I've done two things. One, I have posted, sent to Keith in the last few moments, and Keith, as always, getting them up at the very last moment because that's when I send them. A couple of the photographs that Gene has sent to us. Some you know when I looked at it, I went, "Oh my God, this is kind of like the Phoenix Lights. It's obviously in a V formation, and it's really, really, really odd." So the photographs that we're about to talk about, because I've got Gene on the line right now, are on my website, `ArtBell.com`. Simply go to `ArtBell.com`, go to What's New, and the first item will be Oceanside, California UFO images, and this absolutely, absolutely qualifies as a UFO. Here's Gene Devito. Gene, welcome to the program.
+From the High Desert and the Great American Southwest, I bid you all good evening, good morning, good afternoon, wherever you may be across the 24 time zoned globe. I'm Art Bell, and this is Coast to Coast AM. Great to be here. It's going to be a great night tonight. In the next hour, Dean Radin, Dr. Dean Radin of the Global Consciousness Project. You know about the experiments we've been doing, so does he. We're going to discuss what they're doing, what we're doing, and perhaps what we ought not be doing. That's one of the most sensitive subjects that I've ever talked about on the air. No question about it. Let me begin the program tonight by bringing you a report, and kind of breaking news actually. Gene DeVito writes the following to me. I get it about 30 minutes ahead of airtime as usual. Art, at about 10 p.m. last night, I noticed two super bright objects over the ocean, about 35 degrees in a southwestern direction. I'd guess about five plus miles off the coastline. Light was so bright you couldn't make out the strange colored lights visible. After analyzing digital photos that were taken, the images were analyzed by HyperDisk Media of Irvine, and the computer and computer enhanced to view the strange lights and object. The objects were hovering stationary for long periods of time, then faded, then reappeared several miles to the west, then repeated the action to the east. A friend of mine was also flying his Cessna 172 earlier and told me he saw an object extremely bright in the western sky, at the horizon. Now, Gene has sent us a series of digital photographs of what he saw. Bless his heart, he just happened to have a camera with him, and he also included his phone number. So I've done two things. One, I have posted, sent to Keith in the last few moments, and Keith, as always, getting them up at the very last moment because that's when I send them. A couple of the photographs that Gene has sent to us. Some you know when I looked at it, I went, "Oh my God, this is kind of like the Phoenix Lights. It's obviously in a V formation, and it's really, really, really odd." So the photographs that we're about to talk about, because I've got Gene on the line right now, are on my website, `ArtBell.com`. Simply go to `ArtBell.com`, go to What's New, and the first item will be Oceanside, California UFO images, and this absolutely, absolutely qualifies as a UFO. Here's Gene DeVito. Gene, welcome to the program.
 
-[00:03:13] Gene Devito:  
+[00:03:13] Gene DeVito:  
 Thank you. Welcome. Thanks for having me on.
 
 [00:03:16] Art Bell:  
 Yeah, you bet. Thank you very much for sending. When did you send that to me?
 
-[00:03:19] Gene Devito:  
+[00:03:19] Gene DeVito:  
 You know, it was about two hours ago.
 
 [00:03:21] Art Bell:  
 About two hours ago.
 
-[00:03:22] Gene Devito:  
+[00:03:22] Gene DeVito:  
 And I figured, with all your email, it would probably just blow by you.
 
 [00:03:26] Art Bell:  
 It almost did blow by me, but not quite. And I, you know, I began to click on the images, and I went, "Wow, that looks like the Phoenix Lights formation to me." And so, tell me about this thing.
 
-[00:03:39] Gene Devito:  
+[00:03:39] Gene DeVito:  
 Well, I was out on the deck. We live on the beach.
 
 [00:03:43] Art Bell:  
 No, no, wait. First, this was last night, right?
 
-[00:03:46] Gene Devito:  
+[00:03:46] Gene DeVito:  
 Last night, 10 p.m. Last night, actually, was it was 9:58 exactly because I looked at my watch and it's 9:58, and I looked at it for some reason, and then the light went on down below in my garage, and it's a security light, so I walked out to see what turned the light on.
 
 [00:04:03] Art Bell:  
 Uh huh.
 
-[00:04:03] Gene Devito:  
+[00:04:03] Gene DeVito:  
 That drew my attention.
 
 [00:04:04] Art Bell:  
 Sure.
 
-[00:04:05] Gene Devito:  
+[00:04:05] Gene DeVito:  
 And I'm looking up, and we're near Camp Pendleton, and we have planes flying all the time, and also if you look way out to the west up, you'll see planes flying back and forth to San Diego Airport.
 
 [00:04:16] Art Bell:  
 Right.
 
-[00:04:17] Gene Devito:  
+[00:04:17] Gene DeVito:  
 So it's not unusual to see planes all over the place, but what was unusual about this? It was so bright that I grabbed my binoculars and I looked at it, and in my binoculars I couldn't really look directly at it because it was so brilliant.
 
 [00:04:32] Art Bell:  
 That bright.
 
-[00:04:33] Gene Devito:  
+[00:04:33] Gene DeVito:  
 It was that bright, and you couldn't see behind it or anything. You couldn't see, but what I did see with the glasses was colored lights seem to be coming out from around the bottom, and which showed up on the photo. And then when I loaded this up this morning, the bright light didn't come through with my digital. It's not that super high quality, and but what came through was what was behind it. And I looked. I said, well, these colored lights. Anyway, so I copied these and I put them on my computer, and I didn't do anything about this until I was talking to my neighbor, who's a contractor, and he happened to be out flying the Cessna 172 last night, and he was telling me. He said, "You know, I saw this huge bright light out there." He says, "I never saw anything like that before." I said, "Well, so did I." I took pictures. Well, he's real happy that I took pictures.
 
 [00:05:24] Art Bell:  
 Now, did you have time to? What did you do? Run back in the house, grab a camera, come back out.
 
-[00:05:29] Gene Devito:  
+[00:05:29] Gene DeVito:  
 Yeah, we're right on the deck, and the room that I usually sit in to read, et cetera, is right by a cabinet, and the cabinet is by digital camera. And I just got through charging it, so I was sitting there. So I grabbed it, and I used that. Now I also took a 35-millimeter Canon I have, and I took pictures with it, and those won't be ready until tomorrow.
 
 [00:05:50] Art Bell:  
 Oh, I'll be very curious how those come out. Yeah, they should be high res.
 
-[00:05:54] Gene Devito:  
+[00:05:54] Gene DeVito:  
 Yeah, it'll be higher resolution. What I'll do is, I'll scan them at high resolution and see how it compares to the picture itself, and I could send those to you too. But when I realized that I was the only one that saw this, there's a good friend of mine named Jim Siggers who's involved with this HDM company, and I sent it to him, and he goes, "Wow, this is really something." He says, "I'm going to take one of the pictures, and I'm going to try to enhance it to see if I can make it more defined and get rid of some of the background noise."
 
 [00:06:22] Art Bell:  
 Right.
 
-[00:06:23] Gene Devito:  
+[00:06:23] Gene DeVito:  
 He did, then he sent them back to me, and I looked at it. I go, "Yeah, that's what I saw. I saw this better than what I did when I just took the pictures."
 
 [00:06:32] Art Bell:  
 Now you say this object appeared and then disappeared and then reappeared and disappeared.
 
-[00:06:37] Gene Devito:  
+[00:06:37] Gene DeVito:  
 Yeah, first it sat there, okay, and it was just really bright, and then about five or ten minutes later, another one appeared just west of it, almost about the same altitude. I'd say it was about a couple thousand feet, you know.
 
 [00:06:49] Art Bell:  
 All right, and with your naked eye, other than the very, very bright stuff that you saw, this is what you saw.
 
-[00:06:57] Gene Devito:  
+[00:06:57] Gene DeVito:  
 Yeah, I saw that, but the light, the colored lights were very brilliant, you know, and I seemed to be coming from underneath or behind it, you know. I saw the bright light, and around it, I saw these brilliant light, colored lights, and I thought, wow, it's a star or something, you know. And then it moved over to the right.
 
 [00:07:15] Art Bell:  
 This isn't even close to a star.
 
-[00:07:17] Gene Devito:  
+[00:07:17] Gene DeVito:  
 No, well, at first you don't know because there's some bright stars out and they're twinkling, you know, and so I was trying to eliminate all that, but it still kept my attention. It just stayed there. It didn't go anywhere for about five minutes, then it moved to the right. Wow, is a star. You know, then the other one showed up. Then it would fade out, and then would seem to go away. And pretty soon, I saw it reappear again, which I assume was the same one, about five or ten miles to the right, and like in about two or three seconds. And then it got really bright again out there, and the second one stayed where it was, and then this one came back in again, almost to the same location, and looking at a southwesterly direction. And if you look behind, away at the end below, you can see La Jolla, which juts out, but this was above the landmass, right? And it's I'd say it was about twenty five thirty minutes it was there, and then after I took the pictures, I took a lot of pictures, and after I took the pictures,
 
 [00:08:12] Art Bell:  
 You sure did. And I should tell the audience some of your description might not be there because we posted only two, three, make that three of the photos.
 
-[00:08:22] Gene Devito:  
+[00:08:22] Gene DeVito:  
 You probably posted the one with the colored lights and the V.
 
 [00:08:24] Art Bell:  
 We certainly did.
 
-[00:08:26] Gene Devito:  
+[00:08:26] Gene DeVito:  
 Yeah, yeah, yeah. That's what I saw at time when the light, the bright lights, are fading out with my binoculars, and I could see these. Okay, just before the whole thing just kind of disappeared, and then it showed up again later over to the right, west, bright again, and the same thing happened as it came over.
 
 [00:08:44] Art Bell:  
 Even though we can all see it in the photographs that you have so kindly sent us, it's never the same as seeing it with your naked eye.
 
-[00:08:53] Gene Devito:  
+[00:08:53] Gene DeVito:  
 Right.
 
 [00:08:53] Art Bell:  
 And I guess all I would ask you is your impression. What do you think you saw?
 
-[00:08:59] Gene Devito:  
+[00:08:59] Gene DeVito:  
 Well, I can tell you what it's not. It's not a marine helicopter, and it's not a Southwest flying down to San Diego.
 
 [00:09:05] Art Bell:  
 No, no,
 
-[00:09:06] Gene Devito:  
+[00:09:06] Gene DeVito:  
 And it's not a Cessna.
 
 [00:09:07] Art Bell:  
 No,
 
-[00:09:08] Gene Devito:  
+[00:09:08] Gene DeVito:  
 And what was really amazing was when it faded out and reappeared again, several miles west. It was only like two or three seconds, you know. I think well, just travel from there to there so fast, unless it was another one that popped up, but I don't think so because it was at the same latitude, you know. Then it, just then it faded out, then shot back again to the left, and I could see it when it got bright again. Of course, there was no sound, and it just hummed, you know. It was just really weird.
 
 [00:09:37] Art Bell:  
 Of course, was there anybody else in your house that also saw it?
 
-[00:09:40] Gene Devito:  
+[00:09:40] Gene DeVito:  
 Well, no, I was afraid to wake my wife up.
 
 [00:09:43] Art Bell:  
 I fully understand.
 
-[00:09:45] Gene Devito:  
+[00:09:45] Gene DeVito:  
 About two weeks ago, we were in Reno and we were at the foot of the Sierras, and something similar came over overhead, and we both watched this as it went over the Sierras, but it wasn't really bright because it was during the day, and it had sort of a brownish black color, and just kind of floated there and had pipes coming out of the bottom or something, and I'm always talking to her about this, so she finally saw it, but she looked at it and said I don't know what that is. It didn't make any sounds or nothing. And now this is two weeks later, and I didn't want to wake her up, bring her out there. Don't wake me. Nobody, nobody saw this. You know, I'm thinking nobody saw.
 
 [00:10:24] Art Bell:  
 Well, your thinking is not going to be correct because we're going to well, obviously we've got the pictures now on the website. Let's see what we get. And when you get the higher res, 35-millimeter stuff, boy, bless you for having all these cameras. Get that to me right away.
 
-[00:10:40] Gene Devito:  
+[00:10:40] Gene DeVito:  
 Yeah. Should I? Well, should I?
 
 [00:10:44] Art Bell:  
 Scan when you get it. Scan it at the best resolution you can, and fire it to me.
 
-[00:10:49] Gene Devito:  
+[00:10:49] Gene DeVito:  
 Okay. And I could if there any good resolution, I could send you the pictures.
 
 [00:10:54] Art Bell:  
 By all means.
 
-[00:10:55] Gene Devito:  
-But let's do this. Let's let me look at them. The pictures be ready three o'clock tomorrow afternoon. Okay. So I'll take them, scan them. I got a really high resolution scanner. Good scanner. And then I'll see what they are.
+[00:10:55] Gene DeVito:  
+But let's do this. Let's let me look at them. The pictures will be ready at three o'clock tomorrow afternoon. Okay. So I'll take them, scan them. I got a really high resolution scanner. Good scanner. And then I'll see what they are.
 
 [00:11:08] Art Bell:  
 In the meantime, let's invite the audience to go take a look, particularly the Southern California audience, and see who else saw what we have on film. All right.
 
-[00:11:18] Gene Devito:  
+[00:11:18] Gene DeVito:  
 Yeah.
 
 [00:11:19] Art Bell:  
 All right. Thank you very much for coming on the air, my friend.
 
-[00:11:22] Gene Devito:  
+[00:11:22] Gene DeVito:  
 Well, thank you very much for calling me.
 
 [00:11:24] Art Bell:  
-You bet. Good night. How could I resist? So, the photographs that I just mentioned are on my website right now. If you saw what Gene saw, or you have any idea what Gene saw based on the photographs we've got for you up there, by all means, hop up to `artbell.com`, take a look, and you tell me. All right, back to it we go. Very, very interesting photographs from Gene Devito, and possibly some high-res 35-millimeter photographs yet to come. I didn't know about that when I called him just prior to the show. Anyway, we've got those photos up on the website. Kind of reminiscent, really, of the Phoenix Lights with color. I don't know. You tell me what you think. In the news, more Marines poured into Afghanistan Tuesday. Donald Rumsfeld said that America was tightening the noose around Osama bin Laden and his Taliban allies. Taliban control in their southern stronghold appeared to be crumbling. Something else that's crumbling is their command headquarters. We dropped a big one on their command headquarters. Who knows who we got, but we certainly destroyed the command headquarters. We are getting very very close to Osama bin Laden, and a question I would love to have you answer tonight, if you are so inclined, and one I think that is very important is, what should we do with him when we get him? When and if, and I'm going to now say when because I think we will or we'll find his body. But should we get him and find him alive, what should we do? Bullet between the eyes. Take him into custody. Put him on trial in front of the whole world, and then in jail, incarcerate him for ever and ever. There are dangers to that one. Shooting him on the spot, I suppose, if it was said to be in some sort of firefight, would probably be the preferable way, you would think, without too many repercussions down the road. There are any number of things we could do, and I wonder what you think would be most appropriate. The government is detaining. This has been in the news all day today. 603 people, and there's been some criticism of civil rights violations and all sorts of things. This all in connection with the 9/11 attack, of course, and our government is rather sensitive to it, and has said, look, there has not been one lawsuit yet. We have not violated rights. There are quite a number of people under actual arrest right now, and they believe that any number of them are members of the Al Qaeda group. A lot of criticism, though, directed at the government and the FBI for holding on to these people. The United Nations today ordered a global freeze on assets held by every member of the former Taliban government in Afghanistan. Hami Makhmal, every member of the former Taliban government in Afghanistan. They're freezing all of their monies. Isn't that something? So no money for anybody in the Middle East. Two Palestinians sprayed a bus station, an open air market with gunfire Tuesday, killed two Israelis, wounded 14 others, before being shot to death themselves. I continue to want desperately to talk with you about this whole cloning issue, and I am pursuing very actively now a guest on cloning. Not so much the scientific aspect of it, because we know how it's the you know they're doing it. I was joking last night, a little hank of hair, actually a little hank of hair, or some skin and bone would do just fine. You take something from an egg, you take a little hank of hair or skin and bone, and you've got a clone. And people write to me and they say, "What is this big deal?" Clone is no big deal. I have an identical twin. That would be a clone. Well, perhaps so. But when it comes to cloning and a modification of DNA, all kinds of things that some of these twins simply are not imagining will begin to come true. Some of them, in many eyes, very horrific. I've had about a million emails on clones. Here's one. Are different jobs for clones that will benefit mankind? Special bred soulless clone military units. Used for strictly killing everything hostile, before we put in real troops to keep the peace, or corporate security clones that are bred to use reason, and intelligence, and will always be loyal to the company. Ha ha! Talk about company men, huh? Clones used by scientists to test vaccines, viruses, poisons, mechanical brains, and artificial limbs. Hi hi! Let's think about that. Clones used by scientists to test vaccines. Oops, that one didn't work. Poisons. Oh, that one worked. Mechanical brains and artificial limbs. Well, I have an artificial limb. You've got to lose the one you've got first. So I would presume this gentleman is talking about slicing off some limbs and then testing artificial limbs. In other words, using them as guinea clones, or clones used as space explorers on very very high risk missions. So these are some of the ideas that people are coming up with regard to cloning. I guarantee you, we're going to do a pretty big show on cloning very soon. I'm very very very interested in the issue and somewhat shocked that they actually did it over the Thanksgiving weekend, when nobody would particularly notice, they cloned human being, cloned a human being over the Thanksgiving weekend. There's a missing molecular biologist. Have you noticed? Every now and then we get stories like this. His name is Don Wiley, and he was last seen leaving a banquet in Memphis just before midnight on November 15th. His rental car found a few hours later, abandoned on a Mississippi River bridge, with the keys in the ignition and the tank full of gas. His family does not believe he committed suicide. Police say there's no evidence. The 57-year-old married father of four, with no known financial or domestic problems, was either kidnapped or killed, but the disappearance in this time of war and anthrax attacks has attracted the attention of the FBI. Wiley is an expert on how the human immune system fights off infections, and had recently investigated such dangerous issues, viruses as AIDS, Ebola, herpes, and influenza. Wow, now that's not somebody that you would want to have in the hands of our enemy, a high-level molecular biologist. Missing, his car on a bridge, full tank of gas, keys in the ignition, and he's just gone. I'm Art Bell. This is Coast to Coast AM. Don't touch that dial.
+You bet. Good night. How could I resist? So, the photographs that I just mentioned are on my website right now. If you saw what Gene saw, or you have any idea what Gene saw based on the photographs we've got for you up there, by all means, hop up to `artbell.com`, take a look, and you tell me. All right, back to it we go. Very, very interesting photographs from Gene DeVito, and possibly some high-res 35-millimeter photographs yet to come. I didn't know about that when I called him just prior to the show. Anyway, we've got those photos up on the website. Kind of reminiscent, really, of the Phoenix Lights with color. I don't know. You tell me what you think. In the news, more Marines poured into Afghanistan Tuesday. Donald Rumsfeld said that America was tightening the noose around Osama bin Laden and his Taliban allies. Taliban control in their southern stronghold appeared to be crumbling. Something else that's crumbling is their command headquarters. We dropped a big one on their command headquarters. Who knows who we got, but we certainly destroyed the command headquarters. We are getting very very close to Osama bin Laden, and a question I would love to have you answer tonight, if you are so inclined, and one I think that is very important is, what should we do with him when we get him? When and if, and I'm going to now say when because I think we will or we'll find his body. But should we get him and find him alive, what should we do? Bullet between the eyes. Take him into custody. Put him on trial in front of the whole world, and then in jail, incarcerate him for ever and ever. There are dangers to that one. Shooting him on the spot, I suppose, if it was said to be in some sort of firefight, would probably be the preferable way, you would think, without too many repercussions down the road. There are any number of things we could do, and I wonder what you think would be most appropriate. The government is detaining. This has been in the news all day today. 603 people, and there's been some criticism of civil rights violations and all sorts of things. This all in connection with the 9/11 attack, of course, and our government is rather sensitive to it, and has said, look, there has not been one lawsuit yet. We have not violated rights. There are quite a number of people under actual arrest right now, and they believe that any number of them are members of the Al Qaeda group. A lot of criticism, though, directed at the government and the FBI for holding on to these people. The United Nations today ordered a global freeze on assets held by every member of the former Taliban government in Afghanistan. Hami Makhmal, every member of the former Taliban government in Afghanistan. They're freezing all of their monies. Isn't that something? So no money for anybody in the Middle East. Two Palestinians sprayed a bus station, an open air market with gunfire Tuesday, killed two Israelis, wounded 14 others, before being shot to death themselves. I continue to want desperately to talk with you about this whole cloning issue, and I am pursuing very actively now a guest on cloning. Not so much the scientific aspect of it, because we know how it's the you know they're doing it. I was joking last night, a little hank of hair, actually a little hank of hair, or some skin and bone would do just fine. You take something from an egg, you take a little hank of hair or skin and bone, and you've got a clone. And people write to me and they say, "What is this big deal?" Clone is no big deal. I have an identical twin. That would be a clone. Well, perhaps so. But when it comes to cloning and a modification of DNA, all kinds of things that some of these twins simply are not imagining will begin to come true. Some of them, in many eyes, very horrific. I've had about a million emails on clones. Here's one. Are different jobs for clones that will benefit mankind? Special bred soulless clone military units. Used for strictly killing everything hostile, before we put in real troops to keep the peace, or corporate security clones that are bred to use reason, and intelligence, and will always be loyal to the company. Ha ha! Talk about company men, huh? Clones used by scientists to test vaccines, viruses, poisons, mechanical brains, and artificial limbs. Hi hi! Let's think about that. Clones used by scientists to test vaccines. Oops, that one didn't work. Poisons. Oh, that one worked. Mechanical brains and artificial limbs. Well, I have an artificial limb. You've got to lose the one you've got first. So I would presume this gentleman is talking about slicing off some limbs and then testing artificial limbs. In other words, using them as guinea clones, or clones used as space explorers on very very high risk missions. So these are some of the ideas that people are coming up with regard to cloning. I guarantee you, we're going to do a pretty big show on cloning very soon. I'm very very very interested in the issue and somewhat shocked that they actually did it over the Thanksgiving weekend, when nobody would particularly notice, they cloned human being, cloned a human being over the Thanksgiving weekend. There's a missing molecular biologist. Have you noticed? Every now and then we get stories like this. His name is Don Wiley, and he was last seen leaving a banquet in Memphis just before midnight on November 15th. His rental car found a few hours later, abandoned on a Mississippi River bridge, with the keys in the ignition and the tank full of gas. His family does not believe he committed suicide. Police say there's no evidence. The 57-year-old married father of four, with no known financial or domestic problems, was either kidnapped or killed, but the disappearance in this time of war and anthrax attacks has attracted the attention of the FBI. Wiley is an expert on how the human immune system fights off infections, and had recently investigated such dangerous issues, viruses as AIDS, Ebola, herpes, and influenza. Wow, now that's not somebody that you would want to have in the hands of our enemy, a high-level molecular biologist. Missing, his car on a bridge, full tank of gas, keys in the ignition, and he's just gone. I'm Art Bell. This is Coast to Coast AM. Don't touch that dial.
 
 [00:19:58] Art Bell:  
 We're just about to move into open lines for the next segment, and then Dean Radin will be here with regard to the Global Consciousness Project and so much more. Fascinating guy. Top of the hour. In the meantime, we've got that UFO photograph on my website as of the top of the hour. Take a look and let us know what you think. Watching my fast blasts, you're able at my website `artbell.com` to send me a quick little message that I see on a computer screen here. Benny in Montgomery, Alabama, sends just simply the following: Believe in the paranormal? I didn't. But recently, I had an encounter. That's where it says it all. So many people do not believe until finally it happens to them, and then there is no choice. Let's do it. First time caller line, you're on the air. Good evening, morning, whatever. Hello.
@@ -1262,7 +1262,7 @@ The other ones, which I think the links are up, are the `BoundaryInstitute.org`.
 Yes.
 
 [01:23:13] Dean Radin:  
-And IONS. So I currently work at the Institute of Noetic Sciences. We have a link there. I still have a piece of one foot in the Boundary Institute, and we have a link there as well.
+And `ions.org`. So I currently work at the Institute of Noetic Sciences. We have a link there. I still have a piece of one foot in the Boundary Institute, and we have a link there as well.
 
 [01:23:25] Art Bell:  
 What have the results yielded? What can you tell us of those who have taken the test?
