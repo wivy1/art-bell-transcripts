@@ -1177,7 +1177,7 @@ Is Travis. I didn't name it. That's not my ego playing there. They named it Trav
 [01:44:58] Art Bell:  
 Oh, you deserve a documentary name. No problem. We'll tell everybody how to get it. Stay right there. We're up against break. It'll be a quick one, and we'll be right back. Travis Walton is my guest. His story is always the same. A few new things, but always the same.
 
-[01:46:36] Ross Mitchell:  
+[01:46:36] Ross Mitchell (recording):  
 Take a walk on the wild side of midnight. From the Kingdom of Nye, this is Midnight in the Desert with Art Bell. Please call the show at 1-952-225-5278. That's 1-952-CALL-ART.
 
 [01:46:51] Art Bell:  
