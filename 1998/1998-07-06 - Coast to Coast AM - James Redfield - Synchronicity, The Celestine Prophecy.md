@@ -610,7 +610,7 @@ Well, I was trying to describe what we're doing in a way that would maybe bring 
 [00:56:54] Art Bell:  
 All right, we'll pick up on spirituality. We're right at the bottom there, so we'll pick up on that as soon as we get back, James Redfield, is my guest. I'm Art Bell. This is Coast to Coast AM.
 
-[00:57:14] Ross Mitchell:  
+[00:57:14] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye. Send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now here again is Art.
 
 [00:58:03] Art Bell:  
@@ -784,7 +784,7 @@ Well, let's go a little further.
 [01:17:41] Art Bell:  
 All right, I'll stay with it. Good, good, because you brought up just a wonderful example. Stay right there, James Redfield, author of the Celestine Prophecy and much more, is my guest, and I guess we prevailed upon him. He'll be right back, as will we.
 
-[01:18:01] Ross Mitchell:  
+[01:18:01] Ross Mitchell (recording):  
 To talk with Art Bell in the Kingdom of Nye from east of the Rockies, dial 1-800-825-5033. 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico. 1-800-618-8255. 1-800-618-8255. Now again, here's Art Bell.
 
 [01:18:54] Art Bell:  
@@ -970,7 +970,7 @@ Sure. Let's go.
 [01:37:49] Art Bell:  
 All right. Good. Stay right there. This is Coast to Coast AM. James Redfield is
 
-[01:38:14] Ross Mitchell:  
+[01:38:14] Ross Mitchell (recording):  
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell. First time callers may reach Art at area code 702-727-1222, 702-727-1222. Now, here again is Art.
 
 [01:38:54] Art Bell:  
