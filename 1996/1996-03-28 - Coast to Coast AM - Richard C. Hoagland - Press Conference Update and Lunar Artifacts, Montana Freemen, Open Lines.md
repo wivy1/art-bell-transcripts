@@ -1941,61 +1941,61 @@ Los Angeles.
 [02:16:09] Art Bell:  
 Okay, we're holding this open for Montana, but I appreciate your call. Wildcard line, you're on the air.
 
-[02:16:15] Caller 17 (Charlie):  
+[02:16:15] Caller 17 (Charlie Liberal):  
 Charlie, liberal in California.
 
 [02:16:17] Art Bell:  
 Hello.
 
-[02:16:18] Caller 17 (Charlie):  
+[02:16:18] Caller 17 (Charlie Liberal):  
 Yeah. First of all, let me just say that I agree with your points on these individuals in Montana. I think what's really unfortunate is that in what a lot of people don't understand is that the actions that these people are taking are not hurting the federal government. They are hurting these people's neighbors.
 
 [02:16:41] Art Bell:  
 That's right.
 
-[02:16:41] Caller 17 (Charlie):  
+[02:16:41] Caller 17 (Charlie Liberal):  
 And they don't understand that.
 
 [02:16:43] Art Bell:  
 They don't understand that. As a matter of fact, to the degree that the neighbors had gone out and purchased guns themselves in self-defense, they were going to have to be part of an official posse that was going to have to go and do the job themselves with the sheriff.
 
-[02:16:56] Caller 17 (Charlie):  
+[02:16:56] Caller 17 (Charlie Liberal):  
 Exactly. And I think the thing of it is, is that you know, instead of these people calling themselves the free men or whatever they call themselves, they should call themselves the free loaders, which is exactly what they are. And it's really unfortunate that these people do not understand that the government could care less about them.
 
 [02:17:17] Art Bell:  
 Well, seems like a lot of people think a lot of people seem to think it's okay to write bad checks as long as it's on the government. Now, if they personally received a bad check, they'd be screeching like a wounded owl.
 
-[02:17:30] Caller 17 (Charlie):  
+[02:17:30] Caller 17 (Charlie Liberal):  
 Well, exactly, and they picture the government as this big, non feeling type of whatever thing. They but they don't understand that they are their actions are hurting people. They are making life terrible on people, and those people are not the people in Washington D.C. They're the people of Montana. That's the thing that they don't under that these individuals don't understand. Although maybe they understand that and they just don't care about it. Maybe they're so selfish that they care about only themselves.
 
 [02:17:59] Art Bell:  
 Well, maybe they're so conditioned by some wrong things that the government has done, Charles, and we could get into a whole discussion on Waco, which I don't really want to. That they're simply being reactive, and I'm trying my best to give them real information from people in Montana.
 
-[02:18:20] Caller 17 (Charlie):  
+[02:18:20] Caller 17 (Charlie Liberal):  
 Well, you know the thing about the government: the government makes terrible decisions. The government's run by human beings, and human beings make stupid decisions.
 
 [02:18:28] Art Bell:  
 That's correct.
 
-[02:18:29] Caller 17 (Charlie):  
+[02:18:29] Caller 17 (Charlie Liberal):  
 A hell of a lot, but I don't think that human beings necessarily are all evil, whether they're in the government or any place else.
 
 [02:18:38] Art Bell:  
 That's correct.
 
-[02:18:39] Caller 17 (Charlie):  
+[02:18:39] Caller 17 (Charlie Liberal):  
 I don't think you can say that the government itself is evil. I don't think the United States government is evil.
 
 [02:18:44] Art Bell:  
 I don't say that.
 
-[02:18:45] Caller 17 (Charlie):  
+[02:18:45] Caller 17 (Charlie Liberal):  
 I think there are some individuals who are just stupid who make dumb decisions, but they're everywhere. So I don't think you should place every that these people place everything on the government and say the government is all evil. I think they're terribly wrong on that. Let me say lastly on this guy who talks about spacefaring civilizations. Let me say that I happen to believe as you do in I take it this I take it from this concept though. Every single civilization will face the same type of tragedy no matter where they are, and that is that eventually their star is going to die. It's going to start to expand. The oceans are going to start to evaporate, and they are going to be faced with one decision: either to leave their planet, leave their star system, or become extinct. And eventually, our descendants are going to have who won't look anything like us, but they'll still be our descendants. Will have that same choice to make. So every single advanced technological society that survives long enough to the end of its star has to develop interstellar space travel.
 
 [02:19:54] Art Bell:  
 I don't disagree.
 
-[02:19:55] Caller 17 (Charlie):  
+[02:19:55] Caller 17 (Charlie Liberal):  
 So I believe that they're out there. The only problem is, is though, is that these civilizations are looking for some place to inhabit to stay. So by that nature, which would mean that they would be rather aggressive, and that I think that that that is something
 
 [02:20:14] Art Bell:  
