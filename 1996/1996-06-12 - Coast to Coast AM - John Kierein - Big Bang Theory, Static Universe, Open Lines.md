@@ -167,7 +167,7 @@ This really puzzled him because this radiation was really very bright, much brig
 He
 
 [00:26:00] John Kierein:  
-He had some tough explaining to do to explain where this came from. And then he finally came to the conclusion that there had to be electrons between the galaxies that were given off this radiation, and somehow rather they were picking up this radiation from someplace and picking up this energy in order to do this radiation from someplace, and he came to the conclusion, the same as I had done, from an entirely different aspect, that it must be the Compton effect that was causing this. That that light from distant galaxies was losing energy to these electrons, and the electrons were then sort of heated up a little bit, and and were radiating at these low frequencies and causing his his radiation. So I wasn't the only one who was saying that the Compton effect was causing the red shift, and and we came about it from entirely two different problems that we were trying to solve.
+He had some tough explaining to do to explain where this came from. And then he finally came to the conclusion that there had to be electrons between the galaxies that were giving off this radiation, and somehow or other they were picking up this radiation from someplace and picking up this energy in order to do this radiation from someplace, and he came to the conclusion, the same as I had done, from an entirely different aspect, that it must be the Compton effect that was causing this. That that light from distant galaxies was losing energy to these electrons, and the electrons were then sort of heated up a little bit, and and were radiating at these low frequencies and causing his his radiation. So I wasn't the only one who was saying that the Compton effect was causing the red shift, and and we came about it from entirely two different problems that we were trying to solve.
 
 [00:26:52] Art Bell:  
 Would a static universe embrace the theory that things go on forever?
@@ -290,7 +290,7 @@ Well, that might be part of it. I'm not really sure if that's the only explanati
 Or if there
 
 [00:41:22] John Kierein:  
-Is enough, that really is quite interesting because nobody else has really made attempted made measurements at anything longer than about 500 meters, you know, or about a half a kilometer. So if this is nearly 20 kilometers long, it may very well have been picking up some of this background radiation.
+Is enough, that really is quite interesting because nobody else has really made, attempted to make measurements at anything longer than about 500 meters, you know, or about a half a kilometer. So if this is nearly 20 kilometers long, it may very well have been picking up some of this background radiation.
 
 [00:41:37] Art Bell:  
 Do you know whether there are any other experiments of this type scheduled with future spacecraft?
@@ -740,7 +740,7 @@ Hi. Hi. I'd like information on how to obtain the paper at AAAS and other writin
 All right,
 
 [01:19:18] Caller 11:  
-And also would he comment on the astronomer Arp and his doubts about the red shift and and Lerner's the Big Bang never happened, and also Paul Lavalle's recent Beyond the Big Bang.
+And also would he comment on the astronomer Arp and his doubts about the red shift and and Lerner's the Big Bang never happened, and also Paul LaViolette's recent *Beyond the Big Bang*.
 
 [01:19:35] John Kierein:  
 Sure, I'd be happy to. There's an article that a technical article that was published in an IEEE journal, IEEE Transactions on Plasma Science, Volume 18, Number 1, February 1990, called "Implications of the Compton Effect Interpretation of the Red Shift." That I wrote. It's a pretty good description of all of this stuff. I think you find that quite interesting. Commenting on Arp, Arp, I had some discussions with with Arp back in the early 70s when he was at Palomar, and he made some very. He kept making measurements that kept perturbing the heck out of the Big Bang theory people. He he discovered some some galaxies that were connected to other galaxies, and yet they had different red shifts. And he says, "Hey, these things look like they're clearly attached to each other, yet one's got a bigger red shift than the other one does, and which would mean it would have one of them would be much further away than the other one. How can they be attached and yet be separated in a distance so much?" And he kept persisting in in making these measurements. So this is real data that he's been getting, and to the point where he got everybody so mad at him that they fired him from his job and ostracized him from the community. And he wound up having to go to Germany to be able to do any work. He's working at Max Planck Institute in Munich now. Was very controversial. and Arp was one of the people who showed me some stuff that an Argentinian physicist had done on the idea that the Compton effect caused the red shift. Back in those days, too, I have reference to him in that paper I told you about.
@@ -914,7 +914,7 @@ In San T, right, or El Cajon?
 Ah, let me see. The San Diego Union Tribune is a San Diego newspaper, and the article is entitled. It's Friday, June seventh. Entitled, "Shots Kill Driver in Spring Valley, Passenger Hurt as Car Crashes." Now, wait a minute, that's wrong. I'm sorry, I've got so many articles here. I'm trying to pick them apart. Okay, no, that's not it either. All right, well, I'm going to have to dig the article out for you. I'm sorry, I.
 
 [01:35:47] Caller 15:  
-That's just fine. I listen to your show all the time. I just want to add real quick, and I think you're great. And I listening to you for about a year and a half now, and I just delighted with everything that goes on at this time in the night in radio nowadays.
+That's just fine. I listen to your show all the time. I just want to add real quick, and I think you're great. And I've been listening to you for about a year and a half now, and I'm just delighted with everything that goes on at this time of the night in radio nowadays.
 
 [01:36:00] Art Bell:  
 Well, it's a little different, isn't it?
@@ -1204,7 +1204,7 @@ A little bit.
 Well, if it doesn't keep raining, the water table will not hold up.
 
 [01:44:54] Caller 19:  
-No, it won't. They draw water out of the Okalala. I think that's the right way to pronounce it. Aquifer, down into the Texas Panhandle, and it's gone up a lot. I don't know the footage rate. I used to keep up with it. I don't know what it is now.
+No, it won't. They draw water out of the Ogallala, I think that's the right way to pronounce it, Aquifer, down into the Texas Panhandle, and it's gone up a lot. I don't know the footage rate. I used to keep up with it. I don't know what it is now.
 
 [01:45:10] Art Bell:  
 I figure I'm ahead of the game because I already live in the desert. Yeah,
@@ -1858,7 +1858,7 @@ I don't know, Mister Bell. There's a lot of things you could talk about. You kno
 That's right.
 
 [02:14:13] Caller 29:  
-You know. Well, you did have someone on here earlier today, this evening, this morning, and I didn't pay a lot of attention to him. I should, but so many of your people are out left field. You know, it's, you know, I'm not saying they're all wrong. You know, but I haven't got time to, you know, to waste on the off the wall theories.
+You know. Well, you did have someone on here earlier today, this evening, this morning, and I didn't pay a lot of attention to him. I should, but so many of your people are out in the left field. You know, it's, you know, I'm not saying they're all wrong. You know, but I haven't got time to, you know, to waste on the off the wall theories.
 
 [02:14:37] Art Bell:  
 Whatever the case may be, I'm glad you are not dead.
@@ -2547,7 +2547,7 @@ I mean, when he says it, it's a thing. When you read it, you see Mark the atheis
 Yes.
 
 [02:47:55] Caller 40 (Mark):  
-More to the point, rather or not it was created, does have it having a beginning, or rather, it's eternally not. It's always been here. One thing I don't know if scientists have thought about this. I'm not a scientist myself, but I do do a lot of thinking about things. Is that if the universe, now if I'm not mistaken, if the universe is eternal, it without any beginning,
+More to the point, whether or not it was created, does have it having a beginning, or rather, it's eternally not. It's always been here. One thing I don't know if scientists have thought about this. I'm not a scientist myself, but I do do a lot of thinking about things. Is that if the universe, now if I'm not mistaken, if the universe is eternal, it without any beginning,
 
 [02:48:17] Art Bell:  
 Then
@@ -2565,7 +2565,7 @@ There'd be no way of determining an age on them.
 No, I would tend to agree with you, and it may account for our own eternal nature.
 
 [02:48:48] Caller 40 (Mark):  
-And so I'm wondering if, if it's possible at all, instead of trying to find that out, rather not, the universe has a beginning or not. From trying to find out, you know, sources way outside, if they just were to closely, closely examine the very nature of what we have here on Earth to determine rather not it had a beginning or not.
+And so I'm wondering if, if it's possible at all, instead of trying to find that out, whether or not the universe has a beginning or not. From trying to find out, you know, sources way outside, if they just were to closely, closely examine the very nature of what we have here on Earth to determine whether or not it had a beginning or not.
 
 [02:49:08] Art Bell:  
 Well, I imagine the answer is here somewhere.
