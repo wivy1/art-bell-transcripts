@@ -5,10 +5,10 @@
 **Topics:** Pole Shift, Computer Security, Hacking  
 
 [00:00:01] Art Bell:  
-As you all are aware by now, I think most of you, I'm going through a grieving process, the loss of my beloved Ramona. I just realized something before the show. Music is important, and I haven't. I've been going through these wild waves of grieving, and music actually helps. I kind of shied away from it because all the words seemed to mean something, you know, connected with Mona, and so, but I was wrong. It's good. I've decided it's good, and that leads me to one other comment before we begin what we're going to do tonight, and that's pole shift. We're going to talk pole shift here in a minute, and we're going to lay it really on the line for you. But listen, if we do get to call-ins tonight, I understand that the inclination for you is to be to you know to call me and express regret and condolences and everything. But I would ask you not to do that. This program is something that I can immerse myself in. It's something that will take me away for four hours on two nights, completely away, and that's exactly what I wanted to do. So I'm going to you know throw myself into the topic, throw myself into the show, which is not hard for me to do. Never has been, and so I would ask that you refrain from that if you would please. I understand that you wish to give them to me. I just, I would ask that you do not. At least 32 killed in Poland. I've got to get that out. A roof has collapsed in Poland. About 500 people in a convention hall, and 32 of them are dead. There was a priest outside the building praying over the bodies of an adult and child covered by blanket and tarp as rescue crews and search dogs worked frantically through the night. You can imagine what that's like in sub-freezing temperatures to save those. Try to save those people inside. Witnesses are saying people beneath the wreckage were calling family or emergency services on their cell phones for help. Can you imagine? Oh my God! Getting a call from a relative, saying that I'm underneath all this help. So, in a moment, we're probably going to scare the hell out of you a little bit. It's happened before on Earth. There may be signs that it's coming soon. I'm talking about a pole shift. There are some who think that the only consequence of a pole shift is north will become south, south become north, and that's it. And that's one possibility. Another is, though, that the planet becomes completely wiped clean of all life. Lloyd Stewart Carpenter is an expert in biblical end times prophecy, and he is able to call upon his knowledge to explain what the Bible says about earthquakes, and how they're going to play a central role in the grand prophetic stage known as the end of the world. He is an author and has appeared on several radio and television talk shows discussing his research and discoveries. Working as an author, inventor, researcher, pastor, teacher for more than twenty years, Lloyd is appreciated equally among members of the religious and scientific community. So we're going to get it from both perspectives-that of religion and that of science-that'll be in the first hour coming up in a moment. The second hour, bad boy Kevin Mitnick is here, and we're going to talk. As a matter of fact, there was a big story on CNN earlier about the bots and the bot warriors and the bot masters and all that sort of thing. It was really cool. So that's what's ahead tonight. Next,
+As you all are aware by now, I think most of you, I'm going through a grieving process, the loss of my beloved Ramona. I just realized something before the show. Music is important, and I haven't. I've been going through these wild waves of grieving, and music actually helps. I kind of shied away from it because all the words seemed to mean something, you know, connected with Mona, and so, but I was wrong. It's good. I've decided it's good, and that leads me to one other comment before we begin what we're going to do tonight, and that's pole shift. We're going to talk pole shift here in a minute, and we're going to lay it really on the line for you. But listen, if we do get to call-ins tonight, I understand that the inclination for you is to be to you know to call me and express regret and condolences and everything. But I would ask you not to do that. This program is something that I can immerse myself in. It's something that will take me away for four hours on two nights, completely away, and that's exactly what I wanted to do. So I'm going to you know throw myself into the topic, throw myself into the show, which is not hard for me to do. Never has been, and so I would ask that you refrain from that if you would please. I understand that you wish to give them to me. I just, I would ask that you do not. At least 32 killed in Poland. I've got to get that out. A roof has collapsed in Poland. About 500 people in a convention hall, and 32 of them are dead. There was a priest outside the building praying over the bodies of an adult and child covered by blanket and tarp as rescue crews and search dogs worked frantically through the night. You can imagine what that's like in sub-freezing temperatures to save those. Try to save those people inside. Witnesses are saying people beneath the wreckage were calling family or emergency services on their cell phones for help. Can you imagine? Oh my God! Getting a call from a relative, saying that I'm underneath all this help. So, in a moment, we're probably going to scare the hell out of you a little bit. It's happened before on Earth. There may be signs that it's coming soon. I'm talking about a pole shift. There are some who think that the only consequence of a pole shift is north will become south, south become north, and that's it. And that's one possibility. Another is, though, that the planet becomes completely wiped clean of all life. Lloyd Stewart Carpenter is an expert in biblical end times prophecy, and he is able to call upon his knowledge to explain what the Bible says about earthquakes, and how they're going to play a central role in the grand prophetic stage known as the end of the world. He is an author and has appeared on several radio and television talk shows discussing his research and discoveries. Working as an author, inventor, researcher, pastor, teacher for more than 20 years, Lloyd is appreciated equally among members of the religious and scientific community. So we're going to get it from both perspectives-that of religion and that of science-that'll be in the first hour coming up in a moment. The second hour, bad boy Kevin Mitnick is here, and we're going to talk. As a matter of fact, there was a big story on CNN earlier about the bots and the bot warriors and the bot masters and all that sort of thing. It was really cool. So that's what's ahead tonight. Next,
 
 [00:04:30] Art Bell:  
-By the way, questions coming. The webcam photograph tonight is little Abby Dose. He's not so little now. He's growing like crazy. He is one of my five, and that's Abby Dose. He was. He could hold him in the palm of your hand when we. In fact, I did when we got him. And oh my, look at him now. He. I. I don't think he can hear. He doesn't have a hearing. He had when we rescued him. He had ear mites. We immediately took him to the vet and had them cleared out. But I believe it damaged his hearing. That, however, does not damage any part of his personality. He's a total sweetie. Now comes Lloyd Stewart Carpenter. I doubt you'll think of him as a total sweetie. Lloyd, welcome to the program.
+By the way, questions coming. The webcam photograph tonight is little Abby Dose. He's not so little now. He's growing like crazy. He is one of my five, and that's Abby Dose. He was. He could hold him in the palm of your hand when we - In fact, I did when we got him. And oh my, look at him now. He - I don't think he can hear. He doesn't have hearing. He had - when we rescued him, he had ear mites. We immediately took him to the vet and had them cleared out. But I believe it damaged his hearing. That, however, does not damage any part of his personality. He's a total sweetie. Now comes Lloyd Stewart Carpenter. I doubt you'll think of him as a total sweetie. Lloyd, welcome to the program.
 
 [00:05:21] Lloyd Stewart Carpenter:  
 Well, it's very nice to be here again, Art.
@@ -17,7 +17,7 @@ Well, it's very nice to be here again, Art.
 Good to have you. Now, this is a very serious topic. Pole shift is, to me, really scary because I think I know what would happen, or at least I have my vision of what would happen. I'd like to know what yours is, or actually what that of science is. What do the scientists say about the possible?
 
 [00:05:45] Lloyd Stewart Carpenter:  
-Well, there are differing ideas concerning it. One of the things that's interesting to note is that there are no scientists that I know of respect that do not believe that the Earth will tip over on its axis. Of course, they're just saying to each other when, and they disagree when it will happen. It could be a thousand years, or it could have happened already. And there are certain things that make people believe that it could happen sooner than later.
+Well, there are differing ideas concerning it. One of the things that's interesting to note is that there are no scientists that I know of respect that do not believe that the Earth will tip over on its axis. Of course, they're just saying to each other when, and they disagree when it will happen. It could be 1,000 years, or it could have happened already. And there are certain things that make people believe that it could happen sooner than later.
 
 [00:06:08] Art Bell:  
 All right. So conventional scientific wisdom is that it's not a matter of if, but when.
@@ -35,10 +35,10 @@ There is evidence that the Earth has tipped over on its axis several times. Ther
 And the people on the Earth would observe the sun virtually standing still.
 
 [00:07:06] Lloyd Stewart Carpenter:  
-Exactly, and some other people believe that you know around 2850 B.C. when King Tut was on the Earth, that the Earth tipped over on its axis right near that period because his is the first tomb that shows it reversed from the other tombs, and then after that, the other tombs are back to normal. So they think that it was a briefer shift because it was the Egyptian belief that you bury the pharaoh with his head pointing to the west, so he could see his god. And for some reason, they don't know the reason. But Peter Warlow speculates that the reason is is because the sun was setting in the east the time that that King Tut was alive.
+Exactly, and some other people believe that you know around 2850 B.C. when King Tut was on the Earth, that the Earth tipped over on its axis right near that period because his is the first tomb that shows it reversed from the other tombs, and then after that, the other tombs are back to normal. So they think that it was a briefer shift because it was the Egyptian belief that you bury the pharaoh with his head pointing to the west, so he could see his god. And for some reason, they don't know the reason. But Peter Warlow speculates that the reason is is because the sun was setting in the east at the time that King Tut was alive.
 
 [00:07:47] Art Bell:  
-All right. Well, there's some the reason for optimism in some of what you've said there, because obviously mankind did not become extinct at that point. So, so tell me, what is your belief regarding what the physical effects of a pole shift would be if it happened tomorrow?
+All right. Well, there's some - the reason for optimism in some of what you've said there, because obviously mankind did not become extinct at that point. So, so tell me, what is your belief regarding what the physical effects of a pole shift would be if it happened tomorrow?
 
 [00:08:08] Lloyd Stewart Carpenter:  
 Well, the biggest concern is that there will probably be a reversal of the magnetic fields at the same time. I'm more concerned about there being a reversal of the magnetic field than I am about a polar shift, because if the magnetic field reverses with it, it will affect everything electrical on Earth. Peter Warlow said that electrical things won't work anymore. Basically, we'll have 15 percent of the energy, and it'll slowly get back to its normal self. But everything, all the poles, will be opposite. So everything we have electrical on this Earth won't necessarily work. Now, more modern naysayers of Peter Warlow say that it's far more serious than that. That actually, car engines will catch on fire.
@@ -77,10 +77,10 @@ Well, I would say the one of the main signs is that some two startling events. F
 Oh, wait a minute! Now that you just pulled that one out, and I we need to examine that a little bit. I had not heard that the sun's magnetic field has doubled in the last how long, please?
 
 [00:11:15] Lloyd Stewart Carpenter:  
-Since 1963, it has doubled. Good. God. According to Russian scientists that are very respected by American scientists, and all the other planets' magnetic field has also increased substantially, except the Earth, and it has decreased. Oh. That's one thing. The other thing is, is you know, when you and I were kids, we're always taught the Earth is not round perfectly; it's sort of like an egg.
+Since 1963, it has doubled. Good God. According to Russian scientists that are very respected by American scientists, and all the other planets' magnetic field has also increased substantially, except the Earth, and it has decreased. Oh. That's one thing. The other thing is, is you know, when you and I were kids, we're always taught the Earth is not round perfectly; it's sort of like an egg.
 
 [00:11:37] Art Bell:  
-Are we? I'm sorry. We've. I've got to go back. You. This is very serious. Of course. If you're really sure, I mean, you say Russian scientists. Well, a lot of things are printed in Pravda that turn out to be, frankly, BS. This is fascinating. Okay.
+Are we? I'm sorry. We've - I've got to go back. You - this is very serious. Of course. If you're really sure, I mean, you say Russian scientists. Well, a lot of things are printed in Pravda that turn out to be, frankly, BS. This is fascinating. Okay.
 
 [00:11:54] Lloyd Stewart Carpenter:  
 These are respected scientists that meet in world teams and announce to the world what's going on, and if they're disagreed with, they're laughed out, and if they're agreed with, they're studied.
@@ -89,10 +89,10 @@ These are respected scientists that meet in world teams and announce to the worl
 How are they measuring the intensity of the magnetic field of the sun?
 
 [00:12:09] Lloyd Stewart Carpenter:  
-They have various ways of doing that, and they've always been able to do that. They, American scientists, European scientists, European space agency. They're very good at measuring solar flares and the magnetic field of the sun. It's so important to do that because the magnetic field of the sun shifts every eleven years.
+They have various ways of doing that, and they've always been able to do that. They, American scientists, European scientists, European space agency. They're very good at measuring solar flares and the magnetic field of the sun. It's so important to do that because the magnetic field of the sun shifts every 11 years.
 
 [00:12:28] Art Bell:  
-That I'm aware. I'm well aware of.
+That I'm aware - I'm well aware of.
 
 [00:12:29] Lloyd Stewart Carpenter:  
 Yeah, it shifted in 2001, and it will shift again in 2012, which is coincidentally the Mayan religion believed that the Earth would roll up as a scroll, and their calendar comes to an end in 2012.
@@ -101,13 +101,13 @@ Yeah, it shifted in 2001, and it will shift again in 2012, which is coincidental
 I am aware. Yes, I'm aware. And either somebody got sick of writing new calendars, or you know, maybe they just said 2012. I mean, what the hell? None of us are going to be alive. Let's stop making calendars. This is stupid.
 
 [00:12:59] Lloyd Stewart Carpenter:  
-Earth is 23 and a half degree. Pardon me, 23 and a half degrees off of its axis. In effect, the other planets are in line with the elliptic of the sun, pole to pole to pole, right in line. But the Earth is 23 and a half degrees tilted, unlike the other planets, and so it wobbles. There's something called the Chandler wobble.
+Earth is 23.5 degree. Pardon me, 23.5 degrees off of its axis. In effect, the other planets are in line with the elliptic of the sun, pole to pole to pole, right in line. But the Earth is 23.5 degrees tilted, unlike the other planets, and so it wobbles. There's something called the Chandler wobble.
 
 [00:13:20] Art Bell:  
 That's correct.
 
 [00:13:21] Lloyd Stewart Carpenter:  
-Yes. And startling news released just within the last two weeks: the Chandler wobble, for some reason, and that's got everybody really freaked out. Stopped wobbling.
+Yes. And startling news released just within the last two weeks: the Chandler wobble, for some reason - and that's got everybody really freaked out - stopped wobbling.
 
 [00:13:33] Art Bell:  
 Holy crap!
@@ -116,7 +116,7 @@ Holy crap!
 No wobble. No more. You're bringing me. Maybe it'll wobble again.
 
 [00:13:37] Art Bell:  
-You're. You know. You're giving me headline news here. Are you really sure of all this?
+You're - you know, you're giving me headline news here. Are you really sure of all this?
 
 [00:13:41] Lloyd Stewart Carpenter:  
 No, I'm certain. One word has more emphasis than the other. I would look very silly. I'm doing a 13-city tour. 12 cities. They just added another city. Talking to audiences all over the country about this, and I just did one a while ago, and there were scientific minds there. There were people that really knew their stuff.
@@ -137,7 +137,7 @@ According to several sources, actually, it's not a hard thing to find right now.
 I happen to know that's a fact.
 
 [00:14:35] Lloyd Stewart Carpenter:  
-And ten percent of the ice in the last decade on the Earth has melted. Snow caps. Do you know that the North Pole at the very peak no longer has ice now?
+And 10% of the ice in the last decade on the Earth has melted. Snow caps. Do you know that the North Pole at the very peak no longer has ice now?
 
 [00:14:45] Art Bell:  
 Yes.
@@ -149,7 +149,7 @@ And so they're saying, you know, and this ice shelf broke off of the South Pole,
 Yes.
 
 [00:14:53] Lloyd Stewart Carpenter:  
-If the South Pole melted completely, it would raise the ocean level by six hundred feet.
+If the South Pole melted completely, it would raise the ocean level by 600 feet.
 
 [00:14:57] Art Bell:  
 That's correct.
@@ -161,7 +161,7 @@ Yes. They don't think that's going to happen, but already the ocean level has in
 And you're right about the methane. They're all volcanoes. The methane is incredibly dangerous.
 
 [00:15:20] Lloyd Stewart Carpenter:  
-Very dangerous. And you know what I'm worried about? A new technique of oil drilling, and they are pounding sound waves, 24 guns at a time at the ocean's floor. They did it off the coast of Australia one month before the tsunami, and it was decried in the Australian Assembly by the government. The dangers there. They felt it on land, and one month later we have that tsunami, and so one part of my lecture is was the tsunami caused by man, and there is a very strong evidence that this pounding, these super big guns they have, bashing at the ocean floor, is creating crevices down there, and the last time methane gas they want the methane because
+Very dangerous. And you know what I'm worried about? A new technique of oil drilling, and they are pounding sound waves, 24 guns at a time at the ocean's floor. They did it off the coast of Australia one month before the tsunami, and it was decried in the Australian Assembly by the government. The danger is there. They felt it on land, and one month later we have that tsunami, and so one part of my lecture is was the tsunami caused by man, and there is a very strong evidence that this pounding, these super big guns they have, bashing at the ocean floor, is creating crevices down there, and the last time methane gas they want the methane because
 
 [00:16:07] Art Bell:  
 You realize there are people who would say nonsense, the earth is incredibly strong, and we're like little ants just you know making little tapping noises, and so how would you answer that?
@@ -170,7 +170,7 @@ You realize there are people who would say nonsense, the earth is incredibly str
 I would answer that by saying that the earth is an ecosystem that is sensitive, and if you're pounding sound waves at it, you know you have a volcano that gives off. People 50 miles away feel an earthquake from it. We are all sensitive to what happens on this earth with those kind of anomalies. And when the country of Australia makes an outcry because of this, and pretty much blames the oil companies, and this is going on all over. Methane gas, the last time it escaped wildly, caused the ice age. 90% of everybody in the world died. All the dinosaurs died. And the oil explorers that are out there right now are so afraid that they won't, they will not shoot the sound wave straight down. They figured out a way to come in sideways, with the hope that they won't be up there if there's a flashback of methane gas, because it's frozen on the ocean floor, if it melts.
 
 [00:17:17] Art Bell:  
-Yes, I've heard of this slant drilling that they're doing, and you're saying they're doing it in order to avoid the possibility of a blowback.
+Yes, I've heard of this slant drilling that they're doing, and you're saying they're doing it in order to avoid the possibility of a blowback?
 
 [00:17:25] Lloyd Stewart Carpenter:  
 Absolutely, they all agree that it's a very dangerous. But the thing is, you see, it's so tempting. It's so cheap. I mean, gas could be 30 cents a gallon because there is 800,000 times more, and that's not a made up big number. This is a proven number: 800,000 times more in quantity available methane on this planet on the ocean's floor than there is petroleum, but it's just as dirty as petroleum. It's not a clean gas at all.
@@ -188,7 +188,7 @@ What would the Earth be like? Can you describe our Earth after a polar reversal?
 Yeah, you won't be able to call the local police. You won't be able to call your mom. Those poor people that were in that tragedy you were talking about earlier would not be able to call anybody because you couldn't use the phone.
 
 [00:18:16] Art Bell:  
-Will you be? Will you be alive?
+Will you be - will you be alive?
 
 [00:18:18] Lloyd Stewart Carpenter:  
 If you were alive, you would probably be in a situation. See, a lot of people believe that what's going to make this happen is some kind of catalyst, like the volcano at Yellowstone, which has raised 74 feet in the last 30 years, and one end of there, and about 17 feet in the last 10 years at another end. So much gas is escaping from Yellowstone that the Science Channel ran a special last month, the title being "When Yellowstone Erupts." And the last time Yellowstone erupted, it erupts like clockwork every 600,000 years.
@@ -203,13 +203,13 @@ And it's 40,000 years late now.
 That was one damn scary special.
 
 [00:18:59] Lloyd Stewart Carpenter:  
-Yes, it was. And the thing that is interesting about it is that the scientists there now are alarmed because, for the first time since they can remember, animals are dying from the gases coming out of the ground. The bison fell over and are dying in certain parts of the park. If Yellowstone would give off, according to the Science Channel and so many other people, up to three fourths of our nation would be covered in a black cloud of soot that has a glassiest cutting nature that would cut up people's lungs. Very dangerous stuff, and that would cause weather, climate change that would lower the temperatures by 16 degrees minimum. That would again cause the Earth to have just enough so that that would be possible for the Earth to tip over and its axis from that event alone.
+Yes, it was. And the thing that is interesting about it is that the scientists there now are alarmed because, for the first time since they can remember, animals are dying from the gases coming out of the ground. The bison fell over and are dying in certain parts of the park. If Yellowstone would give off, according to the Science Channel and so many other people, up to three fourths of our nation would be covered in a black cloud of soot that has a glassiest cutting nature that would cut up people's lungs. Very dangerous stuff, and that would cause weather, climate change that would lower the temperatures by 16 degrees minimum. That would again cause the Earth to have just enough so that that would be possible for the Earth to tip over on its axis from that event alone.
 
 [00:19:48] Art Bell:  
-All right, I want to stop you right there and note that there have been two headlines given to us this half hour, both of which you're welcome to check out. You can think of them as crazy, or you can go find out for yourself. One, the sun's magnetic field has doubled. Two, the Chandler wobble, and I'm sure many of you have heard of that, has stopped. If at the bottom of the day here, the end of the day that Lloyd believes more strongly that this is about to occur from a scientific point of view, and he's laid a couple of big ones on us. The sun's magnetic field has doubled, and the Chandler wobble has stopped. Now some say that it does stop every now and then. I was not aware of that. We'll ask about that in a moment. I know he also has some religious conviction, or at least I believe he does, that this is going to occur. And I wonder which is the most influential. We'll ask in a moment. Think Gene, things are not changing. Matt Drudge tonight says that Phoenix, now Arizona, has gone 101 days without rain, that ties the all-time record for Phoenix. Northwest is getting drenched. The weather certainly is cattywampus. There's no question about that. Lloyd, let me ask you that. Now, there is a sort of a religious underpinning also to which believe, isn't there?
+All right, I want to stop you right there and note that there have been two headlines given to us this half hour, both of which you're welcome to check out. You can think of them as crazy, or you can go find out for yourself. One, the sun's magnetic field has doubled. Two, the Chandler wobble, and I'm sure many of you have heard of that, has stopped. If at the bottom of the day here, the end of the day that Lloyd believes more strongly that this is about to occur from a scientific point of view, and he's laid a couple of big ones on us. The sun's magnetic field has doubled, and the Chandler wobble has stopped. Now some say that it does stop every now and then. I was not aware of that. We'll ask about that in a moment. I know he also has some religious conviction, or at least I believe he does, that this is going to occur. And I wonder which is the most influential. We'll ask in a moment. Think Gene, things are not changing. Matt Drudge tonight says that Phoenix, now Arizona, has gone 101 days without rain, that ties the all-time record for Phoenix. Northwest is getting drenched. The weather certainly is cattywampus. There's no question about that. Lloyd, let me ask you that. Now, there is a sort of a religious underpinning also to what you believe, isn't there?
 
 [00:21:41] Lloyd Stewart Carpenter:  
-Absolutely. The company that hired me to do this 13 city tours called the Prophecy Club, and what they care about is what's called end times prophecy. If people want to see my schedule, they can go to 777 news dot com. Is it okay if I say that, Art?
+Absolutely. The company that hired me to do this 13-city tour is called the Prophecy Club, and what they care about is what's called end times prophecy. If people want to see my schedule, they can go to `777news.com`. Is it okay if I say that, Art?
 
 [00:21:55] Art Bell:  
 Yes.
@@ -221,13 +221,13 @@ That's where my itinerary is because there's no reason to read off all the citie
 Oh, by the time you get to Phoenix, buddy, it's going to be well into a record without rain, unless they have it twixt now and then, and I doubt it.
 
 [00:22:14] Lloyd Stewart Carpenter:  
-Right, and I try to cover the weather problem too as best I can at 777 news dot com because people just don't go there just to see my itinerary. They want to know about my other stuff, but the religious part of it, the Prophecy Club. This is my sixth tour with them, and we have been very successful because what I try to do is put the science first. But I'd be fibbing if I didn't tell you that it's just as amazing to me. The Bible in the Book of Isaiah says that the earth will roll and rock like a drunkard. In the Book of Revelation, it says that it will roll up as a scroll, and that the north will become the south. In effect, there are about a half a dozen places in the Quran that talk about the Bible. That's enough for me.
+Right, and I try to cover the weather problem too as best I can at `777news.com` because people just don't go there just to see my itinerary. They want to know about my other stuff, but the religious part of it, the Prophecy Club. This is my sixth tour with them, and we have been very successful because what I try to do is put the science first. But I'd be fibbing if I didn't tell you that it's just as amazing to me. The Bible in the Book of Isaiah says that the earth will roll and rock like a drunkard. In the Book of Revelation, it says that it will roll up as a scroll, and that the north will become the south. In effect, there are about a half a dozen places in the Quran that talk about the Bible. That's enough for me.
 
 [00:23:04] Art Bell:  
-That's enough. If the Bible and the Quran both speak of it, then you know I think it's reasonable to assume that the
+That's enough. If the Bible and the Quran both speak of it, then, you know, I think it's reasonable to assume that.
 
 [00:23:13] Lloyd Stewart Carpenter:  
-Upanishads, the Bhagavad Gita, Chinese religion discusses it. There is no major respected religion that does not have something about a polar shift in its history and a definite end times type prophecy of the earth rolling up as a scroll.
+So does the Upanishads, the Bhagavad Gita, Chinese religion discusses it. There is no major respected religion that does not have something about a polar shift in its history and a definite end times type prophecy of the earth rolling up as a scroll.
 
 [00:23:29] Art Bell:  
 All right, all right. Sold on that score. Now, do you, inside yourself, Lloyd, do you give more weight to the religious aspect of it or what you've learned of the science?
@@ -242,16 +242,16 @@ All right. Somebody wrote that the Chandler wobble is supposed to stop every now
 Well, it does stop every now and then, but every now and then can mean like every several years, and it's been stopped for days now, and they keep saying it still hasn't moved. And why hasn't it moved? And in Texas, by the way, today, yeah, a place there that had an entire lake is completely dry. There is the biggest drought that's ever hit Texas and Oklahoma right now. There are weather anomalies happening on this planet that are just amazing.
 
 [00:24:35] Art Bell:  
-I can't argue that it certainly is occurring. And is it a precursor to what's coming? Is it part of what's coming, or is it a
+I can't argue that. It certainly is occurring. And is it a precursor to what's coming? Is it part of what's coming, or is it a separate thing?
 
 [00:24:45] Lloyd Stewart Carpenter:  
-Really is. I do. I believe that. I think that enough things have happened. There's something else called J2. When you and I went to school, Art, we were taught that the Earth's not perfectly round. It's like a little bit like an egg, you know, because the north and the south is a little bit more than the equator. What's happened is the equator has reached a point where it is actually more in circumference, its great circle, than the poles by 27 miles. Two scientists have measured this, and they have made announcements concerning it.
+It really is. I do. I believe that. I think that enough things have happened. There's something else called J2. When you and I went to school, Art, we were taught that the Earth's not perfectly round. It's like a little bit like an egg, you know, because the north and the south is a little bit more than the equator. What's happened is the equator has reached a point where it is actually more in circumference, its great circle, than the poles by 27 miles. Two scientists have measured this, and they have made announcements concerning it.
 
 [00:25:13] Art Bell:  
 Well, that's not too far off round.
 
 [00:25:16] Lloyd Stewart Carpenter:  
-Pardon me.
+Pardon me?
 
 [00:25:16] Art Bell:  
 That's not too far off round, really.
@@ -260,13 +260,13 @@ That's not too far off round, really.
 But it's just a very interesting thing that all of a sudden around the equator, it's wider now than it was around the pole than it is around the poles, and that's only happened in the last since 1997, 1997, actually, very brief period.
 
 [00:25:32] Art Bell:  
-All right, Lloyd, are you adding all of this up? I'm talking now about the weather changes. I'm talking about the poles melting. What we've seen-that's really frightening stuff, in my opinion. And the weather is is really frightening.
+All right, Lloyd, are you adding all of this up? I'm talking now about the weather changes. I'm talking about the poles melting. What we've seen-that's really frightening stuff, in my opinion. And the weather is really frightening.
 
 [00:25:45] Lloyd Stewart Carpenter:  
 Not to me. I live in California.
 
 [00:25:46] Art Bell:  
-Not to you. Not to you. Why is it not frightening to you?
+Not to you? Not to you. Why is it not frightening to you?
 
 [00:25:49] Lloyd Stewart Carpenter:  
 Because of the other part, you know. I care so much about the science, but I'm one of those people that believe that our lifespan, like Billy Graham said, that that the lifespan of people will not change one iota with an all-out nuclear war. That an all-out nuclear war would not change the lifespan of anybody on Earth because everybody, in this generation, is going to be dead as a doornail by the time the next generation's old.
@@ -275,16 +275,22 @@ Because of the other part, you know. I care so much about the science, but I'm o
 Yeah.
 
 [00:26:16] Lloyd Stewart Carpenter:  
-Anyway, yeah, and I realized that. And after that, I got millions of years ahead of me because of my belief system. So I'm fine. I don't really like Earth that much anyway. Everybody's pretty bad to each other, and
+Anyway.
+
+[00:26:16] Art Bell:  
+Yeah.
+
+[00:26:17] Lloyd Stewart Carpenter:  
+And I realized that. And after that, I got millions of years ahead of me because of my belief system. So I'm fine. I don't really like Earth that much anyway. Everybody's pretty bad to each other, and -
 
 [00:26:27] Art Bell:  
 You have millions of years ahead of you because of your belief system. What is your belief system that tells you that?
 
 [00:26:34] Lloyd Stewart Carpenter:  
-I was on a show the other night, and I told the guy the million. I said one of my favorite songs is "A Million Years from Now," and he goes, "I never heard that song." And I said, "Yeah, million years from now, a million years from now, I'll be in my father's house. A million years from now."
+I was on a show the other night, and I told the guy the million - I said one of my favorite songs is "A Million Years from Now," and he goes, "I never heard that song." And I said, "Yeah, million years from now, a million years from now, I'll be in my father's house. A million years from now."
 
 [00:26:48] Art Bell:  
-Oh, okay, that kind of thing. So
+Oh, okay, that kind of thing. So religious stuff.
 
 [00:26:50] Lloyd Stewart Carpenter:  
 Religious stuff.
@@ -296,7 +302,7 @@ Yeah, but I hope you're right.
 Art, in times of difficulty, when you got something like that, and if you do it like I do, which is apologetically, which means prove it first. Don't just make up stuff and walk around with a lollipop in your mouth.
 
 [00:27:06] Art Bell:  
-Well, how do? All right, all right, Lloyd. How do you prove that?
+Well, how do - All right, all right, Lloyd. How do you prove that?
 
 [00:27:10] Lloyd Stewart Carpenter:  
 There's something called biblical apologetics, which means don't say it's true unless you've got something valid to back it up.
@@ -311,10 +317,10 @@ Well, certain prophecies have proven to be true that line up right in line with 
 A very infinitesimal change.
 
 [00:27:45] Lloyd Stewart Carpenter:  
-Yes, it startled scientists because they change those atomic clocks in a very regular fashion, and it's never been different. And they had to stop what they were doing and change the atomic clocks by as much as almost a second. And that's a lot of time when you're talking about that type of.
+Yes, it startled scientists because they change those atomic clocks in a very regular fashion, and it's never been different. And they had to stop what they were doing and change the atomic clocks by as much as almost a second. And that's a lot of time when you're talking about that type of thing.
 
 [00:28:01] Art Bell:  
-It is. It is true. It is true. All right. So you think all of this is a
+It is. It is true. It is true. All right. So you think all of this is a -
 
 [00:28:06] Lloyd Stewart Carpenter:  
 Very important issue, and then also the Earth wobbling in a way that's totally different. The Chandler wobble is so minute; it took amazing measurements to even find it. It took a novice, a non-scientist, to discover the Chandler wobble. A man named Chandler, and then he was finally validated by the scientific community. They went, "Wow, how did he figure that out?" Because it was so subtle. But the wobble that happened after the tsunami almost was like a drunkard rocking back and forth. I mean, it was a real wobble, and it was on the front page of the New York Times.
@@ -329,7 +335,7 @@ I think it's close enough so people ought to just take stock of themselves and s
 For those who believe that God helps those who help themselves,
 
 [00:29:25] Lloyd Stewart Carpenter:  
-No, I think
+No, I think -
 
 [00:29:25] Art Bell:  
 No. But hear me out, Lloyd. Lloyd. Lloyd. Lloyd. Lloyd. Lloyd. Hear me out. For those who believe that God helps those who help themselves, there are going to be safer places on Earth to be if something like this occurs. Where are those, and how much safer?
@@ -362,13 +368,13 @@ Yeah, I've got that.
 And so, big deal. I mean, basically, I have the belief system that everybody in the life that's everybody on Earth that's born is born dead. I mean, you know, they're born dead because of you know the curse on the Earth. You know, the old story, the Bible story, and stuff like that. Well, the only way they get out of it get uncursed, and I believe that's true.
 
 [00:31:36] Art Bell:  
-Meaning to be dead. Well, I'm sure that that's a great comfort to you, Lloyd. There's no question about it. I can hear it in your voice that you believe it thoroughly, and it's a great comfort for many millions of people listening to this. It's not. I mean, you've got to understand. There are many agnostics. There are many people who simply don't believe. As a matter of fact, an awful lot of scientists and doctors and
+Meaning to be dead. Well, I'm sure that that's a great comfort to you, Lloyd. There's no question about it. I can hear it in your voice that you believe it thoroughly, and it's a great comfort for many millions of people listening to this. It's not. I mean, you've got to understand. There are many agnostics. There are many people who simply don't believe. As a matter of fact, an awful lot of scientists and doctors and -
 
 [00:32:02] Lloyd Stewart Carpenter:  
-Absolutely
+Absolutely.
 
 [00:32:02] Art Bell:  
-People like that that I interview, when you push them right to the wall, Lloyd, they don't believe, and
+People like that that I interview, when you push them right to the wall, Lloyd, they don't believe, and -
 
 [00:32:09] Lloyd Stewart Carpenter:  
 And they shouldn't be picked on because I think that they're sincere.
@@ -377,10 +383,10 @@ And they shouldn't be picked on because I think that they're sincere.
 They are,
 
 [00:32:12] Lloyd Stewart Carpenter:  
-And I think that and
+And I think that - and something like this scares the hell out of them.
 
 [00:32:14] Art Bell:  
-Something like this scares the hell out of them. It scares the hell out of them. Not you, because you're going to the great reward, and you firmly believe that, and that's your faith, and you're comfortable.
+It scares the hell out of them. Not you, because you're going to the great reward, and you firmly believe that, and that's your faith, and you're comfortable.
 
 [00:32:24] Lloyd Stewart Carpenter:  
 Yeah.
@@ -401,19 +407,19 @@ They can see it by going to 777 News. I've made all the images free, available f
 All right, this face.
 
 [00:33:19] Lloyd Stewart Carpenter:  
-They get my book and a video there for on a special for Art Bell's people. They want to look at it for $35 plus $5 shipping and handling. But the images are free. They can see the huge face covers half of our planet, crystal clear eyeball, longitude 7, latitude 77 at his mouth. When the Los Angeles Times interviewed me, NBC News interviewed me about this. They asked what that meant. I told them that the number seven in the Bible, the Quran, the Bhagat, every great religion in the world is the number of God. So they printed that big headline: Lloyd Carpenter sees the face of God. And I made speeches throughout the 13 Western states for six years while I was in college. Went on to win the national championships because of this. I found that our planet has five humongous images. The face on the Pacific Ocean floor is half of our planet. It's the entire Pacific Ocean. And doctors, medical doctors, have seen that eyeball is anatomically correct. They see that their teeth. You can see inside of his mouth when it's closed. You can see the pineal body. It is one of the most startling, shocking discoveries. I did so many shows. I got burnout two years ago and stopped doing radio altogether until this new topic came up.
+They get my book and a video there for on a special for Art Bell's people. They want to look at it for $35 plus $5 shipping and handling. But the images are free. They can see the huge face covers half of our planet, crystal clear eyeball, longitude 7, latitude 77 at his mouth. When the Los Angeles Times interviewed me, NBC News interviewed me about this. They asked what that meant. I told them that the number seven in the Bible, the Quran, the Bhagat, every great religion in the world is the number of God. So they printed that big headline: Lloyd Carpenter sees the face of God. And I made speeches throughout the 13 Western states for six years while I was in college. Went on to win the national championships because of this. I found that our planet has five humongous images. The face on the Pacific Ocean floor is half of our planet. It's the entire Pacific Ocean. And doctors, medical doctors, have seen that eyeball is anatomically correct. They see that their teeth. You can see inside of his mouth when it's closed. You can see the pineal body. It is one of the most startling, shocking discoveries. I did so many shows. I got burnt out two years ago and stopped doing radio altogether until this new topic came up.
 
 [00:34:25] Art Bell:  
-Lloyd, is it your position that that our Creator put those faces there.
+Lloyd, is it your position that our Creator put those faces there?
 
 [00:34:31] Lloyd Stewart Carpenter:  
-Well, I learned it from a rabbi. He told me the very first thing ever mentioned in the Bible. I didn't know it. He said was this that that in the beginning God put a face on the bottom of the ocean. I said never heard of such a thing. He says yeah, that word is you know the word panim and it means God's human appearing face. So it's always been a belief that the most important biblical myth, if you will, is that God put His face on the ocean floor. And the last great promise in the Bible says right before the world comes to an end that all humanity will see the face of God. So I'm fortunate enough to have people that endorse me from various religious faith because I don't talk down on any religion. I appreciate anybody who believes whatever they believe. And you know I know how I'm going to get there, and I think a lot. God's a lot more forgiving and understanding than anybody I know, me or you know, whatever. So,
+Well, I learned it from a rabbi. He told me the very first thing ever mentioned in the Bible. I didn't know it. He said was this that that in the beginning God put a face on the bottom of the ocean. I said never heard of such a thing. He says yeah, that word is you know the word panim and it means God's human appearing face. So it's always been a belief that the most important biblical myth, if you will, is that God put His face on the ocean floor. And the last great promise in the Bible says right before the world comes to an end that all humanity will see the face of God. So I'm fortunate enough to have people that endorse me from various religious faiths because I don't talk down on any religion. I appreciate anybody who believes whatever they believe. And you know I know how I'm going to get there, and I think a lot. God's a lot more forgiving and understanding than anybody I know, me or you know, whatever. So,
 
 [00:35:21] Art Bell:  
 So again, bottom line, you're saying yes. The creator put his face on the bottom of the ocean.
 
 [00:35:28] Lloyd Stewart Carpenter:  
-Not only that, you got the Jesus King in the Middle East bending down with a nail going through his wrist in the same location as the Shroud of Turin, right there at the Suez Canal. And I have a big blow up of that coming in close at 777 news dot com. They can see the demon on the South Atlantic Ocean floor, the entire South Atlantic, 666 at his mouth, longitude 60, latitude 66. Four images covering seventy percent of our planet, and then the entire Middle East, all of it. That King kneeling in prayer, and everybody's curious about the Great Pyramid. At the very center of his praying hand is the Great Pyramid of Giza, which E. Wallis Budge, a curator for the British Museum, said should be pronounced not Giza but Jesus.
+Not only that, you got the Jesus King in the Middle East bending down with a nail going through his wrist in the same location as the Shroud of Turin, right there at the Suez Canal. And I have a big blow up of that coming in close at `777news.com`. They can see the demon on the South Atlantic Ocean floor, the entire South Atlantic, 666 at his mouth, longitude 60, latitude 66. Four images covering 70% of our planet, and then the entire Middle East, all of it. That King kneeling in prayer, and everybody's curious about the Great Pyramid. At the very center of his praying hand is the Great Pyramid of Giza, which E. Wallis Budge, a curator for the British Museum, said should be pronounced not Giza but Jesus.
 
 [00:36:17] Art Bell:  
 Oh, really?
@@ -431,40 +437,40 @@ Me too. I'm a member of Skeptics International.
 But I'm also not blind, and I can see clearly what's going on in our world right now. And it is very, very disturbing, and it does seem like it's adding up to something imminent, and you think that that something might be a magnetic or pole reversal.
 
 [00:36:52] Lloyd Stewart Carpenter:  
-You know, there's so many different, not so many, but there's about five or six different things that could cause it. That I don't know what the spark will be, what the catalyst be, but the world is already teetering, and scientists completely agree on that. And all it would take is a Yellowstone event, an ocean floor event. Right now, in that Ring of Fire, which is the tracing of the face on the Pacific Ocean floor, is has heated up so much, especially off the coast of Oregon, where I'm going to be next week, and Washington. Yes, that scientists are saying, you know, this is strange. Mount St. Helens looks like it did in 1980. Have 500 slides that I show during my presentation, which you know verifies these facts, the names of the scientists, the pictures, close up, that kind of stuff. And tonight we had such a good time because people just going wow, this is like amazing stuff. But I don't want to live in a boring world. I'm glad that we got something interesting to talk about. I don't want to just stay home and watch Laverne and Shirley.
+You know, there's so many different, not so many, but there's about five or six different things that could cause it. That I don't know what the spark will be, what the catalyst be, but the world is already teetering, and scientists completely agree on that. And all it would take is a Yellowstone event, an ocean floor event. Right now, in that Ring of Fire, which is the tracing of the face on the Pacific Ocean floor, is - has heated up so much, especially off the coast of Oregon, where I'm going to be next week, and Washington. Yes, that scientists are saying, you know, this is strange. Mount St. Helens looks like it did in 1980. Have 500 slides that I show during my presentation, which you know verifies these facts, the names of the scientists, the pictures, close up, that kind of stuff. And tonight we had such a good time because people just going wow, this is like amazing stuff. But I don't want to live in a boring world. I'm glad that we got something interesting to talk about. I don't want to just stay home and watch Laverne and Shirley.
 
 [00:37:55] Art Bell:  
 No, it's not boring. And incidentally, I did see the Discovery special you were talking about.
 
 [00:38:01] Lloyd Stewart Carpenter:  
-Wasn't that something
+Wasn't that something?
 
 [00:38:02] Art Bell:  
-On Yellowstone? Oh, really, truly frightening stuff. I mean, they draw they drew out the scenario very carefully of how it would happen, the region, the entire region that would be affected, and it's scary stuff.
+On Yellowstone? Oh, really, truly frightening stuff. I mean, they draw - they drew out the scenario very carefully of how it would happen, the region, the entire region that would be affected, and it's scary stuff.
 
 [00:38:19] Lloyd Stewart Carpenter:  
-My books also on Amazon. If people ask for the face book or the Face on the Ocean book, I always forget to mention them. And
+My book's also on Amazon. If people ask for the face book or the Face on the Ocean book, I always forget to mention them. And -
 
 [00:38:25] Art Bell:  
-Amazon,
+Amazon.
 
 [00:38:26] Lloyd Stewart Carpenter:  
-I wanted to get that out there. Yeah, that kind of blew my mind when I saw that. And the other one,
+I wanted to get that out there. Yeah, that kind of blew my mind when I saw that. And the other one -
 
 [00:38:31] Art Bell:  
-Amazon has everything. Let's see, the book is the Amazing Mystery of the Great Face on the Pacific Ocean Floor. Right,
+Amazon has everything. Let's see, the book is The Amazing Mystery of the Great Face on the Pacific Ocean Floor, right?
 
 [00:38:38] Lloyd Stewart Carpenter:  
 Right.
 
 [00:38:38] Art Bell:  
-Amazon dot com
+`amazon.com`.
 
 [00:38:39] Lloyd Stewart Carpenter:  
-Or 777 news.
+Or 777 News.
 
 [00:38:41] Art Bell:  
-Okay,
+Okay.
 
 [00:38:42] Lloyd Stewart Carpenter:  
 And they get a video too. I got one called Scientific Proof of the Deliberate Supernatural. They get the two together for $35. But I don't care. They can go there just look at the pictures.
@@ -1031,7 +1037,7 @@ I believe so. I believe there's certain rules, and I don't know those rules off 
 Well, as a matter of interest, Kevin, how much money do you think American financial institutions are having to pony up for fraud?
 
 [01:22:08] Kevin Mitnick:  
-Well, the FBI just did a new survey. It was called the 2005 FBI Computer Crime Survey, and I actually was a contributor to this survey that had been done. I, if any, the numbers that are that I they I think it was like the largest survey across a large cross section of several states, and it wasn't. If you looked at the FBI's calculation calculations, it was in the it's in the billions of dollars. And if anyone's interested in the survey, I it's not on the `FBI.gov` site. I think it was up there, then it was moved. I don't know where it is, but I did put it on my website. If anyone's interested in, and that is `www.mitnicksecurity.com`, M-I-T-N-I-C-K security dot com, and right on the homepage there, in the upper left hand corner, anybody could pull down the recent survey that was just released. I think a week ago.
+Well, the FBI just did a new survey. It was called the 2005 FBI Computer Crime Survey, and I actually was a contributor to this survey that had been done. I, if any, the numbers that are that I they I think it was like the largest survey across a large cross section of several states, and it wasn't. If you looked at the FBI's calculation calculations, it was in the it's in the billions of dollars. And if anyone's interested in the survey, I it's not on the `fbi.gov` site. I think it was up there, then it was moved. I don't know where it is, but I did put it on my website. If anyone's interested in, and that is `www.mitnicksecurity.com`, M-I-T-N-I-C-K security dot com, and right on the homepage there, in the upper left hand corner, anybody could pull down the recent survey that was just released. I think a week ago.
 
 [01:23:10] Art Bell:  
 Good plug. I assume the financial institutions don't want the public to know how much they're ponying up for fraud, right?
@@ -1307,7 +1313,7 @@ You know, it identifies the that is oh that's the you know whatever they labeled
 Well, I notice nearly every time I log on, there's always an update to get. So this must really be a big business on both sides.
 
 [01:42:24] Kevin Mitnick:  
-Oh, it's huge! I literally about six months ago, I went to `Aerosmith.com`, and I just went there to look at their tour schedule. And I don't know, like 15 minutes later, I get this pop up dialog box saying, you know, your computer is infected with spyware. If you know if you want to get this fixed, please click here. And I'm going. That's interesting. So I started, you know, taking a look around my system, and realized when I went to the `Aerosmith.com` website, it exploited a vulnerability in the browser and downloaded a piece of spyware that they were using to sell me products. And then what I was kind of angry because what it did is it renamed certain things in the Windows operating system, like Notepad and WordPad.
+Oh, it's huge! I literally about six months ago, I went to `aerosmith.com`, and I just went there to look at their tour schedule. And I don't know, like 15 minutes later, I get this pop up dialog box saying, you know, your computer is infected with spyware. If you know if you want to get this fixed, please click here. And I'm going. That's interesting. So I started, you know, taking a look around my system, and realized when I went to the `aerosmith.com` website, it exploited a vulnerability in the browser and downloaded a piece of spyware that they were using to sell me products. And then what I was kind of angry because what it did is it renamed certain things in the Windows operating system, like Notepad and WordPad.
 
 [01:43:10] Art Bell:  
 Oh my goodness!
@@ -2069,7 +2075,7 @@ Mobile number. That's the old ways. Now, you know, people are usually using frau
 Right,
 
 [02:22:35] Kevin Mitnick:  
-So they go on the you know they go to `Verizon.com` or whatever it is, and they get a fraudulent card, and they you know, and then they add a hundred minutes to a phone that they bought at 7-Eleven or whatever.
+So they go on the you know they go to `verizon.com` or whatever it is, and they get a fraudulent card, and they you know, and then they add a hundred minutes to a phone that they bought at 7-Eleven or whatever.
 
 [02:22:45] Art Bell:  
 This is such a war, right?
