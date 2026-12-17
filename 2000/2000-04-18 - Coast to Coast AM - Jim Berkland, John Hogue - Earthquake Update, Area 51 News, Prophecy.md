@@ -8,7 +8,7 @@
 It's Coast to Coast with Art Bell on KOMO News Talk 1000.
 
 [00:01:07] Art Bell:  
-From the high desert and the Great American Southwest. I bid you all good evening and or good morning wherever you may be across this great land of ours, and welcome to another edition of the best in live overnight talk radio from the Tahitian and Hawaiian Islands in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole. Worldwide on the internet, this is Coast to Coast AM. Good morning, I'm Art Bell. Let me inform you first of all that we are having satellite difficulties, scrambling to get those up and running. In the meantime, we're using an alternative method to deliver the signal. So, if we sound at all different to you at the moment, it's because we're using a different method to get the signal from point A to point B. Point B is scrambling right now. Anyway, good morning. A lot to do on this night. In a moment, geologist Jim Berkland, the only official county geologist, or the first certainly in the nation, is going to be here. Followed in the second hour by John Hogue. John is going to be here talking about 5/5/2000, May 5th, 2000, pretty wild date. So we're going to be doing that, and a whole lot. I've really got an awful lot of news for you, and we'll try and get that out at the beginning of the second hour. Just a lot of news breaking all over the point, all over the place. He says. So what we're going to do very quickly is take a break, do a couple of things, and then we're going to hop back again and see if we're all together in this alternative mode of transmission. So geologist Jim Berkland coming up in a moment. All right, this is the last call sale. Listen to me very closely. It's going to come very fast. As you know, we've got two items on sale. The sales end at the end of the month, and the end of the month is coming quick. So last call for real talks and just absolutely amazing, amazing device, an AM/FM radio, slow speed tape recorder built in. Normally $149.95, you can get almost four hours on one side of a cassette tape. Now just $109.95, folks. That's $40 off, 40 bucks off till the end of the month, and the Super Baygen Freeplay radio with the white LED light, which nobody else has. You can only get them from C. Crane at $149.95, and until the end of the month, you get a new clear Baygen windup lantern worth 70 bucks, worth $70, and this sale too ends at the end of the month. Both offers, all over April 30th. The real talk, the Super Baygen, all over April 30th. So do it now, or forever hold your peace, or cash, I suppose. So that's the deal. Do it now or be sorry. The C. Crane Company, 1-800-522-8863.
+From the high desert and the Great American Southwest. I bid you all good evening and or good morning wherever you may be across this great land of ours, and welcome to another edition of the best in live overnight talk radio from the Tahitian and Hawaiian Islands in the west, eastward to the Caribbean and the U.S. Virgin Islands, south into South America, north to the pole. Worldwide on the internet, this is Coast to Coast AM. Good morning, I'm Art Bell. Let me inform you first of all that we are having satellite difficulties, scrambling to get those up and running. In the meantime, we're using an alternative method to deliver the signal. So, if we sound at all different to you at the moment, it's because we're using a different method to get the signal from point A to point B. Point B is scrambling right now. Anyway, good morning. A lot to do on this night. In a moment, geologist Jim Berkland, the only official county geologist, or the first certainly in the nation, is going to be here. Followed in the second hour by John Hogue. John is going to be here talking about 5/5/2000, May 5th, 2000, pretty wild date. So we're going to be doing that, and a whole lot. I've really got an awful lot of news for you, and we'll try and get that out at the beginning of the second hour. Just a lot of news breaking all over the point, all over the place. He says. So what we're going to do very quickly is take a break, do a couple of things, and then we're going to hop back again and see if we're all together in this alternative mode of transmission. So geologist Jim Berkland coming up in a moment. All right, this is the last call sale. Listen to me very closely. It's going to come very fast. As you know, we've got two items on sale. The sales end at the end of the month, and the end of the month is coming quick. So last call for Reel Talks and just absolutely amazing, amazing device, an AM/FM radio, slow speed tape recorder built in. Normally $149.95, you can get almost four hours on one side of a cassette tape. Now just $109.95, folks. That's $40 off, 40 bucks off till the end of the month, and the Super Baygen Freeplay radio with the white LED light, which nobody else has. You can only get them from C. Crane at $149.95, and until the end of the month, you get a new clear Baygen windup lantern worth 70 bucks, worth $70, and this sale too ends at the end of the month. Both offers, all over April 30th. The Reel Talk, the Super Baygen, all over April 30th. So do it now, or forever hold your peace, or cash, I suppose. So that's the deal. Do it now or be sorry. The C. Crane Company, 1-800-522-8863.
 
 [00:06:44] Art Bell:  
 Well, he predicted the World Series earthquake in San Francisco, and that got him canned. He was a geologist for the County of Santa Clara. So, actually, the first county geologist in America for Santa Clara County. His experience is long. His resume very impressive. He has published more than 50 scientific papers. A fellow of the Geological Society of America, member of the Seismological Society of America, Earthquake Engineering Research Institute, member of the Engineering Geologists, past officer of San Francisco Section, and on and on. He's listed in Who's Who, and he indeed is somebody. Here is Jim Berkland, geologist Jim Berkland. Hey Jim, how you doing?
@@ -56,7 +56,7 @@ That's the 94th of the San Francisco. Yeah. Yep. April 18th. And they've been tr
 Jim, why are they trying to rewrite history? What's the point?
 
 [00:10:03] Jim Berkland:  
-Well, that was part of history. Remember, history is written by the winners, and the winners were the survivors of the earthquake. And early on, they guessed, they estimated 50 percent of the damage in San Francisco was from the fire and 50 percent from the earthquake. And then a few days later, when the insurance company said we will not pay for any earthquake damage because nobody has an earthquake, then it became 95 percent fire and 5 percent earthquake. I focused on the fire. Even all the old timers, Bay Area, always referred to the San Francisco fire.
+Well, that was part of history. Remember, history is written by the winners, and the winners were the survivors of the earthquake. And early on, they guessed, they estimated 50% of the damage in San Francisco was from the fire and 50% from the earthquake. And then a few days later, when the insurance company said we will not pay for any earthquake damage because nobody has an earthquake, then it became 95% fire and 5% earthquake. I focused on the fire. Even all the old timers, Bay Area, always referred to the San Francisco fire.
 
 [00:10:33] Art Bell:  
 So in other words, if you had fire insurance, you got covered.
@@ -77,10 +77,10 @@ So if the place burned, you got paid.
 Uh huh. They were pretty smart. And what really troubles me, though, is how all of the experts concealed the information for all of these years. I should think they would have had a deathbed confession or put it in a time capsule or something so that people could understand what happened. But they.
 
 [00:11:04] Art Bell:  
-Well, how big was that quake, Jim? How really? How eight point three?
+Well, how big was that quake, Jim? How really? How- 8.3?
 
 [00:11:08] Jim Berkland:  
-Eight point five. Yes, it was certainly a great earthquake. The ground ruptured for 270 miles from Cape Mendocino all the way down south of San Jose to San Juan Bautista.
+8.5. Yes, it was certainly a great earthquake. The ground ruptured for 270 miles from Cape Mendocino all the way down south of San Jose to San Juan Bautista.
 
 [00:11:19] Art Bell:  
 Wow.
@@ -89,7 +89,7 @@ Wow.
 The maximum displacement was 21 feet. It lasted for 45 seconds to a minute. There certainly has been no 7.7 quakes that have done what the 1906 quake did.
 
 [00:11:31] Art Bell:  
-It was at least eight and one quarter.
+It was at least 8¼.
 
 [00:11:33] Jim Berkland:  
 That's correct. That's absolutely correct. And I just will fight to my final breath on the greatness of that earthquake.
@@ -104,10 +104,10 @@ Oh sure. Oh sure.
 So if we were to have in the same place the same magnitude earthquake, what would San Francisco be like?
 
 [00:12:07] Jim Berkland:  
-Well, it would be better off than it was then. The streets are wider. The construction is much better. They have reserve water. There. But there's a
+Well, it would be better off than it was then. The streets are wider. The construction is much better. They have reserve water there.
 
 [00:12:18] Art Bell:  
-Lot more people.
+But there's a lot more people.
 
 [00:12:19] Jim Berkland:  
 Well, yeah, not that many more. There were actually 450,000 people, according to the post office, in 1906 in San Francisco, twice the size of Los Angeles. Yeah. It was a political, social, military center of the West Coast, which is one of the reasons they wanted to restore confidence in the rebuilding. It was.
@@ -173,7 +173,7 @@ Let me tell you a little story, Jim. I was in Hong Kong, China, and then up into
 I know. I thought myself.
 
 [00:16:41] Art Bell:  
-I looked at that. I went, " Are these people out of their minds?" If they have an earthquake in Hong Kong, it's unimaginable.
+I looked at that. I went, "Are these people out of their minds?" If they have an earthquake in Hong Kong, it's unimaginable.
 
 [00:16:50] Jim Berkland:  
 Yeah, they're mostly on solid rock, which is one advantage. But it, I wouldn't trust bamboo too far for an magnitude quake. We've seen too much evidence to the contrary.
@@ -185,13 +185,13 @@ As a construction worker, I wouldn't be too wild about that bamboo.
 Right.
 
 [00:17:07] Art Bell:  
-I looked at that. I went, " These people are out of their minds." And that's today. That's not a hundred years ago, folks. They're making the high rises out of bamboo today.
+I looked at that. I went, "These people are out of their minds." And that's today. That's not a hundred years ago, folks. They're making the high rises out of bamboo today.
 
 [00:17:15] Jim Berkland:  
 See, in many of the South American and Central American cities, the very poor people do all right because they're in grass houses made of bamboo or rushes or whatever. And the wealthy people in the steel and concrete do all right. But the intermediate people in the Adobe houses and the brick, they are the ones that take the brunt of it.
 
 [00:17:33] Art Bell:  
-Yeah, the brick just
+Yeah, the brick just-
 
 [00:17:34] Jim Berkland:  
 Too brittle and heavy. Too brittle and heavy, and those planes of weakness, you know, horizontal planes, it just shuffles them like a deck of cards.
@@ -260,7 +260,7 @@ Yes, but the sun is pulling on the opposite side.
 The sun is pulling on the opposite.
 
 [00:22:05] Jim Berkland:  
-Yeah, we're in the middle. We're in the tug of war right now, and when the moon is directly overhead, the sun is directly underfoot, and the center line between the three bodies is going right through you when the moon is at the zenith. And so that's when you would expect the maximum deformation of the solid Earth, but many times there's a lag time between the slipage of the fault and the maximum stress. Depends how much water pressure is down there, and which direction the fault is is trending. Is there an up and down movement or sideways? It's very, very complicated. But when you see,
+Yeah, we're in the middle. We're in the tug of war right now, and when the moon is directly overhead, the sun is directly underfoot, and the center line between the three bodies is going right through you when the moon is at the zenith. And so that's when you would expect the maximum deformation of the solid Earth, but many times there's a lag time between the slipage of the fault and the maximum stress. Depends how much water pressure is down there, and which direction the fault is trending. Is there an up and down movement or sideways? It's very, very complicated. But when you see,
 
 [00:22:40] Art Bell:  
 Just saying right now, it wants to move. Yeah, 25 feet.
@@ -272,7 +272,7 @@ Yes.
 All right, well, Jim, hold on. We're at the bottom of the hour. Now you just close your eyes, folks, and you imagine the pressure build up between. Like you put your hands together, really push them the other way. It wants to move 25 feet. Boom, like that. It wants to. It hasn't moved in a while. It's quiet. And moon is full.
 
 [00:29:17] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:29:51] Art Bell:  
 So it's the anniversary of the Great San Francisco Earthquake. We've got a great big full moon. It's been too quiet out there, and the San Andreas, if it could, would like to move about 25 feet. We'll be right back.
@@ -326,16 +326,16 @@ Interesting. I just-it's something that just sort of settled in on me with enoug
 See, I like to see mechanisms and how do you? I see you can affect the ionosphere from the sun down, with solar flares and the solar winds, and you can also affect the ionosphere from the Earth up through the shifts in the crust.
 
 [00:36:53] Art Bell:  
-Well, here's what happens when we have a sun flare. Some of them have been so violent recently that our atmosphere literally gets depressed. The magnetic field gets severely depressed. I mean, the solar winds will double in speed frequently. Recently, the last two weeks, you get a sudden doubling in the speed of the solar winds, and it goes crash into Earth. Now, people might say, " Well, what does that have to do with earthquakes?" I think the answer is something.
+Well, here's what happens when we have a sun flare. Some of them have been so violent recently that our atmosphere literally gets depressed. The magnetic field gets severely depressed. I mean, the solar winds will double in speed frequently. Recently, the last two weeks, you get a sudden doubling in the speed of the solar winds, and it goes crash into Earth. Now, people might say, "Well, what does that have to do with earthquakes?" I think the answer is something.
 
 [00:37:23] Jim Berkland:  
 That's my answer too. I'm just writing about it in my latest newsletter. By the way, your listeners can get a sample copy of my newsletter if they slip a dollar bill into a self-addressed stamped envelope, business size, and send it to Jim Berkland, Box 1926 in Glen Ellen, G-L-E-N, capital E-L-L-E-N, California, and the zip is 95442.
 
 [00:37:50] Art Bell:  
-Okay, hold on. I'm writing this down. Nine five. PO Box 1926. Jim Berkland, PO Box what
+Okay, hold on. I'm writing this down. Nine five. P.O. Box 1926. Jim Berkland, P.O. Box what?
 
 [00:37:57] Jim Berkland:  
-1926
+1926.
 
 [00:37:58] Art Bell:  
 1926, Glen Ellen, California.
@@ -371,10 +371,10 @@ Uh huh.
 You know what? You look like Santa Claus.
 
 [00:38:49] Jim Berkland:  
-I do now. As soon as I moved back to the country, I couldn't wait to grow a beard, and by golly, it came out gray. I couldn't understand that. You look just
+I do now. As soon as I moved back to the country, I couldn't wait to grow a beard, and by golly, it came out gray. I couldn't understand that.
 
 [00:38:57] Art Bell:  
-Like Santa Claus.
+You look just like Santa Claus.
 
 [00:38:58] Jim Berkland:  
 Yeah, I thought I looked like Monty Woolley just a bit.
@@ -437,7 +437,7 @@ And for three and a half minutes, he's recording what's going on, and you can he
 They didn't go home.
 
 [00:41:16] Jim Berkland:  
-They couldn't find their way home. They were out on a race, and they got only 10 percent of the birds came back. Now, a couple years ago in Pennsylvania, the same kind of thing happened.
+They couldn't find their way home. They were out on a race, and they got only 10% of the birds came back. Now, a couple years ago in Pennsylvania, the same kind of thing happened.
 
 [00:41:24] Art Bell:  
 We don't know why homing pigeons home. Do we exactly? We think we know magnetic lines or something or another. Sure.
@@ -491,7 +491,7 @@ They don't want to admit that they're subject to tornadoes.
 Oh, actually, you're dead right. I believe you're dead right. It sure. I've seen lots of pictures of terrible tornadoes in the Midwest, and what I saw in Southern California looked just like that.
 
 [00:45:13] Jim Berkland:  
-Mm-hmm. Well, when I was coming back to interview for the county job in Santa Clara County, I had been teaching for a year at Appalachian State University in North Carolina, and when I came back through Atlanta to get to drive back up to North Carolina, the cabby said, " Well, we just had a strange windstorm. It was about 200 yards wide and about three miles long. That wrecked a lot of houses in the outskirts of Atlanta. It looked like a tornado, but they're not calling it that."
+Mm-hmm. Well, when I was coming back to interview for the county job in Santa Clara County, I had been teaching for a year at Appalachian State University in North Carolina, and when I came back through Atlanta to get to drive back up to North Carolina, the cabby said, "Well, we just had a strange windstorm. It was about 200 yards wide and about three miles long. That wrecked a lot of houses in the outskirts of Atlanta. It looked like a tornado, but they're not calling it that."
 
 [00:45:43] Art Bell:  
 There's been a lot of that in our weather lately. Call it what you will-a microburst. Well, Jornie, I guess you could actually say of a tornado. Well, it's a microburst.
@@ -569,7 +569,7 @@ Well, we just passed the April window, and I got all three of my predictions for
 Well, normally people would say that's great, no earthquakes. Look at that, nobody dead. But it is not exactly great.
 
 [00:48:25] Jim Berkland:  
-No, no, there's nothing going to stop them. They're going to continue to occur, and it's usually better if they're occurring off and on. You know, fairly rhythmically. It's when these long gaps occur, and I'm my next window is May 3rd to 10th. We'll have the new moon on the fourth, and it's in the perigee on the new moon
+No, no, there's nothing going to stop them. They're going to continue to occur, and it's usually better if they're occurring off and on. You know, fairly rhythmically. It's when these long gaps occur, and I'm my next window is May 3rd to 10th. We'll have the new moon on the fourth, and it's in the perigee on the new moon.
 
 [00:48:46] Art Bell:  
 On the fourth.
@@ -599,7 +599,7 @@ Go to the past, just like I did with these solar flares, and see what kind of qu
 All right, Jim. We only have enough time for you to give out your information again. So, if you'd like to get Jim's newsletter, you pop a buck into an envelope and send it where?
 
 [00:50:21] Jim Berkland:  
-To P. O. Box 1926, four years before I was born, 1926.
+To P.O. Box 1926, four years before I was born, 1926.
 
 [00:50:26] Art Bell:  
 Yeah.
@@ -641,7 +641,7 @@ From ABC News. I'm Dorothy McIntyre. You may recall back in February when some o
 So much data was sent at sites like Yahoo that it basically caused a traffic jam and other users were not able to access the sites.
 
 [00:54:13] Dorothy McIntyre:  
-Jonathan Dube of `ABCNews.com` says the attacks took down leading websites such as Yahoo, `CNN.com`, E-Trade, `Amazon.com`. Investigators were able to trace the attacks to the teenager by examining the log files of a computer at the University of California at Santa Barbara. Police in Lincoln Park, Michigan, have a man in custody. He's accused of shooting four people Tuesday at a senior citizens complex, killing two of them. Housing Authority Deputy Director Phyllis McLenon says the man was apparently upset because of a housing complex hearing where he was accused of telling off-color jokes. She says she hid in a bathroom when all the violence started.
+Jonathan Dube of `abcnews.com` says the attacks took down leading websites such as Yahoo, `cnn.com`, E-Trade, `amazon.com`. Investigators were able to trace the attacks to the teenager by examining the log files of a computer at the University of California at Santa Barbara. Police in Lincoln Park, Michigan, have a man in custody. He's accused of shooting four people Tuesday at a senior citizens complex, killing two of them. Housing Authority Deputy Director Phyllis McLenon says the man was apparently upset because of a housing complex hearing where he was accused of telling off-color jokes. She says she hid in a bathroom when all the violence started.
 
 [00:54:50] Phyllis McLenon (recording):  
 We saw a speaker by and we heard him, and then I heard a police radio. So I went, crawled out of the bathroom, and crawled the office looking for the other people in the office. And when I came around the corner, that's when I saw the lady who had shot in the front, and he had shot her in the face.
@@ -656,7 +656,7 @@ Apparently, only the tail end of the plane is visible at the moment. Everything 
 Boeing 737 was on a domestic flight. It originated in Manila, circled its destination at Davao before going down on nearby Samal Island. You're listening to ABC News.
 
 [01:00:07] Ross Mitchell:  
-Operator and have them dial 800-893-0903. That's 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Call your AT&T operator and have them dial 800-893-0903. That's 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:00:19] Art Bell:  
 I thought this is a good piece bumper music for me. That's me. Morning, everybody. Last hour, geologist Jim Berkland was here, and we talked about earthquakes. And it's I know it's kind of a strange subject to be discussing. The moon is full up there, as you know tonight. It's the anniversary of the great San Francisco earthquake. There's not been an earthquake in a while, and according to Jim, the San Andreas Fault would like to move if it could about 25 feet, which would translate into a very large earthquake indeed. Coming up in a few moments is John Hogue, a world-acknowledged expert on Nostradamus, and he's going to be talking to us about May 5th, 2000. It's just about upon us now, right in the middle of Mr. Berkland's window earthquake window. But there's a couple of pieces of news that I want to get out here. In the Philippines, as you may have heard by now, a jet carrying somewhere between 120 and 30 people, a 727-200, crashed. It was it had left Manila and was circling the city of Davao, D-A-V-A-O, about 625 miles south east of Manila. It looks like all are lost on the aircraft, all dead. They have no idea why it crashed. Late word has it that one of the passengers had telephoned a friend saying there had been the sound of an explosion. And if you really want something mysterious, digest this one. The pilot apparently had radioed Manila that he had zero visibility. Zero visibility. Manila showed the area entirely clear, not a cloud to be seen. And when I heard that, I thought, "Well, you know, that sounds an awful lot like something that would occur in the Bermuda Triangle." The pilot with no visibility whatsoever, and the ground saying that there was perfect visibility, no bad weather whatsoever. They were in bad weather. He said, "Couldn't see a thing. Zero visibility. I mean, zero." So think about that one a little bit. I don't know that the main mainstream press has thought about it. They certainly have not commented upon it, other than say that those are the reports. Now, big buzz going on about Area 51, buildings, roadways, buses, a swimming pool. But according to the New York Times story on it, no little green men. The first detailed satellite images of Area 51, the top secret Air Force test site here in Nevada, just over the hill from me, apparently reveal nothing out of the ordinary. Then again, the New York Times says UFO buffs might just think it's another trick. Well, now let's think about this a little bit, shall we? Number one, we now have photographs of an area that our own government tells us does not exist. Now, where did they come from? They were paid for by Americans, but taken by Russian spy satellites of our own non-existent Area 51, right? Now it's a satellite photograph, and they're quite clear. They're quite good, and you can see the runways, and you can see the buildings. Ah, you know as you would from a satellite, pretty good shot actually. But if there was a little green man? Attention, New York Times. Does anybody really think that you would see him down there? Come on, give me a break. Things the size of large hangars and runways, sure. But to write a story like this, to say, well, it's there. Area 51 is there. This area that doesn't exist is indeed there. Even down to the fact they have a swimming pool, but no little green men. Well, I mean, what do they think our air force does? Do we march them out like a massive little green guys, marching up two, three, four, waiting for the satellite to come over? I'm not saying they do. Got them up there, but I'm certainly not agreeing with this story that suggests that here is proof that there's no aliens on this base that doesn't exist that they just took photographs of. Apparently, they're too popular. The website that was carrying them crashed big time. Everybody trying to get up there and get a look of the place that doesn't exist. Then this released Tuesday, April 18th. Washington Daily, Washington. Believe it or not, the Pentagon denied on Tuesday, today in my time zone, that extraterrestrials participate in classified U.S. military. Spokesman Ken Bacon was responding to reporters' questions about Monday's internet posting of the first detailed satellite images of Area 51, the super-secret Air Force test site in Nevada, that UFO buffs think holds alien technology. Asked if the internet posting revealed military secrets, Bacon said that quote he was not aware that any information was revealed that compromised military activities. But again, asked to confirm or deny whether any alien spacecraft or anything extraterrestrial has ever been stored at the facility, Bacon didn't answer directly. He said, quote I think I can say beyond a shadow of a doubt, that we have no classified program that relies on aliens from outer space. That's a direct quote from the Pentagon today. So, there you have it. So the base that does not exist does not have aliens, according to the Pentagon. All right. In a moment, John Hogue. Think about this. Dawn, May 5th, 2000. The brightest stars, fading in the morning light, will seem to sway giddily in the heavens, as dawn breaks, the sun will rise from the wrong place on the horizon. Simultaneously, in other time zones, the midday sun will seem to stand still overhead, whereas the late afternoon sun will lurch backwards through the sky. Soon afterward, all living things on Earth's surface will feel the ground tremble and hear the air shudder with a rolling thunder. The oceans will boil out of their banks to tower higher than the mountains and flood upon the land. Waves of wind and water will race across our cities at 1,000 miles per hour and blast them to their bedrock bones. On May 5th, 2000, every island will fly away, and the mountains will not be found. That is, if the much-anticipated prophecies of the Earth sliding off its polar axis is just another Y2K-style prophetic bust. Next to Y2K, turn of the millennium, 5/5/2000, is the most talked-about date in the prophecy genre. For the past 25 years or more, interpreters of the Earth changes prophecies of Edgar Cayce and the Spirit Guides of Ruth Montgomery have believed Earth is going to tilt on its axis this coming May. Then again, perhaps the only tilt we'll see on that day is yet another prophetic non-event. John Hogue is an acknowledged world expert on Nostradamus and other prophetic traditions. He is author of Messiahs: The Visions and Prophecies for the Second Coming, and 1000 for 2000: Startling Predictions for the New Millennium. He is here tonight on the line from Seattle, Washington, and will give us a reassessment of Earth axis shift predictions from around the world, both ancient and modern. Coming right up.
@@ -677,7 +677,7 @@ Got us in a lot of trouble.
 Well, I'm used to trouble. Trouble is my middle name. This description that you have laid out, you know, is pretty damn scary stuff.
 
 [01:13:45] John Hogue:  
-Yes, it's the. It's pretty much in a nutshell what many prophetic traditions have expected would happen. It may be also inspired by memories of past axis shifts. Of another shift of the axis, planet Earth has happened at least a hundred times. There's some evidence showing it in a hundred places in dry land, and works by Charles Hapgood, classic works on the issue, said that we've had at least three shifts of the Earth's axis in the last hundred thousand or so years.
+Yes, it's the. It's pretty much in a nutshell what many prophetic traditions have expected would happen. It may be also inspired by memories of past axis shifts. Of another shift of the axis, planet Earth has happened at least a hundred times. There's some evidence showing it in a hundred places in dry land, and works by Charles Hapgood, classic works on the issue, said that we've had at least three shifts of the Earth's axis in the last 100,000 or so years.
 
 [01:14:20] Art Bell:  
 All right. If the axis of the Earth should shift, reviewing here, the sun will rise from the wrong place on the horizon. Simultaneously, in other time zones, the midday sun will seem to stand overhead, whereas the late afternoon sun will lurch backward through the sky. Now that'd be scary enough. Soon afterward, all living things on Earth's surface will feel the ground tremble, hear the air shudder, and a rolling thunder. The oceans will boil out of their banks to tower higher than the mountains and flood upon the land. Waves of wind and water to race across our cities at 1,000 miles per hour and blast them to their bedrock bones. On May 5th, 2000, every island will fly away, and the mountains will not be found. That is not a microburst.
@@ -704,7 +704,7 @@ Jim was talking about that.
 Yeah. Yeah. I just checked my ephemeris and did a rough calculation, and there was a major near conjunction of let's see, one, two, three, four planets, and the sun and three planets in Aries at that time. That was a major conjunction of planets. That seems to have some parallel. You have also some of the a study that was done by a Munich geologist named Tomaschek, who wrote a book or wrote an article in Nature back in 1959. It was Dr. R. Tomaschek that said that after a 43-year study he carried out on earthquakes, resulted in remarkably consistent pattern positions of the planet Uranus at right angles to the Earth during major earthquakes of the 20th century, and the ones he lists when Uranus was in the 90 degree angle was the Great Tokyo Quake of 1923, the Honshu of 1933, the Great Assam Indian Earthquake of 1950, and it was also at near right angles in 1993. I believe that was the Killari Latur quake in India took place around that time.
 
 [01:18:27] Art Bell:  
-John, there are there's a lot of energy in our universe that our scientists cannot account for. Some people refer to it as zero point energy. Some call it hyperdimensional energy, as Richard C. Hoagland does. But there is an energy produced, they believe, by the angular momentum of bodies, of planets, and that a lot of the energy within a planet is not generated from the sun as traditionally is believed, but rather is generated within the planet itself. A lot of energy that is not well understood at all. And so, is it possible that, as you just referred to history, on May 5th, 2000, this energy that we don't understand too well will suddenly come into play, causing some prophetic event?
+John, there are- there's a lot of energy in our universe that our scientists cannot account for. Some people refer to it as zero point energy. Some call it hyperdimensional energy, as Richard C. Hoagland does. But there is an energy produced, they believe, by the angular momentum of bodies, of planets, and that a lot of the energy within a planet is not generated from the sun as traditionally is believed, but rather is generated within the planet itself. A lot of energy that is not well understood at all. And so, is it possible that, as you just referred to history, on May 5th, 2000, this energy that we don't understand too well will suddenly come into play, causing some prophetic event?
 
 [01:19:21] John Hogue:  
 Well, I think it's highly likely, and you know, it is a lot of things that science so far says doesn't exist is pretty reminding me of how certain popes hundreds of years ago said the earth absolutely cannot move around the sun; it's the other way around. Yep. It's the same kind of dogma. Certainly, it would be more honest to say is as so far we have not found subtler energies that might interact. For instance, we have our own electromagnetic field around the planet. The Van Allen belt wasn't even known about until I think the late '50s, early '60s. We don't even Jim was talking about the influence of solar flares. Absolutely. And these, what we see here is maybe more something more holistic and interaction of several factors that can cause stresses in the world, not just in the earthquakes, but also in the strange weather we're having, and it's just basically hinting that there's a lot more interconnectivity going on in the universe than we think we know.
@@ -713,7 +713,7 @@ Well, I think it's highly likely, and you know, it is a lot of things that scien
 If there is that interconnectivity, if there is that energy that's misunderstood and unleashed all at once, then what I read, the prophecy I read, could occur because it has occurred before.
 
 [01:20:43] John Hogue:  
-Yes, it could occur. It may have occurred three times in the last hundred thousand years.
+Yes, it could occur. It may have occurred three times in the last 100,000 years.
 
 [01:20:50] Art Bell:  
 If it did occur, would it do any good to go down to the basement if you had one?
@@ -722,7 +722,7 @@ If it did occur, would it do any good to go down to the basement if you had one?
 Well,
 
 [01:20:56] Art Bell:  
-Being honest here, it if this occurred,
+Being honest here, it- if this occurred-
 
 [01:21:00] John Hogue:  
 If this occurred, and speaking from the prophetic literature from diverse places, the Egyptian papyrus, the Book of Revelation, to Ruth Montgomery's Spirit Guides to Edgar Cayce, yes, you get one common idea that even in something as tremendous as that, things do survive. Look at all the lives that survived.
@@ -737,7 +737,7 @@ Well, it's all a question of which basement and where.
 And some basement that does not respond to 1,000-mile-per-hour winds. Hold on, John. John Hogue, my guest. We'll be right back.
 
 [01:28:12] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295 to talk with Art on toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295 to talk with Art on toll-free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:28:40] Art Bell:  
 Good morning, John Hogue, the world's expert on Nostradamus is my guest tonight, and we're talking about 5/5/2000. Can you imagine this scenario that I read to you a little while ago? Well, Ruth Montgomery had a lot to say about that, and in a moment we'll ask John if Ruth Montgomery's vision should come true. What kind of world we would have after a shift of the magnitude we've been talking about?
@@ -785,7 +785,7 @@ And where would I be?
 Well, if you were if the shift happens, there's two shift theories. It's very slow and gradual.
 
 [01:36:42] Art Bell:  
-That's S-H-I-F-T The way you're sounding it, shift. The way you're making it sound is like you know the pilot before the plane goes in.
+That's S-H-I-F-T. The way you're sounding it, shift. The way you're making it sound is like you know the pilot before the plane goes in.
 
 [01:36:49] John Hogue:  
 Yes, I'll have to say, toy boat, toy boat, toy boat, three times. There. Okay. The shift will basically freeze dry much of China and Japan if it's sudden. Just like-
@@ -800,7 +800,7 @@ Freeze dried them like the woolly mammoth. If suddenly there was this huge slide
 But doesn't a lot of archaeology, hard science, suggest that these shifts have occurred before? And when they did occur, archaeologically, they occurred like that.
 
 [01:37:51] John Hogue:  
-That's that is seemingly the case. I mean, we are still finding mammoths that seem to have been suddenly freeze dried. Yes. Oh yes. Yes. We just recently there was one lifted out of Siberia in pretty good condition, and
+That is seemingly the case. I mean, we are still finding mammoths that seem to have been suddenly freeze dried. Yes. Oh yes. Yes. We just recently there was one lifted out of Siberia in pretty good condition, and-
 
 [01:38:05] Art Bell:  
 You know what they're trying to say about those, John? They're trying to say that those poor woolly mammoths were munching and crunching and fell into a giant crevice of ice. And it's not working too well. It's not holding up.
@@ -881,7 +881,7 @@ I've never heard of those.
 By piloted by two men with very long beards and bald heads with very thick glasses.
 
 [01:46:04] Art Bell:  
-Could have been Jim Berkland
+Could have been Jim Berkland.
 
 [01:46:06] John Hogue:  
 Or Santa Claus. But could be me. My beard.
@@ -926,25 +926,25 @@ The news now from ABC News. I'm Dorothy McIntyre. It is the first execution in T
 This is to remind you and the general public that this little girl was very much alive. I gave birth to her, and she was very much alive.
 
 [01:53:06] Dorothy McIntyre:  
-Emergency crews on a small island in the southern Philippines say there are no signs of survivors in the crash of an Air Philippines jetliner. The plane was carrying about 130 people. It went down this morning. A few months ago, several major websites were attacked. Now, ABC News has learned a 15-year-old Canadian boy who goes by the online name of Mafia Boy has been arrested in Montreal in connection with the attacks. Investigators were able to trace them to the teenager by examining the log files of a computer at the University of California at Santa Barbara. The independent school district in Lockney, Texas, wants to enforce the toughest drug testing policy of any school system in the country. Every family in town has gone along with it except one. The father has gone to court to declare the mandatory testing unconstitutional, turning his 12-year-old son into a virtual outcast in the small Texas town where people are talking about their right to a drug-free school,
+Emergency crews on a small island in the southern Philippines say there are no signs of survivors in the crash of an Air Philippines jetliner. The plane was carrying about 130 people. It went down this morning. A few months ago, several major websites were attacked. Now, ABC News has learned a 15-year-old Canadian boy who goes by the online name of Mafia Boy has been arrested in Montreal in connection with the attacks. Investigators were able to trace them to the teenager by examining the log files of a computer at the University of California at Santa Barbara. The independent school district in Lockney, Texas, wants to enforce the toughest drug testing policy of any school system in the country. Every family in town has gone along with it except one. The father has gone to court to declare the mandatory testing unconstitutional, turning his 12-year-old son into a virtual outcast in the small Texas town where people are talking about their right to a drug-free school:
 
-[01:54:02] Unknown Speaker 1:  
+[01:54:02] Unknown Speaker 1 (recording):  
 It has cut down on a lot of the drug stuff that's been going on down there. It got students telling students, "Let's get our lives straight."
 
-[01:54:09] Unknown Speaker 2:  
+[01:54:09] Unknown Speaker 2 (recording):  
 I wish they would do it. Every school in the state of Texas or in the United States. It would improve all of our school systems tremendously.
 
 [01:54:17] Dorothy McIntyre:  
 You're listening to ABC News.
 
 [01:58:57] Ross Mitchell:  
-In the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the Wild Card line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:59:31] Art Bell:  
 I think dawn May 5th, 2000. I'm going to keep the curtains closed and then peek out very carefully. Now that's the rough equivalent of pulling the covers over your head when you see a nasty in the closet. What? I think that's what I'm going to do.
 
 [02:03:39] Art Bell:  
-Yeah, so on May 5th, 2000, I will sneak out of bed and I will go and I will part my blinds a little bit. Mini blinds. They're metal. They might protect me. And I'll look out. And if, like in those movies where a giant bull eye hits into the ocean, I see about a 1,000-foot wall of the Pacific headed toward me. I'll close the blinds. I don't know what I do. I have no idea. All right, John Hogue, back again. John, let's bring it back down to earth again. And you, I think, do not believe that the shift we're talking about that has been prophesized is going to occur on May 5th, 2000. But you apparently think there will be some heightened seismic activity, and that our weather may be disrupted as well. Is that correct?
+Yeah, so on May 5th, 2000, I will sneak out of bed and I will go and I will part my blinds a little bit. Mini blinds. They're metal. They might protect me. And I'll look out. And if, like in those movies where a giant bolide hits into the ocean, I see about a 1,000-foot wall of the Pacific headed toward me. I'll close the blinds. I don't know what I do. I have no idea. All right, John Hogue, back again. John, let's bring it back down to earth again. And you, I think, do not believe that the shift we're talking about that has been prophesized is going to occur on May 5th, 2000. But you apparently think there will be some heightened seismic activity, and that our weather may be disrupted as well. Is that correct?
 
 [02:04:40] John Hogue:  
 Yes, it is. In the beginning, when I started writing books on prophecy about 12 years ago, I was more of the opinion that there was a possibility for something happening in the spring of 2000 that would be like an axis shift. But I find that I've got as I've gotten deeper into the subject, and as I've seen the predictions come and go on their dates, and see that often things do happen, but not always what people think will happen. Right. Because we put a spin on everything we see because it's a subjective experience. It's influenced by ourselves. All the greatest prophets were biased, and they also had to use a language that is very difficult sometimes to take a vision and put it into down to earth terms. Best way to find out about whether things happen is not actually to read books that have recently come out on prophecy, but to read books, for instance, like people written by people like Count Louis Hamon, who, or other earlier prophets, and then you start seeing the signs of how when these events are like 30, 40 years old, these future events they're writing about, you start seeing how people actually do sometimes glimpse parts of the future, and get terribly wrong on other things, and I would say that the subject of earth changes suffers the most emotional excess in studying the prophecies. Understandably, perhaps because of 2,000 years of propaganda that has started with biblical prophecies that have pretty much from Book of Revelation on and before, which talked about great earthquakes and mountains falling and being out of place. Yes, that's in the Bible. It's almost conditioned into us to think of apocalyptic catastrophic earth events. Yes, and it may go even farther back. I mean, there is some argument that could say that there is a certain racial memory or genetic.
@@ -956,7 +956,7 @@ How about genetic memory? Genetic memory that the man remembers genetically, and
 Well, I'll give you an example. Perhaps the great reason why there's the wives' tale about the tail of the comet foreboding doom. Oh yes. Is that maybe some genetic memory way back in the Cretaceous era is collectively coming back through our genes and our cells about the big slam that happened in the Yucatan that ended the age of the dinosaurs?
 
 [02:07:24] Art Bell:  
-Exactly. We may have a little bit of dinosaur memory left. Well, the dinosaurs looked up and they saw a very bright comet and or something with a tail and
+Exactly. We may have a little bit of dinosaur memory left. Well, the dinosaurs looked up and they saw a very bright comet and or something with a tail and-
 
 [02:07:37] John Hogue:  
 Sure enough and in their dinosaur way of saying it they didn't say, "Oh, shift."
@@ -965,7 +965,7 @@ Sure enough and in their dinosaur way of saying it they didn't say, "Oh, shift."
 It's good my- It's good. It's my last day, sir. I thought I'd make it special for you. "Oh, shift."
 
 [02:07:55] John Hogue:  
-Yes. So yeah, it is. It there's a lot of factors more than just simply looking at tomorrow's events that are coloring tomorrow's events and
+Yes. So yeah, it is. It there's a lot of factors more than just simply looking at tomorrow's events that are coloring tomorrow's events and-
 
 [02:08:08] Art Bell:  
 Well, how do you get from- Okay, the big shift I don't think is going to happen although by the way how are you going to be sleeping on the fourth, going into the fifth?
@@ -974,13 +974,13 @@ Well, how do you get from- Okay, the big shift I don't think is going to happen 
 Well, I think it'll be-I'll have a party or something. Or you know, I live right here, right smack dab, on a pretty big fault line here in Seattle, Washington. Yes. And it's my rebellion against all the Earth changes prophets. I think, and I'm just going to happily stay in one of the more dangerous areas of the world. Have a party. Yeah, I've-I've survived a few big earthquakes. I grew up in California. I remember the Sylmar quake. That was pretty amazing.
 
 [02:08:45] Art Bell:  
-Well, amazing, but not of the scale that we're discussing here. No. Not even to
+Well, amazing, but not of the scale that we're discussing here. No. Not even to-
 
 [02:08:50] John Hogue:  
-The Alaskan quake, which with which is one of the ways I could answer your question about this. We've had planetary alignments before,
+The Alaskan quake, which- with which is one of the ways I could answer your question about this. We've had planetary alignments before,
 
 [02:08:59] Art Bell:  
-How frequently do the planets align the way they are going to on Mesa?
+How frequently do the planets align the way they are going to on May 5th?
 
 [02:09:04] John Hogue:  
 Well, that's a little more unusual. All them coming together like that. Not unusual. Well, it's. I would think that it happens every few hundred years that you have so many planets coming close together like that. Every few, only every few hundred years. Yeah, but there, but you know, there have been great earthquakes that have happened. There were a whole cluster of planets in the constellation of Capricorn in early in 1994. It was what's called a stellium, and around a week or so after that happened, you had the Great Northridge quake in L.A. I mean, planets don't have to be so many put together. You could have three or four planets conjuncting every 20 years. We have the Jupiter Saturn conjunction, which is which has often been paralleling a lot of interesting shifts in politics, shifts in seismic activity, and so forth. It's also been seems to happen that every 20 years we lose a president in office who is elected during the year the Jupiter Saturn conjunction. Except for Ronald Reagan, who just survived it by inches, but that's another subject.
@@ -998,7 +998,7 @@ What kind of conjunction was there associated with that?
 Well, that was the one I was speaking of earlier, where you had three planets in the constellation of Aries with the sun passing through Aries across them. Yeah, and that's kind of an interesting little collection of planets, and it's also in astrological language. Things like Aries transits, fire signs, things like that can happen. They also happen in Taurus, earthquakes, wars usually happen in those transits of planets through Aries. In fact, Nostradamus talked a lot about the equally fiery positions of Aries and Saturn. Excuse me, Mars and Saturn in Aries, and you can look at that happening four or five times through this since through this last century and see the beginning of Hitler's invasion of Warsaw and Poland, the climax of certain major offensives in wars in World War I, wars beginning, wars ending around these times. It's pretty much in kind of like clockwork.
 
 [02:12:15] Art Bell:  
-When I went to Rome, and I went to the Vatican, the first thing I saw when I walked in was a giant globe. This thing had to be half the size of my room, and it had all the signs on it, the astrological signs on it. And I thought, the hell is this doing in the Vatican? I didn't think that the Church in any way thought two cents worth of astrology. But they do.
+When I went to Rome, and I went to the Vatican, the first thing I saw when I walked in was a giant globe. This thing had to be half the size of my room, and it had all the signs on it, the astrological signs on it. And I thought, the hell is this doing in the Vatican? I didn't think that the Church in any way thought two cents' worth of astrology. But they do.
 
 [02:12:46] John Hogue:  
 Oh,
@@ -1061,7 +1061,7 @@ Yes.
 Regarding the number of people who were killed. Why? Well, because they wanted people to live there without fear. So we rewrite history. All right, John, hold on. We're at the bottom of the hour. We'll be right back. One of the world's experts, acknowledged experts on Nostradamus and prophecy, John Hogue, is my guest. How about you? How you gonna sleep come the fourth, going into the fifth? Soundly, you think? You gonna party? I guess you might as well. It's one heck of a way to get rid of a headache if you get one. All right.
 
 [02:26:42] Ross Mitchell:  
-Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295, and to reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295, and to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:27:11] Art Bell:  
 If it did happen, there'd be a new religion. Take it right to your knees. For those who were left. Good morning, John Hogue is here. We're talking up very shortly now, and as I said, my plans would be to probably do as John is going to do, and have a little bit of party on the fourth, wake up on the fifth, and have all my curtains closed, and then sort of look out, you know, very carefully on that morning. In fact, if you listen carefully to that song, they talked about the way the sun would be coming up. Did you happen to hear that? Kind of like molasses or something like that, isn't that what she sang?
@@ -1070,7 +1070,7 @@ If it did happen, there'd be a new religion. Take it right to your knees. For th
 All right. Remember, what you're hearing this morning is prophecy. Doesn't mean it's going to come true. It doesn't mean it isn't. It's prophecy. Edgar Cayce style and many others, Ruth Montgomery, a very well respected, who now says that the inevitable end has been put off a little bit, few years. But you know, there is something I would like to personally interject here, and that is that I feel and have felt for some time, and I'm not really wrong about this. I never have been. A looming event, a big looming event of some kind that will affect all of mankind. And I know a lot of people are feeling that more and more these days. Now I guess we could ignore it, and usually we do. You know, I mean, you get busy every day and you're doing a lot of other things, and so you don't talk about it. But I have felt this for years, John. The last few years, actually, I felt there is a big looming event for mankind on the horizon. I don't know the nature of it. I can just feel it in every bone of my body.
 
 [02:32:31] John Hogue:  
-Oh yeah, it's some of the clearest prophecies about that. Like I would say, hundreds of prophecies I deal with in my books, like 1000 for 2000, the Sirens and others, is really about this. This sort of build up, and there's all kinds of dimensions to it. We're living in such unique times. We've never had, for instance, so many people on the planet just putting out their psychic subconscious thoughts. That's right. And speak of subtler electromagnetic influences. The native peoples of the world all share a common belief that since the early 1990s and for the next 30 years, the whole energy of the world is going to increase about oh, you know, it's going to double, and there'll be more energy for people to basically call go into what I called in Messiahs the coming mind broil. Mind broil.
+Oh yeah, it's some of the clearest prophecies about that. Like I would say, hundreds of prophecies I deal with in my books, like 1000 for 2000, the Sirens and others, is really about this. This sort of build up, and there's all kinds of dimensions to it. We're living in such unique times. We've never had, for instance, so many people on the planet just putting out their psychic subconscious thoughts. That's right. And speak of subtler electromagnetic influences. The native peoples of the world all share a common belief that since the early 1990s and for the next 30 years, the whole energy of the world is going to increase about oh, you know, it's going to double, and there'll be more energy for people to basically call go into what I called in Messiahs The Coming Mind Broil. Mind Broil.
 
 [02:33:33] Art Bell:  
 Well, let me tell you this. I did something pretty unusual and kind of clunky on the air a couple of years ago, year and a half ago. I had for the first time on national radio, I had real Hopi elders come on the air. I had to have a translator on the phone to have them on, and what they said to me was that the changes are already underway. That there was no time left. They would not normally ever come on the air like this, but that it has already begun.
@@ -1118,7 +1118,7 @@ They would. The great purification would come at a time when the blue sky would 
 Oh my God! Do you know what you're talking about? You're talking about contrails.
 
 [02:35:45] John Hogue:  
-Yes. And there is a whole series of traditions considering signs of the end times, which are signs that we often take for granted. I mean, this is the other problem in prophecy that that we're so Hollywood eyes in the way we look at things that if some big event doesn't come like charging down like the Seventh Cavalry, we think that something didn't happen. In a way, our special effects world has made us a little more insensitive to more subtle changes. For instance, like yesterday's announcement that we have now experienced the hottest winter in recorded history.
+Yes. And there is a whole series of traditions considering signs of the end times, which are signs that we often take for granted. I mean, this is the other problem in prophecy that we're so Hollywoodized in the way we look at things that if some big event doesn't come like charging down like the Seventh Cavalry, we think that something didn't happen. In a way, our special effects world has made us a little more insensitive to more subtle changes. For instance, like yesterday's announcement that we have now experienced the hottest winter in recorded history.
 
 [02:36:22] Art Bell:  
 Yep. In recorded history. Yeah. I've got, in fact, here. Let me read that to you from CBS. For the first time, scientists are saying there is no other explanation but global warming for record high temperatures across the country. January, February, and March temperatures in the U.S. here, folks, were the warmest ever in the National Oceanic and Atmospheric Administration's 106 years of record keeping.
@@ -1154,10 +1154,10 @@ Where it's such sterile land, the Athabasca sands, where we would have the new g
 Right.
 
 [02:40:11] John Hogue:  
-And the other thing that people say about that climate change is say, oh well, you know, some areas will actually get more luscious and things will be better. Yes, that's true. If you can feed yourself for the chaotic period of 150 years when it's not settled yet, you know, it takes while. Our ecosystems are not so adaptable. They're not like our fast foods. They take a lot of time. It takes centuries to create a handful of good, growable soil. And yet, we are seeing the loss of soil and arable land at a rate that's quite alarming. We're losing essentially the demand for food against the loss of arable land in the world is about a half percent a year less land and a half a percent more demand. Now, if you calculate that another 20 years, and then if you look in prophecy, the astrological predictions of Nostradamus, you see that there are important stellar events that usually indicate in his prophecies wars, famines, things like that, and they're all falling around the 2020s, 2030s. It may be a terrible coincidence, but isn't it strange that futurologists who are not into prophecy but are looking at extrapolating what we know into the future, seeing that if we keep going the way we're going, just ask Worldwatch and other groups, we cannot sustain our wasteful society the way it is now for another 20, 30 years without tremendous catastrophes.
+And the other thing that people say about that climate change is say, oh well, you know, some areas will actually get more luscious and things will be better. Yes, that's true. If you can feed yourself for the chaotic period of 150 years when it's not settled yet, you know, it takes while. Our ecosystems are not so adaptable. They're not like our fast foods. They take a lot of time. It takes centuries to create a handful of good, growable soil. And yet, we are seeing the loss of soil and arable land at a rate that's quite alarming. We're losing essentially the demand for food against the loss of arable land in the world is about 0.5% a year less land and 0.5% more demand. Now, if you calculate that another 20 years, and then if you look in prophecy, the astrological predictions of Nostradamus, you see that there are important stellar events that usually indicate in his prophecies wars, famines, things like that, and they're all falling around the 2020s, 2030s. It may be a terrible coincidence, but isn't it strange that futurologists who are not into prophecy but are looking at extrapolating what we know into the future, seeing that if we keep going the way we're going, just ask Worldwatch and other groups, we cannot sustain our wasteful society the way it is now for another 20, 30 years without tremendous catastrophes.
 
 [02:41:49] Art Bell:  
-There are those who argue that what man does is as nothing compared, for example, to a volcano letting loose and actually changing the global temperatures a degree or two or part of a degree, whatever, for a year or two, that that what man can do or put into the atmosphere is as nothing compared to that. I'm not convinced one way or the other. Again, John, all I know is things are changing. There's absolutely no question about it, and officials and scientists are so puzzled, they're turning to Native Americans for answers.
+There are those who argue that what man does is as nothing compared, for example, to a volcano letting loose and actually changing the global temperatures a degree or two or part of a degree, whatever, for a year or two, that what man can do or put into the atmosphere is as nothing compared to that. I'm not convinced one way or the other. Again, John, all I know is things are changing. There's absolutely no question about it, and officials and scientists are so puzzled, they're turning to Native Americans for answers.
 
 [02:42:20] John Hogue:  
 Well, the Native Americans, if they are to be trusted in this vein, are saying that these changes are being caused by man, and if they're turning to them, they're saying that they're being caused by even more subtle energies that we put out, our bad thoughts.
@@ -1166,7 +1166,7 @@ Well, the Native Americans, if they are to be trusted in this vein, are saying t
 Well, that's what I was about to say. They don't so much say the you know the steel carriage and all that are to blame. They talk about mankind's corruption. Have you heard that word from Native Americans?
 
 [02:42:51] John Hogue:  
-Yes, his lack. Yes, or his lack of spiritual harmony with the great existence, the great spirit. That that everything should be in balance and in harmony. I mean, the myth of the Hopi says that in the creation there was the red brother and the white brother, and the red brother was supposed to be the monitor of the land. The white brother was supposed to journey off and discover new inventions and things and create buildings and technology, so to speak, to modernize the language. And then at some point the two would meet again. The white brother would come back, and if he had in his stone tablet a the sign of a cross, then he was the false white brother who had not learned his lessons and come to balance his understanding of objective science with the subjective wisdom of the Earth people, and he should be considered with great alertness and help him to find balance again. That's a very brief overview of a very long myth, but this is some of the basis of Hopi dogma or religion concerning that we have now entered what they call the potential for a the end of the fourth world. The world's been destroyed four times, and they talk about the Earth being round in their ancient prophecies, and that that axis shifts have happened before.
+Yes, his lack. Yes, or his lack of spiritual harmony with the great existence, the great spirit. That everything should be in balance and in harmony. I mean, the myth of the Hopi says that in the creation there was the red brother and the white brother, and the red brother was supposed to be the monitor of the land. The white brother was supposed to journey off and discover new inventions and things and create buildings and technology, so to speak, to modernize the language. And then at some point the two would meet again. The white brother would come back, and if he had in his stone tablet a the sign of a cross, then he was the false white brother who had not learned his lessons and come to balance his understanding of objective science with the subjective wisdom of the Earth people, and he should be considered with great alertness and help him to find balance again. That's a very brief overview of a very long myth, but this is some of the basis of Hopi dogma or religion concerning that we have now entered what they call the potential for a the end of the fourth world. The world's been destroyed four times, and they talk about the Earth being round in their ancient prophecies, and that axis shifts have happened before.
 
 [02:44:19] Art Bell:  
 Well, I know that police departments, John, don't go to psychics to try and help solve murders until every other avenue they can even imagine has been exhausted. And I don't think NASA goes to the Native Americans until every other avenue scientifically they're able to explore to explain the change underway now has been explored.
@@ -1208,7 +1208,7 @@ From ABC News. I'm Dorothy McIntyre. There's been an arrest in connection with t
 He apparently used, hacked into a computer at the University of California at Santa Barbara, and used that, possibly with other computers, to launch some of the web attacks.
 
 [02:51:26] Dorothy McIntyre:  
-That's Jonathan Dube of `ABCNews.com`. The websites affected included Yahoo, `CNN.com`, E-Trade, and `Amazon.com`. Tennessee has carried out its first execution in 40 years.
+That's Jonathan Dube of `abcnews.com`. The websites affected included Yahoo, `cnn.com`, E-Trade, and `amazon.com`. Tennessee has carried out its first execution in 40 years.
 
 [02:51:37] Steve Hayes (recording):  
 The death sentence of Robert Glen Coe was executed by means of lethal injection on this date in accordance with the laws of the state of Tennessee,
@@ -1223,7 +1223,7 @@ My heart goes out to the family of Robert Coe, and my prayers are with him.
 At the last minute, the Tennessee Supreme Court overruled a lower court decision, giving the go-ahead for the execution. Today marks the fifth anniversary of the Oklahoma City bombing, and a memorial is being dedicated to the victims. It's the site of the old Murrah Federal Building and honors the 168 people who lost their lives and the more than 1,000 survivors. President Clinton plans to attend today's ceremony. Philippine officials say the pilot of an Air Philippines jetliner that crashed today in the southern part of that country didn't report any problems. About 130 people were on board when the plane crashed into a coconut grove. It is believed there are no survivors. You're listening to ABC News.
 
 [02:56:59] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903.
+Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The Wild Card line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903.
 
 [02:58:10] Art Bell:  
 Good morning from the high desert. John Hogue is here. He's one of the world's experts on Nostradamus and prophecy. And boy, we've been getting a fill this morning. We're going to go to the phones here in a moment. So if you have any questions, get them ready because here you-
@@ -1247,7 +1247,7 @@ Well, if I were to sit with him, I would ask him what is it that I can do as an 
 Yeah.
 
 [03:02:44] John Hogue:  
-And I must say that I've come 180 degrees from that, realizing that that everything that's ever done collectively usually ends up a disaster, one way or another.
+And I must say that I've come 180 degrees from that, realizing that everything that's ever done collectively usually ends up a disaster, one way or another.
 
 [03:02:56] Art Bell:  
 That's right.
@@ -1313,7 +1313,7 @@ How you doing? This is Dave from San Jose, and I promise I don't have a song.
 Thank you.
 
 [03:05:25] Caller 3 (Dave):  
-Okay. Hey, John, you're a really great guest. Art was mentioning before about NASA turning to the Indians. I'm looking at the article right now that ran in the Chicago Sun Times. There you are. And the byline of it was: After years of skepticism, NASA and other government agencies are adopting American Indian wisdom as a perspective to be taken seriously. It's the most one of the most amazing articles I've ever seen because you have possibly the highest technological organization maybe on the planet now going back to native traditions to find out what is happening on this earth. It's the most amazing article. If I have a chance, I'll fax it to you when I'll jump on John's website and.
+Okay. Hey, John, you're a really great guest. Art was mentioning before about NASA turning to the Indians. I'm looking at the article right now that ran in the Chicago Sun-Times. There you are. And the byline of it was: After years of skepticism, NASA and other government agencies are adopting American Indian wisdom as a perspective to be taken seriously. It's the most- one of the most amazing articles I've ever seen because you have possibly the highest technological organization maybe on the planet now going back to native traditions to find out what is happening on this earth. It's the most amazing article. If I have a chance, I'll fax it to you when I'll jump on John's website and-
 
 [03:06:12] Art Bell:  
 I agree. It is an amazing article, and it's an amazing thing that's happening.
@@ -1322,7 +1322,7 @@ I agree. It is an amazing article, and it's an amazing thing that's happening.
 It's a very very positive sign, and it fits with the minority view of hundreds of prophecies that I try to put in my books that say that science and religious people will find a meeting, wisdom and technological understanding will find a meeting. It's there are good things happening out there in prophecy. I mean, people have been foreseeing this coming that scientists would go to the mystic and try to find balance. I mean, the real revolution coming-if there's a revolution that's going to save humanity-is the balance. It is.
 
 [03:06:54] Caller 3 (Dave):  
-It's really something else because if you could just picture in your mind a NASA scientist, and here's a quote from what one of the elders who's telling NASA what's going on, according to his tradition, he says, "Well, when you see the maple tree, the leader of all trees, you know, begin to die from the top down, nobody will know what to do." That's right. He's talking now. This is, and perhaps an atheistic, very logical-minded scientist listening to this man tell him a prophecy by this Handsome Lake that was.
+It's really something else because if you could just picture in your mind a NASA scientist, and here's a quote from what one of the elders who's telling NASA what's going on, according to his tradition, he says, "Well, when you see the maple tree, the leader of all trees, you know, begin to die from the top down, nobody will know what to do." That's right. He's talking now. This is, and perhaps an atheistic, very logical-minded scientist listening to this man tell him a prophecy by this Handsome Lake that was-
 
 [03:07:25] Art Bell:  
 Oh, yeah. You know why he's listening? Because the maple leaf is dying from the top and the scientist doesn't know why.
@@ -1334,7 +1334,7 @@ That's what the elder stated in the next sentence. He says, and it's happening n
 And the interesting thing about that, for me, is that science in its roots means to know, not knowledge. Right. To know. To know in its roots means wisdom. Right. On some level, the scientist may be going through a different door than the so called mystic or the elder, but they enter the same room. We're faced with the same mystery. We can rather than be polar opposites as objective and subjective science has been, the Aquarian Age has predicted that they will be complementary in a dance in the mystery. They will find a way. Their opposite ways of coming to this problem will enhance our understanding. All it really takes is almost what you said before. You know, if some of the scientists just put that ego away just a little bit, maybe we can you know come to the knowledge. Ego's the problem, whether it's a priest or a scientist, whether it's a religious ego or scientific ego. So the real problem is the source of our misery is ego.
 
 [03:08:47] Caller 3 (Dave):  
-Yes, it is. I agree, 100 percent. Thank you very much, great.
+Yes, it is. I agree, 100%. Thank you very much, great.
 
 [03:08:49] Art Bell:  
 Thank you. Take care, my friend. East of the Rockies, you're on the air with John Hogue. Good morning.
@@ -1376,7 +1376,7 @@ Now, there's a lot more. There's a bit more to this if you want to hear it, but 
 No, I think we get the idea,
 
 [03:10:51] John Hogue:  
-And I'm sure you're exactly right. This is very well. The we're within 20 or 30 years of potentially seeing an area the size of India sliding off the other pole, the Antarctic, and if that were to happen, the oceans would rise between 15 to 20 feet. And this is far more likely a catastrophe than any May 5th, 2000, slide of the Earth's axis, and it's one we can perhaps stop if the people of the world can put their genius together to create new energy sources and technologies that don't pollute the air. We at least, even if it's not human induced, this climate situation, we are certainly one couldn't deny that we are contributing to this period of rapid warming. If we could at least stop that, we might slow this from happening. I can't imagine what's going to happen to the civilization if all the 70 percent of all the land where people live and make their food is underwater, so it and it could very much well happen. The warnings are there. This the double O decade is a lot like the 1930s were in the last century, a different problem but still a global potential disaster. The warnings of fascism were there; the people ignored them. The warnings of global warming and sustainability problems are there. For us in this decade, we can still make changes by getting more active in our governments and more active with our industries to be more responsible. We can do it with the internet. There was an amazing thing that happened up here. One company that was using old growth forest in the Amazon, I think it was one of the depots. I can't remember which. People- 50,000 emails came to them saying, "We're not going to come to your store anymore until you prove that you're not doing this anymore."
+And I'm sure you're exactly right. This is very well. The we're within 20 or 30 years of potentially seeing an area the size of India sliding off the other pole, the Antarctic, and if that were to happen, the oceans would rise between 15 to 20 feet. And this is far more likely a catastrophe than any May 5th, 2000, slide of the Earth's axis, and it's one we can perhaps stop if the people of the world can put their genius together to create new energy sources and technologies that don't pollute the air. We at least, even if it's not human induced, this climate situation, we are certainly one couldn't deny that we are contributing to this period of rapid warming. If we could at least stop that, we might slow this from happening. I can't imagine what's going to happen to the civilization if all the 70% of all the land where people live and make their food is underwater, so it and it could very much well happen. The warnings are there. This the double O decade is a lot like the 1930s were in the last century, a different problem but still a global potential disaster. The warnings of fascism were there; the people ignored them. The warnings of global warming and sustainability problems are there. For us in this decade, we can still make changes by getting more active in our governments and more active with our industries to be more responsible. We can do it with the internet. There was an amazing thing that happened up here. One company that was using old growth forest in the Amazon, I think it was one of the depots. I can't remember which. People- 50,000 emails came to them saying, "We're not going to come to your store anymore until you prove that you're not doing this anymore."
 
 [03:13:01] Caller 4 (Steve):  
 That's true.
@@ -1430,7 +1430,7 @@ John, we're woefully out of time. Your book, Messiahs, would you recommend it as
 It's been available in bookstores on the internet.
 
 [03:17:40] Art Bell:  
-The typical `Amazon.com` 30 percent off.
+The typical `amazon.com` 30% off.
 
 [03:17:43] John Hogue:  
 Mm-hmm. And also, Barnes and Noble has a really nice hardback version of it. It's a very beautifully illustrated book. And also, for those of you who want a book that just gives you just a ton of prophecies and all kinds of different subjects under subject themes. 1000 for 2000 is a thousand predictions looking at this year and the coming millennium. And Art, I have time. I'd like to say how much I've enjoyed the times I've been on the show with you. I love you, and I wish you have a wonderful retirement.
