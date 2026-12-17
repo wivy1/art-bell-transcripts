@@ -719,11 +719,14 @@ It does. It certainly does.
 [00:58:37] Art Bell:  
 I hope it just doesn't absorb your attention so much that you miss something.
 
-[00:58:41] Unknown Speaker 6:  
-Well,
-
 [00:58:41] Caller 10 (Andy):  
-No, unfortunately, there are times I miss most of your show, but you know, some nights you get it and get some pretty good chunks of it. So you patrol? Yes, huh?
+Well, no, unfortunately, there are times I miss most of your show, but you know, some nights you get it and get some pretty good chunks of it.
+
+[00:58:52] Art Bell:  
+So you patrol?
+
+[00:58:53] Caller 10 (Andy):  
+Yes, huh?
 
 [00:58:54] Art Bell:  
 It's kind of I'm curious because the one time I visited Salt Lake, it was such a quiet, peaceful, simple place without obviously very much activity after dark, so there couldn't have been much crime. And I understand it has changed a very great deal, and your perspective as a police person would be interesting.
@@ -735,10 +738,10 @@ Yeah. Well, how long ago was that, Art?
 That was when I was very young, sir, after I got out of the military, so a long time ago.
 
 [00:59:21] Caller 10 (Andy):  
-So a couple years ago,
+So a couple years ago, huh?
 
 [00:59:22] Art Bell:  
-Huh? Yeah, a couple years.
+Yeah, a couple years.
 
 [00:59:24] Caller 10 (Andy):  
 Oh, it's yeah. I think if you came back through here, you'd be surprised. It's grown a lot. There's you know, I'm right in the Salt Lake County area, and there's about a million people pretty close to it.
@@ -746,14 +749,14 @@ Oh, it's yeah. I think if you came back through here, you'd be surprised. It's g
 [00:59:38] Art Bell:  
 Well, I can. I can. Let me tell you, I can remember Salt Lake then downtown, the city had, like most cities, skyscrapers.
 
-[00:59:46] Unknown Speaker 7:  
+[00:59:46] Caller 10 (Andy):  
 Mm-hmm.
 
 [00:59:47] Art Bell:  
-And late at night, shortly after dark, you could you could kind of walk down the street, and it was almost like the world was closed. I mean, it was the doggoneest thing I ever saw. Shut
+And late at night, shortly after dark, you could you could kind of walk down the street, and it was almost like the world was closed. I mean, it was the doggoneest thing I ever saw.
 
 [00:59:59] Caller 10 (Andy):  
-Down at 10 p.m., Huh?
+Shut down at 10 p.m., huh?
 
 [01:00:00] Art Bell:  
 I mean, truly shut down. A major city shut down. It's not that way anymore, I guess.
@@ -762,25 +765,22 @@ I mean, truly shut down. A major city shut down. It's not that way anymore, I gu
 No, no, it's not. It's hopping all night long now, and it keeps it pretty busy. But yeah, we sure appreciate your show and enjoy it quite a bit. Enjoy the variety of topics.
 
 [01:00:19] Art Bell:  
-Well, that that's it. It is very eclectic, isn't
-
-[01:00:22] Art Bell:  
-It?
+Well, that's it. It is very eclectic, isn't it?
 
 [01:00:22] Caller 10 (Andy):  
 Oh yeah, yeah. You never know what you're going to get, do you? It's kind of like police work.
 
 [01:00:27] Art Bell:  
-Ah yes, it is. As you know, if you've listened, I was a dispatcher nine one one for Monterey County for a year.
+Ah yes, it is. As you know, if you've listened, I was a dispatcher 911 for Monterey County for a year.
 
-[01:00:34] Unknown Speaker 8:  
+[01:00:34] Caller 10 (Andy):  
 Mm
 
 [01:00:35] Art Bell:  
-And I did a lot of ride-alongs. I used to really enjoy it. Oh
+And I did a lot of ride-alongs. I used to really enjoy it.
 
 [01:00:40] Caller 10 (Andy):  
-Yeah, yeah. It's pretty exciting work.
+Oh yeah, yeah. It's pretty exciting work.
 
 [01:00:43] Art Bell:  
 I know the work you guys do.
@@ -795,13 +795,13 @@ Tell me something. Tell me.
 is for you.
 
 [01:00:48] Art Bell:  
-Tell me something. I, I'll, I'll tell you something that they did in Monterey Cou- Actually, all over the place. Do you guys at night ever play games? Well,
+Tell me something. I, I'll, I'll tell you something that they did in Monterey Cou- Actually, all over the place. Do you guys at night ever play games?
 
 [01:00:58] Caller 10 (Andy):  
-I better be careful. Some of the guys are probably listening to this. You know what I mean? Oh yeah, yeah. Oh, sometimes you you have to keep things interesting, I should
+Well, I better be careful. Some of the guys are probably listening to this. You know what I mean? Oh yeah, yeah. Oh, sometimes you have to keep things interesting, I should say.
 
 [01:01:11] Art Bell:  
-Say. Yeah, boy, we used to have a blast, I'll tell you.
+Yeah, boy, we used to have a blast, I'll tell you.
 
 [01:01:14] Caller 10 (Andy):  
 Oh yeah.
@@ -822,10 +822,10 @@ Hey, sergeant. Just kidding.
 That's right.
 
 [01:01:31] Art Bell:  
-All right, sir. I appreciate your call. Hey, I
+All right, sir. I appreciate your call.
 
 [01:01:33] Caller 10 (Andy):  
-Appreciate it, Art.
+Hey, I appreciate it, Art.
 
 [01:01:33] Art Bell:  
 Thank you. Take care, Salt Lake City. Particularly the the third shift. There are a lot of really fun games which I will not go into for his sake and all the other officers' sake out there. I won't go into it. We did we did some some really stupid things as well. Cops like practical jokes, and I I can remember one cop, for example, taking a whole bunch of firecrackers and strapping them to a cigarette and hiding them under the bumper of another guy's patrol car. Well, you can pretty well imagine what the guys in the cop car did when they started going off under their bumper. They were about two miles down the street. Sick stuff, and that's some of the lighter stuff. Actually, we'll be back.
@@ -839,7 +839,7 @@ You're listening to Art Bell, Somewhere in Time, on Premiere Radio Networks. Ton
 [01:04:07] Art Bell:  
 It is live overnight talk radio because this radio station cares enough about you to have live talk radio on 241 affiliates now, nationwide. Boy, it's getting so big. Ah, here's a really nice fact from a ham. Hi Art, just wanted to let you know you ought to feel guilty. I've got a Kenwood TS50 and a blah blah blah antenna system in my blazer, and now all I use it for, on my one-hour drive home from work at night, two in the morning, is listening to you on AM 760 WJR in Detroit. $2,000 worth of radio gear to listen to the AM broadcast band. I used to work DX all the way home. Thanks, Bernie, Flint, Michigan.
 
-[01:05:06] Unknown Speaker 9:  
+[01:05:06] Unknown Speaker 6:  
 Well,
 
 [01:05:08] Art Bell:  
@@ -1526,7 +1526,7 @@ Well, thank you.
 [01:46:46] Caller 23:  
 Being in Japan, I think you know what that means.
 
-[01:46:48] Unknown Speaker 10:  
+[01:46:48] Unknown Speaker 7:  
 Well,
 
 [01:46:48] Art Bell:  
@@ -1856,7 +1856,7 @@ Seeing your face play on the big screen?
 [01:58:17] Art Bell:  
 No.
 
-[01:58:18] Unknown Speaker 11:  
+[01:58:18] Unknown Speaker 8:  
 No.
 
 [01:58:18] Caller 25 (John):  
@@ -2195,7 +2195,7 @@ Yeah, but don't you really want to stick around long enough to see how it all co
 [02:13:58] Caller 29 (Carl):  
 I mean, well, Art, I won't profess to have seen it all-not by any means-but in 5.2 decades of existence, I dare say I've seen enough.
 
-[02:14:07] Unknown Speaker 12:  
+[02:14:07] Unknown Speaker 9:  
 Well,
 
 [02:14:08] Caller 29 (Carl):  
