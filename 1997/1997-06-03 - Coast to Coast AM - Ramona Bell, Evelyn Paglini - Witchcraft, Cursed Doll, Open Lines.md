@@ -2261,10 +2261,10 @@ Same. Is it as it is? Is it yes? But you the implication was it was a Mike shot.
 I mean, it looks exactly the same, except that his is a photo, you know, a printed photo.
 
 [02:23:20] Art Bell:  
-Maybe it's a generation or so earlier. If so, I'd love to have a copy. Okay,
+Maybe it's a generation or so earlier. If so, I'd love to have a copy.
 
 [02:23:24] Caller 19 (Tim):  
-Well, it looks exactly like the one on your website, except that the pine trees don't look like Roswell pine trees. They're from Eglin Air Force Base up in the Panhandle.
+Okay, well, it looks exactly like the one on your website, except that the pine trees don't look like Roswell pine trees. They're from Eglin Air Force Base up in the Panhandle.
 
 [02:23:32] Art Bell:  
 I would really like to see that.
