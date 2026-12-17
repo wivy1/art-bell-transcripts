@@ -1323,7 +1323,7 @@ Are you sure of that?
 [02:06:01] Caller 7 (Rob):  
 It was on the news. On it was on KFWB News 98 when they went to the Washington D.C.
 
-[02:06:07] Unknown Speaker 7:  
+[02:06:07] Art Bell:  
 Boy,
 
 [02:06:07] Art Bell:  
