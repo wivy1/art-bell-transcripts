@@ -886,14 +886,14 @@ Next weekend, let me check my calendar. I think I should be okay. I could come b
 [02:17:27] Art Bell:  
 I'd like.
 
-[02:17:28] Charles Seife:  
+[02:17:28] Art Bell:  
 I would.
 
 [02:17:29] Art Bell:  
 There's so much we've covered so much and not in enough detail. Let me check with my producer and see what I can do.
 
 [02:17:38] Charles Seife:  
-I'd love to do it.
+Oh, I'd love to do it.
 
 [02:17:40] Art Bell:  
 All right. No guarantees because it might be booked, but I'm going to hope not, and I'm going to send off an email to my producer. Zero. What is so dangerous about zero?
@@ -929,7 +929,16 @@ This is Ann in New Mexico, and you know, you interviewed somebody about zero to 
 Yes.
 
 [02:19:29] Caller 10 (Ann):  
-Trying to find his. It was a wonderful interview, and zero is a number. Absolutely. Remember, he said, "I am equals zero." If we can accept that, and then move it up to nine, it was a fascinating interview. And Charles, just the fact that you brought that up, wow.
+I was trying to find his. It was a wonderful interview, and zero is a number.
+
+[02:19:35] Art Bell:  
+Absolutely.
+
+[02:19:36] Caller 10 (Ann):  
+So remember, he said, "I am equals zero." If we can accept that, and then move it up to nine, it was a fascinating interview. And Charles, just the fact that you brought that up.
+
+[02:19:48] Art Bell:  
+Wow.
 
 [02:19:49] Art Bell:  
 I believe I think he thought nine was a key. Correct.
