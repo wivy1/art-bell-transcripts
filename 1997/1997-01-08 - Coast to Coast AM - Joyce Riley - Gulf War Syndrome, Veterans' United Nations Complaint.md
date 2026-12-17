@@ -448,7 +448,7 @@ Absolutely, it's been going on for so long. I cannot tell you the number. Well, 
 I I don't know what to say to that. Anyway, we'll be right back.
 
 [01:07:06] Art Bell:  
-I've got a fact here that says at the end of the Gulf War, Saddam Hussein boasted to his own people that he had won the war. Considering the sickness in our military, now here, could he, in effect, have been right?
+I've got a fax here that says, "At the end of the Gulf War, Saddam Hussein boasted to his own people that he had won the war. Considering the sickness in our military, now here, could he, in effect, have been right?"
 
 [01:07:23] Joyce Riley:  
 Interesting point. I have a picture also of a Iraqi holding a sign that says, "Bush, your troops are dead," and it's very chilling when I think about that. Was he right? I don't know. He said it would be the mother of all battles. I don't know.
