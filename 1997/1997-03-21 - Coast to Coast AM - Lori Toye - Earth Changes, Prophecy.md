@@ -1178,7 +1178,7 @@ Hello.
 Hello, where are you, please?
 
 [01:45:14] Caller 5 (Ian):  
-Yes. Good morning. I'm coming from Winnipeg, Canada.
+Yes. Good morning. I'm calling from Winnipeg, Canada.
 
 [01:45:17] Art Bell:  
 Ah, from where in Canada?
@@ -1196,10 +1196,10 @@ Yep.
 Winnipeg.
 
 [01:45:29] Art Bell:  
-Oh, Winnipeg. I'm sorry, your accent is throwing me off a little bit. Go ahead. Yes.
+Oh, Winnipeg. I'm sorry, your accent is throwing me off a little bit. Go ahead, sir.
 
 [01:45:33] Caller 5 (Ian):  
-Yes. Well, maybe I'm honored to speak to you, Mrs. Toye. And maybe you can talk about Canada a little bit Well, Winnipeg,
+Yes, yes. Well, maybe I'm honored to speak to you, Mrs. Toye. And maybe you can talk about Canada a little bit Well, Winnipeg,
 
 [01:45:46] Lori Toye:  
 You know the lake there is prophecy to drain. I assume that through some sort of earthquake activity, but Winnipeg is near another Golden City vortex, a protected area on the Freedom Star map. That that is shown quite clearly where that is.
