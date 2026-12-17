@@ -1789,7 +1789,7 @@ Okay.
 All right, stay on hold. I want to find out for one thing how that's not true. Anyhow, in some markets, we'll be right back.
 
 [02:02:27] Art Bell:  
-Morning, everybody. This is Coast to Coast AM. Unscreened, uncharted talk radio, all night long, right here. Now, one more time, from the far north country, actually, Komal country.
+Morning, everybody. This is Coast to Coast AM. Unscreened, uncharted talk radio, all night long, right here. Now, one more time, from the far north country, actually, KOMO country.
 
 [02:02:49] Unknown Speaker 11 (recording):  
 From the producers of Airport 75 comes another epic tale of man versus machine. Charlton Heston stars in Windows 95.
