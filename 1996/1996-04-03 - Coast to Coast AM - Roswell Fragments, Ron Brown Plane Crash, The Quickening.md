@@ -1754,7 +1754,13 @@ It just it presses the point as far as it goes. Like, and the cops-they're just 
 Yeah, all we saw was the very end of it. Thank you. All we saw was the very end. I don't know how much footage was actually captured of the chase itself. I suspect some because that chopper was up there. So if they've got some of the chase, they ought to start showing some of that. You know what? That's one thing. Another is the Hispanic groups ought to back the hell off. This is not a race issue. Those people were not beaten because they were Hispanic. They were beaten because cops were out of line, maybe. But I'll tell you something. They beat Rodney King, and I'll bet you if I took him on a chase like that, banged into a bunch of cars, maybe threw some stuff at the cop car. When they got me, they'd probably beat me too. So I don't think this is a race thing, and I don't think they ought to make it into one, which obviously they're going to try to do. I'm sure everything these days is a race thing. I tire of it. I really, really, really tire of it. Don't you? I mean, there was a gross violation of the law here. Maybe there was a violation of their civil rights, and they didn't have to be beaten that way. But whatever else it was, I don't see this as a race thing, but like the O.J. Simpson trial, I guess if we have no other out and we need one, we'll make it into a race thing. Wildcard line, you're on the air.
 
 [02:15:13] Caller 23:  
-Hi. Hello. I got the real talk turned off.
+Hi.
+
+[02:15:13] Art Bell:  
+Hello.
+
+[02:15:14] Caller 23:  
+I got the Reel-Talk turned off.
 
 [02:15:16] Art Bell:  
 Okay.
@@ -1772,22 +1778,28 @@ Yeah, ninety minutes - the one that came with it.
 How do you get five hours?
 
 [02:15:37] Caller 23:  
-Well, I cut out the the news and the ads.
+Well, I cut out the news and the ads.
 
 [02:15:41] Art Bell:  
 Well, that would work.
 
 [02:15:43] Caller 23:  
-But you know, you have to be there to punch the buttons all the time, right? And I wanted to ask when that lunar eclipse was going to be.
+But you know, you have to be there to punch the buttons all the time.
+
+[02:15:46] Art Bell:  
+Right.
+
+[02:15:48] Caller 23:  
+And I wanted to ask when that lunar eclipse was going to be.
 
 [02:15:51] Art Bell:  
-Gee, I should know that. Somebody told me it's coming up soon, but it it will not be seen that well here in the West. It's not going to be complete here in the West. Only in the East.
+Gee, I should know that. Somebody told me it's coming up soon, but it will not be seen that well here in the West. It's not going to be complete here in the West. Only in the East.
 
 [02:16:03] Caller 23:  
-Okay, I remember somebody called in a week or two back and and was talking about seeing the comet. And there's going to be a lunar eclipse on April 4th at 12:07.
+Okay, I remember somebody called in a week or two back and was talking about seeing the comet. And there's going to be a lunar eclipse on April 4th at 12:07.
 
 [02:16:15] Art Bell:  
-That that might be right, but but once again, sir, it's not going to be a full eclipse here in the West. So I'm not sure the effect will be the same.
+That might be right, but once again, sir, it's not going to be a full eclipse here in the West. So I'm not sure the effect will be the same.
 
 [02:16:26] Caller 23:  
 Okay. Oh, can I mention that "Dropkick Me, Jesus, Through the Goalpost of Life"?
