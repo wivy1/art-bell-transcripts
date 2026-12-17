@@ -181,11 +181,8 @@ All right, we're at the bottom of the hour, so we'll get to the results of that 
 [00:12:18] Unknown Speaker 1:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
-[00:12:45] Unknown Speaker 2:  
-Call
-
-[00:12:48] Ross Mitchell:  
-Art Bell toll free west of the Rockies at 1-800-618-8255, 1-800-618-8255 east of the Rockies at 1-800-825-5033, 1-800-825-5033 This is the CBC Radio Network.
+[00:12:45] Ross Mitchell:  
+Call Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
 
 [00:13:09] Art Bell:  
 None other. Middle of the night live talk radio. Richard C. Hoagland with us from New York City, and he'll be right back. Now, what an image, JPG or otherwise, of the Wiltshire, England, crop circle, 194 incredible circles. Please send it to me now, and we'll get it up on the net. In the meantime, we were right in the middle of an experiment. Richard, go ahead.
@@ -521,23 +518,17 @@ Who are part of what used to be here, and in other parts of the solar system, in
 [00:34:28] Art Bell:  
 All right, hold it right there. We'll be right back. My guest is Richard C. Hoagland.
 
-[00:34:33] Unknown Speaker 3:  
+[00:34:33] Unknown Speaker 2:  
 For
 
 [00:34:36] Ross Mitchell:  
 Me,
 
-[00:34:39] Unknown Speaker 4:  
-You're
-
-[00:34:41] Unknown Speaker 1:  
-Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
-
-[00:35:26] Unknown Speaker 5:  
-Art Bell is
+[00:34:39] Unknown Speaker 1:  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:35:54] Ross Mitchell:  
-Taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [00:36:21] Art Bell:  
 This is from my good friend Greg out of KBC. Send me a fax and said, "Gee, you finally found that song you wanted. Now I can't get it out of my head." That's why I hunted it down. These things just happen to you. They start going through your head. You gotta have it. All right, back to Richard C. Hoagland in just a moment. Now to New York City and Richard C. Hoagland, word the web pages are up and operating just fine. Mine is `www.artbell.com`. There is a brand new crop circle as of July 29. We don't have aerial photographs yet, but we will. Three Julia sets combined, 194 circles, more extensive, but very similar to the Stonehenge crop circle that you can see on my webpage.
