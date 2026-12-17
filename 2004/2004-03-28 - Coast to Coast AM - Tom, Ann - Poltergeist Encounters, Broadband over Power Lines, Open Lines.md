@@ -407,7 +407,7 @@ You are.
 Yeah.
 
 [00:17:09] Art Bell:  
-I mean, then a poltergeist? You think Sarah is just unable to get
+I mean, then a poltergeist, a ghost? You think Sarah is just unable to get
 
 [00:17:15] Ann:  
 Where she needs to go.
@@ -446,7 +446,13 @@ Right. I mean, it's just really strange. And then, what's so funny is, is you kn
 There is nothing though beyond sort of a poltergeist-like activity. In other words, nothing really ominous yet has happened, has it?
 
 [00:19:42] Ann:  
-No, other than me getting where I couldn't get out of the bathroom. You know, couldn't get out. I couldn't get out. I was on one side of the door, and Tom was on the other, and it wasn't locked, and I tried to push the door open, and I couldn't get it open, and so I started beating on the door, yelling for Tom. Tom, I can't get out. Get me out! And all of a sudden, the light goes off.
+No, other than me getting where I couldn't get out of the bathroom.
+
+[00:19:47] Art Bell:  
+You couldn't get out?
+
+[00:19:48] Ann:  
+I couldn't get out. I was on one side of the door, and Tom was on the other, and it wasn't locked, and I tried to push the door open, and I couldn't get it open, and so I started beating on the door, yelling for Tom. Tom, I can't get out. Get me out! And all of a sudden, the light goes off.
 
 [00:20:07] Art Bell:  
 That's pretty freaky. The light goes off while you're locked in there.
@@ -494,7 +500,7 @@ And appeared to be about four feet tall, young girl, maybe six or seven years ol
 Did she have any expression on her face?
 
 [00:25:14] Tom:  
-Yeah, it was one of I would describe as admiration as she was looking at me.
+Yeah, it was one of what I would describe as admiration as she was looking at me.
 
 [00:25:20] Art Bell:  
 Interesting admiration.
