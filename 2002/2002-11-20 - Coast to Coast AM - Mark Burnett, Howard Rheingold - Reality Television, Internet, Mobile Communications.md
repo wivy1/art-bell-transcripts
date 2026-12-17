@@ -353,7 +353,7 @@ Don't show graphic violence or grossness. It's unnecessary. People can join the 
 Absolutely, I agree. There was going to be. There was rumour of, and several newspaper articles about possibility of a Survivor Mir back when the Mir, the space station, was still up. We heard that you were in negotiations or negotiating with the Russians about perhaps getting somebody up on Mir, the winner of a Survivor Mir. Is that true?
 
 [00:31:54] Mark Burnett:  
-Yeah, totally true. I did have the rights for that, and of course the Russians had the orbit, the Mir space station, which therefore, one of the first times ever in a contract that I've been involved in, force majeure or act of God comes into play because the very item that you've contracted for no longer exists. The orbit breaks up in the atmosphere and falls into the ocean, but I've not stopped pursuing it, and I am still in negotiations now for rights to use Soyuz rockets and go to the International Space Station. Still working on it,
+Yeah, totally true. I did have the rights for that, and of course the Russians had to deorbit the Mir space station, which therefore, one of the first times ever in a contract that I've been involved in, force majeure or act of God comes into play because the very item that you've contracted for no longer exists. The orbit breaks up in the atmosphere and falls into the ocean, but I've not stopped pursuing it, and I am still in negotiations now for rights to use Soyuz rockets and go to the International Space Station. Still working on it,
 
 [00:32:26] Art Bell:  
 Really?
