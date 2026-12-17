@@ -79,7 +79,7 @@ So you think it's going to be even worse. Do you think we're going to see one of
 I it possibly could. I just know that it's being real rough on the people that work there because they're getting to where there's you know it's worse and worse every year for the auto industry people that work there. There are more layoffs, more plant closings.
 
 [00:13:52] Art Bell:  
-Yeah, I think that it's pretty safe prediction, and I think you're going to get a ding on number 95, and you have now been recorded as number 1.
+Yeah, I think that it's a pretty safe prediction, and I think you're going to get a ding on number 95, and you have now been recorded as number 1.
 
 [00:14:02] Caller 1 (Bud):  
 Well, thank you very much.
@@ -205,7 +205,7 @@ And will the Californians have any warning, or will the people in San Diego be s
 I don't believe they'll have any warning. I've had this; it's been a reoccurring dream for at least two months now.
 
 [00:20:01] Art Bell:  
-Okay, buddy. There are going to be a million programs going to have so-called pros on, you know, to do predictions. But this is the one program where all of you, who I think have a higher than average ESP or psychic ability, simply because you listen to this program, it's one program where you get the opportunity to make the prediction. Simple rules: only one prediction per customer. No email. No fast blasts. Only on-air stuff is recorded, so it will be known by all. Please think very carefully before dialing. We want you to go to your psychic center. No predictions of assassinations of U.S. politicians will be tolerated. I will hit the button on that one, so I don't get in trouble. Reviewing a few of the predictions made for 2005. Number one, 100,000 more troops go to Iraq. Well, I'm going to give that a ding. I don't know if it was exactly 100,000, but it was a hell of a lot. So, ding, ding, ding, ding on that one. Number two, final exam for humans as well as new energy discovered. Well, I don't know about any final exam. New energy. I'm not so sure about that one. A tentative bonk on that. Number three, free energy. A definite bonk on that. We'll get plenty of predictions of that for this year. Eventually, it'll be right. Number four, White Noise. A giant motion picture. Well, it was pretty big. I wasn't that crazy about it, frankly, but it was a big motion picture. I'm not sure how to rate that. I'm going to bonk it. That's on the line, I know, but I'm bonking it. I'm being very strict here. Five, solar flares, really hot, plus high West Coast temperatures. That one gets a ding. It's been a crazy solar year. Number six, Pope will die, and Black Pope replaces him. Well, half right. We'll give that a ding and a bonk. The Pope did pass, of course, but was not replaced by a Black Pope. Number seven, Dick Cheney resigns. Bonk. Number eight: a major terrorist attack on the U.S. and Canada, and I think a major terrorist. That's bonk. Been pretty quiet. Number nine: a U.S. in bondage by Al Qaeda. Now, I don't know what to do with that one. We are certainly very concerned with Al Qaeda. I so I'm not sure. I'm going to bonk that. Number ten: Sunday legislation increases. Well, I don't think that's occurred. By the way, correct me on Fast Blast if I'm wrong on these. Bonk. Number eleven, Johnny Carson passes. Ding, ding, ding, ding. Number twelve, Israel hits Iran nuke facility, and then there's a war. We'll give that a bonk. Number thirteen, Canadian people rise up to join the U.S. I'm not sure on what for what, but I don't think there's been any great rise. So bonk. Number fourteen, a cure is found for Parkinson's disease. Bonk, unfortunately. And number fifteen, a national ID card. I think that's bonk too. I don't think we have one yet. So if I'm wrong on any of these, feel free to correct me by sending me a fast blast. I could certainly be. Back to it, we go. First-time caller line. Your chance to make a prediction for '06. Hello,
+Okay, buddy. There are going to be a million programs that are going to have so-called pros on, you know, to do predictions. But this is the one program where all of you, who I think have a higher than average ESP or psychic ability, simply because you listen to this program, it's one program where you get the opportunity to make the prediction. Simple rules: only one prediction per customer. No email. No fast blasts. Only on-air stuff is recorded, so it will be known by all. Please think very carefully before dialing. We want you to go to your psychic center. No predictions of assassinations of U.S. politicians will be tolerated. I will hit the button on that one, so I don't get in trouble. Reviewing a few of the predictions made for 2005. Number one, 100,000 more troops go to Iraq. Well, I'm going to give that a ding. I don't know if it was exactly 100,000, but it was a hell of a lot. So, ding, ding, ding, ding on that one. Number two, final exam for humans as well as new energy discovered. Well, I don't know about any final exam. New energy. I'm not so sure about that one. A tentative bonk on that. Number three, free energy. A definite bonk on that. We'll get plenty of predictions of that for this year. Eventually, it'll be right. Number four, White Noise. A giant motion picture. Well, it was pretty big. I wasn't that crazy about it, frankly, but it was a big motion picture. I'm not sure how to rate that. I'm going to bonk it. That's on the line, I know, but I'm bonking it. I'm being very strict here. Five, solar flares, really hot, plus high West Coast temperatures. That one gets a ding. It's been a crazy solar year. Number six, Pope will die, and Black Pope replaces him. Well, half right. We'll give that a ding and a bonk. The Pope did pass, of course, but was not replaced by a Black Pope. Number seven, Dick Cheney resigns. Bonk. Number eight: a major terrorist attack on the U.S. and Canada, and I think a major terrorist. That's bonk. Been pretty quiet. Number nine: a U.S. in bondage by Al Qaeda. Now, I don't know what to do with that one. We are certainly very concerned with Al Qaeda. I so I'm not sure. I'm going to bonk that. Number ten: Sunday legislation increases. Well, I don't think that's occurred. By the way, correct me on Fast Blast if I'm wrong on these. Bonk. Number eleven, Johnny Carson passes. Ding, ding, ding, ding. Number twelve, Israel hits Iran nuke facility, and then there's a war. We'll give that a bonk. Number thirteen, Canadian people rise up to join the U.S. I'm not sure on what for what, but I don't think there's been any great rise. So bonk. Number fourteen, a cure is found for Parkinson's disease. Bonk, unfortunately. And number fifteen, a national ID card. I think that's bonk too. I don't think we have one yet. So if I'm wrong on any of these, feel free to correct me by sending me a fast blast. I could certainly be. Back to it, we go. First-time caller line. Your chance to make a prediction for '06. Hello,
 
 [00:24:06] Caller 5 (Jody):  
 Hi, Art.
@@ -700,7 +700,7 @@ Yes, I have a strange habit of actually being able to predict before I even see 
 Okay.
 
 [00:42:30] Caller 14 (Robert):  
-Like the X-Files, I heard about the X-Files. There's going to be a show made from the FBI X archives, and they're going to make a you know X Files out of it to watch out some of their files. And then that became popular, and I knew it was going to be popular.
+Like the X-Files, I heard about the X-Files. There's going to be a show made from the FBI X archives, and they're going to make a you know X Files out of it to watch out some of their files. And then that became popular, and I knew it was going to be popular every year.
 
 [00:42:43] Art Bell:  
 Well, that's history, buddy. And I wish we had it recorded, but we don't. So make a prediction now for 2006 that we can record and then clap for you. You know, say, "Hey, you did it."
@@ -1291,7 +1291,7 @@ Certainly possible.
 Yeah, somewhere in between that area.
 
 [01:06:08] Art Bell:  
-All right, I've got it down, and I particularly appreciate the fact that you're listening to our hometown station here. That'd be the one that Ramona and myself own, called KNYE. And by the way, for those who are always wondering, K-Nye, or KNYE, stands for Nye County, which is the I think the second or third largest county in the U.S. and the one in which we have KNYE. International line, you're on the air. Hi.
+All right, I've got it down, and I particularly appreciate the fact that you're listening to our hometown station here. That'd be the one that Ramona and myself own, called KNYE. And by the way, for those who are always wondering, K-Nye, or KNYE, stands for Nye County. Nye County, which is the I think the second or third largest county in the U.S. and the one in which we have KNYE. International line, you're on the air. Hi.
 
 [01:06:36] Caller 26:  
 Yeah. Good. Good morning.
@@ -1510,7 +1510,7 @@ I'm doing pretty good.
 Good.
 
 [01:13:34] Caller 30:  
-Got a prediction for you. Want to take the conversation in a different direction?
+Got a prediction for you. I want to take the conversation in a different direction.
 
 [01:13:37] Art Bell:  
 Anywhere you want to go.
@@ -1975,7 +1975,7 @@ Uh-huh. All right, but a lot of Californians are not.
 I think there's going to be some major damage.
 
 [01:29:35] Art Bell:  
-Got it. All right, number 37 is yours. Thank you very much. Seven point zero or greater in the San Francisco area. It'll be very deep. These will be fault lines not previously discovered. That's also very specific. So we're getting a lot of gee, very interesting predictions this year. East of the Rockies, you're on the air. Hi.
+Got it. All right, number 37 is yours. Thank you very much. Seven point zero or greater in the San Francisco area. It'll be very deep. These will be fault lines not previously discovered. That's also very specific. So we're getting a lot of, gee, very interesting, interesting predictions this year. East of the Rockies, you're on the air. Hi.
 
 [01:29:58] Caller 38 (Rick):  
 Hey, Art. This is Rick. I'm calling from Nashville, listening on 1510 WLAC.
@@ -2404,7 +2404,7 @@ Am I better now? On the air.
 Well, you're a little better. Okay. Anyway, what's up in San Antonio?
 
 [01:46:49] Caller 46:  
-Well, I have something that I don't know if you'd call a prediction or just a realization. I frequently sense trends coming.
+Well, I have something that I don't know if you'd call it a prediction or just a realization. I frequently sense trends coming.
 
 [01:46:59] Art Bell:  
 Yes.
@@ -2431,7 +2431,7 @@ Yes, and we are tired of a culture ruled by idiotic youth who don't know what th
 Yeah, but they're younger and stronger and can beat us up.
 
 [01:48:03] Caller 46:  
-Well, that's true. I mean, I know maybe that's why they've always been in charge. But anyway, that used to be us, of course. But I think that it's going to be a major change in our culture, and I think you're already seeing it in terms of a resurgence of some of the standards in music that some of the young.
+Well, that's true. I mean, I know maybe that's why they've always been in charge. But anyway, that used to be us, of course. But I think that it's going to be a major change in our culture, and I think you're already seeing it in terms of a resurgence of some of the standards in music that some of the young people are.
 
 [01:48:22] Art Bell:  
 You know, I was just going to say that. Why don't we begin with music and demand that this what they're calling music right now be immediately stopped? And we and anything that comes out has got to have a tune. If it doesn't have a tune, then you could send it to the moon.
@@ -2443,7 +2443,7 @@ But I really think that it's going to cause a change in the overall, what's the 
 All right.
 
 [01:49:01] Caller 46:  
-And I think it's. I don't know if you'd call that really anything psychic, but I really feel like it's coming. I think it's going to be a big surprise to a lot of people, because we'll see a real change in feelings about fashion and music and perhaps spirituality.
+And I think it's. I don't know if you'd call that really anything psychic, but I really feel like it's coming, and I think it's going to be a big surprise to a lot of people, because we'll see a real change in feelings about fashion and music and perhaps spirituality.
 
 [01:49:21] Art Bell:  
 I see those baggy pants getting pulled in. That about it?
@@ -2701,7 +2701,7 @@ Kind of a coincidence, but my take is is a little bit to the opposite of that. I
 So I can expect to maybe get a nose ring and have to wear baggy pants
 
 [01:59:38] Caller 51 (DJ):  
-Here. No, no, not necessarily that type of thing. But I mean, through the heated debate that will ensue and the coming together of minds, new political policies, and I think the key is a major society wide shift in thinking regarding how we view a person's age versus their degree of maturity and intelligence. I think, like an excellent example of this, would be some policies that move away from age restrictions or start to move away from age restrictions, such as eighteen being considered the age of majority or adulthood, and closer to the acceptance of looking at young people as mature, intelligent individuals, regardless of their calendar age.
+Here. No, no, not necessarily that type of thing. But I mean, through the heated debate that will ensue and the coming together of minds, new political policies, and I think the key is a major society wide shift in thinking regarding how we view a person's age versus their degree of maturity and intelligence. I think, like an excellent example of this, would be some policies that move away from age restrictions or start to move away from age restrictions, such as eighteen being considered the age of majority or adulthood, and closer to the acceptance of looking at young people as mature and intelligent individuals, regardless of their calendar age.
 
 [02:00:28] Art Bell:  
 Uh huh. So no doubt.
@@ -2785,7 +2785,7 @@ Well, you can recognize the Canadian because when we bump into a piece of furnit
 I'm going to remember that forever. Okay, you have a prediction, right?
 
 [02:03:34] Caller 53 (Richard):  
-Yes. Well, if I would, if you wouldn't mind me just giving a little bit of background, I am a sensitive, and I usually am able to predict anecdotal things, but I've never had what some of your actual guests have had is a map drawn for me in a dream or a vision. And at one time, about three weeks ago, I think I saw a map of China, and I'm not even familiar with the geography of Asia because it was neglected my education. We knew Europe and North America, but it's all kind of vague for me.
+Yes. Well, if I would, if you wouldn't mind me just giving a little bit of background, I am a sensitive, and I usually am able to predict anecdotal things, but I've never had what some of your actual guests have had is a map drawn for me in a dream or a vision. And at one time, about three weeks ago, I think I saw a map of China, and I'm not even familiar with the geography of Asia because it was neglected in my education. We knew Europe and North America, but it's all kind of vague for me.
 
 [02:04:09] Art Bell:  
 And when you saw the map,
@@ -3319,7 +3319,7 @@ It's Mark, Seagoville, Texas, 570 KLIF.
 Yes, Mark.
 
 [02:23:26] Caller 62 (Mark):  
-I just woke up all 30 minutes ago and realized your show was on, but I was having a dream, and I've had it all two or three times past three or four months.
+I just woke up all 30 minutes ago and realized your show was on, but I was having a dream, and I've had it all two or three times the past three or four months.
 
 [02:23:36] Art Bell:  
 Does it involve a prediction for next year?
