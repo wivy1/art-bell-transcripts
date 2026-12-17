@@ -1809,49 +1809,55 @@ Oh, really?
 Yeah. If they want to order now, I can give them a number, and and they get it.
 
 [01:50:11] Art Bell:  
-Go ahead and give me a number now. We'll repeat it after the okay.
+Go ahead and give me a number now. We'll repeat it after the
 
 [01:50:14] Kathleen A. Keating:  
-It's eight one eight hundred pardon me, one eight seven seven
+Okay. It's eight, 1-800, pardon me, 1-877.
 
 [01:50:18] Art Bell:  
-One eight seven seven
+1-877.
 
 [01:50:19] Kathleen A. Keating:  
-Six two zero book book book
+620-BOOK.
+
+[01:50:22] Art Bell:  
+BOOK?
+
+[01:50:23] Kathleen A. Keating:  
+BOOK.
 
 [01:50:25] Art Bell:  
-Pretty good number one eight seven seven six two zero book
+Pretty good number, 1-877-620-BOOK.
 
 [01:50:30] Kathleen A. Keating:  
-Book right it's Picasso Publications and I think they're letting all of your listeners have the book for $10.95 that's my
+BOOK, right. It's Picasso Publications, and I think they're letting all of your listeners have the book for $10.95. That's my understanding.
 
 [01:50:38] Art Bell:  
-Oh you're kidding
+Oh, you're kidding.
 
 [01:50:38] Kathleen A. Keating:  
-No
+No.
 
 [01:50:39] Art Bell:  
-I thought that was supposed to be like a $25 book
+I thought that was supposed to be like a $25 book.
 
 [01:50:41] Kathleen A. Keating:  
-It is but they're letting your listeners have it for $10.95
+It is, but they're letting your listeners have it for $10.95.
 
 [01:50:45] Art Bell:  
-How long have you been working on this
+How long have you been working on this?
 
 [01:50:48] Kathleen A. Keating:  
-A good seven seven years
+A good seven, seven years.
 
 [01:50:51] Art Bell:  
-Seven years
+Seven years?
 
 [01:50:52] Kathleen A. Keating:  
-And it's like pushing a peanut up Mount Everest
+And it's like pushing a peanut up Mount Everest.
 
 [01:50:56] Art Bell:  
-Hold on who knows I I understand hold on Kathleen we'll be right back What we're going to do is open the lines when we get back. Kathleen Keating is my guest. I'm Art Bell, and this is a fairly scary Coast to Coast AM.
+Hold on. Who knows? I, I understand. Hold on, Kathleen. We'll be right back. What we're going to do is open the lines when we get back. Kathleen Keating is my guest. I'm Art Bell, and this is a fairly scary Coast to Coast AM.
 
 [01:51:44] Ross Mitchell:  
 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the international line. Call your AT&T operator and have them dial eight hundred eight nine three zero nine zero three. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
@@ -2185,7 +2191,7 @@ $10.95. That's better discount than `Amazon.com`.
 They love you, Art.
 
 [02:11:39] Art Bell:  
-Yeah. The number to call is 1-877-620-2665. That's 1-877-620-2665. Is that a twenty-four hour number, Dino?
+Yeah. The number to call is 1-877-620-2665. That's 1-877-620-2665. Is that a 24-hour number, do you know?
 
 [02:11:57] Kathleen A. Keating:  
 Yes, it is. Yes, it is, Art.
