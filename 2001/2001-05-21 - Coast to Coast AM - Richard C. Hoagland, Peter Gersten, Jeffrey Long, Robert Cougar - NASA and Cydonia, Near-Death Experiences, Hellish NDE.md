@@ -449,7 +449,7 @@ Every question would be answered.
 The only problem is, we can't find it.
 
 [00:27:36] Art Bell:  
-Now, well, all right. What suggestions, other than obviously hoping for a further response from NASA, do you have try and find these photos?
+Now, well, all right. What suggestions, other than obviously hoping for a further response from NASA, do you have to try and find these photos?
 
 [00:27:47] Richard C. Hoagland:  
 Well,
@@ -524,7 +524,7 @@ And nobody has found it. It makes them look like liars.
 Yeah.
 
 [00:32:36] Richard C. Hoagland:  
-So I don't believe that Ed Weiler is lying. I think that the orders were given, get it all out there. I do tend to agree that the picture may already have been taken. In fact, Rand Fleming, who is one of the other prestigious members of this you know informal group, did a calculation based on the April 8th image that was released. Remember the new image that was taken?
+So I don't believe that Ed Weiler is lying. I think that the orders were given, get it all out there. I do tend to agree that the picture may already have been taken. In fact, Lan Fleming, who is one of the other prestigious members of this you know informal group, did a calculation based on the April 8th image that was released. Remember the new image that was taken?
 
 [00:32:57] Art Bell:  
 Yes.
@@ -536,7 +536,7 @@ Of the face.
 Yes.
 
 [00:32:58] Richard C. Hoagland:  
-And he calculated that in fact, it's only half the width that it really should be, indicating Malin got the whole thing, but sliced it in half so we'd only get the same western half that we all be seeing, so he couldn't confirm the rest of the features.
+And he calculated that in fact, it's only half the width that it really should be, indicating Malin got the whole thing, but sliced it in half so we'd only get the same western half that we've always seen, so he couldn't confirm the rest of the features.
 
 [00:33:11] Art Bell:  
 These letters are really important, since Peter, give me that URL again, please.
