@@ -2483,4 +2483,4 @@ All right, I surely appreciate your call. My program is coming to a dead end her
 Yes, from Austin, Texas, to the rest of the universe. Good night.
 
 [02:53:51] Art Bell:  
-Excellent. Thank you very much. Tomorrow night, folks, Leonard Nimoy at the beginning of the program. It's going to be a very. Will continue to be a very interesting week from the high desert. Good night.
+Excellent. Thank you very much. Tomorrow night, folks, Leonard Nimoy at the beginning of the program. It's going to be a very, will continue to be a very interesting week. From the high desert, good night.
