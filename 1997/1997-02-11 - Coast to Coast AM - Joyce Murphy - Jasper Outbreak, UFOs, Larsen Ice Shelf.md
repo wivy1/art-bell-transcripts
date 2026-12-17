@@ -80,10 +80,10 @@ But anyway, he called and he said that asked me if I knew what was happening in 
 You mean passed out?
 
 [00:07:46] Joyce Murphy:  
-Just yes, or became out of control, or couldn't. They couldn't stand any longer. I'm not sure they lost consciousness, but I think the symptoms involved breathing difficulties, maybe
+Just yes, or became out of control, or couldn't. They couldn't stand any longer. I'm not sure they lost consciousness, but I think the symptoms involved breathing difficulties, maybe.
 
 [00:07:58] Art Bell:  
-Breathing.
+Breathing?
 
 [00:07:59] Joyce Murphy:  
 Yeah, and maybe some other things later, like they broke out in a horrible red rash, and they had dry, scaly skin, and all kinds of little things like that. But
@@ -245,7 +245,7 @@ Mentioned in what way?
 As a range, you know, like a
 
 [00:14:10] Art Bell:  
-Well. That must mean there there was a sighting.
+Well, that must mean there was a sighting.
 
 [00:14:13] Joyce Murphy:  
 Yeah. So there must it implied that someone had seen a UFO? Because it says that the causes, possible causes, ranged from a UFO to a mysterious illness.
@@ -278,10 +278,10 @@ And I heard on the ABC affiliate here in Little Rock about the sickness up there
 Really?
 
 [00:16:46] Caller 1:  
-And it sounded like spring fever to me. Spring
+And it sounded like spring fever to me.
 
 [00:16:50] Art Bell:  
-Fever.
+Spring fever?
 
 [00:16:51] Caller 1:  
 One kid comes down with a headache. He goes home. Everybody else says, "I have a headache too."
@@ -308,10 +308,7 @@ I never heard anything about that. All I heard was all these kids up there in th
 Well, spring fever. Interesting, interesting idea, Joyce. How would you react to that? He says just spring fever.
 
 [00:18:19] Joyce Murphy:  
-Well,
-
-[00:18:20] Joyce Murphy:  
-That can happen. I've been a teacher. I know they can pull that trick. But if this has been in the paper about all these other people getting sick, well, then I would begin to think. Well, maybe there's something to this.
+Well, that can happen. I've been a teacher. I know they can pull that trick. But if this has been in the paper about all these other people getting sick, well, then I would begin to think. Well, maybe there's something to this.
 
 [00:18:32] Art Bell:  
 All right. Well, let's see what we can find out. Opening lines to that area, Joyce. Stand by. We'll be right back to you, I'm Art Bell. This is CBC.
@@ -634,7 +631,7 @@ At Metepec and Atlixco.
 Where is that?
 
 [00:33:51] Joyce Murphy:  
-That is in the state of Queretaro, and it's right next to the. We were standing right at the foot of the volcano, Mount Popocatépetl.
+That is in the state of Querétaro, and it's right next to the. We were standing right at the foot of the volcano, Mount Popocatépetl.
 
 [00:33:58] Art Bell:  
 Yes.
@@ -724,10 +721,10 @@ Let me tell you what I hear. I hear that UFO sightings in Mexico City and around
 That's true. Everybody, everywhere has seen something at some time, and they have, as you've probably heard, the group of vigilantes-the group of young people. They usually meet with us, and they-they always have new videos, and and they keep a camera with them all the time because they have so many sightings, and it's their hobby, their job to film, to record everything they see. And there's one man down there that we're going to see this time that actually has 1,500 captures of something either on videotape or just a still camera.
 
 [00:38:57] Art Bell:  
-I've seen quite a bit of video of the things flying about near Mexico City, and it is fairly definitive. You know, it's very clear. As a matter of fact, I've heard that aircraft going in and out of the international airport there have had near collisions with these objects almost
+I've seen quite a bit of video of the things flying about near Mexico City, and it is fairly definitive. You know, it's very clear. As a matter of fact, I've heard that aircraft going in and out of the international airport there have had near collisions with these objects.
 
 [00:39:16] Joyce Murphy:  
-Daily.
+Almost daily.
 
 [00:39:17] Art Bell:  
 Almost daily?
@@ -736,10 +733,10 @@ Almost daily?
 Yeah, we're going to talk with some air traffic controllers also who there. It's not you know anything that's a shame or anything to report this. I mean, they they report it freely, so it's not anything that they're you know doing against their job or anything. But they see them almost daily over the airport, and that's a very busy airport. So I'm sure there are a lot of near collisions.
 
 [00:39:43] Art Bell:  
-Then why isn't there more news about all of that. I mean, we're having near collisions with F-16s off the east coast and elsewhere, and that's all over the news. But you have near collisions with UFOs in Mexico, and in America, you don't even hear a word about it unless you listen to this program. Listen, hang on, Joyce. We'll do some more. It's top of the hour, and my guest is Joyce Murphy from Beyond Boundaries. We've got a link to her website at www.artbell.com. Go take a look.
+Then why isn't there more news about all of that? I mean, we're having near collisions with F-16s off the east coast and elsewhere, and that's all over the news. But you have near collisions with UFOs in Mexico, and in America, you don't even hear a word about it unless you listen to this program. Listen, hang on, Joyce. We'll do some more. It's top of the hour, and my guest is Joyce Murphy from Beyond Boundaries. We've got a link to her website at www.artbell.com. Go take a look.
 
 [00:40:33] Unknown Speaker 1:  
-Listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [00:41:14] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now, here again, Art Bell.
@@ -796,10 +793,10 @@ Thank you. It's good to be back. So there you have it, Jasper, Arkansas. Somethi
 A really bad headache that led to a rash. I'm not sure what order, but I think the headache was first, and they were feeling very tired. Of leaves was one of the symptoms, and lethargic, I think, and then had breathing difficulties later, and broke out in a rash, a really bad rash.
 
 [00:50:04] Art Bell:  
-A really bad rash, and some were taken to the hospital. The emergency workers who came in contact with them also got sick, and then those who came in contact with only their clothing. Two days
+A really bad rash, and some were taken to the hospital. The emergency workers who came in contact with them also got sick, and then those who came in contact with only their clothing got sick.
 
 [00:50:22] Joyce Murphy:  
-Later.
+Two days later.
 
 [00:50:22] Art Bell:  
 Two day. Oh, two days later.
@@ -1007,10 +1004,7 @@ Yes, sir. So something is very, something very strange occurred there. Whatever 
 Absolutely. When when you have 35, 40 kids fall out, and then the medical people come in and they fall out, something is going on.
 
 [00:58:11] Art Bell:  
-You bet,
-
-[00:58:12] Art Bell:  
-Alan. We really appreciate your call.
+You bet, Alan. We really appreciate your call.
 
 [00:58:16] Caller 5 (Alan):  
 Okay. Thank you.
@@ -1207,10 +1201,10 @@ So I know a little about these things. UFO. are familiar to the Mexican populati
 Yes.
 
 [01:10:36] Caller 8 (José):  
-That it's so easy for somebody say, "So I saw a UFO." Okay, good. We saw it two days ago. Another one. And north of Mexico, there is a place called Terretero. And
+That it's so easy for somebody say, "So I saw a UFO." Okay, good. We saw it two days ago. Another one. And north of Mexico, there is a place called Querétaro. And
 
 [01:10:48] Art Bell:  
-This is where north of Mexico City.
+This is where? North of Mexico City?
 
 [01:10:51] Caller 8 (José):  
 Yes, north of Mexico City. This is a rock, like much alike like the one on the movie *Close Encounters*.
@@ -1219,7 +1213,7 @@ Yes, north of Mexico City. This is a rock, like much alike like the one on the m
 Yes.
 
 [01:10:58] Caller 8 (José):  
-Remember that rock, the tall rock that, well, this one like that in Mexico, and for many years the locals they they say they have seen lights coming out of the night and taking off and landing and everything else. I'm talking 20 years ago, so there is there is much activity in Mexico and about religion. Well, Mexico is a very religious place, you know, Catholics, 90 percent of it.
+Remember that rock, the tall rock that, well, this one like that in Mexico, and for many years the locals they say they have seen lights coming out at night and taking off and landing and everything else. I'm talking 20 years ago, so there is much activity in Mexico and about religion. Well, Mexico is a very religious place, you know, Catholics, 90 percent of it.
 
 [01:11:25] Art Bell:  
 Catholic, yes.
@@ -1246,7 +1240,7 @@ Well, it could be, and I've got to be honest with you, Joyce. We talk many times
 Yeah, there's there's bad ones out there, I'm sure.
 
 [01:12:37] Art Bell:  
-I I just I'm unconvinced one way or the other. First time caller line, you're on the air with Joyce Murphy and Art Bell. Hi. Hello there.
+I just I'm unconvinced one way or the other. First time caller line, you're on the air with Joyce Murphy and Art Bell. Hi. Hello there.
 
 [01:12:47] Caller 9 (Blair):  
 Hello.
@@ -1261,10 +1255,10 @@ My name is Blair. I live in Little Rock, Arkansas.
 Yes, sir.
 
 [01:12:53] Caller 9 (Blair):  
-Have lived here all or most of my life. Born and raised here, and I got a list info for Art and Love, ranging from Pine Bluff Arsenal that was brought up earlier to not exact sites, but numerical sites of rocket silos. A short story about an Army friend of mine that dumps or used to dump nuclear waste. Oh
+Have lived here all or most of my life. Born and raised here, and I got a list info for Art and Love, ranging from Pine Bluff Arsenal that was brought up earlier to not exact sites, but numerical sites of rocket silos. A short story about an Army friend of mine that dumps or used to dump nuclear waste.
 
 [01:13:31] Art Bell:  
-Great!
+Oh, great!
 
 [01:13:32] Caller 9 (Blair):  
 Yeah, just a little tidbit there to the arsenal of information.
@@ -1479,11 +1473,8 @@ How frequently do you conduct these UFO expeditions?
 [01:21:08] Joyce Murphy:  
 We usually have one a month, going to somewhere in the world. Some of them, we just take primary teams for the primary investigation, maybe four or five people, and a lot of times we'll take a PhD psychologist with us, and we go out and and actually, you know, do the logistics for taking a group back later and line up all of the the investigation that we want to do, so we can be more efficient with our time when we go back. So, but we're out at least once a month, and then the the rest of the year we're traveling to different parts of the United States with our slide show presentation, our roadshow that we do free of charge just to share our information.
 
-[01:21:48] Unknown Speaker 3:  
-All
-
 [01:21:48] Art Bell:  
-Right. Well, you've been so good coming on in an area that really is not generally your area. I very much appreciate it. Is there a phone number people can call if they are interested?
+All right. Well, you've been so good coming on in an area that really is not generally your area. I very much appreciate it. Is there a phone number people can call if they are interested?
 
 [01:22:00] Joyce Murphy:  
 Yes, there sure is. It's an 800 number, and it's when I'm out of the country, it's usually you know has a machine on it, but it's 800-259-8747. 8747.
@@ -1533,8 +1524,8 @@ Well, thank you, Art.
 [01:23:10] Art Bell:  
 Take care. That's Joyce Murphy. I'm Art Bell, and this is the American CBC Radio Network.
 
-[01:23:16] Unknown Speaker 4:  
-You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[01:23:16] Unknown Speaker 3:  
+You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wild card line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [01:24:41] Ross Mitchell:  
 Art Bell is taking calls on the Wild Card Line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -1817,7 +1808,7 @@ Okay, great. So I'll stay tuned.
 [01:42:15] Art Bell:  
 All right, stay tuned. All right. Well, I've learned not to scoff at that which I hear of this sort. People in Arizona, what do you know about this? Is there any truth to it? Should we expect to see these people, this crew, this disappeared crew, drop from the skies like a mid fifties automobile? Maybe a decade from now. What's going on out there? Anyway, anybody in Arizona know what this man was talking about? I've certainly heard of some sabotage being committed against rail lines and trains, but nothing about entire crews disappearing. What is going on out there? From the high desert, right in the middle of high weirdness, this is CBC.
 
-[01:43:15] Unknown Speaker 5:  
+[01:43:15] Unknown Speaker 4:  
 This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [01:44:03] Ross Mitchell:  
@@ -2190,19 +2181,16 @@ Well, there was a derailment about two and a half weeks ago.
 Yeah.
 
 [01:59:52] Caller 24:  
-And the it's true that the people that were running the train weren't there. They were about ten miles further east. what happens? They
+And the it's true that the people that were running the train weren't there. They were about ten miles further east.
 
-[02:00:00] Art Bell:  
-What
-
-[02:00:01] Caller 24:  
-Switch tracks to get another load of cars, and they're at the top of a hill.
+[02:00:00] Caller 24:  
+What happened is they switched tracks to get another load of cars, and they're at the top of a hill.
 
 [02:00:07] Art Bell:  
 Yeah,
 
 [02:00:07] Caller 24:  
-And evidently this is the first time it happens. But the train, the rest of the train, started rolling backwards, and they had to go catch up with it. And by the time they got ten miles down the road, there was
+And evidently this is the first time it happens. But the train, the rest of the train, started rolling backwards, and they had to go catch up with it. And by the time they got ten miles down the road, there was a crash.
 
 [02:00:16] Art Bell:  
 Wait, wait, wait, wait, wait, wait. Let's take this a little slower. Okay, a train is up on top of a hill. Well, they've got wait, they've got cars on the train. Is that correct?
@@ -2267,19 +2255,25 @@ Absolutely. When you hear about something they did forty years ago, you go, "So 
 Probably true. Yeah, unfortunately, you might be right. So, yeah, I really enjoy your show.
 
 [02:02:38] Art Bell:  
-Thank you very much. Fantastic. All right, take care. It deals with different topics. Tomorrow night, for example, Whitley Strieber is going to be here, and we're going to talk about the possibility of something hitting Earth, specifically an asteroid near Earth asteroids, and we're going to talk about something very worrisome, and that is the breakup of the Larsen ice shelf in in the Antarctic. It's the dampest thing you've ever heard. I've got from Sydney, Australia. I've got a story. Deep holes, cracks several miles long are spreading through an Antarctic ice shelf, and scientists who examine them predict the shelf will soon collapse. Two years ago, the northern section of the 620 mile long Larsen ice shelf collapsed after a period of warmer than usual temperatures. They are now suggesting that one scientist said, quote, "It will be destroyed without any doubt." This is a scientist who has spent the past seven years observing that area, and he now believes the entire ice shelf is going to. So we're going to be talking about that tomorrow. And I don't mean to unnecessarily worry you, but this is a real story, strange but true. So Whitley Strieber here tomorrow night talking about near Earth asteroids, as well as this problem, apparent problem with the Larsen ice shelf. I I know, folks, if it isn't the quickening, then what in the world is it? We're going to break here at the top of the hour. I'm Art Bell from the High Desert, the apparent new home of the Chupacabra. This is CBC. You
+Thank you very much. Fantastic. All right, take care. It deals with different topics. Tomorrow night, for example, Whitley Strieber is going to be here, and we're going to talk about the possibility of something hitting Earth, specifically an asteroid near Earth asteroids, and we're going to talk about something very worrisome, and that is the breakup of the Larsen ice shelf in in the Antarctic. It's the dampest thing you've ever heard. I've got from Sydney, Australia. I've got a story. Deep holes, cracks several miles long are spreading through an Antarctic ice shelf, and scientists who examine them predict the shelf will soon collapse. Two years ago, the northern section of the 620 mile long Larsen ice shelf collapsed after a period of warmer than usual temperatures. They are now suggesting that one scientist said, quote, "It will be destroyed without any doubt." This is a scientist who has spent the past seven years observing that area, and he now believes the entire ice shelf is going to. So we're going to be talking about that tomorrow. And I don't mean to unnecessarily worry you, but this is a real story, strange but true. So Whitley Strieber here tomorrow night talking about near Earth asteroids, as well as this problem, apparent problem with the Larsen ice shelf. I I know, folks, if it isn't the quickening, then what in the world is it? We're going to break here at the top of the hour. I'm Art Bell from the High Desert, the apparent new home of the Chupacabra. This is CBC.
 
-[02:04:54] Unknown Speaker 6:  
-Are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code seven o two seven twenty seven one two two two, and the wildcard line is area code seven o two seven twenty seven one two nine five. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[02:04:54] Unknown Speaker 5:  
+You are listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:06:11] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
 
 [02:06:36] Art Bell:  
-West of the Rockies, you're on the air. Good morning. Hi
+West of the Rockies, you're on the air. Good morning.
+
+[02:06:38] Caller 25:  
+Hi there.
+
+[02:06:39] Art Bell:  
+Hi.
 
 [02:06:40] Caller 25:  
-There. Hi. Hi. Am I on the air?
+Hi. Am I on the air?
 
 [02:06:41] Art Bell:  
 I hope so.
@@ -2489,13 +2483,13 @@ How are you, Art?
 Okay.
 
 [02:15:17] Caller 29 (Fred):  
-I thought the reason why I asked if it was live because I think one of your hours is put on replay. But evidently, I've got you live, and I. It
+I thought the reason why I asked if it was live because I think one of your hours is put on replay. But evidently, I've got you live, and I.
 
 [02:15:34] Art Bell:  
-Would seem so.
+It would seem so.
 
 [02:15:35] Caller 29 (Fred):  
-319\. Well, I'm glad to to speak to you, and I wanted to ask if you have If you've heard anything, if anybody has said anything about this huge ice field that has, they suspect is breaking away and is going is has already split and.
+319\. Well, I'm glad to speak to you, and I wanted to ask if you have If you've heard anything, if anybody has said anything about this huge ice field that has, they suspect is breaking away and is going is has already split and.
 
 [02:15:58] Art Bell:  
 Yeah, I've been I've been talking about it all morning, sir. The the Larsen ice shelf.
@@ -2681,10 +2675,10 @@ I was just wondering why you were on vacation. They replayed earlier broadcast o
 That's right.
 
 [02:22:45] Caller 31 (Jim):  
-Of the UFOs, and I was just
+Of the UFOs, and I was just wondering.
 
 [02:22:47] Art Bell:  
-Wondering. Oh no, no, no! Of what UFOs?
+Oh no, no, no! Of what UFOs?
 
 [02:22:52] Caller 31 (Jim):  
 Of a object.
@@ -2693,16 +2687,25 @@ Of a object.
 Oh, you mean the Saturn, the SLO Saturn-like object? The photograph from Professor Brown and Prudence Calabrese.
 
 [02:23:02] Caller 31 (Jim):  
-Correct. Okay. And I was wondering, since it was a replay, and I just heard it the other day, if you ever had gotten a name from where they have got where they got the photos, or what was the outcome of that?
+Correct.
+
+[02:23:02] Art Bell:  
+Okay.
+
+[02:23:03] Caller 31 (Jim):  
+And I was wondering, since it was a replay, and I just heard it the other day, if you ever had gotten a name from where they have got where they got the photos, or what was the outcome of that?
 
 [02:23:17] Art Bell:  
 Well, if you were listening the other day, that's what the whole program was about.
 
 [02:23:20] Caller 31 (Jim):  
-But they, you tried to get them to name names, and they wouldn't, and they still haven't. Nothing,
+But they, you tried to get them to name names.
+
+[02:23:26] Art Bell:  
+And they wouldn't, and they still haven't. Nothing,
 
 [02:23:28] Art Bell:  
-Nothing has
+Nothing has happened.
 
 [02:23:29] Caller 31 (Jim):  
 Nothing. It's just dead ended.
@@ -2717,10 +2720,10 @@ Wow, this deal down in Arkansas.
 Yes,
 
 [02:23:40] Caller 31 (Jim):  
-This. It's kind of unbelievable. It. Well, I'm sorry. It may be, but
+This. It's kind of unbelievable. It.
 
 [02:23:45] Art Bell:  
-It is true.
+Well, I'm sorry. It may be, but it is true.
 
 [02:23:46] Caller 31 (Jim):  
 From a humane standpoint, a caller had mentioned that, or you had mentioned earlier that the government is people.
@@ -2734,14 +2737,11 @@ And to be so inhumane.
 [02:24:01] Art Bell:  
 Well, I look. I don't. All right, thank you. I don't know for sure that the government did anything. I have no proof of that. But with respect to past actions by the government, yeah, the government is people. I mean, ultimately, somebody's got to push a button, pull a switch, yank a lever, do something that is going to spray something or another onto the civilian population. Could you do that? Are you surprised that there are people out there who can do that?
 
-[02:24:34] Unknown Speaker 7:  
-I am.
-
 [02:24:34] Art Bell:  
-We'll be right back.
+I am. We'll be right back.
 
-[02:24:46] Unknown Speaker 8:  
-Is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
+[02:24:46] Unknown Speaker 6:  
+This is TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [02:25:31] Ross Mitchell:  
 Art Bell toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -2831,13 +2831,10 @@ Southwest.
 Yeah.
 
 [02:29:01] Art Bell:  
-Okay. And
-
-[02:29:03] Art Bell:  
-I'll go out in the next break and take a look.
+Okay. And I'll go out in the next break and take a look.
 
 [02:29:05] Caller 33 (Cindy):  
-Yeah, there there was quite a few of them about a half hour ago, but
+Yeah, there was quite a few of them about a half hour ago, but
 
 [02:29:09] Art Bell:  
 People don't understand how clear our skies are out here.
@@ -3058,7 +3055,7 @@ About evidence that had been collected down there by scientists that the entire 
 Yeah. Well, the Larsen shelf, should it break up completely, which is what they're saying is going to occur, would be a precursor, possibly, to the rest of it.
 
 [02:37:21] Caller 36 (Bob):  
-Oh, definitely
+Oh, definitely.
 
 [02:37:22] Art Bell:  
 Going. And I mean, this is quite serious, and nobody's talking about what it is going to mean.
@@ -3189,8 +3186,8 @@ Yeah. Pretty much.
 [02:44:30] Art Bell:  
 Okay. I think I've got it. I appreciate the call, sir. Seems like a lot of trouble to go through, doesn't it? All right. Well, it's the hour. We'll take a break here, and we will be back. I think I'm Art Bell, and this is CBC.
 
-[02:44:59] Unknown Speaker 9:  
-You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is eight hundred eight two five five zero three three. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
+[02:44:59] Unknown Speaker 7:  
+You're listening to Coast to Coast AM with Art Bell. Listeners west of the Rockies can call Art toll free by dialing 1-800-618-8255. If you're east of the Rockies, the toll free number is 800-825-5033. If you've never called Art before, you may use the first time caller line at area code 702-727-1222, and the wildcard line is area code 702-727-1295. When you get through, let it ring, and Art will answer your call in order on the air. This is the CBC Radio Network.
 
 [02:46:29] Ross Mitchell:  
 Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222. 702-727-1222. Now here again, Art Bell.
@@ -3304,13 +3301,10 @@ Possibly creating a disaster down the food chain and so forth. So if that ties i
 Yes.
 
 [02:51:56] Caller 39 (Greg):  
-On TV.
+On TV?
 
 [02:51:56] Art Bell:  
-This
-
-[02:51:57] Art Bell:  
-Coming Sunday and Monday.
+This coming Sunday and Monday.
 
 [02:51:58] Caller 39 (Greg):  
 Right, and just wanted to mention that part of it was filmed here in Denver.
@@ -3322,9 +3316,9 @@ Oh really?
 Yeah. So, they had torn down a mall and. Actually, they they scattered out that site to use as part of the, the shots for after the impact. So.
 
 [02:52:15] Art Bell:  
-I'm looking forward to the movie. I I just wonder. Thank you for the call. With all of the news. About asteroids, and I've got a lot of news sitting right here, and I've been kind of holding it because it is something we are going to discuss tomorrow night. I'm a little. Is it wrong to be suspicious? I mean, all of a sudden we're told that they have found a near-Earth asteroid that has the possibility, a very short return time, of hitting Earth. Now, we've got a movie, or we've had many movies actually about this kind of thing, and I am, frankly and honestly, a little suspicious. Should I be? Do I have reason to be? Are you? It's almost like fiction preceding reality, or a known reality being presented as fiction to accustom us to the idea. So when the sucker hits, we'll say, "Oh yeah, an asteroid." Now I know that sounds a little paranoid, and maybe it is, but I find it a little more than just simply coincidental. West of the Rockies, you're on the air.
+I'm looking forward to the movie. I just wonder. Thank you for the call. With all of the news. About asteroids, and I've got a lot of news sitting right here, and I've been kind of holding it because it is something we are going to discuss tomorrow night. I'm a little. Is it wrong to be suspicious? I mean, all of a sudden we're told that they have found a near-Earth asteroid that has the possibility, a very short return time, of hitting Earth. Now, we've got a movie, or we've had many movies actually about this kind of thing, and I am, frankly and honestly, a little suspicious. Should I be? Do I have reason to be? Are you? It's almost like fiction preceding reality, or a known reality being presented as fiction to accustom us to the idea. So when the sucker hits, we'll say, "Oh yeah, an asteroid." Now I know that sounds a little paranoid, and maybe it is, but I find it a little more than just simply coincidental. West of the Rockies, you're on the air.
 
-[02:53:35] Unknown Speaker 10:  
+[02:53:35] Art Bell:  
 Hi.
 
 [02:53:37] Caller 40:  
@@ -3475,7 +3469,7 @@ Yes.
 And I feel that real strange, and I think it's been going on for a lot of years. And not only that, I think the our passenger airlines having the radar detection on them. I don't think the military aircraft would, you know, that the military would ever admit it, you know, unless we had those kind of instruments on the plane. And I'm just kind of wondering why is that happening all the time? And and and the the 800 flight, I think really, I really believe that it was shot down, and our government is denying the whole thing. I really, in my heart, believe that it was shot down. And
 
 [03:01:20] Art Bell:  
-Where where do you think the proof of that is?
+Where do you think the proof of that is?
 
 [03:01:23] Caller 42:  
 There's no there's there's proof of it, but they're not going to let it out. If they ever let something like that out, you could see what would happen to.
@@ -3502,19 +3496,13 @@ Shot it. I really believe that, and our government will never admit it.
 For the fun of it?
 
 [03:02:11] Caller 42:  
-For
-
-[03:02:12] Caller 42:  
-The fun of it? Not for the fun of it, but I don't. You know, I'm not sure what's going on, but why is this happening now? And why is it they're looking into like Texas and what New York it was, somewhere off the Florida, somewhere it was.
+For the fun of it? Not for the fun of it, but I don't. You know, I'm not sure what's going on, but why is this happening now? And why is it they're looking into like Texas and what New York it was, somewhere off the Florida, somewhere it was.
 
 [03:02:24] Art Bell:  
 All right, I know, I know. All right. Well, the last I heard with regard to Flight 800 is, once again, they're holding all three options open. Mechanical problems, a missile, blah blah blah. All options are being held open, according to the FBI. The story keeps changing. Well, we're going to break here. We'll be right back. You're listening to the CBC Radio Network. I'm Art Bell.
 
-[03:02:59] Unknown Speaker 11:  
-RN
-
-[03:03:16] Unknown Speaker 12:  
-And CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
+[03:03:16] Unknown Speaker 8:  
+TRN and CBC Talk Radio Network and Chancellor Broadcasting Company, home of Coast to Coast AM with Art Bell.
 
 [03:03:54] Ross Mitchell:  
 Art Bell, toll free, west of the Rockies at 1-800-618-8255, 1-800-618-8255, east of the Rockies at 1-800-825-5033, 1-800-825-5033. This is the CBC Radio Network.
@@ -3561,11 +3549,8 @@ Before I wake up, and this actually happened. I took a nap tonight and looked at
 [03:06:27] Caller 43 (Doran):  
 Then my sister called me. I woke up and looked at the clock. It was 9 p.m.
 
-[03:06:34] Art Bell:  
-So
-
-[03:06:36] Caller 43 (Doran):  
-Very. It happens very frequently.
+[03:06:34] Caller 43 (Doran):  
+So very. It happens very frequently.
 
 [03:06:41] Art Bell:  
 Well, I don't know how that exactly relates to OBEs. Thank you. I do know this. I have the ability to wake up, and I think a lot of people can do this. I can program myself to wake up exactly when I want to, to the minute. If I decide before I go to sleep I want to be up at a certain time, I wake up, I look at the clock, and it's like an internal alarm clock went off. Now I've only been able to do that as an adult. When I was a child, you couldn't get me out of bed with a stick of dynamite. I mean, I could sleep through people pounding on me, and I was always late to this or that because I would oversleep, and I-I for the life of me, alarm clocks-they meant nothing. I would either turn them off and not remember that I did it. But now, as an adult, the exact opposite. I can wake up like that on a dime. West of the Rockies, you're on the air.
@@ -3625,13 +3610,13 @@ Yeah, that's true. Yeah. But it was a strange story, you know.
 It was. She actually
 
 [03:08:55] Caller 44:  
-Very detailed. She
+Very detailed.
 
 [03:08:56] Art Bell:  
-Actually came to you,
+She actually came to you?
 
 [03:08:58] Caller 44:  
-And she gave this as as the reason why she left me. Yeah, I just I guess I don't know. I guess I couldn't compare her to a lizard, you know.
+And she gave this as the reason why she left me. Yeah, I just I guess I don't know. I guess I couldn't compare her to a lizard, you know.
 
 [03:09:12] Art Bell:  
 Well, I realize it would be hard to take.
@@ -3724,7 +3709,7 @@ And I started having OBEs. I had about three of them in one week.
 Well, I'm sure that being conscious of the fact that it can occur, subconsciously, has probably allowed you to begin to have them.
 
 [03:11:20] Caller 45:  
-So, right. And let me make one more comment because this is I I've been trying to have them for months.
+So, right. And let me make one more comment because this is I've been trying to have them for months.
 
 [03:11:26] Art Bell:  
 So then, do you thank us or curse us?
@@ -3733,10 +3718,7 @@ So then, do you thank us or curse us?
 Oh, I thank you. It's a real exciting experience. I've been trying to have them more frequently. But the funny thing is, I went for months without having any of them, and then just last week you had a replay of Al Taylor on.
 
 [03:11:39] Art Bell:  
-And here
-
-[03:11:40] Art Bell:  
-We went again, huh?
+And here we went again, huh?
 
 [03:11:41] Caller 45:  
 I listen to this. I was just about to have one. Your show was still on. I fell asleep. No, no insult there. And I was conscious and listening to your show as I was in the pre-stage where you get into the vibratory stage.
@@ -3781,10 +3763,7 @@ Right. I have a friend that saw the same craft you saw about the same time.
 Oh.
 
 [03:12:54] Caller 46:  
-Yeah. And also, my wife and I, we were driving across this valley,
-
-[03:13:02] Caller 46:  
-And we saw.
+Yeah. And also, my wife and I, we were driving across this valley, and we saw.
 
 [03:13:04] Caller 46:  
 I've been out here several years, and we saw a two white that were green, and they traveled across the valley. Real fast.
@@ -3967,10 +3946,7 @@ Well, guess what, Art? They know about it.
 They do.
 
 [03:17:57] Caller 49 (Horace):  
-They do,
-
-[03:17:58] Caller 49 (Horace):  
-And what the deal is here, Art. Is that you know that all three of the network anchors know about this, but they are not allowed to broadcast it because the the chair chairpersons of the the corporation that owns the broadcast company will not let them keep it on a pretty short leash, there, Art.
+They do. And what the deal is here, Art, is that you know that all three of the network anchors know about this, but they are not allowed to broadcast it because the chairpersons of the corporation that owns the broadcast company will not let them keep it on a pretty short leash, there, Art.
 
 [03:18:27] Art Bell:  
 How about Fox? Fox.
@@ -3988,18 +3964,15 @@ I don't know about Fox. I I do know that.
 How about CNN?
 
 [03:18:36] Caller 49 (Horace):  
-Wolf Blitzer. I I the the in the mail here is Wolf Blitzer knows about it and he's trying to find out some way to let it out. They won't. They keep. I
+Wolf Blitzer. I the in the mail here is Wolf Blitzer knows about it and he's trying to find out some way to let it out. They won't. They keep.
 
 [03:18:46] Art Bell:  
-Have no problem talking about. I talk about it all the time. Of course, they might kill me, but they haven't yet.
+I have no problem talking about it. I talk about it all the time. Of course, they might kill me, but they haven't yet.
 
 [03:18:51] Caller 49 (Horace):  
-Well, you know, the thing of it is that that they've got. There's three. What they call the three runaway cannons in this in this whole area here is
+Well, you know, the thing of it is that that they've got. There's three. What they call the three runaway cannons in this whole area here is Ted Koppel, and you know, let's see. I'm a little nervous here. I never called him before.
 
-[03:19:01] Caller 49 (Horace):  
-Ted Koppel, and you know, let's see. I'm a little nervous here. I I never called him before.
-
-You know the what's the gentleman that has has the David Brinkley program now?
+You know the what's the gentleman that has the David Brinkley program now?
 
 [03:19:22] Art Bell:  
 Well, with nobody really has it now. I mean, it's Cokie Roberts and company. As a matter of fact, they're talking. They're talking about having somebody take over Brinkley. I'm trying to recall who it was.
