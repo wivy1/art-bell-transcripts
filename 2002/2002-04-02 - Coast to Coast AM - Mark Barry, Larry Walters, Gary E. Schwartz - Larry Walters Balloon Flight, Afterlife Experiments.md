@@ -740,7 +740,7 @@ Well, there you've got it. That's the story of Larry Walters. That's the actual 
 [00:42:15] Art Bell:  
 We'll be right back with Dr. Gary Schwartz.
 
-[00:43:57] Ross Mitchell:  
+[00:43:57] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. And the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:44:32] Art Bell:  
@@ -1028,8 +1028,8 @@ Absolutely, it is. Absolutely consistent with the physics. And what you have to 
 [01:02:20] Art Bell:  
 All right. On that note, hold it. We'll pick up right here when we get back. My guest is Dr. Gary Schwartz. And we're talking about what's coming for all of us.
 
-[01:04:08] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[01:04:08] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:04:44] Art Bell:  
 My guest is Gary, Doctor Gary Schwartz. He'll be right back. Listen, I almost hate to do this, and I'm going to tell you why. My website is approaching the hundred millionth visitor, and since I mentioned that, it's now approaching it too darn quickly. Now we were going to write software, so there'd be a little magic word that would appear on your screen with a you know sort of a keyword code word, so we'd know it was you that hit the hundred millionth time. However, we may hit it too soon before the software is written. Hell, we may hit it before the show's over. I've got a picture on my website. This isn't going to help. It's of the damnedest fish you ever saw in your whole life. A guy actually caught this fish in the Mississippi River. You want to see it? Good luck to us. If we have many more like this, all I can say is good luck to us. Take a look at this fish. You're going to need a strong stomach. All right. Actually, we're getting uncounted hits right now because it was going so damn fast that we're going to slow it up to get the software written so we'll actually know who the hundredth millionth person actually is. So when you go up there right now, it's just going to say millions, and we're putting together that software, and then we'll allow it to begin counting again. That's how serious it is. I forget the last one I looked at, but we took like a hundred thousand hits or something in an hour and a half. So we're going to just, we're just going to slow everything down a little bit for a while.
@@ -1390,7 +1390,7 @@ Well, many of us had the, and I call it a privilege, as horrible as it was, to w
 [01:24:15] Art Bell:  
 Hold it right there, Doctor. Doctor Gary Schwartz is my guest, and what we're going to do when we get back, aside from follow this up, is to hear what it is that convinced Doctor Schwartz. I'm Art Bell.
 
-[01:25:39] Ross Mitchell:  
+[01:25:39] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:26:14] Art Bell:  
@@ -1648,8 +1648,8 @@ So you know, once you've done enough of these studies, you know what happens is 
 [01:43:29] Art Bell:  
 All right, hold it right there. That's a good place to hold it. Actually, I'm going to gather my thoughts together. The odds of that, of course, as he said, millions or trillions for individual data under either one of the conditions described. All of this would seem to support, with absolute proof, the existence of consciousness following death. That is no that's no trivial matter to be sure. I'm Art Bell. This is Coast to Coast AM.
 
-[01:45:28] Ross Mitchell:  
-Reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+[01:45:28] Ross Mitchell (recording):  
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:46:04] Art Bell:  
 That's interesting. I'm getting fast blasted by Ham who said, "Listen for me on 7225, 40-meter band." Well, tell you what I'll do. In about an hour and a half, when I get off the air, I'll fire up my rig on 7225 on the 40-meter band, lower sideband. And so, if there's any hams out there, I think I'll do that at this time of night. Well, of course, 40 meters probably is pretty much coast to coast, so I'll do that. About an hour and a half, 7225 lower sideband. We've got Dr. Gary Schwartz here, who I think, if you're willing to believe what he just said about scientifically controlled experiments, has proven that there is consciousness, life after a death. That's exactly what he has proven. Now I understand that sitting out there on the other side of the radio, you're probably trying to tear holes in it mentally, one way or the other. I know that I am. I know that I fight evidence as strong as this. It's something that, for some reason, we discussed this a little earlier. You actually fight it. It's just, it's almost too hard to grasp, and yet I don't for one second doubt the legitimacy of his experiments or the carefully controlled nature of his experiments. So, that taken into consideration with what he just said, proves life after death. And like the song about suicide bringing on many changes, that brings on many questions. And I've got a few in a moment.
@@ -1962,7 +1962,7 @@ And you know that when people have these near-death experiences, they experience
 [02:05:08] Art Bell:  
 A bright light. Oh, hold it right there. We're at the top of the hour. We have no choice. A bright light, into the light. I'm Art Bell. Dr. Gary Schwartz is my guest, and that's where we're all going, you know, into the light. Don't touch that dial. More to come.
 
-[02:06:48] Ross Mitchell:  
+[02:06:48] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:07:23] Art Bell:  
@@ -2198,7 +2198,7 @@ And I think he would be a great interviewee for you, and I will certainly strong
 [02:23:57] Art Bell:  
 All right, done. Doctor, stay right there. We're going go to the phones with Dr. Gary Schwartz in just a moment. I'm Art Bell. This, of course, is Coast to Coast AM. What else in the nighttime? We own the night.
 
-[02:25:55] Ross Mitchell:  
+[02:25:55] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wildcard Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:26:30] Art Bell:  
