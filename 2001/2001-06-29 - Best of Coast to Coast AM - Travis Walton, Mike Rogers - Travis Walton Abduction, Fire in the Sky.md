@@ -60,7 +60,7 @@ Right, I haven't been married now for many years.
 Okay. I guess at the time also the movie went into the thing that you had some financial troubles.
 
 [00:02:49] Mike Rogers:  
-Ah, the movie took a few liberties. I wasn't really having financial troubles. I was having troubles trying to live the American dream and have quite as much as I wanted. I guess.
+Ah, the movie took a few liberties. I wasn't really having financial troubles. I was having troubles trying to live the American dream and have quite as much as I wanted, I guess.
 
 [00:02:58] Art Bell:  
 Mm-hmm. And then it covered a little piece where Travis drove up on a motorcycle and wanted to start a motorcycle shop there. Is that right, Travis?
@@ -69,13 +69,13 @@ Mm-hmm. And then it covered a little piece where Travis drove up on a motorcycle
 Yeah.
 
 [00:03:09] Art Bell:  
-So you did do that.
+So you did do that?
 
 [00:03:10] Travis Walton:  
 Well, we had you know various businesses we thought we might get in together, but you know the motorcycle thing was more kind of my idea. I don't know that Mike and I had plans together.
 
 [00:03:23] Art Bell:  
-So the movie, the movie at least was pretty true in that area.
+So the movie, the movie at least was pretty true in that area?
 
 [00:03:26] Travis Walton:  
 Yeah, I was kind of into motorcycles at the time.
@@ -99,7 +99,7 @@ Okay. Then you, on the way down, I guess, you both saw something, some sort of g
 Well, we could see it through the trees, and you know, first we didn't know really what it was. We thought it might be a forest fire, but it was more of a golden color rather than a red color.
 
 [00:04:39] Art Bell:  
-And then it apparently moved.
+And then it apparently moved?
 
 [00:04:43] Travis Walton:  
 Well,
@@ -153,10 +153,10 @@ Yeah, that's the way it was. See, there was just no other way out of there, and 
 All right, and somebody yelled to stop the car. Was that you, Travis?
 
 [00:06:54] Travis Walton:  
-Yeah, yeah, I guess it was me. as soon as we got around this this group of trees, the thicket, to where we could see the source of this, somebody in the back yelled out, "It's a spaceship," or something like that. And I mean, it was unmistakable. It was so close that you know, I mean, everybody knew what it was right off the bat. Nobody needed to say what it was.
+Yeah, yeah, I guess it was me. As soon as we got around this, this group of trees, the thicket, to where we could see the source of this, somebody in the back yelled out, "It's a spaceship," or something like that. And I mean, it was unmistakable. It was so close that you know, I mean, everybody knew what it was right off the bat. Nobody needed to say what it was.
 
 [00:07:26] Art Bell:  
-Okay, in the movie, and again, it's you know, I'll tell you what the movie did, or I'm sure you know what the movie did. They showed it to be a craft, but then at other times they showed it to be sort of a living light almost. Did they get that right, or how would you describe what you saw?
+Okay, in the movie, and again, it's—you know, I'll tell you what the movie did, or I'm sure you know what the movie did. They showed it to be a craft, but then at other times they showed it to be sort of a living light, almost. Did they get that right, or how would you describe what you saw?
 
 [00:07:43] Travis Walton:  
 What what we saw was very distinct as as a mechanical object with you know hard angular edges. It didn't have the shape that they gave it in the movie. Now the guys described it as looking to be the color of molten metal coming out of a blast furnace, but you know they're talking about white hot, golden hot, you know.
@@ -165,7 +165,7 @@ What what we saw was very distinct as as a mechanical object with you know hard 
 Sure.
 
 [00:08:06] Travis Walton:  
-So you know they gave the craft in the movie a kind of a molten red, flowing sort of look that that wasn't really the way it was.
+So, you know, they gave the craft in the movie a kind of a molten red, flowing sort of look that—that wasn't really the way it was.
 
 [00:08:15] Art Bell:  
 How far? If you had to judge, either one of you who saw it, how far above ground was it? If you're going to guess.
