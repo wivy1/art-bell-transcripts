@@ -176,7 +176,7 @@ One simple question. Remember, a while back they were shipping all types of stuf
 Oh yeah.
 
 [00:15:56] Caller 3 (Frank):  
-Richard C. Holman.
+Richard C. Hoagland.
 
 [00:15:57] Art Bell:  
 Yes, of course. Yes, yes, yes.
