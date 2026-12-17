@@ -229,8 +229,8 @@ Any of the listeners would know how to contact him. I'm sorry.
 [00:20:41] Art Bell:  
 All right. Well, then send me some email if that's the case, or is it just fool's gold? Huh? Remember those Arctic flights, folks? Just take a break from the movies. Crack those windows open and take a look.
 
-[00:23:16] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
+[00:23:16] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903.
 
 [00:23:54] Art Bell:  
 Pretty good stuff, actually. John Hogan is this man's name, and this song is all about this program, Coast to Coast AM. If you listen carefully, very carefully, you get it.
@@ -562,8 +562,8 @@ Well, yeah, of course you can't. But I mean, if they had the threat there and th
 [00:40:56] Art Bell:  
 Oh, absolutely. You that's the whole point. You can be a critic of the United States government, of the president, of what we do. All of that is perfectly patriotic. However, that doesn't stop some of it from being labeled as ridiculous. Ridiculous. Nevertheless, allowed under the Constitution, but ridiculous. And I have seen nothing, nothing whatsoever, that would indicate to me that there was any specific preknowledge about what was going to occur. There had been no precedent for anything like that in the past. Yes, we had hijackings and people would take planes to Cuba and that sort of thing, right? But never, never even a hint beforehand of the concept of people en masse giving up their lives and driving airplanes into buildings. Not even a clue. And so, in my opinion, people shouting that from the rooftops, though constitutionally certainly protected in doing so, sound a little wacky to me, but you know this is America. They're protected. They can say stuff like that if they want to. It's fine. It's just dumb. All right, we're going to take a break, and then when we get back, we're going to talk with a man who believes that all of this, all of us, everything you see, feel, touch, sense, all that is, was designed perhaps by others, beings from elsewhere. It'd be interesting to listen to that argument, see if we all get convinced. From the high desert, in the middle of the night, I'm Art Bell, and this is Coast to Coast AM.
 
-[00:44:05] Ross Mitchell:  
-Call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[00:44:05] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:44:46] Art Bell:  
 And that's putting some sticks together, isn't it? All right, this is going to be fun. I really suspect this is going to be fun. How do you think we got here? James Gardner is an accomplished science essayist and complexity theorist, whose articles on cosmology and evolution have been published in prestigious scientific journals. Gardner, a former U.S. Supreme Court law clerk, a former Oregon State Senator, author of Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe. Biocosm is stirring up a lot of controversy. You might imagine. Gardner claims that our universe was deliberately designed by a super intelligent being or beings in a prior cosmic cycle to be life friendly. So the big question, and it is the big one, is how did we get here, and who put us here? In a moment, James Gardner. James Gardner's book is "Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe", and he's been on Coast, I think, twice now. This would be the first time around with me, though. Welcome to the program, James.
@@ -796,8 +796,8 @@ Who thinks that maybe the preferred way of communication by an extraterrestrial 
 [01:03:41] Art Bell:  
 Well, if it's viruses that represent the aliens, let me assure you, James, they're here. Dot exe. Dot bat. Dot well, whatever. We'll be back.
 
-[01:05:37] Ross Mitchell:  
-The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:05:37] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five, and dialing toll-free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:06:16] Art Bell:  
 Mother and child reunion. Ever wonder what that was all about? I've heard rumors, but you could probably take it all kinds of ways. Perhaps were the children? I guess the question is, whose mom? My guest is James Gardner. His book is Biocosm: The New Scientific Theory of Evolution. That's the new scientific theory of evolution. Intelligent life is the architect of the universe. So, James, do you believe that we were seeded? That some intelligence long past came through and seeded us.
@@ -1339,8 +1339,8 @@ We do indeed, but we also, as I said, we see lots and lots of species that are l
 [01:46:37] Art Bell:  
 All right, fascinating stuff. And we're going to open the lines shortly for James Gardner. This really is fascinating stuff. We were made, well, not quite. The world was made, and then here we came. I'm Art Bell.
 
-[01:48:30] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[01:48:30] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:49:11] Art Bell:  
 'Tis indeed. We're talking about that hundred pounds of clay and Roy who molded it. My guest is James Gardner, and he's written a book. If you want to read more about it, it's called "Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe." We'll be right back. I'm curious, James. In previous encounters with this audience, since you've been on twice previously, what kind of reception do you usually get to your presentation?
@@ -1645,7 +1645,7 @@ But the most systematic effort I've made here is to look at that historical nexu
 [02:08:02] Art Bell:  
 Yeah, I'd even I'd settle actually for any religion, or just sort of a general reference with everything you think you now believe, and sort of a general look at all the religions, because we're racing toward it, and one of these days we're gonna get there. We're gonna create a living thing.
 
-[02:10:21] Ross Mitchell:  
+[02:10:21] Ross Mitchell (recording):  
 The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option five and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:11:01] Art Bell:  
@@ -1882,8 +1882,8 @@ Yeah, yeah. I maybe give it another forty or fifty years just to be safe.
 [02:29:47] Art Bell:  
 Little more time. Yeah. Okay, we're here at the bottom of the hour, so hold on, James. Fascinating to think about all this, isn't it? James Gardner is my guest. I'm Art Bell, and this is Coast to Coast AM, that thing that tries to make you think in the night time.
 
-[02:31:42] Ross Mitchell:  
-Talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+[02:31:42] Ross Mitchell (recording):  
+To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:24] Art Bell:  
 Yeah, that'd be me in the corner, all right. James Gardner is my guest. His book is "Biocosm: The New Scientific Theory of Evolution: Intelligent Life Is the Architect of the Universe". Well, we have a real optimist on our hands here with James Gardner. Welcome back, James.
