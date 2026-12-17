@@ -779,13 +779,13 @@ Certainly, one of the things, not only in much of the alien contactee and channe
 [00:59:25] Art Bell:  
 All right, Doctor, I've got to hold you there. We're at the bottom of the hour. Stand by, we'll be right back. This is Dreamland.
 
-[00:59:44] Ross Mitchell:  
+[00:59:44] Ross Mitchell (recording):  
 From the Kingdom of Nye, you're hearing Coast to Coast AM with Art Bell. Much more than just a talk show.
 
 [00:59:54] Art Bell:  
 Dreamland.
 
-[00:59:55] Ross Mitchell:  
+[00:59:55] Ross Mitchell (recording):  
 To participate in the program, call toll-free 1-800-618-8255. That's 1-800-618-8255. This is the CBC Radio Network.
 
 [01:00:09] Art Bell:  
@@ -1450,7 +1450,7 @@ During encounters, the human's perceptions are controlled, and so are the consci
 [01:38:43] Art Bell:  
 All right, Dr. Turner, stand by. We're at the bottom of the hour. We've got one more segment to go. It's Sunday evening, and so of course this is Dreamland. I'm Art Bell. Stay right where you are.
 
-[01:39:20] Ross Mitchell:  
+[01:39:20] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye, toll free at 1-800-618-8255, 1-800-618-TALK. First-time callers, 702-727-1222, 702-727-1222, or use the wild card line at 702-727-1295. This is Coast to Coast AM on the CBC Radio Network.
 
 [01:39:49] Art Bell:  
