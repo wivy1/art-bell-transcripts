@@ -4032,4 +4032,4 @@ All right, listen, Ma. The show's over. All the lines lit. Show's over. We're ou
 Good night, America.
 
 [02:42:35] Art Bell:  
-That's it. All right. So from the high desert, everybody. That was Ma Bell. Now from Art Bell or Trey, night, America.
+That's it. All right. So from the high desert, everybody. That was Ma Bell. Now from Art Bell or Trey, if you wish. Night, America.
