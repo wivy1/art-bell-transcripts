@@ -1505,7 +1505,7 @@ All right, you two, hold on, and folks, we have only just begun. You have not he
 At 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
 
 [02:00:24] Art Bell:  
-It sure is. Good morning, Richard C. Hoagland is my guest. With him, Larry Hunter. The information you're about to hear is going to blow you away. It's nine. All right, so we've got this tunnel. We've got a door at the end. We've got a seemingly impossible puzzle, an area that no human allow the laser, Luxe, through this little tiny crack. As Zahi, according to our guest Larry Hunter, was under indictment himself,
+It sure is. Good morning, Richard C. Hoagland is my guest. With him, Larry Hunter. The information you're about to hear is going to blow you away. It's nine. All right, so we've got this tunnel. We've got a door at the end. We've got a seemingly impossible puzzle, an area that no human being can get to. Zahi Hawass would not allow the laser look-see through this little tiny crack. As Zahi, according to our guest Larry Hunter, was under indictment himself,
 
 [02:01:01] Larry Hunter:  
 Under investigation,
