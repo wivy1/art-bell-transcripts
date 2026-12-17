@@ -124,7 +124,7 @@ It okay for them to send donations there?
 Oh, sure, it is. Okay, well, I mean, we can't get the money, but I mean,
 
 [00:07:56] Art Bell:  
-They're welcome to donate to that entity. All right, I'll tell you what. I won't even give an address. I'll give an eight hundred number that they gave me here. Is that okay? And I'll provide you with an address for the station. All right, it's one eight hundred four six zero seven eight four nine. Again, one eight hundred four six zero seven eight four nine. That's separate entity, and it cares for for birds, right? Yep. All right, and so that's that's a good thing to be donating to. And if you want to give out an address, go ahead. Well,
+They're welcome to donate to that entity. All right, I'll tell you what. I won't even give an address. I'll give an eight hundred number that they gave me here. Is that okay? And I'll provide you with an address for the station. All right, it's 1-800-460-7849. Again, 1-800-460-7849. That's separate entity, and it cares for for birds, right? Yep. All right, and so that's that's a good thing to be donating to. And if you want to give out an address, go ahead. Well,
 
 [00:08:25] Ken Goddard:  
 I I don't have it here at the Fish Wildlife Foundation, Washington D.C. That would get there, but I'll I'll mail you an address once I get back to work.
