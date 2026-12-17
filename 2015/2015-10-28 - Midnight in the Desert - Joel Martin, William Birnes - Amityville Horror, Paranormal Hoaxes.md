@@ -290,7 +290,7 @@ Yes,
 And forward went the hoax, the story, the book, and then eventually the movie.
 
 [00:32:08] Joel Martin:  
-Frankly, that's it. That's exactly right. They cooked it up, and the idea was they were going to split whatever came from a book because there was more money in a book than there was in calling Ronnie insane when in fact it was going to be almost impossible to prove that. So here's what happens: they make up this arrangement where they're going to have a handshake.
+Frankly, that's it. That's exactly right. They cooked it up, and the idea was they were going to split whatever came from a book because there was more money in a book than there was in calling Ronnie insane when in fact it was going to be almost impossible to prove that. So here's what happens: they make up this arrangement where they're going to have a handshake deal.
 
 [00:32:26] Art Bell:  
 Was it a handshake deal?
@@ -386,7 +386,7 @@ What you asked George Lutz, I'm sure you asked Lutz the question.
 No, I didn't. Not about the disbarment of Weber, no.
 
 [00:35:24] Joel Martin:  
-All right, I asked. I asked Bill Weber that, and he said, " Well, it was a chance I had to take." He said, " I didn't feel I did anything wrong," and he said, " I didn't fear that at all." And so I wanted what was mine, and what was mine was that that he and I wrote. Well, actually, he wrote the book. I consulted on the book, is the way he worded.
+All right, I asked. I asked Bill Weber that, and he said, " Well, it was a chance I had to take." He said, " I didn't feel I did anything wrong," and he said, " I didn't fear that at all." And so I wanted what was mine, and what was mine was that he and I wrote a book. Well, actually, he wrote the book. I consulted on the book, is the way he worded.
 
 [00:35:44] Art Bell:  
 That's like getting popped for an ounce of marijuana and going down to the police station to get it back.
@@ -1064,7 +1064,7 @@ Yes, sir. Art Bell. I'm about a 20 year listener to the Art Bell Show from the o
 Thank you.
 
 [01:36:43] Caller 2 (John):  
-And I wanted you that tonight is an historic night for you and for the listeners of the Art Bell show.
+And I wanted to tell you that tonight is an historic night for you and for the listeners of the Art Bell show.
 
 [01:36:52] Art Bell:  
 I would say,
@@ -1175,7 +1175,7 @@ That's the trouble with lies. You got to remember them accurately.
 Exactly what you just said. That's the trouble with lies. And this is showing that Weber's lying, doesn't it? So who are you going to believe?
 
 [01:42:59] Joel Martin:  
-It's up to you. Because frankly, I told you the Warrens, Lorraine and Ed Warren, believed that the story was true. Steve Kaplan did not. William Weber confessed that it wasn't.
+It's up to you. Because frankly, I told you the Warrens, Lorraine and Ed Warren, believed that the story was true. Steve Kaplan did not. William Weber confessed that it wasn't true.
 
 [01:43:09] Art Bell:  
 Yeah, yeah, yeah. But you said the Warrens believed that based on a seance. Sorry, but that casts a little bit of.
@@ -1220,7 +1220,7 @@ Wow,
 There was no problem until there was money.
 
 [01:45:22] William Birnes:  
-This was a book deal. This really all it was was a book deal. Nothing more than that.
+This was a book deal. This is really all it was was a book deal. Nothing more than that.
 
 [01:45:26] Joel Martin:  
 A book deal.
@@ -1556,7 +1556,7 @@ Long story short, she had a dream one night of Eleanor Roosevelt, and there it w
 All right,
 
 [02:04:46] Joel Martin:  
-And so it's more than one person who has had that.
+And so it's more than one person who has had that experience.
 
 [02:04:48] Art Bell:  
 Got it, got it, got it. All right, I got it. Hold it. We're going to do a break. We'll be right back.
