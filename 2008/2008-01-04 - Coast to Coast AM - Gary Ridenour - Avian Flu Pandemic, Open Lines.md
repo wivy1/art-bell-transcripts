@@ -1748,7 +1748,7 @@ Doctor, well, you know, actually, viruses were here before we were. There's they
 Well put. Wildcard line two, you're on the air with Doctor Ridenour. Hi.
 
 [02:26:37] Caller 27:  
-Oh, thank you. Art, real pleasure hearing you out there again. Thank you, Doctor. This could be a real crazy question, but I'm 56, heavy smoker since ' 19. I get very few respiratory viral type illnesses, and I'm wondering, does the virus have a hard time penetrating tar and nicotine?
+Oh, thank you. Art, real pleasure hearing you out there again. Thank you, Doctor. This could be a real crazy question, but I'm 56, heavy smoker since I was 19. I get very few respiratory viral type illnesses, and I'm wondering, does the virus have a hard time penetrating tar and nicotine?
 
 [02:26:58] Gary C. Ridenour:  
 That was an interesting situation in England. They, to prevent the virus, they promoted heavy cigarette smoking in the factories. I mean, I swear to God, this is the truth. So they thought that might be a way to prevent it. Probably what's really going on with you is, once again, you may have the in this GM blood type, you may have a kind of a blood type that is not very susceptible to viral infections. Okay, so that's it. I can't tell you. I mean, I can tell you for sure it's not the tar and nicotine that's saving you right now.
