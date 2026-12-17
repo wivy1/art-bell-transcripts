@@ -2716,31 +2716,31 @@ Okay, thank you.
 [02:11:28] Art Bell:  
 Thank you, dear. See you later. Yeah, if you can't have fun in life, what's the point? And you know, I've got a serious side. You know, I do. I do serious programs. But then again, sometimes it's just it's better to have fun. More interesting to have fun. Apparently, Miss Beekman has no sense of humor. Ah well. I really should feed this. First time caller line. Call us toll free at 1-800-618-8255. Gone, gone like the wind. Wildcard line, you're on the air. Hello.
 
-[02:12:08] Caller 44:  
+[02:12:08] Caller 44 (Ten):  
 MGM Century California.
 
 [02:12:09] Art Bell:  
 There she is. Good morning.
 
-[02:12:10] Caller 44:  
+[02:12:10] Caller 44 (Ten):  
 Hey, old brother Mason.
 
 [02:12:12] Art Bell:  
 Mmm. Oh, Doug. Mason.
 
-[02:12:13] Caller 44:  
+[02:12:13] Caller 44 (Ten):  
 You forgot your one world government line.
 
 [02:12:15] Art Bell:  
 You got to remember, I'm a ninety ninth degree Mason.
 
-[02:12:19] Caller 44:  
+[02:12:19] Caller 44 (Ten):  
 Oh
 
 [02:12:19] Art Bell:  
 Yeah. Right.
 
-[02:12:20] Caller 44:  
+[02:12:20] Caller 44 (Ten):  
 You're a little bad.
 
 Hey, you know that guy that called up and said?
@@ -2748,103 +2748,103 @@ Hey, you know that guy that called up and said?
 [02:12:23] Art Bell:  
 You know what I have in my wallet?
 
-[02:12:25] Caller 44:  
+[02:12:25] Caller 44 (Ten):  
 I'm scared.
 
 [02:12:25] Art Bell:  
 I have I have a card, with a wait wait now, wait now now this little thing I have a card, with a world it's got a picture of the world on it,
 
-[02:12:35] Caller 44:  
+[02:12:35] Caller 44 (Ten):  
 And
 
 [02:12:36] Art Bell:  
 It's got a special secret symbol over it.
 
-[02:12:39] Caller 44:  
+[02:12:39] Caller 44 (Ten):  
 Scary.
 
 [02:12:40] Art Bell:  
 You see her?
 
-[02:12:41] Caller 44:  
+[02:12:41] Caller 44 (Ten):  
 You know that guy that called up and said that he thinks the country is suffering from godlessness.
 
 [02:12:47] Art Bell:  
 Yes.
 
-[02:12:48] Caller 44:  
+[02:12:48] Caller 44 (Ten):  
 I am suffering from godlessness. Do you know why?
 
 [02:12:51] Art Bell:  
 Ah, yes, you told us long ago.
 
-[02:12:54] Caller 44:  
+[02:12:54] Caller 44 (Ten):  
 No, you're wrong. It's because I am a goddess and I have no god to be my consort.
 
 [02:13:00] Art Bell:  
 You did call during our on the special goddess line long ago, didn't you? You are a goddess. A lot of people in the audience think of you as a goddess.
 
-[02:13:07] Caller 44:  
+[02:13:07] Caller 44 (Ten):  
 Yes, well, and now they know that I'm suffering from godlessness. And you know why I'm suffering from godlessness?
 
 [02:13:13] Art Bell:  
 This is one of the reasons that I haven't put your picture on the internet.
 
-[02:13:17] Caller 44:  
+[02:13:17] Caller 44 (Ten):  
 Why?
 
 [02:13:17] Art Bell:  
 Because, because everybody has their own little image of you as a goddess. Their goddess. Exactly.
 
-[02:13:26] Caller 44:  
+[02:13:26] Caller 44 (Ten):  
 Listen
 
 [02:13:28] Art Bell:  
 Now. Listening.
 
-[02:13:28] Caller 44:  
+[02:13:28] Caller 44 (Ten):  
 I hate you know, I have taken a vow of celibacy between me and the universe until I find my soulmate, and that's why I am godless.
 
 [02:13:37] Art Bell:  
 A vow of celibacy? Yep.
 
-[02:13:39] Caller 44:  
+[02:13:39] Caller 44 (Ten):  
 I even bought a twin bed.
 
 [02:13:41] Art Bell:  
 Physical? So physical celibacy?
 
-[02:13:44] Caller 44:  
+[02:13:44] Caller 44 (Ten):  
 Uh huh. And emotional celibacy, I guess.
 
 [02:13:46] Art Bell:  
 Wow.
 
-[02:13:48] Caller 44:  
+[02:13:48] Caller 44 (Ten):  
 Uh huh. And so.
 
 [02:13:50] Art Bell:  
 That's serious news to try and digest this morning, along with my trilateral commission membership. Well,
 
-[02:13:55] Caller 44:  
+[02:13:55] Caller 44 (Ten):  
 You know, I'm sure that my soulmate is one of your listeners.
 
 [02:14:00] Art Bell:  
 Well, that's entirely possible. Yes.
 
-[02:14:02] Caller 44:  
+[02:14:02] Caller 44 (Ten):  
 Well, you know, how else am I going to explain to him that I call another man in the middle of the night, all the time? So he has to be one of your listeners, Dad. They would understand.
 
 [02:14:13] Art Bell:  
 But which one?
 
-[02:14:15] Caller 44:  
+[02:14:15] Caller 44 (Ten):  
 I don't know. Hey, you know, how about that pistol packing pagan that called last night? Remember him, the the pistol instructor?
 
 [02:14:24] Art Bell:  
 The pistol packing pagan.
 
-[02:14:26] Caller 44:  
+[02:14:26] Caller 44 (Ten):  
 Yeah, almost before, after three thirty, he called up and he he's a gun instructor.
 
 [02:14:33] Art Bell:  
@@ -2853,55 +2853,55 @@ Oh yeah, I remember that. I like that.
 [02:14:36] Art Bell:  
 Really?
 
-[02:14:36] Caller 44:  
+[02:14:36] Caller 44 (Ten):  
 And he's a witch too.
 
 [02:14:37] Art Bell:  
 Yep.
 
-[02:14:38] Caller 44:  
+[02:14:38] Caller 44 (Ten):  
 I was like, wow.
 
 [02:14:39] Art Bell:  
 In other words, that that that almost could be enough to possibly turn you away from your twin bed celibacy.
 
-[02:14:45] Caller 44:  
+[02:14:45] Caller 44 (Ten):  
 Well, there's a couple of other things that he has to get that he has to pass by. You know, my soulmate's a very special man because I have two children, and so he has to take them into their heart too. He gets like three for the price of one.
 
 [02:15:01] Art Bell:  
 Hard, isn't it?
 
-[02:15:02] Caller 44:  
+[02:15:02] Caller 44 (Ten):  
 It's very hard, but you know I, you know I, I keep positive because in this age of lots of divorce, I tell you that there's a man out there with a child too, and I would be more than willing to take another child into my house.
 
 [02:15:16] Art Bell:  
 So you could merge as a family.
 
-[02:15:18] Caller 44:  
+[02:15:18] Caller 44 (Ten):  
 Mm-hmm.
 
 [02:15:19] Art Bell:  
 It'll happen.
 
-[02:15:20] Caller 44:  
+[02:15:20] Caller 44 (Ten):  
 Mm-hmm.
 
 [02:15:21] Art Bell:  
 It'll happen.
 
-[02:15:22] Caller 44:  
+[02:15:22] Caller 44 (Ten):  
 Well, how?
 
 [02:15:26] Art Bell:  
 Well, not so long as you have the double twin beds. And listen.
 
-[02:15:31] Caller 44:  
+[02:15:31] Caller 44 (Ten):  
 Oh, I'm sorry.
 
 [02:15:31] Art Bell:  
 It will happen. You will find the right person. That person is out there. I don't know how it will happen. I can't. You know, I'm not good enough to make those kinds of predictions. But
 
-[02:15:42] Caller 44:  
+[02:15:42] Caller 44 (Ten):  
 Well, if you think you see him, you can show him my picture. Okay. Because I trust your judgment, because you picked this for me.
 
 [02:15:52] Art Bell:  
