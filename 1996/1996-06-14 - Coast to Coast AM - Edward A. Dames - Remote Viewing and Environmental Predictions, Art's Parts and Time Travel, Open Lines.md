@@ -2040,7 +2040,7 @@ For Passover.
 Oh, I see. I think I remember when I saw it running. Yes. All right, sir. Thank you. I, I, my Gabriel's horn is great. I mean, it's great. That's all you can say about it. There's been very little criticism. There's been a little and said, Oh, I know of a better horn. Well, I haven't heard one yet. And I and I did find it there and then reprocessed it several times in the way I think it would happen if it was ever put to his lips. This is how I. This is my vision, I guess, of how I think it would sound. The walls would be coming down around us. The sound of the horses' hooves on the ground. That's that's about where. Now tell me that isn't a good horn. Wildcard line, you're on the air.
 
 [02:38:13] Caller 12:  
-Hello, Art, KBC, Los Angeles.
+Hello, Art, KABC, Los Angeles.
 
 [02:38:15] Art Bell:  
 Yes, sir.
