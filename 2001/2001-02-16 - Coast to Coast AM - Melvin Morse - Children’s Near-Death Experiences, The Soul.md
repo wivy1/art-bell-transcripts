@@ -5,10 +5,10 @@
 **Topics:** Children’s Near-Death Experiences, The Soul  
 
 [00:00:44] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. Enter caller on the toll free international line. Call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:01:21] Art Bell:  
-Oh, good morning everybody. Listen, we've got Doctor Melvin Morse here about NDEs. Shortly, he knows all about near death. He's a doctor, pediatrician, neuroscientist who spent 15 years studying NDEs of children. You know the innocents, the Maggies. So that's going to be really, really interesting. It's one of my favorite subjects. Should be for everybody, actually. But first, I'm going to one more time because there are stations joining in this hour, and because I just want to harp on this until you get off your duff and go over to your computer and see one of the wildest things you're ever going to see in your whole life. It's about MRI. And here's the deal: a guy went out and risked his job for us, he's a MRI technical guy, and he made a couple of videos with sound that are just absolutely awesome. There are two of them, and as I said, you'll get moving video and you'll get sound. The first shows you can see the MRI machine, and you won't see his face. He doesn't want his face seen, and then he's got an aluminum block. And what he does with that aluminum block? Well, he asks the question: Does the aluminum block fall slower? And it's at full speed. Does it fall slower because of eddy currents from the magnet, or does time slow down? And then he's got a second demonstration with an eight-inch crescent wrench, and these together, I guarantee, will blow your mind, and it's nothing that I think has ever been really shown before. So I'm going to thank him for, you know, risking his position to do it for us. He is anonymous. We will not give you his name, and you know, you better go see it while it's still there. That's what I can say in case somebody gets to us. You know, no, but I got him right after the show last night, and they're mind blowers, and it'll show you all about MRI and this giant electromagnetic field. In fact, we'll ask Dr. Morse about electromagnetic fields as it relates to his work, and oh boy, might it ever! So coming up in a moment is Dr. Morse. But get to my website at `www.artbell.com` and be sure you watch these videos. Capture them if you can. They are they're truly one of a kind. And we're going to be talking more about MRIs and large electromagnetic fields. It's just sort of what I'm onto at the moment. So it's worth seeing. Oh, that's so appropriate for so much of what we do, isn't it? Listen, we just sailed. We just set a record. Keith Rowland, my webmaster, informs me we just set a record. Last hour we utilized we hit a peak of 36.1 megabits downloading to you all. That is an all-time peak for the site. 36.1 megabits of bandwidth. That's a lot of you out there. All right, Dr. Melvin Morse, pediatrician, neuroscientist, who spent 15 years studying the near-death experiences, NDEs, of children. He says, "I've learned the final moments of life are not frightening nor horrible. When we die, we become fully conscious, aware of our surroundings, and experience spiritual insights we do not often have at other times in our lives. By studying the neuroscience of the near-death experience, we learn that human beings have an underused area of the brain which is responsible for spiritual intuitions, paranormal abilities such as telepathy and remote viewing, and the power to heal not only the soul but the body as well. As a young critical care physician, I started listening to children's stories of what it was like to die and return. My research ultimately led to my discovery of our God spot, our biological link with an interactive universe." Dr. Morse, welcome to the program. How are you?
+Oh, good morning everybody. Listen, we've got Doctor Melvin Morse here about NDEs shortly. He knows all about near death. He's a doctor, pediatrician, neuroscientist who spent 15 years studying NDEs of children. You know the innocents, the Maggies. So that's going to be really, really interesting. It's one of my favorite subjects. Should be for everybody, actually. But first, I'm going to one more time because there are stations joining in this hour, and because I just want to harp on this until you get off your duff and go over to your computer and see one of the wildest things you're ever going to see in your whole life. It's about MRI. And here's the deal: a guy went out and risked his job for us, he's a MRI technical guy, and he made a couple of videos with sound that are just absolutely awesome. There are two of them, and as I said, you'll get moving video and you'll get sound. The first shows you can see the MRI machine, and you won't see his face. He doesn't want his face seen, and then he's got an aluminum block. And what he does with that aluminum block? Well, he asks the question: Does the aluminum block fall slower? And it's at full speed. Does it fall slower because of eddy currents from the magnet, or does time slow down? And then he's got a second demonstration with an eight-inch crescent wrench, and these together, I guarantee, will blow your mind, and it's nothing that I think has ever been really shown before. So I'm going to thank him for, you know, risking his position to do it for us. He is anonymous. We will not give you his name, and you know, you better go see it while it's still there. That's what I can say in case somebody gets to us. You know, no, but I got him right after the show last night, and they're mind blowers, and it'll show you all about MRI and this giant electromagnetic field. In fact, we'll ask Dr. Morse about electromagnetic fields as it relates to his work, and oh boy, might it ever! So coming up in a moment is Dr. Morse. But get to my website at `www.artbell.com` and be sure you watch these videos. Capture them if you can. They're truly one of a kind. And we're going to be talking more about MRIs and large electromagnetic fields. It's just sort of what I'm onto at the moment. So it's worth seeing. Oh, that's so appropriate for so much of what we do, isn't it? Listen, we just sailed. We just set a record. Keith Rowland, my webmaster, informs me we just set a record. Last hour we utilized we hit a peak of 36.1 megabits downloading to you all. That is an all-time peak for the site. 36.1 megabits of bandwidth. That's a lot of you out there. All right, Dr. Melvin Morse, pediatrician, neuroscientist, who spent 15 years studying the near-death experiences, NDEs, of children. He says, "I've learned the final moments of life are not frightening nor horrible. When we die, we become fully conscious, aware of our surroundings, and experience spiritual insights we do not often have at other times in our lives. By studying the neuroscience of the near-death experience, we learn that human beings have an underused area of the brain which is responsible for spiritual intuitions, paranormal abilities such as telepathy and remote viewing, and the power to heal not only the soul but the body as well. As a young critical care physician, I started listening to children's stories of what it was like to die and return. My research ultimately led to my discovery of our God spot, our biological link with an interactive universe." Dr. Morse, welcome to the program. How are you?
 
 [00:05:58] Melvin Morse:  
 I'm doing great, Art. Thank you very much.
@@ -20,7 +20,7 @@ This is the first time that you and I have spoken officially on the air, correct
 I've been looking forward to it for a long time, Art. I've heard a lot about your show.
 
 [00:06:10] Art Bell:  
-It was so embarrassing. I'm going to tell the audience earlier today. I was, you know, I got this from somebody in the audience, and you said you should have Doctor Morse on, and I thought I had Doctor Morse on maybe a year, two years, three years, four years. God, I don't know. I had him on, but the fact of the matter is, you were on with Mike Siegel and some other talk show hosts, but never on with me personally, right?
+It was so embarrassing. I'm going to tell the audience. Earlier today, I was, you know, I got this from somebody in the audience, and you said you should have Doctor Morse on, and I thought I had Doctor Morse on maybe a year, two years, three years, four years. God, I don't know. I had him on, but the fact of the matter is, you were on with Mike Siegel and some other talk show hosts, but never on with me personally, right?
 
 [00:06:32] Melvin Morse:  
 That's correct, Art. I'm looking forward to it. That's for sure. I've been on your show with, you know, with different substitute hosts and such as that, and I know that your listeners are really informed and really able to explore really the deepest kinds of insights that studying near-death experiences can bring us.
@@ -44,13 +44,13 @@ That's rough work, huh?
 I finally burnt out, and I think that most people that do that kind of work do. It's very grueling. It's tedious, and it's you know most patients that have to be resuscitated from nearly dying unfortunately die.
 
 [00:07:40] Art Bell:  
-Oh, they do.
+Oh, they do?
 
 [00:07:40] Melvin Morse:  
-That's very difficult. You know
+That's very difficult.
 
 [00:07:42] Art Bell:  
-That in itself, doctor, is a really good question. We always on TV see generally the success cases.
+You know, that in itself, doctor, is a really good question. We always on TV see generally the success cases.
 
 [00:07:49] Melvin Morse:  
 Right.
@@ -59,16 +59,16 @@ Right.
 But in real life, people who have to have the paddles put on, how many, what percentage actually return?
 
 [00:07:58] Melvin Morse:  
-Well, you know, only one out of a hundred or one out of three hundred.
+Well, you know, only 1 out of 100 or 1 out of 300.
 
 [00:08:03] Art Bell:  
 Oh, you're kidding.
 
 [00:08:04] Melvin Morse:  
-Yeah, it's you know it's bad for you to have your heart stop beating, Art. Now a lot of it depends. You know, if in the operating room your heart stops beating really quickly, that's you know they can just put the paddles on and restart it, but if you're talking about in the field, now the Seattle area for adults has one of the highest success rates, and I think their success rate is in the five or ten percent range.
+Yeah, it's you know it's bad for you to have your heart stop beating, Art. Now a lot of it depends. You know, if in the operating room your heart stops beating really quickly, that's you know they can just put the paddles on and restart it, but if you're talking about in the field, now the Seattle area for adults has one of the highest success rates, and I think their success rate is in the 5% or 10% range.
 
 [00:08:26] Art Bell:  
-Five or ten percent. Yeah, but it is not good to have your heart stop beating. Well, you know, then that's really something the American public should know because if you watch movies and TV, you'd figure that at least you've got a fifty-fifty or better shot, according to television and the movies.
+5% or 10%. Yeah, but it is not good to have your heart stop beating. Well, you know, then that's really something the American public should know because if you watch movies and TV, you'd figure that at least you've got a 50-50 or better shot, according to television and the movies.
 
 [00:08:42] Melvin Morse:  
 Well, here's a better way to look at it. Art, at Seattle Children's Hospital, where you know we resuscitate children from a four-state area. You know the Idaho, Montana, Alaska, etc.
@@ -77,13 +77,13 @@ Well, here's a better way to look at it. Art, at Seattle Children's Hospital, wh
 Right.
 
 [00:08:55] Melvin Morse:  
-I studied near-death experiences in children from 1985 to about the year 2000, maybe going back as far as 1975, but over the you know really a 15 year time period, we only came up with 26 children who survived what we would call clinical death.
+I studied near-death experiences in children from 1985 to about the year 2000, maybe going back as far as 1975, but over the you know really a 15-year time period, we only came up with 26 children who survived what we would call clinical death.
 
 [00:09:18] Art Bell:  
 Wow.
 
 [00:09:18] Melvin Morse:  
-So I mean these the children that I studied were truly at the brink of death. And you know there's a lot of I know debate and you know in the literature are these kids really near death or you know how do you define near death etc. In our study at Seattle Children's Hospital, you had to have your heart stop beating and be resuscitated in the field in order to gain interest in the study. And we only found 26 children over a 15 year period that fit our criteria as truly being, you know, surviving what I call clinical death, meaning that their heart had stopped beating, the blood had stopped flowing to their brain, and yet they were still resuscitated.
+So I mean these the children that I studied were truly at the brink of death. And you know there's a lot of I know debate and you know in the literature are these kids really near death or you know how do you define near death etc. In our study at Seattle Children's Hospital, you had to have your heart stop beating and be resuscitated in the field in order to gain entrance into the study. And we only found 26 children over a 15-year period that fit our criteria as truly being, you know, surviving what I call clinical death, meaning that their heart had stopped beating, the blood had stopped flowing to their brain, and yet they were still resuscitated.
 
 [00:09:54] Art Bell:  
 Boy, does that pop a giant myth! Holy mackerel! All right, let's try this one out for size. You mentioned actually dead. What is actually dead?
@@ -116,13 +116,13 @@ Four to six minutes.
 But you know, a lot of the children we resuscitated were cold water drownings, and there's an old adage that if you're not warm and dead you're not dead and you know so the cold water has a protective effect on the brain and we have resuscitated patients who were underwater for as long as 45 minutes and you know that and also reported in the literature those kinds of extraordinary resuscitations.
 
 [00:11:37] Art Bell:  
-Is there any possibility, doctor? It's a weird question that somebody who has just died is in some way still able to hear or understand some bit of what's going on around them, even though they have died. Might they hear somebody like you say, "I'm sorry, he's gone," and the preparations to begin taking the body away.
+Is there any possibility, doctor? It's a weird question that somebody who has just died is in some way still able to hear or understand some bit of what's going on around them, even though they have died. Might they hear somebody like you say, "I'm sorry, he's gone," and the preparations to begin taking the body away?
 
 [00:12:05] Melvin Morse:  
-Oh, absolutely, Art. I think that's the main. Oh my. When people are profoundly comatose, you know, they still might hear little bits of conversation, or they might, you know, yeah, you know, there's when people are described as being in profound comas, you know, there's still some brain activity and there's still something going on. So I think, in fact, that's what most physicians think near-death experiences are. Most physicians, or medical scientists, would think that a near-death experience is just that your brain comes to the point of death. But of course, while you're comatose, maybe you hear little snatches of the operating room conversation. That's right. Maybe you hear little things going on around you, little, you know blips and blaps, and then when you're resuscitated, your mind hates a memory gap, and you hate the idea that you might have died, and so then you know you create a pleasing fantasy, something that-
+Oh, absolutely, Art. I think that's the main. Oh my. When people are profoundly comatose, you know, they still might hear little bits of conversation, or they might, you know, yeah, you know, there's when people are described as being in profound comas, you know, there's still some brain activity and there's still something going on. So I think, in fact, that's what most physicians think near-death experiences are. Most physicians, or medical scientists, would think that a near-death experience is just that your brain comes to the point of death. But of course, while you're comatose, maybe you hear little snatches of the operating room conversation. That's right. Maybe you hear little things going on around you, little, you know blips and blaps, and then when you're resuscitated, your mind hates a memory gap, and you hate the idea that you might have died, and so then you know you create a pleasing fantasy, something that you're calling confabulation.
 
 [00:12:58] Art Bell:  
-But you're talking about people who come back to tell us about that sort of thing. I'm talking about those who don't. In other words, there might be these few minutes where you could actually hear somebody like yourself say, "Sorry, he's gone."
+Sure, but you're talking about people who come back to tell us about that sort of thing. I'm talking about those who don't. In other words, there might be these few minutes where you could actually hear somebody like yourself say, "Sorry, he's gone."
 
 [00:13:13] Melvin Morse:  
 Yeah.
@@ -131,7 +131,7 @@ Yeah.
 Wrap them up, take them away, guys. Feel yourself.
 
 [00:13:16] Melvin Morse:  
-Well, that's the exciting thing about near death research, Art, is that what you're describing is now I think been demonstrated beyond the doubt that when we die, we do die fully conscious, even if our, you know, ears aren't working properly, our eyes aren't working properly, etc. All the evidence would indicate that when you die, you're completely conscious, you're completely aware. In fact, you have a consciousness that extends beyond your physical body. So I think that that's correct. What you're saying is not a weird question at all. This is one of the most important questions that people have for me because they, you know, I'll give you an example. A close friend of mine, he called me up one night crying after reading my research, and I said, you know, why is this so, you know, moving to you? And he said, well, it's because when my dad died, I was so felt so guilty that I couldn't say goodbye to him. You know, he hadn't really known his dad very, you know, kind got estranged from him over the years, and you know, hadn't told him he loved him in a long time, and he was in the intensive care unit, but his dad was profoundly comatose.
+Well, that's the exciting thing about near-death research, Art, is that what you're describing is now I think been demonstrated beyond the doubt that when we die, we do die fully conscious, even if our, you know, ears aren't working properly, our eyes aren't working properly, etc. All the evidence would indicate that when you die, you're completely conscious, you're completely aware. In fact, you have a consciousness that extends beyond your physical body. So I think that that's correct. What you're saying is not a weird question at all. This is one of the most important questions that people have for me because they, you know, I'll give you an example. A close friend of mine, he called me up one night crying after reading my research, and I said, you know, why is this so, you know, moving to you? And he said, well, it's because when my dad died, I was so felt so guilty that I couldn't say goodbye to him. You know, he hadn't really known his dad very, you know, kind got estranged from him over the years, and you know, hadn't told him he loved him in a long time, and he was in the intensive care unit, but his dad was profoundly comatose.
 
 [00:14:23] Art Bell:  
 Yes,
@@ -149,7 +149,7 @@ Why is that?
 I, you know, well, because there would be this strange little period of time if you died. Oh, I don't know.
 
 [00:14:54] Melvin Morse:  
-Well, you know, it's funny you say that, Art, because you're absolutely right. When children describe their near death experiences, you're right. Come to think of it, they are often frightened. They're frightened because it's so puzzling to them. Like, you know, one child told me that she was in a tunnel and she was frightened. She knew that she had died. She knew that her body wasn't working anymore. So she wondered why she was still conscious and you know and what was going on. And you know that I think is the element of these spiritual helpers. You know, in her case, a woman named Elizabeth came to her and then comforted her and took her to a place that she thought was heaven. But many children are sort of an amusing story. One young man told me that he nearly died from trying to siphon some gasoline and he aspirated it. He said he floated out of his body, and then he became very frightened because he didn't know how he was going to get back into his body. And you know that was, and you know so it's interesting you say that. I'll just say one more quick one because I'm so struck by this. We resuscitated a young man, and it was quite dramatic. We resuscitated him in the well after the operating room in the recovery room. His pacemaker stopped working. He had a congenital heart disease, and it was very dramatic. We resuscitated him. He opened his eyes and he looked at us and he goes, "That was really weird. You guys sucked me back into my body."
+Well, you know, it's funny you say that, Art, because you're absolutely right. When children describe their near-death experiences, you're right. Come to think of it, they are often frightened. They're frightened because it's so puzzling to them. Like, you know, one child told me that she was in a tunnel and she was frightened. She knew that she had died. She knew that her body wasn't working anymore. So she wondered why she was still conscious and you know and what was going on. And you know that I think is the element of these spiritual helpers. You know, in her case, a woman named Elizabeth came to her and then comforted her and took her to a place that she thought was heaven. But many children are sort of an amusing story. One young man told me that he nearly died from trying to siphon some gasoline and he aspirated it. He said he floated out of his body, and then he became very frightened because he didn't know how he was going to get back into his body. And you know that was, and you know so it's interesting you say that. I'll just say one more quick one because I'm so struck by this. We resuscitated a young man, and it was quite dramatic. We resuscitated him in the well after the operating room in the recovery room. His pacemaker stopped working. He had a congenital heart disease, and it was very dramatic. We resuscitated him. He opened his eyes and he looked at us and he goes, "That was really weird. You guys sucked me back into my body."
 
 [00:16:24] Art Bell:  
 Oh really?
@@ -188,7 +188,7 @@ Oh yes.
 I really had an idea. Well, first of all, you know, the critical care physician is fairly arrogant. Very, you've got to have a strong personality.
 
 [00:18:19] Art Bell:  
-Doctors, arrogance?
+Doctors? Arrogant?
 
 [00:18:20] Melvin Morse:  
 Really? Well, you do. You have to think a lot of yourself, and that was kind of my mindset. You know, I really thought I was sort of this hotshot critical care physician. We would fly into places, and we went to Pocatello, Idaho, and picked up a young girl who had been in a community swimming pool, documented as being underwater for 19 minutes.
@@ -230,22 +230,22 @@ Right.
 Invariably, the you know they'll put it in their mouth, but I just happened to have been trained, you know, to put it in their nose. So I mean, I knew right away that wasn't something she picked up from TV or something like that. And but it's I'll tell you know, what happened to me is when she said this to me, I actually laughed, I giggled, and I think, and then she immediately became very embarrassed, and she wouldn't say another word to me. And I think that's I think the reaction that many physicians have. I could have gone through my whole career and have never heard about one of these experiences.
 
 [00:20:25] Art Bell:  
-Well, what kind of giggle was it? I mean, it was like a little.
+Well, what kind of giggle was it? I mean, it was like a little nervous.
 
 [00:20:28] Melvin Morse:  
-Yeah, it was like a nervous.
+Yeah, it was like a nervous giggle.
 
 [00:20:29] Art Bell:  
 Yeah, a nervous giggle. That's what I thought.
 
 [00:20:32] Melvin Morse:  
-You know, but luckily for me, I did have the sort of the courage to then go back, and I called her mom and I asked her to come back and.
+You know, but luckily for me, I did have the sort of the courage to then go back, and I called her mom and I asked her to come back and-
 
 [00:20:39] Art Bell:  
 All right, all right. Hold on to that story. We're at the bottom of the hour here, doctor. We'll get right back to it. Nineteen minutes. Nineteen minutes. Oh my! And she actually was able to tell the doctor what she saw: a tube in her nose. I just have this feeling that there's a lot about life and death that we don't understand at all. Maybe we're not supposed to, but we do the best we can late at night here. I'm Art Bell and this is Coast to Coast AM.
 
 [00:22:23] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:22:57] Art Bell:  
 It is, and I just turned on my live webcam. Doesn't happen that frequently, but Keith got me a good one tonight. I was I held up this electromagnet from the time machine that I have to demonstrate it, previous night I was going to leave that image up there for a while at the beginning of the program, and I went and checked my own website, and I said I better check before I do this. I was actually on the air when I did. I went to my webcam, and here is Art Bell sitting there with an alien head. He didn't tell me about that. Anyway, we've got the live webcam back up now. Dr. Melvin Morse will continue the story of the first one, 19 minutes in the water, in a moment. Ah, once again, here is Dr. Melvin Morse. Dr. Morse, welcome back.
@@ -257,7 +257,7 @@ Well, thank you very much, Art.
 All right, fine. Let's finish up with this first young lady ever. I wanted to hear about that first case, and so she anyway came back to you. You had a nervous little.
 
 [00:24:04] Melvin Morse:  
-Yeah, and the tears and follow up, and she, I got her back in and sort of gently sat with her and just asked some open-ended questions, like you know what you remember about, you know the time that you saw me stick a tube in my nose, and she told me basically blow for blow every detail of her resuscitation.
+Yeah, and the tears and follow up, and she, I got her back in and sort of gently sat with her and just asked some open-ended questions, like, you know, what do you remember about, you know the time that you saw me stick a tube in my nose, and she told me basically blow for blow every detail of her resuscitation.
 
 [00:24:27] Art Bell:  
 Every detail.
@@ -293,16 +293,16 @@ Oh gosh! Oh no! We're right on the edge now. I completely disagree. Well, let me
 Convince me, yes.
 
 [00:27:20] Melvin Morse:  
-Yeah. Okay. Here's three facts. Everyone agrees. First of all, when you die, you're conscious and alert, and having some kind of spiritual experience. So that's beyond dispute. Now, nobody disagrees with that. Even-
+Yeah. Okay. Here's three facts. Everyone agrees. First of all, when you die, you're conscious and alert, and having some kind of spiritual experience. So that's beyond dispute. Now, nobody disagrees with that. Even though-
 
 [00:27:33] Art Bell:  
-Oh yes, they do. I listen. I've seen doctors on programs like 20/20 and stand up and say, "Look, white tunnels, visions of relatives. It can be attributed to the fact that when we die, our brain dies from the outside, moving inward.
+Oh yes, they do. Listen, I've seen doctors on programs like 20/20 stand up and say, "Look, white tunnels, visions of relatives. It can be attributed to the fact that when we die, our brain dies from the outside, moving inward.
 
 [00:27:57] Melvin Morse:  
 Sure,
 
 [00:27:57] Art Bell:  
-And that would produce the vision of the tunnel of light and the bright spot at center and all. But it's just a matter of the brain closing down. That's what they say.
+And that would produce the vision of the tunnel of light and the bright spot at the center and all the stuff. But it's just a matter of the brain closing down." That's what they say.
 
 [00:28:05] Melvin Morse:  
 But these are scientists who are not familiar with the literature. I guess I'm saying anyone who has looked at the literature objectively. I've been on those same shows, Art. They have to look far and wide to find someone who is willing to say that kind of stuff. That's the hardest thing for TV producers nowadays is to find a so-called skeptic. In fact, I was on, oh, National Radio with Paul Kurtz, you know, who's head of what is that, CSICOP.
@@ -347,7 +347,7 @@ Absolutely. And there's no doubt that's when it happens. You know, in my studies
 Yes. I understand. What sort of physiological reason would there be for that, or don't we know?
 
 [00:30:32] Melvin Morse:  
-Well, we don't know. I mean, that's what's so exciting about it. You know, but we do know from studies like Jim Whinnery's and also studies like mine out of Seattle Children's Hospital that the closer you come to death, the deeper you go in coma, that suddenly you hit a phase in which you're conscious and awake. And these fighter pilots described the same thing as you know my children described in their near-death experience. They would describe going through tunnels, floating out of their body, seeing themselves below. So so that's the one fact. We're conscious and awake when we die. The second fact is that about 20% of our brain apparently is hardwired to allow us to have this experience. And again, this is not controversial. You have people like Matthew Alper that you know wrote the God area of the brain.
+Well, we don't know. I mean, that's what's so exciting about it. You know, but we do know from studies like Jim Whinnery's and also studies like mine out of Seattle Children's Hospital that the closer you come to death, the deeper you go in coma, that suddenly you hit a phase in which you're conscious and awake. And these fighter pilots described the same thing as you know my children described in their near-death experience. They would describe going through tunnels, floating out of their body, seeing themselves below. So that's the one fact. We're conscious and awake when we die. The second fact is that about 20% of our brain apparently is hardwired to allow us to have this experience. And again, this is not controversial. You have people like Matthew Alper that you know wrote the God area of the brain.
 
 [00:31:18] Art Bell:  
 The God part of the brain,
@@ -389,22 +389,22 @@ But the final piece of information comes to us from the world of theoretical phy
 Quantum gobbledygook.
 
 [00:32:29] Melvin Morse:  
-Yeah, you know that's what the you know so-called skeptics are always accusing you know sort of new age practitioners of in indulging is. So what I'm saying is that I'm not a theoretical physicist, but I went to the top theoretical physicists in this country to that what I had to say.
+Yeah, you know that's what the you know so-called skeptics are always accusing you know sort of new age practitioners of in indulging is. So what I'm saying is that I'm not a theoretical physicist, but I went to the top theoretical physicists in this country to vet what I had to say.
 
 [00:32:47] Art Bell:  
 Yeah.
 
 [00:32:47] Melvin Morse:  
-Make sure that the information that you know that I'm about to share with you now is correct, and they said absolutely that the nature of the universe is that it is a timeless, spaceless place where everything that ever happened and everything that ever will happen is happening all at once, that we are all swimming in these patterns of energy which code for everything. So, you know, so okay, so let me give you the three facts, just real quick. One fact: die. We're conscious, awake. We see a timeless, spaceless place where everything exists. Number two: twenty percent of our brain allows us to have that experience. Number three: the theoretical physicists tell us that such a place exists. Well, you know, I'm not. That's not proof, Art, but I mean, those are three pretty solid scientific facts, and you don't have to connect the dots very much to say, Hey, wait a minute. Well, maybe when we die, we use this area of the brain to perceive the timeless, spaceless place that the physicists are talking about. I mean, that's not a huge stretch. In fact, that's a better explanation than the alternative.
+Make sure that the information that you know that I'm about to share with you now is correct, and they said absolutely that the nature of the universe is that it is a timeless, spaceless place where everything that ever happened and everything that ever will happen is happening all at once, that we are all swimming in these patterns of energy which code for everything. So, you know, so okay, so let me give you the three facts, just real quick. One fact: die. We're conscious, awake. We see a timeless, spaceless place where everything exists. Number two: 20% of our brain allows us to have that experience. Number three: the theoretical physicists tell us that such a place exists. Well, you know, I'm not. That's not proof, Art, but I mean, those are three pretty solid scientific facts, and you don't have to connect the dots very much to say, Hey, wait a minute. Well, maybe when we die, we use this area of the brain to perceive the timeless, spaceless place that the physicists are talking about. I mean, that's not a huge stretch. In fact, that's a better explanation than the alternative.
 
 [00:33:55] Art Bell:  
 Doctor, you know this place that you're talking about. Is it a place provided by God, in your opinion?
 
 [00:34:05] Melvin Morse:  
-Well, I think it is what people call God. People who interact with this, you can't really call it a place. I mean, I know I call it a place too, but it's spaceless. So, you know, it's unfortunately we don't have words as biological human beings to understand the nature of reality. But sure, people who interact with this space, well, adults call it God, but children say something very different. They'll go, "Wow, it was a place that had a lot of good things in it," or they'll say, "Oh, it was just smiling at me," or I knew everything, or you know, or it could have lasted a second. It could have lasted my whole lifetime. I mean, you know, that's what the children who interact with it describe. It has.
+Well, I think it is what people call God. People who interact with this, you can't really call it a place. I mean, I know I call it a place too, but it's spaceless. So, you know, it's unfortunately we don't have words as biological human beings to understand the nature of reality. But sure, people who interact with this space, well, adults call it God, but children say something very different. They'll go, "Wow, it was a place that had a lot of good things in it," or they'll say, "Oh, it was just smiling at me," or I knew everything, or you know, or it could have lasted a second. It could have lasted my whole lifetime. I mean, you know, that's what the children who interact with it describe it as.
 
 [00:34:48] Art Bell:  
-Do you? It's just a maybe a rude question, but I'll just ask. Do you believe in the God of Bible?
+Do you? It's just a maybe a rude question, but I'll just ask. Do you believe in the God of the Bible?
 
 [00:34:54] Melvin Morse:  
 The God of the Bible.
@@ -413,16 +413,16 @@ The God of the Bible.
 The God of the Bible.
 
 [00:34:56] Melvin Morse:  
-Oh gosh, well I gosh,
+Oh gosh, no. Well, I think that's what I'm saying.
 
 [00:34:59] Art Bell:  
 What was that?
 
 [00:35:00] Melvin Morse:  
-No,
+Gosh, no.
 
 [00:35:00] Art Bell:  
-So quickly. No, that's fine. Are you saying gosh, no?
+So quickly. No, that's fine. Are you saying "gosh, no"?
 
 [00:35:04] Melvin Morse:  
 Yeah, no. I think that the God of the Bible is more. You know, that was just you know that's you know the Bible. I'm sure you are aware was a series of books written by human beings over you know several hundred period of time and you know mostly is you know just you know shows what their internal spiritual life was like but you know no no I don't think that there's a you know that God is some sort of male being that is you know watching our every moves or anything like that.
@@ -461,7 +461,7 @@ So, you know, in fact, we probably wouldn't have gotten our research funded if w
 Yes.
 
 [00:38:09] Melvin Morse:  
-You know, I looked at her. You know, when she told me this whole story, you know, went to heaven, all this kind of stuff. You know, I was looking at her with obvious skepticism, and she reaches over and she pats me on the wrist and she goes, "You'll see, Doctor Morse, having fun." You know, I mean, after you have an experience like that, or you resuscitate a three-year-old that again, you know, has been at the bottom of a swimming pool for five or ten minutes, and they look you in the eye and they go, "I saw the sun, I saw the sun, and it had a happy face." And you know, and that was on an overcast day that you know there was no sun out.
+You know, I looked at her. You know, when she told me this whole story, you know, went to heaven, all this kind of stuff. You know, I was looking at her with obvious skepticism, and she reaches over and she pats me on the wrist and she goes, "You'll see, Doctor Morse. Heaven is fun." You know, I mean, after you have an experience like that, or you resuscitate a three-year-old that again, you know, has been at the bottom of a swimming pool for five or ten minutes, and they look you in the eye and they go, "I saw the sun, I saw the sun, and it had a happy face." And you know, and that was on an overcast day that you know there was no sun out.
 
 [00:38:45] Art Bell:  
 I guess that's how a child would react.
@@ -485,7 +485,7 @@ Yeah.
 These are the ideal circumstances. You're there with all the drugs you'll need, the paddles, everything's right there. What would be my chances of coming back?
 
 [00:39:31] Melvin Morse:  
-Boy, it'd be pretty slim. You know, really? Oh, less than ten percent, I'm sure.
+Boy, it'd be pretty slim. You know, really? Oh, less than 10%, I'm sure.
 
 [00:39:36] Art Bell:  
 Really?
@@ -527,10 +527,10 @@ Yeah.
 That's all. Doctor, we're at the top of the hour, so hold on. No, I'll pass on that. Not for the purpose of just finding out if I'd see the tunnel. There's got to be better ways in the conscious world to do that, but especially with those odds. I never knew, did you, that the odds of resuscitation, even under the best of circumstances, are that small. Why those so and so's in Hollywood? What lies they tell. I'm Art Bell, and this is Coast to Coast AM, and we're talking about what happens after. After you've died. We'll be back.
 
 [00:42:55] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [00:43:28] Art Bell:  
-It is. Good morning, everybody. Yes, I actually actively considered that. You know, finding somebody who would put me away, as it were, and then bring me back. I thought about it, probably in the way most human beings, at one time or another, consider taking their own life. Not many admitted, but they, you know, it crosses your mind. It's one of those little things that a human considers every now and then. But I got so interested in NDEs that I thought about that for a while. But listening to Dr. Morse, I don't think the odds are so good. We'll pass on that one. But hearing about it is nevertheless fascinating because eventually, you know, we're all going to have the one way or the other. Had you thought about that? You hear that? There are a few people who've gone that way too. Dannion Brinkley's one. A crack like that, he was gone. Talk about NDEs. All right. Once again, here is Dr. Melvin Morse. Dr. Morse, welcome back.
+It is. Good morning, everybody. Yes, I actually actively considered that. You know, finding somebody who would put me away, as it were, and then bring me back. I thought about it, probably in the way most human beings, at one time or another, consider taking their own life. Not many admit it, but they, you know, it crosses your mind. It's one of those little things that a human considers every now and then. But I got so interested in NDEs that I thought about that for a while. But listening to Dr. Morse, I don't think the odds are so good. We'll pass on that one. But hearing about it is nevertheless fascinating because eventually, you know, we're all going to have the experience, one way or the other. Had you thought about that? You hear that? There are a few people who've gone that way too. Dannion Brinkley's one. A crack like that, he was gone. Talk about NDEs. All right. Once again, here is Dr. Melvin Morse. Dr. Morse, welcome back.
 
 [00:44:36] Melvin Morse:  
 Thank you very much.
@@ -539,7 +539,7 @@ Thank you very much.
 Doctor, have you heard of Dannion Brinkley?
 
 [00:44:44] Melvin Morse:  
-Oh, of course. I kind of, I guess, was responsible a little bit for unleashing Dannion on the world because I was on the Larry King Show and I needed a guest and I knew Raymond Moody and Raymond said, "Well, you've got to have Dannion Brinkley on." Pretty much the rest is history after that. Yeah, unleashed on the world,
+Oh, of course. I kind of, I guess, was responsible a little bit for unleashing Dannion on the world because I was on the Larry King Show and I needed a guest and I knew Raymond Moody and Raymond said, "Well, you've got to have Dannion Brinkley on." And I think pretty much the rest is history after that. Yeah, unleashed on the world,
 
 [00:45:05] Art Bell:  
 Character unleashed on the world is the proper way to put it. All right.
@@ -548,13 +548,13 @@ Character unleashed on the world is the proper way to put it. All right.
 Yeah.
 
 [00:45:09] Art Bell:  
-I want to take you off course for just one second, or maybe it's not off course. A few days ago, Doctor, I stumbled into this thing where a lady called me on the phone and said, "Art, I'm an MRI tech, and I've been working in MRI for years.
+I want to take you off course for just one second, or maybe it's not off course. A few days ago, Doctor, I stumbled into this thing where a lady called me on the phone and said, "Art, I'm an MRI tech, and I've been working in MRI for years."
 
 [00:45:26] Melvin Morse:  
 Yeah.
 
 [00:45:26] Art Bell:  
-And Art, I've been seeing things around MRI machines now for years, and I won't talk to my, you know, my fellow technicians about it. And I really thought, holy mackerel! I mean, you talk about the part of the brain that allows for this sort of thing. You said about 20%. Matthew Alper calls it the God part of the brain. You don't disagree on that basic tenet. After that, you all disagree, but you don't disagree on that.
+"And Art, I've been seeing things around MRI machines now for years, and I won't talk to my, you know, my fellow technicians about it." And I really thought, holy mackerel! I mean, you talk about the part of the brain that allows for this sort of thing. You said about 20%. Matthew Alper calls it the God part of the brain. You don't disagree on that basic tenet. After that, you all disagree, but you don't disagree on that.
 
 [00:45:55] Melvin Morse:  
 But except, I'm saying it's our God communicator. It's the thing that allows us to access this non-local reality, this timeless, spaceless.
@@ -593,7 +593,7 @@ Yeah. Oh, yeah. I mean, I could get on it.
 You go to my website, and there are two video clips there of just how strong a field the MRI is. Yeah, it's incredibly strong.
 
 [00:46:57] Melvin Morse:  
-But I think it more has to do with the sensitivity of the person, because what you're describing it is not just people that see things around MRI scanners. I there's people who actually see the electromagnetic signature that we have around our own bodies.
+But I think it more has to do with the sensitivity of the person, because what you're describing it is not just people that see things around MRI scanners. There are people who actually see the electromagnetic signature that we have around our own bodies.
 
 [00:47:14] Art Bell:  
 That's right, the aura.
@@ -617,7 +617,7 @@ But we've got a Reiki healer up here in Seattle, and every time she comes into m
 Oh yeah.
 
 [00:47:51] Melvin Morse:  
-We showed the people that had near death experiences frequently. Watches don't work for them, or they'll lose the electromagnetic signature of credit cards, or such as that.
+We showed the people that had near-death experiences frequently. Watches don't work for them, or they'll lose the electromagnetic signature of credit cards, or such as that.
 
 [00:48:03] Art Bell:  
 Or how about this? After they have returned, frequently they exhibit paranormal ability they did not previously have, don't they?
@@ -680,7 +680,7 @@ But you say that. But okay, let me briefly review Sarah's NDE. Sarah was a churc
 Now, well, in her mind, I mean, she went to the hell that she knew of her own personal psychology. I don't get hung up on the individual elements of the experience. Art,
 
 [00:52:37] Art Bell:  
-I'm trying not to, but I've
+I'm trying not to, but I've never-
 
 [00:52:38] Melvin Morse:  
 Yeah. When you look cross-culturally, let's just take step back from her experience. We went to Japan. We heard over 400 Japanese near-death experiences. I worked with a psychiatrist at the University of Tokyo.
@@ -707,7 +707,7 @@ You know, see, that's when you really understand how much of it's your personal 
 But isn't that what you would expect a child to say?
 
 [00:53:43] Melvin Morse:  
-Sure, exactly. So you know, Japanese children were the same way. They just saw experiences of light. So here's well, I'll tell you what Chris Carr said. He's a anthropologist at the Arizona State University, and he looked at this whole cross issue, and also throughout time, and he said that what we learn is that we're conscious when we die, and we learn something when we die. That dying is a time to learn something, and when you understand it in that context, then you understand that of course the images come from your own personal psychology because you're not going to learn much from, you know, from someone else's experience. You know, when I die, you know, I'm going to see my own life. I'm going to be you know comforted by images from my own life.
+Sure, exactly. So you know, Japanese children were the same way. They just saw experiences of light. So here's well, I'll tell you what Chris Carr said. He's a anthropologist at the Arizona State University, and he looked at this whole cross-cultural issue, and also throughout time, and he said that what we learn is that we're conscious when we die, and we learn something when we die. That dying is a time to learn something, and when you understand it in that context, then you understand that of course the images come from your own personal psychology because you're not going to learn much from, you know, from someone else's experience. You know, when I die, you know, I'm going to see my own life. I'm going to be you know comforted by images from my own life.
 
 [00:54:30] Art Bell:  
 I'm sure you'll die and find out doctors really are gods, right?
@@ -722,16 +722,16 @@ Well, that's interesting, but it worries me a little. In other words, when we're
 Sure.
 
 [00:54:47] Art Bell:  
-Well, then, you would expect a great commonality from the pediatric patients to the old people to anybody who's resuscitated. You would expect a commonality, and I guess you're going to say there probably is one. But without that, no. I don't.
+Well, then, you would expect a great commonality from the pediatric patients to the old people to anybody who's resuscitated. You would expect a commonality, and I guess you're going to say there probably is one. But without that commonality-
 
 [00:55:04] Melvin Morse:  
-I disagree. There is no commonality. There is no evidence of commonality.
+No, I don't. I disagree. There is no commonality. There is no evidence of commonality.
 
 [00:55:07] Art Bell:  
 What about the tunnel?
 
 [00:55:08] Melvin Morse:  
-The tunnel is entirely a 20th-century artifact, Art. Here's what I love to. This is what I like to say. The tunnel got swallowed. Not the tunnel. Excuse me. The golden. There used to be a golden cord, and I like to say the golden cord got swallowed by the tunnel. If you look in this country, European American near death experiences prior to 1960, you know, from let's say about 1800s to 1960, primarily people described floating out of their body, attached by a silver cord. It wasn't until Raymond Moody came along, and
+The tunnel is entirely a 20th-century artifact, Art. Here's what I love to. This is what I like to say. The tunnel got swallowed. Not the tunnel. Excuse me. The golden. There used to be a golden cord, and I like to say the golden cord got swallowed by the tunnel. If you look in this country, European American near-death experiences prior to 1960, you know, from let's say about 1800s to 1960, primarily people described floating out of their body, attached by a silver cord. It wasn't until Raymond Moody came along, and
 
 [00:55:40] Art Bell:  
 That'll be the Shirley MacLaine days, right?
@@ -809,7 +809,7 @@ That's a good point. All righty. Okay. Well, see. Yeah. All right.
 You and I are switching positions here. You're playing devil's advocate, and then I am.
 
 [01:00:23] Melvin Morse:  
-Well, I've never really thought of these experiences as proof of life after death. I do agree that these kinds of experiences you're describing are convincing. For example, there, a psychologist that I work with was telling me that he was working with one of his patients, a widow who had died, and this widow was grieving and it was just you know in a terrible world of hurt, and he had sort of a shamanistic lucid dream, out of body experience in which he got some information from her husband, contemporary information that he then gave it to the woman, and it was tremendously meaningful to her. So it is true, and I also know a young man who he his well, it's his mother's boyfriend died, and he has the experience of this man coming to him and giving him information on like carpentry projects or yeah things like that
+Well, I've never really thought of these experiences as proof of life after death. I do agree that these kinds of experiences you're describing are convincing. For example, there, a psychologist that I work with was telling me that he was working with one of his patients, a widow who had died, and this widow was grieving and it was just you know in a terrible world of hurt, and he had sort of a shamanistic lucid dream, out of body experience in which he got some information from her husband, contemporary information that he then gave it to the woman, and it was tremendously meaningful to her. So it is true, and I also know a young man who he his well, it's his mother's boyfriend died, and he has the experience of this man coming to him and giving him information on like carpentry projects or yeah, things like that.
 
 [01:01:27] Art Bell:  
 Exactly.
@@ -836,16 +836,22 @@ You are other than Matthew Alper. You're really the first person to come along a
 You know, in the back of my book are over 250 scientific references documenting everything that I've said. I think this is no longer an issue of belief, but this is an issue of any fair-minded person's objective analysis.
 
 [01:03:40] Art Bell:  
-Well, you can't prove we don't have soul, can you?
+Well, you can't prove we don't have a soul, can you?
 
 [01:03:42] Melvin Morse:  
 Yeah.
 
 [01:03:43] Art Bell:  
-Wow. Give you.
+Well, I'll give you a soul.
 
 [01:03:44] Melvin Morse:  
-No, I think we do have a soul. I think that you know. Sure, I mean if a soul, if by a soul you mean this electromagnetic resonance which allows us to communicate.
+No, I think we do have a soul.
+
+[01:03:45] Art Bell:  
+I think that, you know.
+
+[01:03:47] Melvin Morse:  
+Sure, I mean if a soul, if by a soul you mean this electromagnetic resonance which allows us to communicate with you.
 
 [01:03:53] Art Bell:  
 Hold on, doctor. Hold on. We'll be right back.
@@ -854,7 +860,7 @@ Hold on, doctor. Hold on. We'll be right back.
 Listen to the words, Doctor.
 
 [01:05:57] Ross Mitchell:  
-Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
+To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Networks.
 
 [01:06:43] Art Bell:  
 Good morning, everybody. We are back right now. Dr. Melvin Morse is my guest, and we have a related question for him coming up in just a moment. It can happen that fast, life and death, just that fast. Crack of the lightning. Once again, Dr. Melvin Morse. Doctor, welcome back.
@@ -908,7 +914,7 @@ And that's correct. I think you know.
 You think that's what it is?
 
 [01:09:54] Melvin Morse:  
-Oh sure. I mean, a guy named Frank Tipler, theoretical physicist, wrote a book called The Omega Point, which made that very point that that we are, you know, at least in some theoretical sense, eternal. In that, you know, our lives are just patterns of behavior and energy.
+Oh sure. I mean, a guy named Frank Tipler, theoretical physicist, wrote a book called The Omega Point, which made that very point that we are, you know, at least in some theoretical sense, eternal. In that, you know, our lives are just patterns of behavior and energy.
 
 [01:10:13] Art Bell:  
 Yes, but specifying not eternally conscious, eternal in another sense, right?
@@ -950,7 +956,7 @@ I don't think you can understand my theories or you know, what I'm speculating u
 Really.
 
 [01:11:54] Melvin Morse:  
-That in fact that we are accessing memories from outside our brain all the time, and once you understand that, then I think you know this reincarnation kind of business comes into play. Or think about what the false memory syndrome is. You know where therapists will interview somebody and they'll say that they went back into their past and they were abused as a child. Oh yes. Well, and many of these things turn out to be false. Well, it's because these people are mistakenly accessing memories. Let me give you a quick example of that. We all think of hypnosis as being some sort of truth serum, or that you know you wouldn't lie, etc. Right. Well, a lot of times they'll do past life regressions in which they'll regress someone back to. I mean, not past lives, but you know within their own life they'll regress them back to their third or fourth year of life, and then they'll say to the person, "Well, describe your birthday party," and they'll tell their birthday party in great detail and believe it to be true, and then you ask their mother, and the mother will say, "That person, you know, my son didn't have a birthday party." You know, well, how did that happen? Well, because that person, in a well-meaning way, wanting to please the hypnotherapist, is accessing someone else's birthday party and reporting it as their own. And this is not medical heresy. What I'm telling you, there is no modern theory of how memory could be stored in the brain. So, so I'm not actually stepping out on some huge, long, skinny limb by saying it's stored outside the brain. There's no one has a theory of how memory could be stored.
+That in fact that we are accessing memories from outside our brain all the time, and once you understand that, then I think you know this reincarnation kind of business comes into play. Or think about what the false memory syndrome is. You know where therapists will interview somebody and they'll say that they went back into their past and they were abused as a child. Oh yes. Well, and many of these things turn out to be false. Well, it's because these people are mistakenly accessing memories. Let me give you a quick example of that. We all think of hypnosis as being some sort of truth serum, or that you know you wouldn't lie, etc. Right. Well, a lot of times they'll do past life regressions in which they'll regress someone back to. I mean, not past lives, but you know within their own life they'll regress them back to their third or fourth year of life, and then they'll say to the person, "Well, describe your birthday party," and they'll tell their birthday party in great detail and believe it to be true, and then you ask their mother, and the mother will say, "That person, you know, my son didn't have a birthday party." You know, well, how did that happen? Well, because that person, in a well-meaning way, wanting to please the hypnotherapist, is accessing someone else's birthday party and reporting it as their own. And this is not medical heresy. What I'm telling you, there is no modern theory of how memory could be stored in the brain. So, so I'm not actually stepping out on some huge, long, skinny limb by saying it's stored outside the brain. There's no one has a theory of how memory could be stored in the brain.
 
 [01:13:24] Art Bell:  
 Well, it's a fairly skinny limb, doctor.
@@ -1070,13 +1076,13 @@ Well, so then many years later, this was a he was in the Gallipoli area in Turke
 Yes, but it must have been commemorating some historical event.
 
 [01:19:20] Melvin Morse:  
-Exactly, it was. In fact, this was a I've forgotten you know some you know sort of a hero in Australia. I've forgotten exactly who it was. Right. And so you have the entire consciousness of Australia, you know, with a very, you know, the many tragic deaths at Gallipoli, and they've memorialized it into their mind, into this postage stamp image that an artist created, and here you have a archaeologist who taps into that same idealized vision, but instead in his, you know, the way he interprets it is he actually sees it as the person, you know, out on the field gathering up bodies, but he couldn't actually be seeing it. You know, it's not as simple as that. He actually saw, you know, the ghost, you know, of that person, because if that was true, why wouldn't he have seen the person's face and you know many different views and you know etc. No, he only saw that very stylized you know version of this person that was then later commemorated on the postage stamp. So he was tapping into an idealized vision. You know, do you see what I'm saying? Yes. But he wasn't actually seeing you know the reincarnated person living in nature as you know we imagine a ghost as some sort of a you know like a gaseous vapor. You know, obviously it wasn't as simple as that. He was tapping into a memory trace that that actually wasn't created until ten years into the future. Well, why not? If he's tapping it from a timeless place, he's going to obviously be able to access information from the future.
+Exactly, it was. In fact, this was a I've forgotten you know some you know sort of a hero in Australia. I've forgotten exactly who it was. Right. And so you have the entire consciousness of Australia, you know, with a very, you know, the many tragic deaths at Gallipoli, and they've memorialized it into their mind, into this postage stamp image that an artist created, and here you have a archaeologist who taps into that same idealized vision, but instead in his, you know, the way he interprets it is he actually sees it as the person, you know, out on the field gathering up bodies, but he couldn't actually be seeing it. You know, it's not as simple as that. He actually saw, you know, the ghost, you know, of that person, because if that was true, why wouldn't he have seen the person's face and you know many different views and you know etc. No, he only saw that very stylized you know version of this person that was then later commemorated on the postage stamp. So he was tapping into an idealized vision. You know, do you see what I'm saying? Yes. But he wasn't actually seeing you know the reincarnated person living in nature as you know we imagine a ghost as some sort of a you know like a gaseous vapor. You know, obviously it wasn't as simple as that. He was tapping into a memory trace that actually wasn't created until ten years into the future. Well, why not? If he's tapping it from a timeless place, he's going to obviously be able to access information from the future.
 
 [01:20:57] Art Bell:  
 That sounds like remote viewing.
 
 [01:20:59] Melvin Morse:  
-Absolutely, and remote viewing is well established. No one, you know, well, again, only skeptics who are unfamiliar with the literature, I'll put it that way, dispute remote viewing.
+Absolutely, and remote viewing is well established. No one, you know, well, again, only skeptics who are unfamiliar with the literature, I'll put it to you that way, dispute remote viewing.
 
 [01:21:11] Art Bell:  
 So now, do you think that your research, as you have articulated it tonight, removes the fear of dying?
@@ -1091,7 +1097,7 @@ First of all, why?
 I mean, if you think there's going to be a brief little a spurt of consciousness and then blackness,
 
 [01:21:30] Melvin Morse:  
-Another one piece of information that I've learned from children that you know we haven't really talked about that is that something that is so important to you accompanies you and helps you with the dying experience and you know, with children, you see this so dramatically. You know, they'll tell you that either maybe it was their blankie, maybe it was a pet who died.
+Another- one piece of information that I've learned from children that you know we haven't really talked about that is that something that is so important to you accompanies you and helps you with the dying experience and you know, with children, you see this so dramatically. You know, they'll tell you that either maybe it was their blankie, maybe it was a pet who died.
 
 [01:21:53] Art Bell:  
 Yes.
@@ -1103,7 +1109,7 @@ You know, but for example, for me, if my wife dies before me, I have no doubt th
 But just for a very short time, though, huh?
 
 [01:22:05] Melvin Morse:  
-Well, I didn't say that I don't know what. I mean, we don't know what's going to happen after that short time. I mean, I'm hoping that it continues.
+Well, I didn't say that. I don't know what- I mean, we don't know what's going to happen after that short time. I mean, I'm hoping that it continues.
 
 [01:22:15] Art Bell:  
 Good for you.
@@ -1115,7 +1121,7 @@ But nevertheless, I mean, I'm not afraid to die. I know that the process itself 
 Well, the difference is, I'm looking forward to the beginning of an adventure. When I yeah, and you're not, you know, I got an email that I want to run by you. It was so simple, so quick, and it just the email just said beginning, and there was an underline after beginning, and the text of the email said, "My death was not as I expected."
 
 [01:22:51] Melvin Morse:  
-Yeah, well, that's what they all tell me. I mean, people that have the near death experience are not afraid to die. That's for sure.
+Yeah, well, that's what they all tell me. I mean, people that have the near-death experience are not afraid to die. That's for sure.
 
 [01:22:58] Art Bell:  
 No, they'll tell you. They no, no, that's not people who have died. Doctor, you talk to people who, in your own words, have been in a deep coma.
@@ -1133,13 +1139,13 @@ People who have come to the last few minutes of life.
 That's right.
 
 [01:23:15] Melvin Morse:  
-Yeah, do not describe it as a scary, horror, unpleasant experience.
+Yeah, do not describe it as a scary or unpleasant experience.
 
 [01:23:18] Art Bell:  
 Now,
 
 [01:23:19] Melvin Morse:  
-I certainly lost my fear of death.
+I've certainly lost my fear of death.
 
 [01:23:20] Art Bell:  
 I want to awake to the meaning of this, you know, this email. My death was, if I can consider the manner of my death, then obviously I'm off on a new adventure, right?
@@ -1151,7 +1157,7 @@ Correct.
 Yeah. Okay. Stay right there. We're at the top of the hour. This is really, really interesting. Getting a doctor, a physician, to open up this way, you don't hear it all that frequently. I'm Art Bell.
 
 [01:25:25] Ross Mitchell:  
-Call Art Bell from West of the Rockies at one eight hundred six one eight eight two five of the Rockies at 1-800-825-5033. First time callers may reach art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to reach art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
+Wanna take a ride? Well, call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [01:25:59] Art Bell:  
 It is indeed, and we have Dr. Melvin Morse here. Very, very interesting man. Very interesting. Not the usual NDE interviews that we get. That's for sure. And there's going to be more of it in a moment. And yes, we're getting close to opening the phone lines, so don't despair. Crawl up near your phone. Get comfortable. Get ready. It's getting close. Here we go again. Dr. Melvin Morse back with us. Doctor, I'm reading a little of the material I got from your website, and one of the things it says here is that the effects of near-death experiences apparently, occasionally, in some way, affect the immune system.
@@ -1205,7 +1211,7 @@ No, absolutely not. No, I've really, I haven't presented my position properly.
 Yes, yes, you entirely properly. I get it entirely. Oh, yes, I do. Yes, I do. You're saying, and I don't disagree with you that the dying process is a very spiritual thing, something not to be feared. But, you know, Dannion will say, hey, I'm looking forward to when I die because it's, you know, it's just the beginning. That's where you and Dannion really depart radically.
 
 [01:30:32] Melvin Morse:  
-Sure, but a fairy tale is not doing justice to what I'm saying. I'm saying this is of intense importance to you, the person who's dying, to the people who are around you, to your loved ones, to your you know, I mean the knowledge that when you die, you're conscious and awake. Just as I started off the whole program, I told you one of my close friends just that knowledge brought him to tears because he knew he said goodbye to his father. I mean, so you know, it has the power to reverse the isolation of the dying patient, to bring back the old deathbed scene, you know, to get rid of these irrational rules and taboos that we have surrounding dying patients, to really to break the whole taboo of death altogether. You know, right now, I mean, when patients die, nobody wants to be around them. Doctors spend less time at the bedside. Relatives visit less frequently, and yet they're undergoing this very dynamic spiritual experience that has intense meaning, gives them a tremendous insight and understanding into life. They have something to teach us. Dying patients do, and that alone could trigger a cascade of a sort of benefits, which would include, in my opinion, the withering away of all this unnecessary medical technology. I really believe that that is, you know, just forget about life after death. Just focusing on what we do know that when you know the whole thing when we die, that alone could save us $4 billion a year. So that's not a fairy tale. That's a I mean that's you know in our country, you know anything that's going to save healthcare dollars, it will. I'll put it to you a different way. Well, the near-death experience is a pill. We would be ordering it by the bucketload. Doctors would be prescribing it like crazy.
+Sure, but a fairy tale is not doing justice to what I'm saying. I'm saying this is of intense importance to you, the person who's dying, to the people who are around you, to your loved ones, to your you know, I mean the knowledge that when you die, you're conscious and awake. Just as I started off the whole program, I told you one of my close friends just that knowledge brought him to tears because he knew he said goodbye to his father. I mean, so you know, it has the power to reverse the isolation of the dying patient, to bring back the old deathbed scene, you know, to get rid of these irrational rules and taboos that we have surrounding dying patients, to really to break the whole taboo of death altogether. You know, right now, I mean, when patients die, nobody wants to be around them. Doctors spend less time at the bedside. Relatives visit less frequently, and yet they're undergoing this very dynamic spiritual experience that has intense meaning, gives them a tremendous insight and understanding into life. They have something to teach us. Dying patients do, and that alone could trigger a cascade of a sort of benefits, which would include, in my opinion, the withering away of all this unnecessary medical technology. I really believe that that is, you know, just forget about life after death. Just focusing on what we do know that when you know the whole thing when we die, that alone could save us $4 billion a year. So that's not a fairy tale. That's a I mean that's you know in our country, you know anything that's going to save healthcare dollars, well, I'll put it to you a different way. Well, if the near-death experience is a pill, we would be ordering it by the bucketload. Doctors would be prescribing it like crazy.
 
 [01:32:22] Art Bell:  
 That's very. That all sounds very practical, and I believe that you're exactly right. I'm sure it would save in healthcare and all the rest of it.
@@ -1259,7 +1265,7 @@ Well, I am a physician. You know, my goal is to write to prolong life as long as
 Yes, I've been hearing about that.
 
 [01:35:30] Melvin Morse:  
-So I think that you know the next step then is to take his apparatus and let's see whether people who have the induced God experience can communicate then, let's say, with the dead, or can demonstrate paranormal talents, or you know, I think once we start looking at those kinds of issues, that's going to be a lot more convincing to me. You know, most of the people that you interview on your show that communicate with the dead, you know, after all, you know, are professionals. I mean, they have kind of a bad track record in terms of being clever comment and such as that. I'm saying generically the field. Whereas if someone like Michael Persinger is able to, you know, take one of his college students, stimulate the right temporal lobe, and that college student discovers he can communicate with a dead relative, that would be very convincing to me. And that's what's exciting to me about my research is at least it points to new avenues of research. At least it looks at ways of trying to study these.
+So I think that you know the next step then is to take his apparatus and let's see whether people who have the induced God experience can communicate then, let's say, with the dead, or can demonstrate paranormal talents, or you know, I think once we start looking at those kinds of issues, that's going to be a lot more convincing to me. You know, most of the people that you interview on your show that communicate with the dead, you know, after all, you know, are professionals. I mean, they have kind of a bad track record in terms of being clever con men and such as that. I'm saying generically the field. Whereas if someone like Michael Persinger is able to, you know, take one of his college students, stimulate the right temporal lobe, and that college student discovers he can communicate with a dead relative, that would be very convincing to me. And that's what's exciting to me about my research is at least it points to new avenues of research. At least it looks at ways of trying to study these issues.
 
 [01:36:29] Art Bell:  
 Well, I start to become convinced when there is contemporary information relayed. That's what convinces me. Yeah. Otherwise, I'm kind of with you that an active human brain can probably draw from whatever source we care to name its own brain or an external source, as you theorize, memories of that person that I think sort of remain forever.
@@ -1280,7 +1286,7 @@ But what I'm searching for here, Doctor, is consciousness after death. Conscious
 Correct, but that research, to my knowledge, does not exist today. You have people that I think demonstrate that kind of thing, but I don't know. You know, you just always wonder. You know, whereas I think if it could be reliably replicated in a laboratory setting. Now there is one interesting piece of research. I'm sure you're familiar with Dean Radin out of the University of Nevada, Las Vegas.
 
 [01:37:38] Art Bell:  
-Just over the hill for me, so I hadn't expounded a bit.
+Just over the hill from me. Go ahead and expound a bit.
 
 [01:37:41] Melvin Morse:  
 Well, he took college students and he showed them slides, either of pleasant scenes or very unpleasant scenes, you know, car accidents and the like.
@@ -1295,7 +1301,7 @@ And he hooked them up to measure their blood pressure and their heart rate and s
 When you have patients that are near death and they ask you about it, what do you tell them?
 
 [01:38:57] Melvin Morse:  
-Well, I tell them first of all that the perceptions that they have are real, you know. So you know, and that I think is tremendously important right there. You know, I reassure them that what's happening to them is not some sort of meaningless hallucination of their mind, but that it's as real a experience as any other experience. And I try to you know let them know that the experience that they have may not precisely match you know what our cultural stereotype of the experience is. I have many people that have had profound experiences, but they'll say, but it wasn't a near death experience because I didn't see a tunnel, or the you know it wasn't a near death experience because you know the X Y or Z didn't happen, and you know that is the importance of understanding. It comes from our own personal psychology, and then I encourage them just to try to understand their own meaning of the experience. These experiences usually have some sort of powerful spiritual meaning to the person. All you really have to do is validate it. I don't handle it any different than, for example, when I'm dealing with a mom that has a baby that cries all night. I just look at that mom and I'll say, boy, must be really, you know, tell me what it's like. You know, how's, you know, what's it like with a baby that cries all night?
+Well, I tell them first of all that the perceptions that they have are real, you know. So you know, and that I think is tremendously important right there. You know, I reassure them that what's happening to them is not some sort of meaningless hallucination of their mind, but that it's as real a experience as any other experience. And I try to you know let them know that the experience that they have may not precisely match you know what our cultural stereotype of the experience is. I have many people that have had profound experiences, but they'll say, but it wasn't a near-death experience because I didn't see a tunnel, or the you know it wasn't a near-death experience because you know the X Y or Z didn't happen, and you know that is the importance of understanding. It comes from our own personal psychology, and then I encourage them just to try to understand their own meaning of the experience. These experiences usually have some sort of powerful spiritual meaning to the person. All you really have to do is validate it. I don't handle it any different than, for example, when I'm dealing with a mom that has a baby that cries all night. I just look at that mom and I'll say, boy, must be really, you know, tell me what it's like. You know, how's, you know, what's it like with a baby that cries all night?
 
 [01:40:14] Art Bell:  
 Doctor, what would you think that the audience, which is very religious out there, would be thinking about what you've said this morning?
@@ -1328,7 +1334,7 @@ Yeah, yeah, obviously, of course, it does. Sure does.
 But I, you know, let's face it. I mean, you know, these are just books written thousands of years ago for different cultures. I think the you know the idea that we sort of cling to them, and yet here we have an area in our brain which allows us to directly communicate with God. I, you know, I don't really, you know, I think that people should start to use their own abilities to, you know, find their own valid spiritual and religious experiences, and not be so dependent on someone else's religious vision, which is after all, I think, you know, what you're dealing with when you're dealing with you know these different religions or Bibles or what have you.
 
 [01:41:47] Art Bell:  
-Mm-hmm. All right. I would like to tentatively go to the phones here and see what we get. I think I have a pretty good hint, but I would ask my audience, you folks out there, keep it civil because I'm seeing these comments that that are coming in, and I know what they mean. It means there's a bunch of people out there with Bible in the hair right now, and they're thumping on it, and they're dialing, and they're thumping on it, and they're dialing, and when they get in, look out. So we'll just we'll see what we get out there. Wildcard line, you're on the air.
+Mm-hmm. All right. I would like to tentatively go to the phones here and see what we get. I think I have a pretty good hint, but I would ask my audience, you folks out there, keep it civil because I'm seeing these comments that are coming in, and I know what they mean. It means there's a bunch of people out there with Bible in their hand right now, and they're thumping on it, and they're dialing, and they're thumping on it, and they're dialing, and when they get in, look out. So we'll just see what we get out there. Wildcard line, you're on the air.
 
 [01:42:24] Caller 1 (Zen Man):  
 Hi. Hi. Good evening, gentlemen. This is the Zen Man from Alaska.
@@ -1349,7 +1355,7 @@ And when he didn't see a tunnel and he didn't see his body or anything, but he d
 Oh, that's frequent.
 
 [01:43:11] Caller 1 (Zen Man):  
-Yeah, and he said that he asked the elder where he was, and the elder told him that that a human moves upward through spheres of increasingly higher consciousness based on one's capacity for compassion and love. Oh, and he also said that the place seemed more real to him than this place.
+Yeah, and he said that he asked the elder where he was, and the elder told him that a human moves upward through spheres of increasingly higher consciousness based on one's capacity for compassion and love. Oh, and he also said that the place seemed more real to him than this place.
 
 [01:43:32] Melvin Morse:  
 Yes, the way a realer than real is what one child told me. Right, he said to me, "Was it?" You know, I said, "Well, did you think it was real?" It was realer than real.
@@ -1370,13 +1376,13 @@ Well, I mostly deal with children, and so it's been pointed out to me that maybe
 Well, why wouldn't they have the same thing? I used to put snakes in my lunchbox when I'd come home from school, and my mom would open it, and well, I'd be in terrible trouble. But you know, I did a lot of things that would be considered generally negative for a child. So why wouldn't a child go through the same sort of review? And why would they be immune?
 
 [01:44:48] Melvin Morse:  
-That's I can tell you. All I can tell you is I don't hear that kind of thing. I'll tell you. Here's a typical child's near death experience. This is a girl that we put a needle into her heart to resuscitate her.
+That's I can tell you. All I can tell you is I don't hear that kind of thing. I'll tell you. Here's a typical child's near-death experience. This is a girl that we put a needle into her heart to resuscitate her.
 
 [01:44:57] Art Bell:  
 All right, hold that thought. Obviously, we can't get started now. We will in a moment. A needle into the heart for celebration. Maybe there's nothing after all of that. A brief little experience and a couple of sweet dreams, and then it's down the dark highway. I don't know. From the high desert, it's a little different tonight, isn't it? I'm Art Bell and this is Coast to Coast AM, going through the night like a freight train. Don't touch, don't touch that dial.
 
 [01:46:53] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:47:28] Art Bell:  
 It is indeed, and I've got a really good guest, Dr. Melvin Morse. Now I understand the Christians out there are saying, "No, he's not a good guest. He doesn't believe what I believe." That doesn't make him a bad guest. That just means you don't agree with him. There's a big difference. He's a really good guest. He's opened up more than any physician that I think I've ever talked to. Actually, he's fascinating, and we'll continue with him momentarily. Kind of a night, isn't it? All right, back now to Dr. Melvin Morse. Hi, Dr. Morse. Welcome back.
@@ -1424,7 +1430,7 @@ Yeah, I don't know. I don't feel I'm on shaky ground here. Over a hundred years 
 But they're like the people that give the Snuffed Candle Award.
 
 [01:49:50] Melvin Morse:  
-No, these were people that were really trying to answer the people that give the Snuffed Candle Award. They're not real skeptics. They're you know they actually
+No, these were people that were really trying to understand. People that give the Snuffed Candle Award. They're not real skeptics. They're you know they actually
 
 [01:49:57] Art Bell:  
 Well I mean a lot of times when you do a study you start out with a bias and you end up with bias.
@@ -1442,7 +1448,7 @@ And right, because well they have a religious point of view. Their religious poi
 A bias.
 
 [01:50:22] Melvin Morse:  
-A bias, and there, I think, I don't think you can put them in the same kind. Let me, real quick, I can tell you. I bought a house on the Oregon coast, and it was haunted by a ghost. And we heard the footsteps of this ghost all the time, and we heard a door opening, and then we saw the footsteps.
+A bias, and there, I think, I don't think you can put them in the same category. Let me, real quick, I can tell you. I bought a house on the Oregon coast, and it was haunted by a ghost. And we heard the footsteps of this ghost all the time, and we heard a door opening, and then we saw the footsteps.
 
 [01:50:39] Art Bell:  
 Really?
@@ -1550,7 +1556,7 @@ Yeah.
 Wow.
 
 [01:56:29] Caller 2 (Dave):  
-And I have a question for Doctor Morse. Actually, yeah, a question. And I'll need your help because I've been listening this week, and it everything he's saying coincides with Whitley's new book. I mean,
+And I have a question for Doctor Morse. Actually, yeah, a question. And I'll need your help because I've been listening this week, and everything he's saying coincides with Whitley's new book. I mean,
 
 [01:56:43] Art Bell:  
 The Key,
@@ -1676,7 +1682,7 @@ Yeah. I always thought though that a soul would be something immaterial that you
 I agree. The caller pointed out the study, and I just had to say it. In fact, was done.
 
 [02:00:41] Melvin Morse:  
-Well, I'm gonna I you know I'm gonna read it.
+Well, I'm gonna read it.
 
 [02:00:44] Art Bell:  
 I'll get Keith. Will find it. It's buried somewhere in the archives. Yeah, east of the Rockies. You're on the air with Dr. Melvin Morse. Hi. Hello. Going once.
@@ -1778,13 +1784,13 @@ Okay.
 All right. Thank you very much for the call. Now, what I took out of that, Doctor, that was interesting was that most people, by way of premonition, or just you know, if it's a woman, feminine intuition, whatever you want to call it, know they're going to die.
 
 [02:05:36] Melvin Morse:  
-Yes, I agree. Yeah, that's you know that's the more exciting part of my research to me. You know that this same area of the brain that allows us to have the near death experience is the same area of the brain that is that accounts for our everyday intuition. Yeah, the intuition is
+Yes, I agree. Yeah, that's you know that's the more exciting part of my research to me. You know that this same area of the brain that allows us to have the near-death experience is the same area of the brain that is that accounts for our everyday intuition. Yeah, the intuition is
 
 [02:05:51] Art Bell:  
 Not. See, I'm going to say this one more time. Why is all of this all that exciting if there's a brief spurt and then followed by blackness or just being a memory circulating out in the ether eternally, but nothing that resembles consciousness. Why is it exciting? Because it's a short little thing.
 
 [02:06:12] Melvin Morse:  
-You know, I guess I've been around so many children that have near death experiences that have emphasized to me. They say it again and again that what they learn from their near death experience is that life is for living and the light is for later.
+You know, I guess I've been around so many children that have near-death experiences that have emphasized to me. They say it again and again that what they learn from their near-death experience is that life is for living and the light is for later.
 
 [02:06:27] Art Bell:  
 Yes, however they came back to consider that.
@@ -1799,7 +1805,7 @@ That's right. Hold on, doctor. We're going to break here at the top of the hour.
 This is really going to be interesting.
 
 [02:08:02] Ross Mitchell:  
-Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First callers may reach us at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First callers may reach us at 1-775-727-1222. The wildcard line is open at 1-775-727-1295. And to call us on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:08:40] Art Bell:  
 I'll tell you something, Keith Rowland is really good. During the news break, I was able to get the doctor on his computer, and Keith got up before the thunderclap could occur and got this article that we've been talking about on the web. And I led the doctor right to it. And as we speak right now, he's reading it. The article, it's a very rare article, and so the rest of you may want to see it too. The way you do it is go to my website, click on program, and then tonight's. Let's see, what does it say? Tonight's guest info, and you'll see a bunch of links that relate to what we're doing tonight with a good doctor, and then you'll see the newest link at the bottom of that list, which is the medical study that we were talking about a little while ago. That doctor said he would have to see. It's entitled "Soul Substance." It's from American Medicine, April of 1907. It continues, "Hypothesis Concerning Soul Substance Together with Experimental Evidence of the Existence of Such Substance," by Duncan MacDougall, M.D. of Haverhill, Massachusetts, and it documents the experiments that I just talked to you about regarding weight and the soul and loss of that weight at the instant, the exact instant of death. And so the doctor is reading that article that he said he'd love to see right now. You can too by going to my website. It is a you should preserve it. It's a very rare study, very hard to find, and it I always thought it was myth until I got the hard copy, and now you can too. This is going to be interesting. So now back to Dr. Melvin Morse, and I imagine you've not had an opportunity to read all of this.
@@ -1817,13 +1823,19 @@ Wait, I'm very impressed.
 Really?
 
 [02:10:47] Melvin Morse:  
-You know, I always thought that this was either a myth or one of these urban legends, or some you know study out of Russia or something like that. Right. Wait, from American Medicine, which at the time was you know one of the better journals. And the you know the concerns that I had when you first brought it up. Remember, I was saying about respiratory effort and the you know how you know just when you breathe, you take in a lot of moisture.
+You know, I always thought that this was either a myth or one of these urban legends, or some you know study out of Russia or something like that.
+
+[02:10:57] Art Bell:  
+Right.
+
+[02:10:57] Melvin Morse:  
+It's from American Medicine, which at the time was you know one of the better journals. And the you know the concerns that I had when you first brought it up. Remember, I was saying about respiratory effort and the you know how you know just when you breathe, you take in a lot of moisture.
 
 [02:11:16] Art Bell:  
 Yes, as you see, it's addressed. It's addressed. It's all addressed in the article.
 
 [02:11:21] Melvin Morse:  
-But boy, he really the for your listeners, he looked at about six patients. They made every effort to account for how much the dying patients were losing in terms of their respiratory effort, and he's very specific that his scale is extremely accurate, can measure one tenth of an ounce.
+But boy, he really- for your listeners, he looked at about six patients. They made every effort to account for how much the dying patients were losing in terms of their respiratory effort, and he's very specific that his scale is extremely accurate, can measure one-tenth of an ounce.
 
 [02:11:47] Art Bell:  
 Yes,
@@ -1850,13 +1862,13 @@ We'll leave it at that, doctor. I'm glad we were able to impress you, and I hope
 You know, I have spent years looking for this article.
 
 [02:12:45] Art Bell:  
-Well, I did. I had spent years too until I found it. Wow!
+Well, I did. I had spent years too until I found it.
 
 [02:12:50] Melvin Morse:  
-American Medicine and the people for they should at least know that the author says that in all cases, right at the point of death, the scale drops. And you know, and he monitored these patients anywhere from you know it sounds like you know four six hours as such as that, and he's very rigorous in his design. You know, the patients that he screwed up, and he you know he wasn't ready to measure them, and they suddenly died unexpectedly and such as that. He includes that and all of that.
+Wow, for American Medicine. And people, they should at least know that the author says that in all cases, right at the point of death, the scale drops. And you know, and he monitored these patients anywhere from you know it sounds like you know four six hours as such as that, and he's very rigorous in his design. You know, the patients that he screwed up, and he you know he wasn't ready to measure them, and they suddenly died unexpectedly and such as that. He includes that and all of that.
 
 [02:13:24] Art Bell:  
-Wow, that's all there. All right, to the phones. First time caller line, you're on the air with Doctor Melvin Morse.
+Wow, that's all there. All right, to the phones. First-time caller line, you're on the air with Doctor Melvin Morse.
 
 [02:13:31] Caller 4 (Mark):  
 Hello, Art Bell.
@@ -1877,7 +1889,7 @@ Hi. Listen, great show. I love your show.
 Welcome back.
 
 [02:13:39] Caller 4 (Mark):  
-Thank you. Okay, my doctor, the doctor, I have a question for. I was shocked by electricity. I was an electrician for a lot of years, and I received a shock by high voltage. It was 220 volts, and since then, I had it wasn't a near death experience, but at the time that happened, I was on a ladder, and I fell off the ladder, and I seemed to be disconnected. I was there, but what my vision was like a TV screen at three in the morning when the station goes off the air.
+Thank you. Okay, my doctor, the doctor, I have a question for. I was shocked by electricity. I was an electrician for a lot of years, and I received a shock by high voltage. It was 220 volts, and since then, I had it wasn't a near-death experience, but at the time that happened, I was on a ladder, and I fell off the ladder, and I seemed to be disconnected. I was there, but what my vision was like a TV screen at three in the morning when the station goes off the air.
 
 [02:14:11] Melvin Morse:  
 Right, right,
@@ -1901,7 +1913,13 @@ Yeah,
 That's what I'm saying.
 
 [02:14:30] Caller 4 (Mark):  
-It was amazing. And by the way, Art, I caught your show last night, and I just wanted to let you know I've had five MRIs. Oh. And so I've been exposed to that magnetic field that you're talking about. I'm just
+It was amazing. And by the way, Art, I caught your show last night, and I just wanted to let you know I've had five MRIs.
+
+[02:14:38] Art Bell:  
+Oh?
+
+[02:14:39] Caller 4 (Mark):  
+And so I've been exposed to that magnetic field that you're talking about. I'm just-
 
 [02:14:44] Art Bell:  
 With any effect, or do you think perhaps that is an answer for what we're talking about right now?
@@ -1919,7 +1937,7 @@ And I was in there for about 25 minutes, and while I was in there, I actually wa
 Mm-hmm. All right.
 
 [02:15:14] Melvin Morse:  
-Well, we studied people that had near-death experiences, and we found that their psychic abilities were clearly heightened. We looked at adults that had near-death experiences as children, and we found that they had more verifiable psychical experiences than professional psychics that we used as controls. And this goes back to what we were talking about earlier, Art, about the importance of understanding how personal the experience is. You know, you were saying, well, gosh, if the experience is so personalized, et cetera, well, that sort of devalues it. But on the other hand, it helps to understand our caller's experience because our caller certainly had a near-death experience, but just contained imagery that that didn't fit with, you know, our conventional description of a near-death experience.
+Well, we studied people that had near-death experiences, and we found that their psychic abilities were clearly heightened. We looked at adults that had near-death experiences as children, and we found that they had more verifiable psychical experiences than professional psychics that we used as controls. And this goes back to what we were talking about earlier, Art, about the importance of understanding how personal the experience is. You know, you were saying, well, gosh, if the experience is so personalized, et cetera, well, that sort of devalues it. But on the other hand, it helps to understand our caller's experience because our caller certainly had a near-death experience, but just contained imagery that didn't fit with, you know, our conventional description of a near-death experience.
 
 [02:16:03] Art Bell:  
 Well, all it devalues is the concept of consciousness continuing.
@@ -1955,13 +1973,13 @@ Yes. Okay. For a long time, I've been puzzled by you know why unpious people can
 Yeah, yeah, and you know I'm laughing because I know an unpious person that worked a miracle. Like go on.
 
 [02:18:15] Caller 5 (Mary):  
-Yeah, I think it's a soft system of physics we're dealing with here, and I've even said at times that Christ is a physicist, but my Christian friends don't like that, so I quit doing that. But if you look at some of this, like there's a vibrational rate within us, an energy. I think Mesmer called it animal magnetism or something. When that vibration quits, we lose weight. When you spin a top at a certain speed, it will actually gain weight. You have to get way high up there, and then when it quits, it weighs less. And I think this is somewhat of an explanation. It's a real soft physics. You can't put your finger on it. I think if we get high speed, variable speed cameras, we're going to be able to pick up some of this energy that we're seeing walking around. And you know, I think further than rods, this is going to happen. Something about Mesmer too. He was doing experiments with running wires from people's fingernails over to bathtubs where people were had magnets around them, sitting in salt water. And you know, I think maybe we should go back to some of his work because there's something there. Mary Baker Eddy was healed and then formed Christian Science religion, and it's based on the Quimby papers. He was a lab assistant for Mesmer, so all the stuff with magnetism, I think, is real interesting, and I think we're stumbling onto something. And yeah, Mesmer was doing work with Kirlian photography also, and although he's noted as the father of hypnotism, there was a heck of a lot more going on there. I know he was a Rosicrucian, which means he studied ancient Egyptian philosophy, sort of like in a form of physics, and so I thought that was interesting. Also, another thing about magnetism is there was a guy who went up to help measure one of the big pyramids. This is way back in the early expeditions, and he took a bottle of wine up there for him because he knew he'd be up there all day for lunch. He opened it, got shocked so bad they had to go up and replace him. And so the guy who went back up took a case of wine, and they all charged up. Well, then in another find in Egypt, they found these pottery's with two electrodes sticking through the top of them, and the archaeologist said, "Well, we don't know what this is, start of a handle or something." And a physicist says, "Oh, that's a battery."
+Yeah, I think it's a soft system of physics we're dealing with here, and I've even said at times that Christ is a physicist, but my Christian friends don't like that, so I quit doing that. But if you look at some of this, like there's a vibrational rate within us, an energy. I think Mesmer called it animal magnetism or something. When that vibration quits, we lose weight. When you spin a top at a certain speed, it will actually gain weight. You have to get way high up there, and then when it quits, it weighs less. And I think this is somewhat of an explanation. It's a real soft physics. You can't put your finger on it. I think if we get high speed, variable speed cameras, we're going to be able to pick up some of this energy that we're seeing walking around. And you know, I think further than rods, this is going to happen. Something about Mesmer too. He was doing experiments with running wires from people's fingernails over to bathtubs where people were had magnets around them, sitting in salt water. And you know, I think maybe we should go back to some of his work because there's something there. Mary Baker Eddy was healed and then formed Christian Science religion, and it's based on the Quimby papers. He was a lab assistant for Mesmer, so all the stuff with magnetism, I think, is real interesting, and I think we're stumbling onto something. And yeah, Mesmer was doing work with Kirlian photography also, and although he's noted as the father of hypnotism, there was a heck of a lot more going on there. I know he was a Rosicrucian, which means he studied ancient Egyptian philosophy, sort of like in a form of physics, and so I thought that was interesting. Also, another thing about magnetism is there was a guy who went up to help measure one of the big pyramids. This is way back in the early expeditions, and he took a bottle of wine up there for him because he knew he'd be up there all day for lunch. He opened it, got shocked so bad they had to go up and replace him. And so the guy who went back up took a case of wine, and they all charged up. Well, then in another find in Egypt, they found these potteries with two electrodes sticking through the top of them, and the archaeologist said, "Well, we don't know what this is, start of a handle or something." And a physicist says, "Oh, that's a battery."
 
 [02:20:59] Art Bell:  
 Yeah, yeah, yeah. All right. Well, thank you very much. I, you know, I'm not. That's a lot of anecdotal stuff. I.
 
 [02:21:06] Melvin Morse:  
-Well, but I would like to just comment a couple things. Valerie Hunt, who's a PhD down at I think University of California, Los Angeles, she has done a lot of this same kind of work. So this kind of work is being done in a modern sense. She has actually mapped out the energy patterns surrounding people's body. She's shown that these energy patterns change with different degrees of health, and she's even shown that the people who have had near death experiences have a unique electromagnetic signature.
+Well, but I would like to just comment a couple things. Valerie Hunt, who's a PhD down at I think University of California, Los Angeles, she has done a lot of this same kind of work. So this kind of work is being done in a modern sense. She has actually mapped out the energy patterns surrounding people's body. She's shown that these energy patterns change with different degrees of health, and she's even shown that the people who have had near-death experiences have a unique electromagnetic signature.
 
 [02:21:39] Art Bell:  
 Oh yeah.
@@ -1970,7 +1988,7 @@ Oh yeah.
 So you know, our caller was kind of in a sort of in a rambling way, pointing at some research that I think is pretty interesting.
 
 [02:21:46] Art Bell:  
-All right, I wanted before I forget. Earlier, I think I blocked it out mentally before we had a break. You were describing a girl, and you were sticking a needle in her.
+All right, I wanted before I forget. Earlier, I think I blocked it out mentally before we had a break. You were describing a girl, and you were sticking a needle in her heart.
 
 [02:21:57] Melvin Morse:  
 Oh yeah, because I got to tell you this story because you know the point of the story I'm going to tell you now is that I think when you look at children's experiences that I think are the purest experiences, you get at the heart of the matter, which is that we really don't know what's going on. And listen to what she told me. Okay, we stuck a needle into her heart.
@@ -1985,7 +2003,7 @@ And she was resuscitated. So I asked her what she remembered about the time she 
 Yes.
 
 [02:22:24] Melvin Morse:  
-And she says to me, she doesn't remember anything except she said suddenly I remember that the you were asking for that crash cart thing and the nurses were bringing it to you. She said, and then you did something to me. And she said, suddenly I saw my grandmother, and I was just so shocked to see her. And her grandmother, of course, had died. And then she says to me, and then I was back, and that was her whole experience. And I said to her, Well, what do you mean by that? You were back, and she clenched her fingers in frustration and pounded them on her knees, and she said, That's what I've been trying to figure out.
+And she says to me, she doesn't remember anything except she said suddenly I remember that the you were asking for that crash cart thing and the nurses were bringing it to you. She said, and then you did something to me. And she said, suddenly I saw my grandmother, and I was just so shocked to see her. And her grandmother, of course, had died. And then she says to me, and then I was back, and that was her whole experience. And I said to her, Well, what do you mean by that? You were back, and she clenched her fingers in frustration and pounded them on her knees, and she said, "That's what I've been trying to figure out."
 
 [02:23:03] Art Bell:  
 Oh.
@@ -2009,7 +2027,7 @@ That's true. But she did see her grandmother, and her grandmother comforted her 
 You know, I just can't. I can't understand how you can tell me these things and not make the leap of faith. Which after knowing so much as you know, it shouldn't be much of a leap for you. I mean, when you tell me these stories, I'm almost- I want to ask you. Well, then, how can you not believe?
 
 [02:24:12] Melvin Morse:  
-Yeah, I know, I know. You know, I had my own experience, but my experience didn't give a hint of life after death. I did have the.
+Yeah, I know, I know. You know, I had my own experience, but my experience didn't give a hint of life after death. I did have the experience.
 
 [02:24:21] Art Bell:  
 I know, I know, but a lot of what you're telling me does.
@@ -2081,10 +2099,10 @@ Oh no, I agree with that exactly,
 Caller, remember exactly where you are, and doctor, remember how locked in you were, and we'll break here, and come right back and continue this. Both of you hold on. From the high desert, this is Coast to Coast AM and I'm Art Bell.
 
 [02:29:07] Ross Mitchell:  
-Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
+Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the wildcard line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [02:29:52] Art Bell:  
-Is bumper music synchronicity or what? Good morning everybody, Dr. Melvin Morse is my guest, and it's been quite a night. If you've been listening, you'll have to admit it's been quite a night. So we'll continue and do one final segment coming up in just a moment. Stay right there. All right, let's resume the storm, shall we? The caller thinks it's two nothing. The caller has managed to get the doctor to agree that in fact we are a product of evolution. That in fact evolution, probably in all likelihood, occurred elsewhere. Probably evolution that precede ours and that will come after ours. I'm sure. So we're that far, and I'm sure the caller thinks it's two nothing. So springing on him, caller, where you to go from there?
+Is bumper music synchronicity or what? Good morning everybody, Dr. Melvin Morse is my guest, and it's been quite a night. If you've been listening, you'll have to admit it's been quite a night. So we'll continue and do one final segment coming up in just a moment. Stay right there. All right, let's resume the storm, shall we? The caller thinks it's 2-0. The caller has managed to get the doctor to agree that in fact we are a product of evolution. That in fact evolution, probably in all likelihood, occurred elsewhere. Probably evolution that precedes ours and that will come after ours. I'm sure. So we're that far, and I'm sure the caller thinks it's 2-0. So spring it on him, caller, where you to go from there?
 
 [02:30:51] Caller 6 (Michael):  
 Well, the problem for any honest evolutionist in who really believes in evolution and outright rejects the Bible is this: they are the equivalent, or you come to the equivalent conclusion for this reason. If you believe that intelligences exist in the universe that may precede us by millions or even billions of years, then you have to accept the possibility that those intelligences may have been responsible for the phrase "Let us make man after our image."
@@ -2099,7 +2117,7 @@ Well, you know, you ever heard about this Dogon tribe in Africa? That this is a 
 You know. Okay.
 
 [02:31:59] Melvin Morse:  
-And another galaxy.
+In another galaxy.
 
 [02:32:02] Art Bell:  
 Yes.
@@ -2117,10 +2135,10 @@ Yeah, yeah.
 Well, that didn't get there by accident.
 
 [02:32:49] Melvin Morse:  
-Yeah, but I don't know why that would negate the concept of evolution. It just pushes evolution back a few you know million years or billion years or what have you. And when you look at like I was saying before the break, the Christian de Duve, Nobel Prize-winning molecular biologist, he says that there is an imperative in the universe to evolve towards conscious life. So you know, not just that we evolve, but that you know specifically that we evolve towards conscious life. So if that's true, then I think it is reasonable that that we have evolved you know in multiple places throughout the universe. I'm not sure why that you know I'm not the leap I don't understand is you know is why that then sort of solidifies the Bible's.
+Yeah, but I don't know why that would negate the concept of evolution. It just pushes evolution back a few you know million years or billion years or what have you. And when you look at like I was saying before the break, the Christian de Duve, Nobel Prize-winning molecular biologist, he says that there is an imperative in the universe to evolve towards conscious life. So you know, not just that we evolve, but that you know specifically that we evolve towards conscious life. So if that's true, then I think it is reasonable that we have evolved you know in multiple places throughout the universe. I'm not sure why that you know I'm not the leap I don't understand is you know is why that then sort of solidifies the Bible's.
 
 [02:33:36] Art Bell:  
-Oh, I'm with you there. I there may have been some further crashing point that that we missed unfortunately that would have gone in that direction, but I don't see how, from where he went. Yeah, yeah, west of the Rockies. You're on the air with Dr. Melvin Morse. Hi.
+Oh, I'm with you there. I there may have been some further crashing point that we missed unfortunately that would have gone in that direction, but I don't see how, from where he went. Yeah, yeah, west of the Rockies. You're on the air with Dr. Melvin Morse. Hi.
 
 [02:33:50] Caller 7:  
 Good morning, Art.
@@ -2168,7 +2186,7 @@ Yeah.
 And the one person regained consciousness, or we might say, started breathing again, and the other person of the same name died. But there was this accountability question came in the indeed in the Hindu experience in the Indian hospital.
 
 [02:36:14] Melvin Morse:  
-Interesting. I'm going to have to read that work again. But you know, I certainly agree with you in the sense that that I don't know about always accountability, but certainly when we die, it's a time for learning. Well, certainly we learn something, and obviously the accountability factor, or the judgment factor, or the life review factor is part of that learning experience.
+Interesting. I'm going to have to read that work again. But you know, I certainly agree with you in the sense that I don't know about always accountability, but certainly when we die, it's a time for learning. Well, certainly we learn something, and obviously the accountability factor, or the judgment factor, or the life review factor is part of that learning experience.
 
 [02:36:33] Caller 7:  
 You know, the Mormon leader Brigham Young made the comment. You know, if you spend five years, or excuse me, five minutes in the afterlife, you'll know more than all the books that have been written. Have you ever had an afterlife experience, Doctor?
@@ -2201,7 +2219,7 @@ I know. I really appreciate, though, you're nevertheless just giving the hard, c
 It is. It's very difficult to you know to make the leap and say that there's some kind of life after death. I just I don't know. It just it.
 
 [02:38:03] Art Bell:  
-I know. All right, first time caller line. You're on the air with Dr. Melvin Morse. Hi.
+I know. All right, first-time caller line. You're on the air with Dr. Melvin Morse. Hi.
 
 [02:38:09] Caller 8:  
 Good evening, Art, and Doctor. Yes. I am the son of two ordained ministers, and obviously was brought up very spiritual and with religion, etc. And I have had two near-death experiences. One when I was 26 years old, and the other when I was 42. I would like to endorse 99% of what the good doctor has said this evening about all the experiences, the tunnel, the light, hearing what people are saying, etc. I think where the point that I wanted to make was when I came back on both occasions, it gave me a much, much greater appreciation of life.
@@ -2215,11 +2233,11 @@ And I am not looking forward to death. However, I have to tell you, I do not fea
 [02:39:15] Melvin Morse:  
 Now, are you listening to this, Art?
 
-[02:39:17] Caller 8:  
-No, I'm
+[02:39:17] Art Bell:  
+No, I'm listening.
 
 [02:39:17] Melvin Morse:  
-Listening, emphasizing the importance of living life.
+Emphasizing the importance of living life.
 
 [02:39:21] Art Bell:  
 I'm listening.
@@ -2231,13 +2249,13 @@ Yes, and but
 But by percentage, how many people get to have this experience that we're getting so excited about?
 
 [02:39:29] Caller 8:  
-Well, Art-
+Well, Art, here's something-
 
 [02:39:30] Art Bell:  
-By your own stats, Doc, Pretty few.
+By your own stats, Doc, pretty few.
 
 [02:39:34] Caller 8:  
-Here's something else I'd like to point out that I am a Christian and I believe that way. However, near death experiences is not confined to Christians. Not just Christians come back. I've heard Jews come back. I've heard Blacks come back.
+Here's something else I'd like to point out that I am a Christian and I believe that way. However, near-death experiences is not confined to Christians. Not just Christians come back. I've heard Jews come back. I've heard Blacks come back.
 
 [02:39:48] Art Bell:  
 Sure, sure.
@@ -2246,19 +2264,25 @@ Sure, sure.
 All people come back. So if indeed there is a God of the Bible, okay, he's no respecter of persons.
 
 [02:39:58] Art Bell:  
-Okay. Fine. Leave it there. He's no. Oh, sure. He answers everybody. That that I think is pretty well established.
+Okay. Fine. We'll leave it there. He's no respecter.
+
+[02:40:01] Melvin Morse:  
+Oh, sure.
+
+[02:40:02] Art Bell:  
+He answers everybody. That I think is pretty well established.
 
 [02:40:05] Melvin Morse:  
-Yeah. I'll just tell you a real quick one that the a one girl who comes from a family with no religious beliefs, she told me that three doctors were at her bedside, and I said to her, "Well, how did you know they were doctors?" She said, "They were 14 feet tall and they had light bulbs in their bodies." And you know, I think a more religious child would have called them angels.
+Yeah. I'll just tell you a real quick one that one girl who comes from a family with no religious beliefs, she told me that three doctors were at her bedside, and I said to her, "Well, how did you know they were doctors?" She said, "They were 14 feet tall and they had light bulbs in their bodies." And you know, I think a more religious child would have called them angels.
 
 [02:40:26] Art Bell:  
 Yeah, perhaps so. You have a book called Into the Light, right?
 
 [02:40:32] Melvin Morse:  
-Closer to the Light was my first.
+Closer to the Light was my first book.
 
 [02:40:33] Art Bell:  
-Close, closer to the Light.
+Closer to the Light.
 
 [02:40:34] Melvin Morse:  
 My most recent book is called Where God Lives: Paranormal Science and How Our Brains Link to the Universe.
@@ -2291,10 +2315,10 @@ We're all hardwired to have it. You don't have to care whether I believe in life
 Where is your book available?
 
 [02:41:44] Melvin Morse:  
-Gosh, it's on `Amazon.com`, or I guess in you know the library or our bookstores.
+Gosh, it's on `amazon.com`, or I guess in you know the library or our bookstores.
 
 [02:41:49] Art Bell:  
-Bookstores currently in bookstores.
+Bookstores? Currently in bookstores?
 
 [02:41:52] Melvin Morse:  
 Oh yeah. Oh yeah.
@@ -2333,13 +2357,13 @@ I haven't personally, but I've been asking for years.
 It's the first time. I've got to be honest. And look, I've done the show a lot of years, and I have never before heard about a ghost that's still alive. It's intriguingly, it's fascinating.
 
 [02:42:43] Caller 9 (Stephen):  
-I've been asking for years, your guests, and nobody else has ever heard of one either. Anyway, my question was number one: I've had near death experience when I died on an operating table, and then I had another one when I went into a grand mal seizure. And I understand that they have similar activities for this date rape drug and for centrifugal force and oxygen deprivation, etc.
+I've been asking for years, your guests, and nobody else has ever heard of one either. Anyway, my question was number one: I've had near-death experience when I died on an operating table, and then I had another one when I went into a grand mal seizure. And I understand that they have similar activities for this date rape drug and for centrifugal force and oxygen deprivation, etc.
 
 [02:43:08] Art Bell:  
 LSD,
 
 [02:43:09] Caller 9 (Stephen):  
-Sure, yeah, and I was wondering what the differences between them. And let me ask real quick, and then I'll get off the air and listen on the radio. Secondly, reincarnation. Once you figure in the fact that time is not relevant on the other side, and multiple children could be living from the same soul during the same time period. Doesn't that? I mean, I heard you completely negate reincarnation because children were coming up with the same story of the same life.
+Sure, yeah, and I was wondering what the difference is between them. And let me ask real quick, and then I'll get off the air and listen on the radio. Secondly, reincarnation. Once you figure in the fact that time is not relevant on the other side, and multiple children could be living from the same soul during the same time period. Doesn't that? I mean, I heard you completely negate reincarnation because children were coming up with the same story of the same life.
 
 [02:43:38] Melvin Morse:  
 Well, it doesn't seem as simple to me that the same soul is recycled through body after body after body. It seems more complex than that to me. Yes. The first question. How about if I answer your first question? That's a lot easier.
@@ -2348,7 +2372,7 @@ Well, it doesn't seem as simple to me that the same soul is recycled through bod
 Yeah, sure. Go ahead.
 
 [02:43:54] Melvin Morse:  
-I think that first of all, nobody has systematically studied this issue, so I wish somebody would. Nobody has ever looked into whether the ketamine-induced experience and the mescaline-induced experience is the same as the near-death experience. There was a group of scientists at Northwestern University. Get this, Art. They were actually suffocating patients with a mixture called the Meduna mixture, and these were, you know, these weren't, you know, these weren't way out doctors. This was a guy named Atkinson who, at the time, was the head of the gastroenterology department at Northwestern University back in 1960, and he was actually inducing the near death experience, you know, by, you know, having people breathe a very high concentration of carbon dioxide. But unfortunately, you know, he didn't do any further research on them. You know, the kinds of things we'd like to know.
+I think that first of all, nobody has systematically studied this issue, so I wish somebody would. Nobody has ever looked into whether the ketamine-induced experience and the mescaline-induced experience is the same as the near-death experience. There was a group of scientists at Northwestern University. Get this, Art. They were actually suffocating patients with a mixture called the Meduna mixture, and these were, you know, these weren't, you know, these weren't way out doctors. This was a guy named Atkinson who, at the time, was the head of the gastroenterology department at Northwestern University back in 1960, and he was actually inducing the near-death experience, you know, by, you know, having people breathe a very high concentration of carbon dioxide. But unfortunately, you know, he didn't do any further research on them. You know, the kinds of things we'd like to know.
 
 [02:44:49] Art Bell:  
 Was that the center thrust of the research to induce the NDE?
@@ -2366,7 +2390,7 @@ Yes.
 To what do you attribute that?
 
 [02:45:37] Melvin Morse:  
-I attribute it to that they've had near death experiences, but that's the kind of research that needs to be done, and it is being done. A guy named Bruce Greyson over at the University of Virginia is starting to do a lot of this research. So, but my impression is that they're all the same experience. That it doesn't really matter how this area of the brain gets triggered, whether it gets triggered in the process of dying, or whether it's that what's called the hypnagogic state, which is that sort of dreamy, half awake, half asleep state, or whether it's a lucid dream.
+I attribute it to that they've had near-death experiences, but that's the kind of research that needs to be done, and it is being done. A guy named Bruce Greyson over at the University of Virginia is starting to do a lot of this research. So, but my impression is that they're all the same experience. That it doesn't really matter how this area of the brain gets triggered, whether it gets triggered in the process of dying, or whether it's that what's called the hypnagogic state, which is that sort of dreamy, half awake, half asleep state, or whether it's a lucid dream.
 
 [02:46:12] Art Bell:  
 Or magic mushrooms may be another path, right?
@@ -2378,7 +2402,7 @@ Well, you know, I know it's not politically correct to say.
 Well, this is not a politically correct show. I'm asking you straight out. It may be as valid a path, right?
 
 [02:46:24] Melvin Morse:  
-Absolutely. As a medical student. I was at the Veterans Administration Hospital in Washington, D.C. where they did a lot of the LSD research, and when you talk to those old-time LSD researchers, they would tell you that the people's lives were transformed by it. You know, they described the same kinds of changes. You know, through this kind of LSD research that you see with near-death research.
+Absolutely. As a medical student, I was at the Veterans Administration Hospital in Washington, D.C. where they did a lot of the LSD research, and when you talk to those old-time LSD researchers, they would tell you that the people's lives were transformed by it. You know, they described the same kinds of changes. You know, through this kind of LSD research that you see with near-death research.
 
 [02:46:48] Art Bell:  
 Well, I talked to Terence McKenna before he passed on. He was a big researcher.
@@ -2402,7 +2426,7 @@ Hello. Hello. I just wanted to ask him. I have fallen asleep and missed some of 
 All right.
 
 [02:47:39] Melvin Morse:  
-Oh, okay. Because what my theory is that we use a certain part of our brain called our right temporal lobe to access a timeless, spaceless, sort of endless source of energy and knowledge that physicists would call non-local reality, which is you know, which is basically all of reality all wrapped up together, so the seeing the future and seeing the past, of course, then you know would be quite straightforward because you're accessing this timeless place. And I would use as evidence of that when you look at people like, for example, Edgar Cayce, who you know I think you know a credible sort of prophet. One thing that you notice about them is they can't tell you exactly when it's going to happen, you know. And Edgar Cayce himself said that when he was in these states, he couldn't really tell whether it's going to happen in ten years or a hundred years or a thousand.
+Oh, okay. Because what my theory is that we use a certain part of our brain called our right temporal lobe to access a timeless, spaceless, sort of endless source of energy and knowledge that physicists would call non-local reality, which is you know, which is basically all of reality all wrapped up together, so the seeing the future and seeing the past, of course, then you know would be quite straightforward because you're accessing this timeless place. And I would use as evidence of that when you look at people like, for example, Edgar Cayce, who you know I think you know a credible sort of prophet. One thing that you notice about them is they can't tell you exactly when it's going to happen, you know. And Edgar Cayce himself said that when he was in these states, he couldn't really tell whether it's going to happen in 10 years or 100 years or 1,000 years.
 
 [02:48:35] Art Bell:  
 Remote viewers have the exact same difficulty. Exactly, they seem to get the events right, the timelines way wrong.
