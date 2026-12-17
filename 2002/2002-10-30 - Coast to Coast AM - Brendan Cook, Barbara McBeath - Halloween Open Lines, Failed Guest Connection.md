@@ -18,13 +18,13 @@ In California, in fact, elsewhere, there are shocking increases in autism. Do yo
 Scientists do have an answer to a puzzling, a dead zone found this summer off the ocean, off the central Oregon coast. Karina Nielsen, an Oregon State University zoology researcher, said the area became so low in oxygen that fish and crab couldn't survive. Let's think about that. So low in oxygen that they could no longer live. Now, if that were ever happened to the air, why we'd be in deep doo-doo real quick, wouldn't we? We must have oxygen, right? She said the why part, though, is what we're still working on. In other words, they don't know. Scientists had found ocean dead zones before, but had never documented one on the west coast of the U.S. Here, an investigation was begun in July after crab fishermen started to pull up pots containing dead crab. Then crab and fish began washing up on the beaches in unusual numbers. Video from a remotely operated undersea vehicle showed only dead fish remaining in the entire area. So, only dead fish, and this is in a pretty good area of the Pacific off the coast of the U.S. And before we had no idea why they died. Now we know why. Well, or at least we know what killed them. What killed them was they couldn't breathe. Fish have gills, right? We have lungs. In water, those gills are used process oxygen into fish bodies, so the fish may live, right? When the gills can't find any oxygen, it's exactly like you and I trying to take a breath, only to find there is no oxygen to breathe. Well, we wouldn't last very long, would we? And these fish have not lasted very long in the ocean. They're simply all dead, and it happened very, very, very quickly. So it seems to me, when you're looking at rates of autism, you know, birth defects among human children, shocking, shocking, shocking, I think. And you combine it with stories like this about a dead part of our entire ocean, then you should begin to think real hard about what's in the air and what's in the water and what's in the food chain. Real hard. Let's break here at the bottom of the hour. Open lines coming up. So if you've got something to say, here I am.
 
 [00:19:39] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
+Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:20:15] Art Bell:  
-Well, you may have noticed a sort of a stutter start there, and I'm going to tell you what's going on. And I am not a happy camper about this. But I had all of my lines lit with people ready to go on the air with a comment about one thing or another, you know. And once again, all my phones cut off. They all just went like that suddenly. And this is something that occurred back when I was having phone lines jump on me all the time. It broke up one of my shows, and it might be doing it again. So I'm going to try and line all this. Anyway, we're about to take phone calls. I think if whatever it is in the electronic world out there will allow me to do it. So, with that in mind, as I continue to shuffle some equipment around here, we'll be right back on the phones. Maybe.
+Well, you may have noticed a sort of a stutter start there, and I'm going to tell you what's going on. And I am not a happy camper about this. But I had all of my lines lit with people ready to go on the air with a comment about one thing or another, you know. And once again, all my phones cut off. They all just went like that suddenly. And this is something that occurred back when I was having phone lines dump on me all the time. It broke up one of my shows, and it might be doing it again. So I'm going to try and line all this up. Anyway, we're about to take phone calls. I think if whatever it is in the electronic world out there will allow me to do it. So, with that in mind, as I continue to shuffle some equipment around here, we'll be right back on the phones. Maybe.
 
 [00:21:21] Caller 1:  
-Customer came in. I work strictly night at a gas station, and you get me through my night shifts. I thank God for you. Thank you for your station. And I was mentioning to him about an episode I had here in the station. He said to me, "Call Art Bell." I said, "To be honest with you, I said, 'Who the hell's Art Bell?'"
+A customer came in. I work strictly nights at a gas station, and you get me through my night shifts. I thank God for you. Thank you for your station. And I was mentioning to him about an episode I had here in the station. He said to me, "Call Art Bell." I said, "To be honest with you, I said, 'Who the hell's Art Bell?'"
 
 [00:21:36] Art Bell:  
 I am.
@@ -48,7 +48,7 @@ Pardon me.
 How old was this somebody?
 
 [00:21:58] Caller 1:  
-This gentleman was about. What he looked like, he was about forty years of age.
+This gentleman was about - what he looked like, he was about forty years of age.
 
 [00:22:02] Art Bell:  
 Forty years of age, and you had to go show him how to pump gas.
@@ -87,7 +87,7 @@ Yes.
 And he stood there and he put two pens. He said, "You have two pens." I said, "Yeah, I do." Right here. Put them on the counter, and he says, "This might shock you a little bit, but-"
 
 [00:24:05] Art Bell:  
-Well, all right. I think maybe we're back, but I'll tell you what. We just lost all the calls again. I repeat, we just lost all the calls again. So we had an audio outage. We actually we had. Let me see what's happened so far. So far, I've lost all of my calls twice. Once we've lost our audio, which our link, so that we can get audio from here to there, and now we're back. And once again, we've lost all of our calls. This is going to be very challenging. Very challenging indeed. And what I'm doing is I'm beginning to look at some of the equipment here, right here, to try and get an idea of what might be going on. But something dire is going on. So I'm unscrewing a cable as I speak to you, and I do assume that I'm speaking to you. That somehow the electronics are allowing my microphone to zoom across the continent and even farther. That the link is working, and as I do several other things as we speak. What I'm going to try to do is just take straight up. It looks kind of strange, but I'm going to try to take straight up a few calls here and see what happens. I am sincerely sorry about the technical glitches. Unbelievable. On the wildcard line, you're on the air. I think. Hello.
+Well, all right. I think maybe we're back, but I'll tell you what. We just lost all the calls again. I repeat, we just lost all the calls again. So we had an audio outage. We actually - we had - let me see what's happened so far. So far, I've lost all of my calls twice. Once we've lost our audio, which our link, so that we can get audio from here to there, and now we're back. And once again, we've lost all of our calls. This is going to be very challenging. Very challenging indeed. And what I'm doing is I'm beginning to look at some of the equipment here, right here, to try and get an idea of what might be going on. But something dire is going on. So I'm unscrewing a cable as I speak to you, and I do assume that I'm speaking to you. That somehow the electronics are allowing my microphone to zoom across the continent and even farther. That the link is working, and as I do several other things as we speak. What I'm going to try to do is just take straight up. It looks kind of strange, but I'm going to try to take straight up a few calls here and see what happens. I am sincerely sorry about the technical glitches. Unbelievable. On the wildcard line, you're on the air. I think. Hello.
 
 [00:25:42] Caller 2:  
 Yes, sir. These evil cell phones, boy, I tell you.
@@ -105,7 +105,7 @@ For example.
 Well, for example, this was last summer. I'm driving along. It's a moonless night, kind of cloudy, very dark outside, and about two or three o'clock in the morning. And all of a sudden, it's like this sheet of light just came down and blinded me. It startled the heck out of me. I pulled over to the side, rolled my window down, and squinted and looked up. And not a sound. I turned my truck off. Not a sound. I couldn't see anything because the bright light. It wasn't like a focused light. It wasn't like a spotlight, you know, like the helicopters have.
 
 [00:26:46] Art Bell:  
-Well, you said that it yeah, like a curtain. It like it descended on you. Could you tell how wide an area around you was encompassed, or was that impossible to discern?
+Well, you said that it - yeah, like a curtain, like it descended on you. Could you tell how wide an area around you was encompassed, or was that impossible to discern?
 
 [00:27:02] Caller 2:  
 It seemed to me as like a, I'd say about a half a mile in circumference. I mean, it was just incredible. I couldn't believe it.
@@ -114,7 +114,7 @@ It seemed to me as like a, I'd say about a half a mile in circumference. I mean,
 And what happened with this light?
 
 [00:27:14] Caller 2:  
-It sat there. I sat there for about maybe forty-five seconds to a minute or so, and then all of a sudden, the light just went beep and gone.
+It sat there. I sat there for about maybe 45 seconds to a minute or so, and then all of a sudden, the light just went beep and gone.
 
 [00:27:24] Art Bell:  
 What do you think?
@@ -138,7 +138,7 @@ Okay, well that's not the only experience. I mean we're out here you know day an
 I know.
 
 [00:28:15] Caller 2:  
-And right now, I mean, it's on XM radio. But I have to tell you, my wife Patty loves you. She goes to bed every night with you, and I'm almost jealous.
+And right now, I'm listening on XM radio. But I have to tell you, my wife Patty loves you. She goes to bed every night with you, and I'm almost jealous.
 
 [00:28:23] Art Bell:  
 Huh? Tell Patty hello for me and thank you. Well, that phone call held together. That's perhaps a good sign. I'm whacking things here. You know, when electronics doesn't work, a lot of times you just give it a good whack. He says as he looks to see if he's still on the air, and things begin to work. Whack! When everything else fails, do that. West of the Rockies. Good evening. You're on the air.
@@ -156,7 +156,7 @@ I'm in L.A.
 You're in L.A. Okay.
 
 [00:29:00] Caller 3:  
-Yeah. I'm. I don't know if I'm too conspiratorially minded, but you know, I have a sneaking suspicion this Senator Wellstone of Minnesota was murdered. I read. I don't have any proof of it. That's just a feeling that I.
+Yeah. I'm - I don't know if I'm too conspiratorially minded, but you know, I have a sneaking suspicion this Senator Wellstone of Minnesota was murdered. I read. I don't have any proof of it. That's just a feeling that I -
 
 [00:29:16] Art Bell:  
 All right. I'll tell you what. I doubt it, and I'll tell you why I doubt it. You can tell me why you think it might be true. All right.
@@ -219,7 +219,7 @@ I can't answer. No, I don't know the answer to that either. Yeah. So I've been a
 Hello.
 
 [00:32:54] Art Bell:  
-Hey, good morning, or good. Well, actually, good evening.
+Hey, good morning, or good - well, actually, good evening.
 
 [00:32:56] Caller 5:  
 I'm here in town.
@@ -249,13 +249,13 @@ You know, I hadn't thought about that. But you're right. I mean, actually, we're
 Yeah.
 
 [00:33:17] Art Bell:  
-Listen, now we should add that you're listening to KNYE in 95.1 FM from Nevada, right?
+Listen, now we should add that you're listening to KNYE, 95.1 FM, Pahrump, Nevada, right?
 
 [00:33:24] Caller 5:  
 Are you guessing that, or did you just know that?
 
 [00:33:26] Art Bell:  
-I just, I it was a wild, a WAG, a wild-ass guess.
+I just, I - it was a wild, a WAG, a wild-ass guess.
 
 [00:33:30] Caller 5:  
 Oh, oh, well, I also listened to 770 in Albuquerque and 720. Your old station.
@@ -324,10 +324,10 @@ Yeah. So anyway, he comes home in the wee hours of the morning with a snootful, 
 Oh, good.
 
 [00:37:13] Caller 6:  
-Rides pell-mell home, and the next morning, while he decides that he's going to go out in the pasture and see if he got anything, and he went out there and he found his father's pedigreed white faced bull just dead or no.
+Rides pell-mell home, and the next morning, while he decides that he's going to go out in the pasture and see if he got anything, and he went out there and he found his father's pedigreed white-faced bull just dead or no.
 
 [00:37:28] Art Bell:  
-Huh. Well, as I said at the beginning, you know, that's just not the way to approach it. I appreciate your call, but that's not. And there go my phone lines again. That's depressing. Every line ringing just stopped. Well, there's some more ringing. So let's keep on moving, shall we? East of the Rockies, you're on the air. Hello there. There I lost it. There I lost it again. My phones are going on and off and on and off. Oh, there they go off again. Let me try and answer a call here. Hi there. First-time caller line. You're on the air.
+Huh. Well, as I said at the beginning, you know, that's just not the way to approach it. I appreciate your call, but that's not - and there go my phone lines again. That's depressing. Every line ringing just stopped. Well, there's some more ringing. So let's keep on moving, shall we? East of the Rockies, you're on the air. Hello there. There I lost it. There I lost it again. My phones are going on and off and on and off. Oh, there they go off again. Let me try and answer a call here. Hi there. First-time caller line. You're on the air.
 
 [00:38:17] Caller 7 (Joe):  
 Yes, Art. It's me, Joe from Brooklyn.
@@ -351,7 +351,13 @@ And I just lost my phone lines yet again. Let's try another one. Wildcard line. 
 Hi, Art.
 
 [00:38:38] Art Bell:  
-Hello. Hi. Hello.
+Hello.
+
+[00:38:40] Caller 8 (Chris):  
+Hi.
+
+[00:38:40] Art Bell:  
+Hello.
 
 [00:38:41] Caller 8 (Chris):  
 Art?
@@ -385,7 +391,7 @@ It is indeed. Good morning, everybody. Well, tragedy once again strikes. Damn it
 
 And by the way, I want to tell you tomorrow night, assuming that we have phone lines that are functioning, what I'm going to do is to have you call in with the scariest ghost stories, yes, but particularly entity attacks. One of the scariest programs we ever did on these airwaves was one night when we did a show on entity attacks, and I mean when you actually get attacked by something from elsewhere. And so that's exactly what I'm going to be looking for tomorrow night with the traditional Ghost to Ghost. We're going to make this a particularly scary version.
 
-You know what? I'm going to try one more time. I'm going to try to get the GIS folks up here one more time. Ever hopeful that you never know, this just might somehow clear up or something. I'm going to give that a try. In a moment, we'll get them on the line and at least try. Well, of course, absolutely no guarantees of what's about to happen. What's about to happen is probably that we're going to lose all our phones as we have been in succession. However, I am going to try once again to redial my guests who I really wanted to have on tonight, and we're going to see if we can't make something work. It looked like we were dead, and we probably are. But I had to wanted to try at least this one last time. GIS people, hello. Hello. You're both there, huh?
+You know what? I'm going to try one more time. I'm going to try to get the GIS folks up here one more time. Ever hopeful that you never know, this just might somehow clear up or something. I'm going to give that a try. In a moment, we'll get them on the line and at least try. Well, of course, absolutely no guarantees of what's about to happen. What's about to happen is probably that we're going to lose all our phones as we have been in succession. However, I am going to try once again to redial my guests who I really wanted to have on tonight, and we're going to see if we can't make something work. It looked like we were dead, and we probably are. But I had wanted to try at least this one last time. GIS people, hello. Hello. You're both there, huh?
 
 [00:44:26] Barbara McBeath:  
 Yeah, we are.
@@ -397,7 +403,7 @@ This is Barbara and Brendan. I should tell you, they are members, but two of the
 Actually, I didn't know that it had run yet. Oh. I didn't know it was going to be around Halloween.
 
 [00:44:58] Art Bell:  
-Ah, well, it is, it's in the Denver Post, my friend, and so there you are. You're famous, or maybe you're a little infamous. I don't know. Yeah, well, who knows? But they're giving you, actually, in a lot of ways. I thought they treated you in the press fairly well.
+Ah, well, it is, it's in the Denver Post, my friend, and so there you are. You're famous, or maybe you're a little infamous. I don't know. Yeah, well, who knows? But they're giving you - actually, in a lot of ways, I thought they treated you in the press fairly well.
 
 [00:45:16] Barbara McBeath:  
 Oh, that's good. That's nice. That's nice to know.
