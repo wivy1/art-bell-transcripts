@@ -915,7 +915,7 @@ And he ran this thing for months, and recorded the information on the six chips.
 And then what the fish finally?
 
 [01:02:43] Stephan A. Schwartz:  
-And then he kept one chip, and he sent the other five chips off, and he to scientists who were friends, and he said, just lock this up and forget about it, and don't play it. Just lock it up.
+And then he kept one chip, and he sent the other five chips off to scientists who were friends, and he said, just lock this up and forget about it, and don't play it. Just lock it up.
 
 [01:02:55] Art Bell:  
 Yes.
@@ -1091,7 +1091,7 @@ Is the part that is correct. The rest of it is ritual, and you do it for whateve
 But if they believe that Stephan and the ritual represents the intent,
 
 [01:16:10] Stephan A. Schwartz:  
-That's how you get make the contact. We develop rituals that give us permission to open ourselves up to this channel
+That's how you make the contact. We develop rituals that give us permission to open ourselves up to this channel
 
 [01:16:18] Art Bell:  
 Hear, hear. You're right, but what I where I was going is that from then it might be that witchcraft is real. In other words, if there is that kind of mind ability and there's the intent to get something done or have something done to somebody. It can work.
@@ -1169,7 +1169,7 @@ Yes. Yes. Just like any placebo. What is that telling us? That is telling us tha
 Here's something that one of my guests told me once, Stephan, that I've been practicing, and I think it has value. You close your eyes and you imagine white light washing down on you and purifying you from head to toe. You just you force your imagination and cleansing your body and getting rid of whatever it is that ought not be there. Whatever. I think that stuff works, and I actually use that.
 
 [01:20:46] Stephan A. Schwartz:  
-Yeah, so do I. I have made four CDs. Anybody wants them can go to the web my website. I've done four CDs. One of which is a healing experience, very much along the lines of what you're talking about, it invokes everything that we have learned in the laboratory research. There's no question that individuals have the capacity to bring about what we would call psychophysical self-regulation. But basically, you can help your body by the consciousness that you hold, and you can also have an effect on other people's consciousness. And I made these CDs so that you would actually take people through these experiences because you're quite right. I use them too, and they work.
+Yeah, so do I. I have made four CDs. Anybody who wants them can go to my website. I've done four CDs. One of which is a healing experience, very much along the lines of what you're talking about, it invokes everything that we have learned in the laboratory research. There's no question that individuals have the capacity to bring about what we would call psychophysical self-regulation. But basically, you can help your body by the consciousness that you hold, and you can also have an effect on other people's consciousness. And I made these CDs so that you would actually take people through these experiences because you're quite right. I use them too, and they work.
 
 [01:21:30] Art Bell:  
 Well,
@@ -1367,7 +1367,7 @@ That's right.
 Yes.
 
 [01:35:37] Stephan A. Schwartz:  
-Yes. And actually, that's just to carry that analogy. That's pretty good. I didn't think about that, but that's true. Is that we need to just stand still and be who we are
+Yes. And actually, that's just to carry that analogy out. That's pretty good. I didn't think about that, but that's true. Is that we need to just stand still and be who we are
 
 [01:35:48] Art Bell:  
 And face the fear.
@@ -1925,7 +1925,7 @@ That is, I will tell you this: this course will this will never happen again. Th
 That's a pretty attractive. It's amazing,
 
 [02:15:56] Stephan A. Schwartz:  
-Yeah. James Spottiswoode, who is an English researcher, mathematic. James Spottiswoode is a brilliant researcher.
+Yeah. James Spottiswoode, who is an English researcher, mathematician. James Spottiswoode is a brilliant researcher.
 
 [02:16:02] Art Bell:  
 And you said Hal Puthoff too, didn't you?
