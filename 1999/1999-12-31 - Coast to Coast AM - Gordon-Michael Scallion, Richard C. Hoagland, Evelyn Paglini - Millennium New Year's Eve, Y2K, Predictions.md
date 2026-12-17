@@ -4246,13 +4246,7 @@ Yes, I'm calling from Honolulu.
 Well, hello there.
 
 [04:58:17] Caller 39:  
-Yes, I've
-
-[04:58:18] Art Bell:  
-Been listening to you
-
-[04:58:18] Caller 39:  
-For years.
+Yes, I've been listening to you for years.
 
 [04:58:19] Art Bell:  
 And you've got about what forty, about forty-three minutes left or something.
