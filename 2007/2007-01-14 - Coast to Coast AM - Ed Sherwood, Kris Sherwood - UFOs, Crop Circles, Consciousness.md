@@ -1428,10 +1428,10 @@ It's on the shortwave band. They're right around 6.2. It looks like.
 I'm not at all sure what I'm hearing there. I thought I heard CW. That's code for a moment. Yeah, some of it is, but I think.
 
 [02:26:06] Caller 22 (John):  
-Sorry. Sorry about
+Sorry. Sorry about that.
 
 [02:26:07] Art Bell:  
-That. I think. I think that's right. No, it might be digital. You might be hearing some kind of digital signal.
+I think. I think that's right. No, it might be digital. You might be hearing some kind of digital signal.
 
 [02:26:12] Caller 22 (John):  
 Well, a listener called in probably about a month ago, was saying something about the old AM radios. There was like a Morse code that he used to hear. Oh yeah. There's some kind of Morse code. The screener I let her hear is right before I went on the air with you. It quit doing it.
