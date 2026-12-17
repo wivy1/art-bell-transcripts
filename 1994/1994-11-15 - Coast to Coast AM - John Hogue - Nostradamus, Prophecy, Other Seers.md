@@ -1814,10 +1814,10 @@ It's so much anger. There's so much anger out there, isn't it?
 Yeah, because people are afraid. Anger is a kind of an assertive- My experience of anger is that it's an assertive form of fear: fear of the unknown, fear of change. People are scared out there.
 
 [03:42:58] Art Bell:  
-I, I can't blame them for that. No, I
+I, I can't blame them for that.
 
 [03:43:00] John Hogue:  
-Can't either.
+No, I can't either.
 
 [03:43:01] Art Bell:  
 On the toll-free line, you're on the air with John Hogue. Hi.
