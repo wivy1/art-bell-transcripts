@@ -239,10 +239,10 @@ Thank you very much for calling.
 Okay.
 
 [00:35:59] Art Bell:  
-Take care. And you now are on the air, Wildcard Line, Coast to Coast AM with Art Bell, filling in for George. Hello.
+Take care. And you now are on the air, Wildcard Line, Coast to Coast AM with Art Bell, filling in for George.
 
 [00:36:06] Caller 3 (Michael):  
-Apologize for the really bad cell phone connection. First of all, it's Michael in Salt Lake, listening to 570 KNRS Family Values Talk Radio.
+Hello. Apologize for the really bad cell phone connection. First of all, it's Michael in Salt Lake, listening to 570 KNRS Family Values Talk Radio.
 
 [00:36:16] Art Bell:  
 That's what I do. Very, very good. Very good.
