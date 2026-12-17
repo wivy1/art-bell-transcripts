@@ -1789,7 +1789,7 @@ Yes. May I ask you how many instances of what I have just described to you you'v
 [01:49:05] Katia Romanoff:  
 It's neither rare nor common. Somewhere in in the middle there. I I hear say several cases of this per year. But now we've got many listeners, and it will be fun to to see how many have experienced it. Just two weeks ago, I I had a similar report. Really? Yeah. And I thought,
 
-[01:49:28] Unknown Speaker 5:  
+[01:49:28] Katia Romanoff:  
 Wow.
 
 [01:49:28] Art Bell:  
@@ -2050,7 +2050,7 @@ Hi. I have an answer for the guy who has the force on the on the land of the bur
 [02:13:56] Art Bell:  
 Native American.
 
-[02:13:57] Unknown Speaker 6:  
+[02:13:57] Caller 1:  
 Yes.
 
 [02:13:57] Caller 1:  
@@ -2188,7 +2188,7 @@ Yeah.
 [02:18:31] Caller 2 (Missing Learjet Tim):  
 Anyways, it was a beautiful summer's day in the middle of the winter, and they had an easy goal. And the guy in charge of the camp decided that it was time to move the camp because it's all about working together and doing what you're told.
 
-[02:18:47] Unknown Speaker 7:  
+[02:18:47] Unknown Speaker 5:  
 Yeah.
 
 [02:18:48] Caller 2 (Missing Learjet Tim):  
