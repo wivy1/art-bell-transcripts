@@ -25,7 +25,7 @@ And this email, Art, this last weekend, you mentioned that it was strange that i
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free 800-825-5033 from west of the Rockies. Call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:37] Art Bell:  
-Was just sitting here watching this video myself from Mark, the one with the disc in the tail of the jet, the contrail, and I was thinking, how strange that we've reached a point in this country where a talk show host, me in this case, can sit here presenting you with a video of this, and it's almost mundane. I mean, this is a flying saucer. It's in the contrail of a commercial aircraft, and it's doing things and making movements that no aircraft could make. And it's almost-well, not quite-but almost mundane that I show you this video. And there's no number in the military to call. They don't investigate things like this. Come on, this is a silvery disc flying in the sky, no doubt with a radar cross section behind an aircraft, captured on videotape. I saw one just like it. And our military doesn't look at stuff like that. There's no number you can call. Our military doesn't investigate those things anymore. Come on, give me a break. Well, all right. Good evening. As promised, let us dip into the gene pool. That means do open lines. And first time caller line, you would appear to be first. Good evening. You're on the air.
+I was just sitting here watching this video myself from Mark, the one with the disc in the tail of the jet, the contrail, and I was thinking, how strange that we've reached a point in this country where a talk show host, me in this case, can sit here presenting you with a video of this, and it's almost mundane. I mean, this is a flying saucer. It's in the contrail of a commercial aircraft, and it's doing things and making movements that no aircraft could make. And it's almost-well, not quite-but almost mundane that I show you this video. And there's no number in the military to call. They don't investigate things like this. Come on, this is a silvery disc flying in the sky, no doubt with a radar cross section behind an aircraft, captured on videotape. I saw one just like it. And our military doesn't look at stuff like that. There's no number you can call. Our military doesn't investigate those things anymore. Come on, give me a break. Well, all right. Good evening. As promised, let us dip into the gene pool. That means do open lines. And first time caller line, you would appear to be first. Good evening. You're on the air.
 
 [00:25:06] Caller 1 (Kenny D):  
 Hello, Mr. Bell.
@@ -148,7 +148,7 @@ You're just talking about the media, and that's something that I find very inter
 So do I.
 
 [00:29:33] Caller 3:  
-I wonder if we're getting the truth at all. I'm originally from New Mexico, state of New Mexico, and if you recall, in the 2000 election, Gore won New Mexico by 396 votes. Well, there were some accusations that at a very last moment, 600 votes appeared out of thin air.
+I wonder if we're getting the truth at all. I'm originally from New Mexico, the state of New Mexico, and if you recall, in the 2000 election, Gore won New Mexico by 396 votes. Well, there were some accusations that at a very last moment, 600 votes appeared out of thin air.
 
 [00:29:55] Art Bell:  
 I do recall it was hotly contested in New Mexico. Yes.
@@ -788,7 +788,7 @@ The big domain.
 Right.
 
 [01:16:34] Lauren Weinstein:  
-.com is controlled by VeriSign, company called VeriSign.
+.com is controlled by VeriSign, a company called VeriSign.
 
 [01:16:40] Art Bell:  
 Right.
@@ -890,7 +890,7 @@ Yeah, I mean that was one of the minor things that went wrong because domain the
 It is.
 
 [01:20:44] Lauren Weinstein:  
-One of the things we're looking at is that kind of power being handled appropriately. Okay, we have laws to do that.
+One of the things we're looking at is, is that kind of power being handled appropriately? Okay, we have laws to do that.
 
 [01:20:49] Art Bell:  
 Okay, fine. Let's talk a little bit about that. Are you making a case for government intervention, regulation, or laws? What are you making a case for here?
@@ -992,7 +992,7 @@ SBC, for example, a big telephone company, provides DSL. They provide the infras
 Well, for example, a company I know in Mexico City installs a T1 down in Mexico City for whatever purpose, and as part of that, they install a voice over IP system so that when they pick up a telephone in Mexico City, they get a dial tone in Las Vegas, Nevada, and they dial locally as many calls for as long as they wish. Now, I guess you can say, "Gee, it still, you know, it just goes from one pile to another." But they're avoiding all kinds of long distance call charges.
 
 [01:31:00] Lauren Weinstein:  
-Well, the incremental cost of long distance now is rapidly going down to zero, even on the conventional phone network. I mean, calls to call Europe, for example, it used to cost $12 for three minutes years ago. I remember that. Now it can be cheaper to call London than it is to call across Los Angeles. True, got the wrong kind of plan. What's probably more interesting, though, is the battle between the local phone companies and the long distance companies when it comes to internet calls because of what are called access charges, and that's the fees that the long distance companies traditionally pay to the local phone companies for access to their circuits. And there's actually little hidden charges on our phone bills that deal with that. And internet calls bypass a lot of that. So there's been a lot of fights, court fights, FCC rules, judgments, all kinds of things relating to that. And some interesting trickery that some companies have tried to pull to get around those charges. And another area where there's a difference is to the extent to there's security and privacy issues that differ between voice over IP and conventional telephone because again our laws haven't kept up and there's all kinds of interesting issues about how wiretaps affect these things and such. So they're not exactly equivalent, and there's issues beyond the money ones. I think in an era where long distance is getting so cheap, though, the issues for the end user in terms of the relative costs are getting vanishingly small.
+Well, the incremental cost of long distance now is rapidly going down to zero, even on the conventional phone network. I mean, calls to call Europe, for example, it used to cost $12 for three minutes years ago. I remember that. Now it can be cheaper to call London than it is to call across Los Angeles if you've got the wrong kind of plan. What's probably more interesting, though, is the battle between the local phone companies and the long distance companies when it comes to internet calls because of what are called access charges, and that's the fees that the long distance companies traditionally pay to the local phone companies for access to their circuits. And there's actually little hidden charges on our phone bills that deal with that. And internet calls bypass a lot of that. So there's been a lot of fights, court fights, FCC rules, judgments, all kinds of things relating to that. And some interesting trickery that some companies have tried to pull to get around those charges. And another area where there's a difference is to the extent to there's security and privacy issues that differ between voice over IP and conventional telephone because again our laws haven't kept up and there's all kinds of interesting issues about how wiretaps affect these things and such. So they're not exactly equivalent, and there's issues beyond the money ones. I think in an era where long distance is getting so cheap, though, the issues for the end user in terms of the relative costs are getting vanishingly small.
 
 [01:32:34] Art Bell:  
 Okay, this is an interesting era. We live in an era when you know people drive airplanes into buildings, and terrorists have networks. And these networks, it seems to me, Lauren, would find the internet the ideal tool to communicate with each other and plan their terrorism, wouldn't you think?
@@ -1172,7 +1172,7 @@ Well, I mean, officially,
 Yes.
 
 [01:44:06] Lauren Weinstein:  
-We don't know, right? We know what we believe. We don't know what we don't know.
+We don't know, right? We know what we believe, but we don't know what we don't know.
 
 [01:44:12] Art Bell:  
 Well,
@@ -1190,7 +1190,7 @@ I believe that, in terms of the totality of traffic on the internet, the amount 
 Well, sure, that's right.
 
 [01:45:10] Lauren Weinstein:  
-The brick is red. I mean, the same kind of problem. And in fact, you pick up so much noise when you look for keywords. It's not as simple as just scanning the internet for people talking about bombs and airplanes and buildings. It doesn't work that way. But there is surveillance going on. Clearly, there is there are increasing amounts of it. This is driving moves toward encryption, and encryption can't be controlled. You can't outlaw it effectively. So that takes us back to that same situation again, where there were problems that just can't necessarily be solved, and we have world that's very different than it used to be.
+The brick is red. I mean, the same kind of problem. And in fact, you pick up so much noise when you look for keywords. It's not as simple as just scanning the internet for people talking about bombs and airplanes and buildings. It doesn't work that way. But there is surveillance going on. Clearly, there is there are increasing amounts of it. This is driving moves toward encryption, and encryption can't be controlled. You can't outlaw it effectively. So that takes us back to that same situation again, where there were problems that just can't necessarily be solved, and we have a world that's very different than it used to be.
 
 [01:45:47] Art Bell:  
 Is there encryption that cannot be broken?
@@ -1298,7 +1298,7 @@ So this is a growth industry. We might say.
 Obviously, RFID.
 
 [01:54:52] Lauren Weinstein:  
-RFID. It's promoted by the folks who like it as a super barcode, like a super version of the UPC code, the bars on the products. What it actually is is a little transponder. There are different kinds that picks up a radio signal that's transmitted at it, and it's in its simplest form sends back an ID code that's received at the other end, a unique ID code. And this could be used on products to give you checkout without having to scan because you just kind of go by the sensor and you could read your whole supermarket cart at once, in theory, right?
+RFID. It's promoted by the folks who like it as a super barcode, like a super version of the UPC code, the bars on the products. What it actually is is a little transponder. There are different kinds that picks up a radio signal that's transmitted at it, and it's in its simplest form sends back an ID code that's received at the other end, a unique ID code. And this could be used on products to give you a checkout without having to scan because you just kind of go by the sensor and you could read your whole supermarket cart at once, in theory, right?
 
 [01:55:31] Art Bell:  
 Wow,
@@ -1664,7 +1664,7 @@ Yes, sir, I am.
 Let's see. That'd be 26.4 miles south of Cincinnati if our readings are right. Here, go ahead. Just kidding.
 
 [02:25:09] Caller 10 (Michael):  
-I have a quick comment in the question. You were talking about black boxes earlier. I'm a third generation truck driver, and I can remember back in the mid to late '80s, companies could purchase these black boxes to put them in trucks, monitor how their drivers drove their trucks, and I can remember my father and my grandfather just throwing an absolute fit over it, and nowadays with all companies having satellite communications, I can look at my little keyboard over here and see how I'm driving my own truck. It's become the norm, so it's you know just one of those deals. But my question is, I'm kind of out of the loop when it comes to computers and internet doing the jobs that I do. But I keep hearing about this spyware.
+I have a quick comment in the question. You were talking about black boxes earlier. I'm a third generation truck driver, and I can remember back in the mid to late '80s, companies could purchase these black boxes to put them in trucks, monitor how their drivers drove their trucks, and I can remember my father and my grandfather just throwing an absolute fit over it, and nowadays with all companies having satellite communications, I can look at my little keyboard over here and see how I'm driving my own truck. It's become the norm, so it's, you know, it's just one of those deals. But my question is, I'm kind of out of the loop when it comes to computers and internet doing the jobs that I do. But I keep hearing about this spyware.
 
 [02:25:52] Art Bell:  
 Oh yeah.
@@ -1739,7 +1739,7 @@ You are getting a glimpse this morning of the kind of world that's coming. Reall
 Well, the there's two websites of possible interest. On the `vortex.com` website, there's the Privacy Forum, which discusses a lot of these privacy issues, some related to the internet and some more broad, even non-technical privacy issues. And the other is the `pfir.org` website for People For Internet Responsibility, and we are trying to create people who will be responsible with the internet, right? Or at least get existing people to do it. And that has a lot of position papers and discussions of the specific kinds of topics we've been talking about: some privacy, security, who's going to control the internet, spyware, hacking, all these kinds of concerns, and how we hope to deal with it. It also has an announcement for our Preventing the Internet Meltdown conference, which is next month here in Los Angeles, where we'll be bringing together people to try to come up with specific action plans to try to make some of this stuff better. So, even though I think we're looking at a very dark future, we are still trying to at least hold off the day of reckoning when it comes to that. Make things a little bit better for now, and whether we'll succeed or not, we'll find out. But I think it's worth the battle in any case.
 
 [02:34:23] Art Bell:  
-Well, if you were a knowing all you know, Lauren, if you were of dictatorial power, and you could mandate what would and would not happen with reference to the internet, even other privacy issues. What would you mandate in a perfect world?
+Well, if you were a knowing all you know, Lauren, if you were of dictatorial power, and you could mandate what would and would not happen with reference to the internet and even other privacy issues. What would you mandate in a perfect world?
 
 [02:34:42] Lauren Weinstein:  
 I don't think I can answer that question because part of the reason we're bringing these groups together, these people together, is to try to figure out exactly what the right way to answer that question would be. I do believe that it has to do with the answer has to do with balance. You can't really operate this kind of environment without some input from government. On the other hand, it has become apparent that too much input from government can have lots of negative impacts as well.
@@ -1748,7 +1748,7 @@ I don't think I can answer that question because part of the reason we're bringi
 That's right. Well, in the legal system, we use the measure of what a reasonable person might do. Is that probably applicable here?
 
 [02:35:26] Lauren Weinstein:  
-I think it may well be applicable if we assume enough exposure and understanding of the issues and technology involved. Unfortunately, if people haven't had the time, and this is what usually happens, people have lives; they're busy. They don't have the time to read all the fine print and the click-through licenses and all these sorts of things. So they have to make their decisions in a lot of cases based on hype, and then you don't necessarily get good decisions. But if people had the true story, and that's why I'm so glad that you've devoted this show to this topic tonight, this morning. It's this kind of discussion that helps to give people enough to go out there and look for more if they're interested and really get to understand these issues, and that's where we can really start to move in what I think would be the right direction.
+I think it may well be applicable if we assume enough exposure and understanding of the issues and technology involved. Unfortunately, if people haven't had the time, and this is what usually happens, people have lives; they're busy. They don't have the time to read all the fine print and the click-through licenses and all these sorts of things. So they have to make their decisions in a lot of cases based on hype, and then you don't necessarily get good decisions. But if people had the true story, and that's why I'm so glad that you've devoted this show to this topic tonight and this morning. It's this kind of discussion that helps to give people enough to go out there and look for more if they're interested and really get to understand these issues, and that's where we can really start to move in what I think would be the right direction.
 
 [02:36:17] Art Bell:  
 Otherwise, it's head in the sand time.
