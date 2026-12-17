@@ -1168,7 +1168,7 @@ Wow. One last comment, too. You were talking earlier about the event beyond whic
 [01:44:27] Art Bell:  
 That was a little more serious than that. It
 
-[01:44:28] Unknown Speaker 4:  
+[01:44:28] Edward A. Dames:  
 Seems
 
 [01:44:28] Edward A. Dames:  
@@ -1192,7 +1192,7 @@ I ran across now. I don't know the validity of this, mean yay or nay, but there 
 [01:45:51] Art Bell:  
 Entity.
 
-[01:45:51] Unknown Speaker 5:  
+[01:45:51] Unknown Speaker 4:  
 Mm-hmm. And
 
 [01:45:52] Caller 13 (Ron):  
@@ -1606,7 +1606,7 @@ Yes.
 [02:17:36] Edward A. Dames:  
 No, except for dyslexia. We've had several dyslexics go through, and we can accommodate that. There's there's a couple of things we have to do to to correct the effects, particularly in sketching. Sometimes, for instance, in cardinal directions, when we get into higher stages, and we have to locate things, the dyslexic will often cardinal directions out of phase by ninety degrees. They'll rotate north to east or something like that. The
 
-[02:18:06] Unknown Speaker 6:  
+[02:18:06] Unknown Speaker 5:  
 The
 
 [02:18:06] Art Bell:  
@@ -1663,7 +1663,7 @@ Hollow Earth theory. Oh yes, Hollow Earth theory-the theory that there is more b
 [02:19:24] Edward A. Dames:  
 None of either my military team members or my commercial team members have ever perceived anything like that.
 
-[02:19:32] Unknown Speaker 7:  
+[02:19:32] Unknown Speaker 6:  
 Okay.
 
 [02:19:34] Edward A. Dames:  
@@ -1735,7 +1735,7 @@ I just don't want to comment.
 [02:24:35] Art Bell:  
 No, that's a good general, good general comment. HAARP, this auroral heater. Atmospheric
 
-[02:24:42] Unknown Speaker 8:  
+[02:24:42] Unknown Speaker 7:  
 Heater,
 
 [02:24:43] Art Bell:  
@@ -1756,7 +1756,7 @@ You can relate to that as having been in the armed forces. When you're there, yo
 [02:25:53] Art Bell:  
 You think
 
-[02:25:53] Unknown Speaker 9:  
+[02:25:53] Unknown Speaker 8:  
 About
 
 [02:25:54] Edward A. Dames:  
