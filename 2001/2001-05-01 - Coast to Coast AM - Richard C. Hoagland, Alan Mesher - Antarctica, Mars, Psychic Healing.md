@@ -2012,7 +2012,13 @@ All right, that's Alan Mesher, and he really can heal. And healing really is som
 On the side of economy, I'm going to go ahead and take my caller from Korea and then run my commercial set. That's for the bean counters of the network. Hey there, welcome back.
 
 [02:09:14] Caller 1:  
-Hi, sir. Hi, sir. Hey, I was talking to my wife about that. I guess I said the Korean word wrong. I guess it's gawi. Gawi. Okay. Yeah, I have absolutely no talent for foreign languages.
+Hi, sir. Hi, sir. Hey, I was talking to my wife about that. I guess I said the Korean word wrong. I guess it's gawi.
+
+[02:09:20] Art Bell:  
+Gawi. Okay.
+
+[02:09:22] Caller 1:  
+Yeah, I have absolutely no talent for foreign languages.
 
 [02:09:25] Art Bell:  
 Well, why don't you put your wife on and have her say it to me?
@@ -2024,7 +2030,7 @@ Oh, okay. Stand by.
 All right.
 
 [02:09:32] Caller 1:  
-I think she's. Yep.
+I think she's- yep.
 
 [02:09:35] Art Bell:  
 Get the real pronunciation.
@@ -2045,22 +2051,22 @@ Nam-myoho-renge-kyo. Nam-myoho-renge-
 Yeah.
 
 [02:09:46] Art Bell:  
-Yeah. All right. So there is a there's a Korean version of HBO, is there?
+Yeah. All right. So there's a Korean version of HBO, is there?
 
 [02:09:52] Caller 1:  
-Yeah, sure is. They got Korean. Well, it's HBO. We get like The Sopranos, and we get like Sex and the City, and all that, like that. But then what they do is the Koreans have a law where they can only have ten percent of foreign programming,
+Yeah, sure is. They got Korean- well, it's HBO. We get like The Sopranos, and we get like Sex and the City, and all that, like that. But then what they do is the Koreans have a law where they can only have 10% of foreign programming.
 
 [02:10:04] Art Bell:  
 Right?
 
 [02:10:05] Caller 1:  
-Because actually, you know, to be honest, American programming is that good, you know, so they don't want you know us to like just cream the competition. So by law, by mandate, they have it. But we do have HBO, and what it was this Korean horror movie, and it was Gawi, which the Koreans everywhere, every culture has the paper, scissors, rock. And I guess gawi is, gawi bawi bo is the paper, scissors, rock, and I had it happen to me once in my life. I was lying in bed. This is about two years ago, and it felt like this thing like pulled my arm through the bed, and you know, just like I was moving out of my body.
+Because actually, you know, to be honest, American programming is that good, you know, so they don't want, you know, us to, like, just cream the competition. So by law, by mandate, they have it. But we do have HBO, and what it was was this Korean horror movie, and it was Gawi, which the Koreans- everywhere, every culture has the paper, scissors, rock. And I guess gawi is- gawi bawi bo is the paper, scissors, rock, and I had it happen to me once in my life. I was lying in bed. This is about two years ago, and it felt like this thing like pulled my arm through the bed, and you know, just like I was moving out of my body.
 
 [02:10:43] Art Bell:  
 Oh yes.
 
 [02:10:44] Caller 1:  
-And you get that, you know that instant shock, and yeah, I immediately snapped out of it. And I told my wife about that. She goes, Oh yeah, yeah, that's a that's pretty common phenomena. I go, Oh really? I never heard of it, right? And then we were watching this movie several weeks ago, and I asked her about that. You know, what does that mean? She says, Well, that's that feeling where you feel like the ghost, or gwishin, which the Koreans say gwishin, is like pulling you down or pushing you down into the bed. And I try to say, Yeah, yeah, remember I had that. So that's kind of unusual.
+And you get that, you know that instant shock, and yeah, I immediately snapped out of it. And I told my wife about that. She goes, "Oh yeah, yeah, that's a pretty common phenomenon." I go, "Oh really? I never heard of it," right? And then we were watching this movie several weeks ago, and I asked her about that. You know, "What does that mean?" She says, "Well, that's that feeling where you feel like the ghost, or gwishin, which the Koreans say gwishin, is like pulling you down or pushing you down into the bed." And I told her, I said, "Yeah, yeah, remember I had that." So that's kind of unusual.
 
 [02:11:15] Art Bell:  
 I think it's in every culture. You know what?
@@ -2069,16 +2075,16 @@ I think it's in every culture. You know what?
 I do. I do. Yeah.
 
 [02:11:20] Art Bell:  
-All right. By the way, you're at the top of the Associated Press news this hour. That is Korea. Let me read this to you. It says, in North Korea's highest level contact with the West in six months, the head of the European Union arrived here Wednesday to meet with the reclusive leader Kim Jong Il. The trip comes at the time when efforts to promote the reconciliation of North and South Korea across the world's most heavily armed border are suffering setbacks. The agenda could include the North's human rights record, missile program, food shortages, and attitude toward economic reform. Now, I've seen a lot of riots in South Korea near the North Korean border, where these South Korean students just are really trying to break down the barrier between South Korea and North Korea, and I've wondered a lot of times why the South Korean authorities, who are probably really fed up with all this by now, don't just open the gates and let them run through.
+All right. By the way, you're at the top of the Associated Press news this hour. That is Korea. Let me read this to you. It says, "In North Korea's highest-level contact with the West in six months, the head of the European Union arrived here Wednesday to meet with the reclusive leader Kim Jong Il. The trip comes at the time when efforts to promote the reconciliation of North and South Korea across the world's most heavily armed border are suffering setbacks. The agenda could include the North's human rights record, missile program, food shortages, and attitude toward economic reform." Now, I've seen a lot of riots in South Korea near the North Korean border, where these South Korean students just are really trying to break down the barrier between South Korea and North Korea, and I've wondered a lot of times why the South Korean authorities, who are probably really fed up with all this by now, don't just open the gates and let them run through.
 
 [02:12:17] Caller 1:  
-Ah, well, actually, the policy they had was called the Sunshine Policy over here, and the Sunshine Policy is supposed to like you know we'll be your friend, we'll be your buddy, and stuff like that. Now the riots, what you're seeing is like you ever see that thing where like you see a riot on TV or something, and it looks like oh my God, there's thousands and thousands, and the camera pans back.
+Ah, well, actually, the policy they had was called the Sunshine Policy over here, and the Sunshine Policy is supposed to, like, you know, "We'll be your friend, we'll be your buddy," and stuff like that. Now the riots, what you're seeing is like you ever see that thing where like you see a riot on TV or something, and it looks like, "Oh my God, there's thousands and thousands," and the camera pans back?
 
 [02:12:42] Art Bell:  
-Oh sure.
+Oh sure. So it's not-
 
 [02:12:42] Caller 1:  
-So it's not what that is. It's isolated pockets, whereas the students and it's the students during springtime.
+What that is, it's isolated pockets where it's the students and it's the students during springtime.
 
 [02:12:49] Art Bell:  
 I know, but I mean, why not just open the gates and let them run through? I mean, they're trying to crash the gates anyway.
@@ -2087,28 +2093,34 @@ I know, but I mean, why not just open the gates and let them run through? I mean
 Yeah, they'd be in for a pretty rude awakening, you know, because they like their internet. And somebody told me one time they said, "Yeah, there's internet capability and cable TV in North Korea. The only problem is only one person in the whole country has it."
 
 [02:13:13] Art Bell:  
-Yeah, that's right. All right, my friend. Thanks. We got us good.
+Yeah, that's right. All right, my friend. Thanks. We've got to scoot.
 
 [02:13:17] Caller 1:  
 What's that? Okay, thank you, sir. You take care now.
 
 [02:13:19] Art Bell:  
-You too. From all the way from Korea.
+You too. From- all the way from Korea.
 
 [02:13:46] Art Bell:  
 As I said earlier, I always worry about the plane crashing. I don't actually worry about it, but I consider the possibility. You have to when you're leaving the ground and going into the air. It's a natural thing for humans to consider that you might not stay in the air, right? First-time caller line, you're on the air. Good morning.
 
 [02:14:06] Caller 2:  
-Hi. Hi. I have something about these shadow people.
+Hi.
+
+[02:14:06] Art Bell:  
+Hi.
+
+[02:14:07] Caller 2:  
+I have something about these shadow people.
 
 [02:14:10] Art Bell:  
 Oh.
 
 [02:14:12] Caller 2:  
-Have any of them been described as these horrid things with no eyes.
+Have any of them been described as these horrid things with no eyes?
 
 [02:14:17] Art Bell:  
-Oh yes. As a matter of fact, we have one night we when we talked about the shadow people, and we had an expert here, a Native American. We implored people to send drawings to us, and so we've got all these drawings of what the various shadow people have looked like. And some of them, well, they don't look like the girl next door.
+Oh yes. As a matter of fact, we have- one night when we talked about the shadow people, and we had an expert here, a Native American, we implored people to send drawings to us, and so we've got all these drawings of what the various shadow people have looked like. And some of them, well, they don't look like the girl next door.
 
 [02:14:42] Caller 2:  
 Well, I've sort of figured out that a human with no eyes is representative of the instinctual soul.
@@ -2117,13 +2129,13 @@ Well, I've sort of figured out that a human with no eyes is representative of th
 How did you figure that out?
 
 [02:14:56] Caller 2:  
-Well, for one, people with well, most people have three souls: instinctual, emotional, and rational. They have we have two eyes now.
+Well, for one, people with- well, most people have three souls: instinctual, emotional, and rational. They have- we have two eyes now.
 
 [02:15:08] Art Bell:  
 Why don't we have an irrational soul?
 
 [02:15:11] Caller 2:  
-Well, these
+Well, these-
 
 [02:15:12] Art Bell:  
 Because people are not rational all the time by a long shot.
@@ -2147,22 +2159,22 @@ Well, from no eyes to three eyes.
 No eyes to three eyes, right? Huh? How many eyes have you got?
 
 [02:15:48] Caller 2:  
-I'd say I've got this little inkling of the third one, but
+I'd say I've got this little inkling of the third one, but-
 
 [02:15:56] Art Bell:  
 It's like your third eye is just beginning to form.
 
 [02:15:58] Caller 2:  
-Yeah,
+Yeah.
 
 [02:15:58] Art Bell:  
-Right there in the middle of your forehead, probably right.
+Right there in the middle of your forehead, probably, right?
 
 [02:16:00] Caller 2:  
 Mm-hmm.
 
 [02:16:02] Art Bell:  
-Yep. Well, I always thought that God should have provided us with an actual eye that looks toward the rear. I mean, think how that would be if you had an eye and you could actually, or better yet, how about 360-degree vision? Talk about an improvement! Now there would be one, 360-degree vision. There would be no peripheral vision because there'd be no periphery. You'd see it all. Slight design flaw there, huh? Or maybe we're just not supposed to see it coming. Wildcard line, you're on the air. Hello.
+Yep. Well, I always thought that God should have provided us with an actual eye that looks toward the rear. I mean, think how that would be if you had an eye and you could actually- or better yet, how about 360-degree vision? Talk about an improvement! Now there would be one, 360-degree vision. There would be no peripheral vision because there'd be no periphery. You'd see it all. Slight design flaw there, huh? Or maybe we're just not supposed to see it coming. Wildcard line, you're on the air. Hello.
 
 [02:16:40] Caller 3 (Mark):  
 Good morning, Art.
@@ -2174,7 +2186,7 @@ Good morning.
 This is Mark calling from Houston, listening to you on AM 740 KTRH.
 
 [02:16:47] Art Bell:  
-And talking on a cell phone, right? Hello. See, we lost him. Now you ask why I complain about cell phones. That's why. God, we should put them all in one big pile and burn them. All except mine and my friends. East of the Rockies, you're on the air. Hello.
+And talking on a cell phone, right? Hello? See, we lost him. Now you ask why I complain about cell phones. That's why. God, we should put them all in one big pile and burn them. All except mine and my friends'. East of the Rockies, you're on the air. Hello.
 
 [02:17:13] Caller 4 (Mike):  
 Hello. Hello. Good morning, Art.
@@ -2186,13 +2198,13 @@ Yes, good morning to you.
 This is Mike from Cleveland.
 
 [02:17:18] Art Bell:  
-Yes,
+Yes.
 
 [02:17:18] Caller 4 (Mike):  
 I got a question about shadow people.
 
 [02:17:20] Art Bell:  
-Ah, or shadow people. Here we go again. Yeah.
+All right, shadow people. Here we go again. Yeah.
 
 [02:17:23] Caller 4 (Mike):  
 How can a person be a shadow people when there's no person? A person got to reflect light.
@@ -2204,7 +2216,7 @@ Well, in other words, a shadow person. You mean how could it be from you when yo
 Yeah.
 
 [02:17:35] Art Bell:  
-Yeah. I mean, well, can
+Yeah. I mean, well, can-
 
 [02:17:37] Caller 4 (Mike):  
 You see another person?
@@ -2243,16 +2255,22 @@ No, it photographs people. I've seen them.
 Well, yes, but if it's intended to photograph auras around people, right?
 
 [02:18:46] Caller 5 (Mickey):  
-Not necessarily. Kirlian photography just they just shoot people like they got a regular photograph, and then there's a person behind them, which is really exciting. Now
+Not necessarily. Kirlian photography just- they just shoot people like they got a regular photograph, and then there's a person behind them, which is really exciting.
 
 [02:18:58] Art Bell:  
-That I have never seen.
+Now, that I have never seen.
 
 [02:18:59] Caller 5 (Mickey):  
-Oh my God! Not sure what book it's in, but it's in the Kirlian photography thing. And they shoot plants when they break off a stem, and oh yes, and the energy comes out.
+Oh my God! I'm not sure what book it's in, but it's in the Kirlian photography thing. And they shoot plants when they break off a stem, and oh yes, and the energy comes out.
 
 [02:19:10] Art Bell:  
-Yes, and actually, you can still see the rest of the plant where it had been. Oh yeah, that's true. That's true. The remaining energy.
+Yes, and actually, you can still see the rest of the plant where it had been cut off.
+
+[02:19:15] Caller 5 (Mickey):  
+Oh yeah, that's true.
+
+[02:19:16] Art Bell:  
+That's true. The remaining energy.
 
 [02:19:18] Caller 5 (Mickey):  
 Yeah. Second issue is Truth or Trash.
@@ -2261,7 +2279,7 @@ Yeah. Second issue is Truth or Trash.
 Yes.
 
 [02:19:23] Caller 5 (Mickey):  
-Cure for the common cold.
+A cure for the common cold.
 
 [02:19:25] Art Bell:  
 What about a cure for the common cold?
@@ -2282,7 +2300,13 @@ You personally have a cure for the common cold?
 Most assuredly.
 
 [02:19:34] Art Bell:  
-Oh, come on. No. As the world has been searching for a cure for the common cold.
+Oh, come on.
+
+[02:19:35] Caller 5 (Mickey):  
+No.
+
+[02:19:36] Art Bell:  
+The world has been searching for a cure for the common cold.
 
 [02:19:39] Caller 5 (Mickey):  
 No, they haven't.
@@ -2294,7 +2318,7 @@ Yes, they have.
 No, but everybody says, "Well, gee, Mickey, how come you do not advertise nationally?"
 
 [02:19:46] Art Bell:  
-And why aren't you a billionaire and up there with Tito or whatever wherever you are?
+And why aren't you a billionaire and up there with Tito or whatever- wherever you are?
 
 [02:19:51] Caller 5 (Mickey):  
 You want to go up against Merck or Johnson and Johnson? They got the boys of the black.
@@ -2303,22 +2327,28 @@ You want to go up against Merck or Johnson and Johnson? They got the boys of the
 No, no, no, no, no, no. Let's say just for the sake of this conversation that you really have the cure for the common cold.
 
 [02:20:03] Caller 5 (Mickey):  
-Oh yeah, you would never.
+Oh yeah, you would never have that.
 
 [02:20:03] Art Bell:  
 No, no, wait a minute.
 
 [02:20:04] Caller 5 (Mickey):  
-No, no,
+No, no-
 
 [02:20:04] Art Bell:  
-Wait. Wait. Go ahead. Wait. I'm going to assume you've got it. Don't give me the old story of go up against Merck. You don't do that. You go to Merck and you make a deal with
+Wait. Wait. Go ahead. Wait. I'm going to assume you've got it. Don't give me the old story of "go up against Merck." You don't do that. You go to Merck and you make a deal with Merck.
 
 [02:20:15] Caller 5 (Mickey):  
-No, no, wrong old buckler. We've been there, done that. And they are not the tiniest bit interested.
+No, no, wrong old buckler. We've been there, done that.
+
+[02:20:17] Art Bell:  
+And?
+
+[02:20:18] Caller 5 (Mickey):  
+They are not the tiniest bit interested.
 
 [02:20:20] Art Bell:  
-Why not? They'd make a gazillion.
+Why not? They'd make a gazillion dollars.
 
 [02:20:23] Caller 5 (Mickey):  
 No, they wouldn't make a dime. Yes, they wouldn't make a dime.
@@ -2330,13 +2360,13 @@ Sure, they would. Sure, they would.
 They make more money off Sudafed than they do off of my microbes.
 
 [02:20:31] Art Bell:  
-Beans. Your microbes would make if your microbes cure the common cold. Mm They would simply charge lots of money for your little microbes, and they'd make more than they would on Sudafed or any other cold.
+Beans. Your microbes would make- if your microbes cure the common cold, mm, they would simply charge lots of money for your little microbes, and they'd make more than they would on Sudafed or any other cold.
 
 [02:20:43] Caller 5 (Mickey):  
 No. No.
 
 [02:20:43] Art Bell:  
-Oh no! See now, see. I'm sorry. Don't buy it. I don't buy it. Same old story. Repressed. I've got a cure for the common cold, but they repressed me. Of course, they'd go for it because you just simply say, "Well, if you don't buy it, if you don't make a deal with me, I'm going to take it across town." Sorry, I don't buy that one. Just plain don't buy it. First-time caller line, you're on the air. Hello.
+Oh no! See now, see. I'm sorry. Don't buy it. Uh-uh. I don't buy it. Same old story. "Repressed. I've got a cure for the common cold, but they repressed me." Of course, they'd go for it because you just simply say, "Well, if you don't buy it, if you don't make a deal with me, I'm going to take it across town." Sorry, I don't buy that one. Just plain don't buy it. First-time caller line, you're on the air. Hello.
 
 [02:21:12] Caller 6 (Bill):  
 Hi, this is Bill in Lynnwood, Washington, listening to KOMO.
@@ -2348,7 +2378,7 @@ Yes, sir.
 From Seattle.
 
 [02:21:19] Art Bell:  
-Bet.
+You bet.
 
 [02:21:20] Caller 6 (Bill):  
 And I just wanted to call tonight to talk about the changes that are coming up in the Earth and people and things that are going on there.
@@ -2360,28 +2390,28 @@ Yes, you can actually hear it in people's voices.
 I think so, and it's been very interesting listening to the program for the past few nights. That I think that the ancients knew that we would be entering a time, the galaxy would be entering a phase. That's how they were able to calculate that date of December 22nd of 2012.
 
 [02:21:48] Art Bell:  
-Right,
+Right.
 
 [02:21:48] Caller 6 (Bill):  
-And the guest tonight highlighted the fact I think very clearly that people were experiencing this energy, but they didn't know really how to process it.
+And the guest tonight highlighted the fact, I think, very clearly that people were experiencing this energy, but they didn't know really how to process it.
 
 [02:22:00] Art Bell:  
-I think that's fair. Yes, I you know in other words I think everybody feels it coming, and very few of us understand how to process it.
+I think that's fair. Yes, I- you know, in other words, I think everybody feels it coming, and very few of us understand how to process it.
 
 [02:22:07] Caller 6 (Bill):  
-Yeah, and like you were talking about in road rage and this is our behaviors from people.
+Yeah, and like you were talking about in road rage and the bizarre behaviors from people.
 
 [02:22:13] Art Bell:  
-Yes,
+Yes.
 
 [02:22:13] Caller 6 (Bill):  
-I think that the spiritual heightening is occurring, but they're not directing that energy in a spiritual sense. And so the to me listening to the program tonight was very enlightening because I realized that individually we need to take responsibility for those energies and start to find ways to reach out and, like your guest last night, we're saying to really develop those qualities of love, of being of service to other people.
+I think that the spiritual heightening is occurring, but they're not directing that energy in a spiritual sense. And so to me, listening to the program tonight was very enlightening because I realized that individually we need to take responsibility for those energies and start to find ways to reach out and, like your guests last night were saying, to really develop those qualities of love, of being of service to other people.
 
 [02:22:39] Art Bell:  
-I really think all of that is right, think you're right, and that is what we need to be doing. But I can't say that I'm personally there.
+I really think all of that is right, and I think you're right, and that is what we need to be doing. But I can't say that I'm personally there.
 
 [02:22:48] Caller 6 (Bill):  
-Yeah, me neither. That's a lot of work to get to that point, and so that's why it's been fascinating though to listen to your program for the past few nights.
+Yeah, me neither. That's a lot of work to get to that point, and so that's why it's been fascinating, though, to listen to your program for the past few nights.
 
 [02:22:56] Art Bell:  
 Oh, I think these people are absolutely right about what's coming, about who's going to make it, and the kind of people that we should be becoming. I think all of that's right. I just can't live it.
@@ -2393,19 +2423,25 @@ How do you think the shadow people fit into all this, though? I've been listenin
 Oh, sure. I think the shadow people fit into it very nicely indeed. Because with this change coming, as we get closer and closer to it, I think that whatever you want to call it, the veil, the separation between dimensions is beginning to break down. And the more it breaks down, the more reports of this kind of thing we're going to be getting. That's what I believe.
 
 [02:23:39] Caller 6 (Bill):  
-Well, that wouldn't make sense. So it's a real joy to listen to the program tonight, and it's a delight to be able to get through it and talk to you about some of these things because it's really been pressing on my mind tonight. The realizations, you know, just listening to your program for the past few nights and learning these things.
+Well, that would make sense. So it's a real joy to listen to the program tonight, and it's a delight to be able to get through it and talk to you about some of these things because it's really been pressing on my mind tonight. The realizations, you know, just listening to your program for the past few nights and learning these things.
 
 [02:23:57] Art Bell:  
-Yep, I agree with you completely. Thank you very much for the call. I agree with you, and I agree with my guests of the last two nights. However, I guess I'm not evolved enough because I'm more of a practical person living in a practical world and knowing what it takes to get through. And I'm sure my guest tonight. Well, we could have gone round and round about that. West of the Rockies, you're on the air. Hi.
+Yep, I agree with you completely. Thank you very much for the call. I agree with you, and I agree with my guests of the last two nights. However, I guess I'm not evolved enough because I'm more of a practical person living in a practical world and knowing what it takes to get through. And I'm sure my guest tonight- well, we could have gone round and round about that. West of the Rockies, you're on the air. Hi.
 
 [02:24:26] Caller 7:  
-Hi. Hello. How you doing?
+Hi.
+
+[02:24:26] Art Bell:  
+Hello.
+
+[02:24:27] Caller 7:  
+How you doing?
 
 [02:24:28] Art Bell:  
 Okay.
 
 [02:24:29] Caller 7:  
-I have a question about your web site.
+I have a question about your website.
 
 [02:24:32] Art Bell:  
 All right.
@@ -2417,7 +2453,13 @@ It comes up and it has a counter, and it has a number up there.
 That's right.
 
 [02:24:37] Caller 7:  
-I got one one night, and I was kind of mad about it. I thought it was one of your Antichrist jokes. It was. It was 666,666,666.
+I got one one night, and I was kind of mad about it. I thought it was one of your Antichrist jokes.
+
+[02:24:44] Art Bell:  
+It was.
+
+[02:24:45] Caller 7:  
+It was 666,666,666.
 
 [02:24:49] Art Bell:  
 Yes.
@@ -2426,13 +2468,25 @@ Yes.
 And then I noticed that it changes all of a sudden.
 
 [02:24:51] Art Bell:  
-Now actually we did attain that number. Right. All we did was arrange the programming so that once it attained that number, it would stop there for a little while. Pause. Pause there for a little while.
+Now, actually, we did attain that number.
+
+[02:24:57] Caller 7:  
+Right.
+
+[02:24:58] Art Bell:  
+All we did was arrange the programming so that once it attained that number, it would stop there for a little while. Pause. Pause there for a little while.
 
 [02:25:07] Caller 7:  
 Yeah, I was wondering how many people got it.
 
 [02:25:09] Art Bell:  
-So that some of you would get that number, look up and wonder, and think yourself unique. Yeah. And then go check the mirror for sixes in the forehead, you know that kind of stuff.
+So that some of you would get that number, look up and wonder, and think yourself unique.
+
+[02:25:17] Caller 7:  
+Yeah.
+
+[02:25:18] Art Bell:  
+And then go check the mirror for sixes in the forehead, you know that kind of stuff.
 
 [02:25:21] Caller 7:  
 Just like that.
@@ -2447,13 +2501,13 @@ Yeah.
 It worked.
 
 [02:25:25] Caller 7:  
-It worked. Oh, it. I was wondering how many people actually got that number.
+It worked. Oh, it- I was wondering how many people actually got that number.
 
 [02:25:29] Art Bell:  
-Probably about a million. Probably
+Probably about a million.
 
 [02:25:32] Caller 7:  
-Okay. Yeah, I was laughing about it.
+Probably. Okay. Yeah, I was laughing about it.
 
 [02:25:36] Art Bell:  
 Thank you very much. And then we kept track of the real number during that time, and then just set it loose from that point. First-time caller line, you're on the air. Hello.
@@ -2495,22 +2549,22 @@ Just a couple of small paragraphs.
 No, I'd rather you don't read. Just tell me about it.
 
 [02:26:20] Caller 8 (Doris):  
-Well, it says the human spirit imparts the power of intellect to the humicul.
+Well, it says, "The human spirit imparts the power of intellect to the human physical-"
 
 [02:26:26] Art Bell:  
 You're reading to me. Just tell me about it.
 
 [02:26:30] Caller 8 (Doris):  
-Well,
+Well-
 
 [02:26:30] Art Bell:  
 You read it. You can tell me. You absorbed it. So tell me.
 
 [02:26:32] Caller 8 (Doris):  
-I really haven't absorbed because I only read it a couple of nights ago.
+I really haven't absorbed it because I only read it a couple of nights ago.
 
 [02:26:37] Art Bell:  
-Well, if you haven't, then if you haven't absorbed it, then you're going to call and preach it to me here. What do you think? Look, let's just have a conversation. Do you think that? Do you think there's someplace in your brain that demands that you believe in a life after death? That demands that you believe in a God that demands that you worship something? Do you think there's a part of your brain that does that?
+Well, if you haven't absorbed it, then you're going to call and preach it to me here. What do you think? Look, let's just have a conversation. Do you think there's someplace in your brain that demands that you believe in a life after death? That demands that you believe in a God that demands that you worship something? Do you think there's a part of your brain that does that?
 
 [02:27:03] Caller 8 (Doris):  
 Yes.
@@ -2522,7 +2576,7 @@ So do I.
 Yes.
 
 [02:27:06] Art Bell:  
-Do I? Do I think that means there is not a God? No. I think that the question of God is still up there, and it's a really good question. And there probably is a creator for all of this. I believe that, but I do think that our brains are conditioned to believe or to want to believe.
+Do I think that means there is not a God? No. I think that the question of God is still up there, and it's a really good question. And there probably is a creator for all of this. I believe that, but I do think that our brains are conditioned to believe or to want to believe.
 
 [02:27:25] Caller 8 (Doris):  
 Well, I just think there is something higher than man. That's for sure.
@@ -2549,10 +2603,10 @@ Thank you.
 Right. Take care. I agree. No, I agree. I just don't know if he really gets as involved in our affairs as a lot of people think that he does, or she does. The Creator. That's all. As a matter of fact, I do believe there is free will, even to the degree that if we were crazy enough to push the button and eradicate ourselves from the face of the globe, that he or she would step in and prevent it, or any aliens for that matter. I personally think we'd be gone.
 
 [02:30:11] Art Bell:  
-Somebody in Fast Blast asks, do you screen your Fast Blasts or your email? I don't know how you screen email. I try and read as much as I can, by the way, but I'm getting about a thousand, two thousand sometimes emails a day, so I do the best I can. My email address is `artbell@mindspring.com`. That's it, `artbell@mindspring.com`, or `artbell@aol.com`. I have two addresses actually. And as far as Fast Blasts are concerned, no, they're totally unscreened. Whatever you put in there is what will come to me. Now, do I read all the Fast Blasts? No, of course not. On the air, of course not. Generally, I do read them all, and I try to do the best I can with email. And of course, as you know, we have unscreened calls as well. So, I thought when I came back, why screen Fast Blasts? What's the point? Just you can cherry pick anyway. So you might as well let people say what they want to say, and that's exactly what we do.
+Somebody in Fast Blast asks, "Do you screen your Fast Blasts or your email?" I don't know how you screen email. I try and read as much as I can, by the way, but I'm getting about 1,000, 2,000 sometimes, emails a day, so I do the best I can. My email address is `artbell@mindspring.com`. That's it, `artbell@mindspring.com`, or `artbell@aol.com`. I have two addresses actually. And as far as Fast Blasts are concerned, no, they're totally unscreened. Whatever you put in there is what will come to me. Now, do I read all the Fast Blasts? No, of course not. On the air? Of course not. Generally, I do read them all, and I try to do the best I can with email. And of course, as you know, we have unscreened calls as well. So, I thought when I came back, why screen Fast Blasts? What's the point? Just you can cherry-pick anyway. So you might as well let people say what they want to say, and that's exactly what we do.
 
 [02:31:40] Art Bell:  
-About this: ten percent of my listening audience. By extrapolation, ten percent of those calling with atomic bombs, their own personal atomic bombs. I say it would bring on change, serious, fast change. Think about it. First-time caller line, you're on the air. Hello.
+Think about this: 10% of my listening audience, by extrapolation, 10% of those calling with atomic bombs, their own personal atomic bombs. I say it would bring on change, serious, fast change. Think about it. First-time caller line, you're on the air. Hello.
 
 [02:32:04] Caller 9:  
 Good morning, Art.
@@ -2567,10 +2621,10 @@ Well, yeah, that would bring on some tremendous change, without a doubt. Listen,
 Sure.
 
 [02:32:14] Caller 9:  
-About a month ago, I was listening to your program, and you discussed a strange noise that you had heard just above forty meters, I believe it was, that had something to do with HAARP.
+About a month ago, I was listening to your program, and you discussed a strange noise that you had heard just above 40 meters, I believe it was, that had something to do with HAARP.
 
 [02:32:26] Art Bell:  
-No, that was on thirty-nine something.
+No, that was on 39-something.
 
 [02:32:31] Caller 9:  
 Oh.
@@ -2579,7 +2633,7 @@ Oh.
 It was on 3.9-something megahertz.
 
 [02:32:37] Caller 9:  
-Okay. Well, I thought you had mentioned around forty meters. The reason why I'm calling is because I'm hearing that same or a similar strange sound on 8478 kilohertz.
+Okay. Well, I thought you had mentioned around 40 meters. The reason why I'm calling is because I'm hearing that same or a similar strange sound on 8478 kilohertz.
 
 [02:32:49] Art Bell:  
 8478\.
@@ -2603,7 +2657,7 @@ Yes, it is.
 It is. All right, hold on here. Take a listen.
 
 [02:33:06] Caller 9:  
-Very, very strange noise, and I don't remember if you had mentioned that there were some odd noises that could possibly be attributed to HAARP.
+Very, very strange noise, and I don't remember if you had mentioned that there were some odd noises that could possibly be attributed to HAARP or not.
 
 [02:33:14] Art Bell:  
 Hold on. Is that what you're hearing?
@@ -2624,7 +2678,7 @@ I believe that's facsimile. You're hearing facsimile.
 That is mighty strange. I've been into amateur radio.
 
 [02:33:38] Art Bell:  
-Yeah, the upper noise was obviously teletype, but then you go down into that wavy sounding noise that I just got to, and I think that's facsimile.
+Yeah, the upper noise was obviously teletype, but then you go down into that wavy-sounding noise that I just got to, and I think that's facsimile.
 
 [02:33:46] Caller 9:  
 That is awfully strange. I've been listening for years and years, and I have never heard that before. That's odd.
@@ -2633,28 +2687,28 @@ That is awfully strange. I've been listening for years and years, and I have nev
 Well, had you heard the HAARP stuff? You want to talk about odd? Wait till you hear HAARP. Next time it's on, I'll let you know. I think it was 3.39.
 
 [02:34:01] Caller 9:  
-I will definitely be tuning in at 3.39. I'm not. I want to hear what it is that you.
+I will definitely be tuning in at 3.39. I'm not- I want to hear what it is that you were listening to.
 
 [02:34:06] Art Bell:  
-Well, it's not there right now. I actually played it on the air. So when it comes back, trust me, I'll be there catching.
+Well, it's not there right now. I actually played it on the air. So when it comes back, trust me, I'll be there.
 
 [02:34:12] Caller 9:  
-Is it on your? Do you have it on your website?
+Catch it. Is it on your- do you have it on your website?
 
 [02:34:14] Art Bell:  
-I think there are samples of it on my website. Yes,
+I think there are samples of it on my website. Yes.
 
 [02:34:18] Caller 9:  
-I'm gonna have to check it out. I love your show and I love your website. It's fantastic. Keep up.
+I'm gonna have to check it out. I love your show and I love your website. It's fantastic. Keep up the good work.
 
 [02:34:22] Art Bell:  
-All right, good work. Thank you, and thank Keith Rowland. He's the webmaster, and that's a lot of work. You believe me when I tell you, it's a lot of work to put a web and keep a website like that going, particularly as interactively as we do. For one thing, it requires that Keith basically maintain the same hours that I do, and that a lot of you do. And I wouldn't wish that on anybody. Wildcard line, you're on the air. Hello.
+All right. Thank you, and thank Keith Rowland. He's the webmaster, and that's a lot of work. You can believe me when I tell you, it's a lot of work to put a web- and keep a website like that going, particularly as interactively as we do. For one thing, it requires that Keith basically maintain the same hours that I do, and that a lot of you do. And I wouldn't wish that on anybody. Wildcard line, you're on the air. Hello.
 
 [02:34:46] Caller 10 (Cap):  
-Good to meet you, Abelsa.
+Konnichiwa, Bell-san.
 
 [02:34:47] Art Bell:  
-Ohio, because I must.
+Ohayō gozaimasu.
 
 [02:34:50] Caller 10 (Cap):  
 This is from KSFO country.
@@ -2693,7 +2747,7 @@ Yes, I heard that.
 Where have you seen it?
 
 [02:35:41] Caller 10 (Cap):  
-No, unfortunately, I'm computer poor.
+No, unfortunately, I'm computer-poor.
 
 [02:35:43] Art Bell:  
 You are computerless?
@@ -2726,7 +2780,7 @@ What's that?
 Relating to a power supply, essentially using the same mechanism as the drive rings that he was talking about.
 
 [02:36:45] Art Bell:  
-Oh,
+Oh.
 
 [02:36:46] Caller 10 (Cap):  
 Almost identical.
@@ -2735,7 +2789,7 @@ Almost identical.
 Yeah. Well, actually, his design makes all kinds of sense.
 
 [02:36:52] Caller 10 (Cap):  
-It made so much sense. Well, when he mentioned it, and of course thinking of the power applications that I kept stumbling across, I thought, okay, so you can drive it anywhere. Why can't you suck power out of it?
+It made so much sense. Well, when he mentioned it, and of course thinking of the power applications that I kept stumbling across, I thought, "Okay, so you can drive it anywhere. Why can't you suck power out of it?"
 
 [02:37:06] Art Bell:  
 You can. The answer is you can, and that arrangement would probably generate power. I mean, before you say this cannot be done, you've got to answer a lot of questions, like how did the guy build the Coral Castle in Florida? Huh? Then how did he move it and rebuild it? How did the Egyptians build the pyramids? I've been there. I've talked to the man who, for his whole lifetime, his adult lifetime, has presided over Giza and the pyramids, and there are some questions he can answer. But how they built the pyramids? Not a chance. Not a chance. East of the Rockies, you're on the air. Hi.
@@ -2759,7 +2813,7 @@ My name's Connor. I'm in Tampa.
 Yes, sir.
 
 [02:37:53] Caller 11 (Connor):  
-I a friend of mine turned me on to you, and I just recently heard the first interview you did with Father Malachi.
+I- a friend of mine turned me on to you, and I just recently heard the first interview you did with Father Malachi.
 
 [02:38:03] Art Bell:  
 Yes.
@@ -2783,16 +2837,16 @@ Yes, and I've been starting to read his books. I have a question, though, or jus
 Sure.
 
 [02:38:29] Caller 11 (Connor):  
-I was sitting here with a friend the other night, and he had set something down on the table, and then he's frantically looking around my house for it. I'm like, "What are you doing?" And he sits down next to me, and he goes, "You have a ghost in your house." I'm like, "What?" And I have a friend on the phone that I'm talking to. He goes, "Oh yeah, you do." And I'm like, "Oh, you're telling me this now?" And he's like, "Yeah, I've seen it sitting on the end of your bed or in the doorway." And I'm like, "Great. Is it like malevolent or-" And they're like, "No, it seems to be guardian." And my father passed away when I was seven. He committed suicide, and which brings me back to Father Malachi and that topic. It was a just little, you know, pill kind of, you know, hard to swallow, you know, not to know where he's at, you know, during this time. But the ghost situation seems to be uncomfortable. I've been more com. I just got recently paralyzed. Actually, not recently, six years ago, I was in a car accident.
+I was sitting here with a friend the other night, and he had set something down on the table, and then he's frantically looking around my house for it. I'm like, "What are you doing?" And he sits down next to me, and he goes, "You have a ghost in your house." I'm like, "What?" And I have a friend on the phone that I'm talking to. He goes, "Oh yeah, you do." And I'm like, "Oh, you're telling me this now?" And he's like, "Yeah, I've seen it sitting on the end of your bed or in the doorway." And I'm like, "Great. Is it like malevolent or-" And they're like, "No, it seems to be guardian." And my father passed away when I was seven. He committed suicide, and which brings me back to Father Malachi and that topic. It was just a little, you know, pill kind of, you know, hard to swallow, you know, not to know where he's at, you know, during this time. But the ghost situation seems to be uncomfortable. I've been more com- I just got recently paralyzed. Actually, not recently, six years ago, I was in a car accident.
 
 [02:39:41] Art Bell:  
 Sorry to hear that.
 
 [02:39:42] Caller 11 (Connor):  
-I was number one in the nation in martial arts, and I've been paralyzed since then. But since I moved into this new apartment, I've had this really, really peaceful feeling. And
+I was number one in the nation in martial arts, and I've been paralyzed since then. But since I moved into this new apartment, I've had this really, really peaceful feeling. And-
 
 [02:39:55] Art Bell:  
-Well, it may well be that your dad is your guardian angel. It may well be. Who's to say? It may well be that your dad. You know, with regard to suicide, I know what Malachi's position was. I have a far more layman's position about it, and I don't think that people who commit suicide go to hell. I don't. I don't think that's a real qualifier. I know it's supposed to be a deadly sin, right? What I'm told. My wife is Catholic. It's deadly sin. You don't commit suicide. But in the way that I think of God, and I can hear you all screaming at the radio now. It's not the way you think of God, or it's the way God is. I know, but I can't imagine a God that would send somebody to some sort of eternal hell for taken their own life in some moment of unimaginable misery, or for a number of other things that suggest you would go to the you know the down escalator part. West of the Rockies, you're on the air. Hello. Hello. Going once.
+Well, it may well be that your dad is your guardian angel. It may well be. Who's to say? It may well be that your dad- you know, with regard to suicide, I know what Malachi's position was. I have a far more layman's position about it, and I don't think that people who commit suicide go to hell. I don't. I don't think that's a real qualifier. I know it's supposed to be a deadly sin, right? What I'm told. My wife is Catholic. It's a deadly sin. You don't commit suicide. But in the way that I think of God, and I can hear you all screaming at the radio now, "It's not the way you think of God, Art, it's the way God is." I know, but I can't imagine a God that would send somebody to some sort of eternal hell for having taken their own life in some moment of unimaginable misery, or for a number of other things that suggest you would go to the, you know, the down-escalator part. West of the Rockies, you're on the air. Hello. Hello. Going once.
 
 [02:41:11] Caller 12 (Tom):  
 Yes, Mr. Bell.
@@ -2807,7 +2861,7 @@ My name is Tom. I'm calling from Redding, California.
 Yes, sir.
 
 [02:41:14] Caller 12 (Tom):  
-And talking from fourteen oh two real talk show, I wondered you had many people on your show talking about out of body experiences.
+And talking from fourteen oh two real talk show, I wondered you had many people on your show talking about out-of-body experiences.
 
 [02:41:22] Art Bell:  
 Yes.
@@ -2825,19 +2879,25 @@ Group, right? Like a group on a mission.
 You don't hear much about that, but that's a doggone good question. Next time I have an OBE expert on, I will ask that. It's a good question.
 
 [02:41:43] Caller 12 (Tom):  
-Okay, because I had one here a couple of weeks ago, and there was three guys. There was three guys, and what they did, they must have been on a mission doing something, looking for somebody. But they scared me so bad. I went, you know, I got back into my body somehow, and but I remember that you had Dannion Brinkley on a long, long time ago. I've been listening to you for I don't know how many years.
+Okay, because I had one here a couple of weeks ago, and there was three guys. There was three guys, and what they did, they must have been on a mission doing something, looking for somebody. But they scared me so bad. I went, you know, I got back into my body somehow, and- but I remember that you had Dannion Brinkley on a long, long time ago. I've been listening to you for I don't know how many years.
 
 [02:42:04] Art Bell:  
 Actually, I've had him on quite recently.
 
 [02:42:06] Caller 12 (Tom):  
-Yes, I heard him the last time he was on. But I remember when first time I think you had him on the show was I was living down in Joshua Tree, and it seems to me that he said something about like if you see somebody on the other side, not to believe that they're all good, not to really not to get involved in.
+Yes, I heard him the last time he was on. But I remember when the first time I think you had him on the show was- I was living down in Joshua Tree, and it seems to me that he said something about like if you see somebody on the other side, not to believe that they're all good, not to- really not to get involved in them.
 
 [02:42:25] Art Bell:  
-Yeah, that's my view too. I thank you. I share that with him. In other words, most OBE guys, Albert Taylor, for example, and I've had extensive conversations about this. We, he will always tell you with a good heart, nothing can go wrong. Don't worry about it, Art. It's all safe on the other side. Whatever you might meet, entities, people, whatever you might do, it's all safe. And at the first moment of distress, physical or mental, boom, you're back in your body. And I've never been able to quite buy all that, but I do think out of body is possible. First-time caller line. You're on the air. Hi.
+Yeah, that's my view too. I thank you. I share that with him. In other words, most OBE guys, Albert Taylor, for example, and I have had extensive conversations about this. We- he will always tell you with a good heart, "Nothing can go wrong. Don't worry about it, Art. It's all safe on the other side. Whatever you might meet, entities, people, whatever you might do, it's all safe. And at the first moment of distress, physical or mental, boom, you're back in your body." And I've never been able to quite buy all that, but I do think out-of-body is possible. First-time caller line. You're on the air. Hi.
 
 [02:43:06] Caller 13 (Louise):  
-Hello, Art. Hello. I'm Louise. I'm calling from Richmond, Indiana.
+Hello, Art.
+
+[02:43:07] Art Bell:  
+Hello.
+
+[02:43:09] Caller 13 (Louise):  
+I'm Louise. I'm calling from Richmond, Indiana.
 
 [02:43:14] Art Bell:  
 Okay.
@@ -2861,25 +2921,25 @@ Have you been to a drugstore lately?
 Yeah, sure.
 
 [02:43:28] Caller 13 (Louise):  
-Seven bucks for a little bottle of NyQuil.
+$7 for a little bottle of NyQuil.
 
 [02:43:30] Art Bell:  
-Yeah, I know. But if you had an actual cure for a cold, right, you could charge. I what would you pay to be rid of a cold when you get one? Hundred bucks, two hundred bucks. I'd pay. I'd pay easily a hundred, two hundred bucks. Yeah, but maybe even more.
+Yeah, I know. But if you had an actual cure for a cold, right, you could charge- I- what would you pay to be rid of a cold when you get one? $100, $200? I'd pay- I'd pay easily $100, $200. Yeah, but maybe even more.
 
 [02:43:49] Caller 13 (Louise):  
-No, listen to the logic though.
+No, listen to the logic, though.
 
 [02:43:51] Art Bell:  
 I'm giving you some logic too. Consider it.
 
 [02:43:53] Caller 13 (Louise):  
-No, but you're not following your own logic though.
+No, but you're not following your own logic, though.
 
 [02:43:56] Art Bell:  
 Why is that?
 
 [02:43:57] Caller 13 (Louise):  
-Well, when you look when you think back about the energy problems.
+Well, when you look- when you think back about the energy problems.
 
 [02:44:01] Art Bell:  
 Yes.
@@ -2891,7 +2951,7 @@ Well, why are they not solving the energy crisis?
 Because they're stupid.
 
 [02:44:09] Caller 13 (Louise):  
-Right. Well, the drug companies would be splitting their own throat.
+Right. Well, the drug companies would be slitting their own throats.
 
 [02:44:12] Art Bell:  
 No, they wouldn't.
@@ -2909,7 +2969,7 @@ Yes.
 I say if anybody actually had a cure for the common cold, that Merck or any of the big companies would snap it right up. A cure. Yeah, you bet.
 
 [02:44:26] Caller 13 (Louise):  
-Okay, a one time, you never have to take any medication ever again.
+Okay, a one-time- you never have to take any medication ever again.
 
 [02:44:30] Art Bell:  
 You mean like an inoculation, let's say.
@@ -2924,7 +2984,7 @@ Okay.
 Well, if they did that, that would mean that every year I would not be going to the drugstore and spending at least a hundred dollars.
 
 [02:44:41] Art Bell:  
-But you see, there would not be such a thing because if you know anything about cold virus or the flu virus, you know that it's constantly changing.
+But you see, there would not be such a thing because if you know anything about the cold virus or the flu virus, you know that it's constantly changing.
 
 [02:44:52] Caller 13 (Louise):  
 No, I'm not saying this guy may or may not have the cold remedy. But what I'm saying is that the logic that the drug companies would jump at a chance to cure the common cold is wrong.
@@ -2936,7 +2996,7 @@ I say they would.
 I say they wouldn't.
 
 [02:45:07] Art Bell:  
-Okay, well we'll have to live it with that disagreement.
+Okay, well, we'll have to live it with that disagreement.
 
 [02:45:10] Caller 13 (Louise):  
 You're not listening to the logic, though.
@@ -2951,7 +3011,7 @@ If you've been, they devote an entire section to cold remedies in the drugstore.
 I've been there.
 
 [02:45:20] Caller 13 (Louise):  
-Yeah, and I spend seven, eight dollars on a little bottle of NyQuil.
+Yeah, and I spend $7, $8 on a little bottle of NyQuil.
 
 [02:45:25] Art Bell:  
 Yeah, I know.
@@ -2963,25 +3023,25 @@ And that lasts maybe two or three days.
 Right.
 
 [02:45:29] Caller 13 (Louise):  
-My husband gets drunk on that stuff when he's got a cold. And
+My husband gets drunk on that stuff when he's got a cold. And-
 
 [02:45:33] Art Bell:  
 Well, then he's overusing it.
 
 [02:45:35] Caller 13 (Louise):  
-Yeah, but that's what you have to.
+Yeah, but that's what you have to do.
 
 [02:45:36] Art Bell:  
 You're not supposed to. NyQuil is not supposed to make you drunk. You're not supposed to just gobble it. You know.
 
 [02:45:41] Caller 13 (Louise):  
-Yeah, but if you don't, you cannot get a good night's sleep, and the problem is, there are a lot of people who do that. And if the drug companies got rid of the cure, would be getting rid of a major source of revenue.
+Yeah, but if you don't, you cannot get a good night's sleep, and the problem is, there are a lot of people who do that. And if the drug companies got rid of the cure, they would be getting rid of a major source of revenue.
 
 [02:45:54] Art Bell:  
-Okay, well I'm willing. We're going to have to live with that disagreement. First of all, I don't think that there would be a magic bullet that would stop all colds and all flu forever. That isn't what's going to happen. However, they may come up with something that if you get the cold, you take whatever it is in the early stages of the cold, and people will call it eczema, or whatever. No, I mean a real concrete, boom, you've got a cold, and boom, it's gone type cure. Now that would be worth a lot of money to the drug companies, and it's far more likely than some magic bullet that is going to cure all forms of all viruses. That's not going to happen. But what I talked about might eventually happen. Although you have to wonder about a world that has sent men to the moon and has not yet cured the common cold. I don't think there's going to be any sort of magic single bullet. I think it's going to be something you will take when you have a certain form of a cold or the flu, and it will stop it. And that will be worth a very great deal of money. Wildcard line, you're on the air.
+Okay, well I'm willing. We're going to have to live with that disagreement. First of all, I don't think that there would be a magic bullet that would stop all colds and all flu forever. That isn't what's going to happen. However, they may come up with something that if you get the cold, you take whatever it is in the early stages of the cold, and people will call it echinacea or whatever. No, I mean a real concrete, "Boom, you've got a cold, and boom, it's gone" type cure. Now that would be worth a lot of money to the drug companies, and it's far more likely than some magic bullet that is going to cure all forms of all viruses. That's not going to happen. But what I talked about might eventually happen. Although you have to wonder about a world that has sent men to the moon and has not yet cured the common cold. I don't think there's going to be any sort of magic single bullet. I think it's going to be something you will take when you have a certain form of a cold or the flu, and it will stop it. And that will be worth a very great deal of money. Wildcard line, you're on the air.
 
 [02:47:02] Caller 14:  
-All right, Art Bell.
+All right, Art Bell?
 
 [02:47:03] Art Bell:  
 Yes.
@@ -2993,19 +3053,31 @@ How come he's still talking?
 Because you have your radio on, which is an absolute no-no.
 
 [02:47:11] Caller 14:  
-Oh, okay. Hey, you know the group Cream, yes, and the song "White Room," yes, where the shadows run from themselves.
+Oh, okay. Hey, you know the group Cream?
+
+[02:47:17] Art Bell:  
+Yes.
+
+[02:47:18] Caller 14:  
+And the song "White Room"?
+
+[02:47:20] Art Bell:  
+Yes.
+
+[02:47:20] Caller 14:  
+Where the shadows run from themselves?
 
 [02:47:25] Art Bell:  
-Yes,
+Yes.
 
 [02:47:26] Caller 14:  
 Can you play that?
 
 [02:47:27] Art Bell:  
-No,
+No.
 
 [02:47:28] Caller 14:  
-I'd love it if you could get a Eric Clapton or somebody and ask him what he meant by that. I think he was seeing shadows back in the '60s.
+I'd love it if you could get Eric Clapton or somebody and ask him what he meant by that. I think he was seeing shadows back in the '60s.
 
 [02:47:38] Art Bell:  
 Well, he might have been seeing a lot of things back in the '60s.
@@ -3017,10 +3089,22 @@ Yeah, but I got something that's- you're gonna be really- I found a rock that's 
 A dinosaur carved on it?
 
 [02:47:57] Caller 14:  
-Yeah, brontosaurus.
+Yeah, a brontosaurus.
 
 [02:47:59] Art Bell:  
-A brontosaurus? Yeah. A brontosaurus rock. Yeah. I wonder who might have done that.
+A brontosaurus?
+
+[02:48:00] Caller 14:  
+Yeah.
+
+[02:48:00] Art Bell:  
+A brontosaurus rock.
+
+[02:48:02] Caller 14:  
+Yeah.
+
+[02:48:03] Art Bell:  
+I wonder who might have done that.
 
 [02:48:05] Caller 14:  
 I don't know, caveman or something.
@@ -3041,7 +3125,7 @@ I don't have a computer. My brother's got one, though.
 No, you can send me a photo if you want.
 
 [02:48:23] Caller 14:  
-Okay. What? Which one do you want me to send it to? MindSpring or?
+Okay. What? Which one do you want me to send it to? MindSpring or-
 
 [02:48:26] Art Bell:  
 Yeah, MindSpring. All right.
@@ -3068,7 +3152,7 @@ Okay.
 Let me turn this off. There. Have you heard about the Maasai tribe laughing at the government's mass slaughter of the cattle?
 
 [02:48:47] Art Bell:  
-The Messiah tribe?
+The Maasai tribe?
 
 [02:48:48] Caller 15:  
 Yeah.
@@ -3077,7 +3161,7 @@ Yeah.
 Who are they?
 
 [02:48:51] Caller 15:  
-In Africa, they have some kind of stuff they mix together for the foot and mouth disease.
+In Africa, they have some kind of stuff they mix together for the foot-and-mouth disease.
 
 [02:48:58] Art Bell:  
 You mean a potion?
@@ -3086,22 +3170,22 @@ You mean a potion?
 Yeah.
 
 [02:49:00] Art Bell:  
-And that cures foot and mouth, and so they're saying that the government in Europe, governments in Europe, are crazy for slaughtering all the animals.
+And that cures foot-and-mouth? And so they're saying that the government in Europe, governments in Europe, are crazy for slaughtering all the animals?
 
 [02:49:09] Caller 15:  
-Well, they are. When you look at what Earthling man's government has done for the past six thousand years.
+Well, they are. When you look at what Earthling man's government has done for the past 6,000 years.
 
 [02:49:15] Art Bell:  
-But you know why we're doing it? Now, I listened very carefully. Linda Moulton Howe did an exquisite report on it, and the answer is they do it because of economics. Because
+But you know why we're doing it? Now, I listened very carefully. Linda Moulton Howe did an exquisite report on it, and the answer is they do it because of economics. Because-
 
 [02:49:24] Caller 15:  
-Right, and that's the whole thing. In nature, there are certain ones that have natural resistance to that disease. Why not help those individuals become many? But human government's got to go and destroy everything in its fight. That's right. That's why the cancer of human government must be removed from the planet.
+Right, and that's the whole thing. In nature, there are certain ones that have natural resistance to that disease. Why not help those individuals become many? But human government's got to go and destroy everything in its sight. That's right. That's why the cancer of human government must be removed from the planet.
 
 [02:49:45] Art Bell:  
 You think that all of human government is a cancer, and that all of government should be removed?
 
 [02:49:52] Caller 15:  
-Based by what it has done, it has spent well over five hundred eleven trillion two hundred and twenty billion dollars in one year.
+Based by what it has done, it has spent well over $511.22 trillion in one year.
 
 [02:50:01] Art Bell:  
 What do you think would happen to America, just out of curiosity, if the American government simply dissolved completely?
