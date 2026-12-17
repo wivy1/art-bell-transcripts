@@ -605,7 +605,7 @@ Has what?
 Two songs written about it.
 
 [00:40:27] Art Bell:  
-Two songs? Oh yeah, there are several songs running around. and I was interviewed in Sacramento the other day by my affiliate KST in Sacramento, and they've got a really cool chupacabra song, and they're supposed to be sending it to me, so we'll see. They're funny. The chupacabra is a wonderful thing. It's good for us. We need monsters, and the chupa is a great one.
+Two songs? Oh yeah, there are several songs running around. And I was interviewed in Sacramento the other day by my affiliate KSTE in Sacramento, and they've got a really cool chupacabra song, and they're supposed to be sending it to me, so we'll see. They're funny. The chupacabra is a wonderful thing. It's good for us. We need monsters, and the chupa is a great one.
 
 [00:40:54] Caller 8 (Luisa):  
 Well, they made they they made it a real legend now.
@@ -4046,11 +4046,11 @@ If you come down to Arkansas, you'll win one of these free gifts: a new car, a n
 [02:47:56] Art Bell:  
 That's an invitation. Wild card line, you're on the air.
 
-[02:48:00] Caller 163:  
-Happy birthday, Booty Belly from the Perfect Ten, and I just wanted to let you know I am a goddess.
+[02:48:00] Caller 163 (the Perfect Ten):  
+Happy birthday, Buddha Belly, from the Perfect Ten, and I just wanted to let you know I am a goddess.
 
 [02:48:06] Art Bell:  
-I'm sure you are. A first-time caller, line, you're on the air.
+I'm sure you are. A first-time caller line, you're on the air.
 
 [02:48:11] Caller 164 (Debbie):  
 Hi, this is Debbie in Wilmington.
