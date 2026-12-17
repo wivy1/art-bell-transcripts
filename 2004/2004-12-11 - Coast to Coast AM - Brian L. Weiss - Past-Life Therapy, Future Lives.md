@@ -72,7 +72,7 @@ You know, I remember you saying some time back that George Noory was thinking ab
 Well, I don't remember saying anything about that. George may have actually said something about it at some point or another, and I think he's gone through a couple cycles where he didn't screen. At any rate, as you can well testify, because you just got on the air and you weren't screened, were you?
 
 [00:16:12] Caller 2:  
-Well, I know, but that's with you, and you always have great open lines. I mean, I used to look forward back in the early '90s to your show when you do open lines almost every night. I mean, it was -
+Well, I know, but that's with you, and you always have great open lines. I mean, I used to look forward back in the early '90s to your show when you'd do open lines almost every night. I mean, it was -
 
 [00:16:24] Art Bell:  
 Well, to be fair, here, look, I have never screened calls. It's just -
@@ -177,7 +177,7 @@ All right, sir. Thank you very much. Well, so far North America, except the temp
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet. This is Coast to Coast AM with Art Bell.
 
 [00:24:07] Art Bell:  
-It sure is. Good day to you, everybody. Whatever time of day it is, John in Post Falls, Idaho, blast away at me. Come on, Art. We're getting tired of all this global warming crap. The Earth is cycling, and we can't do anything about it. You're just pushing your book and your fictional movie. Well, no, I wrote that book along with Whitley because it's what I believe is happening. The movie was just sort of a side benefit of that, and all that pushing stopped a long time ago. What I'm doing now is reporting. I'm just I'm reporting the conditions in the place where you, John, live. And if you find that uninteresting or boring, then I would be very interested to see what does excite you. Folks -
+It sure is. Good day to you, everybody. Whatever time of day it is, John in Post Falls, Idaho, blasts away at me. "Come on, Art. We're getting tired of all this global warming crap. The Earth is cycling, and we can't do anything about it. You're just pushing your book and your fictional movie." Well, no, I wrote that book along with Whitley because it's what I believe is happening. The movie was just sort of a side benefit of that, and all that pushing stopped a long time ago. What I'm doing now is reporting. I'm just I'm reporting the conditions in the place where you, John, live. And if you find that uninteresting or boring, then I would be very interested to see what does excite you. Folks -
 
 [00:25:18] Art Bell:  
 Tomorrow night, by the way, Whitley Strieber and Dr. Roger Leir, and they're going to be on in the first hour talking about a piece that's been investigated, ostensibly a piece from the Roswell crash, and what's happened? Some pretty amazing things with that investigation, and then James McCanney. So it's going to be all things told. A very very interesting weekend. First time caller line, you are on the air. Hello.
@@ -198,7 +198,7 @@ Richard C. Hoagland.
 Richard, okay, sorry. I think it's a enterprise something or other.
 
 [00:26:06] Art Bell:  
-Dot com. `EnterpriseMission.com`. Yes.
+Dot com. `enterprisemission.com`. Yes.
 
 [00:26:09] Caller 4 (Thomas):  
 Okay. He in there. He has a hyperdimensional thing about hurricanes. Several pages into that, he has evidence that every planet in the solar system is heating up.
@@ -216,7 +216,7 @@ All right, well, mention it. You did. Either way, it's going on, and I don't you
 Art. An honor to speak to you once again.
 
 [00:28:00] Art Bell:  
-And you? Where are you, sir?
+And to you. Where are you, sir?
 
 [00:28:02] Caller 5 (Matt):  
 This is Matt, the security guard in Tampa.
@@ -243,7 +243,7 @@ So they call a local nursery.
 Yes.
 
 [00:28:35] Caller 5 (Matt):  
-The guy on the nursery at the nursery's totally freaked out. Said, "Get out of the house now!" And then he called 911. Fire department shows up. These guys go in with level one chemical suits.
+The guy at the nursery's totally freaked out. Said, "Get out of the house now!" And then he called 911. Fire department shows up. These guys go in with level one chemical suits.
 
 [00:28:48] Art Bell:  
 What?
@@ -330,7 +330,7 @@ Well, actually, are you aware? Let's go back to all the trees that are dying in 
 Yes.
 
 [00:31:28] Art Bell:  
-And not just Alaska, sir. It's the rest of the world.
+And it's not just Alaska, sir. It's the rest of the world.
 
 [00:31:33] Caller 6:  
 Art, I have a conclusion to this, and I wanted to ask your opinion of this, just to ponder it. I've often thought since 9/11, if 9/11 had not occurred in such a photogenic way, in such a horrible, photogenic way, in such a you know something we thought could not happen with buildings falling, if it not had occurred in the media center of New York, if it had occurred in Alaska or North Dakota or somewhere, but if an equal number of people had died in a less visual fashion in a non media place, what would have been the reaction? And I often I don't know the answer to that, and I would like your view on that.
@@ -345,7 +345,7 @@ Hi, good to hear you. Just wanted to see what you thought about the suspension o
 Well, I all right, I agree with you that there are a lot of things media won't touch. No question about that. I probably disagree with you on the connection between, for example, who killed John Lennon and Martin Luther King and other world events. Those are not all connected, not in my mind, anyway. There are an awful lot of people who leap beyond. I mean, the truth is bizarre enough. What's going on in the world right now is bizarre enough without having to imagine more complicated, less likely scenarios. I mean, stick with Occam's razor. What seems most likely is probably most likely. That's a you know, prostitution of Occam's razor, but it's the general idea. The most likely thing is well, the most likely thing. International line, you're on the air. Hello.
 
 [00:35:06] Caller 8 (Dave):  
-Art. My name is Dave on Salt Spring Island, British Columbia.
+Art. My name is Dave. I'm on Salt Spring Island, British Columbia.
 
 [00:35:09] Art Bell:  
 BC. All right, welcome to the program.
@@ -519,7 +519,7 @@ Yeah, we're here in Spokane.
 Spokane, that's right. You're not far from it. Well, if you found Mel's Hole, what would you do?
 
 [00:42:25] Caller 12 (Tammy):  
-Well, I just observe, for one thing.
+Well, I'd just observe, for one thing.
 
 [00:42:28] Art Bell:  
 You mean like go up and look down inside?
@@ -835,7 +835,7 @@ These are very convincing.
 They are very convincing. How far down line? I mean, the early stuff, and then how far down line do you think you made the flip when you suddenly, I mean, the light bulb went on and you said, "Okay, this is real."
 
 [01:13:40] Brian L. Weiss:  
-Well, there were a couple parts for me because I was so left brain, still am. You know, all that I had written over 40 scientific chapters and in scientific journals like Nature, Brain Research, Science. I had published a book before Many Lives, Many Masters. It was called The Biology of Cholinergic Function. You can't find it. So I was really left brain, and what happened to me was about the fourth or fifth time that Catherine was having one of these past lives, and I was still struggling with it, even though she was getting better, even though at a deep level I knew this wasn't the usual stuff. Something really beyond the normal was going on here. She died in a Middle Ages lifetime, and she floated above her body, replicating the near death experience work of Raymond Moody and Elisabeth Kübler-Ross and others. And she had never heard of these people. She told me. So she tells me she finds this beautiful light that reenergizes her, and she says to me, "There are two people here to see you: your father and your son." Now, my training in psychotherapy was not to tell the patient anything about yourself. You want them to project that into the therapeutic arena.
+Well, there were a couple parts for me because I was so left-brained, still am. You know, all that I had written over 40 scientific chapters and in scientific journals like Nature, Brain Research, Science. I had published a book before Many Lives, Many Masters. It was called The Biology of Cholinergic Function. You can't find it. So I was really left-brained, and what happened to me was about the fourth or fifth time that Catherine was having one of these past lives, and I was still struggling with it, even though she was getting better, even though at a deep level I knew this wasn't the usual stuff. Something really beyond the normal was going on here. She died in a Middle Ages lifetime, and she floated above her body, replicating the near death experience work of Raymond Moody and Elisabeth Kübler-Ross and others. And she had never heard of these people. She told me. So she tells me she finds this beautiful light that reenergizes her, and she says to me, "There are two people here to see you: your father and your son." Now, my training in psychotherapy was not to tell the patient anything about yourself. You want them to project that into the therapeutic arena.
 
 [01:14:58] Art Bell:  
 Certainly.
@@ -985,7 +985,7 @@ I don't know. It's a very good question. I have two thoughts about it. One is th
 Yes.
 
 [01:34:01] Brian L. Weiss:  
-How you felt, and you'd never get anything done, especially with the people where you've had multiple lifetimes together. But I think the other reason, and I've asked this to my patients when they're in the deeper states, is why don't you remember? And the answer that comes back a lot is that this is a test. This is a school that we're in here, this earth, and we have to see did we really learn the lessons? For example, are you nonviolent now because you know that spiritual beings, and this is who I think we really are a clue to our real nature-that we're beyond just physical beings. But okay, spiritual beings are inherently nonviolent, and not because you were punished because of a violent lifetime in the 12th century. So did you really learn the lesson? And so, in a way, this is a test. And I think the other reason it would just be too, too much to carry around all of those details and facts. But more and more people are remembering now, whether it's through regressions or spontaneously or déjà vu or through dreams or traveling in Europe, and you're in a city and you know your way around, and where the old church used to be, but in the secret room in the church, and yet it hasn't been there for the past 150 years. I think the consciousness is now expanding for whatever reasons, and more and more people are remembering their past lives.
+How you felt, and you'd never get anything done, especially with the people where you've had multiple lifetimes together. But I think the other reason, and I've asked this to my patients when they're in the deeper states, is why don't you remember? And the answer that comes back a lot is that this is a test. This is a school that we're in here, this earth, and we have to see did we really learn the lessons? For example, are you nonviolent now because you know that spiritual beings, and this is who I think we really are, are a clue to our real nature-that we're beyond just physical beings. But okay, spiritual beings are inherently nonviolent, and not because you were punished because of a violent lifetime in the 12th century. So did you really learn the lesson? And so, in a way, this is a test. And I think the other reason it would just be too, too much to carry around all of those details and facts. But more and more people are remembering now, whether it's through regressions or spontaneously or déjà vu or through dreams or traveling in Europe, and you're in a city and you know your way around, and where the old church used to be, but in the secret room in the church, and yet it hasn't been there for the past 150 years. I think the consciousness is now expanding for whatever reasons, and more and more people are remembering their past lives.
 
 [01:35:23] Art Bell:  
 If it's been a school and is a school for souls, and if those who are very spiritual are nonviolent, then one would think and hope that as time passed, the world would therefore become slowly but surely less violent. Now, I don't know. As I look around the world right now, I'm not sure that we have a graduating class on our hands here.
@@ -1021,7 +1021,7 @@ You have to take electives. So we've lived everywhere. We seem to change race, r
 That was next on my list.
 
 [01:39:03] Brian L. Weiss:  
-It's a it comes up. It's an important question, and if the population is so large now, where the souls coming from?
+It's a it comes up. It's an important question, and if the population is so large now, where are the souls coming from?
 
 [01:39:13] Art Bell:  
 Yeah.
@@ -1297,7 +1297,7 @@ Wouldn't we consider someone like that angelic?
 Well, we certainly we might. Well, yes.
 
 [02:08:18] Brian L. Weiss:  
-And it could be that angels are people from advanced earlier civilizations who have come here and are now and incarnated for a while, graduated, and are now helping us from the other side. In essence, it's all higher levels of consciousness. It's the same thing. So I am finding this. I find God all the time, but more not as an old man sitting on a cloud, but more as an incredible and almost undefinable, wise, intelligent energy that's in every atom of our being. I find that description very commonly, with lots of higher levels of consciousness on the way to God, an indescribable characteristics on the way to God. So I find that I just don't find all the negative stuff-not devils, not hell-because I think those are inventions of man.
+And it could be that angels are people from advanced earlier civilizations who have come here and are now and incarnated for a while, graduated, and are now helping us from the other side. In essence, it's all higher levels of consciousness. It's the same thing. So I am finding this. I find God all the time, but more not as an old man sitting on a cloud, but more as an incredible and almost undefinable, wise, intelligent energy that's in every atom of our being. I find that description very commonly, with lots of higher levels of consciousness on the way to God, and indescribable characteristics on the way to God. So I find that I just don't find all the negative stuff-not devils, not hell-because I think those are inventions of man.
 
 [02:09:10] Art Bell:  
 May well be. Certainly, man has had his hand in the rewriting of not just even fairly recent history, but history going back to the time when the religion many of us believe in began. How much of it I wonder was rewritten? My guest is Dr. Brian Weiss, and we're talking about past lives. When we get back, we'll launch to phone calls. We'll also find out about his books, where you can get them, and where you can read about more of this sort of thing, if you so desire, and if you're still with us at this point, I bet you do so desire. I'm Art Bell.
@@ -1342,7 +1342,7 @@ In November? Oh, it's a baby!
 It's a baby! It's one month.
 
 [02:15:13] Art Bell:  
-And I would presume `Amazon.com` is one source, and is it on bookshelves around? What's the deal?
+And I would presume `amazon.com` is one source, and is it on bookshelves around? What's the deal?
 
 [02:15:21] Brian L. Weiss:  
 Yes, it's in bookstores. It's certainly in Amazon and online, and it's easy to get that way. But it's published by the Free Press, Simon and Schuster, so it's in all the bookstores also. And that book, the title "Same Soul, Many Bodies," comes from a quote from Plotinus, the Roman philosopher, because it has a double meaning to me. The meaning, of course, in past lives and future lives is that it's the same soul, our soul, going into many bodies, coming back again and again.
@@ -1387,7 +1387,7 @@ Absolutely, yes. I mean, there's no reason we can't do this now. Going back into
 Yes.
 
 [02:20:23] Brian L. Weiss:  
-And going into the future should be the same way. We can take people. I've been doing it with individuals, taking them into the future, helping them to make better decisions. Now, going five years, ten years, whatever. I've been reluctant to do that with groups because I, as I mentioned, I don't want people to get nervous. And if they think, well, you know, maybe I'll find out I have an illness or I died or a loved one died or a pet died, I'm going to be upset. So I've been very careful in doing that with my patients individually. Yes, but not in groups. In groups, I've been going 100 years ahead, but certainly with individuals one could and if you had a group of people that said, "Look, I'm okay with it. I understand that the future is a system of probabilities and possibilities, and whatever I find, I'm fine with that." That would be a group you could really do this research with.
+And going into the future should be the same way. We can take people. I've been doing it with individuals, taking them into the future, helping them to make better decisions. Now, going five years, ten years, whatever. I've been reluctant to do that with groups because I, as I mentioned, I don't want people to get nervous. And if they think, well, you know, maybe I'll find out I have an illness or I died or a loved one died or a pet died, I'm going to be upset. So I've been very careful in doing that with my patients individually. Yes, but not in groups. In groups, I've been going minimum 100 years ahead, but certainly with individuals one could and if you had a group of people that said, "Look, I'm okay with it. I understand that the future is a system of probabilities and possibilities, and whatever I find, I'm fine with that." That would be a group you could really do this research with.
 
 [02:21:18] Art Bell:  
 So you've limited yourself to 100 years and out for safety reasons, right?
@@ -1453,7 +1453,7 @@ Hey, how you doing, Art? Longtime fan, but it's a real privilege to ask Dr. Weis
 All right, schizophrenia.
 
 [02:25:20] Brian L. Weiss:  
-Sure. First, the first question was about trainings of professionals, and I do two of those a year. And he can find all the information on my website. It's already up there. It's `BrianWeiss.com`, and they can find it through your website.
+Sure. First, the first question was about trainings of professionals, and I do two of those a year. And he can find all the information on my website. It's already up there. It's `brianweiss.com`, and they can find it through your website.
 
 [02:25:33] Art Bell:  
 Okay.
@@ -1465,7 +1465,7 @@ The show, and the second part is with schizophrenia. We haven't been working as 
 All right. Circling back to the other question about training, how many of those? What's the feedback been from those that you have trained? What have they gone on to do?
 
 [02:26:57] Brian L. Weiss:  
-Well, many of them go on to do this work to introduce techniques of past life regression. It hasn't been progression yet. I've only done one training of that, but using these techniques, they then incorporate it into their practices. And you don't have to be a therapist to come to these. We don't restrict it to therapists anymore because that almost drove me crazy just to break through the close mind-not the close-mindedness, but the rigidity. So now we have about two-thirds therapists and one-third people who just want lots of experiences coming to these trainings.
+Well, many of them go on to do this work to introduce techniques of past life regression. It hasn't been progression yet. I've only done one training of that, but using these techniques, they then incorporate it into their practices. And you don't have to be a therapist to come to these. We don't restrict it to therapists anymore because that almost drove me crazy just to break through the closed mind-not the closed-mindedness, but the rigidity. So now we have about two-thirds therapists and one-third people who just want lots of experiences coming to these trainings.
 
 [02:27:33] Art Bell:  
 Oh, fair enough. That's a big piece of information for a lot of people out there.
