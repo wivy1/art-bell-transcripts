@@ -6232,13 +6232,13 @@ The show. Well, you know we we were going to have a big New Year's party tonight
 [06:18:21] Art Bell:  
 That's it, folks. That's eight hours in a row.
 
-[06:18:23] Unknown Speaker 54:  
+[06:18:23] Ramona Bell:  
 Boy, long haul.
 
 [06:18:25] Art Bell:  
 Long haul, but it was fun.
 
-[06:18:27] Unknown Speaker 54:  
+[06:18:27] Ramona Bell:  
 Happy New Year, everyone.
 
 [06:18:28] Art Bell:  
