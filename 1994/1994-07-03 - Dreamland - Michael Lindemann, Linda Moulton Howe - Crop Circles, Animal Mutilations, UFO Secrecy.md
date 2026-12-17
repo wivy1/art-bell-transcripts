@@ -4,9 +4,10 @@
 **Guest:** Michael Lindemann  
 **Topics:** Crop Circles, Animal Mutilations, UFO Secrecy  
 
-[00:00:00] Art Bell:  
+[00:00:00] Art Bell (recording):  
 Welcome to Dreamland, a program dedicated to an examination of areas in the human experience not easily nor neatly put in a box. Things seen at the edge of vision, awakening a part of the mind as yet not mapped, and yet things every bit as real as the air we breathe but don't see. This is Dreamland.
 
+[00:00:23] Art Bell:  
 It certainly is. Hi, everybody. It's Sunday evening, means another Dreamland. This will be a good one. My guest is Michael Paul Lindemann, head of the 2020 Group, who looks to the future based on present trends. In other words, based on what's happening right now, what's going to happen then? And he'll be along in short order.
 
 First, I'd like to welcome a brand new affiliate to the program. That would be 3WI. What a great set of call letters, 3WI, in Brainerd, Minnesota. That's, that's wonderful. That's actually WWWI, and they call it 3WI, and I think that's great. Brainerd, Minnesota, welcome to the program. You'll get the idea of what it's all about as we proceed. There is live listener participation, so stand by and in due course we'll have the telephone lines open.
