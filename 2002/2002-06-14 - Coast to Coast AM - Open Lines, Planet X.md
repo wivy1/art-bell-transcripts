@@ -962,7 +962,7 @@ Oh yeah. Yeah.
 It's got to be something. Yeah, it's got to be something, and I I presume it's it as likely as not that it's big machines digging deep. Gee, I wonder what they're digging for. Same down in New Mexico. That'd be another likely place you'd dig, right? And what are they having, Taos? They've got another big hum going on. That hum means something. Big clawing machines out there digging luxurious little golden parachute places for government people and other important people, right? West of the Rockies, you're on the air. Hello.
 
 [01:13:32] Caller 15 (Dan):  
-Hello. Hello. Hello. Hello. Yeah, I didn't hear a bleep or anything. I-
+Hello. Hello. Hello. Hello. Yeah, I didn't hear a bleep or anything, I think.
 
 [01:13:37] Art Bell:  
 We don't have a bleep or anything. We just have a hello.
