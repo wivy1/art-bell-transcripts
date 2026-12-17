@@ -1266,7 +1266,7 @@ Well, as only the Fox Network knows how to do, they took the new reality show an
 They sure did.
 
 [01:27:02] Burt Kearns:  
-Just makes it nice and naughty. And of course, it the show wound up this week with a very nice moral. I believe all the couples decided to stay together.
+It just makes it nice and naughty. And of course, it... the show wound up this week with a very nice moral. I believe all the couples decided to stay together.
 
 [01:27:10] Art Bell:  
 Oh, you're kidding? Did they really?
@@ -1278,7 +1278,7 @@ Yes, they all decided to stay together. I believe one, at least one of them, pro
 Wow.
 
 [01:27:20] Burt Kearns:  
-Wow. That's also the way Fox likes to work. It gives you the most salacious stories and takes it to the edge, and then brings it wraps it up with a nice bow. But a show like that again was compelling television. They've already ordered up another season. They're finding another island. Temptation Island 2. They're going to have this be a Temptation Island 2, probably a 3 and a 4.
+Wow. That's also the way Fox likes to work. It gives you the most salacious stories and takes it to the edge, and then brings it... wraps it up with a nice bow. But a show like that again was compelling television. They've already ordered up another season. They're finding another island. Temptation Island 2. They're going to have this be a Temptation Island 2, probably a 3 and a 4.
 
 [01:27:41] Art Bell:  
 Really?
@@ -1287,7 +1287,7 @@ Really?
 It brought in the ratings, and The Mole brought in the ratings as well.
 
 [01:27:44] Art Bell:  
-Did it really? I didn't think it was doing as well. Somehow there was something about The Mole, even though I've been fascinated by it, that they did not seem to develop the characters as well as they did say on Survivor.
+Did it really? I didn't think it was doing as well. Somehow there was something about The Mole, even though I've been fascinated by it, that they did not seem to develop the characters as well as they did, say, on Survivor.
 
 [01:27:56] Burt Kearns:  
 Oh right, and you couldn't tell what was going on half the time. It took me a couple of weeks of watching it to just figure out exactly what was happening.
@@ -1305,10 +1305,10 @@ But it's done well in the ratings anyway, huh?
 It brought. I think it brought in the demographic that the network was looking for. Yeah, it did. It did almost as well as Temptation Island did.
 
 [01:28:16] Art Bell:  
-And here comes Boot Camp. I mean, where does where is all this going, Burt? If you've been in the biz and you've been there, so if you were to look ahead and try and decide where it's all going, where is it going?
+And here comes Boot Camp. I mean, where does... where is all this going, Burt? You've been in the biz and you've been there, so if you were to look ahead and try and decide where it's all going, where is it going?
 
 [01:28:29] Burt Kearns:  
-Well, I think this will burn itself out. This latest reality, craze. I mean, imitation is the sincerest form of television, and it all began, of course, with Who Wants- Well, it really all began with Who Wants to Be a Millionaire.
+Well, I think this will burn itself out, this latest reality craze. I mean, imitation is the sincerest form of television, and it all began, of course, with Who Wants- Well, it really all began with Who Wants to Be a Millionaire.
 
 [01:28:44] Art Bell:  
 Yeah, that's right.
@@ -1353,7 +1353,7 @@ Between myself and oh no, no, no, no. Actually, it may have been $125,000 questi
 Wow, that's great. Did the person get it?
 
 [01:30:26] Art Bell:  
-Ah, yes, they did get the question right, and I was not the answer. At any rate, that one just hit me cold. I had no idea. I think it was this last summer. So anyway, I mean, once you've done Temptation Island one and two, where do you go from there? How more? How much more salacious can you become on network TV, even Fox.
+Ah, yes, they did get the question right, and I was not the answer. At any rate, that one just hit me cold. I had no idea. I think it was this last summer. So anyway, I mean, once you've done Temptation Island one and two, where do you go from there? How more... how much more salacious can you become on network TV, even Fox?
 
 [01:30:48] Burt Kearns:  
 Well, then it moves over to the internet, and you get what they have the show, Sex Survivor. It just gets wilder and wilder. I mean, the other thing that you have to look out for now is when is someone going to get seriously hurt? We saw what happened today on Survivor. Tonight on Survivor, it came.
