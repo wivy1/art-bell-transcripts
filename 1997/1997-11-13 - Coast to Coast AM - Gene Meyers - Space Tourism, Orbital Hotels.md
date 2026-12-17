@@ -1001,10 +1001,10 @@ Sure.
 Because I can get them up on my website like that.
 
 [01:55:16] Gene Meyers:  
-What? If you want to tell me what's the best way to get this over to you,
+What? If you want to tell me what's the best way to get this over to you, you want to do this now or after we get off?
 
 [01:55:22] Art Bell:  
-Want to do this now or? Get off. Well, do you have people who can actually do it now?
+Well, do you have people who can actually do it now?
 
 [01:55:28] Gene Meyers:  
 What send it?
