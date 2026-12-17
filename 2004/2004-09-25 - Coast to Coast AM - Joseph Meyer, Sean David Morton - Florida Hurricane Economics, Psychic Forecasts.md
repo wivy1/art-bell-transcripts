@@ -1739,10 +1739,10 @@ Then you, I think it makes sense. So then, 12 million minds, then concentrated p
 Well, that's the key to prophecy, isn't it? If you have somebody that is a prophet, let's say, and that person has a track record. If he's been right about this, this, this, this, and this, and you then have a building belief base, if you will. Let's say, guys that you know have a track record where he's nine for nine, and then on the tenth prophecy in the prediction, you have those twelve million people listening to that prophecy and prediction, and then it doesn't happen because those people have then focused their power and energy against that prediction happening. That's how you change time. That's how you save the world.
 
 [02:28:59] Art Bell:  
-All right, east of the Rockies, you're on the air with Sean David Morton. Hello.
+All right, east of the Rockies, you're on the air with Sean David Morton.
 
 [02:29:03] Caller 17:  
-Hello.
+Hello. Hello.
 
 [02:29:03] Art Bell:  
 Hi.
