@@ -685,7 +685,7 @@ Well, it's certainly very interesting. I was a longtime critic, and talking to s
 [00:42:02] Art Bell:  
 All right, well you're in luck in another way as well. Coming up in a moment is a fellow named Dean Radin, and he will introduce you to what may be going on in the middle of your own mind. His book is The Conscious Universe. It's going to be fascinating. Stay right where you are.
 
-[00:42:23] Ross Mitchell:  
+[00:42:23] Ross Mitchell (recording):  
 To access the audio archives of Coast to Coast AM, log on to coasttocoastam.com.
 
 [00:44:15] Ross Mitchell:  
@@ -1253,7 +1253,7 @@ About 9/11.
 [01:25:17] Art Bell:  
 All right. Stay right there. My guest is Dean Radin, and to some degree, we are violating the sanctity of the experiment going on at Princeton by even talking about this, but it is indeed very momentous, and I feel like you all should know about it. And it's all wrapped around oh some of those early experiments that I did that I don't mess with anymore, for I think very good cause. From the high desert in the middle of the night, I'm Art Bell. Don't go anywhere.
 
-[01:27:08] Ross Mitchell:  
+[01:27:08] Ross Mitchell (recording):  
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:27:50] Art Bell:  
@@ -2209,7 +2209,7 @@ Well, no, you want to do the opposite. You want to shield them.
 [02:30:06] Art Bell:  
 All right, all right, hold it right there. You want to shield them. In other words, you want to remove the noise that's represented by what's hitting you. So inside a lead room, you go.
 
-[02:31:29] Ross Mitchell:  
+[02:31:29] Ross Mitchell (recording):  
 To talk with Art Bell, call the wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:32:14] Art Bell:  
