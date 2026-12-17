@@ -416,7 +416,7 @@ They got me right through there. I got the red carpet treatment.
 You were the king of the hole, no doubt about it.
 
 [00:17:42] Mel Waters:  
-That was that. That was it. I was living good. I was happy, and you know, basically, you know, doing fine, doing my work out there. Did a lot of work out there on wombat rescue and wombat restoration. There was great.
+That was that. That was it. I was living good. I was happy, and you know, basically, you know, doing fine, doing my work out there. Did a lot of work out there on wombat rescue and wombat restoration. It was great.
 
 [00:18:00] Art Bell:  
 How many quarter million dollar payments did they actually come through with?
@@ -476,7 +476,7 @@ In 1999, in December, I'd come back, and I actually contacted you to appear on t
 Uh-huh.
 
 [00:21:59] Mel Waters:  
-You know, I was in the USA, and I thought we'd just kind of exactly actually would have been a boring interview. It would just been oh how life was good in Australia and how wonderful things were.
+You know, I was in the USA, and I thought we'd just kind of exactly actually would have been a boring interview. It would have just been, oh, how life was good in Australia and how wonderful things were.
 
 [00:22:09] Art Bell:  
 Yeah.
@@ -590,7 +590,7 @@ Yeah, yeah. I mean, they were very unique, and this was kind of a little folk ar
 What is the point though?
 
 [00:27:24] Mel Waters:  
-Well, well, the point is, is that I why I kept on thinking why would they take my belt buckle? That was the thing. I mean, this was very personal item there that would you know I had a another belt buckle on my belt. See what I'm saying? Why take a man's belt buckle?
+Well, well, the point is, is that I why I kept on thinking why would they take my belt buckle? That was the thing. I mean, this was a very personal item there that would you know I had a another belt buckle on my belt. See what I'm saying? Why take a man's belt buckle?
 
 [00:27:44] Art Bell:  
 Makes no sense.
@@ -680,7 +680,7 @@ Boston could be Boston. I don't know what it was, but I know of no B mint mark o
 Okay.
 
 [00:30:41] Mel Waters:  
-He looks at this thing. He's just flabbergasted.
+He looks at this thing and he's just flabbergasted.
 
 [00:30:43] Art Bell:  
 But what I don't understand is how all this relates.
@@ -1826,7 +1826,7 @@ I got home the night that you did the show as the repeat.
 That's right. You told me. Okay.
 
 [01:13:21] Mel Waters:  
-And so it was. It was one of those. You know, it's probably Richard Hoagland's say one of those synchronous moments there where, oh, you know, I mean, I'm talking to this guy and he's talking to Mel Waters, you know, and in the truck, and he and then I hear myself, and then and it's like, hey, I mean, so it was just too much, and so I had again touch with you.
+And so it was. It was one of those. You know, it's probably Richard Hoagland's say one of those synchronous moments there where, oh, you know, I mean, I'm talking to this guy and he's talking to Mel Waters, you know, and in the truck, and he and then I hear myself, and then and it's like, hey, I mean, so it was just too much, and so I had to get in touch with you.
 
 [01:13:41] Art Bell:  
 Okay, well, again, what did these locals? What was the lore that they told you about the hole? What
@@ -2504,7 +2504,7 @@ Well, well. First of all, the Basques that I were with, they were young guys. Ok
 Yes,
 
 [01:49:48] Mel Waters:  
-And this was the elderly fellow that I was referring to that told me some of the history of that. That he was in there, you know, for you know he remembered it from being a young man, and he described it to me, and all of this stuff here. And we had a just in a because his thing was he himself would go there to that area for spiritual connection, that there was something very spiritual, very primal, that was going on. He was a tough guy to talk to in some ways because he was more schooled in Basque than he was in English, but he got English out enough for me to understand. And so we talked actually a great length about the meaning of this. We did have some of the Native American people that I was work with at that particular thing. This is kind of like a party sort of atmosphere out there. You know, we were drinking what they like to drink, and you know, and eating a good Basque food and all of that. And every it was you know it was a good experience there to kind of decompress from all of this, and so, but he could not relate to me any experience like what we had, except he knew he almost expected what it was that I was telling him. You know, I mean, he just totally, firmly, completely believed what it was that I was telling him. There was no surprise to him at all in this thing here. I got this like you know really old Basque guy there, and he's just taking all this in stride and nodding, and you know, yeah. So he knows there's something enormous of great enormity there, and my goal is to go back. I have agreed work with the people I was working with the herbs, and live amongst them, and spend some time with the tribal members, and some time with a Basque, and spend it.
+And this was the elderly fellow that I was referring to that told me some of the history of that. That he was in there, you know, for you know he remembered it from being a young man, and he described it to me, and all of this stuff here. And we had a just in a because his thing was he himself would go there to that area for spiritual connection, that there was something very spiritual, very primal, that was going on. He was a tough guy to talk to in some ways because he was more schooled in Basque than he was in English, but he got English out enough for me to understand. And so we talked actually at great length about the meaning of this. We did have some of the Native American people that I was work with at that particular thing. This was kind of like a party sort of atmosphere out there. You know, we were drinking what they like to drink, and you know, and eating a good Basque food and all of that. And every it was you know it was a good experience there to kind of decompress from all of this, and so, but he could not relate to me any experience like what we had, except he knew he almost expected what it was that I was telling him. You know, I mean, he just totally, firmly, completely believed what it was that I was telling him. There was no surprise to him at all in this thing here. I got this like you know really old Basque guy there, and he's just taking all this in stride and nodding, and you know, yeah. So he knows there's something enormous of great enormity there, and my goal is to go back. I have agreed work with the people I was working with the herbs, and live amongst them, and spend some time with the tribal members, and some time with a Basque, and spend it.
 
 [01:52:02] Art Bell:  
 And are you going to do anything else with the hole itself?
@@ -2648,7 +2648,7 @@ I want to. I want to. I want to bring the final thing because we were talking ab
 Wiser,
 
 [01:57:53] Mel Waters:  
-Beyond that. So I know I can respect that. But we were sitting, you know, there and talking well into the night, drinking that good Basque drink that they like to drink, and all that good stuff.
+Beyond that. So I know I could respect that. But we were sitting, you know, there and talking well into the night, drinking that good Basque drink that they like to drink, and all that good stuff.
 
 [01:58:06] Art Bell:  
 Yeah.
@@ -2660,7 +2660,7 @@ And he got tired, and he was going to retire for the night, and he took my hand,
 Yes.
 
 [01:58:20] Mel Waters:  
-And he closed my hand. Yes. He just told me, put that away. So he said, put that away. So I just, I you know, put in my pocket and sat around talking with his family. And someone said, "Aren't you going to look at what you know the great-great-grandfather gave you?"
+And he closed my hand. Yes. He just told me, put that away. So he said, put that away. So I just, I you know, put it in my pocket and sat around talking with his family. And someone said, "Aren't you going to look at what you know the great-great-grandfather gave you?"
 
 [01:58:43] Art Bell:  
 Uh-huh.
