@@ -1402,7 +1402,7 @@ Salt Lake.
 [01:59:47] Art Bell:  
 Salt Lake. All right. Yes.
 
-[01:59:48] Unknown Speaker 7:  
+[01:59:48] Caller 16:  
 Okay. I'm here.
 
 [01:59:50] Art Bell:  
@@ -1417,7 +1417,7 @@ Okay.
 [01:59:53] Caller 16:  
 I had to get to it first.
 
-[01:59:54] Unknown Speaker 7:  
+[01:59:54] Bruce Goldberg:  
 What's your question, ma'am?
 
 [01:59:56] Caller 16:  
