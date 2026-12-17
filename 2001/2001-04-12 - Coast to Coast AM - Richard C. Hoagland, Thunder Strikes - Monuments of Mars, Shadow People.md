@@ -511,7 +511,7 @@ Remember, this is 2001. A lot of trouble though with Mars stuff.
 Yeah, but is it real trouble or is it more of this conspiracy fake trouble?
 
 [00:33:59] Art Bell:  
-Well, I don't either way.
+Well, I don't know, either way.
 
 [00:34:00] Richard C. Hoagland:  
 As long as you have the heavy hand of conspirators keeping us from knowing the truth, there's not a pure science road that you can travel, and unless you can get rid of that aspect of this problem, you're never going to get to the bottom of things.
@@ -538,7 +538,7 @@ If we had followed the Hoagland path, which was I would have put this stuff out,
 Of course.
 
 [00:35:06] Richard C. Hoagland:  
-He would have absolutely flown out to Malin's shop, sat down with Malin, said, "Now, how the hell do you explain this?" There would have been discussions. There maybe would have been a committee. I mean, who knows? We might have even gotten John McCain interested early on in the politics of this. The truth would have fallen out, no matter where the truth lies, we would have found it. But now the trail is cold. The only route we have is that missing gap, that 36 hours.
+He would have absolutely flown out to Malin's shop, sat down with Malin, and said, "Now, how the hell do you explain this?" There would have been discussions. There maybe would have been a committee. I mean, who knows? We might have even gotten John McCain interested early on in the politics of this. The truth would have fallen out, no matter where the truth lies, we would have found it. But now the trail is cold. The only route we have is that missing gap, that 36 hours.
 
 [00:35:33] Art Bell:  
 These photos will warm it up.
@@ -550,7 +550,7 @@ I would hope.
 Warm it up.
 
 [00:35:37] Richard C. Hoagland:  
-And maybe there's a guy that worked for Malin, or maybe there's a guy or gal at JPL that is an honest, patriotic American and was so incensed with what was going on, what they saw happening, that they took the opportunity to sneak these things in down on the D&M, which I've called the Rosetta. I mean, the humor here is- the irony here is absolutely right because the D&M is the Rosetta Stone in the classical model of the Rosetta Stone, which was the key to decoding Egyptian hieroglyphs, you know, back in the 1700s. So to stick these letters on the D&M, which mathematically is the code key to breaking Mars, is again a level of humor which should not escape everybody. And somebody, maybe somewhere, there is a patriotic American tonight who is just waiting for a press person to say, "How did those letters get on that image?" Yeah, and then they'll tell the truth. Let me turn to Arthur now.
+And maybe there's a guy that worked for Malin, or maybe there's a guy or gal at JPL that is an honest, patriotic American and was so incensed with what was going on, what they saw happening, that they took the opportunity to sneak these things in down on the D&M, which I've called the Rosetta Stone. I mean, the humor here is- the irony here is absolutely right because the D&M is the Rosetta Stone in the classical model of the Rosetta Stone, which was the key to decoding Egyptian hieroglyphs, you know, back in the 1700s. So to stick these letters on the D&M, which mathematically is the code key to breaking Mars, is again a level of humor which should not escape everybody. And somebody, maybe somewhere, there is a patriotic American tonight who is just waiting for a press person to say, "How did those letters get on that image?" Yeah, and then they'll tell the truth. Let me turn to Arthur now.
 
 [00:36:30] Art Bell:  
 Yes, yes,
@@ -562,7 +562,7 @@ This email is pretty cool. He sent this a couple days ago. I would like to send 
 I recall. Yes.
 
 [00:36:45] Richard C. Hoagland:  
-I expect you've all seen the Planetary Society's Visions of Mars CD, which should have been taken there, and is at the bottom of the Pacific tonight. By the way, he goes on. I still hope the future colonists will have a chance of enjoying it. Our knowledge of our exciting little neighbor has certainly increased enormously since the far-off days when Ray Bradbury, Bruce Murray, and I met at JPL before the Viking launch, and Carl Sagan was also there. I should add. Next paragraph. I'm fairly convinced. This is Clarke now. I'm fairly convinced from recent images that there is vegetation on Mars, and I wouldn't be surprised if you find something even more exciting. Now, what's more exciting than vegetation? Are we talking herds of Martian buffaloes stampeding across the pictures here?
+I expect you've all seen the Planetary Society's Visions of Mars CD, which should have been taken there, and is at the bottom of the Pacific tonight, by the way. He goes on: I still hope the future colonists will have a chance of enjoying it. Our knowledge of our exciting little neighbor has certainly increased enormously since the far-off days when Ray Bradbury, Bruce Murray, and I met at JPL before the Viking launch, and Carl Sagan was also there, I should add. Next paragraph. I'm fairly convinced. This is Clarke now. I'm fairly convinced from recent images that there is vegetation on Mars, and I wouldn't be surprised if you find something even more exciting. Now, what's more exciting than vegetation? Are we talking herds of Martian buffaloes stampeding across the pictures here?
 
 [00:37:33] Art Bell:  
 Large life, Richard.
