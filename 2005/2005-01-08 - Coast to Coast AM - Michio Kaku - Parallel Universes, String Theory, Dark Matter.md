@@ -1784,10 +1784,10 @@ Must be very satisfying.
 Yeah, it's very gratifying.
 
 [02:39:52] Art Bell:  
-All right, first-time caller line. You're on the air with Dr. Kaku. Hi.
+All right, first-time caller line. You're on the air with Dr. Kaku.
 
 [02:39:56] Caller 15 (Sheldon):  
-Hi. This is Sheldon in Santa Maria, California. Listening on 1240 KSMA.
+Hi. Hi. This is Sheldon in Santa Maria, California. Listening on 1240 KSMA.
 
 [02:40:00] Art Bell:  
 Yes, sir.
