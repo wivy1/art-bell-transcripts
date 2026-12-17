@@ -1273,7 +1273,13 @@ This is just a laid-back Friday night, Saturday morning. We're playing Truth or 
 Hi, Art. This is Tom calling from Streamwood, Illinois.
 
 [01:07:41] Art Bell:  
-Tom. All right. WLS. WLS, Chicago, of course.
+Tom. All right.
+
+[01:07:43] Caller 24 (Tom):  
+We're at WLS.
+
+[01:07:44] Art Bell:  
+We're at WLS, Chicago, of course.
 
 [01:07:46] Caller 24 (Tom):  
 I got a good story for you.
@@ -2767,7 +2773,7 @@ Should I save that for last?
 Where?
 
 [01:56:53] Caller 64 (Keith):  
-Should I save that for last? Can has repercussion to the story.
+Should I save that for last? It kind of has a repercussion to the story.
 
 [01:56:56] Art Bell:  
 I see. All right. Yes, you may. What is your name?
