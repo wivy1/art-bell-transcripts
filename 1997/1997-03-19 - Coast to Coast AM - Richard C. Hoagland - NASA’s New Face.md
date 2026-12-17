@@ -2811,58 +2811,28 @@ Yes.
 It should have an effect on the geology, and most of all, it should have an effect on the consciousness of people. And if you if you want a simple kind of rule of thumb, the good will get better, and the bad will get worse. Social behavior. You will see more extreme. Right. That's right. But there will also be an increase in awareness, so that things that were only out there on the fringe, things you couldn't quite put into a pattern, will suddenly snap into place, and you'll say, " Aha!" So that's what that means. And dreams, of course, which is when we release our conscious hold on the world and the associative connections, the unfiltered process of linking things is is most available to us. Should get better, and if you pay attention to your dreams, you'll be able to problem solve at that transition between dreaming much more easily than you have before. And I can't believe I'm talking this way. This is not me. This is the physics. This is the prediction of the model. And there's all kinds of real world clues which I could spend a whole program going through the physical observations of the U.S. Geological Survey and all the other some of which you have on your website.
 
 [03:24:40] Art Bell:  
-Well, if I had to sum up this program, I'd say I'd call it Richard C. Hoagland meets the metaphysical. East of the Rockies, you're on the air with Richard C. Hoagland. Hello. How
+Well, if I had to sum up this program, I'd say I'd call it Richard C. Hoagland meets the metaphysical. East of the Rockies, you're on the air with Richard C. Hoagland. Hello.
 
-[03:24:49] Richard C. Hoagland:  
-You
-
-[03:24:49] Art Bell:  
-Doing,
-
-[03:24:50] Caller 5:  
-Art?
-
-[03:24:50] Art Bell:  
-Richard, I'm
-
-[03:24:51] Caller 5:  
-Sure you're
-
-[03:24:51] Richard C. Hoagland:  
-Aware that
-
-[03:24:52] Caller 5:  
-In
-
-[03:24:52] Richard C. Hoagland:  
-About six years they're going to retire the space shuttle fleet and got
-
-[03:24:56] Caller 5:  
-A
-
-[03:24:56] Richard C. Hoagland:  
-New lineup spacecraft. I've
-
-[03:24:59] Caller 5:  
-Seen pictures of it. Kind of looks like the shuttle mixed in with a little bit of a Aurora type of craft. Yeah, and you know what the code
+[03:24:49] Caller 5:  
+How you doing, Art? Richard, I'm sure you're aware that in about six years they're going to retire the space shuttle fleet and got a new line of spacecraft. I've seen pictures of it. Kind of looks like the shuttle mixed in with a little bit of a Aurora type of craft.
 
 [03:25:07] Richard C. Hoagland:  
-Number is?
+Yeah, and you know what the code number is?
 
 [03:25:08] Caller 5:  
 Ah,
 
 [03:25:08] Richard C. Hoagland:  
-You
+You know what the code number for it is?
 
-[03:25:08] Caller 5:  
-Know
+[03:25:10] Caller 5:  
+No, I'm not sure.
 
-[03:25:08] Richard C. Hoagland:  
-What the code number for it is? No, I'm not sure.
+[03:25:11] Richard C. Hoagland:  
+X33.
 
 [03:25:12] Art Bell:  
-X33. Yep, I've got a photograph of it on my website. Did you know that, Richard?
+Yep, I've got a photograph of it on my website. Did you know that, Richard?
 
 [03:25:16] Richard C. Hoagland:  
 You know what the highest degree of masonry is?
@@ -2877,10 +2847,10 @@ Do you know where Pathfinder is landing on Mars in July?
 Thirty third latitude?
 
 [03:25:33] Richard C. Hoagland:  
-No, nineteen point five. Look, I rest my case. It's all over but the shouting. Look, please, folks, go to these old navy stores and ask to find out what's going on. Oh, I
+No, nineteen point five. Look, I rest my case. It's all over but the shouting. Look, please, folks, go to these old navy stores and ask to find out what's going on.
 
 [03:25:46] Art Bell:  
-Can't wait to see the results of this one.
+Oh, I can't wait to see the results of this one.
 
 [03:25:47] Richard C. Hoagland:  
 And believe me, if enough of you do it, such shockwaves will be sent to the core of what's going on that it will open up the door for us to walk in and get some real answers.
