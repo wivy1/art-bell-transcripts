@@ -406,7 +406,7 @@ Now these in ancient times or just like today, these units tend to be based on h
 [00:41:23] Art Bell:  
 All right, but it wasn't actually a measurement of a human body part. It just happened to align with that. All right, doctor, hold on, we're at the top of the hour. We'll be right back.
 
-[00:42:58] Ross Mitchell:  
+[00:42:58] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:43:33] Art Bell:  
