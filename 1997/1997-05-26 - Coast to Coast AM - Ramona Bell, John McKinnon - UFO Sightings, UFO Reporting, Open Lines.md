@@ -374,7 +374,7 @@ Yeah, well, it did look silver.
 Yeah, it was kind of more of a flat look. I was having more trouble with the sun maybe than you were.
 
 [00:30:16] Ramona Bell:  
-Well, we moved to the shade when we first noticed it, so we didn't see it better.
+Well, we moved to the shade when we first noticed it so we could see it.
 
 [00:30:22] Art Bell:  
 Yeah, we moved into the shade of the house, right? Yeah, but you saw the object, the cylindrical object.
@@ -389,7 +389,7 @@ Yep, you got it.
 That was it. Yeah, and what trouble I had was as it moved toward the northwest, we had quite a bit of construction dust where I was up in a Sunridge and Green Valley Ranch, and I kind of lost sight of it.
 
 [00:31:02] Art Bell:  
-All right. Well, thank you very much. It is without a doubt the second great sighting of my life of excuse me of our lives. Our lives. Yeah. West of the Rockies, you're on the air. Hello.
+All right. Well, thank you very much. It is without a doubt the second great sighting of my life. Excuse me, of our lives. Our lives. Yeah. West of the Rockies, you're on the air. Hello.
 
 [00:31:13] Caller 5 (Clint):  
 Hello, Art. This is Clint in Anchorage, Alaska.
@@ -1794,13 +1794,13 @@ I think it was 375, something like that.
 Well, it's in the other room. It's three. I think it's- it's three. Well, I'll go look.
 
 [01:55:01] Caller 27 (Mark):  
-It's, but it was a great book. I enjoyed it tremendously. I have three friends at work that want to borrow it. I mean, I told them buy your own. I'm afraid I will get it back. Number two, I told my father about you. By the way, my name is Mark, and I'm in West Hollywood.
+It's, but it was a great book. I enjoyed it tremendously. I have three friends at work that want to borrow it. I mean, I told them buy your own. I'm afraid I won't get it back. Number two, I told my father about you. By the way, my name is Mark, and I'm in West Hollywood.
 
 [01:55:14] Art Bell:  
 Yes, sir.
 
 [01:55:15] Caller 27 (Mark):  
-I told my father about you, and he lives in Michigan. He lives right outside of Detroit. Do you mind station? He can pick you up at.
+I told my father about you, and he lives in Michigan. He lives right outside of Detroit. Do you know what station he can pick you up at?
 
 [01:55:21] Art Bell:  
 WCHB in Detroit, 1200. 1200. Right, and they are due to increase power to 25,000 watts sometime in the next month or two, I believe. And so, if he's not in the pattern right now, he will be shortly.
@@ -1833,9 +1833,9 @@ I believe that's correct. Yes.
 Great. All right. Well, I enjoy your show tremendously, and I really appreciate you being on the radio.
 
 [01:56:04] Art Bell:  
-Thank you, and I appreciate your call and your review of the book. I'm getting very good, very good reviews of the book. But you know, I know it sounds conceited. I expected that. This is a book that had to be written. Do you know what I mean when I say that? This was not the first book I wrote. Called *The Art of Talk* was, you know, it was just was about me, autobiography, and a lot of photographs in it, and so forth and so on. This is a complete departure, a complete departure from the first book. And this just absolutely had to be written. It's one of those things that you didn't. In other words, I didn't set out. I thought I would never write another book because I'm not an author, or I guess I am now, but I'm not an author, and I had no desire to write another book until this finally built to the point where I had to do it. It was really one of those weird things. I had to prove what I was talking about, and without being able to sit here and detail it point by point by point by point and prove what I was saying on the air, I thought the best way to do it was to put it on paper, and so I did.
+Thank you, and I appreciate your call and your review of the book. I'm getting very good, very good reviews of the book. But you know, I know it sounds conceited. I expected that. This is a book that had to be written. Do you know what I mean when I say that? This was not... The first book I wrote, called *The Art of Talk*, was, you know, it was just was about me, autobiography, and a lot of photographs in it, and so forth and so on. This is a complete departure, a complete departure from the first book. And this just absolutely had to be written. It's one of those things that you didn't. In other words, I didn't set out. I thought I would never write another book because I'm not an author, or I guess I am now, but I'm not an author, and I had no desire to write another book until this finally built to the point where I had to do it. It was really one of those weird things. I had to prove what I was talking about, and without being able to sit here and detail it point by point by point by point and prove what I was saying on the air, I thought the best way to do it was to put it on paper, and so I did.
 
-He read that book in four hours. Ooh, pretty good. In fact, that's got to be some kind of speed reading. I'll go get a copy here in a minute and we'll see how many pages there are. But it's like 300. I thought it was 330 some odd pages. I could be wrong about that. I'm pretty sure I'm right. Any of the rest of you who have now read it and digested the material, I would very much welcome your comments. This book is going to cause a great deal of consternation and trouble when it sinks in. And of course, the first printing just went absolutely gone. You know, in two weeks. I'm very thankful. The second printing is finally here. It's a first edition. It remains a first edition, and you can still get an autographed copy. But that's only until I get sick of signing books. So, you should order now. East of the Rockies, you're on the air. Hi.
+He read that book in four hours? Ooh, pretty good. In fact, that's got to be some kind of speed reading. I'll go get a copy here in a minute and we'll see how many pages there are. But it's like 300. I thought it was 330 some odd pages. I could be wrong about that. I'm pretty sure I'm right. Any of the rest of you who have now read it and digested the material, I would very much welcome your comments. This book is going to cause a great deal of consternation and trouble when it sinks in. And of course, the first printing just went absolutely gone. You know, in two weeks. I'm very thankful. The second printing is finally here. It's a first edition. It remains a first edition, and you can still get an autographed copy. But that's only until I get sick of signing books. So, you should order now. East of the Rockies, you're on the air. Hi.
 
 [01:58:37] Caller 28 (Ron):  
 Good morning, Art.
