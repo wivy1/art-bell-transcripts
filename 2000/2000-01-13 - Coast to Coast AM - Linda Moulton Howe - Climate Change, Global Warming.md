@@ -1232,10 +1232,10 @@ He actually came by. He lives about a about a block off Times Square.
 Mm-hmm.
 
 [02:06:40] Caller 11 (Steve):  
-So he said it wasn't too far for him, so he went over there and he sent me an email yesterday. Said he had it to mail, so ought to have it in a day or two. So it's
+So he said it wasn't too far for him, so he went over there and he sent me an email yesterday. Said he had it to mail, so ought to have it in a day or two.
 
 [02:06:48] Art Bell:  
-On the way, huh?
+So it's on the way, huh?
 
 [02:06:49] Art Bell:  
 Well, that's going to be a very rare item because, of course, Whitley and myself are unable to get together to do signings. So you've got a one of a kind thing there.
