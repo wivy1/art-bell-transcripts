@@ -4,7 +4,7 @@
 **Guest:** Loren Coleman  
 **Topics:** Cryptozoology, Bigfoot, Lake Monsters  
 
-[00:00:28] Ross Mitchell:  
+[00:00:28] Ross Mitchell (recording):  
 If you have a fax for Art Bell in the Kingdom of Nye, send it to him at area code 702-727-8499, 702-727-8499. Please limit your faxes to one or two pages. This is Coast to Coast AM with Art Bell. Now, here again is Art.
 
 [00:00:49] Art Bell:  
