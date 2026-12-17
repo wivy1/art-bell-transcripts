@@ -1039,7 +1039,7 @@ Ah, exactly.
 Yeah.
 
 [01:08:33] Caller 10:  
-So, so these creatures then could do the equivalent to us. They could possibly read our thoughts, get inside us, maybe in ways that we can even imagine. Now, if you link that idea together with something else that I remember Whitley Strieber mentioning in his book *Communion*, that the aliens seem to, I believe he said this, or it was someone along the same lines, that that they collect souls. They have a fascination with souls.
+So, so these creatures then could do the equivalent to us. They could possibly read our thoughts, get inside us, maybe in ways that we can't even imagine. Now, if you link that idea together with something else that I remember Whitley Strieber mentioning in his book *Communion*, that the aliens seem to, I believe he said this, or it was someone along the same lines, that that they collect souls. They have a fascination with souls.
 
 [01:09:06] Art Bell:  
 Yes.
@@ -1309,7 +1309,7 @@ He was gone.
 He was gone.
 
 [01:18:13] Caller 13 (Teddy):  
-Yeah,
+Yeah, but he was gone.
 
 [01:18:13] Art Bell:  
 But you spent five hours following an ant.
@@ -2092,7 +2092,7 @@ And it's all in change. Well, this is money that I find in parking lots and thin
 Yeah.
 
 [01:53:30] Caller 19:  
-And I get money within a couple of days. It may not be money; most time it's money.
+And I get money within a couple of days. It may not be money; most of the time it's money.
 
 [01:53:35] Art Bell:  
 So, in other words, it is your theory that if you find money or even put money in your shoe, that will cause you to find money.
@@ -3046,7 +3046,7 @@ That one broke me up. I'm so sorry. Yeah, I learned to do something a long time 
 Set, oh, of course, you can separate traffic.
 
 [02:27:07] Caller 26:  
-Yes. What I do is, is I learn to do this through a certain amount of meditation and incantation, and what I can do is I can separate them just by you meditate first, and you do this over a study of a period of time. And for the Los Angeles listeners, this will be important to them. Very. I used to work in Long Beach, and I used to go over to a San Pedro area, okay. And that four or five over there is about oh ten lanes wide anyway, and I was in a hurry always because I worked the night shift. Sure. And the traffic would just get out of my way, just get out of my way. And when I go past a car, as an example, when I'm driving, let's say up to Santa Barbara, when I used to do that. Now, because I live in the Oregon Coast at this moment, but anyway, what I do is I get up near a car, and they always pull back because I'm thinking that they're thinking that I am going faster than them, and the truth of the matter is I'm not. And what they do is they back off their throttle, and I go right past them. And I'll tell you what, it works ninety percent of the time.
+Yes. What I do is, is I learn to do this through a certain amount of meditation and incantation, and what I can do is I can separate them just by you meditate first, and you do this over a study of a period of time. And for the Los Angeles listeners, this will be important to them. Very. I used to work in Long Beach, and I used to go over to a San Pedro area, okay. And that 405 over there is about oh ten lanes wide anyway, and I was in a hurry always because I worked the night shift. Sure. And the traffic would just get out of my way, just get out of my way. And when I go past a car, as an example, when I'm driving, let's say up to Santa Barbara, when I used to do that. Now, because I live in the Oregon Coast at this moment, but anyway, what I do is I get up near a car, and they always pull back because I'm thinking that they're thinking that I am going faster than them, and the truth of the matter is I'm not. And what they do is they back off their throttle, and I go right past them. And I'll tell you what, it works ninety percent of the time.
 
 [02:28:08] Art Bell:  
 So you induce in them,
@@ -3088,7 +3088,7 @@ No, I seriously did this, and I have a. Why I say I have 125 witnesses or therea
 Okay, sure.
 
 [02:29:40] Caller 26:  
-And the thing is, is I walked her back to the car, the poor lady. Okay, so I did that. The widow. And the thing yes, and the thing is, is I felt so bad, and the thing is, I felt bad through the funeral because this was an outdoor funeral because they didn't have the money. Art, it really was sad for me. Still sad. Anyway. And what I did is, I talked to call it God if you wish, but I wanted the rain to. I didn't want it to rain on her. He didn't matter, and so I knelt by her on in the car in the you know limousine and so forth. And during that period of time, it had stopped raining, and I've done this twice, and it was all over an emotional response from me, which is not the same as the parting of traffic. This was an emotional thing.
+And the thing is, is I walked her back to the car, the poor lady. Okay, so I did that. The widow. And the thing yes, and the thing is, is I felt so bad, and the thing is, I felt bad through the funeral because this was an outdoor funeral because they didn't have the money. Art, it really was sad for me. Still sad. Anyway. And what I did is, I talked to call it God if you wish, but I wanted the rain to stop. I didn't want it to rain on her. He didn't matter, and so I knelt by her on in the car in the you know limousine and so forth. And during that period of time, it had stopped raining, and I've done this twice, and it was all over an emotional response from me, which is not the same as the parting of traffic. This was an emotional thing.
 
 [02:30:30] Art Bell:  
 I understand now.
@@ -3469,7 +3469,7 @@ Well, Jeff, KSTE country, of course. So you've only got time, Jeff—
 I know.
 
 [02:45:35] Art Bell:  
-To get the honors, so you've got them. Do it.
+To get the honors. So you've got to do it.
 
 [02:45:37] Caller 31 (Jeff):  
 Okay, great.
