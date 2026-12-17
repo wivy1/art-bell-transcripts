@@ -612,7 +612,7 @@ But it's a- it, it is a force that is just as important as an atomic bomb. Subtl
 Control, you're suggesting, of another's mind at a great distance?
 
 [00:53:12] J.W. McGinnis:  
-Yes, even that. The the the first thing that I think we have to take into account is just how complex our minds are.
+Yes, even that. The first thing that I think we have to take into account is just how complex our minds are.
 
 [00:53:22] Art Bell:  
 Also, so let me understand. You are actually talking about controlling some material object at a great distance, an actual physical control, Mr. McGinnis.
