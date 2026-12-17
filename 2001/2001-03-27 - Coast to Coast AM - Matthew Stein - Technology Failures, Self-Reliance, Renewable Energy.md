@@ -1421,7 +1421,13 @@ Very fast.
 I mean, within five minutes, if the wind was going the other way, within five minutes, my house would have been engulfed in flames, and it would have been a thing I could have done about it.
 
 [01:59:53] Art Bell:  
-East of the Rockies, you're on the air with Matthew Stein. Good morning. Hello. Hello. You're going to have to yell at us. I can barely hear you. Okay,
+East of the Rockies, you're on the air with Matthew Stein. Good morning.
+
+[01:59:57] Caller 9:  
+Hello.
+
+[01:59:58] Art Bell:  
+Hello. You're going to have to yell at us. I can barely hear you. Okay,
 
 [02:00:01] Caller 9:  
 I was trying to find out some information. Y'all were saying earlier how I think the power crisis in California and the shortage of fuel and things of that nature. What I'm trying, what I'm curious about, is it the deregulation that is causing the problem? That I understand correctly. Is that correct? With the-
