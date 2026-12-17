@@ -14,7 +14,7 @@ A lot of you aren't going to believe this. This comes from the Guardian in the U
 I think my wife made a crack. We, I went into the other room during the break and said, " Well, what got to you?" The part about stretching the fat for the wings. She said, " Yeah, you'd fly a lot farther than I would." By the way, it was 24 hours ago. The weather bureau began to say we were going to have 60 mile an hour plus winds in excess of 60 miles an hour. So Ramona and I went down to the radio station, prepared to dig in, you know, and we were going to report on this horrendous event approaching Pahrump, Nevada. Well, somehow it never happened. Indeed, all the dust was in the air, about thirty or forty miles an hour, but that's okay for out here. Sixty? That's not cool at all. We just kept waiting. Forecast never changed. It never changed, and they kept saying it would happen. And in the end, it never happened.
 
 [00:24:13] Art Bell:  
-It was a strange day here, kind of a hazy shade of winter out there, hazy shade of dust, actually. You know, there was a-I don't know how many of you watch reality TV or what they call reality TV. The Great Race two is on now, and we've enjoyed the Great Race. It's kind of fun for some reason or another. My wife is really nuts about it, and and I like it too. It's very good actually. And the Great Race this time, we just realized, began down the street from our house. Now, yes, amazing race, yeah, the great race, the amazing, the great amazing, amazing race. Anyway, the Amazing Race literally began down the street from us. Last night we turned on the TV, and there was The Amazing Race 2, first episode. It began in Pahrump, Nevada. Wow, wow! Then they show where it is. It's just literally down the street from us in this dry lake bed, where there is virtually nothing. I mean, when I say dry lake bed, we're talking surface of the moon. I threatened to go down there and take photographs because it looks just like surface of the moon. And if I took the right photographs, I would say you could not discern it from the surface of the moon. That's where they began the show. It came that showed them racing up the street in these gigantic RVs, and I remembered, I remembered coming home one day, so about a month ago, two months ago, I don't know, and I said, "Oh my God, look at that dust cloud! There's no wind. What's that gigantic dust cloud down there?" And what it was was helicopters landing, and all these RVs taking off for Las Vegas on the first leg of their amazing race. They raced right by us. It was pretty cool. So anybody who saw the first episode of the Amazing Race, by the way, is repeated. If you missed it, I don't know who carries it. One of the cable channels carries it. I'm sure my wife will tell me. It it begins right here in Pahrump, Nevada, right down the street. I buy the house. God, it's incredible.
+It was a strange day here, kind of a hazy shade of winter out there, hazy shade of dust, actually. You know, there was a-I don't know how many of you watch reality TV or what they call reality TV. The Great Race two is on now, and we've enjoyed the Great Race. It's kind of fun for some reason or another. My wife is really nuts about it, and and I like it too. It's very good actually. And the Great Race this time, we just realized, began down the street from our house. Now, yes, amazing race, yeah, the great race, the amazing, the great amazing, amazing race. Anyway, the Amazing Race literally began down the street from us. Last night we turned on the TV, and there was The Amazing Race 2, first episode. It began in Pahrump, Nevada. Wow, wow! Then they show where it is. It's just literally down the street from us in this dry lake bed, where there is virtually nothing. I mean, when I say dry lake bed, we're talking surface of the moon. I threatened to go down there and take photographs because it looks just like surface of the moon. And if I took the right photographs, I would say you could not discern it from the surface of the moon. That's where they began the show. It came that showed them racing up the street in these gigantic RVs, and I remembered, I remembered coming home one day, so about a month ago, two months ago, I don't know, and I said, "Oh my God, look at that dust cloud! There's no wind. What's that gigantic dust cloud down there?" And what it was was helicopters landing, and all these RVs taking off for Las Vegas on the first leg of their amazing race. They raced right by us. It was pretty cool. So anybody who saw the first episode of the Amazing Race, by the way, is repeated. If you missed it, I don't know who carries it. One of the cable channels carries it. I'm sure my wife will tell me. It it begins right here in Pahrump, Nevada, right down the street. Right by the house. God, it's incredible.
 
 First time caller line. You're on the air. Good morning.
 
@@ -251,7 +251,7 @@ Yeah. So why did I bring it up? I bring I bring it up because I'm very very inte
 Yeah, well, yeah, and especially if astronomers think it's there. And even if it's half right, some of the stuff we're hearing about the effects of it. Yeah, I think the most foolish thing to do is completely rule it out. And I know there are a lot of people out there who, you know, have got a whole lot of knowledge about it. You know, you think you're getting any of those people on your show?
 
 [00:34:07] Art Bell:  
-I'm doing the best I can. Thank you very much. I had Mark Hazlewood on, of course, and that's sort of more the myth side of it. But but he had some hard science, and and then again I I rest my laurels on this `ABCNews.com` story in which exactly what is described by Sitchin and others is said to be out there now. I don't know who else we can have on and how we can go further into this. That's pretty hard science article. Where we go, you know, who I would reach out to and grab as a guest to tell me more about this. I I don't know. If you know, you tell me. West of the Rockies, you're on the air. Hello.
+I'm doing the best I can. Thank you very much. I had Mark Hazlewood on, of course, and that's sort of more the myth side of it. But but he had some hard science, and and then again I I rest my laurels on this `abcnews.com` story in which exactly what is described by Sitchin and others is said to be out there now. I don't know who else we can have on and how we can go further into this. That's pretty hard science article. Where we go, you know, who I would reach out to and grab as a guest to tell me more about this. I I don't know. If you know, you tell me. West of the Rockies, you're on the air. Hello.
 
 [00:34:54] Caller 4 (Dan):  
 Hi, Art.
@@ -355,79 +355,79 @@ Well, hey, it's good talking to you.
 [00:37:52] Art Bell:  
 Oh, good talking to you. Thank you very much for the call. There are people who will do anything. Now, I would not be first. What if wings were a success? Would I ultimately consider it? Yes, perhaps. Was a terrible slam. It is true that I have I have probably sufficient winged material to disperse. East of the Rockies, you're on the air. Hello.
 
-[00:38:21] Caller 7 (Montine):  
-Hey, Art, it's Montine in Atlanta. How are you?
+[00:38:21] Caller 7 (Monteen):  
+Hey, Art, it's Monteen in Atlanta. How are you?
 
 [00:38:23] Art Bell:  
 I'm doing just fine. How's Atlanta?
 
-[00:38:25] Caller 7 (Montine):  
+[00:38:25] Caller 7 (Monteen):  
 Atlanta's great. Hey, listen, I keep raptors, hawks, and owls and things.
 
 [00:38:29] Art Bell:  
 Oh, yes.
 
-[00:38:29] Caller 7 (Montine):  
+[00:38:29] Caller 7 (Monteen):  
 And you can't do the wing thing unless you have a tail attached because that gives you brakes and the steering.
 
 [00:38:36] Art Bell:  
 Are you kidding me? Absolutely right. You really well. You see, that was mentioned in the article, though.
 
-[00:38:43] Caller 7 (Montine):  
+[00:38:43] Caller 7 (Monteen):  
 Yeah.
 
 [00:38:44] Art Bell:  
 That not only could they give you wings, but they could give you a tail as well. Now, whether you know, I look at my cats, and if they could fly, I don't think their tail would do them much good in terms of steering or braking.
 
-[00:38:58] Caller 7 (Montine):  
+[00:38:58] Caller 7 (Monteen):  
 Well, you know, Cheetah has a long tail because that helps them steer.
 
 [00:39:02] Art Bell:  
 But the kind of tail that you would need as a human to actually be a stabilizing influence in in flight and and and a brake is a pretty pretty ugly thing to think about.
 
-[00:39:11] Caller 7 (Montine):  
+[00:39:11] Caller 7 (Monteen):  
 Yeah, and different raptors have like the the accipiters have a real long tail because they're forest dwelling raptors and so they need to negotiate through the trees.
 
 [00:39:20] Art Bell:  
 Well, all right. If if if you could get wings that would allow flight, would you be willing to go for a tail?
 
-[00:39:27] Caller 7 (Montine):  
+[00:39:27] Caller 7 (Monteen):  
 Hell yeah.
 
 [00:39:28] Art Bell:  
 Oh, okay.
 
-[00:39:29] Caller 7 (Montine):  
+[00:39:29] Caller 7 (Monteen):  
 Yeah, and you can even imp the feathers and the the wing and tail feathers if they break off because the shafts are hollow. You just carve out a piece of bamboo and get a donor feather and you're good to go.
 
 [00:39:40] Art Bell:  
 Pretty neat.
 
-[00:39:41] Caller 7 (Montine):  
+[00:39:41] Caller 7 (Monteen):  
 About the thirty foot wingspan though, it horned and osprey have a wing loading capacity that allows them to carry off three times their weight. So you know you don't need a thirty foot wingspan for a human. You just need a better mechanic.
 
 [00:39:55] Art Bell:  
 What about flying squirrels? Now, in the classic sense of the word, in the classic sense of the word, they don't fly, but they do a hell of a job of gliding.
 
-[00:40:03] Caller 7 (Montine):  
+[00:40:03] Caller 7 (Monteen):  
 Yeah, they do.
 
 [00:40:04] Art Bell:  
 And and so they're
 
-[00:40:06] Caller 7 (Montine):  
+[00:40:06] Caller 7 (Monteen):  
 Great hawk bait too.
 
 [00:40:07] Art Bell:  
 I wonder I wonder how much you would need to get to say that point where you could glide.
 
-[00:40:14] Caller 7 (Montine):  
+[00:40:14] Caller 7 (Monteen):  
 Well, if you had enough fat, you could just attach the fat from your tummy to your arms, and you know, and let's let's try it.
 
 [00:40:22] Art Bell:  
 All right. I appreciate the call.
 
-[00:40:25] Caller 7 (Montine):  
+[00:40:25] Caller 7 (Monteen):  
 My pleasure.
 
 [00:40:26] Art Bell:  
@@ -482,7 +482,7 @@ What if there were only three planes?
 Well, what if a lot of things? But but here's something we can we can do. It's a hard search. I mean, I know we will come up with the photographs. I trust we will because I do believe that a plane did indeed impact the Pentagon. I just thought it is a challenging question because my brief look didn't yield anything at all, and my memory of seeing the early photographs also didn't yield anything in that category. And I sort of vaguely wondered about it at the time, but those things you just let go unless you're forced to think about it. That's what this email did from the high desert. I'm Art Bell. Coming up, Seth Shostak from Arecibo in Puerto Rico.
 
 [00:44:49] Art Bell:  
-In a moment, we're going all the way to Puerto Rico and Dr. Seth Shostak, who is the director of SETI, Search for Extraterrestrial Intelligence, it should be very interesting. Matter of fact, we're going to dial them up directly because I want you to hear the intro you get when you call Arecibo. We do that here at mobile. Stay right where you are.
+In a moment, we're going all the way to Puerto Rico and Dr. Seth Shostak, who is the director of SETI, Search for Extraterrestrial Intelligence, it should be very interesting. Matter of fact, we're going to dial them up directly because I want you to hear the intro you get when you call Arecibo. We'll do that here in a moment. Stay right where you are.
 
 [00:47:42] Art Bell:  
 All right, this should be kind of cool. We are now going to call. As I speak, we're going to call Arecibo. I think. So, I wanted you to hear this. Let's see. Let's do this and bring this
@@ -515,7 +515,7 @@ Project Phoenix. This is Seth.
 Project Phoenix, huh? Hi, Seth. It's Art Bell in Nevada. How are you doing?
 
 [00:49:48] Seth Shostak:  
-Yes, mine, Art.
+Just fine, Art.
 
 [00:49:48] Art Bell:  
 All right. Let me tell everybody about you. And it was so cool being able to call up and hear the Arecibo introduction in English and in Spanish. I just couldn't resist. But first two times I tried on the air, I flopped. So here, here we go. Seth is an astronomer involved with the with Project Phoenix, as you heard. He just answered the phone. Has a B.A. in physics from Princeton and a Ph.D. in astronomy from Caltech. But he's also responsible for much of the outreach activities of the institute. He edits the newsletter, oversees the website, gives talks, and writes magazine articles and books about SETI. He also teaches a half dozen informal education classes on astronomy and other topics in the Bay Area. Before coming to SETI, Seth did research work on galaxies using radio telescopes at observatories and universities in America and Europe. His avocations include photography, filmmaking, and electronics. He is also the inventor of the electric banana, a fact he claims has had little positive influence on his life. What? What's the electric banana, Seth?
@@ -707,7 +707,7 @@ It varies a great deal. Some of the first ones that were found, and they were fo
 Jocelyn Bell.
 
 [01:03:30] Seth Shostak:  
-She had to notice that in one particular direction they were looking at, they got these radio signals that came in not as a steady hiss, but as a series of pulses, about once a second.
+She happened to notice that in one particular direction they were looking at, they got these radio signals that came in not as a steady hiss, but as a series of pulses, about once a second.
 
 [01:03:44] Art Bell:  
 Right. Okay. and
@@ -1388,7 +1388,7 @@ That there is a planet out there, or a perhaps a burned-out star, or something t
 Right.
 
 [01:56:11] Art Bell:  
-Since you're an astronomer, I've got this story from `ABCNews.com` that I would like to read just a little bit of October 7th from ABC. Astronomers may have found hints of a massive, distant, still unseen object at the edge of the solar system, perhaps a tenth planet, perhaps a failed companion star that appears to be shoving comets toward the inner solar system from an orbit three trillion miles away. Two teams of scientists, one in England, one at the University of Louisiana at Lafayette, independently report this conclusion based on the highly elliptical orbits of so-called long-period comets that originate from an icy cloud of debris far beyond Pluto. Quote: "We were driven to this by rejecting everything else we could think of." That's a quote from the University of Louisiana physicist Daniel Whitmire. Any any comments?
+Since you're an astronomer, I've got this story from `abcnews.com` that I would like to read just a little bit of October 7th from ABC. Astronomers may have found hints of a massive, distant, still unseen object at the edge of the solar system, perhaps a tenth planet, perhaps a failed companion star that appears to be shoving comets toward the inner solar system from an orbit three trillion miles away. Two teams of scientists, one in England, one at the University of Louisiana at Lafayette, independently report this conclusion based on the highly elliptical orbits of so-called long-period comets that originate from an icy cloud of debris far beyond Pluto. Quote: "We were driven to this by rejecting everything else we could think of." That's a quote from the University of Louisiana physicist Daniel Whitmire. Any any comments?
 
 [01:57:08] Seth Shostak:  
 Well, I think that that's a very legitimate result. Mind you, you know it's a little hard because it's very indirect to know exactly what it is that's causing these comets to to come to the inner solar system. But this is certainly a reasonable explanation. On the other hand, you know that thing's out three trillion miles away. That's the number you gave there. That's that's you know that's far out, man. I mean that's that's a half a light year away.
@@ -1696,7 +1696,7 @@ Well, apparently, Seth, either you're behind the plow, or you're directly an imp
 Well, this is
 
 [02:24:13] Seth Shostak:  
-Kind of owes me some salary if that's the case.
+I think somebody owes me some salary if that's the case.
 
 [02:24:16] Caller 9 (Gordon):  
 I mean, you guys are slick. I've met a lot of you guys. You guys are very, very slick.
@@ -2076,7 +2076,7 @@ Yeah. Well, in fact, it is. It is a separate project. Although we have supported
 Even though the source is the same,
 
 [02:48:46] Seth Shostak:  
-Well, it is and it is, and it's the same telescope, but it's a different receiver, and they they they can't point at particular stars.
+Well, it is and it isn't, and it's the same telescope, but it's a different receiver, and they they they can't point at particular stars.
 
 [02:48:53] Art Bell:  
 Nevertheless, there is always the possibility that some SETI@home person could crack the the big one.
