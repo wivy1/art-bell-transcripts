@@ -226,7 +226,7 @@ What happened across this weekend to cut it down to ten? You don't suppose that 
 [00:15:54] Art Bell:  
 Okay, Richard, I saw the movie Sunday, and we've had my take is that it was not a very good movie. I disagree with you. However, there were spectacular messages in the movie. Not only that, but most of all, Cydonia. We'll talk about that. But there were other things that need to be discussed about this. Things that were all wrong. And so we'll get to those. And Mr. Giammarco coming up. We're going to check all this out. I'm Art Bell.
 
-[00:17:05] Ross Mitchell:  
+[00:17:05] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from west of the Rockies at 1-800-618-8255. East of the Rockies 1-800-825-5033. First time callers may reach Art at 1-775-727-1222. The wild card line is open at 1-775-727-1295. And to call Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:17:36] Art Bell:  
