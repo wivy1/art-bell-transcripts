@@ -396,13 +396,13 @@ It started getting louder and louder and louder. I think she was on the ground a
 [00:28:29] Leo Ashcraft:  
 That's the reaction from one bystander after what eyewitnesses are calling an exorcism. It has also concerned the local clergyman, Father Dave Huxley.
 
-[00:28:38] Dave Huxley:  
+[00:28:38] Dave Huxley (recording):  
 My overriding thought in that is I hope that the people who are doing it have some level of training.
 
 [00:28:43] Leo Ashcraft:  
 He describes exorcism as the removal of an evil spirit through the use of prayer and originates from the Gospel of Jesus.
 
-[00:28:50] Dave Huxley:  
+[00:28:50] Dave Huxley (recording):  
 Person who they're exorcising, that person's getting the care that they need.
 
 [00:28:54] Leo Ashcraft:  
