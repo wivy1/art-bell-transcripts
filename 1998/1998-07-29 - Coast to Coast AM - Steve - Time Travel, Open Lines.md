@@ -2570,10 +2570,16 @@ Well, yeah, what I've heard is that lawnmowers, for example, and engines of that
 Hello.
 
 [02:39:57] Art Bell:  
-Hello. Yes, sir.
+Hello?
+
+[02:39:58] Caller 26:  
+Yes, sir.
+
+[02:39:59] Art Bell:  
+Yes.
 
 [02:40:00] Caller 26:  
-Yes. I hate to bother you, but I really am a time traveler. I lost my charge. I lost the person that I'm in charge of, who called your station, and I need him to come. Every time traveler has to have a person coming with him. Obviously.
+I hate to bother you, but I really am a time traveler. I lost my charge. I lost the person that I'm in charge of, who called your station, and I need him to come. Every time traveler has to have a person coming with him. Obviously.
 
 [02:40:20] Art Bell:  
 A control.
