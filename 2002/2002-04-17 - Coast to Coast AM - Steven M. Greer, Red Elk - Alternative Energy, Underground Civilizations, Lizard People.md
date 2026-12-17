@@ -191,7 +191,7 @@ May I ask? May I ask a question, Doctor? What happens if you lose the race?
 Well, it's not me losing the race; it's all of us together.
 
 [00:43:28] Art Bell:  
-I understand. Take the push in that spirit.
+I understand. Take the question in that spirit.
 
 [00:43:31] Steven M. Greer:  
 Right. Well, I think that you're going to see more of what you're seeing. You're going to see increasing geopolitical instability. You're going to see increasing biosphere collapse. You're going to see increasing destruction of both polar ice caps. You're going to see increasing disparity between the wealthy and the poor nations. That will lend to more terrorism, more war, more instability, and more pain and suffering. So, basically, the universe, if you will, nature, whatever you want to call it, is saying we need to move on to the next chapter in human evolution. And that leap has been artificially held up for about 50 years. And so there's a price to pay when you don't go with the flow of the will of the universe or the natural order, and I think that what we're seeing in terms of all this suffering and all these things that are happening is the consequence of trying to buck that trend line. And the trend line is towards another level of evolution, which these technologies will enable humanity to reach. And as we further delay that process, the suffering will get worse and worse and worse until we finally snap out of it and say, "Okay, we're going to do it." So we what we're saying to people is that, "Hey, let's go ahead and do it. It's inevitable that these changes are going to happen, and it's inevitable that humanity is going to go forward with these types of technologies and information." So the longer we put that off, the more the suffering is going to deepen. So let's mitigate suffering. Let's relieve that suffering. Let's be wise and do the right thing.
@@ -854,13 +854,13 @@ Oh Lord, yes. Huh. Yeah, but anyway, I'm doing this on orders, and I don't obey 
 I mean, you're doing this on whose orders?
 
 [01:45:30] Red Elk:  
-The Creator's. All twelve of us are doing it on the Creator's orders. There's only twelve in our Heyoka.
+The Creator's. All twelve of us are doing it on the Creator's orders. There's only twelve Inner Heyoka.
 
 [01:45:37] Art Bell:  
 Only twelve of you?
 
 [01:45:38] Red Elk:  
-Yeah, there's hundreds of Heyoka, but there's only twelve on this planet that are in Heyoka.
+Yeah, there's hundreds of Heyoka, but there's only twelve on this planet that are Inner Heyoka.
 
 [01:45:46] Art Bell:  
 Are the other eleven?
@@ -1745,7 +1745,7 @@ And all just because you're teaching people to levitate.
 Well, to them, you know, this is sacred stuff that I'm teaching. It's
 
 [03:10:22] Art Bell:  
-So they, as far as they're concerned, you should not be charging. People, right? I see.
+So they, as far as they're concerned, you should not be charging people, right? I see.
 
 [03:10:28] Red Elk:  
 Well, and you know, it's all it's okay that the medicine man gets paid when they come to him.
@@ -2027,7 +2027,7 @@ But go ahead and give it.
 All right, my website is, you know, the http thing, and then it's all small all together. `www.redelk`, again all small together. `www.redelk.org`. That's really easy. That's R-E-D-E-L K dot org.
 
 [03:34:24] Art Bell:  
-`Redelk.org`.
+`redelk.org`.
 
 [03:34:24] Red Elk:  
 People make a mistake and type in com.
