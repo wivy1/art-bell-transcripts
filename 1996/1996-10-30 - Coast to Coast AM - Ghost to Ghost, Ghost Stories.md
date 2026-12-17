@@ -147,7 +147,7 @@ Janesville, Wisconsin.
 Wisconsin. All right, go right ahead.
 
 [00:17:18] Caller 3:  
-Yeah, when it was about 15 years age, I lived over in southwestern Minnesota, near Pipestone.
+Yeah, when I was about 15 years of age, I lived over in southwestern Minnesota, near Pipestone.
 
 [00:17:26] Art Bell:  
 Yes, sir.
@@ -223,7 +223,7 @@ Good morning. By the way, I'll be pleased to tell you that I am ordering a- the 
 Levitron.
 
 [00:23:14] Caller 4:  
-Right, Levitron. Oh my word! I got back to. Anyway, I'm ordering one for my nephew for Christmas.
+Right, Levitron. Oh my word! I got mixed up. Anyway, I'm ordering one for my nephew for Christmas.
 
 [00:23:19] Art Bell:  
 Well, you'll enjoy it. It works. Yeah. Where are you calling from?
@@ -300,7 +300,7 @@ I don't. If I had to bet, I would bet she had been killed on that road.
 It's very possible. That was at least I know. Oh my gosh! I even had an uncle who committed suicide on that road. He was mail carrier, a real mail carrier, and he pulled up on the top of one of the higher hills, parked his car, shot himself through the head, and then rolled on down the hill.
 
 [00:25:42] Art Bell:  
-Well, there's a thing about places. I don't know what it is, but there is a thing, sir, about places. I appreciate your call. I appreciate your story. And a particular interest is that this haunting went on until the road was paved. Now, what does that tell us about the nature of hauntings? How could a paving stop it? First time caller line, you're on the air. Good morning.
+Well, there's a thing about places. I don't know what it is, but there is a thing, sir, about places. I appreciate your call. I appreciate your story. And of particular interest is that this haunting went on until the road was paved. Now, what does that tell us about the nature of hauntings? How could a paving stop it? First time caller line, you're on the air. Good morning.
 
 [00:26:12] Caller 5 (Stan):  
 Happy Halloween. Art, this is Stan in Las Vegas.
@@ -575,7 +575,7 @@ This is Chris from SeaTac.
 Hi, Chris.
 
 [00:36:08] Caller 7 (Chris):  
-And I'm calling to tell you about an incident that happened when I was a teenager. I was a sophomore in high school. My mother was teaching in a little town called Midville, Idaho, between Boise and Moscow.
+And I'm calling to tell you about an incident that happened when I was a teenager. I was a sophomore in high school. My mother was teaching in a little town called Midvale, Idaho, between Boise and Moscow.
 
 [00:36:19] Art Bell:  
 Sure.
@@ -672,7 +672,7 @@ Oh my God! Really?
 Yes. I have the picture and the paper and everything. It came out in the paper, and they said it was an electrical fire, but they put another trailer on that property, but they had the witch doctor come out and bless it.
 
 [00:42:48] Art Bell:  
-I wouldn't rebuild on that property for all the tin China.
+I wouldn't rebuild on that property for all the tea in China.
 
 [00:42:52] Caller 8 (Laura):  
 No, I wouldn't either. I wouldn't either. My hair stood up on the back of my neck last year when I was listening to your Halloween show, and a lady called in and described practically the same thing that she had told me. And boy, I didn't sleep at all that night. I was up in bed and.
@@ -937,7 +937,7 @@ It had old wood stove. You know, we had to chop wood for it and everything.
 Yes.
 
 [00:53:28] Caller 12:  
-And really liked it, but it was spooky. One night, my mother had to leave, and she was going to be gone overnight. I had a girlfriend come stay with me, and we stayed up and watched TV till it was no more television, and we went upstairs. I had my bedroom upstairs, and it was a nice evening. It was summer, and it was moonlit night, and we're talking and laughing and telling stories as girls will. And all of a sudden, I heard something outside, and I, as an old tree had grown there, and it was real close to my window, some of the limbs, and I thought, well, the wind must have come up. It's knocking against that window, and we looked, and it wasn't. And I kept listening and listening, and I thought, well, that is a very familiar sound. Answer for what is it? And I said, oh my God, it sounds like somebody's chopping wood. We had a woodpile right outside the house there on the back by close to the back porch, and I chopped a lot of wood, so I knew what that sound was.
+And really liked it, but it was spooky. One night, my mother had to leave, and she was going to be gone overnight. I had a girlfriend come stay with me, and we stayed up and watched TV till it was no more television, and we went upstairs. I had my bedroom upstairs, and it was a nice evening. It was summer, and it was moonlit night, and we're talking and laughing and telling stories as girls will. And all of a sudden, I heard something outside, and I, as an old tree had grown there, and it was real close to my window, some of the limbs, and I thought, well, the wind must have come up. It's knocking against that window, and we looked, and it wasn't. And I kept listening and listening, and I thought, well, that is a very familiar sound. And she goes, "Well, what is it?" And I said, oh my God, it sounds like somebody's chopping wood. We had a woodpile right outside the house there on the back by close to the back porch, and I chopped a lot of wood, so I knew what that sound was.
 
 [00:54:22] Art Bell:  
 You bet.
@@ -1739,7 +1739,7 @@ She said that he lived in the house and he's been there for a long time. Well, m
 Imaginary playmate.
 
 [01:35:47] Caller 19 (Ron):  
-Right? Well, anyway, we lived there about four years, and we constantly heard things, especially in the basement, our washer and dryer in the basement, and I got to where my wife wouldn't go down into the basement unless I was in the house, and then at night she wouldn't even go down at all unless I went with her. So I just got to where I did the laundry. No, I have been a trick on her part.
+Right? Well, anyway, we lived there about four years, and we constantly heard things, especially in the basement, our washer and dryer in the basement, and I got to where my wife wouldn't go down into the basement unless I was in the house, and then at night she wouldn't even go down at all unless I went with her. So I just got to where I did the laundry. It may have been a trick on her part.
 
 [01:36:12] Art Bell:  
 A trick.
@@ -2863,7 +2863,7 @@ Pretty much wake to turn that.
 You get used to the rhythm of a house.
 
 [02:23:26] Caller 31:  
-The rhythm of the house, exactly. Well, I do remember the first incident that I can actually recall directly was hearing after she was gone and the house dark again. I heard this down at the coffee cup clanking down on the counter. Now this happened. That was pretty much it. A first, and I thought, now what is this? You know, I started getting curious because I know that she left for work. You know, well one night I heard the coffee cup go down and I saw the light turn on after my mom had left. So I got up and I went to see if my mom had come back somehow. Well, I go to the kitchen and nobody is there. Now incidents started to increase like this, and I would tell my dad, and I would tell my mother, I would tell any adult I would listen to me, including parents of my friends, and they all thought I was dreaming, and you know they didn't believe me. They don't listen to kids enough, I don't think.
+The rhythm of the house, exactly. Well, I do remember the first incident that I can actually recall directly was hearing after she was gone and the house dark again. I heard this down at the coffee cup clanking down on the counter. Now this happened. That was pretty much it. A first, and I thought, now what is this? You know, I started getting curious because I know that she left for work. You know, well one night I heard the coffee cup go down and I saw the light turn on after my mom had left. So I got up and I went to see if my mom had come back somehow. Well, I go to the kitchen and nobody is there. Now incidents started to increase like this, and I would tell my dad, and I would tell my mother, I would tell any adult that would listen to me, including parents of my friends, and they all thought I was dreaming, and you know they didn't believe me. They don't listen to kids enough, I don't think.
 
 [02:24:15] Art Bell:  
 I know.
@@ -3509,7 +3509,7 @@ Hi. You know, I was going to call with this story last year, and I get so fright
 All right, give it your best shot.
 
 [02:54:28] Caller 40 (Brad):  
-It was in Hawaii about two years ago. My wife was asleep, and I was out watching one of the shows they have at Waikiki every night. And there were two enormous Hawaiian that just sang like birds. And he was married to this beautiful young woman who would dance. And as I watched this woman during the evening, there was something about this woman that just completely bothered me, just unnerved me. Something unnatural about the way she danced. And as I watched her, at one point I had a distinct feeling that I was watching a snake dance. It was just for a second, just kind of like an overshadowing, just something.
+It was in Hawaii about two years ago. My wife was asleep, and I was out watching one of the shows they have at Waikiki every night. And there were two enormous Hawaiian men that just sang like birds. And he was married to this beautiful young woman who would dance. And as I watched this woman during the evening, there was something about this woman that just completely bothered me, just unnerved me. Something unnatural about the way she danced. And as I watched her, at one point I had a distinct feeling that I was watching a snake dance. It was just for a second, just kind of like an overshadowing, just something.
 
 [02:55:04] Art Bell:  
 I understand.
@@ -3653,7 +3653,7 @@ Hi, Art.
 Yes.
 
 [03:03:48] Caller 43 (Janice):  
-Janice and Tom. I'm out delivering papers, so it's not the best night to be listening to this.
+Janice in Tacoma. I'm out delivering papers, so it's not the best night to be listening to this.
 
 [03:03:52] Art Bell:  
 Hi, Janice.
