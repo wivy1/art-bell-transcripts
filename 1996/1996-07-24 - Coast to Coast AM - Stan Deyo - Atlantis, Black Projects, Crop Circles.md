@@ -89,7 +89,7 @@ And there was another thing.
 All right, the other thing we'll have to hold until after the break, as as will you. Stay right there. This is CBC.
 
 [00:19:57] Ross Mitchell:  
-Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 seven zero two, seven two seven, one two two two. Now here again, Art Bell.
+Art Bell is taking calls on the wild card line at 702-727-1295. That's 702-727-1295. First time callers can reach Art Bell at 702-727-1222 702-727-1222. Now here again, Art Bell.
 
 [00:20:21] Art Bell:  
 Now that's Ross Mitchell, and you can't really ask him a question. I was joking. I said if you could ask God or Ross Mitchell a question, what would it be? He just sounds like God. And you know something? I've talked to Ross a million times on the phone, and he never-that is his voice. That's not a put-on or deepened voice. When you talk to him on the phone, and you hear that voice, you go, " Oh my God, that really is your voice." Anyway, open lines all night long tonight, and I've got a couple of items for you here in a moment. Right now, back to my caller. You're back on the air, sir.
