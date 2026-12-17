@@ -221,10 +221,10 @@ And I thank you for the call.
 Thank you very much. I enjoyed talking to you.
 
 [00:34:09] Art Bell:  
-Take care. I also happen to believe more than not in reincarnation, and there are indications that there was a lot of original text about reincarnation in the Bible that it was taken out, and I believe that too. It's all about control. And if there is reincarnation, then there is, or there was thought to be, originally less control, right? Who's going to fear death if you think you're going to be back? And so people long ago took out a lot of the reincarnation stuff in the Bible. I tend to believe that's probably true. First time caller line, you're on the air. Hello. I'm sorry, I didn't push the button. Here we go. First time caller line, you're on the air.
+Take care. I also happen to believe more than not in reincarnation, and there are indications that there was a lot of original text about reincarnation in the Bible that it was taken out, and I believe that too. It's all about control. And if there is reincarnation, then there is, or there was thought to be, originally less control, right? Who's going to fear death if you think you're going to be back? And so people long ago took out a lot of the reincarnation stuff in the Bible. I tend to believe that's probably true. First time caller line, you're on the air. Hello. I'm sorry, I didn't push the button. Here we go. First time caller line, you're on the air. Hello there.
 
 [00:35:01] Caller 4 (Jackie):  
-Hello there. Yes. Hi. This is Jackie in Pinellas Park in St. Petersburg, Clearwater.
+Yes. Hi. This is Jackie in Pinellas Park in St. Petersburg, Clearwater.
 
 [00:35:07] Art Bell:  
 Again, the Marian apparition area.
