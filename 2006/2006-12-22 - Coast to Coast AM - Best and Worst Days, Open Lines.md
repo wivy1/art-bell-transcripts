@@ -631,10 +631,10 @@ Oh, it's something.
 It is. It's adorable. But this is about my my best and worst day. They were both together.
 
 [01:19:34] Art Bell:  
-So many like that. Okay.
+So many like that.
 
 [01:19:36] Caller 14 (Terry):  
-I worked third shift, and I got home from work on Friday night. Well, guess it would have been Saturday morning, and went to bed, and had the weirdest dream that my ex, well, my, I considered my soulmate. We were working on getting back together at the time, and I knew that he had cancer.
+Okay. I worked third shift, and I got home from work on Friday night. Well, guess it would have been Saturday morning, and went to bed, and had the weirdest dream that my ex, well, my, I considered my soulmate. We were working on getting back together at the time, and I knew that he had cancer.
 
 [01:19:57] Art Bell:  
 Hold hold hold your story right there. We've got a break coming up, so I'm going to hold you through the break, hon. All right.
