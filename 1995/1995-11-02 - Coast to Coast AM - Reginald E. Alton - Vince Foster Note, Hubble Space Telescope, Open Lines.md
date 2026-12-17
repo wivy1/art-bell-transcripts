@@ -1639,10 +1639,10 @@ And so you wish my address?
 Yes, if you can.
 
 [01:52:05] Art Bell:  
-Do you have pencil and paper? I
+Do you have pencil and paper?
 
 [01:52:07] Caller 18:  
-Sure do.
+I sure do.
 
 [01:52:07] Art Bell:  
 Are you prepared?
