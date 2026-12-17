@@ -1490,7 +1490,7 @@ But that'd take a hell of a budget. All right, we'll be right back. Seth, stay w
 To talk with Art Bell in the Kingdom of Nye. From outside the U.S., first dial your access number to the USA, then 800-893-0903. If you're a first-time caller, call Art at 702-727-1222. From east of the Rockies, 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, call Art at 1-800-618-8255, or call Art on the Wildcard Line at area code 702-727-1295. This is Coast to Coast AM from the Kingdom of Nye.
 
 [01:47:05] Art Bell:  
-It is, and we have a real SETI astronomer as a guest, Seth Shostak, and he is questions for you, so if you have one, come now.   All right, back now to Seth. And Seth, I know you have a book. You have written a book called Sharing the Universe.
+It is, and we have a real SETI astronomer as a guest, Seth Shostak, and he is answering questions for you, so if you have one, come now.   All right, back now to Seth. And Seth, I know you have a book. You have written a book called Sharing the Universe.
 
 [01:47:50] Seth Shostak:  
 That's the name.
@@ -1505,7 +1505,7 @@ Well, it's Sharing the Universe: Perspectives on Extraterrestrial Life. So it gi
 Wow, that sounds like a very interesting book, and is going to provoke more questions from me almost immediately. But in the meantime, where can people get your book? Is it in general release, or is there a phone number?
 
 [01:48:34] Seth Shostak:  
-Well, yeah, it's. I'm told now, mind you, I haven't been to the bookstores here this last week, and it's sort of come out more or less now. But I'm told that it's at the major chains, so people should check their local bookstores. And of course, there are a number of companies that sell books via the web. So people who are wired into the web can find it without too much difficulty. They should just look for "Sharing the Universe" and they'll find it.
+Well, yeah, it's. I'm told now, mind you, I haven't been to the bookstores here this last week, and it's sort of come out more or less now. But I'm told that it's at the major chain, so people should check their local bookstores. And of course, there are a number of companies that sell books via the web. So people who are wired into the web can find it without too much difficulty. They should just look for "Sharing the Universe" and they'll find it.
 
 [01:48:54] Art Bell:  
 And I presume there is information on your website.
@@ -1784,13 +1784,13 @@ It's not something you see every day. Well, let me just, I don't know.
 I guess the question is, how do you buy it?
 
 [02:11:03] Seth Shostak:  
-Well, all I can do is, you know, in astronomy, astronomy's it's an old science, but it's a peculiar science in one sense, in that it's mostly observational. You can't go out there and bring all the stuff into the lab and try it there. A lot of it. So all you can do is go by what you see, and what you see is the universe expanding. You can run that backwards. You can run that film backwards in your mind. That you can do, right? Right. Okay. So you run it back seven billion years or so, and how is the universe different? Well, all the galaxies are more or less half as far away as they are now.
+Well, all you can do is, you know, in astronomy, astronomy's it's an old science, but it's a peculiar science in one sense, in that it's mostly observational. You can't go out there and bring all the stuff into the lab and try it there. A lot of it. So all you can do is go by what you see, and what you see is the universe expanding. You can run that backwards. You can run that film backwards in your mind. That you can do, right? Right. Okay. So you run it back seven billion years or so, and how is the universe different? Well, all the galaxies are more or less half as far away as they are now.
 
 [02:11:35] Art Bell:  
 So it's crowded.
 
 [02:11:36] Seth Shostak:  
-It gets a little more crowded, not heck of a lot crowded, more crowded. I mean, if Andromeda was half the distance it is now, instead of being two million light years away, be one million light years away, and that's not a big deal. But you know, then you run the film back a little farther, and things are getting more crowded. And you run it back to the point where the galaxies begin to intersect. You know, well, that isn't going to happen. They're going to get formed in reverse, as it were. You can just imagine running this picture backward. You can run it backward till the universe was the size of a grapefruit, and you still understand what's going on because physics tells you what the universe would be like if you squished it into the size of a grapefruit. You can run it back farther than that until it's about the size of an atom. You can run it farther, a little bit farther back than that, but there comes a limit when the universe is very tiny, very young, when the old uncertainty principle comes into play, and the physics doesn't work anymore. Right. And now that turns out to be about a number. I'll give you the number. It's ten to the minus forty three seconds after the Big Bang. So that's a decimal point forty two zeros and then a one second after the Big Bang. Anything earlier than that, the physics doesn't work anymore. Okay, so we're kind of stuck. We're up against a wall there, and of course, a lot of people are kind of interested in what happens at zero.
+It gets a little more crowded, not a heck of a lot more crowded. I mean, if Andromeda was half the distance it is now, instead of being two million light years away, be one million light years away, and that's not a big deal. But you know, then you run the film back a little farther, and things are getting more crowded. And you run it back to the point where the galaxies begin to intersect. You know, well, that isn't going to happen. They're going to get formed in reverse, as it were. You can just imagine running this picture backward. You can run it backward till the universe was the size of a grapefruit, and you still understand what's going on because physics tells you what the universe would be like if you squished it into the size of a grapefruit. You can run it back farther than that until it's about the size of an atom. You can run it farther, a little bit farther back than that, but there comes a limit when the universe is very tiny, very young, when the old uncertainty principle comes into play, and the physics doesn't work anymore. Right. And now that turns out to be about a number. I'll give you the number. It's ten to the minus forty three seconds after the Big Bang. So that's a decimal point forty two zeros and then a one second after the Big Bang. Anything earlier than that, the physics doesn't work anymore. Okay, so we're kind of stuck. We're up against a wall there, and of course, a lot of people are kind of interested in what happens at zero.
 
 [02:12:48] Art Bell:  
 Of course, or a millisecond before. So this is where you either embrace the concept of a creator, or wait until physics finds out something that it doesn't know now.
@@ -2111,7 +2111,13 @@ Yeah. Do you have anybody like that that you don't name?
 No, we don't. We don't. That's the ultimate sugar daddy, indeed. And if there's somebody listening tonight who would like to be the John Hurt character, the address is.
 
 [02:36:33] Art Bell:  
-And yeah, let me give it again. The address is the SETI Institute at 2035 Landings Drive, as in whatever kind of landing you might imagine, Mountain View, California, zip code 94043. And my guest has a book, and if you've been intrigued tonight, you're certainly going to want to read his book. It's available nationwide. If it isn't demanded, it's called "Sharing the Universe." Sharing the Universe. It's Berkeley Hills Books, and that should do it for you. If you go into a bookstore, if they don't have it, they can get it. East of the Rockies, you're on the air with Seth Shostak. Hi. Hello.
+And yeah, let me give it again. The address is the SETI Institute at 2035 Landings Drive, as in whatever kind of landing you might imagine, Mountain View, California, zip code 94043. And my guest has a book, and if you've been intrigued tonight, you're certainly going to want to read his book. It's available nationwide. If it isn't demanded, it's called "Sharing the Universe." Sharing the Universe. It's Berkeley Hills Books, and that should do it for you. If you go into a bookstore, if they don't have it, they can get it. East of the Rockies, you're on the air with Seth and Art.
+
+[02:37:13] Caller 12 (Dave):  
+Hi.
+
+[02:37:15] Art Bell:  
+Hello.
 
 [02:37:15] Caller 12 (Dave):  
 Is this East of the Rockies?
@@ -2126,7 +2132,13 @@ Okay. I'm sorry. I'm a first time caller.
 But all right, where are you?
 
 [02:37:24] Caller 12 (Dave):  
-I'm Dave from Goshen, Indiana, between South Bend and Fort Wayne. And Art, I would like to say first of all that you have a very interesting show, and I've been listening off and on for about two years now. Thank you. And you have a very interesting guest tonight. Yes. Astronomy, physics, and geology are three of my favorite sciences, and I have four brief questions for your guest.
+I'm Dave from Goshen, Indiana, between South Bend and Fort Wayne. And Art, I would like to say first of all that you have a very interesting show, and I've been listening off and on for about two years now.
+
+[02:37:39] Art Bell:  
+Thank you.
+
+[02:37:42] Caller 12 (Dave):  
+And you have a very interesting guest tonight. Yes. Astronomy, physics, and geology are three of my favorite sciences, and I have four brief questions for your guest.
 
 [02:37:55] Art Bell:  
 All right.
