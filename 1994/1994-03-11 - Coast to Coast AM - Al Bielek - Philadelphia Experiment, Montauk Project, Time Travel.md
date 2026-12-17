@@ -403,7 +403,7 @@ All right, sir. Thank you very much.
 Yeah, almost ten years ago.
 
 [00:30:18] Art Bell:  
-All right, thank you very much for the call. And you will speak in a language that you do not know, huh? Yeah, the long search. I've been searching all my life for some. I tell you, it's one of the reasons that I do Dreamland. It is one more approach, hopefully a scientific approach, to try and look at whether there is, in fact, life after death. Whether some of these things that we cannot quite touch or feel-and I've got that in the opening for Dreamland-are really true. Don't you wonder? It's probably the biggest question in life, isn't it? Whether there is something beyond. Whether this one has meaning that that that will be apparent in some afterlife, or whether we're just here doing what we're doing and waiting for the great silence and the great black.
+All right, thank you very much for the call. And you will speak in a language that you do not know, huh? Yeah, the long search. I've been searching all my life for some. I tell you, it's one of the reasons that I do Dreamland. It is one more approach, hopefully a scientific approach, to try and look at whether there is, in fact, life after death. Whether some of these things that we cannot quite touch or feel-and I've got that in the opening for Dreamland-are really true. Don't you wonder? It's probably the biggest question in life, isn't it? Whether there is something beyond. Whether this one has meaning that will be apparent in some afterlife, or whether we're just here doing what we're doing and waiting for the great silence and the great black.
 
 [00:31:16] Art Bell:  
 Good morning on our toll-free line. You're on the air.
@@ -625,7 +625,7 @@ Yeah, and I have a feeling that you cherry pick and kind of assign this this twi
 Well, no, I take things and kind of hang them in a room and say, well, maybe, and I'll just kind of wait till something else comes along, and then I'll either either put it with it if it's you know kind of still iffy, but you know sooner or later something proves it out and it all fits together.
 
 [00:39:06] Art Bell:  
-All right, sir, we'll have to hold it there. Thank you very much for your call. Absolutely unbelievable, and that that that goes a long way toward explaining to you. And I tell you, I appreciate your honesty. I do in coming on here and saying that I appreciate your honesty, but you sir are part of the problem, a serious serious part of the problem.
+All right, sir, we'll have to hold it there. Thank you very much for your call. Absolutely unbelievable, and that goes a long way toward explaining to you. And I tell you, I appreciate your honesty. I do in coming on here and saying that I appreciate your honesty, but you sir are part of the problem, a serious serious part of the problem.
 
 Now let me see, we don't have a lot of time left here on Wildcard Line Three. You're on the air. Cheerio.
 
@@ -851,7 +851,7 @@ All right, back to it. Al Bielek is our guest subject, the Philadelphia Experime
 Yes.
 
 [01:02:01] Art Bell:  
-All right. Again, taking you back a little bit. They were before we get to the ships. They were experimenting on smaller objects. Can you give me any technical details on how they were? What what what process they were using, and how far they actually got in the lab.
+All right. Again, taking you back a little bit. They were before we get to the ships. They were experimenting on smaller objects. Can you give me any technical details on how they were? What process they were using, and how far they actually got in the lab.
 
 [01:02:21] Al Bielek:  
 Well, I can't tell you much about how far they got in the lab because I was not part of the project until 1940, actually January 1940, along with my brother, before the Brooklyn Navy Yard test. Now, to give you a brief rundown of the technical aspects of this, one has to understand that first of all, we are not living in a three-dimensional universe or even a four-dimensional; it's five-dimensional.
