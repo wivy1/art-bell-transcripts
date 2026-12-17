@@ -1286,7 +1286,7 @@ Dan D. Doty. That's D. O. T. Y. Right.
 Right.
 
 [01:12:59] Art Bell:  
-From Arnold, Missouri. You know, people sit out there, Dan, and a lot of times they say, " Well, you know, if somebody wants to come on the air and tell a story and they won't give their name, it takes away from the credibility." So, I appreciate you're giving your name.
+From Arnold, Missouri. You know, people sit out there, Dan, and a lot of times they say, "Well, you know, if somebody wants to come on the air and tell a story and they won't give their name, it takes away from the credibility." So, I appreciate you're giving your name.
 
 [01:13:13] Caller 13 (Dan Doty):  
 Right. Now, it's just that well, I've been running around like a nut for the last ten years trying to explain the story to people and didn't have any evidence.
@@ -1487,7 +1487,7 @@ Oh, actually, I've only heard one. After I started viewing through movies and st
 Yes.
 
 [01:19:27] Caller 13 (Dan Doty):  
-And that had the exact sounds on it. Somebody recorded that, and I said, " God, that's it."
+And that had the exact sounds on it. Somebody recorded that, and I said, "God, that's it."
 
 [01:19:31] Art Bell:  
 Do you still have the recordings that you guys made?
@@ -1496,7 +1496,7 @@ Do you still have the recordings that you guys made?
 We never got a chance to make any recording.
 
 [01:19:37] Art Bell:  
-In other words, okay. So, anyway, here you were. You shined the flashlight in your friend's face and said, " And did what?"
+In other words, okay. So, anyway, here you were. You shined the flashlight in your friend's face and said, "And did what?"
 
 [01:19:44] Caller 13 (Dan Doty):  
 I didn't say anything at that point. I don't know why. I just didn't open my mouth.
@@ -1505,13 +1505,13 @@ I didn't say anything at that point. I don't know why. I just didn't open my mou
 You didn't open your mouth.
 
 [01:19:48] Caller 13 (Dan Doty):  
-Just basically said, " Come on, we're going in."
+Just basically said, "Come on, we're going in."
 
 [01:19:51] Art Bell:  
 We're going in.
 
 [01:19:52] Caller 13 (Dan Doty):  
-Right. And we maybe got fifteen feet down the path into the woods, and he just turns completely pale on me. And I just go, " Hey, you know what's wrong?" He just said, " I don't know. I just got this feeling like I walked over my own grave." And before I could say anything, we heard things rushing around the bushes. I put mine to the left. He put his to the right. I didn't see anything. Next thing you know, I hear a screaming. Jesus Christ! He's as big as a house. And I wasn't going to go. Well, let me examine this closely. We both darted back out, real quick.
+Right. And we maybe got fifteen feet down the path into the woods, and he just turns completely pale on me. And I just go, "Hey, you know what's wrong?" He just said, "I don't know. I just got this feeling like I walked over my own grave." And before I could say anything, we heard things rushing around the bushes. I put mine to the left. He put his to the right. I didn't see anything. Next thing you know, I hear a screaming. Jesus Christ! He's as big as a house. And I wasn't going to go. Well, let me examine this closely. We both darted back out, real quick.
 
 [01:20:32] Art Bell:  
 So that was encounter number one, huh?
@@ -1523,7 +1523,7 @@ Well, the encounter isn't finished.
 Okay.
 
 [01:20:37] Caller 13 (Dan Doty):  
-Because as soon as we backed out, they're like, " Whoa! You know, this is freaky." And just about that time, a very large blue ball of light zipped out of the sky and went into the woods.
+Because as soon as we backed out, they're like, "Whoa! You know, this is freaky." And just about that time, a very large blue ball of light zipped out of the sky and went into the woods.
 
 [01:20:54] Art Bell:  
 Oh, so in other words, there was a UFO involved in this.
@@ -1553,7 +1553,7 @@ And Ace is kind of like giggling, laughing. I think he's he was pretty much in s
 Well, people react in strange ways to total terror. Some laugh.
 
 [01:21:28] Caller 13 (Dan Doty):  
-I know he was freaked out too, and I said, " Well, let's get back in your house real quick, okay?"
+I know he was freaked out too, and I said, "Well, let's get back in your house real quick, okay?"
 
 [01:21:33] Art Bell:  
 All right. So back in you went.
@@ -1583,7 +1583,7 @@ Oh.
 I'm serious. I mean, have you ever wondered whether this really happened?
 
 [01:22:14] Caller 13 (Dan Doty):  
-Well, if Ace hadn't been there, I would have probably said, " I think I lost it."
+Well, if Ace hadn't been there, I would have probably said, "I think I lost it."
 
 [01:22:18] Art Bell:  
 Yeah. Okay. I hear you. Where's Ace now?
@@ -1727,7 +1727,7 @@ And for some odd reason, we kept talking each other out of doing that.
 Right. Good for you.
 
 [01:26:04] Caller 13 (Dan Doty):  
-And eventually said, " Well, we get a chance."
+And eventually said, "Well, we get a chance."
 
 [01:26:08] Art Bell:  
 I'm sure. For one thing, everybody was laughing, right? So you guys wanted proof
@@ -2120,7 +2120,7 @@ All right, sir. I've got to take off. Thank you very much, Bugs.
 You're welcome.
 
 [01:50:21] Art Bell:  
-Get a good night's sleep, if you can. Well, there. Surprise! Surprise! Surprise! This is CBC. Here I go again, right in the middle of it. Man, wasn't that something? Well, listen, I took the opportunity to talk to somebody during the break who knows about shooters, hunters, and he said what you just heard was a real McCoy. I'm not a hunter. I'm not a significant shooter. I know how to shoot. I've done a fair amount of it, but I don't hunt. I've never hunted ever since I killed a squirrel when I was very young. But I think what you just heard was real. I thought the fax was real, and I thought what you just heard was real. So I don't know. That puts me seriously in the middle, but a promise is a promise. I'll proceed exactly as I said I would. I don't know. What do you guys think? There are many of you out there I know who are far more familiar with hunters, and you listened to the story as I did. What were your impressions? What have we got on our hands here? How would you proceed? Talk radio, man, oh man. Ah, incidentally, while we're on the subject of talk radio, a piece of news just came in from the wire service. I think it's probably Associated Press, and I'll read it to you as is. A man has been arrested for allegedly threatening radio personality Howard Stern. Police in New York say Samuel, it's C-A-L-L-E-A of Buffalo, New York, was waiting when Stern arrived this morning to do his radio program. He allegedly shouted, " quote I'm going to kick your ass, I'm going to kill you." End quote. Stern's bodyguards didn't know he had those. Asked the a person if he had a weapon. Police say he replied, " Yeah, got a shotgun in the trunk of my car." The bodyguards called police, who arrested the man and issued him a summons, charging weapons possession and criminal trespass. So Howard had a bit of a scare, I guess, today. Thought I'd pass that on. Talk radio is a strange, strange, strange medium, and it's a kind of place where anything can happen, as was just demonstrated. I don't know. You tell me. What do you think we've got here? First time caller line, you're on the air. Good morning.
+Get a good night's sleep, if you can. Well, there. Surprise! Surprise! Surprise! This is CBC. Here I go again, right in the middle of it. Man, wasn't that something? Well, listen, I took the opportunity to talk to somebody during the break who knows about shooters, hunters, and he said what you just heard was a real McCoy. I'm not a hunter. I'm not a significant shooter. I know how to shoot. I've done a fair amount of it, but I don't hunt. I've never hunted ever since I killed a squirrel when I was very young. But I think what you just heard was real. I thought the fax was real, and I thought what you just heard was real. So I don't know. That puts me seriously in the middle, but a promise is a promise. I'll proceed exactly as I said I would. I don't know. What do you guys think? There are many of you out there I know who are far more familiar with hunters, and you listened to the story as I did. What were your impressions? What have we got on our hands here? How would you proceed? Talk radio, man, oh man. Ah, incidentally, while we're on the subject of talk radio, a piece of news just came in from the wire service. I think it's probably Associated Press, and I'll read it to you as is. A man has been arrested for allegedly threatening radio personality Howard Stern. Police in New York say Samuel, it's C-A-L-L-E-A of Buffalo, New York, was waiting when Stern arrived this morning to do his radio program. He allegedly shouted, " quote I'm going to kick your ass, I'm going to kill you." End quote. Stern's bodyguards didn't know he had those. Asked the a person if he had a weapon. Police say he replied, "Yeah, got a shotgun in the trunk of my car." The bodyguards called police, who arrested the man and issued him a summons, charging weapons possession and criminal trespass. So Howard had a bit of a scare, I guess, today. Thought I'd pass that on. Talk radio is a strange, strange, strange medium, and it's a kind of place where anything can happen, as was just demonstrated. I don't know. You tell me. What do you think we've got here? First time caller line, you're on the air. Good morning.
 
 [01:53:28] Caller 15 (Mark):  
 Yeah, hi Art. This is Mark in Seattle.
@@ -3284,7 +3284,7 @@ In time, how close was the Echo Flight incident to what you experienced?
 They both happened the same morning.
 
 [03:01:26] Art Bell:  
-The same morning. Yes. After this was all over, and you got to debriefing, yes. What did they, what did they tell you? In other words, did they say, " Look here, keep your mouth shut," or the equivalent thereof, or what did they say?
+The same morning. Yes. After this was all over, and you got to debriefing, yes. What did they, what did they tell you? In other words, did they say, "Look here, keep your mouth shut," or the equivalent thereof, or what did they say?
 
 [03:01:47] Robert Salas:  
 Yes, it was classified. The. By the way, the when we debriefed to our commander, he was just as shocked as we are. We were at the incident. So I know it was not a an exercise of any kind. We lost to alert at least fifteen weapons, and that would not have, and that would not have been an exercise. I mean, we would not have deliberately been unable to launch ten of our nuclear missiles just for some exercise. So, and we were never, we never, we were never briefed or debriefed actually on on anything that happened after that regarding this incident. But yes, it was classified.
@@ -3563,7 +3563,7 @@ He was the one that sent the projects up and told us what to do.
 Right.
 
 [03:28:41] Bob Kaminski:  
-He called me and says, " Bob, stop everything you're doing." I says, " Stop everything." What do you mean? He says, " Just stop it." I said, " Just don't do any more." I says, " Well, do we have to submit a final report?" He says, " No, no final report." Now this is very strange because every time you spend government money on an engineering report, you have to send in a report of what you did.
+He called me and says, "Bob, stop everything you're doing." I says, "Stop everything." What do you mean? He says, "Just stop it." I said, "Just don't do any more." I says, "Well, do we have to submit a final report?" He says, "No, no final report." Now this is very strange because every time you spend government money on an engineering report, you have to send in a report of what you did.
 
 [03:29:04] Art Bell:  
 You bet.

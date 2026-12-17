@@ -384,7 +384,7 @@ Oh, I used to only teach engineers, scientists, and doctors. In fact, I've taugh
 So the engineering background and the I guess the logical, cynical nature of it wouldn't get in the way?
 
 [00:33:50] Edward A. Dames:  
-No, not at all, because it's a skill. It's a skill. It takes an innate ability. Let's say I was teaching you how to ice skate, and you look at those ice skates and you say, " There's no way that anybody can stand on slippery ice with those skinny little things." And then a good coach can say, " Yeah, you can believe whatever you want, but you'll still be ice skating."
+No, not at all, because it's a skill. It's a skill. It takes an innate ability. Let's say I was teaching you how to ice skate, and you look at those ice skates and you say, "There's no way that anybody can stand on slippery ice with those skinny little things." And then a good coach can say, "Yeah, you can believe whatever you want, but you'll still be ice skating."
 
 [00:34:07] Art Bell:  
 I would think, you know, as an engineer, you've got analytical abilities, and that would help.
@@ -447,7 +447,7 @@ I hear that, but no, I'm talking about the shuttle situation. By within two week
 Correct.
 
 [00:37:11] Art Bell:  
-So, if I have you on in two weeks and the shuttle has returned safely without any problems, no encounter with meteors, not driven out of back to Earth by a meteor shower or whatever, in two weeks would you come back on and say, " Well, look, maybe we're headed in a slightly different direction because it didn't happen?"
+So, if I have you on in two weeks and the shuttle has returned safely without any problems, no encounter with meteors, not driven out of back to Earth by a meteor shower or whatever, in two weeks would you come back on and say, "Well, look, maybe we're headed in a slightly different direction because it didn't happen?"
 
 [00:37:33] Edward A. Dames:  
 No, I would never say that because again, we've got an ensemble of elements that have lined up here.
@@ -459,7 +459,7 @@ I know, but what if it doesn't come to pass? What you're still saying the rest o
 I'm saying that with the what you're calling a confluence of events, these particular elements. Yes, I still hang my hat on the 85 likelihood that we're in the beginning of this massive series that I've called a kill shot.
 
 [00:38:02] Art Bell:  
-Okay, but if the shuttle is not forced to earth by meteors, would you come on in a couple weeks and say, " Thank God, I was wrong," or what?
+Okay, but if the shuttle is not forced to earth by meteors, would you come on in a couple weeks and say, "Thank God, I was wrong," or what?
 
 [00:38:10] Edward A. Dames:  
 It's not going to be that is an analytical call because when as viewers we saw a meteor shower and the shuttle flying, that that was my call saying it looks like it's in trouble, and we felt that it was in trouble. But I jumped to the conclusion that was trouble because of the meteor shower, which I think is incorrect now.
@@ -650,13 +650,13 @@ No, you know, you're definitely right. But there's sure a lot of. I mean, like t
 Right.
 
 [00:52:37] Jim Bell:  
-You know, so you know, there's things happening, and people are dabbling in it. You know, it's kind of like the Emperor's New Clothes story, where you know, some. I guess I'm the little, I'm like the little kid who's saying, " Hey, the Emperor's naked." You know, let's.
+You know, so you know, there's things happening, and people are dabbling in it. You know, it's kind of like the Emperor's New Clothes story, where you know, some. I guess I'm the little, I'm like the little kid who's saying, "Hey, the Emperor's naked." You know, let's.
 
 [00:52:48] Art Bell:  
 Yes. Well, everything's money, Jim. Everything's money, and
 
 [00:52:52] Jim Bell:  
-But the plan that this plan that I'm proposing and that I'm working with the Apollo Project more or less on basically says, " Hey, look, there are companies out there called energy service companies. Have you heard of those companies?"
+But the plan that this plan that I'm proposing and that I'm working with the Apollo Project more or less on basically says, "Hey, look, there are companies out there called energy service companies. Have you heard of those companies?"
 
 [00:53:04] Art Bell:  
 Yes.
@@ -773,7 +773,7 @@ In your area alone?
 Well, San Diego County is three million people.
 
 [00:57:43] Art Bell:  
-Man, that's a lot of money, Jim. I have no illusions about energy in any way at all. I've taken a number of steps myself, as many of you know. I have enough solar power and wind power here to power my house. I have batteries, inverters. You know, I went the whole megillah, and I know, and I can tell you that when I did it now several years ago, and so the situation might have changed, and we'll ask Jim about that. But when I did it was so expensive that I really wouldn't see the return in my lifetime. So obviously, I did it for other reasons. I wanted uninterrupted power. I wanted pure power. I wanted. There were there are a lot of reasons that I did it, not all of which are necessarily green. They're just things that I wanted, and I wanted to be able to see if I could do it. Frankly, and but it costs far too much money, and I'll be dead and gone by the time the payoff occurs. And that's just fact, or was a fact when I did it. Now, Jim, you should know that as I do the program, and people are listening to you, and they listen, believe me, to every word you and I say. I get computer messages from the audience. The audience can be cruel. Jim, Don in Tallahassee is a little cruel. He says, " Look, how can your guest say he's an expert in the field and yet not be specific on anything? He can say that so and so company saved X number of dollars or percent of money or something, but he can't give any specifics. I also cannot find any company named Energy Services Company."
+Man, that's a lot of money, Jim. I have no illusions about energy in any way at all. I've taken a number of steps myself, as many of you know. I have enough solar power and wind power here to power my house. I have batteries, inverters. You know, I went the whole megillah, and I know, and I can tell you that when I did it now several years ago, and so the situation might have changed, and we'll ask Jim about that. But when I did it was so expensive that I really wouldn't see the return in my lifetime. So obviously, I did it for other reasons. I wanted uninterrupted power. I wanted pure power. I wanted. There were there are a lot of reasons that I did it, not all of which are necessarily green. They're just things that I wanted, and I wanted to be able to see if I could do it. Frankly, and but it costs far too much money, and I'll be dead and gone by the time the payoff occurs. And that's just fact, or was a fact when I did it. Now, Jim, you should know that as I do the program, and people are listening to you, and they listen, believe me, to every word you and I say. I get computer messages from the audience. The audience can be cruel. Jim, Don in Tallahassee is a little cruel. He says, "Look, how can your guest say he's an expert in the field and yet not be specific on anything? He can say that so and so company saved X number of dollars or percent of money or something, but he can't give any specifics. I also cannot find any company named Energy Services Company."
 
 [00:59:33] Jim Bell:  
 It's a class of companies.
@@ -914,7 +914,7 @@ Well, it doesn't. What I figured out, it doesn't really cost me anything. And if
 All right, I'm interested. What's the name of your book?
 
 [01:04:43] Jim Bell:  
-It's titled " Creating a Sustainable Economy and Future on Our Planet."
+It's titled "Creating a Sustainable Economy and Future on Our Planet."
 
 [01:04:48] Art Bell:  
 And it's
@@ -1079,7 +1079,7 @@ So you were right. People will be able to get it into your until your website cr
 Well, my servers, my I talked to my server, and he said he could handle it, but you know we'll see.
 
 [01:10:30] Art Bell:  
-I've had a lot of server guys say, " Hey, we can handle it."
+I've had a lot of server guys say, "Hey, we can handle it."
 
 [01:10:34] Jim Bell:  
 I-
@@ -1337,7 +1337,7 @@ Yes.
 Something like that, and he's trumpeting peak oil. And I talk, I didn't talk with him, but I talked with his, I think his second in command, a woman by the name, I believe, Lisa, and you know they're very on it, and they're sending me emails about new developments all you know all the time. So it's a great source of information.
 
 [01:21:11] Art Bell:  
-I'm sure people like yourself do the calculations, Jim, and I watch the price of gasoline and the price of oil, and it steadily jumps up two or three jumps, and then goes back one, and everybody goes, " Oh man, cool, it's going down," but then it goes up two or three more jumps. So you know it's slowly going up, up, up, up, up.
+I'm sure people like yourself do the calculations, Jim, and I watch the price of gasoline and the price of oil, and it steadily jumps up two or three jumps, and then goes back one, and everybody goes, "Oh man, cool, it's going down," but then it goes up two or three more jumps. So you know it's slowly going up, up, up, up, up.
 
 [01:21:29] Jim Bell:  
 Yeah.
@@ -1568,7 +1568,7 @@ What I've heard is you. Yeah, no. Well, there's. I mean, like you know, Hallibur
 Oh, oh, I'm sure. Yes, Halliburton, I'm sure they're doing all right. But, I mean, basically, nationally, we're spending a pretty big chunk of change. Huge, huge, huge. Yeah.
 
 [01:32:25] Jim Bell:  
-Well, you know, and when you think about this, and you say, " Well, okay, what triggered this?" You know, well, you know, if you go back and back and back and back, you'll see.
+Well, you know, and when you think about this, and you say, "Well, okay, what triggered this?" You know, well, you know, if you go back and back and back and back, you'll see.
 
 [01:32:35] Art Bell:  
 What triggered it? That's a big debate, Jim.
@@ -1706,7 +1706,7 @@ And just the power's not there. That's when they start looking for alternative t
 I'm sure that's certainly true, Jim.
 
 [01:37:54] Jim Bell:  
-Yeah, you know, like I said before, it's like it doesn't really matter who does it first. It's like somebody has to step up to the plate and say, " Hey, look, this is that we're in a very dangerous situation." You know, a lot of different on a lot of different levels, and we need to you know develop a real practical, you know, cost-effective plan to get out of the mess we're in, and you know, and energy security plays a you know one role in it. I mean, it's like you know we say, oh gee, my payback is a long time, but you know what happens when your computer crashes because you do you know don't have energy coming from the normal source? You know what does that cost? And what happens if you don't have energy and it's 117 degrees for five days because you don't have solar? You know, there's you know it's almost like the poison is so cheap we have to keep taking it.
+Yeah, you know, like I said before, it's like it doesn't really matter who does it first. It's like somebody has to step up to the plate and say, "Hey, look, this is that we're in a very dangerous situation." You know, a lot of different on a lot of different levels, and we need to you know develop a real practical, you know, cost-effective plan to get out of the mess we're in, and you know, and energy security plays a you know one role in it. I mean, it's like you know we say, oh gee, my payback is a long time, but you know what happens when your computer crashes because you do you know don't have energy coming from the normal source? You know what does that cost? And what happens if you don't have energy and it's 117 degrees for five days because you don't have solar? You know, there's you know it's almost like the poison is so cheap we have to keep taking it.
 
 [01:38:48] Art Bell:  
 Yes, the poison is so cheap we have to keep taking it. And even though the gas prices are high, your statement is also true. People may be hurting, they may be screaming and complaining, but they're still paying and they're still receiving. So for as long as that can go on, Jim, is there any real chance, any real hope of the kind of change that you're talking about? It may occur on a small scale, but it's not going to really get underway until what this caller said begins to happen. Skyscrapers getting turned off for a couple hours. Oh yeah, then you start looking at alternatives.
@@ -1760,7 +1760,7 @@ Yeah. No, I heard, I heard you.
 Yeah, we're kind of going along in a well, as I described. How do you change a human being who doesn't think past the end of his life, particularly? How do you do that? That's a sea change in a person's.
 
 [01:43:00] Jim Bell:  
-Well, first of all, look at slavery and look at women having the vote. I mean, that wasn't like all of a sudden 51 percent of the people signed up and said, " Yeah, this is a good idea," and it was actually a relatively small number of people, and it happened, you know, and almost like faster than anybody imagined when it finally did happen.
+Well, first of all, look at slavery and look at women having the vote. I mean, that wasn't like all of a sudden 51 percent of the people signed up and said, "Yeah, this is a good idea," and it was actually a relatively small number of people, and it happened, you know, and almost like faster than anybody imagined when it finally did happen.
 
 [01:43:18] Art Bell:  
 Well, that's true.
@@ -2033,7 +2033,7 @@ Yet.
 Yet, and until that time comes, we have to rely on fossil fuel. And I honestly believe China was preparing to make a move to collect oil, to get oil, to take it by force if necessary. They're rattling their sabers against Taiwan and even against us. Rogue general threatened nuclear attack.
 
 [02:01:38] Art Bell:  
-Caller, just a quick sort of poll question: If China makes a move on Taiwan right now, do you think the United States should stand behind Taiwan, risking nuclear war over Taiwan, or step back and say, " Okay, China, she's yours"?
+Caller, just a quick sort of poll question: If China makes a move on Taiwan right now, do you think the United States should stand behind Taiwan, risking nuclear war over Taiwan, or step back and say, "Okay, China, she's yours"?
 
 [02:01:56] Caller 4:  
 No, we're going to have to be a United Nations deal, but I think we're going to have to step in and not let China do as they do. I don't believe nuclear conflict will come about.
@@ -2234,7 +2234,7 @@ Right,
 It's not really sufficient.
 
 [02:12:38] Art Bell:  
-Once again, here's Jim Bell. Jim, Joe from Richfield Springs, New York, says, " Art, you know, one thing always avoided when anybody, any of your guests, talk about oil-not just energy use-is the fact that most products, most things, are made of petroleum one way or the other, or their compounds. Thus, although there are other energy sources, we cannot and will not eliminate oils. So, President Bush or any other leader for national security right now has got to have oil." And I just noticed that for some reason we've lost Jim again. Maybe Jim once again thinks the program is over. I don't know. We'll call him back and find out. Maybe he didn't know how long his stay on the air would be. Anyway, it's kind of fun. I think once again, he probably concluded that he put you all to sleep, or that the program was over. I really don't know. We'll find out, Jim.
+Once again, here's Jim Bell. Jim, Joe from Richfield Springs, New York, says, "Art, you know, one thing always avoided when anybody, any of your guests, talk about oil-not just energy use-is the fact that most products, most things, are made of petroleum one way or the other, or their compounds. Thus, although there are other energy sources, we cannot and will not eliminate oils. So, President Bush or any other leader for national security right now has got to have oil." And I just noticed that for some reason we've lost Jim again. Maybe Jim once again thinks the program is over. I don't know. We'll call him back and find out. Maybe he didn't know how long his stay on the air would be. Anyway, it's kind of fun. I think once again, he probably concluded that he put you all to sleep, or that the program was over. I really don't know. We'll find out, Jim.
 
 [02:13:41] Jim Bell:  
 Sorry about that.
@@ -2252,7 +2252,7 @@ I see. All right. Yeah. Well, tragedy like that aside, I asked you a really good
 I did not.
 
 [02:14:00] Art Bell:  
-That figures. All right. Joe says, " Art, look." The one thing that always is avoided when any of your guests, you know, people talk about oil is not just energy use. It's the fact that most products are made of petroleum compounds. Thus, although there are other energy sources, we can't eliminate oil. So, President Bush or any other leader, for that matter, needs oil anyway.
+That figures. All right. Joe says, "Art, look." The one thing that always is avoided when any of your guests, you know, people talk about oil is not just energy use. It's the fact that most products are made of petroleum compounds. Thus, although there are other energy sources, we can't eliminate oil. So, President Bush or any other leader, for that matter, needs oil anyway.
 
 [02:14:23] Jim Bell:  
 Yeah, with those, I mean, he's right. But in terms of the oil and other fossil fuels we use for energy, even the plastics industry is you know is pretty small potatoes in the bigger picture. And anything, I mean, since oil is ultimately made out of plants, anything made from oil can ultimately made be made out of plants.
@@ -2351,7 +2351,7 @@ Oh, you have?
 Oh, yeah, Jim.
 
 [02:19:31] Jim Bell:  
-Okay. Well, I had one, and this was when I was a kid. I was ten years old, and I was actually living in Carlsbad, New Mexico, kind of outside Carlsbad, New Mexico. And you know, had no, you know, no idea or even imagined anything like a flying saucer. I went over to some kid's house, and they had captured some ground squirrels and had them in cages. I, you know, I'm ten years old. You know, I'm fascinated by the animals, and there was a, it was kind of like a Sunday. It must have been a Sunday or Saturday because there was a lot of adults around. They're kind of talking over the fence. Yeah, housing project, and somebody said, " Look up," and everybody ended up looking up, and there was this big white cloud, and then below the cloud was this shiny disc, and it wasn't like a wiggly light or anything like you know that you see on TV and all that?
+Okay. Well, I had one, and this was when I was a kid. I was ten years old, and I was actually living in Carlsbad, New Mexico, kind of outside Carlsbad, New Mexico. And you know, had no, you know, no idea or even imagined anything like a flying saucer. I went over to some kid's house, and they had captured some ground squirrels and had them in cages. I, you know, I'm ten years old. You know, I'm fascinated by the animals, and there was a, it was kind of like a Sunday. It must have been a Sunday or Saturday because there was a lot of adults around. They're kind of talking over the fence. Yeah, housing project, and somebody said, "Look up," and everybody ended up looking up, and there was this big white cloud, and then below the cloud was this shiny disc, and it wasn't like a wiggly light or anything like you know that you see on TV and all that?
 
 [02:20:16] Art Bell:  
 All right, let me make
@@ -2396,7 +2396,7 @@ And as Dr. Greer points out, the energy from a device like that could save the w
 Well, you know, it's the way I look at it is until these people, beings, whatever, who are if they are there and are who are visiting us, either start helping us to create a life support sustaining economy and way of life, or get in our way. I think it's just titillation that we need. We're the biggest threat to our planet's life support system.
 
 [02:22:16] Art Bell:  
-Titillation, that's right. So until they hand us a schematic and say, " Here, build this," and your troubles over, we had better get moving, right?
+Titillation, that's right. So until they hand us a schematic and say, "Here, build this," and your troubles over, we had better get moving, right?
 
 [02:22:22] Jim Bell:  
 And I you know, and I don't want to dismiss zero-point energy or anything. I

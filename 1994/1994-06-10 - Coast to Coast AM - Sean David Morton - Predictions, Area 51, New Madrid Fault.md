@@ -118,7 +118,7 @@ All right, I'll send you a copy of it.
 I would love it.
 
 [00:13:33] Sean David Morton:  
-It's great. It was the final shot of it, which was so amazing, was that finally the mother screams at the boy who's taking the video, say, " You put that thing down, or I'll wrap it around your neck." So he takes it in the corner, puts the thing in the corner, you know, takes off the belt or this power belt or whatever, goes in the kitchen, and then you hear them talking or playing cards in the kitchen, and then this door at the end of a hallway opens up, and you see this brilliant light that comes from the door, and you see three alien beings, one by one, come out, turn the corner, and the third alien being stops, leans back on his foot, tilts his head, looks right at the camera, and the camera goes fades out, and that's the end of the video. And it was brilliant. It was absolutely brilliant.
+It's great. It was the final shot of it, which was so amazing, was that finally the mother screams at the boy who's taking the video, say, "You put that thing down, or I'll wrap it around your neck." So he takes it in the corner, puts the thing in the corner, you know, takes off the belt or this power belt or whatever, goes in the kitchen, and then you hear them talking or playing cards in the kitchen, and then this door at the end of a hallway opens up, and you see this brilliant light that comes from the door, and you see three alien beings, one by one, come out, turn the corner, and the third alien being stops, leans back on his foot, tilts his head, looks right at the camera, and the camera goes fades out, and that's the end of the video. And it was brilliant. It was absolutely brilliant.
 
 [00:14:13] Art Bell:  
 How have you been able to uncover this to be a fraud?
@@ -169,7 +169,7 @@ Lots.
 Lots of good video.
 
 [00:16:54] Sean David Morton:  
-Lots. I got, as a matter of fact, the one really good video that I got, which was a close-up of one of the ships maneuvering down the valley, was the only time that I was actually ever threatened by the Wackenhut guys because I drove my whatever this thing was. It seemed it landed on the public side of the valley, and I drove my car after this thing, only to have four trucks pull across the road and guys with guns, you know. I actually they turned all the lights on and told me to go back to the road, and I got out of my car and started walking towards them. And suddenly I had all these red lights dancing on my chest, and you know, and these guys are screaming at me to get back in my car. And I realized suddenly I felt like I was in a you know, a bad Kafka movie here, and these guys are pointing their guns at me. And I just said, " Look, no problems. I'm getting back in my car. No problems at all." I got my car turned around and went back to the road.
+Lots. I got, as a matter of fact, the one really good video that I got, which was a close-up of one of the ships maneuvering down the valley, was the only time that I was actually ever threatened by the Wackenhut guys because I drove my whatever this thing was. It seemed it landed on the public side of the valley, and I drove my car after this thing, only to have four trucks pull across the road and guys with guns, you know. I actually they turned all the lights on and told me to go back to the road, and I got out of my car and started walking towards them. And suddenly I had all these red lights dancing on my chest, and you know, and these guys are screaming at me to get back in my car. And I realized suddenly I felt like I was in a you know, a bad Kafka movie here, and these guys are pointing their guns at me. And I just said, "Look, no problems. I'm getting back in my car. No problems at all." I got my car turned around and went back to the road.
 
 [00:17:41] Art Bell:  
 Do you think if you had not cooperated and had pressed forward, they would have shot you?
@@ -447,7 +447,7 @@ It absolutely is in the middle of yet another one, everybody, and it kind of cap
 Yes, I am.
 
 [00:45:23] Art Bell:  
-I've got a fax, Sean, from St. Louis, and it says, " All right, thank you, thank you, thank you." Please ask Sean to comment on the Bolivian earthquake on 8 June 94 and any correlation to China's resumed nuclear testing. Oh boy. So what about this earthquake?
+I've got a fax, Sean, from St. Louis, and it says, "All right, thank you, thank you, thank you." Please ask Sean to comment on the Bolivian earthquake on 8 June 94 and any correlation to China's resumed nuclear testing. Oh boy. So what about this earthquake?
 
 [00:45:43] Sean David Morton:  
 Well, we spoke about this, I guess, night night before last.
@@ -520,7 +520,7 @@ Well, it was it was a it was a very very long journey, and it's just always been
 And then I was I was in the business world for a long time, and I ran very popular nightclubs in Southern California, and I just I got really sick of it all. I just was finding that there was no that I wasn't getting the kind of spiritual fulfillment that I needed. That you know it was it was a very fast scene. It was a very fast lifestyle. A lot of beautiful women, and and and you know the whole Hollywood deal, which I just started to find completely vapid and vacuous.
 
 [00:53:37] Art Bell:  
-And interesting, Ted Ted Ted Turner, Ted Turner, who owns CNN and a lot more, said once, " Success is actually kind of an empty bag."
+And interesting, Ted Ted Ted Turner, Ted Turner, who owns CNN and a lot more, said once, "Success is actually kind of an empty bag."
 
 [00:53:46] Sean David Morton:  
 Oh yeah, yeah it is, it is. So in 1986, I had a lot of money. Actually, actually was in it was in '85, and I'd used a lot of my psychic abilities to make tens of thousands of dollars off the stock market, and I turned about five thousand bucks into almost one hundred and fifty thousand dollars in about three years in the stock market.
@@ -686,7 +686,7 @@ And you should see within the next week a basically strategic strike attack agai
 Wait, wait a minute, wait a minute. Are you talking Sean about a some sort of pinpoint of pinpoint attack on their nuclear facilities.
 
 [01:09:01] Sean David Morton:  
-Yes, I'm not sure if it's going to work, though. North Korea just isn't Iraq. There's a big difference here, but you can expect an attack against North Korea. That we've got the green light. I had one of my sources wake me up at 3:15 in the morning. A guy that's very, very high up in the military who simply said, " It's a go. We're we're on. We're going. All the stuff is is being shipped now."
+Yes, I'm not sure if it's going to work, though. North Korea just isn't Iraq. There's a big difference here, but you can expect an attack against North Korea. That we've got the green light. I had one of my sources wake me up at 3:15 in the morning. A guy that's very, very high up in the military who simply said, "It's a go. We're we're on. We're going. All the stuff is is being shipped now."
 
 [01:09:22] Art Bell:  
 Well, to use a term, what is your confidence level of this information?
@@ -704,7 +704,7 @@ Hundred percent. This stuff is there.
 Sean, if we do something like that, it will start a war.
 
 [01:09:35] Sean David Morton:  
-Well, the problem is, is that is that this same source was telling me, and it was on this man's word that the that the Gulf War stopped. It was this man's word that said, " Look, Saddam Hussein has two nuclear weapons. He's got them pointed one at Tel Aviv and the other one at Jeddah. And unless you stop right now, he's going to use them." And that's when we drew the line in the sand and said, " Okay, we'll leave you alone now." This same source, because this guy used to work counterterrorism for the company, told me that North Korea has had six atomic weapons for a period of time-two very, very old, obsolete ones, and four fairly new ones. And now they were working on the. They had just apparently-it's not so much the atomic weapons and the plutonium we're upset about. They had just perfected the delivery systems for them, which means-and remember, North Korea in developing these missiles last year, they were lobbing missiles up and they lost control of a missile that missed downtown Tokyo by 70 miles, and that was almost that was about a year and almost a year and two months ago.
+Well, the problem is, is that is that this same source was telling me, and it was on this man's word that the that the Gulf War stopped. It was this man's word that said, "Look, Saddam Hussein has two nuclear weapons. He's got them pointed one at Tel Aviv and the other one at Jeddah. And unless you stop right now, he's going to use them." And that's when we drew the line in the sand and said, "Okay, we'll leave you alone now." This same source, because this guy used to work counterterrorism for the company, told me that North Korea has had six atomic weapons for a period of time-two very, very old, obsolete ones, and four fairly new ones. And now they were working on the. They had just apparently-it's not so much the atomic weapons and the plutonium we're upset about. They had just perfected the delivery systems for them, which means-and remember, North Korea in developing these missiles last year, they were lobbing missiles up and they lost control of a missile that missed downtown Tokyo by 70 miles, and that was almost that was about a year and almost a year and two months ago.
 
 [01:10:37] Art Bell:  
 I can tell you that this evening the tensions are up between North and South Korea. Both of their militaries are on heightened alert, and we're over there testing our anti-missile missile as best we can. They're exercising it like crazy, so something is about to pop.
@@ -783,7 +783,7 @@ Yes, sir. If you recall, Art, don't whether it was Vance or a caller the other n
 All right, sir. Thank you, Sean. Are we going to be left alone? Are we the cause, basically, of a lot of this? And are we? I guess it's your view. We are not going to be left alone.
 
 [01:16:10] Sean David Morton:  
-Well, when you're talking about left alone, I mean, I don't think the United States is going to be invaded. It's sort of like the it's sort of like the story of the farmer that has a son who who goes out and breaks his leg and becomes lame, and all the other people in the town say, " Oh, it's so terrible. What's happened to your son? Such an evil thing." And the farmer says, " Well, how do you know?" And the next day, the emperor comes and takes all the other sons in the town to go fight and die in a war, except the young, the one farmer's son because he's broken his leg. I see the natural catastrophes in the United States. Even though there's going to be a great deal of destruction, not a lot of loss of life at first because there's going to be warnings. The planet itself is going to begin to warn us to get out of harm's way. But the geological disasters are going to continue to bankrupt the federal government, continue to bankrupt state governments, and basically lead to a breakup of power, very much like the Black Plague did in Europe, breaking the hold that the Catholic Church had and centralized government had on Europe. I think you're going to see a political renaissance in the United States as the federal government begins to collapse, you're going to see a series of states begin to secede from the union, and I've been saying this since 1990 that it's going to be a foot race between Texas, Alaska, or Hawaii as to who is going to be the first state to actually say we've had enough, secede from the federal union, and actually become an independent independent country, an independent republic, and it will be this secession of the state that will then lead to a political, scientific, and cultural renaissance in America that has been unparalleled in hundreds of years.
+Well, when you're talking about left alone, I mean, I don't think the United States is going to be invaded. It's sort of like the it's sort of like the story of the farmer that has a son who who goes out and breaks his leg and becomes lame, and all the other people in the town say, "Oh, it's so terrible. What's happened to your son? Such an evil thing." And the farmer says, "Well, how do you know?" And the next day, the emperor comes and takes all the other sons in the town to go fight and die in a war, except the young, the one farmer's son because he's broken his leg. I see the natural catastrophes in the United States. Even though there's going to be a great deal of destruction, not a lot of loss of life at first because there's going to be warnings. The planet itself is going to begin to warn us to get out of harm's way. But the geological disasters are going to continue to bankrupt the federal government, continue to bankrupt state governments, and basically lead to a breakup of power, very much like the Black Plague did in Europe, breaking the hold that the Catholic Church had and centralized government had on Europe. I think you're going to see a political renaissance in the United States as the federal government begins to collapse, you're going to see a series of states begin to secede from the union, and I've been saying this since 1990 that it's going to be a foot race between Texas, Alaska, or Hawaii as to who is going to be the first state to actually say we've had enough, secede from the federal union, and actually become an independent independent country, an independent republic, and it will be this secession of the state that will then lead to a political, scientific, and cultural renaissance in America that has been unparalleled in hundreds of years.
 
 [01:17:47] Art Bell:  
 Well, that's quite a prediction. All right, Sean, let's take another call. Wildcard line, you're on the air with Sean Morton.
@@ -1002,13 +1002,13 @@ And I want to state now and for the record that I wish the man no harm. I don't 
 When?
 
 [01:37:41] Sean David Morton:  
-I believe that the assassination may in fact occur before the twenty fifth of July, and that's what we put in the registered letters. And when we went and spoke to the Secret Service, and at first they said, " Well, you know, we get crazy things like this all the time." I said, " You're more than welcome to check my LAPD record and check my Unit Nine credentials, and that I've worked with police departments before doing what it is I do."
+I believe that the assassination may in fact occur before the twenty fifth of July, and that's what we put in the registered letters. And when we went and spoke to the Secret Service, and at first they said, "Well, you know, we get crazy things like this all the time." I said, "You're more than welcome to check my LAPD record and check my Unit Nine credentials, and that I've worked with police departments before doing what it is I do."
 
 [01:38:01] Art Bell:  
 How did they react?
 
 [01:38:03] Sean David Morton:  
-He had a guy come in and he said, " Check this for me." And then after that, I waited in the hallway for a second, and the guy came in and said, " Mr. Morton, would you like some coffee, sir?" And he was actually very nice to me after that happened. We have, according to these Nostradamus predictions, and as I said, we felt strong enough about them to actually tell the Secret Service.
+He had a guy come in and he said, "Check this for me." And then after that, I waited in the hallway for a second, and the guy came in and said, "Mr. Morton, would you like some coffee, sir?" And he was actually very nice to me after that happened. We have, according to these Nostradamus predictions, and as I said, we felt strong enough about them to actually tell the Secret Service.
 
 [01:38:21] Art Bell:  
 Can you tell me where?
@@ -1054,7 +1054,7 @@ All right,
 All right.
 
 [01:40:34] Sean David Morton:  
-Okay, I can I can comment on that. Let me take let me take the Antichrist first. It is when you're talking about the eleventh the eleventh nation which joins the European Confederation. This goes back specifically to the prophecies of Daniel in the Old Testament, and when you're talking about the prophecies of Daniel, it is my belief, and this is my my personal opinion based on study, that the prophecies of Daniel, in fact, played themselves out, and the 2,300 years of Daniel's prophecy did in fact expire between the years 1844 and 1848. The problem with the ten nation confederation in Europe is that there has been no eleventh nation that's actually joined. The there were 10 nations, and many people said, " Well, this is the formation of the Revised Roman Empire." Then two nations joined simultaneously, where, in other words, there wasn't an 11th nation. There was an 11th and 12th. Now there are 16 nations that are are belonging to it, and of course all Eastern Europe wants in. It is my opinion that the Revised Roman Empire that is spoken of in Daniel is in fact, and the Antichrist that is spoken of in Daniel was in fact the Catholic Church, and the Catholic Church coming up at a period of time where the back of the church would be broken according to the prophecies of Daniel in 1798, and this is exactly what happened when Napoleon invaded Italy. The next Antichrist I see is going to be a Persian. He is going to unite the Islamic Empire. He is going to. His greatest ally is going to be China. Exactly what that gentleman was saying about about Japan being broken in half by an earthquake, I believe, is absolutely correct.
+Okay, I can I can comment on that. Let me take let me take the Antichrist first. It is when you're talking about the eleventh the eleventh nation which joins the European Confederation. This goes back specifically to the prophecies of Daniel in the Old Testament, and when you're talking about the prophecies of Daniel, it is my belief, and this is my my personal opinion based on study, that the prophecies of Daniel, in fact, played themselves out, and the 2,300 years of Daniel's prophecy did in fact expire between the years 1844 and 1848. The problem with the ten nation confederation in Europe is that there has been no eleventh nation that's actually joined. The there were 10 nations, and many people said, "Well, this is the formation of the Revised Roman Empire." Then two nations joined simultaneously, where, in other words, there wasn't an 11th nation. There was an 11th and 12th. Now there are 16 nations that are are belonging to it, and of course all Eastern Europe wants in. It is my opinion that the Revised Roman Empire that is spoken of in Daniel is in fact, and the Antichrist that is spoken of in Daniel was in fact the Catholic Church, and the Catholic Church coming up at a period of time where the back of the church would be broken according to the prophecies of Daniel in 1798, and this is exactly what happened when Napoleon invaded Italy. The next Antichrist I see is going to be a Persian. He is going to unite the Islamic Empire. He is going to. His greatest ally is going to be China. Exactly what that gentleman was saying about about Japan being broken in half by an earthquake, I believe, is absolutely correct.
 
 [01:42:14] Art Bell:  
 Is he alive now?
@@ -1134,7 +1134,7 @@ All right, gentlemen, we've got to hold it there. Fritz, thanks for the call fro
 From the Kingdom of Nye, this is Coast to Coast AM with Art Bell on the CBC Radio Network. Now, once again, here's Art.
 
 [01:46:24] Art Bell:  
-Here I am. Good morning. It is a fitting end of the week. I think it's been that kind of week, one full of predictions and concern and worry and maybe a little paranoia and maybe you know all kinds of things mixed together, and so it's a fitting way to end this week. My guest is Sean Morton, and Sean, somebody just sent me a fax from Sioux Falls, South Dakota. It says, " Dear Art, just for kicks." Ask Sean about Hoagland, Mars, and the Moon and the pyramids.
+Here I am. Good morning. It is a fitting end of the week. I think it's been that kind of week, one full of predictions and concern and worry and maybe a little paranoia and maybe you know all kinds of things mixed together, and so it's a fitting way to end this week. My guest is Sean Morton, and Sean, somebody just sent me a fax from Sioux Falls, South Dakota. It says, "Dear Art, just for kicks." Ask Sean about Hoagland, Mars, and the Moon and the pyramids.
 
 [01:46:57] Sean David Morton:  
 Well, gosh, they should probably ask Richard Hoagland that.
@@ -1179,7 +1179,7 @@ Well, there's atmosphere on the moon. It is not as NASA is telling us that there
 Wait a minute. What I need to understand this. Why could they not have left footprints? There is, I think, on the moon about one eighth the gravity of Earth, and as long as you come down with some oomph, you leave a mark.
 
 [01:49:26] Sean David Morton:  
-Well, the data that I've seen from the from the dissident scientists is that the moon doesn't have one sixth the gravity of the earth. It's got almost fifty percent of the gravity of the earth. That the there's atmosphere on the backside of the moon. There have been photographs of clouds floating across the face of the moon, and these are NASA photos that I that I've seen. And you can pick up in these books once again, " Secrets of Our Starship Moon" and " Secrets of Our Spaceship Moon."
+Well, the data that I've seen from the from the dissident scientists is that the moon doesn't have one sixth the gravity of the earth. It's got almost fifty percent of the gravity of the earth. That the there's atmosphere on the backside of the moon. There have been photographs of clouds floating across the face of the moon, and these are NASA photos that I that I've seen. And you can pick up in these books once again, "Secrets of Our Starship Moon" and " Secrets of Our Spaceship Moon."
 
 [01:49:54] Art Bell:  
 That I've got to see.
@@ -1785,7 +1785,7 @@ You're at the Hermosa Beach address.
 Yeah. Two two zero seven Hermosa Avenue, H E R M O S A, Hermosa Beach, California, nine zero two five four. Anybody wants to write, and also you can call the two one seven, two seven five seven three seven nine number.
 
 [02:18:16] Caller 13 (Mike):  
-Couple things, quick things I wanted to ask you about. Also, it seemed like this past year I've been thinking a lot. You know how they're coming out saying, " You go ahead and get your guns now because the government's trying to take away." And
+Couple things, quick things I wanted to ask you about. Also, it seemed like this past year I've been thinking a lot. You know how they're coming out saying, "You go ahead and get your guns now because the government's trying to take away." And
 
 [02:18:29] Sean David Morton:  
 Yeah,

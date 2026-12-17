@@ -105,7 +105,7 @@ Hello this evening, Mister Bell.
 Good evening.
 
 [00:26:27] Caller 3:  
-My wife and I are weather advocates. We read, we watch every channel north and south of us. We live down in Statesboro, Georgia. And you know, she was like, " Well, summer's here. We planted flowers and everything. The weather's going to be warm." And all of a sudden, I was talking to a farmer. He said, " Don't take your jacket away yet." He said, " It's going to get cold again." I said, " Why?" He said, " See my blackberry bushes. Learn to read the land." He said, " When the blooms fall, the cold weather is over, and they're still blooming." And an arctic blast just slammed the middle Georgia, and it caught all the weathermen by surprise, and they said they don't know where it came from.
+My wife and I are weather advocates. We read, we watch every channel north and south of us. We live down in Statesboro, Georgia. And you know, she was like, "Well, summer's here. We planted flowers and everything. The weather's going to be warm." And all of a sudden, I was talking to a farmer. He said, "Don't take your jacket away yet." He said, "It's going to get cold again." I said, "Why?" He said, "See my blackberry bushes. Learn to read the land." He said, "When the blooms fall, the cold weather is over, and they're still blooming." And an arctic blast just slammed the middle Georgia, and it caught all the weathermen by surprise, and they said they don't know where it came from.
 
 [00:27:02] Art Bell:  
 Well, there you are. Mother Nature absolutely knows best, and those who know how to read the signs probably are almost never wrong.
@@ -578,7 +578,7 @@ Oh yes, yes, yes. The reason I got this interest in it was because of something 
 Yes.
 
 [00:51:39] Tess Gerritsen:  
-The fire and rescue people came and said, " Yep, she looks dead," and they found some pills, and it appeared she had had an overdose. And they called the state police, and they came and said it looked like it was an accidental overdose. So they zipped her into a body bag and sent her to a morgue. And a couple hours later, she woke up, and actually ended up being just fine. And I read that story, and it just gave me the chills. You know, I'm always paying attention to what scares me.
+The fire and rescue people came and said, "Yep, she looks dead," and they found some pills, and it appeared she had had an overdose. And they called the state police, and they came and said it looked like it was an accidental overdose. So they zipped her into a body bag and sent her to a morgue. And a couple hours later, she woke up, and actually ended up being just fine. And I read that story, and it just gave me the chills. You know, I'm always paying attention to what scares me.
 
 [00:52:08] Art Bell:  
 Well, yes, I will. I know, I know. But how could they? I mean, there are certain minimal steps one takes in deciding whether somebody's actually dead, and sending you know sending someone to the morgue is such a Ward X. You know, it's such-
@@ -698,7 +698,7 @@ And when I talk to other doctors, they all say the same thing. When you are a me
 Right?
 
 [00:55:26] Tess Gerritsen:  
-In the hospital, the nurse has already decided this patient is dead. You're walking there, and you're it's maybe late at night, and you're exhausted, and you walk into the room, and they're all the relatives sitting around crying. You don't want to spend a lot of time in that room, so you maybe bent over and listen to the heart for you know 20 seconds, and you look, and they don't look like they're breathing, and you say, " I'm very sorry," and you walk out. And there have been a couple of times when I walk down, thought, " Did I listen long enough?" And I have heard from many doctors who said the same thing that there are times when they wonder whether they listened long enough.
+In the hospital, the nurse has already decided this patient is dead. You're walking there, and you're it's maybe late at night, and you're exhausted, and you walk into the room, and they're all the relatives sitting around crying. You don't want to spend a lot of time in that room, so you maybe bent over and listen to the heart for you know 20 seconds, and you look, and they don't look like they're breathing, and you say, "I'm very sorry," and you walk out. And there have been a couple of times when I walk down, thought, "Did I listen long enough?" And I have heard from many doctors who said the same thing that there are times when they wonder whether they listened long enough.
 
 [00:56:03] Art Bell:  
 Well, I even mean a little deeper in into the question of death. For example, after we die, everything doesn't wind down. I guess right away, and at the instant your heart stops, I mean, this is kind of like a private little horror for me. But I wonder if the dead lie there sometimes, aware of the fact that they have just died. Well, key word: aware.
@@ -794,7 +794,7 @@ They wake up.
 Yes, exactly. It did happen.
 
 [01:00:14] Tess Gerritsen:  
-It has happened. I mean, I can just recite case after cases. There was first of all, nursing homes are notorious for not being sure their patients are dead. I have a literary agent. When I told her that this was sort of the plot of my next story, she said, " Oh, she says in my town this happens all the time."
+It has happened. I mean, I can just recite case after cases. There was first of all, nursing homes are notorious for not being sure their patients are dead. I have a literary agent. When I told her that this was sort of the plot of my next story, she said, "Oh, she says in my town this happens all the time."
 
 [01:00:34] Art Bell:  
 Oh, you're kidding!
@@ -1496,7 +1496,7 @@ There is, and you know when you work in a situation that's sometimes tragic, you
 GOMERs,
 
 [01:41:38] Tess Gerritsen:  
-GOMERs, which is short for " Get Out of My Emergency Room." Or trolls, you know, people you'd find sleeping under bridges, and they'd come in, and you take care of them, and you just want them to leave again. Well, we had one man who just kept coming back for an infected foot, and we didn't know what to do with him. So finally, the residents all got together and chipped in some money and said, told the man, "Look, we're going to give you an airline ticket to Los Angeles. You get to L.A., you go to the emergency room, and you check in and say, ' This my foot is infected. Please admit me.'" So the man said, " Sure." And so they got him an airline ticket, put him on the plane, sent him to L.A., and didn't hear anything from him for a long time. And then a couple of weeks later, something came from UCLA house staff, and it was a big envelope, and all it had in there was an X-ray of a hand, and the hand had its middle finger extended. So that was the response I got from the UCLA house staff.
+GOMERs, which is short for " Get Out of My Emergency Room." Or trolls, you know, people you'd find sleeping under bridges, and they'd come in, and you take care of them, and you just want them to leave again. Well, we had one man who just kept coming back for an infected foot, and we didn't know what to do with him. So finally, the residents all got together and chipped in some money and said, told the man, "Look, we're going to give you an airline ticket to Los Angeles. You get to L.A., you go to the emergency room, and you check in and say, ' This my foot is infected. Please admit me.'" So the man said, "Sure." And so they got him an airline ticket, put him on the plane, sent him to L.A., and didn't hear anything from him for a long time. And then a couple of weeks later, something came from UCLA house staff, and it was a big envelope, and all it had in there was an X-ray of a hand, and the hand had its middle finger extended. So that was the response I got from the UCLA house staff.
 
 [01:42:39] Art Bell:  
 He finally told them, huh?
@@ -1508,7 +1508,7 @@ But there are weird stories too from medicine. I mean, I can you talk about weir
 By all means,
 
 [01:42:55] Tess Gerritsen:  
-I worked in Honolulu. I was a medical resident in Hawaii and worked in a at a hospital called Saint Francis, which was a fairly was an older hospital, and there was one wing where they just didn't you know the nurses just didn't like to walk down there, and they would tell me that it was haunted that there a patient had died. They didn't know who it was, but patients who were in that room would often wake up and say, " There's somebody in here."
+I worked in Honolulu. I was a medical resident in Hawaii and worked in a at a hospital called Saint Francis, which was a fairly was an older hospital, and there was one wing where they just didn't you know the nurses just didn't like to walk down there, and they would tell me that it was haunted that there a patient had died. They didn't know who it was, but patients who were in that room would often wake up and say, "There's somebody in here."
 
 [01:43:20] Art Bell:  
 Oh,
@@ -1586,7 +1586,7 @@ Well, they tell you that things must be proven, and they tell you that drugs. Be
 But I would think being a doctor and seeing these things around death and hearing of these hauntings and hearing, have you, for example, did you ever get to hear a patient tell a story of after they've come back from you know being arrest?
 
 [01:46:23] Tess Gerritsen:  
-I've only had one come back and say he was very peaceful that he was not afraid of dying, but that was only one. What I have had, though, was strange cases of where I did feel that ESP was involved. I had a man who was recovering. He was probably you know supposed to go home in two days, and all of a sudden he arrested. You know, he had a cardiac arrest, and 30 seconds later his family came running in crying. Nobody had called them. Nobody had. I mean, they didn't know. They thought their dad was doing fine. They had been shopping at the local shopping mall, and they just looked at each other and said, " There's something wrong with dad," and came running in. And I was never able to explain.
+I've only had one come back and say he was very peaceful that he was not afraid of dying, but that was only one. What I have had, though, was strange cases of where I did feel that ESP was involved. I had a man who was recovering. He was probably you know supposed to go home in two days, and all of a sudden he arrested. You know, he had a cardiac arrest, and 30 seconds later his family came running in crying. Nobody had called them. Nobody had. I mean, they didn't know. They thought their dad was doing fine. They had been shopping at the local shopping mall, and they just looked at each other and said, "There's something wrong with dad," and came running in. And I was never able to explain.
 
 [01:47:04] Art Bell:  
 There's a lot of that. I of course you know because we center on this program on these sorts of things. We hear more of it than you would imagine otherwise. But boy, do we hear an awful lot of that? You're right, but that's a function, I guess, of a living human brain, or perhaps not. Perhaps the person sent no such message. Just the fact of their passing, but through what venue was that sent to them? The person who died,
@@ -1805,7 +1805,7 @@ Well, I don't know seas parting and all that sort of thing. That's pretty clear.
 Well, you know, a great a number of civilizations have the same kind of myth about floods. You know, some people will say it's Atlantis. It's the Atlantis theory.
 
 [02:02:53] Art Bell:  
-You probably don't know the name Matthew Alper, but he wrote a book called " The God Part of the Brain." Simply saying, " Death is our biggest fear." The brain, in a defense to that fear, because it always forms a defense, demands something like religion, and that even when you go into the deepest forests in the middle of heaven knows where, you find people worshiping something.
+You probably don't know the name Matthew Alper, but he wrote a book called "The God Part of the Brain." Simply saying, "Death is our biggest fear." The brain, in a defense to that fear, because it always forms a defense, demands something like religion, and that even when you go into the deepest forests in the middle of heaven knows where, you find people worshiping something.
 
 [02:03:19] Tess Gerritsen:  
 Right, we do have a spirituality part of our brain.
@@ -2045,7 +2045,7 @@ Well, China seems to be the chief incubator these days.
 Well, that's because they have a lot of contact between people and poultry, and they live with their ducks and their chickens.
 
 [02:21:22] Art Bell:  
-Harkening back to an earlier subject, Mark in New Cumberland, Pennsylvania, says, " Hey, Art, would you please ask the doctor? Is there a double-sided zipper inside a body bag? So if you wake up in one, you can get out." It's a pretty good question, actually.
+Harkening back to an earlier subject, Mark in New Cumberland, Pennsylvania, says, "Hey, Art, would you please ask the doctor? Is there a double-sided zipper inside a body bag? So if you wake up in one, you can get out." It's a pretty good question, actually.
 
 [02:21:40] Tess Gerritsen:  
 I don't believe so. I haven't really checked. I don't think there is a double-sided zipper. So I'm afraid you're stuck in there. But most cases of people who were found alive, they made noise and somebody luckily heard them.
@@ -2252,7 +2252,7 @@ Miracles.
 About 30 seconds, caller.
 
 [02:31:33] Caller 12:  
-Okay, okay, we're not expecting miracles, but you got to do what you can. They opened him up. They said, " There's nothing we can do." They put a toe tag, body bag, sent into the morgue. So he's now at about an hour and a half, two hours, maybe three already since there's been any sign of life. Three hours later, he woke up in the body bag, and they took him back. Took out about 15 or 20 feet of intestine, and he lost down from 185 to about 70 pounds.
+Okay, okay, we're not expecting miracles, but you got to do what you can. They opened him up. They said, "There's nothing we can do." They put a toe tag, body bag, sent into the morgue. So he's now at about an hour and a half, two hours, maybe three already since there's been any sign of life. Three hours later, he woke up in the body bag, and they took him back. Took out about 15 or 20 feet of intestine, and he lost down from 185 to about 70 pounds.
 
 [02:31:59] Art Bell:  
 But the point is, he was alive.
@@ -2279,7 +2279,7 @@ To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The fir
 Doctor Tess Gerritsen is my honored guest at the moment. She's a little strange. In fact, we'll ask more about that. And indeed, she is strange and likes to write about strange things. But my God, they're entertaining books. If you have a question for her, here we Doctor. I wonder what the title of your next book is. Has it been titled yet?
 
 [02:35:34] Tess Gerritsen:  
-Yes, it's called " Vanish."
+Yes, it's called "Vanish."
 
 [02:35:37] Art Bell:  
 Vanish.

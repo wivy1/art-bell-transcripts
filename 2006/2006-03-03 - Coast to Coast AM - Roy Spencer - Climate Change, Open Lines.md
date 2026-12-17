@@ -53,7 +53,7 @@ That's right. Now, for a lot of years, Jim Hansen was able to basically not worr
 Got it.
 
 [00:05:37] Roy Spencer:  
-And the more you can make it look like these are important things to be done, the more money you can get, and the bigger your program grows. So for a lot of years, Jim Hansen basically was singing the tune that NASA wanted him to sing anyway, even though they knew that he was sort of going off and and sometimes ignoring. I think you know the the channels that he was supposed to go through. Now it could be that what's happened lately is it may well have been, and I don't know. It may well have been that the administration came in and said, " Hey, we want you to start a by. We want you to start forcing Jim to abide by these rules, which have always been in place." But to him, it feels like pressure because now all of a sudden he's being asked to abide by rules that in the past you could just sort of you know get by with without worrying too much about them. But like I said, if I believed as Jim does, you know that it's as serious of a problem as he thinks global warming is, and and I don't think it is, and he believes that there are certain policy solutions that we can implement to fix the problem, which I don't think there are. But I'm saying, if I was in his position, I might well have done exactly what he's done. He's got a lot of political power. I mean, he's worked in this area since the ' 60s, or worked for NASA since I think the late ' 60s. He's Mister Climate Change as far as NASA is concerned. He's a great scientist, and like I said, I'm. If I was in his shoes, I may well have done exactly the same thing he did.
+And the more you can make it look like these are important things to be done, the more money you can get, and the bigger your program grows. So for a lot of years, Jim Hansen basically was singing the tune that NASA wanted him to sing anyway, even though they knew that he was sort of going off and and sometimes ignoring. I think you know the the channels that he was supposed to go through. Now it could be that what's happened lately is it may well have been, and I don't know. It may well have been that the administration came in and said, "Hey, we want you to start a by. We want you to start forcing Jim to abide by these rules, which have always been in place." But to him, it feels like pressure because now all of a sudden he's being asked to abide by rules that in the past you could just sort of you know get by with without worrying too much about them. But like I said, if I believed as Jim does, you know that it's as serious of a problem as he thinks global warming is, and and I don't think it is, and he believes that there are certain policy solutions that we can implement to fix the problem, which I don't think there are. But I'm saying, if I was in his position, I might well have done exactly what he's done. He's got a lot of political power. I mean, he's worked in this area since the ' 60s, or worked for NASA since I think the late ' 60s. He's Mister Climate Change as far as NASA is concerned. He's a great scientist, and like I said, I'm. If I was in his shoes, I may well have done exactly the same thing he did.
 
 [00:07:12] Art Bell:  
 Well, there's a lot in what you just had to to explore. But it's my understanding that some years ago, as a result of you know speaking out, there there was there was some wrath that came down in the form of cut budgets in his department, and so he went through a pretty rough period because of that earlier, didn't he?
@@ -392,7 +392,7 @@ Yes. Okay. We're going to break here at the top of the hour, and I'd like to hol
 Okay.
 
 [00:38:32] Art Bell:  
-Good morning. I'm Art Bell for George Noory. Let me quote Dr. Hansen briefly. These models reveal a miserable situation at present, referring to the you know the climate, but a dire one in the years ahead. In his December speech to the Geophysical Union, he noted that carbon dioxide emissions are now quote surging well above end quote the the point where damage to the planet might be limited, speaking to a reporter from the Washington Post, he put it bluntly: " Having raised the Earth's temperature one degree Fahrenheit in the past three years, three decades-I'm sorry-we're facing another increase of four degrees over the next century. That would imply changes" (listen carefully) "that constitute practically a different planet. The technical terms for those changes include drought, famine, pestilence, and flood. It's not something we can adapt to," he continued. " We can't let it go another ten years like this." Does that sound like Dr. Hansen?
+Good morning. I'm Art Bell for George Noory. Let me quote Dr. Hansen briefly. These models reveal a miserable situation at present, referring to the you know the climate, but a dire one in the years ahead. In his December speech to the Geophysical Union, he noted that carbon dioxide emissions are now quote surging well above end quote the the point where damage to the planet might be limited, speaking to a reporter from the Washington Post, he put it bluntly: "Having raised the Earth's temperature one degree Fahrenheit in the past three years, three decades-I'm sorry-we're facing another increase of four degrees over the next century. That would imply changes" (listen carefully) "that constitute practically a different planet. The technical terms for those changes include drought, famine, pestilence, and flood. It's not something we can adapt to," he continued. "We can't let it go another ten years like this." Does that sound like Dr. Hansen?
 
 [00:39:42] Roy Spencer:  
 Well, it doesn't sound like what he used to sound like, it sounds like the way he sounds these days. Yes.
@@ -425,7 +425,7 @@ Okay, the most important feedback in the climate system is the positive water va
 Sure.
 
 [00:41:24] Roy Spencer:  
-And water vapor is the main greenhouse gas in the atmosphere. It's about ninety percent of our greenhouse effect is due to water vapor, not carbon dioxide. It's self-regulating by precipitation, and that's the one thing that climate modelers don't tell you about. They say, " Well, we know that if it warms, there's got to be more water vapor evaporating into the atmosphere." Well, yeah, but that's only half the story. The amount of water vapor evaporating into the atmosphere isn't what determines how much water vapor is in the atmosphere. It's the balance between that and how much is constantly being taken out by precipitation. If we didn't have precipitation systems, in a matter of days, the atmosphere would be filled up with fog, you know, everywhere globally.
+And water vapor is the main greenhouse gas in the atmosphere. It's about ninety percent of our greenhouse effect is due to water vapor, not carbon dioxide. It's self-regulating by precipitation, and that's the one thing that climate modelers don't tell you about. They say, "Well, we know that if it warms, there's got to be more water vapor evaporating into the atmosphere." Well, yeah, but that's only half the story. The amount of water vapor evaporating into the atmosphere isn't what determines how much water vapor is in the atmosphere. It's the balance between that and how much is constantly being taken out by precipitation. If we didn't have precipitation systems, in a matter of days, the atmosphere would be filled up with fog, you know, everywhere globally.
 
 [00:42:13] Art Bell:  
 Wow,
@@ -470,7 +470,7 @@ Well, I've heard it say Mother Nature doesn't get angry; she gets even. And you 
 So well that's that's a that's a cute phrase. But I think, for the most part, the climate system is pretty darn resilient.
 
 [00:46:08] Art Bell:  
-Well, it kind of referred to what you said, though. It really means there's no actual intelligence saying, " Look, I've got to correct this." It's just a system, as you put it, a feedback that once something is out of balance in one way, I guess the climate finds a way to reverse that process.
+Well, it kind of referred to what you said, though. It really means there's no actual intelligence saying, "Look, I've got to correct this." It's just a system, as you put it, a feedback that once something is out of balance in one way, I guess the climate finds a way to reverse that process.
 
 [00:46:28] Roy Spencer:  
 Yes, right. That's that's my belief.
@@ -488,7 +488,7 @@ Yes,
 You know so many people think, oh well, they want to blame global warming for the whole thing. Well, I'm sorry. Category four and five hurricanes have always occurred. They always will occur. They're going to hit land occasionally. Maybe they'll get worse with global warming. Maybe they won't. But I could see that that maybe they will. But you still have to be prepared for a category four or five hurricane because they're going to hit with or without the help of mankind.
 
 [00:47:42] Art Bell:  
-I'm sure you're correct. But I I recall watching who I thought was a very good meteorologist on CNN, though somewhat temperamental, but very good, and he was just astounded at the the the rapid pressure drop. In fact, down at one point to a pressure that had never been measured before, and how quickly it got there, he was just shaking his head, going, " Oh my God!" And it's aimed, you know, right at this warm water ahead of it, and so forth and so on. And yeah,
+I'm sure you're correct. But I I recall watching who I thought was a very good meteorologist on CNN, though somewhat temperamental, but very good, and he was just astounded at the the the rapid pressure drop. In fact, down at one point to a pressure that had never been measured before, and how quickly it got there, he was just shaking his head, going, "Oh my God!" And it's aimed, you know, right at this warm water ahead of it, and so forth and so on. And yeah,
 
 [00:48:13] Roy Spencer:  
 Well, that's that's happened. That that typically happens more in the Pacific. There's been, you know, that's where the the biggest hurricanes, and of course they're called typhoons there, have occurred. You know, with those rapid pressure drops and the lowest pressures ever recorded. But remember, it hasn't been that many years that they've been flying into these things and measuring these pressures. I think we really don't know how many tropical storms there were before, let's say around 1970, when we were starting to get more routine satellite data.
@@ -701,10 +701,10 @@ Yeah, I mean, so in a sense, I guess I'm agreeing with you.
 All right. On the the culture, the climate at NASA, you know,
 
 [01:03:34] Roy Spencer:  
-The most part, NASA is a very open organization. Okay they they want to foster knowledge. They want to fund you know, the finding, the discovery of knowledge. Yes, they're probably a little more in the direction of we need to save the earth, but at the same time we need to save our jobs. So let's keep doing climate research. But for the most part, you know, they're very open, and I I never had any overt pressure when I was at NASA about what I couldn't couldn't do. About the most it went was when I would testify in Congress. They would just remind me that I'm there to give my expert testimony and what I'm expert in. Because when you testify in Congress on global warming, inevitably a congressman or a senator is going to ask you, " What would you do if you were me about policy change?" You know, because they're you know they don't know what to do, and I don't blame. I'm glad I'm not in their position and trying to decide what to do.
+The most part, NASA is a very open organization. Okay they they want to foster knowledge. They want to fund you know, the finding, the discovery of knowledge. Yes, they're probably a little more in the direction of we need to save the earth, but at the same time we need to save our jobs. So let's keep doing climate research. But for the most part, you know, they're very open, and I I never had any overt pressure when I was at NASA about what I couldn't couldn't do. About the most it went was when I would testify in Congress. They would just remind me that I'm there to give my expert testimony and what I'm expert in. Because when you testify in Congress on global warming, inevitably a congressman or a senator is going to ask you, "What would you do if you were me about policy change?" You know, because they're you know they don't know what to do, and I don't blame. I'm glad I'm not in their position and trying to decide what to do.
 
 [01:04:43] Art Bell:  
-And so NASA would advise you to say, " I'm sorry, Senator, policy is not my field."
+And so NASA would advise you to say, "I'm sorry, Senator, policy is not my field."
 
 [01:04:48] Roy Spencer:  
 Yeah, yeah. So I dodge, I dodge the question, and then all the senators laugh at me because I sound like a a politician, and that's one of the reasons why I left NASA. Is I didn't want to feel like a politician.
@@ -722,7 +722,7 @@ Oh, that would be bad.
 Oh yeah, so so he's you know he's safe. It could be that they mishandled how the whole thing was handled afterwards, I don't know.
 
 [01:06:03] Art Bell:  
-I had a guest on. I had a guest on who said, " Look, it was nothing more than some NASA admin person with a bit of irrational exuberance in protection of I don't know whatever that resulted in the whole dust up with Dr. Hansen."
+I had a guest on. I had a guest on who said, "Look, it was nothing more than some NASA admin person with a bit of irrational exuberance in protection of I don't know whatever that resulted in the whole dust up with Dr. Hansen."
 
 [01:06:19] Roy Spencer:  
 That sounds like the most plausible explanation to me, based on my experience with NASA.
@@ -1288,7 +1288,7 @@ It could be absolutely catastrophic.
 Yeah,
 
 [01:41:45] Caller 8 (John):  
-But the point the the point I'm trying to make is when when somebody comes out and says, " Oh, it's because people are driving SUVs," that there is absolutely no valid scientific way to make that projection. To make a projection like that, you step outside of hard science into political motivation.
+But the point the the point I'm trying to make is when when somebody comes out and says, "Oh, it's because people are driving SUVs," that there is absolutely no valid scientific way to make that projection. To make a projection like that, you step outside of hard science into political motivation.
 
 [01:42:04] Art Bell:  
 Well, I'd say if you're driving an SUV, you're forking out a pretty penny for fuel these days.
@@ -1354,7 +1354,7 @@ Group had verbatim against it. Well, coincidentally, if you want to ever smell a
 Okay, we done a lot of times. So yeah,
 
 [01:46:42] Caller 9 (Kalum):  
-So what it all came down to is people ask, " What does this really have to do with me?" Sure, the climate is changing, blah blah blah, but why are your bones feeling the way they are? Why are people getting the vibe? The question becomes one that interrelates into the Schumann frequency, which is now being almost covert in its analysis and real-time data feed.
+So what it all came down to is people ask, "What does this really have to do with me?" Sure, the climate is changing, blah blah blah, but why are your bones feeling the way they are? Why are people getting the vibe? The question becomes one that interrelates into the Schumann frequency, which is now being almost covert in its analysis and real-time data feed.
 
 [01:47:01] Art Bell:  
 Okay, all right,
@@ -1453,7 +1453,7 @@ Yeah, but those people are right.
 True, true, but if if we incrementally start at least to move that direction a little quicker than we're doing now, I think there there has to be somewhere we can manage that without, you know, everything falling apart economically and so forth.
 
 [01:51:49] Art Bell:  
-I think our next president is going to have to have a comprehensive, real energy policy in place. I think that our next president absolutely cannot escape that fact. Never been on this program before, to the best of my knowledge, and so here you go, a physician, a leading expert on near-death experience, and at that, a physician. So he did a documentary, I think, called " The Day I Died," and it's his first book. And anytime we can get an expert in this area, boy, I'm all for it. After all, those are the big questions, right? Once more, open lines. Anything you want to do is totally fair game. First time caller, line. You're on the air. Top of the morning.
+I think our next president is going to have to have a comprehensive, real energy policy in place. I think that our next president absolutely cannot escape that fact. Never been on this program before, to the best of my knowledge, and so here you go, a physician, a leading expert on near-death experience, and at that, a physician. So he did a documentary, I think, called "The Day I Died," and it's his first book. And anytime we can get an expert in this area, boy, I'm all for it. After all, those are the big questions, right? Once more, open lines. Anything you want to do is totally fair game. First time caller, line. You're on the air. Top of the morning.
 
 [01:53:00] Caller 12:  
 Morning, Art. Hi. Fabulous to be on the show. I want to thank you very much for taking my call. I have a comment for for a lot of the listeners who are who are doubtful about the about the reasons behind the climate change.
@@ -1624,7 +1624,7 @@ That there's really hell down there.
 Yes.
 
 [02:00:41] Art Bell:  
-Well, I don't know. I'll tell you this: this recording is backed up by a. I'm trying to remember. I believe yes, it was Reuters News. Reuters News carried the story. A good, legitimate news service carried the story, and it was about a hole drilled in Siberia. Now, there are those who say this is contemporary urban legend. And a long time ago, I received what I consider to be an authentic recording. They drilled down miles into the earth. The story on on Reuters said that they they lowered microphones. They were hearing noises. They lowered microphones into this very, very, very deep hole that they created in the ground, and then heard what you're about to hear. And when they did, they-well, you can imagine-they packed up that hole and they took. Actually, I think they just took off running and gave up the project. That's the story, anyway, such as it is. And these are the sounds from hell. Can you imagine lowering a microphone and hearing this? That's the original recording. I that's that's horrible stuff. I mean, it's hard to even imagine. It's easier to say, " Ha, that's an urban legend or something." But that that was forwarded to me by a good source a long time ago. A lot of times when we did this, we'd put up the the Reuters story for you, but will not do that this time. West of the Rockies, you're on the air. Hi,
+Well, I don't know. I'll tell you this: this recording is backed up by a. I'm trying to remember. I believe yes, it was Reuters News. Reuters News carried the story. A good, legitimate news service carried the story, and it was about a hole drilled in Siberia. Now, there are those who say this is contemporary urban legend. And a long time ago, I received what I consider to be an authentic recording. They drilled down miles into the earth. The story on on Reuters said that they they lowered microphones. They were hearing noises. They lowered microphones into this very, very, very deep hole that they created in the ground, and then heard what you're about to hear. And when they did, they-well, you can imagine-they packed up that hole and they took. Actually, I think they just took off running and gave up the project. That's the story, anyway, such as it is. And these are the sounds from hell. Can you imagine lowering a microphone and hearing this? That's the original recording. I that's that's horrible stuff. I mean, it's hard to even imagine. It's easier to say, "Ha, that's an urban legend or something." But that that was forwarded to me by a good source a long time ago. A lot of times when we did this, we'd put up the the Reuters story for you, but will not do that this time. West of the Rockies, you're on the air. Hi,
 
 [02:02:47] Caller 15 (Tom):  
 Art.
@@ -1663,7 +1663,7 @@ No, wait a minute. Wait a minute. The Earth does have natural changes, but I mea
 Well, yeah, maybe a small effect, but I don't think that we're having a big effect like the big global warming thing. I mean, think how long this planet was here before we showed up, and I'm sure there was global warming happening then through natural changes of the Earth. And for us, you know,
 
 [02:04:59] Art Bell:  
-What would it take for you, sir? I mean, if you were to look down and the water was halfway up to your knee, would you say, " Well, gee, maybe I was wrong"? I mean, what would it take?
+What would it take for you, sir? I mean, if you were to look down and the water was halfway up to your knee, would you say, "Well, gee, maybe I was wrong"? I mean, what would it take?
 
 [02:05:11] Caller 15 (Tom):  
 Yeah, you know, I I think it's probably, you know I I know I mean you believe in God, right?
@@ -1860,7 +1860,7 @@ I I think the I think that the the Bugs interview was tops. I mean, it doesn't g
 I heard the Bugs, and I wanted to know if if that was true.
 
 [02:12:02] Art Bell:  
-So do I. Ever followed up on my my impression, sir, from having talked to Bugs was yeah, you bet it was true, absolutely true. And if if I'd been that man, I would have made the same final choice. I at the recall at the has do you recall of his wife? She said, " No, you don't, buddy. You know I can see what trouble lies ahead, so no, you don't." And it's like you had to respect that. Wildcard line, you're on the air. Hello. Hello. Hello. Hi. Hi.
+So do I. Ever followed up on my my impression, sir, from having talked to Bugs was yeah, you bet it was true, absolutely true. And if if I'd been that man, I would have made the same final choice. I at the recall at the has do you recall of his wife? She said, "No, you don't, buddy. You know I can see what trouble lies ahead, so no, you don't." And it's like you had to respect that. Wildcard line, you're on the air. Hello. Hello. Hello. Hi. Hi.
 
 [02:12:37] Caller 20:  
 Am I on the air?
@@ -2175,13 +2175,13 @@ Well, that's just starters. That's that's going to another thing is like a you c
 I mean, we're a Christian nation. Period. We are. Yeah, and you can see the influence all over the place. And if you travel outside the U.S., you can really see it.
 
 [02:23:10] Caller 23:  
-I bet. Yeah, I've I was stuck in a Catholic household for for many many years, so I've I've had that side of it and seen so much of it that by the time I came out, I was like, " Get me the far. What is the farthest thing away from it right now?" And I'm working towards that someday. Hopefully, I'll just be out in a mountain tending my crops.
+I bet. Yeah, I've I was stuck in a Catholic household for for many many years, so I've I've had that side of it and seen so much of it that by the time I came out, I was like, "Get me the far. What is the farthest thing away from it right now?" And I'm working towards that someday. Hopefully, I'll just be out in a mountain tending my crops.
 
 [02:23:27] Art Bell:  
 I almost hit the button. All right, all right. Thanks for calling. Yeah, take care. Well, you know, I guess it's fair to say that religions have contributed more to wars than anything else. More of the wars have been about seems like religion differences in basic faith and ideology. Yeah. West of the Rockies, you're on the air. Good morning.
 
 [02:23:53] Caller 24:  
-Hi, Art. At the University of Washington chemistry midterm had a bonus question. They said, " Is hell exothermic, giving off heat, or endothermic, absorbing heat?"
+Hi, Art. At the University of Washington chemistry midterm had a bonus question. They said, "Is hell exothermic, giving off heat, or endothermic, absorbing heat?"
 
 [02:24:02] Art Bell:  
 Yeah, this comes straight off the internet, sir. I've read it.
@@ -2265,7 +2265,7 @@ It was. It. I had it creeping for five or six years,
 And it just like caught up with you one night.
 
 [02:25:33] Caller 25:  
-Well, and then it was my sight was getting worse and worse and dimmer, but I could still read a little. I could still drive a little. Boom! It went. Boom! I got home that night. I was considering suicide, and for some reason, I reached out and turned on the radio in the dark. And this voice came on. It was you. I didn't know your program at all, and the voice said, " Oh, I wouldn't do that." It just happened to be you talking.
+Well, and then it was my sight was getting worse and worse and dimmer, but I could still read a little. I could still drive a little. Boom! It went. Boom! I got home that night. I was considering suicide, and for some reason, I reached out and turned on the radio in the dark. And this voice came on. It was you. I didn't know your program at all, and the voice said, "Oh, I wouldn't do that." It just happened to be you talking.
 
 [02:26:02] Art Bell:  
 Well, that was either a miracle or it was the Thousand Monkeys Syndrome. I just said that, and maybe you wanted to hear it, and so you decided not to off yourself. That's good. You know, maybe it was your brain just picking my words out and applying them to your pending situation. First-time caller line, you're on the air. Hello.

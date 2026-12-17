@@ -132,7 +132,7 @@ It was a Monday night, December seventh.
 Okay. What happened?
 
 [00:11:00] Daryl Smith:  
-Well, a friend of mine, Kevin, had called and he said, " Daryl, are you interested in going to Turret Peak tonight?" Because we've been following everything that had been taking place on the show for the last few months, and I told him I wasn't sure, and then he told me he was going to drive out there in his car, and then I told him that, "Come on over, I'm going to go with you."
+Well, a friend of mine, Kevin, had called and he said, "Daryl, are you interested in going to Turret Peak tonight?" Because we've been following everything that had been taking place on the show for the last few months, and I told him I wasn't sure, and then he told me he was going to drive out there in his car, and then I told him that, "Come on over, I'm going to go with you."
 
 [00:11:22] Art Bell:  
 All right. A little background on you, Daryl. Who are you? What kind of work do you do?
@@ -204,7 +204,7 @@ Well, as we were going down that road, we came up to kind of a barbed wire fence
 Gotcha.
 
 [00:14:37] Daryl Smith:  
-As we're going through there, about literally thirty seconds later, Kevin heard a sound, a hissing noise, and he said, " Is there something wrong with the tire?" And I said, " No, I don't think it is." And I looked down at my pressure gauge, and everything looked fine. And then a few seconds later, I looked down, and my pressure gauge and all four tires had dropped from approximately forty pounds down to like five pounds.
+As we're going through there, about literally thirty seconds later, Kevin heard a sound, a hissing noise, and he said, "Is there something wrong with the tire?" And I said, "No, I don't think it is." And I looked down at my pressure gauge, and everything looked fine. And then a few seconds later, I looked down, and my pressure gauge and all four tires had dropped from approximately forty pounds down to like five pounds.
 
 [00:15:05] Art Bell:  
 You were getting four flat tires.
@@ -366,7 +366,7 @@ Yeah, exactly. But when the car was off, one of the things that we were noticing
 Sure.
 
 [00:24:53] Daryl Smith:  
-And same thing, we could barely pick up any of the AM stations, so we just said, " Hey, well, there must be something going on around in the area that's causing interference," and so we weren't going to worry about it.
+And same thing, we could barely pick up any of the AM stations, so we just said, "Hey, well, there must be something going on around in the area that's causing interference," and so we weren't going to worry about it.
 
 [00:25:04] Art Bell:  
 Electromagnetic interference.
@@ -629,7 +629,7 @@ Because of me?
 Yeah, because of you. Because being on your show and the response I got from being on your show.
 
 [00:42:04] Art Bell:  
-Well, we're first of all. I should say tell the audience I don't hide anything from anybody. When we spoke just before the program tonight, you said, " Are there any ground rules?" I said, " Ah, nope, no ground rules."
+Well, we're first of all. I should say tell the audience I don't hide anything from anybody. When we spoke just before the program tonight, you said, "Are there any ground rules?" I said, "Ah, nope, no ground rules."
 
 [00:42:16] Peter Gersten:  
 Except I can't talk about two things.
@@ -791,10 +791,10 @@ Okay, in the case of the Area 51 employees, they claimed they were damaged by ma
 Correct. That's basically that's pretty good assessment, a non legal assessment of the decision.
 
 [00:48:40] Art Bell:  
-You know, though, you know, this is America where we have a constitution and each citizen has certain absolute rights, and so I'm sort of curious in the Area 51 decision how they were able to, in effect, tell these men, " Ah, you might be sick, but national security says too bad. We're not going to give you any information."
+You know, though, you know, this is America where we have a constitution and each citizen has certain absolute rights, and so I'm sort of curious in the Area 51 decision how they were able to, in effect, tell these men, "Ah, you might be sick, but national security says too bad. We're not going to give you any information."
 
 [00:49:09] Peter Gersten:  
-Well, I think it's just typical. I don't know if we have any absolute rights in anything other than theory, but I have a feeling that, based on what Richard's talking about, there's a possibility under a lot of scenarios that some of our constitutional rights will be suspended, and I think we're headed in that direction. So, as far as absolute rights, I represented Betty Cash and Vickie Landrum back in the '80s, who came in contact with a strange aerial device and suffered radiation poisoning. And when we brought a lawsuit, I brought a lawsuit pro bono, as you were mentioned in the beginning of the show, which a lot of my critics have forgot about now because all of a sudden, now that I'm talking about other things, they forget about anything that's occurred in the past. But in any event, we brought a lawsuit against the U.S. government. That was the defendant in the lawsuit, not a particular agency. We brought a lawsuit against the entire U.S. government. And in that particular case, we couldn't prove that it was the U.S. government that had possession and control over the object. And it's interesting because in their motion for summary judgment to dismiss the lawsuit, saying, " Listen, Gersten can't prove it's ours." They relied on a theory that, a, it might be a true UFO, it might be extraterrestrial, and we're not responsible for damage caused or injury caused by that type of device.
+Well, I think it's just typical. I don't know if we have any absolute rights in anything other than theory, but I have a feeling that, based on what Richard's talking about, there's a possibility under a lot of scenarios that some of our constitutional rights will be suspended, and I think we're headed in that direction. So, as far as absolute rights, I represented Betty Cash and Vickie Landrum back in the '80s, who came in contact with a strange aerial device and suffered radiation poisoning. And when we brought a lawsuit, I brought a lawsuit pro bono, as you were mentioned in the beginning of the show, which a lot of my critics have forgot about now because all of a sudden, now that I'm talking about other things, they forget about anything that's occurred in the past. But in any event, we brought a lawsuit against the U.S. government. That was the defendant in the lawsuit, not a particular agency. We brought a lawsuit against the entire U.S. government. And in that particular case, we couldn't prove that it was the U.S. government that had possession and control over the object. And it's interesting because in their motion for summary judgment to dismiss the lawsuit, saying, "Listen, Gersten can't prove it's ours." They relied on a theory that, a, it might be a true UFO, it might be extraterrestrial, and we're not responsible for damage caused or injury caused by that type of device.
 
 [00:50:31] Art Bell:  
 Are you serious? That's the case they made.
@@ -1028,7 +1028,7 @@ I'll have to think about that over the next break.
 Okay, that's fine. You heard the whole saga of Turret Mountain. You know what Richard is looking into. You know what Richard thinks is happening. Are you inclined to agree?
 
 [01:01:28] Peter Gersten:  
-Well, yeah. You have to step back, and you have to say Richard C. Hoagland. Now, who is Richard C. Hoagland? I think when you started the show, you had this commercial where you said, " You know how you felt before arthritis entered your life." Well, my thing is, you know how you felt before Richard Hoagland entered your life. I don't know because it was like simultaneously with my activation on November 11th. So you know, there's a connection there. But as far as Richard C. Hoagland is concerned, in all seriousness, I've spent, I guess, I don't a couple of months talking to Richard. And I first met him when I went up to San Francisco in I think 1995, January '95. I went up and I wanted to talk to him about the moon, and we spoke a little bit, and then I lost contact with him since this latest episode with EQ Pegasi, and we reestablished contact. And I'll tell you one thing, Art. You know, he has many critics. He's a messenger that is so to speak tainted, but all messengers are tainted.
+Well, yeah. You have to step back, and you have to say Richard C. Hoagland. Now, who is Richard C. Hoagland? I think when you started the show, you had this commercial where you said, "You know how you felt before arthritis entered your life." Well, my thing is, you know how you felt before Richard Hoagland entered your life. I don't know because it was like simultaneously with my activation on November 11th. So you know, there's a connection there. But as far as Richard C. Hoagland is concerned, in all seriousness, I've spent, I guess, I don't a couple of months talking to Richard. And I first met him when I went up to San Francisco in I think 1995, January '95. I went up and I wanted to talk to him about the moon, and we spoke a little bit, and then I lost contact with him since this latest episode with EQ Pegasi, and we reestablished contact. And I'll tell you one thing, Art. You know, he has many critics. He's a messenger that is so to speak tainted, but all messengers are tainted.
 
 [01:02:36] Art Bell:  
 A lot of people hate Richard's guts. Let's not pussyfoot around here. But let me tell you what I think, and I'll bet it's exactly the same for you. I listen to Richard, and sometimes he comes on the air with something, and I go, Richard, you are out of your gourd. You really have finally slipped over the edge. But I have learned that as time goes on, a lot of what Richard says proves out to be true. I mean, it has substance to it. So I listen and try now to be non-judgmental, and that's taken a period of years because Richard can sometimes get way out there, and yet there always turns up something to it. I mean, even the craziest of the crazy, this old Navy store thing he went through. I don't know if you remember that or not.
@@ -1067,7 +1067,7 @@ And he's also very, very hardworking.
 So why not listen to him? Even if he's going to be wrong, I'd rather listen to him and at least be aware of what he's saying because it's coming a time. And I think he's been, especially if you speak to him, he's been right many, many, many more times than he's been wrong. And it's the same old story. Even and it doesn't even. I don't think it applies to Richard because I think he's right on in this particular case, at least as far as all Richard does is point you in a direction, and he tells you to go look. And why not look? It's the you know it's the best show in town. He backs it up with evidence.
 
 [01:04:40] Art Bell:  
-Yeah, and here's what I found. When scientists take him up on his offer, and they have many times, and even laymen who actually take the trouble to go and look at what Richard is talking about and really investigate what he's talking about, 99% of them come back and say, " Hey, I think there's something to it." His critics are the ones that will take a quick look at a photograph and go, " Richard's crazy as a loon," and case closed. They do no homework at all.
+Yeah, and here's what I found. When scientists take him up on his offer, and they have many times, and even laymen who actually take the trouble to go and look at what Richard is talking about and really investigate what he's talking about, 99% of them come back and say, "Hey, I think there's something to it." His critics are the ones that will take a quick look at a photograph and go, "Richard's crazy as a loon," and case closed. They do no homework at all.
 
 [01:05:12] Peter Gersten:  
 Richard takes people out of their belief systems, out of their security zones. Once they come out there, they are fearful, and when you are in fear, you attack. That's one scenario. Another scenario is there is disinformation out there. I'll tell you an interesting story because in the last two months, I've never been attacked so much from the same people that supported me and CAUS earlier because I no longer fit their image of what both CAUS and I guess I should stand for. And we know what happened with Richard last week. What you faxed me and that whole incident, right?
@@ -1573,7 +1573,7 @@ All right. Well, I'm still with you, of course, Richard. Thank you, my friend, f
 To talk with Art Bell in the Kingdom of Nye, from East of the Rockies, dial 1-800-825-5033. West of the Rockies, including Montana, Wyoming, Colorado, and New Mexico, 1-800-618-8255. First-time callers may reach Art at area code 702-727-1222, and you may call Art on the Wild Card line at area code 702-727-1295. To reach Art from outside the U.S., first dial your access number to the U.S.A. then 800-893-0903. This is Coast to Coast AM from the Kingdom of Nye with Art Bell.
 
 [01:40:11] Art Bell:  
-It certainly is. Good morning, everybody. Great to be here. Peter Gersten will be right back. I think it's Russell. If I'm reading this correctly, from KENI, Anchorage, Alaska writes, " We are born naked, wet and hungry. Then things get worse." He goes on, "Art Bell, do you sometimes feel like we're living in occupied territory?" That's an interesting question, isn't it? Provocative. You sometimes feel like we're living in occupied territory. All right, I'm a little better than caught up now, so we've got some time. Peter, your synchronistic friend Gary Val Tenuta in Seattle. Do you know him?
+It certainly is. Good morning, everybody. Great to be here. Peter Gersten will be right back. I think it's Russell. If I'm reading this correctly, from KENI, Anchorage, Alaska writes, "We are born naked, wet and hungry. Then things get worse." He goes on, "Art Bell, do you sometimes feel like we're living in occupied territory?" That's an interesting question, isn't it? Provocative. You sometimes feel like we're living in occupied territory. All right, I'm a little better than caught up now, so we've got some time. Peter, your synchronistic friend Gary Val Tenuta in Seattle. Do you know him?
 
 [01:41:00] Peter Gersten:  
 Of course.
@@ -1899,7 +1899,7 @@ No, I don't have any contact with this person. In all fairness, I'm not that, yo
 The group that had contact with this man was a San Diego ufology group. That's all I know, caller.
 
 [02:06:34] Peter Gersten:  
-Well, basically, Gary Val Tenuta posted on my website that he believed the alien was similar to the alien in Travis Walton, Fire in the Sky or to the Scream, and then I got another email from a director at MUFON who indicated that at no time did this person either contact any of the MUFON people, and Peter Davenport never remembered he contacted me. And I would think that somebody contacted Peter Davenport myself and said, " Listen, I just shot an alien," or something along those lines. It would maybe not get our immediate attention, but we would definitely remember that.
+Well, basically, Gary Val Tenuta posted on my website that he believed the alien was similar to the alien in Travis Walton, Fire in the Sky or to the Scream, and then I got another email from a director at MUFON who indicated that at no time did this person either contact any of the MUFON people, and Peter Davenport never remembered he contacted me. And I would think that somebody contacted Peter Davenport myself and said, "Listen, I just shot an alien," or something along those lines. It would maybe not get our immediate attention, but we would definitely remember that.
 
 [02:07:06] Art Bell:  
 Bashed it in the head.
@@ -2109,7 +2109,7 @@ I sent you an email over the weekend. Did you get it? Did it help?
 Ah, thank you. Yes.
 
 [02:22:36] Caller 8 (Big Toe Art):  
-Peter, you were mentioning a while ago some references in the Bible, and I think I've been thinking about this for several weeks. But it would be very easy for a superior intelligence, whether it's earthbound or extraterrestrial, to arrive and claim creatorship, if you want to use that word, and to say, " Well, I did it. I'm back, and worship me." And I don't know if you are familiar with Matthew 24:24, but it does mention in there that the power of this deception, whatever it is, is going to be strong - that he - so strong that even the very elect could be deceived, and I think it fits right in with what you all are talking about tonight. And I'd like your comments.
+Peter, you were mentioning a while ago some references in the Bible, and I think I've been thinking about this for several weeks. But it would be very easy for a superior intelligence, whether it's earthbound or extraterrestrial, to arrive and claim creatorship, if you want to use that word, and to say, "Well, I did it. I'm back, and worship me." And I don't know if you are familiar with Matthew 24:24, but it does mention in there that the power of this deception, whatever it is, is going to be strong - that he - so strong that even the very elect could be deceived, and I think it fits right in with what you all are talking about tonight. And I'd like your comments.
 
 [02:23:24] Peter Gersten:  
 Well, I have two scenarios. That is one of them, not to that extent. Basically, it comes down as benevolent, and I don't know whether it's a creator or not. It has technology that's much more advanced, and basically, that's why we're going to believe it must have come from somewhere else because we don't have that technology. When all along we've had this technology, and you're just now seeing it in daylight. So I don't know if that's the scenario. That's one, but it's I'm leaning now toward the scenario that I wrote about. Basically, that whatever assumes control of this planet will be terrestrial, but appearing to be having technology that can help us basically that they've had all along and so forth, and basically to be the ambassadors of this planet because we give up their power to them when whatever comes back, it comes back basically. Because I think that the way they found out something was coming is in the interpretation of the crop circles, but that's a whole other story. I think the messages were in the crop circles as to what was happening, and they were this whatever this group is interpreted the crop circles, and then realize that what's about to happen. But I don't know your scenario is just as good as mine. You know, as is anybody else's.
@@ -2151,7 +2151,7 @@ Tell you that the when the gentleman called about the alien, it was on November 
 Sure.
 
 [02:25:43] Caller 9 (Debbie):  
-And this was on Strange Universe also because my where I live is 1111, which is ironic. And my mother said, " Why was she getting this 1111?" And she wound up coming to visit me.
+And this was on Strange Universe also because my where I live is 1111, which is ironic. And my mother said, "Why was she getting this 1111?" And she wound up coming to visit me.
 
 [02:25:55] Art Bell:  
 Yes.
@@ -2235,7 +2235,7 @@ Yeah, it's very possible, I guess, that there is a connection. But we will see. 
 Yes.
 
 [02:31:57] Peter Gersten:  
-We went looking for those documents, and the government didn't say in this particular case the Army didn't say, " Well, we have the documents," as they did in the first two cases, but we're not going to give them to you because of national security. They stated that they didn't have any documents. They couldn't find any documents, and aside from what the colonel was saying, they don't have any documents in 1998. And right now we're waiting to go into court and argue whether the search by the army was reasonable. That's they gave me a date of May of 1999. Believe that?
+We went looking for those documents, and the government didn't say in this particular case the Army didn't say, "Well, we have the documents," as they did in the first two cases, but we're not going to give them to you because of national security. They stated that they didn't have any documents. They couldn't find any documents, and aside from what the colonel was saying, they don't have any documents in 1998. And right now we're waiting to go into court and argue whether the search by the army was reasonable. That's they gave me a date of May of 1999. Believe that?
 
 [02:32:32] Art Bell:  
 Well, that could easily be so because the late Congressman Steven Schiff got a GAO investigation going, which eventuated in a statement that all of the records that he was searching for, or the GAO was, had been mysteriously destroyed.
@@ -2376,7 +2376,7 @@ I could not agree more.
 Yeah, I mean, I think there's somebody that used to inhabit this planet. That's
 
 [02:42:17] Art Bell:  
-Look when I was in Egypt, Zahi went out of his way to say, " Art, there's nothing to hide. Go anywhere you want in the pyramid. Go below the ground. Go in the below the causeway. Investigate." And of course, I did. But I could have spent the next hundred years there looking around. And if I didn't know where to look, I would not have found anything. And so now he's you know after all that openness, now he's saying we're going to close it forever.
+Look when I was in Egypt, Zahi went out of his way to say, "Art, there's nothing to hide. Go anywhere you want in the pyramid. Go below the ground. Go in the below the causeway. Investigate." And of course, I did. But I could have spent the next hundred years there looking around. And if I didn't know where to look, I would not have found anything. And so now he's you know after all that openness, now he's saying we're going to close it forever.
 
 [02:42:46] Caller 13 (Marty):  
 It sounds very mysterious.
@@ -2415,7 +2415,7 @@ I understand that, but I mean, to say something like extraterrestrial, it's not 
 No, he is not. I didn't hear that at all.
 
 [02:45:21] Caller 14:  
-Well, the lady she was asking. She said, " Could it be? Could it be possible that some of the technology we have is extraterrestrial?" Well, and I'm not trying to put Peter down. You know, get me over here a minute. I'm not trying to put him down, but it kind of bothered me. I was all the way with him until he said that my chin dropped down.
+Well, the lady she was asking. She said, "Could it be? Could it be possible that some of the technology we have is extraterrestrial?" Well, and I'm not trying to put Peter down. You know, get me over here a minute. I'm not trying to put him down, but it kind of bothered me. I was all the way with him until he said that my chin dropped down.
 
 [02:45:38] Peter Gersten:  
 Let me ask you, my friend. You still bothered now that I've explained it to you?

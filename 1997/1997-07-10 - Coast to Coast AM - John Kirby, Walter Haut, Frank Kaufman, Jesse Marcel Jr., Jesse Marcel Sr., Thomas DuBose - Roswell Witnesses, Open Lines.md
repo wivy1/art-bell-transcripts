@@ -137,7 +137,7 @@ Okay, let me just give you a quick rundown what we're going to talk about. It's 
 Right?
 
 [00:12:03] John Kirby:  
-And the one fortunate thing, since I've had a chance to investigate people at Roswell or talk to people at Roswell, I've gotten to know pretty much most of the major participants as friends. And what I thought I would do is last week, when people were thinking about it, I called several people, and I'll tell you who those people were, and said, " Would you mind giving me your memoirs and answer some questions?" They said, " Fine." Then I thought maybe you might like these too, and they gave me permission to play these on the air.
+And the one fortunate thing, since I've had a chance to investigate people at Roswell or talk to people at Roswell, I've gotten to know pretty much most of the major participants as friends. And what I thought I would do is last week, when people were thinking about it, I called several people, and I'll tell you who those people were, and said, "Would you mind giving me your memoirs and answer some questions?" They said, "Fine." Then I thought maybe you might like these too, and they gave me permission to play these on the air.
 
 [00:12:27] Art Bell:  
 Very good.
@@ -296,7 +296,7 @@ I well, I was a bombardier navigator by profession, but I my additional duty, wh
 Now, how did you become a public relations officer? Did you happen to know the base commander, or what was the process by which you got that job?
 
 [00:28:51] Walter Haut (recording):  
-When we were on Quad Line, I got a call to report to Colonel Blanchard. I went in to see him, and he said, " Art, what do you know about public relations?" I said, " Nothing, sir." He said, " Well, Lord, you're the public relations officer for the air attack unit."
+When we were on Quad Line, I got a call to report to Colonel Blanchard. I went in to see him, and he said, "Art, what do you know about public relations?" I said, "Nothing, sir." He said, "Well, Lord, you're the public relations officer for the air attack unit."
 
 [00:29:07] John Kirby:  
 Trial by fire.
@@ -452,7 +452,7 @@ So, but he also indicated that if a if something like this happened, it wouldn't
 Right.
 
 [00:40:14] Walter Haut (recording):  
-I think, if you want my opinion, I think this was just part of a well orchestrated plan. Civilians had seen this material. Military people had seen the material. What better way to cover it up than to have the local commander said, " We've got a flying saucer in our possession." It was found on a ranch out here, and the next day the general said, " Oh, they were wrong. That was not a flying saucer. That was a weather balloon, a new type of weather balloon." You got to take yourself back to 1947. A difference in just about everything. When the commander said that this is what happened, that's what happened. You didn't say, " Oh, I don't think so," or anything of the sort.
+I think, if you want my opinion, I think this was just part of a well orchestrated plan. Civilians had seen this material. Military people had seen the material. What better way to cover it up than to have the local commander said, "We've got a flying saucer in our possession." It was found on a ranch out here, and the next day the general said, "Oh, they were wrong. That was not a flying saucer. That was a weather balloon, a new type of weather balloon." You got to take yourself back to 1947. A difference in just about everything. When the commander said that this is what happened, that's what happened. You didn't say, "Oh, I don't think so," or anything of the sort.
 
 [00:41:11] John Kirby:  
 That's right. You accepted it pretty much. You know, Art, I think you talked about it on your show several times. That it's really amazing how the military has changed in the perception of the public. When a military commander would say something years ago, or I think you also mentioned the FBI, you took it as gospel.
@@ -497,7 +497,7 @@ Frank is a person who claims to have been called to clean up the debris site, ac
 Right.
 
 [00:48:10] John Kirby:  
-And also met him again when he was doing a Channel Four special for Great Britain. Now he normally doesn't do a lot of interviews, but he's done a couple and has done several in recent times. Now it's interesting because I happen to talk with him today because he said, " John, take a look at the U.S. News and World Report for July 14th." And so I pulled it up and I'll just read you about three sentences, if you don't mind.
+And also met him again when he was doing a Channel Four special for Great Britain. Now he normally doesn't do a lot of interviews, but he's done a couple and has done several in recent times. Now it's interesting because I happen to talk with him today because he said, "John, take a look at the U.S. News and World Report for July 14th." And so I pulled it up and I'll just read you about three sentences, if you don't mind.
 
 [00:48:30] Art Bell:  
 Sure.
@@ -845,7 +845,7 @@ Can you describe any of the characters in more detail? I think you mentioned flo
 Yeah, you know, I didn't see flowers, but these were more like geometric shapes, like truncated pyramids. The one I remember in particular looked like a ball on top of a pyramid that was truncated, so like a seal balancing a ball on its nose. That's the reason I recall that one.
 
 [01:16:48] John Kirby:  
-And you know, Art. It seems like there are so many people saying they were sworn to secrecy. I asked him what happened afterwards because if you remember the Roswell movie, perhaps it indicated that he had saved a piece of debris, and his dad Jesse Marcel Sr. came back and said, " I need that debris back." And so I asked him what really happened and whether he talked about it afterwards, and whether he was told not to talk about it.
+And you know, Art. It seems like there are so many people saying they were sworn to secrecy. I asked him what happened afterwards because if you remember the Roswell movie, perhaps it indicated that he had saved a piece of debris, and his dad Jesse Marcel Sr. came back and said, "I need that debris back." And so I asked him what really happened and whether he talked about it afterwards, and whether he was told not to talk about it.
 
 [01:17:07] Art Bell:  
 Right.
@@ -881,7 +881,7 @@ Well, you know, I don't think it affected him or his career very much. You know,
 Did he ever give you any more details about the crash or the debris afterwards?
 
 [01:18:47] Jesse Marcel Jr. (recording):  
-Well, we oh years later we briefly discussed it, and I that's after he'd come back from a trip out there to the head to one of the stations there in New Orleans, and I asked him, " Was there any debris left?" He said, " No, they vacuumed the whole head up," as you know. And we briefly described what we recall seeing as the oh what the metal looked like, the beams, and what the writing looked like, and we all kind of coincided what we recall.
+Well, we oh years later we briefly discussed it, and I that's after he'd come back from a trip out there to the head to one of the stations there in New Orleans, and I asked him, "Was there any debris left?" He said, "No, they vacuumed the whole head up," as you know. And we briefly described what we recall seeing as the oh what the metal looked like, the beams, and what the writing looked like, and we all kind of coincided what we recall.
 
 [01:19:17] John Kirby:  
 Well, so that's Jesse Marcel Jr.'s story, Art. I think it's really interesting to talk to a firsthand witness and to see what they think about some of the Air Force reports that are going out now. And it looks like it's definitely not a mogul balloon, at least in the opinion of Jesse Jr.
@@ -902,7 +902,7 @@ I've got it ready to go. In fact, you heard him say at the end of that statement
 Right.
 
 [01:19:56] John Kirby:  
-It's curious. I don't know why, but when after Jesse Senior got back from Roswell, he called his son, and normally a parent would not record a telephone conversation to his son. Absolutely. In this case, he did, and he stuck the tape in some personal materials, and he put it up in the attic of Jesse Jr.'s home, and so after he died, Jesse went back and looked through some of the materials and found this tape and said, " That's really odd. What did my father leave this?" And so he played the tape. It's a long tape. I've cut it down to only a couple of minutes, and it talks about his return to Roswell and what he thought of it. It's difficult to hear all the information, but I'll we'll give it a try for about a minute or so. But he's talking about coming back and feeling tired because he was with a film crew all day and there were high winds and so it caused some problems with the filming. They visited their old house in Roswell, both inside and outside, and people took them back in the house again. They looked at the floor where the debris was spread out, and no no debris was there anymore because it was vacuumed clean. So we'll let's listen to about a minute or so of this.
+It's curious. I don't know why, but when after Jesse Senior got back from Roswell, he called his son, and normally a parent would not record a telephone conversation to his son. Absolutely. In this case, he did, and he stuck the tape in some personal materials, and he put it up in the attic of Jesse Jr.'s home, and so after he died, Jesse went back and looked through some of the materials and found this tape and said, "That's really odd. What did my father leave this?" And so he played the tape. It's a long tape. I've cut it down to only a couple of minutes, and it talks about his return to Roswell and what he thought of it. It's difficult to hear all the information, but I'll we'll give it a try for about a minute or so. But he's talking about coming back and feeling tired because he was with a film crew all day and there were high winds and so it caused some problems with the filming. They visited their old house in Roswell, both inside and outside, and people took them back in the house again. They looked at the floor where the debris was spread out, and no no debris was there anymore because it was vacuumed clean. So we'll let's listen to about a minute or so of this.
 
 [01:20:58] Art Bell:  
 All right, let's give it a try.
@@ -1127,7 +1127,7 @@ The reason I was calling, did I hear you earlier? You said Hoagland didn't belie
 That's right.
 
 [01:40:16] Caller 2 (Tim):  
-Okay, my theory is this: If okay, if he didn't think we were there, would not okay? Some of the people didn't like us, like Russia or some of these other countries, would check to see if our signals weren't coming from Mars, you know, from the location we said we're at, and then come back and say, " Hey, you're lying," and you know, just try to make a, you know.
+Okay, my theory is this: If okay, if he didn't think we were there, would not okay? Some of the people didn't like us, like Russia or some of these other countries, would check to see if our signals weren't coming from Mars, you know, from the location we said we're at, and then come back and say, "Hey, you're lying," and you know, just try to make a, you know.
 
 [01:40:41] Art Bell:  
 I think the case is profoundly strong that we are on Mars. Period.
@@ -1556,7 +1556,7 @@ No, I don't know that to be true either. I'm very careful about that. I we UFOs 
 Well, it's interesting, you know, because he makes every once in a while he lets slip out certain things like and some of these things I've heard on your show before. As far as he calls perhaps the beings fractal beings, you know, along the lines of quantum physics and such and so forth. The only thing that really disturbs me about his writing is, especially in the book Revelations, the case he makes. What he states basically is that a lot of what passes in the popular culture for the UFO phenomenon, some of the interpretation of that is basically government misinformation. But then the next step that he makes, you know, it's like he's building this whole case. You know, all this basically, it's conspiracy that the government is perpetuating. But then the reasons for the perpetuation really don't stand up, like military flying platforms. Well, whether they do or do not exist, I don't know. I don't see the government going to such great lengths to just cover up basic military secrets. Perhaps that's true. You know, perhaps Area 51 is nothing but, you know, advanced military technology. And I wouldn't be surprised if it was some amazingly incredible stuff, both electronically and otherwise stuff that that you know the American public has no idea about. You know, something which wouldn't come on the commercial market for say fifteen or twenty years. So I don't know. I'm just kind of rambling, but I think it's very interesting the point he makes. That I think there is some government misinformation going on. Certainly, with as you've covered on your show, you know that that farce of a press conference that the Air Force put on, for instance, and other things. But
 
 [02:07:00] Art Bell:  
-All right, sir. Well, I appreciate the call, and I agree with you and Mr. Vallee to that extent. There's obviously something going on, and people will frequently ask me in interviews, " Are you a believer?" Well, in what? I'm a believer in UFOs. I've seen them, and so have most Americans. And I can safely say that the majority of Americans have seen UFOs. Does that mean they are spacecraft from elsewhere? No. Am I a believer in the sense of it being almost a religion with me? Being a believer means you're making a leap in faith. In other words, you are believing in something that you cannot prove tangibly, and that is not me. I guess I am interested. I am an investigator. I am intrigued, but I am not a believer, and there is a big difference because there is almost a cult of ufology, of people who are desperately obsessed with the fact that they are here from elsewhere. I do not know that to be true, and so I don't believe. West of the Rockies, you're on the air. Good morning.
+All right, sir. Well, I appreciate the call, and I agree with you and Mr. Vallee to that extent. There's obviously something going on, and people will frequently ask me in interviews, "Are you a believer?" Well, in what? I'm a believer in UFOs. I've seen them, and so have most Americans. And I can safely say that the majority of Americans have seen UFOs. Does that mean they are spacecraft from elsewhere? No. Am I a believer in the sense of it being almost a religion with me? Being a believer means you're making a leap in faith. In other words, you are believing in something that you cannot prove tangibly, and that is not me. I guess I am interested. I am an investigator. I am intrigued, but I am not a believer, and there is a big difference because there is almost a cult of ufology, of people who are desperately obsessed with the fact that they are here from elsewhere. I do not know that to be true, and so I don't believe. West of the Rockies, you're on the air. Good morning.
 
 [02:08:21] Caller 10:  
 Okay, one of the things I had was today. It was occurring to me thinking about telephone communication. This is kind of a weird contradiction. You know, I looked it up in a physics book. I couldn't really find an answer to it. You and I right now are discussing something, and our voice is producing sound. Yes. And that is the speed of sound, correct?
@@ -2275,13 +2275,13 @@ Say some time ago, somebody reported a couple of animals over in India killing a
 Yawn. Yes.
 
 [02:43:33] Caller 21:  
-Well, anyway, I have a friend in business that just came back from India, and so I ask him. I says, " Is it true?"
+Well, anyway, I have a friend in business that just came back from India, and so I ask him. I says, "Is it true?"
 
 [02:43:41] Art Bell:  
 Yeah.
 
 [02:43:41] Caller 21:  
-He says, " Yeah, but there's too many people in India, so nobody misses them." Huh. I guess so.
+He says, "Yeah, but there's too many people in India, so nobody misses them." Huh. I guess so.
 
 [02:43:48] Art Bell:  
 Uh huh. Well, it's a claim made by countries with a great deal of population. The Chinese, for example, frequently said that they could withstand losing what is it, one in four, one in five of their population in a nuclear war without even missing them. Now, I hadn't really heard the story about a couple of people being eaten in India. What? I wouldn't surprise me. East of the Rockies, you're on the air.
@@ -2506,7 +2506,7 @@ Yes. Yes. So that gives some credence to what you're saying. Okay. Well, pretty 
 What's that?
 
 [02:50:22] Art Bell:  
-He's he was thinking about the Big Bang and he said, " Dad, I think that time and space began at exactly the same time." Okay.
+He's he was thinking about the Big Bang and he said, "Dad, I think that time and space began at exactly the same time." Okay.
 
 [02:50:33] Caller 23:  
 But did it end at the same time before?

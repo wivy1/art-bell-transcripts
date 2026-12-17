@@ -29,7 +29,7 @@ Wow, it's the first time I can say that I've talked to a ghost.
 A ghost? Yes, here I am. The reports of my death and all that baloney.
 
 [00:13:45] Stan Deyo:  
-Well, I had the same thing happen to us down in Australia. We got a call one day from the New Zealand police, which is of course across the pond from us. But and they called and wanted to talk to me, and I said, " Well, okay, this is me." And he says, " Well, can you prove that you're alive?" And I said, " Well, I give you my driver's license number here in Australia or something." And somebody had gotten the same kind of thing on the email, and so they called their local police to check up and see if it was true.
+Well, I had the same thing happen to us down in Australia. We got a call one day from the New Zealand police, which is of course across the pond from us. But and they called and wanted to talk to me, and I said, "Well, okay, this is me." And he says, "Well, can you prove that you're alive?" And I said, "Well, I give you my driver's license number here in Australia or something." And somebody had gotten the same kind of thing on the email, and so they called their local police to check up and see if it was true.
 
 [00:14:12] Art Bell:  
 That was about like the third or fourth time around for me, Stan. So I'm almost used to it. If you can get used to your death being reported, I'm almost used to. Let's get to what's happening, Stan. Holly called me, and kind of freaked me out earlier today.
@@ -53,7 +53,7 @@ I think so. I know that during Gulf War One, down in Australia, I was I've just 
 Sure, sure.
 
 [00:16:12] Stan Deyo:  
-And I asked him why he did that, and he said because two men in suits that come out from America collecting all the maps that were of a certain resolution are you know are below, but you know before people could access them on the Middle East, and so I you know I guess the guy didn't have any reason to lie to me about it, and so I assume the same thing is probably happening here because of the reason you stated. But Holly was anyway; she was going into to look for this wind maps in the library, thinking maybe there was an old book published or something. And we contacted a few people on the internet that we know in professional places in the government, and those maps are not available. They just don't make them anymore. You know, strangely enough, they wouldn't admit to anything other than that. So Holly went up to the desk in this bookstore to get one of the chaps there to help us, and he came back over, and you know she started asking about look, I need a book here that has something to do with wind roses, you know, and he said he didn't blink an eye, and she said, " Look, you probably don't know what a wind rose is. It's one of those little dots over a city that has arrows going out to show the prevailing winds at certain times a day." He says, " Oh, I know what you're talking about. I know." He says, " Now he's not going to find much here at all because all the books, you know, the maps and stuff of that caliber have been taken off the shelves and recalled across the country." And then walked off.
+And I asked him why he did that, and he said because two men in suits that come out from America collecting all the maps that were of a certain resolution are you know are below, but you know before people could access them on the Middle East, and so I you know I guess the guy didn't have any reason to lie to me about it, and so I assume the same thing is probably happening here because of the reason you stated. But Holly was anyway; she was going into to look for this wind maps in the library, thinking maybe there was an old book published or something. And we contacted a few people on the internet that we know in professional places in the government, and those maps are not available. They just don't make them anymore. You know, strangely enough, they wouldn't admit to anything other than that. So Holly went up to the desk in this bookstore to get one of the chaps there to help us, and he came back over, and you know she started asking about look, I need a book here that has something to do with wind roses, you know, and he said he didn't blink an eye, and she said, "Look, you probably don't know what a wind rose is. It's one of those little dots over a city that has arrows going out to show the prevailing winds at certain times a day." He says, "Oh, I know what you're talking about. I know." He says, "Now he's not going to find much here at all because all the books, you know, the maps and stuff of that caliber have been taken off the shelves and recalled across the country." And then walked off.
 
 [00:17:38] Art Bell:  
 Well, terrorism is but one possible example. I, you know, I'll go out on a limb and speculate on another. The weather's going totally berserk, Stan. I mean, totally berserk. We have had the most violent season of weather in this spring that we've had in all of recorded human history. I mean, they're having melon-sized hail in Nebraska. They're having sixty tornadoes out of one or two storms. They're having it's just unbelievable what's going on in the Midwest.
@@ -163,7 +163,7 @@ Exactly exactly.
 Did he give any time frame?
 
 [00:27:30] Stan Deyo:  
-That's funny. Holly asked him. She you know she's subtle. She says well okay when's it going to happen? When's it going to start? So then he changed the subject. Went to telling us some other stuff. And she waited a couple of minutes. She came back. Said yeah I know but she didn't answer the question. I said when? And just went on to the third time. Finally, he said, " Actually, from right now until the year 2020, we're a threat from all these things. It could happen tomorrow, or sometime between now and then."
+That's funny. Holly asked him. She you know she's subtle. She says well okay when's it going to happen? When's it going to start? So then he changed the subject. Went to telling us some other stuff. And she waited a couple of minutes. She came back. Said yeah I know but she didn't answer the question. I said when? And just went on to the third time. Finally, he said, "Actually, from right now until the year 2020, we're a threat from all these things. It could happen tomorrow, or sometime between now and then."
 
 [00:27:55] Art Bell:  
 Holly'd make a good talk show host. We'd have to keep battering away.
@@ -190,7 +190,7 @@ It's not over yet,
 Right?
 
 [00:28:31] Stan Deyo:  
-And then they predicted other things for the United States, including a breakout of anarchy due to a number of factors that are primarily driven by geological factors. And I said, " Well, you're talking like a survivalist, or you know." He said, " Well, we're prepared at our house. We've got the food and water and everything else put away for six months, no less than six months." He said, " FEMA saying two or three days, forget it. They're just trying to soft pedal it. You need at least six months because FEMA's not going to be able to get to you for under six months when this stuff hits. There won't be government help, so you're going to have to help yourself." I said, " Oh well, store it extra for your neighbors so they have something to eat too." And he said, " No, I'm storing extra bullets."
+And then they predicted other things for the United States, including a breakout of anarchy due to a number of factors that are primarily driven by geological factors. And I said, "Well, you're talking like a survivalist, or you know." He said, "Well, we're prepared at our house. We've got the food and water and everything else put away for six months, no less than six months." He said, "FEMA saying two or three days, forget it. They're just trying to soft pedal it. You need at least six months because FEMA's not going to be able to get to you for under six months when this stuff hits. There won't be government help, so you're going to have to help yourself." I said, "Oh well, store it extra for your neighbors so they have something to eat too." And he said, "No, I'm storing extra bullets."
 
 [00:29:09] Art Bell:  
 Well,
@@ -292,7 +292,7 @@ Yes, even the Hopi that gave us.
 Oh yes. Well, when Holly and I went down there, they they let us they told us some of the things they don't tell the outside world because of something strange that happened there between us. But anyway, they took us to the edge of a cliff on Second Mesa and said, " Look down and see First Mesa and Third Mesa, where the other parts of the Hopi Nation live." It was several thousand feet down, and I looked down there. I said, " Yeah, desert. Yeah, right." And he said, " Soon, we will go between these mesas by canoe. Now that's in northwest, northeast, I guess, Arizona.
 
 [00:36:10] Art Bell:  
-I too actually had the honor to do a program with Hopi elders. I think you may recall that one in which there had to be translation going on during about the whole program, and they echoed just many of the same things, Stan. And I asked them, I said, " Well, why are you coming on the air? I mean, this is not normally something you discuss with any kind of press at all, much less come on a live radio program." And their answer was because there's not enough time.
+I too actually had the honor to do a program with Hopi elders. I think you may recall that one in which there had to be translation going on during about the whole program, and they echoed just many of the same things, Stan. And I asked them, I said, "Well, why are you coming on the air? I mean, this is not normally something you discuss with any kind of press at all, much less come on a live radio program." And their answer was because there's not enough time.
 
 [00:36:39] Stan Deyo:  
 Yeah, well, I'd believe that. I really would believe that. The Hopi elders told us down there that my visit there, one of the young, the chief's son's wife had seen my face several weeks before we got there, and we weren't invited until we actually got into Arizona. We didn't know where we were going, and they said that I was the fifth of eight messengers that they would get before the fifth world would begin. The fourth world would die before Phoenix becomes a seaport. Obviously, the thing that they were trying to impress upon us was that the next three messengers were going to come quickly because all the other signs that they were looking for, with the power lines that were like spider webs going across the Hopi nation and various other things, were happening. And the good part about if there is such a thing is they said there's going to be tremendous civil war in the United States.
@@ -454,7 +454,7 @@ Yes, that's what I would do as tactically if I were a North Korean commander. Ye
 Since you were in the military, maybe you'd like to crack this. Should North Korea use a nuclear weapon, whether against the South Koreans predominantly or certainly and the U.S. as well? Because you know we're right there, fifty thousand or so in South Korea, U.S. service people. A number of them would be killed. What do you believe the U.S. response to a nuclear explosion in South Korea would be?
 
 [00:52:51] Edward A. Dames:  
-Well, it would mean the end, of course, of North Korea as a government. We wouldn't respond with a massive retaliation on the people. We would hit everything that even looked like it had a steel barrel or cylindrical or anything that looked like it had wings, of course. So that would be the end of their government. But we would not be able to retaliate using nuclear weapons in and well on that peninsula, only a couple of nuclear weapons would be militarily decisive. Obviously, look how close it is to China. Though China wins any way you look at it, we cannot launch things in the direction of China for two reasons. One is obvious; they are a nuclear power as well. Number two is they're our factory. We're not going to want to bomb our factory. Everything you see around you says " Made in China" on it.
+Well, it would mean the end, of course, of North Korea as a government. We wouldn't respond with a massive retaliation on the people. We would hit everything that even looked like it had a steel barrel or cylindrical or anything that looked like it had wings, of course. So that would be the end of their government. But we would not be able to retaliate using nuclear weapons in and well on that peninsula, only a couple of nuclear weapons would be militarily decisive. Obviously, look how close it is to China. Though China wins any way you look at it, we cannot launch things in the direction of China for two reasons. One is obvious; they are a nuclear power as well. Number two is they're our factory. We're not going to want to bomb our factory. Everything you see around you says "Made in China" on it.
 
 [00:53:43] Art Bell:  
 That's right.
@@ -514,7 +514,7 @@ No question, though, about the use of a nuke. Any sense, Ed, of how close it's g
 No, I don't have any sense for that. Although we could develop it, and I'll tell you how in a moment. However, my hunch, my opinion is that we're that or that the Democratic People's Republic of Korea is not they're not going to give up their designs on having nuclear weapons, and it's a pipe dream to think that they're going to abandon nuclear procurement and stop nuclear blackmail.
 
 [00:58:35] Art Bell:  
-All right. Well, well, you just said it. A lot of Americans, Ed, and a lot of people worldwide think that the North Koreans are not stupid enough to actually set off a nuke, but they're developing them and threatening to develop them in order to extort or blackmail assistance money and other monies and technological help from the U.S. You know, saying, " Well, we're either you help or we're making nukes. Look at this. Look out."
+All right. Well, well, you just said it. A lot of Americans, Ed, and a lot of people worldwide think that the North Koreans are not stupid enough to actually set off a nuke, but they're developing them and threatening to develop them in order to extort or blackmail assistance money and other monies and technological help from the U.S. You know, saying, "Well, we're either you help or we're making nukes. Look at this. Look out."
 
 [00:59:03] Edward A. Dames:  
 Yeah, we will. Just like the, we'll have a number of countries back us up on a preemptive strike, and that's how that war will start. We'll do the best that we can to ameliorate the thirty-seven thousand artillery pieces, the use of them on the border as fast as possible. But it's going to be a war of a different kind, obviously. Anyway, we'll preempt. We maybe will get one of the weapons, one of the devices, but we won't get the second one. That's the one that they'll use. That's one half of the family jewels.
@@ -685,7 +685,7 @@ Negative.
 No, no, no. Okay, now how did Target Mars come about? Certainly not from our military.
 
 [01:16:57] Edward A. Dames:  
-No, it was Fred Atwater, the first operations officer of the unit, who said, " I wonder what," and then let's see if mind's outside of time and space.
+No, it was Fred Atwater, the first operations officer of the unit, who said, "I wonder what," and then let's see if mind's outside of time and space.
 
 [01:17:06] Art Bell:  
 Oh really?
@@ -895,7 +895,7 @@ Brave new world. And so, is it always good to know the future, Ed. Do you think?
 I think so, and you do. We do. I agree with you. And I think your act your question is actually a statement. And I agree with you. And yes, this is a Pandora's box. But what would a world without secrets be like? I anything's better than what we have now.
 
 [01:31:13] Art Bell:  
-There's there is that yes. So I suppose, but there's a song says, " Tell me lies, sweet little lies." I mean, there are a lot. There's a big part of the population, Ed, that doesn't like bad news, and frankly, a lot of them, Ed, or your detractors, they don't like bad news, and when they get it, they get angry. That's how they respond. They respond with anger.
+There's there is that yes. So I suppose, but there's a song says, "Tell me lies, sweet little lies." I mean, there are a lot. There's a big part of the population, Ed, that doesn't like bad news, and frankly, a lot of them, Ed, or your detractors, they don't like bad news, and when they get it, they get angry. That's how they respond. They respond with anger.
 
 [01:31:43] Edward A. Dames:  
 I've seen it even with some of the most educated people I've met on the planet.
@@ -1870,7 +1870,7 @@ It is reality, but you wouldn't be comfortable, I take it, in saying that June 1
 No, I would not. No, it's in our lifetime, and I would say any time between now. That's why I'm very suspect about the Mayan calendar. It's very intriguing. There, they appear to have been in touch with something and didn't have a lot of connecting rods and vortex generators and tax machines to worry about. So they had time on their hands to connect with something else, and I think they were connecting with this timeline that is more accurate than ours.
 
 [02:36:42] Art Bell:  
-So you attach significant meaning to the end of the Mayan calendar, beyond the fact that they just said, " Well, you know, that's far enough." What the hell?
+So you attach significant meaning to the end of the Mayan calendar, beyond the fact that they just said, "Well, you know, that's far enough." What the hell?
 
 [02:36:49] Edward A. Dames:  
 Or they ran out of space.
