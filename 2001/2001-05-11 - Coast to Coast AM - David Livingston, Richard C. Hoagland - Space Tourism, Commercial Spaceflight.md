@@ -209,13 +209,13 @@ Do you have hard to pick it up? Do you have C band?
 No.
 
 [00:30:19] Art Bell:  
-Well, I don't care. You know, in this country, no matter where you are, we're on so many big fifty thousand watt stations that if you have even a half decent antenna, you'll hear us on plenty of stations.
+Well, I don't care. You know, in this country, no matter where you are, we're on so many big 50,000-watt stations that if you have even a half-decent antenna, you'll hear us on plenty of stations.
 
 [00:30:33] Caller 4:  
 Well, I'm clear out by Death Valley. I'm on the other side. You know where Trona is?
 
 [00:30:38] Art Bell:  
-Yeah. You should be able to. You should be able to get several stations out there. I would say offhand, KDWN Las Vegas 720. I would say KFI, the Mighty 640 in Los Angeles. I would say 1000 from Seattle. I would. There's a whole bunch.
+Yeah. You should be able to. You should be able to get several stations out there. I would say offhand, KDWN, Las Vegas, 720. I would say KFI, the Mighty 640 in Los Angeles. I would say 1000 from Seattle. I would. There's a whole bunch.
 
 [00:30:56] Caller 4:  
 Oh yeah, I know, but they fade in and out, and I've got.
@@ -227,13 +227,13 @@ Well, that's why you need. Well, you have a CC Radio.
 It's a hard reception area out here.
 
 [00:31:05] Art Bell:  
-God, I guess. I don't know what else to tell you. We're going to have a transponder on C band. I should have information on that probably first of the week, where we're going to be on C band. But it doesn't sound like you have that. And DirecTV doesn't do anything except play a hundred channels of elevator music.
+God, I guess. I don't know what else to tell you. We're going to have a transponder on C-band. I should have information on that probably first of the week, where we're going to be on C-band. But it doesn't sound like you have that. And DirecTV doesn't do anything except play a hundred channels of elevator music.
 
 [00:31:26] Caller 4:  
 Basically.
 
 [00:31:27] Art Bell:  
-I mean, they've got some channels of '60s, '70s, '80s rock, but I mean they've got about a hundred channels devoted to music, and that's true of Dish and Direct, and they don't, for some reason, put talk up there, and that absolutely blows my mind. I'm kind of glad he mentioned it. The talk format right now is the number one format in America, so you would think if you had a hundred channels that you could devote at least just one of them to the most popular format in America, wouldn't you think that? Now I understand that there are commercials and that they run stuff that doesn't have commercials, but you tell me, as a Dish subscriber or a direct subscriber, commercials or not. Wouldn't you like to have the ability to receive the show in a venue of that sort? So I'm not sure what they're doing, why they're doing it, what's going on, but so it is. West of the Rockies, you're on the air. Good morning.
+I mean, they've got some channels of '60s, '70s, '80s rock, but I mean they've got about a hundred channels devoted to music, and that's true of Dish and Direct, and they don't, for some reason, put talk up there, and that absolutely blows my mind. I'm kind of glad he mentioned it. The talk format right now is the number one format in America, so you would think if you had a hundred channels that you could devote at least just one of them to the most popular format in America. Wouldn't you think that? Now I understand that there are commercials and that they run stuff that doesn't have commercials, but you tell me, as a Dish subscriber or a Direct subscriber, commercials or not, wouldn't you like to have the ability to receive the show in a venue of that sort? So I'm not sure what they're doing, why they're doing it, what's going on, but so it is. West of the Rockies, you're on the air. Good morning.
 
 [00:32:34] Caller 5 (Olin):  
 Good morning. This is Olin in Culver City, California.
@@ -644,7 +644,7 @@ That's right. How do you feel about that?
 Well, most of the people that I know in the space tourism community that are really out on the forefront pushing this use the model of cruise liners as the way this will happen, and they do not believe that it will actually come to be through the space community. It will come to be through the tourism community, and the cruise liners are the model for it because they take a certain amount of supplies with them, a certain amount of crew, a certain amount of passengers, and they're captive in an environment which is very similar to what's going to happen on the space hotel. And they provide activities and recreation, and sometimes they provide side trips, and sometimes they're in really weird places or adventure-like places, like going down to Antarctica, like on a Lindblad Explorer or something of that nature. And so the cruise ship model seems to be the kind of approach that makes the most sense for first-generation space tourism.
 
 [01:09:03] Art Bell:  
-Interesting. Okay. Well, I just let my audience know I'm going to Mr. Bigelow, Robert Bigelow, will be with us May 17th, Thursday, May 17th.
+Interesting. Okay. Well, I'll just let my audience know. Mr. Bigelow, Robert Bigelow, will be with us May 17th, Thursday, May 17th.
 
 [01:09:10] David Livingston:  
 Now, now the big issue, of course, is that we need a cost-effective, certified passenger-carrying vehicle to get people up to whatever the hotel is going to be.
@@ -662,7 +662,7 @@ And what are they?
 Well, I did this because these barriers play with people's minds. And when you play with a person's mind, it is very hard to overcome it.
 
 [01:10:00] Art Bell:  
-Okay, we'll play with my mind.
+Okay, well, play with my mind.
 
 [01:10:02] David Livingston:  
 So, for one thing, NASA would make a comment. Goldin would make a speech about financing reusable launch vehicles and new space vehicle technology, and he would base it on the problems that Lockheed was having with the X-33 and the VentureStar. So, this was a vehicle that probably was destined never to fly to begin with. They almost $1 billion put into it. They could never make anything work. Lockheed's chairman in 1999, Peter Teets, made statements that Lockheed was through putting their own money into the project. If NASA wanted it, they were going to have to put their money into it. And Goldin made statements, and if you want, I can find the quote and read it to you. But essentially, he said Wall Street won't finance these vehicles. They won't finance new technology. They won't do any of this stuff. Wall Street only wants to make money, and we're not there yet. And this was really applicable to X-33 and VentureStar. But what it did is that absolutely killed the financial hope for the entrepreneurial reusable launch vehicle company. Gary Hudson, who at the time had Roton, and this was a reusable launch vehicle that actually flew in demonstration flights and got off the ground could not raise money, and part of the reason he could not raise money was the kinds of statements that NASA, Mr. Goldin, put out. And when and what happens is Wall Street and the banking community and all of this, they look to NASA as the Bible, just as I used to do. They look to the aerospace industry as absolutely the Bible and God. And if NASA can't do it, and if Lockheed can't do it, how in the hell does a little entrepreneurial company think that they can do it? So when Mr. Goldin or when Chairman of Lockheed Peter Teets makes the statement that says that you can't finance these vehicles and you can't make them work, these people don't know that they're talking about an X-33, or a VentureStar, they don't know that it's particular to that engineering design. They think it means everything, and the guy that has the entrepreneurial design or the better way of building the mousetrap, he's included in that process, and he's dead. He's dead in the water, because Goldin said so, and so this is why it's insidious. They're telling people that this can't be done, but the real truth is they're only talking about their particular model. So people who know about X-33 or VentureStar know what they're talking about. Wall Street doesn't. For my dissertation, I did three different surveys of the entire venture capital industry of the United States to test their attitudes and understanding of space commerce, and it's dismal. I mean, they don't even know the difference between the various types of a commercial space project, from launching a satellite to putting a hotel in space.
