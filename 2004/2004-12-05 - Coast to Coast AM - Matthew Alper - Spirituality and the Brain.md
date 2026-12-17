@@ -495,13 +495,13 @@ You understand what I'm saying?
 Yes. Yes. Yes.
 
 [00:39:35] Caller 5 (Jeff):  
-Okay. Why is it that we're having this stuff jammed down our throat on network TV with the icons on the side that tells you what you're watching, you're listening to or whatever?
+Okay. Why is it that we're having this stuff jammed down our throat on network TV with the icons on the side that tells you what you're watching, what you're listening to or whatever?
 
 [00:39:45] Art Bell:  
 Well, they're worried. They're worried about their product being pirated, and if they put their little symbol down there, then it's-
 
 [00:39:52] Caller 5 (Jeff):  
-Well. Let's see. Okay, I'm watching TV, and now all of a sudden I've got this icon bar across the bottom. They're advertising while I'm watching my program.
+Well. Let's see. Okay, I'm watching TV, and now all of a sudden I've got this icon bar across the bottom and they're advertising while I'm watching my program.
 
 [00:40:00] Art Bell:  
 Yeah,
@@ -534,7 +534,7 @@ Well, I don't know about illegal. You know, I've got even a bigger complaint tha
 Yeah, I do.
 
 [00:40:23] Art Bell:  
-Man, like I was watching Fox the other day, and you're wanting to watch a football game, and they've got a bar going across the top with all kinds of running stats of other games and scores and like that, and now they've got a bar going across the bottom too. And like, no, you got to watch football game in between.
+Man, like I was watching Fox the other day, and you're wanting to watch a football game, and they've got a bar going across the top with all kinds of running stats of other games and scores and like that, and now they've got a bar going across the bottom too. And like, no, you got to watch a football game in between.
 
 [00:40:41] Caller 5 (Jeff):  
 Exactly, and I spend way too much time trying to get this off my computer. Let alone get it off my TV.
@@ -582,7 +582,7 @@ Imagine if they eliminate all the little next buttons and the 30-second buttons 
 Then I guess the software engineers wouldn't have anything to do.
 
 [00:41:47] Art Bell:  
-That'd be so mean. But on the other hand, the man who called, who's a content provider, well, you know, I mean, the other hand is those commercials pay for those TV shows, you know, high production values and all the rest costs a lot of money. So,
+That'd be so mean. But on the other hand, on the other hand, the man who called, who's a content provider, well, you know, I mean, the other hand is those commercials pay for those TV shows, you know, high production values and all the rest costs a lot of money. So,
 
 [00:42:06] Caller 5 (Jeff):  
 Subscriber to any satellite network or a cable network, don't we also pay for those?
@@ -876,7 +876,7 @@ This year.
 Uh-huh.
 
 [01:09:54] Art Bell:  
-So in the time, certainly, in the Time Magazine story, because of your exposure here and your book endorsed by many colleagues, scientific colleagues, they gave you lots credit in there, I'm sure.
+So in the time, certainly, in the Time Magazine story, because of your exposure here and your book endorsed by many colleagues, scientific colleagues, they gave you lots of credit in there, I'm sure.
 
 [01:10:05] Matthew Alper:  
 They gave me no credit.
@@ -981,7 +981,7 @@ You know, someone who is a musical savant, a brilliant musician, has a glowing s
 In the spirit of the God part of the brain, glowing spot. Just making it simple.
 
 [01:15:13] Matthew Alper:  
-I know, I know, but I don't want to mislead people thinking that you know, I'm suggesting that there are these glowing regions, you know.
+I know, I know, but I don't want to mislead people in thinking that you know, I'm suggesting that there are these glowing regions, you know.
 
 [01:15:18] Art Bell:  
 No, I know.
@@ -1014,7 +1014,7 @@ Yeah.
 And what they've done is taken people in the midst of meditation and prayer, and just as they reach that peak experience where they feel in touch with God, a connection with a higher power, they turn on the MRI machine, and they found that no matter what culture you're from, no matter what God you pray to, when you do pray and you feel that contact, whether it's with Allah or Jesus or Buddha or whoever your God of choice is, that the same regions in the brain become activated or deactivated. So, for instance, if we break down the symptoms of, let's say, a spiritual experience, one of them being a feeling of serenity of tranquility, that's attributed now to if we meditate or pray, the brain's amygdala, which is a part of what's called the limbic system, and it's a part. The limbic system is responsible for all emotions, and including anxiety and fear, and that's what the amygdala is responsible for. Anxiety and fear response. When we meditate or pray, the capillaries literally close up, and it gets a decreased blood flow. So your normal sense of anxiety dissipates, leaving you feeling tranquil, euphoric. Often it's described a loss of sense of time and space, this sort of almost ethereal sense. That's attributed to the fact that the brain's parietal lobe, which is where your temporal and biological clock is, that gives you a sense of time and space, basically also shuts down, leaving you feeling spaceless and timeless, sort of one with the universe, one with God.
 
 [01:17:17] Art Bell:  
-All right, Matthew. It's good time for this one. Karen in Madison, Wisconsin says, "Hey, Art. I've heard Matthew several times, but I've never heard this asked. Why does he think he's having a part of the brain that, when stimulated, produces spiritual tendencies? Why couldn't it be evidence not that God does not exist, but that He does? After all, there are other parts of the brain we can stimulate, and they produce colors or sound. But it doesn't make us doubt that wavelengths of light or sound waves exist. It seems to me that if anything, having a God part of the brain is evidence for God. Why have a receptor with no stimuli?"
+All right, Matthew. It's a good time for this one. Karen in Madison, Wisconsin says, "Hey, Art. I've heard Matthew several times, but I've never heard this asked. Why does he think he's having a part of the brain that, when stimulated, produces spiritual tendencies? Why couldn't it be evidence not that God does not exist, but that He does? After all, there are other parts of the brain we can stimulate, and they produce colors or sound. But it doesn't make us doubt that wavelengths of light or sound waves exist. It seems to me that if anything, having a God part of the brain is evidence for God. Why have a receptor with no stimuli?"
 
 [01:18:02] Matthew Alper:  
 Also, I give her credit. An excellent question. First of all, I mean, I address this in my book.
@@ -1092,7 +1092,7 @@ Well, yes, but he only wants those who freely, freely choose him. Anyway, hold o
 To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:28] Art Bell:  
-It is, and it's the Matthew Alper revival hour. Everybody, welcome. Actually, it's a pretty serious situation. Matthew Alper, for years on this program, with the very first publishing, actually, of his book, as I recall, "The God Part of the Brain" was just literally just coming out, barely becoming available when I first had him on the show years ago. Now, and here, A1 Dawn says, "Art, you know, I'm sick and tired of people plagiarizing people's work. They do it in archaeology all the time. I have a very good friend who is a department editor at the New York Times. Now, I can't promise anything, but you know I can drum up some interest and output there, perhaps." And I hope you do. It's not fair. All of you have been listening since '98 or earlier, but certainly in '98 when Matthew came on the program, you know he's right. You know, I'll agree or disagree with him. You know he's right. He's just plain right. And besides, proper credit is the Christian thing to do. Matthew, this is a question I've asked many people appearing on my program, and be fun to ask you too since you're an atheist. If you died and you had a choice upon your death, and the mist clears a little bit, and in one direction there's light, and in the other direction there's darkness beyond what could even ever be imagined. Dark. I mean, just so dark that it sucks any light away from it. Which direction would you go?
+It is, and it's the Matthew Alper revival hour. Everybody, welcome. Actually, it's a pretty serious situation. Matthew Alper, for years on this program, with the very first publishing, actually, of his book, as I recall, "The God Part of the Brain" was just literally just coming out, barely becoming available when I first had him on the show years ago. Now, and here, A1 Dawn says, "Art, you know, I'm sick and tired of people plagiarizing people's work. They do it in archaeology all the time. I have a very good friend who is a department editor at the New York Times. Now, I can't promise anything, but you know I can drum up some interest and output there, perhaps." And I hope you do. It's not fair. All of you have been listening since '98 or earlier, but certainly in '98 when Matthew came on the program, you know he's right. You know, I'll agree or disagree with him. You know he's right. He's just plain right. And besides, proper credit is the Christian thing to do. Matthew, this is a question I've asked many people appearing on my program, and it'd be fun to ask you too since you're an atheist. If you died and you had a choice upon your death, and the mist clears a little bit, and in one direction there's light, and in the other direction there's darkness beyond what could even ever be imagined. Dark. I mean, just so dark that it sucks any light away from it. Which direction would you go?
 
 [01:30:32] Matthew Alper:  
 I'm assuming I would go toward the light.
@@ -1650,7 +1650,7 @@ Well, they can go to `amazon.com`, or they can go to W W dot `godpart.com`, whic
 Do you get an autographed copy either way?
 
 [02:14:36] Matthew Alper:  
-I'm gonna sign all of the- Well, Amazon sells used copies, so I can't promise that what they get from Amazon will be signed. But any subsequent orders that I'm going to be getting from them, hopefully from the show, I'm going to be signing all the copies I'm going to be sending to Amazon, so they can either order it that way, or they can get it through `godpart.com`, my book's personal website, or if they don't have access to a computer, they can send a check for $14.95 to Matthew Alper to Rogue Press, and I'll make this very quick at 123 Seventh Avenue, Suite 164, Brooklyn, New York 11215.
+I'm gonna sign all of the- Well, Amazon sells used copies, so I can't promise that what they get from Amazon will be signed. But any subsequent orders that I'm going to be getting from them, hopefully from this show, I'm going to be signing all the copies I'm going to be sending to Amazon, so they can either order it that way, or they can get it through `godpart.com`, my book's personal website, or if they don't have access to a computer, they can send a check for $14.95 to Matthew Alper to Rogue Press, and I'll make this very quick at 123 Seventh Avenue, Suite 164, Brooklyn, New York 11215.
 
 [02:15:18] Art Bell:  
 Well, see that was fast, and that's not good. Nobody's ever going to be able to write that name.
@@ -1725,7 +1725,7 @@ Or that we may have access eventually? Do you believe basically, you know, theor
 I think that's a possibility.
 
 [02:18:15] Caller 6:  
-Okay, and one more question, Matthew. Albert Einstein. A lot of people don't know this. I work for the family. Albert Einstein. A lot of his theories were to prove the existence of God. Unfortunately, science for some reason left that part out. And I feel you're still seeking in a way and trying to find an explanation for everything. I just wish you a good journey.
+Okay, and one more question, Matthew. Albert Einstein. A lot of people don't know this. I work for the family. Albert Einstein. A lot of his theories were to prove the existence of God. Unfortunately, science for some reason left that part out. And I feel you're still seeking it in a way and trying to find an explanation for everything. I just wish you a good journey.
 
 [02:18:39] Matthew Alper:  
 Well, thank you.
@@ -1877,7 +1877,7 @@ Then certainly those things would be possible without a god. It would just be so
 The paranormal.
 
 [02:28:22] Matthew Alper:  
-Extend our powers beyond
+Extend our powers beyond our physical reach.
 
 [02:28:24] Art Bell:  
 Paranormal part of the brain.
