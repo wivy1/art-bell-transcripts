@@ -44,7 +44,7 @@ That's what I think on that. And then on other subject, let's see the Stephen Gr
 How could you be sure of everything?
 
 [00:24:05] Caller 1:  
-And that's what I'm saying. And at Stephen Greer's conference, someone asked him about Hoagland's research. Stephen Greer came right out and said, " Yes, we have evidence. There are artificial artifacts on Mars." And I've met Hoagland before. Yeah, you bet. In fact, I've met you before, Ramona.
+And that's what I'm saying. And at Stephen Greer's conference, someone asked him about Hoagland's research. Stephen Greer came right out and said, "Yes, we have evidence. There are artificial artifacts on Mars." And I've met Hoagland before. Yeah, you bet. In fact, I've met you before, Ramona.
 
 [00:24:26] Art Bell:  
 Name dropper.
@@ -344,7 +344,7 @@ Yeah, that was. I just kind of put. I was just speculating that maybe they're lo
 Well, you would think, as good as we are at locating downed airplanes with transponders and emergency this and that, that if aliens had a downed craft, they wouldn't have to do a conventional grid-type search. You know, they would more or less know exactly where it is. I am still saddened by some of the press, the Washington Post in particular, and the way it's been reporting on what Dr. Greer is doing back there. An awful lot of ridicule in that article, and I thought, foolishly, naively, that we had gotten past that point, and that if you put a bunch of serious military fellows who had some serious things say, evidence in front of you would consider it, without derisive comment. Foolish me. We're going to talk about tourism in space.
 
 [00:40:27] Art Bell:  
-Well, tonight we're going to talk about space tourism, with Dr. David M. Livingston. He did a doctoral dissertation on space tourism. Trying to get somebody here from NASA to talk about space tourism, they didn't want to comment. Richard C. Hoagland will also be here a little later, and we've got an awful lot to do. So, if you'll just stay seated and strap in, it should be fun. Yes, indeed, NASA's favorite topic: space tourism. Dr. David Livingston is a business consultant, financial advisor, strategic planner. For more than 25 years, has worked in oil and gas exploration, real estate development, sales, finance, marketing, direct advertising, and sales. He currently specializes in solving business problems for entrepreneurial operation startups, businesses with 10 or fewer employees. In addition to his writing, lecturing, and consulting on commercial space matters, Dr. Livingston has also served as an adjunct professor in the Graduate School of Business at Golden State University, teaching entrepreneurship and small business management. He earned his B.A. from the University of Arizona and MBA in International Business Management from Golden Gate University in San Francisco, and his doctorate in Business Administration at Golden Gate. His doctoral dissertation was titled " Outer Space Commerce: Its History and Prospects." Livingston has spoken or had his papers presented at various international space conferences, including Space 98 and Space 2000, Mars Society conferences, the Lunar Development Conference, the IAA, and the Cato Institute. Pretty prestigious stuff. His lecture topics include venture capital financing for new space businesses, RLVs, and space tourism, barriers to space enterprise. Wonder what that might be, as well as the exporting of business ethics from Earth to commercial space. Cheers, I presume, Doctor Livingston.
+Well, tonight we're going to talk about space tourism, with Dr. David M. Livingston. He did a doctoral dissertation on space tourism. Trying to get somebody here from NASA to talk about space tourism, they didn't want to comment. Richard C. Hoagland will also be here a little later, and we've got an awful lot to do. So, if you'll just stay seated and strap in, it should be fun. Yes, indeed, NASA's favorite topic: space tourism. Dr. David Livingston is a business consultant, financial advisor, strategic planner. For more than 25 years, has worked in oil and gas exploration, real estate development, sales, finance, marketing, direct advertising, and sales. He currently specializes in solving business problems for entrepreneurial operation startups, businesses with 10 or fewer employees. In addition to his writing, lecturing, and consulting on commercial space matters, Dr. Livingston has also served as an adjunct professor in the Graduate School of Business at Golden State University, teaching entrepreneurship and small business management. He earned his B.A. from the University of Arizona and MBA in International Business Management from Golden Gate University in San Francisco, and his doctorate in Business Administration at Golden Gate. His doctoral dissertation was titled "Outer Space Commerce: Its History and Prospects." Livingston has spoken or had his papers presented at various international space conferences, including Space 98 and Space 2000, Mars Society conferences, the Lunar Development Conference, the IAA, and the Cato Institute. Pretty prestigious stuff. His lecture topics include venture capital financing for new space businesses, RLVs, and space tourism, barriers to space enterprise. Wonder what that might be, as well as the exporting of business ethics from Earth to commercial space. Cheers, I presume, Doctor Livingston.
 
 [00:42:58] David Livingston:  
 Good evening, Art.
@@ -389,7 +389,7 @@ So up to now, I had never heard of these subjects, and they had been sort of in 
 Now I lived in the same world. And I think most of us who are old enough did. There was never a day when you doubted what NASA said. If they said it was like gold.
 
 [00:45:33] David Livingston:  
-Not one ounce of critical thinking about it. It was just accept it. So right after we got through watching the videos, the mail came, and in the mail was a letter from Golden Gate that said, " Guess what, David? You have three months to produce a dissertation proposal, or you're out of the doctoral program." So I had completed my doctoral studies classes a long time before, but I had lost interest in the program. I had a son that was born with cystic fibrosis, and there were just a lot of other matters on my mind. And writing a dissertation about returns on investment and whatever it might be just was of no interest to me. And thank God it worked out that way.
+Not one ounce of critical thinking about it. It was just accept it. So right after we got through watching the videos, the mail came, and in the mail was a letter from Golden Gate that said, "Guess what, David? You have three months to produce a dissertation proposal, or you're out of the doctoral program." So I had completed my doctoral studies classes a long time before, but I had lost interest in the program. I had a son that was born with cystic fibrosis, and there were just a lot of other matters on my mind. And writing a dissertation about returns on investment and whatever it might be just was of no interest to me. And thank God it worked out that way.
 
 [00:46:14] Art Bell:  
 So what did you do?
@@ -443,7 +443,7 @@ And I and every time I see him, I thank him for that, being that open-minded. An
 So you called these professors. What was the typical response?
 
 [00:51:34] David Livingston:  
-They laughed. Space tourism? Are you kidding? What are you talking about? I study finance. My specialty is real estate. I do marketing. What do I know about space tourism? You know, this is not a topic for a business school. You know, we're not doing science fiction novels here. I mean, it was across the board, and I got down to two professors on the list, and one of them had been my economics professor in my MBA program, and also in my doctoral studies program. And I had called him, I had saved him for last because I wanted to sort of get the reaction from the other professors before I called this gentleman. And his name, Dr. Homan, and he said, " David, I don't know the first thing about space tourism. I don't even know if it's a possibility. I don't know anything about it. But I certainly remember you from my classwork, and you know, if you can convince me, I'll do it." So I came in and I brought in to a meeting a bunch of Richard's work, and I did my best to convince him that space tourism and commerce in space, other than satellites, made an enormous sense. And he said, if you can find some other people to be on your committee, I'll be the chairman for you. And I don't know anything about space, but you know I can certainly advise you on business matters, and I can certainly advise you on the standards here at the university.
+They laughed. Space tourism? Are you kidding? What are you talking about? I study finance. My specialty is real estate. I do marketing. What do I know about space tourism? You know, this is not a topic for a business school. You know, we're not doing science fiction novels here. I mean, it was across the board, and I got down to two professors on the list, and one of them had been my economics professor in my MBA program, and also in my doctoral studies program. And I had called him, I had saved him for last because I wanted to sort of get the reaction from the other professors before I called this gentleman. And his name, Dr. Homan, and he said, "David, I don't know the first thing about space tourism. I don't even know if it's a possibility. I don't know anything about it. But I certainly remember you from my classwork, and you know, if you can convince me, I'll do it." So I came in and I brought in to a meeting a bunch of Richard's work, and I did my best to convince him that space tourism and commerce in space, other than satellites, made an enormous sense. And he said, if you can find some other people to be on your committee, I'll be the chairman for you. And I don't know anything about space, but you know I can certainly advise you on business matters, and I can certainly advise you on the standards here at the university.
 
 [00:52:58] Art Bell:  
 Sure.
@@ -473,7 +473,7 @@ Well, it would, and hopefully, hotel management courses might soon be starting t
 All right.
 
 [00:55:50] David Livingston:  
-So, then what unfolded was the writing of my dissertation, and it went from being laughed at and scorned at, and giggled at five years ago to when I went in and surrendered my 530 page dissertation the first of April of this year. There were about 12 professors that came to this little mini celebration. There wasn't one person there that laughed, they had all heard about the space dissertation and they wanted to meet me. They couldn't have been more wide-eyed and interested. They asked me questions about space tourism, space commerce. One professor even asked in front of all the others, " What are all these structures and pictures I understand of strange objects on Mars?" And he asked me if I knew where to find on the internet the pictures of the glass tubes that NASA likes to say are sand.
+So, then what unfolded was the writing of my dissertation, and it went from being laughed at and scorned at, and giggled at five years ago to when I went in and surrendered my 530 page dissertation the first of April of this year. There were about 12 professors that came to this little mini celebration. There wasn't one person there that laughed, they had all heard about the space dissertation and they wanted to meet me. They couldn't have been more wide-eyed and interested. They asked me questions about space tourism, space commerce. One professor even asked in front of all the others, "What are all these structures and pictures I understand of strange objects on Mars?" And he asked me if I knew where to find on the internet the pictures of the glass tubes that NASA likes to say are sand.
 
 [00:56:42] Art Bell:  
 Oh yes.
@@ -677,7 +677,7 @@ And not only that, these attitudes have not changed over 13 or 14 years since, b
 Oh, of course, yes, of course.
 
 [01:13:33] David Livingston:  
-So, and there was also a period when Titans were blowing up on the launch pad, launching American military satellites. And so, Wall Street looks at this, and they said, " My God, you can't even launch a rocket without having it blow up. My God, we don't want to finance this. This is too risky. We, NASA, can't even get a satellite or get something to Mars. What makes you think you, as an independent company, can do this? If NASA can't do it, why can you?"
+So, and there was also a period when Titans were blowing up on the launch pad, launching American military satellites. And so, Wall Street looks at this, and they said, "My God, you can't even launch a rocket without having it blow up. My God, we don't want to finance this. This is too risky. We, NASA, can't even get a satellite or get something to Mars. What makes you think you, as an independent company, can do this? If NASA can't do it, why can you?"
 
 [01:14:00] Art Bell:  
 Okay, answer that. Answer that question for me. That is a good question, actually. Anybody looking, certainly Wall Street, looking at this, would have those questions legitimately. So, what's the answer?
@@ -1187,7 +1187,7 @@ That's right. You've got NASA's own study. You've got technology can do this. Th
 Well, David, with your dissertation, wouldn't you be the right one to write up a business plan like that?
 
 [01:54:17] David Livingston:  
-Well, I-I've actually just entered into a book deal with an agent in San Francisco to produce a book from my dissertation on how to make businesses in space viable, and probably within a year, hopefully, you know, we'll be able to put this book out on the market, probably called " The Sky's the Limit: The New Space Economy."
+Well, I-I've actually just entered into a book deal with an agent in San Francisco to produce a book from my dissertation on how to make businesses in space viable, and probably within a year, hopefully, you know, we'll be able to put this book out on the market, probably called "The Sky's the Limit: The New Space Economy."
 
 [01:54:37] Richard C. Hoagland:  
 Nice title.
@@ -1400,7 +1400,7 @@ And when everybody gets upstairs, they can know how to work each other's hardwar
 Governor Wallace.
 
 [02:06:23] Richard C. Hoagland:  
-They stood in the door and said, " You guys can come in, but Tito can't." And the Russians said, " Yes," and they basically went on strike and refused to do their training unless their colleague and comrade Dennis Tito, an American. I mean, this is if you wrote this up as a novel,
+They stood in the door and said, "You guys can come in, but Tito can't." And the Russians said, "Yes," and they basically went on strike and refused to do their training unless their colleague and comrade Dennis Tito, an American. I mean, this is if you wrote this up as a novel,
 
 [02:06:38] Art Bell:  
 I know it's a movie.
@@ -1487,7 +1487,7 @@ The true.
 I mean, they're not in the visible world, whether they're government, military, or commercial.
 
 [02:14:23] Art Bell:  
-Well, somebody said, " Beware of the military-industrial complex." I remember that.
+Well, somebody said, "Beware of the military-industrial complex." I remember that.
 
 [02:14:28] Richard C. Hoagland:  
 Well, that's true. A certain general became president.
@@ -1778,7 +1778,7 @@ Well, they claim this is a really interesting. I guess we call it a definition o
 Right.
 
 [02:35:21] David Livingston:  
-So, if your company feels that you've got a project that is economically viable and it is economically reasonable to research this project or develop a prototype in space, and you can afford to do it, you reserve a laboratory, you go up there, and you do your work. Nobody is telling you, " Hey, this is not in our approved genre of project. Sorry, can't do it." In free enterprise, you're able to do this. But on the NASA commercial space part of the module, you can only do projects that are approved by the NASA team for the commercial project, and they fit into about six different categories that are listed on the NASA website.
+So, if your company feels that you've got a project that is economically viable and it is economically reasonable to research this project or develop a prototype in space, and you can afford to do it, you reserve a laboratory, you go up there, and you do your work. Nobody is telling you, "Hey, this is not in our approved genre of project. Sorry, can't do it." In free enterprise, you're able to do this. But on the NASA commercial space part of the module, you can only do projects that are approved by the NASA team for the commercial project, and they fit into about six different categories that are listed on the NASA website.
 
 [02:36:01] Art Bell:  
 None of those categories include tourists. I take it.
@@ -1889,7 +1889,7 @@ Well, they said about the only thing he did up there was take pictures and video
 Well, during the STS-80 mission, we know that the crew, while the incredible things that I brought that video down and showed you there in Pahrump, was going on outside. Inside the astronauts, we actually have a timeline. We know what they were doing. They were screwing bolts and nuts into a big metal plate with some kind of electric drill, in the mid deck of the shuttle. Nobody was looking out the windows, and everything that was captured on those cameras was being done by remote control from Houston.
 
 [02:46:22] Art Bell:  
-By the way, Richard, maybe you can help me out here. I asked you when you brought the STS-80 stuff to me. You may recall. I said, " Man, we ought to get this on the web." And there were certain reasons then not to do it. Why can't we make up an MPEG of the STS-80 video, or one certainly exists somewhere, and get it up?
+By the way, Richard, maybe you can help me out here. I asked you when you brought the STS-80 stuff to me. You may recall. I said, "Man, we ought to get this on the web." And there were certain reasons then not to do it. Why can't we make up an MPEG of the STS-80 video, or one certainly exists somewhere, and get it up?
 
 [02:46:42] Richard C. Hoagland:  
 It's time.
@@ -2186,7 +2186,7 @@ Okay.
 We will keep working on it
 
 [03:01:08] Art Bell:  
-For both of you. J. D. in Fort Worth observes the following. I saw a NASA spokeswoman on TV the other day. The host asked her why Tito had to go to Russia. She said because they need the money. He said, " Sure, the ISS is a money pit." The lady almost had a heart attack right on the show.
+For both of you. J. D. in Fort Worth observes the following. I saw a NASA spokeswoman on TV the other day. The host asked her why Tito had to go to Russia. She said because they need the money. He said, "Sure, the ISS is a money pit." The lady almost had a heart attack right on the show.
 
 [03:01:29] David Livingston:  
 Beautiful. Here's a little tidbit in line with that. Radio Shack sells an item called a talking picture frame.
@@ -2372,13 +2372,13 @@ And when you read about their experiences and their spiritual transformations an
 Maybe they don't want us to see the Earth that way.
 
 [03:14:14] David Livingston:  
-Absolutely don't, Bill Nelson, the congressman, said, " Damn it, everybody who's running for office should come up here on the space shuttle and see the Earth before they go into office."
+Absolutely don't, Bill Nelson, the congressman, said, "Damn it, everybody who's running for office should come up here on the space shuttle and see the Earth before they go into office."
 
 [03:14:22] Art Bell:  
 Right.
 
 [03:14:23] David Livingston:  
-The Saudi Arabian prince, when he flew over the Middle East, he said, " There's no boundaries between the Arabs and Israel. What are we doing having this fighting?" And he said, paragraph after paragraph at it. He was totally transformed, and maybe that's what this is all about. That that the power that is derived from political systems that are still in place today, from the geopolitical state, maybe that power just can't be weakened in any way. And when you see the Earth and you have this overview effect, that's what it's called, and this transformational experience. Even the astronauts have it. The Russians have it. Maybe they just can't afford to let people have that because the power for transforming this planet will be so phenomenal. Like Patch Adams was talking about.
+The Saudi Arabian prince, when he flew over the Middle East, he said, "There's no boundaries between the Arabs and Israel. What are we doing having this fighting?" And he said, paragraph after paragraph at it. He was totally transformed, and maybe that's what this is all about. That that the power that is derived from political systems that are still in place today, from the geopolitical state, maybe that power just can't be weakened in any way. And when you see the Earth and you have this overview effect, that's what it's called, and this transformational experience. Even the astronauts have it. The Russians have it. Maybe they just can't afford to let people have that because the power for transforming this planet will be so phenomenal. Like Patch Adams was talking about.
 
 [03:15:09] Art Bell:  
 You know what? You know what? I've never heard this one before, but I think you're right, and I'm going to consider it carefully.

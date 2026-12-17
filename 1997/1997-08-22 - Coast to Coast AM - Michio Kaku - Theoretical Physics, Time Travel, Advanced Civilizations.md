@@ -131,7 +131,7 @@ No, a type one civilization is a truly planetary civilization. They control the 
 We're a zero.
 
 [00:24:24] Michio Kaku:  
-Yeah, we're zero. Type two civilization harnesses the power of a star. So in other words, when Junior wants to borrow the rocket ship for a hot date, the father says, " Okay, put a white dwarf inside the gas tank and you can take off." So type two civilizations gouge up chunks of the sun for their power. Just scoop pieces of sun into their engines. A type three civilization is galactic. They harness the power of an entire galaxy. Now we're type zero because our energy source is not the galaxy. It's not a star. It's not even you know the center of the earth. Our energy source is dead plants, oil.
+Yeah, we're zero. Type two civilization harnesses the power of a star. So in other words, when Junior wants to borrow the rocket ship for a hot date, the father says, "Okay, put a white dwarf inside the gas tank and you can take off." So type two civilizations gouge up chunks of the sun for their power. Just scoop pieces of sun into their engines. A type three civilization is galactic. They harness the power of an entire galaxy. Now we're type zero because our energy source is not the galaxy. It's not a star. It's not even you know the center of the earth. Our energy source is dead plants, oil.
 
 [00:25:04] Art Bell:  
 Yes, dead plants, oil, right? What probability do you assign to the possibility of there being any other types? Period.
@@ -143,7 +143,7 @@ Well, every physicist I've talked to, okay, and you know I'm very well establish
 Nanotechnological.
 
 [00:26:30] Michio Kaku:  
-That's right. This is using nanotechnology. That's the movie 2001. Everyone asked, " What the hell was that? Was that monolith in 2001?" That was called the von Neumann probe. Of course, Kubrick never mentioned that, but we physicists are the ones who invented it. A von Neumann probe is a self-replicating robot using nanotechnology. Lands on the moon, makes copies of itself, and is basically an alarm clock. So, whenever you reach the moon, okay, you set off the alarm clock, which then tells the mother civilization that, oh, gee, the apes have finally reached the moon and have space travel, and that was the instant in the movie 2001. Remember when the astronaut touched the monolith and there was this ringing sound, and everyone had to hold their ears. That was the alarm clock that went off, saying that humans have come of age. Okay.
+That's right. This is using nanotechnology. That's the movie 2001. Everyone asked, "What the hell was that? Was that monolith in 2001?" That was called the von Neumann probe. Of course, Kubrick never mentioned that, but we physicists are the ones who invented it. A von Neumann probe is a self-replicating robot using nanotechnology. Lands on the moon, makes copies of itself, and is basically an alarm clock. So, whenever you reach the moon, okay, you set off the alarm clock, which then tells the mother civilization that, oh, gee, the apes have finally reached the moon and have space travel, and that was the instant in the movie 2001. Remember when the astronaut touched the monolith and there was this ringing sound, and everyone had to hold their ears. That was the alarm clock that went off, saying that humans have come of age. Okay.
 
 [00:27:17] Art Bell:  
 Do you think that is where the alarm clock would be set, or would it be when we leave our solar system?
@@ -239,7 +239,7 @@ And that's why I think the SETI searches, the search for extraterrestrial intell
 All right, here's a good question. As we approach this juncture point, and I surely agree with you on that, we are at that point now. Is it logical to presume that a Type One or Type Two civilization would step in at a critical juncture and show us how to avoid becoming somewhere in the minus column, in other words, blowing ourselves to bits? Would they likely step in? Would they have evolved that way?
 
 [00:35:51] Michio Kaku:  
-Yeah, I've often asked myself that question. You see, most physicists I've talked to look at the question as, well, if you walk down the street and you meet an ant hill, You go down to the ants and say, " I bring you trinkets. I bring you medicine. I bring you nuclear weapons. I bring you mathematics, computers. I bring you a golden age." Or do you step on a few of them? Well, of course, if you're a Type II civilization and can harness the power of a star, and you meet this puny Type Zero civilization, you may just want to step on a few of them. However, I agree with you. I would think that a Type II or Type III, knowing how precious life is, knowing how much struggles it takes to go between Type Zero to Type One to finally attain Type Two status, they may take a shine to us, and they may realize that it's so precious to have life and to have a civilization that can love and aspire and dream. Well, they may want to interfere a bit.
+Yeah, I've often asked myself that question. You see, most physicists I've talked to look at the question as, well, if you walk down the street and you meet an ant hill, You go down to the ants and say, "I bring you trinkets. I bring you medicine. I bring you nuclear weapons. I bring you mathematics, computers. I bring you a golden age." Or do you step on a few of them? Well, of course, if you're a Type II civilization and can harness the power of a star, and you meet this puny Type Zero civilization, you may just want to step on a few of them. However, I agree with you. I would think that a Type II or Type III, knowing how precious life is, knowing how much struggles it takes to go between Type Zero to Type One to finally attain Type Two status, they may take a shine to us, and they may realize that it's so precious to have life and to have a civilization that can love and aspire and dream. Well, they may want to interfere a bit.
 
 [00:36:47] Art Bell:  
 Yeah, the presumption is that they have achieved, turned that magical corner, and they would then want to assist where they could others to do the same to promote life because of the sanctity of life.
@@ -488,7 +488,7 @@ That's right. You see, Einstein said that time is like a river. Newton thought t
 Yes.
 
 [01:03:00] Michio Kaku:  
-And that his fathers and mothers says, " Well, we never had any children. Who are you?" You know, and you say, " Well, wait a minute. How can my father and mother say I was never born? Obviously, I exist." Well, that is possible in some sense if you could drill a wormhole to one of these other bubbles out there. And in fact, the physicists at MIT, several friends of mine at MIT, had done these calculations. In fact, and of course, are very careful to say that it's not for us to drill a hole between our bubble and another bubble would require energies of a Type II or Type III civilization. So, so don't believe it if some a high school kid in the basement claims that they can open up a wormhole in their garage. It's not going to happen. Okay. However, for a Type II or Type III civilization. This could be child's play, and in fact, I do believe they exist in outer space, and we've looked for them. Okay, and they may have the ability to alter the fabric of time.
+And that his fathers and mothers says, "Well, we never had any children. Who are you?" You know, and you say, "Well, wait a minute. How can my father and mother say I was never born? Obviously, I exist." Well, that is possible in some sense if you could drill a wormhole to one of these other bubbles out there. And in fact, the physicists at MIT, several friends of mine at MIT, had done these calculations. In fact, and of course, are very careful to say that it's not for us to drill a hole between our bubble and another bubble would require energies of a Type II or Type III civilization. So, so don't believe it if some a high school kid in the basement claims that they can open up a wormhole in their garage. It's not going to happen. Okay. However, for a Type II or Type III civilization. This could be child's play, and in fact, I do believe they exist in outer space, and we've looked for them. Okay, and they may have the ability to alter the fabric of time.
 
 [01:04:13] Ross Mitchell:  
 Now, from the kingdom of Nye, more coast to coast AM with Art Bell. Here again is Art.
@@ -545,7 +545,7 @@ If not already, however, the dynamics are pretty simple. You know, our embryos a
 Yes.
 
 [01:10:19] Michio Kaku:  
-And we'll have the power of a god. You know, usually God has that power over life and death, right? But within 20, 30 years, some of the great scientific debates will be over biotechnology, and about a third of my book, by the way, " Visions," is devoted to these questions of how far can we push this technology.
+And we'll have the power of a god. You know, usually God has that power over life and death, right? But within 20, 30 years, some of the great scientific debates will be over biotechnology, and about a third of my book, by the way, "Visions," is devoted to these questions of how far can we push this technology.
 
 [01:10:39] Art Bell:  
 If I want blue eyes, you'll be able to give them to me.
@@ -632,7 +632,7 @@ Yes.
 Or somebody whispered in Watson and Crick's ear that it's DNA, right? It's not proteins, it's not alpha cycles, it's DNA. Right, it's hard to prove, or it's hard to disprove.
 
 [01:19:35] Art Bell:  
-Hard to prove, but that's why I asked you whether you had seen any seemingly unnatural leaps, to which you sort of chuckled and responded, " Yes," and that provokes the next obvious question. Anyway, we're at a break point, so relax. We'll be right back. Dr. Michio Kaku is my guest. He'll be right back.
+Hard to prove, but that's why I asked you whether you had seen any seemingly unnatural leaps, to which you sort of chuckled and responded, "Yes," and that provokes the next obvious question. Anyway, we're at a break point, so relax. We'll be right back. Dr. Michio Kaku is my guest. He'll be right back.
 
 [01:20:02] Ross Mitchell:  
 Call Art Bell toll free, west of the Rockies at 1-800-618-8255 1-800-618-8255 east of the Rockies at 1-800-825-5033 1-800-825-5033. This is the CBC Radio Network.
@@ -700,13 +700,13 @@ Another way for a zero-type civilization to never make it to number one.
 Mm-hmm. Which of course could be our fate. As I mentioned in my book Visions, there are probably a lot of Type Zero civilizations out there that never made it to Type One. And if we ever build a starship within maybe a hundred years and visit some of the nearby star systems, we may find dead planets. We may find planets with a greenhouse effect and with radioactive atmospheres and gigantic craters where nuclear bombs went off. We could find a lot of dead planets out there that allow their racial, sectarian, and nationalistic passions prevent them from attaining Type One status, which is really a shame because we are so close now. We're within maybe 200 years of attaining Type One status.
 
 [01:30:19] Art Bell:  
-All right, then let me take you back since we're still a zero. Mark in Richland, Washington asks, ask Dr. Kaku about a book that you wrote once called " How to Win a Nuclear War."
+All right, then let me take you back since we're still a zero. Mark in Richland, Washington asks, ask Dr. Kaku about a book that you wrote once called "How to Win a Nuclear War."
 
 [01:30:33] Michio Kaku:  
 Mm-hmm.
 
 [01:30:34] Art Bell:  
-Right. Interesting, Doctor. You wrote a book called " How to Win a Nuclear War."
+Right. Interesting, Doctor. You wrote a book called "How to Win a Nuclear War."
 
 [01:30:37] Michio Kaku:  
 It was called To Win a Nuclear War. See, I'm very worried that we are may not reach Type One status.
@@ -1386,7 +1386,7 @@ So before the Big Bang, we think there was nothing, and these big these bangs ta
 So in a way, it was like the water before the first bubble.
 
 [02:40:29] Michio Kaku:  
-Yeah, in that sense, right. And there's a joke that we sometimes tell. There was a Russian physicist who once visited New York, and he was a famous gambler. And we asked him what his gambling strategy, because he was headed to Las Vegas. And he said, " Well, you know, he's going to put all his money on the first bet." And we said, " Well, that's a stupid strategy. I mean, you'll lose all your money in Las Vegas, right? Don't they know any better in Moscow?" And then he said, " Well, yeah, but in one parallel universe, I'm going to be rich. I'm going to be rich beyond imagination." But then I told him, " Well, look, bud, in this universe, you're going to be broke."
+Yeah, in that sense, right. And there's a joke that we sometimes tell. There was a Russian physicist who once visited New York, and he was a famous gambler. And we asked him what his gambling strategy, because he was headed to Las Vegas. And he said, "Well, you know, he's going to put all his money on the first bet." And we said, "Well, that's a stupid strategy. I mean, you'll lose all your money in Las Vegas, right? Don't they know any better in Moscow?" And then he said, "Well, yeah, but in one parallel universe, I'm going to be rich. I'm going to be rich beyond imagination." But then I told him, "Well, look, bud, in this universe, you're going to be broke."
 
 [02:41:08] Art Bell:  
 Well, I would have added, in this universe, we appreciate his sort of fellow very much because we don't have an income tax here, Doctor. Just because of fellows like him.
@@ -1473,7 +1473,7 @@ And at that point, the laws haven't changed. It's just that you have access to t
 And it appears to be magic.
 
 [02:47:24] Michio Kaku:  
-That appears to be magical, right? So that's why I'm saying that in principle, if you were to meet somebody like the Q, you would say, " Well, that's beyond the laws of physics," right? My attitude is, no, that's not necessarily beyond the laws of physics. It's just beyond the laws of common sense. If you have enough energy, okay, you could perform many of the feats of the Q, okay, because they would essentially be type four, okay. They would have the power not of galactic energy, but they would have the power of space and time. Space and time is like a small like putty to them. They could pretty much mold space and time any way they feel like.
+That appears to be magical, right? So that's why I'm saying that in principle, if you were to meet somebody like the Q, you would say, "Well, that's beyond the laws of physics," right? My attitude is, no, that's not necessarily beyond the laws of physics. It's just beyond the laws of common sense. If you have enough energy, okay, you could perform many of the feats of the Q, okay, because they would essentially be type four, okay. They would have the power not of galactic energy, but they would have the power of space and time. Space and time is like a small like putty to them. They could pretty much mold space and time any way they feel like.
 
 [02:47:57] Art Bell:  
 You would just hope they wouldn't have the attitude of Q.

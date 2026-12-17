@@ -48,7 +48,7 @@ Now
 I'm calling, not regarding anything tonight. If that bouquet, I was calling to talk about the bridge jumping in Detroit.
 
 [00:25:27] Art Bell:  
-Late news on that is the police chief in Detroit says, " Well, the reports of the cheering and chanting were exaggerated." He said he didn't say it did not occur. He said exaggerated.
+Late news on that is the police chief in Detroit says, "Well, the reports of the cheering and chanting were exaggerated." He said he didn't say it did not occur. He said exaggerated.
 
 [00:25:39] Caller 1 (Owen):  
 Well, I kind of want to relate that to Noah's Ark and your your many calls the last couple of nights on the aliens visiting us and inserting some sort of DNA and really.
@@ -169,7 +169,7 @@ Mm-hmm.
 Only Gordon knows that one. Mm. I don't know. I don't know enough about Gordon's abilities, but I do know that God allows us to take our next breath. He it's in His hands whether we live or die, and in fact.
 
 [00:31:15] Art Bell:  
-Well, that was the question. You see, whether really it's in God's hands every breath we take, or whether in some sense it's in our own hands. Or whether, or you could mix the two and say, " Well, God is within." In other words, I believe, and I do believe this. As you know, we use a very small portion of our brain. We understand very, very little about our brain. It is a wondrous organism that makes the most powerful computer on Earth look like a piece of junk, like a rock. The brain's complexity and ability to a process information is staggering scientifically. So it makes sense to me, just all the sense in the world, that our brain, the most wonderful computer ever conceived, still not understood, can do things that we are not fully aware of. What, what do we use? Ten percent, fifteen percent at best. Ten percent is what I think I've heard of our brain. Well, what is that other ninety percent there for? Is it something we once used? Are we are we using less? Are we beginning slowly to use more? You know, I don't. That's a very curious question. Actually, east of the Rockies, you're on the air.
+Well, that was the question. You see, whether really it's in God's hands every breath we take, or whether in some sense it's in our own hands. Or whether, or you could mix the two and say, "Well, God is within." In other words, I believe, and I do believe this. As you know, we use a very small portion of our brain. We understand very, very little about our brain. It is a wondrous organism that makes the most powerful computer on Earth look like a piece of junk, like a rock. The brain's complexity and ability to a process information is staggering scientifically. So it makes sense to me, just all the sense in the world, that our brain, the most wonderful computer ever conceived, still not understood, can do things that we are not fully aware of. What, what do we use? Ten percent, fifteen percent at best. Ten percent is what I think I've heard of our brain. Well, what is that other ninety percent there for? Is it something we once used? Are we are we using less? Are we beginning slowly to use more? You know, I don't. That's a very curious question. Actually, east of the Rockies, you're on the air.
 
 [00:32:46] Caller 4 (Marcia):  
 Hi, Art. Hello. My name is Marcia, and I'm calling from Milwaukee, Wisconsin.
@@ -422,13 +422,13 @@ If if this if this next quake occurs and and it does fire off and hit, and again
 All right, so there it is. I guess, how do you feel about this when you see what you have predicted begin to come true? It must stand the hair on the back of your neck up too.
 
 [00:58:11] Gordon-Michael Scallion (recording):  
-Usually, what happens is that when when there's a large quake that I predicted, or in the case of the hurricanes which I I have predicted that are may be unfolding right now, is that I'm usually away. In this case, we were so exhausted, physically and mentally exhausted, we took a couple days to go to up to the Cape area, and and I was away. I just arrived, in fact, and when I did, they immediately tracked me down. My staff and said, " Your third event just happened, and it was like someone had punched me right in the stomach."
+Usually, what happens is that when when there's a large quake that I predicted, or in the case of the hurricanes which I I have predicted that are may be unfolding right now, is that I'm usually away. In this case, we were so exhausted, physically and mentally exhausted, we took a couple days to go to up to the Cape area, and and I was away. I just arrived, in fact, and when I did, they immediately tracked me down. My staff and said, "Your third event just happened, and it was like someone had punched me right in the stomach."
 
 [00:58:43] Art Bell (recording):  
 I thought so.
 
 [00:58:43] Gordon-Michael Scallion (recording):  
-And I just turned to to my wife Cynthia and I said, " I said we've got to we've got to cut this short and get back." I said, " I've got to see what else you know what else we can do here. At least we can do is to clarify what was said." And so we immediately came back and and notified through various internet accessors and media services. At least clarifying, I don't have any further visions or information, and and and I've already been told through my visions that that I won't. That from this point forward, it's the unfoldment whereby in the in the in the late 70s and the 80s there was always the possibility that some of these things could change, based on on a lot of things, mostly how we lived our lives. And and as of March of this year, like the visions and the guidance has been that they now start to unfold. So 95, 96 are going to be significant years. I mean, we one of the things we were told to watch for is watch for temperatures to exceed 125 degrees. And in August we're going to have more more of that kind of temperature, really high stuff. And they said that that would those are all preludes to to a larger release of energy.
+And I just turned to to my wife Cynthia and I said, "I said we've got to we've got to cut this short and get back." I said, "I've got to see what else you know what else we can do here. At least we can do is to clarify what was said." And so we immediately came back and and notified through various internet accessors and media services. At least clarifying, I don't have any further visions or information, and and and I've already been told through my visions that that I won't. That from this point forward, it's the unfoldment whereby in the in the in the late 70s and the 80s there was always the possibility that some of these things could change, based on on a lot of things, mostly how we lived our lives. And and as of March of this year, like the visions and the guidance has been that they now start to unfold. So 95, 96 are going to be significant years. I mean, we one of the things we were told to watch for is watch for temperatures to exceed 125 degrees. And in August we're going to have more more of that kind of temperature, really high stuff. And they said that that would those are all preludes to to a larger release of energy.
 
 [01:00:01] Art Bell (recording):  
 All right, an addendum. What's going on near Martinique? Something, some sort of volcanic activity?
@@ -545,7 +545,7 @@ And apparently he doesn't really take any stock in the quickening, which I do. I
 Huh.
 
 [01:08:21] Caller 9 (Terry):  
-And my pastor has brought to the fact as I have been really studying the Book of Revelations, and the last days and the times and so on and so forth. And he brought this one point towards me when I was asking him, " Well, what is the demise of the United States?" You know, mentioning in here, and he says, " You know, one thing is mentioned in the Bible about the United States or what we perceive to be the United States is the the land across the seas that represents the eagle." Okay.
+And my pastor has brought to the fact as I have been really studying the Book of Revelations, and the last days and the times and so on and so forth. And he brought this one point towards me when I was asking him, "Well, what is the demise of the United States?" You know, mentioning in here, and he says, "You know, one thing is mentioned in the Bible about the United States or what we perceive to be the United States is the the land across the seas that represents the eagle." Okay.
 
 [01:08:52] Art Bell:  
 Mm-hmm.
@@ -1096,7 +1096,7 @@ Okay, I know I want to get back on my subject. The reason why is because I'm rea
 That's fair answer. All right, back to what you were saying.
 
 [01:51:08] Caller 19:  
-My story is the master's house catches on fire on the plantation, and and the field Negroes are out in the field slaving around to the to the water buckets, and the house Negro, which which is what a a black conservative person is, is running around the house saying, " Massa, our house is burning," and that's the fallacy of trying to be a black conservative and not either either being of the philosophy somewhere around Farrakhan or of Jesse Jackson, and I'm somewhere in between. And the reason why I think Farrakhan makes some of the inflammatory statements he does, and I'll get in trouble for this with with a lot of Muslims, is because I think most political leaders say things that they know that they know in their hearts aren't true to rally support, and I think a lot of the anti-Jewish things he says is because he's getting money from some of the people in the Middle East, and so of course he has to you know follow that line.
+My story is the master's house catches on fire on the plantation, and and the field Negroes are out in the field slaving around to the to the water buckets, and the house Negro, which which is what a a black conservative person is, is running around the house saying, "Massa, our house is burning," and that's the fallacy of trying to be a black conservative and not either either being of the philosophy somewhere around Farrakhan or of Jesse Jackson, and I'm somewhere in between. And the reason why I think Farrakhan makes some of the inflammatory statements he does, and I'll get in trouble for this with with a lot of Muslims, is because I think most political leaders say things that they know that they know in their hearts aren't true to rally support, and I think a lot of the anti-Jewish things he says is because he's getting money from some of the people in the Middle East, and so of course he has to you know follow that line.
 
 [01:52:03] Art Bell:  
 Well, I'll tell you, I sure would love to have you on if I can get him on.
@@ -1150,7 +1150,7 @@ Well, they missed they missed a couple predictions in Parkfield, I believe.
 Right, they have. So it's a budding science, and hopefully they'll get better with it.
 
 [01:55:14] Art Bell:  
-Hopefully, all right. Thank you. Art, today during a newscast on the same station that Mike Reagan comes on, whatever that is. This is from Phoenix. It was announced the old volcano at Mammoth Lake was giving off poison gas, and that they had closed the area to tourists. Did you hear about it? In view of the volcanic action you're talking about in the Atlantic, and the four-plus earthquake in central Japan today, these are certainly quickening things, Elaine. There was also a shaker, a small one, I believe, near Santa Rosa. There's just been a lot of it going on. There's been a whole lot of it going on. So I I don't even look. A lot of people try to say, " Well, Art's talking from a religious point of view." No, I'm not. I'm really not, and I'm not ascribing this to a religious occurrence that is ahead, or a scientific one, or anything else, I refuse to do that. I'm simply noting for you, as a talk show host who has been covering this and looking at it and monitoring it very carefully, that it is going on. I'll leave the conclusions about where it's leading and where it's from to all of you. Wildcard line, you're on the air.
+Hopefully, all right. Thank you. Art, today during a newscast on the same station that Mike Reagan comes on, whatever that is. This is from Phoenix. It was announced the old volcano at Mammoth Lake was giving off poison gas, and that they had closed the area to tourists. Did you hear about it? In view of the volcanic action you're talking about in the Atlantic, and the four-plus earthquake in central Japan today, these are certainly quickening things, Elaine. There was also a shaker, a small one, I believe, near Santa Rosa. There's just been a lot of it going on. There's been a whole lot of it going on. So I I don't even look. A lot of people try to say, "Well, Art's talking from a religious point of view." No, I'm not. I'm really not, and I'm not ascribing this to a religious occurrence that is ahead, or a scientific one, or anything else, I refuse to do that. I'm simply noting for you, as a talk show host who has been covering this and looking at it and monitoring it very carefully, that it is going on. I'll leave the conclusions about where it's leading and where it's from to all of you. Wildcard line, you're on the air.
 
 [01:56:43] Caller 21 (Charlie Liberal):  
 It's Charlie Liberal in California.
@@ -1183,7 +1183,7 @@ Well, you can rationalize that all you want. I remember I remember arguing with 
 Giraffes, and little bitty dinosaurs.
 
 [01:58:09] Caller 21 (Charlie Liberal):  
-You could use that argument for anything. But the thing is, rather than do that, why not just separate the two? Why combine the two? That's what religious people do. That's wrong. It's like these people calling in saying, " Oh, well."
+You could use that argument for anything. But the thing is, rather than do that, why not just separate the two? Why combine the two? That's what religious people do. That's wrong. It's like these people calling in saying, "Oh, well."
 
 [01:58:22] Art Bell:  
 Because the two are not always mutually exclusive, Charles. There's simply not a lot of science supports what religion has said, and and vice versa.
@@ -1260,7 +1260,7 @@ Hi, Art. How are you?
 I'm okay.
 
 [02:04:33] Caller 23:  
-You ever notice how everyone says, " Yeah, Art."
+You ever notice how everyone says, "Yeah, Art."
 
 [02:04:39] Art Bell:  
 Well,
@@ -1353,7 +1353,7 @@ Why?
 Yes, sir.
 
 [02:08:36] Caller 24 (Kenny):  
-Because if people didn't listen to him and say, " Hey, man, this guy's doing something wrong," you know, well, they're not going to tell you know somebody like you that wants to interview him.
+Because if people didn't listen to him and say, "Hey, man, this guy's doing something wrong," you know, well, they're not going to tell you know somebody like you that wants to interview him.
 
 [02:08:47] Art Bell:  
 In that case, then that is what the audience would conclude. You know, I want to hear what the man has to say, and I guess for the same reasons that you went listen to him twice.
@@ -1625,7 +1625,7 @@ Right.
 And your 16-bit virus protection programs don't work with Windows 95.
 
 [02:19:51] Art Bell:  
-Yeah, now I've heard that. Thank you for that virus protection. You know, I I once had a virus in my computer, Michelangelo. Actually, I've had it in there twice. And the present DOS system. I know a lot of eyes are glazing over out there, but this is a big event. Windows 95. The present DOS system, 6.2 or 2.2, whatever you've got has MSAV, which is a wonderfully effective virus eliminator. And I've heard people say, " Well, there is no virus protection in Windows 95." So if you do a lot of telecommunicating, you might have reason to be concerned. Now I don't know whether that's true or not, but that's second person who told me that. See, that makes me vacillate again. Do you see why I'm worried? Who wants a virus? Not me. Wildcard line, you're on the air.
+Yeah, now I've heard that. Thank you for that virus protection. You know, I I once had a virus in my computer, Michelangelo. Actually, I've had it in there twice. And the present DOS system. I know a lot of eyes are glazing over out there, but this is a big event. Windows 95. The present DOS system, 6.2 or 2.2, whatever you've got has MSAV, which is a wonderfully effective virus eliminator. And I've heard people say, "Well, there is no virus protection in Windows 95." So if you do a lot of telecommunicating, you might have reason to be concerned. Now I don't know whether that's true or not, but that's second person who told me that. See, that makes me vacillate again. Do you see why I'm worried? Who wants a virus? Not me. Wildcard line, you're on the air.
 
 [02:20:44] Caller 29:  
 Radio Free America.
@@ -1715,7 +1715,7 @@ Recognize your card, huh?
 So I would recommend that people check out beforehand that they can get Windows 95 drivers for the equipment.
 
 [02:23:59] Art Bell:  
-Well. it's it'll be interesting to see how many people have the same exact problem. They supposedly had drivers that would cover about everything that's out there. Now you may be proof they don't. Thank you, thank you very much for the the call, sir. Thanks. A little problem. I'm going to put that one down. I too have a video card that gives me 16 million colors. You know, two megs of video RAM. And I know I'm kind of being chicken, but I'm one of those who I'm so happy with what I've got now that it's hard to imagine I I could be happier. My computers are running at the moment. You know, you get very angry at them, and it has not always been this way, but they're running very well. And so there's the the old saying, " Don't fix it if it ain't broken," right? Well, it ain't broken. Nevertheless, the temptation to fix it remains. Windows 95 line, you're on the air.
+Well. it's it'll be interesting to see how many people have the same exact problem. They supposedly had drivers that would cover about everything that's out there. Now you may be proof they don't. Thank you, thank you very much for the the call, sir. Thanks. A little problem. I'm going to put that one down. I too have a video card that gives me 16 million colors. You know, two megs of video RAM. And I know I'm kind of being chicken, but I'm one of those who I'm so happy with what I've got now that it's hard to imagine I I could be happier. My computers are running at the moment. You know, you get very angry at them, and it has not always been this way, but they're running very well. And so there's the the old saying, "Don't fix it if it ain't broken," right? Well, it ain't broken. Nevertheless, the temptation to fix it remains. Windows 95 line, you're on the air.
 
 [02:25:03] Caller 31:  
 Hi, Art.

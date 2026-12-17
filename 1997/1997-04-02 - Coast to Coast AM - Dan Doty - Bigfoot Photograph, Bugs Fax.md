@@ -29,7 +29,7 @@ Dan D. Doty. That's D. O. T. Y. Right.
 Right.
 
 [00:03:11] Art Bell:  
-From Arnold, Missouri. You know, people sit out there, Dan, and a lot of times they say, " Well, you know, if somebody wants to come on the air and tell a story and they won't give their name, it takes away from the credibility." So, I appreciate you giving your name.
+From Arnold, Missouri. You know, people sit out there, Dan, and a lot of times they say, "Well, you know, if somebody wants to come on the air and tell a story and they won't give their name, it takes away from the credibility." So, I appreciate you giving your name.
 
 [00:03:25] Dan Doty:  
 Right
@@ -68,7 +68,7 @@ Right up to the house. Right next to a car. Her and a neighbor of hers were both
 I'm sure.
 
 [00:04:27] Dan Doty:  
-The sheriff's department came out there. One of the deputies maybe went like three feet in the woods. Said, " All you people want to do is get on TV or something," and he wouldn't go back there and take a look.
+The sheriff's department came out there. One of the deputies maybe went like three feet in the woods. Said, "All you people want to do is get on TV or something," and he wouldn't go back there and take a look.
 
 [00:04:38] Art Bell:  
 Was this on the outskirts of town or what?
@@ -86,7 +86,7 @@ And the area where these creatures were-I'm going to use-I'll explain that a lit
 All right.
 
 [00:05:04] Dan Doty:  
-And well, we were decided. He goes, " Let's see if we can really get a look at these things because we both had late night encounters with them."
+And well, we were decided. He goes, "Let's see if we can really get a look at these things because we both had late night encounters with them."
 
 [00:05:13] Art Bell:  
 Now I want to understand that there had been reports. In other words, you knew the creatures were in the area.
@@ -136,7 +136,7 @@ While he's inside, I'm outside waiting.
 Yeah.
 
 [00:06:02] Dan Doty:  
-And I hear something rushing around in the bushes. I said, " That's probably coyote. We got tons of them out here."
+And I hear something rushing around in the bushes. I said, "That's probably coyote. We got tons of them out here."
 
 [00:06:07] Art Bell:  
 We have them here too.
@@ -157,7 +157,7 @@ Mm-hmm. And of course, real quick, rationalized in your mind, it's just a tree. 
 Of course.
 
 [00:06:37] Dan Doty:  
-And then I brought it back, and there's just an empty space between the trees where this thing was. They said, " Oh my God! It is! It was one of them."
+And then I brought it back, and there's just an empty space between the trees where this thing was. They said, "Oh my God! It is! It was one of them."
 
 [00:06:42] Art Bell:  
 Did you see it well enough to describe it at that point, or were you in shock?
@@ -247,7 +247,7 @@ Oh. Actually, I've only heard one. After I started viewing through movies and st
 Yes.
 
 [00:09:42] Dan Doty:  
-And that had the exact sounds on it. Somebody recorded that, and I said, " God, that's it."
+And that had the exact sounds on it. Somebody recorded that, and I said, "God, that's it."
 
 [00:09:46] Art Bell:  
 Do you still have the recordings that you guys made?
@@ -256,7 +256,7 @@ Do you still have the recordings that you guys made?
 We never got a chance to make any recording.
 
 [00:09:52] Art Bell:  
-In other words, okay. So, anyway, here you were. You shine the flashlight in your friend's face and said, " And did what?"
+In other words, okay. So, anyway, here you were. You shine the flashlight in your friend's face and said, "And did what?"
 
 [00:09:59] Dan Doty:  
 I didn't say anything at that point. I don't know why. I just didn't open my mouth.
@@ -265,13 +265,13 @@ I didn't say anything at that point. I don't know why. I just didn't open my mou
 You didn't open your mouth.
 
 [00:10:04] Dan Doty:  
-You just basically said, " Come on, we're going in."
+You just basically said, "Come on, we're going in."
 
 [00:10:06] Art Bell:  
 We're going in.
 
 [00:10:07] Dan Doty:  
-Right. And we maybe got fifteen feet down the path into the woods, and he just turns completely pale on me. And I just go, " Hey, you know what's wrong?" He just said, " I don't know. I just got the feeling like I walked over my own grave." And before I could say anything, we heard things rushing around the bushes. I put mine to left. He put his to the right. I didn't see anything. Next thing you know, I hear a screaming Jesus Christ. He's as big as a house, and I wasn't going to go. Well, let me examine this closely. We both darted back out real quick.
+Right. And we maybe got fifteen feet down the path into the woods, and he just turns completely pale on me. And I just go, "Hey, you know what's wrong?" He just said, "I don't know. I just got the feeling like I walked over my own grave." And before I could say anything, we heard things rushing around the bushes. I put mine to left. He put his to the right. I didn't see anything. Next thing you know, I hear a screaming Jesus Christ. He's as big as a house, and I wasn't going to go. Well, let me examine this closely. We both darted back out real quick.
 
 [00:10:47] Art Bell:  
 So that was encounter number one, huh?
@@ -283,7 +283,7 @@ Well, the encounter isn't finished.
 Okay.
 
 [00:10:52] Dan Doty:  
-Because as soon as we backed out, they're like, " Whoa, you know this? This is freaky." And just about that time, a very large blue ball of light zipped out of the sky and went into the woods.
+Because as soon as we backed out, they're like, "Whoa, you know this? This is freaky." And just about that time, a very large blue ball of light zipped out of the sky and went into the woods.
 
 [00:11:09] Art Bell:  
 Oh, so in other words, there was a UFO involved in this. Yes,
@@ -313,7 +313,7 @@ And Ace is kind of like giggling, laughing. I think he's he was pretty much in s
 Well, people react in strange ways to total terror. Some laugh.
 
 [00:11:44] Dan Doty:  
-I know he was he was freaked out too, and I said, " Well, let's get back in your house real quick, okay?"
+I know he was he was freaked out too, and I said, "Well, let's get back in your house real quick, okay?"
 
 [00:11:49] Art Bell:  
 All right. So back in you went.
@@ -505,7 +505,7 @@ And for some odd reason, we kept talking each other out of doing that.
 Right. Good for you.
 
 [00:16:21] Dan Doty:  
-And eventually said, " Well, we get a chance."
+And eventually said, "Well, we get a chance."
 
 [00:16:26] Art Bell:  
 I'm sure. For one thing, everybody was laughing, right? So you guys wanted proof that we
@@ -577,7 +577,7 @@ Yeah, everything just stops. I mean, they know it is around, so they're staying 
 And
 
 [00:18:13] Dan Doty:  
-I could never get really close. Ace came up with a brilliant idea. I asked him, you know, the idea. How did you get so close? He said, " Well, I just covered myself in snow and brush. So they couldn't see me."
+I could never get really close. Ace came up with a brilliant idea. I asked him, you know, the idea. How did you get so close? He said, "Well, I just covered myself in snow and brush. So they couldn't see me."
 
 [00:18:24] Art Bell:  
 That's-I mean-that's classic. I want to thank you, Dan. And if you listen on the radio, you're about to hear a guy named Bugs.
