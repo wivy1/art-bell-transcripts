@@ -2053,12 +2053,12 @@ All right, sir. Thank you. No, it wasn't. It was originally to correct past disc
 We're going to break here at the bottom of the hour. I want one more call from a listener to KDXU in St. George, Utah, which slipped in as an affiliate, eight ninety on the dial, big signal, on the west of the Rockies line, 1-800-618-8255.
 
 [02:30:20] Art Bell:  
-Good morning, everybody. Open line on Screen Talk Radio. This is it from Breen Marie in San Francisco. For what it's worth, I can hear St. George here in San Francisco. Congratulations, and yes, I've been so angry I've lost complete control, only for a few seconds at a time. But there is a state of being that is blinding. Fortunately, most of us can avoid that frame of mind for long periods of time. Apparently, Susan Smith cannot. It really is a very interesting topic.
+Good morning, everybody. Open line, unscreened talk radio. This is it from Bryn Marie in San Francisco. For what it's worth, I can hear St. George here in San Francisco. Congratulations, and yes, I've been so angry I've lost complete control, only for a few seconds at a time. But there is a state of being that is blinding. Fortunately, most of us can avoid that frame of mind for long periods of time. Apparently, Susan Smith cannot. It really is a very interesting topic.
 
 Here's my one more call from up in Utah. Where? Ivins. Ivins, Utah. Listening to KDXU. Here you are. Welcome to the program.
 
 [02:31:09] Caller 22:  
-Oh, thank you. Glad I was able to get get through.
+Oh, thank you. Glad I was able to get through.
 
 [02:31:14] Art Bell:  
 Well, it's because I held this line open. So you're the last one who's made it through without competition from the rest of the West. But I wanted to celebrate, you know, the new station.
@@ -2067,7 +2067,7 @@ Well, it's because I held this line open. So you're the last one who's made it t
 Huh. Okay. Well, you have a good a talk radio station going on. Your signal's loud and clear.
 
 [02:31:36] Art Bell:  
-Oh, I'll bet it is. They're running ten thousand watts on eight ninety, and that that that gets around.
+Oh, I'll bet it is. They're running 10,000 watts on 890, and that gets around.
 
 [02:31:43] Caller 22:  
 Yeah, yeah, sure does.
