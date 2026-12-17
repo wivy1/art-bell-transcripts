@@ -7,7 +7,7 @@
 [00:00:00] Art Bell:  
 Like a dog with a bone, I'm going to start in a moment with this megastructure story again, and it's for very good reason, actually. But first, I want to say welcome to KABC in Los Angeles. It is an honor to be back at KABC in LA, and you know what else can I say? It's just a very deep honor. The call letters alone, you know, if you're in radio, there are certain call letters that just grab you, like KABC, like WABC. I grew up with WABC. I spent my adult life with KABC, so they grab me that way. You know they're legendary entities to be sure. So it's my pleasure to be back on, and I should add one more WWL down in New Orleans. That's a big one. And by the way, we're close, close. You can hear WWL in about 32 states and Canada. It's really crazy. All right, so like a dog with a bone, I'm not going to give this up, and I should not.
 
-The Washington Post ran the story called "The Strange Star That Has Serious Scientists Talking About an Alien Megastructure," right? Now these scientists, two of them, Tabetha Boyajian and Jason Wright at Penn State, absolutely for years went through every bit of data they could collect, and one by one, slowly eliminated every single possibility they could think of before they uttered the word " alien." That's right, the word " alien." This star is almost 1,500 light years away, not quite, but almost. It has been obscured at times between 10 and 22 percent, to give you an idea of how obscure that when I say obscured, you know, the light has been obscured by something on a very erratic but predictable basis, and they actually have come up with theories about what it might be, and they certainly know what it isn't. If you take Jupiter and you put it in front of this star, it would reduce the light by one percent. So, what on God's green Earth could reduce it by that much at any time of day? And they made multiple observations. One of the things that they came up with as a theory is something called a Dyson sphere, which is an alien civilization that would be so advanced that they would put up something that would obscure to us the light of a star, while harnessing the power of a star, that would make it, according to Michio Kaku, a Type II civilization. Almost everybody is very, very excited about this. Dr. Kaku said, " If it's true, it'll be the story, the most important story in 500 years." I still question that. That number seems like it would be a bigger number. I think it might, you know, if it was actually an alien civilization, if that's what it comes down to. And believe me when I tell you, these scientists don't utter the word alien easily, not easily at all. They think about their family. They think about their careers. They think about the rest of their life before they ever say the word alien. So I take it very seriously. I've been getting regular word from inside NASA that they also are now, after looking at the data, taking it very seriously, and they are up to 50 percent or better in confidence that it's real. It is what they say it is. In other words, they look at the data and they come to the same conclusions.
+The Washington Post ran the story called "The Strange Star That Has Serious Scientists Talking About an Alien Megastructure," right? Now these scientists, two of them, Tabetha Boyajian and Jason Wright at Penn State, absolutely for years went through every bit of data they could collect, and one by one, slowly eliminated every single possibility they could think of before they uttered the word "alien." That's right, the word "alien." This star is almost 1,500 light years away, not quite, but almost. It has been obscured at times between 10 and 22 percent, to give you an idea of how obscure that when I say obscured, you know, the light has been obscured by something on a very erratic but predictable basis, and they actually have come up with theories about what it might be, and they certainly know what it isn't. If you take Jupiter and you put it in front of this star, it would reduce the light by one percent. So, what on God's green Earth could reduce it by that much at any time of day? And they made multiple observations. One of the things that they came up with as a theory is something called a Dyson sphere, which is an alien civilization that would be so advanced that they would put up something that would obscure to us the light of a star, while harnessing the power of a star, that would make it, according to Michio Kaku, a Type II civilization. Almost everybody is very, very excited about this. Dr. Kaku said, "If it's true, it'll be the story, the most important story in 500 years." I still question that. That number seems like it would be a bigger number. I think it might, you know, if it was actually an alien civilization, if that's what it comes down to. And believe me when I tell you, these scientists don't utter the word alien easily, not easily at all. They think about their family. They think about their careers. They think about the rest of their life before they ever say the word alien. So I take it very seriously. I've been getting regular word from inside NASA that they also are now, after looking at the data, taking it very seriously, and they are up to 50 percent or better in confidence that it's real. It is what they say it is. In other words, they look at the data and they come to the same conclusions.
 
 Now, I know I get all excited about this. How could I not? How could anybody not? Actually, I want to go for a moment to a good friend. He's been with me for years and years and years. He is the chief guy, the big kahuna at SETI, Seth Shostak. And I have literally dragged him from his bed to be here, his deathbed nearly, not quite, but he had pneumonia and he was very, very, very sick. Nevertheless, he answered the phone and talked to me about this story. Didn't you, Seth?
 
@@ -90,7 +90,7 @@ It's just it's a star. It's a little bit bigger than the sun. It's this, you kno
 Okay.
 
 [00:11:49] Seth Shostak:  
-Right, it's fifty percent larger than the sun, so it's maybe four or five times brighter than the sun. Anyhow, in order to see anything happening to that star, such as these big dips in its brightness, this dimming, you need a telescope that can measure the brightness of the star, and measure it, you know, every minute or more often. That was the Kepler space telescope.
+Right, it's 50% larger than the sun, so it's maybe four or five times brighter than the sun. Anyhow, in order to see anything happening to that star, such as these big dips in its brightness, this dimming, you need a telescope that can measure the brightness of the star, and measure it, you know, every minute or more often. That was the Kepler space telescope.
 
 [00:12:15] Art Bell:  
 Yeah, it's broken.
@@ -126,7 +126,7 @@ Yeah, that-that's in a separate paper. But the discovery paper doesn't say anyth
 Yeah,
 
 [00:13:53] Seth Shostak:  
-For you know what's going on here, and they're all you know natural. Look, nobody knows what it is. It isn't to say it couldn't be alien megastructures, but on the other hand, that's you know I don't know any astronomers who would say that's the favored explanation because there's a long, long history in which you come across something you don't understand right away, and the first reaction is always to say, " You know, Bob, I don't know what that is, so it must be aliens."
+For you know what's going on here, and they're all you know natural. Look, nobody knows what it is. It isn't to say it couldn't be alien megastructures, but on the other hand, that's you know I don't know any astronomers who would say that's the favored explanation because there's a long, long history in which you come across something you don't understand right away, and the first reaction is always to say, "You know, Bob, I don't know what that is, so it must be aliens."
 
 [00:14:25] Art Bell:  
 Oh, geez, Seth, I don't know. These are, you know, one of them is an astronomer, and the other is one who, Jason Wright, also an astronomer. He's the one who said that those words, and Tabetha Boyajian, I believe it is. She was the one who came up with all the data, and they are saying that they virtually have knocked down every one of that list you talked about. They've kind of scratched everything off, except maybe a comet swarm, and the odds of that are five, they say, in 10,000 or something like that.
@@ -150,7 +150,7 @@ Yeah. All right. Well, look, I think that we can you know kick this around for a
 No, no, no. I don't want to keep you that long. One more. I want to enlarge on the question I asked about the radio signals, and that is your chance of actually hearing anything, because radio is so attenuated as it goes across light years and light years. What are the chances of us actually, even if they are aliens, Seth, hearing anything by radio?
 
 [00:15:37] Seth Shostak:  
-Well, it's hard to say. I don't think they're good, as you pointed out, 1,500 light years away. Typically, when we do our SETI experiments, when we're trying to eavesdrop on alien transmitters, we're looking at stars that are, you know, often a hundred times closer than that. Well, a hundred times closer means the signals would be 10,000 times stronger. Okay, so if they're broadcasting radio, the only way we're going to hear them, I mean, if there's anybody there, let me preface things with that. But if this is really the evidence of some sort of society there, the only way we would hear the signals is if, A, they have really powerful transmitters, and you know, who's to say what they've got? I mean, it doesn't violate physics for them to have really powerful transmitters.
+Well, it's hard to say. I don't think they're good, as you pointed out, 1,500 light years away. Typically, when we do our SETI experiments, when we're trying to eavesdrop on alien transmitters, we're looking at stars that are, you know, often 100 times closer than that. Well, 100 times closer means the signals would be 10,000 times stronger. Okay, so if they're broadcasting radio, the only way we're going to hear them, I mean, if there's anybody there, let me preface things with that. But if this is really the evidence of some sort of society there, the only way we would hear the signals is if, A, they have really powerful transmitters, and you know, who's to say what they've got? I mean, it doesn't violate physics for them to have really powerful transmitters.
 
 [00:16:21] Art Bell:  
 That's true.
@@ -189,7 +189,7 @@ Well, you remember the old spark days, right?
 I do.
 
 [00:18:37] Art Bell:  
-So if they were doing something producing a big electromagnetic signature, would that have it? You know, that might make big noise, and it might be possible to just look at it and say, " Gee, that's a high noise level. Why would that be?"
+So if they were doing something producing a big electromagnetic signature, would that have it? You know, that might make big noise, and it might be possible to just look at it and say, "Gee, that's a high noise level. Why would that be?"
 
 [00:18:52] Seth Shostak:  
 Well, you could do that. The old spark transmitters, which I think you're referring to here,
@@ -210,7 +210,7 @@ Yes, and that's exactly what's motivated us. Look, you know I'm happy to bet you
 All right, I would take it a lot of people's telescope time got I don't know what the word would be put off until much later because of this.
 
 [00:20:51] Seth Shostak:  
-Well, I don't know that a lot. I don't know what a lot means, but it is certainly the case for us. I mean, just to give us as an example, because I know about us, we normally are using the Allen Telescope Array to survey nearby star systems that we think okay these are good candidates for possibly having habitable planets. Well, obviously we put that on hold. I mean those guys it's time out for that, and we have spent most of the past ten twelve days looking over and over again. By the way, over the wide range of frequencies that we can tune to with our antennas, and at the moment the data are being reduced, and I figured that within a week those data will be online and everybody can take a look.
+Well, I don't know that a lot. I don't know what a lot means, but it is certainly the case for us. I mean, just to give us as an example, because I know about us, we normally are using the Allen Telescope Array to survey nearby star systems that we think okay these are good candidates for possibly having habitable planets. Well, obviously we put that on hold. I mean those guys it's time out for that, and we have spent most of the past 10, 12 days looking over and over again. By the way, over the wide range of frequencies that we can tune to with our antennas, and at the moment the data are being reduced, and I figured that within a week those data will be online and everybody can take a look.
 
 [00:21:31] Art Bell:  
 And I'll be your first call, right?
@@ -237,14 +237,14 @@ I am now to understand that bacon, hot dogs, and cold cuts are no good for you; 
 
 Listen, something is going on. I want to make you aware of because it's dangerous. Russian submarines and spy ships are now aggressively operating near the vital undersea cables that carry almost all the global internet communications from point A to B to C and so forth and so on. You have no idea there are. You could go around the world many times if you put those cables together. They are vital to the internet. And Russian subs, Russian ships, are now hovering over these points. Maybe it's some kind of Russian exercise. Maybe they want to tap our lines, and God, I hope they don't want to cut our lines. So know that's going on. This warm period since the decline and fall of the Soviet Union really is beginning to cool off a lot. And of course, we're sending a carrier into the area of the Chinese self-made islands, and that's probably going to be okay. But if it goes wrong, it goes really wrong. If they shoot at us, well, that would be really bad. So, that worries me. It scares me. It really, really scares me more than the meat. It scares me. You know, what are they? Why are they doing this? They just want to annoy us, or what? I don't get it.
 
-All right. So, a lot to see at `artbell.com` tonight. I know my guest, Dr. Michael Lynch, is going to disagree with me. You may remember I had an experience with a shadow person, right? Well, a fellow named Tyler has sent me a photograph that I consider to be a shadow person, and I think my guest is going to try and explain to me it's not, it's watermarks or something. But to me, this looks like a shadow person. It's a hell of a photograph. I don't think it's photoshopped. I've looked at it pretty carefully. I don't see marks of that. Keith looked at it and said, " Wow." He didn't either. So I want to call your attention to it. I want you to actually go to `ArtBell.com` and take a look at that. In addition, there are so many things that you need to look at. The full story on the star we've been talking about is up there. There are stories about quantum computing up there, and then there is the story of the city. This is a damnedest story in China. I remember one night somebody called up and said, " Hey, Art, have you seen the photograph of the city in the clouds in China?" Said no, I don't generally imagine cities to be in the clouds, but they've got video. I guess thousands of people saw it, and yes, they've got a photograph. In fact, they've got video of a city or what looks like a city in the clouds. It was a short appearing phenomena. They think they might have an explanation for it. Could be a ship on the high seas reflected to the clouds, but man, it looks like a city to me. So that's another reason for you to go to `ArtBell.com`. Follow the story. See the video if you wish. If you dare, it's going to be a very scary week this week. In fact, it's going to be kind of building and building and building. And then, as I mentioned on Friday, we're going to do you in. We should call the whole week Dead Air Week on Midnight in the Desert. I'm Art Bell. Don't touch that dial.
+All right. So, a lot to see at `artbell.com` tonight. I know my guest, Dr. Michael Lynch, is going to disagree with me. You may remember I had an experience with a shadow person, right? Well, a fellow named Tyler has sent me a photograph that I consider to be a shadow person, and I think my guest is going to try and explain to me it's not, it's watermarks or something. But to me, this looks like a shadow person. It's a hell of a photograph. I don't think it's photoshopped. I've looked at it pretty carefully. I don't see marks of that. Keith looked at it and said, "Wow." He didn't either. So I want to call your attention to it. I want you to actually go to `artbell.com` and take a look at that. In addition, there are so many things that you need to look at. The full story on the star we've been talking about is up there. There are stories about quantum computing up there, and then there is the story of the city. This is a damnedest story in China. I remember one night somebody called up and said, "Hey, Art, have you seen the photograph of the city in the clouds in China?" I said no, I don't generally imagine cities to be in the clouds, but they've got video. I guess thousands of people saw it, and yes, they've got a photograph. In fact, they've got video of a city or what looks like a city in the clouds. It was a short appearing phenomena. They think they might have an explanation for it. Could be a ship on the high seas reflected to the clouds, but man, it looks like a city to me. So that's another reason for you to go to `artbell.com`. Follow the story. See the video if you wish. If you dare, it's going to be a very scary week this week. In fact, it's going to be kind of building and building and building. And then, as I mentioned on Friday, we're going to do you in. We should call the whole week Dead Air Week on Midnight in the Desert. I'm Art Bell. Don't touch that dial.
 
 [00:28:29] Amy Martin:  
 Dark Matter Network News. This is Amy Martin. Over 260 people are reported dead after a 7.5 magnitude earthquake rocked Afghanistan Monday morning. Though the epicenter was in a rural area, in the Afghan capital of Kabul, buildings shook for up to 45 seconds, while walls cracked and cars rolled into streets as electricity went out. The shallow quake, at just six miles below the surface, was felt all over South Asia as it knocked out power, communications, and damaged buildings in multiple territories. Frightened workers who had just returned from lunch also rushed from swaying buildings in the Pakistani capital of Islamabad, as well as to the south in the Indian capital of New Delhi. The UN estimates that another 120,000 refugees have been displaced this month due to recent strikes in Syria. The UN Office of Humanitarian Affairs stated that people began to flee their homes between October 5th and October 22nd, with some fleeing to camps near the Turkish border. The UN has called for partners to scale up their response to the humanitarian crisis, asking for help with providing tents, basic household items, food, water, and sanitation services.
 
 Four people were killed, with 17 people remaining hospitalized, five of which are listed in critical condition, after a car crashed through a homecoming parade in Stillwater, Oklahoma. Payne County District Attorney Laura Thomas said Monday that evidence suggests the deaths of four people during Saturday's parade were an intentional act. She said the 25-year-old woman drove around a barricade and ran a red light before hitting parade goers, citing that she would have been able to have seen the crowd from far away. Chambers is being held on four preliminary counts of second-degree murder. A district judge has set her bond at $1 million and has ordered her to undergo a psychological evaluation.
 
-Say it isn't so. Bacon, alongside sausage and other pork products, have been recently classified as carcinogens by the World Health Organization. The report stated that 50 grams of processed meat per day, less than two slices of bacon, increases the chances of developing colorectal cancer by 18. Meanwhile, they also stated that red meats were probably carcinogenic, but had limited evidence to sustain this claim. They still note that red meat has nutritional value as a major source of iron, zinc, and vitamin B12. According to Professor Tim Key of the University of Oxford and Cancer Research UK, this decision doesn't mean you need to stop eating any red and processed meat, but if you eat lots of it, you may want to think about cutting down. He adds, " Eating bacon every once in a while isn't going to do much harm. Having a healthy diet is all about moderation." This has been Amy Martin for Dark Matter Network News.
+Say it isn't so. Bacon, alongside sausage and other pork products, have been recently classified as carcinogens by the World Health Organization. The report stated that 50 grams of processed meat per day, less than two slices of bacon, increases the chances of developing colorectal cancer by 18. Meanwhile, they also stated that red meats were probably carcinogenic, but had limited evidence to sustain this claim. They still note that red meat has nutritional value as a major source of iron, zinc, and vitamin B12. According to Professor Tim Key of the University of Oxford and Cancer Research UK, this decision doesn't mean you need to stop eating any red and processed meat, but if you eat lots of it, you may want to think about cutting down. He adds, "Eating bacon every once in a while isn't going to do much harm. Having a healthy diet is all about moderation." This has been Amy Martin for Dark Matter Network News.
 
 [00:31:29] Art Bell:  
 Don't call yet. We are actually just beginning with our guest, Michael Lynch, PhD. Has been a parapsychologist for 27 years. Throughout his career, he has investigated ghosts, poltergeist activity, UFOs, and ancient civilizations. That's a lot to take on. Doctor Lynch uses a digital infrared video system and the latest technology to capture evidence of the paranormal. Now, over the past 14 years, he has hosted Paranormal Tuesday at 97.1 FM in St. Louis. Has been on the Discovery Channel, Sci Fi, Fox Family, ABC Family, Destination America Channel, the National Geographic Channel, appearing on shows like Scariest Places on Earth, MTV Fear, and Is It Real? He has also appeared in Shadow Worlds, The Haunted Boy, Children of the Grave Two, and the Soul Catcher documentaries. Here he is. Welcome, Doctor, to Midnight in the Desert.
@@ -280,7 +280,7 @@ A sweetie. Yes, and so yeah, let's talk Halloween. I think that's the direction 
 Oh, it is. Well, I mean, ghosts and Halloween seem to go together, right? So yeah, sure, okay. You've been investigating for a very long time-27 years. That's a long time, Doctor.
 
 [00:34:06] Michael Lynch:  
-Yeah, it was in the early '90s we got started, and
+Yeah, it was in the early '90s we got started, and-
 
 [00:34:10] Art Bell:  
 Why?
@@ -310,7 +310,7 @@ And that's where we're going to go. Now, orbs are generally 90- I'm going to say
 All right, Doctor. So what you and I are going to tangle a little bit on orbs, I think, or maybe not. Yeah, well, maybe you can prove to me that I'm wrong. Let's back up. How do you know, or do you know that ghosts are real? And let's define it so that we know what we're talking about. When I say ghost, I mean an entity that has once been alive as a human being and is now presenting itself in a different form. That is what I mean by ghost.
 
 [00:37:52] Michael Lynch:  
-Right, right. Now, a ghost. How do we know that it is real? Because it has an energy signature that reveals itself, and that is what we're after. A ten watt light bulb has a glow signature, just like a you know similar to a hundred, but we can tell by the basic density of the light that it is a different type of entity, so a lot of this deals with energy. It is energy signature. It is a plasma form.
+Right, right. Now, a ghost. How do we know that it is real? Because it has an energy signature that reveals itself, and that is what we're after. A 10-watt light bulb has a glow signature, just like a you know similar to a hundred, but we can tell by the basic density of the light that it is a different type of entity, so a lot of this deals with energy. It is energy signature. It is a plasma form.
 
 [00:38:30] Art Bell:  
 I get it. I really get it. I mean, you're saying that these things, whatever they are, present themselves as energy, and that does make sense. We have energy in life. Our brains contain energy, and people think it continues. And you're saying, oh yes, it does, and that's what these are. But I just wonder how you prove it.
@@ -394,10 +394,10 @@ Exactly.
 All right. So, folks, I want to have you right now. If you haven't done it already, go to `artbell.com`. Click on my guest's picture. By the way, people have commented, Doctor, that it is a kind of an eerie looking picture of you.
 
 [00:44:39] Michael Lynch:  
-I did a series of eerie looking pictures and several things. So I sent Heather a few different ones, and that's the one she liked. So
+I did a series of eerie looking pictures and several things. So I sent Heather a few different ones, and that's the one she liked. So-
 
 [00:44:48] Art Bell:  
-I see. All right. Well, I like it too, by the way. And a lot of people thought it was over the top serious, but I think it's cool. All right. So these are really serious photographs. Again, go to dot com. Click on his picture. This will take you to a series of what is it? Four photographs. One, two,
+I see. All right. Well, I like it too, by the way. And a lot of people thought it was over the top serious, but I think it's cool. All right. So these are really serious photographs. Again, go to `artbell.com`. Click on his picture. This will take you to a series of, what is it, four photographs? One, two, three.
 
 [00:45:07] Michael Lynch:  
 Four or five? Yeah, four,
@@ -412,7 +412,7 @@ Right.
 What are these photographs? I mean, I'm trying to give them time. Tell me the story that involves the photographs they're about to see.
 
 [00:45:31] Michael Lynch:  
-Yeah, let me back up. Every year, the radio station that I have my segment on does a Halloween special, and they pick you know listeners call in and say, " Oh, my house is haunted," or this place is haunted. Let's go and investigate it.
+Yeah, let me back up. Every year, the radio station that I have my segment on does a Halloween special, and they pick you know listeners call in and say, "Oh, my house is haunted," or this place is haunted. Let's go and investigate it.
 
 [00:45:48] Art Bell:  
 Right.
@@ -541,10 +541,10 @@ Wait, wait, wait, wait a minute, wait a minute. We're up against a very brief br
 I'm sorry.
 
 [00:50:52] Art Bell:  
-I'm sorry. No no you got to just the right point. We'll hold it right there. Suddenly something really awful happens, and we've got video evidence of that at my website. Do what I said: go to `artbell.com`, click on the guest I have for tonight, and start looking at the photographs immediately below. It's a great week. This week, dead air. See, I can't even wait. My guest is Dr. Michael Lynch, and he's been investigating the paranormal for 27 years. So he should know what he's talking about. And he was just telling us about the series of photographs that I'm telling you right now. You can see at `artbell.com`. I wouldn't direct you up there for, I don't know, just any little old thing. I just wouldn't. You need to see these. Go to my website, click on his photograph, and then the four photographs it will lead you to. Doctor, welcome back. And so, you said suddenly, and I think that's where we broke.
+I'm sorry. No no you got to just the right point. We'll hold it right there. Suddenly something really awful happens, and we've got video evidence of that at my website. Do what I said: go to `artbell.com`, click on the guest I have for tonight, and start looking at the photographs immediately below. It's a great week. This week, Dead Air. See, I can't even wait. My guest is Dr. Michael Lynch, and he's been investigating the paranormal for 27 years. So he should know what he's talking about. And he was just telling us about the series of photographs that I'm telling you right now. You can see at `artbell.com`. I wouldn't direct you up there for, I don't know, just any little old thing. I just wouldn't. You need to see these. Go to my website, click on his photograph, and then the four photographs it will lead you to. Doctor, welcome back. And so, you said suddenly, and I think that's where we broke.
 
 [00:52:08] Michael Lynch:  
-Suddenly, this gentleman looks down at his arm, and he says, " My arm is on fire. It is just burning." And we pull back his sleeve, and my colleague, who is a registered nurse and also a psychic, looked at the wounds, and so we saw the scratches appear almost before our eyes. There were 17 claw marks, scratches, and they were from the inside out.
+Suddenly, this gentleman looks down at his arm, and he says, "My arm is on fire. It is just burning." And we pull back his sleeve, and my colleague, who is a registered nurse and also a psychic, looked at the wounds, and so we saw the scratches appear almost before our eyes. There were 17 claw marks, scratches, and they were from the inside out.
 
 [00:52:42] Art Bell:  
 What?
@@ -556,7 +556,7 @@ So underneath his dermal, his dermis, his dermal layer, skin layer, there's ther
 I sure do.
 
 [00:53:00] Michael Lynch:  
-Okay, now, okay, if you're a skeptic, you can say, " Oh yes, he took a paper clip and he scratched himself, and it was just something for the show."
+Okay, now, okay, if you're a skeptic, you can say, "Oh yes, he took a paper clip and he scratched himself, and it was just something for the show."
 
 [00:53:08] Art Bell:  
 Oh no.
@@ -565,13 +565,13 @@ Oh no.
 No, this is not the case. As soon as the burnings, we actually took him upstairs, and he went into shock almost immediately, and it took three weeks for most of those scratches to heal. Now, this is not the first time one of the people in the group had been attacked. Actually, this gentleman was attacked at another investigation, almost strangled, and there were handprints on his throat from the attempt of strangulation. I was also in another investigation where one of my former partners. We saw the entity on video. It flew right by him, and his he then he goes something's wrong with my shoulder.
 
 [00:53:52] Art Bell:  
-All right. Well, we you know we skipped right down
+All right. Well, we you know we skipped right down-
 
 [00:53:55] Michael Lynch:  
 Yeah.
 
 [00:53:56] Art Bell:  
-To that fourth or the fifth photograph whatever
+To that fourth or the fifth photograph, whatever-
 
 [00:53:59] Michael Lynch:  
 Yes, yeah.
@@ -613,7 +613,7 @@ Okay, you can't. All right, all right. So this must have occurred within seconds
 Yes.
 
 [00:55:46] Art Bell:  
-All right. The next photograph down, you see this. I must admit, it is unlike anything I've ever seen. The orbs that I've talked about in the past that I kind of don't believe in so much are these just single points of light. But what you've got here, there's a construction to this thing. I don't know what it is, but
+All right. The next photograph down, you see this. I must admit, it is unlike anything I've ever seen. The orbs that I've talked about in the past that I kind of don't believe in so much are these just single points of light. But what you've got here, there's a construction to this thing. I don't know what it is, but-
 
 [00:56:09] Michael Lynch:  
 Right, correct, yeah, it's a three dimensional object just being squished into a two dimensional surface. But whatever shape it took, and whatever shape it took, it could scratch individual marks on this gentleman.
@@ -682,7 +682,7 @@ Don't even know where it came from. Okay, and then the next thing we know, the B
 Seriously.
 
 [00:59:50] Michael Lynch:  
-The other toys are. Yeah, it disappears. Okay, so everybody goes, " This is madness," because we were just in that room. There's no way this Barbie doll could disappear. It's the closest object to the little girl. All the other toys were- we brought them and set them up. We searched the entire house, find it in a closet, like back in the back on the top shelf of this empty closet. So this thing, these things, can move objects, manipulate matter, can scratch or manipulate the human body,
+The other toys are. Yeah, it disappears. Okay, so everybody goes, "This is madness," because we were just in that room. There's no way this Barbie doll could disappear. It's the closest object to the little girl. All the other toys were- we brought them and set them up. We searched the entire house, find it in a closet, like back in the back on the top shelf of this empty closet. So this thing, these things, can move objects, manipulate matter, can scratch or manipulate the human body,
 
 [01:00:31] Art Bell:  
 Obviously.
@@ -727,7 +727,7 @@ Right.
 Not on the halogen infrared,
 
 [01:02:17] Art Bell:  
-Right. The bluer is a little bit more pleasing to the eye, actually, to me. But obviously, it doesn't capture this, and so this is really important information. There's a lot of people out there in this field who are saying to themselves, " Well, then I need one of those." Where do they find them?
+Right. The bluer is a little bit more pleasing to the eye, actually, to me. But obviously, it doesn't capture this, and so this is really important information. There's a lot of people out there in this field who are saying to themselves, "Well, then I need one of those." Where do they find them?
 
 [01:02:36] Michael Lynch:  
 Go to eBay. You get them for about ten bucks. They're older technology.
@@ -742,7 +742,7 @@ Yeah, ten bucks. I bought one off eBay the other day for ten bucks and some ship
 Okay, and the model again, please.
 
 [01:02:52] Michael Lynch:  
-It was the- it's the SP30 Canon, and it's the digital camera. And I got a couple laying around here somewhere. But
+It was the- it's the SP30 Canon, and it's the digital camera. And I got a couple laying around here somewhere. But-
 
 [01:03:02] Art Bell:  
 How many megapixels do you know?
@@ -754,13 +754,13 @@ It's five.
 Five. Okay, that's good. That's good.
 
 [01:03:07] Michael Lynch:  
-It's not necessarily HD that everybody wants. Now they want twelve to thirty-two or was sixteen or whatever.
+It's not necessarily HD that everybody wants. Now they want 12 to 32 or was 16 or whatever.
 
 [01:03:13] Art Bell:  
 No, but is the uniqueness of the flash associated with this camera?
 
 [01:03:17] Michael Lynch:  
-Exactly. Exactly. Now, now if you do capture an orb, okay, it will have what we call a digital echo because the orb is moving. It's moving, so it the digital camera can't make a blurry picture. Technically, it's designed not to make a blurry picture. But on a speeding object that's moving incredibly fast and burning through electrons in the air. The camera through the flash absorbs the flash, and then what it sees is this multitude of digital echoes. So I have this friend. He's over in Kansas City, and he goes, you know, every time I take a picture in a haunted house, I get this dust, and it's just all over. And I go, dude, that's like, that's not. There's not 40 ghosts there, but there's like five, and you can actually blow them up and look at their unique signature or their thumbprint. And we can see by eliminating through contrast and brightness, not through any other form, just by contrast and brightness, we can actually see which echo, which is an echo, and which is the solid form, because we're looking at its density, its opacity of brightness. The less bright it is, the more the echo it is. And you can see them different sizes, shapes, structures, contours. That's why the anatomy of these things are so unique. And once you recognize it, and recognize that it's interacting with you, then we're not in Kansas anymore.
+Exactly. Exactly. Now, now if you do capture an orb, okay, it will have what we call a digital echo because the orb is moving. It's moving, so it the digital camera can't make a blurry picture. Technically, it's designed not to make a blurry picture. But on a speeding object that's moving incredibly fast and burning through electrons in the air. The camera through the flash absorbs the flash, and then what it sees is this multitude of digital echoes. So I have this friend. He's over in Kansas City, and he goes, you know, every time I take a picture in a haunted house, I get this dust, and it's just all over. And I go, dude, that's like, that's not. There's not 40 ghosts there, but there's like five, and you can actually blow them up and look at their unique signature or their thumbprint. And we can see by eliminating through contrast and brightness, not through any other form, just by contrast and brightness, we can actually see which echo, which is an echo, and which is the solid form, because we're looking at its density, its opacity of brightness. The less bright it is, the more of the echo it is. And you can see them in different sizes, shapes, structures, contours. That's why the anatomy of these things are so unique. And once you recognize it, and recognize that it's interacting with you, then we're not in Kansas anymore.
 
 [01:04:53] Art Bell:  
 Okay, doctor. So are you suggesting what we're looking at here in the third picture down or so, the one enhanced, is a soul. This was once a human being. It is a soul.
@@ -775,7 +775,7 @@ Or the energy. What's left of that?
 No. It maintains its identity. Remember, you can't have consciousness without memory. Memory requires a form of energy, right? So, so whatever this was knew how to scratch, and it knew how to attack. So, the memory may not be. Let's say it's. Let's say the memory is of someone who's just not very pleasant, a bully. Let's just say a bully. Well, that bully dies. It's still a bully. You see.
 
 [01:05:48] Art Bell:  
-Well, that that was another area I was going to go. I've had countless people come on, including EVP researchers, who say, " Look, whatever you were in life, if you're on the other side, you're the same thing. If you were a grouchy and a mean person, you're a grouchy mean ghost."
+Well, that that was another area I was going to go. I've had countless people come on, including EVP researchers, who say, "Look, whatever you were in life, if you're on the other side, you're the same thing. If you were a grouchy and a mean person, you're a grouchy mean ghost."
 
 [01:06:09] Michael Lynch:  
 Yes, yes, yes. Odors and smells go along with some of this. Some people are notorious smokers, and when they die, people smell the pipe smoke or the cigarette smoke or cigar smoke still in that same area. Odors go along with this as well as everything else. And like I said, in 2000, we really 2001, we kind of broke the barrier, and after that, we started to realize these things are real. They're large and in charge.
@@ -790,7 +790,7 @@ No, because let me tell you a little secret about quantum energy. Only the human
 I find that in a perverted way comforting.
 
 [01:07:34] Michael Lynch:  
-Yes. Here's another thing. There's a. I was over in England, and there's a couple of researchers over in England, and they sit down and they go, " Here, Mike, listen to this." And I go, " Okay." And they turn on this tape recorder, and I'm listening to footsteps. Boom, you know, like boots on wooden floors, because there's a couple of castles over in Europe. And they go, " There is nobody there. This was just boots on wooden floors." And I go, "Well, that's interesting. Where is this castle?" And we go, and there's no wooden floors. It's all limestone and marble. And I go, " Wait a second. There's no wooden floors here. How come?" And then we talked to this guy who knows the history of this castle, and they said, " Yes, back in the 16 or 1500s, this was a wooden floor." So the memory of this person remembered what boots his boots sounded like on a wooden floor, and it is recreated.
+Yes. Here's another thing. There's a. I was over in England, and there's a couple of researchers over in England, and they sit down and they go, "Here, Mike, listen to this." And I go, "Okay." And they turn on this tape recorder, and I'm listening to footsteps. Boom, you know, like boots on wooden floors, because there's a couple of castles over in Europe. And they go, "There is nobody there. This was just boots on wooden floors." And I go, "Well, that's interesting. Where is this castle?" And we go, and there's no wooden floors. It's all limestone and marble. And I go, "Wait a second. There's no wooden floors here. How come?" And then we talked to this guy who knows the history of this castle, and they said, "Yes, back in the 16 or 1500s, this was a wooden floor." So the memory of this person remembered what boots his boots sounded like on a wooden floor, and it is recreated.
 
 [01:08:38] Art Bell:  
 Right.
@@ -838,7 +838,7 @@ Yeah,
 Get these orbs and they think they're ghosts. Now, I'm somewhat more doubtful. I've done a lot of photography and I've come up with orbs myself. But usually they're an artifact of the flash involved from something, a reflection, something like that. I don't know how you differentiate. Certainly not all things seen as orbs are ghosts or souls, right?
 
 [01:12:11] Michael Lynch:  
-That's correct. That is correct. And we over time, like any forensic, you know, any anyone in forensics will see that if it's raining, you have to discount that. If there's snow, you have to throw that out. If there's fog, we have to throw that out. But I have seen these orbs in fog, and they are not raindrops, dewdrops, or whatever. Now, the other thing is, I'm comparing this with video. There is on my website something called Exterior Forces, which is a little mini series. I have lectures on the paranormal. In episode ten, you'll see thirty minutes of non-stop orbs, and this is you know real-time video. I slow it down for the observer to see what I'm pointing out, and you will see that these are three-dimensional round objects moving in inner you know amongst the people, flying by the camera. They are not insects. They are not you know aberrations. They are intelligent.
+That's correct. That is correct. And we over time, like any forensic, you know, any anyone in forensics will see that if it's raining, you have to discount that. If there's snow, you have to throw that out. If there's fog, we have to throw that out. But I have seen these orbs in fog, and they are not raindrops, dewdrops, or whatever. Now, the other thing is, I'm comparing this with video. There is on my website something called Exterior Forces, which is a little mini series. I have lectures on the paranormal. In episode ten, you'll see 30 minutes of non-stop orbs, and this is you know real-time video. I slow it down for the observer to see what I'm pointing out, and you will see that these are three-dimensional round objects moving in inner you know amongst the people, flying by the camera. They are not insects. They are not you know aberrations. They are intelligent.
 
 [01:13:16] Art Bell:  
 I was about to say I used to interview a fellow called Jose Escamilla. Do you know him?
@@ -853,7 +853,7 @@ Yeah.
 You know the rod guy.
 
 [01:13:23] Art Bell:  
-Right, that's right. Rods. Now he sort of makes the same claim in a way, Doctor. He says, " Look, what I'm photographing, what I'm taking video of. These are not insects. These are living somethings, but not insects." In other words, he believes that they're entities of some sort.
+Right, that's right. Rods. Now he sort of makes the same claim in a way, Doctor. He says, "Look, what I'm photographing, what I'm taking video of. These are not insects. These are living somethings, but not insects." In other words, he believes that they're entities of some sort.
 
 [01:13:47] Michael Lynch:  
 Go, yeah.
@@ -868,7 +868,7 @@ I have looked into that. I cannot find what he finds, but this is an oddity. I d
 Yes.
 
 [01:14:10] Michael Lynch:  
-Well, when I he was with a tour from Canada, I did not know them. They did not know me, and I'm sitting there filming this group as they walk down the street to go from location to location. I see a unique orb traveling with this group, and now I'm sitting there going, " Wait a minute! One of these people has either A, guardian angel, B, a relative that has died recently and still connected to them, or C, unknown."
+Well, when I he was with a tour from Canada, I did not know them. They did not know me, and I'm sitting there filming this group as they walk down the street to go from location to location. I see a unique orb traveling with this group, and now I'm sitting there going, "Wait a minute! One of these people has either A, guardian angel, B, a relative that has died recently and still connected to them, or C, unknown."
 
 [01:14:43] Art Bell:  
 Now, when you say you saw an orb traveling with them, do you mean you with your own human eyes you saw?
@@ -886,7 +886,7 @@ Infrared, high definition, black and white, set at the proper frequency to see t
 Okay,
 
 [01:15:03] Michael Lynch:  
-Now we go along. Now I see this entity again, so I get really curious, and so it seems to be around one particular individual. I go up to that individual and I said, " You have a relative that died recently," and she said, " My father died." And I said, " I think he's with you right now."
+Now we go along. Now I see this entity again, so I get really curious, and so it seems to be around one particular individual. I go up to that individual and I said, "You have a relative that died recently," and she said, "My father died." And I said, "I think he's with you right now."
 
 [01:15:26] Art Bell:  
 Really?
@@ -970,7 +970,7 @@ Okay, you have memory. You have to have a loop. You have to have a loop. Now, if
 But a loop, Doctor, a loop. And I've heard that theory with regarding ghosts before. A loop is just that; it's a loop. We're going to break here. A loop is not consciousness, as I imagine it-the ability to think, reason, so forth. It's a loop, just doing the same thing again and again and again.
 
 [01:19:44] Amy Martin:  
-Dark Matter Network News. This is Amy Martin. The AAVSO last week released an alert notice requesting time series observations and what they have called the enigmatic variable object known as KIC 8462852, or known to the rest of us as that mysterious superstructure. The organization is requesting that observatories begin immediately and continue observing the object through the end of the current observing period, ending in early 2016, while Cygnus is still favorably located in the sky. Over the weekend, Netherlands LOFAR telescope array and Virginia's Green Bank telescope were also brought online at the immediate request of SETI to listen to the entire radio portion of the electromagnetic spectrum for transmissions from the object. According to Seth Shostak of SETI, "Here's an object that is showing some unusual behavior. The star gets brighter and darker, and very dramatically so, sometimes 20 percent darker. Now that's not a planet orbiting the star. No reasonably sized planet could do that. It's very irregular, so it could be something else." Could it be of extraterrestrial origin, or are we getting our hopes up too much? Stay tuned to `ArtBell.com` and Midnight in the Desert for the latest intel and articles on this amazing discovery.
+Dark Matter Network News. This is Amy Martin. The AAVSO last week released an alert notice requesting time series observations and what they have called the enigmatic variable object known as KIC 8462852, or known to the rest of us as that mysterious superstructure. The organization is requesting that observatories begin immediately and continue observing the object through the end of the current observing period, ending in early 2016, while Cygnus is still favorably located in the sky. Over the weekend, Netherlands LOFAR telescope array and Virginia's Green Bank telescope were also brought online at the immediate request of SETI to listen to the entire radio portion of the electromagnetic spectrum for transmissions from the object. According to Seth Shostak of SETI, "Here's an object that is showing some unusual behavior. The star gets brighter and darker, and very dramatically so, sometimes 20 percent darker. Now that's not a planet orbiting the star. No reasonably sized planet could do that. It's very irregular, so it could be something else." Could it be of extraterrestrial origin, or are we getting our hopes up too much? Stay tuned to `artbell.com` and Midnight in the Desert for the latest intel and articles on this amazing discovery.
 
 A man dressed as the famous Wookiee Chewbacca from Star Wars was chauffeuring a mayoral candidate running as Darth Vader when he was arrested in the Ukraine after refusing to show documentation to the police. The Sith Lord's ambitions for power have taken a much more local focus as he is currently standing to become mayor of Odessa. Upon arrival at the polling station, Chewie was unable to bypass police who were reportedly enacting the law that prohibits candidates from canvassing on the day of voting. It took four officers to bring the Wookiee to justice, forcing him onto the hood of a police van. The Daily Dot reported that the pair are part of the country's Internet Party, whose mayoral candidate is legally named Darth Vader.
 
@@ -1034,7 +1034,7 @@ Now she was leading the tour. She was convinced it's haunted, and she can hear. 
 The back of his neck?
 
 [01:28:10] Michael Lynch:  
-And he was choking. We thought he was just nervous, and then suddenly he lost all ability, neuromuscular ability, in his throat to even say that he was in pain. He was actually being choked, or he felt like something was choking him. While I'm watching this, on my camera, and I see this orb eject itself out of the back of his neck. And even in different stages of slow motion, it was dramatic. There was no physical cause because all of our hands. Okay, there's no one there to choke him because all of our hands are connected. But when I videotape this, I realize that if that is Timmy or Timothy or whomever that is there was using him to try to communicate, use his vocal cords, however through a neuromuscular sense. Now this guy, let me tell you a little bit about this guy. He was a soldier. He was going off to Afghanistan in ten days, and him and his girlfriend came down to go to the Bird Cage just as tourists. So this guy is a straightforward, honest shooter. It took me 30 minutes after that to calm him down to try to tell him that it wasn't his fault that he was attacked and he was attacked by an entity that he could not see or defend himself against. And after that, he kind of said, " Okay." And then he said, " You know, in ten days I'll be in Afghanistan." So so he was not, you know, a fly-by-night, excitable type. He was a trained soldier.
+And he was choking. We thought he was just nervous, and then suddenly he lost all ability, neuromuscular ability, in his throat to even say that he was in pain. He was actually being choked, or he felt like something was choking him. While I'm watching this, on my camera, and I see this orb eject itself out of the back of his neck. And even in different stages of slow motion, it was dramatic. There was no physical cause because all of our hands. Okay, there's no one there to choke him because all of our hands are connected. But when I videotape this, I realize that if that is Timmy or Timothy or whomever that is there was using him to try to communicate, use his vocal cords, however through a neuromuscular sense. Now this guy, let me tell you a little bit about this guy. He was a soldier. He was going off to Afghanistan in ten days, and him and his girlfriend came down to go to the Bird Cage just as tourists. So this guy is a straightforward, honest shooter. It took me 30 minutes after that to calm him down to try to tell him that it wasn't his fault that he was attacked and he was attacked by an entity that he could not see or defend himself against. And after that, he kind of said, "Okay." And then he said, "You know, in ten days I'll be in Afghanistan." So so he was not, you know, a fly-by-night, excitable type. He was a trained soldier.
 
 [01:29:56] Art Bell:  
 All right, I have had people tell me, doctor, that it is possible to trap an entity, or if you will, trap a ghost, trap a soul. Depending on how you want to look at this, I guess they could all be one and the same. But you can actually trap something. Is that true?
@@ -1070,7 +1070,7 @@ Which would hold a charge. So what we're doing is we're bleeding off. We could v
 In essence, you're grounding them out, right?
 
 [01:33:49] Michael Lynch:  
-Exactly, exactly. We're just grounding them out using plain physics, just to ground out their effect on us. Now, this gets into a different field, but we had actually worked up the you know schematics for all this, and then it got to a point to where we had to kind of enlist the help of a psychic because we were getting into a point of saying, you know, are we becoming adversarial? I don't want to become adversarial. I just want to be you know pleasant with these entities. I don't want something to attack me that I can't see, or
+Exactly, exactly. We're just grounding them out using plain physics, just to ground out their effect on us. Now, this gets into a different field, but we had actually worked up the you know schematics for all this, and then it got to a point to where we had to kind of enlist the help of a psychic because we were getting into a point of saying, you know, are we becoming adversarial? I don't want to become adversarial. I just want to be you know pleasant with these entities. I don't want something to attack me that I can't see, or-
 
 [01:34:30] Art Bell:  
 Right. But how do you, if you're looking for a psychic, how do you decide the real McCoy versus all the frauds and fakes?
@@ -1085,16 +1085,16 @@ I guess, yeah,
 You get to know them pretty well, and you get to know what they can do. And so once you get into what their specialty is, and they can pull information to you through that specialty. So you know, if I hurt my knee, I don't go to a cardiac surgeon. You know, I go to a kinesiology guy who's going to tell me about my knee. So so you work with their ability, whatever that ability may be, to download information that you may be overlooking. There might be a better way. That's the idea of using a proper professional psychic is to save time, save money, and try to lock in on how this is all working out.
 
 [01:35:27] Art Bell:  
-And it makes sense to me. I mean, I know there are people who have the ability to either call up or communicate with those on the other side. There are some people who really can do that, and then there's a bunch of fakes. So
+And it makes sense to me. I mean, I know there are people who have the ability to either call up or communicate with those on the other side. There are some people who really can do that, and then there's a bunch of fakes. So-
 
 [01:35:42] Michael Lynch:  
-Yes, yes, yes. I agree. I agree. I'm right there with you. So I happen to have bumped into one. You know, as serendipity or synchronicity happens, I bumped into one, and she was just kind of you know a natural born. She was naturally born. This was the way she was all of her life. She was a registered nurse. She had become a certified hypnotherapist. She had her own client base and things like this. But she wasn't aggressively seeking clients. So I, after a situation, a period of kind of getting used to each other's methods of operation, we realized very quickly that we had to double up. So if I had one colleague who's a still photography specialist, someone else in the team had to become a specialist in still photography. If someone was a video editor and expert, someone else in the team had to. So we could always back each other up. But when it came to the psychic situation, we only had one, so we had to trust that one. Now I had a
+Yes, yes, yes. I agree. I agree. I'm right there with you. So I happen to have bumped into one. You know, as serendipity or synchronicity happens, I bumped into one, and she was just kind of you know a natural born. She was naturally born. This was the way she was all of her life. She was a registered nurse. She had become a certified hypnotherapist. She had her own client base and things like this. But she wasn't aggressively seeking clients. So I, after a situation, a period of kind of getting used to each other's methods of operation, we realized very quickly that we had to double up. So if I had one colleague who's a still photography specialist, someone else in the team had to become a specialist in still photography. If someone was a video editor and expert, someone else in the team had to. So we could always back each other up. But when it came to the psychic situation, we only had one, so we had to trust that one. Now I had a-
 
 [01:36:54] Art Bell:  
-The proof is in the pudding, of course. So if your psychic can produce information saying, " Look, there's something here," and then you otherwise prove there is something there, pretty good.
+The proof is in the pudding, of course. So if your psychic can produce information saying, "Look, there's something here," and then you otherwise prove there is something there, pretty good.
 
 [01:37:06] Michael Lynch:  
-That's it. So when we go into a house, then she says there are six entities here, and I have videotaped or taken still photography and have captured four. I know we're in the ballpark. We're in the ballpark. You know what I'm saying? So if she says they've left the house, then we will go outside. And nine times out of ten, we were investigating a school. It's supposed to have been haunted. We get in there, we don't find anything. I'm with another team; they can't find anything, and I just say, " Okay, if they're not inside, they're outside." So we walk outside, and there they are-these orbs are right outside. We're not only getting them on still cameras; we're getting them on video equipment. We walk back in; they follow us back in, and there they are. So, so you know,
+That's it. So when we go into a house, then she says there are six entities here, and I have videotaped or taken still photography and have captured four. I know we're in the ballpark. We're in the ballpark. You know what I'm saying? So if she says they've left the house, then we will go outside. And nine times out of ten, we were investigating a school. It's supposed to have been haunted. We get in there, we don't find anything. I'm with another team; they can't find anything, and I just say, "Okay, if they're not inside, they're outside." So we walk outside, and there they are-these orbs are right outside. We're not only getting them on still cameras; we're getting them on video equipment. We walk back in; they follow us back in, and there they are. So, so you know,
 
 [01:37:56] Art Bell:  
 I've always been an orb skeptic. I'm sorry, I have been. On the other hand, on the other hand, what you've captured, I'm impressed by. I mean, you've got something different there. I don't know what you've got, but it's very different.
@@ -1106,7 +1106,7 @@ Now, now, I'm going to draw a little picture here. Okay, now we have the Max Pla
 Okay.
 
 [01:38:28] Michael Lynch:  
-So the entire universe is electromagnetically connected, just like the human brain. Not only just like it is exactly like. So, if you're really telepathic or if you're really psychic, you can jump on this galactic superhighway and go to your power station, sitting off 1,500 light years away, and tell you exactly what it is. Why are we sending spaceships into space, or whatever. When if we had the right psychic, the right capability, even technical remote viewing has evolved to a certain extent. We could be looking. NASA could say, " Here is the planet, one, two, three, go," and technical remote viewers could come back with more data than ever. I had a friend of mine was a NASA scientist worked on the space shuttle program, and we were on a radio show together. And he pulled out the latest planet that NASA had found, and it was just slightly larger than Earth. And but they could not figure out if it had life on it or what was going on. And well, he laid it down on the table, and I said, " Okay, I'll look at that." So I have recently become a very good dowser, and so I dowse if our life could live on that planet, and the answer was no. Okay. Then a few more questions later, it comes back that the sun in that solar system is giving off lethal radiation to our type of life form, and that planet would not be, could not be colonized by us because we could not survive on the surface.
+So the entire universe is electromagnetically connected, just like the human brain. Not only just like it is exactly like. So, if you're really telepathic or if you're really psychic, you can jump on this galactic superhighway and go to your power station, sitting off 1,500 light years away, and tell you exactly what it is. Why are we sending spaceships into space, or whatever. When if we had the right psychic, the right capability, even technical remote viewing has evolved to a certain extent. We could be looking. NASA could say, "Here is the planet, one, two, three, go," and technical remote viewers could come back with more data than ever. I had a friend of mine who was a NASA scientist worked on the space shuttle program, and we were on a radio show together. And he pulled out the latest planet that NASA had found, and it was just slightly larger than Earth. And but they could not figure out if it had life on it or what was going on. And well, he laid it down on the table, and I said, "Okay, I'll look at that." So I have recently become a very good dowser, and so I dowse if our life could live on that planet, and the answer was no. Okay. Then a few more questions later, it comes back that the sun in that solar system is giving off lethal radiation to our type of life form, and that planet would not be, could not be colonized by us because we could not survive on the surface.
 
 [01:40:15] Art Bell:  
 Right. Okay. Fine. But that doesn't mean some other life doesn't survive there and thrive there.
@@ -1130,7 +1130,7 @@ No, no, no. It's not on my website. It's on the radio station's website at 97- `
 I see. All right, all right. Well, then scratch that idea. Well,
 
 [01:42:47] Michael Lynch:  
-Yeah, but next time if we do another show on EVPs, I'll definitely get their permission and we'll run some EVPs. There's another thing about this. We were doing an investigation and I was shooting off some photography and I caught a couple of orbs. And immediately I took the microphone, which was a wireless microphone, during this show, and I raised it up to the air and I said, " If there's anyone in the room who would like to talk to us, go right ahead." And now's your opportunity. And well, everybody got upset because they thought I was hogging the show. And when they played the tape back, there were two voices on the recording exactly. So those dust specks were talking to me, which I don't think so, or they knew English and they were speaking directly into the microphone.
+Yeah, but next time if we do another show on EVPs, I'll definitely get their permission and we'll run some EVPs. There's another thing about this. We were doing an investigation and I was shooting off some photography and I caught a couple of orbs. And immediately I took the microphone, which was a wireless microphone, during this show, and I raised it up to the air and I said, "If there's anyone in the room who would like to talk to us, go right ahead." And now's your opportunity. And well, everybody got upset because they thought I was hogging the show. And when they played the tape back, there were two voices on the recording exactly. So those dust specks were talking to me, which I don't think so, or they knew English and they were speaking directly into the microphone.
 
 [01:43:42] Art Bell:  
 Odd, odd indeed.
@@ -1196,13 +1196,13 @@ So I built some LCD glasses that can vary the blink rate, and I've been playing 
 Such as?
 
 [01:46:46] Caller 1:  
-Synchronicity, but continual, like things happening that are so beyond the possibility of coincidence. And another thing that happened is
+Synchronicity, but continual, like things happening that are so beyond the possibility of coincidence. And another thing that happened is-
 
 [01:47:00] Art Bell:  
 Well, you haven't told me yet what happened. Things that are so beyond coincidence. What do you mean?
 
 [01:47:05] Caller 1:  
-Well, for example, I would mention something, and it would manifest itself in some totally unrelated way shortly thereafter. For example, I'd mention something to my wife, and it would happen. I would do something, and something would happen that's related, but no, no way they're connected. If that makes sense. But the second thing, the disturbing thing, is a couple of days ago, I went into our house. I was working in the backyard, and I couldn't find my wife. And I said, " That's strange. Where did she go?" And I went back in the kitchen, and she was sitting there. And I said, " Oh, where were you?" She says, " Well, I've been sitting here all the time." And I thought, well, that's odd. The next morning, I woke up, and for a brief second, I saw an entity standing beside me, and a brief fraction of a second later, was I. It was as if I reawoke. The fabric and the background changed, and that entity was gone.
+Well, for example, I would mention something, and it would manifest itself in some totally unrelated way shortly thereafter. For example, I'd mention something to my wife, and it would happen. I would do something, and something would happen that's related, but no, no way they're connected. If that makes sense. But the second thing, the disturbing thing, is a couple of days ago, I went into our house. I was working in the backyard, and I couldn't find my wife. And I said, "That's strange. Where did she go?" And I went back in the kitchen, and she was sitting there. And I said, "Oh, where were you?" She says, "Well, I've been sitting here all the time." And I thought, well, that's odd. The next morning, I woke up, and for a brief second, I saw an entity standing beside me, and a brief fraction of a second later, was I. It was as if I reawoke. The fabric and the background changed, and that entity was gone.
 
 [01:48:12] Art Bell:  
 All right. Well, this is very weird. Yes, very weird indeed. All right. Well, thank you for the call and the story. Doctor, I had a recent experience. It was I don't know weeks before I actually began doing this program in July. That I'll describe to you briefly, and you can make of it what you will. I was working, and this is why he mentioned what he mentioned. I was working late at night on my computer, and I was doing research for this show coming up. You know, I knew I was about to be on the air in July, so sitting at my computer for hours, late at night after my family had long gone to bed, hours and hours in front of that computer, looking up stories and things, and all of a sudden, on my right, I saw what was a human figure shape, Doctor. And it started. It startled me really badly. It scared me, and I it blinked away, and I looked behind me. Why I don't know, but there it was behind me. At this point, I'm terrified. I mean, really terrified. I swung back to the left, and oh my God, it's right there to the left of me, and then gone, and it really didn't have, you know, appendages to it. But it was a human form: head, torso, something where the legs should be. I don't know what this thing was. I call it a shadow person. I guess we can call it whatever you want to call it. What is a shadow person anyway?
@@ -1277,7 +1277,7 @@ Okay, doctor, I it's not that I want to see anything. Thank you very much. Howev
 No. That's true. Hypnosis, a form of hypnosis, the 60 cycles or the 120 cycles form in the mind, the subconscious brain, and you start becoming hypersensitive to suggestion and autosuggestion.
 
 [01:55:21] Art Bell:  
-That was just my theory. Okay, listen. A lot of people. A lot of- I'm somebody who doesn't want to find these things because I'd rather not see them. Thank you. But if somebody actually wants to find a ghost, doctor, what is the best advice you can give those who would wish to actually see?
+That was just my theory. Okay, listen. A lot of people. A lot of- I'm somebody who doesn't want to find these things because I'd rather not see them. Thank you. But if somebody actually wants to find a ghost, doctor, what is the best advice you can give those who would wish to actually see them?
 
 [01:55:38] Michael Lynch:  
 You would have to go to some place that's public and that advertises that they're haunted, and then you could take your equipment with you. Like I said, sometimes a still camera is better than a video camera if you don't have the right frequencies. But that's the way you kind of get started. I don't recommend going to cemeteries, but with my equipment at night, they have certain restrictions, and I've been to several at night, and I don't get a lot of evidence. I get more evidence walking down the street. Like I got more evidence walking down the street of Tombstone, Arizona, than I did inside the Bird Cage.
@@ -1289,10 +1289,10 @@ You know that's really really interesting because the best EVP people I know als
 Yes,
 
 [01:56:28] Art Bell:  
-You know places where the
+You know, places where-
 
 [01:56:31] Michael Lynch:  
-Loop.
+The loop.
 
 [01:56:32] Art Bell:  
 Yeah,
@@ -1340,7 +1340,7 @@ Yeah, that entity was trying to get your attention and not trying to lethally ha
 All right. Well, it sure gets my attention. You know, some of what we talk about, yeah. You know, you can either believe it or not believe it. But when you have these scratches, I mean, really bad, bad scratches, as depicted on our website, the photograph you sent. My God, I, you know, that just doesn't come from nothing. Or in this case, sort of in a way, I guess it does. Let's go to Silverdale, Washington. Hello.
 
 [02:01:16] Caller 4:  
-Hello. Hi. I just want- hi, Art. Hello, Doctor Lynch. I wanted to say years ago I took a class with a lady, and during the class, psychic class, she was talking about the fact that her father, she would go to the Akashic Records that night for the class, and she said she'd always see her father, who had passed. He was a French soldier, and he had passed years before, and he was laying there always with the looked like angels around him, working on him, and she'd see him every night, and they would reassure her he'd be all right. And she told our class one time about it, and I just got kind of guided. We'll work on him tonight by my guides, and the next morning when we went to our class, she said the most wonderful thing had happened. She said he had come that night, and it's the only time he'd ever done it, and he sat on her bed and said he was fine now, and they conversed a little bit, and then he left, and she said, " I know he's fine." And she said, " I didn't see him laying there that night in the Akashic Records, on the way to the Akashic Records." So I think he probably needed to forgive himself for something that happened during the war, is what she felt too. So it was,
+Hello. Hi. I just want- hi, Art. Hello, Doctor Lynch. I wanted to say years ago I took a class with a lady, and during the class, psychic class, she was talking about the fact that her father, she would go to the Akashic Records that night for the class, and she said she'd always see her father, who had passed. He was a French soldier, and he had passed years before, and he was laying there always with the looked like angels around him, working on him, and she'd see him every night, and they would reassure her he'd be all right. And she told our class one time about it, and I just got kind of guided. We'll work on him tonight by my guides, and the next morning when we went to our class, she said the most wonderful thing had happened. She said he had come that night, and it's the only time he'd ever done it, and he sat on her bed and said he was fine now, and they conversed a little bit, and then he left, and she said, "I know he's fine." And she said, "I didn't see him laying there that night in the Akashic Records, on the way to the Akashic Records." So I think he probably needed to forgive himself for something that happened during the war, is what she felt too. So it was,
 
 [02:02:32] Michael Lynch:  
 Yes.
@@ -1382,7 +1382,7 @@ Yeah, I'm going to actually have a guest on audio energy. It's a very very inter
 Hey, Art. Hey, Doctor. I'm calling from Vegas. Quick question: You see all of these shows on TV where these investigators are going out and they're investigating prisons and asylums and that type of thing, but none of them ever talk about the possible attachments that these ghosts or entities or whatever could attach to them and go home with them and cause havoc. I can take my answer off the air, but what are your thoughts on that?
 
 [02:07:14] Michael Lynch:  
-God blesses the naive mind. I'm just going to say they are incredibly fortunate if they don't take something home with them or something doesn't follow them home, and that is something that
+God blesses the naive mind. I'm just going to say they are incredibly fortunate if they don't take something home with them or something doesn't follow them home, and that is something that-
 
 [02:07:30] Art Bell:  
 Now I'm with you. I think that I've been warning a friend who's using this program, this app to find ghosts. It's like in my mind, it's like using a Ouija board. You're going to invite something into your life, and you're not sure what you're inviting into your life, and you may not be able to uninvite it from your life. In other words, once you get something hanging around you, you've said it yourself. Those orbs, those energy balls, whatever they are, those spirits may not leave. Once you invite them in, they may not leave like a bad guest at night.
@@ -1440,7 +1440,7 @@ Well, I didn't know it at first. It took some time for me to realize because I k
 Yes.
 
 [02:14:18] Caller 6:  
-And he was talking a lot about you know your mood and people who can you know feel energy or negative energy and those sorts of emotions that can take over you know even just with
+And he was talking a lot about you know your mood and people who can you know feel energy or negative energy and those sorts of emotions that can take over you know even just with-
 
 [02:14:35] Art Bell:  
 So this wasn't even close to the normal you?
@@ -1452,13 +1452,13 @@ No, it just felt like, I mean, part of me was, is present, you know, like I am r
 Yeah. So so how did you get away from this, or did you?
 
 [02:15:16] Caller 6:  
-Well, I did. It took a lot of energy just to basically- what it is is, you know, we are all lights and we are all, you know, energy, and I think what happens possibly is when someone isn't ready to go and they're you know in the hospital and you know they have that moment of being released from their body. You know they
+Well, I did. It took a lot of energy just to basically- what it is is, you know, we are all lights and we are all, you know, energy, and I think what happens possibly is when someone isn't ready to go and they're you know in the hospital and you know they have that moment of being released from their body. You know they-
 
 [02:15:43] Art Bell:  
 Yes.
 
 [02:15:43] Caller 6:  
-Perhaps they're stuck there and they're trapped, or maybe, you know, they're trying to find that light in other people and they attach to it. And
+Perhaps they're stuck there and they're trapped, or maybe, you know, they're trying to find that light in other people and they attach to it. And-
 
 [02:15:52] Art Bell:  
 Doctor, Doctor, let's ask. Doctor, if you're close to somebody, for example, in the hospital, and they pass away, is it possible they attach to you?
@@ -1470,13 +1470,13 @@ Yes, yes, it is. Now, sometimes that's not necessarily true. Many people who die
 Wow!
 
 [02:17:00] Michael Lynch:  
-And then she said, " Okay, if there's anyone from the other side who would like to come and get this attachment and take him to the other side, please do." And then she asked the gentleman, " What is happening now?" And he said, while under hypnosis, he said, "God called his name, and he went into the light." The man came out of hypnosis, didn't remember anything because she erases that memory.
+And then she said, "Okay, if there's anyone from the other side who would like to come and get this attachment and take him to the other side, please do." And then she asked the gentleman, "What is happening now?" And he said, while under hypnosis, he said, "God called his name, and he went into the light." The man came out of hypnosis, didn't remember anything because she erases that memory.
 
 [02:17:30] Art Bell:  
 Let me guess. The pain was gone.
 
 [02:17:32] Michael Lynch:  
-Exactly. Now this also happened with another patient who swore up and down she had arthritis in her ankle, and she had a brace on it. And her doctor said, " You have arthritis." After hypnosis and after entity detachment, she got up and walked out.
+Exactly. Now this also happened with another patient who swore up and down she had arthritis in her ankle, and she had a brace on it. And her doctor said, "You have arthritis." After hypnosis and after entity detachment, she got up and walked out.
 
 [02:17:50] Art Bell:  
 After an entity detachment, okay.
@@ -1500,19 +1500,19 @@ Yeah.
 So those kind of attachments are not only possible, but and I mean, what if you work in a hospital? If you're a nurse or a doctor, how do you avoid such attachments?
 
 [02:18:14] Michael Lynch:  
-I Don't know. I don't know. But my partner in this is also a registered nurse, so she's not only registered nurse, she's also registered hypnotherapist, and so she works in the psychiatric ward of a major hospital here in St. Louis, and she sees all types of abnormal behavior. Now, some of it's controlled through chemicals and drugs, and others just requires a little bit of you know conditioning, you know, socialized conditioning, but she says what we up against on the other side is uncontrollable because we have to deal with it on its level. So whatever level it's at, so if it's cowering in fear or regret or dread, all that bleeds through, and if that attaches to someone, then they're going to suffer that.
+I don't know. I don't know. But my partner in this is also a registered nurse, so she's not only a registered nurse, she's also a registered hypnotherapist, and so she works in the psychiatric ward of a major hospital here in St. Louis, and she sees all types of abnormal behavior. Now, some of it's controlled through chemicals and drugs, and others just requires a little bit of you know conditioning, you know, socialized conditioning, but she says what we're up against on the other side is uncontrollable because we have to deal with it on its level. So whatever level it's at, so if it's cowering in fear or regret or dread, all that bleeds through, and if that attaches to someone, then they're going to suffer that.
 
 [02:19:09] Art Bell:  
 Okay,
 
 [02:19:09] Michael Lynch:  
-It's not a possession. It's not a possession, but it does
+It's not a possession. It's not a possession, but it does-
 
 [02:19:12] Art Bell:  
 Close.
 
 [02:19:13] Michael Lynch:  
-Play with their mind.
+play with their mind.
 
 [02:19:14] Art Bell:  
 All right. So here's a question for you: If somebody calls you, I would imagine with the work you do, you would get calls from people distressed with an attachment or with a haunting or with you know. Do you get these calls, and if so, how do you react to them?
@@ -1536,7 +1536,7 @@ Roswells, Art. Hi, and hello there, Dr. Lynch. A pleasure to have you on the pro
 Oh yes, yes, yes.
 
 [02:20:41] Caller 7:  
-And those spirit boxes, I'm telling you, are- those things are 100% real. They're valid. I've heard dozens of hours and seen from dozens of different devices clear, concise communication, entire sentences long to direct questions, and this stuff is so real. But what
+And those spirit boxes, I'm telling you, Art, those things are 100% real. They're valid. I've heard dozens of hours and seen from dozens of different devices clear, concise communication, entire sentences long to direct questions, and this stuff is so real. But what-
 
 [02:21:01] Art Bell:  
 I sure would like to hear recordings.
@@ -1548,13 +1548,13 @@ Oh, an excellent person that does this almost on a daily basis. Video, audio, th
 We'll look into.
 
 [02:21:18] Caller 7:  
-He doesn't do it for money or anything. But
+He doesn't do it for money or anything. But-
 
 [02:21:20] Art Bell:  
 That's fine. In fact, it's better if he doesn't do it for money. I really am a hands-on guy. I want to see. That's why I was impressed by the doctor's photographs tonight. I want to see evidence, either photographic evidence, or I want to hear it, or whatever. So if he's got actual, you said sentences, right?
 
 [02:21:39] Caller 7:  
-Yes, Stephen Huff has whole sentences from dozens of different boxes, communications with dozens of spirits-it's all up on YouTube, so so it can all be validated. But I have one quick question for the doctor in relation to these. Sometimes these spirit boxes get used by people who are speaking in English, but they do it in countries where that's not the primary language, say in Mexico or some place in Europe, and they're still getting responses even though they're in another language. Would the doctor perhaps have a possible explanation as to why that's the case?
+Yes, Stephen Huff has whole sentences from dozens of different boxes, communications with dozens of spirits-it's all up on YouTube, so it can all be validated. But I have one quick question for the doctor in relation to these. Sometimes these spirit boxes get used by people who are speaking in English, but they do it in countries where that's not the primary language, say in Mexico or some place in Europe, and they're still getting responses even though they're in another language. Would the doctor perhaps have a possible explanation as to why that's the case?
 
 [02:22:15] Art Bell:  
 I'd love to hear it. Sure, doctor.
@@ -1602,7 +1602,7 @@ Hello.
 Yes, hello.
 
 [02:23:54] Caller 8:  
-Oh, hi. Yeah, this question is for the doctor. So I go to a school that actually used to be an insane asylum in California. It's called California.
+Oh, hi. Yeah, this question is for the doctor. So I go to a school that actually used to be an insane asylum in California. It's called California-
 
 [02:24:06] Art Bell:  
 No, no, no! Don't tell me. Don't tell me. I don't need the name.
@@ -1617,7 +1617,7 @@ You go to a school.
 Yeah, used to be an insane asylum. So I'm calling from the dorm right now. My father used to work at the insane asylum, and I was just wondering if there's a way to either, you know, like go on both sides of the spectrum, stay away from any kind of activity, or maybe, I guess, invite any kind of activity if I want to, you know, just yeah.
 
 [02:24:43] Art Bell:  
-Is that what? What do you want to do, sir? You want to invite it, or you want to stay away?
+Is that what? What do you want to do, sir? You want to invite it, or do you want to stay away?
 
 [02:24:47] Caller 8:  
 Both, you know, both. I'm not really sure. I guess. I guess. Yeah. I want the doctor's opinion on that.
