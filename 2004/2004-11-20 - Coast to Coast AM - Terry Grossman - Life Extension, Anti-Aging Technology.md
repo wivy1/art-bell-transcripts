@@ -5,7 +5,7 @@
 **Topics:** Life Extension, Anti-Aging Technology  
 
 [00:00:28] Art Bell:  
-From the high desert, there we go, and the great American Southwest, where here in Pahrump, Nevada, there's a white sheet up about, looks to be about 1,000 feet. That would be snow that's then evaporating before it hits the ground, but with the moon out there just a little bit, providing a little bit of backlighting, you can see this wonderful white blanket that's sort of floating across the valley. It's incredible, absolutely incredible. At any rate, good morning, good afternoon, good evening, wherever you may be in the world's prolific time zones. This is that program called Coast to Coast AM Weekend Version. I'm Art Bell. Honored, privileged to be here with you, and we've got a lot to talk about. So let me begin with this. Comes under the "I knew it, I knew it" category. In a defeat for President Bush, rebellious House Republicans on Saturday derailed legislation that was designed to overhaul the nation's intelligence agencies along lines recommended by the September 11th Commission. Quote: "It's hard to reform." End quote. That was Speaker Dennis Hastert, who sought unsuccessfully to persuade critics among the GOP rank and file to swing behind the measure. Yeah, sure, I knew it. The moment I heard about something that would take the power at the top of our various three-lettered agencies - CIA, NSA, all those letters - and consolidate it, I knew there was going to be gigantic trouble, and that it would never work. And sure enough, it isn't. At least not yet. Maybe eventually. But I knew that anything like that would be bitterly, bitterly received in the halls of power. You know, at these agencies, they all have their little fiefdoms and kingdoms within these agencies, and something like this would drive them absolutely nuts.
+From the High Desert, there we go, and the great American Southwest, where here in Pahrump, Nevada, there's a white sheet up about, looks to be about 1,000 feet. That would be snow that's then evaporating before it hits the ground, but with the moon out there just a little bit, providing a little bit of backlighting, you can see this wonderful white blanket that's sort of floating across the valley. It's incredible, absolutely incredible. At any rate, good morning, good afternoon, good evening, wherever you may be in the world's prolific time zones. This is that program called Coast to Coast AM Weekend Version. I'm Art Bell. Honored, privileged to be here with you, and we've got a lot to talk about. So let me begin with this. Comes under the "I knew it, I knew it" category. In a defeat for President Bush, rebellious House Republicans on Saturday derailed legislation that was designed to overhaul the nation's intelligence agencies along lines recommended by the September 11th Commission. Quote: "It's hard to reform." End quote. That was Speaker Dennis Hastert, who sought unsuccessfully to persuade critics among the GOP rank and file to swing behind the measure. Yeah, sure, I knew it. The moment I heard about something that would take the power at the top of our various three-lettered agencies - CIA, NSA, all those letters - and consolidate it, I knew there was going to be gigantic trouble, and that it would never work. And sure enough, it isn't. At least not yet. Maybe eventually. But I knew that anything like that would be bitterly, bitterly received in the halls of power. You know, at these agencies, they all have their little fiefdoms and kingdoms within these agencies, and something like this would drive them absolutely nuts.
 
 This one, this story, I just wrote down "Bastards." Insurgents battled American troops in the streets of Baghdad Saturday, killing a U.S. soldier in an ambush, gunning down four government employees. In signals that guerrillas remain a potent force despite the fall of their stronghold of Fallujah, nine Iraqis also died in fighting west of the capital in Fallujah, where U.S. Marines and soldiers are still battling pockets of resistance. Insurgents waved - get this - insurgents waved a white flag. And then opened fire on U.S. troops, causing casualties. Bastards. That's, of course, what would you expect? I suppose. You know, but they depend on our usual rules of engagement, and generally, when you wave a white flag, that means you're giving up. But they used it to ambush and wound, if not kill, some of our people.
 
@@ -60,7 +60,7 @@ All right. Well, then here they come. Yes, isn't that interesting? There have be
 That thing does rock, doesn't it? All right, listen. The phone numbers are a little bit different on the weekend, so please make note.
 
 [00:22:57] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:38] Art Bell:  
 And you, open unscreened calls coming right up. So turn the radio up a notch and get set because we're about to rock.
@@ -102,7 +102,7 @@ It was not just Michigan, as I'm sure you're aware.
 Okay. Yeah.
 
 [00:25:17] Art Bell:  
-It was all across the northern latitudes. In fact, they were seen at one point as far south as Arizona. So yes, we had some magnificent solar disturbances. But I want to make it clear again that what I perceive as wrong with the ionosphere right now has no relationship to that period of disturbance at all. In fact, looking at the current numbers, and I do realize there are some hot, you know, very fast stuff coming from the sun particles, but still, it none of this justifies what we have been experiencing for the last six weeks, five or six weeks. I'm telling you, I have never seen anything like it, and those who operate on those frequencies understand exactly what I'm talking about. What we need to do is reach out and get an expert in that area, and have I'm sure there's an explanation. But until then, my personal little headline is: There is something wrong with the ionosphere. Wildcard line, You're on the air. Hello.
+It was all across the northern latitudes. In fact, they were seen at one point as far south as Arizona. So yes, we had some magnificent solar disturbances. But I want to make it clear again that what I perceive as wrong with the ionosphere right now has no relationship to that period of disturbance at all. In fact, looking at the current numbers, and I do realize there are some hot, you know, very fast stuff coming from the sun particles, but still, it none of this justifies what we have been experiencing for the last six weeks, five or six weeks. I'm telling you, I have never seen anything like it, and those who operate on those frequencies understand exactly what I'm talking about. What we need to do is reach out and get an expert in that area, and have him- I'm sure there's an explanation. But until then, my personal little headline is: There is something wrong with the ionosphere. Wildcard line, you're on the air. Hello.
 
 [00:26:22] Caller 3 (Jason):  
 Hi, this is Jason from Las Vegas calling. How are you?
@@ -126,7 +126,7 @@ Ah, yes. There are people getting results, and I'm working on getting them on th
 That would be great. I'd love to hear some more about that. I mean, you know, I mean, just recently having family pass away and whatnot. You know, I mean, it's just kind of a pipe dream, really. But you know, just something I'd like to hear about.
 
 [00:27:09] Art Bell:  
-All right, sir. I appreciate the call. And if you didn't hear it, what to a lot of people amounted to an hour and twenty minutes of just unbearable noise and weirdness was, in a lot of ways, I consider it to be one of the most important stories I ever put on the air. I mean, we're look, we're not here to do what everybody else does on talk shows, and so sometimes that results in something really weird. SPIRICOM was one of those times. This man, George Meeks, for years, for his whole life, adult life, worked on technical ways, and they were described in great detail on the website to talk to the other side. And in my mind, he proved he was doing it. It was one of the most incredible. If you had the patience, and I begged people to have the patience to sit through it as I played that, I received hundreds, no, thousands of emails about SPIRICOM, and the people who really did strain and listen and understood what they were hearing just were totally blown away. I think it's the real McCoy. East of the Rockies, you're on the air. Hi. Hello.
+All right, sir. I appreciate the call. And if you didn't hear it, what to a lot of people amounted to an hour and 20 minutes of just unbearable noise and weirdness was, in a lot of ways, I consider it to be one of the most important stories I ever put on the air. I mean, we're look, we're not here to do what everybody else does on talk shows, and so sometimes that results in something really weird. SPIRICOM was one of those times. This man, George Meeks, for years, for his whole life, adult life, worked on technical ways, and they were described in great detail on the website to talk to the other side. And in my mind, he proved he was doing it. It was one of the most incredible. If you had the patience, and I begged people to have the patience to sit through it as I played that, I received hundreds, no, thousands of emails about SPIRICOM, and the people who really did strain and listen and understood what they were hearing just were totally blown away. I think it's the real McCoy. East of the Rockies, you're on the air. Hi. Hello.
 
 [00:28:23] Caller 4:  
 Yeah. Hi.
@@ -291,7 +291,7 @@ Yes.
 Yeah. Okay, good. If it became the law in California that a little black box that would report your movements to a satellite by law had to go into your car, how would you react? I'm just curious.
 
 [00:34:18] Caller 5:  
-Well, I'd be stunned. I, you know, a stunned, outraged. I'd be trying to find others who felt like me that we could, you know, politically, you know, peacefully kind of a legal resistance to this. You know, it's really-
+Well, I'd be stunned. I, you know, a stunned, outraged. I'd be trying to find others who felt like me that we could, you know, politically, you know, peacefully form some kind of a legal resistance to this. You know, it's really-
 
 [00:34:35] Art Bell:  
 If push came to shove, though, and they said, "Look, you either take this or you don't get a license. You don't drive."
@@ -324,7 +324,7 @@ Yes, the way they live their life is obviously the way you should be living your
 You bet.
 
 [00:35:57] Art Bell:  
-Right. Take care. So there is a outraged Californian, and again, it has not yet happened. However, many on the governor's staff are apparently very hot on the idea, and it's a little black box that would fit inside your car, report to a satellite on your movements, how many miles you drive, what roads you drive on, perhaps just everything about you, and then even your speed, I suppose, calculated on the fuel usage. Or speed could just be another little piece of data that's reported. Big Brother, indeed. First time caller line, you're on the air. Hello. You have your radio on. Please extinguish your radio as a first step toward getting on the air. No, he's not going to do it. Well, then we're out of here. Wildcard line, you're on the air. Hello, hello. Going once, going twice.
+Right. Take care. So there is an outraged Californian, and again, it has not yet happened. However, many on the governor's staff are apparently very hot on the idea, and it's a little black box that would fit inside your car, report to a satellite on your movements, how many miles you drive, what roads you drive on, perhaps just everything about you, and then even your speed, I suppose, calculated on the fuel usage. Or speed could just be another little piece of data that's reported. Big Brother, indeed. First-time caller line, you're on the air. Hello. You have your radio on. Please extinguish your radio as a first step toward getting on the air. No, he's not going to do it. Well, then we're out of here. Wildcard line, you're on the air. Hello, hello. Going once, going twice.
 
 [00:36:52] Caller 6:  
 Yeah, I'm calling.
@@ -366,7 +366,7 @@ It does.
 Yeah, because when it all started, the aliens are in cahoots with the Mexicans. They trans- The UFOs-
 
 [00:37:42] Art Bell:  
-See, I let him. I let him self-destruct, which he did quite readily. He was apparently trying to pull some sort of prank, but even he couldn't carry it out. He just sort of self-destructed in the middle of his silliness. East of the Rockies, you're on here. Hello.
+See, I let him. I let him self-destruct, which he did quite readily. He was apparently trying to pull some sort of prank, but even he couldn't carry it out. He just sort of self-destructed in the middle of his silliness. East of the Rockies, you're on the air. Hello.
 
 [00:38:02] Caller 8 (Diane):  
 Hi.
@@ -381,7 +381,7 @@ My name is Diane.
 Hi, Diane.
 
 [00:38:06] Caller 8 (Diane):  
-Hi, and I just I have one thing I wanted to just throw out at you. But first, I just wanted to go ahead and say also that here in Iowa, up until just a couple of days ago, for at least a week, about a half a dozen AM stations that I listen to at night,
+Hi, and I just- I have one thing I wanted to just throw out at you. But first, I just wanted to go ahead and say also that here in Iowa, up until just a couple of days ago, for at least a week, about a half a dozen AM stations that I listen to at night,
 
 [00:38:23] Art Bell:  
 They're gone.
@@ -396,7 +396,7 @@ Yes.
 And I didn't know what was going on.
 
 [00:38:26] Art Bell:  
-Yes, well, what's going on is something very odd, hon. We had aurora borealis due to some sun flares, but this condition has extended- Was present before the sun flares and continues now, well after the effect of the sun flares, and that's what's got me
+Yes, well, what's going on is something very odd, hon. We had aurora borealis due to some sun flares, but this condition has extended- Was present before the sun flares and continues now, well after the effect of the sun flares, and that's what's got me-
 
 [00:38:44] Caller 8 (Diane):  
 I think it's pretty strange.
@@ -408,13 +408,13 @@ Very concerned. Otherwise, the aurora is very pretty when it's there, isn't it?
 Yeah.
 
 [00:38:51] Art Bell:  
-What? What did you get to see some of it?
+What? What- did you get to see some of it?
 
 [00:38:56] Caller 8 (Diane):  
 Just- No. Just some friends of mine said they saw some of it.
 
 [00:38:59] Art Bell:  
-No. Well, sometimes it can get absolutely beautiful-reds, greens, mixing, moving like jelly across the sky.
+No. Well, sometimes it can get absolutely beautiful. Reds, greens, mixing, moving like jelly across the sky.
 
 [00:39:07] Caller 8 (Diane):  
 Oh, I'd love to see that.
@@ -438,7 +438,7 @@ All right.
 They don't want you to not watch them.
 
 [00:40:08] Art Bell:  
-Yeah, I, I'm not. Listen, here's the deal: either it's a urban legend or it's real legislation that may be proposed. But here's what I get out of it: the commercial people who sponsor television shows are beginning to get very upset at the TiVos of the world, these are devices that record upon a hard drive television programs, and then when you play them back, you're able to readily skip boom, boom, boom, boom right across the commercials, and watch oh, let's say a one-hour program, and probably about two-thirds the time it would take you to watch if you sat there and sat through each commercial. Now it's not all that different than VCRs. I mean, you could record a commercial and then go by them. TiVo simply makes it a little easier. So the rumor is, and at this stage I can't qualify it beyond a rumor, that the manufacturers want some sort of bill introduced making it illegal or impossible, perhaps impossible, for you to skip through the commercials. So there you go. That a little black box in your car. First time caller line. You're on the air. Hello.
+Yeah, I, I'm not. Listen, here's the deal: either it's an urban legend or it's real legislation that may be proposed. But here's what I get out of it: the commercial people who sponsor television shows are beginning to get very upset at the TiVos of the world, these are devices that record upon a hard drive television programs, and then when you play them back, you're able to readily skip boom, boom, boom, boom right across the commercials, and watch oh, let's say a one-hour program, and probably about two-thirds the time it would take you to watch if you sat there and sat through each commercial. Now it's not all that different than VCRs. I mean, you could record a commercial and then go by them. TiVo simply makes it a little easier. So the rumor is, and at this stage I can't qualify it beyond a rumor, that the manufacturers want some sort of bill introduced making it illegal or impossible, perhaps impossible, for you to skip through the commercials. So there you go. That little black box in your car. First-time caller line. You're on the air. Hello.
 
 [00:41:24] Caller 9 (Jeff):  
 Good evening, Mr. Bell. How are you, sir?
@@ -447,7 +447,7 @@ Good evening, Mr. Bell. How are you, sir?
 Ah, quite well, thank you.
 
 [00:41:27] Caller 9 (Jeff):  
-This is Jeff from Kim, Texas, sir. I'm a longtime listener and a first time caller. I was wondering, is there any possible way I could get any information on Miss Strieber's condition, sir? I haven't heard anything in a while, sir.
+This is Jeff from Kim, Texas, sir. I'm a longtime listener and a first-time caller. I was wondering, is there any possible way I could get any information on Miss Strieber's condition, sir? I haven't heard anything in a while, sir.
 
 [00:41:39] Art Bell:  
 Well, the last I heard, she was doing quite well and had been moved out of the intensive care ward into a regular ward where she's recovering and with all her faculties intact.
@@ -462,10 +462,10 @@ Thank you very much for calling. He refers to Anne Strieber, who had a bleeding 
 The After Dark newsletter. Subscribe now by calling toll free 1-888-727-5505.
 
 [00:44:43] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:24] Art Bell:  
-Oh, who loves you, baby? Well, of course we love you, and we want you to live forever. And if you listen carefully over the coming few hours, you may learn how to do exactly that, or you may learn the state of the science that will eventually get you there if you so desire. That-that's a question all by itself, isn't it? If you so desire. Anyway, coming right up, Dr. Terry Grossman.
+Oh, who loves you, baby? Well, of course we love you, and we want you to live forever. And if you listen carefully over the coming few hours, you may learn how to do exactly that, or you may learn the state of the science that will eventually get you there if you so desire. That- that's a question all by itself, isn't it? If you so desire. Anyway, coming right up, Dr. Terry Grossman.
 
 [00:46:07] Art Bell:  
 Dr. Terry Grossman is indeed a medical doctor. He is also the founder and the medical director of Frontier Medical Institute in Denver, Colorado. His longevity medical practice attracts patients. I can imagine it would, including many VIPs from around the country. In fact, around the world. He graduated from Brandeis University in '68 and the University of Florida School of Medicine in '79. Dr. Grossman undertook the study of nutritional and anti-aging medicine back in 1994. And in '95, opened Frontier Medical Institute in Denver. So he must have thought it worked. That quickly grew into one of the largest complementary medical centers in the country. He is assistant professor of family practice at the University of Colorado School of Medicine. He is a member and board-certified physician by the American Academy of Anti-Aging Medicine as well as the American Holistic Medical Association. Dr. Grossman is also a widely sought-after lecturer on longevity medicine throughout the U.S. and has presented keynote addresses at anti-aging seminars all the way around the world. In addition, he is the author of the "Baby Boomers' Guide to Living Forever" and "Fantastic Voyage: The Science Behind Radical Life Extension." Here is Dr. Terry Grossman. Doctor, welcome to the program.
@@ -513,19 +513,19 @@ More than the younger baby boomers who are right now have just turned 40. And fo
 All right. Let's talk then about decades. Assuming it is now possible to extend life by decades, that's quite a claim, right there. Let's talk about that. What would have to be done to take somebody, let's say our age, roughly, and extend their life decades long enough to perhaps get to the magic bullet point?
 
 [00:50:29] Terry Grossman:  
-Well, we in our book we discuss what we refer to as the three bridges. And bridge one consists of today's therapies, things people can either do or take advantage of from the medical community available now that will enable people to live long enough so that they can then take full advantage of bridge two. And bridge two is really the full expression of the biotechnology revolution, which is only now just beginning, but-
+Well, we in our book we discuss what we refer to as the three bridges. And Bridge One consists of today's therapies, things people can either do or take advantage of from the medical community available now that will enable people to live long enough so that they can then take full advantage of Bridge Two. And Bridge Two is really the full expression of the biotechnology revolution, which is only now just beginning, but-
 
 [00:51:02] Art Bell:  
-What would bridge two be? I mean, is it these telomeres or whatever they are, and being able to control them, or what do you even though you might not know exactly what it is? What is your best guess about what bridge two actually will be?
+What would Bridge Two be? I mean, is it these telomeres or whatever they are, and being able to control them, or what do you even though you might not know exactly what it is? What is your best guess about what Bridge Two actually will be?
 
 [00:51:19] Terry Grossman:  
-Well, in bridge two, I consider that it be actually five key elements of bridge two therapies, and the telomeres actually are part of one of these therapies. But I would consider, for instance, stem cell therapies that we hear so much about in the news.
+Well, in Bridge Two, I consider that it be actually five key elements of Bridge Two therapies, and the telomeres actually are part of one of these therapies. But I would consider, for instance, stem cell therapies that we hear so much about in the news.
 
 [00:51:36] Art Bell:  
 Oh yes.
 
 [00:51:37] Terry Grossman:  
-Both the embryonic stem cells and adult stem cells, which we could talk about as one of the true big five of the bridge two therapies.
+Both the embryonic stem cells and adult stem cells, which we could talk about as one of the true big five of the Bridge Two therapies.
 
 [00:51:46] Art Bell:  
 May I please ask from a purely medical and scientific point of view, how important are embryonic stem cells versus adult stem cells to this research that could potentially have us on our way to living forever? I'm talking now about the embryonic ones. How important are they?
@@ -561,7 +561,7 @@ Yes, basically to tell it to go back to be less differentiated because it's not 
 But that kind of level of research, it seems to me, would be quite a ways down line from the embryonic research.
 
 [00:56:02] Terry Grossman:  
-I'm not sure that it's that far away. Things are progressing very very quickly, and due to the fact that there has been a relative difficulty in getting funds to do embryonic stem cell research, some laboratories have begun to look more seriously at adult stem cells, and they may have considerable value. So, if we can coax the adult stem cells to dedifferentiate to become more like the what are called pluripotent or totipotent stem cells, which are the earlier embryonic-like stem cells, then we will be able to utilize them for the purposes we want.
+I'm not sure that it's that far away. Things are progressing very, very quickly, and due to the fact that there has been a relative difficulty in getting funds to do embryonic stem cell research, some laboratories have begun to look more seriously at adult stem cells, and they may have considerable value. So, if we can coax the adult stem cells to dedifferentiate to become more like the what are called pluripotent or totipotent stem cells, which are the earlier embryonic-like stem cells, then we will be able to utilize them for the purposes we want.
 
 [00:56:36] Art Bell:  
 Maybe we should explain to the audience when you say differentiate. In other words, they are differentiated as a hair. In other words, you're going to become a hair follicle, or you're going to become a liver, or you're going to become a fingernail, or that's what these things are, right?
@@ -654,13 +654,13 @@ All right, hold it right there, doctor. We're at the bottom of the hour. Doctor 
 To access the audio archives of Coast to Coast AM, log on to `coasttocoastam.com`.
 
 [01:06:43] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:25] Art Bell:  
-It is. This song actually may have been very very pessimistic. It may not take nearly that long. Dr. Terry Grossman is my guest, and much of what they're singing about - it's already happening.
+It is. This song actually may have been very, very pessimistic. It may not take nearly that long. Dr. Terry Grossman is my guest, and much of what they're singing about - it's already happening.
 
 [01:07:58] Art Bell:  
-So, in other words, these stem cells are things that can be differentiated. That is to say, they are told what they're going to be. Now, normally, our genetic code orders them to be what they are. What Dr. Grossman is talking about is a way to take either the very early stem cells, the very very early ones, which are essentially blank, which you would think would make them easier to work with, and that's why the great argument over embryonic stem cells or adult stem cells, and then like you would erase a blackboard, I guess you erase it and then tell it what you want it to be. Is that a simplified but roughly accurate?
+So, in other words, these stem cells are things that can be differentiated. That is to say, they are told what they're going to be. Now, normally, our genetic code orders them to be what they are. What Dr. Grossman is talking about is a way to take either the very early stem cells, the very, very early ones, which are essentially blank, which you would think would make them easier to work with, and that's why the great argument over embryonic stem cells or adult stem cells, and then like you would erase a blackboard, I guess you erase it and then tell it what you want it to be. Is that a simplified but roughly accurate?
 
 [01:08:41] Terry Grossman:  
 Yes, Art, that's quite accurate.
@@ -693,7 +693,7 @@ Need to take a Dacron type of graft and use that instead of the patient's own. I
 That song was pessimistic, wasn't it? I mean, we're going to-
 
 [01:10:42] Terry Grossman:  
-Twenty-five twenty-five song. I think that really they're out of the ballpark altogether because they're not taking into account the fact that change is accelerating. Technological progress is really changing at accelerating rate. And right now, for instance, we have accomplished, or we are at a rate to accomplish, as much technological change in the first 20 years of this century as we did in the entire last century.
+2525 song. I think that really they're out of the ballpark altogether because they're not taking into account the fact that change is accelerating. Technological progress is really changing at an accelerating rate. And right now, for instance, we have accomplished, or we are at a rate to accomplish, as much technological change in the first 20 years of this century as we did in the entire last century.
 
 [01:11:08] Art Bell:  
 So it's the technology is increasing exponentially.
@@ -828,7 +828,7 @@ Yeah.
 But we're also talking about sugar in soft drinks. That's probably the biggest source of sugar for most Americans.
 
 [01:17:04] Art Bell:  
-I have a friend who's on his way out soon, then. I mean, he just - one after another after another carbonated, totally addicted to carbonated drinks.
+I have a friend who's on his way out soon, then. I mean, he just- one after another after another carbonated- totally addicted to carbonated drinks.
 
 [01:17:14] Terry Grossman:  
 Well, you- the average American consumes somewhere in the neighborhood of 154 pounds of sugar a year, and that has increased also exponentially. Unfortunately, over the past several decades, it was only in the neighborhood of 20 pounds or so at the beginning of the last century. So that's gone way, way up, and it's really been associated with a lot of degenerative diseases.
@@ -894,7 +894,7 @@ Do you recall going in front of some Japanese bakery windows and inside in Japan
 They have little plastic plates of food.
 
 [01:19:51] Art Bell:  
-That's right. Yeah, and
+That's right. Yeah, and-
 
 [01:19:52] Terry Grossman:  
 It didn't do much for me. I'll tell you.
@@ -909,7 +909,7 @@ Soy?
 Soy. Soy. It was the most disagreeable experience I ever had in my life.
 
 [01:20:28] Terry Grossman:  
-Well,
+Well-
 
 [01:20:29] Art Bell:  
 That's what they do.
@@ -1014,7 +1014,7 @@ All right, hold tight. We're at the top of the hour. From the high desert in the
 Miss part of the show? Listen online with Streamlink. Log on to `coasttocoastam.com`.
 
 [01:28:29] Ross Mitchell:  
-To talk with Art Bell, call the Wild Card line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:29:10] Art Bell:  
 It certainly is, and my guest is Dr. Terry Grossman, who just finished telling us how good turkey would be for us. We're discussing, I don't know, the possibility, eventually, of living forever, and certainly of severe life extension. Much of it possible beginning really right now, and if you didn't know that, you're going to want to listen very carefully. I am not a big turkey fan, he says, as it comes toward Thanksgiving and another opportunity to turkey. I once took a flight to Puerto Rico, and I was going to name the airlines, but I guess I won't. And you know, they-it's finally meal time, and you know, it's a pretty long trip from West Coast to Puerto Rico. Anyway, so the stewardess comes up, and here's they hand out a little thing with the meal. This was back in the days when they actually served meals on airliners, serious meals, and there was a menu. You know, and you know what the choice was. The choice was turkey burgers. Actually, it said burgers and then turkey in parentheses. So, turkey burgers. You know, I'm not a big turkey burger person, so I- And then the other choices were so you get turkey burgers, turkey ham, or turkey. That was the choice: turkey burgers, turkey ham, or turkey. And I wrote a scathing letter to the airline in question, and I told them it was a foul choice indeed.
@@ -1160,7 +1160,7 @@ Yes. So, and when we do that to ourselves, and cortisol is unfortunately a conco
 It's a very stressful, very stressful world, doctor.
 
 [01:38:36] Terry Grossman:  
-I don't recall almost any patient that I ask if they have a stressful lifestyle and they say no. I mean, it's very rare that people say to me, "Oh no, I don't have any stress, or I don't have any significant stress in my life." I think it's just a concomitant of the age that we live in. But anyway, it is so controlling cortisol, and you can do that through one of the other pyramids of the Bridge One therapies, which is exercise. Exercise will reduce stress, and meditation or prayer, whatever it is that reduces stress for that individual, is of value. Going to yoga classes, things like that. So that's a very very important part. And I think perhaps one of the most important of all, and the thing that will give people a payoff almost immediately, is the early detection of disease. And I mentioned the two big killers in the United States: heart disease and cancer. And heart disease, we had very imprecise means of detecting heart disease until it was too late, a la Bill Clinton. Here's a man who had access to the best medical care, yet he ended up having heart disease undetected until he needed essentially an emergency bypass.
+I don't recall almost any patient that I ask if they have a stressful lifestyle and they say no. I mean, it's very rare that people say to me, "Oh no, I don't have any stress, or I don't have any significant stress in my life." I think it's just a concomitant of the age that we live in. But anyway, it is so controlling cortisol, and you can do that through one of the other pyramids of the Bridge One therapies, which is exercise. Exercise will reduce stress, and meditation or prayer, whatever it is that reduces stress for that individual, is of value. Going to yoga classes, things like that. So that's a very, very important part. And I think perhaps one of the most important of all, and the thing that will give people a payoff almost immediately, is the early detection of disease. And I mentioned the two big killers in the United States: heart disease and cancer. And heart disease, we had very imprecise means of detecting heart disease until it was too late, a la Bill Clinton. Here's a man who had access to the best medical care, yet he ended up having heart disease undetected until he needed essentially an emergency bypass.
 
 [01:39:49] Art Bell:  
 Right.
@@ -1178,7 +1178,7 @@ And I think in most cases, heart disease is preventable.
 All of these things taken together then might give you decades if you did them all somewhat.
 
 [01:40:47] Terry Grossman:  
-If you take them all together, I think we are talking about decades. So we're talking about people our age in the late fifties. If we can add a decade or two to our life, that flips us under the wire when these bridge two and then ultimately bridge three therapies will begin to kick in.
+If you take them all together, I think we are talking about decades. So we're talking about people our age in the late fifties. If we can add a decade or two to our life, that flips us under the wire when these Bridge Two and then ultimately Bridge Three therapies will begin to kick in.
 
 [01:41:01] Art Bell:  
 What about the brain? I guess we understand less about the brain than nearly any other organ in our body. Truly, so isn't there the danger of the physical body being quite healthy, but a mental deterioration making it all absolutely not worthwhile?
@@ -1202,10 +1202,10 @@ Absolutely.
 Even at latter stages, when you get to stage two, for example,
 
 [01:41:53] Terry Grossman:  
-Yeah, the bridge two strategies
+Yeah, the Bridge Two strategies-
 
 [01:41:54] Art Bell:  
-Bridge two, yes.
+Bridge Two, yes.
 
 [01:41:55] Terry Grossman:  
 I think these will help. For instance, I'm lucky in one way, in that genetically, one of my grandparents lived to be almost 105, and he was very sharp, and his memory was perfectly intact. And when he just died suddenly of a stroke shortly before his 105th birthday, he still his faculties were quite good. And I think people can do that. I think he kept his mind alive. He was fluent in a half a dozen languages. He read in all of those languages, and by keeping your mind active, I think we can. The brain is like that, like a muscle. We keep the brain active. I think we can maintain, and once again, avoiding excessive stress because over the course of decades, excessive stress will attack the mind and actually kill neurons.
@@ -1223,13 +1223,13 @@ No, no, no, no. We're a real Type A personality, and the stress is everywhere. A
 Yes, absolutely. But I think we can do even more by, you know, I don't think it's possible to really, you know, eliminate stress from our lives. And I think we all need stress in our lives because without you know stress, there really is no. You just become too complacent. And you know you don't accomplish much with your life. I think stress is actually a good thing in limited amounts. It's just where stress spirals out of control and interferes with health that it's a bad thing. And when it becomes a discomfort, then we have to take measures to control it through the other strategies.
 
 [01:43:45] Art Bell:  
-All right, that we've discussed bridge two, which to us today seems magic, the stem cells, and there's probably more, isn't there?
+All right, that we've discussed Bridge Two, which to us today seems magic, the stem cells, and there's probably more, isn't there?
 
 [01:43:54] Terry Grossman:  
 Oh, absolutely.
 
 [01:43:55] Art Bell:  
-What else is in bridge two?
+What else is in Bridge Two?
 
 [01:43:56] Terry Grossman:  
 Well, we hinted on. You mentioned telomere therapy, and the telomeres are the end caps of the chromosomes. And there's this every time the chromosome divides, telomere comes off. There are these beads at the end of the chromosomes, and there is an enzyme called telomerase, which keeps the end caps on. And with telomere telomerase strategies, we may be able to extend life. That's one of the therapies we have hinted a little bit about. Therapeutic cloning. Therapeutic cloning is the creation of organs and tissues. The creation of a heart muscle, the creation of a cornea or a bone or things like that, or even an entire heart. But we're not talking about reproductive cloning, a la Dolly. We're not talking about creating clones of ourselves, but harnessing cloning, therapeutic cloning, where we create tissues and organs that we need. This is a wonderful strategy that could lead to many many decades of additional life for people. Proteomics and genomics. Genomics is a therapy that's available today. It's a diagnostic modality where we can actually look and see what genes people have. Because if you know, for instance, that you're predisposed to get Alzheimer's disease, then there's certain things you can do to reduce your risk. And if you know that you're predisposed to developing lung cancer, for instance, then you want to be very, very careful to live the type of life that reduces your risks of that. So, with the genomics therapies, you can do that today, which has only been available in the last few years. And then that'll lead to what's called proteomics therapies, where by knowing what genes you have, genes express themselves by making proteins. You can actually design proteins to accomplish specific goals or to block certain genes, so we have all types of therapies to affect genes, gene-based therapies that will lead to dramatic increases in lifespan and health.
@@ -1274,16 +1274,16 @@ Well, caloric restriction is, in animal experiments, the only therapy that we ha
 Wow! All right, hold that thought. We'll come back to it. And to Dr. Terry Grossman, middle of the night, middle of the darkness. This is Coast to Coast AM. So you want to live forever? I'll take that as a yes. At about two in the morning.
 
 [01:50:01] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033. From West of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:50:42] Art Bell:  
-It is. Listen here, my guest is a highly credentialed physician, professor Terry Grossman, anti-aging, and he's described several bridges, and we're on bridge one right now. That's a time when you can actually extend your life by several decades if you do the right things. We've described Bridge Two, which begins to get a little more magical. You know, the stem cells, things like that. Telomeres. Then there's Bridge Three, and Bridge Three is what we're talking about right now. Bridge Three means that you virtually would have the opportunity to live forever, save the possibility of an accident. I'm going to bring that one up in a moment.
+It is. Listen here, my guest is a highly credentialed physician, professor Terry Grossman, anti-aging, and he's described several bridges, and we're on Bridge One right now. That's a time when you can actually extend your life by several decades if you do the right things. We've described Bridge Two, which begins to get a little more magical. You know, the stem cells, things like that. Telomeres. Then there's Bridge Three, and Bridge Three is what we're talking about right now. Bridge Three means that you virtually would have the opportunity to live forever, save the possibility of an accident. I'm going to bring that one up in a moment.
 
 [01:51:48] Art Bell:  
 Not science fiction. You're listening to, you know, the real thing this morning. Both what can be done now and what's coming. And I got a very interesting email from a fellow named Joel, and Joel just asks some really superb questions. So I want to be sure that Joel gets credit for the email for the questions. These are good ones, Joel. And here's where it begins. "Terry and Art, on Coast to Coast tonight. Please, if you would, talk about the increasing mathematical probability of death by accident as we get older. Check this out. About 25 years ago, I read somewhere that the probability of accidental death approached 99-plus percent during a 700-year human lifespan. To put it another way, if humans had the natural ability to live to be 1,000 years old, then 99% of us would be dead by age 700, even in good health, because there was a 99% probability of death by accidental cause during the first 700 years of life." Doctor?
 
 [01:53:02] Terry Grossman:  
-Yes, Art. This is- These mathematical models have been done by statisticians up till now, and I don't know what the exact figures are, and I don't know what models they use to build this, but I think he's pretty close to correct on these, because if we reach the point where the bridge three technologies are in full blossom, and we are able to live on for an indefinite period thanks to these technologies, then really the only thing we need to worry about is some sort of accident or catastrophe, if you would. And the statistical models indicate that that sort of catastrophe would occur somewhere, like the bell shaped curve would be somewhere in the neighborhood of 300, 400 years. So half the people would die somewhere around that time, and then a few would live well beyond that. But I think he's right. At 700 years, the overwhelming majority of people would have, during that 700 years, suffered a fatal accident.
+Yes, Art. This is- These mathematical models have been done by statisticians up till now, and I don't know what the exact figures are, and I don't know what models they use to build this, but I think he's pretty close to correct on these, because if we reach the point where the Bridge Three technologies are in full blossom, and we are able to live on for an indefinite period thanks to these technologies, then really the only thing we need to worry about is some sort of accident or catastrophe, if you would. And the statistical models indicate that that sort of catastrophe would occur somewhere, like the bell shaped curve would be somewhere in the neighborhood of 300, 400 years. So half the people would die somewhere around that time, and then a few would live well beyond that. But I think he's right. At 700 years, the overwhelming majority of people would have, during that 700 years, suffered a fatal accident.
 
 [01:53:58] Art Bell:  
 Wouldn't people freak out? I mean, wouldn't they all of a sudden adopt this never get out of bed psychology? Wouldn't there begin to be a psychosis that would spread across the land like wildfire? Now that you can virtually live forever, all you've got to fear is an accident. So we'd become so damn safety conscious that we'd, you know, we'd have warning labels on pens.
@@ -1337,7 +1337,7 @@ Which I think will be doable in the not too distant future, will also be doable.
 To those people out in the audience right now who would say, "Look, this is all interesting, but you know what? I'm a biological person. I believe aging is a natural process. I look forward to my soul's reward for the wonderful life that I've led so far on this earth. Yeah, a little personal laughter, and so I'm not into all of this. Aging is a natural, well, it's nature, and I look forward to the reward there on the other side or whatever's waiting."
 
 [02:00:12] Terry Grossman:  
-Well, I certainly think that everyone is entitled to you know to do whatever they want or not do what they want, but as human beings, we as a species were not content to live the 18 or 30 years that we were given, you know, to our ancestors thousands of years ago. Life back then was very very difficult and filled with hazards, and really the ultimate goal of all of the advances we've had over the last centuries has been to improve human performance to alleviate suffering and to extend life. Now we're just moving to a point where we're doing it a little bit better than we've done in the past. So, if people don't want to do that, you know, I guess it's just a matter of where do you draw the line?
+Well, I certainly think that everyone is entitled to you know to do whatever they want or not do what they want, but as human beings, we as a species were not content to live the 18 or 30 years that we were given, you know, to our ancestors thousands of years ago. Life back then was very, very difficult and filled with hazards, and really the ultimate goal of all of the advances we've had over the last centuries has been to improve human performance to alleviate suffering and to extend life. Now we're just moving to a point where we're doing it a little bit better than we've done in the past. So, if people don't want to do that, you know, I guess it's just a matter of where do you draw the line?
 
 [02:00:58] Art Bell:  
 Well, you do understand that there are people with belief systems, and frankly, those perhaps who don't have them that are quite content with the way it's laid out today and how it works, and the fact that our life ends at a certain time.
@@ -1451,7 +1451,7 @@ Well, science tends to you know require evidence. The scientific method.
 Yes.
 
 [02:07:31] Terry Grossman:  
-You really need to have
+You really need to have-
 
 [02:07:32] Art Bell:  
 Evidence.
@@ -1493,7 +1493,7 @@ Yeah. What was hinted at in Being John Malkovich, for instance.
 That's right. Hold on, Doctor. We'll be right back to you, and we'll be taking calls, too. Doctor Terry Grossman is my guest. We'll tell you all about his books and how to get them as we come back in the night. I'm Art Bell, and this, of course, is Coast to Coast AM. Don't touch that dial.
 
 [02:11:42] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from East of the Rockies, call toll free at 800-825-5033 . From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in country Sprint access number, pressing option five and dialing toll free 800-893-0903 . From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033 . From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903 . From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:12:23] Art Bell:  
 And this is not science fiction. My guest, a well credentialed physician, Doctor Terry Grossman, and he's telling us that we're on Bridge One right now. Right now, that means decades of extra life if you want to. You want to go on the regimen? Bridge Two is just ahead, and it's going to mean a lot more life. And Bridge Three, well, 700-year-old human beings, 700 years, 800, 900, 1,000, 1,500 years. It may only depend on whether or not you have an accident. We're going to certainly become a very polite, careful society, aren't we? Under those conditions, more in a moment.
@@ -1592,7 +1592,7 @@ So really need to put the safety valve in place simultaneously with this.
 Well, all right, I might as well extend this then into another question. Gray goo aside for a moment, we actually now have the ability to effectively eliminate our presence on the planet now. We could do that with a full-on nuclear exchange. There'd be no living things left. So really, it's a very good question to ask you. I mean, all these wonderful medical advances that you see coming in bridges ahead, and then wondering about whether, you know, as we make all these advances, equal dangers are going to come with each wonderful new advance. Equal greater dangers, and we already have great enough danger. We could eliminate ourselves. So, do you think we'll actually get there safely? You're an optimist, so you probably do. Or do you think there's a great chance that we will torch ourselves?
 
 [02:21:30] Terry Grossman:  
-Well, you're right. I am an optimist, and I do think that we will survive this. But I also agree that we will need to be very very cautious and make sure that these technologies have built-in safety valves so they're not allowed to fall into the wrong hands, or if they do fall into the wrong hands, that we will have effective antidotes.
+Well, you're right. I am an optimist, and I do think that we will survive this. But I also agree that we will need to be very, very cautious and make sure that these technologies have built-in safety valves so they're not allowed to fall into the wrong hands, or if they do fall into the wrong hands, that we will have effective antidotes.
 
 [02:21:54] Art Bell:  
 Do you think our hands are the right hands?
@@ -1643,7 +1643,7 @@ I hope you're right. All right, we have a lot of people waiting on the line who 
 Oh, great.
 
 [02:24:23] Art Bell:  
-First time caller line. You're on the air with Dr. Terry Grossman. Hi.
+First-time caller line. You're on the air with Dr. Terry Grossman. Hi.
 
 [02:24:27] Caller 10 (Bianca):  
 Hello, Art. First, I must tell you that it's a joy to have you back on the air.
@@ -1703,7 +1703,7 @@ Thank you.
 Right, take care. Really good call. Wow. So there's some. Why is it, doctor? And is it wrong that other countries, like in this case, for example, Switzerland, where she went, where it's legal to do things like that. I mean, are we overly cautious in the United States? Way too cautious? Should we be approving some of these things that otherwise people have to do as she did and go to another continent to get?
 
 [02:27:18] Terry Grossman:  
-Well, there's a double-edged sword in the United States. With the recent Vioxx scandal, we're seeing that it's very very difficult. You know, on the one hand, we want to have access to medications, the latest medications as soon as possible.
+Well, there's a double-edged sword in the United States. With the recent Vioxx scandal, we're seeing that it's very, very difficult. You know, on the one hand, we want to have access to medications, the latest medications as soon as possible.
 
 [02:27:34] Art Bell:  
 Of course.
@@ -1757,10 +1757,10 @@ Absolutely.
 For a while, biggest business in the world, more billions than the car companies, and more billions than everything you can think of. Because what would somebody pay for a year, five years, ten years, 100 years? How much would you pay for 100 years? There's the answer you'd give right now, and then there's the honest answer when you get to be 99, right?
 
 [02:33:44] Ross Mitchell:  
-To talk with Art Bell, call the Wildcard Line at area code 775-727-1295. The first time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in country Sprint access number, pressing option five, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
+To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:25] Art Bell:  
-Indeed, I've asked some, I think, pretty hard questions and received some very straightforward answers from Dr. Terry Grossman. He's a longevity expert. Bridge one, we're on that now. Bridge two and bridge three lay ahead. When we get there, human beings may well live to be as long as they want to live - virtual immortality. And of course, by then, many things may be discovered. To imagine all of this is right in front of us, not as science fiction, but as science fact, is as incredible as any space alien adventure you could think of. I mean, it really is in the real world. Here it is, right in front of us. The implications of it are staggering and amazing. And I wonder how it will change human thought about almost everything. The answer is it will change thought about almost everything, right?
+Indeed, I've asked some, I think, pretty hard questions and received some very straightforward answers from Dr. Terry Grossman. He's a longevity expert. Bridge One, we're on that now. Bridge Two and Bridge Three lay ahead. When we get there, human beings may well live to be as long as they want to live - virtual immortality. And of course, by then, many things may be discovered. To imagine all of this is right in front of us, not as science fiction, but as science fact, is as incredible as any space alien adventure you could think of. I mean, it really is in the real world. Here it is, right in front of us. The implications of it are staggering and amazing. And I wonder how it will change human thought about almost everything. The answer is it will change thought about almost everything, right?
 
 [02:35:40] Art Bell:  
 There may be one area where Dr. Grossman is just simply too optimistic, from my point of view, or maybe I, you know, I just can't see it. But he seems to lay out this rosy future where life extension will be plentiful and cheap, and life support will be easy, sort of like this, you know, the Star Trek thing where you order up a meal and it just appears, that kind of thing, and where nanotechnology manufactures things for us on request, and everybody has the latest three-dimensional television or whatever, because they're turned out, you know, sort of an idyllic world. But Chuck from El Paso, Texas, Fast Blasts me this, doctor. He says, "Are you- do you really believe drug companies today would release developed cures for illnesses and cut away their profits from drugs and just treat the symptoms now anyway, and they make lots of money?" Well, you know what? I could answer that for you, doctor. The answer is well, no. I think the drug companies would switch to charging so much for the stuff you're talking about that they wouldn't need to worry about the rest of the disease and all that. They'd be making just untold profits. They might even be the profit center of the entire world. So I'm not as optimistic as you, doctor, that it'll all somehow be plentiful and free to the masses. I don't doubt where you're going with the technology, but I think you know the rich will get it and the poor probably won't.
@@ -1802,10 +1802,10 @@ You, sir, go ahead.
 Say that again, please.
 
 [02:38:29] Terry Grossman:  
-Yes, `fantastic-voyage.net`. We have actually a lot of excerpts from the book on that site, and a lot of the topics-the bridge one, bridge two, bridge three-topics are discussed. We have an extensive website with a lot of information available there, and we go into some detail about this program.
+Yes, `fantastic-voyage.net`. We have actually a lot of excerpts from the book on that site, and a lot of the topics - the Bridge One, Bridge Two, Bridge Three - topics are discussed. We have an extensive website with a lot of information available there, and we go into some detail about this program.
 
 [02:38:52] Art Bell:  
-All right, Wildcard Line, you're on the air with Dr. Terry Grossman. Hi.
+All right, Wildcard line, you're on the air with Dr. Terry Grossman. Hi.
 
 [02:38:57] Caller 11:  
 Hi, Terry. How are you? Hi, Art.
@@ -2084,10 +2084,10 @@ But if a person wants to indulge that sort of thing now, they've got to go to Sw
 Right, those really are not widely available, if at all, in the United States.
 
 [02:52:23] Art Bell:  
-You know, it's amazing to me that they are elsewhere. Anyway, your books, Baby Boomers' Guide to Living Forever, Fantastic Voyage: The Science Behind Radical Life Extension. Both, I would take it available on oh, `Amazon.com`. Hopefully?
+You know, it's amazing to me that they are elsewhere. Anyway, your books, Baby Boomers' Guide to Living Forever, Fantastic Voyage: The Science Behind Radical Life Extension. Both, I would take it available on oh, `amazon.com`. Hopefully?
 
 [02:52:38] Terry Grossman:  
-`Amazon.com`, all the bookstores. Fantastic Voyage was just released in the last few weeks and has actually been selling very well. So we've been very happy with it. But it's at all the bookstores and at `Amazon.com` and also our website, which gives people a preview. The `fantastic-voyage.net` website. And if I might, let me give an 800 number that people can call
+`amazon.com`, all the bookstores. Fantastic Voyage was just released in the last few weeks and has actually been selling very well. So we've been very happy with it. But it's at all the bookstores and at `amazon.com` and also our website, which gives people a preview. The `fantastic-voyage.net` website. And if I might, let me give an 800 number that people can call.
 
 [02:53:03] Art Bell:  
 Very quickly, Doctor.
@@ -2108,4 +2108,4 @@ Doctor, have a good night and thank you for being on the program.
 It's been my sincere pleasure, Art. Thanks so much.
 
 [02:53:20] Art Bell:  
-Good night.  Good night, everybody.
+Good night. Good night, everybody.
