@@ -1013,7 +1013,7 @@ And secondly, the fact that it fell forward and then up on its side.
 Ah ha ha!
 
 [01:16:17] Joshua P. Warren:  
-Now we have taken that meter and tried and tried and tried to use one line of force from any angle at any degree of strength, and make that meter fall forward and then up on the side, and considering that is two perpendicular lines of force, we have never once succeeded in creating that effect.
+Now we have taken that meter and tried and tried and tried to use one line of force from any angle at any degree of strength, and make that meter fall forward and then up on the side, and considering that as two perpendicular lines of force, we have never once succeeded in creating that effect.
 
 [01:16:37] Art Bell:  
 I'm not surprised.
@@ -1022,7 +1022,7 @@ I'm not surprised.
 So yes, that is another piece of footage that we have, and in fact, we've never even released that one in any form. So that's something you might want to take a look at yourself.
 
 [01:16:47] Art Bell:  
-I might want to take a look at. You have got to get some of this stuff to me
+I might want to take a look at it. You have got to get some of this stuff to me.
 
 [01:16:53] Joshua P. Warren:  
 Right. I'll certainly do it.
@@ -1037,7 +1037,7 @@ Pretty much. Yes, we have an archive, and you know, we do segments here and ther
 Sure.
 
 [01:17:27] Joshua P. Warren:  
-And so we've been very successful in obtaining video footage of a lot of this anomalous phenomena. And indeed, there's a good portion of it which is sitting in archives either because we've never taken the time or put forth the effort to try to give it to the world, or because we can't, because some of the material we have is sensitive because it features, say, an individual who doesn't want his or her face to be exposed.
+And so we've been very successful in obtaining video footage of a lot of this anomalous phenomenon. And indeed, there's a good portion of it which is sitting in archives either because we've never taken the time or put forth the effort to try to give it to the world, or because we can't, because some of the material we have is sensitive because it features, say, an individual who doesn't want his or her face to be exposed.
 
 [01:17:54] Art Bell:  
 Actually, I would expect that more times than not, frankly.
@@ -1073,7 +1073,7 @@ But if you put a piece of paper over top of it and you sprinkle iron filings, we
 You see the lines of force. They just line right up for you.
 
 [01:19:14] Joshua P. Warren:  
-Exactly. So if a ghost is a non-physical entity, one wonders, well, how does it communicate with the physical world? We theorize they might do this by taking electrostatic charges and using them to manipulate the world by creating a physical representation of themselves, similar to the example with the magnet.
+Exactly. So if a ghost is a non-physical entity, one wonders, well, how does it communicate with the physical world? We theorized they might do this by taking electrostatic charges and using them to manipulate the world by creating a physical representation of themselves, similar to the example with the magnet.
 
 [01:19:32] Art Bell:  
 All right, hold it right there. We're at the top of the hour.
@@ -1082,7 +1082,7 @@ All right, hold it right there. We're at the top of the hour.
 Okay.
 
 [01:19:37] Art Bell:  
-Lines of magnetism, kind of like the Earth itself has. Very interesting. We've been hearing about these migratory problems lately, with the sun active above us, going crazy actually, and the people here on Earth, they've been going kind of crazy too. We'll be right back.
+Lines of magnetism, kind of like the Earth itself has. Very interesting. We've been hearing about these migratory problems lately, with the sun active above us, going crazy, actually. And the people... The people here on Earth, they've been going kind of crazy too. We'll be right back.
 
 [01:20:40] Ross Mitchell:  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
