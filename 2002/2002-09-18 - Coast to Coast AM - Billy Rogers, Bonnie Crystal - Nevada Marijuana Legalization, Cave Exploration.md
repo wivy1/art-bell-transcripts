@@ -183,7 +183,7 @@ No, not at all. You know, the opponents, the most vocal opponents in this campai
 [00:18:17] Art Bell:  
 I was in Alaska and read the teletype on KENI when Alaska actually legalized small amounts of pot with a decision by the U.S., or rather the Alaskan Supreme Court. And there was never a problem in Alaska with people using marijuana. I was there. I know the problem came when the federal government came to town and said this just can't be and waged a real war until it was turned around. Billy, hold on. We're at the bottom of the hour. We'll be right back with a little more of this. Bonnie Crystal up at the top of the hour. Whoa, what a fascinating lady! One of the more fascinating women you're ever going to meet your whole life. Bonnie Crystal, she's a caver and she's a whole lot more. I'm Art Bell. This is Coast to Coast AM in the nighttime.
 
-[00:20:20] Ross Mitchell:  
+[00:20:20] Ross Mitchell (recording):  
 To reach Art Bell in the Kingdom of Nye, from west of the Rockies, dial 1-800-618-8255. East of the Rockies, 1-800-825-5033. First-time callers may reach Art at 1-775-727-1222, or use the wildcard line at 1-775-727-1295. To reach Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell on the Premiere Radio Network.
 
 [00:20:56] Art Bell:  
@@ -631,7 +631,7 @@ They sure do.
 [01:02:16] Art Bell:  
 And so this is all the kind of information you can get from CB. Yeah, yeah, and that's right. The best, cheapest places to get gas. And there's an accident, you hear about it. If there's a road problem, you hear about it. If you've got to take a road to avoid an hour's wait, you hear about it. That's what you get on CB. Bonnie, hold on. We'll be right back to Bonnie Crystal, the big part of the show lying directly ahead of us. Well, I'm having Bonnie look at the photographs on my website of the thing from Egypt the other night. We'll talk about that here in a moment because Bonnie's an underground cave explorer, some of the deepest caves in the entire world. I'm Art Bell.
 
-[01:03:44] Ross Mitchell:  
+[01:03:44] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First-time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll-free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell.
 
 [01:04:31] Art Bell:  
