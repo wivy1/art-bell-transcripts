@@ -2756,7 +2756,13 @@ So in other words, Gabe is about to blow his horn.
 That's it. You quote it all day. I looked out tonight, all right? And I saw the moon covered in haze. I live in New Jersey. You understand? I came in the house. I said, check this moon out. This ain't normal. Okay. You heard Fatima. What happened before Fatima? It rained and it rained and it rained. Thirteen days.
 
 [02:45:00] Art Bell:  
-All right, listen, listen, listen to me now for a second. My program's over. Tell everybody good night. Good night, everybody. And add this. Say goodbye.
+All right, listen, listen, listen to me now for a second. My program's over. Tell everybody good night.
+
+[02:45:05] Caller 29 (Doctor Strange Groove):  
+Good night, everybody.
+
+[02:45:06] Art Bell:  
+And add this. Say goodbye.
 
 [02:45:08] Caller 29 (Doctor Strange Groove):  
 Goodbye.
