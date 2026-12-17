@@ -50,7 +50,7 @@ Yes, I've seen all of that. I am a Discovery Channel devotee, and I hope you are
 [00:22:59] Art Bell:  
 To actively be part of this ride, you're going to have to call us, and to call us, you're going to have to make note of the numbers. And I would like you to note that they're a little bit different on the weekend. So listen carefully and write down the one that's relevant for you.
 
-[00:23:15] Ross Mitchell:  
+[00:23:15] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:23:57] Art Bell:  
@@ -515,7 +515,7 @@ Question is simply with what's going on, you know, in present days with terroris
 [00:42:06] Art Bell:  
 Well, all right. Let me say this: I think that yesterday's bomb shelter, designed to withstand not, of course, not a direct nuclear strike, but something fairly regional, that that bomb shelter could reasonably be converted into some sort of biological shelter now, and would be more effective as such. Which is another way of telling you that I think the attack upon us will come, and when it comes, it will be biological in nature, not nuclear. As a matter of fact, that's something we're going to talk about with our guest coming up shortly. She's Doctor Tess Gerritsen, and I'm telling you right now, if you've never heard Tess, you're in for a real treat. There's nobody like Tess Gerritsen on the planet, really. She's a doctor, but it's a big but. But she's into the weird, the strange, the unusual. She's written any number of books. It comes to her. In fact, as you listen to the interview, you will understand clearly and quickly how she's able to write these kinds of books.
 
-[00:44:42] Ross Mitchell:  
+[00:44:42] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [00:45:22] Art Bell:  
@@ -853,7 +853,7 @@ So there have been a couple. There I can think there was one anesthesiologist wh
 [01:02:42] Art Bell:  
 Yeah, good. At least to jail. All right, Tess. Doctor Tess Gerritsen is my guest. She specializes in the strange, kind of like this song, which I don't mind repeating because I so love it from Dead Like Me, which is dead. What I'd really like to do here is to take a moment, which I've been meaning to do, to talk about this television program. This was a show that aired on. They used this music, and this was a show that aired on. Well, my beautiful wife is right there. Showtime, and it was just one of the best things you've ever seen. It was called Dead Like Me. It fits kind of right in with what we're talking about right now, and. What can I say about that show? It took the comical side of death, and I know it's hard to imagine the comical side of death, but there really was one, and it mixed it, at least in the first season, I would like to say, with the serious side of death. So it was kind of a drama slash comedy about dying and what it would be like if you died. And in the first season, they regularly followed those who had sort of passed on, and they had sort of little angels of death, known in this program as reapers, and it was just such an unusually good program. And I understand there's a little thing you can sign running around on the internet. And I hope you know a petition, and I hope you will find it and sign it, and then maybe somebody will pick up " Dead Like Me." There are rumors out there that WBE or one of those other networks may pick it up, but it's worth picking up, it's worth developing, it's worth returning to what they did in the first season because, like this program, it was so unusual and entertaining, simply one of the best shows ever put on the big or the small tube. In this case, I guess " Dead Like Me" it was called. If you see it on DVD, pick it up, check it out, and if you're in the television business, for God's sakes, pick it up. I'm Art Bell.
 
-[01:06:41] Ross Mitchell:  
+[01:06:41] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:07:23] Art Bell:  
@@ -1258,7 +1258,7 @@ Well, a good hallucination will do the same thing. You know, if you really, real
 [01:26:28] Art Bell:  
 All right, hold tight. We're at the top of the hour. Dr. Tess Gerritsen is my guest. I'm Art Bell.
 
-[01:28:18] Ross Mitchell:  
+[01:28:18] Ross Mitchell (recording):  
 Wanna take a ride? To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:28:59] Art Bell:  
@@ -1600,7 +1600,7 @@ A lot. We don't know. Well, we don't know a lot about everything. I heard a quot
 [01:48:23] Art Bell:  
 Exactly. Hold it right there. My guest is Dr. Tess Gerritsen. In the middle of the darkness, I'm Art Bell.
 
-[01:50:44] Ross Mitchell:  
+[01:50:44] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [01:51:25] Art Bell:  
@@ -1903,7 +1903,7 @@ All right, hold it right there. Two flu viruses that meet each other take on eac
 [02:12:12] Art Bell:  
 Good morning, Doctor Tess Gerritsen is my guest. If you listen very carefully, we're about to begin taking questions for Doctor Gerritsen. So, if you've got a sort of weird medical question, you know, in the very weird category like death and the kinds of things we've been talking about, here come the numbers.
 
-[02:12:33] Ross Mitchell:  
+[02:12:33] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call 800-618-8255. International callers may reach Art by calling your in-country Sprint access number, pressing option 5 and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:13:15] Art Bell:  
@@ -2269,7 +2269,7 @@ Amazing story. Thank you very much, and Doctor, hold tough. Doctor Tess Gerritse
 [02:34:05] Art Bell:  
 Who loves you, pretty baby? Well, we do, and we're here to help you through the night. No question about it. If you'd like to provide a little bit of input, here's how you do it:
 
-[02:34:15] Ross Mitchell:  
+[02:34:15] Ross Mitchell (recording):  
 To talk with Art Bell, call the Wildcard line at area code 775-727-1295. The first-time caller line is area code 775-727-1222. To talk with Art Bell from east of the Rockies, call toll free at 800-825-5033. From west of the Rockies, call Art at 800-618-8255. International callers may reach Art Bell by calling your in-country Sprint access number, pressing option 5, and dialing toll free 800-893-0903. From coast to coast and worldwide on the internet, this is Coast to Coast AM with Art Bell.
 
 [02:34:58] Art Bell:  
