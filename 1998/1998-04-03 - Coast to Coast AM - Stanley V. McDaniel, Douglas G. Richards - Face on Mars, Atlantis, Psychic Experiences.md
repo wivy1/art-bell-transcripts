@@ -614,7 +614,7 @@ Okay.
 All right, my guest from way back east, where it's got to be coming up on three o'clock in the morning, is a Dr. Doug Richards, who is a core faculty member at Atlantic University in Virginia Beach. I'm Art Bell, and from the high desert, where the cats and dogs are once again coming down, I don't know how much more we can take. This is Coast to Coast AM. Keep it right where you've got it.
 
 [01:20:45] Ross Mitchell:  
-Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code seven zero two seven two seven twelve ninety five. This is Coast to Coast AM with Art Bell.
+Call Art Bell in the Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [01:21:02] Art Bell:  
 It is, and we are graced with the presence of Dr. Doug Richards. If you're just joining at this hour, he's a core faculty member at Atlantic University in Virginia Beach. He's also director of research for Meridian Institute in Virginia Beach. His doctorate from the University of North Carolina. He's with the Cayce Foundation, ARE, and we are discussing all manner of things psychic. He has written a book in fact called The Psychic Quest, a brand new book just out. We'll tell you how to get it. Back now to Dr. Doug Richards in Virginia, where it's let's see after three o'clock in the morning. Are you normally up this late, Doctor?

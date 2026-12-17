@@ -803,7 +803,7 @@ Okay. Maybe I'm jumping too fast there.
 Well, you might be. You might be. All right, I'll tell you what. We're coming to a break, so let's pick up on that point right after the break. All right? Okay. All right, hold it right where you are. And by the way, don't forget to check out that photograph on my website, the one that says Art wants to know who this girl is. See if you can figure out who is for me. From the high desert, this is Coast to Coast AM. I'm Art Bell.
 
 [00:53:14] Ross Mitchell:  
-The Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code seven zero two seven two seven twelve ninety five. This is Coast to Coast AM with Art Bell.
+The Kingdom of Nye on the Wildcard Line at area code 702-727-1295. That's area code 702-727-1295. This is Coast to Coast AM with Art Bell.
 
 [00:53:37] Art Bell:  
 It certainly is. Top of the morning to you. Morning now in most time zones. My guest is the Wild Man of the Prairie, Steven Gibbs. He produces, he makes, constructs time machines. No kidding, folks. I really mean no kidding, and we'll get the rest of the description of the machine's operation here in a moment.
