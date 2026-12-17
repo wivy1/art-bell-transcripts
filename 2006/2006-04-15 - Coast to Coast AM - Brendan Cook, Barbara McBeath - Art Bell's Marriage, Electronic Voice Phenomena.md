@@ -748,10 +748,10 @@ Understand.
 I wouldn't do it if I was afraid of it.
 
 [00:54:29] Art Bell:  
-Well, I understand that too, and you know, clearly that's a pretty good attitude to have, but not an easy one to have. I just don't see how you cannot be afraid by some of this. I mean, after all, some of the ones we've heard voices saying It's dark here, little children. It's cold here. I mean, there's no way, Barbara, that these are not scary things to
+Well, I understand that too, and you know, clearly that's a pretty good attitude to have, but not an easy one to have. I just don't see how you cannot be afraid by some of this. I mean, after all, some of the ones we've heard voices saying It's dark here, little children. It's cold here. I mean, there's no way, Barbara, that these are not scary things to me.
 
 [00:54:54] Barbara McBeath:  
-Me. They're unusual things, and we don't understand them. But they really aren't scary. Although I understand people do get scared of things they don't understand.
+They're unusual things, and we don't understand them. But they really aren't scary. Although I understand people do get scared of things they don't understand.
 
 [00:55:04] Art Bell:  
 Well, all right. Look, when I die, I expect to have wings and be flitting from cloud to cloud.
@@ -2389,10 +2389,10 @@ Yeah, that's that's what kind of caught me with the H consonant and husband and 
 Hey caller, what do you think we're hearing here?
 
 [02:13:24] Caller 13:  
-Well, really, I'm not really quite sure what it is. I mean, I believe in and stuff. I believe in the other side. Now, to me, it sounds like, in my perspective, that these voices are being recorded at a level that we can't hear it, but the electronics will hear it. Yeah. And it's communication saying, " Hey, please help me." You know, like an unrested soul. You know, they're like a haunting. You know, once their soul is rested, you know, you find out who killed them or why they died or something like that, and their soul can rest and cross to the other side. Now, you know, kind of a general idea perspective about it. That, but that's just my perception on
+Well, really, I'm not really quite sure what it is. I mean, I believe in and stuff. I believe in the other side. Now, to me, it sounds like, in my perspective, that these voices are being recorded at a level that we can't hear it, but the electronics will hear it. Yeah. And it's communication saying, " Hey, please help me." You know, like an unrested soul. You know, they're like a haunting. You know, once their soul is rested, you know, you find out who killed them or why they died or something like that, and their soul can rest and cross to the other side. Now, you know, kind of a general idea perspective about it. That, but that's just my perception on it.
 
 [02:14:02] Art Bell:  
-It. All right, very good. Thank you. You two, do you ever get voices of people who have, in your opinion, committed suicide?
+All right, very good. Thank you. You two, do you ever get voices of people who have, in your opinion, committed suicide?
 
 [02:14:12] Unknown Speaker 12:  
 Yes.
@@ -2431,10 +2431,10 @@ Well, it's going to really depend on that spirit. We have had the occasion to re
 Do you recall what he said?
 
 [02:16:07] Barbara McBeath:  
-I don't think you can repeat it on the
+I don't think you can repeat it on the air.
 
 [02:16:10] Art Bell:  
-Air. Oh really?
+Oh really?
 
 [02:16:13] Brendan Cook:  
 He he basically called Barbara's husband by a certain name.
