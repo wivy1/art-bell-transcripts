@@ -2441,7 +2441,7 @@ Can I tell you a cat story?
 Sure. Is it a good one?
 
 [02:22:58] Caller 45 (Barb):  
-Well, it's a true story. All right. You know, the the music on the CDs. Remember those guys? Let's see, with the income music. I forget their name now. Well, you know, I told you about my cat that always goes to sleep by you. Yes. And after I bought those albums of permac.
+Well, it's a true story. All right. You know, the the music on the CDs. Remember those guys? Let's see, with the Inca music. I forget their name now. Well, you know, I told you about my cat that always goes to sleep by you. Yes. And after I bought those albums of Apurimac.
 
 I put them on the air during the day.
 
@@ -2463,10 +2463,10 @@ Oh, I see. Like that.
 [02:23:27] Caller 45 (Barb):  
 Oh, he he was absolutely furious. I haven't listened to them since.
 
-Because you played it all the time, and I kept him sort of sleeping and not roaming around the house at night with
+Because you played it all the time, and I kept him sort of sleeping and not roaming around the house at night with it.
 
 [02:23:38] Art Bell:  
-It. That is interesting. Thank you.
+That is interesting. Thank you.
 
 [02:23:41] Caller 45 (Barb):  
 Cats. Cats are
