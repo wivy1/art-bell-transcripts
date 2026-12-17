@@ -33,7 +33,7 @@ Anyway, Casadio has worked out the figures and says now, the growth of black hol
 
 Waiting for CERN to clarify, and then came another story. You know, it just made this absolutely irresistible to me. In a truly frightening study, physicists at the University of Oxford have identified a massive miscalculation that makes the LHC safety assurances more or less invalid. The focus of their work is not the safety of particle accelerators per se, but the chances of any particular scientific argument being wrong. If the probability estimate given by an argument is dwarfed by the chance that the argument itself is flawed, then the estimate itself is suspect. According to the team, and has serious implications, of course, for the LHC, which some people worry would generate black holes that might swallow the planet. Nobody at CERN has put a figure on the chances of the LHC eating the planet. One study simply said there is no risk of any significance whatsoever from such black holes. The danger is the thinking could be entirely flawed. Entirely, I'm sorry, you shouldn't laugh. But what are the chances of it? The Oxford team say that roughly one in a thousand scientific papers have to be withdrawn because of errors, but generously suppose that in particle physics the rate is one in ten thousand. It just gets worse for CERN, and its attempt to reassure us that the Large Hadron Collider won't make mincemeat of the planet. So I don't know what to say about this, other than I hope they're very, very, very careful.
 
-All right, let me give you a quick rendition of as many numbers as I can before we get to break here. West of the Rockies, if you'd like to call in unscreened open lines, 1-800-618-8255. That's 1-800-618-8255. Remember, let them ring. East of the Rockies, it's 1-800-825-5033. It's amazing how I remember how to do this, even after months and months and months. First time caller line area code 818-501-4721. That's 818-501-4721. We have quite a few of those, so just let a ring. Wild card lines. Did I say we had a lot of first time caller lines? I guess I am slipping after months. We have, in fact, only one wild card line. Is area code wild card lines area code 818-501-4109. That's 818-501-4109, and finally, the international line from anywhere in the world: 1-800-893-0903. Once again, 1-800-893-0903. Let them ring. I'll get to you as I get to you, and there'll be no charge beyond that. Good morning, afternoon. I'm Art Bell. Open lines, unscreened, coming up in a moment.
+All right, let me give you a quick rendition of as many numbers as I can before we get to break here. West of the Rockies, if you'd like to call in unscreened open lines, 1-800-618-8255. That's 1-800-618-8255. Remember, let them ring. East of the Rockies, it's 1-800-825-5033. It's amazing how I remember how to do this, even after months and months and months. First-time caller line area code 818-501-4721. That's 818-501-4721. We have quite a few of those, so just let a ring. Wild card lines. Did I say we had a lot of first-time caller lines? I guess I am slipping after months. We have, in fact, only one wild card line. Is area code wild card lines area code 818-501-4109. That's 818-501-4109, and finally, the international line from anywhere in the world: 1-800-893-0903. Once again, 1-800-893-0903. Let them ring. I'll get to you as I get to you, and there'll be no charge beyond that. Good morning, afternoon. I'm Art Bell. Open lines, unscreened, coming up in a moment.
 
 Listen, everybody. I've got a photograph up on the `coasttocoastam.com` website. They're not allowing it to get any bigger than the small version. At least I can't figure out how to get it bigger. But the photograph that we put up tonight is well, you'll recognize, of course, Airyn and Asia, and the new face is Anna Lin. I forgot to mention that. And this also will give you an idea of the difference between things in the Western world and things here in Asia. Anna Lin was a very fortunate find. She is what we here call a yaya, who is kind of a mixture of a housekeeper and an au pair, you know, a babysitter, if you will, full time. So, Anna Lin comes from Mindanao, and very near. In fact, Anna Lin, her family is a I guess knows my wife's family, and so you know, there's a kind of a connection. And we hired her as a yaya, and she lives here full time, 24 hours a day, has her own room, and we pay her sixty bucks a month. Now that will give you some idea of the difference in scale between the United States and here. When we first had Asia back in the U.S., I wanted to give Airyn a break, and we looked into a somebody who could come for a few hours a day only, you know, just a few hours a day. And as I recall, it was twenty bucks an hour, and we were talking about what five hours a day, so it was about like $100 a day or something in that of that order. And never did end. We never ended up doing that, but it was about a hundred bucks a day for five hours, and that was after we knocked the price down. So here at sixty bucks a month, and of course we provide food and board and all that. All right, open lines, unscreened open lines coming up right after this.
 
@@ -46,7 +46,7 @@ Hi there, Art. I just want to say you're the best, and I want to talk about all 
 That's too much to talk about. I mean, can you lump them all together, sort of?
 
 [00:25:45] Caller 1:  
-Yeah, I can. I think there are certain group of people, and I think they should be on the show all the time and a lot more. And they provide a certain credibility and a certain way of life in thinking.
+Yeah, I can. I think there are a certain group of people, and I think they should be on the show all the time and a lot more. And they provide a certain credibility and a certain way of life in thinking.
 
 [00:26:00] Art Bell:  
 Well, what is it specifically that you like about them?
@@ -82,7 +82,7 @@ Oh man! So the aircraft knew before the apartment manager. That's funny. Well, y
 That's right.
 
 [00:27:57] Caller 2:  
-I'm in the middle of Mendocino County, California, so you know I'm fascinated by AM DXing and all that you've talked about. And a couple years ago, I asked you when the art of antennas was going to come out, and I'm willing to send the advance to 4755 P.O. Box in Pahrump, Nevada, or wherever you may be. I really am interested in that, and I think there's a lot of techno geeks out here that would love to see you put something out like that. You've done so many things that have really advanced all the stuff that we listen to to this day. I appreciate it, and of course, your on the air work goes without saying, but the things that you've done, I believe, in educating us on things like the Hubble, I can't thank you enough for all that you've exposed us to. And by the way, my sister works for Mattel, and I've talked to her about putting out a ham radio Barbie so that young women will get interested in that. As you asked a few years ago to advance that concept and bring back the certain the REACT people, so that we've got an emergency network that.
+I'm in the middle of Mendocino County, California, so you know I'm fascinated by AM DXing and all that you've talked about. And a couple years ago, I asked you when the art of antennas was going to come out, and I'm willing to send the advance to 4755 P.O. Box in Pahrump, Nevada, or wherever you may be. I really am interested in that, and I think there's a lot of techno geeks out here that would love to see you put something out like that. You've done so many things that have really advanced all the stuff that we listen to to this day. I appreciate it, and of course, your on-the-air work goes without saying, but the things that you've done, I believe, in educating us on things like the Hubble, I can't thank you enough for all that you've exposed us to. And by the way, my sister works for Mattel, and I've talked to her about putting out a ham radio Barbie so that young women will get interested in that. As you asked a few years ago to advance that concept and bring back the certain the REACT people, so that we've got an emergency network that.
 
 [00:28:58] Art Bell:  
 All right. Well, here's something. Here's something for you to contemplate. As I mentioned, I've got an antenna up for VHF, UHF, listening to two meters here. About a third of the people on the air here are on two meters, are women.
@@ -100,7 +100,7 @@ Well, I could say something like maybe they don't have as good a telephone servi
 Well, I'm not that much of an expert. I did. I do have a monster of an antenna back in the States, and if you want to get a look at it, I think you can put in my call letters W6OBB, W6 Ocean Boston, Boston. Put that in Google; it'll bring up a picture of the monster antenna back there. I think it may be one of the largest, maybe the largest domestic amateur radio antenna in the United States, maybe even in the world. Who knows? I said amateur radio, not the biggest antenna. Period. So, oh, and one more note: P.O. Box 4755, the old PO Box I used to get in Pahrump is no longer active. So please do not send anything there. Wildcard line, you're on the air. Good morning. Hello. Going once, going twice, gone like the wind. And going now to another wildcard line. You are on the air. Good morning.
 
 [00:30:36] Caller 3 (Al):  
-Good morning. This Art Bell?
+Good morning. Is this Art Bell?
 
 [00:30:38] Art Bell:  
 It is indeed, sir.
@@ -115,7 +115,7 @@ It's not going to stop.
 It's not going to stop?
 
 [00:31:01] Art Bell:  
-Simple as that. No, it's going to get worse.
+It's as simple as that. No, it's going to get worse.
 
 [00:31:02] Caller 3 (Al):  
 Too much.
@@ -136,7 +136,7 @@ Alrighty. Well, I just called to ask and see what was going on, then. Thanks a l
 Wish I had- You- You're very welcome, sir. I wish I had better news, but no, it's going to continue as long as the appetite remains, which it will in the U.S. Then yes, it will continue. And by the way, a couple of things that I kind of missed with you all would be the financial crisis. I talked to you at the beginning of the financial crisis. Looks as though it's kind of leveled out, right? Same way it looked before the Great Depression. So don't rule out part two. And then there's the flu, and everybody's sort of relaxing now, despite the death in New York, the news of the death in New York this morning. Everybody's kind of real. Now you know it looks like just a regular old flu. Saw a possible reference to the fact that it might be mutating in Mexico. There was a quick article that appeared. I'm not sure if that's true. I guess none of us are. The flu, as well, is something that I think may be back in the fall, and I'm sure you've heard that from others. That's the way it happened in 1918. It began just like the swine flu. It began. They don't like the swine flu. They like H1N1, right? It began in the spring, and there were some relatively serious, and then many mild cases as well. That kind of went away. You know, summer came and came back with a vengeance in August, and I think between August and November, millions died. So you can't rule out that possibility. Well, I see we're getting challenged a little bit here. It's suggesting to me that the link to the server is down. Now, maybe it isn't. Maybe that's a false message. Let's try and answer a line and see if it works. Wildcard line. No, apparently they're serious. Apparently the link really is down. All right. Well, if that's the case, back there in the studio, simply take one of the wildcard lines and put it on the air for me. And wildcard line, good morning. You're on the air.
 
 [00:33:41] Caller 4:  
-Hello, Art. Thank you very much, and I'm glad to hear you again, and I want to thank you for being open lines kind of guy. I mean, open lines, but you know, no screen calls.
+Hello, Art. Thank you very much, and I'm glad to hear you again, and I want to thank you for being an open lines kind of guy. I mean, open lines, but you know, no screen calls.
 
 [00:33:52] Art Bell:  
 Right.
@@ -145,16 +145,22 @@ Right.
 I believe that that's the only thing that's holding George Noory back from just blowing the doors off Rush Limbaugh and excuse me during the day. I believe if he goes open lines, you was open lines all them years, and look how far you went with how many stations you went. Well, I predict he's going to do that too.
 
 [00:34:14] Art Bell:  
-I don't look. I disagree with you about blowing away Rush Limbaugh because well, for a whole lot of reasons, but primarily because this the show I'm doing right now, despite the fact that I'm doing it 1:51 in the afternoon here in the Philippines, is not the kind of show that you do during the day. It's the kind of show that has to be done at night. The mood is a night mood. The mood is has to be dark out. You know.
+I don't look. I disagree with you about blowing away Rush Limbaugh because well, for a whole lot of reasons, but primarily because this the show I'm doing right now, despite the fact that I'm doing it at 1:51 in the afternoon here in the Philippines, is not the kind of show that you do during the day. It's the kind of show that has to be done at night. The mood is a night mood. The mood is has to be dark out. You know.
 
 [00:34:46] Caller 4:  
-I'm not talking about competing with him on subject. I'm talking about competing him on stations. The amount of stations that you have.
+I'm not talking about competing with him on the subject. I'm talking about competing him on stations. The amount of stations that you have.
 
 [00:34:55] Art Bell:  
-Oh, I see. Well, Coast is way up above. I don't know what the latest figures are, but way above 500 stations. That's a lot of stations. That's you know pretty much blanket coverage. I where are you again?
+Oh, I see. Well, Coast is way up above. I don't know what the latest figures are, but way up above 500 stations. That's a lot of stations. That's you know pretty much blanket coverage. I where are you again?
 
 [00:35:08] Caller 4:  
-I'm in Anchorage, Alaska. You're one of your old old stomping grounds here.
+I'm in Anchorage, Alaska.
+
+[00:35:10] Art Bell:  
+Anchorage.
+
+[00:35:10] Caller 4:  
+One of your old old stomping grounds here.
 
 [00:35:13] Art Bell:  
 Oh yes.
@@ -190,13 +196,13 @@ This is Louis. Louis from the Great WABC in New York, 50,000 watts.
 77 WABC. Yeah.
 
 [00:36:59] Caller 5 (Louis):  
-Yeah, Art. How you doing? Nice to hear you again. It's been a while.
+Yeah, Art. How are you doing? Nice to hear you again. It's been a while.
 
 [00:37:02] Art Bell:  
 Good.
 
 [00:37:02] Caller 5 (Louis):  
-Hey, listen. I just have more of a comment here about mankind. I just feel so sorry for ourselves. I mean, what's every all the strife going on in the world? Everybody's bickering with each other, Art. And I really miss you because you're a great voice on the air. And when you were on the air, I felt more comfortable. I felt like I can cope with life a lot more with you on the air. I hope you come back soon. But it was just a comment, that general picture, Art. It's just terrible mess out there. And I think we need something to really wake us up-the whole world. I'm talking about. And I'll just hang up and listen to your comments, Art. And I love you, and take care, Art.
+Hey, listen. I just have more of a comment here about mankind. I just feel so sorry for ourselves. I mean, what's every all the strife going on in the world? Everybody's bickering with each other, Art. And I really miss you because you're a great voice on the air. And when you were on the air, I felt more comfortable. I felt like I can cope with life a lot more with you on the air. I hope you come back soon. But it was just a comment, that general picture, Art. It's just a terrible mess out there. And I think we need something to really wake us up. It's the whole world I'm talking about. And I'll just hang up and listen to your comments, Art. And I love you, and take care, Art.
 
 [00:37:37] Art Bell:  
 Take care, my friend. You know what? I do have some comments, and they, after having just made the comment about the degree and depth of the corruption here, there's another comment I want to make. We all know about the violence going on in Mexico and elsewhere right now, and I would like to say that that stuff isn't happening here. Oh yes, I know. You can look in the net, and everybody says, "Whoa, I'm really scared of the Philippines." People get their heads chopped off. Well, down in the very southern part of Mindanao, around an area of Jolo Island, in that area, a very tiny area at the bottom, there are some Al Qaeda operatives. But other than that, other than that, this has got to be one of the most peaceful, generally non-violent countries in the world, and it's difficult to understand, or maybe it isn't so difficult to understand. The people here, two thirds of them, survive on two dollars a day U.S. or less. Think about that: two thirds of the people here survive on two dollars a day or less. That's poverty at a level that we can't begin to understand. We talk about poverty in the U.S. The poverty here is unbelievable, and yet, and yet the people here are as happy as they can be. The level of violence is low. The level of respect for elders, for older people, is very high. In fact, the respect for others generally is very high. We'll have to talk about this more as time goes on, and sort of reason it out. And oh, there's one more thing. Maybe it bears on it. Maybe not. The distinction between church and state here doesn't even exist. I'm Art Bell. Good morning.
@@ -212,7 +218,7 @@ It is great to be back.
 It's great to have you. I want to drag you, Professor, off. I guess what we were going to talk about tonight. We'll get to that. But in view of what you've been studying, I do have a few questions, and you'd be perfect one to answer them, I guess. And that is, when you scientists have looked at the probability now, with all we know, and you know we're knowing more all the time, finding Earth like planets, a lot of water out there, and I see the headlines all the time, this and that. But we're learning more. What is the probability of finding life outside of Earth?
 
 [00:43:56] Peter Ward:  
-Well, I think it's good, but the scary thing is, let's say we find life on Mars, which I think we will. Is it Earth life that has gotten there by meteorite, or are we Mars life that got here by meteorite? If it's exactly the same as ours, or is it even contamination? And so we're really going to be stuck.
+Well, I think it's good, but the scary thing is, let's say we find life on Mars, which I think we will. Is it Earth life that has gotten there by a meteorite, or are we Mars life that got here by a meteorite? If it's exactly the same as ours, or is it even contamination? And so we're really going to be stuck.
 
 [00:44:16] Art Bell:  
 Well, wouldn't there be certain ways of discerning if it was from Earth? In other words, wouldn't we find a match, or are we likely to find a match anyway? In other words, is life likely to be similar? I guess there is some underground volcanic action. There is certainly some water on Mars. All that would suggest at least microbial level life.
@@ -275,13 +281,13 @@ Absolutely.
 Wow, that's fascinating. But if you get out, what about the big tomato here? What about the possibility of, as we understand it, intelligent life somewhere?
 
 [00:49:13] Peter Ward:  
-Well, that's the big hope, isn't it? Except that how much is SETI spent? Fifty years of SETI work for nothing. I mean, at what point do you say you know maybe not? Well, at least maybe not in our corner of the galaxy where at least they can pick up radio waves. But they will admit even Seth Shostak, whom I know quite well, will admit that you know it isn't the one million estimate that Carl Sagan made. He suggested there may be a million civilizations in our galaxy, which means that any time you go out and look into the night sky, you would see at least one, and we would be hearing them. That's not true.
+Well, that's the big hope, isn't it? Except that how much has SETI spent? 50 years of SETI work for nothing. I mean, at what point do you say you know maybe not? Well, at least maybe not in our corner of the galaxy where at least they can pick up radio waves. But they will admit even Seth Shostak, whom I know quite well, will admit that you know it isn't the one million estimate that Carl Sagan made. He suggested there may be a million civilizations in our galaxy, which means that any time you go out and look into the night sky, you would see at least one, and we would be hearing them. That's not true.
 
 [00:49:51] Art Bell:  
-Well, fifty years is long, but it's not that long. In other words, anything transmitted at the speed of light would only be fifty years out by now, or fifty light years out by now, and that's not that far.
+Well, 50 years is long, but it's not that long. In other words, anything transmitted at the speed of light would only be 50 years out by now, or 50 light years out by now, and that's not that far.
 
 [00:50:03] Peter Ward:  
-That's true, but nevertheless, within fifty light years, we have many hundreds of other stars, hundreds, and so we're talking enough numbers that it's just starting to get a little more significant. You're right. I mean, it's still early days, but it is not the earliest days. I mean, we're not in that first flush anymore.
+That's true, but nevertheless, within 50 light years, we have many hundreds of other stars, hundreds, and so we're talking enough numbers that it's just starting to get a little more significant. You're right. I mean, it's still early days, but it is not the earliest days. I mean, we're not in that first flush anymore.
 
 [00:50:22] Art Bell:  
 In fact, I also know Seth rather well, and he said to me a show or two ago, which is quite a while now, that if they don't find life, I can't remember what he said in the next x number of years, decades, whatever, that it might begin to be safe to say there is not life within you know a certain range. It simply isn't there, and they may be forced at some point to actually admit that he did say that.
@@ -390,10 +396,10 @@ Well, it is, but I mean, what makes us think, except our own egos, that they wou
 Yeah, but again, there's a sense that physics and chemistry are the same everywhere, and maybe that's even not right. But if you go through our galaxy, even if you go to faraway galaxies, it was the same Big Bang. It's we can see through telescopes and spectra; the same elements are out there. Therefore, you've got radio waves or radio waves. I mean, it isn't if you could invent some entirely new way of transmitting energy and power and matter. So you are, I think, limited by the rules of the universe.
 
 [01:03:42] Art Bell:  
-All right, let's try this. Okay, let's stay on that path. Suppose they've got the same elements to work with. In another two or three hundred years, or a thousand years, are we still going to be using fiber to get signals from here to there? Probably not. We're going to make all sorts of leaps. I mean, look at the last hundred years cosmologically is very is just a blink of an eye. So imagine you know somebody thousands or even millions of years, and even that small ahead of us.
+All right, let's try this. Okay, let's stay on that path. Suppose they've got the same elements to work with. In another 200 or 300 years, or 1,000 years, are we still going to be using fiber to get signals from here to there? Probably not. We're going to make all sorts of leaps. I mean, look at the last 100 years cosmologically is very is just a blink of an eye. So imagine you know somebody thousands or even millions of years, and even that small ahead of us.
 
 [01:04:16] Peter Ward:  
-Well, it's just the argument is the same one, Art, about Moore's law. This idea that computers are going to double or triple every couple of years. You've got more and more and more. People have been noticing it's starting to slow down a little bit, and this is really one of the greatest of problems and non-understanding. Are we going to hit a limit to say what we can make personal computers? Can we ever get to AI or not, or will just be going, keep going and going? You might say the same for technology. Will there just be changes that we can't even imagine, or is it going to be framed more efficiently, perhaps with new materials, perhaps but nevertheless around the same frameworks we have now?
+Well, it's just the argument is the same one, Art, about Moore's law. This idea that computers are going to double or triple every couple of years. You've got more and more and more. People have been noticing it's starting to slow down a little bit, and this is really one of the greatest of problems and non-understanding. Are we going to hit a limit to say what we can make personal computers? Can we ever get to AI or not, or will we just be going, keep going and going? You might say the same for technology. Will there just be changes that we can't even imagine, or is it going to be framed more efficiently, perhaps with new materials, perhaps but nevertheless around the same frameworks we have now?
 
 [01:04:53] Art Bell:  
 I'm kind of hoping it slows down. I'm sick of buying computers.
@@ -526,7 +532,7 @@ Let's come back to Earth for a moment. I'm, of course, here in the Philippines, 
 Yeah, well, I worry quite a bit myself. It doesn't do anybody any good to spout doom and gloom to the point that there's no hope. But look, we have three feet of sea level rise tied into the system right now. If we don't put another carbon dioxide molecule into the atmosphere, there's going to be a three foot rise just because the sea is warmed. Three feet doesn't sound like much, but three feet up also means hundreds of feet of salt moving laterally into agricultural fields-that's the spooky part. To me, if you start computing how much of the world's agricultural fields are at sea level, below sea level, or within three feet, it's really spooky because the deltas, like the Nile and the Ganges and the Mississippi, these are some of the biggest rice-growing areas on the planet. And three feet takes out every single delta on Earth.
 
 [01:22:13] Art Bell:  
-Yeah, a lot of Americans don't understand how important rice is. It is a staple of the diet here and all over Asia. As a matter of fact, you don't have a meal without rice, and without rice, sometimes for a lot of people, you don't have meal, so it's serious stuff.
+Yeah, a lot of Americans don't understand how important rice is. It is a staple of the diet here and all over Asia. As a matter of fact, you don't have a meal without rice, and without rice, sometimes for a lot of people, you don't have a meal, so it's serious stuff.
 
 [01:22:33] Peter Ward:  
 Yep.
@@ -595,13 +601,13 @@ Yep.
 There's just virtually nothing going on in the sun, and by this time, ham operators like myself and those who study the sun expected we would be well into a new solar, on our way to a new solar maximum. It hasn't happened. The sun is just dead, dead quiet, and there are many who believe, and we'll find out if you're one of them, that the action on the sun ultimately affects the climate here on Earth, and it does seem a reasonable hypothesis that it would be so. Are you one of those people or no?
 
 [01:28:46] Peter Ward:  
-Well, I mean, who could deny that the sun affects climate? And all we need to look at are the fact that the Earth goes around in an ellipse, not a circle, and that the great Milutin Milankovitch was the one who showed that these three aspects of orbit totally affect climate. The fact that we went into ice age, out of ice age, into ice age, is all about where you are in those orbital parameters. Sometimes you're closer to the sun every year, sometimes you're farther away every year. So just even a minimal change in our distance really radically changes weather. Now the longer term is the sun fluctuating in energy output. I mean that's what we're really looking at, isn't it? Do we have
+Well, I mean, who could deny that the sun affects climate? And all we need to look at are the fact that the Earth goes around in an ellipse, not a circle, and that the great Milutin Milankovitch was the one who showed that these three aspects of orbit totally affect climate. The fact that we went into ice age, out of ice age, into ice age, is all about where you are in those orbital parameters. Sometimes you're closer to the sun every year, sometimes you're farther away every year. So just even a minimal change in our distance really radically changes weather. Now the longer term is the sun fluctuating in the energy output. I mean that's what we're really looking at, isn't it? Do we have
 
 [01:29:25] Art Bell:  
 Yes, it is.
 
 [01:29:26] Peter Ward:  
-With more energy and less energy? And the trouble is our observation. Yeah, we've observed sunspots over long periods of time, but we're just getting to the point where we're getting sophistication in understanding energy output. We don't have a thousand year record, and yet maybe some of these cycles are 2,000, 10,000, 15,000 years. We don't know yet. We just don't know yet.
+With more energy and less energy? And the trouble is our observation. Yeah, we've observed sunspots over long periods of time, but we're just getting to the point where we're getting sophistication in understanding energy output. We don't have a 1,000-year record, and yet maybe some of these cycles are 2,000, 10,000, 15,000 years. We don't know yet. We just don't know yet.
 
 [01:29:48] Art Bell:  
 Okay, well here's the thing: the last time we had a solar minimum that looked kind of like this one, when the sun just became dead for a long period of time, we had a mini ice age. Now perhaps that's coincidence, and perhaps not. If not, and if there really is a relationship between climate and the action on the sun, which again seems reasonable, then we're at an interesting juncture in Earth's history, in that we're producing so much greenhouse gas right now, and beginning to have arguments with ourselves about the wisdom of continuing to do so. And right now, it would seem as though we're beginning to make, or at least beginning to make, intelligent changes in that direction. But if the sun remains quiet, and if that means another sort of mini ice age or a cooling on the planet, then it's absolutely going to crush the arguments of those who would like to stop the greenhouse emissions, or at least you know slow them down. And there is always a possibility that once the sun finally does become active again, and you know we've sort of gone on emitting these gases because, well, it's the economic thing to do. And then all of a sudden the sun gets active, and then we get this incredible spike in global warming. Yes.
@@ -619,13 +625,13 @@ If we're now dealing with the quiet time where the sun is minimizing the output,
 Well, I know there's going to be a lot of brouhaha about this, but I think most scientists now consider global warming to be a settled science. In other words, it's not among real scientists. There's not that much argument anymore about it, is there?
 
 [01:32:04] Peter Ward:  
-No, there's none. Really, the people who argue against it are people like the senator from Oklahoma who have axes to grind. It reminds me so much of the smoking battles of the '60s, '70s, where they would get doctors to stand up, say, "Oh, smoking's good for you."
+No, there's none. Really, the people who argue against it are people like the senator from Oklahoma who have axes to grind. It reminds me so much of the smoking battles of the '60s and '70s, where they would get doctors to stand up, say, "Oh, smoking's good for you."
 
 [01:32:21] Art Bell:  
 I know.
 
 [01:32:23] Peter Ward:  
-No, so that part's what. What we don't know is the ultimate effect of how fast things will happen, and that's where people look at the legitimate doubts on rates and seem to construe that as there are fights about whether or not it's happening. It's happening. How fast it happens, when and where. That stuff's all in the air still.
+No, so that part's what. What we don't know is the ultimate effect of how fast things will happen, and that's where people look at the legitimate doubts on rates and seem to construe that as there are fights about whether or not it's happening. It's happening. How fast it happens, when and where. That stuff's all up in the air still.
 
 [01:32:43] Art Bell:  
 Well, again, if we do get a sort of a small ice age, and if it actually cools for a while because of the sun, it's going to make the argument for global warming very difficult once again. And it seems to me that laws will relax, regulations will relax. We'll begin emitting, and then away we go when the sun gets active. So, you know, there is a how much of a possibility do you think that if the sun remains calm, that we'll actually get some cooling as a result of it?
@@ -634,7 +640,7 @@ Well, again, if we do get a sort of a small ice age, and if it actually cools fo
 None, to me, and the reason I say that is I've just spent a lifetime talking, well, dealing with past climate. So, interestingly enough, NASA came to myself and about ten other people about four weeks ago and said we are really worried about future climate change, and you know, we've ignored deep time. We just have never looked at the deep time phenomena to understand could this have anything to say about future climate? And absolutely. I mean, you go back in the past; we can measure past carbon dioxide levels. We can then look at the record of the animals and the plants. We can tell you was it a hot world or a cold world. We can tell you if there was ice or no ice based on certain carbon dioxide levels. There has never been ice at 1,000 parts per million CO2. That's three times what we have now. We're heading there. We're heading within 200 years at most to a world where there has never been ice with that CO2 level. I mean, the sun has. If it's part of this, the rock record doesn't tell us. The rock record says absolute fidelity between CO2 and past global temperatures.
 
 [01:34:28] Art Bell:  
-Well, a few years ago, my eyes went wide open. I think they put up a satellite picture of the North Pole, ten or twenty years ago. I can't recall what it was, and then a recent satellite photograph of the North Pole, and that's the scariest damn thing I've ever seen. What 40, 50% of the North Pole is now melted.
+Well, a few years ago, my eyes went wide open. I think they put up a satellite picture of the North Pole, 10 or 20 years ago. I can't recall what it was, and then a recent satellite photograph of the North Pole, and that's the scariest damn thing I've ever seen. What 40, 50% of the North Pole is now melted.
 
 [01:34:48] Peter Ward:  
 Yeah, it's going, going, gone. Well, the Great Northwest Passage, it's there now. All those people, the Franklin Expedition, they all died trying to find it. Well, they find it now.
@@ -709,7 +715,7 @@ Yeah, there is. And I mentioned this to one of my undergraduate classes, and the
 10% of U.S. power.
 
 [01:47:08] Peter Ward:  
-Just, I said, "Get rid of your iPods and your flat screens, and you will do a whole lot for cooling the Earth." And they go, "Well, not those." So yeah, the simplest thing is certainly just reducing the power plants. It's not automobiles. It's the power plants that make automobiles. I've heard that there are about one in one hundred Chinese and Indians who own cars. They want cars. Building the power plants to build the cars is why China and India are building coal fired plants, and all that coal goes somewhere. And it is probably the greatest single problem we have now are all the new coal fired plants all around the world.
+Just, I said, "Get rid of your iPods and your flat screens, and you will do a whole lot for cooling the Earth." And they go, "Well, not those." So yeah, the simplest thing is certainly just reducing the power plants. It's not automobiles. It's the power plants that make automobiles. I've heard that there are about 1 in 100 Chinese and Indians who own cars. They want cars. Building the power plants to build the cars is why China and India are building coal fired plants, and all that coal goes somewhere. And it is probably the greatest single problem we have now are all the new coal fired plants all around the world.
 
 [01:47:52] Art Bell:  
 Why aren't we going to nuclear facilities?
@@ -757,7 +763,7 @@ I think technology will have to save us. And again, in this book, I argue that w
 What have we got? About 6.5 billion now.
 
 [01:51:23] Peter Ward:  
-6.5 billion, and we're expected to have nine billion between 2050 and 2075, if current projections continue.
+6.5 billion, and we're expected to have 9 billion between 2050 and 2075, if current projections continue.
 
 [01:51:32] Art Bell:  
 What kind of numbers, in your opinion, mark the not sustainable point?
@@ -853,10 +859,10 @@ Doctor Ward, I've been on and off listening, and I don't know what your backgrou
 Yeah, we touch on it as to interestingly enough, Roth said he got this idea about hydrogen sulfide by reading a previous book of mine that actually deals with these gas levels in the past. But I touch on it in The Medea Hypothesis, and I also, you can go on to Google. I did a TED T E D talk talking about hydrogen sulfide and the medicinal parts. And as I gather, human trials have already been tried. A company will be forthcoming. This will be a major medical breakthrough.
 
 [02:05:47] Caller 6 (David):  
-Well, well, I won't ask that. I won't ask that question. I'm curious. You keep saying it will be up to engineers to solve the problems. My question about that is that, in my experience, engineers are people who are really good at precision, and that's what we want them for. We want them to build bridges we can drive over, over and over and over again. But are you talking? Do you mean engineers, or do you mean investigators of all sorts-physicists, chemists, the creative sorts that sit around, scratch their heads, and say, "Hey, what do we do?" And I'll get off the phone and listen to your answer. Thank you very much, and I'll read your book.
+Well, well, I won't ask that. I won't ask that question. I'm curious. You keep saying it will be up to engineers to solve the problems. My question about that is that, in my experience, engineers are people who are really good at precision, and that's what we want them for. We want them to build bridges we can drive over, over and over and over again. But are you talking? Do you mean engineers, or do you mean investigators of all sorts-physicists, chemists, the creative sorts that sit around and scratch their heads, and say, "Hey, what do we do?" And I'll get off the phone and listen to your answer. Thank you very much, and I'll read your book.
 
 [02:06:21] Peter Ward:  
-No, I mean you're absolutely correct. It's all the creativity that we can get. I just try to take a view of this book of being realistic, and the realism is that all these people are not going to go away very soon. It'd be wonderful if you know we have this TV series, "Life Without People" or "The Earth Without People" or whatever it is. It's kind of a wishful thinking. Maybe we'll just go away. It's going back to that guilt for being humans. Let that go. You know, we are a pretty wondrous creature. Let's make the best of it. Let's try to reduce human misery, and we're going to have to do that with our brains. So, what I tried to do is write a very hopeful book.
+No, I mean you're absolutely correct. It's all the creativity that we can get. I just try to take a view of this book of being realistic, and the realism is that all these people are not going to go away very soon. It'd be wonderful if you know we have this TV series, "Life Without People" or "The Earth Without People" or whatever it is. It's kind of a wishful thinking. Maybe we'll just go away. It's going back to that guilt for being humans. Let that go. You know, we are a pretty wondrous creature. Let's make the best of it. Let's try to reduce human misery, and we're going to have to do that with our brains. So, what I've tried to do is write a very hopeful book.
 
 [02:06:57] Art Bell:  
 Okay, Dustin, I believe it is in Oklahoma. You're on with Professor Ward.
@@ -868,7 +874,7 @@ Yes, sir, Mister Art Bell and Professor Ward. It's great honor to speak with you
 Caller, that project's underway right now.
 
 [02:08:05] Caller 7 (Dustin):  
-That's fantastic. I have to say, I also agree with your viability of the tidal the kinetic generators for the tidal flux. I think that'd be fantastic, but I see that possibly bringing in a war between countries for how our current open sea laws currently exist. Because you know, like, what is it, twenty miles out? It's anybody's territory, and as soon as we would need enough of those, that would become something of an issue for who's going to get that energy. But I'm glad to hear that the orbital generators are coming in, and I'll quit tying up your lines. I just wanted to throw that in there, and thank you very much.
+That's fantastic. I have to say, I also agree with your viability of the tidal the kinetic generators for the tidal flux. I think that'd be fantastic, but I see that possibly bringing in a war between countries for how our current open sea laws currently exist. Because you know, like, what is it, 20 miles out? It's anybody's territory, and as soon as we would need enough of those, that would become something of an issue for who's going to get that energy. But I'm glad to hear that the orbital generators are coming in, and I'll quit tying up your lines. I just wanted to throw that in there, and thank you very much.
 
 [02:08:43] Art Bell:  
 Okay.
@@ -886,7 +892,7 @@ Yeah, maybe so. Maybe you just refuted me, Art. Won't be the first time. Won't b
 I'm not sure we're getting thinner.
 
 [02:09:13] Peter Ward:  
-Yeah, I'm not.
+No, I'm not.
 
 [02:09:14] Art Bell:  
 Nor am I. All right, to Billy in Toronto, Canada. You're on with Professor Ward. Hi.
@@ -934,7 +940,7 @@ Yeah, actually, I do disagree with it in the sense that I've debated some of the
 Why does evolution rule out intelligent design anyway? Why could it not be that the hand of God designed evolution?
 
 [02:11:25] Peter Ward:  
-You know, very well could be, and but science can't speak to that. Again, the supernatural, which God would be, is not something that any scientific law can look at. It doesn't mean it doesn't exist. It just means science can't address it.
+You know, very well could be, and but science can't speak to that. Again, the supernatural, which God would be, is not something that any scientific law can look at. It doesn't mean it doesn't exist. It just means that science can't address it.
 
 [02:11:39] Art Bell:  
 Fair enough. Cornelius in Alexandria, Louisiana. You're on with Professor Ward. Hello.
@@ -970,7 +976,7 @@ All right, all right. I don't know about global cooling, but Professor Ward, we 
 Actually, I haven't, and so this is news to me. And I will certainly, after this program, take a look. I do not know about these.
 
 [02:13:48] Art Bell:  
-All right, I tell you what. When we get done, just go to Google and put in chemtrails, and next time we're on, we'll have a discussion about it.
+All right, I'll tell you what. When we get done, just go to Google and put in chemtrails, and next time we're on, we'll have a discussion about it.
 
 [02:13:56] Peter Ward:  
 I hope it's again soon. I love this program.
@@ -1012,7 +1018,7 @@ I'm not a sciences professor, and so I don't know how much of a factor it is whe
 Oh yeah, there's great calculations that are going all the time about this, and this is again one of these nasty positive feedbacks. It gets warmer, it makes it warmer as it gets warmer, and so this is a very scary sort of situation that we're in. And we don't know again at what point do we lose the ice sheets, and that is the scariest scenario in all of this because that's 240 feet of sea level rise. That's not good for society, but all the coastal cities.
 
 [02:19:14] Art Bell:  
-Right, right. But I was just wondering if there's any hard science that says look, if you take that area which was white and in 50 year period or 60 years, whatever it is, turn it dark, there will be X number of change in degrees or portions of degrees or whatever, any hard science it tells us exactly what'll happen. It sounds like there really isn't, even though they're doing calculations.
+Right, right. But I was just wondering if there's any hard science that says look, if you take that area which was white and in a 50-year period or 60 years, whatever it is, turn it dark, there will be X number of change in degrees or portions of degrees or whatever. Any hard science that tells us exactly what will happen? It sounds like there really isn't, even though they're doing calculations.
 
 [02:19:41] Peter Ward:  
 They're doing calculations and models. I don't think 50 years ago that they were out there with really accurate measurements to do the exact measurement you're talking about. But at least the physics of it are so well understood that certainly within several approximations they can come up with an answer. But an even more interesting question, if that's possible, is when Antarctica loses all its ice and all those minerals and all that oil, who's going to get that? Who owns Antarctica?
@@ -1084,7 +1090,7 @@ Good to hear you again, Art. Been listening since '87.
 Yeah, been around a long time.
 
 [02:24:06] Caller 15 (Steve):  
-Yeah, used to pick you up out of Las Vegas. Anyway, my questions are two. One, if every male was required to get a vasectomy after their first child, wouldn't that cut the population in two generations down to less than a billion? And second, did you catch the NOAA report here recently that clearly states that nine out of ten of their weather stations no longer meet their own criteria as being a weather station because their encroachment of artificial heat sources such as asphalt? Seven out of ten of them have a two-degree temperature variant, and five out of ten of them have a five-degree temperature variant, meaning they're worthless in determining whether or not there's global warming.
+Yeah, I used to pick you up out of Las Vegas. Anyway, my questions are two. One, if every male was required to get a vasectomy after their first child, wouldn't that cut the population in two generations down to less than a billion? And second, did you catch the NOAA report here recently that clearly states that nine out of ten of their weather stations no longer meet their own criteria as being a weather station because of encroachment of artificial heat sources such as asphalt? Seven out of ten of them have a two-degree temperature variant, and five out of ten of them have a five-degree temperature variant, meaning they're worthless in determining whether or not there's global warming.
 
 [02:24:45] Art Bell:  
 All right, stay there.
@@ -1108,7 +1114,7 @@ NOAA reported it here about two weeks ago. The local radio stations have been ca
 No, no, no, no. My point is, man is the one that laid down the asphalt.
 
 [02:25:21] Caller 15 (Steve):  
-Well, this is true, but the point is, is NOAA has regulations saying that there has to be a hundred yards difference between any artificial heat source, such as an air conditioner blower or asphalt or tar from a roof, etc. That's creating an artificial bubble of heat.
+Well, this is true, but the point is, is NOAA has regulations saying that there has to be 100 yards difference between any artificial heat source, such as an air conditioner blower or asphalt or tar from a roof, etc. That's creating an artificial bubble of heat.
 
 [02:25:34] Art Bell:  
 Right. And a lot of that's getting more difficult to achieve all the time.
@@ -1129,7 +1135,7 @@ Okay, Professor. Comments on any or all of that?
 No, I'll just pass on these, I think.
 
 [02:26:16] Art Bell:  
-Population control, though, is something you might want to comment on. I mean, we've been sitting here discussing what the world can tolerate, what kind of numbers it can tolerate before we're at a non sustainable level.
+Population control, though, is something you might want to comment on. I mean, we've been sitting here discussing what the world can tolerate and what kind of numbers it can tolerate before we're at a non sustainable level.
 
 [02:26:32] Peter Ward:  
 Well, it is the elephant in the room, and certainly it must be addressed. The trouble is, politically, how do you address it? The Chinese took a crack at it, and they did actually pretty well, but they did it through an authoritarian government. I personally would rather live in freedom, and I don't want people telling me how many kids to have or not have. However, in the '70s, there was a great group called Zero Population Growth, and that organization and its very good goals. It just seemingly disappeared. We don't. We just don't talk about it. I don't know why it isn't part of the public discussion. And your listener is correct in bringing up that this should be talked about.
@@ -1156,7 +1162,7 @@ Oh no! Don't say that. White helicopters. Oh no! Here they come.
 I know. I know. I know. John in British Columbia, you're on with Professor Ward.
 
 [02:28:21] Caller 16 (John):  
-Yes. Good evening. Thank you very much, Art. While your guest fulfills his purpose as a scientist, obviously you your purpose in changing your theme format back in time with respect to your broadcasting. British Columbia, thanks you.
+Yes. Good evening. Thank you very much, Art. While your guest fulfills his purpose as a scientist, obviously you fulfilled your purpose in changing your theme format back in time with respect to your broadcasting. British Columbia thanks you.
 
 [02:28:39] Art Bell:  
 Thank you.
