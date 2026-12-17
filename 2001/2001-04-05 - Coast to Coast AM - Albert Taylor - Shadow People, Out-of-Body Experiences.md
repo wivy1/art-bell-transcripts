@@ -2310,13 +2310,13 @@ Have a good night.
 Right, thank you.
 
 [02:13:36] Albert Taylor:  
-Thank you. There was a good question. One thing I can say is that I have traveled without the astral body, so it is not something that you are permanently in. The astral body is for circumventing or touring the astral plane only. It's not capable of going above that. There are many levels above that, so I think the etheric body, which is the light body, is the more permanent one. The astral body is like a doppelganger of the physical, so it does ease transition into that state because if you went from a physical to an etheric state of consciousness, which you don't have arms and legs and all that. It would be extremely disorienting. So I do think that there is a part of us that does create the astral form to make it a lot easier for us to make that transition. I hope that answered his question.
+Thank you. That was a good question. One thing I can say is that I have traveled without the astral body, so it is not something that you are permanently in. The astral body is for circumventing or touring the astral plane only. It's not capable of going above that. There are many levels above that, so I think the etheric body, which is the light body, is the more permanent one. The astral body is like a doppelganger of the physical, so it does ease transition into that state because if you went from a physical to an etheric state of consciousness, which you don't have arms and legs and all that, it would be extremely disorienting. So I do think that there is a part of us that does create the astral form to make it a lot easier for us to make that transition. I hope that answered his question.
 
 [02:14:29] Art Bell:  
-So you can travel without an astral body.
+So you can travel without an astral body?
 
 [02:14:32] Albert Taylor:  
-Oh, definitely, definitely. And I wrote in my book where, and then Robert Monroe also wrote about it. Also, the first level is traveling in the astral body, and then I found myself able to leave the astral body behind and exist at this as this pinpoint of consciousness, which was I call the etheric or light body. And when I was in that body, that's when I was capable of going far beyond the astral plane, and I actually saw things like the light and had more like angelic like encounters. So definitely, we definitely can travel beyond the astral plane.
+Oh, definitely, definitely. And I wrote in my book where, and then Robert Monroe also wrote about it. Also, the first level is traveling in the astral body, and then I found myself able to leave the astral body behind and exist at this- as this pinpoint of consciousness, which was- I call, the etheric or light body. And when I was in that body, that's when I was capable of going far beyond the astral plane, and I actually saw things like the light and had more like angelic like encounters. So definitely, we definitely can travel beyond the astral plane.
 
 [02:15:07] Art Bell:  
 All right, Garrison in Fresno asks, how can I get these damn shadow people to leave my bedroom?
@@ -2340,7 +2340,7 @@ I had a shadow person experience when I was younger. I would like to relay.
 Yes, sir.
 
 [02:16:07] Caller 15 (John):  
-I was. I had a loft bed, and I was sleeping in the loft bed. It was middle of the night. I woke up, and I always thought it was like a waking dream, because I was awake. So I looked over the side of the bed. There was a lot of moonlight coming in the window, and there was crucifixes, shadows all over the floor, all over the floor. And I had a like a little plaque was like a piece of wood with the Last Supper, you know, imprinted on it, right? And there was a black hand scratching at the feet of Jesus, and that's my story.
+I was. I had a loft bed, and I was sleeping in the loft bed. It was the middle of the night. I woke up, and I always thought it was like a waking dream, because I was awake. So I looked over the side of the bed. There was a lot of moonlight coming in the window, and there was crucifixes, shadows all over the floor, all over the floor. And I had a- like a little plaque. It was like a piece of wood with *The Last Supper*, you know, imprinted on it, right? And there was a black hand scratching at the feet of Jesus, and that's my story.
 
 [02:16:34] Albert Taylor:  
 Were you coming out of a sleep, or-?
@@ -2352,7 +2352,7 @@ I was awake because it scared me. I jumped over the side of the bed and I hit th
 And did that symbolize anything particular thing for you?
 
 [02:16:46] Caller 15 (John):  
-Not really. I mean, I just didn't understand it. Didn't understand it. I just scared me. I jumped over the side of the bed and hit the wall switch, turned on the light.
+Not really. I mean, I just didn't understand it. Didn't understand it. I just scared me. I jumped over the side of the bed and hit the wall switch and turned on the light.
 
 [02:16:53] Art Bell:  
 My kind of guy.
