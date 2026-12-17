@@ -2689,7 +2689,7 @@ No, I do not.
 [02:05:32] Art Bell:  
 Well, maybe you should get some. Run those suckers right up to the limit, you know. If you really believe. If not, I would just conduct my life as I usually do.
 
-[02:05:41] Unknown Speaker 15:  
+[02:05:41] Caller 41 (Joe):  
 Yeah.
 
 [02:05:42] Caller 41 (Joe):  
@@ -3443,7 +3443,7 @@ Yeah, I got a Nader. I got a number here for you, Art.
 [02:30:56] Art Bell:  
 Well, you can't give it on the air, so you're. Well, I
 
-[02:30:58] Unknown Speaker 16:  
+[02:30:58] Unknown Speaker 15:  
 Give.
 
 [02:30:59] Caller 106:  
