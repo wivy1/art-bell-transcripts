@@ -1295,7 +1295,7 @@ Yes,
 Neanderthals were so strong that they could pick up a linebacker and throw them through the goalpost. So the strength of some of these "quote unquote" prehistoric men and women were quite a lot.
 
 [01:27:19] Art Bell:  
-All right, let's go east to the Rockies. I guess you're on the air with Loren Coleman. Hello.
+All right, let's go east to the Rockies, I guess. You're on the air with Loren Coleman. Hello.
 
 [01:27:25] Caller 11 (Ken):  
 Yes, it's Ken from Thunder Bay, Ontario.
