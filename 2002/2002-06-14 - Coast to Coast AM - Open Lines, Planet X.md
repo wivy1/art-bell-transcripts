@@ -22,7 +22,7 @@ X has intentionally been made to sound ridiculous and confusing for several reas
 
 Now, what what I thought we would do tonight is the following: on number one, let's ask a few questions. For example, if X does exist and will do as suggested, or even part of what was suggested in that email, or by some of my guests? Do you believe that our government would tell us about it, or do you think they would withhold the information for as long as possible? For a government, that's a really good question because of the effects it would have. Such an announcement, of course, would cause well, the financial markets are already heaving and hoeing and barely hanging in there, right? Another bad day on Wall Street, not as bad as it's been, but not good. It's true around the world, really. So you know, the financial markets would be an absolute mess. There would be panic. There would be partying. There would be, you know, I don't know what there would be. And so, number one, do you believe? Do you even believe Planet X is a real story? That's that's number one. Number two, if you found out it was real, and let's say Earth or nine out of ten people on Earth, and this is just brutally right on with what everybody is saying, nine out of ten are gonna die, right? Yet about three months, you saw this object begin to get bigger and bigger in the night sky. Every night you'd see it get bigger, closer, and you finally came to really believe. My question is, what would you do? can't do anything. I mean, how would you spend the three months? I'm Art Bell. This is Coast to Coast AM.
 
-[00:21:23] Ross Mitchell:  
+[00:21:23] Ross Mitchell (recording):  
 Wanna take a ride? Call Art Bell from West of the Rockies at 1-800-618-8255. East of the Rockies at 1-800-825-5033. First time callers may reach Art at area code 775-727-1222, or call the Wild Card Line at 775-727-1295. To talk with Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is coast to coast AM with Art Bell.
 
 [00:21:58] Art Bell:  
@@ -742,7 +742,7 @@ Gotta
 [01:02:44] Art Bell:  
 You gotta listen to the words here. What a fool believes, and then there's the wise man. I wonder which one we're talking about when we talk about Planet X.
 
-[01:03:25] Ross Mitchell:  
+[01:03:25] Ross Mitchell (recording):  
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the Wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [01:03:59] Art Bell:  
