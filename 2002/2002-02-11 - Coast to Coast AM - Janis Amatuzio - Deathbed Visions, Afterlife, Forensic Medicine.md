@@ -11,7 +11,7 @@ From the high desert and the great American Southwest, to you all. Good evening,
 Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wildcard line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [00:19:36] Art Bell:  
-Blown in this by about four thousand years or so, huh? Sounds like now, doesn't it? I knew the words were something like that. All right, back into the night we go, or should I say into the night we go? Open lines between now and the top of the hour when we're going to have the speaker for the dead. I wonder she'll object to that term. That's what coroners really are. That's what forensic people really are. They speak for the dead because the dead cannot or can no longer, or at least let me modify that. Up until fairly recently, weren't supposed to speak for themselves. Doctor Janis Amatuzio. For now, two open lines, and the wildcard line is on the air. Hi, you're on the air.
+Blown in this by about four thousand years or so, huh? Sounds like now, doesn't it? I knew the words were something like that. All right, back into the night we go, or should I say into the night we go? Open lines between now and the top of the hour when we're going to have the speaker for the dead. I wonder if she'll object to that term. That's what coroners really are. That's what forensic people really are. They speak for the dead because the dead cannot or can no longer, or at least let me modify that. Up until fairly recently, they weren't supposed to speak for themselves. Doctor Janis Amatuzio. For now, two open lines, and the wildcard line is on the air. Hi, you're on the air.
 
 [00:20:38] Caller 1 (Brandy):  
 Good morning, Mister Bell.
@@ -194,7 +194,7 @@ Morgan in Boulder City. How you doing?
 Boulder City, just over the hill. Yes, sir. Fine.
 
 [00:27:31] Caller 3 (Morgan):  
-All right, good deal. Hey, you know, I'll stand by tooth and nail if anyone wants to argue about what's the worst kind of pain. Because back pain, a man is far the worst.
+All right, good deal. Hey, you know, I'll stand by you tooth and nail if anyone wants to argue about what's the worst kind of pain. Because back pain, a man is far the worst.
 
 [00:27:41] Art Bell:  
 Well, those who have not had it just simply don't understand. Those who do know that it ruins you as a human being. I mean, that's what it's to it. It just ruins you. You can't move. You can't. Everything hurts. Yeah.
@@ -391,7 +391,7 @@ Boy, that is warm. Yeah. That area.
 Yes.
 
 [00:41:59] Art Bell:  
-That an unfair phrase? I said " speaker for the dead." I once read a book. It's one of my favorite books called " Speaker for the Dead." Doesn't relate exactly to forensic anything, but it just works so well. It seems to me for what you do.
+Is that an unfair phrase? I said " speaker for the dead." I once read a book. It's one of my favorite books called " Speaker for the Dead." Doesn't relate exactly to forensic anything, but it just works so well. It seems to me for what you do.
 
 [00:42:14] Janis Amatuzio:  
 That's an excellent way to put it. We really do speak for the dead, and that's an old phrase. They say because the dead can no longer speak for themselves, but I think the importance is who we speak to, and we have to speak to law enforcement, to physicians, to the county attorneys, but most of all to the families.
@@ -469,7 +469,7 @@ And so you work with it every day. So you're used to the dead. In every movie th
 Yes, sir.
 
 [00:48:18] Art Bell:  
-Oh, they have the two detectives that come into the room to some to somebody like yourself, and the work is going on, and who knows what's going on deep inside the body, and inevitably, just for effect, the M.E. reaches over and during the course of conversation grabs a sandwich, takes a bite, and goes back to work. Any truth in that?
+Oh, they have the two detectives that come into the room to talk some to somebody like yourself, and the work is going on, and who knows what's going on deep inside the body, and inevitably, just for effect, the M.E. reaches over and during the course of conversation grabs a sandwich, takes a bite, and goes back to work. Any truth in that?
 
 [00:48:41] Janis Amatuzio:  
 No, absolutely not.
@@ -1353,7 +1353,7 @@ And see a different place. Hold on, Doctor. We're at the bottom of the hour. A v
 Call Art Bell in the Kingdom of Nye from west of the Rockies at 1-800-618-8255. East of the Rockies, 1-800-825-5033. First time callers may reach Art at 1-775-727-1222, and the wild card line is open at 1-775-727-1295. To reach Art on the toll free international line, call your AT&T operator and have them dial 800-893-0903. This is Coast to Coast AM with Art Bell from the Kingdom of Nye.
 
 [02:19:04] Art Bell:  
-Certainly is. Doctor Janis Amatuzio is my guest. She's an ME from the Upper Midwest, and she's told some pretty interesting stories. Should help you think about what may be coming. No correction. What is coming? I'm Art Bell. Stay right where you are. Doctor, somebody fast asked me that they've been checking Amazon cannot find your book. Is it not available there?
+Certainly is. Doctor Janis Amatuzio is my guest. She's an ME from the Upper Midwest, and she's told some pretty interesting stories. Should help you think about what may be coming. No correction. What is coming? I'm Art Bell. Stay right where you are. Doctor, somebody Fast Blasted me that they've been checking Amazon cannot find your book. Is it not available there?
 
 [02:19:47] Janis Amatuzio:  
 It's not quite yet on Amazon. We hope it'll be on in the next week or so. Right now, you can get it through our website or by calling our office.
