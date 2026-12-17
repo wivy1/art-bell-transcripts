@@ -2345,13 +2345,13 @@ Okay, thank you. I appreciate the call. Yeah, I don't know. It was something sup
 
 "Dear Art, I just tuned in, so I don't know if anybody's called you about this yet. Graham Hancock spoke in Santa Monica tonight. His talk, of course, covered material similar to that which was discussed on your show, but in more detail, and he gave a slide presentation that clarified many of his astronomical findings. The audience seemed to be comprised of your people, one guy actually polled the audience, saying, 'Hey, are you here because of the Art Bell show?' There were a lot of yes nods. I also heard Mr. Hancock's wife refer to you as wonderful Art Bell. I can't say I disagree. It's very nice. Perhaps in the future Graham will return to your show. It was a standing room only audience at the Phoenix Bookstore tonight, and I suspect interest will only grow as the story develops."
 
-Plotting the pyramids in Pasadena. So glad to hear it went well. First time callers call area 702-727-1222. No,
+Plotting the pyramids in Pasadena. So glad to hear it went well.
 
-[02:04:26] Unknown Speaker 10:  
-No.
+[02:04:20] Art Bell (recording):  
+First time callers call area 702-727-1222.
 
-[02:04:27] Art Bell:  
-See now that you made me hit the button, Robert.
+[02:04:26] Art Bell:  
+Now, see, now that you made me hit the button, Robert.
 
 [02:04:29] Caller 42 (Robert):  
 I'm sorry.
@@ -2750,7 +2750,7 @@ Wrong garage.
 [02:17:25] Caller 50:  
 Probably. Anyways, I'd like to say that marijuana it is addictive, because I used to be addicted to it psychologically.
 
-[02:17:34] Unknown Speaker 11:  
+[02:17:34] Unknown Speaker 10:  
 Huh.
 
 [02:17:34] Caller 50:  
@@ -2870,7 +2870,7 @@ Is that it?
 [02:20:13] Caller 51:  
 That's it.
 
-[02:20:14] Unknown Speaker 12:  
+[02:20:14] Unknown Speaker 11:  
 And
 
 [02:20:14] Art Bell:  
@@ -3486,7 +3486,7 @@ Hello, Eddie.
 [02:40:33] Caller 62 (Eddie):  
 Hi. I just wanted to say thank you for all the informative stuff that I get to listen to. Get a little nervous there, but I just wanted to mention that and hope everything gets to be okay. With the more information you turn out to give to us,
 
-[02:40:55] Unknown Speaker 13:  
+[02:40:55] Unknown Speaker 12:  
 So
 
 [02:40:55] Art Bell:  
