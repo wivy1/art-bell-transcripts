@@ -92,7 +92,7 @@ This isn't really a mental process; it's more.
 What is it?
 
 [00:21:55] Caller 2 (Peter):  
-A one.
+An emotional one.
 
 [00:21:55] Art Bell:  
 An emotional process.
@@ -1550,10 +1550,10 @@ Ah, I don't believe there's such a beast.
 Well, actually, it is called the beast.
 
 [01:47:37] Caller 16:  
-Well, the problem I
+Well, the problem I see.
 
 [01:47:39] Art Bell:  
-See. Somebody was probably being cute, you know.
+Somebody was probably being cute, you know.
 
 [01:47:42] Caller 16:  
 Well, the problem I see with that is, along with, like you have mentioned in so many, the power grid going down.
