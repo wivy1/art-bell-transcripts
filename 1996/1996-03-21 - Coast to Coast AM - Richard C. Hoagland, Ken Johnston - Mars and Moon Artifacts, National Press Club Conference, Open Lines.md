@@ -1826,64 +1826,64 @@ Yeah,
 [02:24:37] Art Bell:  
 All right. Well, thank you very much. You know, people misinterpret a lot of what I say and do, and they they generally translate a lot of the material that I have on the air into my belief system. Well, just isn't necessarily so. I am a person who searches for truth, wherever it may lead, and I have not found the end of the path with regard to aliens. I have no idea whether there are aliens. I have no absolute proof there are, or that they've ever been here, or are here now. I don't. I present people who talk about it, who deliver evidence, who deliver artifacts, who deliver testimony, but until I lay my hands on a gray, or I get to run my hand over their rugged little reptilian skin, I'm not going to know for sure. And that applies to just about everything I go after on this program. Just because I investigate it does not, and should not, in your mind or anybody else's, translate to I believe in the following. I'll tell you when I believe in something. Wildcard line, you're on the air. Hello.
 
-[02:25:55] Caller 13 (Charlie):  
+[02:25:55] Caller 13 (Charlie Liberal):  
 Ah, Charlie, liberal in California.
 
 [02:25:57] Art Bell:  
 I have certain beliefs regarding you.
 
-[02:26:00] Caller 13 (Charlie):  
+[02:26:00] Caller 13 (Charlie Liberal):  
 You have certain beliefs regarding me.
 
 [02:26:01] Art Bell:  
 Yes.
 
-[02:26:02] Caller 13 (Charlie):  
+[02:26:02] Caller 13 (Charlie Liberal):  
 Two points. Let me just say, first of all, that this crude attempt by the Republicans to install the the gun ban, I think, is absolutely terrible.
 
 [02:26:14] Art Bell:  
 I haven't even brought it up. It's not even worth talking about. You know why? Why? Because number one, I don't even think they have the votes. Number two, even if they did, the president has already promised a veto.
 
-[02:26:26] Caller 13 (Charlie):  
+[02:26:26] Caller 13 (Charlie Liberal):  
 Well, you know, just the fact that they had that they that they would do that disturbs me, and it bothers me, and I think it shows you. Well,
 
 [02:26:32] Art Bell:  
 It's because you're a generally disturbed person.
 
-[02:26:34] Caller 13 (Charlie):  
+[02:26:34] Caller 13 (Charlie Liberal):  
 Well, I think it shows you where the Republicans are going. Anyway,
 
 [02:26:37] Art Bell:  
 No, you know what, Charlie? Representative, since you've brought it up, Representative after Representative has has said on on the floor, look, these weapons are no different than any other semi-automatic weapons. The only difference is the way they look.
 
-[02:26:53] Caller 13 (Charlie):  
+[02:26:53] Caller 13 (Charlie Liberal):  
 Well, let me say this once and for all. Let me get the so Newt Gingrich gets it through a thick thick skull.
 
 [02:26:58] Art Bell:  
 Forget Newt. You tell us so we can get it through our skulls, Charles.
 
-[02:27:01] Caller 13 (Charlie):  
+[02:27:01] Caller 13 (Charlie Liberal):  
 Those guns are banned forever. It will never, it will never ever be overridden, not by any president, Republican, because it is just not politically viable.
 
 [02:27:11] Art Bell:  
 No, not a Dole administration.
 
-[02:27:13] Caller 13 (Charlie):  
+[02:27:13] Caller 13 (Charlie Liberal):  
 Absolutely not.
 
 [02:27:14] Art Bell:  
 Not, not, not when Bob Dole gets in there.
 
-[02:27:16] Caller 13 (Charlie):  
+[02:27:16] Caller 13 (Charlie Liberal):  
 I don't think Bob Dole overrides it either.
 
-[02:27:18] Caller 13 (Charlie):  
+[02:27:18] Caller 13 (Charlie Liberal):  
 Let me say, let me say, let me say, lastly that that your guest that you had on, he gets a lot of criticism, but I want to say that I think he's from listening to him. He seems to be an extremely intelligent guy. I happen to disagree with him. I personally, I feel that that that societies probably should be separated, meaning that the best, the greatest thing that God ever did is separate technological societies by hundreds of of light years.
 
 [02:27:50] Art Bell:  
 So you believe it could be?
 
-[02:27:52] Caller 13 (Charlie):  
+[02:27:52] Caller 13 (Charlie Liberal):  
 I think it could be, but I'll tell you something. If if if two societies that different ever came into contact with each other, I think I think it would be very very awful. So I think I think science, the people in charge, are probably correct.
 
 [02:28:08] Art Bell:  
