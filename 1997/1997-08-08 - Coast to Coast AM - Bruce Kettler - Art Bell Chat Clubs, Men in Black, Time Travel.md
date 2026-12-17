@@ -1416,10 +1416,10 @@ Fuck.
 So now here's the thing, Art. There's listeners to your show. They recognize my voice, and they know exactly who I am, and they know because they have the machine in their pocket right now, standing behind the counter at the convenience store, sitting in the gas station in Las Vegas, right there, right on Monaco Boulevard. You know, they're all over. They're all over the place. People will confirm my stories over a period of time. That's fine because they'll recognize my voice.
 
 [01:14:16] Art Bell:  
-That's fine. That's fine. That's fine. That's fine. I
+That's fine. That's fine. That's fine. That's fine.
 
 [01:14:18] Caller 9:  
-Want to send you one of my machines, and it could, yes, it could allow you to take control over some of the things that you've been working on for a while.
+I want to send you one of my machines, and it could, yes, it could allow you to take control over some of the things that you've been working on for a while.
 
 [01:14:28] Art Bell:  
 All right. How much difference in function is there between one that you would give away for free, something I find hard to believe, and one that costs a hundred bucks?
