@@ -274,7 +274,13 @@ You bet you. And let me tell you something, they're fun.
 They're fun, and I think that's where our thirteen-year-old decided to bail out. Well, so for twenty-seven eighty-two D four. There is a big full moon out there tonight, so look out. I have no idea what's ahead. Government employees, Area 51 employees, who would like to get whatever it is that may be on your chest off. That's what we're going to be doing tonight on all of the lines. So if you have a song you want to sing, a story you want to tell, you pick the line, and here we are. We'll be right back. This is Coast to Coast AM.
 
 [00:17:27] Art Bell:  
-Here's an interesting fact, but you're going to have to act now, not later. The fax reads: Art I witnessed and observed alien type bodies in underground facilities in the Dayton, Ohio area. Now I can't and won't give my name. There are still live beings kept there. From my understanding, they were recovered in the last two years. Now I am willing to discuss more with you at a later date. I will contact you. Well, this-the time is now, the date is today, and you should fax me again with a number, and I'd be glad to give you a call now. And by the way, that goes for everybody else. Anybody else who cannot get through on the phones, I realize they are jammed to the gills. Who has a really interesting story to tell? Be assured that if you want to fax me and give me a number, I will. Well, I don't know what I'll do. I'll destroy the fax after I have talked to you, so your number can get to nobody's hands. How's that? I absolutely promise your anonymity. So here we go. Wildcard line, you're on the air. Good morning. Hello. Hello there. Where? Well, you might not want to say where you are.
+Here's an interesting fact, but you're going to have to act now, not later. The fax reads: Art I witnessed and observed alien type bodies in underground facilities in the Dayton, Ohio area. Now I can't and won't give my name. There are still live beings kept there. From my understanding, they were recovered in the last two years. Now I am willing to discuss more with you at a later date. I will contact you. Well, this-the time is now, the date is today, and you should fax me again with a number, and I'd be glad to give you a call now. And by the way, that goes for everybody else. Anybody else who cannot get through on the phones, I realize they are jammed to the gills. Who has a really interesting story to tell? Be assured that if you want to fax me and give me a number, I will. Well, I don't know what I'll do. I'll destroy the fax after I have talked to you, so your number can get to nobody's hands. How's that? I absolutely promise your anonymity. So here we go. Wildcard line, you're on the air. Good morning.
+
+[00:18:38] Caller 3:  
+Hello.
+
+[00:18:39] Art Bell:  
+Hello there. Where? Well, you might not want to say where you are.
 
 [00:18:42] Caller 3:  
 Probably not.
